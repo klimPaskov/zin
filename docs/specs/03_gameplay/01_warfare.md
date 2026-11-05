@@ -538,7 +538,7 @@ New technology categories (`common/technology_tags`): `zin_cat_arms`, `zin_cat_b
 | `zin_tech_elven_steeds` | Elven Steeds | 20 | elven_arms | elven riders | elves |
 | `zin_tech_giant_kin` | Giant Kin | 20 | - | giant gear `_0`; host, hurlers | giants |
 | `zin_tech_great_herds` | The Great Herds | 30 | - | `local_resources_rubber_factor = 0.2`; `zin_men_cavalry` max_organisation +3 | way:steppe |
-| `zin_tech_oasis_wells` | Oasis Wells | 40 | - | `heat_attrition_factor = -0.1`; `supply_factor = 0.03` | way:desert |
+| `zin_tech_oasis_wells` | Oasis Wells | 40 | - | `heat_attrition_factor = -0.1`; `supply_consumption_factor = -0.03` | way:desert |
 | `zin_tech_old_horse_lines` | The Old Horse-Lines | 40 | riding_horses, libraries | lost knowledge (Third Age), recovered through its needs; `zin_men_cavalry` defense +0.05, maximum_speed +0.05; `zin_men_knights` defense +0.05 | men |
 | `zin_tech_riding_horses` | Riding Horses | 60 | - | mounts `_0`; cavalry | men, elves, orcs, Volgan |
 | `zin_tech_troll_brood` | Troll Brood | 60 | - | troll gear `_0`; brutes | trolls |
@@ -626,14 +626,14 @@ Rites and tide techs sit in the folder only for the countries that may have them
 | Key | Name | Year | Requires | Unlocks / effect |
 | --- | --- | ---: | --- | --- |
 | `zin_tech_bark_and_hide` | Bark and Hide | 30 | - | `category_all_infantry` forest defence +0.1 |
-| `zin_tech_hidden_refuges` | Hidden Refuges | 30 | - | `attrition = -0.03`; `supply_factor = 0.03` |
+| `zin_tech_hidden_refuges` | Hidden Refuges | 30 | - | `attrition = -0.03`; `supply_consumption_factor = -0.03` |
 | `zin_tech_snow_craft` | Snow-Craft | 30 | - | `winter_attrition_factor = -0.1`; `category_all_infantry` snow attack +0.05 |
 | `zin_tech_scouts` | Scouts | 60 | - | scouts company |
 | `zin_tech_wagon_trains` | Wagon Trains | 700 | - | `train_equipment_0` |
 | `zin_tech_sappers` | Sappers | 1650 | scouts | sappers company |
-| `zin_tech_reindeer_sledges` | Reindeer Sledges | 1680 | snow_craft | motorized `_1`; `supply_factor = 0.03` |
+| `zin_tech_reindeer_sledges` | Reindeer Sledges | 1680 | snow_craft | motorized `_1`; `supply_consumption_factor = -0.03` |
 | `zin_tech_heralds` | Heralds and Beacons | 1700 | scouts | heralds company |
-| `zin_tech_supply_columns` | Supply Columns | 1700 | wagon_trains | `motorized_equipment_0`; `supply_factor = 0.05` |
+| `zin_tech_supply_columns` | Supply Columns | 1700 | wagon_trains | `motorized_equipment_0`; `supply_consumption_factor = -0.05` |
 | `zin_tech_tree_paths` | Tree-Paths | 1700 | bark_and_hide | `attrition = -0.03`; `category_all_infantry` forest movement +0.15, jungle movement +0.1 |
 | `zin_tech_ice_fishing` | Ice-Fishing | 1720 | snow_craft | `energy_gain_factor = 0.05`; `monthly_population = 0.03` |
 | `zin_tech_quartermasters` | Quartermasters | 1720 | supply_columns | quartermasters company |
@@ -647,10 +647,10 @@ Rites and tide techs sit in the folder only for the countries that may have them
 | `zin_tech_war_camps` | War Camps | 1753 | quartermasters | `land_reinforce_rate = 0.02` |
 | `zin_tech_frost_wardens` | Frost Wardens | 1756 | reindeer_sledges | `max_dig_in = 1`; `category_all_infantry` snow defence +0.1 |
 | `zin_tech_field_kitchens` | Field Kitchens | 1758 | war_camps | `attrition = -0.05` |
-| `zin_tech_great_depots` | Great Depots | 1764 | field_kitchens, high_roads (all) | `motorized_equipment_2`; `supply_factor = 0.10` |
+| `zin_tech_great_depots` | Great Depots | 1764 | field_kitchens, high_roads (all) | `motorized_equipment_2`; `supply_consumption_factor = -0.1` |
 | `zin_tech_field_hospitals` | Field Hospitals | 1770 | field_kitchens, field_healers | `land_reinforce_rate = 0.01`; `casualty_trickleback = 0.05` |
-| `zin_tech_post_roads` | Post Roads | 1772 | high_roads | `supply_node_range = 0.1`; `supply_factor = 0.03` |
-| `zin_tech_crown_post` | The Crown Post | 1782 | great_depots | motorized `_3`; `supply_factor = 0.05` |
+| `zin_tech_post_roads` | Post Roads | 1772 | high_roads | `supply_node_range = 0.1`; `supply_consumption_factor = -0.03` |
+| `zin_tech_crown_post` | The Crown Post | 1782 | great_depots | motorized `_3`; `supply_consumption_factor = -0.05` |
 
 #### 11.6 Galleys and Warships
 

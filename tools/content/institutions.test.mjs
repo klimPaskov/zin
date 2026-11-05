@@ -231,7 +231,19 @@ test('Policies and AI weights: twelve policies, Royal Warrants, every stat a tra
   assert(pol.some(p => p.k === 'zin_mio_royal_warrants')); assert(!locAll.includes('Royal Orders'));
   assert.equal(pol.filter(p => p.k.endsWith('_sign')).length, 9);
   const weights = blocks(tree('common/military_industrial_organization/ai_bonus_weights/zin_ai_bonus_weights.txt')), def = new Set(weights.find(w => w.k === 'default').v.map(e => e.k));
-  const used = new Set([...text('common/military_industrial_organization/organizations/zin_workshops.txt').matchAll(/^\t{4}(reliability|build_cost_ic|soft_attack|hard_attack|defense|breakthrough|armor_value|maximum_speed|naval_speed|naval_range|max_strength|ap_attack) = /gm)].map(m => m[1]));
+  // Every stat in an equipment, production or organisation bonus of a trait or policy: the engine logs "not found in
+  // ai_bonus_weights database" for each one the default block lacks.
+  const used = new Set();
+  for (const file of ['organizations/zin_workshops.txt', 'policies/zin_workshop_policies.txt']) {
+    const t = text(`common/military_industrial_organization/${file}`);
+    for (const m of t.matchAll(/(?:equipment_bonus|production_bonus|organization_modifier)\s*=\s*\{/g)) {
+      let i = m.index + m[0].length, depth = 1;
+      const start = i;
+      while (depth && i < t.length) { if (t[i] === '{') depth++; else if (t[i] === '}') depth--; i++; }
+      for (const s of t.slice(start, i - 1).matchAll(/([a-z_]+)\s*=\s*-?[0-9.]+/g)) used.add(s[1]);
+    }
+  }
+  assert(used.has('production_cost_factor') && used.has('military_industrial_organization_funds_gain'), 'production and organisation stats are collected');
   for (const k of used) assert(def.has(k), `no default AI weight for ${k}`);
 });
 

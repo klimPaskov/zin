@@ -290,7 +290,7 @@ Keys are shown without `zin_tech_`. `x, y` is the absolute slot in the folder (Â
 | `deep_forges` | Deep Forges | Peoples' Crafts | 20, 2 | 70 | 1.5 | hall_delving | - | - | production_speed_arms_factory_factor 0.1; local_resources_chromium_factor 0.1 | - | all | - |
 | `hold_engineers` | Hold Engineers | Peoples' Crafts | 20, 14 | 1752 | 2 | deep_forges | - | - | - | - | all | - |
 | `counting_houses` | Counting-Houses | River and Road Cities | 23, 4 | 400 | 1.5 | - | - | - | consumer_goods_factor -0.02 | - | way:merchants | - |
-| `river_barges` | River Barges | River and Road Cities | 23, 8 | 1700 | 1.5 | counting_houses | - | - | supply_factor 0.03 | - | all | - |
+| `river_barges` | River Barges | River and Road Cities | 23, 8 | 1700 | 1.5 | counting_houses | - | - | supply_consumption_factor -0.03 | - | all | - |
 | `bronze_fleets` | Bronze Trade-Fleets | River and Road Cities | 23, 24 | 1768 | 2.5 | hired_companies | - | - | trade_opinion_factor 0.2; production_speed_dockyard_factor 0.05 | - | all | - |
 | `hired_companies` | Hired Companies | River and Road Cities | 25, 14 | 1752 | 2 | river_barges | - | - | experience_gain_army_factor 0.05; recruitable_population_factor 0.03 | - | all | - |
 | `burrow_gardens` | Burrow-Gardens | Hearth and Holt | 28, 0 | 30 | 1.5 | - | - | - | energy_gain_factor 0.08 | - | way:hearth | - |
@@ -328,7 +328,7 @@ Notes on rows. Exclusive roots (`great_halls`, `village_forges`) cost 2.0 and ar
 | `written_law` | Written Law | The Lake Crowns | 9, 0 | 60 | 1.5 | - | - | - | political_power_gain 0.05 | - | way:lake_crowns | - |
 | `bell_towers` | Bell-Towers | The Lake Crowns | 9, 4 | 1650 | 1.5 | written_law | - | - | mobilization_speed 0.1 | - | all | - |
 | `crown_assizes` | Crown Assizes | The Lake Crowns | 9, 12 | 1756 | 2 | bell_towers, lake_barges (all) | - | - | stability_factor 0.05 | - | all | - |
-| `lake_barges` | Lake Barges | The Lake Crowns | 11, 6 | 1700 | 1.5 | written_law | - | - | supply_factor 0.05; production_speed_dockyard_factor 0.05 | - | all | - |
+| `lake_barges` | Lake Barges | The Lake Crowns | 11, 6 | 1700 | 1.5 | written_law | - | - | supply_consumption_factor -0.05; production_speed_dockyard_factor 0.05 | - | all | - |
 
 Notes on rows.
 
