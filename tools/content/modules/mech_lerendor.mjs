@@ -614,7 +614,7 @@ ${LER} = { country_event = { id = zin_leren.72 } }`,
   const befriend = R.befriend.map(n => tag(n));
   K.add('common/ai_strategy/zin_leren.txt', [
     `zin_leren_befriend_north = {\n\tallowed = { original_tag = ${LER} }\n\tenable = { always = yes }\n\tabort_when_not_enabled = yes\n${befriend.map(t => `\tai_strategy = { type = befriend id = "${t}" value = ${N('ai.befriend')} }`).join('\n')}\n}`,
-    `zin_leren_face_the_dead = {\n\tallowed = { original_tag = ${LER} }\n\tenable = { has_global_flag = zin_zol_rising }\n\tabort_when_not_enabled = yes\n\tai_strategy = { type = prepare_for_war id = "${ZOL}" value = ${N('ai.prepare_zol')} }\n\tai_strategy = {\n\t\ttype = garrison\n\t\tvalue = ${N('ai.garrison')}\n\t\tstate_trigger = { zin_is_site_strait_north = yes }\n\t}\n}`,
+    `zin_leren_face_the_dead = {\n\tallowed = { original_tag = ${LER} }\n\tenable = { has_global_flag = zin_zol_rising }\n\tabort_when_not_enabled = yes\n\tai_strategy = { type = prepare_for_war id = "${ZOL}" value = ${N('ai.prepare_zol')} }\n\tai_strategy = {\n\t\ttype = garrison\n\t\tvalue = ${N('ai.garrison')}\n\t}\n}`,
   ].join('\n\n'));
 
   K.stage(staged);

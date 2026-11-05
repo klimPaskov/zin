@@ -691,3 +691,16 @@ test('Zol never takes the field in person: no Zol Made Flesh company or equipmen
   assert(!model.archById.has('zin_zol_manifestation_equipment'));
   for (const [k, v] of mainLoc) assert(!/Zol Made Flesh/.test(v), k);
 });
+
+test('Naval terrain: the water terrains name ZIN ships only, a vanilla ship type with no ZIN counterpart loses its block, the rest stays', async () => {
+  const { navalTerrainText } = await import('./modules/warfare.mjs');
+  const vanilla = 'categories = {\n\tplains = {\n\t\tmovement_cost = 1.0\n\t\tbattleship = { units = { attack = 1 } }\n\t}\n\twater_fjords = {\n\t\tnaval_terrain = yes\n\t\tbattle_cruiser = {\n\t\t\tunits = {\n\t\t\t\tattack = -0.2\n\t\t\t}\n\t\t}\n\t\tbattleship = {\n\t\t\tunits = {\n\t\t\t\tattack = -0.2\n\t\t\t}\n\t\t}\n\t\theavy_cruiser = {\n\t\t\tnavy_fuel_consumption_factor = 0.2\n\t\t}\n\t\tcarrier = {\n\t\t\tunits = { movement = -0.2 }\n\t\t}\n\t\tnavy_visibility = -0.2\n\t}\n\twater_shallow_sea = {\n\t\tsubmarine = {\n\t\t\tnavy_visibility = 0.33\n\t\t}\n\t}\n\twater_deep_ocean = {\n\t\tdestroyer = {\n\t\t\tunits = { attack = -0.2 }\n\t\t}\n\t\tlight_cruiser = {\n\t\t\tunits = { attack = -0.1 }\n\t\t}\n\t\tsubmarine = {\n\t\t\tnavy_visibility = -0.15\n\t\t}\n\t}\n}\n';
+  const ships = new Set(['zin_ship_galley', 'zin_ship_warship', 'zin_ship_great_warship', 'zin_ship_raider']);
+  const out = navalTerrainText(vanilla, ships);
+  for (const old of ['battle_cruiser', 'heavy_cruiser', 'carrier', 'destroyer', 'light_cruiser']) assert(!new RegExp(`\\b${old}\\b`).test(out), old);
+  assert(out.includes('zin_ship_great_warship = {') && out.includes('zin_ship_warship = {') && out.includes('zin_ship_galley = {') && (out.match(/zin_ship_raider = \{/g) ?? []).length === 2);
+  assert(out.includes('battleship = { units = { attack = 1 } }'), 'the land terrain is untouched');
+  assert(out.includes('navy_visibility = -0.2'), 'the terrain\'s own fields stay');
+  assert.throws(() => navalTerrainText(vanilla.replace('carrier', 'carrierx'), ships), /no carrier block/);
+  assert.throws(() => navalTerrainText(vanilla, new Set(['zin_ship_galley'])), /not a ZIN ship/);
+});

@@ -93,6 +93,10 @@ const SPARE_COUNT = 10;
 const CB_TENSION = 1;
 const INTERIM_LOGOS = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19];
 const joinId = k => `zin_faction_rule_join_${k}`;
+// A rule group holds one default rule: a template that lists several joining rules ("Default rule X replaces Y") would keep only the last.
+// Its conditions are joined into one rule instead, named after all of them.
+const joinRuleId = keys => joinId(keys.join('_with_'));
+const joinCombos = base => { const out = new Map(); for (const f of [...base.factions, base.fallbackTemplate]) if (f.rules.join.length > 1) out.set(joinRuleId(f.rules.join), f.rules.join); return out; };
 
 // ----------------------------------------------------------------------------------------------------- validation
 // Returns a list of problems; the builder throws when it is not empty. `opt` carries the externals.
@@ -122,7 +126,8 @@ export function validateDiplomacy(data, roster, opt = {}) {
     if (f.fallback && id !== 'faction_template_generic') problems.push('The fallback template must keep the engine key faction_template_generic');
     if (!f.fallback && VANILLA_ID.test(id)) problems.push(`Vanilla template id ${id}`);
     const used = [];
-    for (const k of f.rules.join) { if (!joinKeys.has(k)) problems.push(`Template ${id} names joining rule ${k}, which is not defined`); used.push(joinId(k)); }
+    for (const k of f.rules.join) if (!joinKeys.has(k)) problems.push(`Template ${id} names joining rule ${k}, which is not defined`);
+    if (f.rules.join.length) used.push(joinRuleId(f.rules.join));
     for (const slot of ['war', 'call', 'leader', 'peace']) {
       const r = f.rules[slot];
       if (r === null || r === undefined) continue;
@@ -273,12 +278,18 @@ export async function buildDiplomacy(staged, ctx = {}) {
     for (const t of joined.matchAll(/\b(zin_(?!is_region_)[a-z0-9_]+) = yes/g)) depend(t[1], 'scripted trigger', r.elsewhere ? `${r.elsewhere} module` : 'the module that owns it');
     for (const m of joined.matchAll(/zin_is_region_[a-z_]+/g)) depend(m[0], 'state trigger', 'sites.mjs (E7)');
   }
+  const rulesByKey = new Map(base.joiningRules.map(r => [r.key, r]));
+  for (const [id, keys] of joinCombos(base)) {
+    if (keys.some(k => !rulesByKey.has(k))) continue;
+    ruleBlocks.push(ruleBlock({ id, type: 'joining_rules', trigger: keys.flatMap(k => rulesByKey.get(k).trigger), ai: ['base = 0'] }));
+    defs.rules.push(id); loc(english, id, rulesByKey.get(keys[0]).name);
+  }
   put('common/factions/rules/zin_factions.txt', fileText(comment('Faction rules. The engine rule keys keep their names (templates and rule groups name them); every ZIN joining rule is listed in zin_rule_group_joining.'), ...ruleBlocks));
 
   // ------------------------------------------------------------------------------------------------------ groups
   const groupBlocks = [];
   for (const g of base.ruleGroups) { groupBlocks.push(render(L(g.id, L('rules', g.rules)))); defs.groups.push(g.id); loc(replace, g.id, g.name); }
-  groupBlocks.push(render(L(base.joiningGroup.id, L('rules', base.joiningRules.map(r => joinId(r.key))))));
+  groupBlocks.push(render(L(base.joiningGroup.id, L('rules', [...base.joiningRules.map(r => joinId(r.key)), ...joinCombos(base).keys()]))));
   defs.groups.push(base.joiningGroup.id); loc(english, base.joiningGroup.id, base.joiningGroup.name);
   put('common/factions/rules/groups/zin_factions.txt', fileText(comment('Rule groups. zin_rule_group_joining is the single group that lists every ZIN joining rule, whoever writes the rule.'), ...groupBlocks));
 
@@ -323,7 +334,7 @@ export async function buildDiplomacy(staged, ctx = {}) {
   // ------------------------------------------------------------------------------------------------------ templates
   const templateBlocks = [];
   const tpl = (id, nameKey, f, extra) => {
-    const rules = [...f.rules.join.map(joinId), f.rules.war, f.rules.call, f.rules.leader, f.rules.peace].filter(Boolean);
+    const rules = [...(f.rules.join.length ? [joinRuleId(f.rules.join)] : []), f.rules.war, f.rules.call, f.rules.leader, f.rules.peace].filter(Boolean);
     const body = [`name = ${nameKey}`];
     if (extra.manifest) body.push(`manifest = zin_faction_manifest_${extra.manifest}`);
     body.push('can_leader_join_other_factions = no', `icon = ${extra.icon}`, L('visible', 'always = no'));

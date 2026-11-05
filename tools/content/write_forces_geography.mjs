@@ -31,10 +31,11 @@ export async function readStates(dir = path.join(ZIN, 'history/states')) {
     const id = Number(/\bid\s*=\s*(\d+)/.exec(t)?.[1]), owner = /\bowner\s*=\s*([A-Za-z0-9]+)/.exec(t)?.[1];
     const provinces = (/\bprovinces\s*=\s*\{([^}]*)\}/.exec(t)?.[1] ?? '').trim().split(/\s+/).filter(Boolean).map(Number);
     const vps = [...t.matchAll(/victory_points\s*=\s*\{\s*(\d+)\s+(\d+)\s*\}/g)].map(m => ({ province: Number(m[1]), value: Number(m[2]) }));
+    const navalBases = Object.fromEntries([...t.matchAll(/\b(\d+)\s*=\s*\{\s*naval_base\s*=\s*(\d+)\s*\}/g)].map(m => [Number(m[1]), Number(m[2])]).filter(([p, l]) => l > 0 && provinces.includes(p)));
     if (!Number.isInteger(id) || !provinces.length) throw new Error(`State file ${f} has no id or provinces`);
     if (!owner) continue; // unowned land on purpose (state_assignment.json `unowned`): no realm holds it, so it has no garrison or port
     if (!owners.has(id)) throw new Error(`State ${id} has no owner in data/world/state_assignment.json`);
-    states.push({ id, owner: owners.get(id), mapOwner: owner, provinces, vps });
+    states.push({ id, owner: owners.get(id), mapOwner: owner, provinces, vps, navalBases });
   }
   return states.sort((a, b) => a.id - b.id);
 }
@@ -72,7 +73,29 @@ export async function buildGeography() {
     if (port !== null) ports++;
     (out[s.owner] ??= []).push({ id: s.id, province: best ? best.province : s.provinces[0], vp: best ? best.value : 0, port, centre });
   }
-  return { geography: { schema: 1, owner: 'tools/content/write_forces_geography.mjs; regenerate with node tools/content/write_forces_geography.mjs, never by hand', note: 'Per country tag: its states with the province that carries the victory point (province), that point\'s value (vp), the port province when a naval base point of the state lies in one of its land provinces (port), and the centre of the state\'s building points on the map (centre). Owners: data/world/state_assignment.json. Source: history/states, map/buildings.txt, map/provinces.bmp, map/definition.csv.', anomalies, countries: Object.fromEntries(Object.keys(out).sort((a, b) => a.localeCompare(b, 'en')).map(k => [k, out[k]])) }, ports, states: states.length };
+  // A fleet's location must be a province that holds a naval_base in its state history ("Trying to move navy to land province with no port"),
+  // not just a province that holds a naval_base_spawn point. base: the state's own base province (the port itself when that holds one, else
+  // the highest level, lowest id); a state with a port point and no base of its own docks at the nearest base of the same country.
+  const stateById = new Map(states.map(s => [s.id, s]));
+  const ownBase = (s, port) => {
+    const l = Object.entries(s.navalBases).map(([p, lv]) => [Number(p), lv]);
+    if (!l.length) return null;
+    if (port !== null && s.navalBases[port]) return port;
+    return l.sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0];
+  };
+  const dist = (a, b) => a && b ? Math.hypot(a[0] - b[0], a[1] - b[1]) : Infinity;
+  const noBase = [];
+  for (const list of Object.values(out)) {
+    const withBase = list.filter(e => ownBase(stateById.get(e.id), null) !== null);
+    for (const e of list) {
+      if (e.port === null) { e.base = null; continue; }
+      const own = ownBase(stateById.get(e.id), e.port);
+      if (own !== null) { e.base = own; continue; }
+      const near = withBase.map(o => [dist(e.centre, o.centre), o.id, o]).sort((a, b) => a[0] - b[0] || a[1] - b[1])[0];
+      if (near) { e.base = ownBase(stateById.get(near[1]), null); } else { e.base = null; noBase.push(e.id); }
+    }
+  }
+  return { geography: { schema: 1, owner: 'tools/content/write_forces_geography.mjs; regenerate with node tools/content/write_forces_geography.mjs, never by hand', note: 'Per country tag: its states with the province that carries the victory point (province), that point\'s value (vp), the port province when a naval base point of the state lies in one of its land provinces (port), the province that holds a real naval_base in a state history where its fleets stand (base: its own, else the nearest base of the same country), and the centre of the state\'s building points on the map (centre). Owners: data/world/state_assignment.json. Source: history/states, map/buildings.txt, map/provinces.bmp, map/definition.csv.', anomalies, portsWithoutBase: noBase, countries: Object.fromEntries(Object.keys(out).sort((a, b) => a.localeCompare(b, 'en')).map(k => [k, out[k]])) }, ports, states: states.length };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

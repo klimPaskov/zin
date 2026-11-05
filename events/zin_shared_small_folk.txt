@@ -75,13 +75,15 @@ country_event = {
 			limit = {
 				is_subject = yes
 			}
-			add_opinion_modifier = {
-				target = OVERLORD
-				modifier = zin_shared_small_folk_promise_honoured
-			}
-			reverse_add_opinion_modifier = {
-				target = OVERLORD
-				modifier = zin_shared_small_folk_promise_honoured
+			OVERLORD = {
+				reverse_add_opinion_modifier = {
+					target = PREV
+					modifier = zin_shared_small_folk_promise_honoured
+				}
+				add_opinion_modifier = {
+					target = PREV
+					modifier = zin_shared_small_folk_promise_honoured
+				}
 			}
 		}
 	}

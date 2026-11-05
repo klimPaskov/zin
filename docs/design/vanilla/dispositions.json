@@ -1491,7 +1491,18 @@
    "stage": 0,
    "owner": "docs/specs/03_gameplay/02_economy.md",
    "zin": [],
-   "reason": "Engine data with no vanilla references; re-themed through localisation"
+   "reason": "Engine data with no vanilla references; re-themed through localisation. The one file is overridden below"
+  },
+  {
+   "path": "common/terrain/00_terrain.txt",
+   "kind": "file",
+   "action": "override",
+   "stage": 1,
+   "owner": "docs/specs/03_gameplay/01_warfare.md",
+   "zin": [
+    "common/terrain/00_terrain.txt"
+   ],
+   "reason": "The installed file with the three water terrains keyed by the ZIN ships; the vanilla ship types (battleship, destroyer, submarine and the rest) do not exist (\"sub unit not found for terrain\")"
   },
   {
    "path": "common/timed_activities",

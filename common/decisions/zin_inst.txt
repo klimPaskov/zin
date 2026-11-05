@@ -129,18 +129,17 @@ zin_inst_valour = {
 		days_re_enable = 240
 		complete_effect = {
 			add_command_power = -15
-			damage_units = {
-				air = yes
-				ratio = yes
-				str_damage = 0.05
-				limit = { tag = ROOT }
-			}
 			custom_effect_tooltip = zin_inst_wing_trials_wear_tt
 			set_temp_variable = { zin_inst_gain = zin_dragon_flights }
 			multiply_temp_variable = { zin_inst_gain = 2 }
 			add_to_temp_variable = { zin_inst_gain = 6 }
 			clamp_temp_variable = { var = zin_inst_gain max = 12 }
 			air_experience = zin_inst_gain
+			set_temp_variable = { zin_inst_loss = zin_dragon_flights }
+			multiply_temp_variable = { zin_inst_loss = 0.05 }
+			round_temp_variable = zin_inst_loss
+			clamp_temp_variable = { var = zin_inst_loss min = 1 }
+			subtract_from_variable = { zin_dragon_flights = zin_inst_loss }
 		}
 		ai_will_do = {
 			factor = 1

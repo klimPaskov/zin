@@ -40,7 +40,7 @@
     "zin_shared_east_lands_in_pact": {"conditions":[{"raw":"any_country = {\n\tzin_is_stabilo = yes\n\tis_in_faction_with = ROOT\n}"}]},
     "zin_shared_east_lands_can_borrow": {"conditions":[{"raw":"any_country = {\n\tzin_is_stabilo = yes\n\thas_country_flag = zin_stabilo_ledger_open\n\tNOT = { has_war_with = ROOT }\n}"}]},
     "zin_shared_east_lands_overlord_fond": {"conditions":[{"raw":"OVERLORD = { has_opinion = { target = ROOT value > 49 } }"}]},
-    "zin_shared_east_lands_resents_overlord": {"conditions":[{"raw":"has_opinion = { target = OVERLORD value < 0 }"}]},
+    "zin_shared_east_lands_resents_overlord": {"conditions":[{"raw":"OVERLORD = {\n\tany_subject_country = {\n\t\ttag = PREV.PREV\n\t\thas_opinion = { target = PREV value < 0 }\n\t}\n}"}]},
     "zin_shared_east_lands_hist_pledger": {"conditions":[{"variable":{"name":"zin_footholds","above":3}},{"variable":{"name":"zin_east_kneel_bias","above":19}}]},
     "zin_shared_east_lands_at_war_magical": {"conditions":[{"raw":"any_enemy_country = { has_country_flag = zin_region_magical_lands }"}]},
     "zin_shared_east_lands_at_war_west": {"conditions":[{"raw":"any_enemy_country = {\n\tOR = {\n\t\thas_country_flag = zin_region_magical_lands\n\t\thas_country_flag = zin_region_middle_lands\n\t}\n}"}]},

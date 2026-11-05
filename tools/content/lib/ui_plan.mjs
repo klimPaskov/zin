@@ -14,6 +14,7 @@ import { FIXED_SHEETS, LEGACY_CHROME_SHEETS, FAMILY_TRANCHE, SHEET_ASPECTS, vali
 import { LUMA } from './image_codec.mjs';
 import { THEME_SHEET, BUTTON_SHEET, CONTROL_SHEET, CHROME_THEMES } from './ui_chrome_sheets.mjs';
 import { readFileSync } from 'node:fs';
+import { loadPictograms, pictogramEntry, pictogramProblems, PICTOGRAM_FIT } from './ui_pictograms.mjs';
 // UI lane W4: the economy, military and intelligence icon map (texture -> emblem cells).
 const W4_ICONS = JSON.parse(readFileSync(new URL('../data/ui/w4_icons.json', import.meta.url), 'utf8'));
 import { TEXTICON_SUBJECTS, CHARGES, FOLDER_EMBLEMS, RESOURCE_EMBLEMS, GATHERING_TIERS, TOOLBAR_EMBLEMS, VALUE_EMBLEMS, cursorGlyph, humanize } from './ui_vocab.mjs';
@@ -38,6 +39,7 @@ export const DECISIONS = [
   'Selected variants of icon strips (army_selected_icons and the like) share the cells of their normal strips.',
   'Initiator and receiver variants of a relation icon share the cell of the relation kind; flipping and rotating are allowed operations, so scroll arrows come from one cell.',
   'Icons with no spec-named emblem use the neutral sockets of ui-sockets until their own emblem sheet exists; this is chrome-complete, not emblem-complete.',
+  'A texture listed in data/ui/pictograms.json (an approved ZIN pictogram, owner decision K82) that would ship is R with fit pictogram: one art file per vanilla frame, fitted into the frame by lib/ui_pictograms.mjs, its own alpha (cell), luma free. It never takes a socket or another cell. A listed texture whose entry does not match the inventory size and frames keeps its rule treatment.',
   'The 18 small map-mode emblems and 70 alert emblems follow the frame order of the vanilla strip; the alert meanings come from alert_frames.json, read by an agent from the alert tooltip keys.',
   'Army badges need 81 cells: three sheets (6x6, 6x6, 3x3), because a 9x9 sheet is beyond what the generator holds.',
   'Texticons: the generic set (about 70 glyphs used by tooltips) is R; the rest are U until the localisation scan proves one reachable (check 4).',
@@ -832,12 +834,18 @@ const isLumaFree = e => e.alpha === 'cell' || e.fit === 'same_shape';
 
 // ---------------------------------------------------------------------------------------------------- the plan
 // cellLuma: { sheets: { <sheet id>: { cells: { <key>: mean luma } } } } measured from the accepted raw sheets (see MEASURED above).
-export function buildPlan(inventory, { alertFrames, cellLuma } = {}) {
+export function buildPlan(inventory, { alertFrames, cellLuma, pictograms = loadPictograms() } = {}) {
   TEXTURE_SPRITES = new Map(); for (const sp of inventory.sprites) if (sp.texture) { const k = sp.texture.toLowerCase(); if (!TEXTURE_SPRITES.has(k)) TEXTURE_SPRITES.set(k, []); TEXTURE_SPRITES.get(k).push(sp); }
   MEASURED = new Map(Object.entries(cellLuma?.sheets ?? {}).flatMap(([id, sh]) => Object.entries(sh.cells ?? {}).map(([key, luma]) => [`${id}:${key}`, luma])));
-  try { return planRows(inventory, { alertFrames }); } finally { MEASURED = new Map(); }
+  try { return planRows(inventory, { alertFrames, pictograms }); } finally { MEASURED = new Map(); }
 }
-function planRows(inventory, { alertFrames } = {}) {
+// The pictogram treatment of a sprite (data/ui/pictograms.json), or null when the texture is not listed or its entry does not match.
+function pictogramRow(s, family, pictograms) {
+  const entry = pictogramEntry(pictograms, s.texture);
+  if (!entry || pictogramProblems(entry, { width: s.width, height: s.height, frames: framesOf(s) }).length) return null;
+  return { name: s.name, disposition: 'R', family, fit: PICTOGRAM_FIT, alpha: 'cell', luma: 'free', tranche: FAMILY_TRANCHE[family] ?? 3 };
+}
+function planRows(inventory, { alertFrames, pictograms } = {}) {
   const em = new Emblems(), pending = [], rows = [];
   const defaults = new Set(ENGINE_DEFAULTS);
   const names = new Set(inventory.sprites.map(s => s.name));
@@ -915,6 +923,8 @@ function planRows(inventory, { alertFrames } = {}) {
   const sheetFamily = new Map([...FIXED_SHEETS, ...emblemSheets].map(sh => [sh.id, sh.family]));
   for (const item of pending) {
     const s = item.s;
+    const pic = pictogramRow(s, item.emblem?.family ?? item.family, pictograms);
+    if (pic) { finished.set(s.name, pic); continue; }
     if (item.emblem) {
       const e = item.emblem, sheet = byKey.get(`${e.group}:${e.keys[0]}`), f = framesOf(s);
       const sheetsUsed = new Set(e.keys.map(k => byKey.get(`${e.group}:${k}`)));

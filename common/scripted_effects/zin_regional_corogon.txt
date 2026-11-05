@@ -11,7 +11,7 @@ zin_regional_corogon_recruit = {
 		limit = {
 			check_variable = { zin_arg_character = 2 }
 		}
-		if = { limit = { NOT = { has_character = zin_regional_corogon_ves } } zin_regional_corogon_ves = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_regional_corogon_ves } } set_global_flag = zin_in_play_regional_corogon_ves add_advisor_role = { character = zin_regional_corogon_ves advisor = { slot = political_advisor idea_token = zin_regional_corogon_ves_adv allowed = { original_tag = CRG } traits = { zin_adv_merchant_prince } cost = 150 } } }
+		if = { limit = { NOT = { has_character = zin_regional_corogon_ves } } zin_regional_corogon_ves = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_regional_corogon_ves } } set_global_flag = zin_in_play_regional_corogon_ves add_advisor_role = { character = zin_regional_corogon_ves advisor = { slot = political_advisor idea_token = zin_regional_corogon_ves_adv traits = { zin_adv_merchant_prince } cost = 150 } } }
 	}
 }
 

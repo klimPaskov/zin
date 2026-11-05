@@ -49,7 +49,7 @@ export const COLD_DEPENDENCIES = [
   { owner: 'warfare (modules/warfare.mjs, data/warfare_ids.json)', spec: 'docs/specs/03_gameplay/01_warfare.md', kind: 'sub-unit',
     names: ['zin_men_infantry', 'zin_men_archers', 'zin_men_cavalry', 'zin_support_scouts', 'zin_support_healers', 'zin_support_quartermasters'] },
   { owner: 'warfare (modules/warfare.mjs, data/warfare_ids.json)', spec: 'docs/specs/03_gameplay/01_warfare.md', kind: 'equipment', names: ['zin_arms_equipment'] },
-  { owner: 'warfare (modules/warfare.mjs, data/warfare_ids.json)', spec: 'docs/specs/03_gameplay/01_warfare.md', kind: 'division names group', names: ['ZIN_HOSTS'] },
+  { owner: 'warfare (modules/warfare.mjs, data/warfare_ids.json)', spec: 'docs/specs/03_gameplay/01_warfare.md', kind: 'division names group', names: ['ZIN_HOSTS_WINTER_CROWN'] },
 ];
 /** Every external name, flattened. */
 export const coldExternals = () => new Set(COLD_DEPENDENCIES.flatMap(d => d.names));
@@ -488,7 +488,7 @@ ${ind(1, call('zin_cold_add_lean', { value: N.chart_lean }))}
     limit = { NOT = { has_template = "White Company" } }
     division_template = {
       name = "White Company"
-      division_names_group = ZIN_HOSTS
+      division_names_group = ZIN_HOSTS_WINTER_CROWN
       regiments = {
         zin_men_infantry = { x = 0 y = 0 }
         zin_men_infantry = { x = 0 y = 1 }

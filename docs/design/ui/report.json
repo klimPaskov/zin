@@ -24,12 +24,12 @@
  },
  "rByTranche": {
   "2": 28,
-  "3": 2805,
-  "5": 94,
+  "3": 2732,
+  "5": 102,
   "6": 12,
-  "7": 163,
-  "8": 75,
-  "9": 420,
+  "7": 182,
+  "8": 83,
+  "9": 458,
   "10": 111,
   "11": 126
  },
@@ -93,7 +93,7 @@
   "ui-military": 7,
   "ui-news": 2,
   "ui-research": 12,
-  "ui-sockets": 1339,
+  "ui-sockets": 1266,
   "ui-topbar": 5
  },
  "decisions": [
@@ -109,6 +109,7 @@
   "Selected variants of icon strips (army_selected_icons and the like) share the cells of their normal strips.",
   "Initiator and receiver variants of a relation icon share the cell of the relation kind; flipping and rotating are allowed operations, so scroll arrows come from one cell.",
   "Icons with no spec-named emblem use the neutral sockets of ui-sockets until their own emblem sheet exists; this is chrome-complete, not emblem-complete.",
+  "A texture listed in data/ui/pictograms.json (an approved ZIN pictogram, owner decision K82) that would ship is R with fit pictogram: one art file per vanilla frame, fitted into the frame by lib/ui_pictograms.mjs, its own alpha (cell), luma free. It never takes a socket or another cell. A listed texture whose entry does not match the inventory size and frames keeps its rule treatment.",
   "The 18 small map-mode emblems and 70 alert emblems follow the frame order of the vanilla strip; the alert meanings come from alert_frames.json, read by an agent from the alert tooltip keys.",
   "Army badges need 81 cells: three sheets (6x6, 6x6, 3x3), because a 9x9 sheet is beyond what the generator holds.",
   "Texticons: the generic set (about 70 glyphs used by tooltips) is R; the rest are U until the localisation scan proves one reachable (check 4).",

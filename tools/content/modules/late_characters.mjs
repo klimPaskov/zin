@@ -14,8 +14,8 @@
 //            if = { limit = { NOT = { has_character = X } } X = { set_nationality = PREV } }
 //            if = { limit = { NOT = { has_global_flag = zin_in_play_<x> } } set_global_flag = zin_in_play_<x> <add_*_role ...> }
 //          (country scope, the scope of every recruit_character; inside X's scope PREV is the realm that brings X in). An advisor role keeps
-//          slot, token, cost, traits, allowed and firing; the script blocks an added role cannot carry (visible, available, ai_will_do,
-//          on_add, on_remove) are dropped, as vanilla's add_advisor_role examples do;
+//          slot, token, cost, traits and firing; the effect and trigger blocks an added role cannot carry (allowed, visible, available,
+//          ai_will_do, on_add, on_remove) are dropped;
 //       3. every test of presence outside history/ (has_character = X) also asks the flag of entry, so a waiting character is in play
 //          nowhere: `AND = { has_character = X has_global_flag = zin_in_play_<x> }` (Einar's "any_country = { has_character = ... }");
 //       4. a recruit_character of a character some history already recruits becomes the move alone.
@@ -34,7 +34,9 @@ const RECRUIT = /\brecruit_character\s*=\s*([A-Za-z0-9_]+)/g;
 const isScript = rel => /^(common|events)\/.*\.txt$/.test(rel);
 export const inPlayFlag = id => `zin_in_play_${id.replace(/^zin_/, '')}`;
 const ROLE_EFFECT = { corps_commander: 'add_corps_commander_role', field_marshal: 'add_field_marshal_role', navy_leader: 'add_naval_commander_role' };
-const ADVISOR_KEEP = new Set(['slot', 'idea_token', 'cost', 'traits', 'allowed', 'can_be_fired', 'ledger', 'removal_cost']);
+// An advisor role added in play carries no effect or trigger block (the game refuses `allowed` too: "advisor role created via script
+// cannot contain any effects or triggers"), so allowed leaves with visible, available, ai_will_do, on_add and on_remove.
+const ADVISOR_KEEP = new Set(['slot', 'idea_token', 'cost', 'traits', 'can_be_fired', 'ledger', 'removal_cost']);
 const SCRIPT_BLOCKS = new Set(['visible', 'available', 'ai_will_do', 'on_add', 'on_remove']);
 
 // A one-line Clausewitz printer for the parsed role bodies.

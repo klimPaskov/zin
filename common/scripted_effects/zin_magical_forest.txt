@@ -234,7 +234,7 @@ zin_magical_forest_join_war_against_dark = {
 		save_global_event_target_as = zin_magical_forest_dark_foe
 	}
 	if = {
-		limit = { has_global_event_target = zin_magical_forest_dark_foe }
+		limit = { has_event_target = zin_magical_forest_dark_foe }
 		event_target:zin_magical_forest_dark_foe = {
 			if = {
 				limit = { any_enemy_country = { zin_aenor_is_realm = yes } }
@@ -258,7 +258,7 @@ zin_magical_forest_join_war_against_dark = {
 			}
 		}
 		if = {
-			limit = { has_global_event_target = zin_magical_forest_dark_friend }
+			limit = { has_event_target = zin_magical_forest_dark_friend }
 			add_to_war = {
 				targeted_alliance = global_event_target:zin_magical_forest_dark_friend
 				enemy = global_event_target:zin_magical_forest_dark_foe

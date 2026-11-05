@@ -120,7 +120,8 @@ export async function writeSpells(staged, env) {
   const addReward = (rid, body, name, desc, art, optName) => {
     if (rewardIds.has(rid)) throw new Error(`Duplicate reward ${rid}`);
     rewardIds.add(rid); loc.set(rid, name); loc.set(`${rid}_desc`, desc); loc.set(`${rid}_option`, optName ?? name); sprites.use(`GFX_${rid}`, art);
-    rewards.push(block(rid, lines(block('narrative', `name = ${rid}\ndesc = ${rid}_desc`), `icon = GFX_${rid}`, body), 0));
+    // Every reward here has one option, and a reward with one option shows the option's narrative; the reward's own would go unused.
+    rewards.push(block(rid, lines(`icon = GFX_${rid}`, body), 0));
   };
   const rewardOutput = (rw, r) => {
     const spec = r?.spec;

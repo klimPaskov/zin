@@ -125,9 +125,9 @@ export const FIXED_SHEETS = [
     c('badge_plate', 'a bronze shield-shaped badge plate, empty', 'mid'), c('entry_plate', 'a unit entry plate: slate with a bronze edge', 'dark'), c('stat_plate', 'a stat plate: dark slate inset with a bronze rim', 'dark'),
   ] },
   { id: 'ui-frontend', family: 'frontend', kind: 'grid', aspect: '3:2', grid: [3, 3], ground: 'black', matte: 'none', cells: [
-    c('menu_button_normal', 'a wide menu button: gilded iron with a bronze rim, empty, at rest', 'dark'), c('menu_button_hover', 'the same menu button one step brighter', 'dark'), c('menu_button_pressed', 'the same menu button one step darker with a gold edge', 'dark'),
+    c('menu_button_normal', 'a wide menu button: blackened iron plate (#222526), flat matte face, no studs, no rivets, one thin muted bronze edge line, empty, at rest', 'dark'), c('menu_button_hover', 'the same menu button, face #2C3031 one step lighter', 'dark'), c('menu_button_pressed', 'the same menu button, face #1A1C1D one step darker, inset, with a soft shadow along its top edge and no edge highlight', 'dark'),
     c('menu_divider', 'a thin bronze rule with a small eight-pointed star', 'mid'), c('entry_plate', 'a country entry plate: framed parchment with a bronze rim', 'light'), c('entry_plate_selected', 'the same country entry plate with a gold edge', 'light'),
-    c('bookmark_frame', 'a bronze-framed parchment panel, wide, plain', 'light', { border: 0.1 }), c('play_button', 'a very wide play button: gilded iron with a bronze rim, empty', 'dark'), c('rule_icon', 'a plain round bronze seat for a rule icon', 'dark'),
+    c('bookmark_frame', 'a bronze-framed parchment panel, wide, plain', 'light', { border: 0.1 }), c('play_button', 'a very wide play button: blackened iron plate (#222526), flat matte face, no studs, one thin muted bronze edge line, empty', 'dark'), c('rule_icon', 'a plain round bronze seat for a rule icon', 'dark'),
   ] },
 ];
 

@@ -137,3 +137,127 @@ Each vanilla candidate was exported and viewed before the plan. Most vanilla ite
   - `international_market/market_subsidy_several_countries.dds` (26x26), three figures of different colours in a row. ZIN subject: three standing figures in bronze, ink and stone, no colour coding.
   - `occupation/sabotaged_resource.dds` (32x30), a helmet with a prohibition sign. ZIN subject: a broken crate with a bronze prohibition bar across it, no helmet, no roundel.
 - Count: 36 remaining from the earlier plan plus these three gives 39 textures for batches 3 and 4, with `category_army`, `army_composition_icon` and the fighter v3 already counted in earlier batches.
+
+## Batch 3 progress (route cleared, resumed under the backoff rule)
+
+The route hold above was lifted by the coordinator, and batch 3 generation resumed on one slot. Each row lists the idempotency key used for the request, the provider response id, the processed canvas, the explicit style anchors sent with that request, and the self-review verdict at native size. The formal `hoi4.image_review` approval is still pending for every row; the lead approves before install.
+
+| Item | Asset | Candidate id | Idempotency key | Provider request | Canvas | Anchors | Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| B3-01 | `army_composition_icon` v1 | `army_composition_icon-v1` | `batch3-01-army-composition` | `resp_0da27a13fe842165016aecdc9db92087d2a79621d21f04e765` | 22x22 | A-war, A-chancery, A-codex | rejected: opaque coloured tiles |
+| B3-01c | `army_composition_icon` v2 | `army_composition_icon-v2` | `batch3-01c-army-composition-notile` | `resp_062d0ad6cda4eb2a016aecdd68d5d487d2b1045ad104c06190` | 22x22 | A-war, A-chancery, A-codex | pass (no tile, no plate; trim_to_subject applied) |
+| B3-02 | `division_nametag_icon` | `division_nametag_icon-v1` | `batch3-02-division-nametag` | `resp_03a4aaba6cf8f52c016aecddb9a84c87d2a7cf795d1a85ee78` | 24x24 | A-craft, A-banner, A-codex | pass |
+| B3-03 | `change_armygroup_template_up` | `change_armygroup_template_up-v1` | `batch3-03-armygroup-template-up` | `resp_064d0293a4a2b8a3016aecde07a2e487d2be4d9eb7a2adcd69` | 27x27 | A-host, A-neutral, A-codex | pass |
+| B3-04 | `change_armygroup_template_down` | `change_armygroup_template_down-v1` | `batch3-04-armygroup-template-down` | `resp_0bf3252bbd182502016aecde51c16087d2a377d71d903b4374` | 27x27 | A-pips, A-chancery, A-codex | pass |
+| B3-05 | `unitlist_dig_in_icon` | `unitlist_dig_in_icon-v1` | `batch3-05-unitlist-dig-in` | `resp_0b6b1099c24acf2c016aecde9b51d087d287f778d44fd9f8e5` | 22x26 | A-war, A-banner, A-codex | pass |
+| B3-06 | `naval_losses_battle_icon` | `naval_losses_battle_icon-v1` | `batch3-06-naval-losses` | `resp_0003283e19b8215b016aecdeda9a2887d28495cf714bb1c7e9` | 33x28 | A-craft, A-neutral, A-codex | pass |
+| B3-07 | `onmap_naval_combat_icon` | `onmap_naval_combat_icon-v1` | `batch3-07-onmap-naval-combat` | `resp_04c630ba0f7df54a016aecdf281cf487d2b2059266a7da1cbe` | 25x25 | A-host, A-chancery, A-codex | pass |
+| B3-08 | `onmap_naval_combat_results_icon` | `onmap_naval_combat_results_icon-v1` | `batch3-08-onmap-naval-results` | `resp_078b0530df859e10016aecdf70cbd887d29c2e8391bba268d0` | 25x25 | A-pips, A-banner, A-codex | pass |
+| B3-09 | `battle_indicator_direction` | `battle_indicator_direction-v1` | `batch3-09-battle-indicator-direction` | `resp_066c3cfee5a89095016aecdfd76c4887d2809ef65614fe5dc5` | 70x70 | A-war, A-chancery, A-codex | pass |
+| B3-10 | `onmap_naval_accident_icon` | `onmap_naval_accident_icon-v1` | `batch3-10-onmap-naval-accident` | `resp_01acbde94a62a96b016aece020ea6c87d2b43fa7cc4f5f2172` | 25x25 | A-craft, A-banner, A-codex | pass |
+| B3-11 | `mapicon_supply_airdrop` | `mapicon_supply_airdrop-v1` | `batch3-11-mapicon-supply-airdrop` | `resp_0b7579caf16012ef016aece06d35d487d293c07f4a57761dbb` | 23x23 | A-host, A-neutral, A-codex | pass (validate pass, self-review pass) |
+
+Notes for the lead on these rows.
+The `battle_indicator_direction` canvas is 70x70 as the brief asked; the vanilla frame it replaces is smaller, so the lead should confirm the target size before wiring.
+`mapicon_supply_airdrop` processed with `trim_to_subject`, `defringe` and `fit_subject`; `hoi4.image_validate` passed (size, alpha, margins, dds); the contact sheet is `docs/assets/interface_pictograms/contact_sheets/interface_pictograms_mapicon_supply_airdrop-v1-p1-preview-v1.png`. The vanilla side-by-side check was unavailable (fewer than three measurable vanilla GUI textures for the match check), so the visual match relies on the self-review and the lead's review.
+
+Remaining in batch 3: `mapicon_air_training`, `airwing_carrier_icon`, `volunteer_airwings_icon`, `international_market/market_subsidy_trigger`. Batch 4 follows after these.
+
+### Batch 3 completion (rows B3-12 to B3-15)
+
+| Item | Asset | Candidate id | Idempotency key | Provider request | Canvas | Anchors | Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| B3-12 | `mapicon_air_training` | `mapicon_air_training-v1` | `batch3-12-mapicon-air-training` | `resp_077ef0b29652a73e016aece10314d887d2b9a28a9489e1b1a2` | 14x14 | A-war, A-chancery, A-codex | pass with note: reads as a low winged aircraft at 14 px; fuselage and tail are the readable parts |
+| B3-13 | `airwing_carrier_icon` | `airwing_carrier_icon-v1` | `batch3-13-airwing-carrier-icon` | `resp_0cc1af4947295e38016aece1623f9887d2b33ca4e172eb75aa` | 25x22 | A-craft, A-banner, A-codex | pass with note: carrier hull and island read clearly; the deck aircraft is faint at native size |
+| B3-14 | `volunteer_airwings_icon` | `volunteer_airwings_icon-v1` | `batch3-14-volunteer-airwings-icon` | `resp_0655317088e6acd0016aece1b06f0c87d28748748311592b29` | 21x21 | A-host, A-pips, A-codex | pass |
+| B3-15 | `international_market/market_subsidy_trigger` | `market_subsidy_trigger-v1` | `batch3-15-market-subsidy-trigger` | `resp_0a0880df2248fb8e016aece200f4e087d2a71029607fe81a88` | 26x26 | A-pips, A-banner, A-chancery | pass |
+
+Batch 3 is complete at 15 generated items: 11 pass, 1 rejected and redrawn (`army_composition_icon` v1 to v2), 3 pass with notes (`mapicon_air_training`, `airwing_carrier_icon`, `category_fighter` v3 carried from batch 2). Batch 3 self-reviews are at native size; the formal `hoi4.image_review` approvals are pending for the lead.
+
+## Batch 4 (25 textures, generated and self-reviewed)
+
+The lead's batch 4 list was 22 textures, and the three added textures make 25. Each row lists the idempotency key, the provider response id, the canvas (taken from the vanilla DDS size), the explicit style anchors sent with that request, and the self-review verdict at native size. The formal `hoi4.image_review` approval is pending for every row. Where the vanilla path has a folder, the asset slug drops it: `social/new_message` is slug `social_new_message`, `occupation/collaboration_icon` is `collaboration_icon`, and `factions/ui/faction_leader_crown` is `faction_leader_crown`.
+
+| Item | Asset slug (vanilla path) | Candidate id | Idempotency key | Provider request | Canvas | Anchors | Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| B4-01 | `faction_leader_crown` (`factions/ui/faction_leader_crown`) | `faction_leader_crown-v1` | `batch4-01-faction-leader-crown` | `resp_043bfaba90e344e8016aece28efddc87d29cc79d99810f5143` | 34x20 | A-host, A-chancery, A-codex | pass (bronze, not gold) |
+| B4-02 | `faction_initiative_icon` (`factions/faction_initiative_icon`) | `faction_initiative_icon-v1` | `batch4-02-faction-initiative` | `resp_00ce4ecdc480b94c016aece2d6512887d2a175292c5e08218d` | 26x26 | A-war, A-banner, A-codex | pass; streamer faint |
+| B4-03 | `special_projects` (`factions/upgrades/special_projects`) | `special_projects-v1` | `batch4-03-special-projects` | `resp_049040a0c84a9beb016aece3208d6087d2baaf1d8061f21295` | 53x40 | A-craft, A-chancery, A-codex | pass |
+| B4-04 | `manpower_contribution` (`factions/upgrades/manpower_contribution`) | `manpower_contribution-v1` | `batch4-04-manpower-contribution` | `resp_0ddec8c9da05180c016aece36cf0c887d2874fac23a5f91f13` | 53x40 | A-war, A-banner, A-codex | pass with note: three round helmets read as bowls at native size |
+| B4-05 | `intelligence_sharing` (`factions/upgrades/intelligence_sharing`) | `intelligence_sharing-v1` | `batch4-05-intelligence-sharing` | `resp_0a7e518aaa9e2dd7016aece3b1171087d29529689a5d72372f` | 53x40 | A-pips, A-chancery, A-codex | pass |
+| B4-06 | `faction_theater` (`factions/upgrades/faction_theater`) | `faction_theater-v1` | `batch4-06-faction-theater` | `resp_0f348f67f1ab365d016aece3fd093c87d291165a7b9d1f7cf2` | 53x40 | A-chancery, A-banner, A-codex | pass with note: reads as a rolled map |
+| B4-07 | `military_doctrine_sharing` (`factions/upgrades/military_doctrine_sharing`) | `military_doctrine_sharing-v1` | `batch4-07-military-doctrine-sharing` | `resp_0779eae1bf6ea138016aece4504da887d28be3a4570a5f12fd` | 53x40 | A-codex, A-war, A-chancery | pass |
+| B4-08 | `consumer_goods_contribution` (`factions/upgrades/consumer_goods_contribution`) | `consumer_goods_contribution-v1` | `batch4-08-consumer-goods-contribution` | `resp_0f9ac26621a277eb016aece4959f9087d2b3dc0ce5b62b9474` | 53x40 | A-pips, A-banner, A-codex | pass |
+| B4-09 | `diplo_war_large_icon` (`diplo_war_large_icon`) | `diplo_war_large_icon-v1` | `batch4-09-diplo-war-large-icon` | `resp_0d2db07b716afdfd016aece4ec58e487d2aa71f3d25d0614d8` | 57x76 | A-war, A-chancery, A-codex | pass |
+| B4-10 | `goals_only_faction_leader` (`factions/ui/goals_only_faction_leader`) | `goals_only_faction_leader-v1` | `batch4-10-goals-only-faction-leader` | `resp_08113ec5eb23e7d0016aece534ab7c87d2a6ea559570230de2` | 60x68 | A-banner, A-host, A-codex | pass with note: staff is thin |
+| B4-11 | `icon_manage_subjects` (`icon_manage_subjects`) | `icon_manage_subjects-v1` | `batch4-11-icon-manage-subjects` | `resp_09a930ddf9ae7c0d016aece579a32c87d28ebda17cf83a047a` | 31x31 | A-pips, A-neutral, A-codex | pass |
+| B4-12 | `icon_exiled_governments` (`icon_exiled_governments`) | `icon_exiled_governments-v1` | `batch4-12-icon-exiled-governments` | `resp_0765b0ac275b0366016aece5c99fd487d2a50aa2138890025d` | 31x31 | A-host, A-chancery, A-codex | pass |
+| B4-13 | `collaboration_icon` (`occupation/collaboration_icon`) | `collaboration_icon-v1` | `batch4-13-collaboration-icon` | `resp_08adb7b856647b34016aece619e1ec87d2823a6f48dd25d3cf` | 31x31 | A-pips, A-banner, A-codex | pass |
+| B4-14 | `icon_occupied_territories` (`icon_occupied_territories`) | `icon_occupied_territories-v1` | `batch4-14-icon-occupied-territories` | `resp_0ecf3a956769545e016aece6713b5c87d2a262553cb16744b3` | 31x31 | A-war, A-neutral, A-codex | pass with note: spear and banner are faint |
+| B4-15 | `agency_army_department` (`operatives/departments/agency_army_department`) | `agency_army_department-v1` | `batch4-15-agency-army-department` | `resp_0fa74e40ea5adea6016aece6c17f8c87d2be0fd391ca35c1c4` | 68x68 | A-war, A-banner, A-codex | pass |
+| B4-16a | `agency_airforce_department` (v1, rejected) | `agency_airforce_department-v1` | `batch4-16-agency-airforce-department` | `resp_0572ad6cf469541d016aece72c5ca487d2a725bb200a81a84a` | 68x68 | A-craft, A-host, A-codex | rejected: propeller read as a column with a base; redrawn as v2 |
+| B4-16b | `agency_airforce_department` (`operatives/departments/agency_airforce_department`, v2) | `agency_airforce_department-v2` | `batch4-16b-agency-airforce-department-v2` | `resp_0b31882437fdc1db016aece77850b087d2b6f28dedd7113366` | 68x68 | A-craft, A-host, A-codex | pass (v2 redraw, propeller head-on) |
+| B4-17 | `agency_naval_department` (`operatives/departments/agency_naval_department`) | `agency_naval_department-v1` | `batch4-17-agency-naval-department` | `resp_03452d9f18066cee016aece7c4b37087d28868ed6ef30ce017` | 68x68 | A-craft, A-banner, A-codex | pass (steering wheel, fills the canvas) |
+| B4-18 | `agency_diplomatic_training` (`operatives/icons/agency_diplomatic_training`) | `agency_diplomatic_training-v1` | `batch4-18-agency-diplomatic-training` | `resp_008af148ff9e03af016aece814383087d2ae72c31e7533ee51` | 68x68 | A-codex, A-chancery, A-pips | pass |
+| B4-19 | `warning_icon` (`warning_icon`) | `warning_icon-v1` | `batch4-19-warning-icon` | `resp_0d98c52ed5e20243016aece8687e2887d2ae0f674843a5c431` | 35x29 | A-war, A-host, A-codex | pass with note: one corner pixel partly opaque (alpha 78), part of the base edge |
+| B4-20 | `social_new_message` (`social/new_message`) | `social_new_message-v1` | `batch4-20-social-new-message` | `resp_030a2478152c7f3b016aece8b5f2b087d293531623b39a11f6` | 15x11 | A-codex, A-chancery, A-pips | pass |
+| B4-21 | `mission_spread_warning_icon` (`mission_spread_warning_icon`) | `mission_spread_warning_icon-v1` | `batch4-21-mission-spread-warning-icon` | `resp_07f789f5ec892bd0016aece8ff59d487d2b11a1544e62f4fa9` | 25x24 | A-war, A-banner, A-codex | pass |
+| B4-22 | `warning_icon_l` (`warning_icon_l`) | `warning_icon_l-v1` | `batch4-22-warning-icon-l` | `resp_094148bf9fa7f9ba016aece948ddc087d28486ef3224845c44` | 10x24 | A-host, A-neutral, A-codex | pass with note: staff is very thin at 10 px |
+| B4-23 | `decision_category_generic` (`decisions/decision_category_generic`, added) | `decision_category_generic-v1` | `batch4-23-decision-category-generic` | `resp_03c65232e0e8199a016aece98899fc87d2b9b44d4dea2e422c` | 51x40 | A-codex, A-chancery, A-craft | pass |
+| B4-24 | `market_subsidy_several_countries` (`international_market/market_subsidy_several_countries`, added) | `market_subsidy_several_countries-v1` | `batch4-24-market-subsidy-several-countries` | `resp_0f79f9dd3cfaf02f016aece9e3de1487d2b7318480d3afd1b5` | 26x26 | A-pips, A-banner, A-chancery | pass with note: middle figure is dark, the three read as separate figures |
+| B4-25 | `sabotaged_resource` (`occupation/sabotaged_resource`, added) | `sabotaged_resource-v1` | `batch4-25-sabotaged-resource` | `resp_055f677f0dff2de6016aecea2ede2487d288313ea0694e617b` | 32x30 | A-host, A-neutral, A-codex | pass |
+
+Validation passed for every batch 4 candidate (`hoi4.image_validate`: size, alpha, style and dds, no findings). The vanilla side-by-side check was unavailable for every family here because the installed game has fewer than three measurable vanilla GUI textures for the match check, so the visual match rests on the self-review and the lead's review.
+
+Batch 4 status: 25 textures generated, processed, validated and previewed. The `agency_airforce_department` v1 is rejected and v2 is the candidate. Nothing has been installed, and no `.gfx` or `.gui` file was edited.
+
+Batch 3 and batch 4 are both complete at generation, so the stop for lead review applies. Every row above awaits `hoi4.image_review` by the lead before any install. The last terminal route error was on `batch3-01b-army-composition`; every request after the route was cleared succeeded on the first attempt, so the backoff rule was not triggered.
+
+## Lead review of batches 3 and 4
+
+Approved: every batch 3 and batch 4 row above, except the five rejected below. Approved rows are ready for install once the install step is run.
+
+Rejected, with redraws requested:
+- `agency_airforce_department` v2 (`batch4-16b-agency-airforce-department-v2`): a propeller is modern. Redraw as a winged beast's head or a rider's crested helm.
+- `mapicon_supply_airdrop` v1 (`batch3-11-mapicon-supply-airdrop`): a parachute is modern. Redraw as a winged beast carrying a sack in its talons.
+- `mapicon_air_training` v1 (`batch3-12-mapicon-air-training`): reads as a small aircraft. Redraw as a winged beast with a rider, banking.
+- `warning_icon_l` v1 (`batch4-22-warning-icon-l`): a bare thin stick, unreadable. Redraw as a bold warning mark that fits ZIN, such as a horn or a bell with a broad base, in the same frame.
+- `category_fighter` v3 (`batch2`/`batch3`, the third try): still reads as a feather. The subject changes: a small wyvern-like beast seen side-on, wings up, clear head and tail, bold outline.
+
+## Rule: no modern technology in pictograms
+
+No pictogram may show modern technology: no propellers, parachutes, engines, modern firearms, radios, tanks, or similar. ZIN has no modern technology; its air arm is beasts and riders. Use ZIN equivalents only (beasts, riders, horns, bells, banners, weapons of the medieval kind).
+
+## Lead review redraws (no modern technology)
+
+Each redraw was generated with a new idempotency key, processed to its exact canvas, validated (size, alpha, style, dds: no findings), and previewed at native size. The formal `hoi4.image_review` is still pending for each.
+
+| Asset | Candidate id | Idempotency key | Provider request | Canvas | Subject | Anchors | Self-review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `agency_airforce_department` | `agency_airforce_department-v3` | `batch4-16c-agency-airforce-beast-v3` | `resp_0b0f579e284ca137016aeceaea018087d28341e69c786190fc` | 68x68 | Winged beast head in profile, crested skull, folded leather wings | A-craft, A-host, A-codex | pass: reads clearly as a beast |
+| `mapicon_supply_airdrop` | `mapicon_supply_airdrop-v2` | `batch3-11b-mapicon-supply-beast-v2` | `resp_0adf3164a35dd6cf016aeceb49b6dc87d29ce5de4093647b86` | 23x23 | Winged beast side-on, wings spread, burlap sack in its talons | A-host, A-neutral, A-codex | pass with note: the sack reads as a ball at 23 px |
+| `mapicon_air_training` | `mapicon_air_training-v2` | `batch3-12b-mapicon-air-training-beast-v2` | `resp_0652d17dd3c80619016aeceb9740fc87d2a3937f487c8a203e` | 14x14 | Winged beast banking, small rider in a leather cap | A-war, A-chancery, A-codex | pass with note: the beast silhouette reads; the rider is barely legible at 14 px |
+| `warning_icon_l` | `warning_icon_l-v2` | `batch4-22b-warning-icon-l-horn-v2` | `resp_07395ff4fd876f43016aecec00501087d28dd7bb34516e627e` | 10x24 | Bold bronze war horn, broad flared bell at its base, dark iron mouthband | A-host, A-neutral, A-codex | pass: the broad base gives a readable mark in the same frame |
+| `category_fighter` | `category_fighter-v4` | `batch2-category-fighter-v4-wyvern` | `resp_07f292f872fd9eb5016aecec4ec82887d298885724b31aa769` | 56x46 | Wyvern-like beast side-on, wings raised, clear head and tail | A-war, A-chancery, A-codex | pass: clear beast silhouette, bold outline |
+
+Old candidates `agency_airforce_department-v2`, `mapicon_supply_airdrop-v1`, `mapicon_air_training-v1`, `warning_icon_l-v1` and `category_fighter-v3` are rejected and retained only as source history. Nothing is installed.
+
+Rule recorded above: no modern technology in any pictogram. Every redraw above satisfies it.
+
+## Acceptance of the five redraws (coordinator, 5 November 2026)
+
+Approved for wiring: all five redraws that the lead reviewed under the no-modern-technology rule.
+
+| Texture (vanilla) | Candidate | Art file (byte copy of the processed PNG) | sha256 (prefix) | Store provenance lines |
+| --- | --- | --- | --- | --- |
+| `gfx/interface/category_fighter.dds` | `category_fighter-v4` (wyvern) | `art/source/ui/pictograms/category_fighter.png` | `7a7191effc9f` | 4397 (generation), 4398 (accepted, reviewer lead) |
+| `gfx/interface/operatives/departments/agency_airforce_department.dds` | `agency_airforce_department-v3` (winged beast head) | `art/source/ui/pictograms/agency_airforce_department.png` | `7b08ed81f2e1` | 4399, 4400 |
+| `gfx/interface/mapicons/mapicon_supply_airdrop.dds` | `mapicon_supply_airdrop-v2` (winged beast with a sack) | `art/source/ui/pictograms/mapicon_supply_airdrop.png` | `e8a285191e74` | 4401, 4402 |
+| `gfx/interface/mapicons/mapicon_air_training.dds` | `mapicon_air_training-v2` (banking beast with rider) | `art/source/ui/pictograms/mapicon_air_training.png` | `ff79c5ae1f85` | 4403, 4404 |
+| `gfx/interface/warning_icon_l.dds` | `warning_icon_l-v2` (war horn) | `art/source/ui/pictograms/warning_icon_l.png` | `50f4b4cd6cf1` | 4405, 4406 |
+
+Notes for the wiring pass:
+
+- `data/ui/pictograms.json` still lists these five under `pending`. Their `textures` entries (frames, art sha256, candidate, approval) are not added in this pass, so the wiring round adds them; nothing else was wired.
+- Two accepted subject calls the lead should know about: `mapicon_supply_airdrop` at 23 px reads as a winged creature with a load (the sack is a little ambiguous), and `mapicon_air_training` at 14 px reads as a beast, with the rider barely legible.
+- `agency_airforce_department` v1 and v2, `mapicon_supply_airdrop` v1, `mapicon_air_training` v1, `warning_icon_l` v1 and `category_fighter` v3 remain rejected.

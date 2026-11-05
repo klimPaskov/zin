@@ -2,7 +2,7 @@
 //   node tools/content/build.mjs [stagedDir]     (default: <OS temp>/zin-content-staged, never inside the repository)
 // The staged tree is applied to ZIN with tools/content/apply.mts in one atomic transaction. Paths: lib/paths.mjs.
 import { existsSync } from 'node:fs';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Staged } from './lib/core.mjs';
@@ -353,7 +353,10 @@ const uiEnforced = enforcedUiChecks(uiChecksAll, release);
 if (uiEnforced.length) throw new Error(uiEnforced.map(c => `ui check ${c.id} ${c.name}: ${c.problems.slice(0, 5).map(p => p.message).join('; ')}`).join('\n'));
 // Engine-form checks (checks/engine_forms.mjs): forms the game rejects, from the error log of the first integrated run. Over the finished
 // script tree, the pending stand-ins included.
-const engineForms = checkEngineForms(staged.files);
+// The state histories are world-owned (not staged); the fleet-port rule reads their naval bases from the repository.
+const engineFiles = new Map(staged.files);
+for (const f of (await readdir(path.join(ZIN, 'history/states'))).filter(n => n.endsWith('.txt'))) if (!engineFiles.has(`history/states/${f}`)) engineFiles.set(`history/states/${f}`, await readFile(path.join(ZIN, 'history/states', f)));
+const engineForms = checkEngineForms(engineFiles);
 console.error(`engine forms: ${engineForms.errors.length} problems; reported, not enforced: state_trigger on an AI strategy type that reads none in ${engineForms.reported.strategy_state_trigger.length} places (${engineForms.reported.strategy_state_trigger.join(", ") || "none"})`);
 assertEngineForms(engineForms);
 // Asset manifest and completeness check (docs/specs/08_art_and_assets/05_asset_manifest.md): the very last step, so it

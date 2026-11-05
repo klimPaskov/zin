@@ -12,18 +12,19 @@
  "great": [
   { "key": "aenor", "focuses": ["the_golden_court", "middle_kingdom_concord", "temples_of_the_deliverer"] },
   { "key": "lerendor", "focuses": ["strait_treasury", "two_crowns", "the_leren_compact"] },
+  { "key": "coldor", "focuses": ["winter_crown", "iron_and_furs", "northern_accord"] },
+  { "key": "buldor" },
+  { "key": "noris", "focuses": ["desert_throne", "salt_road", "noris_treaty"] },
+  { "key": "gala", "focuses": ["kings_audiences", "kings_ships", "sun_realms"] },
   { "key": "magical_forest", "focuses": ["council_of_houses", "wall_accord", "elder_kinship"] },
-  { "key": "worshipdom", "focuses": ["zilin_hermitage", "pilgrim_roads", "houses_of_the_first_light"] },
-  { "key": "mirolon", "focuses": ["lake_and_coast", "watch_on_the_passes", "voices_to_the_north"] },
-  { "key": "goldoroth", "focuses": ["warking_of_cocanoor", "forge_pits", "the_armed_peace"] },
-  { "key": "puvulan", "focuses": ["court_of_nafeher", "patient_lord", "southern_dominion"], "descriptionOverride": "In 4A 1748, in the Musters that the Dominion counts instead of months, Velkhar rules the plateau, the Demonic Mountains, the Abyss's rim, Unlo and the isle of Exhoros from Nafeher, with some 300,000 living subjects among orcs, ogres, goblins and men of the plateau oases, and the dead uncounted. Behind the Veil of Storms the Dominion has spent a century filling its musters again, which only Mirolon's scouts believe." },
-  { "key": "zols_mistake", "focuses": ["silence_of_the_north", "the_black_islands", "the_dead_of_zol"] }
+  { "key": "worshipdom", "focuses": ["zilin_hermitage", "pilgrim_roads", "houses_of_the_first_light"] }
  ],
  "majorsInList": [
-  { "key": "coldor", "focuses": ["winter_crown", "iron_and_furs", "northern_accord"] },
-  { "key": "noris", "focuses": ["desert_throne", "salt_road", "noris_treaty"] },
+  { "key": "puvulan", "focuses": ["court_of_nafeher", "patient_lord", "southern_dominion"], "descriptionOverride": "In 4A 1748, in the Musters that the Dominion counts instead of months, Velkhar rules the plateau, the Demonic Mountains, the Abyss's rim, Unlo and the isle of Exhoros from Nafeher, with some 300,000 living subjects among orcs, ogres, goblins and men of the plateau oases, and the dead uncounted. Behind the Veil of Storms the Dominion has spent a century filling its musters again, which only Mirolon's scouts believe." },
+  { "key": "zols_mistake", "focuses": ["silence_of_the_north", "the_black_islands", "the_dead_of_zol"] },
+  { "key": "mirolon", "focuses": ["lake_and_coast", "watch_on_the_passes", "voices_to_the_north"] },
+  { "key": "goldoroth", "focuses": ["warking_of_cocanoor", "forge_pits", "the_armed_peace"] },
   { "key": "stabilo", "focuses": ["the_merchant_houses", "ledger_of_the_east", "stabilo_pact"] },
-  { "key": "gala", "focuses": ["kings_audiences", "kings_ships", "sun_realms"] },
   { "key": "gunwyn", "focuses": ["clan_halls", "the_grey_ford", "lawspeakers_rock"] }
  ],
  "minorRule": "Every realm with a regional focus tree (docs/design/focus/regional_*.json), ordered by label then name; its three focuses are the first three of its tree (by row, then column) whose default name is plain public text.",
@@ -31,16 +32,16 @@
   "nether": "The Nether lies below the rim of the Abyss, a realm of demon houses that keep their own counsel and their own old quarrels. Its lords swear to no crown of the surface, trade little and travel less, and the few envoys who come back from its halls speak of courts older than any above."
  },
  "labels": [
-  { "id": "middle_lands", "name": "Middle Lands", "regions": ["middle_lands"] },
-  { "id": "north_lands", "name": "North Lands", "regions": ["north_lands"] },
-  { "id": "cold_lands", "name": "Cold Lands", "regions": ["cold_lands"] },
-  { "id": "west_lands", "name": "West Lands", "regions": ["west_lands"] },
-  { "id": "east_lands", "name": "East Lands", "regions": ["east_lands"] },
-  { "id": "dark_lands", "name": "Dark Lands", "regions": ["dark_lands"] },
-  { "id": "ember_lands", "name": "Ember Lands", "regions": ["ember_lands", "south_lands"] },
-  { "id": "lands_of_the_sun", "name": "Lands of the Sun", "regions": ["lands_of_the_sun"] },
-  { "id": "magical_lands", "name": "Magical Lands", "regions": ["magical_lands"] },
-  { "id": "islands", "name": "The Isles", "regions": ["tritons_islands", "islands_of_the_south", "zols_mistake"] }
+  { "id": "middle_lands", "name": "Middle", "regions": ["middle_lands"] },
+  { "id": "north_lands", "name": "North", "regions": ["north_lands"] },
+  { "id": "cold_lands", "name": "Cold", "regions": ["cold_lands"] },
+  { "id": "west_lands", "name": "West", "regions": ["west_lands"] },
+  { "id": "east_lands", "name": "East", "regions": ["east_lands"] },
+  { "id": "dark_lands", "name": "Dark", "regions": ["dark_lands"] },
+  { "id": "ember_lands", "name": "Ember", "regions": ["ember_lands", "south_lands"] },
+  { "id": "lands_of_the_sun", "name": "Sun", "regions": ["lands_of_the_sun"] },
+  { "id": "magical_lands", "name": "Magic", "regions": ["magical_lands"] },
+  { "id": "islands", "name": "Isles", "regions": ["tritons_islands", "islands_of_the_south", "zols_mistake"] }
  ],
  "menu": {
   "title": "ZIN",

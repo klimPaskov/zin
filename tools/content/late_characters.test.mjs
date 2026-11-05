@@ -32,7 +32,7 @@ test('A waiting character is recruited without a role in its home history, befor
   assert(chars.includes('corps_commander'), 'a character some history recruits keeps its roles');
   const f = s.files.get('common/national_focus/x.txt').toString();
   assert(f.includes('if = { limit = { NOT = { has_character = zin_alpha_sage } } zin_alpha_sage = { set_nationality = PREV } }'));
-  assert(f.includes(`if = { limit = { NOT = { has_global_flag = ${inPlayFlag('zin_alpha_sage')} } } set_global_flag = zin_in_play_alpha_sage add_advisor_role = { character = zin_alpha_sage advisor = { slot = political_advisor idea_token = zin_alpha_sage_adv allowed = { original_tag = ALP } traits = { zin_t } cost = 150 } } }`));
+  assert(f.includes(`if = { limit = { NOT = { has_global_flag = ${inPlayFlag('zin_alpha_sage')} } } set_global_flag = zin_in_play_alpha_sage add_advisor_role = { character = zin_alpha_sage advisor = { slot = political_advisor idea_token = zin_alpha_sage_adv traits = { zin_t } cost = 150 } } }`));
   assert(f.includes('# the sage comes'), 'comments stay');
   assert(f.includes('if = { limit = { NOT = { has_character = zin_old_friend } } zin_old_friend = { set_nationality = PREV } }') && !f.includes('zin_in_play_old_friend'), 'a character in a history is only moved');
   const t = s.files.get('common/scripted_triggers/x.txt').toString();

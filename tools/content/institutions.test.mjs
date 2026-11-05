@@ -148,7 +148,7 @@ test('Commander traits: the characters spec keys stay, no modern trait remains, 
 test('Valour: three decisions with costs in Orders, stores and wear, and the start values', () => {
   const dec = blocks(child(tree('common/decisions/zin_inst.txt'), 'zin_inst_valour'));
   assert.deepEqual(dec.map(d => d.k), ['zin_inst_great_manoeuvres', 'zin_inst_sea_trials', 'zin_inst_wing_trials']);
-  for (const d of dec) { assert(child(d.v, 'days_re_enable') >= 180); assert(child(d.v, 'custom_cost_trigger')); assert(JSON.stringify(child(d.v, 'complete_effect')).includes('damage_units')); }
+  for (const d of dec) { assert(child(d.v, 'days_re_enable') >= 180); assert(child(d.v, 'custom_cost_trigger')); const wear = JSON.stringify(child(d.v, 'complete_effect')); assert(d.k === 'zin_inst_wing_trials' ? wear.includes('zin_dragon_flights') && !wear.includes('damage_units') : wear.includes('damage_units') && !wear.includes('air = yes')); }
   const v = startValour(D, countries, new Map(countries.map(c => [c.tag, { people: c.name === DEAD || c.name === ZOL ? 'the_dead' : 'men' }])));
   const by = n => v.find(x => x.name === n);
   assert.equal(by(ZOL).army, 0); assert.equal(by('Yeldenne'), undefined, 'K56: Yeldenne is no realm and has no valour row');
@@ -315,7 +315,11 @@ test('AI strategies: only types the installed game documents; market never offer
   // A market strategy names an equipment type, as vanilla does (an archetype id is a malformed token there).
   assert(s.includes('id = capital_ship') && s.includes('value = 1000000'));
   const categories = new Set(identifiersIn(await readFile(`${GAME}/common/script_enums.txt`, 'utf8'), 'script_enum_equipment_category'));
-  for (const m of s.matchAll(/type = equipment_market_\w+\s+id = (\w+)/g)) assert(categories.has(m[1]), `market strategy id ${m[1]} is not an equipment category`);
+  // A selling strategy names a category; a buying one an equipment archetype (vanilla writes infantry_equipment; "Malformed token: infantry").
+  for (const m of s.matchAll(/type = (equipment_market_\w+)\s+id = (\w+)/g)) {
+    if (/^equipment_market_buy/.test(m[1])) assert(/_equipment$/.test(m[2]) || m[2] === 'convoy', `market buying id ${m[2]} is not an equipment archetype`);
+    else assert(categories.has(m[2]), `market strategy id ${m[2]} is not an equipment category`);
+  }
   assert.equal([...s.matchAll(/type = send_lend_lease_desire/g)].length, countries.filter(c => c.overlord).length);
 });
 

@@ -1910,6 +1910,10 @@ zin_aenor_ui_refresh = {
 			}
 			PREV = { add_to_array = { zin_aenor_dominion_list = PREV } }
 		}
+		if = {
+			limit = { NOT = { has_variable = zin_ui_page } }
+			set_variable = { zin_ui_page = 0 }
+		}
 		set_variable = { zin_ui_rows_total = zin_aenor_dominion_list^num }
 		set_variable = { zin_ui_pages = 0 }
 		set_temp_variable = { zin_ui_left = zin_ui_rows_total }

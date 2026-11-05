@@ -22,9 +22,11 @@ zin_tritons_banks_pressed = {
 	}
 }
 zin_tritons_likes_convener = {
-	has_opinion = {
-		target = var:global.zin_west_convener
-		value > 49
+	var:global.zin_west_convener = {
+		any_country = {
+			tag = PREV.PREV
+			has_opinion = { target = PREV value > 49 }
+		}
 	}
 }
 zin_tritons_is_nondondor = {

@@ -803,13 +803,6 @@ zin_west_create_host = {
 		}
 	}
 	if = {
-		limit = { check_variable = { global.zin_west_landing_state = 1299 } }
-		for_loop_effect = {
-			end = zin_arg_value
-			create_unit = { division = "name = \"Crossing Host\" division_template = \"Crossing Host\" start_experience_factor = 0.4 start_equipment_factor = 0.8" owner = THIS prioritize_location = null allow_spawning_on_enemy_provs = yes }
-		}
-	}
-	if = {
 		limit = { check_variable = { global.zin_west_landing_state = 1300 } }
 		for_loop_effect = {
 			end = zin_arg_value

@@ -3,8 +3,8 @@ zin_gunwaith_heal_the_ford = {
 	GIR = {
 		remove_opinion_modifier = { target = PREV modifier = zin_opinion_grey_ford_truce }
 		remove_opinion_modifier = { target = PREV modifier = zin_west_ford_blood }
-		reverse_remove_opinion_modifier = { target = PREV modifier = zin_opinion_grey_ford_truce }
-		reverse_remove_opinion_modifier = { target = PREV modifier = zin_west_ford_blood }
+		PREV = { remove_opinion_modifier = { target = PREV modifier = zin_opinion_grey_ford_truce } }
+		PREV = { remove_opinion_modifier = { target = PREV modifier = zin_west_ford_blood } }
 	}
 	add_opinion_modifier = {
 		target = GIR

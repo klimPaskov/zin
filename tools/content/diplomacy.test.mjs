@@ -99,15 +99,19 @@ test('Counts: eighteen templates, seventeen joining rules, six goals, nine oaths
 const SEVENTEEN = ['concord', 'leren', 'cold_lands', 'east_lands', 'dark_lands', 'no_refusal', 'not_shadow', 'sworn', 'crossing', 'pupor_charter', 'free_north', 'warden_league', 'free_steadings', 'free_dominions', 'lost_cause', 'elven_kin', 'sun_realms'].map(k => `zin_faction_rule_join_${k}`);
 const defined = (rel, filter = () => true) => parse(text(rel)).filter(e => e.k && Array.isArray(e.v) && filter(e)).map(e => e.k);
 
-test('zin_rule_group_joining is the single joining group and lists all seventeen rules, each defined once', () => {
+// A template that names several joining rules gets one rule of their joined conditions: a rule group keeps only the last default
+// ("Default rule X replaces Y"), so the others would never apply.
+const COMBOS = ['cold_lands_with_no_refusal', 'concord_with_no_refusal_with_not_shadow', 'dark_lands_with_no_refusal_with_not_shadow', 'east_lands_with_no_refusal', 'leren_with_no_refusal'].map(k => `zin_faction_rule_join_${k}`);
+
+test('zin_rule_group_joining is the single joining group and lists all seventeen rules and the joined rules, each defined once', () => {
   const groups = parse(text('common/factions/rules/groups/zin_factions.txt'));
   const joining = groups.filter(g => g.v.some(r => r.k === 'rules' && r.v.some(x => /^zin_faction_rule_join_/.test(x.v))));
   assert.equal(joining.length, 1);
   assert.equal(joining[0].k, 'zin_rule_group_joining');
   const listed = joining[0].v.find(r => r.k === 'rules').v.map(x => x.v);
-  assert.deepEqual([...listed].sort(), [...SEVENTEEN].sort());
+  assert.deepEqual([...listed].sort(), [...SEVENTEEN, ...COMBOS].sort());
   const rules = defined('common/factions/rules/zin_factions.txt');
-  for (const id of SEVENTEEN) assert.equal(rules.filter(r => r === id).length, 1, `${id} defined exactly once`);
+  for (const id of [...SEVENTEEN, ...COMBOS]) assert.equal(rules.filter(r => r === id).length, 1, `${id} defined exactly once`);
   assert.equal(new Set(rules).size, rules.length, 'no rule defined twice');
 });
 
@@ -116,7 +120,7 @@ test('The joining group is built from the joining rule list, so a rule cannot be
   const { staged: s } = await build({ diplomacyData: d });
   const group = parse(s.files.get('common/factions/rules/groups/zin_factions.txt').toString('utf8')).find(g => g.k === 'zin_rule_group_joining').v.find(r => r.k === 'rules').v.map(x => x.v);
   assert(group.includes('zin_faction_rule_join_extra'), 'the group is built from the joining rule list, so a new rule cannot be left out');
-  assert.equal(group.length, 18);
+  assert.equal(group.length, 18 + COMBOS.length);
 });
 
 test('Every template resolves its rules, goals, oath and emblem, and is script-only', () => {
@@ -142,11 +146,11 @@ test('Every template resolves its rules, goals, oath and emblem, and is script-o
 test('The seven working leagues follow the spec table', () => {
   const byId = new Map(parse(text('common/factions/templates/zin_factions.txt')).map(t => [t.k, t.v]));
   const rulesOf = id => byId.get(id).find(x => x.k === 'default_rules').v.map(x => x.v);
-  assert.deepEqual(rulesOf('zin_faction_concord'), ['zin_faction_rule_join_concord', 'zin_faction_rule_join_no_refusal', 'zin_faction_rule_join_not_shadow', 'war_declaration_rule_faction_leader_only', 'call_to_war_rule_faction_leader_only', 'change_leader_rule_never', 'faction_peace_rule_puppeting_focus']);
-  assert.deepEqual(rulesOf('zin_faction_leren_compact'), ['zin_faction_rule_join_leren', 'zin_faction_rule_join_no_refusal', 'war_declaration_rule_any_country', 'call_to_war_rule_faction_leader_only', 'change_leader_rule_never', 'faction_peace_rule_no_puppeting']);
-  assert.deepEqual(rulesOf('zin_faction_northern_accord'), ['zin_faction_rule_join_cold_lands', 'zin_faction_rule_join_no_refusal', 'war_declaration_rule_any_country', 'call_to_war_rule_major_only', 'change_leader_rule_manpower', 'faction_peace_rule_conquest_focus']);
-  assert.deepEqual(rulesOf('zin_faction_noris_treaty'), ['zin_faction_rule_join_east_lands', 'zin_faction_rule_join_no_refusal', 'war_declaration_rule_any_country', 'call_to_war_rule_major_only', 'change_leader_rule_industry', 'faction_peace_rule_conquest_focus']);
-  assert.deepEqual(rulesOf('zin_faction_dark_sea_accord'), ['zin_faction_rule_join_dark_lands', 'zin_faction_rule_join_no_refusal', 'zin_faction_rule_join_not_shadow', 'war_declaration_rule_any_country', 'call_to_war_rule_major_only', 'change_leader_rule_manpower', 'faction_peace_rule_liberation_focus']);
+  assert.deepEqual(rulesOf('zin_faction_concord'), ['zin_faction_rule_join_concord_with_no_refusal_with_not_shadow', 'war_declaration_rule_faction_leader_only', 'call_to_war_rule_faction_leader_only', 'change_leader_rule_never', 'faction_peace_rule_puppeting_focus']);
+  assert.deepEqual(rulesOf('zin_faction_leren_compact'), ['zin_faction_rule_join_leren_with_no_refusal', 'war_declaration_rule_any_country', 'call_to_war_rule_faction_leader_only', 'change_leader_rule_never', 'faction_peace_rule_no_puppeting']);
+  assert.deepEqual(rulesOf('zin_faction_northern_accord'), ['zin_faction_rule_join_cold_lands_with_no_refusal', 'war_declaration_rule_any_country', 'call_to_war_rule_major_only', 'change_leader_rule_manpower', 'faction_peace_rule_conquest_focus']);
+  assert.deepEqual(rulesOf('zin_faction_noris_treaty'), ['zin_faction_rule_join_east_lands_with_no_refusal', 'war_declaration_rule_any_country', 'call_to_war_rule_major_only', 'change_leader_rule_industry', 'faction_peace_rule_conquest_focus']);
+  assert.deepEqual(rulesOf('zin_faction_dark_sea_accord'), ['zin_faction_rule_join_dark_lands_with_no_refusal_with_not_shadow', 'war_declaration_rule_any_country', 'call_to_war_rule_major_only', 'change_leader_rule_manpower', 'faction_peace_rule_liberation_focus']);
   assert.deepEqual(rulesOf('zin_faction_southern_dominion'), ['zin_faction_rule_join_sworn', 'war_declaration_rule_faction_leader_only', 'call_to_war_rule_faction_leader_only', 'change_leader_rule_never', 'faction_peace_rule_conquest_focus']);
   assert.deepEqual(rulesOf('zin_faction_pupor_charter'), ['zin_faction_rule_join_pupor_charter', 'war_declaration_rule_faction_leader_only', 'call_to_war_rule_faction_leader_only', 'change_leader_rule_never', 'faction_peace_rule_no_puppeting']);
   assert.deepEqual(rulesOf('zin_faction_lost_cause'), ['zin_faction_rule_join_lost_cause', 'war_declaration_rule_faction_leader_only', 'change_leader_rule_never']);
@@ -592,7 +596,7 @@ test('Externals: a rule, template or state another module writes is listed but n
   const rules = parse(s.files.get('common/factions/rules/zin_factions.txt').toString('utf8')).map(x => x.k);
   assert(!rules.includes('zin_faction_rule_join_elven_kin') && !rules.includes('zin_faction_rule_join_sun_realms'));
   const group = parse(s.files.get('common/factions/rules/groups/zin_factions.txt').toString('utf8')).find(g => g.k === 'zin_rule_group_joining').v[0].v;
-  assert.equal(group.length, 17, 'the group still lists all seventeen');
+  assert.equal(group.length, 17 + COMBOS.length, 'the group still lists all seventeen and the joined rules');
   assert(!r.definitions.templates.includes('zin_faction_kindred'));
   assert(!r.definitions.autonomy.includes('zin_autonomy_tributary_hold'));
   assert.equal(r.counts.autonomyStates, result.counts.autonomyStates - 1);

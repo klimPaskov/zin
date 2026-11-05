@@ -294,6 +294,7 @@
   ],
   "raids": {
     "category": {"id":"zin_night_raids","name":"Night Raid","header":"Night Raids","desc":"§HNight raids§!\nSmall bands slip behind the enemy's line in the dark, to burn what he stores, free those he holds and be gone by dawn.","fluff":"§LA few fast riders and a lantern.§!","art":"ranger_cloak"},
+    "requirements": [["zin_men_rangers", 2], ["zin_elves_rangers", 2], ["zin_men_infantry", 3]],
     "types": [
       {"id":"zin_raid_ransom_captain","name":"Ransom a Captain by Night","desc":"A band slips into the hold where an enemy keeps one of our captains and brings him out by night.","captive":"§Y$NAME$§! is held captive here.","art":"lone_sword","days":60,"again":60,"speed":10,"range":20,"cp":20,"kind":"rescue"},
       {"id":"zin_raid_depot_night","name":"Burn the Depot","desc":"A band falls on a depot of the enemy and burns the stores before the guard can wake.","art":"granary","days":15,"again":120,"speed":1.25,"cp":25,"kind":"depot","building":"supply_node"},

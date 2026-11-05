@@ -55,7 +55,7 @@ const groupOfUnit = new Map(raw0.units.land.map(u => [u.id, u.grp]));
 const geo = raw0.geography.countries;
 const stateOwner = new Map(), provinceOwner = new Map();
 for (const [t, states] of Object.entries(geo)) for (const s of states) { stateOwner.set(s.id, t); provinceOwner.set(s.province, t); }
-const portsOf = t => new Set(geo[t].filter(s => s.port).map(s => s.port));
+const portsOf = t => new Set(geo[t].filter(s => s.base).map(s => s.base));
 const parseOob = t => {
   const e = oob.get(t), templates = new Map();
   for (const d of all(e, 'division_template')) templates.set(field(d.v, 'name'), d.v);
@@ -750,4 +750,11 @@ test('Every ship names the variant its country history creates: one per hull typ
     }
   }
   assert(withShips > 0, 'some realms start with a fleet');
+});
+
+test('Every fleet stands in a province that holds a naval_base in its state history (the engine refuses a land province with no port)', async () => {
+  const bases = new Set();
+  for (const s of await readStates()) for (const p of Object.keys(s.navalBases)) bases.add(Number(p));
+  for (const [t, states] of Object.entries(geo)) for (const s of states) if (s.base != null) assert(bases.has(s.base), `${t} state ${s.id}: base ${s.base} holds no naval_base`);
+  for (const c of countries) for (const s of parsed.get(c.tag).ships) assert(bases.has(s.location) && bases.has(s.base), `${c.name}: ${s.name} stands in province ${s.location}, which has no naval base`);
 });

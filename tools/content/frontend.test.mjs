@@ -84,7 +84,7 @@ test('Frontend: the bookmark resolves eight great realms, the regional realms by
   assert.match(text, /"---" = \{\n\t\t\thistory = "ZIN_OTHER_FOURTH_AGE_DESC"/);
   assert.equal(descKey('zols_mistake'), 'ZIN_FOURTH_AGE_DESC_ZOLS_MISTAKE');
   // the Worshipdom's two-faced focuses and the one gated description never reach the frontend
-  assert.ok(!m.great.find(e => e.key === 'puvulan').desc.includes('King of Demons'));
+  assert.ok(![...m.great, ...m.minors].find(e => e.key === 'puvulan').desc.includes('King of Demons'));
 });
 
 test('Frontend negative: a missing focus, a missing idea, a secret in a description and a ninth great realm all fail', () => {

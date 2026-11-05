@@ -11,6 +11,7 @@ The owner's words, grouped. Screens in `screens/` (menu and country selection); 
 - The UI is ugly and its layout random, with overlapping elements. Country selection (`screens/country_select.webp`): the land filter tabs truncate and overlap ("Cold L", "West I", "East L", "Dark I", "Magica"), "Middle" hangs outside the tab row, "Other countries" shows an empty portrait frame and a torn flag, the information column, the portrait and the focus icons float with no grid, gold dots sit on every portrait and flag.
 - "Aren't you using the renders of the MCP server to fix stuff?" Offline renders were not compared with the game; every screen must be checked in a real capture.
 - Many UI surfaces reuse the same icons, especially one empty circle used everywhere.
+- The buttons are ugly: the yellow knobs (gold rivets on every button's corners) are too prominent (owner, 5 November 2026, on the Back to Menu, Load and Options buttons of the setup screen). Every button style needs a quieter design: no corner knobs, a calmer plate.
 - Victory points for towns, cities and capitals all look the same.
 - "Why is every icon and UI surface in some circle? That is ugly and unoriginal." The round bronze socket stands behind 631 vanilla sprites, and the generated focus, idea and technology pictures are round medallions.
 - Many other UI issues: fix them all autonomously before the owner has to list them.

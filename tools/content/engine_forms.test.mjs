@@ -73,6 +73,10 @@ test('market_strategy_id and bonus_enum: an archetype as a market id fails; the 
   assert.deepEqual(rules({ 'common/script_enums.txt': good, 'common/units/equipment/x.txt': eq, 'common/ai_strategy/x.txt': strat('zin_arms_equipment') }), ['market_strategy_id']);
   assert.deepEqual(rules({ 'common/script_enums.txt': good, 'common/units/equipment/x.txt': eq, 'common/ai_strategy/x.txt': strat('infantry') }), []);
   assert.deepEqual(rules({ 'common/script_enums.txt': enums(['infantry', 'support', 'zin_arms_equipment', 'zin_arms_equipment_0', 'zin_hull_x', 'infantry_equipment_1']), 'common/units/equipment/x.txt': eq }), ['bonus_enum', 'bonus_enum']);
+  // A buying strategy takes the archetype, a selling one the category.
+  const buy = id => strat(id).replace('for_sale_threshold', 'buying_threshold');
+  assert.deepEqual(rules({ 'common/script_enums.txt': good, 'common/units/equipment/x.txt': eq, 'common/ai_strategy/x.txt': buy('infantry') }), ['market_strategy_id']);
+  assert.deepEqual(rules({ 'common/script_enums.txt': good, 'common/units/equipment/x.txt': eq, 'common/ai_strategy/x.txt': buy('zin_arms_equipment') }), []);
 });
 
 test('tech_gridbox: a root technology of a folder needs its gridbox in the tree window; a path child does not', () => {
@@ -107,4 +111,89 @@ test('C3 technology names: a vanilla or short technology name in ZIN set_technol
   assert.deepEqual(dangling([tech, hist('set_technology = {\n\tiron_arms = 1\n}\n')]), ['iron_arms']);
   assert.deepEqual(dangling([tech, hist('set_technology = {\n\tzin_tech_iron_arms = 1\n\tpopup = no\n}\n'), { rel: 'events/x.txt', source: 'mod', text: 'x = {\n\ttrigger = { has_tech = zin_tech_iron_arms }\n}\n' }]), []);
   assert.deepEqual(references([{ rel: 'events/x.txt', source: 'mod', text: 'x = {\n\ttrigger = { has_tech = basic_train }\n}\n' }], universe).map(r => `${r.cat}:${r.name}`), ['technology:basic_train']);
+});
+
+test('advisor_script_role: an add_advisor_role with allowed or an effect block fails; slot, token, cost and traits pass', () => {
+  const role = body => `zin_x = {
+	add_advisor_role = { character = zin_a advisor = { slot = political_advisor idea_token = zin_a_adv ${body} traits = { zin_t } } }
+}
+`;
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': role('allowed = { original_tag = ALP }') }), ['advisor_script_role']);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': role('on_add = { add_stability = 0.1 }') }), ['advisor_script_role']);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': role('cost = 150') }), []);
+});
+
+test('unknown_trigger and unknown_effect: the names the game lacks fail, the real ones pass', () => {
+  const dec = body => `zin_cat = {\n\tzin_dec = {\n\t\tavailable = {\n\t\t\t${body}\n\t\t}\n\t}\n}\n`;
+  assert.deepEqual(rules({ 'common/decisions/x.txt': dec('navy_experience > 24') }), ['unknown_trigger']);
+  assert.deepEqual(rules({ 'common/decisions/x.txt': dec('stability > 0.4') }), ['unknown_trigger']);
+  assert.deepEqual(rules({ 'common/decisions/x.txt': dec('has_navy_experience > 24\n\t\t\thas_stability > 0.4') }), []);
+  assert.deepEqual(rules({ 'common/decisions/x.txt': 'zin_cat = {\n\tzin_dec = {\n\t\tcomplete_effect = {\n\t\t\tnavy_experience = -25\n\t\t}\n\t}\n}\n' }), []);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\tif = {\n\t\tlimit = { has_global_event_target = zin_t }\n\t\tclear_country_flag = zin_f\n\t}\n}\n' }), ['unknown_trigger', 'unknown_effect']);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\tif = {\n\t\tlimit = { has_event_target = zin_t }\n\t\tclr_country_flag = zin_f\n\t}\n}\n' }), []);
+});
+
+test('targeted_modifier_nested: targeted_modifier inside an idea modifier fails; beside it passes', () => {
+  const idea = body => `ideas = {\n\tcountry = {\n\t\tzin_i = {\n${body}\n\t\t}\n\t}\n}\n`;
+  assert.deepEqual(rules({ 'common/ideas/x.txt': idea('\t\t\tmodifier = {\n\t\t\t\ttargeted_modifier = { tag = ZOL attack_bonus_against = 0.3 }\n\t\t\t}') }), ['targeted_modifier_nested']);
+  assert.deepEqual(rules({ 'common/ideas/x.txt': idea('\t\t\ttargeted_modifier = { tag = ZOL attack_bonus_against = 0.3 }') }), []);
+});
+
+test('country_token: var: and OVERLORD in a country field fail; the scoped form passes', () => {
+  assert.deepEqual(rules({ 'common/scripted_triggers/x.txt': 'zin_x = {\n\thas_opinion = { target = var:global.zin_convener value > 49 }\n}\n' }), ['country_token']);
+  assert.deepEqual(rules({ 'common/scripted_triggers/x.txt': 'zin_x = {\n\thas_opinion = { target = OVERLORD value < 0 }\n}\n' }), ['country_token']);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\tadd_to_war = { targeted_alliance = var:global.zin_convener enemy = PREV hostility_reason = asked_to_join }\n}\n' }), ['country_token']);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\tannex_country = { target = var:global.zin_host }\n\tdiplomatic_relation = { country = var:zin_pick relation = non_aggression_pact active = yes }\n}\n' }), ['country_token', 'country_token']);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\tvar:global.zin_host = { PREV = { annex_country = { target = PREV } } }\n}\n' }), []);
+});
+
+test('null_token and prose_header: a null value and a header line without # fail', () => {
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\tcreate_unit = { owner = THIS prioritize_location = null }\n}\n' }), ['null_token']);
+  assert.deepEqual(rules({ 'common/on_actions/x.txt': '# Generated.\n# on_startup: the draws\nmarked as known. on_capitulation: a court.\non_actions = {\n}\n' }), ['prose_header']);
+  assert.deepEqual(rules({ 'common/on_actions/x.txt': '# Generated.\n# on_startup: the draws\n# marked as known.\non_actions = {\n}\n' }), []);
+});
+
+test('raid_requirements, raid_battalion and naval_terrain_unit: a raid needs real battalions and a water terrain real sub-units', () => {
+  const units = 'sub_units = {\n\tzin_men_rangers = { }\n\tzin_ship_galley = { }\n}\n';
+  const raid = req => `types = {\n\tzin_raid = {\n\t\tdays_to_prepare = 60\n${req}\n\t}\n}\n`;
+  assert.deepEqual(rules({ 'common/units/x.txt': units, 'common/raids/x.txt': raid('') }), ['raid_requirements']);
+  assert.deepEqual(rules({ 'common/units/x.txt': units, 'common/raids/x.txt': raid('\t\tunit_requirements = { battalion_types = { infantry = { min = 3 } } }') }), ['raid_battalion']);
+  assert.deepEqual(rules({ 'common/units/x.txt': units, 'common/raids/x.txt': raid('\t\tunit_requirements = { battalion_types = { zin_men_rangers = { min = 2 } } }') }), []);
+  const terrain = key => `categories = {\n\twater_deep_ocean = {\n\t\tnaval_terrain = yes\n\t\t${key} = {\n\t\t\tnavy_visibility = -0.15\n\t\t}\n\t}\n}\n`;
+  assert.deepEqual(rules({ 'common/units/x.txt': units, 'common/terrain/00_terrain.txt': terrain('submarine') }), ['naval_terrain_unit']);
+  assert.deepEqual(rules({ 'common/units/x.txt': units, 'common/terrain/00_terrain.txt': terrain('zin_ship_galley') }), []);
+});
+
+test('faction_default_group and division_names_group: two defaults of one group and an unknown names group fail', () => {
+  const groups = 'zin_rule_group_joining = {\n\trules = {\n\t\tzin_join_a\n\t\tzin_join_b\n\t}\n}\n';
+  const tpl = list => `zin_faction_x = {\n\tdefault_rules = {\n${list.map(r => `\t\t${r}`).join('\n')}\n\t}\n}\n`;
+  assert.deepEqual(rules({ 'common/factions/rules/groups/x.txt': groups, 'common/factions/templates/x.txt': tpl(['zin_join_a', 'zin_join_b', 'war_rule']) }), ['faction_default_group']);
+  assert.deepEqual(rules({ 'common/factions/rules/groups/x.txt': groups, 'common/factions/templates/x.txt': tpl(['zin_join_a', 'war_rule']) }), []);
+  const names = 'ZIN_HOSTS_ICE = {\n\tname = "Ice"\n}\n';
+  const effect = group => `zin_x = {\n\tdivision_template = {\n\t\tname = "W"\n\t\tdivision_names_group = ${group}\n\t}\n}\n`;
+  assert.deepEqual(rules({ 'common/units/names_divisions/x.txt': names, 'common/scripted_effects/x.txt': effect('ZIN_HOSTS') }), ['division_names_group']);
+  assert.deepEqual(rules({ 'common/units/names_divisions/x.txt': names, 'common/scripted_effects/x.txt': effect('ZIN_HOSTS_ICE') }), []);
+});
+
+test('startup_scope: a scripted effect or trigger in on_startup outside a country fails; inside random_country it passes', () => {
+  const eff = 'zin_start = {\n\tset_global_flag = zin_x\n}\n';
+  const trg = 'zin_on = {\n\tOR = {\n\t\thas_global_flag = a\n\t}\n}\n';
+  const oa = body => `on_actions = {\n\ton_startup = {\n\t\teffect = {\n${body}\n\t\t}\n\t}\n}\n`;
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': eff, 'common/on_actions/x.txt': oa('\t\t\tif = {\n\t\t\t\tlimit = { NOT = { has_global_flag = f } }\n\t\t\t\tzin_start = yes\n\t\t\t}') }), ['startup_scope']);
+  assert.deepEqual(rules({ 'common/scripted_triggers/x.txt': trg, 'common/on_actions/x.txt': oa('\t\t\tif = {\n\t\t\t\tlimit = { zin_on = yes }\n\t\t\t\tset_global_flag = f\n\t\t\t}') }), ['startup_scope']);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': eff, 'common/scripted_triggers/x.txt': trg, 'common/on_actions/x.txt': oa('\t\t\trandom_country = {\n\t\t\t\tif = {\n\t\t\t\t\tlimit = { zin_on = yes }\n\t\t\t\t\tzin_start = yes\n\t\t\t\t}\n\t\t\t}') }), []);
+});
+
+test('stockpile_type: a stockpile effect naming an equipment no staged file defines fails', () => {
+  const eq = 'equipments = {\n\tzin_arms_equipment = { is_archetype = yes }\n}\n';
+  const eff = t => `zin_x = {\n\tadd_equipment_to_stockpile = { type = ${t} amount = 5 }\n}\n`;
+  assert.deepEqual(rules({ 'common/units/equipment/x.txt': eq, 'common/scripted_effects/x.txt': eff('infantry_equipment') }), ['stockpile_type']);
+  assert.deepEqual(rules({ 'common/units/equipment/x.txt': eq, 'common/scripted_effects/x.txt': eff('zin_arms_equipment') }), []);
+});
+
+test('fleet_port: a fleet in a province with no naval_base in a state history fails; a province with one passes', () => {
+  const state = 'state = {\n\tid = 1\n\thistory = {\n\t\tbuildings = {\n\t\t\t2931 = { naval_base = 1 }\n\t\t}\n\t}\n\tprovinces = { 2931 2932 }\n}\n';
+  const oob = p => `units = {\n\tfleet = {\n\t\tname = "F"\n\t\tnaval_base = ${p}\n\t\ttask_force = {\n\t\t\tname = "T"\n\t\t\tlocation = ${p}\n\t\t}\n\t}\n\tdivision = { name = "D" location = 2932 division_template = "x" }\n}\n`;
+  assert.deepEqual(rules({ 'history/states/1-x.txt': state, 'history/units/AAA_world.txt': oob(2932) }), ['fleet_port', 'fleet_port']);
+  assert.deepEqual(rules({ 'history/states/1-x.txt': state, 'history/units/AAA_world.txt': oob(2931) }), []);
 });

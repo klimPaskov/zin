@@ -148,7 +148,8 @@ on_actions = {
 			2486 = { add_dynamic_modifier = { modifier = zin_world_deep_heat } }
 			2487 = { add_dynamic_modifier = { modifier = zin_world_deep_heat } }
 			2488 = { add_dynamic_modifier = { modifier = zin_world_deep_heat } }
-			zin_world_schedule_magic_tick = yes
+			# on_startup runs on no scope, and a scripted effect needs one ("Invalid Scope ... provided: None").
+			random_country = { zin_world_schedule_magic_tick = yes }
 		}
 	}
 	on_annex = {

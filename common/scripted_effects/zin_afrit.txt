@@ -278,7 +278,7 @@ zin_afrit_crown_aurevan = {
 			limit = { country_exists = WOR }
 			WOR = {
 				remove_country_leader_role = { character = zin_aurevan ideology = zin_light_sanctuary }
-				if = { limit = { NOT = { has_character = zin_ilvane } } zin_ilvane = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_ilvane } } set_global_flag = zin_in_play_ilvane add_advisor_role = { character = zin_ilvane advisor = { slot = political_advisor idea_token = zin_ilvane_adv cost = 150 allowed = { original_tag = WOR } traits = { zin_trait_high_confessor } } } }
+				if = { limit = { NOT = { has_character = zin_ilvane } } zin_ilvane = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_ilvane } } set_global_flag = zin_in_play_ilvane add_advisor_role = { character = zin_ilvane advisor = { slot = political_advisor idea_token = zin_ilvane_adv cost = 150 traits = { zin_trait_high_confessor } } } }
 				add_country_leader_role = { character = zin_ilvane promote_leader = yes country_leader = { ideology = zin_light_sanctuary expire = "2000.1.1.1" } }
 			}
 		}
@@ -374,7 +374,7 @@ zin_afrit_die = {
 				limit = { country_exists = WOR }
 				WOR = {
 					drop_cosmetic_tag = yes
-					if = { limit = { NOT = { has_character = zin_ilvane } } zin_ilvane = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_ilvane } } set_global_flag = zin_in_play_ilvane add_advisor_role = { character = zin_ilvane advisor = { slot = political_advisor idea_token = zin_ilvane_adv cost = 150 allowed = { original_tag = WOR } traits = { zin_trait_high_confessor } } } }
+					if = { limit = { NOT = { has_character = zin_ilvane } } zin_ilvane = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_ilvane } } set_global_flag = zin_in_play_ilvane add_advisor_role = { character = zin_ilvane advisor = { slot = political_advisor idea_token = zin_ilvane_adv cost = 150 traits = { zin_trait_high_confessor } } } }
 					add_country_leader_role = { character = zin_ilvane promote_leader = yes country_leader = { ideology = zin_shadow_worship expire = "2000.1.1.1" } }
 					remove_ideas = { zin_worshipdom_eastern_throne zin_worshipdom_host_of_the_east zin_worshipdom_gods_court }
 				}
@@ -1675,7 +1675,7 @@ zin_afrit_retake_aenor = {
 			if = {
 				limit = { country_exists = WOR }
 				WOR = {
-					if = { limit = { NOT = { has_character = zin_ilvane } } zin_ilvane = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_ilvane } } set_global_flag = zin_in_play_ilvane add_advisor_role = { character = zin_ilvane advisor = { slot = political_advisor idea_token = zin_ilvane_adv cost = 150 allowed = { original_tag = WOR } traits = { zin_trait_high_confessor } } } }
+					if = { limit = { NOT = { has_character = zin_ilvane } } zin_ilvane = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_ilvane } } set_global_flag = zin_in_play_ilvane add_advisor_role = { character = zin_ilvane advisor = { slot = political_advisor idea_token = zin_ilvane_adv cost = 150 traits = { zin_trait_high_confessor } } } }
 				}
 			}
 		}
@@ -2111,6 +2111,10 @@ zin_afrit_ui_refresh = {
 				PREV = { add_to_array = { zin_afrit_houses_list = PREV } }
 				add_to_temp_variable = { zin_nl = 1 }
 			}
+		}
+		if = {
+			limit = { NOT = { has_variable = zin_ui_page } }
+			set_variable = { zin_ui_page = 0 }
 		}
 		set_variable = { zin_ui_rows_total = zin_afrit_houses_list^num }
 		set_variable = { zin_ui_pages = 0 }

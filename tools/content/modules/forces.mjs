@@ -253,7 +253,7 @@ export async function prepareModel(ctx, raw0 = null, staged = null) {
   for (const [p, row] of Object.entries(ai.research.base)) for (const k of Object.keys(row)) if (!categoryKeys.has(k)) P(`research ${p}: unknown research category ${k}`);
   for (const row of [ai.research.tierB, ai.research.tierC]) for (const k of Object.keys(row)) if (!categoryKeys.has(k)) P(`research tier shift: unknown research category ${k}`);
   const needOf = new Map(units.land.map(u => [u.id, u.needs]));
-  const portsOf = tag => (geography.countries[tag] ?? []).filter(s => s.port);
+  const portsOf = tag => (geography.countries[tag] ?? []).filter(s => s.base);
   for (const c of countries) if (!geography.countries[c.tag]?.length) P(`${c.tag} ${c.name}: no state in the geography file (regenerate it)`);
 
   if (problems.length) throw new Error(`Forces data is invalid:\n  ${problems.slice(0, 40).join('\n  ')}${problems.length > 40 ? `\n  (${problems.length - 40} more)` : ''}`);
@@ -295,7 +295,7 @@ export function planCountry(model, c) {
   const unlocked = model.unlockedOf.get(c.tag), r = rng(`forces:${c.tag}`);
   const character = TDm.cultureCharacter[model.cultureOf.get(c.tag)] ?? TDm.cultureCharacter.default;
   const ranked = [...geo].sort((a, b) => (a.id === c.capitalState ? -1 : 0) - (b.id === c.capitalState ? -1 : 0) || b.vp - a.vp || a.id - b.id);
-  const ports = ranked.filter(s => s.port);
+  const ports = ranked.filter(s => s.base);
   const notes = [];
   const total = divisionCount(model, c);
   const options = new Map();
@@ -473,10 +473,10 @@ function writeOob(model, plan, names, ships, hostGroup, splitNaval = false) {
   }
   const fleetLines = [];
   if (ships.length) {
-    const fleet = `${plan.name} Fleet`, home = ships[0].port.port;
+    const fleet = `${plan.name} Fleet`, home = ships[0].port.base;
     fleetLines.push(`${T(1)}fleet = {`, `${T(2)}name = ${q(fleet)}`, `${T(2)}naval_base = ${home}`);
     const byPort = new Map();
-    for (const s of ships) (byPort.get(s.port.port) ?? byPort.set(s.port.port, []).get(s.port.port)).push(s);
+    for (const s of ships) (byPort.get(s.port.base) ?? byPort.set(s.port.base, []).get(s.port.base)).push(s);
     let tf = 0;
     for (const [port, list] of byPort) {
       tf++;

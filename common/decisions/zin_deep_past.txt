@@ -191,7 +191,7 @@ zin_deep_low_country = {
 					has_country_flag = zin_deep_tide_refused
 				}
 			}
-			navy_experience > 24
+			has_navy_experience > 24
 		}
 		cost = 25
 		days_re_enable = 180
@@ -348,7 +348,7 @@ zin_deep_low_country = {
 			NOT = {
 				has_war = yes
 			}
-			navy_experience > 39
+			has_navy_experience > 39
 			has_manpower > 2999
 			has_equipment = { convoy > 9 }
 		}
@@ -452,7 +452,7 @@ zin_deep_low_country = {
 			NOT = {
 				has_war = yes
 			}
-			navy_experience > 79
+			has_navy_experience > 79
 			has_manpower > 5999
 			has_equipment = { convoy > 19 }
 		}
@@ -1277,7 +1277,7 @@ zin_deep_kalioth = {
 				}
 			}
 			has_stability > 0.6
-			army_experience > 49
+			has_army_experience > 49
 		}
 		cost = 150
 		complete_effect = {
@@ -1761,7 +1761,7 @@ zin_deep_sea_doors = {
 		available = {
 			has_tech = zin_tech_rites_of_unbinding
 			has_fuel > 2999
-			army_experience > 49
+			has_army_experience > 49
 			has_manpower > 4999
 		}
 		cost = 100
@@ -2045,7 +2045,7 @@ zin_deep_sea_roads = {
 					}
 				}
 			}
-			navy_experience > 59
+			has_navy_experience > 59
 			has_equipment = { convoy > 14 }
 			has_manpower > 2999
 		}
@@ -2179,7 +2179,7 @@ zin_deep_sea_roads = {
 					has_global_flag = zin_deep_breath_active
 				}
 			}
-			navy_experience > 99
+			has_navy_experience > 99
 		}
 		cost = 150
 		complete_effect = {
@@ -2337,7 +2337,7 @@ zin_deep_sea_roads = {
 				tooltip = zin_deep_tt_isles_agreed
 				has_country_flag = zin_deep_crown_route_agreed
 			}
-			navy_experience > 99
+			has_navy_experience > 99
 		}
 		cost = 150
 		complete_effect = {
@@ -2476,7 +2476,7 @@ zin_deep_ice = {
 					zin_deep_in_last_war = yes
 				}
 			}
-			army_experience > 19
+			has_army_experience > 19
 			has_equipment = { zin_camp_equipment > 99 }
 			has_manpower > 999
 		}

@@ -1339,8 +1339,11 @@
       "completed": [
         "check_variable = { var = zin_diplo_league_target value = 3 compare = greater_than_or_equals }",
         "collection_size = {",
+        "input = {",
         "input = game:scope",
         "operators = { faction_members }",
+        "name = FACTION",
+        "}",
         "value > zin_diplo_league_target",
         "}"
       ],
@@ -1431,8 +1434,11 @@
       ],
       "completed": [
         "collection_size = {",
+        "input = {",
         "input = game:scope",
         "operators = { faction_members }",
+        "name = FACTION",
+        "}",
         "value > 4",
         "}"
       ],
@@ -1458,8 +1464,11 @@
       ],
       "completed": [
         "collection_size = {",
+        "input = {",
         "input = game:scope",
         "operators = { faction_members }",
+        "name = FACTION",
+        "}",
         "value > 4",
         "}",
         "faction_manifest_fulfillment > 0.1"

@@ -59,6 +59,8 @@ export function meterFill(value, fillVar, scale = 'pct') {
 // zin_ui_rows_shown (rows on this page), zin_ui_pages, zin_ui_page_shown (1-based). The array holds countries.
 export function fillRows(array, per = ROWS) {
   return list(
+    // clamp_variable refuses a variable that was never set ("Unknow variable 'zin_ui_page' in this scope"): the first fill starts on page 0.
+    'if = {', 'limit = { NOT = { has_variable = zin_ui_page } }', 'set_variable = { zin_ui_page = 0 }', '}',
     `set_variable = { zin_ui_rows_total = ${array}^num }`,
     'set_variable = { zin_ui_pages = 0 }', 'set_temp_variable = { zin_ui_left = zin_ui_rows_total }',
     'while_loop_effect = {', 'limit = { check_variable = { zin_ui_left > 0 } }', 'add_to_variable = { zin_ui_pages = 1 }', `subtract_from_temp_variable = { zin_ui_left = ${per} }`, '}',

@@ -911,6 +911,10 @@ function writeEntities(staged, model) {
     if (!m.own) report.borrowed.push(id);
   }
   report.noModel = { ...models.noModel };
+  // The By Blood Alone asset (dlc036 BBA_units_vehicles.asset) attaches ITA_mechanized_vehicle_1_entity, which no installed asset defines
+  // ("Failed to find entity ... for attachment in vehicle"). An entity of that name, on the first ZIN model, closes the dangling attachment.
+  const stubMesh = Object.values(models.units)[0]?.asset;
+  if (stubMesh) ents.push(`# Defines the entity the By Blood Alone DLC attaches and no installed asset provides; no ZIN unit uses it.\nentity = {\n\tname = "ITA_mechanized_vehicle_1_entity"\n\tpdxmesh = "${stubMesh}_mesh"\n\tdefault_state = "idle"\n${STATES}\n\tscale = 1\n}`);
   staged.text('gfx/entities/zin_warfare.asset', `${HEADER}\n# One entity per land sub-unit, on the five Meshy models of units3d.mjs (decision P13). The meshes are defined in zin_units.gfx.\n${ents.join('\n\n')}\n`);
   staged.text('docs/design/warfare/units3d_report.json', `${JSON.stringify(report, null, 1)}\n`);
   model.units3d = report;
@@ -930,6 +934,8 @@ function writeText(staged, model) {
   for (const [k, v] of Object.entries(raw.text.groups)) put(k, v);
   for (const t of model.tactics.kept) put(t, raw.text.tactics[t]);
   for (const u of model.unitById.values()) { put(u.id, u.name); put(`${u.id}_desc`, u.desc); }
+  // The engine makes three experience-gain modifiers for every naval sub-unit and logs "No localisation" for each one without a name.
+  for (const s of raw.units.ships) for (const [kind, word] of [['training', 'Training'], ['mission', 'Mission'], ['combat', 'Combat']]) put(`modifier_experience_gain_${s.id}_${kind}_factor`, `${s.name} ${word} Experience Gain`);
   for (const a of model.archById.values()) {
     put(a.id, a.name); put(`${a.id}_short`, a.name); put(`${a.id}_desc`, a.desc ?? a.name);
     for (const v of a.variants) { const id = a.logistics || a.slots ? `${a.id}_${v.n}` : variantId(a, v); put(id, v.name); put(`${id}_short`, v.name); put(`${id}_desc`, v.desc); }
@@ -1009,6 +1015,43 @@ zin_war_grant_dragons = {
   model.dragonText = { [`${ns}.${id}.t`]: D.event.title, [`${ns}.${id}.d`]: D.event.desc, [`${ns}.${id}.a`]: D.event.option, [D.ally.id]: D.ally.name, [`${D.ally.id}_desc`]: D.ally.desc };
 }
 
+// ------------------------------------------------------------------------------------------------ naval terrain
+// The three water terrains of the installed common/terrain/00_terrain.txt carry per-ship blocks keyed by vanilla ship types ("sub unit not
+// found for terrain ...: battleship"). The file is overridden whole (the engine takes the last file of a name): everything stays as installed
+// and only those blocks change key. A vanilla type with no ZIN counterpart (the carrier) loses its block.
+export const NAVAL_TERRAIN = {
+  water_fjords: { battle_cruiser: null, battleship: 'zin_ship_great_warship', heavy_cruiser: 'zin_ship_warship', carrier: null },
+  water_shallow_sea: { submarine: 'zin_ship_raider' },
+  water_deep_ocean: { destroyer: 'zin_ship_galley', light_cruiser: null, submarine: 'zin_ship_raider' },
+};
+export function navalTerrainText(text, shipIds) {
+  const out = [], seen = new Set();
+  let category = null, depth = 0, skipDepth = null;
+  for (const line of text.replace(/\r\n/g, '\n').split('\n')) {
+    const code = line.replace(/#.*/, '');
+    const head = /^\s*([A-Za-z0-9_]+)\s*=\s*\{/.exec(code);
+    const opens = (code.match(/\{/g) ?? []).length, closes = (code.match(/\}/g) ?? []).length;
+    if (skipDepth !== null) { depth += opens - closes; if (depth <= skipDepth) skipDepth = null; continue; }
+    if (head && depth === 1 && NAVAL_TERRAIN[head[1]]) category = head[1];
+    else if (head && depth === 2 && category && head[1] in NAVAL_TERRAIN[category]) {
+      const to = NAVAL_TERRAIN[category][head[1]];
+      seen.add(`${category}.${head[1]}`);
+      if (to === null) { skipDepth = depth; depth += opens - closes; if (depth <= skipDepth) skipDepth = null; continue; }
+      if (!shipIds.has(to)) err(`warfare: naval terrain ${category} maps ${head[1]} to ${to}, which is not a ZIN ship`);
+      out.push(line.replace(head[1], to)); depth += opens - closes; continue;
+    }
+    depth += opens - closes;
+    if (depth <= 1) category = null;
+    out.push(line);
+  }
+  for (const [c, m] of Object.entries(NAVAL_TERRAIN)) for (const k of Object.keys(m)) if (!seen.has(`${c}.${k}`)) err(`warfare: the installed terrain file has no ${k} block in ${c}`);
+  return out.join('\n');
+}
+function writeTerrain(staged, model) {
+  const src = readFileSync(`${GAME}/common/terrain/00_terrain.txt`, 'utf8');
+  staged.text('common/terrain/00_terrain.txt', navalTerrainText(src, new Set(model.raw.units.ships.map(s => s.id))));
+}
+
 // ------------------------------------------------------------------------------------------------ the build
 export async function buildWarfare(staged, ctx = {}) {
   const raw = ctx.raw ?? await loadRaw();
@@ -1031,6 +1074,7 @@ export async function buildWarfare(staged, ctx = {}) {
   writeEntities(staged, model);
   writeDragons(staged, model);
   writeText(staged, model);
+  writeTerrain(staged, model);
   // review aids: the solved stats of every land sub-unit and the hull totals
   const stats = {};
   for (const [id, s] of model.solved) stats[id] = { target: s.target, blended: s.blended, factors: s.factors, speedFactor: s.speedFactor };

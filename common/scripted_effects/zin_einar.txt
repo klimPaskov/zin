@@ -1598,7 +1598,9 @@ zin_einar_annex_dynamic_host = {
 		var:global.zin_einar_crowning_realm = {
 			if = {
 				limit = { exists = yes }
-				annex_country = { target = var:global.zin_einar_dynamic_host }
+				var:global.zin_einar_dynamic_host = {
+					PREV = { annex_country = { target = PREV } }
+				}
 			}
 		}
 		clear_variable = global.zin_einar_dynamic_host

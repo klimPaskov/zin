@@ -70,7 +70,9 @@ export async function buildUnits3d(staged, zinRoot, peoples) {
   for (const id of UNITS) {
     const job = `${zinRoot}/${JOBS}/${id}`, dir = `gfx/models/units/zin/${id}`;
     // The job's working files, or the shipped copies under their staged names when the job has none.
-    const shipped = !(await exists(`${job}/export`)) && !(await exists(`${job}/textures`)), ship = name => `${zinRoot}/${dir}/${name}`;
+    // Heavy working files may live outside OneDrive (the job then keeps only its evidence and a MOVED.txt), so the shipped
+    // copies stand in whenever the job's exported mesh is absent.
+    const shipped = !(await exists(`${job}/export/mesh/${id}.mesh`)), ship = name => `${zinRoot}/${dir}/${name}`;
     const mesh = shipped ? ship(`${id}.mesh`) : `${job}/export/mesh/${id}.mesh`;
     if (!(await exists(mesh))) throw new Error(`${id}: exported mesh missing at ${mesh}`);
     staged.add(`${dir}/${id}.mesh`, await readFile(mesh));

@@ -34,10 +34,11 @@ export async function buildZol(staged, ctx) {
   const ideas = D.ideas;
   for (const i of ideas) { if (i.mods) await assertModifiers(i.id, i.mods); loc.set(i.id, i.name); loc.set(`${i.id}_desc`, i.desc); }
   const tag = ZOL;
+  // targeted_modifier is a block of the idea beside modifier, never inside it (vanilla ideas/GER.txt; "Unknown modifier: targeted_modifier").
   const ideaBody = i => i.targeted
     ? blk('targeted_modifier', `tag = ${tag}\n${Object.entries(i.targeted).map(([k, v]) => `${k} = ${v}`).join('\n')}`)
-    : Object.entries(i.mods).map(([k, v]) => `${k} = ${v}`).join('\n');
-  staged.text('common/ideas/zin_mistake.txt', format(`${hdr(MOD, SPEC, 'Mechanic ideas of Zol\'s Mistake (the tree\'s spirits live in zin_focus_zol.txt). The bane and the forewarning are targeted modifiers against Zol.')}\nideas = {\n\tcountry = {\n${ideas.map(i => blk(i.id, `picture = zin_${i.picture}\nallowed = { always = no }\nallowed_civil_war = { always = yes }\nremoval_cost = -1\n${blk('modifier', ideaBody(i))}`)).join('\n')}\n\t}\n}\n`));
+    : blk('modifier', Object.entries(i.mods).map(([k, v]) => `${k} = ${v}`).join('\n'));
+  staged.text('common/ideas/zin_mistake.txt', format(`${hdr(MOD, SPEC, 'Mechanic ideas of Zol\'s Mistake (the tree\'s spirits live in zin_focus_zol.txt). The bane and the forewarning are targeted modifiers against Zol.')}\nideas = {\n\tcountry = {\n${ideas.map(i => blk(i.id, `picture = zin_${i.picture}\nallowed = { always = no }\nallowed_civil_war = { always = yes }\nremoval_cost = -1\n${ideaBody(i)}`)).join('\n')}\n\t}\n}\n`));
   const dm = Object.entries(D.dynamicModifiers);
   for (const [id, m] of dm) { await assertModifiers(id, m.mods.political_power_gain === undefined ? Object.fromEntries(Object.keys(m.mods).map(k => [k, 0])) : { political_power_gain: 0, weekly_manpower: 0 }); loc.set(id, m.name); loc.set(`${id}_desc`, m.desc); sprites.use(`GFX_modifiers_${id}`, m.art); }
   staged.text('common/dynamic_modifiers/zin_mistake.txt', format(`${hdr(MOD, SPEC, 'The Presence (country, values refreshed monthly), the Black Wastes and the Land Made Waste (states).')}\n${dm.map(([id, m]) => blk(id, list(`icon = GFX_modifiers_${id}`, Object.entries(m.mods).map(([k, v]) => `${k} = ${v}`)))).join('\n')}\n`));

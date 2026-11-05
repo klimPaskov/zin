@@ -201,7 +201,8 @@ export async function buildWesternCrossing(staged, ctx = {}) {
       ...Array.from({ length: 40 }, (_, i) => L('if', `limit = { num_divisions_in_states = { count > ${i} states = { ${mainList} } } }`, 'add_to_variable = { global.zin_west_ashore = 1 }'))));
 
   // The crossing: launch, sailings, landing sites
-  const landingProvinces = [...geo.shore.map(s => [s.id, s.port]), ...geo.isle.map(s => [s.id, s.port])];
+  // A state with no naval base (an isle state the map gave no port) has no province to place a host in and is never the landing state.
+  const landingProvinces = [...geo.shore.map(s => [s.id, s.port]), ...geo.isle.map(s => [s.id, s.port])].filter(([, prov]) => prov !== null && prov !== undefined);
   E('zin_west_pick_landing',
     '# global.zin_west_landing_state: sailing 1 follows the leader\'s choice (isle or shore); the shore is the candidate with the fewest foe hosts.',
     'set_variable = { global.zin_west_landing_state = 0 }',

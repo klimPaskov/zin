@@ -253,7 +253,11 @@ export function valourDecisions(env) {
     const visible = d.pool === 'army' ? `has_army_size = { size > ${d.minUnits - 1} }` : d.pool === 'navy' ? `has_navy_size = { size > ${d.minUnits - 1} }` : lines('zin_rules_skies_present = yes', `check_variable = { zin_dragon_flights > ${d.minUnits - 1} }`);
     const gearTrigger = Object.entries(d.gear ?? {}).map(([e, n]) => `has_equipment = { ${e} > ${n - 1} }`);
     const gearEffects = Object.entries(d.gear ?? {}).map(([e, n]) => `add_equipment_to_stockpile = {\n\ttype = ${e}\n\tamount = -${n}\n}`);
-    const wearUnit = d.pool === 'army' ? 'army = yes' : d.pool === 'navy' ? 'navy = yes' : 'air = yes';
+    // damage_units takes army = yes or navy = yes only; the wings are a variable pool (zin_dragon_flights), so their wear is a share of it, at least one flight.
+    const wearUnit = d.pool === 'army' ? 'army = yes' : 'navy = yes';
+    const wear = d.pool === 'air'
+      ? lines('set_temp_variable = { zin_inst_loss = zin_dragon_flights }', `multiply_temp_variable = { zin_inst_loss = ${num(d.wear)} }`, 'round_temp_variable = zin_inst_loss', 'clamp_temp_variable = { var = zin_inst_loss min = 1 }', 'subtract_from_variable = { zin_dragon_flights = zin_inst_loss }')
+      : `damage_units = {\n\t${wearUnit}\n\tratio = yes\n\tstr_damage = ${num(d.wear)}\n\tlimit = { tag = ROOT }\n}`;
     const calc = lines(
       `set_temp_variable = { zin_inst_gain = ${unitVar} }`,
       d.unitsPerStep > 1 ? `divide_temp_variable = { zin_inst_gain = ${d.unitsPerStep} }` : '',
@@ -274,9 +278,10 @@ export function valourDecisions(env) {
       block('complete_effect', lines(
         `add_command_power = -${d.orders}`,
         ...gearEffects,
-        `damage_units = {\n\t${wearUnit}\n\tratio = yes\n\tstr_damage = ${num(d.wear)}\n\tlimit = { tag = ROOT }\n}`,
+        d.pool === 'air' ? '' : wear,
         `custom_effect_tooltip = ${d.id}_wear_tt`,
-        calc)),
+        calc,
+        d.pool === 'air' ? wear : '')),
       block('ai_will_do', lines('factor = 1', block('modifier', 'factor = 0\nhas_war = yes'), block('modifier', `factor = 0\n${EXP_TRIGGER[d.pool]} > 99`), block('modifier', 'factor = 0\ncommand_power < 40'))));
     out.push(block(d.id, body, 1));
     loc.set(d.id, d.name); loc.set(`${d.id}_desc`, d.desc);

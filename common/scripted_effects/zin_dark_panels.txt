@@ -22,6 +22,10 @@ zin_dark_ui_meters = {
 		set_variable = { zin_ui_unity_fill = zin_goldoroth_unity }
 		multiply_variable = { zin_ui_unity_fill = 2.32 }
 		clamp_variable = { var = zin_ui_unity_fill min = 0 max = 232 }
+		if = {
+			limit = { NOT = { has_variable = zin_ui_page } }
+			set_variable = { zin_ui_page = 0 }
+		}
 		set_variable = { zin_ui_rows_total = global.zin_dark_sway_rows^num }
 		set_variable = { zin_ui_pages = 0 }
 		set_temp_variable = { zin_ui_left = zin_ui_rows_total }
@@ -109,6 +113,10 @@ zin_dark_ui_meters = {
 		set_variable = { zin_ui_resolve_fill = global.zin_dark_accord_resolve }
 		multiply_variable = { zin_ui_resolve_fill = 2.32 }
 		clamp_variable = { var = zin_ui_resolve_fill min = 0 max = 232 }
+		if = {
+			limit = { NOT = { has_variable = zin_ui_page } }
+			set_variable = { zin_ui_page = 0 }
+		}
 		set_variable = { zin_ui_rows_total = global.zin_dark_accord_rows^num }
 		set_variable = { zin_ui_pages = 0 }
 		set_temp_variable = { zin_ui_left = zin_ui_rows_total }

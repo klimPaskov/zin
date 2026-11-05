@@ -538,7 +538,8 @@ ${rates.slice(1).map(([k], i) => `${i ? 'else_if' : 'if'} = {\nlimit = { has_gam
 else = {
 set_variable = { global.${D.rule.variable} = constant:zin_world.rate_${rates[0][0].toLowerCase()} }
 }
-zin_world_schedule_tick = yes
+# on_startup runs on no scope, and a scripted effect needs one ("Invalid Scope ... provided: None").
+random_country = { zin_world_schedule_tick = yes }
 if = {
 limit = { has_event_target = zin_world_runner }
 event_target:zin_world_runner = { country_event = { id = zin_path.1 days = 1 } }

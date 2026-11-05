@@ -5,7 +5,7 @@ on_actions = {
 			if = {
 				limit = { NOT = { has_global_flag = zin_sun_started } }
 				set_global_flag = zin_sun_started
-				zin_sun_startup = yes
+				random_country = { zin_sun_startup = yes }
 			}
 		}
 	}

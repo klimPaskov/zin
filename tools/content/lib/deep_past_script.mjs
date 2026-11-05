@@ -171,7 +171,7 @@ export function deepScripts(D, P) {
   const tideAvail = L(`NOT = { has_war_with = ${t.ORH} }`, tt('zin_deep_tt_tide_not_puppet', NOT(to(t.ORH, 'is_subject_of = ROOT'))), tt('zin_deep_tt_tide_refused', NOT(flag('zin_deep_tide_refused'))));
   const tideVisible = L(askVisible(t.ORH, 'zin_deep_has_tide'), to(t.ORH, flag('zin_deep_keeps_tide')));
   dec('zin_deep_low_country', { id: 'zin_deep_ask_isle_houses', icon: 'island_shrine', cost: N.ask_pp, cooldown: N.ask_cooldown_days,
-    visible: L(tideVisible, NOT(`original_tag = ${t.AEN}`)), available: L(tideAvail, `navy_experience > ${N.tide_navy_xp - 1}`),
+    visible: L(tideVisible, NOT(`original_tag = ${t.AEN}`)), available: L(tideAvail, `has_navy_experience > ${N.tide_navy_xp - 1}`),
     effect: L(ett('zin_deep_ask_isle_houses_tt'), `navy_experience = -${N.tide_navy_xp}`, `give_guarantee = ${t.ORH}`, hidden(to(t.ORH, ev(27)))),
     ai: aiBase(N.ai_ask_base, ['add', N.ai_ask_seeker, 'zin_deep_low_country_seeker = yes']) });
   dec('zin_deep_low_country', { id: 'zin_deep_ask_isle_houses_aenor', icon: 'island_shrine', cost: N.tide_pp_aenor, cooldown: N.ask_cooldown_days,
@@ -189,7 +189,7 @@ export function deepScripts(D, P) {
   for (const [suffix, mult, when] of [['', 1, NOT(to(t.ORH, 'is_subject = yes'))], ['_hard', 2, to(t.ORH, 'is_subject = yes')]]) {
     dec('zin_deep_low_country', { id: `zin_deep_dive_mothers_mound${suffix}`, icon: 'necklace_deep', days: N.dive_days,
       visible: L(diveVisible, OR(NOT(exists(t.ORH)), when)),
-      available: L(diveAvail, `navy_experience > ${N.dive_navy_xp * mult - 1}`, `has_manpower > ${N.dive_manpower * mult - 1}`, hasEq('convoy', N.dive_convoys * mult)),
+      available: L(diveAvail, `has_navy_experience > ${N.dive_navy_xp * mult - 1}`, `has_manpower > ${N.dive_manpower * mult - 1}`, hasEq('convoy', N.dive_convoys * mult)),
       effect: L(ett(`zin_deep_dive_mothers_mound${suffix}_tt`), hidden(divePay(mult), 'set_country_flag = zin_deep_dived_mound')),
       remove: 'zin_deep_dive_outcome = yes',
       ai: aiBase(N.ai_dive_base, ['factor', 0, NOT(siteT('mothers_mound_shore', 'is_owned_by = ROOT'))]) });
@@ -314,7 +314,7 @@ export function deepScripts(D, P) {
     visible: L(`original_tag = ${t.ERC}`, flag('zin_deep_diadem_worn'), NOT(flag('zin_deep_kalioth_crown')), NOT(gflag('zin_deep_kalioth_fallen'))),
     available: L(tt('zin_deep_tt_valley_held', B('all_of_scopes', 'array = global.zin_deep_plutondo_valley_states', OR('is_owned_by = ROOT', 'owner = { is_subject_of = ROOT }')),
       B('all_of_scopes', 'array = global.zin_deep_miaed_passes_states', OR('is_owned_by = ROOT', 'owner = { is_subject_of = ROOT }'))),
-      `has_stability > ${N.kalioth_crown_stability}`, `army_experience > ${N.kalioth_crown_army_xp - 1}`),
+      `has_stability > ${N.kalioth_crown_stability}`, `has_army_experience > ${N.kalioth_crown_army_xp - 1}`),
     effect: L(ett('zin_deep_kalioth_crown_tt'), `army_experience = -${N.kalioth_crown_army_xp}`, hidden('set_cosmetic_tag = zin_cosmetic_rhabtarkia', 'set_country_flag = zin_deep_kalioth_crown', 'add_ideas = zin_deep_kalioth_crown_spirit',
       `add_timed_idea = { idea = zin_deep_compliance_work days = ${N.kalioth_compliance_days} }`, ev(109), neighbours(109))),
     ai: aiBase(N.ai_ambition_base, ['factor', 0, NOT('has_government = fascism')]) });
@@ -384,7 +384,7 @@ export function deepScripts(D, P) {
   const desperate = L(OR(B('any_neighbor_state', 'NOT = { is_owned_by = ROOT }'), 'has_war = yes'), 'has_capitulated = no');
   dec('zin_deep_sea_doors', { id: 'zin_deep_open_the_sea_door', icon: 'abyss_stair', cost: N.door_pp, days: N.door_days,
     visible: L(flag('zin_deep_deep_king'), NOT(gflag('zin_deep_sea_sealed')), NOT(gflag('zin_deep_door_open')), NOT(gflag('zin_deep_door_ever_opened')), NOT(flag('zin_deep_door_opening'))),
-    available: L('has_tech = zin_tech_rites_of_unbinding', `has_fuel > ${N.door_essence - 1}`, `army_experience > ${N.door_army_xp - 1}`, `has_manpower > ${N.door_manpower - 1}`),
+    available: L('has_tech = zin_tech_rites_of_unbinding', `has_fuel > ${N.door_essence - 1}`, `has_army_experience > ${N.door_army_xp - 1}`, `has_manpower > ${N.door_manpower - 1}`),
     effect: L(ett('zin_deep_open_the_sea_door_tt'), `army_experience = -${N.door_army_xp}`, hidden(`add_fuel = -${N.door_essence}`, `add_manpower = -${N.door_manpower}`, 'set_country_flag = zin_deep_door_opening')),
     remove: L('clr_country_flag = zin_deep_door_opening', ev(160)),
     ai: weigh(0, ['add', N.ai_door_desperate, L('has_war = yes', 'surrender_progress > 0.3')], ['factor', 0, NOT('has_tech = zin_tech_rites_of_unbinding')]) });
@@ -431,7 +431,7 @@ export function deepScripts(D, P) {
     effect: L(ett('zin_deep_ask_the_lamp_tt'), hidden(to(t.LEN, ev(206)))), ai: aiBase(N.ai_ask_base) });
   dec('zin_deep_sea_roads', { id: 'zin_deep_relight_the_square', icon: 'lantern_chain', cost: N.relight_pp, days: N.relight_days,
     visible: L(flag('zin_deep_square_known'), OR(flag('zin_deep_lamp_lent'), NOT(exists(t.LEN))), NOT(gflag('zin_deep_square_relit')), NOT(flag('zin_deep_relighting'))),
-    available: L('zin_deep_square_open_to = yes', tt('zin_deep_tt_square_base', navalBase('cursed_square_shore', 1)), `navy_experience > ${N.relight_navy_xp - 1}`, hasEq('convoy', N.relight_convoys), `has_manpower > ${N.relight_manpower - 1}`),
+    available: L('zin_deep_square_open_to = yes', tt('zin_deep_tt_square_base', navalBase('cursed_square_shore', 1)), `has_navy_experience > ${N.relight_navy_xp - 1}`, hasEq('convoy', N.relight_convoys), `has_manpower > ${N.relight_manpower - 1}`),
     effect: L(ett('zin_deep_relight_the_square_tt'), `navy_experience = -${N.relight_navy_xp}`, hidden(pay('convoy', N.relight_convoys), `add_manpower = -${N.relight_manpower}`, 'set_country_flag = zin_deep_relighting')),
     remove: L('clr_country_flag = zin_deep_relighting', 'zin_deep_relight_done = yes'),
     ai: aiBase(N.ai_relight_base, ['factor', 0.1, NOT('has_tech = zin_tech_healers_rolls')]) });
@@ -464,7 +464,7 @@ export function deepScripts(D, P) {
       visible: L(`original_tag = ${who}`, OR(flag('zin_deep_sea_roads_route'), flag(routeFlag)), NOT(gflag('zin_deep_sea_roads_formed'))),
       available: L(tt('zin_deep_tt_relit_by_us', flag('zin_deep_square_relit_by_me')), tt('zin_deep_tt_charter_league', members.map(m => OR(NOT(exists(m)), `is_in_faction_with = ${m}`))),
         tt('zin_deep_tt_no_breath', NOT(gflag('zin_deep_breath_active'))), who === t.NND ? tt('zin_deep_tt_isles_agreed', flag('zin_deep_crown_route_agreed')) : '',
-        `navy_experience > ${N.sea_roads_navy_xp - 1}`),
+        `has_navy_experience > ${N.sea_roads_navy_xp - 1}`),
       effect: L(ett('zin_deep_the_sea_roads_tt'), `navy_experience = -${N.sea_roads_navy_xp}`, hidden('set_cosmetic_tag = zin_cosmetic_margorodai', 'set_global_flag = zin_deep_sea_roads_formed', 'set_country_flag = zin_deep_sea_roads',
         'add_ideas = zin_deep_sea_roads_league', corsairs.map(x => IF(L(exists(x), NOT(`tag = ${x}`)), to(x, B('ROOT', `add_dynamic_modifier = { modifier = zin_realm_cb_raiders scope = PREV days = ${N.sea_roads_cause_days} }`)))),
         ev(215), isles.map(x => IF(L(exists(x), NOT(`tag = ${x}`)), to(x, ev(215)))))),
@@ -476,7 +476,7 @@ export function deepScripts(D, P) {
   dec('zin_deep_ice', { id: 'zin_deep_send_an_ice_walk', icon: 'footprints_snow', days: N.walk_days,
     visible: L('zin_deep_is_ice_walker = yes', flag('zin_deep_ice_open'), NOT(flag('zin_deep_walking'))),
     available: L('zin_deep_owns_ice_state = yes', tt('zin_deep_tt_long_light', 'zin_deep_long_light = yes'), tt('zin_deep_tt_walked', NOT(flag('zin_deep_walked'))), tt('zin_deep_tt_not_last_war', NOT('zin_deep_in_last_war = yes')),
-      `army_experience > ${N.walk_army_xp - 1}`, hasEq('zin_camp_equipment', N.walk_camp), `has_manpower > ${N.walk_manpower - 1}`),
+      `has_army_experience > ${N.walk_army_xp - 1}`, hasEq('zin_camp_equipment', N.walk_camp), `has_manpower > ${N.walk_manpower - 1}`),
     effect: L(ett('zin_deep_send_an_ice_walk_tt'), `army_experience = -${N.walk_army_xp}`, hidden(pay('zin_camp_equipment', N.walk_camp), `add_manpower = -${N.walk_manpower}`, 'set_country_flag = zin_deep_walking',
       `set_country_flag = { flag = zin_deep_walked days = ${N.walk_once_days} }`)),
     remove: L('clr_country_flag = zin_deep_walking', 'zin_deep_walk_outcome = yes'),

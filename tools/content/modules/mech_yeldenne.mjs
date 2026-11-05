@@ -335,7 +335,7 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
   const titleOf = id => { loc.add(`zin_glo.${id}.t`, ev[id].t); return `zin_glo.${id}.t`; };
   const descOf = id => { for (const k of Object.keys(ev[id])) if (k === 'd' || k.startsWith('d_')) loc.add(`zin_glo.${id}.${k}`, ev[id][k]); return `zin_glo.${id}.d`; };
   const opts = (id, spec) => spec.map(([k, effects, ai]) => { loc.add(`zin_glo.${id}.${k}`, ev[id][k]); return { name: `zin_glo.${id}.${k}`, effects, ai }; });
-  const shown = (id, picture, extra = {}) => addEvent({ id, title: titleOf(id), desc: extra.desc ?? descOf(id), picture, ...extra });
+  const shown = (id, picture, extra = {}) => addEvent({ id, title: titleOf(id), picture, ...extra, desc: extra.desc ?? descOf(id) });
   const ack = (id, picture, note, extra = {}) => { const { desc, ...rest } = extra; descOf(id); shown(id, picture, { desc, ...rest, options: opts(id, [['a', [`# ${note}`], 100]]) }); };
 
   addEvent({ id: 1, hidden: true, immediate: [

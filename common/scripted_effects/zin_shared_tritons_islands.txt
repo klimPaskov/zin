@@ -197,11 +197,13 @@ zin_tritons_join_crossing = {
 			zin_aenor_is_realm = yes
 			has_war_with = var:global.zin_west_convener
 		}
-		PREV = {
-			add_to_war = {
-				targeted_alliance = var:global.zin_west_convener
-				enemy = PREV
-				hostility_reason = asked_to_join
+		var:global.zin_west_convener = {
+			PREV.PREV = {
+				add_to_war = {
+					targeted_alliance = PREV
+					enemy = PREV.PREV
+					hostility_reason = asked_to_join
+				}
 			}
 		}
 	}

@@ -633,7 +633,9 @@ test('jobs: one imagegen job per sheet, with the layout check and the family pre
   }
   // The themed chrome sheets (UI overhaul C1) carry their own quiet preamble and the direction picture of their theme as a reference.
   const buttons = sheetJob(FIXED_SHEETS.find(s => s.id === 'ui-buttons-neutral'), '/art/raw');
-  assert.equal(buttons.check.expected, 15); assert.ok(buttons.prompt.includes('exact grid of 5 columns and 3 rows') && buttons.prompt.includes('#282B2C') && /no text/.test(buttons.prompt));
+  assert.equal(buttons.check.expected, 15); assert.ok(buttons.prompt.includes('exact grid of 5 columns and 3 rows') && buttons.prompt.includes('#222526') && /no text/.test(buttons.prompt));
+  // Owner review of 5 November 2026: the buttons' gold knobs were too prominent; the neutral family has no studs and no gold.
+  assert.ok(/no studs, rivets, knobs/.test(buttons.prompt) && /no gold/.test(buttons.prompt));
   assert.ok(buttons.references.every(r => /directions\/direction_[ac]_components\.png$/.test(r)));
   const outline = sheetPrompt(FIXED_SHEETS.find(s => s.id === 'ui-sockets')); assert.ok(outline.includes('isolated object'));
   const sheets = new Map(FIXED_SHEETS.map(s => [s.id, s])), all = reskinJobs({ sheets, rawDir: '/art/raw' });

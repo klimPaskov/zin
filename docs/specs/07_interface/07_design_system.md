@@ -136,7 +136,7 @@ Token names are roles, the same in every theme: `surface.window` (window body), 
 | `button.face.pressed` | `#272725` | mean of the two pressed faces |
 | `button.face.disabled` | `#3E3C3A` | mean of the two disabled faces |
 | `button.rim.selected` | `#EBCA80` | mean of the two selected rims |
-| `button.label` / hover / disabled | `#FCF9E3` / `#FAE993` / `#AFA89E` | labels of the two directions |
+| `button.label` / hover / disabled | `#FCF9E3` / `#FCF9E3` / `#AFA89E` | labels of the two directions; the hover label was set to the cream label on 5 November 2026 (owner review: no gold text on the neutral family) |
 | `tooltip.surface`, `dialog.surface` | `#242422` | mean of the Chancery and Chronicle page grounds |
 | `tooltip.rim` | `#CAB289` | Chronicle bronze inlay |
 

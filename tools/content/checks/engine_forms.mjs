@@ -21,12 +21,30 @@
 //                          random_* with a limit is the effect
 //   random_list_trigger    a random_list option takes no trigger block ("Invalid effect 'trigger'"); vanilla rules an option out with
 //                          modifier = { factor = 0 ... }
-//   market_strategy_id     the id of an equipment_market_* AI strategy is an equipment category of script_enum_equipment_category
-//                          ("Malformed token: zin_mounts_equipment"; vanilla writes infantry, support, train)
+//   market_strategy_id     the id of an equipment_market_* AI strategy that sells is an equipment category of script_enum_equipment_category
+//                          ("Malformed token: zin_mounts_equipment"; vanilla writes infantry, support, train); the id of one that buys
+//                          (equipment_market_buying_threshold, equipment_market_buy) is an equipment archetype ("Malformed token: infantry";
+//                          vanilla writes infantry_equipment, support_equipment_1, convoy)
 //   tech_gridbox           a technology placed in a folder with no path parent has a gridbox <technology>_tree in that folder's window of
 //                          interface/countrytechtreeview.gui ("Found no grid box for tech"; lib/tech_tree_gui.mjs writes the windows)
 //   bonus_enum             script_enum_equipment_bonus_type lists exactly the equipment categories and the staged equipment keys and
 //                          hull aliases ("... is in script enum ... but is not an equipment type", "... is not in script enum ...")
+//   advisor_script_role    an advisor role added by add_advisor_role carries no effect or trigger block ("advisor role created via script
+//                          cannot contain any effects or triggers"): allowed, visible, available, ai_will_do, on_add, on_remove and
+//                          do_effect belong to the database role in common/characters only
+//   unknown_trigger        stability and the three experience pools are read with has_stability, has_army_experience, has_navy_experience and
+//                          has_air_experience ("Invalid trigger 'stability'"); has_global_event_target is has_event_target
+//   unknown_effect         clear_country_flag is clr_country_flag; reverse_remove_opinion_modifier does not exist (remove the modifier in the other scope)
+//   targeted_modifier_nested  targeted_modifier is a block of an idea beside modifier ("Unknown modifier: targeted_modifier")
+//   country_token          has_opinion target, add_to_war targeted_alliance, annex_country target and diplomatic_relation country take no var: and
+//                          no OVERLORD ("Malformed token"); scope to the country and name the caller PREV
+//   division_names_group   a division_names_group names a group of common/units/names_divisions ("refers to the unknown tag")
+//   stockpile_type         add_equipment_to_stockpile names a staged equipment (a vanilla key no ZIN file defines logs "invalid database object")
+//   null_token, prose_header  no value reads null, undefined or NaN; the first line of code of a script is not prose (a header comment line lost its #)
+//   raid_requirements, raid_battalion, naval_terrain_unit  a raid has unit_requirements of real sub-units; a water terrain keys real sub-units
+//   faction_default_group  a faction template defaults at most one rule of a rule group ("Default rule X replaces Y")
+//   fleet_port             a fleet's location and naval_base are provinces that hold a naval_base in a state history ("Trying to move navy to land province with no port")
+//   startup_scope          on_startup runs on no scope: a scripted effect or trigger there sits inside a country scope
 // Reported, not enforced: strategy_state_trigger (state_trigger on an AI strategy type the
 // installed documentation does not give it; owned by the story AI slice).
 // The technology names (set_technology, has_tech) are held by the C3 reference scan (checks/vanilla_refs.mjs, category technology).
@@ -34,6 +52,12 @@ import path from 'node:path';
 import { parse, walk, scriptText } from '../lib/clausewitz.mjs';
 import { folderGridboxes } from '../lib/tech_tree_gui.mjs';
 
+const MARKET_BUY = new Set(['equipment_market_buying_threshold', 'equipment_market_buy']);
+// Trigger names the game lacks and what is meant; effect names the game lacks and what is meant.
+const BAD_TRIGGERS = { stability: 'has_stability', army_experience: 'has_army_experience', navy_experience: 'has_navy_experience', air_experience: 'has_air_experience' };
+const BAD_EFFECTS = { clear_country_flag: 'clr_country_flag', reverse_remove_opinion_modifier: "remove_opinion_modifier inside the other country's scope" };
+const COUNTRY_FIELDS = [['has_opinion', 'target'], ['add_to_war', 'targeted_alliance'], ['annex_country', 'target'], ['diplomatic_relation', 'country']];
+const SCRIPT_ROLE_BLOCKS = new Set(['allowed', 'visible', 'available', 'ai_will_do', 'on_add', 'on_remove', 'do_effect']);
 const OPINION_EFFECTS = new Set(['add_opinion_modifier', 'reverse_add_opinion_modifier', 'remove_opinion_modifier']);
 const isScript = rel => /^(common|events|history)\/.*\.txt$/.test(rel);
 const child = (block, key) => Array.isArray(block) ? block.find(x => x.k === key) : undefined;
@@ -78,12 +102,13 @@ export function checkEngineForms(files) {
 
   // Modular hulls (an archetype with module_slots) and their types; the variants each country history creates; every equipment key and
   // hull alias (the bonus enum).
-  const modular = new Set(), archetypeOf = new Map(), created = new Map(), equipmentKeys = new Set(), aliases = new Set();
+  const modular = new Set(), archetypeOf = new Map(), created = new Map(), equipmentKeys = new Set(), aliases = new Set(), archetypes = new Set();
   for (const [rel, ents] of parsed) {
     if (!rel.startsWith('common/units/equipment/') || rel.includes('/modules/') || rel.includes('/upgrades/')) continue;
     for (const top of ents) if (top.k === 'equipments' && Array.isArray(top.v)) for (const eq of top.v) {
       if (!eq.k || !Array.isArray(eq.v)) continue;
       equipmentKeys.add(eq.k);
+      if (child(eq.v, 'is_archetype')?.v === 'yes') archetypes.add(eq.k);
       if (child(eq.v, 'module_slots')) modular.add(eq.k);
       const a = child(eq.v, 'archetype')?.v;
       if (typeof a === 'string') archetypeOf.set(eq.k, a);
@@ -107,6 +132,8 @@ export function checkEngineForms(files) {
     if (missing.length) err('bonus_enum', 'common/script_enums.txt', 0, `${missing.length} staged equipment keys or aliases are missing from script_enum_equipment_bonus_type (${missing.slice(0, 6).join(', ')})`);
   }
 
+  const nameGroups = new Set();
+  for (const [rel, ents] of parsed) if (rel.startsWith('common/units/names_divisions/')) for (const e of ents) if (e.k && Array.isArray(e.v)) nameGroups.add(e.k);
   for (const [rel, ents] of parsed) {
     const dir = path.posix.dirname(rel);
     if (dir === 'common/game_rules') for (const r of ents) if (r.k && Array.isArray(r.v)) { const d = child(r.v, 'desc'); if (d) err('rule_desc', rel, d.line, `game rule ${r.k} has a rule-level desc`); }
@@ -120,6 +147,26 @@ export function checkEngineForms(files) {
     }
     walk(ents, (e, a) => {
       if (OPINION_EFFECTS.has(e.k) && Array.isArray(e.v)) { const t = child(e.v, 'target'); if (typeof t?.v === 'string' && t.v.startsWith('var:')) err('opinion_var_target', rel, t.line, `${e.k} target = ${t.v}: scope to the variable's country and name the caller as PREV`); }
+      if (e.k === 'add_advisor_role' && Array.isArray(e.v)) {
+        const adv = child(e.v, 'advisor');
+        if (Array.isArray(adv?.v)) for (const b of adv.v) if (SCRIPT_ROLE_BLOCKS.has(b.k)) err('advisor_script_role', rel, b.line ?? e.line, `add_advisor_role carries ${b.k}; only a database advisor role can hold effects or triggers`);
+      }
+      // Names the game does not know in a trigger or effect position (each taken from an error.log line of the Linux run).
+      if (e.k && BAD_TRIGGERS[e.k] && !Array.isArray(e.v) && e.op && /^(common\/(decisions|national_focus|scripted_triggers|scripted_effects|on_actions|ai_strategy)|events)\//.test(rel) && context(rel, a) === 'trigger') err('unknown_trigger', rel, e.line, `${e.k} is not a trigger; write ${BAD_TRIGGERS[e.k]}`);
+      if (e.k === 'has_global_event_target') err('unknown_trigger', rel, e.line, 'has_global_event_target is not a trigger; has_event_target also finds a global target');
+      if (e.k && BAD_EFFECTS[e.k]) err('unknown_effect', rel, e.line, `${e.k} is not an effect; write ${BAD_EFFECTS[e.k]}`);
+      if (e.k === 'modifier' && Array.isArray(e.v) && /^common\/(ideas|dynamic_modifiers)\//.test(rel) && e.v.some(x => x.k === 'targeted_modifier')) err('targeted_modifier_nested', rel, e.line, 'targeted_modifier is a block of the idea beside modifier, not inside it');
+      // A field that takes a country token takes no var: or OVERLORD (the game logs "Malformed token").
+      for (const [blockKey, field] of COUNTRY_FIELDS) {
+        if (e.k !== blockKey || !Array.isArray(e.v)) continue;
+        const t = child(e.v, field);
+        if (typeof t?.v === 'string' && (t.v.startsWith('var:') || t.v === 'OVERLORD')) err('country_token', rel, t.line, `${blockKey} ${field} = ${t.v}: scope to that country and name the caller PREV`);
+      }
+      if (e.k === 'division_names_group' && typeof e.v === 'string' && nameGroups.size && !nameGroups.has(e.v)) err('division_names_group', rel, e.line, `division_names_group = ${e.v} names no group of common/units/names_divisions`);
+      if (e.k === 'add_equipment_to_stockpile' && Array.isArray(e.v) && equipmentKeys.size) {
+        const t = child(e.v, 'type')?.v;
+        if (typeof t === 'string' && /^[a-z0-9_]+$/.test(t) && !equipmentKeys.has(t)) err('stockpile_type', rel, e.line, `add_equipment_to_stockpile type = ${t}, which no staged equipment defines`);
+      }
       if (e.k === 'has_opinion_modifier' && Array.isArray(e.v)) err('opinion_check_block', rel, e.line, 'has_opinion_modifier takes a modifier name only; test the targeted flag set beside the modifier');
       if (e.k && a.length && effects.has(e.k) && Array.isArray(e.v) && e.v.some(x => x.k && /^[A-Z][A-Z0-9_]*$/.test(x.k))) err('effect_arguments', rel, e.line, `${e.k} is called with a block of arguments (${e.v.filter(x => x.k).map(x => x.k).join(', ')}); set zin_arg_* temp variables and call it with = yes`);
       if (e.k === 'recruit_character') {
@@ -131,12 +178,61 @@ export function checkEngineForms(files) {
       if (e.k === 'slot' && rel.startsWith('common/country_leader/') && a.length === 2) err('trait_slot', rel, e.line, `leader trait ${a[1].k} carries slot = ${e.v}`);
       if (e.k && /^any_[a-z_]+$/.test(e.k) && Array.isArray(e.v) && context(rel, a) === 'effect') err('iterator_as_effect', rel, e.line, `${e.k} runs as an effect; use every_${e.k.slice(4)} or random_${e.k.slice(4)} with a limit`);
       if (e.k === 'trigger' && a.length > 1 && a.at(-2).k === 'random_list' && a.at(-1).k !== 'random_list') err('random_list_trigger', rel, e.line, 'a random_list option has a trigger block; rule it out with modifier = { factor = 0 ... }');
-      if (categories && e.k === 'ai_strategy' && Array.isArray(e.v) && /^equipment_market_/.test(child(e.v, 'type')?.v ?? '')) {
-        const id = child(e.v, 'id')?.v;
-        if (typeof id === 'string' && !categories.has(id)) err('market_strategy_id', rel, e.line, `${child(e.v, 'type').v} names ${id}, which is not an equipment category`);
+      if (categories && e.k === 'ai_strategy' && Array.isArray(e.v) && /^equipment_market_/.test(child(e.v, 'type')?.v ?? '') && child(e.v, 'type').v !== 'equipment_market_trade_desire') {
+        const id = child(e.v, 'id')?.v, type = child(e.v, 'type').v, buys = MARKET_BUY.has(type);
+        if (typeof id === 'string' && buys && archetypes.size && !archetypes.has(id)) err('market_strategy_id', rel, e.line, `${type} names ${id}, which is not an equipment archetype`);
+        else if (typeof id === 'string' && !buys && !categories.has(id)) err('market_strategy_id', rel, e.line, `${type} names ${id}, which is not an equipment category`);
       }
     });
   }
+  // Whole-file forms: a script that reads null, undefined or NaN where a value belongs; a header whose comment line lost its #; a raid whose
+  // battalions are not sub-units or that names none; a water terrain keyed by a type that is not a sub-unit; a faction template whose default
+  // rules put two rules in one group (the game keeps only the last); a scripted effect or trigger called in on_startup outside any country.
+  for (const [rel, bytes] of files) {
+    if (!/^(common|events|history)\/.*\.txt$/.test(rel)) continue;
+    const lines = scriptText(bytes).split('\n');
+    lines.forEach((l, i) => { const code = l.replace(/"[^"]*"/g, '""').replace(/#.*/, ''); if (/[=<>]\s*(null|undefined|NaN)\b/.test(code)) err('null_token', rel, i + 1, `a value reads ${code.trim()}`); });
+    const firstCode = lines.findIndex(l => l.trim() && !l.trim().startsWith('#'));
+    if (firstCode > 0 && !rel.startsWith('common/synchronized_dynamic_tokens/') && !/[={}]/.test(lines[firstCode])) err('prose_header', rel, firstCode + 1, `the first code line is prose, not script: ${lines[firstCode].trim().slice(0, 60)}`);
+  }
+  const unitsDefined = new Set();
+  for (const [rel, ents] of parsed) if (/^common\/units\/[^/]+\.txt$/.test(rel)) for (const top of ents) if (top.k === 'sub_units' && Array.isArray(top.v)) for (const u of top.v) if (u.k && Array.isArray(u.v)) unitsDefined.add(u.k);
+  for (const [rel, ents] of parsed) {
+    if (rel.startsWith('common/raids/')) for (const top of ents) if (top.k === 'types' && Array.isArray(top.v)) for (const t of top.v) if (t.k && Array.isArray(t.v)) {
+      if (!t.v.some(x => x.k === 'unit_requirements')) err('raid_requirements', rel, t.line, `raid ${t.k} has no unit_requirements ("Missing or invalid requirements for raid type")`);
+      if (unitsDefined.size) walk(t.v, x => { if (x.k === 'battalion_types' && Array.isArray(x.v)) for (const b of x.v) if (b.k && !unitsDefined.has(b.k)) err('raid_battalion', rel, b.line, `raid ${t.k} names ${b.k}, which is no sub-unit`); });
+    }
+    if (rel.startsWith('common/terrain/') && unitsDefined.size) for (const top of ents) if (top.k === 'categories' && Array.isArray(top.v)) for (const cat of top.v) if (Array.isArray(cat.v) && child(cat.v, 'naval_terrain')?.v === 'yes') for (const x of cat.v) if (x.k && x.k !== 'color' && Array.isArray(x.v) && !unitsDefined.has(x.k)) err('naval_terrain_unit', rel, x.line, `${cat.k} keys ${x.k}, which is no sub-unit ("sub unit not found for terrain")`);
+  }
+  const groupOfRule = new Map();
+  for (const [rel, ents] of parsed) if (rel.startsWith('common/factions/rules/groups/')) for (const g of ents) if (g.k && Array.isArray(g.v)) for (const r of child(g.v, 'rules')?.v ?? []) if (r.v) groupOfRule.set(r.v, g.k);
+  for (const [rel, ents] of parsed) if (rel.startsWith('common/factions/templates/')) for (const t of ents) if (t.k && Array.isArray(t.v)) {
+    const seen = new Map();
+    for (const r of child(t.v, 'default_rules')?.v ?? []) {
+      const g = groupOfRule.get(r.v);
+      if (!g) continue;
+      if (seen.has(g)) err('faction_default_group', rel, t.line, `${t.k} defaults ${seen.get(g)} and ${r.v} of the group ${g}; the game keeps only the last`); else seen.set(g, r.v);
+    }
+  }
+  const scriptedTriggers = new Set();
+  for (const [rel, ents] of parsed) if (path.posix.dirname(rel) === 'common/scripted_triggers') for (const e of ents) if (e.k && Array.isArray(e.v)) scriptedTriggers.add(e.k);
+  const PASS = new Set(['if', 'else', 'else_if', 'limit', 'hidden_effect', 'effect', 'NOT', 'OR', 'AND']);
+  const scanStartup = (rel, block, inRandom) => {
+    for (const x of block) {
+      if (!x.k) continue;
+      if (effects.has(x.k) || scriptedTriggers.has(x.k)) err('startup_scope', rel, x.line, `${x.k} is called in on_startup outside any country scope ("Invalid Scope ... provided: None"); wrap it in random_country = { ... }`);
+      else if (Array.isArray(x.v) && (PASS.has(x.k) || x.k === 'random_list' || (inRandom && /^\d+$/.test(x.k)))) scanStartup(rel, x.v, x.k === 'random_list');
+    }
+  };
+  for (const [rel, ents] of parsed) if (rel.startsWith('common/on_actions/')) for (const top of ents) if (top.k === 'on_actions' && Array.isArray(top.v)) for (const oa of top.v) if (oa.k === 'on_startup' && Array.isArray(oa.v)) scanStartup(rel, oa.v, false);
+  // A fleet stands in a province that holds a naval_base in a state history ("Trying to move navy to land province with no port").
+  const navalBaseProvinces = new Set();
+  for (const [rel, bytes] of files) if (rel.startsWith('history/states/')) for (const m of scriptText(bytes).matchAll(/(\d+)\s*=\s*\{\s*naval_base\s*=\s*([1-9]\d*)\s*\}/g)) navalBaseProvinces.add(Number(m[1]));
+  if (navalBaseProvinces.size) for (const [rel, ents] of parsed) if (rel.startsWith('history/units/')) walk(ents, (e, a) => {
+    if (!['location', 'naval_base'].includes(e.k) || typeof e.v !== 'string' || !/^\d+$/.test(e.v)) return;
+    const inFleet = a.some(x => x.k === 'fleet');
+    if (inFleet && !navalBaseProvinces.has(Number(e.v))) err('fleet_port', rel, e.line, `a fleet ${e.k} is province ${e.v}, which holds no naval_base in any state history`);
+  });
   // Technology roots (placed in a folder, no path parent) and the gridboxes of the tree window.
   const placed = new Map(), children = new Set();
   for (const [rel, ents] of parsed) {

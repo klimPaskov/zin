@@ -18,10 +18,12 @@ zin_shared_west_lands_pact_one = {
 	}
 	if = {
 		limit = { check_variable = { zin_pact_pick > 0 } }
-		diplomatic_relation = {
-			country = var:zin_pact_pick
-			relation = non_aggression_pact
-			active = yes
+		var:zin_pact_pick = {
+			diplomatic_relation = {
+				country = PREV
+				relation = non_aggression_pact
+				active = yes
+			}
 		}
 	}
 }

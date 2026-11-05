@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadJson } from './vanilla_refs.mjs';
 
-const PREFIX = /^\[[^\]]*\]\[[^\]]*\]\[[^\]]*\]: ?/;
+const PREFIX = /^\[[^\]]*\]\[[^\]]*\](\[[^\]]*\])?: ?/;
 export const messageOf = line => line.replace(PREFIX, '');
 
 export function classify(text, baseline, allowlist = { entries: [] }) {

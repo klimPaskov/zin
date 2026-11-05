@@ -189,7 +189,7 @@ export async function buildStartVariety(staged, { countries, data } = {}) {
   const sorted = o => Object.entries(o).sort(([a], [b]) => a.localeCompare(b, 'en'));
   staged.text(FILES.triggers, format(`${hdr(MOD, SPEC, 'Triggers of the start variety.')}\n${sorted(T).map(([n, b]) => blk(n, b)).join('\n')}\n`));
   staged.text(FILES.effects, format(`${hdr(MOD, SPEC, 'Effects of the start variety: the application on day 3, the feuds and the tempers.')}\n${sorted(E).map(([n, b]) => blk(n, b)).join('\n')}\n`));
-  staged.text(FILES.onActions, format(`${hdr(MOD, SPEC, 'on_startup: the draws, once, after the story pace (zin_rules.txt sorts first).')}\non_actions = {\non_startup = {\neffect = {\n${draws}\n}\n}\n}\n`));
+  staged.text(FILES.onActions, format(`${hdr(MOD, SPEC, 'on_startup: the draws, once, after the story pace (zin_rules.txt sorts first).')}\non_actions = {\non_startup = {\neffect = {\n# on_startup runs on no scope and a scripted trigger cannot be tested there ("Invalid Scope ... provided: None"), so the draws run in one country.\nrandom_country = {\n${draws}\n}\n}\n}\n}\n`));
   // The documented ranges as constants: the tests and any reader of a drawn value share one source.
   const consts = [['apply_days', D.applyDays], ['feud_days', D.V6.days], ['feud_max', D.V6.max], ['temper_chance', D.V4.chance], ['foothold_cap', D.V10.cap], ['eronel_favour_camp', D.V3.eronelCampStep], ['clock_min', D.V1.clockMin]];
   staged.text(FILES.constants, format(`${hdr(MOD, SPEC, 'Tuning of the start variety (tools/content/data/start_variety.json). Fixed point.')}\nzin_variety = {\nschema = {\nany_key = yes\ndata = fixed_point\n}\n${consts.map(([k, v]) => `${k} = ${num(v)}`).join('\n')}\n}\n`));

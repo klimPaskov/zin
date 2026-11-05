@@ -15,7 +15,8 @@ on_actions = {
 			else = {
 				set_variable = { global.zin_gathering_dark_rate = constant:zin_world.rate_normal }
 			}
-			zin_world_schedule_tick = yes
+			# on_startup runs on no scope, and a scripted effect needs one ("Invalid Scope ... provided: None").
+			random_country = { zin_world_schedule_tick = yes }
 			if = {
 				limit = { has_event_target = zin_world_runner }
 				event_target:zin_world_runner = { country_event = { id = zin_path.1 days = 1 } }

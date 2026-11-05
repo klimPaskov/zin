@@ -8,8 +8,11 @@ zin_faction_goal_grow_the_league = {
 	completed = {
 		check_variable = { var = zin_diplo_league_target value = 3 compare = greater_than_or_equals }
 		collection_size = {
-			input = game:scope
-			operators = { faction_members }
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION
+			}
 			value > zin_diplo_league_target
 		}
 	}
@@ -96,8 +99,11 @@ faction_goal_unlock_research = {
 	}
 	completed = {
 		collection_size = {
-			input = game:scope
-			operators = { faction_members }
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION
+			}
 			value > 4
 		}
 	}
@@ -122,8 +128,11 @@ faction_goal_unlock_military = {
 	}
 	completed = {
 		collection_size = {
-			input = game:scope
-			operators = { faction_members }
+			input = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION
+			}
 			value > 4
 		}
 		faction_manifest_fulfillment > 0.1

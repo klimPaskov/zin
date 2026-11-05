@@ -67,7 +67,12 @@ zin_shared_east_lands_overlord_fond = {
 	OVERLORD = { has_opinion = { target = ROOT value > 49 } }
 }
 zin_shared_east_lands_resents_overlord = {
-	has_opinion = { target = OVERLORD value < 0 }
+	OVERLORD = {
+		any_subject_country = {
+			tag = PREV.PREV
+			has_opinion = { target = PREV value < 0 }
+		}
+	}
 }
 zin_shared_east_lands_hist_pledger = {
 	check_variable = { zin_footholds > 3 }

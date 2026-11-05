@@ -159,24 +159,32 @@ const neutralSheet = {
 
 // Neutral buttons (design system §6.1, §6.2): three luminance classes, five states each, in the vanilla frame order.
 export const BUTTON_STATES = ['normal', 'hover', 'pressed', 'disabled', 'selected'];
+// Quiet neutral buttons (owner review, K93): plain matte plates with no studs, rivets or knobs, one thin bronze edge at most, and no
+// gold or gilt anywhere on the family. Text contrast is at least 4.5:1 in every state (checked on the measured cell faces).
+// Each family names its plate and the face colour of each state (the text contrast of every state is measured on these faces).
 const BUTTON_ROWS = {
-  iron: ['dark', 'blackened iron (#282B2C) with a thin muted-bronze rim (#CAB289) and four tiny corner studs'],
-  bronze: ['mid', 'matte muted bronze (#8C7A5C) with a thin darker bronze rim and four tiny corner studs'],
-  pale: ['light', 'pale stone-grey enamel (#D3CCC0) with a thin muted-bronze rim and four tiny corner studs'],
+  iron: ['dark', 'blackened iron plate with no studs, rivets or corner ornament, its only edge a single thin muted-bronze line (#8C7A5C)',
+    { normal: '#222526', hover: '#2C3031', pressed: '#1A1C1D', disabled: '#333333', selected: '#222526' }],
+  bronze: ['mid', 'matte muted bronze plate with no studs, rivets or corner ornament, its only edge a single thin darker bronze line',
+    { normal: '#5E4E38', hover: '#6E5C40', pressed: '#4A3D2A', disabled: '#333333', selected: '#5E4E38' }],
+  pale: ['light', 'pale stone-grey enamel plate (#D3CCC0) with no studs, rivets or corner ornament, its only edge a single thin dark bronze line',
+    { normal: '#D3CCC0', hover: '#DCD6CB', pressed: '#A8A196', disabled: '#8F8C88', selected: '#D3CCC0' }],
 };
 const STATE_TEXT = {
-  normal: 'at rest',
-  hover: 'the face clearly brighter (about one step lighter) and the rim catching more light',
-  pressed: 'the face clearly darker (about one step darker) with a soft inner shadow along its top edge, as if pressed in',
-  disabled: 'disabled: the face flat dull grey with no colour at all, the rim plain dull grey with no gilt, matte and lifeless',
-  selected: 'selected: the face as at rest, framed by a bright two-pixel gilt rim (#EBCA80)',
+  normal: 'at rest, a flat matte face with its thin edge line',
+  hover: 'the face one step lighter and the edge line a touch brighter',
+  pressed: 'the face one step darker, inset, with a soft shadow along its top edge, and no edge highlight',
+  disabled: 'disabled: the face desaturated to a flat dull grey, no edge line, matte and lifeless',
+  selected: 'selected: the face as at rest, its thin edge line a slightly brighter bronze (#B39A6E) with a faint inner light along the top; no frame, no gilt',
 };
+const BUTTON_PREAMBLE = `${STYLE} The neutral family of buttons: plain matte plates with no studs, rivets, knobs or corner ornaments, one thin bronze edge at most, and no gold, gilt or yellow metal anywhere.`;
+const BUTTON_TAIL = `${TAIL} No gold, no gilt, no yellow highlights, no studs, no rivets, no knobs.`;
 const buttonSheet = {
   id: BUTTON_SHEET, family: 'chrome_controls', theme: 'neutral', kind: 'grid', aspect: '3:2', grid: [5, 3], ground: 'black', matte: 'none', cellBorder: 0.14,
   references: [DIRECTION_REFS.chancery, DIRECTION_REFS.chronicle],
-  preamble: `${STYLE} ${THEME_MATERIALS.neutral}`, tail: TAIL,
+  preamble: BUTTON_PREAMBLE, tail: BUTTON_TAIL,
   layoutNote: 'Every cell holds one empty wide rectangular button plate about three times as wide as tall, centred in its cell with black around it, all plates the same size and shape; each row shows the same button in five states left to right, so the states differ only as described. No label on any button.',
-  cells: Object.entries(BUTTON_ROWS).flatMap(([row, [lum, material]]) => BUTTON_STATES.map(st => c(`${row}_${st}`, `a button of ${material}, ${STATE_TEXT[st]}`, lum, { border: 0.16 }))),
+  cells: Object.entries(BUTTON_ROWS).flatMap(([row, [lum, material, faces]]) => BUTTON_STATES.map(st => c(`${row}_${st}`, `a button of ${material}, its face ${faces[st]}, ${STATE_TEXT[st]}`, lum, { border: 0.16 }))),
 };
 
 // Small neutral controls: isolated objects on black whose own outline is the alpha (decision A3). Every pressable control has

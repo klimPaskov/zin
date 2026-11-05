@@ -94,7 +94,7 @@ export function conditionLines(c, C) {
       const tags = C.roster.filter(r => r.scan === v).map(r => r.tag).sort();
       return tags.length === 1 ? [`original_tag = ${tags[0]}`] : block('OR', tags.map(t => `original_tag = ${t}`));
     }
-    case 'stability_above': return [`stability > ${num(v)}`];
+    case 'stability_above': return [`has_stability > ${num(v)}`];
     case 'variable': {
       const op = 'above' in v ? ['>', v.above] : 'below' in v ? ['<', v.below] : ['=', v.equals];
       return [`check_variable = { ${v.name} ${op[0]} ${num(op[1])} }`];
@@ -195,6 +195,9 @@ export function effectLines(e, C) {
     case 'non_aggression': return block('diplomatic_relation', [`country = ${country(C, v)}`, 'relation = non_aggression_pact', 'active = yes']);
     case 'opinion': {
       const id = opinionRef(C, v.modifier), t = country(C, v.target);
+      // OVERLORD is a scope, not a target token: the target field of an opinion effect refuses it ("Malformed token: OVERLORD"), so the
+      // effect runs inside the overlord's scope and names the caller as PREV (the caller's opinion of the overlord is the reverse modifier).
+      if (t === 'OVERLORD') return block('OVERLORD', [...block('reverse_add_opinion_modifier', ['target = PREV', `modifier = ${id}`]), ...(v.both_ways ? block('add_opinion_modifier', ['target = PREV', `modifier = ${id}`]) : [])]);
       return [...block('add_opinion_modifier', [`target = ${t}`, `modifier = ${id}`]), ...(v.both_ways ? block('reverse_add_opinion_modifier', [`target = ${t}`, `modifier = ${id}`]) : [])];
     }
     case 'faction': return [`create_faction_from_template = zin_faction_${v}`];

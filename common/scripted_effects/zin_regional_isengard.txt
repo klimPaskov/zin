@@ -4,7 +4,7 @@ zin_regional_isengard_recruit_brana = {
 }
 
 zin_regional_isengard_recruit_veska = {
-	if = { limit = { NOT = { has_character = zin_regional_isengard_veska } } zin_regional_isengard_veska = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_regional_isengard_veska } } set_global_flag = zin_in_play_regional_isengard_veska add_advisor_role = { character = zin_regional_isengard_veska advisor = { slot = political_advisor idea_token = zin_regional_isengard_veska_adv allowed = { original_tag = MLK } traits = { zin_adv_envoy } cost = 150 } } }
+	if = { limit = { NOT = { has_character = zin_regional_isengard_veska } } zin_regional_isengard_veska = { set_nationality = PREV } } if = { limit = { NOT = { has_global_flag = zin_in_play_regional_isengard_veska } } set_global_flag = zin_in_play_regional_isengard_veska add_advisor_role = { character = zin_regional_isengard_veska advisor = { slot = political_advisor idea_token = zin_regional_isengard_veska_adv traits = { zin_adv_envoy } cost = 150 } } }
 }
 
 zin_regional_isengard_guarantee_oath_brothers = {

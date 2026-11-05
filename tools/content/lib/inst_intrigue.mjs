@@ -325,7 +325,8 @@ export function writeRaids(staged, env) {
     const icon = `GFX_zin_raid_${t.id.replace('zin_raid_', '')}`;
     sprites.use(icon, t.art); sprites.use(`${icon}_target`, t.art);
     const head = lines(`days_to_prepare = ${t.days}`, `days_re_enable = ${t.again}`, `speed_multiplier = ${num(t.speed)}`, t.range ? `max_distance = ${t.range}` : '', `category = ${C.id}`, `custom_map_icon = ${icon}`, `target_icon = ${icon}_target`, 'launch_sound = raid_land_launchable_sound',
-      block('unit_model', 'entity = infantry_entity\ndefault_entity = zin_men_gfx_infantry_entity'), `command_power = ${t.cp}`, 'fire_only_once = no', block('arrow', 'type = land'));
+      block('unit_model', 'entity = infantry_entity\ndefault_entity = zin_men_gfx_infantry_entity'), `command_power = ${t.cp}`, 'fire_only_once = no', block('arrow', 'type = land'),
+      ...R.requirements.map(([unit, min]) => block('unit_requirements', block('battalion_types', `${unit} = { min = ${min} }`))));
     if (t.kind === 'rescue') {
       out.push(block(t.id, lines(head, block('visible', 'has_any_captured_general = yes'), block('show_target', 'is_leader_visible = var:target_leader\nvar:target_leader = { tag = ROOT }'), block('target_type', 'captured_army_leader = yes'), block('starting_point', 'building_types = { supply_node }\nallow_faction_buildings = yes'), factors(), block('success_levels', levels([ '', 'var:target_leader = { release_from_captivity = yes }', 'var:target_leader = { release_from_captivity = yes }', 'var:target_leader = { release_from_captivity = yes }']))), 1));
     } else {

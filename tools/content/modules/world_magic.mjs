@@ -504,7 +504,8 @@ set_variable = { global.zin_world_magic_week = 0 }
 ${T.ember.map(c => `if = {\nlimit = { country_exists = ${c.tag} }\n${c.tag} = { add_ideas = zin_world_storm_coasts }\n}`).join('\n')}
 ${emberStates.map(id => `${id} = { add_dynamic_modifier = { modifier = zin_world_ember_lands_heat } }`).join('\n')}
 ${[...deep].sort((a, b) => a - b).map(id => `${id} = { add_dynamic_modifier = { modifier = zin_world_deep_heat } }`).join('\n')}
-zin_world_schedule_magic_tick = yes
+# on_startup runs on no scope, and a scripted effect needs one ("Invalid Scope ... provided: None").
+random_country = { zin_world_schedule_magic_tick = yes }
 }
 }
 on_annex = {

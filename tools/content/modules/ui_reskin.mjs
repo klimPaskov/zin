@@ -8,7 +8,8 @@
 // listed cells out of an accepted generated sheet, runs the fit on a target whose size, frames and border come only
 // from the inventory, and writes the result at the vanilla path with the vanilla extension. A row with no accepted
 // source stays pending and is reported; nothing fails for want of art. Rows owned by another writer (the loading
-// chrome by presentation.mjs, cursors by ui_cursors, the minimap by ui_minimap) are reported as delegated.
+// chrome by presentation.mjs, cursors by ui_cursors, the minimap by ui_minimap) are reported as delegated. A row with fit `pictogram`
+// takes no sheet cell: its art files are the approved ZIN pictograms of data/ui/pictograms.json (lib/ui_pictograms.mjs).
 //
 // CLI (from tools/):  node content/modules/ui_reskin.mjs measure | plan | validate | report
 //   measure  reads the accepted raw sheets and writes data/ui/cell_luma.json (the measured luminance of every cell); run it after a sheet is
@@ -18,7 +19,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { GAME, rawFile, provenanceFile } from '../lib/paths.mjs';
+import { GAME, ZIN, rawFile, provenanceFile } from '../lib/paths.mjs';
 import { findRegionsAdaptive, onBlack } from '../lib/sheets.mjs';
 import { runFit, FITS, FRAME_FITS, TRANSFORMS, FitError, makeImg, toCanvas, medallionMask, alphaBox, outlineOf, alphaOf, crop } from '../lib/fit.mjs';
 import { dds, tga, png } from '../lib/raster.mjs';
@@ -27,6 +28,7 @@ import { acceptance } from './presentation.mjs';
 import { layoutCheck, validateSheet } from '../lib/ui_sheets.mjs';
 import { buildPlan, serializeReskin, sheetJson, framesOf, DISPOSITIONS, REASON_REQUIRED, OVERRIDE_FILES, WRITERS } from '../lib/ui_plan.mjs';
 import { loadInventory, INVENTORY_FILE } from './ui_inventory.mjs';
+import { loadPictograms, pictogramEntry, pictogramProblems, fitPictogram, PICTOGRAM_FIT } from '../lib/ui_pictograms.mjs';
 
 export const RESKIN_FILE = fileURLToPath(new URL('../data/ui/reskin.json', import.meta.url));
 export const SHEETS_DIR = fileURLToPath(new URL('../data/ui/sheets/', import.meta.url));
@@ -85,7 +87,7 @@ export function textureIndex(inventory) {
 }
 
 // Problems as { code, name, message }. Codes: coverage.*, reason.*, row.* and sheet.*.
-export function validateReskin({ inventory, reskin, sheets }) {
+export function validateReskin({ inventory, reskin, sheets, pictograms = loadPictograms() }) {
   const problems = [], add = (code, name, message) => problems.push({ code, name, message });
   const byName = new Map(inventory.sprites.map(s => [s.name, s])), seen = new Map();
   for (const sh of sheets.values()) for (const p of validateSheet(sh)) add('sheet.invalid', sh.id, p);
@@ -116,6 +118,17 @@ export function validateReskin({ inventory, reskin, sheets }) {
     if (s.missing || !s.texture) { add('row.no_texture', where, 'an R row needs a texture that exists in the install'); continue; }
     if (writer === 'presentation' || writer === 'minimap') continue;
     const t = tex.get(s.texture.toLowerCase());
+    // An approved ZIN pictogram: no sheet and no cells; its entry must match the inventory's size and frames.
+    if (row.fit === PICTOGRAM_FIT) {
+      if (writer !== 'reskin') add('row.writer', where, 'a pictogram row is written by the reskin');
+      if (row.sheet !== undefined || row.cells !== undefined || row.frames !== undefined || row.frameFit !== undefined) add('row.pictogram', where, 'a pictogram row names no sheet, cells or frame labels; its art is in data/ui/pictograms.json');
+      if (row.alpha !== 'cell') add('row.alpha', where, 'a pictogram keeps its own alpha (cell)');
+      for (const p of pictogramProblems(pictogramEntry(pictograms, s.texture), { width: s.width, height: s.height, frames: t.frames })) add('row.pictogram', where, `${s.texture}: ${p}`);
+      const key = JSON.stringify([PICTOGRAM_FIT, row.alpha, writer]), prior = treatments.get(s.texture.toLowerCase());
+      if (prior && prior.key !== key) add('row.shared_texture', where, `${s.texture} is also the texture of ${prior.name}, which has another treatment`);
+      else if (!prior) treatments.set(s.texture.toLowerCase(), { key, name: where });
+      continue;
+    }
     if (!Array.isArray(row.cells) || !row.cells.length) { add('row.cells', where, 'R row without cells'); continue; }
     if (!FITS.includes(row.fit)) { add('row.fit', where, `unknown fit ${row.fit}`); continue; }
     if (row.transform !== undefined && !TRANSFORMS.includes(row.transform)) add('row.transform', where, `unknown transform ${row.transform}`);
@@ -219,9 +232,9 @@ export async function vanillaOutline(row, game = GAME) {   // row.soft: the alph
 // ---------------------------------------------------------------------------------------------------- build
 // options: provenance (parsed review lines; default the tracked log), rawPath(rel) (default rawFile), shapeFor(invRow)
 // (default the installed game), warn(msg). Nothing here fails for want of art.
-export async function buildReskin(staged, { inventory, reskin, sheets, provenance, rawPath = rawFile, shapeFor = row => vanillaOutline(row), warn = () => {}, validate = true } = {}) {
+export async function buildReskin(staged, { inventory, reskin, sheets, provenance, rawPath = rawFile, shapeFor = row => vanillaOutline(row), warn = () => {}, validate = true, pictograms = loadPictograms(), artRoot = ZIN } = {}) {
   if (validate) {
-    const problems = validateReskin({ inventory, reskin, sheets });
+    const problems = validateReskin({ inventory, reskin, sheets, pictograms });
     if (problems.length) throw new Error(`reskin.json: ${problems.length} problems, first: ${problems.slice(0, 5).map(p => `${p.code} ${p.name}: ${p.message}`).join('; ')}`);
   }
   const lines = provenance ?? (existsSync(provenanceFile()) ? readFileSync(provenanceFile(), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : []);
@@ -256,6 +269,14 @@ export async function buildReskin(staged, { inventory, reskin, sheets, provenanc
   for (const [, g] of [...groups].sort(([a], [b]) => ord(a, b))) {
     const { s, row } = g, writer = row.writer ?? 'reskin';
     if (writer !== 'reskin') { delegated.push({ texture: s.texture, writer, names: g.names }); continue; }
+    if (row.fit === PICTOGRAM_FIT) {
+      const r = await buildPictogram(staged, { s, t: tex.get(s.texture.toLowerCase()), entry: pictogramEntry(pictograms, s.texture), lines, artRoot });
+      if (r.pending) { pending.push({ texture: s.texture, names: g.names, why: r.pending }); continue; }
+      for (const [rel, src] of r.sources) sources.set(rel, src);
+      built.push({ out: s.texture, names: g.names });
+      manifest.push(r.line);
+      continue;
+    }
     const t = tex.get(s.texture.toLowerCase()), sheetIds = [].concat(row.sheet);
     const states = await Promise.all(sheetIds.map(state)), bad = states.find(x => !x.ok);
     if (bad) { pending.push({ texture: s.texture, names: g.names, why: bad.why }); continue; }
@@ -294,6 +315,29 @@ export async function buildReskin(staged, { inventory, reskin, sheets, provenanc
   for (const p of pending) warn(`pending ${p.texture}: ${p.why}`);
   const counts = { r: [...groups.values()].length, built: built.length, pending: pending.length, delegated: delegated.length };
   return { built, pending, delegated, sources, manifest, counts };
+}
+
+// One pictogram texture: every frame's art file must have the sha256 of data/ui/pictograms.json and an accepted review line in the provenance
+// log; the frames are fitted by lib/ui_pictograms.mjs and the texture is written at the vanilla path in the vanilla format.
+async function buildPictogram(staged, { s, t, entry, lines, artRoot }) {
+  const files = entry?.frames ?? [], arts = [], sources = new Map();
+  if (!files.length) return { pending: 'no pictogram entry in data/ui/pictograms.json' };
+  for (const rel of files) {
+    const file = path.join(artRoot, rel);
+    if (!existsSync(file)) return { pending: `pictogram art ${rel} is missing` };
+    const bytes = readFileSync(file), sha = sha256(bytes);
+    if (sha !== entry.art?.[rel]) return { pending: `pictogram art ${rel} is ${sha.slice(0, 12)}, data/ui/pictograms.json records ${String(entry.art?.[rel]).slice(0, 12)}` };
+    const raw = rel.replace(/^art\/source\//, ''), acc = acceptance(lines, raw, bytes);
+    if (!acc.ok) return { pending: `pictogram art ${rel}: ${acc.why}` };
+    sources.set(raw, { bytes, sha });
+    const { data, info } = await sharp(bytes).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+    arts.push(makeImg(info.width, info.height, data));
+  }
+  const { img, ops } = await fitPictogram(arts, { width: s.width, height: s.height, frames: t.frames });
+  const bytes = encode(s.ext, img, s);
+  staged.add(s.texture, bytes);
+  const first = files[0];
+  return { sources, line: { out: s.texture, source: first, sourceSha256: entry.art[first], pictogram: files, ops: [...ops, `${s.ext} ${s.ext === 'dds' ? 'a8r8g8b8' : s.ext === 'tga' ? `32-bit ${s.origin ?? 'bottom'}-left` : '32-bit'}`], sha256: sha256(bytes) } };
 }
 
 // The review copy of the plan (spec "Files": the builder publishes data/ui under docs/design/ui/, as it does for

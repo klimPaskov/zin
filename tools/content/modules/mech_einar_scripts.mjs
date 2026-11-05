@@ -571,7 +571,7 @@ export function einarScripts({ data, TAG, C, floors, roster, dep }) {
   E('zin_einar_annex_dynamic_host',
     "# 14 days after the coronation the dynamic Host is annexed by the crowned realm (its player has been offered the switch by event .131).",
     L('if', 'limit = { has_variable = global.zin_einar_dynamic_host has_variable = global.zin_einar_crowning_realm }',
-      L('var:global.zin_einar_crowning_realm', L('if', 'limit = { exists = yes }', 'annex_country = { target = var:global.zin_einar_dynamic_host }')),
+      L('var:global.zin_einar_crowning_realm', L('if', 'limit = { exists = yes }', L('var:global.zin_einar_dynamic_host', 'PREV = { annex_country = { target = PREV } }'))),
       'clear_variable = global.zin_einar_dynamic_host'),
     setVar('global.zin_einar_annex_at', 0));
   E('zin_einar_stage_runner',

@@ -204,7 +204,7 @@ test('The start variety: the rule, its branches, the draws once in on_startup an
   assert.deepEqual([...LIGHT, ...FULL].sort(), design.variety.options.map(o => o.id).sort());
   for (const o of design.variety.options) assert.equal((o.level === 'FULL' ? FULL : LIGHT).includes(o.id), true, o.id);
   const oa = strip(text(VFILES.onActions));
-  assert.match(oa, /on_startup = \{\s*effect = \{\s*if = \{\s*limit = \{ zin_variety_on = yes \}\s*set_global_flag = zin_start_variety_drawn/);
+  assert.match(oa, /on_startup = \{\s*effect = \{\s*random_country = \{\s*if = \{\s*limit = \{ zin_variety_on = yes \}\s*set_global_flag = zin_start_variety_drawn/);
   assert('zin_rules.txt' < path.basename(VFILES.onActions), 'drawn after the story pace is set');
   assert(!/has_game_rule = \{ rule = zin_rule_start_variety/.test(strip(text(VFILES.effects)) + oa), 'the rule is read through its wrappers');
 });

@@ -720,3 +720,79 @@ zin_faction_rule_join_sun_realms = {
 		base = 0
 	}
 }
+zin_faction_rule_join_concord_with_no_refusal_with_not_shadow = {
+	type = joining_rules
+	trigger = {
+		OR = {
+			capital_scope = { zin_is_region_middle_lands = yes }
+			is_subject_of = FROM
+			AND = {
+				has_global_flag = zin_lost_cause_shield
+				has_country_flag = zin_lost_cause_member
+			}
+		}
+		NOT = { zin_diplo_refusal_binds = yes }
+		NOT = { has_government = communism }
+	}
+	ai_will_do = {
+		base = 0
+	}
+}
+zin_faction_rule_join_leren_with_no_refusal = {
+	type = joining_rules
+	trigger = {
+		OR = {
+			zin_leren_is_north_crown = yes
+			zin_leren_is_dark_shore = yes
+			is_subject_of = FROM
+			AND = {
+				tag = ANE
+				has_country_flag = zin_refusal_lifted
+			}
+		}
+		NOT = { zin_diplo_refusal_binds = yes }
+	}
+	ai_will_do = {
+		base = 0
+	}
+}
+zin_faction_rule_join_cold_lands_with_no_refusal = {
+	type = joining_rules
+	trigger = {
+		OR = {
+			capital_scope = { zin_is_region_cold_lands = yes }
+			is_subject_of = FROM
+		}
+		NOT = { zin_diplo_refusal_binds = yes }
+	}
+	ai_will_do = {
+		base = 0
+	}
+}
+zin_faction_rule_join_east_lands_with_no_refusal = {
+	type = joining_rules
+	trigger = {
+		OR = {
+			capital_scope = { zin_is_region_east_lands = yes }
+			is_subject_of = FROM
+		}
+		NOT = { zin_diplo_refusal_binds = yes }
+	}
+	ai_will_do = {
+		base = 0
+	}
+}
+zin_faction_rule_join_dark_lands_with_no_refusal_with_not_shadow = {
+	type = joining_rules
+	trigger = {
+		OR = {
+			capital_scope = { zin_is_region_dark_lands = yes }
+			is_subject_of = FROM
+		}
+		NOT = { zin_diplo_refusal_binds = yes }
+		NOT = { has_government = communism }
+	}
+	ai_will_do = {
+		base = 0
+	}
+}

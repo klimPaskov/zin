@@ -1,0 +1,173 @@
+// Tests the approved ZIN interface pictograms (owner decision K82): data/ui/pictograms.json against the tracked art and the vanilla
+// inventory, the planned rows in data/ui/reskin.json, the frame fit of lib/ui_pictograms.mjs, the validation of a pictogram row and the
+// writer in modules/ui_reskin.mjs on a synthetic texture.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync, mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import os from 'node:os';
+import path from 'node:path';
+import sharp from 'sharp';
+import { loadPictograms, pictogramEntry, pictogramProblems, fitPictogram, PICTOGRAM_FIT, PICTOGRAM_DIR } from './lib/ui_pictograms.mjs';
+import { makeImg } from './lib/fit.mjs';
+import { decodeRgba } from './lib/image_codec.mjs';
+import { Staged } from './lib/core.mjs';
+import { loadInventory } from './modules/ui_inventory.mjs';
+import { loadReskin, validateReskin, buildReskin } from './modules/ui_reskin.mjs';
+import { ZIN } from './lib/paths.mjs';
+
+const sha256 = b => createHash('sha256').update(b).digest('hex');
+const pictograms = loadPictograms(), inventory = loadInventory(), reskin = loadReskin();
+const rowsByName = new Map(reskin.rows.map(r => [r.name, r]));
+const spritesOf = texture => inventory.sprites.filter(s => s.texture && s.texture.toLowerCase() === texture.toLowerCase());
+const framesOf = sprites => Math.max(...sprites.map(s => (s.frames > 1 && s.width % s.frames === 0 ? s.frames : 1)));
+
+test('every pictogram entry resolves to tracked art with the recorded sha256', () => {
+  const entries = Object.entries(pictograms.textures);
+  assert.ok(entries.length > 0);
+  for (const [texture, e] of entries) {
+    for (const rel of e.frames) {
+      assert.ok(rel.startsWith(PICTOGRAM_DIR), `${texture}: ${rel} lies outside ${PICTOGRAM_DIR}`);
+      assert.ok(!rel.includes('docs/assets/'), `${texture}: a runtime source may not point into docs/assets/`);
+      const file = path.join(ZIN, rel);
+      assert.ok(existsSync(file), `${texture}: ${rel} is missing`);
+      assert.equal(sha256(readFileSync(file)), e.art[rel], `${texture}: ${rel} does not have the recorded sha256`);
+    }
+    assert.deepEqual(Object.keys(e.art).sort(), [...new Set(e.frames)].sort(), `${texture}: art lists other files than frames`);
+  }
+});
+
+test('every pictogram texture exists in the vanilla inventory with the recorded size and frames', () => {
+  for (const [texture, e] of Object.entries(pictograms.textures)) {
+    const sprites = spritesOf(texture);
+    assert.ok(sprites.length, `${texture} is not in the inventory`);
+    const s = sprites[0];
+    assert.deepEqual(pictogramProblems(e, { width: s.width, height: s.height, frames: framesOf(sprites) }), [], texture);
+    assert.deepEqual(e.frameSize, [s.width / framesOf(sprites), s.height], `${texture}: frameSize`);
+  }
+});
+
+test('every sprite of a pictogram texture is planned with the pictogram fit, never a socket', () => {
+  let rows = 0;
+  for (const texture of Object.keys(pictograms.textures)) {
+    for (const s of spritesOf(texture)) {
+      const r = rowsByName.get(s.name);
+      assert.ok(r, `${s.name} has no row`);
+      assert.equal(r.disposition, 'R', `${s.name}: ${r.disposition}`);
+      assert.equal(r.fit, PICTOGRAM_FIT, `${s.name} (${texture}) is planned with fit ${r.fit}`);
+      assert.equal(r.alpha, 'cell');
+      assert.equal(r.luma, 'free');
+      assert.equal(r.sheet, undefined, `${s.name} names a sheet`);
+      assert.ok(![].concat(r.sheet ?? []).includes('ui-sockets'), `${s.name} is drawn from ui-sockets`);
+      rows++;
+    }
+  }
+  assert.ok(rows >= Object.keys(pictograms.textures).length);
+});
+
+test('no pictogram texture is drawn from ui-sockets and only listed textures use the pictogram fit', () => {
+  const listed = new Set(Object.keys(pictograms.textures).map(t => t.toLowerCase()));
+  const byName = new Map(inventory.sprites.map(s => [s.name, s]));
+  for (const r of reskin.rows) {
+    const t = byName.get(r.name)?.texture?.toLowerCase();
+    if (r.fit === PICTOGRAM_FIT) assert.ok(listed.has(t), `${r.name} uses the pictogram fit but ${t} is not in pictograms.json`);
+    if (listed.has(t)) assert.ok(![].concat(r.sheet ?? []).includes('ui-sockets'), `${r.name} (${t}) is drawn from ui-sockets`);
+  }
+});
+
+test('pending pictogram textures are not wired', () => {
+  for (const p of pictograms.pending ?? []) {
+    assert.equal(pictogramEntry(pictograms, p.texture), undefined, `${p.texture} is both pending and wired`);
+    assert.ok(typeof p.why === 'string' && p.why.length > 20, `${p.texture} needs a reason`);
+    for (const s of spritesOf(p.texture)) assert.notEqual(rowsByName.get(s.name)?.fit, PICTOGRAM_FIT, `${s.name} is pending but planned as a pictogram`);
+  }
+});
+
+// A solid test image: w x h, colour per pixel from (x, y), alpha a.
+const testImg = (w, h, a = 255) => { const img = makeImg(w, h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = (y * w + x) * 4; img.data[i] = x * 7 % 256; img.data[i + 1] = y * 11 % 256; img.data[i + 2] = 90; img.data[i + 3] = a; } return img; };
+
+test('fitPictogram keeps art of the frame size byte for byte', async () => {
+  const art = testImg(12, 9, 200), r = await fitPictogram([art], { width: 12, height: 9, frames: 1 });
+  assert.ok(r.img.data.equals(art.data));
+  assert.ok(r.ops.includes('scale 1'));
+});
+
+test('fitPictogram fits larger art inside the frame, centred, with transparent padding', async () => {
+  const r = await fitPictogram([testImg(40, 20)], { width: 20, height: 20, frames: 1 });
+  assert.equal(r.img.w, 20); assert.equal(r.img.h, 20);
+  const alphaAt = (x, y) => r.img.data[(y * 20 + x) * 4 + 3];
+  assert.equal(alphaAt(10, 0), 0, 'top padding is transparent');
+  assert.equal(alphaAt(10, 19), 0, 'bottom padding is transparent');
+  assert.ok(alphaAt(10, 10) > 250, 'the art fills the middle');
+  assert.ok(r.ops.includes('scale 0.5'));
+});
+
+test('fitPictogram centres art drawn off-centre on its canvas', async () => {
+  const art = makeImg(10, 10); for (let y = 0; y < 4; y++) for (let x = 0; x < 4; x++) art.data[(y * 10 + x) * 4 + 3] = 255;   // a 4x4 subject in the top-left corner
+  const r = await fitPictogram([art], { width: 10, height: 10, frames: 1 });
+  const alphaAt = (x, y) => r.img.data[(y * 10 + x) * 4 + 3];
+  assert.equal(alphaAt(0, 0), 0);
+  assert.equal(alphaAt(3, 3), 255); assert.equal(alphaAt(6, 6), 255); assert.equal(alphaAt(7, 7), 0);
+});
+
+test('fitPictogram never enlarges small art and places one art per frame', async () => {
+  const a = testImg(4, 4), b = testImg(6, 6, 128);
+  const r = await fitPictogram([a, b], { width: 20, height: 10, frames: 2 });
+  const px = (x, y) => r.img.data.subarray((y * 20 + x) * 4, (y * 20 + x) * 4 + 4);
+  assert.equal(px(0, 0)[3], 0);
+  assert.equal(px(3, 3)[3], 255);                 // frame 1: 4x4 at (3, 3)
+  assert.equal(px(12, 2)[3], 128);                // frame 2: 6x6 at (12, 2)
+  assert.equal(px(18, 2)[3], 0);
+  assert.ok(r.ops.includes('scale 1'));
+  await assert.rejects(fitPictogram([a], { width: 20, height: 10, frames: 2 }));
+});
+
+// A one-sprite synthetic inventory and table.
+const synth = (frames, entryFrames, extra = {}) => {
+  const inv = { sprites: [{ name: 'GFX_test_mark', kind: 'sprite', texture: 'gfx/interface/test_mark.dds', ext: 'dds', width: 10 * frames, height: 8, frames, luminance: 'dark', alpha: 'shaped' }] };
+  const table = { format: 1, textures: { 'gfx/interface/test_mark.dds': { size: [10 * frames, 8], frameCount: frames, frameSize: [10, 8], frames: entryFrames, art: Object.fromEntries(entryFrames.map(f => [f, 'a'.repeat(64)])), ...extra } } };
+  return { inv, table, reskin: { format: 1, header: { reasons: {} }, rows: [{ name: 'GFX_test_mark', disposition: 'R', family: 'military', fit: PICTOGRAM_FIT, alpha: 'cell', luma: 'free' }] } };
+};
+
+test('validateReskin accepts a matching pictogram row and refuses mismatches', () => {
+  const ok = synth(1, [`${PICTOGRAM_DIR}test_mark.png`]);
+  assert.deepEqual(validateReskin({ inventory: ok.inv, reskin: ok.reskin, sheets: new Map(), pictograms: ok.table }), []);
+  const frames = synth(2, [`${PICTOGRAM_DIR}test_mark.png`]);
+  assert.ok(validateReskin({ inventory: frames.inv, reskin: frames.reskin, sheets: new Map(), pictograms: frames.table }).some(p => p.code === 'row.pictogram'));
+  const repeated = synth(2, [`${PICTOGRAM_DIR}a.png`, `${PICTOGRAM_DIR}a.png`]);
+  assert.ok(validateReskin({ inventory: repeated.inv, reskin: repeated.reskin, sheets: new Map(), pictograms: repeated.table }).some(p => /sameSubjectFrames/.test(p.message)));
+  const same = synth(2, [`${PICTOGRAM_DIR}a.png`, `${PICTOGRAM_DIR}a.png`], { sameSubjectFrames: true });
+  assert.deepEqual(validateReskin({ inventory: same.inv, reskin: same.reskin, sheets: new Map(), pictograms: same.table }), []);
+  const socket = synth(1, [`${PICTOGRAM_DIR}test_mark.png`]);
+  socket.reskin.rows[0] = { ...socket.reskin.rows[0], sheet: 'ui-sockets', cells: ['socket_round'] };
+  assert.ok(validateReskin({ inventory: socket.inv, reskin: socket.reskin, sheets: new Map(), pictograms: socket.table }).some(p => p.code === 'row.pictogram'));
+  const outside = synth(1, ['docs/assets/interface_pictograms/processed_png/x.png']);
+  assert.ok(validateReskin({ inventory: outside.inv, reskin: outside.reskin, sheets: new Map(), pictograms: outside.table }).some(p => /lies outside/.test(p.message)));
+});
+
+test('buildReskin writes a pictogram at the vanilla size from reviewed art and stages its source', async () => {
+  const root = mkdtempSync(path.join(os.tmpdir(), 'zin-pictogram-'));
+  try {
+    const rel = `${PICTOGRAM_DIR}test_mark.png`, art = testImg(10, 8, 220);
+    const bytes = await sharp(art.data, { raw: { width: 10, height: 8, channels: 4 } }).png().toBuffer();
+    mkdirSync(path.join(root, PICTOGRAM_DIR), { recursive: true });
+    writeFileSync(path.join(root, rel), bytes);
+    const { inv, table, reskin: rs } = synth(1, [rel]);
+    table.textures['gfx/interface/test_mark.dds'].art[rel] = sha256(bytes);
+    const reviewed = [{ id: 'pictogram-test_mark', out: '../raw/ui/pictograms/test_mark.png', sha256: sha256(bytes), accepted: true, reviewer: 'lead' }];
+    const staged = new Staged();
+    const r = await buildReskin(staged, { inventory: inv, reskin: rs, sheets: new Map(), provenance: reviewed, pictograms: table, artRoot: root });
+    assert.equal(r.counts.built, 1, JSON.stringify(r.pending));
+    const out = await decodeRgba(staged.files.get('gfx/interface/test_mark.dds'), 'dds');
+    assert.equal(out.width, 10); assert.equal(out.height, 8);
+    assert.ok(Buffer.from(out.data).equals(art.data), 'the DDS holds the art with its alpha');
+    assert.ok(staged.files.get(`art/source/ui/pictograms/test_mark.png`).equals(bytes));
+    const manifest = JSON.parse(staged.files.get('art/source/reskin_manifest.json'));
+    assert.equal(manifest.files[0].source, rel);
+    assert.equal(manifest.files[0].sourceSha256, sha256(bytes));
+    // Unreviewed bytes stay pending.
+    const pending = await buildReskin(new Staged(), { inventory: inv, reskin: rs, sheets: new Map(), provenance: [], pictograms: table, artRoot: root });
+    assert.equal(pending.counts.built, 0);
+    assert.match(pending.pending[0].why, /no review line/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});

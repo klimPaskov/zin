@@ -261,8 +261,14 @@ ${hiddenWidget('subscription_widget_simp_chinese', 'GFX_subscription_widget_chin
 ${hiddenWidget('subscription_widget_subscribed', 'GFX_subscription_widget_active', 'SUBSCRIPTION_WIDGET_SUBSCRIBED', '\n\t\t\t\tframe = 1')}
 	}`;
 
-// The store list and the achievements corner: kept by name, hidden.
-const hideWindow = text => text.replace(/(name\s*=\s*"?[A-Za-z0-9_]+"?\s*\n)/, `$1\t\thide = yes\n`);
+// The store list, the achievements corner and the social links: kept by name, hidden, and parked off-screen. The engine shows the
+// owned-DLC list and the social row again whatever `hide` says (owner review of 5 November 2026: their ticks and link sockets drew as
+// a column of gold disks and a row of empty sockets), so every position of the window, its own and each positionType's, moves away.
+const OFFSCREEN = -4000;
+const hideWindow = text => text
+  .replace(/(name\s*=\s*"?[A-Za-z0-9_]+"?\s*\n)/, `$1\t\thide = yes\n`)
+  .replace(/(position\s*=\s*\{\s*x\s*=\s*)-?\d+(\s*y\s*=\s*)-?\d+(\s*\})/, `$1${OFFSCREEN}$2${OFFSCREEN}$3`)
+  .replace(/(positionType\s*=\s*\{\s*name\s*=\s*"[^"]+"\s*position\s*=\s*\{\s*x\s*=\s*)-?\d+(\s*y\s*=\s*)-?\d+/g, `$1${OFFSCREEN}$2${OFFSCREEN}`);
 
 // ---------------------------------------------------------------------------------------------------- country selection
 // The filter button: a narrow Banner Hall tab, so the ten lands of Aoaz fit the 1181 px row.
@@ -312,13 +318,17 @@ function patchWindow(text, name, patches) {
 export function frontendOverrides(read = f => readFileSync(`${GAME}/${f}`, 'latin1')) {
   const files = new Map();
   let menu = replaceWindows(read('interface/frontendmainview.gui'), { mainmenu_panel_upperleft: MENU_UPPERLEFT, mainmenu_panel_upperright: MENU_UPPERRIGHT, mainmenu_single_player: MENU_SINGLE_PLAYER, mainmenu_panel_bottom: MENU_BOTTOM });
-  for (const name of ['mainmenu_dlc_ownership', 'mainmenu_achievement_button']) {
+  for (const name of ['mainmenu_dlc_ownership', 'mainmenu_achievement_button', 'mainmenu_social_buttons']) {
     const w = topWindows(menu).filter(x => x.name === name);
     if (w.length !== 1) throw new Error(`frontend: ${w.length} top-level windows named ${name}`);
     menu = menu.slice(0, w[0].start) + hideWindow(menu.slice(w[0].start, w[0].end)) + menu.slice(w[0].end);
   }
   files.set('interface/frontendmainview.gui', HEAD('interface/frontendmainview.gui') + menu);
   let setup = replaceWindows(read('interface/frontendgamesetupview.gui'), { country_filter: COUNTRY_FILTER });
+  // The unplayed-DLC-content mark of each country entry: ZIN has no DLC content to flag, and it drew as a gold dot on every portrait.
+  const NEW_CONTENT = /(name\s*=\s*"new_content"\s*\n\s*position\s*=\s*\{\s*x\s*=\s*)\d+(\s*y\s*=\s*)\d+(\s*\})/g;
+  if ((setup.match(NEW_CONTENT) ?? []).length !== 3) throw new Error('frontend: expected the new_content mark in three country entries');
+  setup = setup.replace(NEW_CONTENT, `$1${HIDDEN_Y}$2${HIDDEN_Y}$3\n\t\t\thide = yes`);
   setup = patchWindow(setup, 'gamesetup_interesting_countries_window', SELECTION_PATCHES);
   setup = patchWindow(setup, 'gamesetup_gameplay_settings_window', SETTINGS_PATCHES);
   files.set('interface/frontendgamesetupview.gui', HEAD('interface/frontendgamesetupview.gui') + setup);
