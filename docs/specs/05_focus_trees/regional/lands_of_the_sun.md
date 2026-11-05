@@ -25,7 +25,7 @@ This spec defines the seven tier B focus trees of the Lands of the Sun: **The La
 ### Rules for every tree in this spec
 
 - **Peace.** No focus declares war, creates a war goal or claims land, at any date. War content answers danger that has come (S10, the Lands of Light's Sun Guard and eastern border).
-- **Text.** Before `zin_afrit_revealed`, the Deliverer's people are "priests from afar" or "healers of the Deliverer". Before `zin_eindil_named`, nothing names the stranger; these trees never show him.
+- **Text.** Before `zin_afrit_revealed`, the Deliverer's people are "priests from afar" or "healers of the Deliverer". Before `zin_einar_named`, nothing names the stranger; these trees never show him.
 - **Shorthands** as in the shared tree: **Concord +n** = `call zin_sun_add_concord(value = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Goodwill X** = `call zin_elves_goodwill(target = X)` (opinion modifier `zin_opinion_elven_goodwill` both ways); **Footholds ±n** = `call zin_afrit_add_footholds(value = n)`; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Clarity +n** = `call zin_sun_add_clarity(value = n)`. `research [cat] 50% ×1` is the compiler's `research` effect (bonus 0.5, one use) on a warfare category (`zin_cat_*`) or the economy's `industry`. Days are 70 unless marked 35d. **hist ×f** is an AI modifier while `check zin_rules_is_historical` holds. AI weights are `ai.base`; "100 when available" means base 100 with the focus's `available` as its gate.
 - **Prerequisites.** `a / b` is or, `a + b` is and; every prerequisite names a focus key of the same tree.
 - **Copied modules.** A tree that "copies S7" takes that module of [`shared_lands_of_the_sun`](../shared/shared_lands_of_the_sun.md) whole: same keys (ids `zin_regional_<name>_<key>`), same names, icons, effects, AI and inner prerequisites, `allow_branch` dropped unless stated, the root placed where this spec says and the other focuses at their shared offsets. A prerequisite on the shared root `under_the_sun` becomes the tree's root. Each tree's "Copied modules" table gives every copied focus's absolute position. Spirits are re-declared under the tree's prefix (`zin_regional_<name>_<key>`). The one shared event a copied module fires (`zin_shared_lands_of_the_sun.1`, from S5's `pilgrims_of_the_sea_of_gods`) is re-declared in the tree's own namespace with the shared text, as event `.2` of Poyang and `.4` of Elvana, so every effect fires an event of its own tree.
@@ -450,7 +450,7 @@ Tide-Speaker Hengara (`<Hengyang>_zin_ruler`, proposed), Light `zin_light_sanctu
 - `trade_with_the_southern_isles` **Trade With the Southern Isles** (9,2; ← sea_roads_to_the_isles): political_power 50; call zin_shared_lands_of_the_sun_islands_goodwill. AI 25.
 - `tales_from_the_isles` **Tales From the Isles** (11,2; ← sea_roads_to_the_isles): research [industry] 50% ×1. AI 20.
 - `the_saying_of_the_isles` **The Saying of the Isles** (10,3; ← trade_with_the_southern_isles / tales_from_the_isles; 35d): event regional_hengyang.1. AI 25.
-- `a_harbour_for_strangers` **A Harbour for Strangers** (10,4; ← the_saying_of_the_isles): building naval_base 1 @random_coastal; if `zin_eindil_stage` = 6: call zin_eindil_add_regard(value = 10). AI 20; ×3 when `zin_eindil_stage` = 6.
+- `a_harbour_for_strangers` **A Harbour for Strangers** (10,4; ← the_saying_of_the_isles): building naval_base 1 @random_coastal; if `zin_einar_stage` = 6: call zin_einar_add_regard(value = 10). AI 20; ×3 when `zin_einar_stage` = 6.
 
 **D. Copy of S2:** root at (15,1). **E. Copy of S7:** root at (19,1). **F. Copy of S10:** root at (12,6).
 
@@ -870,7 +870,7 @@ Radiant Speaker Soyan (The Lands of Light, trait `zin_trait_speaker_of_houses`) 
 | `zin_sun_add_concord`, `zin_sun_add_gala_counsel`, `zin_sun_add_clarity`, `zin_sun_form_noon_league`, `zin_sun_league_needed`, `zin_sun_noon_council`, `zin_sun_noon_league`, `zin_sun_concord`, `zin_sun_council_president`, `zin_mirror_stilled`, `zin_mirror_clarity` | [Lands of the Sun mechanic](../../04_mechanics/lands_of_the_sun.md) |
 | `zin_gala.5`, `zin_gala.7` | [Gala's tree](../major/gala.md) |
 | `zin_elves_goodwill`, `zin_opinion_elven_goodwill` | [elves mechanic](../../04_mechanics/elves_wall_and_dragons.md) |
-| `zin_eindil_stage`, `zin_eindil_add_regard` | [Eindil's journey](../../04_mechanics/eindil_journey.md) |
+| `zin_einar_stage`, `zin_einar_add_regard` | [Einar's journey](../../04_mechanics/einar_journey.md) |
 | `zin_eastern_invasion`, `zin_afrit_king_of_east` | shared contract and contract additions (diplomacy, eastern kings) |
 | `zin_afrit_add_footholds`, `zin_afrit_purge_houses` | [Afrit](../../04_mechanics/afrit_hidden_council.md) |
 | `zin_politics_add_drift`, `zin_light_sanctuary`, `zin_wild_freeholds`, `zin_trait_elected_speaker` | [ideologies and politics](../../00_foundation/02_ideologies_and_politics.md) |

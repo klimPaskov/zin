@@ -689,9 +689,9 @@ zin_faction_rule_join_lost_cause = {
 	type = joining_rules
 	trigger = {
 		OR = {
-			check_variable = { var = zin_eindil_regard value = 25 compare = greater_than_or_equals }
+			check_variable = { var = zin_einar_regard value = 25 compare = greater_than_or_equals }
 			has_country_flag = zin_west_stranded
-			has_country_flag = zin_east_companies_with_eindil
+			has_country_flag = zin_east_companies_with_einar
 		}
 	}
 	ai_will_do = {

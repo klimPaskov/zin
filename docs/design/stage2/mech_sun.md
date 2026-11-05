@@ -66,13 +66,13 @@ Already defined by their owners:
 | `zin_rules_is_historical`, `zin_rules_is_free` | `modules/rules.mjs` (`00_foundation/05_defines_and_rules.md`) |
 | `zin_faction_noon_league`, `zin_faction_rule_join_sun_realms` | `modules/diplomacy.mjs`, data `data/diplomacy.json` (`noon_league`, `sun_realms`) |
 | `zin_mistake_power`, `zin_zol_rising` | `modules/mech_zol.mjs` (`zols_mistake.md`) |
-| `zin_dominion_strength` | `modules/mech_volgan.mjs` (`volgan_southern_dominion.md`) |
+| `zin_dominion_strength` | `modules/mech_velkhar.mjs` (`velkhar_southern_dominion.md`) |
 | `global.zin_west_resolve` | `modules/mech_crossing.mjs` (`western_crossing.md`) |
 | `zin_council_influence`, `zin_golden_king_dead` | `modules/mech_aenor.mjs` and `lib/mech_aenor_script.mjs` (`aenor_court_and_succession.md`) |
 | `zin_aurevan_crowned` | `lib/mech_afrit_script.mjs` |
 | `zin_war_of_last_crowns` | Aenor and the world events |
 | `zin_east_rift_talk` | `modules/mech_east.mjs` (`eastern_kings.md`) |
-| `global.zin_eindil_host` | the journey (`modules/mech_eindil_scripts.mjs`) |
+| `global.zin_einar_host` | the journey (`modules/mech_einar_scripts.mjs`) |
 | `zin_people_elves`, `zin_people_sun_elves` | `modules/peoples.mjs` (start flags) |
 | `zin_region_islands_of_the_south` | `modules/economy.mjs` (start flags) |
 | `zin_story_war` | the war gate shared with `mech_crossing.mjs` and `mech_east.mjs` (diplomacy spec) |
@@ -83,7 +83,7 @@ Already defined by their owners:
 - `zin_sun.42` "After the King" (Gala Elves, 14 days after the fall; three stewards: `zin_gala_caleon`, `zin_gala_sulestien`, a council leader; each sets `zin_gala_steward_chosen`), fired by `zin_sun_lorien_falls`.
 - `zin_sun.43` is never defined or fired (decision O4: Lorien's death news is the Zol spec's `zin_mistake.23`).
 
-The callers that this slice expects: Zol's `zin_mistake.22` option A calls `zin_sun_lorien_rides`; Zol's `zin_mistake.23` calls `zin_sun_lorien_falls` before `zin_zol_withdraw`; the journey's `zin_eindil.52` calls `zin_sun_spend_clarity` with 30; the Gala and Sunhot trees call the adders, `zin_sun_mirror_vision` and `zin_sun_form_noon_league`.
+The callers that this slice expects: Zol's `zin_mistake.22` option A calls `zin_sun_lorien_rides`; Zol's `zin_mistake.23` calls `zin_sun_lorien_falls` before `zin_zol_withdraw`; the journey's `zin_einar.52` calls `zin_sun_spend_clarity` with 30; the Gala and Sunhot trees call the adders, `zin_sun_mirror_vision` and `zin_sun_form_noon_league`.
 
 ## Completed in this pass
 

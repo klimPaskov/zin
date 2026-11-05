@@ -21,7 +21,7 @@ Every question below was answered on 24 October 2026. The answers are owner deci
 | Q-15 | Gunpowder weapons are **common in some realms**. |
 | Q-16 | Gorbatik **is Golbran**; "immortal" means he does not age, so he can still die in the war. |
 | Q-17 | The demon king's seat is **the Nether**; his pacts bind the living, and the souls of the dead remain Zol's. |
-| Q-18 | "Rush" is the old name of Aenor, so Rush Forest is **Aenor Forest**, the largest forest of the Middle Lands. Coniferons are **separate beings from ents**, and ents and Coniferons never share a forest. |
+| Q-18 | The forest keeps the name **Aenor Forest**, the largest forest of the Middle Lands. Coniferons are **separate beings from ents**, and ents and Coniferons never share a forest. |
 | Q-19 | Dwarves hold the great ranges of the West and North Lands and the Great Wall range; **dwarf goblins are a people of their own** in the hills of the North Lands near Lerendor. |
 | Q-20 | Gektor is a **spirit-trapper**, a sorcerer-chief who traps and bleeds lesser spirits; killing "Great Spirits" is his boast. |
 | Q-21 | Goblins avoid the deep cold but hold **sheltered valleys** of the southern Cold Lands; Smash and the hobgoblin king rule **their own realms**, not every troll or goblin. |
@@ -44,7 +44,7 @@ Sent 24 October 2026 by the implementation session. Each question blocks only th
 | Q-08 | Music and sound: original synthesised scores and effects (master plan P12), or sourced, licensed recordings as the kit rule requires for unit audio? | music and sound (R-96) | original synthesised music and effects, with the kit rule amended for ZIN by you |
 | Q-09 | Bastian: a man, a Lesser Spirit or another being? Which era (a Fourth Age contemporary of Varner)? | wizards (R-34) | a living human wizard of the Fourth Age, famous in the Middle Lands |
 | Q-10 | Edvoid needs a new name. Accept the name the implementation proposes (from the language of the people who fear him most), or give one? | the bestiary, Q-03, the "Ocean of Edvoid" sea name | the implementation proposes a name in the first lore tranche, labelled proposed until you accept it |
-| Q-104 | About one in a hundred, not one in ten (owner, 25 October 2026). Of roughly 1,030 characters about 10 women stay in total: the canon woman of the vault and the owner decisions (Alleria of Selen) and women whose reign the histories make a defining fact. Every other woman becomes a man. |
+| Q-104 | About one in a hundred, not one in ten (owner, 25 October 2026). Of roughly 1,030 characters about 10 women stay in total: the canon woman of the vault and the owner decisions (Luisa of Selen) and women whose reign the histories make a defining fact. Every other woman becomes a man. |
 | Q-105 | The mycids (Mushroom Forest, giant fungi) have no described look in the vault. The portraits use a provisional fungal humanoid (gill-lined grey-brown skin, cap-like growths) so that the culture has its own pool. Accept, or describe their look? | provisional until you describe them |
 | Q-106 | The God Forest Keepers have no described kin in the vault. The portraits use the elf anatomy with forest-keeper dress. Accept, or state what they are? | elves with keeper dress, provisional |
 | Q-107 | Giants and the dead have no owner drawing. Giants use the rhino-headed cards (IMG_20261023_113458, 113736, 113438); the dead use the Elzon and Edvoid cards. Accept? | accept, checked by the owner later |
@@ -67,7 +67,7 @@ Sent 24 October 2026 by the implementation session. Each question blocks only th
 | Q-68 | Always Gaelor, the month of mourning (owner, 25 October 2026). |
 | Q-72 | As proposed (owner, 25 October 2026). |
 | Q-73 | As proposed (owner, 25 October 2026). |
-| Q-74 | A bigger moment: the annexation of Volgan's realm with his body intact is a super event (owner, 25 October 2026). |
+| Q-74 | A bigger moment: the annexation of Velkhar's realm with his body intact is a super event (owner, 25 October 2026). |
 | Q-75 | As proposed, 40/30/30 (owner, 25 October 2026). |
 | Q-76 | As written (owner, 25 October 2026). |
 | Q-77 | One deferral, to 1764 (owner, 25 October 2026). |
@@ -109,11 +109,11 @@ Sent 24 October 2026 by the implementation session. Each question blocks only th
 | Q-15 | The Orc card gives orcs cannons. Does gunpowder exist in Aoaz, who has it and since when? | warfare rules, units, technologies | rare and recent: dwarf and orc black powder in small amounts, no firearms for armies at 4A 1748 |
 | Q-16 | Is Gorbatik ("Varner's helper", 1.4 m, immortal) the same being as Golbran, Varner's small purple servant who dies in the War of the Last Crowns? | Golbran's fate, the bestiary | the same being; "immortal" means long-lived, so he can still die |
 | Q-17 | Satan's card places his home at Teitonis or Tritonis and lets him take the souls of the dead in pacts, while the vault seats the King of Demons in the Nether and Zol is the God of Death. Which holds? (Adds to Q-07.) | the Nether, demons | his seat is the Nether; pacts bind the living, never the dead, which stay Zol's |
-| Q-18 | Are Coniferons the vault's ents of Kilinti under another name, or a separate tree people? Where is Rush Forest (named on two cards; "Rush" is the drawing's old name for the Middle Lands)? | peoples, the Middle Lands | a separate, smaller tree people of Rush Forest, kin to the ents |
+| Q-18 | Are Coniferons the vault's ents of Kilinti under another name, or a separate tree people? Where is Aenor Forest (named on two cards)? | peoples, the Middle Lands | a separate, smaller tree people of Aenor Forest, kin to the ents |
 | Q-19 | Where are the dwarves' homelands (the vault leaves them unplaced)? Are dwarf goblins dwarves, goblins or a people of their own, and is Lerendor (a kingdom of men) right as their main home? | the roster, peoples | dwarves in the great ranges of the West and North Lands and the Great Wall range; dwarf goblins a people of their own living in the hills of the North Lands near Lerendor |
 | Q-20 | Gektor "often summons Great Spirits and kills them with armies of men", which clashes with how rare and important the death of a Great Spirit is in the vault. What kind of being is he, and where is Sempos? | the bestiary | a sorcerer-chief who traps and bleeds lesser spirits; the card's "Great Spirits" as his boast |
 | Q-21 | The Goblin card says goblins never live in the cold; the original compendium puts goblin clans in the Cold Lands. Which holds? Smash is "king of the trolls" and a hobgoblin is "king of the goblins", while the vault says these peoples serve no single master. Is a king over a whole people meant? | goblin and troll realms | goblins avoid deep cold but hold sheltered valleys of the southern Cold Lands; Smash and the hobgoblin king rule their own realms, not the whole people |
-| Q-22 | Is Elzon's home "Nazerun" the vault's Nezer, Volgan's seat Nafeher, or a new place? Is "Tol Hithi", the underground castle of Horos on his card, the same place as Castle Yeldenne in the Cold Lands? | the Dead Lands, Yeldenne | Nazerun is Nezer's older name; the card describes Yeldenne's halls under the castle, under an original name |
+| Q-22 | Is Elzon's home "Nazerun" the vault's Nezer, Velkhar's seat Nafeher, or a new place? Is "Tol Hithi", the underground castle of Horos on his card, the same place as Castle Yeldenne in the Cold Lands? | the Dead Lands, Yeldenne | Nazerun is Nezer's older name; the card describes Yeldenne's halls under the castle, under an original name |
 | Q-23 | Places named on the cards but not on the map (Pornyior, Ergos, the Death Islands, Olodor, Steadtler, Orewell, High Mountain, Gigantic Mountain, Dorap Swamp, the Trenin Sea, Holos, the caves of Ellenmoor, Salomonanos, Sempos): may the implementation place them where the regional dossiers suggest, labelled proposed? | the map, regional dossiers | yes, each placed with a reason and labelled proposed |
 | Q-24 | The Demon card shows an inverted cross and a pentagram. May game art use them? The art rules forbid real-world religious symbols. | demon art | no; demons get original sigils |
 
@@ -127,7 +127,7 @@ Sent 24 October 2026 by the implementation session. Each question blocks only th
 | Q-29 | Do Kusven's Beasts of the black north fight in the War of the Last Crowns? | yes, as rare story-granted units with Zol's hosts |
 | Q-30 | Regenerate the earlier gpt-6-astra images (590 generations, including the chosen design references) with gpt-6-luna (K50)? | answered by the owner (24 October 2026): keep them; astra and luna are the same image model, and luna is used from now on because it spends the plan's allowance more slowly |
 | Q-31 | Yeldenne's capital: the roster's working name "Simoto" (the drawing reads "Hul..." under a seam) | kept as a working name, labelled proposed |
-| Q-32 | Approval of the named portraits of Horos, Eindil, Aurevan, Varner and Golbran before they ship (art pipeline spec); Eindil and Aurevan stay out of start-reachable files | answered (owner, 24 October 2026, by the designs chosen in the preview rounds K43 and K44): Aurevan (A), Varner (A) and Golbran (v6 B) are approved and their named portraits ship; Eindil stays out of the roster and out of start-reachable files until his character exists; Horos is story only (K56) and keeps his pool portrait, with his head-and-shoulders crop kept as an art source |
+| Q-32 | Approval of the named portraits of Horos, Einar, Aurevan, Varner and Golbran before they ship (art pipeline spec); Einar and Aurevan stay out of start-reachable files | answered (owner, 24 October 2026, by the designs chosen in the preview rounds K43 and K44): Aurevan (A), Varner (A) and Golbran (v6 B) are approved and their named portraits ship; Einar stays out of the roster and out of start-reachable files until his character exists; Horos is story only (K56) and keeps his pool portrait, with his head-and-shoulders crop kept as an art source |
 | Q-33 | Should a dwarf hold's council change its ideology (Forge-Lord to Dominion, Charter of the Gate to Light), or does every hold stay Wild? | the councils change it, as written in shared_delving_holds |
 | Q-34 | Is Kunhrim's Iron Charter a sixth charter of the Aenor mechanic, or a name for its Old Charter? | a tree spirit beside the Aenor mechanic's charter idea, not a sixth charter; labelled proposed |
 | Q-35 | Is the Lamp Truce a non-aggression pact between Kunhrim and Burrikkrit in game terms? | yes, a non-aggression pact, labelled proposed |
@@ -141,7 +141,7 @@ Sent 24 October 2026 by the implementation session. Each question blocks only th
 | Q-43 | A war of Burrikkrit on Kunhrim as a divergence | allowed, never historical |
 | Q-44 | Burrikkrit's stance | Wild |
 | Q-45 | Does the King of Demons renew the bargain with Nafeher and hold the Steward to it? | yes (historical) |
-| Q-46 | May the King of Demons call the freed demon realms home when Volgan's body breaks? | yes, one of three choices |
+| Q-46 | May the King of Demons call the freed demon realms home when Velkhar's body breaks? | yes, one of three choices |
 | Q-47 | Who performs the lava rite? | the Nether keeps the pits |
 | Q-48 | Does the house of Agon stay a house of the Halls? | yes |
 | Q-49 | The Nether's stance | Shadow |

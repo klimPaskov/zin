@@ -15,7 +15,7 @@ Status: working specification for the portrait pools and named portraits, from t
 
 ## 2. Demographics
 
-- Women: about one character in a hundred is a woman (owner answer, lead brief). Only canon women such as Alleria have a female portrait; the human pools are planned as male pools, and the rebalance agent moves characters accordingly.
+- Women: about one character in a hundred is a woman (owner answer, lead brief). Only canon women such as Luisa have a female portrait; the human pools are planned as male pools, and the rebalance agent moves characters accordingly.
 - Black people (Q-103, owner answer): they appear in the southernmost lands of the mainland (the South Lands and the far south), as the majority look of those southernmost realms where their culture data supports it. Each realm's choice is decided from its culture data and recorded in the handoff. They never appear among elves, dwarves or other non-human peoples, and they are not used as a default look for other realms.
 - No generic fallbacks: every people and every culture that has characters has its own portrait pool. No culture borrows another culture's pool, and no people keeps only the legacy two-per-people portraits.
 - The islands of the south look Indonesian in the real-world sense: brown and tan skin, dark straight hair, rounder faces, and sarong, batik and wooden jewellery dress. This is a regional look, not a stereotype of any individual.

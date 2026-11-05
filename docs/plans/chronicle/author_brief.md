@@ -8,13 +8,13 @@ Do not edit any other file, do not run git, do not run the full build.
 ## Read first
 
 1. The spec: `docs/specs/07_interface/04_chronicle_codex.md`, in full: section 1 (voice rules), section 3 (entry layout), section 6 (unlock rules), section 7 (text limits), section 10 (entry data), section 12 (checks), section 13 (the entry list: your categories' tables and the "Hard cases"), and "Lore basis" with the list of open questions that the text must never close.
-2. The vault's `docs/lore/vault/Canon Policy.md`, then every vault note your categories' Sources column names (paths under `docs/lore/vault/`). The vault is canon. Use Eindil, never Einendil.
+2. The vault's `docs/lore/vault/Canon Policy.md`, then every vault note your categories' Sources column names (paths under `docs/lore/vault/`). The vault is canon. Use Einar, never Einendil.
 3. For story flags: `docs/specs/04_mechanics/00_shared_contract.md` and `docs/specs/04_mechanics/00_contract_additions.md` (what each flag means), and `docs/specs/02_lore/03_names_and_terms.md` (public and true labels).
 
 Owner decisions newer than the spec, which override it:
 
 - K29 and K55: the Great Spirit once called Edvoid is named **Kusven** (Leren, "the grave-wind"), and Kusven is named from the start; the sea north of Zol's Mistake is **Kusmeel**. Never write Edvoid. (The spec's ban on "Kusven" is outdated.) No body of water is called an "Ocean".
-- K7: Vez'nan is an old name of Volgan; always write Volgan.
+- K7 (retired by K78): always write Velkhar.
 - K56: Yeldenne is a small town in the far north of the Cold Lands with the Castle of Yeldenne; it is not a realm or a country. Horos sits in the castle with Glo.
 - K13: Hirolon (never Hiloron) is a sovereign giant kingdom.
 - S11: write Šodolôro (the font has no ō). Only Windows-1252 characters.
@@ -56,14 +56,14 @@ Fields:
 - `id`, `key`, `title`, `unlock`: exactly as the spec table (section 13). The bracketed name in the Title column is `short` (the list title, at most 28 characters); otherwise `short` is null. A title with "; after X: Y" becomes `"title": "<first>"` and `"title_after": { "when": "<X>", "text": "<Y>" }`.
 - `subtitle`: "Era · Kind" (the middle dot is U+00B7), for example "Second Age · Event", "Fourth Age · Great Spirit", "Before the Ages · Order of Being". One line, at most about 50 characters.
 - `plate`: from the spec's Plate column: `null` for "cat"; `{ "subject": "<the subject words of the column>" }` for a described subject; `{ "reuse": "<catalog key>" }` for "reuse `key`". If an entry's later part changes the plate (the column says "plate `x`"), add `"plate_after": [ { "when": "<cond>", "plate": "x" } ]`.
-- `parts`: the first part has `when` equal to the entry's `unlock`. Each later part of the "Later parts" column is its own part with its own `when`. A later part's condition must include the entry's own unlock condition (write it out, for example unlock `F:zin_eindil_awake` and a later part `F:zin_eindil_awake, heir`). Divergent outcomes get their own parts.
+- `parts`: the first part has `when` equal to the entry's `unlock`. Each later part of the "Later parts" column is its own part with its own `when`. A later part's condition must include the entry's own unlock condition (write it out, for example unlock `F:zin_einar_awake` and a later part `F:zin_einar_awake, heir`). Divergent outcomes get their own parts.
 - `paragraphs`: each `{ text, status, sources }`; `status` is `established`, `proposed` or `mixed` (a `mixed` paragraph adds `"note": "<which clause is proposed>"`). `sources` cite the vault note path relative to `docs/lore/vault/` and the exact heading text (without the #) of the section the paragraph uses; for a note without sections use the note's title heading. Cite every section you used; the builder adds the hashes.
 - `related`: up to four keys of other entries (any category, keys from the spec tables).
 - `secrets`: the secret classes the entry's text touches anywhere: `afrit`, `heir`, `glo`, `story`.
 
 ### Conditions
 
-`start`; `F:<global flag>`; `rev` (= `F:zin_afrit_revealed`); `hub` (the viewer is the Worshipdom); `heir` (the heir's name is public to this viewer); `S>=n` (Eindil's journey stage, `global.zin_eindil_stage` at least n); `D:<loop>` (fallen-realm category only: the viewer has passed the knowledge gate of that realm: `low_country`, `two_shores`, `kalioth`, `sea_doors`, `sea_roads`, `ice`); combined with `,` (and), `|` (or) and parentheses. Use only flags the spec table or the contract documents name.
+`start`; `F:<global flag>`; `rev` (= `F:zin_afrit_revealed`); `hub` (the viewer is the Worshipdom); `heir` (the heir's name is public to this viewer); `S>=n` (Einar's journey stage, `global.zin_einar_stage` at least n); `D:<loop>` (fallen-realm category only: the viewer has passed the knowledge gate of that realm: `low_country`, `two_shores`, `kalioth`, `sea_doors`, `sea_roads`, `ice`); combined with `,` (and), `|` (or) and parentheses. Use only flags the spec table or the contract documents name.
 
 ## Length and characters
 
@@ -91,9 +91,9 @@ At most two quoted lines per entry, attributed, and only lines from the vault.
 ## Secrecy (spec sections 6 and 12.4, binding; a build check enforces it)
 
 - Text whose condition does not imply `rev | hub` never contains: Afrit, Hidden Council, Kingdom Behind the Throne, Sevrin, Ring of Doors, Crown of Witnesses, Bracelet of the First Seal; never "demon" in the same sentence as Deliverer or Aurevan; never "false god" in the same paragraph as Deliverer or Aurevan; never "murder" in the same sentence as Deliverer, Aurevan or Council. Before `rev`, nothing doubts the Deliverer.
-- Text whose condition does not imply `heir` never contains "Eindil" or "son of Ein" (for the stranger). Before that he is "the Man from the Ice" or "the stranger".
+- Text whose condition does not imply `heir` never contains "Einar" or "son of Ein" (for the stranger). Before that he is "the Man from the Ice" or "the stranger".
 - Text whose condition does not imply `F:zin_horos_dead, S>=8` never calls Glo a heart; Glo is "a crystal of old and holy power" kept by Horos and said to hold part of Glernaen's power.
-- Text whose condition is `start` never contains: the Man from the Ice, Eindil, War of the Last Crowns, Western Crossing, King of the East, Thirty Days, the Four Camps, Black Compact, or any name of a late-age battle or death.
+- Text whose condition is `start` never contains: the Man from the Ice, Einar, War of the Last Crowns, Western Crossing, King of the East, Thirty Days, the Four Camps, Black Compact, or any name of a late-age battle or death.
 - Fallen-realm names (Muzerar, Ozelkak, Tarkia, Qadurum, Rhabtarkia, Barzoth, Gromatrak, Tromahrim, Margorodai, Halgohavnai, Heulufaenn, Heulfaenn, Faenn-Cheulu, Heulofaennos, Tawrhalwe) appear only in text behind that realm's `D:<loop>` gate. No count of years before Aen ("3,000 years before Aen", "BA").
 
 ## When you finish

@@ -187,9 +187,9 @@ add_manpower = zin_levy`, ai: `base = 0\nmodifier = {\n add = 4\n has_war = yes\
     effect: 'create_wargoal = {\n type = puppet_wargoal_focus\n target = FROM\n}', ai: 'base = 2\nmodifier = {\n factor = 0\n has_country_flag = zin_aenor_no_crown_by_force\n}\nmodifier = {\n factor = 0\n zin_rules_is_historical = yes\n}' });
   // Lost Cause
   add('zin_aenor_cat_lost_cause', { id: 'zin_aenor_frontier_company', icon: 'ranger_cloak', art: 'ranger_cloak', title: 'Raise a Frontier Company', desc: 'The rangers and archers of the Lost Cause are the one part of the league that fights. A frontier company is raised from the marches and posted where the dark presses nearest.', visible: 'zin_aenor_is_realm = yes', available: 'check_variable = { zin_aenor_lost_cause > 29 }\nhas_manpower = 1', cost: 50, cooldown: 60,
-    effect: 'add_manpower = -1000\nzin_aenor_raise_frontier_company = yes', ai: 'base = 3\nmodifier = {\n factor = 0\n NOT = {\n OR = {\n has_global_flag = zin_war_of_last_crowns\n any_neighbor_country = {\n OR = {\n has_war_with = ROOT\n zin_is_volgan = yes\n zin_is_zol = yes\n }\n }\n }\n }\n}' });
+    effect: 'add_manpower = -1000\nzin_aenor_raise_frontier_company = yes', ai: 'base = 3\nmodifier = {\n factor = 0\n NOT = {\n OR = {\n has_global_flag = zin_war_of_last_crowns\n any_neighbor_country = {\n OR = {\n has_war_with = ROOT\n zin_is_velkhar = yes\n zin_is_zol = yes\n }\n }\n }\n }\n}' });
   add('zin_aenor_cat_lost_cause', { id: 'zin_aenor_invite_to_shield', icon: 'handshake_oath', art: 'handshake_oath', title: 'Call [FROM.GetName] to the Shield', desc: 'Offer a foreign crown a seat in the Lost Cause. It would owe no oath and fight no wars it does not choose, but its banner would fly beside the Concord\'s against the dark.', visible: 'zin_aenor_is_realm = yes\nhas_country_flag = zin_aenor_shield_open', rootTrigger: 'has_country_flag = zin_aenor_shield_open',
-    target: 'FROM = {\nexists = yes\nis_subject = no\nNOT = { zin_aenor_is_realm = yes }\nNOT = { has_country_flag = zin_lost_cause_member }\nNOT = { zin_is_volgan = yes }\nNOT = { zin_is_zol = yes }\n}', available: 'FROM = { NOT = { has_war_with = ROOT } }\nhas_country_flag = zin_aenor_shield_open', cost: 25,
+    target: 'FROM = {\nexists = yes\nis_subject = no\nNOT = { zin_aenor_is_realm = yes }\nNOT = { has_country_flag = zin_lost_cause_member }\nNOT = { zin_is_velkhar = yes }\nNOT = { zin_is_zol = yes }\n}', available: 'FROM = { NOT = { has_war_with = ROOT } }\nhas_country_flag = zin_aenor_shield_open', cost: 25,
     effect: 'FROM = {\nset_country_flag = zin_lost_cause_member\nadd_opinion_modifier = { target = ROOT modifier = zin_aenor_opinion_honorary_crown }\n}\nset_temp_variable = { zin_arg_value = 3 }\nzin_aenor_add_lost_cause = yes', ai: 'base = 2\nmodifier = {\n factor = 0\n FROM = { NOT = { has_opinion = { target = ROOT value > 10 } } }\n}' });
   // King's health
   add('zin_aenor_cat_kings_health', { id: 'zin_aenor_question_physicians', icon: 'healer_herbs', art: 'healer_herbs', title: 'Question the Royal Physicians', desc: 'Ask the King\'s own physicians, one by one and out of each other\'s hearing, how he sleeps and what he eats. The answers will say little. The way they are given may say more.', visible: 'zin_aenor_is_realm = yes', available: 'check_variable = { zin_aenor_lost_cause > 39 }\nNOT = { has_country_flag = zin_aenor_royal_physicians }', cost: 50, days: 30, once: true,
@@ -280,10 +280,10 @@ if = {
 	limit = { has_country_flag = zin_aenor_breakaway }
 	clr_country_flag = zin_aenor_breakaway
 }` });
-  events.push({ id: 330, kind: 'country', title: 'The King Is Lost', picture: 'cliff', requires: ['zin_eindil_cast_down'],
+  events.push({ id: 330, kind: 'country', title: 'The King Is Lost', picture: 'cliff', requires: ['zin_einar_cast_down'],
     desc: 'Word comes down the palace road: the Hailed King fell, and no one has found him. The Captains take the seals and swear to keep them for him, and for no one else.',
     options: [{ key: 'a', text: 'The Captains hold.' }] });
-  events.push({ id: 331, kind: 'country', title: 'The King Returns', picture: 'dragon_return', requires: ['zin_eindil_returned'],
+  events.push({ id: 331, kind: 'country', title: 'The King Returns', picture: 'dragon_return', requires: ['zin_einar_returned'],
     desc: 'He walks into the camp on his own feet, thin and silent, and the Captains give back the seals one by one. Nobody asks how far he fell.',
     options: [{ key: 'a', text: 'Long live the King.' }] });
   const written = events.map(e => writeEvent('zin_aenor', e, loc, { okText: 'So it stands.', hiddenOk: 'The month turns.' }));
@@ -355,7 +355,7 @@ ${Object.entries(leaders).map(([id, [name, , stance]]) => { loc.set(id, name); r
   staged.text('interface/zz_zin_aenor_court.gfx', sprites.text(hdr(MOD, SPEC, 'Sprites of the Golden Court: decision icons, categories, modifiers and the panel. Every texture is an icon of the catalog.')));
 
   // party names and the remaining text
-  const parties = { court: ['The Golden Court', 'The Golden Court of Aenor'], dominions: ['The Free Dominions', 'The Free Dominions of the Concord'], faithful: ['The Deliverer\'s Faithful', 'The Faithful of the Deliverer'], faithful_revealed: ['Afrit\'s Supporters', 'The Supporters of Afrit'], host: ['The Stranger\'s Host', 'The Host of the Stranger'], host_named: ['Eindil\'s Host', 'The Host of Eindil'] };
+  const parties = { court: ['The Golden Court', 'The Golden Court of Aenor'], dominions: ['The Free Dominions', 'The Free Dominions of the Concord'], faithful: ['The Deliverer\'s Faithful', 'The Faithful of the Deliverer'], faithful_revealed: ['Afrit\'s Supporters', 'The Supporters of Afrit'], host: ['The Stranger\'s Host', 'The Host of the Stranger'], host_named: ['Einar\'s Host', 'The Host of Einar'] };
   for (const [k, [n, l]] of Object.entries(parties)) { loc.set(`zin_aenor_party_${k}`, n); loc.set(`zin_aenor_party_${k}_long`, l); }
   const cosmetic = { zin_cosmetic_aenor_court: 'The Golden Court', zin_cosmetic_aenor_faithful: 'Aenor of the Faithful', zin_cosmetic_aenor_host: 'The Stranger\'s Host' };
   void cosmetic;

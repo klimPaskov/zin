@@ -65,18 +65,18 @@ export function rules(T) {
       { s: 2, way: 'B01.D2', when: [g('zin_path_start_failed')] },
       { s: 1, when: ['always = yes'] } ] },
     CP02: { name: 'The man in the ice wakes', preds: [], due: 'B03.D3', rules: [
-      { s: 2, way: 'B03.D1', when: [g('zin_eindil_awake'), 'has_game_rule = { rule = zin_rule_eindil_waking option = EARLY }'] },
-      { s: 2, way: 'B03.D2', when: [g('zin_eindil_awake'), 'has_game_rule = { rule = zin_rule_eindil_waking option = LATE }'] },
-      { s: 1, when: [g('zin_eindil_awake')] } ] },
+      { s: 2, way: 'B03.D1', when: [g('zin_einar_awake'), 'has_game_rule = { rule = zin_rule_einar_waking option = EARLY }'] },
+      { s: 2, way: 'B03.D2', when: [g('zin_einar_awake'), 'has_game_rule = { rule = zin_rule_einar_waking option = LATE }'] },
+      { s: 1, when: [g('zin_einar_awake')] } ] },
     CP03: { name: 'The Grey Ford truce breaks', preds: [], due: 'B05.D1', rules: [
       { s: 3, way: 'B05.D3', when: [ng('zin_west_truce_broken'), `OR = {\n${g('zin_role_grey_ford_a_vacant')}\n${g('zin_role_grey_ford_b_vacant')}\n}`] },
       { s: 2, way: 'B05.D1', when: [g('zin_west_truce_permanent')] },
-      { s: 2, way: 'B05.D2', when: [g('zin_west_truce_broken'), ng('zin_eindil_awake')] },
+      { s: 2, way: 'B05.D2', when: [g('zin_west_truce_broken'), ng('zin_einar_awake')] },
       { s: 1, when: [g('zin_west_truce_broken')] } ] },
     CP04: { name: 'A war-king of the West makes peace', preds: [], due: 'B06.D1', rules: [
-      { s: 3, when: [g('zin_eindil_lost')] },
-      { s: 1, when: [g('zin_eindil_war_king')] },
-      { s: 2, way: 'B06.D3', when: [g('zin_eindil_stage_3_done')] } ] },
+      { s: 3, when: [g('zin_einar_lost')] },
+      { s: 1, when: [g('zin_einar_war_king')] },
+      { s: 2, way: 'B06.D3', when: [g('zin_einar_stage_3_done')] } ] },
     CP05: { name: 'The Golden King dies', preds: [], early: 60, due: 'B07.D2', rules: [
       { s: 3, way: 'B07.D6', when: [ng('zin_golden_king_dead'), `OR = {\n${g('zin_golden_king_exiled')}\n${noCountry('zin_aenor_is_realm')}\n}`] },
       { s: 2, way: 'B07.D3', when: [g('zin_golden_king_survives')] },
@@ -92,22 +92,22 @@ export function rules(T) {
       { s: 1, when: [g('zin_aurevan_crowned')] },
       { s: 2, way: 'B08.D1', when: [g('zin_aenor_regency_endures')] } ] },
     CP07: { name: 'The storm and the Islands of the South', preds: ['CP04'], due: 'B11.D1', rules: [
-      { s: 3, when: [g('zin_eindil_lost')] },
-      { s: 1, when: ['check_variable = { var = global.zin_eindil_stage value = 4 compare = greater_than_or_equals }'] } ] },
+      { s: 3, when: [g('zin_einar_lost')] },
+      { s: 1, when: ['check_variable = { var = global.zin_einar_stage value = 4 compare = greater_than_or_equals }'] } ] },
     CP08: { name: 'The King of Gala names the man from the ice', preds: ['CP07'], due: 'B12.D1', rules: [
-      { s: 1, when: [g('zin_eindil_named'), `country_exists = ${T.gala}`, ng('zin_lorien_dead')] },
+      { s: 1, when: [g('zin_einar_named'), `country_exists = ${T.gala}`, ng('zin_lorien_dead')] },
       { s: 3, way: 'B12.D2', when: [`OR = {\nNOT = { country_exists = ${T.gala} }\n${g('zin_lorien_dead')}\n}`] },
-      { s: 3, when: [g('zin_eindil_lost')] } ] },
+      { s: 3, when: [g('zin_einar_lost')] } ] },
     CP09: { name: 'The hall of Horos', preds: ['CP08'], due: 'B15.D6', rules: [
-      { s: 1, when: [g('zin_horos_dead'), g('zin_glo_with_eindil'), g('zin_afrit_wounded')] },
-      { s: 3, way: 'B15.D5', when: [`OR = {\n${g('zin_glo_sealed')}\n${g('zin_glo_dimmed')}\n}`, 'check_variable = { global.zin_eindil_stage < 6 }'] },
+      { s: 1, when: [g('zin_horos_dead'), g('zin_glo_with_einar'), g('zin_afrit_wounded')] },
+      { s: 3, way: 'B15.D5', when: [`OR = {\n${g('zin_glo_sealed')}\n${g('zin_glo_dimmed')}\n}`, 'check_variable = { global.zin_einar_stage < 6 }'] },
       { s: 2, way: 'B15.D4', when: [`OR = {\n${g('zin_glo_sealed')}\n${g('zin_glo_dimmed')}\n}`] },
       { s: 2, way: 'B15.D3', when: [g('zin_horos_endures')] },
-      { s: 2, way: 'B15.D1', when: [g('zin_horos_dead'), g('zin_glo_with_eindil'), g('zin_afrit_at_yeldenne')] },
-      { s: 2, way: 'B15.D2', when: [g('zin_horos_dead'), g('zin_glo_with_eindil')] } ] },
+      { s: 2, way: 'B15.D1', when: [g('zin_horos_dead'), g('zin_glo_with_einar'), g('zin_afrit_at_yeldenne')] },
+      { s: 2, way: 'B15.D2', when: [g('zin_horos_dead'), g('zin_glo_with_einar')] } ] },
     CP10: { name: 'The heir warns Aenor and is denounced', preds: ['CP09'], due: 'B16.D1', rules: [
-      { s: 3, when: [g('zin_eindil_lost')] },
-      { s: 1, when: [`OR = {\n${g('zin_aenor_eindil_denounced')}\n${g('zin_afrit_impostor_denounced')}\n}`] } ] },
+      { s: 3, when: [g('zin_einar_lost')] },
+      { s: 1, when: [`OR = {\n${g('zin_aenor_einar_denounced')}\n${g('zin_afrit_impostor_denounced')}\n}`] } ] },
     CP11: { name: 'The War of the Last Crowns', preds: [], late: 60, due: 'B18.D3', rules: [
       { s: 2, way: 'B18.D3', when: [g('zin_war_piecemeal')] },
       { s: 2, way: 'B18.D1', when: [g('zin_war_of_last_crowns'), 'NOT = { zin_world_date_last_crowns = yes }'] },
@@ -127,10 +127,10 @@ export function rules(T) {
       { s: 2, way: 'B21.D2', when: [g('zin_east_united'), ng('zin_eastern_invasion')] },
       { s: 2, way: 'B21.D1', when: [g('zin_east_caravan_war'), ng('zin_eastern_invasion')] },
       { s: 1, when: [g('zin_eastern_invasion')] } ] },
-    CP15: { name: 'Volgan retakes Mirolon and marches', preds: [], early: 180, due: 'B22.D5', rules: [
-      { s: 3, when: [ng('zin_mirolon_fallen'), noCountry('zin_is_volgan')] },
-      { s: 2, way: 'B22.D2', when: [g('zin_mirolon_fallen'), g('zin_volgan_marches'), 'zin_path_cp15_early = yes'] },
-      { s: 1, when: [g('zin_mirolon_fallen'), g('zin_volgan_marches')] },
+    CP15: { name: 'Velkhar retakes Mirolon and marches', preds: [], early: 180, due: 'B22.D5', rules: [
+      { s: 3, when: [ng('zin_mirolon_fallen'), noCountry('zin_is_velkhar')] },
+      { s: 2, way: 'B22.D2', when: [g('zin_mirolon_fallen'), g('zin_velkhar_marches'), 'zin_path_cp15_early = yes'] },
+      { s: 1, when: [g('zin_mirolon_fallen'), g('zin_velkhar_marches')] },
       { s: 2, due: true, way: 'B23.D1', when: [g('zin_mirolon_fallen')] },
       { s: 2, due: true, way: 'B22.D1', when: ['zin_mirolon_passes_held = yes'] } ] },
     CP16: { name: "Zol's dead rise", preds: [], early: 60, due: 'B24.D3', rules: [
@@ -148,39 +148,39 @@ export function rules(T) {
       { s: 2, way: 'B27.D3', when: [g('zin_west_throne_claimed')] },
       { s: 1, when: [g('zin_west_parim_taken')] } ] },
     CP19: { name: 'The heir returns on a dragon', preds: ['CP10'], due: 'B29.D2', rules: [
-      { s: 3, when: [g('zin_eindil_lost')] },
-      { s: 2, way: 'B29.D1', when: [g('zin_eindil_quiet_return')] },
-      { s: 1, when: [g('zin_eindil_returned'), g('zin_war_of_last_crowns')] },
-      { s: 2, way: 'B29.D1', when: [g('zin_eindil_returned')] } ] },
+      { s: 3, when: [g('zin_einar_lost')] },
+      { s: 2, way: 'B29.D1', when: [g('zin_einar_quiet_return')] },
+      { s: 1, when: [g('zin_einar_returned'), g('zin_war_of_last_crowns')] },
+      { s: 2, way: 'B29.D1', when: [g('zin_einar_returned')] } ] },
     CP20: { name: "Varner's wards; Varner dies", preds: ['CP16'], due: 'B32.D1', rules: [
       { s: 3, when: [cpIs(16, 3), ng('zin_varner_dead')] },
       { s: 1, when: [g('zin_varner_dead')] } ] },
-    CP21: { name: 'Volgan casts the heir down; the New Gods restore him', preds: ['CP15'], due: 'B33.D3', rules: [
-      { s: 1, when: [g('zin_eindil_restored')] },
-      { s: 3, way: 'B33.D1', when: [g('zin_eindil_lost')] },
-      { s: 3, way: 'B33.D2', when: [`OR = {\n${g('zin_volgan_body_destroyed')}\n${noCountry('zin_is_volgan')}\n}`] } ] },
-    CP22: { name: "Volgan's manifested body is destroyed", preds: ['CP15'], due: 'B34.D1', rules: [
-      { s: 1, when: [g('zin_volgan_body_destroyed')] },
-      { s: 3, way: 'B34.D2', when: [`OR = {\n${g('zin_volgan_withdrawn_south')}\n${noCountry('zin_is_volgan')}\n}`] } ] },
+    CP21: { name: 'Velkhar casts the heir down; the New Gods restore him', preds: ['CP15'], due: 'B33.D3', rules: [
+      { s: 1, when: [g('zin_einar_restored')] },
+      { s: 3, way: 'B33.D1', when: [g('zin_einar_lost')] },
+      { s: 3, way: 'B33.D2', when: [`OR = {\n${g('zin_velkhar_body_destroyed')}\n${noCountry('zin_is_velkhar')}\n}`] } ] },
+    CP22: { name: "Velkhar's manifested body is destroyed", preds: ['CP15'], due: 'B34.D1', rules: [
+      { s: 1, when: [g('zin_velkhar_body_destroyed')] },
+      { s: 3, way: 'B34.D2', when: [`OR = {\n${g('zin_velkhar_withdrawn_south')}\n${noCountry('zin_is_velkhar')}\n}`] } ] },
     CP23: { name: "Zol's most loyal servant comes forth and is forced back", preds: ['CP16', 'CP22'], due: 'B35.D1', rules: [
       { s: 3, way: 'B35.D1', when: [cpIs(16, 3), ng('zin_kusven_forth')] },
       { s: 1, when: [g('zin_kusven_forth'), g('zin_kusven_withdrawn'), g('zin_lorien_dead')] },
       { s: 2, way: 'B36.D1', when: [g('zin_kusven_withdrawn')] },
       { s: 2, due: true, way: 'B35.D2', when: [g('zin_kusven_forth')] } ] },
     CP24: { name: 'The false god returns; the cliff', preds: ['CP17'], due: 'B38.D1', rules: [
-      { s: 1, when: [g('zin_afrit_returned'), g('zin_eindil_cast_down'), g('zin_afrit_claims_aoaz')] },
+      { s: 1, when: [g('zin_afrit_returned'), g('zin_einar_cast_down'), g('zin_afrit_claims_aoaz')] },
       { s: 3, way: 'B38.D3', when: [ng('zin_afrit_returned'), `OR = {\n${g('zin_afrit_dead')}\n${g('zin_afrit_hidden')}\nNOT = { ${AFRIT_REALM} }\n}`] },
       { s: 2, due: true, way: 'B39.D1', when: [g('zin_afrit_returned')] } ] },
     CP25: { name: 'The palace', preds: ['CP24'], due: 'B41.D1', rules: [
       { s: 1, when: [g('zin_afrit_dead'), g('zin_golbran_dead'), 'check_variable = { global.zin_afrit_artifacts < 0.5 }'] },
-      { s: 3, when: [g('zin_eindil_lost'), ng('zin_afrit_dead')] },
+      { s: 3, when: [g('zin_einar_lost'), ng('zin_afrit_dead')] },
       { s: 2, way: 'B41.D3', when: [g('zin_afrit_dead')] },
       { s: 2, due: true, way: 'B41.D2', when: [g('zin_afrit_palace_held')] } ] },
     CP26: { name: 'The heir is crowned King of Aenor', preds: ['CP25'], due: 'B42.D1', rules: [
-      { s: 2, way: 'B42.D4', when: [g('zin_eindil_crowned'), g('zin_golden_king_survives')] },
-      { s: 1, when: [g('zin_eindil_crowned'), cpIs(25, 1)] },
-      { s: 2, m: 'other_way', when: [g('zin_eindil_crowned')] },
-      { s: 3, when: [g('zin_eindil_lost'), ng('zin_eindil_crowned')] } ] },
+      { s: 2, way: 'B42.D4', when: [g('zin_einar_crowned'), g('zin_golden_king_survives')] },
+      { s: 1, when: [g('zin_einar_crowned'), cpIs(25, 1)] },
+      { s: 2, m: 'other_way', when: [g('zin_einar_crowned')] },
+      { s: 3, when: [g('zin_einar_lost'), ng('zin_einar_crowned')] } ] },
   };
 }
 
@@ -200,9 +200,9 @@ export function roles(T) {
       news: { title: 'The Crown of Parim Passes', desc: 'The court that answered for Aenor is no longer what it was. [zin_role_aenor.GetName] now keeps the charters and seals of the old crown, and every court that owes Aenor anything must decide what it owes the new keeper.', ok: 'We will watch how they wear it.' } },
     { key: 'afrit_seat', n: 2, name: "The Deliverer's seat", valid: 'OR = {\nzin_afrit_is_hub = yes\nzin_afrit_rules_here = yes\nhas_character = zin_aurevan\n}',
       steps: k => [tagStep(k, T.worshipdom, 'zin_afrit_is_hub = yes'), best(k, 'has_character = zin_aurevan'), best(k, 'zin_afrit_eastern_candidate = yes', 'zin_footholds')] },
-    { key: 'host', n: 3, name: 'The Host of Eindil', mirror: 'zin_eindil_host', valid: 'exists = yes', steps: k => [varStep(k, 'zin_eindil_host'), tagStep(k, T.selen)], gate: g('zin_eindil_host_raised'),
-      news: { title: 'The Host Finds a New Banner', desc: 'The realm that sheltered the Host of Eindil can shelter it no longer. Its captains have carried their banners to [zin_role_host.GetName], and the war of the living goes on from there.', ok: 'May the new banner hold.' } },
-    { key: 'gala_host', n: 4, name: 'The court of the naming', mirror: 'zin_eindil_gala_host', valid: 'exists = yes', steps: k => [varStep(k, 'zin_eindil_gala_host'), tagStep(k, T.gala), best(k, 'has_character = zin_lorien')] },
+    { key: 'host', n: 3, name: 'The Host of Einar', mirror: 'zin_einar_host', valid: 'exists = yes', steps: k => [varStep(k, 'zin_einar_host'), tagStep(k, T.selen)], gate: g('zin_einar_host_raised'),
+      news: { title: 'The Host Finds a New Banner', desc: 'The realm that sheltered the Host of Einar can shelter it no longer. Its captains have carried their banners to [zin_role_host.GetName], and the war of the living goes on from there.', ok: 'May the new banner hold.' } },
+    { key: 'gala_host', n: 4, name: 'The court of the naming', mirror: 'zin_einar_gala_host', valid: 'exists = yes', steps: k => [varStep(k, 'zin_einar_gala_host'), tagStep(k, T.gala), best(k, 'has_character = zin_lorien')] },
     { key: 'grey_ford_a', n: 5, name: 'The first crown of the Grey Ford', valid: 'has_country_flag = zin_region_west_lands', steps: k => [tagStep(k, T.gunwyn), best(k, `has_country_flag = zin_region_west_lands\nNOT = { tag = ${T.girdon} }`)] },
     { key: 'grey_ford_b', n: 5, name: 'The second crown of the Grey Ford', valid: 'has_country_flag = zin_region_west_lands\nNOT = { has_country_flag = zin_role_holder_grey_ford_a }',
       steps: k => [tagStep(k, T.girdon, 'NOT = { has_country_flag = zin_role_holder_grey_ford_a }'),
@@ -211,15 +211,15 @@ export function roles(T) {
       news: { title: 'The Ford Council Looks Elsewhere', desc: 'The crown that led the Ford Council can lead it no longer, and the western courts have turned to [zin_role_crossing_lead.GetName] to speak for them and to lead them if they sail.', ok: 'The West will follow whoever can lead it.' } },
     { key: 'leren_crown', n: 7, name: 'The Leren crown', valid: 'has_country_flag = zin_region_north_lands', steps: k => [tagStep(k, T.lerendor), stateStep(k, site('zin_is_site_sonargur', T.sonargur), 'controller', `has_country_flag = zin_region_north_lands\n${notDark}`), best(k, `has_country_flag = zin_region_north_lands\n${notDark}`)],
       news: { title: 'A New Warden of the Strait', desc: 'The old crown that kept the Narrow Strait has fallen from its place. [zin_role_leren_crown.GetName] now holds the northern shore and with it the old quarrel over the strait, its tolls and its treaty.', ok: 'The strait has a new keeper.' } },
-    { key: 'volgan_target', n: 8, name: 'The watch on the southern passes', valid: notDark, steps: k => [tagStep(k, T.mirolon), stateStep(k, site('zin_is_site_mirolon_passes', T.mirolonState), 'controller', notDark)] },
+    { key: 'velkhar_target', n: 8, name: 'The watch on the southern passes', valid: notDark, steps: k => [tagStep(k, T.mirolon), stateStep(k, site('zin_is_site_mirolon_passes', T.mirolonState), 'controller', notDark)] },
     { key: 'hall_holder', n: 9, name: 'The keeper of the hall of Horos', valid: 'exists = yes', steps: k => [tagStep(k, T.keeper), stateStep(k, site('zin_is_site_yeldenne', T.hallState), 'owner', 'exists = yes')] },
-    { key: 'stage8_host', n: 10, name: "The heir's shelter in the Middle Lands", mirror: 'zin_eindil_stage8_host', valid: 'NOT = { zin_afrit_rules_here = yes }', steps: k => [varStep(k, 'zin_eindil_stage8_host'), tagStep(k, T.selen, 'NOT = { zin_afrit_rules_here = yes }'), best(k, 'has_country_flag = zin_region_middle_lands\nNOT = { zin_afrit_rules_here = yes }')] },
-    { key: 'alleria', n: 11, name: "Alleria's employer", valid: 'has_character = zin_alleria', steps: k => [best(k, 'has_character = zin_alleria'), `if = {\nlimit = {\nNOT = { has_event_target = zin_role_${k}_next }\nhas_event_target = zin_role_host\n}\nevent_target:zin_role_host = { save_global_event_target_as = zin_role_${k}_next }\n}`] },
+    { key: 'stage8_host', n: 10, name: "The heir's shelter in the Middle Lands", mirror: 'zin_einar_stage8_host', valid: 'NOT = { zin_afrit_rules_here = yes }', steps: k => [varStep(k, 'zin_einar_stage8_host'), tagStep(k, T.selen, 'NOT = { zin_afrit_rules_here = yes }'), best(k, 'has_country_flag = zin_region_middle_lands\nNOT = { zin_afrit_rules_here = yes }')] },
+    { key: 'luisa', n: 11, name: "Luisa's employer", valid: 'has_character = zin_luisa', steps: k => [best(k, 'has_character = zin_luisa'), `if = {\nlimit = {\nNOT = { has_event_target = zin_role_${k}_next }\nhas_event_target = zin_role_host\n}\nevent_target:zin_role_host = { save_global_event_target_as = zin_role_${k}_next }\n}`] },
     { key: 'dragon_keeper', n: 12, name: 'The keeper of Dragon Mountain', valid: 'zin_world_is_dragon_keeper = yes', steps: k => [best(k, 'zin_world_is_dragon_keeper = yes')] },
-    { key: 'volgan_steward', n: 14, name: "Volgan's steward", valid: 'OR = {\nzin_is_volgan = yes\nAND = {\nhas_country_flag = zin_region_ember_lands\nzin_diplo_is_dark_power = yes\n}\n}', steps: k => [best(k, 'zin_is_volgan = yes'), best(k, 'has_country_flag = zin_region_ember_lands\nzin_diplo_is_dark_power = yes')] },
+    { key: 'velkhar_steward', n: 14, name: "Velkhar's steward", valid: 'OR = {\nzin_is_velkhar = yes\nAND = {\nhas_country_flag = zin_region_ember_lands\nzin_diplo_is_dark_power = yes\n}\n}', steps: k => [best(k, 'zin_is_velkhar = yes'), best(k, 'has_country_flag = zin_region_ember_lands\nzin_diplo_is_dark_power = yes')] },
     { key: 'parim_holder', n: 15, name: 'The holder of Parim', valid: `any_controlled_state = {\n${site('zin_is_site_parim', T.parimState)}\n}`, steps: k => [`zin_aenor_find_parim_realm = yes\nif = {\nlimit = { has_event_target = zin_aenor_parim_realm }\nevent_target:zin_aenor_parim_realm = {\nif = {\nlimit = {\nany_controlled_state = {\n${site('zin_is_site_parim', T.parimState)}\n}\n}\nsave_global_event_target_as = zin_role_${k}_next\n}\n}\n}`, stateStep(k, site('zin_is_site_parim', T.parimState), 'controller', 'exists = yes')] },
-    { key: 'ice_host', n: 16, name: 'The host at the ice', mirror: 'zin_eindil_ice_host', valid: notDark, steps: k => [varStep(k, 'zin_eindil_ice_host', notDark), stateStep(k, 'zin_is_site_eindil_ice = yes', 'owner', notDark), best(k, `has_country_flag = zin_region_cold_lands\n${notDark}`)] },
-    { key: 'wreck_host', n: 17, name: 'The host at the wreck', mirror: 'zin_eindil_wreck_host', valid: notDark, steps: k => [varStep(k, 'zin_eindil_wreck_host', notDark), tagStep(k, T.howan, notDark), tagStep(k, T.nara, notDark), tagStep(k, T.verde, notDark), best(k, `has_country_flag = zin_region_islands_of_the_south\n${notDark}`)] },
+    { key: 'ice_host', n: 16, name: 'The host at the ice', mirror: 'zin_einar_ice_host', valid: notDark, steps: k => [varStep(k, 'zin_einar_ice_host', notDark), stateStep(k, 'zin_is_site_einar_ice = yes', 'owner', notDark), best(k, `has_country_flag = zin_region_cold_lands\n${notDark}`)] },
+    { key: 'wreck_host', n: 17, name: 'The host at the wreck', mirror: 'zin_einar_wreck_host', valid: notDark, steps: k => [varStep(k, 'zin_einar_wreck_host', notDark), tagStep(k, T.howan, notDark), tagStep(k, T.nara, notDark), tagStep(k, T.verde, notDark), best(k, `has_country_flag = zin_region_islands_of_the_south\n${notDark}`)] },
   ];
 }
 // R13 (the eastern candidates) has no single holder: the tick counts them into global.zin_role_eastern_candidates.
@@ -447,7 +447,7 @@ export async function buildHistoricalPath(staged, ctx) {
   const need = n => { const c = byName.get(n); if (!c) throw new Error(`historical_path: ${n} is not in the roster`); return c; };
   const T = { aenor: need('Aenor').tag, worshipdom: need('Worshipdom').tag, selen: need('Selen').tag, gala: need('Gala').tag, gunwyn: need('Gunwyn').tag, girdon: need('Girdon').tag,
     lerendor: need('Lerendor').tag, mirolon: need('Mirolon').tag, keeper: need('Pertolor').tag, howan: need('Howan').tag, nara: need('Nara').tag, verde: need('Verde').tag,
-    volgan: need('Puvulan').tag, zol: need("Zol's Mistake").tag, parimState: need('Aenor').capitalState, sonargur: need('Lerendor').capitalState,
+    velkhar: need('Puvulan').tag, zol: need("Zol's Mistake").tag, parimState: need('Aenor').capitalState, sonargur: need('Lerendor').capitalState,
     mirolonState: need('Mirolon').capitalState, hallState: siteState(glo.hallSite),
     floorWeight: 30, bands: [{ n: 0, from: 0, name: 'As the Chronicle Tells' }, { n: 1, from: 10, name: 'Another Telling' }, { n: 2, from: 30, name: 'A Different Age' }, { n: 3, from: 60, name: 'An Age Unwritten' }] };
   const R = rules(T);
@@ -466,9 +466,9 @@ export async function buildHistoricalPath(staged, ctx) {
   staged.text('common/scripted_localisation/zin_path.txt', format(`${hdr(MOD, SPEC, 'The band name of the divergence measure.')}\n${dt('zin_path_band_name', T.bands.slice().reverse().map(b => [b.n ? `check_variable = { global.zin_path_band = ${b.n} }` : '', `zin_path_band_${b.n}_name`]))}\n`));
 
   // Events: the start check and the role news.
-  const contract = ['zin_eindil_awake', 'zin_eindil_war_king', 'zin_golden_king_dead', 'zin_aurevan_crowned', 'zin_eindil_named', 'zin_horos_dead', 'zin_glo_with_eindil', 'zin_afrit_revealed', 'zin_war_of_last_crowns',
-    'zin_western_crossing', 'zin_leren_withdrawal', 'zin_volgan_marches', 'zin_zol_rising', 'zin_afrit_king_of_east', 'zin_eindil_returned', 'zin_varner_dead', 'zin_volgan_body_destroyed', 'zin_kusven_forth',
-    'zin_kusven_withdrawn', 'zin_lorien_dead', 'zin_afrit_dead', 'zin_golbran_dead', 'zin_eindil_crowned', 'zin_ending_reached'];
+  const contract = ['zin_einar_awake', 'zin_einar_war_king', 'zin_golden_king_dead', 'zin_aurevan_crowned', 'zin_einar_named', 'zin_horos_dead', 'zin_glo_with_einar', 'zin_afrit_revealed', 'zin_war_of_last_crowns',
+    'zin_western_crossing', 'zin_leren_withdrawal', 'zin_velkhar_marches', 'zin_zol_rising', 'zin_afrit_king_of_east', 'zin_einar_returned', 'zin_varner_dead', 'zin_velkhar_body_destroyed', 'zin_kusven_forth',
+    'zin_kusven_withdrawn', 'zin_lorien_dead', 'zin_afrit_dead', 'zin_golbran_dead', 'zin_einar_crowned', 'zin_ending_reached'];
   const out = [];
   out.push(writeEvent('zin_path', { id: 1, kind: 'hidden', immediate: `# The start check (B01, 06 spec acceptance 3): no war, no story flag of the contract, the man in the ice recruited by nobody. A failure is logged
 # and marks the run (zin_path_stalled); CP01 then resolves diverged.
@@ -477,7 +477,7 @@ limit = {
 OR = {
 any_country = { has_war = yes }
 ${contract.map(g).join('\n')}
-any_country = { has_character = zin_eindil }
+any_country = { has_character = zin_einar }
 }
 }
 log = "ZIN path: the start check failed"

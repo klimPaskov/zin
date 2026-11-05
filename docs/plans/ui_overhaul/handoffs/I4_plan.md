@@ -52,11 +52,11 @@ Subject rules: the subject names the focus (its name and description, its reward
 
 ## (e) Production order
 
-1. Major trees, in this order: aenor (140 pictures), lerendor (127), magical_forest (121), worshipdom (114), mirolon (83), goldoroth (110), gala (82), gunwaith (115), noris (112), coldor (107). The lead's list does not name volgan (114), stabilo (108) and zol (97); they are major trees too and are placed after coldor.
+1. Major trees, in this order: aenor (140 pictures), lerendor (127), magical_forest (121), worshipdom (114), mirolon (83), goldoroth (110), gala (82), gunwaith (115), noris (112), coldor (107). The lead's list does not name velkhar (114), stabilo (108) and zol (97); they are major trees too and are placed after coldor.
 2. Regional trees in alphabetical order (regional_adel to regional_yeti_lands, 3,132 pictures in total, all in the counts below).
 3. Shared trees in alphabetical order (shared_cold_lands to shared_west_lands).
 
-Canonical counts per tree in this order (general groups counted once, at their first member): aenor 140; lerendor 127; magical_forest 121; worshipdom 114; mirolon 83; goldoroth 110; gala 82; gunwaith 115; noris 112; coldor 107; volgan 114; stabilo 108; zol 97; the regional trees 14 to 50 each; the shared trees 41 to 66 each. Total **4,293 pictures in 401 sheets** (12 per sheet, per-tree chunks).
+Canonical counts per tree in this order (general groups counted once, at their first member): aenor 140; lerendor 127; magical_forest 121; worshipdom 114; mirolon 83; goldoroth 110; gala 82; gunwaith 115; noris 112; coldor 107; velkhar 114; stabilo 108; zol 97; the regional trees 14 to 50 each; the shared trees 41 to 66 each. Total **4,293 pictures in 401 sheets** (12 per sheet, per-tree chunks).
 
 ## Progress and resume
 

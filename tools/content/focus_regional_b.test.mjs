@@ -265,11 +265,11 @@ test('No banned word of the text sweep, error or review, appears in any own text
   assert(scanned > 1000, `scanned ${scanned} texts`);
 });
 
-test('No own text names Afrit or the Hidden Council, and only one event of the Islands names Eindil', () => {
+test('No own text names Afrit or the Hidden Council, and only one event of the Islands names Einar', () => {
   for (const id of IDS) {
     for (const x of collectTexts(OWN[id].copy ? { ...OWN[id], copy: undefined } : OWN[id])) {
       assert(!/Afrit|Hidden Council/i.test(x.text), `${id}: ${x.where}`);
-      if (/Eindil/.test(x.text)) assert.equal(`${id}:${x.where.split(' ').slice(0, 2).join(' ')}`, 'regional_enhis_is_rond:event the_name_is_answered');
+      if (/Einar/.test(x.text)) assert.equal(`${id}:${x.where.split(' ').slice(0, 2).join(' ')}`, 'regional_enhis_is_rond:event the_name_is_answered');
     }
   }
   assert.deepEqual(base.problems.filter(p => /secret/.test(p.code)), []);
@@ -333,15 +333,15 @@ test('Peace: no own focus or event creates a war goal, a claim, a core or a war 
 
 test('The war focuses wait for story flags and the Islands stage focuses read the journey stage', () => {
   const f = (id, key) => OWN[id].focuses.find(x => x.key === key);
-  assert(JSON.stringify(f('regional_miaed', 'hold_the_southern_passes').available).includes('zin_volgan_marches'));
+  assert(JSON.stringify(f('regional_miaed', 'hold_the_southern_passes').available).includes('zin_velkhar_marches'));
   assert(JSON.stringify(f('regional_gondolin', 'the_dead_on_the_shore').available).includes('zin_zol_rising'));
   assert(JSON.stringify(f('regional_drak', 'ready_for_the_caravan_war').available).includes('zin_east_caravan_war'));
   assert(JSON.stringify(f('regional_plutondo', 'the_great_levy').available).includes('zin_war_of_last_crowns'));
   assert(JSON.stringify(f('regional_mora', 'a_shield_for_the_lake').available).includes('zin_war_of_last_crowns'));
-  assert(JSON.stringify(f('regional_howan', 'a_seat_by_the_fire').available).includes('global.zin_eindil_stage'));
-  assert(JSON.stringify(f('regional_howan', 'a_seat_by_the_fire').bypass).includes('zin_eindil_lost'));
+  assert(JSON.stringify(f('regional_howan', 'a_seat_by_the_fire').available).includes('global.zin_einar_stage'));
+  assert(JSON.stringify(f('regional_howan', 'a_seat_by_the_fire').bypass).includes('zin_einar_lost'));
   assert(JSON.stringify(f('regional_enhis_is_rond', 'the_name_is_answered').available).includes('"above":7'));
-  assert(JSON.stringify(f('regional_nara', 'the_silent_reef').available).includes('zin_eindil_reef_island'));
+  assert(JSON.stringify(f('regional_nara', 'the_silent_reef').available).includes('zin_einar_reef_island'));
   assert(JSON.stringify(f('regional_the_lands_of_light', 'raise_the_noon_league').available).includes('zin_sun_league_needed'));
   assert(JSON.stringify(f('regional_heaven', 'letters_to_the_mirror_keepers').available).includes('zin_mirror_stilled'));
 });

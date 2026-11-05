@@ -296,9 +296,9 @@ test('No banned modern word, glossary-forbidden word or real-world name in any d
   for (const id of IDS) for (const [key, v] of Object.entries(locOf(id))) assert.deepEqual(bannedHits(v).map(h => `${h.id}:${h.word}`), [], `${id} ${key}: ${v}`);
 });
 
-test('Text rules: no Afrit, Hidden Council, Ilvane or Eindil anywhere; the stranger and the Man from the Ice only where the specs allow', () => {
+test('Text rules: no Afrit, Hidden Council, Ilvane or Einar anywhere; the stranger and the Man from the Ice only where the specs allow', () => {
   for (const id of IDS) for (const [key, v] of Object.entries(locOf(id))) {
-    assert.doesNotMatch(v, /Afrit|Hidden Council|Ilvane|Eindil|Aurevan|Einendil|Kusven|\bRush\b/, `${id} ${key}`);
+    assert.doesNotMatch(v, /Afrit|Hidden Council|Ilvane|Einar|Aurevan|Einendil|Kusven|\bRush\b/, `${id} ${key}`);
     assert.doesNotMatch(v, /\bsleeper\b/i, `${id} ${key}`);
   }
   // Cold Lands: the Man from the Ice and the King Without a House appear only in the two hidden focuses.
@@ -307,17 +307,17 @@ test('Text rules: no Afrit, Hidden Council, Ilvane or Eindil anywhere; the stran
     assert.doesNotMatch(v, /stranger|man from the ice|king without a house|\bheir\b/i, key);
     assert(!(/\bman\b/i.test(v) && /\bice\b/i.test(v)), `${key}: man and ice`);
   }
-  // Islands of the South and the Concord: no stranger in a focus name or description, and no Eindil epithet.
+  // Islands of the South and the Concord: no stranger in a focus name or description, and no Einar epithet.
   for (const id of ['shared_islands_of_the_south', 'shared_concord_dominions', 'shared_east_lands']) {
     for (const f of BASE[id].focuses) assert.doesNotMatch(`${f.name} ${f.desc}`, /stranger|man from the ice|\bheir\b|king without a house/i, `${id}.${f.key}`);
     for (const ev of Object.values(BASE[id].events)) assert.doesNotMatch(`${ev.title} ${ev.desc}`, /stranger|man from the ice|\bheir\b/i, id);
   }
-  // Dark and Ember Lands: fire never ends Zol's dead, Volgan's fate is not told, no hold is called goblin or ogre.
+  // Dark and Ember Lands: fire never ends Zol's dead, Velkhar's fate is not told, no hold is called goblin or ogre.
   for (const id of ['shared_dark_lands', 'shared_ember_lands']) for (const [key, v] of Object.entries(locOf(id))) {
     for (const sentence of v.split(/(?<=[.!?])\s+/)) {
       if (/\bfire\b/i.test(sentence) && /\b(?:end|ends|ended|kill|kills|destroy|destroys)\s+(?:them|the dead)\b/i.test(sentence)) assert.match(sentence, /\b(?:does|do|did|can|could|will)\s+not\b|\bnever\b|\bnor\b/i, `${id} ${key}: ${sentence}`);
     }
-    assert.doesNotMatch(v, /Volgan (?:is|was) (?:dead|destroyed|slain)|King of Demons/, `${id} ${key}`);
+    assert.doesNotMatch(v, /Velkhar (?:is|was) (?:dead|destroyed|slain)|King of Demons/, `${id} ${key}`);
   }
   for (const [key, v] of Object.entries(locOf('shared_dark_lands'))) if (!/ogre|troll|warren/i.test(key)) assert.doesNotMatch(v, /\b(?:goblin|ogre)s? hold\b/i, key);
 });
@@ -377,7 +377,7 @@ test('Branch checks of the specs: Light Holdon-style trees, subjects, coasts and
   assert.match(cond('shared_cold_lands', 'under_a_greater_crown', 'allow_branch'), /"is_subject":true/);
   assert.match(cond('shared_concord_dominions', 'a_free_land', 'allow_branch'), /"is_subject":false/);
   assert.match(cond('shared_concord_dominions', 'the_lords_moot', 'allow_branch'), /"ideology":"wild"/);
-  assert.match(cond('shared_ember_lands', 'a_client_crown', 'allow_branch'), new RegExp(`"subject_of":"${realmOf('Volgan').name}"`));
+  assert.match(cond('shared_ember_lands', 'a_client_crown', 'allow_branch'), new RegExp(`"subject_of":"${realmOf('Velkhar').name}"`));
   assert.match(cond('shared_ember_lands', 'the_wardens_banner', 'allow_branch'), /"subject_of":"Mirolon"/);
   assert.match(cond('shared_east_lands', 'riders_of_the_dunes', 'allow_branch'), /"people":"men"/);
   assert.match(cond('shared_islands_of_the_south', 'island_navigators', 'allow_branch'), /"people":"men"/);
@@ -463,7 +463,7 @@ test('Country tags written into raw scripts are roster tags of the countries the
   const found = new Set([...text.matchAll(/(?:country_exists|has_war_with|is_in_faction_with|tag|original_tag) = ([A-Z][A-Z0-9]{2})\b/g)].map(m => m[1]));
   for (const m of text.matchAll(/(?:\\n|\\t|^|"|\{ )([A-Z][A-Z0-9]{2}) = \{/g)) if (!['NOT', 'AND'].includes(m[1])) found.add(m[1]);
   for (const t of found) assert(tags.has(t), `${t} is a roster tag`);
-  for (const old of ['Coldor', 'Fearno', 'Goldoroth', 'Volgan', 'Dulundur', 'Zol', 'Mirolon']) assert(text.includes(tagOf.get(realmOf(old).name)), `${old} (${realmOf(old).name}) tag appears in a declared script`);
+  for (const old of ['Coldor', 'Fearno', 'Goldoroth', 'Velkhar', 'Dulundur', 'Zol', 'Mirolon']) assert(text.includes(tagOf.get(realmOf(old).name)), `${old} (${realmOf(old).name}) tag appears in a declared script`);
 });
 
 test('Registry file: every entry is used by one of the six trees and the branch lists name only declared or external checks', () => {
@@ -597,10 +597,10 @@ test('Compiler: a global variable is read with the global. prefix; other dotted 
   assert.deepEqual(validateTree(tree, ctx), []);
   focus({ t: tree }, 't', 'carry_it_to_gala').available = [{ variable: { name: 'a.b', above: 1 } }];
   assert(validateTree(tree, ctx).some(e => /variable/.test(e.path)));
-  focus({ t: tree }, 't', 'carry_it_to_gala').available = [{ variable: { name: 'global.zin_eindil_stage', above: 3 } }];
+  focus({ t: tree }, 't', 'carry_it_to_gala').available = [{ variable: { name: 'global.zin_einar_stage', above: 3 } }];
   assert.deepEqual(validateTree(tree, ctx), []);
   const island = compiled.get('shared_islands_of_the_south').files.get('common/national_focus/zin_shared_islands_of_the_south.txt');
-  assert.match(island, /check_variable = \{ global\.zin_eindil_stage > 3 \}/);
+  assert.match(island, /check_variable = \{ global\.zin_einar_stage > 3 \}/);
 });
 
 test('Compiler: registry files next to focus_registry.json are merged, and a pending name declared by a tree is no collision', async () => {
@@ -701,7 +701,7 @@ test('Fails: allow_branch conditions that change in play, a refreshed condition 
 });
 
 test('Fails: a country in two trees, a tree id the tiers do not allow, and a secret gate that cannot be proved', async () => {
-  const twice = realmOf('Volgan').name;
+  const twice = realmOf('Velkhar').name;
   await failsWith(raw => { raw.shared_ember_lands.countries.push(twice); raw.shared_dark_lands.countries.push(twice); }, 'coverage_many', new RegExp(twice));
   await failsWith(raw => { raw.shared_ember_lands.id = 'ember_lands'; }, 'schema');
   await failsWith(raw => { raw.shared_ember_lands.countries.push('Nowhere Land'); }, 'schema', /Nowhere Land/);

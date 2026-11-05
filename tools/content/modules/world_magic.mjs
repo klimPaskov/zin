@@ -16,7 +16,7 @@
 //   localisation/english/zin_world_magic_l_english.yml
 // The weekly tick is one self-scheduling hidden event (zin_world.30) on one runner country, never an every-country on_weekly: the runner is
 // picked from data/world_magic.json "runners", and an annexed runner hands the chain to its annexer (on_annex, zin_world.31). Every fourth
-// week it runs the monthly steps (the mountain, the wall, Eindil's reserved dragon, the storm warning and the story AI's monthly rules).
+// week it runs the monthly steps (the mountain, the wall, Einar's reserved dragon, the storm warning and the story AI's monthly rules).
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { assertModifiers } from '../lib/core.mjs';
@@ -51,7 +51,7 @@ export function magicScripts(D, T) {
   const M = 'zin_world_magic';
   // ------------------------------------------------------------------------------------------- triggers
   triggers.set('zin_has_potent_magic', `# Potent magic (rule 1 of the six rules of magic): only Glo carried by the worthy, Lorien's ride (the flag zin_potent_magic, set by
-# zin_mistake.22 alone) and Varner's wards on Eindil's host. No technology, unit, focus, spell or decision outside this list counts.
+# zin_mistake.22 alone) and Varner's wards on Einar's host. No technology, unit, focus, spell or decision outside this list counts.
 OR = {
 zin_glo_is_bearer_host = yes
 has_country_flag = zin_potent_magic
@@ -94,10 +94,10 @@ check_variable = { global.zin_elves_roost_bond < ${D.corrupt.restlessBond} }
   triggers.set('zin_world_wall_threatened', '# The holder of the Great Wall is at war with a realm that borders a wall state.\nany_enemy_country = {\nany_owned_state = {\nany_neighbor_state = { zin_is_site_great_wall = yes }\n}\n}');
 
   // ------------------------------------------------------------------------------------------- effects
-  const host = body => `if = {\nlimit = { has_variable = global.zin_eindil_host }\nvar:global.zin_eindil_host = {\n${body}\n}\n}\nelse = {\n${body}\n}`;
-  effects.set('zin_world_raise_varners_wards', `# Varner's wards rise once (zin_varner_wards_raised blocks a second call; rule 5). Eindil's host (global.zin_eindil_host, else this scope)
+  const host = body => `if = {\nlimit = { has_variable = global.zin_einar_host }\nvar:global.zin_einar_host = {\n${body}\n}\n}\nelse = {\n${body}\n}`;
+  effects.set('zin_world_raise_varners_wards', `# Varner's wards rise once (zin_varner_wards_raised blocks a second call; rule 5). Einar's host (global.zin_einar_host, else this scope)
 # takes the wards for ${D.spirits.zin_world_varners_wards.days} days and counts as having potent magic; every other realm at war with Zol's Mistake on the host's side takes the
-# shelter (not potent) and the report zin_world.40. zin_eindil.97 tells the host itself.
+# shelter (not potent) and the report zin_world.40. zin_einar.97 tells the host itself.
 if = {
 limit = { NOT = { has_global_flag = zin_varner_wards_raised } }
 set_global_flag = zin_varner_wards_raised
@@ -114,9 +114,9 @@ country_event = { id = zin_world.40 }
 }
 clr_country_flag = zin_world_ward_host`)}
 }`);
-  effects.set('zin_world_grant_new_gods_gift', `# The New Gods restore Eindil once (rule 5): only while he bears Glo himself (zin_glo_state 1), never a second bearer, never twice. The journey
-# sets zin_eindil_restored before the call, so the gift keeps its own once-flag. The host (global.zin_eindil_host, else this scope) takes The
-# Gods' Gift for ${D.spirits.zin_world_new_gods_gift.days} days and the report zin_world.45 comes from the journey's zin_eindil.98.
+  effects.set('zin_world_grant_new_gods_gift', `# The New Gods restore Einar once (rule 5): only while he bears Glo himself (zin_glo_state 1), never a second bearer, never twice. The journey
+# sets zin_einar_restored before the call, so the gift keeps its own once-flag. The host (global.zin_einar_host, else this scope) takes The
+# Gods' Gift for ${D.spirits.zin_world_new_gods_gift.days} days and the report zin_world.45 comes from the journey's zin_einar.98.
 if = {
 limit = {
 NOT = { has_global_flag = zin_world_gods_gift_given }
@@ -239,16 +239,16 @@ country_event = { id = zin_world.60 }
 }
 }
 }`);
-  effects.set('zin_world_magic_month', `# The monthly steps of the magic tick: the mountain, the wall, Eindil's reserved dragon (the Keeper's Pact with the journey takes one dragon
-# from the pool when zin_eindil_dragon_pact is set), the storm warning, then the story AI's monthly rules (modules/story_ai.mjs).
+  effects.set('zin_world_magic_month', `# The monthly steps of the magic tick: the mountain, the wall, Einar's reserved dragon (the Keeper's Pact with the journey takes one dragon
+# from the pool when zin_einar_dragon_pact is set), the storm warning, then the story AI's monthly rules (modules/story_ai.mjs).
 zin_world_mountain_pulse = yes
 zin_world_wall_month = yes
 if = {
 limit = {
-has_global_flag = zin_eindil_dragon_pact
-NOT = { has_global_flag = zin_world_eindil_dragon_reserved }
+has_global_flag = zin_einar_dragon_pact
+NOT = { has_global_flag = zin_world_einar_dragon_reserved }
 }
-set_global_flag = zin_world_eindil_dragon_reserved
+set_global_flag = zin_world_einar_dragon_reserved
 if = {
 limit = { check_variable = { global.zin_dragons_free > 0 } }
 add_to_variable = { global.zin_dragons_free = -1 }
@@ -446,7 +446,7 @@ export async function buildWorldMagic(staged, ctx) {
   const forestTree = JSON.parse(await readFile(path.join(ZIN, 'docs/design/focus/magical_forest.json'), 'utf8'));
   if (!forestTree.focuses.some(f => f.key === 'wings_over_woods')) throw new Error('world_magic: the Magical Forest tree has no focus wings_over_woods');
   const T = {
-    mountain: need(D.dragonMountainRealm).capitalState, volgan: need(D.volgan).tag, forest: need('Magical Forest').tag,
+    mountain: need(D.dragonMountainRealm).capitalState, velkhar: need(D.velkhar).tag, forest: need('Magical Forest').tag,
     wingsFocus: focusId(forestTree, 'wings_over_woods'), runners: D.runners.map(n => need(n).tag), seas: storm.seas,
     ember: roster.filter(c => c.region === 'ember_lands'), nether: need(D.netherRealm),
   };

@@ -32,7 +32,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 **In play.** Part of the Aenor Forest's attrition; the woodcutters' event "White Flowers in the Clearing"; the Redbark's venom arrows. Never a unit.
 
-**Reconciled.** Every card claim is kept except its life span (K18); "Rush Forest" is the Aenor Forest (K21); the name is replaced (K27). **Public text:** the tzikor by name, its thorns, poison and flowers.
+**Reconciled.** Every card claim is kept except its life span (K18); "Aenor Forest" is the Aenor Forest (K21); the name is replaced (K27). **Public text:** the tzikor by name, its thorns, poison and flowers.
 
 ### 1.2 The King of Demons (card title "Satan")
 
@@ -66,9 +66,9 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 **Behaviour.** Roka is the King of the Abyss, very strong, rhinoceros-headed, in black plate trimmed with gold under a deep-blue cape, and his weapon is a long-hafted hammer with a head of grey stone that crackles with blue light and sends a shock through the ground when it strikes. He wore the Necklace of the Abyss, whose crystal, the card's "stone of Abyss", made him stronger.
 
-**Belief and truth.** Volgan's orcs say nobody comes back up from the Abyss except the one who stole from it (Ember Lands dossier, legends). The truth (E) is that a master thief sent by Afrit took the necklace in the Fourth Age (P date 4A 1611), so in 4A 1748 Roka no longer wears it; what that cost him and what became of him are open (V5).
+**Belief and truth.** Velkhar's orcs say nobody comes back up from the Abyss except the one who stole from it (Ember Lands dossier, legends). The truth (E) is that a master thief sent by Afrit took the necklace in the Fourth Age (P date 4A 1611), so in 4A 1748 Roka no longer wears it; what that cost him and what became of him are open (V5).
 
-**In play.** No direct mechanic. The warfare data's Abyss-folk (`zin_abyss_folk`, script unlock) describe them as coming "when Volgan calls"; nothing in the vault binds the Abyss to Volgan, so the grant should come only from a story event, such as a bargain or a wrong done to the Abyss, and never as standing service (P, section 3.5).
+**In play.** No direct mechanic. The warfare data's Abyss-folk (`zin_abyss_folk`, script unlock) describe them as coming "when Velkhar calls"; nothing in the vault binds the Abyss to Velkhar, so the grant should come only from a story event, such as a bargain or a wrong done to the Abyss, and never as standing service (P, section 3.5).
 
 **Reconciled.** The card's age is dropped (K18); "immortal" stands as his nature, his rank is open. **Public text:** Roka by name, "Roka's people", the necklace's theft only behind its gate (knowledge layers A6).
 
@@ -98,7 +98,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 ### 1.7 Wurgh, or bone-hound (former card name warg)
 
-**Kind:** beast. **Size:** a shoulder as high as a man's chest or over his head, and twice that when it rears (card 1.4 to 1.9 m at the shoulder, drawn 1.6 m). **Habitat:** with orcs and goblins only: the moors and forests of the Dark Lands, the Forests of Darkhere under Burrikkrit, the warm valleys of Glimkit, the warrens of Burnikit and Volgan's island. None in the West, the North or the free lands of men. **Rarity:** common in the Dark Lands, uncommon on the surface elsewhere.
+**Kind:** beast. **Size:** a shoulder as high as a man's chest or over his head, and twice that when it rears (card 1.4 to 1.9 m at the shoulder, drawn 1.6 m). **Habitat:** with orcs and goblins only: the moors and forests of the Dark Lands, the Forests of Darkhere under Burrikkrit, the warm valleys of Glimkit, the warrens of Burnikit and Velkhar's island. None in the West, the North or the free lands of men. **Rarity:** common in the Dark Lands, uncommon on the surface elsewhere.
 **Names:** *wurgh*, Orcish "wolf", is the creature's name (Middle Lands dossier, [LANG]); men of the north and west call it the **bone-hound**, for its jaws. These are two words for one beast, not two beasts.
 
 **Behaviour.** A wurgh is a massive, shaggy, wolf-like beast with a black muzzle, small ears, narrow yellow eyes and a bristling rust-and-black mane, its shoulders standing higher than its hips. It sees better in the dark than by day, attacks with its claws and its weight, and its jaws, which the card makes three times stronger than a lion's, crush bone so that it eats and digests the whole of what it kills. It eats everything smaller than itself, and when it is hungry it eats things larger.
@@ -119,7 +119,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 **Behaviour.** They are huge, heavily muscled rhinoceros-headed folk with grey or brown hide, small ears, pale blue eyes and one or two horns; an ordinary one in the drawings goes bare-chested in a leather pauldron and broad trousers on three-toed feet. They fight with the horn, the fists and the feet, and they usually live alone.
 
-**Belief and truth.** The card says they are always evil, and Volgan's orcs say the same. The vault holds that the monster peoples of Aoaz are diverse and serve no single master, so this file keeps the card's word as the orcs' belief and leaves each of Roka's people to answer for itself (P). Their solitude and Roka's served castle are reconciled thus (P): they keep apart on the ledges and galleries of the Abyss and come together only at Roka's hall.
+**Belief and truth.** The card says they are always evil, and Velkhar's orcs say the same. The vault holds that the monster peoples of Aoaz are diverse and serve no single master, so this file keeps the card's word as the orcs' belief and leaves each of Roka's people to answer for itself (P). Their solitude and Roka's served castle are reconciled thus (P): they keep apart on the ledges and galleries of the Abyss and come together only at Roka's hall.
 
 **In play.** `zin_abyss_folk` by story grant only (section 3.5).
 
@@ -127,7 +127,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 ### 1.9 Orcs
 
-**Kind:** people. **Size:** about a man, from a little shorter to a head taller (card 1.6 to 2.1 m). **Habitat:** almost everywhere, most of all the Dark Lands (Goldoroth and its iron hills, the free holds, the sea orcs of Belonton and the southern isles), and Volgan's island; caves, forests and sometimes castles. **Rarity:** the commonest of the monster peoples.
+**Kind:** people. **Size:** about a man, from a little shorter to a head taller (card 1.6 to 2.1 m). **Habitat:** almost everywhere, most of all the Dark Lands (Goldoroth and its iron hills, the free holds, the sea orcs of Belonton and the southern isles), and Velkhar's island; caves, forests and sometimes castles. **Rarity:** the commonest of the monster peoples.
 
 **Behaviour.** The card calls orcs "like a man and a pig put together", fierce, quarrelsome and short-lived compared with men, and says there are very many kinds of them, some of which cannot bear the sun. They fight with blades, bows and bare hands, and with catapults and black-powder guns where they have them (card 20; K19; Goldoroth carries gunpowder in the roster). They ride wurghs when they need speed.
 
@@ -141,7 +141,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 ### 1.10 Ogres
 
-**Kind:** people. **Size:** half again to twice a man's height (card 2.8 to 3.5 m, drawn 3.1 m). **Habitat:** caves and mountains, and forests where they live with orcs: the caves of the Darkness in the Dark Lands (the orc and ogre moot of the Darks), the Reeto Heights of the East Lands, and the caves of the Demonic Mountains in Volgan's island. **Rarity:** few.
+**Kind:** people. **Size:** half again to twice a man's height (card 2.8 to 3.5 m, drawn 3.1 m). **Habitat:** caves and mountains, and forests where they live with orcs: the caves of the Darkness in the Dark Lands (the orc and ogre moot of the Darks), the Reeto Heights of the East Lands, and the caves of the Demonic Mountains in Velkhar's island. **Rarity:** few.
 
 **Behaviour.** The card's ogre is like a giant orc and looks like a troll, but it is smaller and weaker, a little cleverer, and the sun does not harm it. It eats only meat and kills with a club or a thrown stone; its sight is very poor, ogres are often very fat, and many are born with crooked limbs or other infirmities.
 
@@ -165,7 +165,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 ### 1.12 Men
 
-**Kind:** people. **Size:** the measure (card 1.6 to 1.9 m). **Habitat:** every land of Aoaz, most of all the Middle Lands (the card's "Rush", the old name of Aenor). **Rarity:** the commonest people.
+**Kind:** people. **Size:** the measure (card 1.6 to 1.9 m). **Habitat:** every land of Aoaz, most of all the Middle Lands. **Rarity:** the commonest people.
 
 **Behaviour.** The card says men are much cleverer than the monster peoples, fight orcs most of all, and build knights, shields, stone castles and siege engines, which the vault's whole history bears out. The vault adds that the first men lived longer and were more gifted in magic than their descendants (E).
 
@@ -225,7 +225,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 ### 1.17 Goblins
 
-**Kind:** people. **Size:** a little shorter than a man (card 1.4 to 1.8 m). **Habitat:** inside mountains and caves where it is warm: Burrikkrit in the Middle Lands, Glimkit in the hot-spring valleys of the Coldor Mountains (K22), Burnikit in the warm rock of the Goldoroth Mountains, quarters under the orc holds and Volgan's island; they avoid the deep cold. **Rarity:** common.
+**Kind:** people. **Size:** a little shorter than a man (card 1.4 to 1.8 m). **Habitat:** inside mountains and caves where it is warm: Burrikkrit in the Middle Lands, Glimkit in the hot-spring valleys of the Coldor Mountains (K22), Burnikit in the warm rock of the Goldoroth Mountains, quarters under the orc holds and Velkhar's island; they avoid the deep cold. **Rarity:** common.
 
 **Behaviour.** The card's goblin is like an orc but smaller and weaker, cleverer, and better with tools; goblins love gold, jewels and fine objects, eat food that has gone bad, live in close, foul air, and so are sickly and shorter-lived than men. The sun makes them drowsy and weak, so they ride wurghs to cross open country quickly, and they fight in armour with axes, swords, bows, knives and spears.
 
@@ -291,9 +291,9 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 ### 1.22 Devils
 
-**Kind:** spirit: corrupted Lesser Spirits who once served an Old God and escaped to Aoaz; not every devil served Zol (E, K15, Canon Policy). **Size:** eleven to seventeen men tall (card 20 to 30 m, drawn 25 m). **Habitat:** the **Kherith Isles** in the Sea of Lava (the card's "Death Islands"), the Demonic Mountains of Volgan's island, the Burning Shore of the Nether, the peaks of the Goldoroth Mountains in the Dark Lands, and Mount Ergo and Mount Argul above Pornivior in the East Lands (the card's "Pornyior" and "Ergos"). **Rarity:** very few.
+**Kind:** spirit: corrupted Lesser Spirits who once served an Old God and escaped to Aoaz; not every devil served Zol (E, K15, Canon Policy). **Size:** eleven to seventeen men tall (card 20 to 30 m, drawn 25 m). **Habitat:** the **Kherith Isles** in the Sea of Lava (the card's "Death Islands"), the Demonic Mountains of Velkhar's island, the Burning Shore of the Nether, the peaks of the Goldoroth Mountains in the Dark Lands, and Mount Ergo and Mount Argul above Pornivior in the East Lands (the card's "Pornyior" and "Ergos"). **Rarity:** very few.
 
-**Behaviour.** The drawn devil is gaunt and black, skull-faced and ram-horned, with tattered red bat wings on grey bone, a clawed tail and hooves, and a glow of yellow-green fire in its belly. Devils fight with strength, claws, teeth, horns, wings and fire and kill everyone in front of them, and many of them serve Volgan. A devil is bound to its body and can be killed, and a slain devil comes back only through the lava rite, in which its skull is thrown into lava (E, K15).
+**Behaviour.** The drawn devil is gaunt and black, skull-faced and ram-horned, with tattered red bat wings on grey bone, a clawed tail and hooves, and a glow of yellow-green fire in its belly. Devils fight with strength, claws, teeth, horns, wings and fire and kill everyone in front of them, and many of them serve Velkhar. A devil is bound to its body and can be killed, and a slain devil comes back only through the lava rite, in which its skull is thrown into lava (E, K15).
 
 **Belief and truth.** The people of Pornivior pay the mountain a fire-tithe and believe it keeps the devils away, and they say a devil once took a whole caravan and left only the scales. The truth (E, East Lands dossier) is that a tithe does not bind a devil. Where the devils came from is sealed in player text: it may say they are ancient and terrible, and a named people may hold a belief about their service, never which Old God (knowledge layers C17, C18).
 
@@ -305,7 +305,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 **Kind:** people: corrupted angels, among the immortal Great Folk (vault; in player text only as the elves' or scholars' belief, C19). **Size:** twice to nearly three times a man (card 3.6 to 5 m, drawn 4 m). **Habitat:** the Nether (the card's "hell", read as the Nether, P), the mountains of the Ember Lands (Khorvrath, Dolon and Nezer carry demon households in the roster), Veshazel on the black southern shore of the Dark Lands, and the southern isles of the Ember Lands (the card's "South Islands", read as those isles, P; the Islands of the South hold none). **Rarity:** rare.
 
-**Behaviour.** The drawn demon is red, thin and ribbed, short-horned and big-eared, with huge bat wings, and holds a ball of fire in his hand; demons are very evil and cunning, fight with horns, claws, fire thrown from the hand and the mouth, and cunning, and some can step from one place to another without crossing between. The older and more famous can be summoned by a rite; the rest cannot. The vault knows the Netherborn who serve Volgan, the huge and rare Shachihata, and Afrit's demons.
+**Behaviour.** The drawn demon is red, thin and ribbed, short-horned and big-eared, with huge bat wings, and holds a ball of fire in his hand; demons are very evil and cunning, fight with horns, claws, fire thrown from the hand and the mouth, and cunning, and some can step from one place to another without crossing between. The older and more famous can be summoned by a rite; the rest cannot. The vault knows the Netherborn who serve Velkhar, the huge and rare Shachihata, and Afrit's demons.
 
 **In play.** The existing Netherborn, Bound Host and Shachihata; the summoning rite belongs to the Nether's pact-craft. Drawing 51, a winged red demon eating a small creature, is unidentified.
 
@@ -325,7 +325,7 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 ### 1.25 Mukrom (former card name Chiromaw)
 
-**Kind:** beast. **Size:** waist- to shoulder-high to a man (card 0.9 to 1.5 m, drawn 1.2 m). **Habitat:** caves only: the caves and galleries of the Great Wall range (the card's "Wall of Rush"), the caves of the Hiloff Rim in Hirolon (where the model reads the drawn "Wall of Rush"), the Deodolor Hills of Olodor, and the Cursed Mountains above Burrikkrit. **Rarity:** common underground.
+**Kind:** beast. **Size:** waist- to shoulder-high to a man (card 0.9 to 1.5 m, drawn 1.2 m). **Habitat:** caves only: the caves and galleries of the Great Wall range (the card's "Great Wall of Aenor"), the caves of the Hiloff Rim in Hirolon (where the model reads the drawn "Great Wall of Aenor"), the Deodolor Hills of Olodor, and the Cursed Mountains above Burrikkrit. **Rarity:** common underground.
 **Name:** Dwarvish *mukk* "night" and *hrom* "cave", as the men of Kingson shorten the dwarves' *mukkahrom* (P). The card's name belongs to another fiction (K14).
 
 **Behaviour.** A mukrom is a small, thin, bat-winged cave beast with an enormous two-lobed head, huge yellow-green eyes with slit pupils and a mouth so packed with long fangs that it fills half its face; its wings are grey and torn, its legs short and taloned. It sees only in the dark, and sunlight dries it up, so it leaves the caves only at night, to raid stores, galleries and holts and to kill with its claws and teeth. It is thin and weak, and dangerous in numbers.
@@ -374,9 +374,9 @@ Thirty-one cards, each with the drawings that belong to it. Every claim of the c
 
 **Kind:** spirit, a Great Spirit and the Great Necromancer (E). **Size:** nearly twice a man (card 3.3 m). **Home:** Nezer in the Ember Lands (the card's "Nazerun", its old name, K24), and Aenor while he ruled it. **Rarity:** unique, and dead: he died for good at the end of the Third Age (E).
 
-**Behaviour.** The drawings show a tall hooded figure in purple-brown with no face in the hood but darkness, rising from a black pool before a purple whirl of light, and raising a corpse with long clawed fingers. He was wise and evil, brought Volgan back, helped him raise others, and killed elves above all and forced them to his side.
+**Behaviour.** The drawings show a tall hooded figure in purple-brown with no face in the hood but darkness, rising from a black pool before a purple whirl of light, and raising a corpse with long clawed fingers. He was wise and evil, brought Velkhar back, helped him raise others, and killed elves above all and forced them to his side.
 
-**In play.** History only; his remnants are Volgan's necromantic orders and the scars of the Black Roots.
+**In play.** History only; his remnants are Velkhar's necromantic orders and the scars of the Black Roots.
 
 **Reconciled.** The card's age is dropped. **Public text:** the Necromancer of the Third Age.
 
@@ -418,7 +418,7 @@ The entries below are new unless marked; most come from the dossiers' section 9,
 | Hill pony | Heodwa (North Lands) | Small and sure-footed; the inland crowns' mounts | Cavalry in hills and mountains: speed +10% |
 | Elven grey | the Teste Vale (Magical Lands) | Tall and silent; carries the elven riders through the forest | Elven riders in forest: speed +10% |
 | Noric desert horse | the wells of Noris (East Lands) | Thin-legged, fast, drinks little; kept beside the camels | Part of Noris's Horses; raiders' speed |
-| The dead horses of the grave riders | Volgan's island | Dead horses under dead riders, silent and quick | Grave riders draw no Horses, and fade beyond the Ember Lands like the rest of the dead |
+| The dead horses of the grave riders | Velkhar's island | Dead horses under dead riders, silent and quick | Grave riders draw no Horses, and fade beyond the Ember Lands like the rest of the dead |
 
 **Camels** (E). The only beasts that cross the dune sea, the wealth of the Noris camel-kings and the Stabilo caravans, and the mounts of the Noris camel warriors; a caravan master trusts his camels further than his scales.
 
@@ -471,7 +471,7 @@ The entries below are new unless marked; most come from the dossiers' section 9,
 | Small folk | ponies, a few | ponies, pigs to market | none |
 | Gnomes | nothing | baskets | none |
 | Demons of the Nether | nothing | thralls | cinder-hounds to hunt |
-| Volgan's dominion | dead horses | the living and the dead | grave riders |
+| Velkhar's dominion | dead horses | the living and the dead | grave riders |
 
 ### 2.2 Game and fur
 
@@ -519,7 +519,7 @@ The entries below are new unless marked; most come from the dossiers' section 9,
 
 ### 2.4 Birds of use and omen
 
-**Ravens and crows** (P). Everywhere, and the orcs' bird of omen (*krah*) on the banners of the Dark Lands; on Volgan's grey plateau the crows go grey with ash and follow the grave hosts, which is why the freeholders call them ash-crows.
+**Ravens and crows** (P). Everywhere, and the orcs' bird of omen (*krah*) on the banners of the Dark Lands; on Velkhar's grey plateau the crows go grey with ash and follow the grave hosts, which is why the freeholders call them ash-crows.
 
 **Herons** (P). The fens and lagoons of the West Lands, the Nimmael shallows and the Great Swamp of Mirolon, where the heron is the wardens' heraldic bird; fowling feeds the fen towns.
 
@@ -627,9 +627,9 @@ The entries below are new unless marked; most come from the dossiers' section 9,
 
 **The small spirits of springs, groves, winds and hearths** (P; magic reference §3.15; the vault's Wild and Elemental Spirits are proposed natures). Minor spirits below the rank of a named Lesser Spirit, which the Lawspeakers and River Wardens of the West honour, the elves sing to and Gektor traps in stones and bleeds. They are seldom seen, and a spring whose spirit has been taken runs thin.
 
-**Damned Spirits** (E that they live very deep underground and that Volgan released some in the First Age; everything else O). Whatever lives in the deepest places, below the dwarves' lowest gallery and the Nether's Roots, is not described here, because the vault leaves its nature, societies and allegiance open.
+**Damned Spirits** (E that they live very deep underground and that Velkhar released some in the First Age; everything else O). Whatever lives in the deepest places, below the dwarves' lowest gallery and the Nether's Roots, is not described here, because the vault leaves its nature, societies and allegiance open.
 
-**The dead** (E). Not wildlife, but they shape travel as beasts do: the wandering dead of Zol's Mistake, who are not Zol's soldiers and are never recruited (Zol's Mistake dossier), Volgan's grave hosts, which fade when carried far from the Ember Lands (E), and Zol's sustained dead of the last war, which ordinary iron cannot end and wards can only hold back (E).
+**The dead** (E). Not wildlife, but they shape travel as beasts do: the wandering dead of Zol's Mistake, who are not Zol's soldiers and are never recruited (Zol's Mistake dossier), Velkhar's grave hosts, which fade when carried far from the Ember Lands (E), and Zol's sustained dead of the last war, which ordinary iron cannot end and wards can only hold back (E).
 
 ### 2.7 Index by region
 
@@ -660,7 +660,7 @@ The entries below are new unless marked; most come from the dossiers' section 9,
 | White seals of Woqood and the seals of the north | One family; the Woqood seals are white |
 | Marsh herons of Mirolon and the herons of the western fens | One bird |
 | Pearl oysters of Howan and of the Sunhot isles | One oyster |
-| Ash-crows of Volgan's plateau and the ravens and crows of every land | One family; the ash-crows are crows greyed by ash |
+| Ash-crows of Velkhar's plateau and the ravens and crows of every land | One family; the ash-crows are crows greyed by ash |
 | The corallus of the Middle Lands and the ford-pike of the Kulolo | Two creatures: a reptile of the lakes and reeds, and a fish of the western fords |
 | The spear-whale, the strait-whale and the boat-breaker | Three whales of three kinds: tusked, great grey, and the great toothed whale of the south |
 | Mist-wolves of the Fallen Forest | A creature of its own, not a wolf of the common kind |
@@ -745,7 +745,7 @@ The economy has seven resources (Essence, Timber, Horses, Stone, Iron, Gold, Gra
 | Tzikor venom | tzikor | the Redbark of the Bloody Forest | idea "Thorn-Venom Arrows" for the Bloody Forest realm |
 | Fire-lizard cloth | fire-lizards | Hol, sold to the mainland smiths | +5% armoury output for one year by decision |
 | Spore-cloth and dyes | giant fungi | the Mushroom Forest, through Luv-zhise | idea "The Spore Quays" for Luv-zhise: `consumer_goods_factor` -0.02 |
-| Nether glass | glass-beetles | the Halls of the Nether | flavour; the Nether's gifts to Volgan's court (+10 opinion by event) |
+| Nether glass | glass-beetles | the Halls of the Nether | flavour; the Nether's gifts to Velkhar's court (+10 opinion by event) |
 | Salt-hawks | salt-hawks | the South's oases, sold to eastern courts | a diplomatic gift: +10 opinion |
 | Herring | shoal fish | the Pupor Isles' banks, salted | Grain, as section 3.3 |
 | Goblin lamps, traps and hot-spring salts | goblins | Glimkit, at Fentene | +10 opinion between Glimkit and Holdon while the Fentene fair runs |
@@ -762,7 +762,7 @@ The economy has seven resources (Essence, Timber, Horses, Stone, Iron, Gold, Gra
 | --- | --- | --- | --- |
 | Troll Night-Host of Holos (P, `zin_trolls_night_host`) | the Troll Forest when an enemy holds one of its states; or a realm that has paid troll silver five years running and asks for it in a war against a neighbour of the forest | event grant of two battalions and Smash as a unique commander with the traits "Walks by Night" (+night attack) and "Stone at Dawn" (-speed) | dissolves at peace |
 | A devil (P, `zin_devil`, granted equipment like the Shachihata) | realms that hold a lava-rite site and keep the rite: Puvulan, Khorvrath, Veshazel | one devil per rite; a slain devil leaves its skull (`zin_devil_skulls`), and "The Lava Rite" restores it | one devil per realm at a time; the rite costs 100 authority and 60 days |
-| Abyss-folk (`zin_abyss_folk`, script) | a realm that strikes a bargain with the Abyss, or the Abyss itself against a realm that wrongs it | story event | never standing service to Volgan |
+| Abyss-folk (`zin_abyss_folk`, script) | a realm that strikes a bargain with the Abyss, or the Abyss itself against a realm that wrongs it | story event | never standing service to Velkhar |
 | Dragon flights (existing grant) | realms bound to Yavieth's bond | the roost-keepers' word | the elves' consent, or Afrit's corruption |
 | The Baelim walk (P, `zin_baelim_walk`, a people's unit like the ent grove) | the Aenor Forest realm | when an enemy holds a forest state | very slow; strong in forest; never leaves the forest |
 | Night Beasts of the black north (P, owner question 7) | the black north (`country:Zol`) | after the servant-appearance gate | never before; never recruited by anyone else |
@@ -862,7 +862,7 @@ All art is generated (K32 for creatures: the drawings are references, never used
 2. **The sea serpents' waters.** The card's "Belegaer" is a Tolkien name and its "[?Trenin?] Sea" is unplaced. This file reads them as the central sea and the Sea of Monsters. Is that right, or do you mean another water, such as the Pupor Isles' seas?
 3. **Sand golems and krors.** Both are immortal on the cards and stand outside the vault's ranks. Are they made beings, bound spirits or a kind of living stone? The answer decides whether wards, spirit-craft and Gektor's sorcery can touch them.
 4. **Griffins.** The warfare spec allows griffin riders under a game rule. Do griffins exist in Aoaz at all, and if so, where do they nest?
-5. **The lava rite.** Who may perform it: only the devils' own servants, Volgan's orders, or anyone who has a devil's skull and a lava pit? The answer decides which realms can keep a devil.
+5. **The lava rite.** Who may perform it: only the devils' own servants, Velkhar's orders, or anyone who has a devil's skull and a lava pit? The answer decides which realms can keep a devil.
 6. **The Human card's lesser peoples.** What are the card's "[?wuuks?]", "ologs" and "cyclopes"? Should any of them enter the bestiary, under original names?
 7. **The Beasts of the Mistake in the last war.** Should Kusven's Beasts fight in the War of the Last Crowns as a host of the black north, or stay a terror of the Mistake's mainland only?
 

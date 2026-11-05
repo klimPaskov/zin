@@ -48,11 +48,11 @@ import { buildAenor } from './modules/mech_aenor.mjs';
 import { buildAfrit } from './modules/mech_afrit.mjs';
 import { buildZol } from './modules/mech_zol.mjs';
 import { buildYeldenneGlo } from './modules/mech_yeldenne.mjs';
-import { buildEindilJourney } from './modules/mech_eindil.mjs';
+import { buildEinarJourney } from './modules/mech_einar.mjs';
 import { buildWesternCrossing } from './modules/mech_crossing.mjs';
 import { buildElves } from './modules/mech_elves.mjs';
 import { buildLerendor } from './modules/mech_lerendor.mjs';
-import { buildVolgan } from './modules/mech_volgan.mjs';
+import { buildVelkhar } from './modules/mech_velkhar.mjs';
 import { buildPowersUi } from './modules/mech_powers_ui.mjs';
 import { stagePanelHeaders } from './modules/zin_panel_art.mjs';
 import { buildMechCold } from './modules/mech_cold.mjs';
@@ -149,26 +149,26 @@ const institutions = await buildInstitutions(staged, { countries, table, pools }
 // The mechanic slices (docs/design/stage2/integration_r3.md): after institutions (the staged technology tags, flags and name pools),
 // before the crown and world events that call their effects, and before vanilla removal and the focus compiler, whose reference scans (C3)
 // must see every name they define. Order inside: the court first (Aenor, Afrit, Zol own the names the others read), the journey (Glo before
-// Eindil, whose hall rules call Glo; the crossing reads Eindil's hosts), the powers (the UI reads the three kits, so it runs last of them),
+// Einar, whose hall rules call Glo; the crossing reads Einar's hosts), the powers (the UI reads the three kits, so it runs last of them),
 // then the four regions.
 const mechAenor = await buildAenor(staged, { countries });
 const mechAfrit = await buildAfrit(staged, { countries, table });
 const mechZol = await buildZol(staged, { countries });
 const mechGlo = await buildYeldenneGlo(staged, { countries });
-// No Host of Eindil flag: the journey would recolour Selen's flag in code, which is new art, and the cosmetic tag that would show it is not
+// No Host of Einar flag: the journey would recolour Selen's flag in code, which is new art, and the cosmetic tag that would show it is not
 // shipped yet; the flag is listed in docs/plans/zin-art/pending_from_integration.md.
-const mechEindil = await buildEindilJourney(staged, { countries, eindil: { hostFlag: false } });
+const mechEinar = await buildEinarJourney(staged, { countries, einar: { hostFlag: false } });
 const mechWest = await buildWesternCrossing(staged, { countries });
 const powersElves = await buildElves(staged, { countries, table });
 const powersLeren = await buildLerendor(staged, { countries, table });
-const powersVolgan = await buildVolgan(staged, { countries });
+const powersVelkhar = await buildVelkhar(staged, { countries });
 await buildPowersUi(staged, { countries });
 await stagePanelHeaders(staged);   // the header pictures of the ZIN panels (UI lane W7)
 const mechCold = await buildMechCold(staged, { countries });
 const mechDark = await buildMechDark(staged, { countries, assignment });
 const mechEast = await buildMechEast(staged, { countries });
 const mechSun = await buildMechSun(staged, { countries, assignment });
-// The war-side story events the mechanic slices fire (Zol and Kusven, Volgan, Lerendor, Lorien's ride): after the slices whose effects they call.
+// The war-side story events the mechanic slices fire (Zol and Kusven, Velkhar, Lerendor, Lorien's ride): after the slices whose effects they call.
 const warEvents = await buildEventsMechWar(staged, { countries });
 // The deep past (owner decision K64, docs/specs/04_mechanics/deep_past.md): the six fallen realms' loops, relics, restorations and events;
 // zin_story_tick calls its monthly block (storyBlocks 'deep' below).
@@ -193,9 +193,9 @@ void startVariety;
 const countryPackage = buildCountryPackage(staged, { countries, table, recruits, variants: forces.variants, factions: diplomacy.factions, starts: JSON.parse(staged.files.get('docs/design/technology/start_packages.json').toString('utf8')), zin: ZIN, cultures: cultures.model.world.cultures });
 const flags = await stageRealmFlags(staged, countries);
 // The foundation's game rules and their wrapper triggers (05_defines_and_rules.md section 2): after the slices whose own rule files
-// (Lerendor, the West, Eindil) the generated branch triggers read.
+// (Lerendor, the West, Einar) the generated branch triggers read.
 const rules = await buildRules(staged);
-// The world story events (docs/design/stage2/events_world.md): the Eindil narrative, the War of the Last Crowns and the lore events.
+// The world story events (docs/design/stage2/events_world.md): the Einar narrative, the War of the Last Crowns and the lore events.
 const world = await buildEventsWorld(staged, { countries });
 // The crown events (docs/design/stage2/events_crown.md): after presentation (picture keys), before vanilla removal and the text sweep. It owns
 // common/scripted_effects/zin_story.txt, whose zin_story_tick calls the runner block of every story namespace (convention C6).
@@ -359,4 +359,4 @@ assertEngineForms(engineForms);
 const assets = await buildAssets(staged);
 await staged.write(out);
 const counts = {}; for (const rel of staged.files.keys()) { const top = rel.split('/').slice(0, 2).join('/'); counts[top] = (counts[top] ?? 0) + 1; }
-console.log(JSON.stringify({ staged: out, files: staged.files.size, lore, units3d, counts, presentation: presentation.counts, focusTrees, assets: assets.summary, calendar, defines, cultures: cultures.counts, warfare, forces, pendingStandIns: pendingCounts, rules: rules.counts, world, mechanics: { aenor: mechAenor.counts, afrit: mechAfrit.counts, zol: mechZol.counts, glo: mechGlo.counts, eindil: mechEindil.counts, west: mechWest.counts, elves: powersElves.counts, lerendor: powersLeren.counts, volgan: powersVolgan.counts, cold: mechCold.counts, dark: mechDark.counts, east: mechEast.counts, sun: mechSun.counts }, crown: crown.counts, story: { world: worldTension.counts, path: historicalPath.counts, ai: storyAi.counts, magic: worldMagic.counts, wiring: storyWiringCounts }, tags: tagCheck.stats, characters: characters.counts, countryPackage, flags: { kept: flags.kept.length, none: flags.none.map(f => f.tag) }, decisionsRegional, focusMajorC, focusSharedB, diplomacy: diplomacy.counts, technologies, economy, institutions, textSweep, textScan: textScan.counts, ui: { ...ui.counts, checks: uiChecksAll.map(c => `${c.id}:${c.status}`) }, vanillaRemoval: { silenced: silenced.silenced, replacePaths: vr.disp.rows.filter(r => r.action === 'replace' && r.kind === 'folder' && r.stage <= vr.disp.currentStage).length, theaters: vr.theaters, bridges: bridgeCounts }, peoples: Object.fromEntries([...assignment.values()].reduce((m, p) => m.set(p, (m.get(p) ?? 0) + 1), new Map())), stances: Object.fromEntries([...table.values()].reduce((m, t) => m.set(t.stance, (m.get(t.stance) ?? 0) + 1), new Map())) }));
+console.log(JSON.stringify({ staged: out, files: staged.files.size, lore, units3d, counts, presentation: presentation.counts, focusTrees, assets: assets.summary, calendar, defines, cultures: cultures.counts, warfare, forces, pendingStandIns: pendingCounts, rules: rules.counts, world, mechanics: { aenor: mechAenor.counts, afrit: mechAfrit.counts, zol: mechZol.counts, glo: mechGlo.counts, einar: mechEinar.counts, west: mechWest.counts, elves: powersElves.counts, lerendor: powersLeren.counts, velkhar: powersVelkhar.counts, cold: mechCold.counts, dark: mechDark.counts, east: mechEast.counts, sun: mechSun.counts }, crown: crown.counts, story: { world: worldTension.counts, path: historicalPath.counts, ai: storyAi.counts, magic: worldMagic.counts, wiring: storyWiringCounts }, tags: tagCheck.stats, characters: characters.counts, countryPackage, flags: { kept: flags.kept.length, none: flags.none.map(f => f.tag) }, decisionsRegional, focusMajorC, focusSharedB, diplomacy: diplomacy.counts, technologies, economy, institutions, textSweep, textScan: textScan.counts, ui: { ...ui.counts, checks: uiChecksAll.map(c => `${c.id}:${c.status}`) }, vanillaRemoval: { silenced: silenced.silenced, replacePaths: vr.disp.rows.filter(r => r.action === 'replace' && r.kind === 'folder' && r.stage <= vr.disp.currentStage).length, theaters: vr.theaters, bridges: bridgeCounts }, peoples: Object.fromEntries([...assignment.values()].reduce((m, p) => m.set(p, (m.get(p) ?? 0) + 1), new Map())), stances: Object.fromEntries([...table.values()].reduce((m, t) => m.set(t.stance, (m.get(t.stance) ?? 0) + 1), new Map())) }));

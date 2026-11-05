@@ -5,8 +5,8 @@ Status: wired and green for the portrait work. `verify prt` (build exit 0) passe
 ## What changed and why
 
 - Owner answers applied: about one character in a hundred is a woman (K54, Q-104); Black people in the southernmost lands (Q-103); no generic fallbacks, every culture has its own pool (lead brief); mycids fungal (Q-105); God Forest Keepers are spirits (Q-106); giants are primeval (Q-107); the dead are skeletal (Q-107); Yeldenne retired and Horos story only (K56).
-- Owner-approved named portraits (K43, K44; Q-32 answered): Aurevan (A), Varner (A), Golbran (v6 B). Named crops: Volgan, Lorien, Bastian, Alleria, The Golden King, The King of Demons (x 430 to 1020 band of the approved design, horns and crown in frame), Kusven, Aurevan, Varner, Golbran. Ten named in total.
-- Not named: Eindil (off the roster; his start-reachability gate holds), Horos (story only, K56; his head-and-shoulders crop is kept as an art source for events in `art/source/design_refs/horos_v3_c.png`).
+- Owner-approved named portraits (K43, K44; Q-32 answered): Aurevan (A), Varner (A), Golbran (v6 B). Named crops: Velkhar, Lorien, Bastian, Luisa, The Golden King, The King of Demons (x 430 to 1020 band of the approved design, horns and crown in frame), Kusven, Aurevan, Varner, Golbran. Ten named in total.
+- Not named: Einar (off the roster; his start-reachability gate holds), Horos (story only, K56; his head-and-shoulders crop is kept as an art source for events in `art/source/design_refs/horos_v3_c.png`).
 
 ## Prompt pattern (corrected)
 

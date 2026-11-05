@@ -29,7 +29,7 @@ The treaty meets the Western Crossing ([western_crossing.md](western_crossing.md
 | The Narrow Strait of the treaty is the strait between the North Lands and the Middle Lands; the straits between the Dark Lands and its neighbours are the Dark Lands spec's northern and southern Dark Straits | proposed (owner short list 3, working proposal) | [OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md); [dark_lands.md](dark_lands.md) |
 | In the final war the northern lands **withdraw from the old alliance** with Aenor; this is political separation, and the North Lands are not one unanimous enemy | established | *Fourth Age Canon Register*, *War of the Last Crowns*, *The Fourth Age of Aoaz* §VIII–IX |
 | Zol's forces move from the black north **through islands and straits** toward the settled kingdoms; ordinary weapons cannot permanently kill Zol's dead; Glo's magic and Horos's sword can destroy them | established | *The Fourth Age of Aoaz* §IX, *Zol* |
-| Northern companies join Eindil's temporary coalition without surrendering their independence; competing northern interests remain after the war | established (chronicle and *War of the Last Crowns*) | *The Fourth Age of Aoaz* §X, *Fifth Age Seeds* |
+| Northern companies join Einar's temporary coalition without surrendering their independence; competing northern interests remain after the war | established (chronicle and *War of the Last Crowns*) | *The Fourth Age of Aoaz* §X, *Fifth Age Seeds* |
 | The name **Treaty of the Narrow Strait** for the old alliance; its date 4A 512 | proposed | *Fourth Age Chronology* |
 | The union of the Leren crowns by marriage in 4A 411 | proposed | *Fourth Age Chronology* |
 | The **toll quarrel** of 4A 1716, when Leren envoys were humiliated in Parim | proposed | *Fourth Age Chronology* |
@@ -95,7 +95,7 @@ Nothing at start is hostile. No wargoal, no claim on Aenor and no war-only decis
 | Renew oaths to Aurevan's crown / delay / refuse | +15 / -5 / -15 |
 | Honour Aenor's call to war / delay / refuse | +20 / -10 / -25 |
 | Focus effects | see the tree spec |
-| Aenor, Afrit, Eindil, diplomacy and the North Lands trees | through `zin_leren_add_strait_standing` only |
+| Aenor, Afrit, Einar, diplomacy and the North Lands trees | through `zin_leren_add_strait_standing` only |
 
 **Historical target:** standing about -60 to -75 by Thaw 4A 1755, so the AI withdraws when the war begins. The acceptance run checks the range -75 to -55.
 
@@ -183,7 +183,7 @@ The AI's route follows this spec's game rule `zin_rule_leren_route` (Game rules,
 | Route | Flag | Opens when | What it means |
 | --- | --- | --- | --- |
 | **Honour the Treaty** | `zin_leren_route_honour` | standing ≥ -30 | Lerendor keeps the old alliance. When Aenor is attacked, the North comes. After the King's death it must decide whether it serves Aenor's crown or Aenor's realm. |
-| **The North Stands Apart** (break; historical) | `zin_leren_route_break` | standing ≤ 30 | Lerendor withdraws from the treaty at the war, holds its own coasts against Zol's dead and keeps out of Aenor's wars. Northern companies may still join Eindil's coalition, as free men. |
+| **The North Stands Apart** (break; historical) | `zin_leren_route_break` | standing ≤ 30 | Lerendor withdraws from the treaty at the war, holds its own coasts against Zol's dead and keeps out of Aenor's wars. Northern companies may still join Einar's coalition, as free men. |
 | **Mastery of the Strait** (supremacy) | `zin_leren_route_supremacy` | hegemony ≥ 40, or focus `zin_lerendor_masters_of_the_strait_waters` (*Masters of the Strait Waters*) done | Lerendor tears up the treaty and uses the war to make the North master of the strait: R'en, the far shore and the Dark Lands coast. |
 
 The Question itself is available only after `zin_golden_king_dead`, or from 1 Thaw 4A 1751, or when standing is at or beyond ±60. Nothing in 4A 1748 can force the choice.
@@ -200,7 +200,7 @@ Route outcomes the other specs may read:
 
 The treaty is not a HOI4 guarantee: Lerendor is never pulled into a war automatically. Instead, while `zin_leren_treaty_in_force` holds, the monthly check fires `zin_leren.20` (Aenor Calls on the Treaty) when Aenor has a defensive war (`has_defensive_war_with`) against a country that is not in Lerendor's faction, not Lerendor's subject and not yet flagged. When it fires, every country then at war with Aenor gets country flag `zin_leren_called_against`, so one war with many attackers (the Western Crossing's pledged hosts) calls once; the monthly check clears the flag from a country once Aenor is no longer at war with it, so a later war calls again. FROM of the event is the first unflagged attacker. This is decision O9's rule: when Aenor's defensive war has many attackers, the treaty is called once.
 
-**On the historical path the first call is the Western Crossing's war** (4A 1755: the West's declaration on Aenor, [western_crossing.md](western_crossing.md) section 7), or Volgan's if he declares first. Lerendor's AI refuses on the break route; at the standing it has by then (−55 or lower), the refusal withdraws it from the treaty at once. On the honour route Lerendor may join Aenor against the Crossing; the West's sailings then count Leren fleets in their naval-control test.
+**On the historical path the first call is the Western Crossing's war** (4A 1755: the West's declaration on Aenor, [western_crossing.md](western_crossing.md) section 7), or Velkhar's if he declares first. Lerendor's AI refuses on the break route; at the standing it has by then (−55 or lower), the refusal withdraws it from the treaty at once. On the honour route Lerendor may join Aenor against the Crossing; the West's sailings then count Leren fleets in their naval-control test.
 
 Options in this order (decision E2: a timed-out event takes its first option, so the non-committal answer comes first and the historical one second):
 
@@ -250,7 +250,7 @@ Closing the strait slows and shortens the target's own fleets (the spirit's modi
 
 ### 9. The Dark Lands across the straits
 
-South-west of Sonargur, across narrow straits, lie the Dark Lands: Goldoroth the orc kingdom that wants the whole region, Dondor and its Dark Sea Accord with Belonton, the free human towns of Blackton, and a dozen orc and goblin holds. Volgan's agents court them; most answer only to themselves (established).
+South-west of Sonargur, across narrow straits, lie the Dark Lands: Goldoroth the orc kingdom that wants the whole region, Dondor and its Dark Sea Accord with Belonton, the free human towns of Blackton, and a dozen orc and goblin holds. Velkhar's agents court them; most answer only to themselves (established).
 
 The mechanic gives Lerendor three tools, all opened by the tree's Dark Shore branch:
 
@@ -258,7 +258,7 @@ The mechanic gives Lerendor three tools, all opened by the tree's Dark Shore bra
 - **Protection**: Blackton and coastal holds may accept Leren protection (`zin_leren.71`) once the tree flag `zin_leren_dark_protection` (*The Dark Shore Protectorate*) is set, at lean 80, or at lean 60 on the supremacy route or when the target has the Blackton tree's flag `zin_regional_blackton_seeks_protection`.
 - **Wars on the Dark Shore** open only when Goldoroth is at war with Dondor or Blackton, or after `zin_war_of_last_crowns`.
 
-Learning of Volgan's agents in the holds (tree event `zin_lerendor.10`) sets country flag `zin_leren_heard_whispers`. It reveals nothing about Volgan's march. The Dark Straits themselves (sites, tolls, closing) belong to the [Dark Lands](dark_lands.md) spec.
+Learning of Velkhar's agents in the holds (tree event `zin_lerendor.10`) sets country flag `zin_leren_heard_whispers`. It reveals nothing about Velkhar's march. The Dark Straits themselves (sites, tolls, closing) belong to the [Dark Lands](dark_lands.md) spec.
 
 ### 10. Zol's dead from the north
 
@@ -271,12 +271,12 @@ Before `zin_zol_rising`, Lerendor sees only hints: fishermen's tales of black sh
 - Scripted trigger `zin_leren_strait_barred` is true while `zin_leren_holds_strait`, Lerendor is at war with Zol (`zin_is_zol`), and focus `zin_lerendor_hold_the_capes` or `zin_lerendor_the_watch_holds` is completed. **Proposed hook for the Zol spec:** while it is true, Zol's crossing into the Middle Lands through the strait is slowed or redirected. The Zol spec decides how; this spec only provides the trigger.
 - Ordinary Leren troops cannot permanently kill Zol's dead (established). Focus Seek the Old Wards sets `zin_leren_seeks_wards`; the magic and world systems spec ([../03_gameplay/04_magic_and_world_systems.md](../03_gameplay/04_magic_and_world_systems.md)) decides whether that grants access to warding units or magic. This spec gives no such power itself.
 
-### 11. The Deliverer, Aurevan and Eindil
+### 11. The Deliverer, Aurevan and Einar
 
 - The Deliverer's temples exist in Lerendor as everywhere (Lerendor starts with footholds 2, Afrit spec). Focuses and events change `zin_footholds` only by calling the Afrit spec's `zin_afrit_add_footholds` (argument `value`, scope the target country). Afrit owns the name; this spec and the Afrit spec mean the same effect (decision N11).
 - When `zin_aurevan_crowned` is set, Aurevan's envoys ask Lerendor to renew its oaths (`zin_leren.41`). No text names Afrit before `zin_afrit_revealed` (decisions D1, D3).
-- When the journey's *Warnings of the Heir* (`zin_eindil.83`, which reaches every great power) fires, it also fires `zin_leren.45` for Lerendor (the war events spec's wiring): the rumour of a stranger in Aenor whom Parim calls an impostor, with Lerendor's own small choice. No monthly check fires `.45`. Text names him through `[zin_loc_eindil]` ("the Man from the Ice" before `zin_eindil_named`, decision D4).
-- Eindil-dependent focuses (Faithful to the Realm, Free Companies, Northern Companies, A Treaty Among Equals) read the contract flags `zin_eindil_named`, `zin_eindil_returned`, `zin_afrit_dead` and `zin_eindil_crowned`.
+- When the journey's *Warnings of the Heir* (`zin_einar.83`, which reaches every great power) fires, it also fires `zin_leren.45` for Lerendor (the war events spec's wiring): the rumour of a stranger in Aenor whom Parim calls an impostor, with Lerendor's own small choice. No monthly check fires `.45`. Text names him through `[zin_loc_einar]` ("the Man from the Ice" before `zin_einar_named`, decision D4).
+- Einar-dependent focuses (Faithful to the Realm, Free Companies, Northern Companies, A Treaty Among Equals) read the contract flags `zin_einar_named`, `zin_einar_returned`, `zin_afrit_dead` and `zin_einar_crowned`.
 
 ### 12. The historical path
 
@@ -286,12 +286,12 @@ Before `zin_zol_rising`, Lerendor sees only hints: fishermen's tales of black sh
 | 4A 1749 | Lerendor reopens the toll quarrel. The Golden Court mocks the envoys (-10). Toll raised to Leren Dues. |
 | Mistfall 4A 1750 | The Golden King dies (`zin_leren.40`). Aurevan is crowned; his envoys ask for renewed oaths; the court delays (-5). |
 | 4A 1751 | The Question of the Strait. Lerendor stands apart (break route). |
-| 4A 1752–1754 | The Compact grows (Mina, The Hold and two or three small crowns; hegemony about 20–30). Fishermen's tales. Eindil's warning is heard and dismissed. |
+| 4A 1752–1754 | The Compact grows (Mina, The Hold and two or three small crowns; hegemony about 20–30). Fishermen's tales. Einar's warning is heard and dismissed. |
 | Thaw 4A 1755 | Standing about -60 to -75. |
 | 1 Rainwake 4A 1755 (CP 11) | `zin_war_of_last_crowns`. Within weeks the West declares war on Aenor; Aenor's call (`zin_leren.20`) is refused and Lerendor withdraws (`zin_leren_withdrawal`, CP 12: within 60 days of the war; the hidden fallback `zin_leren.35` withdraws at day 30 if no call came). |
 | 4A 1755 (from Goldfield) | `zin_zol_rising` (CP 16): the dead reach the northern shore. Lerendor guards its shore and closes the strait to belligerents. |
-| 4A 1757 | `zin_eindil_returned` (CP 19): free northern companies join Eindil's coalition (focus *Free Companies for the Coalition*, flag `zin_leren_companies_with_eindil`). Lerendor stays independent. |
-| 4A 1759–1760 | After Afrit's death or Eindil's crowning, Lerendor may offer a treaty among equals. Whether one is signed is a play outcome; the vault leaves the post-war order open. |
+| 4A 1757 | `zin_einar_returned` (CP 19): free northern companies join Einar's coalition (focus *Free Companies for the Coalition*, flag `zin_leren_companies_with_einar`). Lerendor stays independent. |
+| 4A 1759–1760 | After Afrit's death or Einar's crowning, Lerendor may offer a treaty among equals. Whether one is signed is a play outcome; the vault leaves the post-war order open. |
 
 ### Peace gates
 
@@ -353,7 +353,7 @@ Scripts refer to Lerendor through `zin_is_lerendor` and the global event target 
 | `zin_leren_toll_redressed`, `zin_leren_toll_mocked`, `zin_leren_toll_arbitrated` | Lerendor | toll quarrel (`zin_leren_toll_mocked` is read by the Eekedor tree) |
 | `zin_leren_toll_ready` | Lerendor | `zin_leren.10` "The debt is still owed" |
 | `zin_leren_oath_to_new_king` | Lerendor | `zin_leren.41` option renew |
-| `zin_leren_heard_whispers`, `zin_leren_heard_fishermen`, `zin_leren_heard_eindil`, `zin_leren_seeks_wards` | Lerendor | events and focuses |
+| `zin_leren_heard_whispers`, `zin_leren_heard_fishermen`, `zin_leren_heard_einar`, `zin_leren_seeks_wards` | Lerendor | events and focuses |
 | `zin_leren_called_against` | every country at war with Aenor when `zin_leren.20` fires | stops `zin_leren.20` repeating within one war (cleared when Aenor is no longer at war with it) |
 | `zin_leren_asked_for_time` | Lerendor, 90 days | "Ask for time" in `zin_leren.20` |
 | `zin_leren_barred_news` | global | `zin_leren.55` has fired |
@@ -481,7 +481,7 @@ Category pictures are `GFX_decision_cat_picture_zin_leren_strait` and `GFX_decis
 | .36 | The War and the Treaty | Lerendor (human) | 14 days after `zin_war_of_last_crowns`, no route | Wait (repeats in 60 days, standing -5) / Withdraw now (hist) / Honour now (sets honour flag, fires `.20`) (order per E2) |
 | .40 | The Golden King Is Dead | Lerendor | `zin_golden_king_dead` | Send mourners (-25 PP, standing +3; AI 40, honour ×2) / A cold letter (standing -3; AI 60, historical 100) |
 | .41 | Envoys of the New King | Lerendor | `zin_aurevan_crowned` | Renew the oaths: standing +15, `zin_afrit_add_footholds` 1, flag (AI 20; honour ×3) / Delay: standing -5 (AI 60; historical 100) / Refuse: standing -15, war support +3% (AI 20; supremacy ×3) |
-| .45 | Talk of a Stranger in Aenor | Lerendor | fired by the journey's `zin_eindil.83` | Parim calls him an impostor (standing +2; AI 80, historical 100) / Send someone to hear him (flag `zin_leren_heard_eindil`; -25 PP; AI 20) |
+| .45 | Talk of a Stranger in Aenor | Lerendor | fired by the journey's `zin_einar.83` | Parim calls him an impostor (standing +2; AI 80, historical 100) / Send someone to hear him (flag `zin_leren_heard_einar`; -25 PP; AI 20) |
 | .50 | Black Ships Among the Islands | Lerendor | MTTH 540 days, 1749.3.1 to 1755.12.31, needs flag `zin_leren_heard_fishermen` (*Hear the Fishermen*) | Flavour; +5 navy experience |
 | .51 | The Dead on the Northern Shore | Lerendor and coastal North Lands crowns | `zin_zol_rising` | "To the capes" (war support +10%) |
 | .55 | The Strait Barred | all (news) | `zin_leren_strait_barred` first true (flag `zin_leren_barred_news`) | Acknowledge |
@@ -499,7 +499,7 @@ Before `zin_afrit_revealed`, every text above calls Aenor's new king "King Aurev
 
 ### Game rules
 
-`zin_rule_leren_route`, in this spec's own file `common/game_rules/zin_leren.txt` (the foundation lists it among the rules in their owners' files; group `RULE_GROUP_ZIN`, decision R1). Options: `DEFAULT` (first and default: follows `zin_rule_historical_path`, section 5), `historical` (break route, withdrawal at the war), `honour`, `supremacy`, `free` (weights from court spirits, standing and hegemony). Rule and option texts name neither Afrit nor Eindil. The foundation's `rules.mjs` generates `zin_rules_ai_branch_leren_<option>` from it. It replaces the foundation's former AI rule for Lerendor (R1).
+`zin_rule_leren_route`, in this spec's own file `common/game_rules/zin_leren.txt` (the foundation lists it among the rules in their owners' files; group `RULE_GROUP_ZIN`, decision R1). Options: `DEFAULT` (first and default: follows `zin_rule_historical_path`, section 5), `historical` (break route, withdrawal at the war), `honour`, `supremacy`, `free` (weights from court spirits, standing and hegemony). Rule and option texts name neither Afrit nor Einar. The foundation's `rules.mjs` generates `zin_rules_ai_branch_leren_<option>` from it. It replaces the foundation's former AI rule for Lerendor (R1).
 
 ### Defines
 
@@ -537,7 +537,7 @@ Each line says how it is decided: **[build]** an assertion in `tools/content/mec
 1. **[build]** Every file in the Files table is staged; every event, decision, idea, opinion modifier, dynamic modifier, scripted trigger and scripted effect named here is defined exactly once; every one referenced is defined here or in a spec this one links to; every localisation key exists in `zin_leren_l_english.yml` (UTF-8 with BOM).
 2. **[build]** Every modifier key passes `assertModifiers`; every engine effect, trigger and AI strategy type named in Implementation appears in the installed 1.19.3 documentation; every country name in the data file resolves.
 3. **[build]** No `create_wargoal`, `declare_war_on` or `add_state_claim` in a `zin_leren` file is reachable without its peace-gate trigger (static scan of the staged scripts).
-4. **[build]** The secret check: no `zin_leren` text reachable by a country other than the Worshipdom before `zin_afrit_revealed` contains "Afrit" or "Hidden Council"; Eindil's name appears only through `[zin_loc_eindil]`.
+4. **[build]** The secret check: no `zin_leren` text reachable by a country other than the Worshipdom before `zin_afrit_revealed` contains "Afrit" or "Hidden Council"; Einar's name appears only through `[zin_loc_einar]`.
 5. **[build]** No `zin_leren` opinion modifier shares its name with a `zin_leren` flag, no retired name of the contract register appears in a `zin_leren` file, and `zin_opinion_toll_of_1716` is defined once (start situation), not here.
 6. **[scenario]** A new game on 1 Thaw 4A 1748: Lerendor has standing -15, toll 1, cohesion 55, hegemony 1 to 3; Eekedor is in the Leren Compact and Andos Enda is not; Lerendor is at peace; no Leren war goal or claim exists.
 7. **[scenario]** Changing standing by script crosses bands correctly: spirits swap at 40 and -40; after `zin_leren_withdraw` the standing no longer changes.
@@ -546,7 +546,7 @@ Each line says how it is decided: **[build]** an assertion in `tools/content/mec
 10. **[scenario]** `zin_leren_close_strait` on a Western Crossing member before a western sailing leaves that sailing's division count unchanged.
 11. **[scenario]** Historical observer run 4A 1748–1756, `zin_rule_historical_path` HISTORICAL and `zin_rule_leren_route` DEFAULT: the toll quarrel is mocked in 4A 1749 and the toll is 2 by the end of 4A 1749; later in the same run: standing is between -75 and -55 on 1 Thaw 4A 1755; `zin_leren_withdrawal` is set within 60 days of `zin_war_of_last_crowns`; Lerendor never declares war on Aenor; Lerendor is at war with Zol within 90 days of `zin_zol_rising`.
 12. **[scenario]** `zin_rule_leren_route = honour`: Lerendor joins Aenor's defensive war in 4A 1755, `zin_leren_treaty_honoured` is set and `zin_leren_withdrawal` is not. `supremacy`: in at least one of five runs Lerendor reaches hegemony 40 or more, withdraws, claims R'en and the far shore, and sets `zin_leren_strait_supremacy`.
-13. **[scenario]** A human Lerendor that lets `zin_leren.20` time out asks for time (the first option): standing −10 and no withdrawal from the timeout; `zin_leren.45` fires only from `zin_eindil.83`.
+13. **[scenario]** A human Lerendor that lets `zin_leren.20` time out asks for time (the first option): standing −10 and no withdrawal from the timeout; `zin_leren.45` fires only from `zin_einar.83`.
 14. **[build]** Every `zin_leren` event sets `timeout_days = 30`; `zin_leren_monthly` contains `mark_focus_tree_layout_dirty`; `zin_rule_leren_route` is in `RULE_GROUP_ZIN` with `DEFAULT` first.
 
 ## Open questions

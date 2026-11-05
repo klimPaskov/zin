@@ -46,11 +46,11 @@
     },
     {
       "id": 45, "kind": "country", "title": "A Stranger in Aenor", "picture": "leren_envoys",
-      "note": "Fired for Lerendor by the journey's zin_eindil.83 (Warnings of the Heir); the heir is named only through [zin_loc_eindil] (decision D4).",
-      "desc": "Merchants back from Parim say that a stranger has come down into Aenor whom the Golden Court calls an impostor, and that [zin_loc_eindil] talks of the black north as though he had seen it from the ice. The captains in the hall laughed when they heard it, and then they went quiet.",
+      "note": "Fired for Lerendor by the journey's zin_einar.83 (Warnings of the Heir); the heir is named only through [zin_loc_einar] (decision D4).",
+      "desc": "Merchants back from Parim say that a stranger has come down into Aenor whom the Golden Court calls an impostor, and that [zin_loc_einar] talks of the black north as though he had seen it from the ice. The captains in the hall laughed when they heard it, and then they went quiet.",
       "options": [
         { "key": "a", "text": "Parim knows its own business.", "ai": 60, "effect": "set_temp_variable = { zin_arg_value = {{leren:standing.impostor}} }\nzin_leren_add_strait_standing = yes" },
-        { "key": "b", "text": "Have our merchants listen for more.", "ai": 40, "tip": "The stranger will think better of the North.", "effect": "set_temp_variable = { zin_arg_value = 5 }\nzin_eindil_add_regard = yes" }
+        { "key": "b", "text": "Have our merchants listen for more.", "ai": 40, "tip": "The stranger will think better of the North.", "effect": "set_temp_variable = { zin_arg_value = 5 }\nzin_einar_add_regard = yes" }
       ]
     }
   ]

@@ -125,10 +125,10 @@ zin_rules_ai_branch_goldoroth_independent = {
 		}
 	}
 }
-# zin_rule_ai_goldoroth forces SWORN_TO_VOLGAN. RANDOM makes it false.
-zin_rules_ai_branch_goldoroth_sworn_to_volgan = {
+# zin_rule_ai_goldoroth forces SWORN_TO_VELKHAR. RANDOM makes it false.
+zin_rules_ai_branch_goldoroth_sworn_to_velkhar = {
 	OR = {
-		has_game_rule = { rule = zin_rule_ai_goldoroth option = SWORN_TO_VOLGAN }
+		has_game_rule = { rule = zin_rule_ai_goldoroth option = SWORN_TO_VELKHAR }
 	}
 }
 # zin_rule_ai_goldoroth is DEFAULT: the power follows the path rule (read by the story AI's plans, modules/story_ai.mjs).
@@ -306,28 +306,28 @@ zin_rules_ai_plausible_west = {
 	has_game_rule = { rule = zin_rule_west_route option = DEFAULT }
 	has_game_rule = { rule = zin_rule_historical_path option = PLAUSIBLE }
 }
-# zin_rule_eindil_journey forces HISTORICAL, or it is DEFAULT and the path rule is HISTORICAL. RANDOM makes it false.
-zin_rules_ai_branch_eindil_historical = {
+# zin_rule_einar_journey forces HISTORICAL, or it is DEFAULT and the path rule is HISTORICAL. RANDOM makes it false.
+zin_rules_ai_branch_einar_historical = {
 	OR = {
-		has_game_rule = { rule = zin_rule_eindil_journey option = HISTORICAL }
+		has_game_rule = { rule = zin_rule_einar_journey option = HISTORICAL }
 		AND = {
-			has_game_rule = { rule = zin_rule_eindil_journey option = DEFAULT }
+			has_game_rule = { rule = zin_rule_einar_journey option = DEFAULT }
 			has_game_rule = { rule = zin_rule_historical_path option = HISTORICAL }
 		}
 	}
 }
-# zin_rule_eindil_journey forces FREE. RANDOM makes it false.
-zin_rules_ai_branch_eindil_free = {
+# zin_rule_einar_journey forces FREE. RANDOM makes it false.
+zin_rules_ai_branch_einar_free = {
 	OR = {
-		has_game_rule = { rule = zin_rule_eindil_journey option = FREE }
+		has_game_rule = { rule = zin_rule_einar_journey option = FREE }
 	}
 }
-# zin_rule_eindil_journey is DEFAULT: the power follows the path rule (read by the story AI's plans, modules/story_ai.mjs).
-zin_rules_ai_default_eindil = {
-	has_game_rule = { rule = zin_rule_eindil_journey option = DEFAULT }
+# zin_rule_einar_journey is DEFAULT: the power follows the path rule (read by the story AI's plans, modules/story_ai.mjs).
+zin_rules_ai_default_einar = {
+	has_game_rule = { rule = zin_rule_einar_journey option = DEFAULT }
 }
-# zin_rule_eindil_journey is DEFAULT and the path rule is PLAUSIBLE: the power leans to history (owner answer Q-95, K59), whatever branch its owner reads.
-zin_rules_ai_plausible_eindil = {
-	has_game_rule = { rule = zin_rule_eindil_journey option = DEFAULT }
+# zin_rule_einar_journey is DEFAULT and the path rule is PLAUSIBLE: the power leans to history (owner answer Q-95, K59), whatever branch its owner reads.
+zin_rules_ai_plausible_einar = {
+	has_game_rule = { rule = zin_rule_einar_journey option = DEFAULT }
 	has_game_rule = { rule = zin_rule_historical_path option = PLAUSIBLE }
 }

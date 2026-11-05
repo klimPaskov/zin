@@ -8,7 +8,7 @@
 
 ## 1. Overview
 
-Across the long Rift Sea from the elves lies the richest and most divided land of Aoaz ([C48]). A white snow coast faces the Kusmeel in the north; the steaming Hot Lake fills the middle with fishing cities and salt pans; caravan roads run from the wells of the Noris camel-kings to the bronze-roofed markets of the merchant princes of Stabilo; old river kingdoms with stair-temples line the rift; and in the south-east a mountain mass of black volcanoes, the greatest in the world, smokes over red clay country (P). Men of the East first met Aenor's traders in the First Age, and some of their kings fought for Volgan while others did not ([A1] §2, §4). In 4A 1748 every eastern court is at peace and courted by Noris or Stabilo, and every eastern city has a generous temple of the Deliverer whose friends lend money to princes in trouble (hidden: the temples are Afrit's eastern branch, [AH]). Within a decade, an eastern coalition will cross the rift, and the god-king of Aenor will flee here and be proclaimed King of the East over the courts that kneel ([WLC], [A4] §IX).
+Across the long Rift Sea from the elves lies the richest and most divided land of Aoaz ([C48]). A white snow coast faces the Kusmeel in the north; the steaming Hot Lake fills the middle with fishing cities and salt pans; caravan roads run from the wells of the Noris camel-kings to the bronze-roofed markets of the merchant princes of Stabilo; old river kingdoms with stair-temples line the rift; and in the south-east a mountain mass of black volcanoes, the greatest in the world, smokes over red clay country (P). Men of the East first met Aenor's traders in the First Age, and some of their kings fought for Velkhar while others did not ([A1] §2, §4). In 4A 1748 every eastern court is at peace and courted by Noris or Stabilo, and every eastern city has a generous temple of the Deliverer whose friends lend money to princes in trouble (hidden: the temples are Afrit's eastern branch, [AH]). Within a decade, an eastern coalition will cross the rift, and the god-king of Aenor will flee here and be proclaimed King of the East over the courts that kneel ([WLC], [A4] §IX).
 
 ## 2. Physical character
 
@@ -110,7 +110,7 @@ The East is deliberately not one kind of state (P):
 | The Lake Litany | Lake Road cities | Merchants and fishers pray together at the water | |
 | The Red Hearth | Rhachia | The red clay is the bone of the first mothers | |
 | The Faith of the Deliverer | Every city's temple | The Deliverer saved Aoaz and lends to the needy (E public worship) | **Hidden:** the Deliverer is Afrit and the temples are his eastern branch ([AH]). |
-| The fire-tithe (P) | Pornivior and the Smoking Teeth villages | Devils keep away from those who pay the mountain | Belief and custom; devils are corrupted Lesser Spirits who once served an Old God and escaped to Aoaz, and many serve Volgan ([OC] §2.6); a tithe does not bind them. |
+| The fire-tithe (P) | Pornivior and the Smoking Teeth villages | Devils keep away from those who pay the mountain | Belief and custom; devils are corrupted Lesser Spirits who once served an Old God and escaped to Aoaz, and many serve Velkhar ([OC] §2.6); a tithe does not bind them. |
 
 **Beliefs about the burning south (belief only).** The southern peoples say the burning lands beyond the desert are where devils and demons dwell and the damned suffer without end; caravan-masters swear no road goes there. These are reference names and dread, not travellers' knowledge ([OD]).
 
@@ -128,12 +128,12 @@ The East is deliberately not one kind of state (P):
 | 1A, first half | Aenoran traders make contact with the peoples of the East, the Easterlings. | E ([A1] §2) |
 | 1A about 500 | The Kalioth kings rise in the mountains of the southern East. | Established (owner, 25 October 2026; decision K64) |
 | 1A about 1000 | The Kalioth kings proclaim Rhabtarkia, the Greater Bridge Kingdom, and swear to rejoin the shores; the Alerhic river crowns defy them. | Established (owner, 25 October 2026; decision K64) |
-| 1A, before Volgan's war | Devils, corrupted Lesser Spirits who once served an Old God, have escaped to Aoaz; some lair on the Smoking Teeth cones. | E devils' nature ([OC] §2.6); P place and date |
-| 1A about 1150 to 1500 | Volgan allies with rulers of the eastern and southern lands; eastern client rulers give him ships and landing sites. Not all Easterlings join him. | E alliances selective ([A1] §4); P ships |
-| 1A 1214 | Alerhia refuses the Black Tribute, which the Kalioth kings pay to Volgan instead. | Established (owner, 25 October 2026; decision K64) |
-| About 1A 1500 to 1675 | The Kalioth Crown holds Herez, Noleksun and the South Pass with Volgan for about a century, and for that century its claim to be Tarkia restored looks like the truth. | Established (owner, 25 October 2026; decision K64) |
-| By 1A 1675 | Eastern men fight on both sides; after Dardan the eastern clients fall with Volgan's host. | E ([A1] §4); P aftermath |
-| By 1A 1675 | At Dardan the Kalioth host stands with Volgan's and dies there. The provinces of the Kalioth Crown beyond the Melty Pass fall silent, and what became of them stays a mystery. | Established (owner, 25 October 2026; decision K64); their fate Open |
+| 1A, before Velkhar's war | Devils, corrupted Lesser Spirits who once served an Old God, have escaped to Aoaz; some lair on the Smoking Teeth cones. | E devils' nature ([OC] §2.6); P place and date |
+| 1A about 1150 to 1500 | Velkhar allies with rulers of the eastern and southern lands; eastern client rulers give him ships and landing sites. Not all Easterlings join him. | E alliances selective ([A1] §4); P ships |
+| 1A 1214 | Alerhia refuses the Black Tribute, which the Kalioth kings pay to Velkhar instead. | Established (owner, 25 October 2026; decision K64) |
+| About 1A 1500 to 1675 | The Kalioth Crown holds Herez, Noleksun and the South Pass with Velkhar for about a century, and for that century its claim to be Tarkia restored looks like the truth. | Established (owner, 25 October 2026; decision K64) |
+| By 1A 1675 | Eastern men fight on both sides; after Dardan the eastern clients fall with Velkhar's host. | E ([A1] §4); P aftermath |
+| By 1A 1675 | At Dardan the Kalioth host stands with Velkhar's and dies there. The provinces of the Kalioth Crown beyond the Melty Pass fall silent, and what became of them stays a mystery. | Established (owner, 25 October 2026; decision K64); their fate Open |
 | 2A 12 | After Dardan the western garrisons starve, the mine-lords of the southern mountains shut the passes against the beaten host and besiege the last Kalioth king in his hall, and Erco is founded. The last king's iron diadem is walled up in the hall of Barzoth by mine-lords who will neither wear it nor melt it. | Established (owner, 25 October 2026; decision K64) |
 | 2A | The East is far from Elzon's war; its kings fight their own wars over the rivers. | P |
 | 3A | The East trades with Elzon's Aenor through the rift ports and the Lake Road; nobody in the East is conquered by him. | P |
@@ -170,7 +170,7 @@ The East is deliberately not one kind of state (P):
 | Creature | Habitat | Effect | Source |
 | --- | --- | --- | --- |
 | Camels | The desert roads | The caravans' and the Noris riders' mounts | E camel warriors ([PA]) |
-| Devils | Lairs on Mount Ergo and Mount Argul | Huge (20 to 30 metres), few, evil; strength, claws, teeth, horns, wings and fire; many serve Volgan; bound to their bodies, and a dead devil returns only by the lava rite, its skull thrown into lava ([OD]) | [BC] card 46; [OD]; [OC] §2.6 |
+| Devils | Lairs on Mount Ergo and Mount Argul | Huge (20 to 30 metres), few, evil; strength, claws, teeth, horns, wings and fire; many serve Velkhar; bound to their bodies, and a dead devil returns only by the lava rite, its skull thrown into lava ([OD]) | [BC] card 46; [OD]; [OC] §2.6 |
 | Ogres | Caves of the Reeto Heights | Few, near-blind meat-eaters with clubs and thrown stones; raid the Rift Road; hired as caravan guards by the bold | [BC] card 22; P placement |
 | Lake-steam eels (P) | The hot shallows of the Hot Lake | The salt-boilers' food and the only fish that lives in the hottest water | P |
 | Ember-moths (P) | The Flaming Forests | Swarms in the dry season that strip the red leaves; caravans wait them out | P |
@@ -280,7 +280,7 @@ Written for the owner's decision K67 (25 October 2026): every realm carries the 
 | **Noris** | The desert tribes were the Bridge Kingdom's drovers and the Kalioth's water-bearers; after Dardan they broke the iron lids of the wells and swore that water would never belong to one man. | An upright rider's lance with a round water-gourd hung by its cord beneath the blade, in well white on deep indigo. | P |
 | **Stabilo** | The bronze towns kept the King's Measure of the Bridge Road, a bronze ox, and sent the Kalioth kings a false ox of lead. | A crouching bronze ox with a lifting ring on its back, in bronze gold on deep green. | P |
 | **Alerhia** | After the Breaking the valley raised a stair above the flood and crowned the man who carried the first stone; its scribes keep the empty line of the old title. | A white stair of five steps climbing from the lower hoist toward the upper fly, with a narrow river-king's crown resting on the top step, on river blue. | P |
-| **Naamis** | The harbours gave Volgan ships and none came back; the harbour-mothers rebuilt and swore that no fleet would sail for a foreign lord on a man's word. | A ship with a prow at both ends, both stems curling up alike, without mast or sail, in sea white on deep slate. | P |
+| **Naamis** | The harbours gave Velkhar ships and none came back; the harbour-mothers rebuilt and swore that no fleet would sail for a foreign lord on a man's word. | A ship with a prow at both ends, both stems curling up alike, without mast or sail, in sea white on deep slate. | P |
 | **Drak** | The forge-houses descend from Kalioth slave-smiths who broke their collars after Dardan and swore never to wear a master's iron. | An open iron collar broken at its hinge, in red-hot orange on black. | P |
 | **Rhachia** | Mothers who lived through the ash of the Rhachia Fires in the caves fired the first clay figures of their dead and founded the kilns. | A seated mother-figure of fired clay, wide-hipped and armless, in kiln red on ash white. | P |
 | **Erco** | The mine-lords of 2A 12 walled up the last Kalioth king's diadem, neither wearing nor melting it. | A black iron diadem of seven points turned upside down, its points downward, on stone grey. | P |
@@ -293,7 +293,7 @@ Written for the owner's decision K67 (25 October 2026): every realm carries the 
 | **Azano** | The Azani were Kalioth tally-lords; the last king died owing them. | Two halves of a split tally-stick side by side, notched along their edges, in bronze gold on dark wine red. | P |
 | **Obmi** | The jungle edge was the Kalioth fever road; the hornbill led the town upslope in the fever of 4A 1319. | A black hornbill with a great curved casque, wings closed, on gum amber. | P |
 | **Pornivior** | Nerhuus took up, without knowing it, the payment the Kalioth kings made to the devils of Mount Ergo. | A balance-scale with its beam snapped and one pan hanging, in ash black on ember orange. | P |
-| **Woqood** | The boat clans refused Volgan their boats and fled onto the ice, where the Grandmother Under the Ice showed them the seals. | A single harpoon standing upright with a barbed toggle head, in bone white on sea-ice blue. | P |
+| **Woqood** | The boat clans refused Velkhar their boats and fled onto the ice, where the Grandmother Under the Ice showed them the seals. | A single harpoon standing upright with a barbed toggle head, in bone white on sea-ice blue. | P |
 | **Orato** | The families fled onto the isles' heights in the flood of the Breaking and blew horns to call their boats home. | A curved signal horn with its mouth upward and a cord at its waist, in horn white on night blue. | P |
 
 ## 14. Sources

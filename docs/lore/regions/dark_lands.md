@@ -6,7 +6,7 @@
 
 ## 1. Overview
 
-Between the North Lands and the Middle Lands, across narrow straits, lie two dark arms of forest, ridge and volcano around an inner sea, the Sea of Darkness [V: Aoaz and Its Regions]. The Dark Lands were never one nation: men, orcs, goblins, trolls, ogres, giants and demons live here under separate rulers, and not one of them is Volgan's by nature [V: Kingdoms Factions and Conflicts]. In 4A 1748 the orc warkingdom of Goldoroth, beneath its smoking Fire-Mountain, wants the whole region; the human kingdom of Dondor and its sea-orc allies of Belonton hold the Dark Sea Accord against it; and between them stand the free orc holds of the iron hills, the troll king Smash in his forest, a goblin realm under a hobgoblin king in the warm caves of the mountains, a forgotten people of giants in the Giant Forest and a demon lordship on the black southern shore (working table and owner decisions; the last three proposed). Volgan's envoys court them all; most still answer only to themselves [V: The Campaign of 4A 1748]. The two sides keep an armed peace of raids and beacon-fires, and guns are no rarity here [OD].
+Between the North Lands and the Middle Lands, across narrow straits, lie two dark arms of forest, ridge and volcano around an inner sea, the Sea of Darkness [V: Aoaz and Its Regions]. The Dark Lands were never one nation: men, orcs, goblins, trolls, ogres, giants and demons live here under separate rulers, and not one of them is Velkhar's by nature [V: Kingdoms Factions and Conflicts]. In 4A 1748 the orc warkingdom of Goldoroth, beneath its smoking Fire-Mountain, wants the whole region; the human kingdom of Dondor and its sea-orc allies of Belonton hold the Dark Sea Accord against it; and between them stand the free orc holds of the iron hills, the troll king Smash in his forest, a goblin realm under a hobgoblin king in the warm caves of the mountains, a forgotten people of giants in the Giant Forest and a demon lordship on the black southern shore (working table and owner decisions; the last three proposed). Velkhar's envoys court them all; most still answer only to themselves [V: The Campaign of 4A 1748]. The two sides keep an armed peace of raids and beacon-fires, and guns are no rarity here [OD].
 
 ## 2. Physical character
 
@@ -88,7 +88,7 @@ The economy spec weights the Dark Lands at iron 2, timber 1, horses 1, stone 2, 
 | Horses | Few; the orcs ride bone-hounds, not horses. |
 | Essence | Proposed: the essence weight (1) lies in the Goldoroth Mountains' deep fire-vents, near the devils' roosts; the orcs' Fire-Speakers work it, and what feeds the vents is not stated. |
 
-Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns [FT regional_bordon]), the Dark Gate and the Dun Sea; fishing and salt (sea orcs); eels, peat and bog-iron (Dreson [FT regional_dreson]); charcoal (Fondor); war-spoils and tribute; mercenary service to Volgan's envoys. **Guns:** the owner rules that gunpowder weapons are common in some realms [OD], and the orc card says orcs use catapults and cannons when they can [BC 20]. Proposed: Goldoroth's siege forges cast great bombards, the goblins of Burnikit make the best powder and small handguns of the region, and Dondor's beacon towers keep a few guns bought dearly from the goblins; the free holds use axes, javelins and slings.
+Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns [FT regional_bordon]), the Dark Gate and the Dun Sea; fishing and salt (sea orcs); eels, peat and bog-iron (Dreson [FT regional_dreson]); charcoal (Fondor); war-spoils and tribute; mercenary service to Velkhar's envoys. **Guns:** the owner rules that gunpowder weapons are common in some realms [OD], and the orc card says orcs use catapults and cannons when they can [BC 20]. Proposed: Goldoroth's siege forges cast great bombards, the goblins of Burnikit make the best powder and small handguns of the region, and Dondor's beacon towers keep a few guns bought dearly from the goblins; the free holds use axes, javelins and slings.
 
 ## 5. Institutions and political forms
 
@@ -112,9 +112,9 @@ Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns
 - **The Skull and the Fire** (orc clans): the clan honours its dead on skull-cairns and its mountain with a fire that never goes out. Holy sites: the skull-cairns and the **Fire-Mountain above Cocanoor**. Clergy: Fire-Speakers. The orcs do not say what lives in the mountain [WB §4]. The devil card places devils in the Goldoroth Mountains [BC 46]; whether the orcs' fire-cult knows or honours them is not stated here.
 - **Hearth-Iron** (Dondor): a bar of iron kept at every hearth and passed to the eldest; the New Gods honoured as the forges that make iron. The owner rules that twelve main New Gods answer the twelve needs of mortals and that lesser New Gods exist [OD]; Dondor's smiths pray to the god whose need is the forge, naming no god [V: New Gods].
 - **The Salt Tithe** (sea orcs), **the Luck of the Hold** (wild holds), **the Warren Luck** (goblins: a lamp kept burning; a lamp gone out is a warren doomed), **the Hunger and the Stone** (trolls: bog burials and stone-heaps), **the Cairn-Faith** (giants), **the Pact-Rite** (demons) [WB §4].
-- **Volgan's envoys** promise much and are refused more often than they are heard; Volgan is a Great Spirit, though some call him a god [V: Religious Knowledge and False Gods].
+- **Velkhar's envoys** promise much and are refused more often than they are heard; Velkhar is a Great Spirit, though some call him a god [V: Religious Knowledge and False Gods].
 
-**Truth kept apart from belief.** Devils are corrupted Lesser Spirits who formerly served an Old God and escaped to Aoaz; not every devil served Zol [OD; HO §2.6]. Many serve Volgan [BC 46]. The Dark Lands peoples know them only as the winged fires of the mountains and the islands.
+**Truth kept apart from belief.** Devils are corrupted Lesser Spirits who formerly served an Old God and escaped to Aoaz; not every devil served Zol [OD; HO §2.6]. Many serve Velkhar [BC 46]. The Dark Lands peoples know them only as the winged fires of the mountains and the islands.
 
 ## 7. History
 
@@ -124,9 +124,9 @@ Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns
 | Before 1A, undated | owner decision | Devils, corrupted Lesser Spirits who served an Old God, escape to Aoaz [OD; HO §2.6]; when is open [HO §6]. Proposed: their roosts in the Goldoroth Mountains and the Islands of Death are older than the orc kingdom. |
 | Before 1A | Established (owner, 25 October 2026; decision K64) | The giants of the low hills behind the Dark Lands cairn-line, the Forgotten Giants, withdraw north-east behind their cairns when the low country sinks, and their enclave of Hoorunoron keeps the oldest stones of the count. |
 | 1A, first half | proposed | Aenoran ships chart the coasts and leave chart names (Dondor, Bordon, Goldoroth); proposed: Aen's northern garrisons left in the Dark Lands become the ancestors of Dondor's men [WB §3.1 Dondor Brutes]. |
-| 1A, second millennium | established | Volgan opens contacts with powers in the Dark Lands; the alliances are selective; orcs and goblins are in his armies [V: The First Age of Aoaz §4]. |
-| 1A, late | established | Portions of the Dark Lands join Edran's Grand Alliance [V: The First Age of Aoaz §5]. Proposed: **Rovek of Dondor** leads Dark Lands soldiers who know Volgan's allies [V: The First Age of Aoaz §5]. |
-| 2A, early | established | Many orcs and goblins keep fighting for Volgan after his banishment; the independent Dark Lands return to turmoil [V: The Second Age of Aoaz §I]. |
+| 1A, second millennium | established | Velkhar opens contacts with powers in the Dark Lands; the alliances are selective; orcs and goblins are in his armies [V: The First Age of Aoaz §4]. |
+| 1A, late | established | Portions of the Dark Lands join Edran's Grand Alliance [V: The First Age of Aoaz §5]. Proposed: **Rovek of Dondor** leads Dark Lands soldiers who know Velkhar's allies [V: The First Age of Aoaz §5]. |
+| 2A, early | established | Many orcs and goblins keep fighting for Velkhar after his banishment; the independent Dark Lands return to turmoil [V: The Second Age of Aoaz §I]. |
 | 2A, middle | proposed (vault episode) | **The War of the Black Roads**: Elzon's followers try to control the routes through the Dark Lands; an independent confederation opposes them; Aenor briefly backs it [V: The Second Age of Aoaz]. |
 | 2A, late | established direction | **The Opening of the Passes**: orc and goblin armies descend from the Dark Lands and rise from deep underground [V: The Second Age of Aoaz]. Proposed: the goblin warrens of Ellenmoor open their deep ways for Elzon's hosts and close them again when he does not pay. |
 | 3A, 1 to 1260 (proposed length) | established direction | Elzon relies on orc and goblin forces [V: Elzon's Order]. Proposed: **the Buried Wars** (3A 431 to 690) between Elzon's garrisons and the holds erode his manpower [V: The Third Age of Aoaz]. |
@@ -137,11 +137,11 @@ Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns
 | 4A 1594 | proposed | Goldoroth's first bombards (Burnikit has made powder since 4A 1566, a generation after Drak's in the East), bought from Burnikit's powder-makers, break Dondor's southern stockades; Dondor answers with beacon towers. |
 | 4A about 1600 | proposed | **The Dark Sea Accord** of Dondor and Belonton (working name [V: Great Powers and Relations]) is sworn on an iron bar and a skull sunk in the sea. |
 | 4A 1748 | established start, proposed date | Armed peace: raids, gifts, tribute, beacons, envoys from the south; no war [SS Dark Lands; MS dark_lands, Phases]. |
-| 4A 1755 to 1757 | proposed | Goldoroth's war for the Dark Lands; the Accord stands or breaks; sworn holds open Volgan's northern front [MS dark_lands, Phases]. |
+| 4A 1755 to 1757 | proposed | Goldoroth's war for the Dark Lands; the Accord stands or breaks; sworn holds open Velkhar's northern front [MS dark_lands, Phases]. |
 | 4A 1755 to 1757 | established | Zol's forces move through islands and straits toward the settled kingdoms [V: The Fourth Age of Aoaz §IX]; the coasts of the northern strait watch for them (proposed [MS dark_lands, Phases]). |
-| 4A 1757 to 1760 | proposed | Sworn holds lose their master when Volgan's body is destroyed; Goldoroth consolidates [MS dark_lands, Phases]. |
+| 4A 1757 to 1760 | proposed | Sworn holds lose their master when Velkhar's body is destroyed; Goldoroth consolidates [MS dark_lands, Phases]. |
 
-**Where the region can diverge** (play): Goldoroth can unite the Dark Lands, be broken by the Accord, or swear to Volgan; the free holds can bow to the Iron Yoke or hold the Free Moot together; Smash can wake his forest against an invader; the hobgoblin king can sell powder to every side; the demons of Veshazel can join the Southern Dominion or stay free [MS dark_lands §2 to §7; FT goldoroth].
+**Where the region can diverge** (play): Goldoroth can unite the Dark Lands, be broken by the Accord, or swear to Velkhar; the free holds can bow to the Iron Yoke or hold the Free Moot together; Smash can wake his forest against an invader; the hobgoblin king can sell powder to every side; the demons of Veshazel can join the Southern Dominion or stay free [MS dark_lands §2 to §7; FT goldoroth].
 
 ## 8. Neighbours and relations
 
@@ -149,7 +149,7 @@ Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns
 | --- | --- |
 | North Lands | Across the Northern Dark Strait: Leren ships at Blackton, Lerendor's lean on the Dark Shore [MS lerendor_narrow_strait §9]. |
 | Middle Lands and Aenor | Across the Southern Dark Strait and Gaelmael; Aenor once backed the free confederation against Elzon [V: The Second Age of Aoaz]. |
-| Ember Lands | Volgan's envoys from Nafeher court every hold; his authority does not extend to the independent Dark Lands [V: Volgans Ember Lands]; the Sea of Dolon leads south toward Dolon. |
+| Ember Lands | Velkhar's envoys from Nafeher court every hold; his authority does not extend to the independent Dark Lands [V: Velkhars Ember Lands]; the Sea of Dolon leads south toward Dolon. |
 | Zol's Mistake | The dead come through the straits late in the age [V: The Fourth Age of Aoaz §IX]. |
 | Within the region | Goldoroth and Dondor: armed peace [SS Relations]; Dondor and Belonton: the Accord; the free holds: Goldoroth presses them and Dondor needs their iron [WB §3.4]; the Troll Forest and the giants are left alone; Burnikit sells to everyone; Veshazel is shunned. |
 
@@ -162,7 +162,7 @@ Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns
 | Ash-moths (proposed: grey moths that breed on the volcano's warm slopes) | the Goldoroth slopes | swarms after ash-falls | Strip fields after an ash-fall; the Fire-Speakers read their swarms. |
 | Fen eels (proposed) | Dreson's fens, the Dondor Fen | common | Dreson's food and trade [FT regional_dreson]. |
 | Forest trolls | the Troll Forest | few | As tall as old trees, stone-skinned, always hungry, in groups of three to five; they turn to stone in sunlight and keep to the shade [BC 59]. |
-| Devils | the Goldoroth Mountains, the Islands of Death | very few | Huge, winged, horned, fighting with claws and fire; many serve Volgan; a dead devil can be raised again by a rite that throws its skull into lava [BC 46]. Nature: corrupted Lesser Spirits [OD]. |
+| Devils | the Goldoroth Mountains, the Islands of Death | very few | Huge, winged, horned, fighting with claws and fire; many serve Velkhar; a dead devil can be raised again by a rite that throws its skull into lava [BC 46]. Nature: corrupted Lesser Spirits [OD]. |
 | Ogres | caves of the Darkness | few | Meat-eaters with clubs and thrown stones, poor-sighted, stronger than orcs [BC 22]. |
 
 ## 10. Settlements
@@ -262,7 +262,7 @@ The drawn dots east of the black island Goldoroth [NT], proposed as the devil ca
 
 ## 12. Gameplay role
 
-**Mechanics already specified** [MS dark_lands]: the armed peace (border tension, raids as decisions and events, beacon-fires); the Dark Sea Accord's resolve; Goldoroth's horde and its four clan blocs; sway, the Iron Yoke and unity; the free holds and the Free Moot; Volgan's agents and the pact; the Sea of Darkness and sea mastery; the straits; the war for the Dark Lands; the Gathering Dark; the four phases of the age. The spec's rule that no named hold is goblin until the owner decides is answered by the owner's decision on the hobgoblin king [OD].
+**Mechanics already specified** [MS dark_lands]: the armed peace (border tension, raids as decisions and events, beacon-fires); the Dark Sea Accord's resolve; Goldoroth's horde and its four clan blocs; sway, the Iron Yoke and unity; the free holds and the Free Moot; Velkhar's agents and the pact; the Sea of Darkness and sea mastery; the straits; the war for the Dark Lands; the Gathering Dark; the four phases of the age. The spec's rule that no named hold is goblin until the owner decides is answered by the owner's decision on the hobgoblin king [OD].
 
 **Additions proposed here:**
 
@@ -270,18 +270,18 @@ The drawn dots east of the black island Goldoroth [NT], proposed as the devil ca
 - **Smash's night raids.** The troll king walks at night; an army that camps in the Troll Forest suffers night attacks; a realm that leaves the forest alone and pays its "troll silver" is spared.
 - **The giants' Borderline.** Crossing the cairn-line of Hoorunoron angers the giants, who then join any war against the crosser.
 - **Veshazel's pact.** A demon lordship that can lend fire and terror for a price, and that the Southern Dominion wants as its northern foothold.
-- **Devils.** Rare devil events from the Goldoroth Mountains and the Islands of Death; Volgan's agents can call them.
+- **Devils.** Rare devil events from the Goldoroth Mountains and the Islands of Death; Velkhar's agents can call them.
 - **Ash-falls** from the Fire-Mountain as harvest events.
 
 **Focus-tree themes.** Goldoroth: the moot, the forge-pits, the Fire-Mountain, the Iron Yoke, the armed peace, the southern question, the dead on the shore, one kingdom of the Dark [FT goldoroth]. Dondor: the Brute-King's hall, the beacon hills, the Accord [FT regional_dondor]. Blackton, Bordon, Dreson, Dulundur, the Troll Forest [FT regional_*]. The shared tree for the smaller holds [FT shared_dark_lands]. New, proposed: Burnikit (the hobgoblin king, powder, the deep ways) and Hoorunoron (the cairn-line, the old forest, a door opened once).
 
-**AI behaviour (proposed).** Goldoroth raids and gifts until the war; Dondor keeps the Accord; the free holds bow to the Yoke only when Goldoroth is strong; the Troll Forest and Hoorunoron never attack first; Burnikit never joins a faction; Veshazel swears to Volgan only when he marches [MS dark_lands, AI].
+**AI behaviour (proposed).** Goldoroth raids and gifts until the war; Dondor keeps the Accord; the free holds bow to the Yoke only when Goldoroth is strong; the Troll Forest and Hoorunoron never attack first; Burnikit never joins a faction; Veshazel swears to Velkhar only when he marches [MS dark_lands, AI].
 
 ## Roots and signs
 
 **Status:** proposed (decision K67, 25 October 2026). The full roots, signs and play hooks are in [realm_roots/dark_lands.md](../../specs/02_lore/realm_roots/dark_lands.md); the data is in the `roots` and `sign` fields of `tools/content/data/world/history/dark_lands.json`; the vault note is [Roots of the Dark Lands](../vault/07%20-%20History/Roots%20of%20the%20Dark%20Lands.md).
 
-The Dark Lands were never one nation and their peoples are not Volgan's by nature (established), so the roots are the stories of peoples who were used, left behind or refused by masters: Volgan's war and Dardan, the Necromancer's levies and the Buried Wars, and the older stones and forests that older peoples keep. Every sign is something a weaver or embroiderer can sew, and none repeats a charge class more than twice in the region.
+The Dark Lands were never one nation and their peoples are not Velkhar's by nature (established), so the roots are the stories of peoples who were used, left behind or refused by masters: Velkhar's war and Dardan, the Necromancer's levies and the Buried Wars, and the older stones and forests that older peoples keep. Every sign is something a weaver or embroiderer can sew, and none repeats a charge class more than twice in the region.
 
 | Realm | Sign (P) | The root it comes from (P) |
 | --- | --- | --- |
@@ -291,7 +291,7 @@ The Dark Lands were never one nation and their peoples are not Volgan's by natur
 | Burnikit | the Fire at the Door | the Unpaid goblins of 2A 2110 and Snikkit's sulphur lie of 3A 1004 |
 | Veshazel | the Three Scores | a house that broke from the Nether's court and raked its bounds on the Ash Fields |
 | Blackton | the Empty Seat | old raiders and old burners joined in a league with a seat no one may take |
-| Belonton | the Broken Shackle | the rowers of Volgan's clients' galleys who broke their benches after Dardan |
+| Belonton | the Broken Shackle | the rowers of Velkhar's clients' galleys who broke their benches after Dardan |
 | Bordon | Kargesk's Horn | the night the gorge was taken and the Road-Peace |
 | Dreson | the Three Piles | the escaped levies of 3A 520 and the three path-elders |
 | Dulundur | the Four Fires | four rival fire-rites sworn onto one hearthstone in 3A 1150 |
@@ -300,7 +300,7 @@ The Dark Lands were never one nation and their peoples are not Volgan's by natur
 | The Darks | the Grounded Spear | the Meat Moot of orcs and ogres in the winter of 4A 1222 |
 | Skragdurg | Grashdug's Axe | the felling of the Old Black |
 | Dun | the Turned Sail | the crooked ancestor and the toll-king's two-coloured sail |
-| Britadon | the Running Boar | the Hollow that breathed out in Volgan's war and the boars that led the survivors out |
+| Britadon | the Running Boar | the Hollow that breathed out in Velkhar's war and the boars that led the survivors out |
 | Wild Lands | the Rag-Pole | the field of the last host and the winter rule |
 
 **Hoorunoron and K66.** The owner ruled that the giants of the Giant Forest and the Forgotten Giants of Hoorunoron are different peoples (K66). The history data now places Hoorunoron on the low hills behind the cairn-line beside the Giant Forest; the Giant Forest's own giants are another people, whose realm or place is an open question. Section 10's and section 11's lines that give Hoorunoron "the Giant Forest" read as "the low hills beside the Giant Forest".
@@ -318,7 +318,7 @@ The Dark Lands were never one nation and their peoples are not Volgan's by natur
 ## 14. Sources
 
 - **[OD]** owner decisions of 24 October 2026, relayed by the coordinator (direct replacement of borrowed names; renaming of ill-fitting labels; Smash and the hobgoblin king rule their own realms only; gunpowder; devils; no exact ages; the twelve main and the lesser New Gods).
-- **[V: note §heading]** lore vault `docs/lore/vault/`: `05 - Geography/Aoaz and Its Regions.md`; `05 - Geography/Volgans Ember Lands.md`; `04 - Peoples/Peoples of Aoaz.md`; `06 - Politics/Great Powers and Relations.md`; `06 - Politics/Kingdoms Factions and Conflicts.md`; `06 - Politics/Elzons Order.md`; `07 - History/The First Age of Aoaz.md` §4, §5; `07 - History/The Second Age of Aoaz.md` §I and the Dark Lands sections; `07 - History/The Third Age of Aoaz.md`; `07 - History/The Fourth Age of Aoaz.md` §IX; `07 - History/Fourth Age Chronology.md` §III; `07 - History/The Campaign of 4A 1748.md`; `07 - History/Timeline.md`; `01 - Cosmology/New Gods.md`; `01 - Cosmology/Religious Knowledge and False Gods.md`.
+- **[V: note §heading]** lore vault `docs/lore/vault/`: `05 - Geography/Aoaz and Its Regions.md`; `05 - Geography/Velkhars Ember Lands.md`; `04 - Peoples/Peoples of Aoaz.md`; `06 - Politics/Great Powers and Relations.md`; `06 - Politics/Kingdoms Factions and Conflicts.md`; `06 - Politics/Elzons Order.md`; `07 - History/The First Age of Aoaz.md` §4, §5; `07 - History/The Second Age of Aoaz.md` §I and the Dark Lands sections; `07 - History/The Third Age of Aoaz.md`; `07 - History/The Fourth Age of Aoaz.md` §IX; `07 - History/Fourth Age Chronology.md` §III; `07 - History/The Campaign of 4A 1748.md`; `07 - History/Timeline.md`; `01 - Cosmology/New Gods.md`; `01 - Cosmology/Religious Knowledge and False Gods.md`.
 - **[HO §n]** `docs/zin-handoff/01-CONTEXT-AND-CANON.md` (§2.6 devils; §5.1 rules F1 to F8 on seas; §6 chronology issues).
 - **[GM id]** `tools/content/data/geography/aoaz.json`; spec `docs/specs/01_map/05_geography_model.md`.
 - **[NT]** `docs/name_table.md`, `tools/content/data/labels.json` (sheet Dark Lands).

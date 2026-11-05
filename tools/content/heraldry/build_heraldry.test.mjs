@@ -273,7 +273,7 @@ test('canon guards fail: named gods and their devices, named persons, Zol\'s ser
   assert.ok(hasRule(checkForbidden(doc, src.pantheon), 'god_device'), "Irumas's anvil");
   doc = fresh(); rec(doc, 'ren').primary_charge.name = 'a tower on a mount';
   assert.ok(hasRule(checkForbidden(doc, src.pantheon), 'god_device'), "Kerun's tower");
-  doc = fresh(); rec(doc, 'puvulan').blazon += ' Above the gate the figure of Volgan.';
+  doc = fresh(); rec(doc, 'puvulan').blazon += ' Above the gate the figure of Velkhar.';
   assert.ok(hasRule(checkForbidden(doc, src.pantheon), 'named_person'));
   doc = fresh(); rec(doc, 'zols_mistake').meaning += ' Kusven keeps it.';
   assert.ok(hasRule(checkForbidden(doc, src.pantheon), 'zol_servant'));

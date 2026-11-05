@@ -227,10 +227,10 @@ test('No focus, spirit or event name equals a focus name of the installed game',
   for (const id of IDS) for (const s of Object.values(BASE[id].spirits)) assert(!vanilla.has(s.name.toLowerCase()), `${id} spirit ${s.name}`);
 });
 
-test('The secrets stay hidden: no Afrit, Hidden Council, Ilvane or Eindil in any text; the Man from the Ice only in the West', () => {
+test('The secrets stay hidden: no Afrit, Hidden Council, Ilvane or Einar in any text; the Man from the Ice only in the West', () => {
   for (const id of IDS) {
     const text = locText(id);
-    assert.doesNotMatch(text, /Afrit|Hidden Council|Ilvane|Eindil|Einendil|Kusven/i, id);
+    assert.doesNotMatch(text, /Afrit|Hidden Council|Ilvane|Einar|Einendil|Kusven/i, id);
     if (id !== 'shared_west_lands') assert.doesNotMatch(text, /Man from the Ice|the Heir|war-king/i, id);
   }
   assert.match(locText('shared_west_lands'), /Man from the Ice/);

@@ -8,7 +8,7 @@ This spec defines the nine tier B focus trees of the East Lands: **Alerhia, Miae
 
 ## Lore basis
 
-**Established** (vault): the East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; Noris, Stabilo, Avalon, Ostoroth, Gondolin, Drak and Mora are named there; the South Lands are the great desert of the East Lands; Noris leads the Noris Treaty with Gondolin and Stabilo the Stabilo Pact with Drak (working table); the Hidden Council builds ties in East Lands and South Lands courts as a reserve seat; an eastern coalition invades the Magical Lands and threatens the Middle Kingdom, its commanders seeking wealth, territory, revenge or deliverance from their rulers' crises, some secretly tied to the Deliverer's networks, and not all eastern states united; Afrit takes command of an eastern host and is proclaimed King of the East, though states of the East still resist him; some eastern formations fight Zol's dead and Volgan's troops, suffer terribly and retreat east; abandoned eastern troops join Eindil's coalition; eastern claims and grievances remain after the war.
+**Established** (vault): the East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; Noris, Stabilo, Avalon, Ostoroth, Gondolin, Drak and Mora are named there; the South Lands are the great desert of the East Lands; Noris leads the Noris Treaty with Gondolin and Stabilo the Stabilo Pact with Drak (working table); the Hidden Council builds ties in East Lands and South Lands courts as a reserve seat; an eastern coalition invades the Magical Lands and threatens the Middle Kingdom, its commanders seeking wealth, territory, revenge or deliverance from their rulers' crises, some secretly tied to the Deliverer's networks, and not all eastern states united; Afrit takes command of an eastern host and is proclaimed King of the East, though states of the East still resist him; some eastern formations fight Zol's dead and Velkhar's troops, suffer terribly and retreat east; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
 
 **Map and roster facts:** Alerhia, Miaed, Erco and Plutondo are great kingdoms in their own right; Mora is a lake republic; Avalon is a revolutionary republic of the Red Lands; Gondolin is a northern maritime crown allied with Noris; Drak is a martial kingdom aligned with Stabilo; Ostoroth is a highland kingdom.
 
@@ -18,13 +18,13 @@ This spec defines the nine tier B focus trees of the East Lands: **Alerhia, Miae
 
 **Proposed here:** every focus, spirit, event and number; the situations below (histories, offices, customs); Avalon's revolution of 4A 1719; the flag `zin_east_rift_ambition`.
 
-**Open and kept open:** which eastern kings join Afrit willingly; what becomes of the eastern invaders after Eindil's coronation; what lies beyond the eastern and southern map edges. Every tree offers both kneeling and refusing; no text says which a court did "in history".
+**Open and kept open:** which eastern kings join Afrit willingly; what becomes of the eastern invaders after Einar's coronation; what lies beyond the eastern and southern map edges. Every tree offers both kneeling and refusing; no text says which a court did "in history".
 
 ## Design
 
 ### Rules for every tree in this spec
 
-- **The peaceful start.** On 1 Thaw 4A 1748 every available focus is about the court, roads, wells, temples, envoys, mines, ships or drill. No focus available at start creates a war, a war goal or a claim. War content waits for story flags (`zin_war_of_last_crowns`, `zin_eastern_invasion`, `zin_east_turns_west`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_eindil_returned`, `zin_zol_rising`, `zin_volgan_marches`) or for the mechanic's junction `zin_east_question_open`.
+- **The peaceful start.** On 1 Thaw 4A 1748 every available focus is about the court, roads, wells, temples, envoys, mines, ships or drill. No focus available at start creates a war, a war goal or a claim. War content waits for story flags (`zin_war_of_last_crowns`, `zin_eastern_invasion`, `zin_east_turns_west`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_einar_returned`, `zin_zol_rising`, `zin_velkhar_marches`) or for the mechanic's junction `zin_east_question_open`.
 - **The secret.** Before `zin_afrit_revealed`, no text names Afrit, the Hidden Council or the eastern branch. The Deliverer is `[zin_loc_deliverer]`; his people are "the temples" or "the Deliverer's generous friends".
 - **Shorthands** are those of the shared tree: **Lean ±n**, **Footholds ±n**, **Debt ±n**, **Drift X +n**, **Inf +n road on Noris/Stabilo** (= `for_country Noris: call zin_east_add_road_influence(road = road, value = n)`), `@rift_east`, `@zol_coast` (site key `ocean_of_zol_coast`: a random owned state with `zin_is_site_ocean_of_zol_coast`, decision F5); days are 70 unless a focus is marked 35d.
 - **Copied modules.** A tree that "copies E4" takes that module of `shared_east_lands` whole: the same keys (ids become `zin_regional_<name>_<key>`), the same effects, prerequisites inside the module unchanged, `allow_branch` dropped unless stated. The module's root sits where this spec says; every other focus keeps its offset from the root as in the shared tree. The root's outside prerequisite is replaced as stated. The module's spirits are re-declared in the tree's idea file under the tree's prefix (`zin_regional_<name>_<key>`) with the shared tree's modifiers. Events of a module are referenced by full id (`zin_east.35`, `zin_shared_east_lands.n`).
@@ -187,7 +187,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 
 ### Situation in 4A 1748
 
-Miaed holds the desert passes of the south-west: nineteen states where the Sand Road's branch climbs from the dunes to the high gates, bordering the Lands of Light and lying near the eastern edge of the Ember Lands (mechanic). Its rulers are the **Lords of the Passes** (proposed title); their wealth is tolls and their army is the pass-wardens who keep the gates. Lord Furanow lets every caravan through at a price and owes neither Furvior nor Postondoroth. Old songs of the passes speak of armies that once marched out of the south; nobody in Miaed has seen one (proposed flavour; the vault establishes only that Volgan's First Age army held allied men of the eastern and southern lands).
+Miaed holds the desert passes of the south-west: nineteen states where the Sand Road's branch climbs from the dunes to the high gates, bordering the Lands of Light and lying near the eastern edge of the Ember Lands (mechanic). Its rulers are the **Lords of the Passes** (proposed title); their wealth is tolls and their army is the pass-wardens who keep the gates. Lord Furanow lets every caravan through at a price and owes neither Furvior nor Postondoroth. Old songs of the passes speak of armies that once marched out of the south; nobody in Miaed has seen one (proposed flavour; the vault establishes only that Velkhar's First Age army held allied men of the eastern and southern lands).
 
 ### Role
 
@@ -235,7 +235,7 @@ Lord Furanow of the Passes (`<Miaed>_zin_ruler`), Wild stance `zin_wild_freehold
 - `envoys_to_the_lands_of_light` **Envoys to the Lands of Light** (22,2; ← watch_on_the_far_marches) `envoy`: Avail: exists The Lands of Light. call zin_elves_goodwill(target = The Lands of Light); stability 0.02. AI 20.
 - `heed_the_south` **Heed the South** (20,3; ← scouts_of_the_waste) `beacon`: key focus.
 - `the_long_watch_of_miaed` **The Long Watch of Miaed** (22,3; ← scouts_of_the_waste / envoys_to_the_lands_of_light) `fort_wall`: add_spirit long_watch. AI 15.
-- `hold_the_southern_passes` **Hold the Southern Passes** (21,4; ← heed_the_south / the_long_watch_of_miaed) `mountain_pass`: Avail: `zin_volgan_marches` or `zin_war_of_last_crowns`. building bunker 2 @capital; war_support 0.05. AI 100 when available.
+- `hold_the_southern_passes` **Hold the Southern Passes** (21,4; ← heed_the_south / the_long_watch_of_miaed) `mountain_pass`: Avail: `zin_velkhar_marches` or `zin_war_of_last_crowns`. building bunker 2 @capital; war_support 0.05. AI 100 when available.
 
 **D. Wells of the South Lands.** Copy of E2, root `the_dry_roads` at (10,1), prerequisite `lord_of_the_passes`.
 
@@ -250,8 +250,8 @@ Lord Furanow of the Passes (`<Miaed>_zin_ruler`), Wild stance `zin_wild_freehold
 | `lord_of_the_passes` | Lord of the Passes | – | political_power 50; event .1. AI 100 |
 | `tolls_for_all` | Tolls for All | the_gate_of_the_sands | call zin_shared_east_lands_halve_lean; add_spirit pass_tolls; political_power 50. AI 30; hist ×2 |
 | `pass_forts` | Forts in the Passes | any B route | bunkers as listed; the passes become a gate the eastern host must force if Miaed refuses |
-| `heed_the_south` | Heed the South | scouts_of_the_waste | Avail: flag zin_sun_heeded_south, or `zin_volgan_marches`. add_spirit forewarned_passes. AI 100 when available |
-| `hold_the_southern_passes` | Hold the Southern Passes | heed_the_south / the_long_watch_of_miaed | Avail: `zin_volgan_marches` or `zin_war_of_last_crowns`. bunkers; war_support 0.05 |
+| `heed_the_south` | Heed the South | scouts_of_the_waste | Avail: flag zin_sun_heeded_south, or `zin_velkhar_marches`. add_spirit forewarned_passes. AI 100 when available |
+| `hold_the_southern_passes` | Hold the Southern Passes | heed_the_south / the_long_watch_of_miaed | Avail: `zin_velkhar_marches` or `zin_war_of_last_crowns`. bunkers; war_support 0.05 |
 | `question_of_the_east` (E9) | The Question of the East | gatekeeper_of_the_south / the_sand_road_branch / temples_of_the_deliverer | As E9 |
 
 ### Spirits
@@ -271,7 +271,7 @@ Lord Furanow of the Passes (`<Miaed>_zin_ruler`), Wild stance `zin_wild_freehold
 | Id | Title | For | Fired by | Picture | Options (AI) |
 | --- | --- | --- | --- | --- | --- |
 | .1 | Lord of the Passes | Miaed | lord_of_the_passes | `generic_peace` | Caravans queue at the high gate. "Raise the toll" (political_power 50; Lean moves 5 toward 0) / "Wave the riders through" (Lean +5) / "Wave the bankers through" (Lean −5). AI 50/25/25 |
-| .2 | Scouts of the Waste | Miaed | scouts_of_the_waste | `generic_wilds` | Scouts come back from the far desert with tales of heat-haze, dust columns and empty forts. Before `zin_volgan_marches` the text says nobody knows what raised the dust. "Write to Furvior and Postondoroth" (Noris and Stabilo opinion of Miaed +5) / "Keep the report in the gatehouse" (political_power 25). AI 50/50 |
+| .2 | Scouts of the Waste | Miaed | scouts_of_the_waste | `generic_wilds` | Scouts come back from the far desert with tales of heat-haze, dust columns and empty forts. Before `zin_velkhar_marches` the text says nobody knows what raised the dust. "Write to Furvior and Postondoroth" (Noris and Stabilo opinion of Miaed +5) / "Keep the report in the gatehouse" (political_power 25). AI 50/50 |
 
 
 ### Deep past branch (K64): Water Sold to the Kalioth

@@ -135,7 +135,7 @@ Other livelihoods: reindeer herding; sealing and walrus-hunting on Pandar and th
 | Before 1A, undated | established | Men live for thousands of years before Aen, in kingdoms of their own [V: The Ainu and the First Men; V: Timeline]. |
 | Before 1A | proposed | Boreal-speaking clans already herd and seal in the north-west when Aenor's ships arrive; the giants and the yeti are older still in the clans' tales [WB §2 Men; LG §5]. |
 | Ages unknown | established | Horos guards Glo "through the ages" at Castle Yeldenne [V: Castle of Yeldenne and Glo]. When the castle was built and by whom is open. |
-| Ages unknown | established (place), open (time) | Eindil is placed in a magical sleep and later wakes in the Cold Lands [V: Eindil; V: Open Questions]. |
+| Ages unknown | established (place), open (time) | Einar is placed in a magical sleep and later wakes in the Cold Lands [V: Einar; V: Open Questions]. |
 | 1A, first half (about 1 to 800, working illustration) | established event, proposed date | Aenoran voyages reach the Cold Lands [V: The First Age of Aoaz §2]. Proposed: the charts name the coast Coldor ("ice-land"); trading posts at Alorio and the Fandan mouth. |
 | 1A, about 400 | proposed | **The Charting of the Neck.** Aenoran surveyors cross the Neridor Gap and draw the first road from the Fandan to the West Lands. |
 | 1A, about 400 | Established (owner, 25 October 2026; decision K64) | The clans who show the surveyors the old road over the Neridor Gap, which Horidor keeps, had never heard of a king: their kings had been gone for a thousand years. |
@@ -157,19 +157,19 @@ Other livelihoods: reindeer herding; sealing and walrus-hunting on Pandar and th
 | 4A about 1300 | proposed | Fearno's steading lords refuse both crowns and found the Free Steadings. |
 | 4A 1611 to 1700 | proposed local echo of Afrit's gathering of artefacts [V: Fourth Age Chronology §III] | Southern scholars ask in Alorio about "a castle in the ice"; the clans send them away. |
 | 4A 1748 | established start, proposed date | Peace; Coldor and Horidor hold the Accord; Melkgard keeps its forts manned [SS Cold Lands]. |
-| 4A 1749 | established event, proposed date | Eindil wakes in the far north-west; tribes find him and nurse him; late in the year West Lands traders take him south [V: Fourth Age Chronology §V; V: The Fourth Age of Aoaz]. Proposed: the Celen reindeer clans are his hosts, and he goes south over the Neck Road. |
+| 4A 1749 | established event, proposed date | Einar wakes in the far north-west; tribes find him and nurse him; late in the year West Lands traders take him south [V: Fourth Age Chronology §V; V: The Fourth Age of Aoaz]. Proposed: the Celen reindeer clans are his hosts, and he goes south over the Neck Road. |
 | 4A 1752 | proposed | The March Forts: a border war between Coldor and Melkgard [MS cold_lands §9]. |
-| 4A 1753 | established event, proposed date | Eindil lands below Mp'E; his crew is killed in an ambush; Afrit reaches the hall first and wounds Horos and is wounded by Eindil; Horos gives Glo to Eindil and turns to dust [V: Castle of Yeldenne and Glo; V: Fourth Age Canon Register]. |
+| 4A 1753 | established event, proposed date | Einar lands below Mp'E; his crew is killed in an ambush; Afrit reaches the hall first and wounds Horos and is wounded by Einar; Horos gives Glo to Einar and turns to dust [V: Castle of Yeldenne and Glo; V: Fourth Age Canon Register]. |
 | 4A 1753 to 1754 | proposed | Coldor sells timber to the West [MS cold_lands §9]. |
 | 4A 1755 to 1760 | proposed | The War of the Last Crowns: the Cold Lands stand apart on the historical path [MS cold_lands §8]; the vault says nothing about them in the final war. |
 
-**Where the region can diverge** (play, never history): Melkgard can swear to the Accord, be humbled or be conquered; Coldor can join the Western Crossing, send White Companies to Eindil's coalition, or stand apart [MS cold_lands §1, §8]; Coldor's wardens can watch over the man from the ice, and Coldor's watch-fires can warn the castle of the temple party [MS cold_lands §5, §6]; the yeti and the giants can close their lands to every crown [MS cold_lands §4]; the goblins of Glimkit can sell lamp-oil and traps to Melkgard or open their valley to a crown that guards their springs.
+**Where the region can diverge** (play, never history): Melkgard can swear to the Accord, be humbled or be conquered; Coldor can join the Western Crossing, send White Companies to Einar's coalition, or stand apart [MS cold_lands §1, §8]; Coldor's wardens can watch over the man from the ice, and Coldor's watch-fires can warn the castle of the temple party [MS cold_lands §5, §6]; the yeti and the giants can close their lands to every crown [MS cold_lands §4]; the goblins of Glimkit can sell lamp-oil and traps to Melkgard or open their valley to a crown that guards their springs.
 
 ## 8. Neighbours and relations
 
 | Neighbour | Relation (proposed unless marked) |
 | --- | --- |
-| West Lands | The Neck Road over the Neridor Gap and the Worlond Forest is the only land link and closes in winter [GM pass_neck_road]. Gunwyn (former label Gunwaith) buys furs, iron and timber and sells grain and cattle; the western dwarves buy Orewell ore. Eindil goes south this way. |
+| West Lands | The Neck Road over the Neridor Gap and the Worlond Forest is the only land link and closes in winter [GM pass_neck_road]. Gunwyn (former label Gunwaith) buys furs, iron and timber and sells grain and cattle; the western dwarves buy Orewell ore. Einar goes south this way. |
 | The Pupor Isles (former label Triton's Islands) | Across the Norrai Ocean: charts and sailcloth for whale-oil and ivory. |
 | Aenor and the Middle Lands | Distant: Aenoran merchants buy furs at Alorio; the Houses of the First Light keep a foothold in the ports. |
 | North Lands | Across Londolo (former label Great Sea of the Leviathan, a name of real myth [OD]) far to the east; little contact. |
@@ -221,9 +221,9 @@ The drawn localities beyond the playable edge (Luivinen, Ludghis, Siulas, Eciele
 
 ### The far north-west
 
-**Land.** The corner west and north of Fandanar: the Olsuaon Massif, the giants' heights, the Orewell lowland and the ice beyond, with the drawn lands Celen, Radeon, Gaadon and Orewele on the playable side and Grindok, Essenus, Azlen, Prorough, Sil Lands and the Luria Ice Lands on the cropped side [NT]. The model proposes that **Eindil's Ice** (`site_eindil_ice`) lies here [GM]. The mechanic marks these states as `zin_is_region_far_northwest` with supply and attrition penalties (proposed [MS cold_lands §5]).
+**Land.** The corner west and north of Fandanar: the Olsuaon Massif, the giants' heights, the Orewell lowland and the ice beyond, with the drawn lands Celen, Radeon, Gaadon and Orewele on the playable side and Grindok, Essenus, Azlen, Prorough, Sil Lands and the Luria Ice Lands on the cropped side [NT]. The model proposes that **Einar's Ice** (`site_einar_ice`) lies here [GM]. The mechanic marks these states as `zin_is_region_far_northwest` with supply and attrition penalties (proposed [MS cold_lands §5]).
 
-**People.** The **Celen reindeer clans** (proposed merger of the drawn Celen, Radeon and Gaadon): nomads who winter at the moot-towns Esrom and Ezhan and summer on the giants' foothills. Their chiefs are chosen at the winter moot and their wealth is counted in herds. They are proposed as the "tribes of the north-west" who find Eindil [V: Fourth Age Chronology §V]. Coldic personal stems such as *grin*, *essen*, *azl*, *siul* and *esr* echo the drawn names of the cropped lands [LG §3.7], so the clans beyond the edge are kin of the Celen.
+**People.** The **Celen reindeer clans** (proposed merger of the drawn Celen, Radeon and Gaadon): nomads who winter at the moot-towns Esrom and Ezhan and summer on the giants' foothills. Their chiefs are chosen at the winter moot and their wealth is counted in herds. They are proposed as the "tribes of the north-west" who find Einar [V: Fourth Age Chronology §V]. Coldic personal stems such as *grin*, *essen*, *azl*, *siul* and *esr* echo the drawn names of the cropped lands [LG §3.7], so the clans beyond the edge are kin of the Celen.
 
 **Gameplay.** The ice host's lean, Coldor's wardens and the Neck Road hooks of the journey [MS cold_lands §5]. Nothing visible at the start hints at a sleeper [SS Cold Lands].
 
@@ -282,7 +282,7 @@ The drawn localities beyond the playable edge (Luivinen, Ludghis, Siulas, Eciele
 | **Pertolor** | men, ice clans | herders' valley lordship | a vale town | the sheep vale and the plain east of Melkgard (former label Londor, a name from other fiction, now *Faaennar*, Coldic "field-place") | A clan realm both crowns court. |
 | **Omar** | men, ice clans | single clan | a hill-fort | the border moor between Melkgard and Mp'E | Melkgard's nearest neighbour and the clan most often pressed. |
 | **Portogalor** | men, ice clans | sealers' coast | a harbour on the north coast | the north coast and the Olsuaon Massif | Sealing and the Frozen Ocean trade. |
-| **Celen** | men, reindeer clans | herding confederacy | Esrom | the far north-west moors and the giants' foothills | The tribes who nurse Eindil (proposed). |
+| **Celen** | men, reindeer clans | herding confederacy | Esrom | the far north-west moors and the giants' foothills | The tribes who nurse Einar (proposed). |
 | **Orewele** | men, ice clans, with a dwarf factor-house | mining clan | Guerlon | the Orewell lowland | The iron of the far north, sold to the western dwarves. |
 | **Nivaros** (former label Titanos, a name of Greek myth) | giants, ice giants | Frost-King's court | Xitore | the Nivaros Heights | Established people [V: Peoples of Aoaz]. |
 | **Yeti Lands** (*Haruhu*) | yeti, shelf clans | clan web under the Eldest's song | the largest cave-gathering (proposed) | the southern shelf and the Yeti Shallows | Established [V: Aoaz and Its Regions]. |
@@ -351,7 +351,7 @@ The drawn localities beyond the playable edge (Luivinen, Ludghis, Siulas, Eciele
 
 ## 12. Gameplay role
 
-**Mechanics already specified** [MS cold_lands]: the defiance of Melkgard (spec name: Isengard), the Accord's reach and the three ways to settle the rivalry (the Open Hand, the Iron Hand and the war that makes Melkgard kneel); the clans' lean and the winter moots; the Long Winters with bread as political power; the old pacts with the yeti and the giants; the far north-west and the journey's hooks; Mp'E and the silent castle; the Neck Road and timber for the West; the three courses in the final war (stand apart, timber and ships for the West, the White Companies). Glo, Horos and the hall belong to [MS yeldenne_and_glo]; Eindil's stages to the journey spec. The specs and focus files still use the former labels; renaming them follows the owner's decisions.
+**Mechanics already specified** [MS cold_lands]: the defiance of Melkgard (spec name: Isengard), the Accord's reach and the three ways to settle the rivalry (the Open Hand, the Iron Hand and the war that makes Melkgard kneel); the clans' lean and the winter moots; the Long Winters with bread as political power; the old pacts with the yeti and the giants; the far north-west and the journey's hooks; Mp'E and the silent castle; the Neck Road and timber for the West; the three courses in the final war (stand apart, timber and ships for the West, the White Companies). Glo, Horos and the hall belong to [MS yeldenne_and_glo]; Einar's stages to the journey spec. The specs and focus files still use the former labels; renaming them follows the owner's decisions.
 
 **Additions this dossier proposes:**
 
@@ -361,7 +361,7 @@ The drawn localities beyond the playable edge (Luivinen, Ludghis, Siulas, Eciele
 - **The Orewell iron.** The western dwarves' factors buy Orewell ore; Melkgard and Coldor bid for the mines, and a Melkgard that holds them gains defiance.
 - **The two yeti peoples.** The shelf clans can be courted; the height clans of Ghaahu cannot be reached until a shelf eldest vouches for an envoy.
 - **The sealing and whaling seasons** for Vindael, Portogalor and Austklev.
-- **Divergence hooks:** a Celen chief who does not trust the stranger; Coldor's guides saving Eindil's crew (already a human-only divergence in the spec); Melkgard's warlord selling the Ormolak Pass to the temple party; the Warden of Mp'E calling the valley's men to guard the empty hall.
+- **Divergence hooks:** a Celen chief who does not trust the stranger; Coldor's guides saving Einar's crew (already a human-only divergence in the spec); Melkgard's warlord selling the Ormolak Pass to the temple party; the Warden of Mp'E calling the valley's men to guard the empty hall.
 
 **Focus-tree themes.** Coldor: court, granaries, ports, the Accord, Melkgard, the old peoples, the silent castle, the far ice, the final war [FT coldor]. Melkgard: forts, gifts to the steadings, never to kneel or a seat at the Accord [FT regional_isengard]. Fearno: the Free Steadings. Vindael: carrying trade and the coast watch. Nivaros and the yeti: open or closed to every crown. Glimkit (new, proposed): the springs, the lamp-trade, the bone-hound riders, a valley closed or opened to one crown.
 
@@ -373,14 +373,14 @@ The drawn localities beyond the playable edge (Luivinen, Ludghis, Siulas, Eciele
 2. **The town of Mp'E.** The drawn town beside Mp'E reads "Hul'…" and is hidden by a seam [NT]. What is its full name?
 3. **The Path to Erdae.** Is the route note a real sea-ice crossing that people of the far north use, or only a legend [HO §3]?
 4. **The lands beyond the edge.** Are Grindok, Essenus, Azlen, Prorough, the Luria Ice Lands and the other cropped labels [NT] beyond the known world (proposed: songs and traders' tales only), or should the map include them?
-5. **The Cold Lands and Dardan.** The vault does not list the Cold Lands among the Grand Alliance's peoples [V: The First Age of Aoaz §5]. Did any Cold Lands realm fight against Volgan?
+5. **The Cold Lands and Dardan.** The vault does not list the Cold Lands among the Grand Alliance's peoples [V: The First Age of Aoaz §5]. Did any Cold Lands realm fight against Velkhar?
 
 ## 14. Sources
 
 Citation keys used in this dossier:
 
 - **[OD]** owner decisions of 24 October 2026, relayed by the coordinator: renaming of ill-fitting labels; no "-waith" names; names from other fiction or myth replaced directly; Hirolon a sovereign giant kingdom; goblins in sheltered southern Cold Lands valleys; dwarves in the great ranges of the West and North Lands and the Great Wall range; the hobgoblin king and Smash rule their own realms only; Kusven is Zol's most loyal servant who appears in the War of the Last Crowns; no exact ages; twelve main New Gods answering the twelve needs of mortals, and lesser New Gods.
-- **[V: note §heading]** lore vault `docs/lore/vault/`: `05 - Geography/Aoaz and Its Regions.md`; `04 - Peoples/Peoples of Aoaz.md`; `04 - Peoples/The Ainu.md`; `06 - Politics/Great Powers and Relations.md`; `07 - History/Fourth Age Chronology.md` §I to §V; `07 - History/The Campaign of 4A 1748.md`; `07 - History/Timeline.md`; `07 - History/The First Age of Aoaz.md` §2, §5; `07 - History/The Second Age of Aoaz.md` §I; `07 - History/The Third Age of Aoaz.md`; `07 - History/The Fourth Age of Aoaz.md`; `07 - History/Fourth Age Canon Register.md`; `03 - Figures/Eindil.md`, `Horos.md`, `Glernaen.md`; `08 - Artifacts/Castle of Yeldenne and Glo.md`; `01 - Cosmology/New Gods.md`; `01 - Cosmology/Religious Knowledge and False Gods.md`; `02 - Spirits/Spirit Natures.md`; `09 - Development/Open Questions.md`.
+- **[V: note §heading]** lore vault `docs/lore/vault/`: `05 - Geography/Aoaz and Its Regions.md`; `04 - Peoples/Peoples of Aoaz.md`; `04 - Peoples/The Ainu.md`; `06 - Politics/Great Powers and Relations.md`; `07 - History/Fourth Age Chronology.md` §I to §V; `07 - History/The Campaign of 4A 1748.md`; `07 - History/Timeline.md`; `07 - History/The First Age of Aoaz.md` §2, §5; `07 - History/The Second Age of Aoaz.md` §I; `07 - History/The Third Age of Aoaz.md`; `07 - History/The Fourth Age of Aoaz.md`; `07 - History/Fourth Age Canon Register.md`; `03 - Figures/Einar.md`, `Horos.md`, `Glernaen.md`; `08 - Artifacts/Castle of Yeldenne and Glo.md`; `01 - Cosmology/New Gods.md`; `01 - Cosmology/Religious Knowledge and False Gods.md`; `02 - Spirits/Spirit Natures.md`; `09 - Development/Open Questions.md`.
 - **[HO §n]** `docs/zin-handoff/01-CONTEXT-AND-CANON.md` (§2.4 Zol does not appear; §3 the wider world; §5.1 decisions L1 to L3).
 - **[GM id]** `tools/content/data/geography/aoaz.json`; spec `docs/specs/01_map/05_geography_model.md`.
 - **[NT]** `docs/name_table.md`, `tools/content/data/labels.json`; the Path to Erdae row also in `docs/lore/names_traceability.md`.

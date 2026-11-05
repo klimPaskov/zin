@@ -103,7 +103,7 @@ test('Every event id fired or named is one of this slice\'s or one the events sp
   const mine = new Set([...aenor.definitions.events, ...afrit.definitions.events, ...zol.definitions.events]);
   const others = new Set([...F.external.events, ...A.external.events, ...Z.external.events]);
   const specs = (await Promise.all((await readdir(`${ZIN}/docs/specs/06_events`)).filter(f => f.endsWith('.md')).map(f => readFile(`${ZIN}/docs/specs/06_events/${f}`, 'utf8')))).join('\n') + (await readFile(`${ZIN}/docs/specs/04_mechanics/afrit_hidden_council.md`, 'utf8'));
-  const refs = new Set([...allScript.matchAll(/\bid = (zin_(?:aenor|afrit|mistake|reign|eindil|dominion)\.\d+)/g)].map(m => m[1]));
+  const refs = new Set([...allScript.matchAll(/\bid = (zin_(?:aenor|afrit|mistake|reign|einar|dominion)\.\d+)/g)].map(m => m[1]));
   for (const id of refs) assert(mine.has(id) || others.has(id) || id.startsWith('zin_afrit.') && specs.includes(id.replace('zin_afrit.', '.')) || specs.includes(id), `${id} is neither defined nor listed`);
 });
 
@@ -182,9 +182,9 @@ test('The secret: no public key names Afrit, the Hidden Council or the plot; the
   assert(secrecyLeaks({ 'zin_x_hub': 'The Hidden Council meets.' }, priv).length === 0);
 });
 
-test('Zol: no text names Afrit, the Deliverer or Eindil, a servant, a keeper of Furviatlon or what feeding is', () => {
+test('Zol: no text names Afrit, the Deliverer or Einar, a servant, a keeper of Furviatlon or what feeding is', () => {
   for (const [k, v] of locOf('localisation/english/zin_mistake_l_english.yml')) {
-    assert(!/Afrit|Deliverer|Eindil|Einendil/.test(v), `${k}: ${v}`);
+    assert(!/Afrit|Deliverer|Einar|Einendil/.test(v), `${k}: ${v}`);
     assert(!/\b(keeper|administrator|steward) of Furviatlon\b/i.test(v), k);
     assert(!/\b(souls?|worship|sacrifice|blood|prayer)s?\b/i.test(v), `${k}: feeding is never explained`);
     assert(!/ō/.test(v), k);
@@ -274,7 +274,7 @@ test('Aenor: no Aenor civil war may skip the camps rules - risings, limits, sile
   assert(eff.includes('NOT = { zin_is_site_parim = yes }'), 'Parim never leaves the ruling camp');
   assert(eff.includes('set_popularities'), 'popularities follow the camps');
   assert(eff.includes('remove_ideas = zin_aenor_seventeen_centuries'));
-  assert(eff.includes('zin_aenor_crown_eindil') && eff.includes('zin_world_check_endings = yes'));
+  assert(eff.includes('zin_aenor_crown_einar') && eff.includes('zin_world_check_endings = yes'));
   const dec = text('common/decisions/zin_aenor_court.txt');
   assert(dec.includes('zin_aenor_silence_dissenters') && dec.includes('fire_only_once = yes'));
   assert(dec.includes('has_completed_focus = zin_aenor_the_kings_tasters') || text('common/decisions/categories/zin_aenor_court.txt').includes('has_completed_focus = zin_aenor_the_kings_tasters'));
@@ -307,7 +307,7 @@ test('Afrit: footholds at the start (R4)', async () => {
   assert.equal(f('Lerendor'), 2);
   assert.equal(f('Dondor'), 2);
   assert.equal(f('Mirolon'), 1);
-  // Puvulan holds Volgan's seat, Khorvrath the Demon realm's, Zol's Mistake Zol's, Gala the Gala Elves' (roster of 24 October 2026).
+  // Puvulan holds Velkhar's seat, Khorvrath the Demon realm's, Zol's Mistake Zol's, Gala the Gala Elves' (roster of 24 October 2026).
   for (const n of ['Puvulan', 'Khorvrath', 'Dolon', 'Nezer', "Zol's Mistake"]) assert.equal(f(n), 0, n);
   assert.equal(f('Gala'), 1);
   assert.equal(f('Goldoroth'), 0, 'orc realms of the Dark Lands start at 0');
@@ -350,13 +350,13 @@ test('Afrit: the palace rolls follow the table and the death is called once', ()
   const t = text('common/scripted_effects/zin_afrit.txt');
   for (const s of F.palace) assert(t.includes(`set_temp_variable = { zin_pc = ${s.base} }`), `stage ${s.stage}`);
   assert(t.includes('clamp_temp_variable = { var = zin_pc min = 5 max = 95 }'));
-  assert(t.includes('zin_eindil.124') === false, 'the journey narrates the death through zin_afrit.75, which is not defined here');
+  assert(t.includes('zin_einar.124') === false, 'the journey narrates the death through zin_afrit.75, which is not defined here');
   // O2 as extended by owner answer Q-66 (K59): zin_afrit.75 (the palace) and the hunter's kill outside it are the only callers.
   assert.equal((t.match(/zin_afrit_die = yes/g) ?? []).length, 1, 'zin_afrit_die is called by zin_afrit.75 and by the hunt only (O2, Q-66)');
   const kill = t.slice(t.indexOf('zin_afrit_hunt_kill = {'), t.indexOf('zin_afrit_hunt_month = {') > t.indexOf('zin_afrit_hunt_kill = {') ? t.indexOf('zin_afrit_hunt_month = {') : undefined);
   assert(kill.includes('zin_afrit_die = yes'), 'the scripted call is the hunt\'s');
   assert(t.includes('news_event = { id = zin_afrit.75 }'));
-  assert(t.includes('country_event = { id = zin_eindil.120 }') && t.includes('country_event = { id = zin_eindil.121 }') && t.includes('country_event = { id = zin_eindil.123 }'));
+  assert(t.includes('country_event = { id = zin_einar.120 }') && t.includes('country_event = { id = zin_einar.121 }') && t.includes('country_event = { id = zin_einar.123 }'));
 });
 
 test('Afrit: the Houses decision is open to every court; the Council category only to the hub', () => {

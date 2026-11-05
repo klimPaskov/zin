@@ -90,7 +90,7 @@ test('K34: the pulse is four weekly batches inside the world tick, never an ever
 test('G1: the people rates of the design, the story rulers exempt, and tier A immortal on the historical path', () => {
   for (const [p, r] of Object.entries({ men: 1, orcs: 1.3, goblins: 1.3, dwarves: 0.6, giants: 0.5, elves: 0.05 })) assert.equal(D.people.rate[p], r, p);
   const story = block(triggers, 'zin_realm_is_story_ruler');
-  for (const id of ['AEN_zin_ruler', 'zin_aurevan', 'zin_lorien', 'zin_volgan', 'zin_zol_will', 'NET_zin_ruler']) assert(story.includes(`character = ${id}`), id);
+  for (const id of ['AEN_zin_ruler', 'zin_aurevan', 'zin_lorien', 'zin_velkhar', 'zin_zol_will', 'NET_zin_ruler']) assert(story.includes(`character = ${id}`), id);
   assert(!story.includes('character = zin_horos'), 'K56: Horos is story only and never a character');
   assert(story.includes('has_country_leader_with_trait = zin_trait_ancient_king'));
   assert(story.includes('zin_aenor_is_realm = yes'), 'the Aenor court\'s whole line');
@@ -112,7 +112,7 @@ test('G2: the named heirs are recruited in the histories, never during play, and
   assert.equal(heirs.size, realm.heirRecruits.size);
   assert(heirs.size >= 30, `${heirs.size} heirs`);
   assert(!heirs.has(tagOf('Aenor')), 'Prince Eronel stays the Aenor court\'s');
-  assert(!heirs.has(tagOf('Mirolon')), 'Maeric stays the Volgan mechanic\'s');
+  assert(!heirs.has(tagOf('Mirolon')), 'Maeric stays the Velkhar mechanic\'s');
   // characters.mjs defines every heir it owns with a country leader role in the realm's stance and recruits none
   const charSrc = readFileSync(path.join(here, 'modules/characters.mjs'), 'utf8');
   assert(/role === 'ruler' \|\| role === 'heir'[\s\S]*leaderBlock/.test(charSrc), 'heirs carry a country leader role');
@@ -133,7 +133,7 @@ test('G2: the named heirs are recruited in the histories, never during play, and
 test('G3: crises only where the crown may fall, the historical path elects in tier B and the contested crown is budgeted', () => {
   const allowed = block(triggers, 'zin_realm_crisis_allowed');
   for (const p of D.crisisPending) assert(allowed.includes(p.trigger ?? `original_tag = ${tagOf(p.realm)}`), p.realm);
-  assert(allowed.includes('NOT = { has_character = zin_eindil }'), 'the heir\'s host');
+  assert(allowed.includes('NOT = { has_character = zin_einar }'), 'the heir\'s host');
   assert.match(block(triggers, 'zin_realm_crisis_may_turn'), /NOT = \{ zin_realm_tier_b = yes \}/);
   const c = block(triggers, 'zin_realm_crown_may_be_contested');
   assert(c.includes(`num_of_controlled_states > ${D.constants.crisis_min_states - 1}`) && c.includes('global.zin_realm_contested_crowns'));
@@ -212,7 +212,7 @@ test('The start variety: the rule, its branches, the draws once in on_startup an
 test('The start variety keeps the invariants: AI realms only under LIGHT (players too under FULL, Q-92), at most two feuds, no canon figure and no war between great powers', () => {
   const fx = strip(text(VFILES.effects));
   const apply = block(fx, 'zin_variety_apply');
-  assert(!/zin_eindil = \{|recruit_character|declare_war_on|create_faction|add_to_faction|zin_afrit_reveal/.test(apply), 'no heir, no war, no league, no reveal');
+  assert(!/zin_einar = \{|recruit_character|declare_war_on|create_faction|add_to_faction|zin_afrit_reveal/.test(apply), 'no heir, no war, no league, no reveal');
   assert.match(block(fx, 'zin_variety_add_temper'), /random_list = \{[\s\S]*add_country_leader_trait = zin_trait_temper_bold/);
   assert(apply.includes('NOT = { zin_realm_is_story_ruler = yes }'), 'V4 spares the canon figures');
   assert.equal((fx.match(/^zin_variety_start_feud_\d+ = \{/gm) ?? []).length, 2, 'K34: at most two feuds');

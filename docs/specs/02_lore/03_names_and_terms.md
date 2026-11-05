@@ -10,7 +10,7 @@ The vault stays canon. This file only indexes it. Where a mechanic spec owns the
 
 ## Lore basis
 
-Vault: *Canon Policy*, *Names and Retcons*, *Aoaz and Its Regions*, *Fourth Age Map of Aoaz*, *Middle Lands and Aenor*, *Zols Mistake*, *Volgans Ember Lands*, *Nether*, *Abyss*, *Selen*, *Peoples of Aoaz*, *Spirits and Their Ranks*, *Old Gods*, *New Gods*, *Holy Seven*, the politics notes, the artifact notes, *Fourth Age Chronology*, *The Campaign of 4A 1748*, *The Fourth Age of Aoaz*, *Open Questions*. Map: `docs/name_table.csv` (711 drawn labels) and `localisation/replace/world_l_english.yml`. Decisions: [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) D3, D4, N10, N16, O5, O7, S4, S11.
+Vault: *Canon Policy*, *Names and Retcons*, *Aoaz and Its Regions*, *Fourth Age Map of Aoaz*, *Middle Lands and Aenor*, *Zols Mistake*, *Velkhars Ember Lands*, *Nether*, *Abyss*, *Selen*, *Peoples of Aoaz*, *Spirits and Their Ranks*, *Old Gods*, *New Gods*, *Holy Seven*, the politics notes, the artifact notes, *Fourth Age Chronology*, *The Campaign of 4A 1748*, *The Fourth Age of Aoaz*, *Open Questions*. Map: `docs/name_table.csv` (711 drawn labels) and `localisation/replace/world_l_english.yml`. Decisions: [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) D3, D4, N10, N16, O5, O7, S4, S11.
 
 Labels: **E** established; **W** working map-design table; **P** proposed; **O** open; **S** superseded (never in player text).
 
@@ -18,8 +18,8 @@ Labels: **E** established; **W** working map-design table; **P** proposed; **O**
 
 ### Spelling rules
 
-1. Use the canonical spellings: **Eindil**, **Zol's Mistake**, **Aenor**, **Šodolôrō**, **Golbran**, **Kilinti**, **Eekedor**, **R'en**, **Mp'E**.
-2. Never use **Einendil**, **Kusven**, **Rush**, **Gorbat**, **Klinti** or **Huhun** in player text.
+1. Use the canonical spellings: **Einar**, **Zol's Mistake**, **Aenor**, **Šodolôrō**, **Golbran**, **Kilinti**, **Eekedor**, **R'en**, **Mp'E**.
+2. Never use **Einendil**, **Kusven**, **Gorbat**, **Klinti** or **Huhun** in player text, nor the retired borrowed names (K78).
 3. The game font draws only Windows-1252. **Šodolôrō** contains ō, which it cannot draw. Game text writes **Šodolôro** (S11). Š and ô are in Windows-1252 and in every font ZIN uses (checked 19 October 2026 in the installed `gfx/fonts`). Specs and design files keep the canonical spelling.
 4. Possessives keep the apostrophe: Zol's Mistake, Triton's Islands, Afrit's (after the reveal only).
 5. Regions are capitalised as names: the Cold Lands, the Middle Lands. "Aoaz" is the continent; "ZIN" is the wider universe and never appears in player text as a place.
@@ -36,13 +36,13 @@ Labels: **E** established; **W** working map-design table; **P** proposed; **O**
 | Triton's Islands | E | West of the West Lands, around the Pupor Ocean; drawn as "Tornado Islands" (S) |
 | North Lands | E | North of the Middle Lands across a narrow strait; "North Earth" in First Age texts means this region (S as a name); drawn sheet folder "East-Earth" |
 | Dark Lands | E | Between the North Lands and the Middle Lands |
-| Middle Lands | E | Geographic centre; formerly "Rush Land" (S) |
-| Aenor Isle | E | Off the Middle Lands' west coast; part of the Middle Lands; formerly "Rush Islands" (S) |
+| Middle Lands | E | Geographic centre; formerly "Middle Lands" (S) |
+| Aenor Isle | E | Off the Middle Lands' west coast; part of the Middle Lands; formerly "Aenor Isle" (S) |
 | Magical Lands | E | East of the Middle Lands, same landmass |
 | Zol's Mistake | E | The whole black north and every black island of the Ocean of Zol; formerly "Edvoid's Mistake" (S) |
 | East Lands | E | Across the rift sea; drawn as "South-Earth" (S) |
 | South Lands | E | The great desert of the East Lands (the Noris desert and the former Sunhot desert), which extends south off the map. On the map it is the East Lands' southern desert (owner short list 6, proposal) |
-| Ember Lands | E | South of the Middle Lands; Volgan's domain |
+| Ember Lands | E | South of the Middle Lands; Velkhar's domain |
 | Islands of the South | E | Two arcs south of the West Lands |
 | Lands of the Sun | E | Far south-west; formerly "Sunhot" as a place (S); the Sunhot elves keep their name |
 
@@ -65,7 +65,7 @@ Labels: **E** established; **W** working map-design table; **P** proposed; **O**
 | Postondoroth | W | Stabilo's seat |
 | Cocanoor | W | Goldoroth's seat |
 | Notbuton | W | Dondor's seat |
-| Nafeher | W | Volgan's seat |
+| Nafeher | W | Velkhar's seat |
 | Furviatlon | W | Seat of Zol's Mistake; who governs it is O |
 | Šodolôrō | E | In Zol's Mistake; in game "Šodolôro" (S11) |
 | Zilin Hills | E | The Worshipdom's valleys |
@@ -75,11 +75,11 @@ Labels: **E** established; **W** working map-design table; **P** proposed; **O**
 | Mushroom Forest, Magic Mountains | E | Magical Lands features |
 | The Abyss | E | In the Ember Lands; Roka's domain; not the Void, not the Nether |
 | The Nether | E | South of the Ember Lands; seat of the King of Demons |
-| The Void | E | Where Volgan was banished; a realm, not on the map |
+| The Void | E | Where Velkhar was banished; a realm, not on the map |
 | Dardan | E battle; O place | Never placed on the map until the owner decides |
 | The palace cliff | E event; O place | Near Parim, scripted only |
-| Eindil's ice | E region (Cold Lands); P exact place | A remote north-west state (`zin_is_site_eindil_ice`) |
-| Bridge of the Three Oaths, Girdon's Winter Ford | P | Eindil's western episodes |
+| Einar's ice | E region (Cold Lands); P exact place | A remote north-west state (`zin_is_site_einar_ice`) |
+| Bridge of the Three Oaths, Girdon's Winter Ford | P | Einar's western episodes |
 | The Grey Ford | P | Where Gunwaith and Girdon signed their truce in 4A 1745 |
 | The Mirror of First Rain | P | Lorien's spring at Gala |
 | The central sea | E | Between the West Lands and the Middle Lands; much wider than drawn. Its proper name is not established (O); game text says "the central sea" |
@@ -97,7 +97,7 @@ Labels: **E** established; **W** working map-design table; **P** proposed; **O**
 | Sea of Death, Demonic Sea, The Dead's Sea | drawn | Ember Lands |
 | All other drawn seas | drawn | As in `docs/name_table.csv`; uncertain readings stay flagged and are not used in game text |
 
-Drawn labels that carry a superseded word get new names in game text: **Crown Sea**, **Crown Forest**, **Crown Mountains** for "Rush Ocean", "Rush Forest" and "Rush Mountains" (P). Drawn labels that use "Sunhot" as a place become **Sun Desert**, **Sun Gate** and **Sun Grasslands** (P). The politics step writes these names; the superseded-name check below fails the build until it does.
+Drawn labels that carry a superseded word get new names in game text: **Crown Sea**, **Crown Forest**, **Crown Mountains** for "Crown Sea", "Aenor Forest" and "Crown Mountains" (P). Drawn labels that use "Sunhot" as a place become **Sun Desert**, **Sun Gate** and **Sun Grasslands** (P). The politics step writes these names; the superseded-name check below fails the build until it does.
 
 ### Peoples
 
@@ -113,10 +113,10 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | Ents | E | The people of Kilinti Forest |
 | Yeti, mycids, arcanists of the Zhen Hills | E | — |
 | Orcs, goblins, trolls, ogres | E | Many independent societies; not one obedient faction |
-| Demons | E | Corrupted angels in the order-of-beings account; includes Shachihata, Netherborn (serving Volgan) and Afrit's demons |
+| Demons | E | Corrupted angels in the order-of-beings account; includes Shachihata, Netherborn (serving Velkhar) and Afrit's demons |
 | Angels | E | Great Folk; history unwritten |
-| Grave hosts, the undead | E | Volgan's necromantic dead |
-| Zol's dead | E | Sustained by an Old God's own magic; ordinary weapons cannot end them. Never call them Volgan's |
+| Grave hosts, the undead | E | Velkhar's necromantic dead |
+| Zol's dead | E | Sustained by an Old God's own magic; ordinary weapons cannot end them. Never call them Velkhar's |
 | Dragons | E | From Dragon Mountain; not a country; elves can command them |
 | Rhinoceros-headed people of the Abyss | E | Roka's people; their name is O |
 | Easterlings | E (First Age usage) | Archaic name for East Lands peoples; use only in old texts |
@@ -138,7 +138,7 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 
 | Name | St. | Notes |
 | --- | --- | --- |
-| Aenor, the Middle Kingdom | E | Formerly "Rush" (S). Adjective: Aenoran |
+| Aenor, the Middle Kingdom | E | Formerly a retired placeholder name (K78) (S). Adjective: Aenoran |
 | Middle Kingdom Concord | W | Aenor and its 26 chartered dominions |
 | Charters of Parim | P | 4A 3; the dominions' constitution |
 | Concord Council | P | First held 4A 212 |
@@ -146,7 +146,7 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | The Golden Court | P | The King's party of office-buyers and courtiers; also the succession camp (E camp name) |
 | Free Dominions | E | Succession camp |
 | Afrit's supporters | E | Succession camp; before the reveal, game text calls it **the Deliverer's Faithful** (P) |
-| Eindil's popular host | E | Succession camp; before `zin_eindil_named`, **the Stranger's Host** (P) |
+| Einar's popular host | E | Succession camp; before `zin_einar_named`, **the Stranger's Host** (P) |
 | Afrit's Hidden Council | E | The god's secret council; four seats (P structure): Seals, Censers, Whispers, Relics (Afrit spec) |
 | The Faithful of the Deliverer | P | The Worshipdom's party until the reveal (D1) |
 | Houses of the First Light | P | Hospitals, grain stores and birth rolls of the kingdom; the public face of the footholds |
@@ -157,7 +157,7 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | Noris Treaty | W | Noris and Gondolin |
 | Stabilo Pact | W | Stabilo and Drak |
 | Dark Sea Accord | W | Dondor and Belonton |
-| Southern Dominion | W | Volgan, Demon, Dolon, Nezer |
+| Southern Dominion | W | Velkhar, Demon, Dolon, Nezer |
 | Truce of the Grey Ford | P | Gunwaith and Girdon, 4A 1745 |
 | The Wall Accord | P | 4A 96; the elves and the crown agree to keep the Wall |
 | Universities of Parim and Selen | P | Founded 4A 340 |
@@ -165,7 +165,7 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | Charter of Free Banners | P | The Grand Alliance's charter |
 | Elzon's Order | E; "the Pale Regency" P | The Third Age occupation |
 | The Lantern Chain | P | Varner's Third Age network of healers and wardens |
-| The Black Compact | P | The Volgan–Zol truce (`zin_black_compact`, N2; Volgan spec) |
+| The Black Compact | P | The Velkhar–Zol truce (`zin_black_compact`, N2; Velkhar spec) |
 | The Free Crowns | P | Eastern courts that refuse the King of the East (eastern kings spec) |
 | The Kindred of the Woods | P | The Magical Lands elves' defensive league (elves spec) |
 | The Noon League | P | The Lands of the Sun's defensive league (Lands of the Sun spec) |
@@ -178,8 +178,8 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | Name | St. | Notes |
 | --- | --- | --- |
 | Glo | E | Green crystal holding part of Glernaen's power; Horos's own heart |
-| Horos's blue sword | E | Given to Eindil; later crushed by Zol (flag `zin_horos_sword_broken`, N1) |
-| The Necklace of the Abyss | E | Roka's necklace; Afrit's greatest artifact; Eindil wears it at the end |
+| Horos's blue sword | E | Given to Einar; later crushed by Zol (flag `zin_horos_sword_broken`, N1) |
+| The Necklace of the Abyss | E | Roka's necklace; Afrit's greatest artifact; Einar wears it at the end |
 | Ring of Doors | P name; E a ring | Afrit's escape artifact |
 | Crown of Witnesses | P | Draws power from prepared oaths |
 | Bracelet of the First Seal | P | Part of Afrit's personal shield |
@@ -197,8 +197,8 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | King of the East | E | Afrit after he abandons Aenor | — |
 | The Dominion of the East | P | Cosmetic name of Afrit's realm as King of the East (S1) | Shown only after `zin_afrit_king_of_east` |
 | New God of Deliverance, Protection and Renewal | P (chronicle detail) | The Deliverer's worship | — |
-| The Man from the Ice; the King Without a House | P | Eindil before he is named | Only these before `zin_eindil_named` (D4) |
-| Eindil, son of Ein | E | After Lorien names him | — |
+| The Man from the Ice; the King Without a House | P | Einar before he is named | Only these before `zin_einar_named` (D4) |
+| Einar, son of Ein | E | After Lorien names him | — |
 | The Will of Zol | P | The emblem that leads Zol's realm (S4) | Never a person |
 | The First Host, the Second Host, … | P | Zol's host commanders | Formations, not persons |
 | The Restorer | P | Harion, first restored king | — |
@@ -208,8 +208,8 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | High Confessor, Master of Couriers | P | Ilvane, Corvel (Afrit spec, N10) | Public titles; their Council seats are hidden. The Council's only priest is the High Confessor (N16) |
 | The Envoy; the Reliquary's scholar | P | Kessarion, Ossar (Afrit spec, N13) | Shown only to the Worshipdom |
 | High King of the Sands; The Prince of All Roads | P | Noris's and Stabilo's unification titles (eastern kings spec, Noris and Stabilo trees) | Titles of a play outcome, never history |
-| The Ember Herald, Steward of Nafeher; the Grave-Warden | P | Volgan's lieutenants (Volgan spec, O7) | — |
-| High Warden | P | Maeric of Mirolon (Volgan spec, O7) | — |
+| The Ember Herald, Steward of Nafeher; the Grave-Warden | P | Velkhar's lieutenants (Velkhar spec, O7) | — |
+| High Warden | P | Maeric of Mirolon (Velkhar spec, O7) | — |
 | The Warden of Mp'E | P title; name O | Yeldenne's leader after Horos (Yeldenne and Glo spec) | — |
 | Lord-Commander, First Warden, Lawspeaker, Warden of the Rolls… | P | Court titles in [02_characters.md](02_characters.md) | — |
 
@@ -231,19 +231,19 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 
 | Superseded | Current | Where the old name may survive |
 | --- | --- | --- |
-| Einendil | Eindil | Archived sources only |
+| Einendil | Einar | Archived sources only |
 | Kusven; Kusven's Mistake; Kusmeel | Zol; Zol's Mistake; Kusmeel | Archived sources; two internal strategic-region file names (rename on next map rebuild) |
-| Rush; Rush Kingdom | Aenor, the Middle Kingdom | Archived sources |
-| Rush Land | Middle Lands | Drawn sheet names |
-| Rush Islands | Aenor Isle | Drawn sheet names |
-| Rush Ocean, Rush Forest, Rush Mountains | Crown Sea, Crown Forest, Crown Mountains (P) | Drawn labels |
+| Retired placeholder name (K78) | Aenor, the Middle Kingdom | Archived sources |
+| Middle Lands | Middle Lands | Drawn sheet names |
+| Aenor Isle | Aenor Isle | Drawn sheet names |
+| Crown Sea, Aenor Forest, Crown Mountains | Crown Sea, Crown Forest, Crown Mountains (P) | Drawn labels |
 | Klinti, Klinti Forests | Kilinti, Kilinti Forests (one country) | Drawn labels |
 | Gorbat | Golbran | Owner's retelling |
 | Huhun | Hunhun (P, same place) | Vault history notes |
 | North Earth (as a region) | North Lands | First Age texts, drawn sheet heading |
 | Tornado Islands | Triton's Islands | Drawn sheet heading |
 | Sunhot (as a place) | Lands of the Sun; Sun Desert, Sun Gate, Sun Grasslands (P) | Drawn labels |
-| The 100,000-year and 5,000-year ages of Eindil | No numeric age | Archived sources |
+| The 100,000-year and 5,000-year ages of Einar | No numeric age | Archived sources |
 | The 128-year Third Age | At least 1,200 years | Archived sources |
 | Sovereign Spirit (as a rank) | Great Spirit or Lesser Spirit | Never |
 | Hierarch Aubren | Ilvane, High Confessor (N10) | Retired spec drafts |
@@ -259,8 +259,8 @@ Some things have a public label and a true one. Before the flag, every country e
 | Council influence (`zin_council_influence`) | `zin_loc_council_influence` | Temple Favour (Aenor spec) | The Hidden Hand (Aenor spec) | `zin_afrit_revealed`, or Aenor's `zin_aenor_hidden_hand_seen` | The Worshipdom |
 | Footholds (`zin_footholds`) | `zin_loc_footholds` | Houses of the First Light (Afrit spec) | The Deliverer's Footholds (P) | `zin_afrit_revealed` | The Worshipdom |
 | Afrit's supporters (succession camp) | `zin_loc_camp_faithful` | the Deliverer's Faithful (P) | Afrit's supporters | `zin_afrit_revealed` | The Worshipdom |
-| Eindil | `zin_loc_eindil` | the Man from the Ice (P) | Eindil, son of Ein | `zin_eindil_named` | Nobody |
-| Eindil's popular host | `zin_loc_camp_host` | the Stranger's Host (P) | Eindil's Host | `zin_eindil_named` | Nobody |
+| Einar | `zin_loc_einar` | the Man from the Ice (P) | Einar, son of Ein | `zin_einar_named` | Nobody |
+| Einar's popular host | `zin_loc_camp_host` | the Stranger's Host (P) | Einar's Host | `zin_einar_named` | Nobody |
 | Glo | `zin_loc_glo` | a crystal of old and holy power | Horos's own heart | `zin_horos_dead` | Yeldenne |
 | The thief | `zin_loc_thief` | (not mentioned) | Sevrin the Unending (P) | Afrit mechanic event | The Worshipdom |
 | The lesser artifacts | `zin_loc_artifacts` | Graces of the Deliverer | Ring of Doors, Crown of Witnesses, Bracelet of the First Seal (P) | `zin_afrit_revealed` | The realm Afrit rules and the Worshipdom |
@@ -277,7 +277,7 @@ Some things have a public label and a true one. Before the flag, every country e
 
 ### Never in player text
 
-Einendil; Edvoid; Rush (as a place or kingdom); Klinti; Gorbat; Huhun; Hierarch; Sovereign Spirit; Sunhot as a place name; "Afrit" and "Hidden Council" before the reveal (except to the Worshipdom); "Eindil" before `zin_eindil_named`; any name for Zol's administrator, the King of Demons, Roka's people, Volgan's former New God patron, or Glernaen's fellow gods.
+Einendil; Edvoid; the retired borrowed names (K78); Klinti; Gorbat; Huhun; Hierarch; Sovereign Spirit; Sunhot as a place name; "Afrit" and "Hidden Council" before the reveal (except to the Worshipdom); "Einar" before `zin_einar_named`; any name for Zol's administrator, the King of Demons, Roka's people, Velkhar's former New God patron, or Glernaen's fellow gods.
 
 ## Implementation
 
@@ -289,8 +289,8 @@ A new content-builder module, `tools/content/modules/terms.mjs`, writes the scri
 | --- | --- | --- |
 | `tools/content/data/glossary.json` (new) | builder data | Term, kind, status (E/W/P/O/S), canonical spelling, in-game spelling, superseded forms, key (`zin_name_<key>` for proposed names) |
 | `tools/content/data/secret_terms.json` (new) | builder data | Gated terms: term, pattern, flag, countries allowed earlier (by name), allowed files or event ids (for example `zin_lore.2`, `zin_lore.220`, `zin_lore.221`) |
-| `common/scripted_localisation/zin_lore.txt` | generated by `terms.mjs` | One `defined_text` per row of the reveal table, named as there. Each tests the flag with the start spec's triggers `zin_afrit_secret_kept` and `zin_eindil_known_by_name`, and the earlier viewer with the Afrit spec's `zin_afrit_is_hub` or `zin_afrit_rules_here` on ROOT |
-| `localisation/english/zin_terms_l_english.yml` | generated by `terms.mjs` | One key per proposed name: `zin_name_<key>` (for example `zin_name_aurevan`, `zin_name_afrit`, `zin_name_eindil`, `zin_name_treaty_narrow_strait`), including `zin_name_<realm>_ruler` for every proposed regional ruler the tree specs name (for example `zin_name_halenor_ruler`, `zin_name_seite_ruler`); the characters module reads these keys for the ruler names |
+| `common/scripted_localisation/zin_lore.txt` | generated by `terms.mjs` | One `defined_text` per row of the reveal table, named as there. Each tests the flag with the start spec's triggers `zin_afrit_secret_kept` and `zin_einar_known_by_name`, and the earlier viewer with the Afrit spec's `zin_afrit_is_hub` or `zin_afrit_rules_here` on ROOT |
+| `localisation/english/zin_terms_l_english.yml` | generated by `terms.mjs` | One key per proposed name: `zin_name_<key>` (for example `zin_name_aurevan`, `zin_name_afrit`, `zin_name_einar`, `zin_name_treaty_narrow_strait`), including `zin_name_<realm>_ruler` for every proposed regional ruler the tree specs name (for example `zin_name_halenor_ruler`, `zin_name_seite_ruler`); the characters module reads these keys for the ruler names |
 
 ### Checks
 

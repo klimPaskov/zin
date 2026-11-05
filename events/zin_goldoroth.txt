@@ -341,7 +341,7 @@ country_event = {
 			factor = 70
 			modifier = {
 				factor = 0.3
-				check_variable = { zin_volgan_pact > 0 }
+				check_variable = { zin_velkhar_pact > 0 }
 			}
 		}
 	}
@@ -351,7 +351,7 @@ country_event = {
 			factor = 30
 			modifier = {
 				factor = 0
-				check_variable = { zin_volgan_pact > 1 }
+				check_variable = { zin_velkhar_pact > 1 }
 			}
 		}
 		set_temp_variable = { zin_arg_target = ROOT }
@@ -363,7 +363,7 @@ country_event = {
 		}
 		set_temp_variable = { zin_arg_target = ROOT }
 		set_temp_variable = { zin_arg_value = -1 }
-		zin_dark_add_volgan_pact = yes
+		zin_dark_add_velkhar_pact = yes
 	}
 }
 
@@ -407,7 +407,7 @@ country_event = {
 		}
 		set_temp_variable = { zin_arg_target = GOL }
 		set_temp_variable = { zin_arg_value = 1 }
-		zin_dark_add_volgan_pact = yes
+		zin_dark_add_velkhar_pact = yes
 		GOL = {
 			country_event = {
 				id = zin_goldoroth.20
@@ -465,7 +465,7 @@ country_event = {
 	id = zin_goldoroth.15
 	title = zin_goldoroth.15.t
 	desc = zin_goldoroth.15.d
-	picture = GFX_zin_evt_volgan_broken
+	picture = GFX_zin_evt_velkhar_broken
 	is_triggered_only = yes
 	timeout_days = 30
 	option = {

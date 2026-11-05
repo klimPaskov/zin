@@ -26,7 +26,7 @@ zin_glo_seekers = {
 					original_tag = CLD
 					original_tag = MLK
 				}
-				zin_eindil_historical = no
+				zin_einar_historical = no
 			}
 		}
 	}
@@ -56,7 +56,7 @@ zin_glo_seekers = {
 			base = 0
 			modifier = {
 				add = 3
-				zin_eindil_historical = no
+				zin_einar_historical = no
 				NOT = { has_global_flag = zin_golden_king_dead }
 				NOT = { has_war = yes }
 			}
@@ -86,8 +86,8 @@ zin_glo_seekers = {
 			base = 0
 			modifier = {
 				add = 3
-				zin_eindil_historical = no
-				check_variable = { global.zin_eindil_stage > 5 }
+				zin_einar_historical = no
+				check_variable = { global.zin_einar_stage > 5 }
 			}
 		}
 	}
@@ -111,13 +111,13 @@ zin_glo_seekers = {
 			base = 0
 			modifier = {
 				add = 4
-				zin_eindil_historical = no
+				zin_einar_historical = no
 				has_global_flag = zin_glo_heir_in_hall
 			}
 			modifier = {
 				add = 2
-				zin_eindil_historical = no
-				check_variable = { global.zin_eindil_stage > 6 }
+				zin_einar_historical = no
+				check_variable = { global.zin_einar_stage > 6 }
 			}
 		}
 	}
@@ -166,7 +166,7 @@ zin_glo_seekers = {
 			base = 0
 			modifier = {
 				add = 3
-				zin_eindil_historical = no
+				zin_einar_historical = no
 			}
 		}
 	}
@@ -174,7 +174,7 @@ zin_glo_seekers = {
 		icon = zin_glo_crystal_green
 		allowed = { always = yes }
 		visible = {
-			has_global_flag = zin_eindil_lost
+			has_global_flag = zin_einar_lost
 			NOT = { has_global_flag = zin_glo_calls_bearer }
 			OR = {
 				check_variable = { global.zin_glo_state = 0 }
@@ -182,7 +182,7 @@ zin_glo_seekers = {
 			}
 		}
 		available = {
-			has_global_flag = zin_eindil_lost
+			has_global_flag = zin_einar_lost
 			zin_glo_worthy_claimant = yes
 			OR = {
 				check_variable = { global.zin_glo_state = 0 }
@@ -198,7 +198,7 @@ zin_glo_seekers = {
 			base = 0
 			modifier = {
 				add = 3
-				zin_eindil_historical = no
+				zin_einar_historical = no
 			}
 		}
 	}
@@ -206,7 +206,7 @@ zin_glo_seekers = {
 		icon = zin_glo_crystal_green
 		allowed = { always = yes }
 		visible = {
-			has_global_flag = zin_eindil_lost
+			has_global_flag = zin_einar_lost
 			has_global_flag = zin_glo_calls_bearer
 			OR = {
 				check_variable = { global.zin_glo_state = 0 }
@@ -214,7 +214,7 @@ zin_glo_seekers = {
 			}
 		}
 		available = {
-			has_global_flag = zin_eindil_lost
+			has_global_flag = zin_einar_lost
 			zin_glo_worthy_claimant = yes
 			OR = {
 				check_variable = { global.zin_glo_state = 0 }
@@ -230,7 +230,7 @@ zin_glo_seekers = {
 			base = 0
 			modifier = {
 				add = 3
-				zin_eindil_historical = no
+				zin_einar_historical = no
 			}
 		}
 	}

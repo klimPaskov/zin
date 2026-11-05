@@ -12,13 +12,13 @@ Define how Aoaz is governed in play: the four ideologies, their stances, the par
 
 - Aenor is ruled by the Golden King, an exceptionally bad monarch who sells offices. He is effectively a puppet of the Hidden Council of the Deliverer, who is secretly Afrit. Ordinary people revere the Deliverer as a New God and do not know the name Afrit (*Fourth Age Canon Register*, *Golden King*).
 - The Golden King founded the Lost Cause, a league against the powers of the dark that is partly royal vanity (*The Lost Cause*).
-- After his murder four camps contend: the Golden Court, the Free Dominions, Afrit's supporters and Eindil's popular host. The victor is a possible ending, not history (*Kingdoms Factions and Conflicts*).
-- Volgan is the principal dark lord; his Southern Dominion includes Demon, Dolon and Nezer. Zol has no body and no named administrator (*Great Powers and Relations*, *Zol*).
+- After his murder four camps contend: the Golden Court, the Free Dominions, Afrit's supporters and Einar's popular host. The victor is a possible ending, not history (*Kingdoms Factions and Conflicts*).
+- Velkhar is the principal dark lord; his Southern Dominion includes Demon, Dolon and Nezer. Zol has no body and no named administrator (*Great Powers and Relations*, *Zol*).
 - The Magical Forest elves are "friendly, democratic and very old" (working table). The elves were never conquered.
-- Not every orc, troll or demon serves Volgan. Dark Lands peoples have their own rulers.
-- The three endings: the Lost Cause, Children of Volgan, the Ashen Throne.
+- Not every orc, troll or demon serves Velkhar. Dark Lands peoples have their own rulers.
+- The three endings: the Lost Cause, Children of Velkhar, the Ashen Throne.
 
-**Owner-fixed start (18 October 2026):** the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace.
+**Owner-fixed start (18 October 2026):** the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
 
 **Decided (INTEGRATION_DECISIONS):** D1 (the Worshipdom starts Light, Sanctuary, party "The Faithful of the Deliverer", ruler shown as Aurevan the Deliverer), D5 (Aenor 0% Shadow), D6 (Dominion and Shadow `generate_wargoal_tension = 0.25`), S4 (Zol's emblem leader "The Will of Zol"), N7 (trait ids), S11 (game text writes Šodolôro), N14 (the Deliverer's Faithful are Light, `zin_light_sanctuary`, until `zin_afrit_revealed` and Shadow after; the crowned Aenor of the Faithful is never `zin_dom_divine` before the reveal).
 
@@ -37,7 +37,7 @@ The engine keys stay so the AI and defines keep working. They are renamed and re
 | `communism` | Shadow | Rule by the open dark powers: dread lords, the grave, demon courts, devouring hosts; after the reveal, Afrit's cult | 5 | (92, 40, 96) |
 | `neutrality` | Wild | Unaligned folk: clan moots, freeholds, tribes, secluded peoples | 207 | (112, 128, 104) |
 
-Ideologies are forms of rule, not moral labels, with one exception: Shadow is the side of the dark powers and nothing else. "Dominion" names both this ideology and Volgan's Southern Dominion; both stay (proposal of [OPEN_QUESTIONS](../OPEN_QUESTIONS.md), foundation 3).
+Ideologies are forms of rule, not moral labels, with one exception: Shadow is the side of the dark powers and nothing else. "Dominion" names both this ideology and Velkhar's Southern Dominion; both stay (proposal of [OPEN_QUESTIONS](../OPEN_QUESTIONS.md), foundation 3).
 
 **Engine rules.** Current values are in `tools/content/modules/ideologies.mjs` (`RULES`). Keep them, and add D6.
 
@@ -50,7 +50,7 @@ Ideologies are forms of rule, not moral labels, with one exception: Shadow is th
 
 `generate_wargoal_tension` is the world-tension limit for justifying a war goal ("Generate war goal tension limit" in the engine's text). Engine tension is 0 at the start ([05_defines_and_rules.md](05_defines_and_rules.md)), so with D6 no realm can justify a war goal until tension reaches 25%.
 
-**Text changes** (in `ideologies.mjs`): the Shadow description `communism_desc` reads "Dominion of Shadow" today, which collides with the Dominion ideology and Volgan's Southern Dominion. It becomes "Rule of the Shadow" (*proposed*).
+**Text changes** (in `ideologies.mjs`): the Shadow description `communism_desc` reads "Dominion of Shadow" today, which collides with the Dominion ideology and Velkhar's Southern Dominion. It becomes "Rule of the Shadow" (*proposed*).
 
 ### 2. The secret and Shadow
 
@@ -58,9 +58,9 @@ Shadow at the start means only the dark powers everyone already fears. Afrit's p
 
 | Rule | Detail | In game (19 October 2026) |
 | --- | --- | --- |
-| Shadow rulers at start | Volgan, Zol, Demon, Dolon, Nezer. Nobody else. | holds |
+| Shadow rulers at start | Velkhar, Zol, Demon, Dolon, Nezer. Nobody else. | holds |
 | Worshipdom at start | **Light**, stance `zin_light_sanctuary` (D1; public face: a hermitage of pilgrims, hospitals and couriers) | holds (fixed 19 October) |
-| Shadow popularity at start | 0 everywhere except the dark realms (60 to 100) and Dark Lands holds that Volgan's agents court (up to 10; established that his agents court them) | Aenor fixed to 0 (D5); the Dark Lands values are not yet written |
+| Shadow popularity at start | 0 everywhere except the dark realms (60 to 100) and Dark Lands holds that Velkhar's agents court (up to 10; established that his agents court them) | Aenor fixed to 0 (D5); the Dark Lands values are not yet written |
 | Afrit's influence before the reveal | Lives only in hidden mechanic variables (`zin_footholds`, `zin_council_influence`). It never adds Shadow popularity. | — |
 | After `zin_afrit_revealed` | Footholds turn into Shadow popularity (section 8). The Worshipdom switches to `zin_shadow_worship`. | — |
 
@@ -78,10 +78,10 @@ Stances are the engine's sub-ideologies (leader ideologies). Vanilla stances sta
 | `zin_dom_court` | Golden Court | Dominion | 1 | Aenor |
 | `zin_dom_warlord` | Warlordship | Dominion | 4 | Dondor, Isengard, Molot, Nan |
 | `zin_dom_conquest` | Conquering Host | Dominion | 1 | Goldoroth |
-| `zin_shadow_dread` | Dread Lordship | Shadow | 4 | Volgan, Demon, Dolon, Nezer |
+| `zin_shadow_dread` | Dread Lordship | Shadow | 4 | Velkhar, Demon, Dolon, Nezer |
 | `zin_shadow_worship` | Worship-Cult | Shadow | 0 | Afrit's realms after the reveal; the King of the East |
 | `zin_shadow_grave` | Grave Dominion | Shadow | 1 | Zol |
-| `zin_shadow_horde` | Devouring Horde | Shadow | 0 | Monster hosts Volgan raises in war |
+| `zin_shadow_horde` | Devouring Horde | Shadow | 0 | Monster hosts Velkhar raises in war |
 | `zin_wild_clans` | Clan Moot | Wild | 57 | Cold Lands and island clans, giants, yeti |
 | `zin_wild_seclusion` | Seclusion | Wild | 1 | Cursed Lands |
 | `zin_wild_freeholds` | Freeholds | Wild | 127 | Independent lords and towns; most Concord dominions |
@@ -119,15 +119,15 @@ Every country has four parties (one per engine ideology). Today no party names e
 | Aenor | The Lost Cause | The Golden Court | Night Cults | The Free Dominions |
 | Temple-state (Worshipdom) | **The Faithful of the Deliverer** (D1) | Temple Wardens | Night Cults | Pilgrims' Road |
 | Zol | none shown (0 popularity) | none | The Silent Dominion | none |
-| Dark realms (Volgan, Demon, Dolon, Nezer) | Captives' Hope | Iron Captains | The Dread Court | Monster Clans |
+| Dark realms (Velkhar, Demon, Dolon, Nezer) | Captives' Hope | Iron Captains | The Dread Court | Monster Clans |
 | Concord dominions (Aenor's subjects) | Charter Loyalists | The Governor's Men | Night Cults | Free Dominion Party |
 | Elven realms (people `elves`) | Council of Houses | Lords of the High Seat | The Fallen | The Secluded |
 | Sunhot realms (people `sun_elves`) | Keepers of Peace | Sun Lords | The Fallen | The Wandering Kin |
-| Clans and tribes (orcs, trolls, giants, yeti, ents; stances `zin_wild_clans`, `zin_wild_tribes`) | Hearth Speakers | The Warchief's Host | Volgan's Heralds | The Clan Moot |
+| Clans and tribes (orcs, trolls, giants, yeti, ents; stances `zin_wild_clans`, `zin_wild_tribes`) | Hearth Speakers | The Warchief's Host | Velkhar's Heralds | The Clan Moot |
 | Council realms (`zin_light_council`) | The [Adj] Council | Crown Party | Night Cults | Free Towns |
 | Crowns of men (every other country) | Wardens of the Realm | The [Adj] Crown | Night Cults | The Old Lords |
 
-"None shown" means the key is written with the ideology's own name and popularity stays 0. "Night Cults" are worshippers of Volgan and old dark spirits (safe before the reveal). No party name may name Afrit or call the Deliverer a demon before `zin_afrit_revealed`. The Aenor spec may rename Aenor's parties during the succession with `set_party_name` (for example a Light party renamed "Eindil's Host" after `zin_eindil_named`).
+"None shown" means the key is written with the ideology's own name and popularity stays 0. "Night Cults" are worshippers of Velkhar and old dark spirits (safe before the reveal). No party name may name Afrit or call the Deliverer a demon before `zin_afrit_revealed`. The Aenor spec may rename Aenor's parties during the succession with `set_party_name` (for example a Light party renamed "Einar's Host" after `zin_einar_named`).
 
 ### 5. Elections
 
@@ -144,13 +144,13 @@ The game rule `zin_rule_elections` ([05_defines_and_rules.md](05_defines_and_rul
 
 ### 6. Rulers and advisors
 
-**Rulers.** Every country recruits one ruler at start. Ids follow the contract and its additions: rulers keep `<TAG>_zin_ruler`, except Volgan, Lorien, Horos and the Deliverer, who use the contract ids, and Zol, whose leader is the emblem `zin_zol_will` (contract additions).
+**Rulers.** Every country recruits one ruler at start. Ids follow the contract and its additions: rulers keep `<TAG>_zin_ruler`, except Velkhar, Lorien, Horos and the Deliverer, who use the contract ids, and Zol, whose leader is the emblem `zin_zol_will` (contract additions).
 
 | Country | Character id | Shown name | In game (19 October 2026) |
 | --- | --- | --- | --- |
 | Aenor | `<Aenor tag>_zin_ruler` | The Golden King | matches. His personal name is not established; never invent it. |
 | Worshipdom | `zin_aurevan` | Aurevan the Deliverer (D1) | Name fixed 19 October; the id is still the generated `<TAG>_zin_ruler`. Switch to `zin_aurevan`. `set_character_name` renames it after the reveal. |
-| Volgan | `zin_volgan` | Volgan | still `<TAG>_zin_ruler`; switch to the contract id |
+| Velkhar | `zin_velkhar` | Velkhar | still `<TAG>_zin_ruler`; switch to the contract id |
 | Yeldenne | `zin_horos` | Horos | still `<TAG>_zin_ruler`, people portrait; switch to the contract id with a unique portrait |
 | Gala Elves | `zin_lorien` | King Lorien | still `<TAG>_zin_ruler`, people portrait; switch to the contract id with a unique portrait |
 | Zol | `zin_zol_will` (*proposed*) | The Will of Zol (S4) | Name fixed 19 October, but the id is `<TAG>_zin_ruler` and the portrait is a `the_dead` people portrait. Target: an emblem portrait (the Zol tree's `zol_sigil` emblem) and no traits. The text never says who administers the Mistake. |
@@ -214,11 +214,11 @@ The engine's per-ideology drift modifiers are generated per ideology and are not
 | Source | Condition | Drift |
 | --- | --- | --- |
 | Peace | Before `zin_golden_king_dead`, no country at war | none: politics is stable at start |
-| Volgan's agents | Dark Lands countries (`zin_region_dark_lands` flag, economy spec); `zin_gathering_dark` ≥ 50 or `zin_volgan_marches` | Shadow +0.2 |
+| Velkhar's agents | Dark Lands countries (`zin_region_dark_lands` flag, economy spec); `zin_gathering_dark` ≥ 50 or `zin_velkhar_marches` | Shadow +0.2 |
 | Afrit's footholds | After `zin_afrit_revealed`; per level of `zin_footholds` | Shadow +0.3 per level |
 | Rally against the dark | At war with a Shadow country | Light +0.3, Shadow -0.3 |
 | Occupation by Shadow | Controller is Shadow and owns 50%+ of the core states | Shadow +0.5 |
-| Lost Cause membership | A member of the Lost Cause (Aenor spec; an institution at the start, S3) after `zin_eindil_named` | Light +0.2 |
+| Lost Cause membership | A member of the Lost Cause (Aenor spec; an institution at the start, S3) after `zin_einar_named` | Light +0.2 |
 | Mechanic-specific | Named in each mechanic spec | via `zin_politics_add_drift` only |
 
 Party boosting through operatives and diplomacy stays the engine's; `drift_defence_factor` affects only that.
@@ -232,10 +232,10 @@ Party boosting through operatives and diplomacy stays the engine's; `drift_defen
 | `zin_aurevan_crowned` | Aenor: ruler `zin_aurevan` shown as "Aurevan"; government Light, stance `zin_light_sanctuary` (N14), so the crowned Aenor of the Faithful shows the same public face as the Worshipdom; the Light party carries the Faithful's name ("The Deliverer's Faithful", the Aenor spec's two-face party names, `set_party_name`). No Shadow popularity is added. | Aenor, Afrit |
 | `zin_afrit_revealed` | If Afrit still rules Aenor: Shadow, stance `zin_shadow_worship`; the Faithful's popularity moves from Light to Shadow and the party names switch as the Aenor spec sets them (Shadow takes the Faithful's name, Light the Host's). `set_character_name` renames `zin_aurevan` to "Afrit" for everyone. The Worshipdom turns Shadow, `zin_shadow_worship` (D1, N14). Every country with `zin_footholds` ≥ 3 gains Shadow popularity 5 × footholds at once. | Afrit, Aenor |
 | `zin_afrit_king_of_east` | Afrit's eastern seat (the Worshipdom under "the Dominion of the East", S1) is Shadow `zin_shadow_worship` | Afrit, eastern kings |
-| `zin_eindil_named` | A Light camp gains a leader; the Lost Cause may become Eindil's army | Aenor, Eindil |
-| `zin_volgan_marches` | Conquered states drift Shadow (occupation row) | Volgan |
-| `zin_eindil_crowned` | Aenor: Light, stance `zin_light_wardens`, ruler `zin_eindil` | Aenor |
-| Endings | Lost Cause: Light leads; Children of Volgan: Shadow `zin_shadow_dread` leads; Ashen Throne: Shadow `zin_shadow_worship` leads | [05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md) |
+| `zin_einar_named` | A Light camp gains a leader; the Lost Cause may become Einar's army | Aenor, Einar |
+| `zin_velkhar_marches` | Conquered states drift Shadow (occupation row) | Velkhar |
+| `zin_einar_crowned` | Aenor: Light, stance `zin_light_wardens`, ruler `zin_einar` | Aenor |
+| Endings | Lost Cause: Light leads; Children of Velkhar: Shadow `zin_shadow_dread` leads; Ashen Throne: Shadow `zin_shadow_worship` leads | [05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md) |
 
 ## Implementation
 
@@ -248,7 +248,7 @@ Party boosting through operatives and diplomacy stays the engine's; `drift_defen
 | `common/ideas/zin_stances.txt` | The 16 stance spirits `zin_stance_<stance>` (`allowed = { always = no }`, `removal_cost = -1`) | `tools/content/modules/politics.mjs` (new) |
 | `common/country_leader/00_zin_leader_traits.txt` | Leader and advisor traits | today `vanilla_removal.mjs` (`TRAITS`); moves to `politics.mjs`, same file name |
 | `history/general/zin_general.txt` | Tier C generated councillors by stance fit | today `vanilla_removal.mjs` (`COUNCILLORS`); moves to `politics.mjs` |
-| `common/characters/zin_rulers.txt`, `localisation/english/zin_rulers_l_english.yml` | Rulers with the ids of section 6 | `tools/content/modules/characters.mjs`: its `NAMED` map becomes `{ name, id, portrait }`; `zin_aurevan`, `zin_volgan`, `zin_horos`, `zin_lorien` and `zin_zol_will` replace the generated ids; the politics step's `recruit_character` lines follow the same ids |
+| `common/characters/zin_rulers.txt`, `localisation/english/zin_rulers_l_english.yml` | Rulers with the ids of section 6 | `tools/content/modules/characters.mjs`: its `NAMED` map becomes `{ name, id, portrait }`; `zin_aurevan`, `zin_velkhar`, `zin_horos`, `zin_lorien` and `zin_zol_will` replace the generated ids; the politics step's `recruit_character` lines follow the same ids |
 | `localisation/english/zin_parties_l_english.yml` | `<TAG>_<ideology>_party`, `_party_long` for 305 countries | `politics.mjs` from the type table |
 | `common/scripted_effects/zin_politics.txt` | `zin_politics_add_drift`, `zin_politics_apply_drift`, `zin_politics_set_stance` | `politics.mjs` |
 | `common/scripted_triggers/zin_politics.txt` | `zin_politics_is_light_realm` (ruling party `democratic`), `zin_politics_is_dark_realm` (ruler stance is a Shadow stance), `zin_politics_has_elections` (`has_elections = yes`) | `politics.mjs` |
@@ -256,7 +256,7 @@ Party boosting through operatives and diplomacy stays the engine's; `drift_defen
 | `events/zin_politics.txt` | Namespace `zin_politics` | `politics.mjs` |
 | `history/countries/*` | `set_politics` (ruling party, `last_election`, frequency, `elections_allowed`), `set_popularities`, `recruit_character` | politics step, reading `docs/design/countries.csv` |
 
-**Data.** `politics.mjs` reads `docs/design/countries.csv` (stance per country), the roster `tools/content/data/countries.json` (names, regions, adjectives) and the subject list of the politics output (for the Concord dominion row). The stance and ideology come from `countries.csv` only. The roster's own `ideology` field is stale for 76 countries (19 October 2026), among them Demon, Dolon and Nezer (Wild in the roster; Shadow, `zin_shadow_dread`, in `countries.csv` and in game), Coldor (Wild; Dominion, `zin_dom_crown`), Hiloron (Shadow; Light, `zin_light_wardens`), Volgan (Dominion; Shadow) and the Worshipdom (Shadow; Light). Phase 1 data fix ([04_countries_and_states.md](04_countries_and_states.md) section 8): `modules/countries.mjs` writes the roster field from `countries.csv`, and a data check fails when the two disagree.
+**Data.** `politics.mjs` reads `docs/design/countries.csv` (stance per country), the roster `tools/content/data/countries.json` (names, regions, adjectives) and the subject list of the politics output (for the Concord dominion row). The stance and ideology come from `countries.csv` only. The roster's own `ideology` field is stale for 76 countries (19 October 2026), among them Demon, Dolon and Nezer (Wild in the roster; Shadow, `zin_shadow_dread`, in `countries.csv` and in game), Coldor (Wild; Dominion, `zin_dom_crown`), Hiloron (Shadow; Light, `zin_light_wardens`), Velkhar (Dominion; Shadow) and the Worshipdom (Shadow; Light). Phase 1 data fix ([04_countries_and_states.md](04_countries_and_states.md) section 8): `modules/countries.mjs` writes the roster field from `countries.csv`, and a data check fails when the two disagree.
 
 **Events** (namespace `zin_politics`):
 
@@ -273,7 +273,7 @@ Party boosting through operatives and diplomacy stays the engine's; `drift_defen
 | Light realms | 65 | 10 | 0 | 25 | 60 / 15 / 0 / 25 |
 | Dominion realms | 15 | 60 | 0 | 25 | 15 / 60 / 0 / 25 |
 | Wild realms | 15 | 15 | 0 (Dark Lands: up to 10) | 70 | uniform mix |
-| Volgan, demon realms | 0 | 10 | 85 | 5 | uniform mix |
+| Velkhar, demon realms | 0 | 10 | 85 | 5 | uniform mix |
 | Zol | 0 | 0 | 100 | 0 | uniform mix |
 | Aenor | 20 (Lost Cause) | 60 (Golden Court) | 0 (D5) | 20 (Free Dominions) | 15 / 60 / 0 / 25 |
 | Worshipdom | 75 | 15 | 0 | 10 | 60 / 15 / 0 / 25 |
@@ -297,10 +297,10 @@ Party boosting through operatives and diplomacy stays the engine's; `drift_defen
 ## Acceptance
 
 1. **Build:** the checks above pass, each with a negative test (an unknown stance, a Shadow ruler outside the five, a party text naming Afrit, a missing party key, an unknown modifier).
-2. **Build:** `zin_rulers.txt` defines `zin_aurevan`, `zin_volgan`, `zin_horos`, `zin_lorien` and `zin_zol_will` and no generated ruler for those five countries; `zin_zol_will` has no traits and an emblem portrait.
+2. **Build:** `zin_rulers.txt` defines `zin_aurevan`, `zin_velkhar`, `zin_horos`, `zin_lorien` and `zin_zol_will` and no generated ruler for those five countries; `zin_zol_will` has no traits and an emblem portrait.
 3. **Offline:** a `hoi4.mechanic_test` suite (`tests/mechanics/politics.json`) shows that `zin_politics_add_drift` then `zin_politics_apply_drift` moves popularity by value × (1 − resistance), respects the 80% and 20% caps, and clears the queue; and that `zin_politics_set_stance` leaves exactly one stance spirit.
 4. **Linux run (start case of the Worshipdom):** the politics view shows Light, Sanctuary, the party "The Faithful of the Deliverer" and the leader "Aurevan the Deliverer"; no screen opened names Afrit.
-5. **Linux run:** the ideology map mode at the start shows Shadow only on Volgan, Zol, Demon, Dolon and Nezer; every country's politics view shows four named parties (sample: the eight start cases).
+5. **Linux run:** the ideology map mode at the start shows Shadow only on Velkhar, Zol, Demon, Dolon and Nezer; every country's politics view shows four named parties (sample: the eight start cases).
 6. **Linux observer run (phase 3, L5 of the acceptance spec):** elections happen only in council realms and the Magical Forest, no election changes a ruling ideology, and no country changes ideology before `zin_golden_king_dead`.
 7. **Offline scenario test** (`hoi4.scenario_test`): with `zin_aurevan_crowned` set and `zin_afrit_revealed` not set, Aenor is Light with stance `zin_light_sanctuary` and 0 Shadow popularity (N14); with `zin_afrit_revealed` set by the Afrit spec's reveal, the Worshipdom turns Shadow, `zin_aurevan` is renamed, and countries with footholds ≥ 3 gain Shadow popularity.
 
@@ -310,6 +310,6 @@ All proceed on their proposals; the owner's copies are in [OPEN_QUESTIONS.md](..
 
 1. The Worshipdom's public stance: decided by D1 (Light, Sanctuary).
 2. Party names and the pale-sky Light colour: proceed as proposed (foundation 2). The stance `zin_dom_divine` that the same owner question names is withdrawn by N14.
-3. "Dominion" names an ideology and Volgan's Southern Dominion: both stay (foundation 3).
+3. "Dominion" names an ideology and Velkhar's Southern Dominion: both stay (foundation 3).
 4. Magical Forest elections: yes, every 60 months (foundation 4).
 5. Zol's emblem leader: decided by S4 ("The Will of Zol").

@@ -39,7 +39,7 @@ const evNum = id => Number(id.split('.')[1]);
 // Names this module calls that other modules define (checked against the staged tree before writing).
 export const CALLS = {
   effects: ['zin_afrit_reveal', 'zin_ending_start_epilogue', 'zin_story_tick', 'zin_path_tick'],
-  triggers: ['zin_aenor_is_realm', 'zin_afrit_ashen_throne_ready', 'zin_volgan_children_ready', 'zin_diplo_is_dark_power', 'zin_is_volgan', 'zin_is_zol', 'zin_is_lerendor',
+  triggers: ['zin_aenor_is_realm', 'zin_afrit_ashen_throne_ready', 'zin_velkhar_children_ready', 'zin_diplo_is_dark_power', 'zin_is_velkhar', 'zin_is_zol', 'zin_is_lerendor',
     'zin_leren_holds_strait', 'zin_rules_is_historical', 'zin_rules_is_free', 'zin_is_site_parim', 'zin_west_is_leader'],
 };
 // Step 10 of the tick: called for human players only when a module has staged the effect.
@@ -72,7 +72,7 @@ export function worldScripts(D, T) {
   triggers.set('zin_world_player_front_open', `# Q-80: under HISTORICAL a player's own front opens the War of the Last Crowns early (the owners of data/world_tension.json war.playerFronts).\nOR = {\n${D.war.playerFronts.map(p => `AND = {\n${gflag(p.flag)}\nany_country = {\nis_ai = no\n${p.opener}\n}\n}`).join('\n')}\n}`);
   triggers.set('zin_world_dark_war', '# A dark power at war with a major that is not a dark power (the PLAUSIBLE and FREE start of the War of the Last Crowns).\nany_country = {\nzin_diplo_is_dark_power = yes\nany_enemy_country = {\nis_major = yes\nNOT = { zin_diplo_is_dark_power = yes }\n}\n}');
   const [lo, hi] = D.judgement.reachStages;
-  triggers.set('zin_world_canon_in_reach', `# E-01: a canon ending is in reach while the heir is at stage ${lo} to ${hi}, not lost and not yet crowned, and Afrit lives or the palace is pending.\n${gte('global.zin_eindil_stage', lo)}\ncheck_variable = { global.zin_eindil_stage < ${hi + 1} }\n${notGflag('zin_eindil_lost')}\n${notGflag('zin_eindil_crowned')}\nOR = {\n${notGflag('zin_afrit_dead')}\ncheck_variable = { global.zin_path_cp25 = 0 }\n}`);
+  triggers.set('zin_world_canon_in_reach', `# E-01: a canon ending is in reach while the heir is at stage ${lo} to ${hi}, not lost and not yet crowned, and Afrit lives or the palace is pending.\n${gte('global.zin_einar_stage', lo)}\ncheck_variable = { global.zin_einar_stage < ${hi + 1} }\n${notGflag('zin_einar_lost')}\n${notGflag('zin_einar_crowned')}\nOR = {\n${notGflag('zin_afrit_dead')}\ncheck_variable = { global.zin_path_cp25 = 0 }\n}`);
   triggers.set('zin_world_judgement_open', `# The proposed outcomes are judged on the judgement date when the age has left history enough (zin_path_departure ${D.judgement.departure} or more) or no canon ending\n# is in reach; otherwise once, on the deferred date (E-01, SL-26).\nOR = {\nAND = {\nzin_world_date_judgement = yes\nOR = {\n${gte('global.zin_path_departure', D.judgement.departure)}\nNOT = { zin_world_canon_in_reach = yes }\n}\n}\nzin_world_date_judgement_deferred = yes\n}`);
   // The four proposed outcomes (spec, "Proposed outcomes"; alternate_history.md section 10 and E-04).
   triggers.set('zin_world_golden_court_holds', `# Outcome 4 (SL-25, E-04): an Aenor realm controls Parim, and the Golden King rules it or the Regency of Gold does. A King who went into exile\n# when his realm fell (zin_golden_king_exiled) rules no court. A King who died of old age after surviving the Council\n# (zin_golden_king_old_age, K59, Q-86) is dead like any other: the outcome then holds only through the Regency of Gold (owner, 25 October 2026).\n${notGflag('zin_golden_king_exiled')}\nany_state = {\n${parim}\ncontroller = { zin_aenor_is_realm = yes }\n}\nOR = {\n${notGflag('zin_golden_king_dead')}\n${gflag('zin_aenor_regency_endures')}\n}`);
@@ -127,8 +127,8 @@ set_variable = { global.zin_gd_src_league = constant:zin_world.src_league }
 }
 }
 if = {
-limit = { country_exists = ${T.volgan} }
-${T.volgan} = {
+limit = { country_exists = ${T.velkhar} }
+${T.velkhar} = {
 ${steps('south', 'zin_dominion_strength', S.south)}
 }
 }
@@ -164,11 +164,11 @@ NOT = { is_core_of = ${T.zol} }
 AND = {
 controller = {
 OR = {
-zin_is_volgan = yes
-is_subject_of = ${T.volgan}
+zin_is_velkhar = yes
+is_subject_of = ${T.velkhar}
 }
 }
-NOT = { is_core_of = ${T.volgan} }
+NOT = { is_core_of = ${T.velkhar} }
 }
 }
 }
@@ -240,19 +240,19 @@ ${D.oneTime.map(o => `if = {\nlimit = {\n${gflag(o.flag)}\n${notGflag(`zin_gd_do
 
   // Step 4: the engine sync. Runs in the runner's scope (threat is read anywhere; add_named_threat needs a country).
   const threatStep = E.steps.map(([gap, threat], i) => `${i ? 'else_if' : 'if'} = {\nlimit = { check_variable = { zin_gd_gap > ${gap} } }\nevent_target:zin_world_threat_country = { add_named_threat = { threat = ${threat} name = zin_world_threat_gathering_dark } }\n}`).join('\n');
-  effects.set('zin_world_pick_threat_country', `# The country behind the largest active source: Volgan for the south, Zol for the north, Aenor for the court, council and envoys; else the runner.
+  effects.set('zin_world_pick_threat_country', `# The country behind the largest active source: Velkhar for the south, Zol for the north, Aenor for the court, council and envoys; else the runner.
 clear_global_event_target = zin_world_threat_country
 set_temp_variable = { zin_gd_court = global.zin_gd_src_court }
 add_to_temp_variable = { zin_gd_court = global.zin_gd_src_council }
 add_to_temp_variable = { zin_gd_court = global.zin_gd_src_envoys }
 if = {
 limit = {
-country_exists = ${T.volgan}
+country_exists = ${T.velkhar}
 check_variable = { global.zin_gd_src_south > 0 }
 NOT = { check_variable = { global.zin_gd_src_south < global.zin_gd_src_north } }
 NOT = { check_variable = { global.zin_gd_src_south < zin_gd_court } }
 }
-${T.volgan} = { save_global_event_target_as = zin_world_threat_country }
+${T.velkhar} = { save_global_event_target_as = zin_world_threat_country }
 }
 else_if = {
 limit = {
@@ -361,8 +361,8 @@ zin_world_sync_engine_tension = yes
 zin_world_check_last_crowns = yes`);
 
   // Step 7: the endings.
-  const reachBranches = D.endings.map((e, i) => `${i ? 'else_if' : 'if'} = {\nlimit = { check_variable = { zin_end = ${e.n} } }\nset_global_flag = ${e.flag}\n${e.key === 'lost_cause' ? `if = {\nlimit = { ${notGflag('zin_lost_cause_with_eindil')} }\nset_global_flag = zin_lost_cause_with_eindil\n}\n` : ''}random_country = { news_event = { id = ${e.news} days = 1 } }\n}`).join('\n');
-  effects.set('zin_world_reach_ending', `# Argument zin_arg_ending (E1): 1 lost_cause, 2 children_of_volgan, 3 ashen_throne, 4 golden_court, 5 western_crown, 6 strait_master, 7 eastern_king, 8 unfinished.
+  const reachBranches = D.endings.map((e, i) => `${i ? 'else_if' : 'if'} = {\nlimit = { check_variable = { zin_end = ${e.n} } }\nset_global_flag = ${e.flag}\n${e.key === 'lost_cause' ? `if = {\nlimit = { ${notGflag('zin_lost_cause_with_einar')} }\nset_global_flag = zin_lost_cause_with_einar\n}\n` : ''}random_country = { news_event = { id = ${e.news} days = 1 } }\n}`).join('\n');
+  effects.set('zin_world_reach_ending', `# Argument zin_arg_ending (E1): 1 lost_cause, 2 children_of_velkhar, 3 ashen_throne, 4 golden_court, 5 western_crown, 6 strait_master, 7 eastern_king, 8 unfinished.
 # Exactly one ending per game: the first call sets zin_ending_reached, global.zin_world_ending and the ending's flag, reveals Afrit first when the
 # Ashen Throne comes while the secret is kept, sends the ending's news to every country (its option gives the spirit to the holder) and starts
 # the epilogue (zin_ending_start_epilogue, which fires the Chronicle). Every later call does nothing.
@@ -395,13 +395,13 @@ zin_ending_start_epilogue = yes
 if = {
 limit = { ${notGflag('zin_ending_reached')} }
 if = {
-limit = { ${gflag('zin_eindil_crowned')} }
+limit = { ${gflag('zin_einar_crowned')} }
 ${reach(1)}
 }
 else_if = {
 limit = {
 zin_world_date_children = yes
-zin_volgan_children_ready = yes
+zin_velkhar_children_ready = yes
 }
 ${reach(2)}
 }
@@ -485,7 +485,7 @@ export async function buildWorldTension(staged, ctx) {
   const roster = ctx.countries;
   const byName = new Map(roster.map(c => [c.name, c]));
   const need = n => { const c = byName.get(n); if (!c) throw new Error(`world_tension: ${n} is not in the roster`); return c; };
-  const T = { aenor: need('Aenor').tag, volgan: need('Puvulan').tag, zol: need("Zol's Mistake").tag, parimState: need('Aenor').capitalState, runners: D.runners.map(n => need(n).tag) };
+  const T = { aenor: need('Aenor').tag, velkhar: need('Puvulan').tag, zol: need("Zol's Mistake").tag, parimState: need('Aenor').capitalState, runners: D.runners.map(n => need(n).tag) };
   const { triggers, effects } = worldScripts(D, T);
 
   // Constants: every tuning value in one place.

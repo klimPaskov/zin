@@ -115,7 +115,7 @@ test('paceDate: the start stays, the calendar has no leap day, and the pace stre
 });
 
 // ------------------------------------------------------------------------------------------------ the historical path
-const T = { aenor: 'AEN', worshipdom: 'WOR', selen: 'SEL', gala: 'GAA', gunwyn: 'GNW', girdon: 'GIR', lerendor: 'LER', mirolon: 'MIR', yeldenne: 'YEL', howan: 'HWN', nara: 'NAR', verde: 'VER', volgan: 'PUV', zol: 'ZOL', parimState: 1, sonargur: 2, mirolonState: 3, yeldenneState: 4 };
+const T = { aenor: 'AEN', worshipdom: 'WOR', selen: 'SEL', gala: 'GAA', gunwyn: 'GNW', girdon: 'GIR', lerendor: 'LER', mirolon: 'MIR', yeldenne: 'YEL', howan: 'HWN', nara: 'NAR', verde: 'VER', velkhar: 'PUV', zol: 'ZOL', parimState: 1, sonargur: 2, mirolonState: 3, yeldenneState: 4 };
 const R = rules(T);
 test('Every checkpoint has rules whose ways are divergences of its own beats, and a latest-date way', () => {
   for (const c of table.checkpoints) {
@@ -242,7 +242,7 @@ test('Endings: one per game, canon in order, the outcomes judged once, the Age U
   assert(r.includes('zin_ending_start_epilogue = yes'));
   const c = eff.slice(eff.indexOf('zin_world_check_endings = {'));
   const at = s => c.indexOf(s);
-  assert(at('has_global_flag = zin_eindil_crowned') < at('zin_volgan_children_ready = yes') && at('zin_volgan_children_ready = yes') < at('zin_afrit_ashen_throne_ready = yes') && at('zin_afrit_ashen_throne_ready = yes') < at('zin_world_judgement_open = yes'));
+  assert(at('has_global_flag = zin_einar_crowned') < at('zin_velkhar_children_ready = yes') && at('zin_velkhar_children_ready = yes') < at('zin_afrit_ashen_throne_ready = yes') && at('zin_afrit_ashen_throne_ready = yes') < at('zin_world_judgement_open = yes'));
   assert(c.includes('set_global_flag = zin_world_judged') && c.includes('zin_world_date_unfinished = yes'));
   const tr = wtext('common/scripted_triggers/zin_world_tension.txt');
   assert(tr.includes('NOT = { has_global_flag = zin_golden_king_exiled }'), 'SL-25: a King in exile rules no court');

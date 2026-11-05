@@ -6,13 +6,13 @@
 
 This spec lists every character the game needs at the start and every hidden figure who appears later: the rulers of the 13 tier A powers and the key tier B countries, their councillors and generals, and the story figures. For each it gives the status in the lore, when the character appears, the role in game terms, and what portrait art is needed. The content builder writes `common/characters` and the character localisation from it.
 
-It is a digest. The vault's figure notes stay canon. Every name not found in the vault is **proposed** here and stays replaceable. Where a mechanic spec owns a character (the Afrit spec's Council seats and their staff, the Aenor spec's collective leaders, the Volgan spec's lieutenants and Mirolon's court, the Zol spec's hosts, the Yeldenne spec's Warden of Mp'E), that spec's definition wins and this file repeats it. Where this file and a Ready tree or mechanic named the same figure differently, the tree or mechanic wins and this file follows (decision O7).
+It is a digest. The vault's figure notes stay canon. Every name not found in the vault is **proposed** here and stays replaceable. Where a mechanic spec owns a character (the Afrit spec's Council seats and their staff, the Aenor spec's collective leaders, the Velkhar spec's lieutenants and Mirolon's court, the Zol spec's hosts, the Yeldenne spec's Warden of Mp'E), that spec's definition wins and this file repeats it. Where this file and a Ready tree or mechanic named the same figure differently, the tree or mechanic wins and this file follows (decision O7).
 
 ## Lore basis
 
 ### Sources
 
-Vault figure notes (*Golden King*, *Afrit*, *Aurevan the Deliverer*, *Chancellor Merovan (proposed)*, *Eindil*, *Alleria of Selen*, *Lorien*, *Horos*, *Volgan*, *Zol*, *Varner*, *Golbran*, *Sevrin the Unending (proposed)*, *Harion the Restorer (proposed)*, *Glernaen*, *King of Demons*, *Roka*, *Ein*, *Aen*, *King Edran*), *Afrits Hidden Council*, *The Lost Cause*, *Kingdoms Factions and Conflicts*, *The Fourth Age of Aoaz*, *Fourth Age Canon Register*, *Open Questions*, *Names and Retcons*; the [shared contract](../04_mechanics/00_shared_contract.md) and its [additions](../04_mechanics/00_contract_additions.md); [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) (D1, D4, N7, N10, N13, S4, O6, O7); the [Afrit spec](../04_mechanics/afrit_hidden_council.md), [Aenor spec](../04_mechanics/aenor_court_and_succession.md) and [Zol spec](../04_mechanics/zols_mistake.md); the country roster.
+Vault figure notes (*Golden King*, *Afrit*, *Aurevan the Deliverer*, *Chancellor Merovan (proposed)*, *Einar*, *Luisa of Selen*, *Lorien*, *Horos*, *Velkhar*, *Zol*, *Varner*, *Golbran*, *Sevrin the Unending (proposed)*, *Harion the Restorer (proposed)*, *Glernaen*, *King of Demons*, *Roka*, *Ein*, *Aen*, *King Edran*), *Afrits Hidden Council*, *The Lost Cause*, *Kingdoms Factions and Conflicts*, *The Fourth Age of Aoaz*, *Fourth Age Canon Register*, *Open Questions*, *Names and Retcons*; the [shared contract](../04_mechanics/00_shared_contract.md) and its [additions](../04_mechanics/00_contract_additions.md); [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) (D1, D4, N7, N10, N13, S4, O6, O7); the [Afrit spec](../04_mechanics/afrit_hidden_council.md), [Aenor spec](../04_mechanics/aenor_court_and_succession.md) and [Zol spec](../04_mechanics/zols_mistake.md); the country roster.
 
 ### Labels
 
@@ -23,16 +23,16 @@ Vault figure notes (*Golden King*, *Afrit*, *Aurevan the Deliverer*, *Chancellor
 | Character | Established | Open (never stated as fact) |
 | --- | --- | --- |
 | The Golden King | Poor, greedy late ruler; sells offices; founded the Lost Cause; Afrit's puppet; murdered by Afrit | Personal name, exact years, relatives, dealings with Afrit |
-| Afrit / the Deliverer | Son of Ein, grandson of Aen, brother of Eindil; publicly a New God under a human name; holds the Necklace of the Abyss; mortal beneath his protections | Public name (Aurevan is P); true divine rank; birth order |
-| Eindil | Son of Ein, son of Aen; woke in the Cold Lands without memory | Birth order; cause of his sleep; appearance; which arm he loses |
+| Afrit / the Deliverer | Son of Ein, grandson of Aen, brother of Einar; publicly a New God under a human name; holds the Necklace of the Abyss; mortal beneath his protections | Public name (Aurevan is P); true divine rank; birth order |
+| Einar | Son of Ein, son of Aen; woke in the Cold Lands without memory | Birth order; cause of his sleep; appearance; which arm he loses |
 | Chancellor Merovan | A Council member is left in charge of Aenor (E) | His name (P); his fate |
-| Alleria of Selen | Ranger and archer of Selen; helps kill Afrit | Training, family, age, fate |
+| Luisa of Selen | Ranger and archer of Selen; helps kill Afrit | Training, family, age, fate |
 | Lorien | King of the Gala elves since the First Age; dies fighting Zol | — |
 | Horos | Great Spirit; lord of the Castle of Yeldenne; Glo is his heart | Fate of his spirit after he turns to dust |
-| Volgan | Great Spirit; principal dark lord; his manifested body is destroyed | Whether his spirit survives; his appearance |
+| Velkhar | Great Spirit; principal dark lord; his manifested body is destroyed | Whether his spirit survives; his appearance |
 | Zol | Old God of Death; cannot take a body; servants sustain him | Who administers Zol's Mistake; identities of his servants |
 | Varner | Lesser Spirit wizard of the Magical Lands; dies in the last war | Ritual, writings |
-| Golbran | Small purple humanoid servant of Varner; dies saving Eindil | Species, origin |
+| Golbran | Small purple humanoid servant of Varner; dies saving Einar | Species, origin |
 | The immortal thief | Stole the Necklace; granted unending life | Name (Sevrin is P); rules of his immortality; fate |
 
 ## Design
@@ -40,8 +40,8 @@ Vault figure notes (*Golden King*, *Afrit*, *Aurevan the Deliverer*, *Chancellor
 ### Rules for characters
 
 1. **The secret holds.** Before `zin_afrit_revealed`, no character's name, title, trait, description or portrait shown to a country other than the Worshipdom reveals Afrit, his demonic form or the Hidden Council.
-2. **Eindil is absent.** `zin_eindil` is defined but recruited by no country until `zin_eindil_awake`. Before `zin_eindil_named` he is shown as "the Man from the Ice" (P, D4), never as Eindil.
-3. **Open questions stay open.** No character text states Afrit's or Eindil's birth order, the Golden King's personal name, Zol's administrator, Volgan's final fate or Golbran's origin.
+2. **Einar is absent.** `zin_einar` is defined but recruited by no country until `zin_einar_awake`. Before `zin_einar_named` he is shown as "the Man from the Ice" (P, D4), never as Einar.
+3. **Open questions stay open.** No character text states Afrit's or Einar's birth order, the Golden King's personal name, Zol's administrator, Velkhar's final fate or Golbran's origin.
 4. **Proposed names are swappable.** Every proposed name is one localisation key. Renaming a character never changes its id.
 5. **Countries by name.** The data file names countries; the builder resolves tags.
 6. **Ids.** Rulers keep the generated id `<TAG>_zin_ruler` (the contract uses it for Aenor). Characters shared across systems use `zin_<name>` (as the contract's `zin_merovan`). Characters used by one country only use `zin_<tree>_<name>`, where `<tree>` is the country's focus tree id from [tiers and coverage](../05_focus_trees/01_tiers_and_coverage.md).
@@ -54,7 +54,7 @@ Vault figure notes (*Golden King*, *Afrit*, *Aurevan the Deliverer*, *Chancellor
 - No portrait of a later state may be shown before its flag.
 - **Horos** must match the established description: an enormous knight in yellow-green armour, branching dark points on the helm, glowing blue eyes, a large blue sword, a green crystal at his breast. His portrait is generated from this text only, not from the owner's private drawings (A6, owner short list 14).
 - **Golbran** is small, purple and humanoid (E); no other features are established.
-- **Eindil's late state** (after the cliff) must not show which arm is lost (O): a cloak covers both shoulders.
+- **Einar's late state** (after the cliff) must not show which arm is lost (O): a cloak covers both shoulders.
 - **Zol** never has a figure. His leader picture and his hosts' pictures are emblems (a black sigil on a void).
 
 Portrait needs are summarised under Implementation.
@@ -63,7 +63,7 @@ Portrait needs are summarised under Implementation.
 
 Columns: **Id**; **Name** shown; **St.** status; **Appears**; **Role** in game (slot or command); **Traits / skill** (design targets); **Portrait**.
 
-Rulers also carry the ideology spec's leader trait where it names one ([02_ideologies_and_politics.md](../00_foundation/02_ideologies_and_politics.md)): `zin_trait_gilded_fool` (the Golden King), `zin_trait_beloved_god` (Aurevan), `zin_trait_dread_lord` (Volgan), `zin_trait_guardian_spirit` (Horos). Lorien carries `zin_trait_memory_of_dardan` and other ancient rulers `zin_trait_ancient_king` (N7).
+Rulers also carry the ideology spec's leader trait where it names one ([02_ideologies_and_politics.md](../00_foundation/02_ideologies_and_politics.md)): `zin_trait_gilded_fool` (the Golden King), `zin_trait_beloved_god` (Aurevan), `zin_trait_dread_lord` (Velkhar), `zin_trait_guardian_spirit` (Horos). Lorien carries `zin_trait_memory_of_dardan` and other ancient rulers `zin_trait_ancient_king` (N7).
 
 #### Aenor
 
@@ -76,7 +76,7 @@ Rulers also carry the ideology spec's leader trait where it names one ([02_ideol
 | `zin_aenor_corwen` | Marshal Corwen Hornan | P | Start | Field marshal; loyal to the crown, honest | skill 4 (atk 3, def 4, plan 4, log 3); `old_guard`, `defensive_doctrine` | Grey veteran in Aenoran plate (P). |
 | `zin_aenor_alderic` | Admiral Isra Leimon | P | Start | Navy leader of the Great Lake and the Ocean of Peace | skill 3; `green_water_expert` | Naval coat, lake-blue (P). |
 | `zin_tarec` | Lord-Commander Tarec Belurith | P | Start | Corps commander; leads the Lost Cause's frontier companies; a true believer in the league's purpose | skill 3 (atk 3, def 3, plan 2, log 3); `ranger`, `inspirational_leader` | Weathered frontier officer, Lost Cause badge (P). |
-| `zin_aldovan` | Master Ilsabet Vothrim | P | Start | Theorist at the University of Parim; the Lost Cause's scholar of the First Men; later can gather proof of Eindil's ancestry (P direction from the vault) | `zin_trait_scholar_of_the_first_men` | Middle-aged scholar with ink-stained hands and genealogies (P). |
+| `zin_aldovan` | Master Ilsabet Vothrim | P | Start | Theorist at the University of Parim; the Lost Cause's scholar of the First Men; later can gather proof of Einar's ancestry (P direction from the vault) | `zin_trait_scholar_of_the_first_men` | Middle-aged scholar with ink-stained hands and genealogies (P). |
 | `zin_aenor_sefan` | Sefan Daldar, Warden of the Rolls | P | Start | Intelligence advisor; keeps the Houses of the First Light's birth rolls; a Council client without knowing it | `zin_trait_keeper_of_rolls` | Clerk in grey with a tally-staff (P). |
 
 The Aenor spec's collective leaders (`zin_aenor_golden_regency`, `zin_aenor_concord_speaker`, `zin_aenor_captains_regency`) are defined by that spec and recruited only by its succession events. They avoid inventing relatives of the Golden King. Aenor has no high priest of its own: the Council's seat of worship is Ilvane in the Worshipdom (N10). Where an event needs Parim's public high priest (for example at a crowning), the text names "the High Confessor" (`zin_ilvane`), in public terms only.
@@ -86,7 +86,7 @@ The Aenor spec's collective leaders (`zin_aenor_golden_regency`, `zin_aenor_conc
 | Id | Name | St. | Appears | Role | Traits / skill | Portrait |
 | --- | --- | --- | --- | --- | --- | --- |
 | `<Selen>_zin_ruler` | First Warden Daeric Svenlor | P | Start | Selen's leader; the voice of the Free Dominions in the succession | `zin_trait_free_dominion` | Green-cloaked warden-lord (P). |
-| `zin_alleria` | Alleria of Selen | E | Start | Corps commander of Selen's rangers; later Eindil's protector (P earlier role) | skill 3 (atk 4, def 2, plan 3, log 2); `ranger`, `ambusher` | Ranger with a long bow, hood down; age not shown as old or young (O). States: ranger (start); resistance leader (after `zin_afrit_revealed`). |
+| `zin_luisa` | Luisa of Selen | E | Start | Corps commander of Selen's rangers; later Einar's protector (P earlier role) | skill 3 (atk 4, def 2, plan 3, log 2); `ranger`, `ambusher` | Ranger with a long bow, hood down; age not shown as old or young (O). States: ranger (start); resistance leader (after `zin_afrit_revealed`). |
 | `<Kingson>_zin_ruler` | Lord Arcen of the Gate | P | Start | Ruler of the Wall gate dominion | — | Wall-warden in grey stone-coloured mail (P). |
 | `<Kilinti>_zin_ruler` | Eldest Gronnar of Kilinti | P | Start | Ruler; an ent | — | Ent elder, bark and moss (P). |
 | `<Hiloron>_zin_ruler` | High Chief Oronas | P | Start | Ruler; a giant | — | Giant chief (P). |
@@ -124,19 +124,19 @@ The earlier draft's separate priest of Parim is retired by N10: Ilvane is the on
 | `zin_lerendor_hellek` | Lord Admiral Hellek Fargur | P | Start | Navy leader; wants Leren mastery of the strait | skill 4; `blue_water_expert`, `bold` | Admiral in sealskin (P). |
 | `zin_lerendor_agnar` | Marshal Agnar Solenkov | P | Start | Field marshal | skill 3; `career_officer` | Grey-bearded northern marshal in sea-blue mail (P). |
 
-#### Volgan
+#### Velkhar
 
 | Id | Name | St. | Appears | Role | Traits / skill | Portrait |
 | --- | --- | --- | --- | --- | --- | --- |
-| `zin_volgan` (renamed from `<Volgan>_zin_ruler`) | Volgan | E | Start | Country leader, Dread Lordship; field marshal in person on the historical path | `zin_trait_dread_lord`, `zin_trait_ancient_great_spirit` | His appearance is not established (O; lore digest question 13). P: a vast armoured silhouette wreathed in heat-haze, face hidden. One state. On `zin_volgan_body_destroyed` the Volgan mechanic removes his country-leader and unit-leader roles only; the character is neither killed nor retired, because his spirit's fate is O. |
-| `zin_volgan_ember_herald` | The Ember Herald | P | Defined at start; recruited by the Volgan tree's "The Lieutenants Assemble" | General (a Great Spirit of Volgan's court); Steward of Nafeher and country leader after the body breaks | as the Volgan spec sets | Faceless figure of embers (P; until art exists, the people portrait `the_dead`). |
-| `zin_volgan_grave_warden` | The Grave-Warden | P | as above | General; heads the necromantic orders | as the Volgan spec sets | Hooded grave-lord (P; fallback `the_dead`). |
-| `zin_volgan_ghorvak` | Ghorvak of the Hundred Clubs | P | as above | General; ogre clan chief of the Ember Lands | as the Volgan spec sets | Ogre chief with a ring of clubs (P; fallback `orcs`). |
-| `<Demon>_zin_ruler` | Hazarel the Horned | P | Start | Ruler of Demon, Volgan's sworn realm | — | Horned demon lord (P). |
+| `zin_velkhar` (renamed from `<Velkhar>_zin_ruler`) | Velkhar | E | Start | Country leader, Dread Lordship; field marshal in person on the historical path | `zin_trait_dread_lord`, `zin_trait_ancient_great_spirit` | His appearance is not established (O; lore digest question 13). P: a vast armoured silhouette wreathed in heat-haze, face hidden. One state. On `zin_velkhar_body_destroyed` the Velkhar mechanic removes his country-leader and unit-leader roles only; the character is neither killed nor retired, because his spirit's fate is O. |
+| `zin_velkhar_ember_herald` | The Ember Herald | P | Defined at start; recruited by the Velkhar tree's "The Lieutenants Assemble" | General (a Great Spirit of Velkhar's court); Steward of Nafeher and country leader after the body breaks | as the Velkhar spec sets | Faceless figure of embers (P; until art exists, the people portrait `the_dead`). |
+| `zin_velkhar_grave_warden` | The Grave-Warden | P | as above | General; heads the necromantic orders | as the Velkhar spec sets | Hooded grave-lord (P; fallback `the_dead`). |
+| `zin_velkhar_ghorvak` | Ghorvak of the Hundred Clubs | P | as above | General; ogre clan chief of the Ember Lands | as the Velkhar spec sets | Ogre chief with a ring of clubs (P; fallback `orcs`). |
+| `<Demon>_zin_ruler` | Hazarel the Horned | P | Start | Ruler of Demon, Velkhar's sworn realm | — | Horned demon lord (P). |
 | `<Dolon>_zin_ruler` | Morvath of the Dead Sea | P | Start | Ruler of Dolon | — | Demon lord in salt-crusted iron (P). |
 | `<Nezer>_zin_ruler` | Queen Nazara of Nezerun | P | Start | Ruler of Nezer | — | Demon queen in ember-red (P). |
 
-Volgan's three lieutenants are defined by the [Volgan mechanic](../04_mechanics/volgan_southern_dominion.md) in `common/characters/zin_dominion.txt` (decision O7); this file repeats them and `characters.json` carries no second definition. The earlier draft's Nazerch, Unlo, Vezrun and the Voice of Nafeher are dropped.
+Velkhar's three lieutenants are defined by the [Velkhar mechanic](../04_mechanics/velkhar_southern_dominion.md) in `common/characters/zin_dominion.txt` (decision O7); this file repeats them and `characters.json` carries no second definition. The earlier draft's Nazerch, Unlo, Vezrun and the Voice of Nafeher are dropped.
 
 The **King of Demons** in the Nether has no character until the owner decides who he is (O).
 
@@ -167,7 +167,7 @@ Zol's servants (Great Spirits, Lesser Spirits, New Gods) exist (E) but their ide
 | --- | --- | --- | --- | --- | --- | --- |
 | `zin_lorien` (renamed from `<Gala Elves>_zin_ruler`) | King Lorien | E | Start | Country leader; dies on `zin_lorien_dead` | `zin_trait_memory_of_dardan` (N7) | Immeasurably old elf king, sun-gold and white (P look). One state. |
 | `zin_gala_caleon` | Heveneya, Keeper of the Mirror | P (the Mirror of First Rain is P) | Start | Theorist | `zin_trait_keeper_of_the_mirror` | Elf with a water-filled bowl (P). |
-| `zin_gala_sulestien` | Sulestien, Master of the King's Ships | P | Start | Navy leader; fits the ship Lorien gives Eindil (the crew's deaths are E; Sulestien need not sail) | skill 3; `blue_water_expert` | Elf captain in sea-white (P). |
+| `zin_gala_sulestien` | Sulestien, Master of the King's Ships | P | Start | Navy leader; fits the ship Lorien gives Einar (the crew's deaths are E; Sulestien need not sail) | skill 3; `blue_water_expert` | Elf captain in sea-white (P). |
 | `zin_gala_tangsiel` | Tangsiel of the Sunward Guard | P | Start | Corps commander | skill 4; `desert_fox` | Elf guard captain in sun-gold mail (P). |
 
 #### Coldor
@@ -197,7 +197,7 @@ No eastern character is marked as a future follower of Afrit. Which eastern king
 | Id | Name | St. | Appears | Role | Traits / skill | Portrait |
 | --- | --- | --- | --- | --- | --- | --- |
 | `<Gunwaith>_zin_ruler` | King Herlic of Gunwaith | P | Start | Country leader; signed the Truce of the Grey Ford (P) | `zin_trait_truce_maker` | Western king, clan plaid and iron circlet (P). |
-| `zin_gunwaith_branorn` | Lawspeaker Ilurda | P | Start | Theorist; keeper of Gunwaith's laws (the law Eindil later submits to, P episode) | `zin_trait_lawspeaker` | Old woman with a staff of carved law-marks (P). |
+| `zin_gunwaith_branorn` | Lawspeaker Ilurda | P | Start | Theorist; keeper of Gunwaith's laws (the law Einar later submits to, P episode) | `zin_trait_lawspeaker` | Old woman with a staff of carved law-marks (P). |
 | `zin_gunwaith_datid` | Thane Datid Werlen | P | Start | Political advisor; wants the truce broken | `zin_trait_war_party` | Scarred war-thane (P). |
 | `zin_gunwaith_sarudo` | Captain Sarudo Bolpor | P | Start | Field marshal | skill 3; `hill_fighter` | Clan captain in hill plaid (P). |
 
@@ -214,13 +214,13 @@ No eastern character is marked as a future follower of Afrit. Which eastern king
 
 | Id | Name | St. | Appears | Role | Traits / skill | Portrait |
 | --- | --- | --- | --- | --- | --- | --- |
-| `zin_mirolon_maeric` (replaces the generated `<Mirolon>_zin_ruler` on startup) | High Warden Maeric | P (Volgan mechanic, Mirolon tree) | Start | Country leader, stance `zin_light_wardens` (an elective warden-realm, owner short list 7, proposal) | `zin_trait_warden_of_the_passes` | Lake-country warden in blue-grey (P). |
-| `zin_mirolon_almon` | Captain Selda Varrow | P (Volgan mechanic) | Defined at start, not recruited | General of the Pass Watch | as the Volgan spec sets | Pass captain in dust-grey mail (P). |
-| `zin_mirolon_hadric` | Hadric Thorne, Scout-Master | P (Volgan mechanic) | Defined at start; recruited by the Mirolon tree's *The Scout-Master's School* | Intelligence advisor | as the Volgan spec sets | Lean scout-master with a spyglass (P). |
+| `zin_mirolon_maeric` (replaces the generated `<Mirolon>_zin_ruler` on startup) | High Warden Maeric | P (Velkhar mechanic, Mirolon tree) | Start | Country leader, stance `zin_light_wardens` (an elective warden-realm, owner short list 7, proposal) | `zin_trait_warden_of_the_passes` | Lake-country warden in blue-grey (P). |
+| `zin_mirolon_almon` | Captain Selda Varrow | P (Velkhar mechanic) | Defined at start, not recruited | General of the Pass Watch | as the Velkhar spec sets | Pass captain in dust-grey mail (P). |
+| `zin_mirolon_hadric` | Hadric Thorne, Scout-Master | P (Velkhar mechanic) | Defined at start; recruited by the Mirolon tree's *The Scout-Master's School* | Intelligence advisor | as the Velkhar spec sets | Lean scout-master with a spyglass (P). |
 | `zin_mirolon_bennar` | Captain Bennar of the Passes | P | Start | Corps commander of the scouts who watch the Ember Lands | skill 3; `hill_fighter`, `ranger` | Scout with a dust-scarf (P). |
 | `zin_mirolon_almar` | Envoy Hessa Mencnor | P | Start | Political advisor; the envoy laughed out of Parim in 4A 1736 (P) | `zin_trait_unheeded_warning` | Old envoy (P). |
 
-Maeric, Selda and Hadric are defined by the Volgan mechanic in `common/characters/zin_dominion.txt` (O7); the earlier draft's "First Warden Aldis Veleran" is dropped. Bennar and Hessa are this spec's.
+Maeric, Selda and Hadric are defined by the Velkhar mechanic in `common/characters/zin_dominion.txt` (O7); the earlier draft's "First Warden Aldis Veleran" is dropped. Bennar and Hessa are this spec's.
 
 ### Other key tier B rulers
 
@@ -257,7 +257,7 @@ All proposed (P). Country leaders only; their councils are written in the region
 | Pollos | Triton's Islands | Guild-Master Hesos Pol | Trading league |
 | Raerby | Triton's Islands | Captain-Speaker Lemo Raer | Seafaring republic |
 | Nondondor | Triton's Islands | King Benan of Nondondor | — |
-| Nan | Ember Lands | Warlord Dumar of Vez Nan | — |
+| Nan | Ember Lands | Warlord Dumar of Nimlol | — |
 | Olen | Ember Lands | Olena of the Holy Breeze | — |
 | Gondolin | East Lands | Queen Lorvena of Gondolin | Noris Treaty |
 | Drak | East Lands | King Morod of Drak | Stabilo Pact |
@@ -285,8 +285,8 @@ Every other country keeps its generated ruler name until its regional spec names
 
 | Id | Name shown | St. | When | Role | Portrait |
 | --- | --- | --- | --- | --- | --- |
-| `zin_eindil` | "the Man from the Ice" until `zin_eindil_named`; "the King Without a House" may be used in event text after `zin_eindil_war_king`; "Eindil, son of Ein" after `zin_eindil_named` | E character; P epithets | `zin_eindil_awake` (P 1 Ironfrost 4A 1749) | Defined at start, recruited by nobody. Role and owner country follow the Eindil's journey spec | States: **E1** the Man from the Ice: gaunt, frost-burned, ragged furs, no crown. **E2** war-king of the West: plain armour, a borrowed banner. **E3** son of Ein: Lorien's armour and sword. **E4** bearer of Glo: Horos's blue sword, green light at his breast. **E5** restored: lightning in the eyes. **E6** the wounded king: cloak over both shoulders (arm O). **E7** crowned, wearing the Necklace of the Abyss. |
-| `zin_varner` | Varner | E | `zin_eindil_returned` (P 4A 1757) | Lesser Spirit wizard; defined, not recruited at start; legend only | Wise wizard (appearance not established, lore digest question 13; P: weathered, grey-cloaked). Retired on `zin_varner_dead`. |
+| `zin_einar` | "the Man from the Ice" until `zin_einar_named`; "the King Without a House" may be used in event text after `zin_einar_war_king`; "Einar, son of Ein" after `zin_einar_named` | E character; P epithets | `zin_einar_awake` (P 1 Ironfrost 4A 1749) | Defined at start, recruited by nobody. Role and owner country follow the Einar's journey spec | States: **E1** the Man from the Ice: gaunt, frost-burned, ragged furs, no crown. **E2** war-king of the West: plain armour, a borrowed banner. **E3** son of Ein: Lorien's armour and sword. **E4** bearer of Glo: Horos's blue sword, green light at his breast. **E5** restored: lightning in the eyes. **E6** the wounded king: cloak over both shoulders (arm O). **E7** crowned, wearing the Necklace of the Abyss. |
+| `zin_varner` | Varner | E | `zin_einar_returned` (P 4A 1757) | Lesser Spirit wizard; defined, not recruited at start; legend only | Wise wizard (appearance not established, lore digest question 13; P: weathered, grey-cloaked). Retired on `zin_varner_dead`. |
 | `zin_golbran` | Golbran | E | With Varner | Varner's small purple servant; origin O | Small purple humanoid; no other features invented. |
 | `zin_horos` (renamed from `<Yeldenne>_zin_ruler`) | Horos | E | Start | Yeldenne's country leader; dies on `zin_horos_dead` | Established look (see portrait rules). One state. |
 | `zin_yeldenne_warden` | The Warden of Mp'E (P title; personal name O) | P | Defined at start; Yeldenne's leader after Horos dies ([Yeldenne and Glo](../04_mechanics/yeldenne_and_glo.md), which defines it) | Country leader | as that spec sets | A hooded warden in grey-green before a dim hall, face unseen (P). |
@@ -297,9 +297,9 @@ Every other country keeps its generated ruler name until its regional spec names
 
 | Figure | St. | Use |
 | --- | --- | --- |
-| The tribal elder who finds Eindil, "Old Siula" | P | Eindil's journey events; belongs to whichever country holds `zin_is_site_eindil_ice` |
+| The tribal elder who finds Einar, "Old Siula" | P | Einar's journey events; belongs to whichever country holds `zin_is_site_einar_ice` |
 | Lorien's crew of western friends, island navigators and Gala elves | E (crew and their deaths) | Event art; unnamed |
-| The dragon that carries Eindil | E (a dragon); P (a free ally entrusted by the elves) | Event art; not a character, not a unit leader |
+| The dragon that carries Einar | E (a dragon); P (a free ally entrusted by the elves) | Event art; not a character, not a unit leader |
 | Glernaen and the New Gods | E (Glernaen); O (other gods' names and domains) | Event art only; no faces resolved; no portraits |
 | Zol's bodily manifestation | E (rare, temporary) | Event art only on `zin_zol_manifested`; never a portrait |
 | The King of Demons | E (exists); O (name, nature, relations) | None until the owner decides |
@@ -324,7 +324,7 @@ These never appear as characters. Status is the vault's.
 
 ### What is in the game today (commit `ca01fa3`)
 
-- `tools/content/modules/characters.mjs` writes `common/characters/zin_rulers.txt` (one `<TAG>_zin_ruler` per country, recruited by the politics step's histories) and `localisation/english/zin_rulers_l_english.yml`. Canon rulers already carry their names: "The Golden King", "Volgan", "The Will of Zol", "Aurevan the Deliverer", "Horos", "King Lorien".
+- `tools/content/modules/characters.mjs` writes `common/characters/zin_rulers.txt` (one `<TAG>_zin_ruler` per country, recruited by the politics step's histories) and `localisation/english/zin_rulers_l_english.yml`. Canon rulers already carry their names: "The Golden King", "Velkhar", "The Will of Zol", "Aurevan the Deliverer", "Horos", "King Lorien".
 - `tools/content/modules/vanilla_removal.mjs` writes `common/country_leader/00_zin_leader_traits.txt`, which already holds every country-leader and advisor trait of this spec and the ideology spec, and `history/general/zin_general.txt` with three generated councillors for every court.
 - `tools/content/modules/portraits.mjs` writes the portrait database `portraits/zin_portraits.txt` and the generated portrait sprites (two of each sex per people).
 
@@ -336,12 +336,12 @@ These never appear as characters. Status is the vault's.
 | --- | --- | --- |
 | `tools/content/data/characters.json` (new) | builder data | One entry per character: id, country name, name key, status, appears-when, roles (leader, advisor slot and cost, field marshal, corps commander, navy leader), traits, skills, portrait states and prompt reference |
 | `tools/content/data/name_blocklist.json` (new) | builder data | Generated names the builder must not use |
-| `common/characters/zin_rulers.txt` | generated | Rulers; names and portraits from `characters.json` where it has an entry, the generated pools elsewhere. For Volgan, the Gala Elves, Yeldenne and Zol the ruler id is the contract id (`zin_volgan`, `zin_lorien`, `zin_horos`, `zin_zol_will`), and the Worshipdom's ruler is `zin_aurevan`. The politics step's `recruit_character` lines for those five countries name the same ids (builder test). |
+| `common/characters/zin_rulers.txt` | generated | Rulers; names and portraits from `characters.json` where it has an entry, the generated pools elsewhere. For Velkhar, the Gala Elves, Yeldenne and Zol the ruler id is the contract id (`zin_velkhar`, `zin_lorien`, `zin_horos`, `zin_zol_will`), and the Worshipdom's ruler is `zin_aurevan`. The politics step's `recruit_character` lines for those five countries name the same ids (builder test). |
 | `common/characters/zin_lore_characters.txt` | generated | Councillors, generals and story figures, including `zin_kessarion` and `zin_ossar` (the Afrit spec places them under its seats), every tree character listed below, and `zin_aurevan`, `zin_merovan` |
-| `common/characters/zin_afrit_council.txt`, `zin_dominion.txt`, the Aenor and Yeldenne character files | written by their mechanic modules | `zin_ilvane`, `zin_corvel`, `zin_sevrin` (Afrit); Volgan's lieutenants and Mirolon's Maeric, Selda and Hadric (Volgan); the collective leaders (Aenor); `zin_yeldenne_warden` (Yeldenne and Glo). `characters.json` holds no second definition; a builder test fails on an id defined twice |
+| `common/characters/zin_afrit_council.txt`, `zin_dominion.txt`, the Aenor and Yeldenne character files | written by their mechanic modules | `zin_ilvane`, `zin_corvel`, `zin_sevrin` (Afrit); Velkhar's lieutenants and Mirolon's Maeric, Selda and Hadric (Velkhar); the collective leaders (Aenor); `zin_yeldenne_warden` (Yeldenne and Glo). `characters.json` holds no second definition; a builder test fails on an id defined twice |
 | `common/country_leader/00_zin_leader_traits.txt` | generated | Leader and advisor traits (table below, the ideology spec's traits and the Afrit spec's advisor traits) |
 | `localisation/english/zin_characters_l_english.yml` | generated | Names, titles, trait text |
-| `common/scripted_localisation/zin_lore.txt` | generated (names-and-terms module) | `zin_loc_deliverer`, `zin_loc_eindil` |
+| `common/scripted_localisation/zin_lore.txt` | generated (names-and-terms module) | `zin_loc_deliverer`, `zin_loc_einar` |
 | `interface/zin_portraits_lore.gfx` | generated (portraits module) | Sprites `GFX_zin_portrait_<id>` and `GFX_zin_portrait_<id>_<state>` |
 | `gfx/leaders/zin/lore/` | generated (portraits module) | Portrait files cut from image-generated sheets |
 | `portraits/00_portraits.txt` | generated (portraits module), stage 2 | Overrides the vanilla file (vanilla removal §3.7): ZIN portrait sets by graphical culture `zin_<people>_gfx`, with no vanilla tag block |
@@ -359,7 +359,7 @@ Tree specs that name `docs/design/characters.json` mean this file, `tools/conten
 ### Recruitment at the start
 
 - Every character with "Start" is recruited by its country on 1 Thaw 4A 1748: rulers through the politics step's `recruit_character` line; every other character through `recruit_character` in the characters module's startup block (`common/on_actions/zin_characters.txt`, `on_startup`), so the politics step's histories need no new lines.
-- `zin_eindil`, `zin_varner`, `zin_golbran` and `zin_sevrin` are defined and recruited by nobody.
+- `zin_einar`, `zin_varner`, `zin_golbran` and `zin_sevrin` are defined and recruited by nobody.
 - `zin_ilvane`, `zin_corvel`, `zin_kessarion` and `zin_ossar` are advisors with `allowed = { original_tag = <Worshipdom> }`, hireable from the start (Afrit spec).
 - `zin_zol_host_1` … `_12` are recruited by the Zol mechanic when it raises hosts (`recruit_character`), never at start.
 - Named councillors replace the generated ones: a court with named councillors in `characters.json` is left out of the `history/general/zin_general.txt` country list.
@@ -369,7 +369,7 @@ Tree specs that name `docs/design/characters.json` mean this file, `tools/conten
 | Character | Before | After | How |
 | --- | --- | --- | --- |
 | `zin_aurevan` | "Aurevan the Deliverer" (the public name sits in the key `zin_name_aurevan`, so the owner can swap in Aelorin, Arvedan, Vaelorian or Elarion in one place) | "Afrit" | `set_character_name` to the key `zin_name_afrit`, run by the Afrit spec's `zin_afrit_reveal` |
-| `zin_eindil` | "the Man from the Ice" | "Eindil" | `set_character_name` to `zin_name_eindil`, run on `zin_eindil_named` by the Eindil's journey spec |
+| `zin_einar` | "the Man from the Ice" | "Einar" | `set_character_name` to `zin_name_einar`, run on `zin_einar_named` by the Einar's journey spec |
 
 The Worshipdom reads "Afrit" in its own events, decisions and panel from day 1 through `[zin_loc_deliverer]` (names spec); the character's own name shows the public name to everyone until the reveal, because a character name is one string for all viewers.
 
@@ -378,7 +378,7 @@ The Worshipdom reads "Afrit" in its own events, decisions and panel from day 1 t
 | Key | Returns |
 | --- | --- |
 | `zin_loc_deliverer` | "Afrit" when the viewing country is the Worshipdom (`zin_afrit_is_hub`) or `zin_afrit_revealed` is set; otherwise "Aurevan the Deliverer" (from `zin_name_aurevan`) |
-| `zin_loc_eindil` | "the Man from the Ice" before `zin_eindil_named`; "Eindil" after |
+| `zin_loc_einar` | "the Man from the Ice" before `zin_einar_named`; "Einar" after |
 
 ### Story changes to characters
 
@@ -387,10 +387,10 @@ The Worshipdom reads "Afrit" in its own events, decisions and panel from day 1 t
 | `zin_golden_king_dead` | Golden King dies | `kill_country_leader` in Aenor (Aenor mechanic) |
 | `zin_aurevan_crowned` | `zin_aurevan` becomes Aenor's leader; portrait A2 | `add_country_leader_role`, `set_portraits` (Aenor and Afrit mechanics) |
 | `zin_afrit_revealed` | Name "Afrit"; portrait A3; trait `zin_trait_false_god` replaces `zin_trait_beloved_deliverer` | `set_character_name`, `set_portraits`, `add_country_leader_trait`, `remove_country_leader_trait` |
-| `zin_eindil_awake` | `zin_eindil` enters play as E1 | Eindil's journey spec |
-| `zin_eindil_named` | Name "Eindil"; portrait E3 | `set_character_name`, `set_portraits` |
+| `zin_einar_awake` | `zin_einar` enters play as E1 | Einar's journey spec |
+| `zin_einar_named` | Name "Einar"; portrait E3 | `set_character_name`, `set_portraits` |
 | `zin_horos_dead`, `zin_lorien_dead`, `zin_varner_dead`, `zin_golbran_dead`, `zin_afrit_dead` | The character dies | `kill_country_leader` or `retire_character` |
-| `zin_volgan_body_destroyed` | Volgan leaves the field; the Ember Herald becomes country leader; text says his body was destroyed, not that he died | `remove_country_leader_role` and `remove_unit_leader_role` (Volgan mechanic); never `retire_character` or `kill_country_leader`, never "killed" in text |
+| `zin_velkhar_body_destroyed` | Velkhar leaves the field; the Ember Herald becomes country leader; text says his body was destroyed, not that he died | `remove_country_leader_role` and `remove_unit_leader_role` (Velkhar mechanic); never `retire_character` or `kill_country_leader`, never "killed" in text |
 
 ### Traits (proposed)
 
@@ -440,18 +440,18 @@ Country-leader and advisor traits in `common/country_leader/00_zin_leader_traits
 | Group | Count | States | Notes |
 | --- | ---: | ---: | --- |
 | Tier A rulers (12 figures + the Zol emblem) | 13 | Aurevan 4, others 1 | Highest quality; Horos to the established description |
-| Tier A councillors and generals, the Worshipdom's seat holders and their staff (Kessarion, Ossar), Volgan's three lieutenants, Mirolon's court, Ithrandel, and the three Southern Dominion rulers | 50 | 1 each | Small advisor and unit-leader portraits are cut by code from the large one |
+| Tier A councillors and generals, the Worshipdom's seat holders and their staff (Kessarion, Ossar), Velkhar's three lieutenants, Mirolon's court, Ithrandel, and the three Southern Dominion rulers | 50 | 1 each | Small advisor and unit-leader portraits are cut by code from the large one |
 | Zol's host emblems | 1 | 12 numerals | One emblem; numerals added by code from generated numeral art |
-| Concord dominion rulers and Alleria | 12 | Alleria 2 | — |
+| Concord dominion rulers and Luisa | 12 | Luisa 2 | — |
 | Other key tier B rulers (Horos and the Warden of Mp'E included) | 51 | 1 | — |
-| Story figures (Eindil, Varner, Golbran) | 3 | Eindil 7 | No Eindil art may be referenced by any start file |
+| Story figures (Einar, Varner, Golbran) | 3 | Einar 7 | No Einar art may be referenced by any start file |
 | **Total images** | about 140 | | Every generation recorded in `art/source/provenance.jsonl` |
 
 Until a character's portrait exists, the builder uses its people's generated portrait with a build warning (never a vanilla portrait).
 
 ### Characters brought into play
 
-The game recruits a character only in country history (wiki, Character modding). A character that a focus, an event, a decision or a mechanic brings into play is recruited without a role in the history of its home realm (its court's realm, or `tools/content/data/late_character_homes.json`), and the effect that brings it in moves it with `set_nationality`, gives it the roles of its definition and sets its global flag of entry; every test of its presence also asks that flag (`tools/content/modules/late_characters.mjs`; lead decision of 25 October 2026). Eindil's home is Kvittumm, the realm of the far north-west where his ice lies (proposed while `zin_is_site_eindil_ice` is a stand-in).
+The game recruits a character only in country history (wiki, Character modding). A character that a focus, an event, a decision or a mechanic brings into play is recruited without a role in the history of its home realm (its court's realm, or `tools/content/data/late_character_homes.json`), and the effect that brings it in moves it with `set_nationality`, gives it the roles of its definition and sets its global flag of entry; every test of its presence also asks that flag (`tools/content/modules/late_characters.mjs`; lead decision of 25 October 2026). Einar's home is Kvittumm, the realm of the far north-west where his ice lies (proposed while `zin_is_site_einar_ice` is a stand-in).
 
 | Character | Home realm (history) | Flag of entry |
 | --- | --- | --- |
@@ -461,7 +461,7 @@ The game recruits a character only in country history (wiki, Character modding).
 | `zin_coldor_harl` | Coldor | `zin_in_play_coldor_harl` |
 | `zin_coldor_ysolde` | Coldor | `zin_in_play_coldor_ysolde` |
 | `zin_corvel` | Worshipdom | `zin_in_play_corvel` |
-| `zin_eindil` | Kvittumm | `zin_in_play_eindil` |
+| `zin_einar` | Kvittumm | `zin_in_play_einar` |
 | `zin_eronel` | Aenor | `zin_in_play_eronel` |
 | `zin_golbran` | Magical Forest | `zin_in_play_golbran` |
 | `zin_goldoroth_bredo` | Goldoroth | `zin_in_play_goldoroth_bredo` |
@@ -518,29 +518,29 @@ The game recruits a character only in country history (wiki, Character modding).
 | `zin_regional_yeti_lands_garam` | Yeti Lands | `zin_in_play_regional_yeti_lands_sima` |
 | `zin_sevrin` | Worshipdom | `zin_in_play_sevrin` |
 | `zin_varner` | Magical Forest | `zin_in_play_varner` |
-| `zin_volgan_ember_herald` | Puvulan | `zin_in_play_volgan_ember_herald` |
-| `zin_volgan_ghorvak` | Puvulan | `zin_in_play_volgan_ghorvak` |
-| `zin_volgan_grave_warden` | Puvulan | `zin_in_play_volgan_grave_warden` |
+| `zin_velkhar_ember_herald` | Puvulan | `zin_in_play_velkhar_ember_herald` |
+| `zin_velkhar_ghorvak` | Puvulan | `zin_in_play_velkhar_ghorvak` |
+| `zin_velkhar_grave_warden` | Puvulan | `zin_in_play_velkhar_grave_warden` |
 | `zin_yeldenne_warden` | Yeldenne | `zin_in_play_yeldenne_warden` |
 
 ## AI
 
-- AI recruits only characters marked "Start" and never recruits `zin_eindil`, `zin_varner`, `zin_golbran` or `zin_sevrin`; those enter only through mechanic effects.
+- AI recruits only characters marked "Start" and never recruits `zin_einar`, `zin_varner`, `zin_golbran` or `zin_sevrin`; those enter only through mechanic effects.
 - AI keeps the start advisors in their slots for the first year: their `ai_will_do` is 0 for dismissal and the generated councillors of those courts are not defined.
 - The AI field marshals listed above command the AI's main army; generated generic leaders fill the rest. Zol never generates a named leader (its name list holds only the host ordinals).
 
 ## Acceptance
 
 1. Every character with "Start" exists, is recruited by the right country on day 1, and has a name in localisation and a portrait sprite (the people fallback is allowed until the art phase, with a build warning) (builder test over `characters.json`; Linux run, console check of the five tier A courts).
-2. `zin_eindil`, `zin_varner`, `zin_golbran` and `zin_sevrin` are recruited by no country on 1 Thaw 4A 1748.
+2. `zin_einar`, `zin_varner`, `zin_golbran` and `zin_sevrin` are recruited by no country on 1 Thaw 4A 1748.
 3. No character text or name visible to a non-Worshipdom country before `zin_afrit_revealed` contains "Afrit", and the Worshipdom's leader is shown as "Aurevan the Deliverer" (secret scan of [03_names_and_terms.md](03_names_and_terms.md); Linux run reading the leader's name).
-4. `zin_loc_eindil` returns "the Man from the Ice" when `zin_eindil_named` is unset and "Eindil" when set (scenario test with the flag set by console).
+4. `zin_loc_einar` returns "the Man from the Ice" when `zin_einar_named` is unset and "Einar" when set (scenario test with the flag set by console).
 5. Every trait's modifiers exist in the modifier documentation (`assertModifiers`); every unit-leader trait named here is defined by a loaded file (check C3).
-6. No character text states the Golden King's personal name, Afrit's or Eindil's birth order, Zol's administrator, or Golbran's origin (phrase scan with a list from this spec, plus review).
+6. No character text states the Golden King's personal name, Afrit's or Einar's birth order, Zol's administrator, or Golbran's origin (phrase scan with a list from this spec, plus review).
 7. The Zol leader and host pictures are emblems with no figure (art review recorded in `provenance.jsonl`).
 8. No file defines a name retired by N10 or the contract register's retired list; `zin_kessarion` and `zin_ossar` are each defined once and recruitable only by the Worshipdom (builder test).
-9. Zol's leader is `zin_zol_will` in `zin_rulers.txt` and in the politics step's `recruit_character` line; Mirolon's leader on 1 Thaw 4A 1748 is `zin_mirolon_maeric`; `zin_volgan_ember_herald`, `zin_volgan_grave_warden`, `zin_volgan_ghorvak` and `zin_yeldenne_warden` are defined once, by their mechanic files; no id is defined both by `characters.json` and by a mechanic file (builder test).
-10. In a scenario test, setting `zin_volgan_body_destroyed` leaves `zin_volgan` defined with no leader role and makes `zin_volgan_ember_herald` Volgan's country leader.
+9. Zol's leader is `zin_zol_will` in `zin_rulers.txt` and in the politics step's `recruit_character` line; Mirolon's leader on 1 Thaw 4A 1748 is `zin_mirolon_maeric`; `zin_velkhar_ember_herald`, `zin_velkhar_grave_warden`, `zin_velkhar_ghorvak` and `zin_yeldenne_warden` are defined once, by their mechanic files; no id is defined both by `characters.json` and by a mechanic file (builder test).
+10. In a scenario test, setting `zin_velkhar_body_destroyed` leaves `zin_velkhar` defined with no leader role and makes `zin_velkhar_ember_herald` Velkhar's country leader.
 
 ## Open questions
 
@@ -548,8 +548,8 @@ All proceed on the labelled proposal; the owner's answers go to [OPEN_QUESTIONS.
 
 1. Should the Golden King have a personal name (candidates Arcedan VII, Leimar II, Hornan IV) and a living heir? **Proposal, in use:** no name shown; childless; Prince Eronel as the Golden Court's candidate (owner short list 2).
 2. Is Aurevan approved as the public name? **Proposal, in use:** Aurevan (owner short list 1).
-3. What do Volgan and Varner look like? **Proposal, in use:** the looks given above (lore digest question 13).
+3. What do Velkhar and Varner look like? **Proposal, in use:** the looks given above (lore digest question 13).
 4. May the owner's private Horos drawings guide the portrait? **Proposal, in use:** no; the text description only (A6, owner short list 14).
 5. Should Coldor's ruler be a queen or a king? **Proposal, in use:** Queen Vaestia (lore digest question 15).
 
-Settled and no longer open here: "Eindil" is never shown before Lorien names him (D4); the Worshipdom's own texts say "Afrit" from day 1, while the character name changes at the reveal (this spec); Lerendor's ruler is King Ferlin III (open questions 28, Lerendor question 4); Kessarion and Ossar stay as lesser characters of the Council (N13); Volgan's lieutenants and Mirolon's ruler follow the Volgan mechanic (O7); Zol's leader is `zin_zol_will` (O6).
+Settled and no longer open here: "Einar" is never shown before Lorien names him (D4); the Worshipdom's own texts say "Afrit" from day 1, while the character name changes at the reveal (this spec); Lerendor's ruler is King Ferlin III (open questions 28, Lerendor question 4); Kessarion and Ossar stay as lesser characters of the Council (N13); Velkhar's lieutenants and Mirolon's ruler follow the Velkhar mechanic (O7); Zol's leader is `zin_zol_will` (O6).

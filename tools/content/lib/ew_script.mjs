@@ -12,7 +12,7 @@
 //             @news <ns.id> [days=N]                      news_event
 //             @flag <name> [days=N]    country flag        @gflag <name>   global flag      @clr <name>   clear country flag
 //             @gclr <name>             clear global flag
-//             @trait <trait> [days=N]  Eindil unit leader trait        @opinion <modifier> <recipient>
+//             @trait <trait> [days=N]  Einar unit leader trait        @opinion <modifier> <recipient>
 //   recipients  self | host | aenor | all | tag:Country_Name | group:key | random:group | var:<global country variable> | scope:<raw scope token>
 //   triggers  an array of one-liners and objects { or: [...] }, { and: [...] }, { not: [...] }, { names: ["A", "B"] }, plus the string
 //             "tag:Country_Name" (original_tag). Country names resolve to tags through the roster (lib/roster.mjs).
@@ -34,7 +34,7 @@ export const HIDDEN_KEYS = new Set([
 ]);
 const CONTAINERS = new Set(['if', 'else', 'else_if', 'random_list', 'every_country', 'random_country', 'every_owned_state', 'random_owned_state', 'every_neighbor_country',
   'random_neighbor_country', 'ROOT', 'FROM', 'PREV', 'THIS', 'OVERLORD', 'capital_scope']);
-const isScopeKey = k => /^[A-Z][A-Z0-9]{2}$/.test(k) || /^(event_target|var|scope):/.test(k) || /^\d+$/.test(k) || CONTAINERS.has(k) || /^zin_(eindil|varner|golbran|lorien|alleria|ilsabet)$/.test(k);
+const isScopeKey = k => /^[A-Z][A-Z0-9]{2}$/.test(k) || /^(event_target|var|scope):/.test(k) || /^\d+$/.test(k) || CONTAINERS.has(k) || /^zin_(einar|varner|golbran|lorien|luisa|ilsabet)$/.test(k);
 
 export function entryHidden(e) {
   if (HIDDEN_KEYS.has(e.k)) return true;
@@ -137,7 +137,7 @@ export function fire(id, o, W) {
   const call = eventCall('country_event', id, o), to = o.to ?? 'self';
   if (to === 'self') return call;
   if (to === 'all') return block('every_country', call);
-  if (to === 'host') return block('if', [...block('limit', ['zin_eindil_has_host = yes']), ...block('var:global.zin_eindil_host', call)]);
+  if (to === 'host') return block('if', [...block('limit', ['zin_einar_has_host = yes']), ...block('var:global.zin_einar_host', call)]);
   if (to === 'aenor') return ['zin_aenor_event_for_parim = yes', ...block('event_target:zin_aenor_parim_realm', call)];
   if (to.startsWith('var:')) { const v = to.slice(4); return block('if', [...block('limit', [`has_variable = global.${v}`]), ...block(`var:global.${v}`, block('if', [...block('limit', ['exists = yes']), ...call]))]); }
   if (to.startsWith('tag:')) { const tag = tagOf(W, to.slice(4)); return block('if', [...block('limit', [`country_exists = ${tag}`]), ...block(tag, call)]); }
@@ -165,7 +165,7 @@ function macro(line, W) {
     case '@gflag': return [`set_global_flag = ${w[1]}`];
     case '@clr': return [`clr_country_flag = ${w[1]}`];
     case '@gclr': return [`clr_global_flag = ${w[1]}`];
-    case '@trait': return block('zin_eindil', o.days ? block('add_timed_unit_leader_trait', [`trait = ${w[1]}`, `days = ${o.days}`]) : [`add_unit_leader_trait = ${w[1]}`]);
+    case '@trait': return block('zin_einar', o.days ? block('add_timed_unit_leader_trait', [`trait = ${w[1]}`, `days = ${o.days}`]) : [`add_unit_leader_trait = ${w[1]}`]);
     case '@opinion': {
       const to = w[2];
       if (to === 'aenor') return ['zin_aenor_event_for_parim = yes', ...block('add_opinion_modifier', ['target = event_target:zin_aenor_parim_realm', `modifier = ${w[1]}`])];
@@ -176,7 +176,7 @@ function macro(line, W) {
       // The opinion the named country has of ROOT.
       const to = w[2], mod = `add_opinion_modifier = { target = ROOT modifier = ${w[1]} }`;
       if (to === 'aenor') return ['zin_aenor_event_for_parim = yes', ...block('event_target:zin_aenor_parim_realm', [mod])];
-      if (to === 'host') return block('if', [...block('limit', ['zin_eindil_has_host = yes']), ...block('var:global.zin_eindil_host', [mod])]);
+      if (to === 'host') return block('if', [...block('limit', ['zin_einar_has_host = yes']), ...block('var:global.zin_einar_host', [mod])]);
       const tag = tagOf(W, to.slice(4));
       return block('if', [...block('limit', [`country_exists = ${tag}`]), ...block(tag, [mod])]);
     }

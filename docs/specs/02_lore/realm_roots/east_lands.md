@@ -70,7 +70,7 @@
 
 ### Naamis (tree `regional_gondolin`)
 
-**Roots.** The north coast harbours gave Volgan ships and none returned; the harbour-mothers rebuilt and swore that no fleet would sail for a foreign lord on a man's word, which is why a queen rules with ship-masters who may refuse her ships.
+**Roots.** The north coast harbours gave Velkhar ships and none returned; the harbour-mothers rebuilt and swore that no fleet would sail for a foreign lord on a man's word, which is why a queen rules with ship-masters who may refuse her ships.
 **Sign.** The Returning Ship, double-prowed and mastless, which rows out to the North Mouth every year.
 
 **Focus branches:**
@@ -304,13 +304,13 @@
 
 ### Woqood (tree `shared_east_lands`)
 
-**Roots.** The boat clans refused Volgan their boats and fled north onto the ice; the Grandmother Under the Ice showed them the breathing-holes, and nobody hunts north of the last floe, where the Kusmeel goes black.
+**Roots.** The boat clans refused Velkhar their boats and fled north onto the ice; the Grandmother Under the Ice showed them the breathing-holes, and nobody hunts north of the last floe, where the Kusmeel goes black.
 **Sign.** The moot's single harpoon with a toggle head, held by the Harpoon-Speaker.
 
 **Focus branches** (the shared tree's sealer module):
 1. *The Moot's Harpoon.* A clan-moot government branch: the Harpoon-Speaker's winter authority and the moot's veto on war.
 2. *The Last Floe.* A watch on the black water: watch-fires along the Kusmeel coast (existing `woqood_watches_north`), intelligence on Zol's Mistake, and the taboo against hunting north.
-3. *The Refusers.* Pride in refusing Volgan: a defensive spirit against any claimant of the East, and a refusal of the coalition unless attacked.
+3. *The Refusers.* Pride in refusing Velkhar: a defensive spirit against any claimant of the East, and a refusal of the coalition unless attacked.
 4. *The Sea Crown's Bread.* Ties to Naamis after the Ice Winter (existing `woqood_joins_naamis`).
 
 **Identity.** None.

@@ -35,7 +35,7 @@ const PLACE_SPEC = {
 
 // The substrings of tools/content/modules/names.mjs (kept) plus the spec's additions; languages.json repeats them and
 // the loader merges all three.
-export const BANNED_SUBSTRINGS = Object.freeze(['rush', 'klinti', 'sunhot', 'kusven', 'zol', 'volgan', 'afrit', 'hell', 'dead', 'death', 'devil', 'demon', 'god', 'sex', 'ass', 'tit', 'cum', 'dick', 'cock', 'kill', 'rape', 'slut', 'piss', 'shit', 'fuck', 'nazi']);
+export const BANNED_SUBSTRINGS = Object.freeze(['rush', 'klinti', 'sunhot', 'kusven', 'zol', 'volgan', 'velkhar', 'afrit', 'hell', 'dead', 'death', 'devil', 'demon', 'god', 'sex', 'ass', 'tit', 'cum', 'dick', 'cock', 'kill', 'rape', 'slut', 'piss', 'shit', 'fuck', 'nazi']);
 
 // Real-world names that the data's blocklists do not hold, kept out as whole words (Rite-Tongue marx + stem x made "Marx").
 export const REAL_WORLD_WORDS = Object.freeze(['marx', 'engels', 'freud', 'plato', 'caesar', 'nero', 'attila', 'genghis', 'darwin', 'newton', 'einstein']);

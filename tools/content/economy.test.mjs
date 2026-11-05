@@ -301,7 +301,7 @@ test('The great powers start with the spec industry: Aenor first, workshops abou
     if (r.country !== 'Aenor') assert(aenor.workshops + aenor.armouries > r.workshops + r.armouries, `${r.country} below Aenor`);
   }
   assert.equal(aenor.workshops, 32);
-  assert(rows.find(r => r.country === 'Puvulan').armouries > rows.find(r => r.country === 'Puvulan').workshops, 'the Ember Lands run forges first (Puvulan, the Volgan row)');
+  assert(rows.find(r => r.country === 'Puvulan').armouries > rows.find(r => r.country === 'Puvulan').workshops, 'the Ember Lands run forges first (Puvulan, the Velkhar row)');
 });
 
 // ------------------------------------------------------------------------------------------------ treasury

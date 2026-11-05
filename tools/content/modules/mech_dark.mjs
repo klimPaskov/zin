@@ -1,5 +1,5 @@
 // The Dark Lands mechanic (docs/specs/04_mechanics/dark_lands.md): the armed peace between Goldoroth and the Dark Sea Accord,
-// Goldoroth's horde and its four clan blocs, sway and the Iron Yoke, the free holds and their Moot, Volgan's envoys as the holds
+// Goldoroth's horde and its four clan blocs, sway and the Iron Yoke, the free holds and their Moot, Velkhar's envoys as the holds
 // see them, the Sea of Darkness, the straits, and the region in the War of the Last Crowns.
 //   buildMechDark(staged, { countries, assignment?, data?, panels? }) -> { files, counts, definitions, dependencies, ... }
 // Data: tools/content/data/mech_regions_dark.json (roster, numbers, text). This file writes the scripted triggers and effects;
@@ -33,25 +33,25 @@ export const BLOCS = [
 /** The peoples whose realms are holds (zin_dark_is_hold); goblins are part of the orc people until the owner assigns them. */
 export const HOLD_PEOPLES = ['orcs', 'trolls'];
 /** Names no Dark Lands text may carry: the old setting names and the secrets of the specs (D3, the shared contract's secret). */
-export const FORBIDDEN_TEXT = /\b(Erdae|Arda|Afrit|Hidden Council|King of Demons|Einendil|Eindil)\b/;
+export const FORBIDDEN_TEXT = /\b(Erdae|Arda|Afrit|Hidden Council|King of Demons|Einendil|Einar)\b/;
 // Position of a stance in the foundation's list (modules/ideologies.mjs order): the code zin_politics_set_stance reads from zin_arg_stance.
 const STANCES = Object.values(IDEOLOGIES).flatMap(d => Object.keys(d.stances));
 export const stanceCode = s => { const i = STANCES.indexOf(s); if (i < 0) throw new Error(`Unknown stance ${s}`); return i + 1; };
 
 /** Names this module uses and does not define; the owner of each is listed in docs/design/stage2/mech_dark.md. */
 export const DARK_DEPENDENCIES = {
-  effects: ['zin_world_add_gathering_dark', 'zin_volgan_add_dominion_strength', 'zin_volgan_add_veil', 'zin_leren_add_lean', 'zin_politics_set_stance'],
-  triggers: ['zin_is_region_dark_lands', 'zin_is_site_goldoroth_march', 'zin_is_site_sea_of_darkness_coast', 'zin_is_site_dark_strait_north_shore', 'zin_is_site_dark_strait_south_shore', 'zin_is_site_dark_strait_far_shore', 'zin_is_site_dark_strait_south_far', 'zin_is_site_ocean_of_zol_coast', 'zin_is_site_troll_forest', 'zin_is_site_parim', 'zin_rules_ai_branch_goldoroth_independent', 'zin_rules_ai_branch_goldoroth_sworn_to_volgan', 'zin_rules_ai_random_goldoroth', 'zin_rules_is_historical'],
+  effects: ['zin_world_add_gathering_dark', 'zin_velkhar_add_dominion_strength', 'zin_velkhar_add_veil', 'zin_leren_add_lean', 'zin_politics_set_stance'],
+  triggers: ['zin_is_region_dark_lands', 'zin_is_site_goldoroth_march', 'zin_is_site_sea_of_darkness_coast', 'zin_is_site_dark_strait_north_shore', 'zin_is_site_dark_strait_south_shore', 'zin_is_site_dark_strait_far_shore', 'zin_is_site_dark_strait_south_far', 'zin_is_site_ocean_of_zol_coast', 'zin_is_site_troll_forest', 'zin_is_site_parim', 'zin_rules_ai_branch_goldoroth_independent', 'zin_rules_ai_branch_goldoroth_sworn_to_velkhar', 'zin_rules_ai_random_goldoroth', 'zin_rules_is_historical'],
   autonomy: ['zin_autonomy_tributary_hold', 'zin_autonomy_sworn_realm'],
   gameRules: ['zin_rule_ai_goldoroth', 'zin_rule_historical_path', 'zin_rule_story_pace'],
   events: ['zin_dark.80', 'zin_dark.82'],
   externalEventRefs: ['zin_diplo.23'],
-  focuses: ['zin_volgan_goldoroth_question', 'zin_lerendor_friends_of_the_dark_sea_accord', 'zin_lerendor_bargain_with_goldoroth'],
+  focuses: ['zin_velkhar_goldoroth_question', 'zin_lerendor_friends_of_the_dark_sea_accord', 'zin_lerendor_bargain_with_goldoroth'],
   ideas: ['zin_goldoroth_quarrelsome_clans', 'zin_goldoroth_warrens_heard', 'zin_goldoroth_sworn_to_nafeher'],
   dynamicModifiers: ['zin_cb_orc_raids'],
   cosmeticTags: ['zin_cosmetic_goldoroth_great'],
-  variables: ['zin_volgan_pact', 'zin_gathering_dark', 'zin_story_pace', 'zin_court_corruption', 'zin_aenor_lost_cause', 'zin_leren_lean'],
-  globalFlags: ['zin_war_of_last_crowns', 'zin_volgan_marches', 'zin_zol_rising', 'zin_volgan_body_destroyed'],
+  variables: ['zin_velkhar_pact', 'zin_gathering_dark', 'zin_story_pace', 'zin_court_corruption', 'zin_aenor_lost_cause', 'zin_leren_lean'],
+  globalFlags: ['zin_war_of_last_crowns', 'zin_velkhar_marches', 'zin_zol_rising', 'zin_velkhar_body_destroyed'],
   countryFlags: ['zin_region_dark_lands', 'zin_people_orcs', 'zin_people_trolls', 'zin_people_minor_goblins', 'zin_goldoroth_swift_raids', 'zin_goldoroth_blood_price', 'zin_goldoroth_contests', 'zin_goldoroth_tallymen', 'zin_goldoroth_centralised', 'zin_goldoroth_master_of_clans', 'zin_goldoroth_heir_volcano', 'zin_goldoroth_heir_iron', 'zin_goldoroth_heir_war', 'zin_goldoroth_heir_warrens', 'zin_goldoroth_sway_open', 'zin_goldoroth_yoke_cheap', 'zin_goldoroth_light_yoke', 'zin_goldoroth_hard_yoke', 'zin_goldoroth_clash_open', 'zin_goldoroth_raids_open', 'zin_goldoroth_moot_open', 'zin_goldoroth_no_masters', 'zin_goldoroth_southern_bargain', 'zin_goldoroth_hunt_open', 'zin_goldoroth_corsairs', 'zin_goldoroth_tolls_open', 'zin_goldoroth_strait_wardens', 'zin_goldoroth_mercy', 'zin_goldoroth_ash_rites', 'zin_dark_trolls_for_pay', 'zin_dark_took_southern_gifts', 'zin_regional_dondor_beacon_chain', 'zin_regional_dondor_muster_drill', 'zin_regional_blackton_paid_corsairs'],
 };
 
@@ -61,7 +61,7 @@ export async function buildMechDark(staged, ctx) {
   for (const [k, v] of Object.entries(data.text)) if (FORBIDDEN_TEXT.test(v)) throw new Error(`mech_dark: the text ${k} names what no Dark Lands text may name: ${v.match(FORBIDDEN_TEXT)[0]}`);
   const holdsAll = [R.dulundur, R.bordon, R.dreson, R.troll_forest, R.dun, R.belonton, ...R.other_holds];
   const found = resolveCountries(ctx.countries, [R.goldoroth, R.dondor, R.blackton, ...holdsAll], R.scan);
-  const others = resolveCountries(ctx.countries, [R.lerendor, R.aenor, R.volgan, R.zol]);
+  const others = resolveCountries(ctx.countries, [R.lerendor, R.aenor, R.velkhar, R.zol]);
   const darkAll = ctx.countries.filter(c => c.scan === R.scan);
   if (darkAll.length !== R.expectedCountries) throw new Error(`The roster has ${darkAll.length} ${R.scan} countries, the data expects ${R.expectedCountries}`);
   const statesTotal = darkAll.reduce((a, c) => a + c.states, 0);
@@ -71,7 +71,7 @@ export async function buildMechDark(staged, ctx) {
   if (missing.length) throw new Error(`Dark Lands countries missing from the data: ${missing.map(c => c.name).join(', ')}`);
   for (const n of Object.keys(R.sway)) if (!named.has(n)) throw new Error(`The sway table names ${n}, which is not a Dark Lands country of the data`);
   const tag = n => (found.get(n) ?? others.get(n)).tag;
-  const tags = { GOL: tag(R.goldoroth), DON: tag(R.dondor), BLK: tag(R.blackton), LER: tag(R.lerendor), AEN: tag(R.aenor), VOL: tag(R.volgan), ZOL: tag(R.zol), TRF: tag(R.troll_forest), BEL: tag(R.belonton), DUL: tag(R.dulundur) };
+  const tags = { GOL: tag(R.goldoroth), DON: tag(R.dondor), BLK: tag(R.blackton), LER: tag(R.lerendor), AEN: tag(R.aenor), VOL: tag(R.velkhar), ZOL: tag(R.zol), TRF: tag(R.troll_forest), BEL: tag(R.belonton), DUL: tag(R.dulundur) };
   const { GOL, DON, BLK, AEN, VOL, ZOL } = tags;
   // The people of each country (the country table's assignment; the peoples module's defaults without it): holds are orc and troll realms.
   const peopleOf = c => ctx.assignment?.get(c.tag) ?? defaultPeople(c);
@@ -109,7 +109,7 @@ OR = {
   const holdsCause = cause => `any_country = {\n  zin_dark_is_dark = yes\n  ${GOL} = { has_dynamic_modifier = { modifier = ${cause} scope = PREV } }\n}`;
   T_('zin_goldoroth_war_open', `OR = {
   has_global_flag = zin_war_of_last_crowns
-  has_global_flag = zin_volgan_marches
+  has_global_flag = zin_velkhar_marches
   ${GOL} = { has_war = yes }
   AND = {
     zin_dark_date_defiance_cb = yes
@@ -121,7 +121,7 @@ ${ind(3, holdsCause('zin_cb_orc_raids'))}
 }`);
   T_('zin_goldoroth_may_war_dondor', `OR = {
   has_global_flag = zin_war_of_last_crowns
-  has_global_flag = zin_volgan_marches
+  has_global_flag = zin_velkhar_marches
   ${GOL} = { has_dynamic_modifier = { modifier = zin_cb_orc_raids scope = ${DON} } }
 }
 NOT = { has_global_flag = zin_dark_truce_against_dead }`);
@@ -136,7 +136,7 @@ ${GOL} = { has_country_flag = zin_goldoroth_no_masters }`);
   T_('zin_dark_took_southern_gifts', 'has_country_flag = zin_dark_took_southern_gifts');
   T_('zin_dark_hold_at_war_with_goldoroth', `has_war_with = ${GOL}`);
   T_('zin_dark_rule_independent', `original_tag = ${GOL}\nis_ai = yes\nOR = {\n  zin_rules_ai_branch_goldoroth_independent = yes\n  AND = {\n    zin_rules_ai_random_goldoroth = yes\n    check_variable = { global.zin_dark_rule_roll = 1 }\n  }\n}`);
-  T_('zin_dark_rule_sworn', `original_tag = ${GOL}\nis_ai = yes\nOR = {\n  zin_rules_ai_branch_goldoroth_sworn_to_volgan = yes\n  AND = {\n    zin_rules_ai_random_goldoroth = yes\n    check_variable = { global.zin_dark_rule_roll = 2 }\n  }\n}`);
+  T_('zin_dark_rule_sworn', `original_tag = ${GOL}\nis_ai = yes\nOR = {\n  zin_rules_ai_branch_goldoroth_sworn_to_velkhar = yes\n  AND = {\n    zin_rules_ai_random_goldoroth = yes\n    check_variable = { global.zin_dark_rule_roll = 2 }\n  }\n}`);
   const shore = (code, site) => `AND = {
     check_variable = { zin_arg_strait = ${code} }
     any_state = { ${site} = yes }
@@ -168,7 +168,7 @@ NOT = {
     }
   }
 }`);
-  T_('zin_dark_moot_eligible', `zin_dark_is_free_hold = yes\ncheck_variable = { zin_volgan_pact < ${N.moot_pact_max + 0.01} }\nNOT = { is_in_faction_with = ${VOL} }`);
+  T_('zin_dark_moot_eligible', `zin_dark_is_free_hold = yes\ncheck_variable = { zin_velkhar_pact < ${N.moot_pact_max + 0.01} }\nNOT = { is_in_faction_with = ${VOL} }`);
   T_('zin_dark_moot_may_be_called', `OR = {
   ${GOL} = { ${ge('zin_goldoroth_unity', N.moot_unity)} }
   any_country = {
@@ -329,7 +329,7 @@ if = {
   limit = {
     check_variable = { zin_dark_gain > 0 }
     OR = {
-      check_variable = { zin_volgan_pact = 2 }
+      check_variable = { zin_velkhar_pact = 2 }
       has_country_flag = zin_dark_moot_member
     }
   }
@@ -338,7 +338,7 @@ if = {
 add_to_variable = { zin_goldoroth_sway = zin_dark_gain }
 clamp_variable = { var = zin_goldoroth_sway min = 0 max = 100 }
 ${cap('zin_dark_is_accord_member = yes', N.cap_accord)}
-${cap(`check_variable = { zin_volgan_pact > 2.99 }`, N.cap_pact3)}
+${cap(`check_variable = { zin_velkhar_pact > 2.99 }`, N.cap_pact3)}
 ${cap(`original_tag = ${BLK}`, N.cap_blackton)}
 ${cap(`original_tag = ${DON}`, 0)}`);
   E_('zin_goldoroth_add_sway', `if = {
@@ -515,25 +515,25 @@ ${ind(1, call('zin_world_add_gathering_dark', { value: N.one_kingdom_dark }))}
 ${ind(2, call('zin_politics_set_stance', { stance: stanceCode(N.kneel_stance) }))}
     add_ideas = zin_goldoroth_sworn_to_nafeher
   }
-${ind(1, call('zin_volgan_add_dominion_strength', { value: N.kneel_strength }))}
+${ind(1, call('zin_velkhar_add_dominion_strength', { value: N.kneel_strength }))}
   if = {
-    limit = { NOT = { has_global_flag = zin_volgan_marches } }
-${ind(2, call('zin_volgan_add_veil', { value: -N.kneel_veil }))}
+    limit = { NOT = { has_global_flag = zin_velkhar_marches } }
+${ind(2, call('zin_velkhar_add_veil', { value: -N.kneel_veil }))}
   }
 ${ind(1, call('zin_world_add_gathering_dark', { value: N.kneel_dark }))}
   ${GOL} = { news_event = { id = zin_dark.62 } }
 }`);
-  // Level 3 comes only from Volgan's "Sworn to Nafeher": a country below 3 never reaches it here; a sworn country stays sworn unless lowered.
-  E_('zin_dark_add_volgan_pact', `var:zin_arg_target = {
-  set_temp_variable = { zin_dark_pact_was = zin_volgan_pact }
-  add_to_variable = { zin_volgan_pact = zin_arg_value }
-  clamp_variable = { var = zin_volgan_pact min = 0 max = 3 }
+  // Level 3 comes only from Velkhar's "Sworn to Nafeher": a country below 3 never reaches it here; a sworn country stays sworn unless lowered.
+  E_('zin_dark_add_velkhar_pact', `var:zin_arg_target = {
+  set_temp_variable = { zin_dark_pact_was = zin_velkhar_pact }
+  add_to_variable = { zin_velkhar_pact = zin_arg_value }
+  clamp_variable = { var = zin_velkhar_pact min = 0 max = 3 }
   if = {
     limit = {
-      check_variable = { zin_volgan_pact > 2.99 }
+      check_variable = { zin_velkhar_pact > 2.99 }
       check_variable = { zin_dark_pact_was < 2.99 }
     }
-    set_variable = { zin_volgan_pact = 2 }
+    set_variable = { zin_velkhar_pact = 2 }
   }
 }`);
   // The two causes of war, in the diplomacy spec's form: a dynamic modifier on the holder, added with the target as its scope.
@@ -557,7 +557,7 @@ ${ind(1, call('zin_world_add_gathering_dark', { value: N.kneel_dark }))}
 ${ind(3, bordersRealm)}
       OR = {
         has_global_flag = zin_war_of_last_crowns
-        has_global_flag = zin_volgan_marches
+        has_global_flag = zin_velkhar_marches
         ${GOL} = { has_dynamic_modifier = { modifier = zin_cb_hold_defiance scope = PREV } }
       }
     }
@@ -569,7 +569,7 @@ ${ind(3, bordersRealm)}
     limit = {
       zin_dark_is_dark = yes
       NOT = { original_tag = ${GOL} }
-      check_variable = { zin_volgan_pact > 2.99 }
+      check_variable = { zin_velkhar_pact > 2.99 }
       NOT = { has_war_with = ${GOL} }
 ${ind(3, bordersRealm)}
     }
@@ -611,7 +611,7 @@ if = {
     zin_dark_is_dark = yes
     NOT = { original_tag = ${GOL} }
     ${ge('zin_goldoroth_sway', N.rally_sway)}
-    check_variable = { zin_volgan_pact < ${N.rally_pact_max + 0.01} }
+    check_variable = { zin_velkhar_pact < ${N.rally_pact_max + 0.01} }
   }
   give_military_access = ${GOL}
   add_opinion_modifier = { target = ${GOL} modifier = zin_dark_gifts }

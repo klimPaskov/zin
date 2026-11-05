@@ -62,7 +62,7 @@ export const isCp1252 = s => [...s].every(c => { const n = c.codePointAt(0); ret
 // Loading text is shown before any save exists, so no flag can gate it (loading spec §7 check 6, no whitelist), plus
 // the superseded names and modern words (check 7, names-and-terms spec).
 export const FORBIDDEN = [
-  [/\bAfrit/i, 'gated: Afrit'], [/Hidden Council/i, 'gated: Hidden Council'], [/\bEindil/i, 'gated: Eindil'], [/\bEin\b/, 'gated: Ein'],
+  [/\bAfrit/i, 'gated: Afrit'], [/Hidden Council/i, 'gated: Hidden Council'], [/\bEinar/i, 'gated: Einar'], [/\bEin\b/, 'gated: Ein'],
   [/Man from the Ice/i, 'gated: the Man from the Ice'], [/\bsleep(er|ers)\b/i, 'gated: sleeper'], [/\bNecklace\b/i, 'gated: Necklace'],
   [/\bSevrin\b/i, 'gated: the thief'], [/Ring of Doors|Crown of Witnesses|Bracelet of the First Seal/i, 'gated: lesser artifact'],
   // Glernaen is a public god (the first month bears his name, decision K28); only his bond with Glo is gated.

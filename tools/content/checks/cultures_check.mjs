@@ -18,7 +18,7 @@
 //   faith-unkept        a faith no culture keeps
 //   mapping             a missing or malformed portrait pool, flag, building, music, unit group, icon or magic key
 //   text                a banned word, a character outside Windows-1252, a too long text, a bible tag
-//   secret              a name that must not show before the reveals (Afrit, Eindil, the Hidden Council, the birth rolls)
+//   secret              a name that must not show before the reveals (Afrit, Einar, the Hidden Council, the birth rolls)
 //   festival            a festival without an id or name, or in a month the calendar lacks
 //   site                a holy site or state rule feature the geography model lacks
 //   state-rule          a state rule that breaks the schema of docs/design/world/state_cultures.json
@@ -38,7 +38,7 @@ import { countryTable } from '../lib/roster.mjs';
 // (08_world_in_game.md sections 7 and 12), 39 faith rows (35 faiths plus the open one and the later additions).
 export const SPEC_COUNTS = Object.freeze({ cultures: 82, languages: 29, building_styles: 80, music_moods: 16, unit_groups: 24 });
 // Kusven is a known legend from the start (owner answer Q-70, K55): his name is no secret.
-const SECRET_TERMS = /Afrit|Eindil|Einendil|Hidden Council|birth rolls?|hearth-names?/i;
+const SECRET_TERMS = /Afrit|Einar|Einendil|Hidden Council|birth rolls?|hearth-names?/i;
 const BIBLE_TAG = /\[(?:E|P|O|W|secret)[\s,\]]/;
 
 // ---------------------------------------------------------------------------------- duplicate keys in a JSON text

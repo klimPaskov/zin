@@ -26,7 +26,7 @@ test('Frontend: sentences are kept whole within the limit, and a description end
 test('Frontend: the scan refuses secrets, modern words and scripted text', () => {
   assert.deepEqual(textProblems('x', 'The Golden King feasts.'), []);
   assert.ok(textProblems('x', 'Afrit waits').length);
-  assert.ok(textProblems('x', 'Eindil wakes').length);
+  assert.ok(textProblems('x', 'Einar wakes').length);
   assert.ok(textProblems('x', 'the factory').length);
   assert.ok(textProblems('x', '[ROOT.GetName]').length);
 });

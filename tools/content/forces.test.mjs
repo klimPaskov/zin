@@ -137,7 +137,7 @@ test('No order of battle names a granted unit, the Abyss-folk, an air wing or gr
   for (const c of countries) {
     const p = parsed.get(c.tag);
     assert.equal(p.hasAirWings, false, `${c.name} has an air wing`);
-    for (const [, tm] of p.templates) for (const r of [...regimentsOf(tm), ...supportOf(tm)]) assert(!['zin_abyss_folk', 'zin_demons_shachihata', 'zin_demons_bound', 'zin_glo_bearer', 'zin_great_spirit', 'zin_volgan_presence', 'zin_air_dragon_flight', 'zin_air_griffin_riders'].includes(r.sub), `${c.name}: ${r.sub}`);
+    for (const [, tm] of p.templates) for (const r of [...regimentsOf(tm), ...supportOf(tm)]) assert(!['zin_abyss_folk', 'zin_demons_shachihata', 'zin_demons_bound', 'zin_glo_bearer', 'zin_great_spirit', 'zin_velkhar_presence', 'zin_air_dragon_flight', 'zin_air_griffin_riders'].includes(r.sub), `${c.name}: ${r.sub}`);
     for (const s of [...p.stock, ...p.production.map(x => ({ type: x.type }))]) assert(!(s.type && [...granted].some(g => s.type.startsWith(g))), `${c.name} stocks ${s.type}`);
   }
 });
@@ -169,7 +169,7 @@ test('The start is at peace: no army outside its realm, Zol\'s Mistake has three
   assert.deepEqual([...parsed.get(tag('Worshipdom')).templates.keys()], ['Valley Wardens']);
 });
 test('The named realms of the start table have their divisions, templates and fleets', () => {
-  // The start table of the spec under the realm names of the roster (Isengard is Melkgard, Gunwaith Gunwyn, Volgan's host Puvulan,
+  // The start table of the spec under the realm names of the roster (Isengard is Melkgard, Gunwaith Gunwyn, Velkhar's host Puvulan,
   // Demon Khorvrath, Gala Elves Gala, Hiloron Hirolon).
   const want = { Aenor: 36, Lerendor: 16, Coldor: 16, Melkgard: 10, Noris: 14, Stabilo: 12, Gunwyn: 8, Girdon: 8, Goldoroth: 14, Dondor: 10, Mirolon: 10, Puvulan: 40, Khorvrath: 4, Dolon: 4, Nezer: 4, 'Magical Forest': 12, Gala: 4, Worshipdom: 1, Selen: 3, Kingson: 4, Hirolon: 3, Kilinti: 3, Hunhun: 4 };
   for (const [n, d] of Object.entries(want)) assert.equal(parsed.get(tag(n)).divisions.length, d, `${n} divisions`);
@@ -235,7 +235,7 @@ test('Division names use a name group of the warfare module that fits the templa
   assert(named > scaled(800), `${named} divisions use their culture's host names`);
   assert(plain < named, 'most divisions are named from the culture');
 });
-test('The equipment stock is 1.2 times the need of the divisions (Puvulan, the Volgan host, 1.5) and the first line makes the people\'s own arms', () => {
+test('The equipment stock is 1.2 times the need of the divisions (Puvulan, the Velkhar host, 1.5) and the first line makes the people\'s own arms', () => {
   const need = (t, p) => {
     const sum = new Map();
     for (const d of p.divisions) for (const r of [...regimentsOf(p.templates.get(d.template)), ...supportOf(p.templates.get(d.template))]) for (const [a, v] of Object.entries(model.needOf.get(r.sub))) sum.set(a, (sum.get(a) ?? 0) + v);

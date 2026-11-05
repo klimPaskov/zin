@@ -6,7 +6,7 @@
 
 ## 1. Overview
 
-The whole black north of Aoaz and every black island of the Kusmeel make up Zol's Mistake: a barren wasteland of black rock, ash and black frost, sparsely peopled and roamed by the dead [V: Zols Mistake]. It takes its name from Zol, the Old God of Death and the only Old God in Aoaz, who came here long before Aen and Volgan; what made the land a "Mistake" has never been told [V: Zols Mistake]. Zol cannot take a body under the Fading; servants sustain his presence, and his power grows very slowly [V: Zol; V: The Fading]. In 4A 1748 the Mistake is silent. Its seat, the town of Furviatlon, has a keeper nobody knows [V: Zols Mistake], and on the black isle of Šodolôrō dwells Kusven, Zol's most loyal servant [BC 63; OD]. Only island fishermen have seen black ships among the isles, and no court believes them [V: Fourth Age Chronology §IV]. Before the age ends, Zol's dead, which ordinary weapons cannot end, will come south through the islands and the straits [V: The Fourth Age of Aoaz §IX].
+The whole black north of Aoaz and every black island of the Kusmeel make up Zol's Mistake: a barren wasteland of black rock, ash and black frost, sparsely peopled and roamed by the dead [V: Zols Mistake]. It takes its name from Zol, the Old God of Death and the only Old God in Aoaz, who came here long before Aen and Velkhar; what made the land a "Mistake" has never been told [V: Zols Mistake]. Zol cannot take a body under the Fading; servants sustain his presence, and his power grows very slowly [V: Zol; V: The Fading]. In 4A 1748 the Mistake is silent. Its seat, the town of Furviatlon, has a keeper nobody knows [V: Zols Mistake], and on the black isle of Šodolôrō dwells Kusven, Zol's most loyal servant [BC 63; OD]. Only island fishermen have seen black ships among the isles, and no court believes them [V: Fourth Age Chronology §IV]. Before the age ends, Zol's dead, which ordinary weapons cannot end, will come south through the islands and the straits [V: The Fourth Age of Aoaz §IX].
 
 ## 2. Physical character
 
@@ -69,7 +69,7 @@ The economy spec gives the Mistake nothing: "nothing grows" [EC]. Zol's armies d
 
 - The North Lands' sailors say the Mistake is "the land the god of death got wrong" and that it is ill luck to name it at sea; the Strait Litany's Reading of the Lost names those lost "beyond the Rim".
 - The outer-isle fishers believe the still nights are the god listening, and they keep silent on them; they leave the first fish of the season on the black shore.
-- In the Ember Lands people say nothing of Zol or Volgan at the grave [WB §4 Mourning Customs].
+- In the Ember Lands people say nothing of Zol or Velkhar at the grave [WB §4 Mourning Customs].
 - Learned men in Aenor think the Old Gods are dead, or sleeping, or hostile, and argue over it [V: Religious Knowledge and False Gods] (proposed contradictions).
 
 **Truth kept apart from belief.** Zol is the Old God of Death, the only Old God in Aoaz; the Fading and Aoaz's hostile local magic stop him using his power freely; servants sustain him; without them he could fade out of Aoaz, not be destroyed [V: Zol; V: Magic and Sustenance in Aoaz]. Why the land is a "Mistake" is unknown [V: Zols Mistake]. What the servants collect for him is unknown [MS zols_mistake, Lore basis]. No text explains Zol's origin or the wider world [HO §3].
@@ -78,7 +78,7 @@ The economy spec gives the Mistake nothing: "nothing grows" [EC]. Zol's armies d
 
 | Date | Status | Event |
 | --- | --- | --- |
-| Before Aen | established | Zol arrives in Aoaz long before Aen and Volgan; the black north is already desolate [V: Zols Mistake §Position during the First Age]. |
+| Before Aen | established | Zol arrives in Aoaz long before Aen and Velkhar; the black north is already desolate [V: Zols Mistake §Position during the First Age]. |
 | Before Aen, undated | owner decision; card | Kusven is made by Zol [BC 63]; no date or age is stated [OD]. |
 | 1A | established | Zol's domain is desolate and his local power dormant; its lands contribute no armies; Zol is not at Dardan [V: Zols Mistake; V: The First Age of Aoaz §6]. |
 | 2A | established | Zol is first perceptibly active when Elzon borrows some of his ancient magic; this does not make Zol Elzon's patron [V: The Second Age of Aoaz §I]. Proposed: nights of stillness around ancient graves; the sea around the Mistake lies still [V: The Second Age of Aoaz]. |
@@ -88,11 +88,11 @@ The economy spec gives the Mistake nothing: "nothing grows" [EC]. Zol's armies d
 | 4A 1744 | proposed | Island fishermen tell of black ships among the islands of the Kusmeel; nobody in a royal court believes them [V: Fourth Age Chronology §IV]. |
 | 4A 1748 | established | Zol's dead stir in the islands; only fishermen see it [V: The Campaign of 4A 1748]. |
 | 4A 1755 (proposed date) | established event | Zol's forces emerge from the black north through islands and straits toward the settled kingdoms [V: The Fourth Age of Aoaz §IX]. |
-| 4A 1756 to 1757 | established | Zol's forces clash with Volgan's, then briefly join them against Eindil [V: War of the Last Crowns]. Eindil, with Glo and Horos's blue sword, destroys an entire front of Zol's dead [V: The Fourth Age of Aoaz §X]. Varner dies shielding the living from Zol's death-magic [V: Fourth Age Canon Register]. |
+| 4A 1756 to 1757 | established | Zol's forces clash with Velkhar's, then briefly join them against Einar [V: War of the Last Crowns]. Einar, with Glo and Horos's blue sword, destroys an entire front of Zol's dead [V: The Fourth Age of Aoaz §X]. Varner dies shielding the living from Zol's death-magic [V: Fourth Age Canon Register]. |
 | 4A 1757 (proposed date) | owner decision | **Kusven appears** on the field in Zol's stead; Zol does not appear in person [OD; HO §2.4]. The vault's beats for that moment (the champion overpowered, the blue sword shattered, a shard wounding the manifested form, Lorien and ancient spirits dying to force the withdrawal [V: War of the Last Crowns §5]) are proposed to pass to Kusven, so that every established outcome stays (section 13). |
 | After the withdrawal | open | What remains of Zol's presence, and of his servant, is open [V: Open Questions]. |
 
-**Where the region can diverge** (play): the rising can come early, late or never; Zol's presence can lapse; Volgan and the dead can fight to exhaustion rather than join; a court that sends a ship to look at the black isles is forewarned [MS zols_mistake §2, §4, §8].
+**Where the region can diverge** (play): the rising can come early, late or never; Zol's presence can lapse; Velkhar and the dead can fight to exhaustion rather than join; a court that sends a ship to look at the black isles is forewarned [MS zols_mistake §2, §4, §8].
 
 ## 8. Neighbours and relations
 
@@ -102,7 +102,7 @@ The economy spec gives the Mistake nothing: "nothing grows" [EC]. Zol's armies d
 | Magical Lands | The drawing's "Kusven's Mistake" coast and the Lost Lands border the Magical Lands' north [NT]. |
 | East Lands | Black isles reach the East Lands' waters [GM land_island_017]. |
 | Aenor | The working table makes Aenor Zol's rival [V: Great Powers and Relations]. |
-| Ember Lands | Volgan: first clashes, then a brief alliance against Eindil; their relationship is otherwise not established [V: Kingdoms Factions and Conflicts]. |
+| Ember Lands | Velkhar: first clashes, then a brief alliance against Einar; their relationship is otherwise not established [V: Kingdoms Factions and Conflicts]. |
 | Cold Lands, Dark Lands | Rumour only before the rising; the Dark Lands' northern shores watch for the dead [MS dark_lands, Phases]. |
 
 ## 9. Wildlife and creatures
@@ -136,7 +136,7 @@ No beast of another region is copied here. Sea birds avoid the black isles (prop
 
 ## 12. Gameplay role
 
-**Mechanics already specified** [MS zols_mistake]: Zol's power under the Fading (`zin_mistake_power`); the three servant bonds; the black islands that stir and the fishermen's rumours; the hosts; the deathless dead (the fallen return unless their foe has potent magic); the rising (historical 4A 1755); Zol and Volgan; the Convergence; expressions of the Presence.
+**Mechanics already specified** [MS zols_mistake]: Zol's power under the Fading (`zin_mistake_power`); the three servant bonds; the black islands that stir and the fishermen's rumours; the hosts; the deathless dead (the fallen return unless their foe has potent magic); the rising (historical 4A 1755); Zol and Velkhar; the Convergence; expressions of the Presence.
 
 **Changes the owner's decisions require** (proposed, for the mechanic's owner):
 
@@ -164,7 +164,7 @@ Nothing here names who governs the Mistake, why it is called a Mistake, how Kusv
 
 ## 13. Questions for the owner
 
-1. **The servant's scene.** In the vault, Zol himself overpowers the restored Eindil, shatters Horos's sword, is wounded by a shard and is forced back by Lorien and ancient spirits [V: War of the Last Crowns §5]. Does Kusven take every one of these beats, so that Lorien dies forcing the servant back?
+1. **The servant's scene.** In the vault, Zol himself overpowers the restored Einar, shatters Horos's sword, is wounded by a shard and is forced back by Lorien and ancient spirits [V: War of the Last Crowns §5]. Does Kusven take every one of these beats, so that Lorien dies forcing the servant back?
 2. **The servant's new name.** Kusven needs a new name [HO §2.7]; whose language should it come from, given that the Mistake has none, or will you give it?
 3. **The living.** May the outer black isles hold a few thousand living fishers who speak Leren and trade with the North Lands (proposed), and may the Mistake's living be revised from 140,000 to about 20,000?
 4. **The Magical Lands' "Edvoid's Mistake".** The Magical Lands sheet marks an "Edvoid's Mistake" coast with Dlomntod, Medek and the Lost Lands [NT], and the roster gives them to the Mistake [RO]. Are they part of the Mistake, or Magical Lands ground that carried the old name?

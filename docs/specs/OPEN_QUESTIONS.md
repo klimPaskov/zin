@@ -16,9 +16,9 @@ These are lore decisions that the map, the start or the great powers depend on. 
 | 2 | Does the **Golden King** have a personal name and a living heir? | No name shown; childless; a collateral cousin is the Golden Court's candidate | phase 2 |
 | 3 | Where are **Dardan**, the **Organ Mountains** and **Lunhrim**, and where is the **Narrow Strait** (North Lands–Middle Lands, North Lands–Dark Lands, or both)? | Dardan unplaced; the strait between the North Lands and the Middle Lands | phase 1 |
 | 4 | Do the **black areas of the Magical Lands sheet** (Dlomntod, Medek, Lost Lands) belong to Zol's Mistake? | Yes (map today) | phase 1 |
-| 5 | Who owns **the Nether**: Volgan, or the King of Demons as his own realm? | Volgan's realm; the King's court as a pact | phase 1 |
+| 5 | Who owns **the Nether**: Velkhar, or the King of Demons as his own realm? | Velkhar's realm; the King's court as a pact | phase 1 |
 | 6 | Are the **South Lands** the desert on the map, or beyond its southern edge? | The on-map desert of the East Lands | phase 1 |
-| 7 | Is **Mirolon** a kingdom or an elective warden-realm, and do its passes face Volgan's border? | Elective warden-realm; passes on the border with Volgan | phase 1 |
+| 7 | Is **Mirolon** a kingdom or an elective warden-realm, and do its passes face Velkhar's border? | Elective warden-realm; passes on the border with Velkhar | phase 1 |
 | 8 | Should **Dondor** (one state, but a great power in the working table) grow on the map? | Grow it to hold its own against Goldoroth | phase 1 |
 | 9 | Who **led the Western Crossing**, and where did the fleets land? | Gunwaith as convener of the Ford Council; Aenor Isle first, then the Middle Lands' west shore | phase 3 |
 | 10 | What does **Coldor** do in the final war (the vault is silent)? | Stands apart and sells timber to the West | phase 3 |
@@ -56,15 +56,15 @@ This page is generated from the spec authors' reports; when it is regenerated, k
 | 30 | Where do the Organ Mountains and Lunhrim stand, and which side of the Wall is Kingson? | Organ Mountains at the north end on the Narrow Strait; Lunhrim mid-wall; Kingson inside a ring of mountains on the Aenor side; the Wall on the Magic Mountains' west foot. | [05_geography_model.md](01_map/05_geography_model.md) |
 | 31 | Is the Narrow Strait the water between R'en and the Organ cape (short list 3)? | Yes. The two Dark Straits are the water between the Dark Lands and each neighbour; all three are sea-only crossings. | [05_geography_model.md](01_map/05_geography_model.md) |
 | 32 | Is the Sea of Darkness an inland sea, and what is the drawn grey island of that name? | An inner sea that opens to the Crown Ocean; the grey island is a separate land. | [05_geography_model.md](01_map/05_geography_model.md) |
-| 33 | What is the central sea called? | Crown Ocean (replaces the superseded Rush Ocean). | [05_geography_model.md](01_map/05_geography_model.md) |
+| 33 | What is the central sea called? | Crown Ocean (replaces the superseded Crown Sea). | [05_geography_model.md](01_map/05_geography_model.md) |
 | 34 | How big may the Great Lake be? | About 205 by 200 pixels (the reference shows 124 by 173). | [05_geography_model.md](01_map/05_geography_model.md) |
 | 35 | Should the Ember Lands be larger? In the layout they are small (about 270 by 300 pixels for the main island). | Keep the layout; add the Nether island; scale only on the owner's word. | [05_geography_model.md](01_map/05_geography_model.md) |
 | 36 | Is the Abyss a chasm, a hidden depth, or a boundary of magic? | A geographically accessible chasm at the east tip of the Ember Lands island. | [05_geography_model.md](01_map/05_geography_model.md) |
-| 37 | Is Mirolon joined to Volgan's island by land? | No. Mirolon Sound separates them; Mirolon's passes close its northern neck. | [05_geography_model.md](01_map/05_geography_model.md) |
+| 37 | Is Mirolon joined to Velkhar's island by land? | No. Mirolon Sound separates them; Mirolon's passes close its northern neck. | [05_geography_model.md](01_map/05_geography_model.md) |
 | 38 | Where are the Worshipdom's three valleys in the Zilin Hills? | Three valleys of the brown hills, with the Lake of Mirolon on the west. | [05_geography_model.md](01_map/05_geography_model.md) |
 | 39 | Which island is Howan (the wreck), which has the shrine, which has the night reef? | Howan the wreck island; the ring island Enhis Is Rond the shrine; Nara the reef (all placements *proposed*). | [05_geography_model.md](01_map/05_geography_model.md) |
 | 40 | How far does the South Lands desert reach? | The Sun Desert lobe and the Noris Desert south of the Hot Lake (the spec of 18 October proposed "desert states at or below row 1,550 of 2,560"). | [05_geography_model.md](01_map/05_geography_model.md) |
-| 41 | The drawing shows a Wall of Rush on the Middle Lands' north-west coast. Is it the Great Wall? | No. The vault puts the Great Wall in the east; the north-west rim is only a coastal ridge (Hiloff Rim). | [05_geography_model.md](01_map/05_geography_model.md) |
+| 41 | The drawing shows a Great Wall of Aenor on the Middle Lands' north-west coast. Is it the Great Wall? | No. The vault puts the Great Wall in the east; the north-west rim is only a coastal ridge (Hiloff Rim). | [05_geography_model.md](01_map/05_geography_model.md) |
 | 42 | Are the new river names welcome (Aenar, Selenar, Safen, Fandan, Grey River, Elwen and others)? | Yes; they are placeholders in each region's style. | [05_geography_model.md](01_map/05_geography_model.md) |
 | 43 | What lies beyond the edges? | Nothing: cliffs of ice, basalt, lava and dunes close the map; the vault leaves the beyond open. | [05_geography_model.md](01_map/05_geography_model.md) |
 | 44 | Should the Mushroom Forest be forest terrain or jungle terrain? | Forest with fungal density. | [05_geography_model.md](01_map/05_geography_model.md) |
@@ -80,12 +80,12 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 2. Which dominions bought privileges at the start? The spec proposes Freshon and Pazoma on Golden Charters and Kingson on the Wall Charter.
 3. Should Mirolon be the Lost Cause's only honorary foreign member at the start?
 4. Is Mistfall 4A 1750 fixed for the King's death, or may the dynamic clock move it by months?
-5. May a surviving Golden King name Eindil his heir (zin_aenor.460), or is that too far from canon?
+5. May a surviving Golden King name Einar his heir (zin_aenor.460), or is that too far from canon?
 6. Who leads the Council's War if the plot is exposed: Merovan in the Deliverer's name, or Aurevan openly? (Afrit spec)
 7. Can the focus compiler accept full mechanic idea ids in swap_spirit, timed_spirit and remove_spirit, and an event id base so mechanic and tree events can share the zin_aenor namespace?
 8. Should Pacify the Bloody Forest exist before the King's death at all, given the peaceful start?
 9. Should the eastern courts Aenor befriends under the Faithful (Noris, Stabilo, Alerhia) be the ones that later follow Afrit? The vault leaves this open.
-10. Should Alleria appear by name in Aenor's events before the palace battle?
+10. Should Luisa appear by name in Aenor's events before the palace battle?
 11. Should the collective leaders (Regency, Speaker, Captains) become named characters later?
 
 ## afrit
@@ -96,7 +96,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 4. Where does the King of the East sit: in the Worshipdom under a cosmetic name (this spec), or on the throne of an eastern client?
 5. Should a human Worshipdom player be offered a switch to Aenor at the crowning?
 6. Should the Worshipdom keep a playable story after Afrit's death, and what happens to the Houses of the First Light, which many people serve sincerely?
-7. Do the elven foothold cap (2) and the zero caps for Volgan's realms, Zol and Yeldenne match the owner's view of Afrit's reach?
+7. Do the elven foothold cap (2) and the zero caps for Velkhar's realms, Zol and Yeldenne match the owner's view of Afrit's reach?
 8. Keep the focus that lets Afrit's host strike the Magical Forest, or leave the eastern invasion of the Magical Lands entirely to the eastern kings?
 9. Link the jubilee of 4A 1000 to the old Night of a Thousand Oaths, or keep them apart?
 10. Do you accept the two-face approach (pious public focus names, true names after the reveal)?
@@ -108,7 +108,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 3. Dondor holds one state but is a great power in the working table. Should it grow so it can stand against Goldoroth without its friends?
 4. The roster makes Belonton, Dondor's ally in the Accord, an orc confederacy. Is that right?
 5. Which Dark Lands holds are goblin or ogre holds?
-6. Goldoroth's default here is independence ('bows to no spirit'). Do you want that, or a Goldoroth that leans toward Volgan?
+6. Goldoroth's default here is independence ('bows to no spirit'). Do you want that, or a Goldoroth that leans toward Velkhar?
 7. Is a Free Moot (a league of the free holds) acceptable, or does it go against 'they belong to nobody'?
 8. On the historical path Goldoroth fights only the holds that defied it, and Dondor survives to 4A 1760. Do you want a bigger Dark Lands war in 4A 1755?
 9. Do you approve the names: the four clan blocs and their chiefs, the Fire-Mountain above Cocanoor, the Iron Yoke, Tributary Hold, the Free Moot, Ulgra, Snikkit, Rask Black-Sail, Great Goldoroth and the northern and southern Dark Straits?
@@ -130,18 +130,18 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 11. The map's province data gives Noris, Stabilo and Gondolin no coastal state, yet the roster calls Gondolin a 'northern maritime crown'. Should Gondolin get a coast and Noris a navy?
 12. The East Lands' western edge (Alerhia, Miaed) borders The Lands of Light on today's map, although the vault puts the Lands of the Sun in the far south-west. Is that intended?
 
-## eindil and glo
+## einar and glo
 
-1. Can Eindil die in play? The spec makes him safe before stage 9 and lets him be lost only in late divergences (no Glo at the New Gods' gathering, two failed palace attempts).
-2. Which realms formed the western confederation that made Eindil war-king, and was it one side of the Gunwaith-Girdon war or a third party? The spec assumes a third party, the 'Grey Ford Confederation', built from regard.
-3. Which states hold Eindil's ice, the Bridge of the Three Oaths, Girdon's Winter Ford, the southern shrine and the Yeldenne landing? Is Howan the wreck island and Enhis Is Rond the shrine island?
-4. Where is Eindil between 4A 1754 and 1757? The spec proposes Selen (Alleria), then the Magical Forest with Varner and Golbran and the dragon pact.
-5. Should the Host of Eindil be Selen with Eindil as its leader (the spec's historical default), a new dynamic Aenoran country, or should Eindil only be a general of the Lost Cause?
-6. Horos's line 'Afrit, son of Ein' names Afrit before zin_afrit_revealed. The spec hides the name from everyone but Afrit's country. Should the Yeldenne player and Eindil's host see it at that moment (this would need a compiler exception)?
-7. Does the owner accept a human household of wardens in Mp'E, and a Warden (unnamed) who rules Yeldenne after Horos? After Horos dies, should the wardens keep the empty hall (spec default) or follow Eindil?
+1. Can Einar die in play? The spec makes him safe before stage 9 and lets him be lost only in late divergences (no Glo at the New Gods' gathering, two failed palace attempts).
+2. Which realms formed the western confederation that made Einar war-king, and was it one side of the Gunwaith-Girdon war or a third party? The spec assumes a third party, the 'Grey Ford Confederation', built from regard.
+3. Which states hold Einar's ice, the Bridge of the Three Oaths, Girdon's Winter Ford, the southern shrine and the Yeldenne landing? Is Howan the wreck island and Enhis Is Rond the shrine island?
+4. Where is Einar between 4A 1754 and 1757? The spec proposes Selen (Luisa), then the Magical Forest with Varner and Golbran and the dragon pact.
+5. Should the Host of Einar be Selen with Einar as its leader (the spec's historical default), a new dynamic Aenoran country, or should Einar only be a general of the Lost Cause?
+6. Horos's line 'Afrit, son of Ein' names Afrit before zin_afrit_revealed. The spec hides the name from everyone but Afrit's country. Should the Yeldenne player and Einar's host see it at that moment (this would need a compiler exception)?
+7. Does the owner accept a human household of wardens in Mp'E, and a Warden (unnamed) who rules Yeldenne after Horos? After Horos dies, should the wardens keep the empty hall (spec default) or follow Einar?
 8. Are a surviving Horos, sealed Glo, dimmed Glo and a second bearer acceptable as gameplay-only outcomes? All rest on the working rule that only a worthy bearer can hold Glo.
-9. Is Volgan's hunt for Glo in the far north plausible, or should Volgan only pursue Glo once Eindil carries it?
-10. Confirm that the text must never state which arm Eindil loses, what the Necklace does to him, or Horos's spirit's fate, and that Glernaen is only 'a New God of Power and Wisdom' with no symbols or cult.
+9. Is Velkhar's hunt for Glo in the far north plausible, or should Velkhar only pursue Glo once Einar carries it?
+10. Confirm that the text must never state which arm Einar loses, what the Necklace does to him, or Horos's spirit's fate, and that Glernaen is only 'a New God of Power and Wisdom' with no symbols or cult.
 11. May the owner's private Horos drawings be used as image-generation references for Horos's portrait and the hall pictures? Only the generated images would ship.
 
 ## elves
@@ -151,7 +151,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 3. May the Magical Lands elves march at all in a far-diverged game (the Kindred Marches route, which the elves spec also opens once zin_zol_manifested is set)? The vault says the Refusal must not become a new alliance in the final invasion.
 4. Is an elves-only defensive league (the Kindred of the Woods) acceptable under the Refusal?
 5. Do timed healers, loremasters and wardens sent by decision (the Wanderers) fit the vault's 'individual travellers, healers or independent figures'?
-6. May a realm receive an unsigned letter from Varner before Eindil returns, as long as no text says where he is?
+6. May a realm receive an unsigned letter from Varner before Einar returns, as long as no text says where he is?
 7. After the reveal, may the elves take the Zilin Hills by war (Drive Out the Temple), or only close their roads?
 8. Which approach do Nolorim's high passes guard: the road from the Ember Lands, or the eastern coalition's mountain approach? The map step needs this.
 9. Two names exist for the elves' start opinion of Aenor: zin_opinion_edrans_folly (start-situation spec) and zin_opinion_old_estrangement (peoples spec). Which stands?
@@ -176,34 +176,34 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 3. Is the Council's seat of worship one person or two? The Afrit spec has zin_ilvane (High Confessor) and the characters spec has zin_hierarch (Hierarch Aubren).
 4. Which game rule gates the Golden King's death: zin_rule_golden_king (foundation) or zin_rule_golden_king_death (Aenor spec)?
 5. Which single flag should mark the crushed blue sword: zin_horos_sword_broken or zin_blue_sword_broken? The specs set both until the contract decides.
-6. Which single flag should mark the Volgan–Zol truce: zin_black_compact or zin_zol_volgan_accord?
+6. Which single flag should mark the Velkhar–Zol truce: zin_black_compact or zin_zol_velkhar_accord?
 7. Retire zin_glo.10 so that zin_afrit.31 is the only report of the naming, with the union of both specs' options?
 8. Merge the two ambush formulas: journey base 5, with each of the Afrit spec's terms adding +1?
-9. In his warnings, should Eindil say plainly that the king in Parim is his brother before the world knows the name, or only that 'the king is not what the temples say'?
-10. Should Alleria's rescue below the cliff be the historical text? Should Golbran be believed dead between Varner's death and the palace?
+9. In his warnings, should Einar say plainly that the king in Parim is his brother before the world knows the name, or only that 'the king is not what the temples say'?
+10. Should Luisa's rescue below the cliff be the historical text? Should Golbran be believed dead between Varner's death and the palace?
 11. Afrit's cliff words ('hated him since their father's refusal'): may players read them, given that the reason for the refusal is open?
 12. May foreign crowns recognise Afrit's claim to all Aoaz (zin_lastwar.91), or only refuse or ignore it?
-13. Lost Cause ending: is the coronation enough, or must Aenor also hold no subjects outside the Middle Lands? Can the ending be reached at all without Eindil?
+13. Lost Cause ending: is the coronation enough, or must Aenor also hold no subjects outside the Middle Lands? Can the ending be reached at all without Einar?
 14. Should the post-reveal chronicle say the Golden King was murdered, or keep 'died in his sleep'?
 15. zin_ending.15 lets crowns decide what the Houses of the First Light become after the war, and the vault lists this as an open Fifth Age question. Keep the choice or remove it?
 16. Is a fixed 'Feast of Deliverance' on 1 Highsun acceptable, given the vault does not date the Deliverer's rescue?
 17. May the island fishermen flavour events forewarn a court, or must forewarning stay with the Zol mechanic's own rumour event?
 18. Should the Mushroom Forest become a key-site row so that zin_lore.372 can fire?
-19. Start values differ between specs: Zol power (20 in the start spec, 35 in the Zol spec), Volgan strength (55 / 45) and Aenor corruption (60 / 70). Which are right?
+19. Start values differ between specs: Zol power (20 in the start spec, 35 in the Zol spec), Velkhar strength (55 / 45) and Aenor corruption (60 / 70). Which are right?
 20. Does the engine take the first option when an event times out? This decides whether the path spec's timeout_days rule can be used on player choices.
 
 ## foundation
 
 1. Is the Worshipdom's public stance right as Light Sanctuary until the reveal, or should it show as Dominion?
 2. Approve the proposed party names and a new pale-sky colour for Light (it currently looks like Dominion's bronze). (The stance zin_dom_divine was withdrawn by N14: the crowned Aenor of the Faithful stays Light until the reveal.)
-3. 'Dominion' names both an ideology and Volgan's Southern Dominion: keep both or rename the ideology (for example 'Crown')?
+3. 'Dominion' names both an ideology and Velkhar's Southern Dominion: keep both or rename the ideology (for example 'Crown')?
 4. Should the Magical Forest hold elections?
 5. Should Zol's emblem leader carry a name ('The Will of Zol', proposed) or none?
 6. Where is the dwarven homeland? Until answered, dwarves appear nowhere.
 7. Is the Mushroom Forest a mycid country or part of an elven realm? Where are the Zhen Hills?
 8. Which Dark Lands holds are goblins, and which ogres?
 9. Who lives in the Castle of Yeldenne besides Horos (people is men today)? Which country belongs to the God Forest Keepers?
-10. Should Zol's dead and Volgan's grave hosts be separate peoples?
+10. Should Zol's dead and Velkhar's grave hosts be separate peoples?
 11. Dondor holds 1 state but is a working-table great power: grow it or drop it from the great powers?
 12. Are the nine working-table powers the engine majors (MIN_MAJOR_COUNTRIES 9), or should the Magical Forest and Mirolon count?
 13. Approve the re-themed state category and resource labels; should Cold Lands and East Lands manpower be scaled down by the proposed formula?
@@ -219,7 +219,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 2. Interface: should other players see the Golden Court's gold, or only Aenor? (This is the economy spec's open question 3; my spec shows it to Aenor only.)
 3. Interface: should countries other than the Worshipdom get a public 'Houses of the First Light' map mode, or should the map mode exist for the Worshipdom only?
 4. Interface: are these panel names right: The Golden Court, The Hidden Council, The Southern Dominion, The Watch on the Passes, The Presence, The Narrow Strait, The Road of the Stranger?
-5. Interface: should the journey tracker also show to every friend of Eindil (regard 25 or more), not only his current host?
+5. Interface: should the journey tracker also show to every friend of Einar (regard 25 or more), not only his current host?
 6. Interface: one themed frame per mechanic, or one Aoaz frame everywhere?
 7. Art: is building the 21 gauge frames by pasting part of a generated full bar onto a generated empty bar within the rule that code only slices, resizes and converts?
 8. Art: may the private Horos drawings be used as generation references when the generated results are published?
@@ -251,14 +251,14 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 3. Does the Golden King have a personal name (candidates: Arcedan VII, Leimar II, Hornan IV) and a living heir? The spec proposes he is childless, with a collateral cousin as the Golden Court's candidate.
 4. Is Andos Enda a member of the Leren Compact at the start? The working table says yes; The Campaign of 4A 1748 and the roster suggest not.
 5. May the start foreshadow a sleeper in the north-west ice? The specs keep it out.
-6. Before Lorien names him, may players read the name 'Eindil' anywhere, or only 'the Man from the Ice'? The specs say only the epithet.
+6. Before Lorien names him, may players read the name 'Einar' anywhere, or only 'the Man from the Ice'? The specs say only the epithet.
 7. Should the Lost Cause be a game faction at the start, or an institution inside Aenor's mechanic?
 8. Is 'seventeen centuries of peace' acceptable public phrasing, when only 'more than a thousand years' is established?
 9. Is 'Šodolôro' (the game font cannot draw ō) acceptable in game text?
-10. Should the drawn labels Rush Ocean, Rush Forest and Rush Mountains be renamed (proposed: Crown Ocean, Crown Forest, Crown Mountains)? What is the central sea called?
+10. Should the drawn labels Crown Sea, Aenor Forest and Crown Mountains be renamed (proposed: Crown Ocean, Crown Forest, Crown Mountains)? What is the central sea called?
 11. Should the drawn Sunhot place labels (Sunhot Desert, Sunhot Gate, Sunhot Grasslands) be renamed? And which is correct in game text: 'Castle of Yeldenne' or 'Castle Yeldenne'?
 12. Are Huhun and Hunhun the same place?
-13. What do Volgan and Varner look like? Their portraits need it.
+13. What do Velkhar and Varner look like? Their portraits need it.
 14. May the owner's private Horos drawings be used as image-generation references?
 15. Should Coldor's ruler be a queen, keeping today's female portrait slot, or a king?
 16. Approve or replace the public labels 'Counsel of the Temples', 'the Deliverer's Faithful', 'the Stranger's Host' and 'the Blessed Centuries'.
@@ -268,7 +268,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 
 1. Cold Lands: Should Isengard's hall have a named seat? Is Horidor leaving the Accord and crowning its chieftain welcome? Is Fearno as a proud third pole (the Free Steadings) right?
 2. Cold Lands: Does the Windwaith arm reach the Kusmeel? Should Titanos and the Yeti Lands ever send help south? Is the 'green light in the north' rumour of Yeldenne acceptable?
-3. Cold Lands shared tree: Which of the 23 tier C clan realms owns Eindil's ice? Should it get a tier B tree? Should Cold Lands clans be able to welcome a House of the First Light?
+3. Cold Lands shared tree: Which of the 23 tier C clan realms owns Einar's ice? Should it get a tier B tree? Should Cold Lands clans be able to welcome a House of the First Light?
 4. West Lands: Should Lambin be the likeliest leader of the Grey Ford Confederation, or should the confederation stay unnamed? Is a ruined First Age Aenoran trading station on Lambin's coast welcome?
 5. West Lands: May the Buldor companies serve dark powers for pay (the spec says no)? Is Kradlon as a league of guild towns right? Is Varnondor's peninsula the right staging port (where the fleets crossed is open)? Should Girdon cross with Gunwaith historically?
 6. West Lands shared tree: Should any of the 14 freeholds be a council town, company hall or horse clan instead? Should small courts be able to ask Aenor for a subsidy themselves?
@@ -285,11 +285,11 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 5. Andos Enda and the Leren Compact: the spec gives friendly letters with Sonargur and no membership. Should Andos Enda start in the Compact, which the Refusal's faction rule currently forbids?
 6. May Herrodon be a crowned elven realm, with Sacomananos and Velakton as its 'lost kin', and should One Crown of the Woods exist?
 7. Which Magical Lands realms face Zol's Mistake (the black areas Dlomntod, Medek and Lost Lands)? The black-north branches wait for the map.
-8. Do Nolorim's passes face the eastern mountain approach (assumed) or the southern road from the Ember Lands? Is a guest branch for Eindil in Nolorim welcome?
+8. Do Nolorim's passes face the eastern mountain approach (assumed) or the southern road from the Ember Lands? Is a guest branch for Einar in Nolorim welcome?
 9. Who owns the Nether? Demon's tree treats it as a court beyond Demon's border.
-10. The map's state 'Vez Nan / Abyss' lies in Volgan's realm, while the roster says Nan holds Nan and Vez Nan. Which is right, and does Nan border the Abyss?
-11. Should the historical path fix which sworn realms stay with the Steward after Volgan's body breaks (spec: Demon stays, Nezer goes, by oath)?
-12. May free Ember Lands realms buy Volgan's quiet with tribute before the march, and may Olen keep a faith of the Holy Breeze beside the Houses of the First Light?
+10. The map's state 'Nimlol / Abyss' lies in Velkhar's realm, while the roster says Nan holds Nan and Nimlol. Which is right, and does Nan border the Abyss?
+11. Should the historical path fix which sworn realms stay with the Steward after Velkhar's body breaks (spec: Demon stays, Nezer goes, by oath)?
+12. May free Ember Lands realms buy Velkhar's quiet with tribute before the march, and may Olen keep a faith of the Holy Breeze beside the Houses of the First Light?
 13. Is 'of the Dead Sea' in Morvath's name a place (a salt inland water, proposed) or only an epithet? Mencnon and Mirolon's envoy Hessa Mencnor have near-identical names: link or rename?
 
 ## regions: east, south isles, sun
@@ -326,35 +326,35 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 11. Compiler: may allow_branch take ideology, flag, check and 'not is_subject'? May for_country, event_for and invite take ROOT, FROM and OVERLORD? Timed country flags are also needed. The shared trees rely on all of these.
 12. Fotan is outside the Concord with no overlord. Is it a free land by choice, or does it need its own story?
 
-## volgan and mirolon
+## velkhar and mirolon
 
-1. Who owns the Nether on the map: Volgan, or the King of Demons as his own realm? The mechanic models the King's court as a pact either way.
+1. Who owns the Nether on the map: Velkhar, or the King of Demons as his own realm? The mechanic models the King's court as a pact either way.
 2. Mirolon's government: a kingdom (vault wording), a republic (roster), or the proposed elective warden-realm? Should its ruler have a name (proposed: High Warden Maeric)?
-3. Where are the passes? The vault speaks of Mirolon's 'northern passes', but on the map Mirolon lies north of Volgan. The specs assume the passes sit on Mirolon's border with Volgan.
-4. After Volgan's body breaks, should the Steward let Mirolon go on the historical path? The vault says nothing about Mirolon after the war.
-5. On the historical path Volgan holds Mirolon with a garrison of the dead while Mirolon's court is in exile. Is that right, or did he raise a client crown there?
+3. Where are the passes? The vault speaks of Mirolon's 'northern passes', but on the map Mirolon lies north of Velkhar. The specs assume the passes sit on Mirolon's border with Velkhar.
+4. After Velkhar's body breaks, should the Steward let Mirolon go on the historical path? The vault says nothing about Mirolon after the war.
+5. On the historical path Velkhar holds Mirolon with a garrison of the dead while Mirolon's court is in exile. Is that right, or did he raise a client crown there?
 6. Approve or replace the proposed names: the Ember Herald, the Grave-Warden, Ghorvak of the Hundred Clubs, Selda Varrow, Hadric Thorne, the Veil of Storms, the Black Compact, the Silent Throne and the Warden League.
-7. Should the default-off 'A stirring' sandbox rule exist at all, or should gameplay never touch Volgan's fate after his body breaks?
-8. Should the King of Demons appear in the Nether events as a titled character with no name, and should his demands be able to turn the Nether against Volgan?
-9. Should Rule Through the Orders and Rule Through the Warlords also switch Volgan's stance (zin_shadow_dread versus zin_shadow_horde)?
+7. Should the default-off 'A stirring' sandbox rule exist at all, or should gameplay never touch Velkhar's fate after his body breaks?
+8. Should the King of Demons appear in the Nether events as a titled character with no name, and should his demands be able to turn the Nether against Velkhar?
+9. Should Rule Through the Orders and Rule Through the Warlords also switch Velkhar's stance (zin_shadow_dread versus zin_shadow_horde)?
 10. Can Mirolon join Aenor's Lost Cause at all, and can the Gala Elves ever answer Mirolon's appeal despite the Elven Refusal?
-11. Once zin_afrit_revealed is set, may Volgan's Abyss branch learn more about the necklace and the thief's master?
+11. Once zin_afrit_revealed is set, may Velkhar's Abyss branch learn more about the necklace and the thief's master?
 
 ## warfare
 
 1. Should the sky keep griffins (a proposed creature, not in the vault), use dragons only, or be disabled entirely?
 2. What, if anything, do orc raiders ride?
-3. Dragons served Volgan in the First Age. Can Volgan get dragons in the Fourth Age, and how?
+3. Dragons served Velkhar in the First Age. Can Velkhar get dragons in the Fourth Age, and how?
 4. Is the Fourth Age free of gunpowder, with crossbows and torsion engines as the most advanced missile weapons?
 5. After Zol crushes the sword, gameplay keeps a reduced bearer of Glo (piercing 120) and ends the shockwave. The vault leaves Glo's remaining power open. Is this acceptable as gameplay only?
 6. Zol's divisions are led by nameless 'Deathless Captains', because who administers the Mistake is open. Is that acceptable?
-7. Volgan's grave hosts and Zol's deathless are separate unit families with separate models and no stated relation. Please confirm.
+7. Velkhar's grave hosts and Zol's deathless are separate unit families with separate models and no stated relation. Please confirm.
 8. The dwarves' homeland is open. Should dwarves appear at all, for example as hired engineers, or wait for the lore?
 9. May the 3D route make separate weapon-only reference images (spear, sword, shield, axe, bow, club) for owner approval, since the pilots are weapon-free?
 10. The kit requires licensed external audio with provenance for unit sounds. Is that acceptable for ZIN, given that all art is image-generated?
 11. Should the AI of the Sunhot elves, 'among the most peaceful' peoples, ever attack, or only defend?
-12. Volgan's grave hosts lose strength outside the Ember Lands ('grave-host strain'), extending the Third Age rule about Elzon's corpses. Keep it?
-13. Volgan's 'great spirits' become up to three rare support companies. Is that acceptable, or should they be generals only?
+12. Velkhar's grave hosts lose strength outside the Ember Lands ('grave-host strain'), extending the Third Age rule about Elzon's corpses. Keep it?
+13. Velkhar's 'great spirits' become up to three rare support companies. Is that acceptable, or should they be generals only?
 14. Yeldenne starts with no divisions; Horos and the castle's protections are a mechanic. Please confirm.
 
 ## west and cold lands
@@ -369,24 +369,24 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 8. Are Admiral Ostra Velk (Gunwaith), Captain Harl and Warden Ysolde (Coldor) welcome as proposed characters? Is 'Taryn's Banner' acceptable as a focus name?
 9. Coldor in the final war: the vault is silent. The spec proposes that the Cold Lands stand apart and sell timber to the West. Should Coldor take part, and on which side?
 10. Should the rivalry with Isengard end in the Fourth Age, or stay open?
-11. Which states make up the far north-west, and which clan realm owns Eindil's ice?
+11. Which states make up the far north-west, and which clan realm owns Einar's ice?
 12. Should a human crown be able to court the Yeti Lands and Titanos at all? Is a yearly Winter Moot of the clans a good fit?
 13. Does Fandanar have a queen (Queen Vaestia, from the characters spec) or a king?
 
 ## world systems
 
-1. Name conflicts between sibling mechanic specs that the contract must settle: zin_horos_sword_broken (Eindil) vs zin_blue_sword_broken (Zol); zin_eindil_cast_down (Eindil) vs zin_afrit_cast_down_eindil (Afrit); zin_afrit_returns_west (Eindil) vs zin_afrit_returned (Afrit).
+1. Name conflicts between sibling mechanic specs that the contract must settle: zin_horos_sword_broken (Einar) vs zin_blue_sword_broken (Zol); zin_einar_cast_down (Einar) vs zin_afrit_cast_down_einar (Afrit); zin_afrit_returns_west (Einar) vs zin_afrit_returned (Afrit).
 2. Start value of the Gathering Dark: the start situation spec says 10, the interface spec shows 8. My specs use 10; the interface spec's line and acceptance test need updating.
 3. Foundation ideology table: may Dominion and Shadow get generate_wargoal_tension = 0.25? Without it they can justify war from day one, and the no-great-war start rests on AI behaviour alone.
 4. Warfare uses only Iron, Stone and Gold today and sets fuel use to 0. Should Timber feed hulls, Horses feed mounted equipment and Essence feed magical equipment, as the economy spec asks?
 5. Are the resource names (Iron, Timber, Horses, Stone, Gold, Essence, Grain) right? Gold replaces the foundation draft's Silver; Grain adopts coal as food.
 6. The vault lists Andos Enda in the Leren Compact, but the map makes it an elven realm bound by the Elven Refusal. Keep it out?
 7. Do the Sunhot elves share the Elven Refusal?
-8. How many dragons live on Dragon Mountain (6 grants proposed), who owns the mountain at start, and may Volgan ever bind dragons?
+8. How many dragons live on Dragon Mountain (6 grants proposed), who owns the mountain at start, and may Velkhar ever bind dragons?
 9. Should there be a Zol ending? None is designed because the vault leaves Zol's intentions open.
-10. Should the Lost Cause ending also require that Eindil's Aenor holds no subjects outside the Middle Lands?
-11. When should the world learn the name Afrit on the historical path: Eindil's warning (1754) or Afrit's flight (1756)?
-12. Owner floor dates (Eindil stages, Zol's forced rising, Afrit's flight, the Aenor clock) must read zin_story_pace, or the story-pace rule will only stretch the path's own checkpoints.
+10. Should the Lost Cause ending also require that Einar's Aenor holds no subjects outside the Middle Lands?
+11. When should the world learn the name Afrit on the historical path: Einar's warning (1754) or Afrit's flight (1756)?
+12. Owner floor dates (Einar stages, Zol's forced rising, Afrit's flight, the Aenor clock) must read zin_story_pace, or the story-pace rule will only stretch the path's own checkpoints.
 
 ## zol
 

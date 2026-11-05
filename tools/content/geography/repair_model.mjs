@@ -333,7 +333,7 @@ export function interiorMidline(g, x0, x1, samples = 5) {
  * Corrections of model features that contradict the drawing (each recorded with `correction` on the feature):
  *   Aenor Isle   the region's second box lay over the mainland coast, and the drawn Rish (the isle's green heart) and
  *                Tinta Hills (its brown east end) stood on the mainland, outside the isle (regional dossier of the
- *                Middle Lands, section 2.8; the drawn labels of the Rush Islands sheet put Asgard, Rish and Holod west
+ *                Middle Lands, section 2.8; the drawn labels of the Aenor Isle sheet put Asgard, Rish and Holod west
  *                to east along the isle and Tinta and Faber at its east end). The region keeps only the isle's part, Rish
  *                becomes the isle's land between 15 and 70 percent of its length, and the Tinta Hills run along the
  *                isle's midline over its eastern quarter.

@@ -594,7 +594,7 @@ focus_tree = {
 		available = {
 			OR = {
 				check_variable = { global.zin_gathering_dark > 49 }
-				has_global_flag = zin_eindil_named
+				has_global_flag = zin_einar_named
 				has_global_flag = zin_zol_rising
 			}
 		}
@@ -622,8 +622,8 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_returned
-			zin_eindil_friend = yes
+			has_global_flag = zin_einar_returned
+			zin_einar_friend = yes
 		}
 		ai_will_do = {
 			factor = 100
@@ -632,8 +632,8 @@ focus_tree = {
 			set_temp_variable = { zin_arg_manpower = 800 }
 			set_temp_variable = { zin_arg_equipment = 200 }
 			set_temp_variable = { zin_arg_type = 1 }
-			zin_eindil_aid_host = yes
-			zin_eindil_join_coalition = yes
+			zin_einar_aid_host = yes
+			zin_einar_join_coalition = yes
 		}
 	}
 	focus = {

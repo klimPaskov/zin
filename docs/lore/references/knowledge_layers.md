@@ -98,8 +98,8 @@ Ids are stable: the check data (section 4) refers to them.
 | C8 | What feeding is. | mystery-open | Nobody | Nothing. | Answer rule. |
 | C9 | Some New Gods serve Zol. | sealed | Beings | Nothing. | Phrase rule. |
 | C10 | Which New Gods serve Zol. | mystery-open | Nobody | Nothing. | Answer rule. |
-| C11 | Volgan once served a New God and overcame it. | sealed | Beings; perhaps the oldest elves | Nothing in public text before the owner rules otherwise. | Phrase rule. |
-| C12 | Which New God Volgan served, and its fate. | mystery-open | Nobody | Nothing. | Answer rule. |
+| C11 | Velkhar once served a New God and overcame it. | sealed | Beings; perhaps the oldest elves | Nothing in public text before the owner rules otherwise. | Phrase rule. |
+| C12 | Which New God Velkhar served, and its fate. | mystery-open | Nobody | Nothing. | Answer rule. |
 | C13 | The names and domains of the twelve main New Gods, and so of the months. | mystery-open (names not yet written) | Everyone, in the world; undecided by the owner | Months by number; no god named except Glernaen. | Answer rule (naming slot). |
 | C14 | The twelve main New Gods answer the twelve needs of mortals (owner, 24 October 2026). What the twelve needs are is not yet written. | truth (purpose); mystery-open (the needs) | Everyone, as the faith of their gods | That each of the twelve answers a need of mortals; no list of needs until the owner writes it. | Answer rule (naming slot). |
 | C15 | Afrit's true divine order, before and after the reveal. Afrit's cult keeps a feast, not a month (owner, 24 October 2026). | mystery-open (order); truth (feast) | Nobody (order); everyone (feast) | Belief (the faithful hold him a New God) and doubt, attributed; never a verdict; never a month named for him. | Answer rule, gate-independent. |
@@ -110,7 +110,7 @@ Ids are stable: the check data (section 4) refers to them.
 | C20 | Whether devils are immortal and revivable; the demon king's name. | mystery-open (Q-07) | Nobody | The card's rite of skull and lava only as belief; no name for the king. | Answer rule; "Satan" forbidden. |
 | C21 | The angels' history. | mystery-open | Nobody | Nothing beyond what the vault states. | Answer rule. |
 | C22 | Whether necromancy binds souls or only bodies. | mystery-open | Nobody | Fear of it, attributed. | Answer rule. |
-| C23 | What remains of Volgan after his body is destroyed. | mystery-open | Nobody | Fear and hope, attributed; never a verdict. | Answer rule after `zin_volgan_body_destroyed`. |
+| C23 | What remains of Velkhar after his body is destroyed. | mystery-open | Nobody | Fear and hope, attributed; never a verdict. | Answer rule after `zin_velkhar_body_destroyed`. |
 | C24 | Zol's most loyal servant, a Great Spirit, appears in the last war. | gated | Beings | Before his appearance only the legend: Kusven of the winter tales, the grave-wind who serves the Old God of Death, told as the sailors' and shore folk's belief. After it, his deeds on the field, named. | Gate: the servant-appearance flag `zin_kusven_forth`. |
 | C25 | That servant is **Kusven** (formerly Edvoid; owner, 24 October 2026, K29). | known legend | Everyone | His name is known from the start, as a legend (owner answer Q-70, K55, 25 October 2026, superseding the sealed rule). His making by Zol and his true nature stay unsaid. | "Edvoid" stays banned (`bw_superseded_names_002`); `kl_sealed_021` is retired. |
 | C27 | Lesser New Gods exist besides the twelve, and they are stronger than most Great Spirits (owner, 24 October 2026). | truth (existence), sealed (their strength relative to spirits) | Everyone may know of lesser gods; their rank against spirits is known to Beings | Lesser gods of shrines and places, unnamed, as worshippers see them; no ranking against spirits. | Answer rule (naming slot); writing rule. |
@@ -128,22 +128,22 @@ Ids are stable: the check data (section 4) refers to them.
 | A6 | The theft of the Necklace of the Abyss and the thief's unending life. | gated | Insiders | Nothing. | The Afrit mechanic's thief event. |
 | A7 | The names of the lesser artifacts (proposed Ring of Doors, Crown of Witnesses, Bracelet of the First Seal). | gated | Insiders | "Graces of the Deliverer" through `zin_loc_artifacts`. | `zin_afrit_revealed`. |
 | A8 | The Deliverer's blessings flow from Afrit's power, the necklace and his prepared centre. | gated | Insiders | That the blessings are real, as the faithful see them. | `zin_afrit_revealed`. |
-| A9 | Afrit and Eindil are brothers; Afrit betrayed him. | gated | Beings (Horos, Lorien); Insiders | Nothing before Yeldenne. | `zin_horos_dead` for the brotherhood; `zin_afrit_revealed` for public text in Aenor. |
+| A9 | Afrit and Einar are brothers; Afrit betrayed him. | gated | Beings (Horos, Lorien); Insiders | Nothing before Yeldenne. | `zin_horos_dead` for the brotherhood; `zin_afrit_revealed` for public text in Aenor. |
 | A10 | Afrit's eastern reserve of courts. | gated | Insiders | Nothing. | `zin_afrit_revealed` or `zin_afrit_king_of_east`. |
-| A11 | Afrit's private dimension. | gated | Insiders, then Eindil | Nothing before Yeldenne. | `zin_horos_dead`. |
+| A11 | Afrit's private dimension. | gated | Insiders, then Einar | Nothing before Yeldenne. | `zin_horos_dead`. |
 | A12 | Afrit's true faces (the gated portraits and their names). | gated | Insiders | Nothing. | `zin_afrit_revealed`; Worshipdom earlier. |
 
-### 3.4 Eindil, Glo and the wizard (E)
+### 3.4 Einar, Glo and the wizard (E)
 
 | Id | Fact | Layer | Who may know | What text may say | Gate or rule |
 | --- | --- | --- | --- | --- | --- |
-| E1 | The man from the ice is Eindil, son of Ein, grandson of Aen. | gated | Beings (Lorien, Horos, Afrit) | "The Man from the Ice" (P) through `zin_loc_eindil`. | `zin_eindil_named`. |
-| E2 | How, where and why Eindil was put to sleep, and why he lost his memory. | mystery-open | Nobody | Nothing. | Answer rule. |
+| E1 | The man from the ice is Einar, son of Ein, grandson of Aen. | gated | Beings (Lorien, Horos, Afrit) | "The Man from the Ice" (P) through `zin_loc_einar`. | `zin_einar_named`. |
+| E2 | How, where and why Einar was put to sleep, and why he lost his memory. | mystery-open | Nobody | Nothing. | Answer rule. |
 | E3 | Glo is Horos's own heart and holds part of Glernaen's power. | gated | Beings (Horos) | "A crystal of old and holy power" through `zin_loc_glo`. | `zin_horos_dead`; Yeldenne earlier. |
-| E4 | Where Varner is before he appears. | gated (authorial place in [magic_and_wizards.md](magic_and_wizards.md), 4.1) | Beings | Legend only; no place. | `zin_eindil_returned`, or the Magical Forest's `zin_eindil.87` chain. |
+| E4 | Where Varner is before he appears. | gated (authorial place in [magic_and_wizards.md](magic_and_wizards.md), 4.1) | Beings | Legend only; no place. | `zin_einar_returned`, or the Magical Forest's `zin_einar.87` chain. |
 | E5 | Golbran survives Varner's last wards. | gated | Nobody until the palace | Doubt: "nobody has seen him" (journey spec). | The palace battle event, then `zin_golbran_dead`. |
 | E6 | Golbran's species and origin. | mystery-open | Nobody | Nothing beyond small and purple. | Answer rule. |
-| E7 | What the Necklace of the Abyss can do, and what it will do to Eindil. | mystery-open | Nobody | Nothing. | Answer rule. |
+| E7 | What the Necklace of the Abyss can do, and what it will do to Einar. | mystery-open | Nobody | Nothing. | Answer rule. |
 
 ### 3.5 Other secrets and open questions of the vault (V)
 
@@ -157,7 +157,7 @@ Ids are stable: the check data (section 4) refers to them.
 | V6 | Whether the Void, the Nether, the Abyss and Afrit's realm connect. | mystery-open | Nobody | Each by its own name. | Answer rule. |
 | V7 | How Elzon obtained Zol's magic, and whether Zol willed it. | mystery-open | Nobody | That the Necromancer used a terrible old magic, attributed. | Answer rule. |
 | V8 | That Zol consumed Elzon at his end. | disputed (owner-favoured working explanation) | Scholars may suspect | That the Necromancer fell; how is disputed and attributed. | Answer rule. |
-| V9 | Volgan's arming in the Ember Lands at the start. | disputed (outside Mirolon) | Insiders: Mirolon's wardens and scouts | Mirolon states it plainly; elsewhere it is a rumour the courts laugh at. | Viewer-dependent until `zin_volgan_marches`. |
+| V9 | Velkhar's arming in the Ember Lands at the start. | disputed (outside Mirolon) | Insiders: Mirolon's wardens and scouts | Mirolon states it plainly; elsewhere it is a rumour the courts laugh at. | Viewer-dependent until `zin_velkhar_marches`. |
 | V10 | Black ships among the islands of the Kusmeel (4A 1744). | disputed | Island fishermen | Fishermen's tales that no court believes. | Attribution required until `zin_zol_rising`. |
 | V11 | The dwarves' homeland. | mystery-open | Nobody | The four holds (Kunhrim, Hrakbrund, Brundahrim, Gromkerm) and Gromatrak's history; their first homeland is never told. | Answer rule. |
 | V12 | What "Ainu" means. | mystery-open | Nobody | "The First Men". | Answer rule. |
@@ -167,10 +167,10 @@ Ids are stable: the check data (section 4) refers to them.
 | V16 | Whether the Gala and Sunhot elves are kin. | mystery-open | Nobody | Each people on its own. | Answer rule. |
 | V17 | The hearth-names of men. | custom | Each household | That hearth-names exist; never one printed. | Writing rule (names spec); no rule needed in the scan beyond review. |
 | V18 | What the Mirror of First Rain shows. | belief | The Gala | As the Keepers' or the asker's interpretation. | Attribution required. |
-| V19 | The cause of Eindil's and Afrit's long lives. | mystery-open | Nobody | Nothing beyond "the First Men lived long". | Answer rule. |
+| V19 | The cause of Einar's and Afrit's long lives. | mystery-open | Nobody | Nothing beyond "the First Men lived long". | Answer rule. |
 | V20 | Gektor is a sorcerer-chief who traps and bleeds lesser spirits; his claim to kill Great Spirits is a boast; Gorbatik is Golbran (owner, 24 October 2026). Gektor's kind is still open. | truth (deeds), disputed (the boast), mystery-open (his kind) | The West Lands know his trade; the boast is his own | His trade and his boast, the boast always as his claim; never his kind or age. | Attribution for the boast; age rule. |
 | V21 | The Holy Seven's proposed in-world labels (Seven Before Names, Seven Who Never Were, and the rest). | belief (unselected proposals) | Scholars, sceptics | Only if the owner selects one; then attributed. | Term rule, allowance only. |
-| V22 | Whether Volgan's storms are his working. | mystery-open | Nobody | The storms, and fear of them. | Answer rule. |
+| V22 | Whether Velkhar's storms are his working. | mystery-open | Nobody | The storms, and fear of them. | Answer rule. |
 | V23 | The exact age of any being. Old Gods are millions of years old and Great Spirits can be very old, but no figure is ever given (owner, 24 October 2026). | mystery-kept | Nobody in text | "Ancient", "older than the charts", "of a great age"; never a number of years for any being, man or god. | `kl_mystery_027`. |
 
 ### 3.6 The deep past of the six fallen realms (F)
@@ -213,15 +213,15 @@ The module-level checks stay as early warnings: `secrecyLeaks` in `tools/content
   "gates": {
     "zin_afrit_revealed": { "earlyViewers": ["Worshipdom"], "keySuffixes": ["_revealed", "_true", "_private", "_hub"], "implies": [] },
     "zin_afrit_dead": { "implies": ["zin_afrit_revealed"] },
-    "zin_eindil_named": { "earlyViewers": [], "keySuffixes": ["_named"], "implies": [] },
+    "zin_einar_named": { "earlyViewers": [], "keySuffixes": ["_named"], "implies": [] },
     "zin_horos_dead": { "earlyViewers": ["Yeldenne"], "keySuffixes": ["_heart"], "implies": [] },
-    "zin_eindil_returned": { "earlyViewers": [], "keySuffixes": [], "implies": [] },
-    "zin_varner_dead": { "implies": ["zin_eindil_returned"] },
+    "zin_einar_returned": { "earlyViewers": [], "keySuffixes": [], "implies": [] },
+    "zin_varner_dead": { "implies": ["zin_einar_returned"] },
     "zin_golbran_dead": { "implies": ["zin_varner_dead"] },
     "zin_zol_servant_appeared": { "aliases": ["zin_zol_manifested"], "implies": [] },
-    "zin_volgan_marches": { "earlyViewers": ["Mirolon"], "implies": [] },
+    "zin_velkhar_marches": { "earlyViewers": ["Mirolon"], "implies": [] },
     "zin_zol_rising": { "implies": [] },
-    "zin_volgan_body_destroyed": { "implies": [] }
+    "zin_velkhar_body_destroyed": { "implies": [] }
   },
   "markers": {
     "attribution": "say|says|said|tell|tells|told|tale|tales|story|stories|song|songs|sing|sings|believe|believes|believed|belief|hold that|holds that|held that|teach|teaches|taught|legend|legends|myth|myths|claim|claims|claimed|swear|swears|pray|prays|it is said|according to|in the old books|the faithful|pilgrims|priests|confessors|elders|old wives|scholars|sceptics",
@@ -282,11 +282,11 @@ The command line is unchanged.
 | Gate | Keys that may carry the truth before it | Keys that may carry it after it |
 | --- | --- | --- |
 | `zin_afrit_revealed` | Keys whose manifest viewers are only the Worshipdom; keys ending `_hub`; the Afrit mechanic's private events | Keys ending `_revealed`, `_true` or `_private`; keys in the manifest under this gate or `zin_afrit_dead` (for example Afrit's true faces, the council's true name, the artifacts' true names, the king's murder) |
-| `zin_eindil_named` | None | Keys ending `_named`; `zin_loc_eindil_true`, `zin_loc_camp_host_true`; journey events from Lorien's naming onward |
+| `zin_einar_named` | None | Keys ending `_named`; `zin_loc_einar_true`, `zin_loc_camp_host_true`; journey events from Lorien's naming onward |
 | `zin_horos_dead` | Yeldenne's own keys | Keys ending `_heart`; `zin_loc_glo_true`; the Yeldenne events from the guardian's death |
-| `zin_eindil_returned` | The Magical Forest's `zin_eindil.87` chain, through the manifest | Varner's character keys and the war events that show him |
+| `zin_einar_returned` | The Magical Forest's `zin_einar.87` chain, through the manifest | Varner's character keys and the war events that show him |
 | the servant-appearance flag | None | The war events of the servant's appearance; never with an identity |
-| `zin_volgan_marches` | Mirolon's keys (manifest viewer Mirolon) | Every key |
+| `zin_velkhar_marches` | Mirolon's keys (manifest viewer Mirolon) | Every key |
 
 ### 4.5 Normalisation and sentence splitting
 
@@ -319,7 +319,7 @@ Where `phrase` lists `a` and `b`, both must occur in one sentence.
 | `kl_sealed_014` | C6 | answer | `Zol\s+(?:grows\|gains\|gathers)\s+(?:stronger\|in\s+strength\|power)\s+(?:every\|each)\s+day` | Signs are allowed, the rule is not. |
 | `kl_sealed_015` | C7 | answer | `(?:feed\|feeds\|fed\|sustain\|sustains\|sustained)\s+(?:Zol\|his\s+presence)\|Zol\s+(?:could\|would\|might\|will)\s+fade` | |
 | `kl_sealed_016` | C9, C10 | answer | `New\s+Gods?\s+(?:who\s+)?(?:serve\|serves\|served\|obey\|kneel\s+to)\s+Zol\|Zol's\s+(?:divine\|godly)\s+servants?` | |
-| `kl_sealed_017` | C11, C12 | answer | `Volgan\s+(?:once\s+)?(?:served\|overcame\|overthrew\|betrayed)\s+(?:a\|the\|his)\s+(?:New\s+)?God` | |
+| `kl_sealed_017` | C11, C12 | answer | `Velkhar\s+(?:once\s+)?(?:served\|overcame\|overthrew\|betrayed)\s+(?:a\|the\|his)\s+(?:New\s+)?God` | |
 | `kl_sealed_018` | C17, C18 | phrase | a: `devils?` b: `(?:served\|serve\|escaped\|fled)\s+(?:an?\s+)?(?:Old\s+God\|old\s+god\|another\s+god)\|other\s+Old\s+Gods?` | Devils' origin and other Old Gods. |
 | `kl_sealed_019` | W1, W15 | answer | `(?:Aoaz\|our\s+land\|this\s+continent)\s+is\s+(?:small\|a\s+small\|but\s+a\s+small\|one\s+of\s+many)` | |
 | `kl_sealed_021` | C25 | retired | (none) | Retired 25 October 2026 (K55, Q-70): Kusven is a known legend from the start. "Edvoid" is still caught by `bw_superseded_names_002`. |
@@ -339,15 +339,15 @@ Where `phrase` lists `a` and `b`, both must occur in one sentence.
 | `kl_gated_008` | A6 | term | `Sevrin\|unending\s+life\|the\s+immortal\s+thief` | the thief event (manifest) |
 | `kl_gated_009` | A8 | phrase | a: `blessings?\|miracles?\|healing` b: `necklace\|Abyss\|stolen\s+power\|borrowed\s+power` | `zin_afrit_revealed` |
 | `kl_gated_010` | A11 | phrase | a: `Deliverer\|Aurevan\|Afrit` b: `(?:own\|private\|hidden)\s+(?:realm\|dimension\|world)` | `zin_horos_dead` |
-| `kl_gated_011` | E1 | term | `Eindil(?:'s)?` | `zin_eindil_named` |
-| `kl_gated_012` | E1 | term | `son\s+of\s+Ein\|grandson\s+of\s+Aen` | `zin_eindil_named` |
+| `kl_gated_011` | E1 | term | `Einar(?:'s)?` | `zin_einar_named` |
+| `kl_gated_012` | E1 | term | `son\s+of\s+Ein\|grandson\s+of\s+Aen` | `zin_einar_named` |
 | `kl_gated_013` | E3 | term | `Glo` (case-sensitive) | `zin_horos_dead` |
 | `kl_gated_014` | E3 | answer | `Horos(?:'s)?\s+(?:own\s+)?heart\|heart\s+of\s+Horos` | `zin_horos_dead` |
 | `kl_gated_015` | E3 | phrase | a: `Glernaen` b: `crystal\|Glo\|heart\|stone` | `zin_horos_dead` |
-| `kl_gated_016` | E4 | place | subject: `Varner\|the\s+wizard\s+of\s+the\s+Unbinding\|Golbran` | `zin_eindil_returned` |
+| `kl_gated_016` | E4 | place | subject: `Varner\|the\s+wizard\s+of\s+the\s+Unbinding\|Golbran` | `zin_einar_returned` |
 | `kl_gated_017` | E5 | answer | `Golbran\s+(?:lives\|survived\|survives\|is\s+alive\|still\s+lives\|did\s+not\s+die)` | the palace event (manifest) |
 | `kl_gated_018` | C24 | answer | `Zol's\s+(?:most\s+loyal\|greatest\|chief\|first\|mightiest)\s+servant` | the servant-appearance flag |
-| `kl_gated_019` | V9 | phrase | a: `Volgan\|Dead\s+Lands\|Dominion` b: `arming\|arms\|musters?\|rebuild\w*\|marches\|will\s+march` | `zin_volgan_marches`; Mirolon early; severity review elsewhere when an attribution or dispute marker is present |
+| `kl_gated_019` | V9 | phrase | a: `Velkhar\|Dead\s+Lands\|Dominion` b: `arming\|arms\|musters?\|rebuild\w*\|marches\|will\s+march` | `zin_velkhar_marches`; Mirolon early; severity review elsewhere when an attribution or dispute marker is present |
 
 #### Belief and dispute (the sentence must carry a marker)
 
@@ -384,11 +384,11 @@ Where `phrase` lists `a` and `b`, both must occur in one sentence.
 | `kl_mystery_012` | V2 | phrase | a: `Mistake` b: `(?:called\|named)\s+(?:so\s+)?(?:because\|after\|for)\|the\s+mistake\s+(?:was\|of\s+Zol\s+was)` | |
 | `kl_mystery_013` | V3 | answer | `(?:rules\|governs\|keeps\|holds)\s+(?:Zol's\s+Mistake\|Furviatlon)\s+for\s+Zol` | |
 | `kl_mystery_014` | V4 | answer | `Roka's\s+(?:people\|kin\|kind\|folk),?\s+(?:the\|called\|named)\s+[A-Z]` | |
-| `kl_mystery_015` | C23 | answer | `Volgan(?:'s\s+spirit)?\s+(?:is\|was)\s+(?:gone\|dead\|destroyed\|ended\|no\s+more)\s+for\s+ever\|Volgan\s+(?:will\|shall)\s+return\|Volgan\s+(?:lives\|survives\|lives\s+on)` | Active after `zin_volgan_body_destroyed`; an attribution marker lowers it to review. |
+| `kl_mystery_015` | C23 | answer | `Velkhar(?:'s\s+spirit)?\s+(?:is\|was)\s+(?:gone\|dead\|destroyed\|ended\|no\s+more)\s+for\s+ever\|Velkhar\s+(?:will\|shall)\s+return\|Velkhar\s+(?:lives\|survives\|lives\s+on)` | Active after `zin_velkhar_body_destroyed`; an attribution marker lowers it to review. |
 | `kl_mystery_016` | E6 | answer | `Golbran\s+(?:is\|was)\s+(?:a\|an\|one\s+of\s+the)\s+\w+\s+(?:spirit\|elf\|demon\|goblin\|gnome\|devil\|kind\|folk\|people\|race)` | |
 | `kl_mystery_017` | V16 | phrase | a: `Gala` b: `Sunhot` and `kin\|kindred\|cousins\|same\s+people\|one\s+people\|related\|descended` | Three-way: all in one sentence. |
 | `kl_mystery_018` | V11 | answer | `dwar(?:f\|ves\|ven)\s+(?:of\|from)\s+[A-Z]\|dwar(?:f\|ven)\s+(?:home\|homeland\|halls\|kingdom)` | |
-| `kl_mystery_019` | E2 | phrase | a: `Eindil\|the\s+Man\s+from\s+the\s+Ice` b: `(?:put\|placed\|laid\|cast)\s+(?:to\|into)\s+(?:sleep\|the\s+ice)\s+by\|slept\s+because` | |
+| `kl_mystery_019` | E2 | phrase | a: `Einar\|the\s+Man\s+from\s+the\s+Ice` b: `(?:put\|placed\|laid\|cast)\s+(?:to\|into)\s+(?:sleep\|the\s+ice)\s+by\|slept\s+because` | |
 | `kl_mystery_020` | V14 | phrase | a: `Bastian` b: `Lesser\s+Spirit\|Great\s+Spirit\|First\s+Men\|died\s+(?:long\|centuries)\s+ago\|(?:First\|Second\|Third)\s+Age` | Bastian is a living man of the Fourth Age (owner); text that makes him a spirit, a First Man or a figure of an earlier age contradicts canon. |
 | `kl_mystery_021` | V15 | answer | `Zhen\s+Hills\s+(?:lie\|lay\|are\|stand)\s+(?:in\|near\|beside\|south\|north\|east\|west)\|arcanists?\s+(?:are\|were)\s+(?:men\|elves\|spirits\|giants\|a\s+people\|an\s+order)` | |
 | `kl_mystery_022` | V6 | phrase | a: `Void\|Nether\|Abyss` b: `(?:connect\|connects\|joined\|same\s+(?:place\|realm)\|one\s+realm\|leads?\s+(?:to\|into)\|opens?\s+(?:on\|into))` | Only when two of the three names share the sentence. |
@@ -396,7 +396,7 @@ Where `phrase` lists `a` and `b`, both must occur in one sentence.
 | `kl_mystery_024` | V7 | answer | `Elzon\s+(?:stole\|was\s+given\|bargained\s+for\|received\|took)\s+(?:the\s+\|Zol's\s+)?(?:old\s+)?(?:magic\|power)` | |
 | `kl_mystery_025` | C22 | answer | `souls?\s+(?:are\|is\|were\|was)\s+(?:bound\|chained\|trapped\|enslaved\|caged)` | An attribution marker lowers it to review. |
 | `kl_mystery_027` | V23 | answer | `\b(?:\d[\d,.]*\|\w+ty(?:-\w+)?\|one\|two\|three\|four\|five\|six\|seven\|eight\|nine\|ten\|eleven\|twelve\|hundreds?\|thousands?\|millions?)\s+(?:years?\|winters\|summers\|centuries\|ages)\s+(?:old\|of\s+age)\b\|\b(?:aged\|at\s+the\s+age\s+of\|in\s+(?:his\|her\|its)\s+\w+(?:th\|st\|nd\|rd)\s+year)\b` | Owner rule of 24 October 2026: no being's exact age is stated anywhere. A reign's year ("in the nineteenth year of his reign") is not an age and passes, because it names a reign, not a being's years. |
-| `kl_mystery_026` | V22 | answer | `Volgan(?:'s)?\s+(?:raised\|made\|sends\|sent\|calls?\|called)\s+(?:the\s+)?storms?\|storms?\s+(?:of\|made\s+by\|raised\s+by)\s+Volgan` | Review severity; the world bible's "Volgan's storms" is a proposal. |
+| `kl_mystery_026` | V22 | answer | `Velkhar(?:'s)?\s+(?:raised\|made\|sends\|sent\|calls?\|called)\s+(?:the\s+)?storms?\|storms?\s+(?:of\|made\s+by\|raised\s+by)\s+Velkhar` | Review severity; the world bible's "Velkhar's storms" is a proposal. |
 
 ### 4.7 Allowances
 
@@ -430,12 +430,12 @@ Each row is a test case for `tools/content/tests/` (a planted value run through 
 | `zin_worshipdom_council_hub` (viewer Worshipdom) | "The Hidden Council meets at the third bell." | pass | early viewer |
 | `zin_aenor_event_council_desc` (viewer any) | "[zin_loc_council] meets at the third bell." | pass | the call is removed before matching; the label switches at the gate |
 | `zin_aenor_event_rumour_desc` | "$zin_loc_council_true$ meets tonight." | fail | nested gated key in a public key |
-| `zin_eindil_stranger_desc` | "The Man from the Ice asks the way to the coast." | pass | no rule |
-| `zin_eindil_stranger_desc` | "Eindil asks the way to the coast." | fail before `zin_eindil_named` | `kl_gated_011` |
+| `zin_einar_stranger_desc` | "The Man from the Ice asks the way to the coast." | pass | no rule |
+| `zin_einar_stranger_desc` | "Einar asks the way to the coast." | fail before `zin_einar_named` | `kl_gated_011` |
 | `zin_yeldenne_desc` | "In the hall lies a crystal of old and holy power." | pass | no rule |
 | `zin_yeldenne_desc` | "Glo, the heart of Horos, burns green in the hall." | fail before `zin_horos_dead` | `kl_gated_013`, `kl_gated_014` |
 | `zin_elves_wizard_desc` | "The elders tell of the wizard of the Unbinding and his small purple servant." | pass | no place named |
-| `zin_elves_wizard_desc` | "The wizard of the Unbinding lives quietly in the Magic Mountains." | fail before `zin_eindil_returned` | `kl_gated_016` (a staged place name) |
+| `zin_elves_wizard_desc` | "The wizard of the Unbinding lives quietly in the Magic Mountains." | fail before `zin_einar_returned` | `kl_gated_016` (a staged place name) |
 | `zin_lore_dardan_desc` | "Millions died at Dardan, and the Gala still read their names." | pass | no place, no answer |
 | `zin_lore_dardan_desc` | "Dardan lies south of the Great Lake." | fail | `kl_mystery_010` |
 | `zin_lore_bastian_desc` | "Bastian, the famous wizard of men, still walks the roads of the Middle Lands." | pass | canon, no age |

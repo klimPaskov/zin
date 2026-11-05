@@ -10,7 +10,7 @@ Text authoring and the builder module may start in phase 2 (the open entries are
 
 The Chronicle of Aoaz is an in-game codex: one scripted window, opened from the top of the screen, in which a player can read the whole history of Aoaz. It covers the cosmology, the Holy Seven, the Old and New Gods, the spirits, every age and its major events, and every figure, people, region, institution and relic in the owner's lore vault. It is the main way ZIN meets goal 5 of [PROGRAM.md](../PROGRAM.md) ("the whole history of Aoaz is readable in game").
 
-The Chronicle keeps the story's secrets. Most entries are open on 1 Thaw 4A 1748. Entries about Afrit, Eindil's identity, Glo's fate and the events of the War of the Last Crowns stay hidden until the shared story flags are set. Hidden entries are absent, not greyed out. So the Chronicle tells each game's history as it happens, never ahead of it.
+The Chronicle keeps the story's secrets. Most entries are open on 1 Thaw 4A 1748. Entries about Afrit, Einar's identity, Glo's fate and the events of the War of the Last Crowns stay hidden until the shared story flags are set. Hidden entries are absent, not greyed out. So the Chronicle tells each game's history as it happens, never ahead of it.
 
 The Chronicle is not the *Chronicle of the Age* (`zin_world.110`), the end-of-game event that sums up one campaign ([05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md)). The codex links to it through its ending entries and reuses its lines (section 9).
 
@@ -21,18 +21,18 @@ The Chronicle shows; it never decides. Its buttons only select categories, entri
 | Fact | Status | Source |
 | --- | --- | --- |
 | The vault is canon. Established facts are fixed. Proposals stay proposals until the owner adopts them. Open questions stay open | owner rule | *Canon Policy*, [CONVENTIONS.md](../CONVENTIONS.md) |
-| Start on 1 Thaw 4A 1748: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| Start on 1 Thaw 4A 1748: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | Ordinary people know the Deliverer, not the name Afrit | established | *Fourth Age Canon Register* |
 | No text may name Afrit or call the Deliverer a demon before `zin_afrit_revealed`, except text shown only to Afrit's own country | contract rule | [00_shared_contract.md](../04_mechanics/00_shared_contract.md), "The secret" |
-| Public and true labels (the Deliverer / Afrit, the Man from the Ice / Eindil, "a crystal of old and holy power" / Horos's heart) | spec rule | [03_names_and_terms.md](../02_lore/03_names_and_terms.md), "Labels before and after a reveal" |
+| Public and true labels (the Deliverer / Afrit, the Man from the Ice / Einar, "a crystal of old and holy power" / Horos's heart) | spec rule | [03_names_and_terms.md](../02_lore/03_names_and_terms.md), "Labels before and after a reveal" |
 | "The Kingdom Behind the Throne" and any statement that the Deliverer's people govern Aenor appear only to the Worshipdom or after the reveal | spec rule | [04_fourth_age_history_for_play.md](../02_lore/04_fourth_age_history_for_play.md) |
-| Eindil learns his name at Gala; the courts learn it only when he gives his warnings (stage 8) | spec rule | [eindil_journey.md](../04_mechanics/eindil_journey.md), stage 5 |
+| Einar learns his name at Gala; the courts learn it only when he gives his warnings (stage 8) | spec rule | [einar_journey.md](../04_mechanics/einar_journey.md), stage 5 |
 | Proposed lore reads in game as the world's own history; documents keep the label | owner direction, 18 October 2026 | [PROGRAM.md](../PROGRAM.md) §5 |
 | Šodolôrō is written Šodolôro in game (the font cannot draw ō) | integration decision S11 | [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) |
 | All art is image-generated; code only slices, resizes and converts | owner rule | [01_art_pipeline.md](../08_art_and_assets/01_art_pipeline.md) |
 | The Chronicle's name, framing, categories, layout, unlock rules, entry list, every title and every plate subject | **proposed** | this spec |
 
-The Chronicle never closes a question the vault leaves open: the birth order of Ein's sons and why Ein refused Afrit; where and how Eindil was put to sleep; which arm Eindil loses; where Dardan, the palace cliff and the western war-kingdom lie; whether Volgan's spirit survives; who keeps Furviatlon for Zol; what the dead of the Mistake are; Zol's servants' names; the King of Demons' name; Agon's rank; Roka's fate and his people's name; Volgan's former patron; Glernaen's fellow gods; whether the Gala elves are kin to the Sunhot elves; where the dwarves first dwelt; the names of the Holy Seven; anything about He Who Was, Is and Will Be beyond his title and place; Golbran's origin; the Golden King's personal name; what the Necklace will do to Eindil.
+The Chronicle never closes a question the vault leaves open: the birth order of Ein's sons and why Ein refused Afrit; where and how Einar was put to sleep; which arm Einar loses; where Dardan, the palace cliff and the western war-kingdom lie; whether Velkhar's spirit survives; who keeps Furviatlon for Zol; what the dead of the Mistake are; Zol's servants' names; the King of Demons' name; Agon's rank; Roka's fate and his people's name; Velkhar's former patron; Glernaen's fellow gods; whether the Gala elves are kin to the Sunhot elves; where the dwarves first dwelt; the names of the Holy Seven; anything about He Who Was, Is and Will Be beyond his title and place; Golbran's origin; the Golden King's personal name; what the Necklace will do to Einar.
 
 ## Design
 
@@ -49,7 +49,7 @@ Voice rules (the builder checks the mechanical ones, section 12):
 5. **Established lore stays itself.** An established paragraph keeps every fact and the key wording of its vault section. Editing is limited to shortening, reordering, joining sentences, removing status labels and hedges about canon, and replacing modern words.
 6. **No foreshadowing.** An entry open at the start describes the world up to 1 Thaw 4A 1748. It never says what will happen ("he would later…"). Later fates are added as new pages when their flags are set.
 7. **Dialogue.** At most two quoted lines per entry, attributed ("so the stranger later told it"). Only lines from the vault chronicle.
-8. **Names.** Canonical spellings (Eindil, Zol's Mistake, Aenor, Šodolôro, Golbran, Kilinti, Hunhun). Never Einendil, Kusven, Rush, Gorbat, Klinti, Huhun, "Sovereign Spirit". Adjectives as the names spec says (Aenoran, Leren, Mirolonese).
+8. **Names.** Canonical spellings (Einar, Zol's Mistake, Aenor, Šodolôro, Golbran, Kilinti, Hunhun). Never Einendil, Kusven, Gorbat, Klinti, Huhun, "Sovereign Spirit". Adjectives as the names spec says (Aenoran, Leren, Mirolonese).
 
 ### 2. Categories
 
@@ -70,7 +70,7 @@ Eleven categories, in this order. Each has a sigil (24 × 24) and a category pla
 | 11 | `relics` | Relics and Wonders | Glo, the blue sword, the Necklace and the rest | 7 | 4 |
 | | | **Total** | | **180** | **138 (77%)** |
 
-The End of the Age has no open entries at the start; its category button is hidden until its first entry unlocks (`zin_eindil_awake` or `zin_golden_king_dead` on the historical path). Every other category is visible from the first day.
+The End of the Age has no open entries at the start; its category button is hidden until its first entry unlocks (`zin_einar_awake` or `zin_golden_king_dead` on the historical path). Every other category is visible from the first day.
 
 ### 3. Entry layout
 
@@ -152,7 +152,7 @@ Triggers (generated, `common/scripted_triggers/zin_chronicle.txt`):
 | --- | --- |
 | `zin_chr_unlocked_<id>` | The entry's unlock condition holds (section 6), evaluated with ROOT = the viewing player |
 | `zin_chr_part_<id>_<n>` | Later part *n* of the entry is unlocked |
-| `zin_chr_heir_known` | `has_global_flag = zin_eindil_named` and (`check_variable = { global.zin_eindil_stage > 7 }` or ROOT is the current host, `zin_eindil_is_host`) |
+| `zin_chr_heir_known` | `has_global_flag = zin_einar_named` and (`check_variable = { global.zin_einar_stage > 7 }` or ROOT is the current host, `zin_einar_is_host`) |
 | `zin_chr_viewer_is_hub` | ROOT `zin_afrit_is_hub` |
 | `zin_chr_cat_<n>_has_open` | At least one entry of category *n* is unlocked (category button visibility) |
 
@@ -187,14 +187,14 @@ Notation used in the entry list:
 | `rev` | `zin_afrit_revealed` |
 | `hub` | The viewer is the Worshipdom (`zin_chr_viewer_is_hub`); it reads its own private record from the start |
 | `heir` | `zin_chr_heir_known` |
-| `S≥n` | `global.zin_eindil_stage` ≥ *n* |
+| `S≥n` | `global.zin_einar_stage` ≥ *n* |
 | `,` and `|` | and, or |
 
 Rules:
 
 1. **Open by default.** Everything that happened before 4A 1748, every people, land, order and relic, and every figure whose existence is public knowledge is open at the start. Open entries contain nothing that the start must hide.
 2. **The secret of Afrit.** Any text that names Afrit, the Hidden Council, the Kingdom Behind the Throne, the Council's decision of 4A 1746, the thief Sevrin, the Ring of Doors, the Crown of Witnesses or the Bracelet of the First Seal, or that links the Deliverer to demons, false godhood or the Golden King's murder, requires `rev`, or `rev | hub`. Before `rev`, no open text sets the Deliverer beside the "false gods" discussion of *Worship and Rank*.
-3. **The heir.** The name Eindil, his descent from Ein and anything learned at Gala or Yeldenne require `heir` (the courts learn his name at stage 8; the host knows earlier). Before that he is "the Man from the Ice" or "the stranger". His kinship with Afrit requires `heir, rev`.
+3. **The heir.** The name Einar, his descent from Ein and anything learned at Gala or Yeldenne require `heir` (the courts learn his name at stage 8; the host knows earlier). Before that he is "the Man from the Ice" or "the stranger". His kinship with Afrit requires `heir, rev`.
 4. **Glo.** Before `F:zin_horos_dead, S≥8` Glo is "a crystal of old and holy power" kept by Horos and said to hold part of Glernaen's power. That it is Horos's heart, and who carries it, require those flags. Divergent fates of Glo have their own parts (relic 1101).
 5. **The war and the end of the age.** Each story entry unlocks on the flag of its event. Its text says only what that flag guarantees. Details that need further flags are separate parts.
 6. **Divergence.** If a flag never fires, its entry never appears. Divergent outcomes that the mechanics name (the Golden King survives, Glo sealed, a western crown holds Parim, the proposed endings) have their own entries or parts, so the Chronicle of a diverging game is still true.
@@ -233,7 +233,7 @@ Plate rules (the icon catalog's rules apply in full):
 
 1. No plate shows Zol in any form, a servant of Zol, a New God's figure, the Holy Seven, or any symbol of He Who Was, Is and Will Be (those entries use the category plate).
 2. No plate shows the face or figure of Afrit or Aurevan. Afrit's demonic form appears in no plate (the Chronicle needs none).
-3. Eindil appears only in plates of gated entries, always seen from far away or from behind, cloaked so that neither arm can be judged.
+3. Einar appears only in plates of gated entries, always seen from far away or from behind, cloaked so that neither arm can be judged.
 4. Horos is drawn from the established text only (yellow-green armour, blue eyes, thorn-like helm, large blue sword, green crystal at his breast), not from the owner's private drawings, until the owner says otherwise (decision A6).
 5. Golbran is small, purple and humanoid, nothing more. Sunhot elves are over three metres tall; Gala elves are never drawn beside Sunhot elves in a way that settles their kinship.
 6. No plate places Dardan, the palace cliff or Yeldenne on a recognisable map. No lettered maps.
@@ -261,7 +261,7 @@ Category sigils (proposed): order, a ring of seven faint stars; first_age, a pla
 
 Category plates (proposed subjects): order, stars over a black sea with one pale band of light; first_age, ancient banners on a windswept hill; second_age, mourners at rebuilt walls in rain; third_age, a grey city under pale lanterns; fourth_age, Parim's towers above the Great Lake; last_crowns, smoke over a crossroads where banners meet; figures, an empty scriptorium desk with a lamp; peoples, a crowded market of many folk seen from above; lands, mountains, sea and forest folding into each other at dusk; orders, a long table of seals and ribbons; relics, a dark velvet case with empty hollows.
 
-Owner approval follows the art pipeline: plates showing Horos, Eindil, Varner or Golbran are in the owner-approval group. Until approved they show the category plate, so nothing waits.
+Owner approval follows the art pipeline: plates showing Horos, Einar, Varner or Golbran are in the owner-approval group. Until approved they show the category plate, so nothing waits.
 
 Budget: 138 plates, of which 30 are crops of catalog event generations; 108 new single generations plus retries (about 135 calls), one theme sheet, one sigil sheet.
 
@@ -347,15 +347,15 @@ Canon Policy in practice:
 | Proposed name, date, episode adopted by the specs or the proposed chronology (Aurevan, Harion, Merovan, Sevrin, the Charters of Parim, the Wall Accord, the Thirteen Days, the Pale Regency, the Black Roots, the Last Tithe, the Mirror of First Rain, the lesser artifacts) | Written as history; `status: proposed` |
 | Proposals the vault gives as unselected alternatives | Not used; the text says the matter is unknown |
 | Open question | Said as open (voice rule 3); the forbidden-claims list guards it |
-| Superseded material (Einendil, Edvoid, Rush, the 100,000-year and 5,000-year figures, the 128-year Third Age) | Never used |
+| Superseded material (Einendil, Edvoid, the 100,000-year and 5,000-year figures, the 128-year Third Age) | Never used |
 
 ### 12. Builder checks
 
 1. **Schema and ids.** Every entry validates; ids are unique, stable and in their category's range; every `related` key exists; 120 ≤ entries ≤ 180; every category has at least 5 entries.
 2. **Conditions.** Every flag in `unlock` and `when` exists in the shared contract or the additions register; every later part's condition implies its entry's unlock condition.
 3. **Links.** No link from an entry to a target whose unlock is not implied by the source's unlock is shown before the target unlocks (checked by construction: the link's visibility trigger includes the target's unlock).
-4. **Secrecy by implication.** For each text variant the builder computes the conjunction of flags its conditions guarantee. Text whose conditions do not imply `rev | hub` must not match the Afrit list: "Afrit", "Hidden Council", "Kingdom Behind the Throne", "Sevrin", "Ring of Doors", "Crown of Witnesses", "Bracelet of the First Seal", "demon" within one sentence of "Deliverer" or "Aurevan", "false god" within one paragraph of "Deliverer" or "Aurevan", "murder" within one sentence of "Deliverer", "Aurevan" or "Council". Text that does not imply `heir` must not contain "Eindil" or "son of Ein". Text that does not imply `F:zin_horos_dead, S>=8` must not call Glo a heart. The compiler's own secrecy scan (validation spec, G2 check 3) also covers the generated localisation.
-5. **No future at the start.** Text whose condition is `start` must not contain any phrase of `tools/content/data/chronicle/future_terms.json` (the Man from the Ice, Eindil, War of the Last Crowns, Western Crossing, King of the East, Thirty Days, the Four Camps, Black Compact, the names of late-age battles and deaths).
+4. **Secrecy by implication.** For each text variant the builder computes the conjunction of flags its conditions guarantee. Text whose conditions do not imply `rev | hub` must not match the Afrit list: "Afrit", "Hidden Council", "Kingdom Behind the Throne", "Sevrin", "Ring of Doors", "Crown of Witnesses", "Bracelet of the First Seal", "demon" within one sentence of "Deliverer" or "Aurevan", "false god" within one paragraph of "Deliverer" or "Aurevan", "murder" within one sentence of "Deliverer", "Aurevan" or "Council". Text that does not imply `heir` must not contain "Einar" or "son of Ein". Text that does not imply `F:zin_horos_dead, S>=8` must not call Glo a heart. The compiler's own secrecy scan (validation spec, G2 check 3) also covers the generated localisation.
+5. **No future at the start.** Text whose condition is `start` must not contain any phrase of `tools/content/data/chronicle/future_terms.json` (the Man from the Ice, Einar, War of the Last Crowns, Western Crossing, King of the East, Thirty Days, the Four Camps, Black Compact, the names of late-age battles and deaths).
 6. **Forbidden claims.** No text matches `docs/design/validation/forbidden_claims.json`.
 7. **Spellings and words.** No superseded name; no modern word from the shared word list; no meta word (voice rule 1).
 8. **Encoding and fit.** Section 7.
@@ -363,7 +363,7 @@ Canon Policy in practice:
 10. **Art.** Every plate and theme sprite resolves to a DDS of the declared size with an accepted provenance line; every entry with `plate: null` uses its category plate.
 11. **Determinism.** Two builds produce byte-identical files.
 
-Each check has a negative test with a planted bad entry: an "Afrit" in a `start` paragraph, an "Eindil" behind `F:zin_eindil_awake` only, a page of eleven lines, an "ō", a link to a locked entry, an unknown flag, a stale hash, an uncovered vault section.
+Each check has a negative test with a planted bad entry: an "Afrit" in a `start` paragraph, an "Einar" behind `F:zin_einar_awake` only, a page of eleven lines, an "ō", a link to a locked entry, an unknown flag, a stale hash, an uncovered vault section.
 
 ### 13. The entry list
 
@@ -383,11 +383,11 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | 108 | worship_and_rank | Worship and Rank | start | rev: the Deliverer as the great example of worship that proves nothing | cat | M | *Religious Knowledge and False Gods*, *Hierarchy of Being* |
 | 109 | zol | Zol, Old God of Death | start | F:zin_zol_rising: his dead walk beyond the Mistake; F:zin_zol_manifested: the rare body; F:zin_zol_withdrawn: withdrawn, not slain | black islands under a starless sky, no figure | E | *Zol*, *Zols Mistake*, *The Fading* |
 | 110 | servants_of_zol | Those Who Sustain Zol | start | — | cat | E | *Magic and Sustenance in Aoaz*, *Zol*, *Spirits and Their Ranks* |
-| 111 | glernaen | Glernaen | start | F:zin_eindil_restored: his voice in the crystal | green light filling a vast dark hall, no figure | E | *Glernaen* |
+| 111 | glernaen | Glernaen | start | F:zin_einar_restored: his voice in the crystal | green light filling a vast dark hall, no figure | E | *Glernaen* |
 | 112 | spirits | Great and Lesser Spirits | start | — | storm and mountain shapes suggesting vast presences, no faces | M | *Spirits and Their Ranks* |
 | 113 | natures_of_spirits | The Natures of Spirits | start | — | cat | P | *Spirit Natures*, *Spirit Origins*, *Spirit Manifestation States* |
 | 114 | damned_spirits | The Damned Spirits | start | — | a fissure under a mountain, cold lights far below | M | *Damned Spirits* |
-| 115 | the_void | The Void | start | — | cat | E | *Second Age Canon Register* (continuity boundaries), *The Return of Volgan* |
+| 115 | the_void | The Void | start | — | cat | E | *Second Age Canon Register* (continuity boundaries), *The Return of Velkhar* |
 
 #### 2. The First Age (`first_age`)
 
@@ -398,7 +398,7 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | 203 | founding_of_aenor | The Founding of Aenor | start | — | lords kneeling around an oath-stone | M | *The First Age of Aoaz* §1, *Aen*, *Middle Lands and Aenor* |
 | 204 | roads_of_aen | The Roads of Aen | start | — | ships leaving a harbour for a far western shore | M | *The First Age of Aoaz* §2, *Middle Lands and Aenor* |
 | 205 | long_weakening | The Long Weakening | start | — | cat | M | *The First Age of Aoaz* §3 |
-| 206 | volgan_comes | Volgan Comes North | start | — | a royal city burning under a southern storm | M | *The First Age of Aoaz* §4, *Volgans Ember Lands* |
+| 206 | velkhar_comes | Velkhar Comes North | start | — | a royal city burning under a southern storm | M | *The First Age of Aoaz* §4, *Velkhars Ember Lands* |
 | 207 | grand_alliance | The Grand Alliance | start | — | banners of men, elves, dwarves and giants in one camp | M | *Grand Alliance*, *King Edran*, *The First Age of Aoaz* §5 (the Charter of Free Banners, proposed) |
 | 208 | dardan | The Battle of Dardan | start | — | an immense battlefield turning to wasteland, no landmarks | M | *Battle of Dardan*, *The First Age of Aoaz* §6 (the Thirteen Days, proposed) |
 | 209 | edrans_folly | Edran's Folly | start | — | an army retreating through heat-haze and ash | M | *The First Age of Aoaz* §7, *The Elven Refusal* |
@@ -414,7 +414,7 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | 304 | hard_centuries | The Hard Centuries | start | — | healers and granaries in a plague-year town | M | *Second Age Progress and Recovery*, *The Second Age of Aoaz* §IV (plague names, proposed) |
 | 305 | open_gates | The Open Gates | start | — | a burning portal inside a border fort | M | *The Second Age of Aoaz* §IV (the Burning Gate of Nezer, proposed), *Nether*, *Agon* |
 | 306 | prophecies | Prophecies of the Return | start | — | cat | M | *The Second Age of Aoaz* §V (the Watchers of Dardan, proposed) |
-| 307 | return_of_volgan | The Return of Volgan | start | — | a storm gathering into a shape over red desert | M | *The Return of Volgan*, *Elzon* |
+| 307 | return_of_velkhar | The Return of Velkhar | start | — | a storm gathering into a shape over red desert | M | *The Return of Velkhar*, *Elzon* |
 | 308 | stirring_of_zol | The First Stirring of Zol | start | — | a still black sea and silent graves at night | M | *The Second Age of Aoaz* §VII, *Zol* |
 | 309 | elven_refusal | The Elven Refusal | start | — | an elven gate closed against smoke on the horizon | E | *The Elven Refusal* |
 | 310 | hollow_crown | The War of the Hollow Crown | start | — | a royal host facing the risen dead before a capital | P | *The Second Age of Aoaz* §IX–X, *The Fall of Aenor* |
@@ -462,34 +462,34 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 
 | Id | Key | Title | Unlock | Later parts | Plate | St. | Sources |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 601 | man_from_ice | The Man from the Ice | F:zin_eindil_awake | S≥2: the traders' road south | reuse `man_in_ice` | E | *The Journey of Eindil*, *Eindil*, § IV |
-| 602 | king_without_house | The King Without a House | F:zin_eindil_war_king | — | reuse `war_king` | M | § IV (western episodes, proposed), *The Journey of Eindil* |
+| 601 | man_from_ice | The Man from the Ice | F:zin_einar_awake | S≥2: the traders' road south | reuse `man_in_ice` | E | *The Journey of Einar*, *Einar*, § IV |
+| 602 | king_without_house | The King Without a House | F:zin_einar_war_king | — | reuse `war_king` | M | § IV (western episodes, proposed), *The Journey of Einar* |
 | 603 | golden_king_dies | The Death of the Golden King | F:zin_golden_king_dead | rev: the murder was Afrit's | reuse `king_is_dead` | E | *Golden King*, § III |
 | 604 | plot_exposed | The Plot Against the King | F:zin_golden_king_plot_exposed | F:zin_golden_king_survives: the King lives; rev: whose plot it was | cat | P | *The Campaign of 4A 1748* (where history can turn), *Afrits Hidden Council* |
 | 605 | deliverer_crowned | The Deliverer Crowned | F:zin_aurevan_crowned | rev: Afrit on Aenor's throne | reuse `coronation` | M | § III, *Aurevan the Deliverer* |
-| 606 | storm_voyage | The Storm and the Islands | S≥5 | — | reuse `storm_wreck` | M | § IV (island legends, proposed), *The Journey of Eindil* |
+| 606 | storm_voyage | The Storm and the Islands | S≥5 | — | reuse `storm_wreck` | M | § IV (island legends, proposed), *The Journey of Einar* |
 | 607 | naming_at_gala | The Naming at Gala | heir | — | a spring in an old elven courtyard at night | M | § V, *Lorien*, *Mirror of First Rain (proposed)* |
 | 608 | hall_of_horos | The Ambush and the Hall of Horos (The Hall of Horos) | F:zin_horos_dead, S≥8 | rev: the intruder was Afrit, son of Ein, and he fled wounded | reuse `yeldenne_hall` | E | § VI, § VII, *Horos*, *Castle of Yeldenne and Glo* |
-| 609 | unheeded_warnings | The Unheeded Warnings | S≥8 | F:zin_afrit_impostor_denounced: denounced as an impostor | a cloaked stranger speaking in a crowded square, seen from behind | M | § VIII, *Alleria of Selen* |
+| 609 | unheeded_warnings | The Unheeded Warnings | S≥8 | F:zin_afrit_impostor_denounced: denounced as an impostor | a cloaked stranger speaking in a crowded square, seen from behind | M | § VIII, *Luisa of Selen* |
 | 610 | last_crowns | The War of the Last Crowns (The Last Crowns) | F:zin_war_of_last_crowns | — | reuse `last_crowns` | M | *War of the Last Crowns* |
 | 611 | western_crossing | The Western Crossing | F:zin_western_crossing | F:zin_west_parim_taken: Parim taken; F:zin_west_evacuated: the evacuation | reuse `western_crossing` | E | *War of the Last Crowns*, § IX |
 | 612 | north_apart | The North Stands Apart | F:zin_leren_withdrawal | — | cat | E | *War of the Last Crowns*, § IX |
-| 613 | volgan_marches | Volgan Marches North | F:zin_volgan_marches | F:zin_mirolon_fallen: the fall of Mirolon | a dark host pouring through mountain passes | E | *War of the Last Crowns*, *Volgan* |
+| 613 | velkhar_marches | Velkhar Marches North | F:zin_velkhar_marches | F:zin_mirolon_fallen: the fall of Mirolon | a dark host pouring through mountain passes | E | *War of the Last Crowns*, *Velkhar* |
 | 614 | host_from_east | The Host from the East | F:zin_eastern_invasion | — | eastern banners crossing the rift sea | E | § IX |
-| 615 | dead_of_mistake | The Dead of the Mistake | F:zin_zol_rising | F:zin_volgan_zol_clash: the dead against the dead | reuse `zol_rising` (shapes indistinct) | E | *Zol*, *War of the Last Crowns*, § IX |
+| 615 | dead_of_mistake | The Dead of the Mistake | F:zin_zol_rising | F:zin_velkhar_zol_clash: the dead against the dead | reuse `zol_rising` (shapes indistinct) | E | *Zol*, *War of the Last Crowns*, § IX |
 | 616 | name_of_afrit | The Name of Afrit | F:zin_afrit_revealed | — | reuse `unmasking` | E | *Fourth Age Canon Register*, *Afrit* |
 | 617 | king_of_east | The King of the East | F:zin_afrit_king_of_east, rev | — | reuse `eastern_court` | E | § IX, *Afrits Hidden Council* |
-| 618 | dragon_return | The Return on the Dragon | F:zin_eindil_returned | — | reuse `dragon_return` | E | § X |
-| 619 | varners_ward | Varner's Last Ward | F:zin_varner_dead | F:zin_volgan_struck_down_eindil: the stranger-king cast down by Volgan | a ward of light held against a dark tide | E | § X, *Varner*, *Golbran* (his survival here, proposed) |
-| 620 | new_gods_gather | The Gathering of the New Gods (Gathering of the Gods) | F:zin_eindil_restored | — | a lamp that never went out; rain over ploughed fields | M | § XI, *Glernaen* |
-| 621 | breaking_volgan | The Breaking of Volgan | F:zin_volgan_body_destroyed | F:zin_black_compact: the brief compact of the dark powers | reuse `volgan_broken` | E | § XII, *Volgan* |
+| 618 | dragon_return | The Return on the Dragon | F:zin_einar_returned | — | reuse `dragon_return` | E | § X |
+| 619 | varners_ward | Varner's Last Ward | F:zin_varner_dead | F:zin_velkhar_struck_down_einar: the stranger-king cast down by Velkhar | a ward of light held against a dark tide | E | § X, *Varner*, *Golbran* (his survival here, proposed) |
+| 620 | new_gods_gather | The Gathering of the New Gods (Gathering of the Gods) | F:zin_einar_restored | — | a lamp that never went out; rain over ploughed fields | M | § XI, *Glernaen* |
+| 621 | breaking_velkhar | The Breaking of Velkhar | F:zin_velkhar_body_destroyed | F:zin_black_compact: the brief compact of the dark powers | reuse `velkhar_broken` | E | § XII, *Velkhar* |
 | 622 | black_sky | The Old God Beneath the Black Sky (Beneath the Black Sky) | F:zin_zol_manifested | F:zin_zol_withdrawn: the withdrawal; F:zin_lorien_dead: Lorien's last battle | reuse `vast_shadow` | E | § XIII, *Zol*, *Lorien*, *Horos Sword* |
-| 623 | second_betrayal | The Second Betrayal | F:zin_eindil_cast_down, rev | — | reuse `cliff` | E | § XIV, *The Last Battle in the Palace* |
+| 623 | second_betrayal | The Second Betrayal | F:zin_einar_cast_down, rev | — | reuse `cliff` | E | § XIV, *The Last Battle in the Palace* |
 | 624 | palace_battle | The Battle in the Palace | F:zin_afrit_dead, rev | F:zin_golbran_dead: Golbran's last gift | reuse `palace_battle` | E | *The Last Battle in the Palace*, § XV, *Afrits Collected Artifacts* (artifact names proposed) |
-| 625 | king_of_men | The King of Men | F:zin_eindil_crowned | — | reuse `crown_of_aen` | E | § XVI |
-| 626 | after_coronation | After the Coronation | F:zin_eindil_crowned | — | cat | M | *Fifth Age Seeds* (established consequences only) |
+| 625 | king_of_men | The King of Men | F:zin_einar_crowned | — | reuse `crown_of_aen` | E | § XVI |
+| 626 | after_coronation | After the Coronation | F:zin_einar_crowned | — | cat | M | *Fifth Age Seeds* (established consequences only) |
 | 627 | ending_lost_cause | The Lost Cause Prevails | F:zin_ending_lost_cause | last page: the Chronicle of the Age lines | reuse `ending_lost_cause` | E | *Possible Endings* |
-| 628 | ending_children | The Children of Volgan | F:zin_ending_children_of_volgan | last page: the Chronicle of the Age lines | reuse `ending_children_of_volgan` | E | *Possible Endings* |
+| 628 | ending_children | The Children of Velkhar | F:zin_ending_children_of_velkhar | last page: the Chronicle of the Age lines | reuse `ending_children_of_velkhar` | E | *Possible Endings* |
 | 629 | ending_ashen | The Ashen Throne | F:zin_ending_ashen_throne | last page: the Chronicle of the Age lines | reuse `ending_ashen_throne` | E | *Possible Endings* |
 | 630 | other_ending | How the Age Ended | F:zin_ending_golden_court \| F:zin_ending_western_crown \| F:zin_ending_strait_master \| F:zin_ending_eastern_king \| F:zin_ending_unfinished | one part per outcome flag; last page: the Chronicle of the Age lines | cat | P | *The Campaign of 4A 1748* (proposed additional outcomes) |
 
@@ -498,8 +498,8 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | Id | Key | Title | Unlock | Later parts | Plate | St. | Sources |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
 | 701 | aen | Aen, First of His Name | start | — | an ancient king on a hill above his hosts | E | *Aen*, *The Ainu*, *Royal Line of Aen* |
-| 702 | ein | Ein, Son of Aen | start | heir: father of Eindil; heir, rev: father of Afrit too, who was refused the throne | cat | M | *Ein*, *Royal Line of Aen* |
-| 703 | eindil | The Man from the Ice; after heir: Eindil, Son of Ein | F:zin_eindil_awake | heir: his name and line; heir, rev: Afrit's brother; F:zin_glo_with_eindil; F:zin_eindil_restored; F:zin_eindil_cast_down, rev; F:zin_eindil_crowned | a cloaked figure on a snow ridge, from behind | E | *Eindil*, *The Journey of Eindil* |
+| 702 | ein | Ein, Son of Aen | start | heir: father of Einar; heir, rev: father of Afrit too, who was refused the throne | cat | M | *Ein*, *Royal Line of Aen* |
+| 703 | einar | The Man from the Ice; after heir: Einar, Son of Ein | F:zin_einar_awake | heir: his name and line; heir, rev: Afrit's brother; F:zin_glo_with_einar; F:zin_einar_restored; F:zin_einar_cast_down, rev; F:zin_einar_crowned | a cloaked figure on a snow ridge, from behind | E | *Einar*, *The Journey of Einar* |
 | 704 | the_deliverer | The Deliverer | start | F:zin_aurevan_crowned: King of Aenor; rev: the Deliverer was Afrit | a sun-disc above a temple door, no face | M | *Afrit the Deliverer*, *Aurevan the Deliverer*, *New Gods* |
 | 705 | afrit | Afrit | rev \| hub | F:zin_afrit_king_of_east; F:zin_afrit_dead | a cracked golden mask on dark stone | M | *Afrit*, *Fourth Age Canon Register*, *Afrits Ascension* |
 | 706 | golden_king | The Golden King | start | F:zin_golden_king_dead: his death; rev: his murderer; F:zin_golden_king_survives: he lives | a heavy crowned man under too much gold leaf | E | *Golden King* |
@@ -508,8 +508,8 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | 709 | horos | Horos of Yeldenne | start | F:zin_horos_dead, S≥8: his death and his heart; F:zin_horos_endures: he held his hall | Horos standing with the blue sword, from the established description (A6) | E | *Horos*, *Horos Visual References* |
 | 710 | varner | Varner | start | F:zin_varner_dead | an old wizard with a lantern among standing stones | E | *Varner* |
 | 711 | golbran | Golbran | start | F:zin_golbran_dead | a small purple humanoid figure at a wizard's side | E | *Golbran* |
-| 712 | alleria | Alleria of Selen | start | S≥8: she shelters the stranger; F:zin_afrit_dead: her arrow in the palace | a ranger drawing a bow at a forest edge | M | *Alleria of Selen* |
-| 713 | volgan | Volgan | start | F:zin_volgan_marches; F:zin_volgan_body_destroyed: his body broken, his spirit's fate unknown | a storm-shrouded vast shadow over red desert, no clear face | E | *Volgan* |
+| 712 | luisa | Luisa of Selen | start | S≥8: she shelters the stranger; F:zin_afrit_dead: her arrow in the palace | a ranger drawing a bow at a forest edge | M | *Luisa of Selen* |
+| 713 | velkhar | Velkhar | start | F:zin_velkhar_marches; F:zin_velkhar_body_destroyed: his body broken, his spirit's fate unknown | a storm-shrouded vast shadow over red desert, no clear face | E | *Velkhar* |
 | 714 | elzon | Elzon, the Great Necromancer (Elzon) | start | — | a pale robed shape among risen dead, face in shadow | M | *Elzon*, *The Necromancy of Elzon* |
 | 715 | roka | Roka of the Abyss | start | — | a rhinoceros-headed giant in a deep chasm | E | *Roka* |
 | 716 | agon | Agon | start | — | cat | E | *Agon* |
@@ -543,7 +543,7 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | 814 | orcs_goblins | Orcs and Goblins | start | — | orc and goblin warbands at a hold gate | M | *Peoples of Aoaz*, *Kingdoms Factions and Conflicts* |
 | 815 | trolls_ogres | Trolls and Ogres | start | — | cat | E | *Peoples of Aoaz* |
 | 816 | the_dead | The Restless Dead | start | F:zin_zol_rising: the dead that ordinary weapons cannot end | mist over barrows, figures far away | M | *Peoples of Aoaz*, *The Necromancy of Elzon*, *Zols Mistake*, *War of the Last Crowns* |
-| 817 | dragons | The Dragons | start | F:zin_eindil_dragon_pact: a dragon given as an ally | dragons circling a high mountain | E | *Peoples of Aoaz* |
+| 817 | dragons | The Dragons | start | F:zin_einar_dragon_pact: a dragon given as an ally | dragons circling a high mountain | E | *Peoples of Aoaz* |
 | 818 | abyss_folk | The People of the Abyss | start | — | cat | E | *Roka*, *Necklace of the Abyss* |
 
 #### 9. Lands and Places (`lands`)
@@ -562,14 +562,14 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | 910 | zols_mistake | Zol's Mistake | start | F:zin_zol_rising | reuse `black_isles_lights` | E | *Zols Mistake* |
 | 911 | east_lands | The East Lands | start | — | domed cities by a rift sea | E | *Aoaz and Its Regions* |
 | 912 | south_lands | The South Lands | start | — | cat | E | *Aoaz and Its Regions* |
-| 913 | ember_lands | The Ember Lands | start | — | reuse `ember_lands_storm` | E | *Volgans Ember Lands* |
+| 913 | ember_lands | The Ember Lands | start | — | reuse `ember_lands_storm` | E | *Velkhars Ember Lands* |
 | 914 | islands_of_south | The Islands of the South | start | — | cat | E | *Aoaz and Its Regions* |
 | 915 | lands_of_sun | The Lands of the Sun | start | — | white-gold towers in hard southern light | E | *Aoaz and Its Regions*, *Peoples of Aoaz* |
 | 916 | parim | Parim and the Great Lake | start | F:zin_west_parim_taken; F:zin_afrit_claims_aoaz, rev | a lake harbour with merchant ships below the palace towers | M | *Middle Lands and Aenor*, § Prologue |
 | 917 | selen | Selen | start | — | rangers at a forest road | E | *Selen* |
 | 918 | great_wall | The Great Wall of Aenor | start | F:zin_wall_accord_broken | a stone wall running over hills toward mountains | M | *Fourth Age Chronology* I, *The Campaign of 4A 1748* |
 | 919 | refuse_crown | Lands That Refuse the Crown | start | — | cat | E | *Middle Lands and Aenor*, *Great Powers and Relations* (the Cursed Lands and the Bloody Forest) |
-| 920 | mirolon | Mirolon | start | F:zin_mirolon_fallen (plate `mirolon_fallen`) | reuse `mirolon_passes` | E | *Volgans Ember Lands* |
+| 920 | mirolon | Mirolon | start | F:zin_mirolon_fallen (plate `mirolon_fallen`) | reuse `mirolon_passes` | E | *Velkhars Ember Lands* |
 | 921 | nether | The Nether | start | — | a red sky over volcanic passes | E | *Nether* |
 | 922 | abyss | The Abyss | start | — | cat | E | *Abyss* |
 | 923 | furviatlon | Furviatlon and Šodolôro | start | — | cat | M | *Zols Mistake*, *Great Powers and Relations* |
@@ -584,11 +584,11 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | 1001 | great_powers | The Crowns of Aoaz | start | — | cat | W | *Great Powers and Relations*, *Kingdoms Factions and Conflicts* (Leren Compact, Northern Accord, Noris Treaty, Stabilo Pact, Dark Sea Accord), *The Campaign of 4A 1748* |
 | 1002 | aenor_concord | Aenor and the Concord | start | — | dominion banners around a throne hall | M | *Middle Lands and Aenor*, *Great Powers and Relations*, *Fourth Age Chronology* |
 | 1003 | golden_court | The Golden Court | start | — | cat | P | *The Campaign of 4A 1748*, *Fourth Age Chronology* IV |
-| 1004 | lost_cause | The Lost Cause | start | F:zin_lost_cause_shield: shield of the Concord; F:zin_lost_cause_with_eindil: the heir's army | companies of the Lost Cause under a plain banner | M | *The Lost Cause*, *Kingdoms Factions and Conflicts*, *Golden King*, *Fourth Age Chronology* IV |
+| 1004 | lost_cause | The Lost Cause | start | F:zin_lost_cause_shield: shield of the Concord; F:zin_lost_cause_with_einar: the heir's army | companies of the Lost Cause under a plain banner | M | *The Lost Cause*, *Kingdoms Factions and Conflicts*, *Golden King*, *Fourth Age Chronology* IV |
 | 1005 | houses_first_light | The Houses of the First Light (Houses of the First Light) | start | rev \| hub: what the Houses became | reuse `houses` | P | *Houses of the First Light*, *The Second Age of Aoaz* §VIII (the Houses of Refuge, proposed) |
 | 1006 | worshipdom | The Worshipdom | start | rev \| hub: the hub of the Deliverer's network | reuse `hermitage` | P | *Fourth Age Chronology* III, *The Campaign of 4A 1748* |
 | 1007 | hidden_council | The Hidden Council | rev \| hub | F:zin_afrit_dead: what became of it is not told | cat | M | *Afrits Hidden Council* |
-| 1008 | southern_dominion | The Southern Dominion | start | F:zin_volgan_body_destroyed | demon banners at a desert fortress | W | *Great Powers and Relations*, *Volgans Ember Lands*, *Fourth Age Chronology* III |
+| 1008 | southern_dominion | The Southern Dominion | start | F:zin_velkhar_body_destroyed | demon banners at a desert fortress | W | *Great Powers and Relations*, *Velkhars Ember Lands*, *Fourth Age Chronology* III |
 | 1009 | narrow_strait | The Treaty of the Narrow Strait | start | F:zin_leren_withdrawal; F:zin_leren_treaty_honoured | cat | P | *Fourth Age Chronology* II, *The Campaign of 4A 1748* |
 | 1010 | four_camps | The Four Camps | F:zin_golden_king_dead | rev: the Deliverer's Faithful named for what they were | reuse `thirty_days` | E | *Kingdoms Factions and Conflicts* (camp labels two-faced as the names spec says) |
 
@@ -596,30 +596,30 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 
 | Id | Key | Title | Unlock | Later parts | Plate | St. | Sources |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1101 | glo | Glo | start | F:zin_horos_dead, S≥8: Horos's heart, given away; F:zin_glo_with_eindil; F:zin_eindil_restored: the bridge of the gods; F:zin_horos_sword_broken; divergences: F:zin_glo_sealed, F:zin_glo_dimmed (Glo never passes to Afrit, O3) | a green crystal glowing before a dark throne | E | *Castle of Yeldenne and Glo*, *Glernaen*, *Horos* |
-| 1102 | blue_sword | The Blue Sword of Horos (The Blue Sword) | start | F:zin_eindil_returned: struck into the earth; F:zin_volgan_body_destroyed; F:zin_horos_sword_broken: the shards | a huge blue blade across a stone table | E | *Horos Sword* |
-| 1103 | necklace | The Necklace of the Abyss | start | rev \| hub: Afrit's greatest relic; F:zin_afrit_lost_necklace, rev: torn from him; F:zin_eindil_wears_necklace: worn by the new king, its price unknown | a heavy dark necklace on black stone | M | *Necklace of the Abyss* |
+| 1101 | glo | Glo | start | F:zin_horos_dead, S≥8: Horos's heart, given away; F:zin_glo_with_einar; F:zin_einar_restored: the bridge of the gods; F:zin_horos_sword_broken; divergences: F:zin_glo_sealed, F:zin_glo_dimmed (Glo never passes to Afrit, O3) | a green crystal glowing before a dark throne | E | *Castle of Yeldenne and Glo*, *Glernaen*, *Horos* |
+| 1102 | blue_sword | The Blue Sword of Horos (The Blue Sword) | start | F:zin_einar_returned: struck into the earth; F:zin_velkhar_body_destroyed; F:zin_horos_sword_broken: the shards | a huge blue blade across a stone table | E | *Horos Sword* |
+| 1103 | necklace | The Necklace of the Abyss | start | rev \| hub: Afrit's greatest relic; F:zin_afrit_lost_necklace, rev: torn from him; F:zin_einar_wears_necklace: worn by the new king, its price unknown | a heavy dark necklace on black stone | M | *Necklace of the Abyss* |
 | 1104 | ring_of_doors | The Ring of Doors | rev \| hub | F:zin_afrit_lost_ring | cat | P | *Afrits Collected Artifacts* |
 | 1105 | crown_witnesses | The Crown of Witnesses | rev \| hub | F:zin_afrit_lost_crown | cat | P | *Afrits Collected Artifacts* |
 | 1106 | bracelet_seal | The Bracelet of the First Seal (Bracelet of the First Seal) | rev \| hub | F:zin_afrit_lost_bracelet | cat | P | *Afrits Collected Artifacts* |
 | 1107 | mirror | The Mirror of First Rain | start | heir: what it showed the stranger; F:zin_mirror_stilled: the stilled spring | a moonlit spring in an elven courtyard | P | *Mirror of First Rain (proposed)* |
 
-**Totals.** 180 entries; 138 open at the start, 42 gated (30 story entries, 10 entries behind `rev | hub`, the Four Camps behind `F:zin_golden_king_dead`, Eindil’s entry behind `F:zin_eindil_awake`). Entry plates: 125 (30 of them crops of catalog event generations); with 2 after-flag plates and 11 category plates, 138 plates.
+**Totals.** 180 entries; 138 open at the start, 42 gated (30 story entries, 10 entries behind `rev | hub`, the Four Camps behind `F:zin_golden_king_dead`, Einar’s entry behind `F:zin_einar_awake`). Entry plates: 125 (30 of them crops of catalog event generations); with 2 after-flag plates and 11 category plates, 138 plates.
 
 #### Hard cases (worked)
 
 These entries carry the most risk; their texts follow these outlines.
 
 - **104 The Old Gods, 109 Zol.** Zol is the only Old God in Aoaz, the God of Death; the Fading and Aoaz's magic keep him from a body; his power grows slowly; servants sustain him and without them he could fade from Aoaz. Never: what feeding is, who his servants are, who keeps Furviatlon, that he wants or will do anything.
-- **108 Worship and Rank.** Before `rev` it uses only generic examples (a town's temple to a local spirit; Volgan called a god yet a Great Spirit). The Deliverer is not mentioned. The `rev` part adds Afrit as the great example and leaves his true order open.
+- **108 Worship and Rank.** Before `rev` it uses only generic examples (a town's temple to a local spirit; Velkhar called a god yet a Great Spirit). The Deliverer is not mentioned. The `rev` part adds Afrit as the great example and leaves his true order open.
 - **409 The Deliverer's Rescue, 704 The Deliverer.** The public story as the temples tell it: the Deliverer shielded the people when Elzon fell and was hailed a New God of Deliverance, Protection and Renewal; his Houses keep grain, hospitals and birth rolls. Nothing doubts him before `rev`. The `rev` parts say the Deliverer was Afrit, son of Ein, and that whether he was ever a true New God is not known.
 - **510 The Blessed Centuries.** The open text tells the centuries as the people remember them: kings reigned in peace; priests taught princes; the Houses kept the rolls. The `rev | hub` part and title tell the truth.
 - **603 The Death of the Golden King.** Before `rev`: he died suddenly in Mistfall (when the flag fires on the historical date); the temples and the council named the Deliverer protector. After `rev`: Afrit arranged the death.
 - **608 The Hall of Horos.** Before `rev` the intruder is "a crowned stranger from the south who came for Glo"; he wounded Horos from behind and fled bleeding when the Man from the Ice struck him. The `rev` part names him.
-- **703 Eindil.** At `F:zin_eindil_awake`: found alive in the ice, no memory, extraordinary strength, unwilling to misuse it. With `heir`: Eindil, son of Ein, son of Aen. Never his age, the arm he loses, how or why he slept, or whether he or Afrit is the elder.
-- **713 Volgan, 621 The Breaking of Volgan.** His manifested body is destroyed. Whether his spirit survives is not known (and under `zin_rule_volgan_spirit = UNRESOLVED` the text keeps that line; other rule values may add the mechanic's own line).
+- **703 Einar.** At `F:zin_einar_awake`: found alive in the ice, no memory, extraordinary strength, unwilling to misuse it. With `heir`: Einar, son of Ein, son of Aen. Never his age, the arm he loses, how or why he slept, or whether he or Afrit is the elder.
+- **713 Velkhar, 621 The Breaking of Velkhar.** His manifested body is destroyed. Whether his spirit survives is not known (and under `zin_rule_velkhar_spirit = UNRESOLVED` the text keeps that line; other rule values may add the mechanic's own line).
 - **806 The Gala Elves.** Lorien's people; they fought at Dardan; they remember Edran's Folly. "Whether the Gala are kin to the Sunhot elves, no chronicle of men can say."
-- **925 The Field of Dardan.** A wasteland where millions died and spirits bound Volgan. "No map of this age marks it, and the scholars do not agree where it lay."
+- **925 The Field of Dardan.** A wasteland where millions died and spirits bound Velkhar. "No map of this age marks it, and the scholars do not agree where it lay."
 
 ## Implementation
 
@@ -659,7 +659,7 @@ Until a flag's owning system is built, an entry or part behind that flag is stil
 | `zin_chr_open`, `zin_chr_close`, `zin_chr_select_category`, `zin_chr_fill_slots`, `zin_chr_show`, `zin_chr_follow_link`, `zin_chr_count_unread` | scripted effects | player country |
 | `zin_chr_new_page_tt` | localisation key | event option tooltips |
 
-Read, not owned: every story flag in the entry list, `global.zin_eindil_stage`, `zin_eindil_is_host`, `zin_afrit_is_hub`, `global.zin_ui_tick`, `zin_ui_close_panels`, `zin_loc_chronicle_*`, `zin_rule_volgan_spirit`.
+Read, not owned: every story flag in the entry list, `global.zin_einar_stage`, `zin_einar_is_host`, `zin_afrit_is_hub`, `global.zin_ui_tick`, `zin_ui_close_panels`, `zin_loc_chronicle_*`, `zin_rule_velkhar_spirit`.
 
 ### Integration items for other specs
 
@@ -667,11 +667,11 @@ Read, not owned: every story flag in the entry list, `global.zin_eindil_stage`, 
 2. The world tick ([05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md)) calls `zin_chr_count_unread` once a month for every human player, with `zin_ui_refresh`.
 3. [03_main_menu_and_frontend.md](03_main_menu_and_frontend.md): done (the bookmark description's last sentence).
 4. [09_validation/01_acceptance.md](../09_validation/01_acceptance.md): add the Chronicle scenarios to G3 and the Linux case below to G4.
-5. `zin_loc_eindil` (contract additions, lore digest) switches on `zin_eindil_named`; this spec and the journey spec make the name public only at stage 8 or to the host. The Chronicle uses `zin_chr_heir_known`; the lore digest's key should use the same condition.
+5. `zin_loc_einar` (contract additions, lore digest) switches on `zin_einar_named`; this spec and the journey spec make the name public only at stage 8 or to the host. The Chronicle uses `zin_chr_heir_known`; the lore digest's key should use the same condition.
 
 ### Variables, events, game rules, defines
 
-No events, game rules or defines. The UI variables are listed above. Ending entries read the world spec's scripted localisation; the Volgan entry reads `zin_rule_volgan_spirit` for one line.
+No events, game rules or defines. The UI variables are listed above. Ending entries read the world spec's scripted localisation; the Velkhar entry reads `zin_rule_velkhar_spirit` for one line.
 
 ## AI
 
@@ -681,9 +681,9 @@ None. The AI never opens the Chronicle; `ai_enabled = { always = no }` on both s
 
 1. **Count.** The data holds between 120 and 180 entries (180 at this spec), every category at least 5; the builder's schema, id and link checks pass.
 2. **Coverage.** `node tools/content/chronicle.mjs check` reports every in-scope vault section cited or excluded with a reason, and no stale paragraph in a release build.
-3. **Open at the start.** In the scenario `chronicle_start_aenor` (Aenor viewer, 1 Thaw 1748, no story flags), exactly the 138 entries marked `start` are reachable through categories, slots and links; the End of the Age category button is hidden; no visible string in any reachable title, subtitle, page or link contains "Afrit", "Hidden Council", "Kingdom Behind the Throne", "Eindil", "the Man from the Ice", "Sevrin", "Ring of Doors" or "Glo" with "heart".
-4. **Hub.** In `chronicle_start_hub` (Worshipdom viewer, no flags) the 10 `rev | hub` entries are also reachable, and still nothing names Eindil.
-5. **Story unlocks.** For each flag in the entry list, a scenario setting the historical flags up to that point unlocks exactly the listed entries and parts, and no other. `chronicle_heir_hidden` (`zin_eindil_named` set, stage 5, viewer not the host) shows "The Man from the Ice" and no "Eindil"; the same with stage 8 shows "Eindil, Son of Ein".
+3. **Open at the start.** In the scenario `chronicle_start_aenor` (Aenor viewer, 1 Thaw 1748, no story flags), exactly the 138 entries marked `start` are reachable through categories, slots and links; the End of the Age category button is hidden; no visible string in any reachable title, subtitle, page or link contains "Afrit", "Hidden Council", "Kingdom Behind the Throne", "Einar", "the Man from the Ice", "Sevrin", "Ring of Doors" or "Glo" with "heart".
+4. **Hub.** In `chronicle_start_hub` (Worshipdom viewer, no flags) the 10 `rev | hub` entries are also reachable, and still nothing names Einar.
+5. **Story unlocks.** For each flag in the entry list, a scenario setting the historical flags up to that point unlocks exactly the listed entries and parts, and no other. `chronicle_heir_hidden` (`zin_einar_named` set, stage 5, viewer not the host) shows "The Man from the Ice" and no "Einar"; the same with stage 8 shows "Einar, Son of Ein".
 6. **Divergence.** `chronicle_king_survives` (`zin_golden_king_plot_exposed`, `zin_golden_king_survives`, no `zin_golden_king_dead`) shows entry 604 with the survival part and never entry 603; `chronicle_glo_sealed` shows the sealed part of Glo and no "carried by" text.
 7. **Secrecy scans.** The builder's implication check and the compiler's secrecy scan both pass; each negative test of section 12 makes the build fail.
 8. **Fit.** Every page measures at most 10 lines; every title and list title fits its box; `hoi4.gui_render` of `zin_chronicle_window` in the `long-text` state (the longest page, the longest title, the longest list title) shows no overflow at 1280 × 720, 1600 × 900, 1920 × 1080 and 2560 × 1440 at UI scale 1, and at 1920 × 1080 at UI scale 1.25.

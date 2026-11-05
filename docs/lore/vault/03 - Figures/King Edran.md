@@ -6,11 +6,11 @@ updated: 2026-10-17
 
 # King Edran
 
-**Established identity:** the great king of Aenor who gathered the [[Grand Alliance]] and helped defeat [[Volgan]] during the late [[The First Age of Aoaz|First Age]]. He is remembered as the greatest king since [[Aen]]. The owner now uses **Edran** as his name.
+**Established identity:** the great king of Aenor who gathered the [[Grand Alliance]] and helped defeat [[Velkhar]] during the late [[The First Age of Aoaz|First Age]]. He is remembered as the greatest king since [[Aen]]. The owner now uses **Edran** as his name.
 
 Edran held Aenor together after [[Battle of Dardan|Dardan]] and continued to guide its recovery in the early [[The Second Age of Aoaz|Second Age]]. He **died from disease** during the long period of grief and rebuilding. The particular illness and year are undecided.
 
-His greatest mistake was ordering the Grand Alliance's attempted conquest of the [[Volgans Ember Lands|Ember Lands]] after Volgan's banishment, against strong elven objections. [[Elzon]]'s defenders inflicted enormous casualties and forced the invaders to retreat. The resulting distrust endured for generations. **The elves refused to send armies to help the men of Aenor when Elzon later invaded.**
+His greatest mistake was ordering the Grand Alliance's attempted conquest of the [[Velkhars Ember Lands|Ember Lands]] after Velkhar's banishment, against strong elven objections. [[Elzon]]'s defenders inflicted enormous casualties and forced the invaders to retreat. The resulting distrust endured for generations. **The elves refused to send armies to help the men of Aenor when Elzon later invaded.**
 
 ## Proposed additional details
 

@@ -612,7 +612,7 @@ test('Portrait assignment: named figures keep their own portrait, pool character
   }
   // Horos is story only (K56): no character, no pool portrait, no owner-pending portrait. Varner, Golbran and Aurevan are owner-approved (K43, K44; Q-32).
   for (const id of ['zin_horos']) assert.ok(!plan.named.some(n => n.id === id) && !assigned.has(id), id);
-  assert.ok(!plan.named.some(n => n.id === 'zin_eindil'), 'Eindil has no named portrait yet');
+  assert.ok(!plan.named.some(n => n.id === 'zin_einar'), 'Einar has no named portrait yet');
   for (const ids of [plan.ownerPending.map(o => o.id)]) { assert.equal(ids.length, 4); assert.ok(!ids.includes('zin_horos'), 'K56: Horos has no pending portrait'); }
 });
 

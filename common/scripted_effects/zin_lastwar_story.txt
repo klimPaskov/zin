@@ -30,7 +30,7 @@ zin_story_tick_lastwar = {
 		}
 		if = {
 			limit = {
-				has_global_flag = zin_volgan_marches
+				has_global_flag = zin_velkhar_marches
 			}
 			add_to_temp_variable = { zin_lastwar_fronts = 1 }
 		}
@@ -50,7 +50,7 @@ zin_story_tick_lastwar = {
 			every_country = {
 				limit = {
 					OR = {
-						has_country_flag = zin_eindil_heeded
+						has_country_flag = zin_einar_heeded
 						has_country_flag = zin_sun_heeded_north
 						has_country_flag = zin_sun_heeded_south
 						has_country_flag = zin_sun_heeded_seas
@@ -210,7 +210,7 @@ zin_story_tick_lastwar = {
 				NOT = { has_global_flag = zin_story_done_lastwar_40 }
 				any_state = {
 					zin_is_site_mirolon_passes = yes
-					controller = { zin_is_volgan = yes }
+					controller = { zin_is_velkhar = yes }
 				}
 			}
 			set_global_flag = zin_story_done_lastwar_40
@@ -220,7 +220,7 @@ zin_story_tick_lastwar = {
 						has_country_flag = zin_region_middle_lands
 						has_country_flag = zin_region_ember_lands
 					}
-					NOT = { zin_is_volgan = yes }
+					NOT = { zin_is_velkhar = yes }
 				}
 				country_event = zin_lastwar.40
 			}
@@ -230,7 +230,7 @@ zin_story_tick_lastwar = {
 		if = {
 			limit = {
 				NOT = { has_global_flag = zin_story_done_lastwar_41 }
-				has_global_flag = zin_volgan_marches
+				has_global_flag = zin_velkhar_marches
 				HER = { has_war_with = PUV }
 			}
 			set_global_flag = zin_story_done_lastwar_41
@@ -323,7 +323,7 @@ zin_story_tick_lastwar = {
 		if = {
 			limit = {
 				NOT = { has_global_flag = zin_story_done_lastwar_61 }
-				has_global_flag = zin_volgan_zol_clash
+				has_global_flag = zin_velkhar_zol_clash
 			}
 			set_global_flag = zin_story_done_lastwar_61
 			set_temp_variable = { zin_arg_value = 1 }
@@ -367,14 +367,14 @@ zin_story_tick_lastwar = {
 		if = {
 			limit = {
 				NOT = { has_global_flag = zin_story_done_lastwar_70 }
-				has_global_flag = zin_eindil_returned
+				has_global_flag = zin_einar_returned
 			}
 			set_global_flag = zin_story_done_lastwar_70
 			every_country = {
 				limit = {
-					check_variable = { zin_eindil_regard > 24.999 }
+					check_variable = { zin_einar_regard > 24.999 }
 					NOT = { zin_aenor_is_realm = yes }
-					NOT = { zin_eindil_is_host = yes }
+					NOT = { zin_einar_is_host = yes }
 				}
 				country_event = {
 					id = zin_lastwar.70
@@ -395,7 +395,7 @@ zin_story_tick_lastwar = {
 			zin_world_add_gathering_dark = yes
 			every_country = {
 				limit = {
-					check_variable = { zin_eindil_regard > 24.999 }
+					check_variable = { zin_einar_regard > 24.999 }
 				}
 				country_event = zin_lastwar.71
 			}
@@ -410,9 +410,9 @@ zin_story_tick_lastwar = {
 			set_global_flag = zin_story_done_lastwar_72
 			if = {
 				limit = {
-					zin_eindil_has_host = yes
+					zin_einar_has_host = yes
 				}
-				var:global.zin_eindil_host = {
+				var:global.zin_einar_host = {
 					country_event = {
 						id = zin_lastwar.72
 						days = 30
@@ -431,9 +431,9 @@ zin_story_tick_lastwar = {
 			set_global_flag = zin_story_done_lastwar_73
 			if = {
 				limit = {
-					zin_eindil_has_host = yes
+					zin_einar_has_host = yes
 				}
-				var:global.zin_eindil_host = {
+				var:global.zin_einar_host = {
 					country_event = {
 						id = zin_lastwar.73
 						days = 7
@@ -442,8 +442,8 @@ zin_story_tick_lastwar = {
 			}
 			every_country = {
 				limit = {
-					check_variable = { zin_eindil_regard > 24.999 }
-					NOT = { zin_eindil_is_host = yes }
+					check_variable = { zin_einar_regard > 24.999 }
+					NOT = { zin_einar_is_host = yes }
 				}
 				country_event = {
 					id = zin_lastwar.73
@@ -463,7 +463,7 @@ zin_story_tick_lastwar = {
 				limit = {
 					OR = {
 						has_country_flag = zin_region_middle_lands
-						check_variable = { zin_eindil_regard > 24.999 }
+						check_variable = { zin_einar_regard > 24.999 }
 					}
 				}
 				country_event = {

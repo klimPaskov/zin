@@ -19,7 +19,7 @@ The Gala Elves' focus tree is [../05_focus_trees/major/gala.md](../05_focus_tree
 
 | System | Owner | Names used here |
 | --- | --- | --- |
-| Eindil at Gala: the stranger's arrival, the weeks of talk, the naming, Lorien's gift, the ship north | [eindil_journey.md](eindil_journey.md) | `zin_eindil.50`–`.60`, `zin_eindil_stage`, `zin_eindil_named`, `zin_eindil_elven_crew`, `zin_eindil_host` |
+| Einar at Gala: the stranger's arrival, the weeks of talk, the naming, Lorien's gift, the ship north | [einar_journey.md](einar_journey.md) | `zin_einar.50`–`.60`, `zin_einar_stage`, `zin_einar_named`, `zin_einar_elven_crew`, `zin_einar_host` |
 | Lorien's ride and the challenge | [zols_mistake.md](zols_mistake.md) | `zin_mistake.22` "The Old Lords Ride", `zin_mistake.23` "Lorien Challenges Zol" (the one news of Lorien's death, decision O4), `zin_zol_withdraw`; the Zol spec calls this spec's `zin_sun_lorien_rides` and `zin_sun_lorien_falls` |
 | The Gala Elves' tree, which calls this mechanic | [../05_focus_trees/major/gala.md](../05_focus_trees/major/gala.md) | namespace `zin_gala`, the `zin_gala_*` flags read here |
 | The Sunhot realms' trees | [../05_focus_trees/regional/lands_of_the_sun.md](../05_focus_trees/regional/lands_of_the_sun.md), [../05_focus_trees/shared/shared_lands_of_the_sun.md](../05_focus_trees/shared/shared_lands_of_the_sun.md) | call `zin_sun_add_concord`, `zin_sun_add_gala_counsel`, `zin_sun_add_clarity`, `zin_sun_form_noon_league`; read `zin_sun_league_needed`, `zin_sun_noon_council`, `zin_sun_noon_league`, `zin_sun_council_president` |
@@ -37,7 +37,7 @@ The Gala Elves' focus tree is [../05_focus_trees/major/gala.md](../05_focus_tree
 
 - Lorien is the king of the **Gala elves** of the Lands of the Sun, of extraordinary age and power. He led the Gala elves in Edran's Grand Alliance in the First Age and fought at Dardan. He remembers the War of Men, Dardan, the collapse of Aenor and Elzon's reign (*Lorien*, *Grand Alliance*).
 - Edran's attack on the Ember Lands brought needless elven deaths and a long estrangement; the elves refused to fight Elzon's war for Aenor. Lorien still cares for the fate of all Aoaz and distrusts human rulers who turn a common victory into lasting dominion (*Lorien*, *The Elven Refusal*, *The Fourth Age of Aoaz* V).
-- Late in the Fourth Age Lorien receives a stranger from the Islands of the South, speaks with him for weeks, names him **Eindil, son of Ein, grandson of Aen**, uses a vision to warn of the catastrophe, sends him to Horos at Yeldenne for Glo, and gives him a remarkable ship, armour, a sword and a crew of western friends, island navigators and Gala elves (*Lorien*, *Fourth Age Canon Register*, *The Journey of Eindil*, *The Fourth Age of Aoaz* V).
+- Late in the Fourth Age Lorien receives a stranger from the Islands of the South, speaks with him for weeks, names him **Einar, son of Ein, grandson of Aen**, uses a vision to warn of the catastrophe, sends him to Horos at Yeldenne for Glo, and gives him a remarkable ship, armour, a sword and a crew of western friends, island navigators and Gala elves (*Lorien*, *Fourth Age Canon Register*, *The Journey of Einar*, *The Fourth Age of Aoaz* V).
 - Afrit's hidden agents operated even in the Lands of the Sun; one reported that the stranger had left Lorien with a ship (*The Fourth Age of Aoaz* VI).
 - During Zol's brief embodiment Lorien returns with ancient lords and spirits to defend all the living peoples, challenges Zol directly and **dies** in the struggle, helping force the Old God to withdraw. He came not to restore an Aenoran empire but because an Old God's victory would destroy the freedom of elves and men alike (*Lorien*, *The Fourth Age of Aoaz* XIII).
 - The **Sunhot elves** live in the Lands of the Sun; they are over three metres tall and among the strongest and most peaceful peoples of Aoaz (*Peoples of Aoaz*). God Forest Keepers are also elves (*Peoples of Aoaz*).
@@ -55,7 +55,7 @@ The Gala Elves' focus tree is [../05_focus_trees/major/gala.md](../05_focus_tree
 
 On 1 Thaw 4A 1748 no realm of the Lands of the Sun is at war or holds a claim; the Noon Council sits; the Mirror is clear; Lorien reigns. Gala holds one state (state 786, about 40,000 people), so its levy is a few hundred. Every lever is counsel, festivals, ships, envoys and the Mirror. War content waits for `zin_zol_rising`, `zin_zol_manifested` or an attack on the region.
 
-**The secret.** Before `zin_eindil_named`, no vision, warning or focus text shows a man of Aen's line or the stranger's name; before `zin_afrit_revealed`, no text names Afrit or calls the Deliverer or his priests anything but what people see.
+**The secret.** Before `zin_einar_named`, no vision, warning or focus text shows a man of Aen's line or the stranger's name; before `zin_afrit_revealed`, no text names Afrit or calls the Deliverer or his priests anything but what people see.
 
 ### 2. The realms
 
@@ -128,7 +128,7 @@ The Mirror is a spring in an old courtyard of Gala, not an object (names spec). 
 | Monthly regain | +2 (+1 more with the spirit *Still Water*) |
 | A vision | −25 (−15 with `zin_gala_true_traces`) |
 | A vision that shows only rain | half the cost |
-| Lorien names the stranger (`zin_eindil.52`) | −30, or all that is left if below 30 |
+| Lorien names the stranger (`zin_einar.52`) | −30, or all that is left if below 30 |
 | `zin_lorien_dead` | halved (his reading of the water is gone) |
 
 **Available** (`zin_sun_mirror_available`): the Mirror is not stilled. **Stilled** (`zin_mirror_stilled`): set by `on_state_control_changed` when a country that is not an elven or Sunhot realm takes control of the `zin_is_site_gala` state (with the Gala tree's flag `zin_gala_courtyard_guarded`, the hidden event `zin_sun.36` sets it 30 days later if the site is still held); cleared when an elven or Sunhot realm controls it again. `zin_sun.35` tells the Gala Elves and the occupier. A stilled Mirror gives no visions and no regain.
@@ -138,15 +138,15 @@ The Mirror is a spring in an old courtyard of Gala, not an object (names spec). 
 | Sight | Shows when | The image (text) | Sets on the Gala Elves (730 days) |
 | --- | --- | --- | --- |
 | `north` | Zol's `zin_mistake_power` ≥ 30 | Black sails among northern islands; the dead do not lie still | `zin_sun_sight_north` |
-| `south` | Volgan's `zin_dominion_strength` ≥ 40 | Banners in the heat-haze; a gate in the south held by few | `zin_sun_sight_south` |
+| `south` | Velkhar's `zin_dominion_strength` ≥ 40 | Banners in the heat-haze; a gate in the south held by few | `zin_sun_sight_south` |
 | `seas` | `zin_west_resolve` ≥ 40 | Ships beyond counting on a wide sea, sailing east | `zin_sun_sight_seas` |
 | `east` | Any East Lands court has `zin_east_rift_talk`, or `zin_war_of_last_crowns` | Sails gathering on a narrow sea; gold changing hands in eastern halls | `zin_sun_sight_east` |
 | `centre` | Before `zin_golden_king_dead`: `zin_afrit_regicide_ready`, or Aenor's `zin_council_influence` ≥ 70 | A cup passed in a golden hall. The water does not show whose hand | `zin_sun_sight_centre` |
 | none true | — | Only rain on still water | nothing |
 
-With the start values of decision V1 (Zol's power 35, Volgan's strength 45), the north and south sights are already true on 1 Thaw 1748: the dangers exist from the start and only a few see them (*Fourth Age Chronology*), so the first vision is a true one. `any` then shows the south first.
+With the start values of decision V1 (Zol's power 35, Velkhar's strength 45), the north and south sights are already true on 1 Thaw 1748: the dangers exist from the start and only a few see them (*Fourth Age Chronology*), so the first vision is a true one. `any` then shows the south first.
 
-The centre image follows the Aenor spec's proposed poisoner (*Follow the Poisoner's Coin*); if the owner chooses another way for the King to die, the image changes with it. Event `zin_sun.10` "The Water Stills" shows the image (Lorien and the Keeper of the Mirror look; one option). The images never show a person, never name the Deliverer and never show the stranger before `zin_eindil_named`. A sight is a gameplay hint: it states nothing that the vault leaves open.
+The centre image follows the Aenor spec's proposed poisoner (*Follow the Poisoner's Coin*); if the owner chooses another way for the King to die, the image changes with it. Event `zin_sun.10` "The Water Stills" shows the image (Lorien and the Keeper of the Mirror look; one option). The images never show a person, never name the Deliverer and never show the stranger before `zin_einar_named`. A sight is a gameplay hint: it states nothing that the vault leaves open.
 
 **Warnings.** Decision **Send Word of the Vision** (Gala Elves; needs one `zin_sun_sight_*` flag; targeted; 50 political power, 25 less each with `zin_gala_share_sight` and `zin_gala_kings_warning`, minimum 0). The target gets `zin_sun.20` "A Warning From Gala":
 
@@ -164,16 +164,16 @@ The centre image follows the Aenor spec's proposed poisoner (*Follow the Poisone
 
 **The fear of prophecy.** When a warning is heeded, there is a 20% chance (10% with `zin_gala_cautious_seers`) that fear does the prophecy's work: the target gets `add_war_support = 0.05`, and `zin_world_add_gathering_dark` +1; `zin_sun.21` tells Gala. This is the vault's proposed rule that prophecy can frighten people into the deeds it predicts.
 
-**AI heeding:** 10 + opinion of the Gala Elves ÷ 2; +30 for Selen, Mirolon, Kingson, Hiloron, the Magical Forest and other elven realms (the frontier and scholarly realms that heed Eindil in his journey spec); the ruling Aenor realm's AI 10 before `zin_golden_king_dead` (the court laughs), 0 once `zin_aurevan_crowned` is set. Other systems may read `zin_sun_heeded_<sight>` (for example "forewarned" in the Zol spec's AI).
+**AI heeding:** 10 + opinion of the Gala Elves ÷ 2; +30 for Selen, Mirolon, Kingson, Hiloron, the Magical Forest and other elven realms (the frontier and scholarly realms that heed Einar in his journey spec); the ruling Aenor realm's AI 10 before `zin_golden_king_dead` (the court laughs), 0 once `zin_aurevan_crowned` is set. Other systems may read `zin_sun_heeded_<sight>` (for example "forewarned" in the Zol spec's AI).
 
-**The naming.** The journey's `zin_eindil.52` "The Mirror of First Rain" sets `zin_eindil_named`. This spec adds: it calls `zin_sun_spend_clarity` 30. If the Mirror is stilled, the journey spec has Lorien name the stranger from memory and the records of the First Men 60 days later, without the vision (canon is kept: Lorien names him in any case).
+**The naming.** The journey's `zin_einar.52` "The Mirror of First Rain" sets `zin_einar_named`. This spec adds: it calls `zin_sun_spend_clarity` 30. If the Mirror is stilled, the journey spec has Lorien name the stranger from memory and the records of the First Men 60 days later, without the vision (canon is kept: Lorien names him in any case).
 
 ### 6. Lorien
 
 `zin_lorien` leads the Gala Elves from the start with the trait `zin_trait_memory_of_dardan` (characters spec, decision N7). Today the game still has him as the generated ruler `<Gala Elves>_zin_ruler` named "King Lorien"; the characters module moves him to the contract id `zin_lorien`, and this mechanic depends on that. The engine never removes a country leader by itself, and no ZIN effect removes Lorien except this spec's `zin_sun_lorien_falls`.
 
 - **If Gala falls.** When the Gala Elves capitulate before Lorien's ride, `on_capitulation_immediate` runs `become_exiled_in = { target = <host> legitimacy = 60 }`. ROOT is the Gala Elves only (`original_tag` test) and `zin_lorien_rides` is not set. The host is the Lands of Light if it exists and is at peace with the conqueror (FROM), else the elven or Sunhot realm with the most states that is at peace with FROM, else the Magical Forest. Lorien stays their leader, and the court in exile keeps its tree, its Mirror flags and its role in the journey (the journey spec's host rule already falls back to "the country that has recruited `zin_lorien`"). Annexation of Gala's state does not end the court while Lorien lives.
-- **Eindil at Gala** (stage 5, 4A 1752). The journey spec owns the events; Gala's tree adds counsel, clarity and the means to pay Lorien's gift (*Armour and Sword* gives the arms, *A Crew of Many Peoples* the crew) and speeds the ship (*A Ship Beyond Compare*). The journey spec charges the Gift 1,000 manpower and 500 infantry equipment, while Gala's own levy is a few hundred; the two Gala focuses add exactly that (500 equipment, 1,000 manpower), so the AI, which takes them, pays in full. For a Gala that skipped them, the journey spec's Gift takes what Gala has, never driving manpower or equipment below 0, and the regard bonus does not depend on the full payment (owner question "elves" 18; the work proceeds on it).
+- **Einar at Gala** (stage 5, 4A 1752). The journey spec owns the events; Gala's tree adds counsel, clarity and the means to pay Lorien's gift (*Armour and Sword* gives the arms, *A Crew of Many Peoples* the crew) and speeds the ship (*A Ship Beyond Compare*). The journey spec charges the Gift 1,000 manpower and 500 infantry equipment, while Gala's own levy is a few hundred; the two Gala focuses add exactly that (500 equipment, 1,000 manpower), so the AI, which takes them, pays in full. For a Gala that skipped them, the journey spec's Gift takes what Gala has, never driving manpower or equipment below 0, and the regard bonus does not depend on the full payment (owner question "elves" 18; the work proceeds on it).
 - **Who hears of it.** The agents' report is the Afrit spec's `zin_afrit.31` "Word from the Lands of the Sun", with the union of both specs' options (decision N8: the one report of the stranger leaving Gala). Its delay is 30 days after the naming if the Gala Elves have footholds ≥ 1, else 120, with the Afrit spec's reductions. The Gala tree's *No Word Leaves Gala* adds 60 days (flag `zin_gala_word_kept`).
 
 ### 7. The old lords and Lorien's last march
@@ -183,7 +183,7 @@ The centre image follows the Aenor spec's proposed poisoner (*Follow the Poisone
 **The ride.** When `zin_zol_manifested` is set and Lorien lives, the Zol spec sends `zin_mistake.22` "The Old Lords Ride" to the Gala Elves. Option A calls **`zin_sun_lorien_rides`** (the Zol spec makes that call):
 
 1. Sets global flag `zin_lorien_rides`. The Refusal is set aside by the same option through the diplomacy spec (`zin_diplo_lift_refusal` on the Gala Elves, way "The Old Lords Ride"; its news is `zin_diplo.30`). This effect does not touch `zin_refusal_lifted` itself; if the option ran without the diplomacy call, it calls `zin_diplo_lift_refusal` as a safety net.
-2. The Gala Elves join the war against Zol: `add_to_war` with `targeted_alliance` = Eindil's host (`global.zin_eindil_host`) if it is at war with Zol, else the country at war with Zol that controls the most Middle Lands states; `enemy` = Zol. If nobody is at war with Zol, they declare war on Zol themselves (`declare_war_on`, type `annex_everything`; the Zol spec turns any capitulation into a withdrawal).
+2. The Gala Elves join the war against Zol: `add_to_war` with `targeted_alliance` = Einar's host (`global.zin_einar_host`) if it is at war with Zol, else the country at war with Zol that controls the most Middle Lands states; `enemy` = Zol. If nobody is at war with Zol, they declare war on Zol themselves (`declare_war_on`, type `annex_everything`; the Zol spec turns any capitulation into a withdrawal).
 3. The Gala Elves get **The King's Ride** `zin_sun_kings_ride` for 30 days: `army_attack_factor = 0.20`, `army_morale_factor = 0.20`. The Zol spec separately gives them `zin_potent_magic` for 30 days; nothing here touches potent magic.
 4. Every country at war with Zol on that side gets **The Old Powers Stand** for 14 + 7 × old lords days (at most 49): strength by old lords, `zin_sun_old_powers_stand_1` (0–1 lords: `army_defence_factor = 0.05`, `army_org_factor = 0.03`), `_2` (2–3: 0.10, 0.05), `_3` (4–5: 0.15, 0.08). These are ordinary help, not potent magic.
 5. With the flag `zin_gala_ready_to_ride`, old lords +1 first.
@@ -353,7 +353,7 @@ No new rule. `zin_rule_ai_elves` and `zin_rule_historical_path` (through `zin_ru
 
 Decision AI is each decision's `ai_will_do`. Event weights follow [../03_gameplay/06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md): historical option 100/0 under `HISTORICAL`, 75/25 under `PLAUSIBLE` (60/40 once divergence ≥ 50), the tabled weights under `FREE`.
 
-- **Gala, in peace:** Lorien's Audience every 120–240 days (the Lands of Light first, then Islands of the South realms on Eindil's route); Look Into the Mirror whenever clarity ≥ 50; Send Word of the Vision to the heeding realms (Selen, Mirolon, Kingson, the Magical Forest) and once to the ruling Aenor realm; never to the Worshipdom.
+- **Gala, in peace:** Lorien's Audience every 120–240 days (the Lands of Light first, then Islands of the South realms on Einar's route); Look Into the Mirror whenever clarity ≥ 50; Send Word of the Vision to the heeding realms (Selen, Mirolon, Kingson, the Magical Forest) and once to the ruling Aenor realm; never to the Worshipdom.
 - **The stranger (stage 5):** Gala's AI takes every "hist" option of the journey events and the *Stranger at Gala* branch at weights 150–200.
 - **The ride:** `zin_mistake.22` option A at 100 under `HISTORICAL`, 80 otherwise (Zol spec). Send Word to the Old Lords at once after `zin_zol_rising`.
 - **Sunhot realms:** `common/ai_strategy/zin_sun.txt` gives every Sunhot realm `befriend` (value 20) toward the Gala Elves and the Lands of Light, and `conquer` (value −100) toward every other Lands of the Sun country (tag lists from the roster). They join the Noon League when asked at the table chance, recover lost states, and never attack beyond the region.
@@ -367,10 +367,10 @@ Each check names how it is decided: **build** (`npm test` in `tools/`, `tools/co
 1. **Build.** Every file in "Files" exists; every `zin_sun` event id is defined once; every event, decision, idea, effect, trigger, faction template and rule, and opinion modifier named here is defined (here or in the module that owns it); every localisation key used exists in `zin_sun_l_english.yml`, UTF-8 with BOM, Windows-1252 characters only.
 2. **Build.** Every modifier key passes `assertModifiers`; every effect, trigger and on_action named here appears in the 1.19.3 `documentation/` files or vanilla `common/on_actions`.
 3. **Build.** The roster lists resolve: 41 Sunhot realms, the Lands of Light, and the Gala Elves with an existing capital state.
-4. **Build.** Secret and canon scan over `zin_sun_l_english.yml`: no text reachable before `zin_eindil_named` contains "Eindil" or "son of Ein"; no text names Afrit; no text calls the Sunhot elves Gala's kin, subjects or lords (or the reverse), or ties the Gala Elves to the countries Gala and North Gala; no `zin_sun` event is fired by `zin_sun_lorien_falls` except `.42`, and `zin_sun.43` is not defined (O4).
+4. **Build.** Secret and canon scan over `zin_sun_l_english.yml`: no text reachable before `zin_einar_named` contains "Einar" or "son of Ein"; no text names Afrit; no text calls the Sunhot elves Gala's kin, subjects or lords (or the reverse), or ties the Gala Elves to the countries Gala and North Gala; no `zin_sun` event is fired by `zin_sun_lorien_falls` except `.42`, and `zin_sun.43` is not defined (O4).
 5. **Linux.** A new game (on the 1936 start until the calendar is built): counsel 50, concord 40, clarity 60, old lords 1; `zin_sun_noon_council` set; no Lands of the Sun realm at war, in a faction or holding a claim; no new error lines.
 6. **Scenario.** A vision with no true sight costs half and sets no flag; a vision with a true sight sets exactly one `zin_sun_sight_*` flag (forced variables).
-7. **Scenario.** Historical observer run 4A 1748–1760: `zin_eindil_named` is set in 4A 1752 and clarity falls by 30; on `zin_zol_manifested` the Gala Elves ride (option A) and join the war against Zol; `zin_lorien_dead` is set in 4A 1757 before `zin_zol_withdrawn`; `zin_sun.42` fires once; the Noon League is never raised.
+7. **Scenario.** Historical observer run 4A 1748–1760: `zin_einar_named` is set in 4A 1752 and clarity falls by 30; on `zin_zol_manifested` the Gala Elves ride (option A) and join the war against Zol; `zin_lorien_dead` is set in 4A 1757 before `zin_zol_withdrawn`; `zin_sun.42` fires once; the Noon League is never raised.
 8. **Scenario.** Forcing Gala's capitulation before the ride makes it a government in exile with Lorien as its leader; the court survives the peace conference and still receives the journey's stage 5 events.
 9. **Scenario.** `zin_sun_lorien_falls` run twice changes nothing the second time; `zin_sun_form_noon_league` run twice creates one faction.
 10. **Scenario.** The Old Powers Stand never makes `zin_has_potent_magic` true.

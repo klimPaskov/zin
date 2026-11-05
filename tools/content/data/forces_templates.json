@@ -110,18 +110,18 @@
   "nether_garrison": { "name": "Nether Watch", "role": "garrison", "people": ["demons"], "needs": ["zin_demons_netherborn"], "reserve": true, "options": [
    { "regiments": [["zin_demons_netherborn", 3]], "support": [] } ] },
 
-  "volgan_grave_host": { "name": "Grave Host", "role": "infantry", "people": ["country:Puvulan"], "needs": ["zin_the_dead_revenant"], "options": [
+  "velkhar_grave_host": { "name": "Grave Host", "role": "infantry", "people": ["country:Puvulan"], "needs": ["zin_the_dead_revenant"], "options": [
    { "regiments": [["zin_the_dead_revenant", 8], ["zin_ogres_brutes", 1]], "support": ["zin_dead_necromancers"] },
    { "regiments": [["zin_the_dead_revenant", 9]], "support": ["zin_dead_necromancers"] } ] },
-  "volgan_vanguard": { "name": "Dominion Vanguard", "role": "armor", "people": ["country:Puvulan"], "needs": ["zin_demons_netherborn", "zin_ogres_brutes"], "options": [
+  "velkhar_vanguard": { "name": "Dominion Vanguard", "role": "armor", "people": ["country:Puvulan"], "needs": ["zin_demons_netherborn", "zin_ogres_brutes"], "options": [
    { "regiments": [["zin_demons_netherborn", 4], ["zin_ogres_brutes", 2], ["zin_orcs_warrior", 2]], "support": ["zin_support_ballistae"] } ] },
-  "volgan_monster_clan": { "name": "Monster Clan", "role": "infantry", "people": ["country:Puvulan"], "needs": ["zin_ogres_brutes", "zin_orcs_warrior"], "options": [
+  "velkhar_monster_clan": { "name": "Monster Clan", "role": "infantry", "people": ["country:Puvulan"], "needs": ["zin_ogres_brutes", "zin_orcs_warrior"], "options": [
    { "regiments": [["zin_ogres_brutes", 3], ["zin_orcs_warrior", 4], ["zin_orcs_goblins", 2]], "support": ["zin_support_scouts"] } ] },
-  "volgan_riders": { "name": "Grave Riders", "role": "mobile", "people": ["country:Puvulan"], "needs": ["zin_dead_grave_riders"], "options": [
+  "velkhar_riders": { "name": "Grave Riders", "role": "mobile", "people": ["country:Puvulan"], "needs": ["zin_dead_grave_riders"], "options": [
    { "regiments": [["zin_dead_grave_riders", 4], ["zin_the_dead_revenant", 2]], "support": ["zin_support_scouts"] } ] },
-  "volgan_garrison": { "name": "Grave Watch", "role": "garrison", "people": ["country:Puvulan"], "needs": ["zin_the_dead_revenant"], "reserve": true, "options": [
+  "velkhar_garrison": { "name": "Grave Watch", "role": "garrison", "people": ["country:Puvulan"], "needs": ["zin_the_dead_revenant"], "reserve": true, "options": [
    { "regiments": [["zin_the_dead_revenant", 4]], "support": [] } ] },
-  "volgan_siege": { "name": "Siege Park", "role": "siege_role", "people": ["country:Puvulan"], "needs": ["zin_siege_catapult"], "options": [
+  "velkhar_siege": { "name": "Siege Park", "role": "siege_role", "people": ["country:Puvulan"], "needs": ["zin_siege_catapult"], "options": [
    { "regiments": [["zin_siege_catapult", 3], ["zin_the_dead_revenant", 3]], "support": ["zin_support_ballistae", "zin_support_sappers"] } ] },
 
   "zol_deathless_host": { "name": "Deathless Host", "role": "infantry", "people": ["country:Zol's Mistake"], "needs": ["zin_zol_deathless"], "options": [
@@ -146,8 +146,8 @@
   "ents": { "arms": "zin_ent_grove_equipment", "xp": 0.05, "garrison": "ents_garrison", "garrisonShare": 0.15, "mix": [ { "t": "ents_grove", "w": 60 }, { "t": "ents_foot", "w": 40 } ] },
   "yeti": { "arms": "zin_yeti_gear_equipment", "xp": 0.15, "garrison": "yeti_garrison", "garrisonShare": 0.2, "mix": [ { "t": "yeti_bands", "w": 100 } ] },
   "demons": { "arms": "zin_nether_arms_equipment", "xp": 0.3, "garrison": "nether_garrison", "garrisonShare": 0.15, "mix": [ { "t": "nether_host", "w": 100 } ] },
-  "country:Puvulan": { "arms": "zin_grave_arms_equipment", "xp": 0.4, "garrison": "volgan_garrison", "garrisonShare": 0.1, "stockFactor": 1.5, "mix": [
-   { "t": "volgan_grave_host", "w": 50 }, { "t": "volgan_vanguard", "w": 25 }, { "t": "volgan_monster_clan", "w": 10 }, { "t": "volgan_riders", "w": 10 }, { "t": "volgan_siege", "w": 5 } ] },
+  "country:Puvulan": { "arms": "zin_grave_arms_equipment", "xp": 0.4, "garrison": "velkhar_garrison", "garrisonShare": 0.1, "stockFactor": 1.5, "mix": [
+   { "t": "velkhar_grave_host", "w": 50 }, { "t": "velkhar_vanguard", "w": 25 }, { "t": "velkhar_monster_clan", "w": 10 }, { "t": "velkhar_riders", "w": 10 }, { "t": "velkhar_siege", "w": 5 } ] },
   "country:Zol's Mistake": { "arms": null, "xp": 0.1, "garrison": "zol_garrison", "garrisonShare": 0, "mix": [] }
  },
  "cultureCharacter": {
@@ -215,7 +215,7 @@
   "Goldoroth": { "divisions": 14, "xp": 0.3, "mix": { "orcs_warband": 6, "orcs_brute_host": 4, "orcs_raiders": 1, "orcs_siege": 1, "orcs_garrison": 2 }, "navy": { "zin_ship_galley": 2 } },
   "Dondor": { "divisions": 10, "xp": 0.3, "mix": { "men_heavy_host": 5, "men_line_host": 3, "men_levy_garrison": 2 }, "navy": { "zin_ship_galley": 3 } },
   "Mirolon": { "divisions": 10, "xp": 0.3, "mix": { "men_hill_companies": 4, "men_line_host": 4, "men_levy_garrison": 2 }, "navy": { "zin_ship_galley": 3 } },
-  "Puvulan": { "divisions": 40, "xp": 0.4, "mix": { "volgan_grave_host": 20, "volgan_vanguard": 10, "volgan_monster_clan": 10 }, "navy": { "zin_ship_galley": 4 } },
+  "Puvulan": { "divisions": 40, "xp": 0.4, "mix": { "velkhar_grave_host": 20, "velkhar_vanguard": 10, "velkhar_monster_clan": 10 }, "navy": { "zin_ship_galley": 4 } },
   "Khorvrath": { "divisions": 4, "xp": 0.3, "mix": { "nether_host": 3, "nether_garrison": 1 } },
   "Dolon": { "divisions": 4, "xp": 0.3, "mix": { "nether_host": 3, "nether_garrison": 1 } },
   "Nezer": { "divisions": 4, "xp": 0.3, "mix": { "nether_host": 3, "nether_garrison": 1 } },

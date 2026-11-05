@@ -58,13 +58,13 @@
    "requires": [],
    "source": "runner",
    "date": "monthly",
-   "to": "every human player at war with Volgan",
+   "to": "every human player at war with Velkhar",
    "guard": [
     "human",
     "!gflag:zin_ending_reached",
     "war:Puvulan"
    ],
-   "desc": "Volgan's hosts hold Parim, and his client crowns are many. If nothing changes, the world will be his.",
+   "desc": "Velkhar's hosts hold Parim, and his client crowns are many. If nothing changes, the world will be his.",
    "options": [
     {
      "text": "Not while we stand.",
@@ -113,12 +113,12 @@
    "title": "No Crown Over Crowns",
    "picture": "crown_of_aen",
    "requires": [
-    "zin_eindil_crowned"
+    "zin_einar_crowned"
    ],
    "source": "chain",
-   "to": "Eindil's Aenor",
+   "to": "Einar's Aenor",
    "guard": [
-    "zin_aenor_eindil_rules"
+    "zin_aenor_einar_rules"
    ],
    "desc": "The king's council asks what Aenor shall ask of the crowns that fought beside it. He answers: nothing they did not offer.",
    "options": [
@@ -128,7 +128,7 @@
      "free": 100,
      "do": [
       {
-       "save": "zin_ending_t_eindil_aenor"
+       "save": "zin_ending_t_einar_aenor"
       },
       {
        "loop": "every_country",
@@ -164,7 +164,7 @@
    "picture": "concord_council",
    "requires": [],
    "source": "chain",
-   "to": "every coalition member and Free Dominion of Eindil's Aenor",
+   "to": "every coalition member and Free Dominion of Einar's Aenor",
    "guard": [],
    "desc": "Parim offers a treaty of mutual defence between equals. It claims no land and no oath of service. In this telling of the age, the crowns may sign or not.",
    "options": [
@@ -176,10 +176,10 @@
        "if": [
         {
          "or": [
-          "zin_eindil_friend",
+          "zin_einar_friend",
           {
            "opinion_modifier": "zin_west_fought_beside",
-           "target": "target:zin_ending_t_eindil_aenor"
+           "target": "target:zin_ending_t_einar_aenor"
           }
          ]
         }
@@ -189,15 +189,15 @@
      ],
      "do": [
       {
-       "pact": "target:zin_ending_t_eindil_aenor"
+       "pact": "target:zin_ending_t_einar_aenor"
       },
       {
        "opinion": "zin_ending_treaty_of_equals",
-       "target": "target:zin_ending_t_eindil_aenor"
+       "target": "target:zin_ending_t_einar_aenor"
       },
       {
        "opinion": "zin_ending_treaty_of_equals",
-       "target": "target:zin_ending_t_eindil_aenor",
+       "target": "target:zin_ending_t_einar_aenor",
        "reverse": true
       }
      ]
@@ -210,10 +210,10 @@
        "if": [
         {
          "or": [
-          "zin_eindil_friend",
+          "zin_einar_friend",
           {
            "opinion_modifier": "zin_west_fought_beside",
-           "target": "target:zin_ending_t_eindil_aenor"
+           "target": "target:zin_ending_t_einar_aenor"
           }
          ]
         }
@@ -244,7 +244,7 @@
       },
       {
        "opinion": "zin_ending_old_claims",
-       "target": "target:zin_ending_t_eindil_aenor"
+       "target": "target:zin_ending_t_einar_aenor"
       }
      ]
     },
@@ -264,7 +264,7 @@
    "title": "First Friends of the King",
    "picture": "crown_of_aen",
    "requires": [
-    "zin_eindil_crowned"
+    "zin_einar_crowned"
    ],
    "source": "hook",
    "to": "every country that keeps the king's regard",
@@ -286,13 +286,13 @@
    "title": "The Necklace at His Throat",
    "picture": "crown_of_aen",
    "requires": [
-    "zin_eindil_crowned"
+    "zin_einar_crowned"
    ],
    "source": "hook",
-   "to": "Eindil's Aenor, if the king wears the necklace",
+   "to": "Einar's Aenor, if the king wears the necklace",
    "guard": [
-    "zin_aenor_eindil_rules",
-    "gflag:zin_eindil_wears_necklace"
+    "zin_aenor_einar_rules",
+    "gflag:zin_einar_wears_necklace"
    ],
    "desc": "The king still wears the necklace he took from his brother. He does not speak of it, and nobody asks him to.",
    "options": [
@@ -354,7 +354,7 @@
    "source": "hook",
    "to": "Puvulan",
    "guard": [
-    "zin_is_volgan"
+    "zin_is_velkhar"
    ],
    "desc": "The lords of the Dominion kneel in the hall of Nafeher. The world is his, as he always said it would be once men divided.",
    "options": [
@@ -363,7 +363,7 @@
      "free": 60,
      "do": [
       {
-       "call": "zin_volgan_add_oath",
+       "call": "zin_velkhar_add_oath",
        "target": "all",
        "value": 10
       },
@@ -389,7 +389,7 @@
    "picture": "grave_muster",
    "requires": [],
    "source": "hook",
-   "to": "every subject of Volgan",
+   "to": "every subject of Velkhar",
    "guard": [
     "subject_of:Puvulan"
    ],
@@ -414,7 +414,7 @@
    "picture": "generic_war",
    "requires": [],
    "source": "hook",
-   "to": "every Aenor realm and the Host of Eindil",
+   "to": "every Aenor realm and the Host of Einar",
    "guard": [],
    "desc": "Parim belongs to the south. Those of Aen's kingdom who still fight do so from the hills and the lakes.",
    "options": [
@@ -454,7 +454,7 @@
    "picture": "ember_lands_storm",
    "requires": [],
    "source": "hook",
-   "to": "every country that is not Volgan, his subject or Zol",
+   "to": "every country that is not Velkhar, his subject or Zol",
    "guard": [],
    "desc": "The trade roads are empty and the harbours are full of people who have nowhere to go. Every court is learning how little a crown is worth without a market.",
    "options": [
@@ -497,7 +497,7 @@
        ],
        "then": [
         {
-         "call": "zin_dark_add_volgan_pact",
+         "call": "zin_dark_add_velkhar_pact",
          "target": "ROOT",
          "value": 1
         }
@@ -997,8 +997,8 @@
    "picture": "lost_cause_triumph",
    "requires": [],
    "source": "owner",
-   "external": "zin_eindil.140 reaches it fourteen days after the heir is lost, through zin_ending_heir_lost",
-   "to": "the Host of Eindil, else the Aenor realm holding Parim, else the original Aenor country",
+   "external": "zin_einar.140 reaches it fourteen days after the heir is lost, through zin_ending_heir_lost",
+   "to": "the Host of Einar, else the Aenor realm holding Parim, else the original Aenor country",
    "guard": [],
    "desc": "The heir is gone. The league he gathered is still in the field, and the dark has not gone home.",
    "options": [

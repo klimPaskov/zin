@@ -26,7 +26,7 @@ The tree is the **module library** for the Magical Lands tier B trees: modules M
 
 **Proposed here:** every focus, spirit, event and number; the tree's own triggers and effects (Implementation).
 
-**Kept open:** where Varner is; whether the black areas of the Magical Lands sheet belong to Zol's Mistake (owner short-list question 4); who keeps Dragon Mountain (elves question 2); the mycids' polity (owner short-list question 12; no mycid content until the owner places the Mushroom Forest); how the elves fare against the eastern invasion. No text says the elves will march. Before `zin_afrit_revealed` the Deliverer is `[zin_loc_deliverer]` ("Aurevan the Deliverer") and his hermitage is a hermitage; no text names Afrit. No text names Eindil.
+**Kept open:** where Varner is; whether the black areas of the Magical Lands sheet belong to Zol's Mistake (owner short-list question 4); who keeps Dragon Mountain (elves question 2); the mycids' polity (owner short-list question 12; no mycid content until the owner places the Mushroom Forest); how the elves fare against the eastern invasion. No text says the elves will march. Before `zin_afrit_revealed` the Deliverer is `[zin_loc_deliverer]` ("Aurevan the Deliverer") and his hermitage is a hermitage; no text names Afrit. No text names Einar.
 
 ## Design
 
@@ -343,7 +343,7 @@ Every engine effect and trigger named here (`any_owned_state`, `any_neighbor_sta
 1. Each of the 15 countries maps to this tree and no other.
 2. No focus creates a war goal, a claim, a faction membership with a human country, or sets `zin_refusal_lifted`.
 3. Every `allow_branch` head repeats its condition in `available`.
-4. No text reachable before `zin_afrit_revealed` names Afrit; no text names Eindil, places Varner, or says the elves will march.
+4. No text reachable before `zin_afrit_revealed` names Afrit; no text names Einar, places Varner, or says the elves will march.
 
 ## AI
 
@@ -367,7 +367,7 @@ Under PLAUSIBLE each "hist" factor f becomes 1 + (f − 1) ÷ 2; under FREE base
 4. *Keep the Roads Open* sets `zin_elves_pilgrim_roads` to 2; *The Temple in the Hills* is unavailable before `zin_afrit_revealed` and, after it, sets the policy to 0 and lowers the realm's `zin_footholds` by 1 (scripted test).
 5. Event 4 "Send a boat" sets `zin_zol_forewarned`; when `zin_zol_rising` is then set, the realm gets the Zol spec's forewarned idea.
 6. Every modifier in the spirit table exists in the modifier documentation; every called effect and checked trigger exists in the staged files.
-7. The localisation check finds no "Afrit" in text reachable before the reveal, no "Eindil", no place for Varner, and no text that says the elves will march.
+7. The localisation check finds no "Afrit" in text reachable before the reveal, no "Einar", no place for Varner, and no text that says the elves will march.
 8. The isolated Linux run (one in-game year from phase 3 on) logs no error line that names a `zin_shared_magical_lands` file, focus, idea or event.
 
 ## Open questions

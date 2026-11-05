@@ -26,14 +26,14 @@ All six are realms of men.
 - The West Lands lie south of the Cold Lands, joined by a broad neck. Gunwaith, Girdon, Kradlon, Corogon and Varnondor are there. The central sea between the West and the Middle Lands is much wider than the old maps drew.
 - Gunwaith clans, Girdon wardens and Buldor companies are peoples of men.
 - In the First Age Aenoran colonies, trade stations and claims in the West produced repeated wars with peoples who already lived there; the grievance survives into the Fourth Age.
-- Eindil is taken south by West Lands travellers, makes peace between rivals and is chosen temporary war-king by several rulers of one western confederation; he lays the title down once the peace is secured.
-- Western fleets cross the enlarged sea; the army lands, seizes ports, occupies the capital and claims the human throne. Zol's dead and Volgan make the occupation impossible; the fleet evacuates; some soldiers are stranded and join Eindil's coalition without their kingdoms becoming his subjects.
+- Einar is taken south by West Lands travellers, makes peace between rivals and is chosen temporary war-king by several rulers of one western confederation; he lays the title down once the peace is secured.
+- Western fleets cross the enlarged sea; the army lands, seizes ports, occupies the capital and claims the human throne. Zol's dead and Velkhar make the occupation impossible; the fleet evacuates; some soldiers are stranded and join Einar's coalition without their kingdoms becoming his subjects.
 
 **Proposed (vault and earlier specs):** the Gunwaith–Girdon wars from about 4A 1702; the Truce of the Grey Ford (4A 1745); the Bridge of the Three Oaths and Girdon's Winter Ford; the Crossing in 4A 1755; the rulers Warden-Speaker Pernia Lothor, Lord Werl of Lambin, Company-Lord Datidon Rook, First Guildsman Trilo Kradd, Consul Sobra Canak and King Oslin of Varnondor ([characters](../../02_lore/02_characters.md)); grudge, truce, unity, resolve, fleet and the Ford Council ([western crossing](../../04_mechanics/western_crossing.md)); that Kradlon, Corogon, Varnondor, Lambin and the Buldor companies trade with Aenor and resent its tariffs.
 
 **Proposed by this spec:** every focus, spirit, event and number below; the named lieutenants and advisors; Lambin's ruined Aenoran trade stations; Buldor's contract books; Kradlon's guild moot; Corogon's consuls and island routes; Varnondor's cape lights and staging harbours.
 
-**Kept open (text never answers):** who led the Crossing and who claimed the throne of men; where the fleets landed; which rulers made Eindil war-king (the journey builds the Grey Ford Confederation from regard; Lambin's tree only makes it likelier that Lambin leads it); what became of the stranded westerners after the war (every "home" focus says "in this telling"). Before `zin_eindil_awake` no visible focus mentions the stranger. Before `zin_afrit_revealed` no text names Afrit; Aenor's god-king is "King Aurevan" or "the Deliverer".
+**Kept open (text never answers):** who led the Crossing and who claimed the throne of men; where the fleets landed; which rulers made Einar war-king (the journey builds the Grey Ford Confederation from regard; Lambin's tree only makes it likelier that Lambin leads it); what became of the stranded westerners after the war (every "home" focus says "in this telling"). Before `zin_einar_awake` no visible focus mentions the stranger. Before `zin_afrit_revealed` no text names Afrit; Aenor's god-king is "King Aurevan" or "the Deliverer".
 
 ## Design
 
@@ -42,7 +42,7 @@ All six are realms of men.
 - **Ids.** Tree id `regional_<name>`; focus ids `zin_regional_<name>_<key>`; spirits `zin_regional_<name>_<key>`; events namespace `zin_regional_<name>`; characters `zin_regional_<name>_<person>`; tree-declared effects and triggers `zin_regional_<name>_<verb>`. Spirit keys never repeat a focus key of the same tree.
 - **Defaults.** Days 35 unless marked 70d; AI base 10 unless given; no `available` block unless given. Lines read `key` **Name** (x,y) ← prerequisites: effects. "a, b" means a **or** b; "a + b" means a **and** b; every name is a focus key of the same tree; "exclusive with" lists every excluded focus, on both sides. ★ marks a focus whose effects are in its tree's "Key focuses" table. Each tree's `### Icons` table gives every focus its catalog icon (sprite `GFX_focus_zin_<key>`); event pictures are in the events tables (`GFX_zin_evt_<key>`, standard crop).
 - **Effects** use the compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compiler.md): "research {cat} 0.5×1" is the `research` effect on a warfare category; "building X 1 random_coastal" is `building` with that `where`; "recruit `id`" is `call zin_regional_<name>_recruit {character: id}`; "event `k` to X" is `event_for`; "event `k` to the Aenor realm that holds Parim" is `call zin_aenor_event_for_parim {event: k}`, the Aenor mechanic's `zin_aenor_event_for_parim` (decision F7); the trees declare no helpers of their own for it.
-- **Shorthand.** **grudge ±n self** is `call zin_west_add_grudge (n)` on ROOT; **truce ±n**, **unity ±n**, **fleet ±n** call `zin_west_add_truce`, `zin_west_add_unity`, `zin_west_add_fleet`; **regard**, **renown** call `zin_eindil_add_regard` (ROOT) and `zin_eindil_add_renown`; **LC +n** is `flag zin_lost_cause_member` plus `call zin_lost_cause_add_strength (n)`; **join coalition** is `call zin_eindil_join_coalition`; **friend** is `check zin_eindil_friend`.
+- **Shorthand.** **grudge ±n self** is `call zin_west_add_grudge (n)` on ROOT; **truce ±n**, **unity ±n**, **fleet ±n** call `zin_west_add_truce`, `zin_west_add_unity`, `zin_west_add_fleet`; **regard**, **renown** call `zin_einar_add_regard` (ROOT) and `zin_einar_add_renown`; **LC +n** is `flag zin_lost_cause_member` plus `call zin_lost_cause_add_strength (n)`; **join coalition** is `call zin_einar_join_coalition`; **friend** is `check zin_einar_friend`.
 - **Historical factor.** "hist ×f" applies while `zin_west_historical` is true.
 - **Research.** Warfare categories `zin_cat_*`; equipment `zin_arms_equipment`, `zin_armour_equipment`.
 - **Building `where`.** `capital`, `random_owned`, `random_coastal`, or the site key `grey_ford` (`zin_is_site_grey_ford`, own side).
@@ -53,7 +53,7 @@ All six are realms of men.
 | Kind of focus | Earliest |
 | --- | --- |
 | Any war goal or declaration | none in these trees; their countries go to war only through the mechanic (the Grey Ford Feud, the Crossing, the Relief) or through their own player choices with the diplomacy causes |
-| Pledges, landings, stranded and coalition focuses | the mechanic's flags: `zin_west_pledged`, `zin_western_crossing`, `zin_west_stranded`, `zin_eindil_returned` |
+| Pledges, landings, stranded and coalition focuses | the mechanic's flags: `zin_west_pledged`, `zin_western_crossing`, `zin_west_stranded`, `zin_einar_returned` |
 | Lost Cause membership | `zin_gathering_dark` ≥ 25 (Buldor's Parim route), the relief route, or `zin_war_of_last_crowns` |
 
 Everything available on 1 Thaw 4A 1748 is court, trade, forts, envoys, tolls and drill.
@@ -71,7 +71,7 @@ Girdon is a small realm of two states on a great river: mill towns, river barges
 ### Role
 
 - **Historical path (proposed):** raids wear the truce down; in 4A 1750 Gunwaith's war-thanes break it and the Grey Ford Feud begins, a border war that Girdon defends. At Girdon's Winter Ford the stranger holds the crossing for the refugees (journey episode). The war-king's peace ends the feud. Girdon makes peace with Gunwaith, sends a delegate to the Ford Council and, its grudge raised by Aurevan's crowning and the council's grievances, pledges its wardens to the Crossing.
-- **War of the Last Crowns:** Girdon's wardens cross with the West; some may be stranded and serve in Eindil's coalition.
+- **War of the Last Crowns:** Girdon's wardens cross with the West; some may be stranded and serve in Einar's coalition.
 - **Alternatives:** a lasting peace at the ford; Parim's old friend (Aenoran guarantee, no crossing); a league of councils with Corogon; or, if Gunwaith turns on it, *The River Will Not Bend*.
 
 ### Court and characters
@@ -89,7 +89,7 @@ Start spirit (country history): `long_feuds_toll`, beside the start spec's `zin_
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
 | A. The Wardens' Assembly | 0–3 | 0–3 | start | Court; truce party or feud party |
-| B. The Grey Ford | 4–8 | 0–4 | start; the defence after `zin_west_truce_broken`; one focus hidden until `zin_eindil_awake` | `zin_west_truce`; the feud's defence; peace |
+| B. The Grey Ford | 4–8 | 0–4 | start; the defence after `zin_west_truce_broken`; one focus hidden until `zin_einar_awake` | `zin_west_truce`; the feud's defence; peace |
 | C. The River's Wealth | 9–12 | 0–3 | start | Economy |
 | D. Girdon's Friends | 13–17 | 0–3 | when no feud runs; three-way exclusive | Gunwaith's brotherhood, Parim's guarantee, or the councils' pact |
 | E. The Wardens' Host | 18–20 | 0–3 | start | Army |
@@ -146,9 +146,9 @@ Start spirit (country history): `long_feuds_toll`, beside the start spec's `zin_
 - `a_delegate_to_the_ford` **A Delegate to the Ford Council** (6,6): available `zin_west_council`; unity +2; political power 25. AI 50.
 - `the_wardens_cross` **The Wardens Cross** (5,7) ← a_delegate_to_the_ford: available flag `zin_west_pledged`; manpower 2,000; army experience 10. AI 100.
 - `girdon_sends_ships` **Girdon Sends Ships** (7,7) ← a_delegate_to_the_ford: available `zin_west_route_crossing` or `zin_west_route_relief`; fleet +2; navy experience 5. AI 30.
-- `stranded_wardens` **Wardens Beyond the Sea** (5,8) ← the_wardens_cross: available flag `zin_west_stranded` + `zin_eindil_returned`; join coalition. AI 300.
+- `stranded_wardens` **Wardens Beyond the Sea** (5,8) ← the_wardens_cross: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
 - `wardens_for_the_relief` **Wardens for the Relief** (7,8) ← girdon_sends_ships: available `zin_west_route_relief`; LC +3; regard +5. AI 50.
-- `home_from_the_sea` **Home from the Sea** (6,9) ← stranded_wardens, wardens_for_the_relief, girdon_sends_ships: available `zin_afrit_dead` or `zin_eindil_crowned`; stability 0.05; political power 50. AI 60.
+- `home_from_the_sea` **Home from the Sea** (6,9) ← stranded_wardens, wardens_for_the_relief, girdon_sends_ships: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50. AI 60.
 
 ### Icons
 
@@ -170,7 +170,7 @@ Every key is from the [icon catalog](../02_icon_catalog.md) (sprites `GFX_focus_
 | `propose_the_commission` | Propose a Commission | the_ford_wardens | Available: Gunwaith exists; truce unbroken; no global flag `zin_west_ford_commission`. Event `commission_proposal` to Gunwaith. AI 15; hist ×0.2 |
 | `defend_the_ford` | Defend the Ford | walls_at_the_ford | Available `zin_west_truce_broken`. Timed spirit `ford_defenders` 180 days; army experience 5. AI 100 |
 | `a_lasting_peace` | A Lasting Peace | the_blood_price | Available `check zin_regional_girdon_truce_strong` (truce unbroken and `zin_west_truce` ≥ 60). Truce +15; unity +5. (Gunwaith's *The Ford Holds* alone sets the permanent truce.) AI 20; hist ×0 |
-| `the_winter_ford_remembered` | The Winter Ford Remembered | defend_the_ford, walls_at_the_ford | `allow_branch` `zin_eindil_awake`. Available `check zin_regional_girdon_episodes_past` (journey stage ≥ 3). Regard +10; renown +2; manpower 1,000 (the refugees stayed). AI 30 |
+| `the_winter_ford_remembered` | The Winter Ford Remembered | defend_the_ford, walls_at_the_ford | `allow_branch` `zin_einar_awake`. Available `check zin_regional_girdon_episodes_past` (journey stage ≥ 3). Regard +10; renown +2; manpower 1,000 (the refugees stayed). AI 30 |
 | `brothers_across_the_ford` | Brothers Across the Ford | girdons_friends | Exclusive with aenors_old_friend, the_southern_councils. Available: Gunwaith exists; not at war with it. Event `brotherhood_offer` to Gunwaith. AI 30; hist ×5 |
 | `aenors_old_friend` | Parim's Old Friend | girdons_friends | Exclusive. Grudge −15 self; spirit `parims_coin`; event `parims_friendship` to the Aenor realm that holds Parim. AI 10; hist ×0 |
 | `the_southern_councils` | The Southern Councils | girdons_friends | Exclusive. Available Corogon exists. Event `council_pact` to Corogon. AI 15; hist ×0 |
@@ -209,7 +209,7 @@ Mechanic and journey events that reach Girdon: `zin_west.20` (Ford Commission), 
 | 1750 | defend_the_ford (feud from 1 Rainwake), the_winter_ford_remembered (after the episode), peace_on_the_river (after the war-king's peace), girdons_friends, brothers_across_the_ford |
 | 1751–1752 | a_delegate_to_the_ford, the_river_league_answered, the_assembly_united, the_river_mouth_yards, river_bows, pike_and_shield |
 | 1753–1754 | aldos_wardens, arsenal_of_the_wardens, the_river_will_not_bend, the_river_levy |
-| 1755–1757 | the_wardens_cross (if pledged), girdon_sends_ships; stranded_wardens on `zin_eindil_returned` |
+| 1755–1757 | the_wardens_cross (if pledged), girdon_sends_ships; stranded_wardens on `zin_einar_returned` |
 | 1758–1760 | home_from_the_sea |
 
 The AI never takes `propose_the_commission`, `a_lasting_peace`, `aenors_old_friend` or `the_southern_councils` on the historical path.
@@ -246,7 +246,7 @@ Start spirit (country history): `downs_granaries`.
 | --- | --- | --- | --- | --- |
 | A. Lord Werl's Court | 0–3 | 0–3 | start | Court; the old stations |
 | B. Downs and Granaries | 4–7 | 0–3 | start | Economy |
-| C. The Peacemakers | 8–12 | 0–4 | start; two focuses hidden until `zin_eindil_awake` | Truce; the stranger; the confederation |
+| C. The Peacemakers | 8–12 | 0–4 | start; two focuses hidden until `zin_einar_awake` | Truce; the stranger; the confederation |
 | D. The Old Claims | 13–16 | 0–3 | start; exclusive | Grudge; council; pledge |
 | E. Lambin's Lances | 17–19 | 0–3 | start | Army |
 | F. The Far Shore | 8–12 | 6–9 | a western route chosen | The Crossing, the downs kept, the stranded |
@@ -275,7 +275,7 @@ Start spirit (country history): `downs_granaries`.
 - `the_neutral_ground` **The Neutral Ground** (10,2) ← envoys_to_the_ford, grain_for_both_banks: spirit `neutral_ground`.
 - ★ `a_stranger_on_the_downs` **A Stranger on the Downs** (9,3) ← the_neutral_ground.
 - ★ `host_the_peace_talks` **Host the Peace Talks** (11,3) ← the_neutral_ground.
-- `the_war_kings_hosts` **Hosts of the War-King** (10,4) ← a_stranger_on_the_downs, host_the_peace_talks: available `zin_eindil_war_king`; regard +10; unity +5. AI 40.
+- `the_war_kings_hosts` **Hosts of the War-King** (10,4) ← a_stranger_on_the_downs, host_the_peace_talks: available `zin_einar_war_king`; regard +10; unity +5. AI 40.
 
 **D. The Old Claims.**
 
@@ -300,7 +300,7 @@ Start spirit (country history): `downs_granaries`.
 - `lambin_crosses` **Lambin Crosses** (9,7) ← the_call_from_the_ford: available flag `zin_west_pledged` + `zin_western_crossing`; timed spirit `across_the_sea` 180 days. AI 100.
 - `lambin_keeps_the_downs` **Lambin Keeps the Downs** (11,7) ← the_call_from_the_ford: available `zin_west_route_divided`, or no flag `zin_west_pledged`; stability 0.05; spirit `downs_kept`. AI 40.
 - `bread_for_the_stranded` **Bread for the Stranded** (9,8) ← lambin_crosses: available flag `zin_west_stranded`; stability 0.03; political power 25. AI 60.
-- `under_the_war_kings_banner_again` **Under the War-King's Banner Again** (9,9) ← bread_for_the_stranded: available `zin_eindil_returned`; join coalition; war support 0.05. AI 300.
+- `under_the_war_kings_banner_again` **Under the War-King's Banner Again** (9,9) ← bread_for_the_stranded: available `zin_einar_returned`; join coalition; war support 0.05. AI 300.
 
 ### Icons
 
@@ -319,8 +319,8 @@ Every key is from the [icon catalog](../02_icon_catalog.md) (sprites `GFX_focus_
 
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
-| `a_stranger_on_the_downs` | A Stranger on the Downs | the_neutral_ground | `allow_branch` `zin_eindil_awake`. Regard +10; renown +2; tooltip "Traders brought a man south who settles quarrels and asks for nothing." AI 30; hist ×2 (makes Lambin the likeliest third-party leader of the Grey Ford Confederation) |
-| `host_the_peace_talks` | Host the Peace Talks | the_neutral_ground | Available `zin_west_truce_broken`. Unity +5; timed spirit `peace_talks` 180 days; if `zin_eindil_awake`: regard +5. AI 40; hist ×2 |
+| `a_stranger_on_the_downs` | A Stranger on the Downs | the_neutral_ground | `allow_branch` `zin_einar_awake`. Regard +10; renown +2; tooltip "Traders brought a man south who settles quarrels and asks for nothing." AI 30; hist ×2 (makes Lambin the likeliest third-party leader of the Grey Ford Confederation) |
+| `host_the_peace_talks` | Host the Peace Talks | the_neutral_ground | Available `zin_west_truce_broken`. Unity +5; timed spirit `peace_talks` 180 days; if `zin_einar_awake`: regard +5. AI 40; hist ×2 |
 | `aenoran_grain_buyers` | Aenoran Grain Buyers | the_old_claims | Exclusive with the_claims_remembered. Event `grain_contract` to the Aenor realm that holds Parim. AI 20; hist ×0 |
 | `the_claims_remembered` | The Claims Remembered | the_old_claims | Exclusive. Grudge +5 self; war support 0.03. AI 40; hist ×10 |
 
@@ -356,7 +356,7 @@ Journey events that may reach Lambin: *The Bridge of the Three Oaths* (if Lambin
 | 1751–1752 | a_delegate_from_lambin, a_neutral_hall, horse_runs, grain_for_the_sea, lances_of_lambin |
 | 1753–1754 | the_mill_towns, the_downs_united, the_great_granary, riders_of_the_downs, the_lances_ride |
 | 1755 | the_call_from_the_ford, the_downs_pledge, bread_for_the_host, lambin_crosses |
-| 1756–1757 | bread_for_the_stranded; under_the_war_kings_banner_again on `zin_eindil_returned` |
+| 1756–1757 | bread_for_the_stranded; under_the_war_kings_banner_again on `zin_einar_returned` |
 | 1758–1760 | leftovers |
 
 The AI never takes `aenoran_grain_buyers` on the historical path.
@@ -374,7 +374,7 @@ Buldor is the land of the Buldor companies: six states of drill fields, arsenals
 ### Role
 
 - **Historical path (proposed):** Buldor sells contracts to whoever pays. Gunwaith's *Buldor Contracts* reach it; its AI usually sends its swords west. Its grudge rises with Aurevan's crowning and the council's grievances, and it pledges companies to the Crossing.
-- **War of the Last Crowns:** the great war pays; Buldor's companies cross with the West, and those stranded take Eindil's contract.
+- **War of the Last Crowns:** the great war pays; Buldor's companies cross with the West, and those stranded take Einar's contract.
 - **Alternatives:** swear the companies to the West outright, or serve Parim and the Lost Cause.
 
 ### Court and characters
@@ -396,7 +396,7 @@ Start spirit (country history): `company_books`.
 | C. The Company Drill | 10–13 | 0–3 | start | Army quality |
 | D. Arsenals and Pay | 14–16 | 0–2 | start | Economy |
 | E. Recruiting Drums | 17–19 | 0–2 | start | Manpower |
-| F. The Great War Pays | 10–13 | 5–7 | `zin_war_of_last_crowns` | Stranded companies; Eindil's contract |
+| F. The Great War Pays | 10–13 | 5–7 | `zin_war_of_last_crowns` | Stranded companies; Einar's contract |
 
 **A. The Company Hall.**
 
@@ -445,8 +445,8 @@ Start spirit (country history): `company_books`.
 
 - `the_great_war_pays` **The Great War Pays** (11,5): available `zin_war_of_last_crowns`; political power 100. AI 200.
 - `stranded_companies` **Companies Beyond the Sea** (10,6) ← the_great_war_pays: available flag `zin_west_stranded`; stability 0.03; army experience 10. AI 60.
-- `contracts_with_the_heir` **A Contract with the Heir** (12,6) ← the_great_war_pays: available `zin_eindil_returned`, and friend or flag `zin_west_stranded`; join coalition; regard +5. AI 300.
-- `the_companies_come_home` **The Companies Come Home** (11,7) ← stranded_companies, contracts_with_the_heir: available `zin_afrit_dead` or `zin_eindil_crowned`; stability 0.05; political power 50.
+- `contracts_with_the_heir` **A Contract with the Heir** (12,6) ← the_great_war_pays: available `zin_einar_returned`, and friend or flag `zin_west_stranded`; join coalition; regard +5. AI 300.
+- `the_companies_come_home` **The Companies Come Home** (11,7) ← stranded_companies, contracts_with_the_heir: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50.
 
 ### Icons
 
@@ -513,7 +513,7 @@ Gunwaith's `zin_gunwaith.4` (*Contracts from Gunwaith*) also reaches Buldor; its
 | 1750–1751 | contracts_in_every_court, articles_of_the_companies, pike_and_crossbow, veterans_of_many_wars |
 | 1752–1754 | the_highest_bidder, the_free_companies, captains_school, the_iron_discipline, plunder_markets, the_pay_chests |
 | 1755 | the_great_war_pays, the_great_muster; contracts sold to belligerents |
-| 1756–1757 | stranded_companies (if stranded), contracts_with_the_heir on `zin_eindil_returned` |
+| 1756–1757 | stranded_companies (if stranded), contracts_with_the_heir on `zin_einar_returned` |
 | 1758–1760 | the_companies_come_home |
 
 The AI never takes `swords_for_the_west` or `swords_for_parim` on the historical path; its pledge to the Crossing comes from the mechanic's *Call to Cross* by grudge.
@@ -531,7 +531,7 @@ Kradlon is a league of guild towns: six states of forges, looms, wagon-works and
 ### Role
 
 - **Historical path (proposed):** Kradlon petitions Aenor over the duties and is refused; the guilds remember. It sends a delegate to the Ford Council, pledges the most men of the smaller courts (grudge 60) and arms the western host from its forges.
-- **War of the Last Crowns:** Kradlon's guild companies cross; its forges feed the host; stranded journeymen join Eindil's coalition.
+- **War of the Last Crowns:** Kradlon's guild companies cross; its forges feed the host; stranded journeymen join Einar's coalition.
 - **Alternatives:** trade before grudge (an Aenoran market, a lower grudge, no taste for the Crossing).
 
 ### Court and characters
@@ -553,7 +553,7 @@ Start spirit (country history): `aenoran_duties`.
 | C. The Tariff Quarrel | 8–12 | 0–3 | start; exclusive | Grudge; Aenor's market or the guilds' memory |
 | D. The Guild Militia | 13–15 | 0–2 | start | Army |
 | E. The Ford Council and the Sea | 16–19 | 0–4 | the Ford Council and the routes | Hulls, pledge, arms for the host, the stranded |
-| F. The Stranger at the Forge | 20 | 0–1 | hidden until `zin_eindil_awake` | Regard |
+| F. The Stranger at the Forge | 20 | 0–1 | hidden until `zin_einar_awake` | Regard |
 
 **A. The Guild Moot.**
 
@@ -597,13 +597,13 @@ Start spirit (country history): `aenoran_duties`.
 - `the_guild_pledge` **The Guild Pledge** (18,1) ← voices_at_the_ford: available flag `zin_west_pledged`; manpower 4,000. AI 60.
 - ★ `arm_the_western_host` **Arm the Western Host** (17,2) ← hulls_from_kradlon, the_guild_pledge.
 - `the_guilds_across_the_sea` **The Guilds Across the Sea** (16,3) ← arm_the_western_host: available `zin_western_crossing`; timed spirit `guilds_abroad` 180 days. AI 60.
-- `stranded_journeymen` **Journeymen Beyond the Sea** (18,3) ← arm_the_western_host: available flag `zin_west_stranded` + `zin_eindil_returned`; join coalition. AI 300.
-- `the_long_road_home` **The Long Road Home** (17,4) ← the_guilds_across_the_sea, stranded_journeymen: available `zin_afrit_dead` or `zin_eindil_crowned`; stability 0.05. AI 60.
+- `stranded_journeymen` **Journeymen Beyond the Sea** (18,3) ← arm_the_western_host: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
+- `the_long_road_home` **The Long Road Home** (17,4) ← the_guilds_across_the_sea, stranded_journeymen: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05. AI 60.
 
 **F. The Stranger at the Forge.**
 
-- `the_stranger_at_the_forge` **The Stranger at the Forge** (20,0): `allow_branch` `zin_eindil_awake`; renown +2; regard +5. AI 20.
-- `heed_the_warning` **Heed the Warning** (20,1) ← the_stranger_at_the_forge: available `zin_eindil_named` + flag `zin_eindil_heeded`; grudge −10 self; regard +10. AI 20; hist ×0.
+- `the_stranger_at_the_forge` **The Stranger at the Forge** (20,0): `allow_branch` `zin_einar_awake`; renown +2; regard +5. AI 20.
+- `heed_the_warning` **Heed the Warning** (20,1) ← the_stranger_at_the_forge: available `zin_einar_named` + flag `zin_einar_heeded`; grudge −10 self; regard +10. AI 20; hist ×0.
 
 ### Icons
 
@@ -672,7 +672,7 @@ Corogon is a council realm of five harbour states on the southern West Lands coa
 ### Role
 
 - **Historical path (proposed):** Corogon remembers the tariffs, sends delegates and hulls to the Ford Council and pays much of the crossing fleet. It pledges a host (grudge 50) and crosses.
-- **War of the Last Crowns:** Corogon's purse is spent on the Crossing; its stranded marines may join Eindil's coalition.
+- **War of the Last Crowns:** Corogon's purse is spent on the Crossing; its stranded marines may join Einar's coalition.
 - **Alternatives:** a merchants' peace under an Aenoran charter; ships for the Western Relief.
 
 ### Court and characters
@@ -741,10 +741,10 @@ Start spirit (country history): `tariff_squeeze`.
 
 **F. The Purse Spent.**
 
-- `a_ship_for_the_houseless_king` **A Ship for the King Without a House** (9,5): `allow_branch` `zin_eindil_awake`; available `zin_eindil_war_king`; regard +5; renown +2. AI 20.
+- `a_ship_for_the_houseless_king` **A Ship for the King Without a House** (9,5): `allow_branch` `zin_einar_awake`; available `zin_einar_war_king`; regard +5; renown +2. AI 20.
 - `the_crossing_purse_spent` **The Crossing Purse Spent** (11,5): available `zin_western_crossing`; timed spirit `crossing_purse` 180 days. AI 50.
-- `corogons_stranded` **Corogon's Stranded Marines** (10,6) ← a_ship_for_the_houseless_king, the_crossing_purse_spent: available flag `zin_west_stranded` + `zin_eindil_returned`; join coalition. AI 300.
-- `home_ports` **Home Ports** (10,7) ← corogons_stranded, the_crossing_purse_spent: available `zin_afrit_dead` or `zin_eindil_crowned`; stability 0.05. AI 60.
+- `corogons_stranded` **Corogon's Stranded Marines** (10,6) ← a_ship_for_the_houseless_king, the_crossing_purse_spent: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
+- `home_ports` **Home Ports** (10,7) ← corogons_stranded, the_crossing_purse_spent: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05. AI 60.
 
 ### Icons
 
@@ -885,8 +885,8 @@ Start spirit (country history): `approach_watchers`.
 - `the_fleets_gather` **The Fleets Gather** (10,5): available `zin_western_crossing`; political power 50; fleet +3. AI 200.
 - `first_ashore` **First Ashore** (9,6) ← the_fleets_gather: available flag `zin_west_pledged`; timed spirit `first_ashore_host` 180 days. AI 100.
 - `the_capes_hold` **The Capes Hold** (11,6) ← the_fleets_gather: available no flag `zin_west_pledged`; building coastal_bunker 1 random_coastal; stability 0.03. AI 50.
-- `stranded_on_the_far_shore` **Stranded on the Far Shore** (9,7) ← first_ashore: available flag `zin_west_stranded` + `zin_eindil_returned`; join coalition. AI 300.
-- `the_capes_remember` **The Capes Remember** (10,8) ← first_ashore, the_capes_hold, stranded_on_the_far_shore: available `zin_afrit_dead` or `zin_eindil_crowned`; stability 0.05; political power 50. AI 60.
+- `stranded_on_the_far_shore` **Stranded on the Far Shore** (9,7) ← first_ashore: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
+- `the_capes_remember` **The Capes Remember** (10,8) ← first_ashore, the_capes_hold, stranded_on_the_far_shore: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50. AI 60.
 
 ### Icons
 
@@ -997,7 +997,7 @@ For each tree `<t>` in `regional_girdon`, `regional_lambin`, `regional_buldor`, 
 | Trigger | Tree | True when |
 | --- | --- | --- |
 | `zin_regional_girdon_truce_strong` | Girdon | `zin_west_truce_broken` not set and `global.zin_west_truce` ≥ 60 |
-| `zin_regional_girdon_episodes_past` | Girdon | `global.zin_eindil_stage` ≥ 3 |
+| `zin_regional_girdon_episodes_past` | Girdon | `global.zin_einar_stage` ≥ 3 |
 | `zin_regional_girdon_claimed` | Girdon | Gunwaith has a claim on any Girdon-owned state |
 | `zin_regional_kradlon_is_coastal` | Kradlon | `any_owned_state = { is_coastal = yes }` |
 | `zin_regional_buldor_contract_allowed` | Buldor | Target passes the route's filter (West only / any / Aenor realms and Lost Cause members) and is not `zin_diplo_is_dark_power` |
@@ -1015,7 +1015,7 @@ For each tree `<t>` in `regional_girdon`, `regional_lambin`, `regional_buldor`, 
 | --- | --- |
 | `zin_west_add_grudge`, `zin_west_add_truce`, `zin_west_add_unity`, `zin_west_add_fleet`; trigger `zin_west_historical`; flags `zin_west_truce_broken`, `zin_west_grey_ford_war`, `zin_west_ford_commission`, `zin_west_council`, `zin_west_route_crossing`, `zin_west_route_relief`, `zin_west_route_divided`, `zin_west_pledged`, `zin_western_crossing`, `zin_west_stranded`, `zin_west_aenoran_gold`; variables `zin_west_truce`, `zin_west_convener`; spirit `zin_west_old_claims`; site `zin_is_site_grey_ford`; events `zin_west.10`, `.20`–`.24`, `.30`, `.31`, `.61`–`.63`, `.70`; game rule `zin_rule_west_route` | [Western Crossing](../../04_mechanics/western_crossing.md) |
 | `zin_west_buldor_west`, `zin_gunwaith.4`, `zin_gunwaith_war_thanes` (read by Girdon's commission event) | [Gunwaith's tree](../major/gunwaith.md); Western Crossing |
-| `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_join_coalition`, `zin_eindil_friend`; flags `zin_eindil_awake`, `zin_eindil_war_king`, `zin_eindil_named`, `zin_eindil_heeded`, `zin_eindil_returned`; variable `zin_eindil_stage` | [Eindil's journey](../../04_mechanics/eindil_journey.md) |
+| `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_join_coalition`, `zin_einar_friend`; flags `zin_einar_awake`, `zin_einar_war_king`, `zin_einar_named`, `zin_einar_heeded`, `zin_einar_returned`; variable `zin_einar_stage` | [Einar's journey](../../04_mechanics/einar_journey.md) |
 | `zin_lost_cause_add_strength`, `zin_lost_cause_member`, `zin_diplo_is_dark_power` | [Aenor](../../04_mechanics/aenor_court_and_succession.md); [diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) |
 | `zin_aenor_is_realm`, `zin_is_site_parim` | Aenor; key sites |
 | `zin_tradition_girdon_wardens`, `zin_tradition_buldor_companies` | [peoples](../../00_foundation/03_peoples.md) |
@@ -1025,7 +1025,7 @@ For each tree `<t>` in `regional_girdon`, `regional_lambin`, `regional_buldor`, 
 
 ### `allow_branch` roots
 
-`the_winter_ford_remembered` (Girdon), `a_stranger_on_the_downs` (Lambin), `the_stranger_at_the_forge` (Kradlon) and `a_ship_for_the_houseless_king` (Corogon) carry `allow_branch = global_flag zin_eindil_awake`. The journey effect that sets the flag calls `mark_focus_tree_layout_dirty` for every West Lands country (request to the journey spec).
+`the_winter_ford_remembered` (Girdon), `a_stranger_on_the_downs` (Lambin), `the_stranger_at_the_forge` (Kradlon) and `a_ship_for_the_houseless_king` (Corogon) carry `allow_branch = global_flag zin_einar_awake`. The journey effect that sets the flag calls `mark_focus_tree_layout_dirty` for every West Lands country (request to the journey spec).
 
 ### Game rules and defines
 
@@ -1038,7 +1038,7 @@ Every focus names its icon in its tree's `### Icons` table; all are catalog keys
 ## AI
 
 - Weights and "hist" factors are in each section. Route focuses gated on the mechanic's flags have high weights (100 to 300) so the AI follows the West's course as soon as it is set.
-- Under `zin_rules_is_free`: the grudge choices weigh by grudge (*remember* = grudge, *trade* = 100 − grudge, ×0.5 with `zin_west_aenoran_gold`); Buldor's three routes weigh grudge (West), 50 (whoever pays) and Lost Cause strength (Parim); Varnondor's *Lanterns for Parim* weighs Eindil regard + 10; Girdon's three friends weigh opinion of Gunwaith, opinion of Aenor and opinion of Corogon + 50.
+- Under `zin_rules_is_free`: the grudge choices weigh by grudge (*remember* = grudge, *trade* = 100 − grudge, ×0.5 with `zin_west_aenoran_gold`); Buldor's three routes weigh grudge (West), 50 (whoever pays) and Lost Cause strength (Parim); Varnondor's *Lanterns for Parim* weighs Einar regard + 10; Girdon's three friends weigh opinion of Gunwaith, opinion of Aenor and opinion of Corogon + 50.
 - AI Buldor sells at most one contract per 90 days.
 - No tree here has the AI declare a war; wars come from the mechanic.
 
@@ -1046,7 +1046,7 @@ Every focus names its icon in its tree's `### Icons` table; all are catalog keys
 
 1. The compiler builds the six trees with these counts: Girdon 37, Lambin 33, Buldor 32, Kradlon 32, Corogon 32, Varnondor 32. Keys and positions are unique, prerequisites sit above their focuses, exclusives are symmetric (the three-way choices of Girdon, Buldor and Varnondor list both others), days are multiples of 7, no tree has a `raw` block, and the HOI4 Agent Tools focus inspector and script validator pass; each tree renders cleanly.
 2. On 1 Thaw 4A 1748: no focus in these trees creates a war goal or joins a war; no visible focus mentions the stranger; no text names Afrit (compiler secret scan); each country carries its start spirit.
-3. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Girdon takes `defend_the_ford` within 60 days of the truce breaking and `brothers_across_the_ford` after the war-king's peace; Lambin takes `a_stranger_on_the_downs` and `host_the_peace_talks` in 4A 1750; Kradlon fires `zin_west.10` and takes `the_guilds_remember`; Corogon and Varnondor raise the western fleet by at least 10 between them by Thaw 1755; at least four of the six pledge to the Crossing; every stranded country among them takes its coalition focus within 60 days of `zin_eindil_returned`.
+3. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Girdon takes `defend_the_ford` within 60 days of the truce breaking and `brothers_across_the_ford` after the war-king's peace; Lambin takes `a_stranger_on_the_downs` and `host_the_peace_talks` in 4A 1750; Kradlon fires `zin_west.10` and takes `the_guilds_remember`; Corogon and Varnondor raise the western fleet by at least 10 between them by Thaw 1755; at least four of the six pledge to the Crossing; every stranded country among them takes its coalition focus within 60 days of `zin_einar_returned`.
 4. Scenario test: Buldor on *Whoever Pays* sells a contract to a country at war; the employer has `zin_regional_buldor_company_contract` for 365 days; Buldor's count returns to 0 after the hidden event.
 5. Scenario test: Varnondor completes `close_the_approaches`; with `zin_rule_west_route = divided`, Varnondor never joins a war with Aenor before 1760.
 6. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation; every engine effect and trigger named exists in the documentation; every icon and picture is a catalog key.

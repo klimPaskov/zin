@@ -7,7 +7,7 @@
    "id": 10,
    "title": "The Warnings Remembered",
    "picture": "beat_crowns_warnings",
-   "to": "every country with zin_eindil_heeded or a zin_sun_heeded_<sight> flag",
+   "to": "every country with zin_einar_heeded or a zin_sun_heeded_<sight> flag",
    "hist": "Rainwake 1755",
    "runner": {
     "if": [],
@@ -16,7 +16,7 @@
       "who": [
        {
         "or": [
-         "has_country_flag = zin_eindil_heeded",
+         "has_country_flag = zin_einar_heeded",
          "has_country_flag = zin_sun_heeded_north",
          "has_country_flag = zin_sun_heeded_south",
          "has_country_flag = zin_sun_heeded_seas",
@@ -33,12 +33,12 @@
     {
      "key": "sun",
      "if": [
-      "NOT = { has_country_flag = zin_eindil_heeded }"
+      "NOT = { has_country_flag = zin_einar_heeded }"
      ],
      "text": "The King of Gala's envoys told us what the water showed. We listened, and the elders who counselled patience have asked, quietly, to be forgiven. The walls are manned, the granaries are full, and the beacons have fresh tallow in their bowls."
     },
     {
-     "text": "A year ago [zin_loc_eindil] stood in a hall like ours and told our court what is happening now. We listened, and were laughed at in the markets for it. Nobody is laughing now. The walls are manned and the granaries are full, and the captains have stopped asking whether the stranger was right."
+     "text": "A year ago [zin_loc_einar] stood in a hall like ours and told our court what is happening now. We listened, and were laughed at in the markets for it. Nobody is laughing now. The walls are manned and the granaries are full, and the captains have stopped asking whether the stranger was right."
     }
    ],
    "options": [
@@ -408,7 +408,7 @@
    "hist": "Highsun 1755",
    "runner": {
     "if": [
-     "any_state = { zin_is_site_mirolon_passes = yes controller = { zin_is_volgan = yes } }"
+     "any_state = { zin_is_site_mirolon_passes = yes controller = { zin_is_velkhar = yes } }"
     ],
     "to": [
      {
@@ -419,7 +419,7 @@
          "has_country_flag = zin_region_ember_lands"
         ]
        },
-       "NOT = { zin_is_volgan = yes }"
+       "NOT = { zin_is_velkhar = yes }"
       ]
      }
     ]
@@ -480,7 +480,7 @@
    "hist": "Mistfall 1755",
    "runner": {
     "if": [
-     "has_global_flag = zin_volgan_marches",
+     "has_global_flag = zin_velkhar_marches",
      "{{tag:Herez}} = { has_war_with = {{tag:Puvulan}} }"
     ],
     "to": "tag:Herez"
@@ -657,11 +657,11 @@
    "id": 61,
    "title": "Crushed Between Two Darks",
    "picture": "beat_crowns_field",
-   "to": "every Middle Lands country at war with both Zol and Volgan",
+   "to": "every Middle Lands country at war with both Zol and Velkhar",
    "hist": "1756",
    "runner": {
     "if": [
-     "has_global_flag = zin_volgan_zol_clash"
+     "has_global_flag = zin_velkhar_zol_clash"
     ],
     "to": [
      {
@@ -740,20 +740,20 @@
    "title": "Beside Former Foes",
    "picture": "beat_crowns_dragon",
    "requires": [
-    "zin_eindil_returned"
+    "zin_einar_returned"
    ],
    "to": "every coalition member that fought an Aenor realm in the last year",
    "hist": "Rainwake 1757",
    "runner": {
     "if": [
-     "has_global_flag = zin_eindil_returned"
+     "has_global_flag = zin_einar_returned"
     ],
     "to": [
      {
       "who": [
-       "check_variable = { zin_eindil_regard > 24.999 }",
+       "check_variable = { zin_einar_regard > 24.999 }",
        "NOT = { zin_aenor_is_realm = yes }",
-       "NOT = { zin_eindil_is_host = yes }"
+       "NOT = { zin_einar_is_host = yes }"
       ]
      }
     ],
@@ -767,7 +767,7 @@
      "tip": "Aenor's realms in the coalition will think better of us.",
      "effects": [
       "army_experience = 10",
-      "every_country = { limit = { zin_aenor_is_realm = yes check_variable = { zin_eindil_regard > 24.999 } } ROOT = { add_opinion_modifier = { target = PREV modifier = zin_lastwar_beside_former_foes } } }"
+      "every_country = { limit = { zin_aenor_is_realm = yes check_variable = { zin_einar_regard > 24.999 } } ROOT = { add_opinion_modifier = { target = PREV modifier = zin_lastwar_beside_former_foes } } }"
      ]
     }
    ]
@@ -777,7 +777,7 @@
    "title": "Two Darks, One Field",
    "picture": "beat_crowns_dragon",
    "requires": [
-    "zin_eindil_returned"
+    "zin_einar_returned"
    ],
    "to": "every coalition member",
    "hist": "Rainwake 1757",
@@ -789,7 +789,7 @@
     "to": [
      {
       "who": [
-       "check_variable = { zin_eindil_regard > 24.999 }"
+       "check_variable = { zin_einar_regard > 24.999 }"
       ]
      }
     ],
@@ -813,7 +813,7 @@
    "title": "Where Is Golbran?",
    "picture": "beat_crowns_dragon",
    "requires": [
-    "zin_eindil_returned"
+    "zin_einar_returned"
    ],
    "to": "the Host",
    "hist": "Goldfield 1757",
@@ -824,7 +824,7 @@
     "to": "host",
     "days": 30
    },
-   "desc": "Nobody has seen the wizard's small companion since the wards fell. Alleria's scouts found no body, and they looked, as they put it, in all the places where a body would be. The Host has stopped saying that he is dead and has not yet begun to say that he lives.",
+   "desc": "Nobody has seen the wizard's small companion since the wards fell. Luisa's scouts found no body, and they looked, as they put it, in all the places where a body would be. The Host has stopped saying that he is dead and has not yet begun to say that he lives.",
    "options": [
     {
      "name": "Keep looking.",
@@ -851,8 +851,8 @@
      "host",
      {
       "who": [
-       "check_variable = { zin_eindil_regard > 24.999 }",
-       "NOT = { zin_eindil_is_host = yes }"
+       "check_variable = { zin_einar_regard > 24.999 }",
+       "NOT = { zin_einar_is_host = yes }"
       ]
      }
     ],
@@ -885,7 +885,7 @@
        {
         "or": [
          "has_country_flag = zin_region_middle_lands",
-         "check_variable = { zin_eindil_regard > 24.999 }"
+         "check_variable = { zin_einar_regard > 24.999 }"
         ]
        }
       ]
@@ -936,7 +936,7 @@
      "name": "Never.",
      "ai": 100,
      "if": [
-      "check_variable = { zin_eindil_regard > 24.999 }"
+      "check_variable = { zin_einar_regard > 24.999 }"
      ],
      "effects": []
     },
@@ -957,7 +957,7 @@
      "name": "Watch.",
      "ai": 100,
      "if": [
-      "NOT = { check_variable = { zin_eindil_regard > 24.999 } }",
+      "NOT = { check_variable = { zin_einar_regard > 24.999 } }",
       "NOT = { AND = { is_subject = yes OVERLORD = { OR = { zin_afrit_is_hub = yes zin_afrit_rules_here = yes } } } }"
      ],
      "effects": []
@@ -1195,9 +1195,9 @@
    "picture": "beat_crowns_coronation",
    "to": "every coalition member; every great power not at war with the Host; the Free Dominions",
    "hist": "Thaw 1760",
-   "fired_by": "zin_eindil.130 (3 days)",
+   "fired_by": "zin_einar.130 (3 days)",
    "named": true,
-   "desc": "Parim invites every crown to the coronation of Eindil, son of Ein. Banners that faced each other a year ago will stand in one hall, and the heralds have been told to seat the guests by the date of their last war, oldest enmity nearest the door.",
+   "desc": "Parim invites every crown to the coronation of Einar, son of Ein. Banners that faced each other a year ago will stand in one hall, and the heralds have been told to seat the guests by the date of their last war, oldest enmity nearest the door.",
    "options": [
     {
      "name": "Send our envoy.",
@@ -1207,7 +1207,7 @@
        {
         "add": 45,
         "if": [
-         "check_variable = { zin_eindil_regard > -0.001 }"
+         "check_variable = { zin_einar_regard > -0.001 }"
         ]
        }
       ]
@@ -1216,7 +1216,7 @@
      "effects": [
       "zin_aenor_event_for_parim = yes",
       "event_target:zin_aenor_parim_realm = { add_opinion_modifier = { target = ROOT modifier = zin_lastwar_coronation_envoy } }",
-      "@call zin_eindil_add_regard 5"
+      "@call zin_einar_add_regard 5"
      ]
     },
     {

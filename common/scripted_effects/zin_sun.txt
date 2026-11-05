@@ -367,10 +367,10 @@ zin_sun_lorien_rides = {
 		limit = { NOT = { has_war_with = ZOL } }
 		if = {
 			limit = {
-				has_variable = global.zin_eindil_host
-				var:global.zin_eindil_host = { has_war_with = ZOL }
+				has_variable = global.zin_einar_host
+				var:global.zin_einar_host = { has_war_with = ZOL }
 			}
-			var:global.zin_eindil_host = {
+			var:global.zin_einar_host = {
 				GAA = { add_to_war = { targeted_alliance = PREV enemy = ZOL hostility_reason = asked_to_join } }
 			}
 		}

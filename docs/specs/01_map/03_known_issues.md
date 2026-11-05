@@ -27,7 +27,7 @@ These break the lore or the starting situation and are fixed in phase 1 or 2. De
 | **The secret leaks:** the Worshipdom's ruler is named "Afrit", its description names the Hidden Council, and its ideology shows Shadow on day one | [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) D1: Light Sanctuary, ruler Aurevan the Deliverer, safe description | fixed (19 October) |
 | Zol has a human ruler with a portrait | An emblem leader, "The Will of Zol" (S4) | fixed (19 October) |
 | Zol's Mistake holds 37 million manpower, 82 factories and almost half the world's steel, though the lore calls it a barely peopled wasteland | Population, industry and resources near zero outside Furviatlon | open |
-| Volgan's realm holds the only megalopolis (state 299) | Reserve the largest city for Parim | open |
+| Velkhar's realm holds the only megalopolis (state 299) | Reserve the largest city for Parim | open |
 | Aenor is weak: 12.7 million manpower and 33 factories, behind Zol, Coldor and the Magical Forest | Raise Aenor to the strongest single realm | open |
 | 941 of 1,332 states are named "<Country> District N" | Name states from the drawn labels ([00_foundation/04_countries_and_states.md](../00_foundation/04_countries_and_states.md)) | open |
 | Aenor starts with 10% Shadow popularity | 0% (D5) | fixed (19 October) |

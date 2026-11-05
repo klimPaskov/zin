@@ -20,7 +20,7 @@ Music and sound folders are covered in [08_art_and_assets/04_music_and_sound.md]
 
 | Fact | Status | Source |
 | --- | --- | --- |
-| On 1 Thaw 4A 1748 the Golden King reigns, Eindil has not appeared, Afrit is unrevealed and Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| On 1 Thaw 4A 1748 the Golden King reigns, Einar has not appeared, Afrit is unrevealed and Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | Nothing a player sees is vanilla unless it is engine-generic; no modern words where players read | owner goal, 18 October 2026 | [PROGRAM.md](../PROGRAM.md) |
 | About 300 crowns, dominions, clans and island lordships divide Aoaz; the mod has 305 countries | established working table | *The Campaign of 4A 1748*, roster |
 | No firearms, aircraft or atomic weapons in the setting | design (absence in the vault) | [05_defines_and_rules.md](05_defines_and_rules.md) |
@@ -128,7 +128,7 @@ Section 3 follows `tools/content/data/vanilla/dispositions.json` (210 rows, `cur
 | `common/mtth` | 1 | 1 | replace | `zin_mtth.txt` (story mean times) | 1 (done) | [06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md) |
 | `common/timed_activities` | 1 | 0 | replace | `zin_timed_activities.txt`: the coup activity with ZIN equipment needs | 2 | diplomacy, warfare |
 | `common/synchronized_dynamic_tokens` | 1 | 19 | replace | `zin_tokens.txt`: ZIN equipment and unit tokens | 2 | warfare |
-| `common/difficulty_settings` | 1 | 11 | override | `00_difficulty.txt`: comment-only since stage 1 (section 3.8); in stage 3, custom difficulty entries for the great powers, by name resolved to tags (Aenor, Lerendor, Volgan, Zol, the Worshipdom, Coldor, Noris, Stabilo, Goldoroth) | 3 | this spec |
+| `common/difficulty_settings` | 1 | 11 | override | `00_difficulty.txt`: comment-only since stage 1 (section 3.8); in stage 3, custom difficulty entries for the great powers, by name resolved to tags (Aenor, Lerendor, Velkhar, Zol, the Worshipdom, Coldor, Noris, Stabilo, Goldoroth) | 3 | this spec |
 | `common/game_rules` | 1 | 175 | override | `00_game_rules.txt`: the 16 generic rules (`allow_wargoals` … `allow_scorched_earth`) and the three peace score rules, re-themed in text. The 70 vanilla country rules are dropped. ZIN rules stay in `zin_*.txt` ([05_defines_and_rules.md](05_defines_and_rules.md)). | 1 (done) | foundation |
 | `common/achievements.txt` | 1 | 1,160 | override | ZIN has no Steam achievements. Same-name file with one achievement that can never be earned (`possible = { always = no }`). Pulled forward from stage 3: the file names 51 vanilla focuses and 28 vanilla characters. Mod achievements, if the owner wants them, go in `common/achievements/` (wiki, *Achievement modding*). | 1 (done) | this spec |
 | `common/ribbons`, `common/unit_medals` | 1, 1 | 2, 66 | override | `00_ribbons.txt`, `00_default.txt`: ZIN entries with no vanilla tag | 3 | warfare |
@@ -176,7 +176,7 @@ All replacements in this group belong to [01_warfare.md](../03_gameplay/01_warfa
 | `common/country_tags` | 2 | 367 | replace | `00_zin_countries.txt` (the 305 tags, loaded first) and `zz_zin_dynamic_countries.txt` (`dynamic_tags = yes`, then vanilla's 75 dynamic tags D01–D75). 305 + 75 = 380 tags, below vanilla's 439 (rule 9). With too few dynamic tags the game crashes in `savegame.hoi4` or `map/cities.txt` (wiki). Pulled forward from stage 3 (section 5). | 1 (done) |
 | `common/country_tag_aliases` | 1 | 37 | override | `tag_aliases.txt`: comment-only since stage 1 (section 3.8); in stage 3, the aliases the Aenor succession needs, or one alias with an impossible trigger | 3 |
 | `common/countries/colors.txt` | 1 | — | override (exists) | ZIN colours | 0 |
-| `common/countries/cosmetic.txt` | 1 | 537 | override | ZIN cosmetic tags (Aenor breakaways, Host of Eindil) | 3 |
+| `common/countries/cosmetic.txt` | 1 | 537 | override | ZIN cosmetic tags (Aenor breakaways, Host of Einar) | 3 |
 | `common/countries/<country>.txt` (440) | 440 | 0 | keep | Loaded only through the paths in `country_tags`. Since stage 1 nothing points at them. | — |
 | `common/defines` | 3 | 32 | keep, add | Never override `00_defines.lua`. Add `zin_defines.lua` ([05_defines_and_rules.md](05_defines_and_rules.md)). Stage 1 set `NGame.HANDS_OFF_START_TAG` to the tag of **Verde** (*proposed*), because `HAI` no longer exists. | 1 (done) |
 | `common/ideologies` | 1 | 0 | override (exists) | `00_ideologies.txt` | 0 |

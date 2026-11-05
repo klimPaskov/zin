@@ -4,7 +4,7 @@
 
 ## Purpose
 
-ZIN's mechanics only work if players can read them. This spec defines every ZIN window: the Aoaz bar under the flag (age, the Gathering Dark and the viewing country's own meters), the existing Realm panel, the mechanic panels (Aenor's court and succession, the Hidden Council, the Southern Dominion and Mirolon's watch, Zol's Mistake, Lerendor's strait, Eindil's journey), the footholds map mode and the themed frames. It also says how each window is built and checked offline with the HOI4 Agent Tools GUI inspector and renderer before the Linux run.
+ZIN's mechanics only work if players can read them. This spec defines every ZIN window: the Aoaz bar under the flag (age, the Gathering Dark and the viewing country's own meters), the existing Realm panel, the mechanic panels (Aenor's court and succession, the Hidden Council, the Southern Dominion and Mirolon's watch, Zol's Mistake, Lerendor's strait, Einar's journey), the footholds map mode and the themed frames. It also says how each window is built and checked offline with the HOI4 Agent Tools GUI inspector and renderer before the Linux run.
 
 The interface shows; it does not decide. Every number and band comes from the mechanics specs. Every action stays a decision, focus or event owned by its mechanic. A panel button only opens, closes, switches tabs, pages or selects a row.
 
@@ -24,24 +24,24 @@ Re-texturing vanilla windows belongs to [02_full_ui_reskin.md](02_full_ui_reskin
 
 | Fact | Status | Source |
 | --- | --- | --- |
-| Start on 1 Thaw 4A 1748: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| Start on 1 Thaw 4A 1748: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | Ordinary people do not know the name Afrit; they revere the Deliverer | established | *Fourth Age Canon Register* |
 | The Deliverer's public name **Aurevan** | proposed | *Aurevan the Deliverer* |
 | Month names (Deepwinter … Longnight) and the 4A year count | proposed | *Fourth Age Chronology* |
 | Zol has no body at the start and cannot manifest; nothing may name, rank or show his servants | established; rule from [zols_mistake.md](../04_mechanics/zols_mistake.md) | *Zol*, *Zol's Mistake* |
-| Eindil does not know his name until Lorien gives it ("the Man from the Ice" before); courts learn the name only in stage 8 | established event; label decided (D4); stage rule from [eindil_journey.md](../04_mechanics/eindil_journey.md) | *The Journey of Eindil* |
+| Einar does not know his name until Lorien gives it ("the Man from the Ice" before); courts learn the name only in stage 8 | established event; label decided (D4); stage rule from [einar_journey.md](../04_mechanics/einar_journey.md) | *The Journey of Einar* |
 | The meters sit in a new Aoaz bar under the flag; only Aenor sees the Golden Court's gold | decided | [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) S7 |
 | The Gathering Dark starts at 10 | decided | V1 |
 | Every window, label, colour, layout, meter name not already in a mechanics spec | **proposed** | this spec |
 
-Text in windows follows the contract's secret rule ([00_shared_contract.md](../04_mechanics/00_shared_contract.md), "The secret"): before `zin_afrit_revealed`, no window a non-hub player can open names Afrit, calls the Deliverer a demon or describes the Council, the plot or the artifacts. Open vault questions stay open in every label and tooltip (Zol's keeper, Volgan's spirit, Dardan, Gala and the Sunhot elves, Ein's sons' birth order).
+Text in windows follows the contract's secret rule ([00_shared_contract.md](../04_mechanics/00_shared_contract.md), "The secret"): before `zin_afrit_revealed`, no window a non-hub player can open names Afrit, calls the Deliverer a demon or describes the Council, the plot or the artifacts. Open vault questions stay open in every label and tooltip (Zol's keeper, Velkhar's spirit, Dardan, Gala and the Sunhot elves, Ein's sons' birth order).
 
 ## Design
 
 ### 1. Principles
 
-1. **Own meters only.** A player sees the meters of the country it plays. Other countries' hidden numbers never appear, except where a mechanic spec explicitly shares a band (Mirolon sees Volgan's veil band; everyone sees the Gathering Dark). Only Aenor sees the Golden Court's gold (S7).
-2. **Nothing at the start spoils the story.** On 1 Thaw 4A 1748 no window shows Eindil, names Afrit, shows a war meter as "at war", or shows a later-state picture. Elements tied to story flags are hidden until the flag is set, not greyed out.
+1. **Own meters only.** A player sees the meters of the country it plays. Other countries' hidden numbers never appear, except where a mechanic spec explicitly shares a band (Mirolon sees Velkhar's veil band; everyone sees the Gathering Dark). Only Aenor sees the Golden Court's gold (S7).
+2. **Nothing at the start spoils the story.** On 1 Thaw 4A 1748 no window shows Einar, names Afrit, shows a war meter as "at war", or shows a later-state picture. Elements tied to story flags are hidden until the flag is set, not greyed out.
 3. **Panels never run domain logic.** Click effects only set or clear `zin_ui_*` flags and variables and call `zin_ui_close_panels`, `zin_ui_open_panel`, `zin_ui_refresh` or the Chronicle's `zin_chr_open`. Decisions remain the only way to act.
 4. **One window at a time.** Opening a mechanic panel, the Realm panel or the Chronicle closes the others. Escape closes the open one.
 5. **Readable at 1280×720.** Every window fits inside 1280×720 at UI scale 1 below the top bar, and stays legible at 1920×1080 and 2560×1440 and at UI scale 1.25.
@@ -86,11 +86,11 @@ The bar shows at most three meters. A country matching no row shows only the Rea
 | Aenor realm (`zin_aenor_is_realm`) before `zin_golden_king_dead` | **The Golden Court** (`zin_court_corruption`, value) | **Temple Favour** / **The Hidden Hand** (`zin_council_influence`, value; label switches on country flag `zin_aenor_hidden_hand_seen`) | **The Concord** (`zin_aenor_concord_avg`, band word) | Court |
 | Aenor realm after `zin_golden_king_dead` | Ruling camp (word, from `zin_aenor_camp_*`) | Temple Favour / The Hidden Hand | The Concord | Court |
 | Worshipdom (`zin_afrit_is_hub`) | **The Veil** (`zin_afrit_veil`) until `zin_afrit_revealed`, then **The Faithful** (count of countries at footholds 5) | **The Plot** (`zin_afrit_regicide_plot`) until `zin_golden_king_dead`, then **Artifacts** (`zin_afrit_artifacts` of 4) | **Houses** (countries with footholds ≥ 2) | Hidden Council |
-| Volgan (`zin_is_volgan`) | **Hosts** (`zin_dominion_strength`) | **Veil of Storms** (`zin_volgan_veil`) | **Nether Pact** (`zin_nether_pact`) | Southern Dominion |
-| Mirolon (`zin_is_mirolon`) | **Proof** (`zin_mirolon_proof`) | **Passes** (`zin_mirolon_passes`) | **The South** (band word from `global.zin_volgan_veil_band`) | Watch |
+| Velkhar (`zin_is_velkhar`) | **Hosts** (`zin_dominion_strength`) | **Veil of Storms** (`zin_velkhar_veil`) | **Nether Pact** (`zin_nether_pact`) | Southern Dominion |
+| Mirolon (`zin_is_mirolon`) | **Proof** (`zin_mirolon_proof`) | **Passes** (`zin_mirolon_passes`) | **The South** (band word from `global.zin_velkhar_veil_band`) | Watch |
 | Zol (`zin_is_zol`) | **The Presence** (band word from `zin_mistake_power`; value in tooltip) | **Service** (sum of the three bonds, of 15) | **Isles** (`zin_zol_islands_stirring`) until `zin_zol_rising`, then **Convergence** (`zin_zol_convergence`) | Mistake |
 | Lerendor (`zin_is_lerendor`) | **The Strait** (`zin_strait_standing`, signed) | **Dues** (`zin_leren_toll_level` name) | **Hegemony** (`zin_leren_hegemony`) | Strait |
-| Current host of Eindil (`zin_eindil_is_host`) | **The Stranger** / **Eindil** (stage name; label switches on `zin_eindil_named`, because the host knows the name) | **Renown** (`zin_eindil_renown`) | **Glo** (`zin_glo_power`) once `zin_glo_with_eindil` | Journey |
+| Current host of Einar (`zin_einar_is_host`) | **The Stranger** / **Einar** (stage name; label switches on `zin_einar_named`, because the host knows the name) | **Renown** (`zin_einar_renown`) | **Glo** (`zin_glo_power`) once `zin_glo_with_einar` | Journey |
 | Goldoroth (`zin_ui_has_horde_panel`) | **Temper** (`zin_goldoroth_temper`) | **Unity** (`zin_goldoroth_unity`) | **The Border** (band word from `zin_dark_tension_band_*`; `global.zin_dark_border_tension` in the tooltip) | Horde |
 | Leader of the Dark Sea Accord (`zin_ui_has_accord_panel`) | **Resolve** (`global.zin_dark_accord_resolve`) | **The Border** (band word, as above) | **Members** (count of `zin_dark_is_accord_member` countries) | Accord |
 | Dark Lands hold (`zin_dark_is_hold`) | **Sway** (band word of its own `zin_goldoroth_sway`; never the number) | — | — | Realm |
@@ -113,12 +113,12 @@ Target (same window, grown to 620 × 540; positions are targets):
 | Title | 22 | "The Realm of [ROOT.GetName]" (existing key `ZIN_REALM_TITLE`) |
 | People | 70 | Unchanged: emblem strip, people name, description |
 | Alignment and stance | 190 | Unchanged |
-| Standing | 300 | Up to three context lines, first matches of: Concord charter and loyalty band (dominions); "Leaning toward Sonargur/Parim" (North Lands crowns); "Rumours of [the stranger's name]: [stage name], renown [value]" once `zin_eindil_awake` (everyone; the tooltip shows Eindil's regard toward this country); "A House of the First Light serves here" when the country's `zin_footholds` ≥ 1 (public face only, never the level) |
+| Standing | 300 | Up to three context lines, first matches of: Concord charter and loyalty band (dominions); "Leaning toward Sonargur/Parim" (North Lands crowns); "Rumours of [the stranger's name]: [stage name], renown [value]" once `zin_einar_awake` (everyone; the tooltip shows Einar's regard toward this country); "A House of the First Light serves here" when the country's `zin_footholds` ≥ 1 (public face only, never the level) |
 | Mechanic | 420 | A button `zin_realm_panel_button` with the country's panel name, shown only when a mechanic panel exists for it ("The Golden Court", "The Hermitage", "The Southern Dominion", "The Watch on the Passes", "The Horde of Cocanoor", "The Dark Sea Accord", "The Presence", "The Narrow Strait", "The Road of the Stranger") |
 | Chronicle | 420 | Button `zin_realm_chronicle_button` "The Chronicle of Aoaz" (calls `zin_chr_open`), right of the mechanic button |
 | Footer | 480 | The age and the Gathering Dark tier in one line |
 
-Nothing in the Realm panel shows Eindil at stage 0. The stranger's name in the standing line comes from the scripted localisation `zin_ui_stranger_name`: "the Man from the Ice" unless `zin_chr_heir_known` holds (the Chronicle's trigger: `zin_eindil_named` and stage 8 or later, or the viewer is the host), then "Eindil".
+Nothing in the Realm panel shows Einar at stage 0. The stranger's name in the standing line comes from the scripted localisation `zin_ui_stranger_name`: "the Man from the Ice" unless `zin_chr_heir_known` holds (the Chronicle's trigger: `zin_einar_named` and stage 8 or later, or the viewer is the host), then "Einar".
 
 ### 4. Mechanic panels: shared layout
 
@@ -130,7 +130,7 @@ Every mechanic panel is one window, 620 × 540 (target), centred, moveable, with
 | Header art | `GFX_zin_header_<panel>` | image-generated, 600 × 96 |
 | Tabs | `GFX_zin_tab` (3 frames: normal, hover, selected) | tab state in country variable `zin_ui_tab` |
 | Gauge | `GFX_zin_gauge_<theme>` (21 frames, 0 to 100 in steps of 5) | frame from `zin_ui_<meter>_frame` |
-| Signed gauge | `GFX_zin_gauge_signed` (21 frames, −100 to 100 in steps of 10) | Lerendor standing, Eindil's regard |
+| Signed gauge | `GFX_zin_gauge_signed` (21 frames, −100 to 100 in steps of 10) | Lerendor standing, Einar's regard |
 | Threshold mark | `GFX_zin_gauge_mark` | placed at band edges |
 | Pips | `GFX_zin_pips` (6 frames, 0 to 5) | seats, bonds, pact levels |
 | Row background | `GFX_zin_row` (2 frames: normal, selected) | lists |
@@ -153,10 +153,10 @@ Each panel's scripted GUI uses `dirty = zin_ui_tick` (global, documented in the 
 
 Tabs:
 
-1. **The Court.** Gauge *The Golden Court* (`zin_court_corruption`) with marks at 30 and 80 and the band name (Honest Court / — / Gilded Rot). Gauge *Temple Favour* or *The Hidden Hand* (`zin_council_influence`) with marks at 15, 35 and 70; the caption reads "how many offices are held by friends of the temples". No label names the Council or Afrit before `zin_afrit_revealed`. Line *The Lost Cause*: strength `zin_aenor_lost_cause` and its path (Ornament; The Shield of the Concord with `zin_lost_cause_shield`; Eindil's army with `zin_lost_cause_with_eindil`). The death clock never appears. With the country flag `zin_aenor_royal_physicians` a line "The King's health: [sound/tired/failing]" appears, read from `zin_aenor_king_health` (0–2, set by zin_aenor.240).
+1. **The Court.** Gauge *The Golden Court* (`zin_court_corruption`) with marks at 30 and 80 and the band name (Honest Court / — / Gilded Rot). Gauge *Temple Favour* or *The Hidden Hand* (`zin_council_influence`) with marks at 15, 35 and 70; the caption reads "how many offices are held by friends of the temples". No label names the Council or Afrit before `zin_afrit_revealed`. Line *The Lost Cause*: strength `zin_aenor_lost_cause` and its path (Ornament; The Shield of the Concord with `zin_lost_cause_shield`; Einar's army with `zin_lost_cause_with_einar`). The death clock never appears. With the country flag `zin_aenor_royal_physicians` a line "The King's health: [sound/tired/failing]" appears, read from `zin_aenor_king_health` (0–2, set by zin_aenor.240).
 2. **The Concord.** One row per dominion (26 at the start, two pages): flag, name, charter icon (`charter_old`, `charter_golden`, `charter_shield`, `charter_free`, `charter_wall`), loyalty band word. With the Aenor focus flag `zin_aenor_envoys` the exact loyalty replaces the band. Seceded dominions show "Free Dominion" in grey. Selecting a row (`zin_ui_selected`) shows the charter's effects and the "Reissue the Charter" decision's state as text ("Available in [days] days"). The tab footer shows the Concord average and the count per band.
 3. **The Empty Throne.** Hidden until `zin_golden_king_dead`. Four bars for `zin_aenor_camp_court`, `_faithful`, `_dominions`, `_host` (the Host bar only when `zin_aenor_host_available`), with the rising threshold mark at 30 and the rival mark at 50. Ruling camp highlighted. During the Thirty Days a countdown line. Camp names use the pre- and post-reveal party names (Aenor spec): "The Deliverer's Faithful" until `zin_afrit_revealed`.
-4. **The Crown.** Hidden until `zin_eindil_returned`. The three conditions of `zin_aenor_eindil_can_be_crowned` as a checklist with ticks, and the 30-day hold counter.
+4. **The Crown.** Hidden until `zin_einar_returned`. The three conditions of `zin_aenor_einar_can_be_crowned` as a checklist with ticks, and the 30-day hold counter.
 
 Breakaway Aenor realms see the same panel (`zin_aenor_is_realm` tests the original tag).
 
@@ -178,22 +178,22 @@ Tabs:
 3. **The Relics.** Four slots: Necklace of the Abyss, Ring of Doors, Crown of Witnesses, Bracelet of the First Seal (catalog icons `necklace_deep`, `ring_doors`, `crown_witnesses`, `bracelet_seal`). Each shows held, attuned (gold edge) or lost (dark, struck; flags `zin_afrit_lost_necklace`, `_ring`, `_crown`, `_bracelet`). Text: the current graces of `zin_afrit_graces` and the realm they apply to. Glo never passes to Afrit (O3), so the tab has no Glo slot.
 4. **The Houses.** Counts of countries at footholds 1–5; the ten deepest countries (flag, name, level pips, `zin_afrit_suspicious` marked); a line telling the player to open the "Houses of the First Light" map mode (section 11), with a button that refreshes it.
 
-### 7. The Southern Dominion panel (Volgan) and the Watch panel (Mirolon)
+### 7. The Southern Dominion panel (Velkhar) and the Watch panel (Mirolon)
 
 **Southern Dominion** (`zin_dominion_window`, `zin_panel_dominion`; visible for `zin_ui_has_dominion_panel` with `zin_ui_dominion_open`; theme `storm`):
 
 | Block | Content |
 | --- | --- |
 | Hosts | Gauge `zin_dominion_strength`, marks at 30, 50, 70, 85; trigger names as captions (Stirring, Ready, Great Host) |
-| Veil of Storms | Gauge `zin_volgan_veil`, marks at 30, 50, 70; band word (Hidden, Rumoured, Suspected, Seen) |
+| Veil of Storms | Gauge `zin_velkhar_veil`, marks at 30, 50, 70; band word (Hidden, Rumoured, Suspected, Seen) |
 | The Nether | Gauge `zin_nether_pact`, mark at 40 |
 | The Sworn | Three rows: Demon, Dolon, Nezer with `zin_dominion_oath` and a warning colour below 45 |
-| The Dark Lands | Rows of every Dark Lands country with `zin_volgan_pact` ≥ 1: flag, name, pact pips 0–3 |
-| Musters | `zin_volgan_musters` and whether `zin_volgan_mustered` blocks veil recovery this month |
+| The Dark Lands | Rows of every Dark Lands country with `zin_velkhar_pact` ≥ 1: flag, name, pact pips 0–3 |
+| Musters | `zin_velkhar_musters` and whether `zin_velkhar_mustered` blocks veil recovery this month |
 
-After `zin_volgan_body_destroyed` the header art switches to the broken-host variant (`GFX_zin_header_dominion_broken`) and the Hosts gauge shows the cap of 40. The text never says what became of Volgan's spirit; under `zin_rule_volgan_spirit = UNRESOLVED` it reads "What remains of the Lord of the Ember Lands is not known."
+After `zin_velkhar_body_destroyed` the header art switches to the broken-host variant (`GFX_zin_header_dominion_broken`) and the Hosts gauge shows the cap of 40. The text never says what became of Velkhar's spirit; under `zin_rule_velkhar_spirit = UNRESOLVED` it reads "What remains of the Lord of the Ember Lands is not known."
 
-**The Watch on the Passes** (`zin_watch_window`, `zin_watch`; visible for `zin_ui_has_watch_panel` with `zin_ui_watch_open`; theme `stone`): gauge `zin_mirolon_proof` (marks 25, 50, 75), gauge `zin_mirolon_passes` (marks every 20, with the current fort level), the band "The South: Hidden / Rumoured / Suspected / Seen" from the global mirror `zin_volgan_veil_band`, and the cooldowns of the three scouting decisions as text. Mirolon never sees Volgan's numbers.
+**The Watch on the Passes** (`zin_watch_window`, `zin_watch`; visible for `zin_ui_has_watch_panel` with `zin_ui_watch_open`; theme `stone`): gauge `zin_mirolon_proof` (marks 25, 50, 75), gauge `zin_mirolon_passes` (marks every 20, with the current fort level), the band "The South: Hidden / Rumoured / Suspected / Seen" from the global mirror `zin_velkhar_veil_band`, and the cooldowns of the three scouting decisions as text. Mirolon never sees Velkhar's numbers.
 
 ### 7a. The Horde panel (Goldoroth) and the Accord panel (Dark Sea Accord)
 
@@ -217,7 +217,7 @@ Both show the Dark Lands mechanic ([dark_lands.md](../04_mechanics/dark_lands.md
 | The Border | `global.zin_dark_border_tension` as value and band |
 | Members | Fixed rows of every `zin_dark_is_accord_member` country: flag, name |
 
-Other Dark Lands holds see only their own sway band, in the Aoaz bar and the Realm panel's standing line ("Cocanoor's sway: Courted"). Neither panel shows Volgan's pacts, which stay in the Southern Dominion panel.
+Other Dark Lands holds see only their own sway band, in the Aoaz bar and the Realm panel's standing line ("Cocanoor's sway: Courted"). Neither panel shows Velkhar's pacts, which stay in the Southern Dominion panel.
 
 ### 8. The Presence panel (Zol)
 
@@ -251,20 +251,20 @@ Tabs:
 2. **The Dues.** The five toll levels as a row of five plates (0 Free Passage … 4 The Iron Toll) with the current one lit and locked ones dark; current monthly standing drift as text.
 3. **The North.** Gauge `zin_leren_union_cohesion` (mark at 25). Gauge `zin_leren_hegemony` (marks 20, 40, 60, 80 with the unlock names). The North Lands crowns as rows with a lean bar (−100 Parim to +100 Sonargur), Compact members marked.
 
-### 10. The Road of the Stranger (Eindil's journey tracker)
+### 10. The Road of the Stranger (Einar's journey tracker)
 
 Two forms:
 
-- **The rumour line** (everyone): in the Realm panel from `zin_eindil_awake` (section 3).
-- **The tracker panel** (`zin_journey_window`, `zin_journey`; theme `ice`): visible to the current host (`zin_eindil_is_host`) and, from `zin_eindil_crowned`, to the Aenor realm. Opened from the Aoaz bar.
+- **The rumour line** (everyone): in the Realm panel from `zin_einar_awake` (section 3).
+- **The tracker panel** (`zin_journey_window`, `zin_journey`; theme `ice`): visible to the current host (`zin_einar_is_host`) and, from `zin_einar_crowned`, to the Aenor realm. Opened from the Aoaz bar.
 
 | Block | Content |
 | --- | --- |
 | Road | Twelve stage plates (`GFX_zin_stage_plate`) in a line. Reached stages show their name (journey spec stage names). The current stage is lit. Future stages are blank plates with no name: the tracker never reveals what comes. |
-| Name | "The Man from the Ice" until `zin_eindil_named`, then "Eindil" (the host learns the name with him) |
-| Measures | Renown gauge (`zin_eindil_renown`); this country's regard (`zin_eindil_regard`, signed gauge, marks at −25 and 25) with "friend" or "resentful"; delay as a word from `zin_eindil_delay` ("on time", "delayed", "long delayed" at 0, 1–179, 180+ days) |
-| Glo | Hidden until `zin_glo_with_eindil`; gauge `zin_glo_power` with a mark at 30 (Glo's Wave) and the cap mark at 50 after `zin_horos_sword_broken` |
-| Guest rules | Text reminder while he is a guest: an offensive war against anyone but Zol, Volgan or their subjects makes him leave |
+| Name | "The Man from the Ice" until `zin_einar_named`, then "Einar" (the host learns the name with him) |
+| Measures | Renown gauge (`zin_einar_renown`); this country's regard (`zin_einar_regard`, signed gauge, marks at −25 and 25) with "friend" or "resentful"; delay as a word from `zin_einar_delay` ("on time", "delayed", "long delayed" at 0, 1–179, 180+ days) |
+| Glo | Hidden until `zin_glo_with_einar`; gauge `zin_glo_power` with a mark at 30 (Glo's Wave) and the cap mark at 50 after `zin_horos_sword_broken` |
+| Guest rules | Text reminder while he is a guest: an offensive war against anyone but Zol, Velkhar or their subjects makes him leave |
 
 At stage 0 nothing of this exists on screen. The panel's open button is hidden until the country is a host.
 
@@ -363,16 +363,16 @@ Click effects (all panels): `<panel>_close_click` clears the panel flag; `<panel
 | --- | --- |
 | `zin_ui_has_court_panel` | `zin_aenor_is_realm` |
 | `zin_ui_has_council_panel` | `zin_afrit_is_hub` and not `zin_afrit_dead` |
-| `zin_ui_has_dominion_panel` | `zin_is_volgan` |
+| `zin_ui_has_dominion_panel` | `zin_is_velkhar` |
 | `zin_ui_has_watch_panel` | `zin_is_mirolon` |
 | `zin_ui_has_horde_panel` | `original_tag` is Goldoroth's tag (resolved from the name at build time) |
 | `zin_ui_has_accord_panel` | `zin_dark_is_accord_member` and `is_faction_leader = yes` |
 | `zin_ui_has_mistake_panel` | `zin_is_zol` |
 | `zin_ui_has_strait_panel` | `zin_is_lerendor` |
-| `zin_ui_has_journey_panel` | `zin_eindil_is_host`, or `zin_aenor_is_realm` with `zin_eindil_crowned` |
+| `zin_ui_has_journey_panel` | `zin_einar_is_host`, or `zin_aenor_is_realm` with `zin_einar_crowned` |
 | `zin_ui_has_any_panel` | any of the above |
 
-The country triggers they wrap (`zin_aenor_is_realm`, `zin_afrit_is_hub`, `zin_is_volgan`, `zin_is_mirolon`, `zin_is_zol`, `zin_is_lerendor`, `zin_eindil_is_host`, `zin_leren_is_north_crown`, `zin_dark_is_accord_member`, `zin_dark_is_hold`, `zin_dark_tension_band_*`, `zin_sun_is_gala`) are owned by the mechanic specs and listed in the contract additions register. Until a mechanic is built, `ui_panels.mjs` does not emit its panel, its meter row or its trigger reference, so no undefined trigger is ever loaded.
+The country triggers they wrap (`zin_aenor_is_realm`, `zin_afrit_is_hub`, `zin_is_velkhar`, `zin_is_mirolon`, `zin_is_zol`, `zin_is_lerendor`, `zin_einar_is_host`, `zin_leren_is_north_crown`, `zin_dark_is_accord_member`, `zin_dark_is_hold`, `zin_dark_tension_band_*`, `zin_sun_is_gala`) are owned by the mechanic specs and listed in the contract additions register. Until a mechanic is built, `ui_panels.mjs` does not emit its panel, its meter row or its trigger reference, so no undefined trigger is ever loaded.
 
 ### Scripted effects (`common/scripted_effects/zin_ui.txt`)
 
@@ -395,7 +395,7 @@ The world tick ([05_world_tension_and_endings.md](../03_gameplay/05_world_tensio
 | `zin_ui_court_open`, `zin_ui_council_open`, `zin_ui_dominion_open`, `zin_ui_watch_open`, `zin_ui_horde_open`, `zin_ui_accord_open`, `zin_ui_mistake_open`, `zin_ui_strait_open`, `zin_ui_journey_open` | country flag | country | Panel open |
 | `zin_realm_open` | country flag | country | Existing; kept |
 | `zin_aenor_concord_avg` | variable | Aenor realm | Average `zin_concord_loyalty` of current dominions (also the input the Aenor spec's Dominions camp formula needs) |
-| `zin_volgan_veil_band` | variable | global | 0 Hidden, 1 Rumoured, 2 Suspected, 3 Seen; set by the Volgan spec's veil refresh, so Mirolon's panel can show the band without reading Volgan |
+| `zin_velkhar_veil_band` | variable | global | 0 Hidden, 1 Rumoured, 2 Suspected, 3 Seen; set by the Velkhar spec's veil refresh, so Mirolon's panel can show the band without reading Velkhar |
 | `zin_aenor_king_health` | variable | Aenor | 0 sound, 1 tired, 2 failing; set by the omen event zin_aenor.240 |
 | `zin_afrit_veil_last_change` | variable | global | Veil change over the last month; set by the Afrit monthly pulse |
 
@@ -421,7 +421,7 @@ Gauge frames are assembled from a generated empty and a generated full gauge (ar
 
 ### Events, game rules and defines
 
-No events, game rules or defines of its own. Panels never fire events. The interface reads `zin_rule_volgan_spirit` for one line of text.
+No events, game rules or defines of its own. Panels never fire events. The interface reads `zin_rule_velkhar_spirit` for one line of text.
 
 ### Build and check with HOI4 Agent Tools
 
@@ -438,13 +438,13 @@ Every window is checked offline before any Linux run.
 | `court_revealed` | Court | `zin_afrit_revealed`, `zin_aenor_hidden_hand_seen` |
 | `start_worshipdom` | Aoaz bar, Council (four tabs) | veil 80, plot 20, seats 3/2/1/2, artifacts 4 |
 | `council_unmasked` | Council | `zin_afrit_revealed`, `zin_afrit_lost_necklace` |
-| `start_volgan`, `volgan_broken` | Dominion | strength 45, veil 85, pact 20; then `zin_volgan_body_destroyed` |
+| `start_velkhar`, `velkhar_broken` | Dominion | strength 45, veil 85, pact 20; then `zin_velkhar_body_destroyed` |
 | `start_mirolon` | Watch | proof 15, passes 30, band 0 |
 | `start_goldoroth` | Aoaz bar, Horde | temper 55, unity 13, bloc favours 50, border tension 35, four holds with sway 10, 30, 55 and a tributary |
 | `start_dondor` | Aoaz bar, Accord | resolve 40, border tension 35, Belonton a member |
 | `start_zol`, `zol_risen`, `zol_lapsed` | Presence | power 35, bonds 1/2/1; then `zin_zol_rising` with convergence 60; then `zin_zol_presence_lapsed` |
 | `start_lerendor`, `lerendor_withdrawn` | Strait | standing −15, toll 1, cohesion 55; then `zin_leren_withdrawal` |
-| `journey_stage1`, `journey_named_glo` | Journey | stage 1, renown 5; then stage 8, `zin_eindil_named`, `zin_glo_with_eindil`, Glo 100 |
+| `journey_stage1`, `journey_named_glo` | Journey | stage 1, renown 5; then stage 8, `zin_einar_named`, `zin_glo_with_einar`, Glo 100 |
 | `start_minor` | Aoaz bar, Realm | a tier C country of men, no mechanic |
 
 4. **Expectations** in each scenario: `visible` lists the elements that must show; `hidden` lists every element tied to a story flag not set (for example in `start_aenor`: the Empty Throne tab, the Crown tab, the stranger line, any "Hidden Hand" label); `containedBy` keeps every element inside its window and every text inside its plate.
@@ -461,11 +461,11 @@ The AI does not use the interface. `ai_enabled = { always = no }` on every ZIN s
 1. `hoi4.gui_inspect` reports no missing sprite, font or localisation for any ZIN window.
 2. `hoi4.gui_render` of every scenario in the table passes its expectations at all five resolutions with no element outside its window and no text overflow in `long-text`.
 3. The overlay collision check finds no intersection with the vanilla `topbar` window.
-4. In `start_aenor`, `start_worshipdom` seen as a non-hub (Aenor) viewer, and `start_minor`, no visible text contains "Afrit", "demon" or "Hidden Council", and nothing about Eindil is visible.
+4. In `start_aenor`, `start_worshipdom` seen as a non-hub (Aenor) viewer, and `start_minor`, no visible text contains "Afrit", "demon" or "Hidden Council", and nothing about Einar is visible.
 5. The Council window is never visible in any scenario whose viewer is not the hub, including with `zin_ui_council_open` forced on.
 6. No future stage name appears in the journey tracker in `journey_stage1`.
 7. The Presence panel contains no portrait sprite and no servant name.
-8. Linux run (G4, case L3 of [01_acceptance.md](../09_validation/01_acceptance.md)) on 1 Thaw 4A 1748 at 1600×900: the Aoaz bar shows "4A 1748" and the Gathering Dark at 10; the Realm panel opens and closes; the age button opens the Chronicle; as Aenor, Volgan, Zol, Lerendor, Goldoroth, Dondor and the Worshipdom the country panel opens on every tab; nothing crashes; `error.log` has no line whose source is a ZIN interface file. (The date reading "1 Thaw" is the calendar spec's acceptance.)
+8. Linux run (G4, case L3 of [01_acceptance.md](../09_validation/01_acceptance.md)) on 1 Thaw 4A 1748 at 1600×900: the Aoaz bar shows "4A 1748" and the Gathering Dark at 10; the Realm panel opens and closes; the age button opens the Chronicle; as Aenor, Velkhar, Zol, Lerendor, Goldoroth, Dondor and the Worshipdom the country panel opens on every tab; nothing crashes; `error.log` has no line whose source is a ZIN interface file. (The date reading "1 Thaw" is the calendar spec's acceptance.)
 9. Opening any panel closes the others and the Chronicle; Escape closes the open one (scenario test with two flags set, then one click).
 10. `ui_panels.test.mjs` passes: every sprite named in a ZIN `.gui` exists in a ZIN `.gfx` or is `GFX_closebutton`; every DDS has its declared size and frame count; a second build is byte-identical.
 11. Negative tests make the build fail: a planted "Afrit" in a non-hub label, a panel without a close button, a window wider than 1280 at UI scale 1, a meter row naming a trigger that no built mechanic defines.
@@ -477,5 +477,5 @@ All proceed on the proposal; none blocks the work.
 1. Aoaz bar placement and who sees the gold: settled by decision S7.
 2. Should non-hub players get the "Houses of the First Light" map mode at all? Proposal: yes, flat colour only (OPEN_QUESTIONS, interface 3).
 3. Are the panel names right? Proposal: as in section 3 (OPEN_QUESTIONS, interface 4).
-4. Should the journey tracker also show to every friend of Eindil (regard ≥ 25)? Proposal: host only, plus the rumour line for everyone (OPEN_QUESTIONS, interface 5).
+4. Should the journey tracker also show to every friend of Einar (regard ≥ 25)? Proposal: host only, plus the rumour line for everyone (OPEN_QUESTIONS, interface 5).
 5. One themed frame per mechanic, or one Aoaz frame everywhere? Proposal: one per mechanic (OPEN_QUESTIONS, interface 6).

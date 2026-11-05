@@ -1,12 +1,14 @@
 ---
 type: lore
 status: established
-updated: 2026-10-24
+updated: 2026-11-05
 ---
 
 # Aen, First of His Name
 
 **Status: established.** [[Aen]] is the legendary founder of [[Middle Lands and Aenor|Aenor]] and is widely recognized as the greatest man ever to live. Men existed in great numbers and many generations for thousands of years before him. Nevertheless, he is called the **First Man** and **First of His Name**. He was born through magic and power **without a direct father**. He was not the first biological human.
+
+**House (owner, 5 November 2026; K80):** Aen is the founder of **House Aenaul**, Old Ainic *aen* "first" + *aul* "hall", the First Hall (proposed reading). Old Ainic otherwise names people by patronymic only; Aenaul is the house name of the First Men's royal line as Aenor's chroniclers write it.
 
 The men of that far earlier world were more physically powerful, more naturally attuned to magic, and substantially longer-lived than later men. Aen himself lived for **more than four hundred years** and had **hundreds of sons**. His blood is regarded as the most royal of all mankind.
 
@@ -14,7 +16,7 @@ Aen fought in the [[War of Men]] for hundreds of years, uniting the rival kingdo
 
 ## Line of descent
 
-**Aen → Ein → [[Eindil]].** Ein is Aen's son, and Eindil is his grandson. When Eindil appears in the Fourth Age after waking in the Cold Lands, he possesses direct royal descent from the founder of Aenor. His legitimacy becomes one of the central facts of that age.
+**Aen → Ein → [[Einar]].** Ein is Aen's son, and Einar is his grandson. When Einar appears in the Fourth Age after waking in the Cold Lands, he possesses direct royal descent from the founder of Aenor. His legitimacy becomes one of the central facts of that age.
 
 ## Questions
 

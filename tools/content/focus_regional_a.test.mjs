@@ -14,7 +14,7 @@ import { collectTexts, exclusiveClosure, loadRegistry } from './checks/focus_che
 import { compileBanned, findBanned, loadRuleSet } from './lib/banned.mjs';
 import { countryTable, successor } from './lib/roster.mjs';
 
-// The realm of the roster that took an old row's role (Volgan's roles went to Puvulan, the first realm of its split).
+// The realm of the roster that took an old row's role (Velkhar's roles went to Puvulan, the first realm of its split).
 const realm = old => countryTable().find(c => c.key === successor(old).primary).name;
 const DIR = `${ZIN}/docs/design/focus`;
 // tree id -> [country, focuses, spirits, events, max x, max y] (the spec tables)
@@ -178,13 +178,13 @@ test('Windwaith: compact or free harbours, and the west council gate of the hull
   assert.equal(RAW[id].events.compact_offer.options.length, 2);
 });
 
-test('Fearno: the three-way choice is symmetric and the hidden tales need zin_eindil_awake in allow_branch and available', () => {
+test('Fearno: the three-way choice is symmetric and the hidden tales need zin_einar_awake in allow_branch and available', () => {
   const id = 'regional_fearno', three = ['friends_of_the_winter_crown', 'a_lord_among_lords', 'the_free_steadings'];
   const closure = exclusiveClosure(base.trees.get(id));
   for (const k of three) assert.deepEqual([...closure.get(k)].sort(), three.filter(x => x !== k).sort());
   const s = focus(id, 'the_stranger_of_the_ice');
-  assert.deepEqual(s.allow_branch, [{ global_flag: 'zin_eindil_awake' }]);
-  assert(s.available.some(c => c.global_flag === 'zin_eindil_awake'));
+  assert.deepEqual(s.allow_branch, [{ global_flag: 'zin_einar_awake' }]);
+  assert(s.available.some(c => c.global_flag === 'zin_einar_awake'));
   assert.deepEqual(focus(id, 'songs_of_the_houseless_king').prerequisite, [['the_stranger_of_the_ice']]);
   assert.equal(focus(id, 'call_the_free_steadings').days, 70);
   assert(focus(id, 'call_the_free_steadings').effects.some(e => e.faction === 'free_steadings'));
@@ -196,8 +196,8 @@ test('Titanos and the Yeti Lands: pacts or apart, with the Coldor pact levels re
   assert(RAW.regional_titanos.scripted_triggers.zin_regional_titanos_pact_two.conditions[0].raw.includes('zin_cold_giant_pact'));
   assert(RAW.regional_yeti_lands.scripted_triggers.zin_regional_yeti_lands_pact_three.conditions[0].raw.includes('zin_cold_yeti_pact'));
   const eye = focus('regional_yeti_lands', 'the_man_who_walked_from_the_ice');
-  assert.deepEqual(eye.allow_branch, [{ global_flag: 'zin_eindil_awake' }]);
-  assert(eye.available.some(c => c.global_flag === 'zin_eindil_awake'));
+  assert.deepEqual(eye.allow_branch, [{ global_flag: 'zin_einar_awake' }]);
+  assert(eye.available.some(c => c.global_flag === 'zin_einar_awake'));
 });
 
 test('Dondor: Parim and Sonargur are asked in the first year, the Accord needs Belonton, and the war branches have gates', () => {
@@ -227,8 +227,8 @@ test('Blackton, Dulundur, Bordon, Dreson and the Troll Forest: exclusives, gates
   assert(focus('regional_troll_forest', 'troll_silver').effects.some(e => e.flag === 'zin_dark_trolls_for_pay'));
   assert.deepEqual(focus('regional_troll_forest', 'kin_for_any_coin').mutually_exclusive.sort(), ['kin_for_cocanoor', 'kin_for_the_accord']);
   for (const id of ['regional_blackton', 'regional_dulundur', 'regional_bordon', 'regional_dreson', 'regional_troll_forest']) {
-    const answers = keys(id).filter(k => focus(id, k).effects?.some(e => e.call === 'zin_dark_add_volgan_pact'));
-    assert(answers.length >= 2, `${id} answers Volgan's envoys either way`);
+    const answers = keys(id).filter(k => focus(id, k).effects?.some(e => e.call === 'zin_dark_add_velkhar_pact'));
+    assert(answers.length >= 2, `${id} answers Velkhar's envoys either way`);
     assert(RAW[id].focuses.some(f => (f.effects ?? []).some(e => e.call === 'zin_goldoroth_add_sway' && e.args.value < 0)), `${id} defends against sway`);
   }
 });
@@ -238,11 +238,11 @@ test('The sworn realms: own-road heads need oath below 40 or the own-road flag, 
     const head = RAW[id].focuses.find(f => (f.available ?? []).some(c => c.or?.some(x => x.variable?.name === 'zin_dominion_oath' && x.variable.below === 40)));
     assert(head, `${id} own-road head`);
     assert(head.available[0].or.some(x => x.flag === 'zin_dominion_own_road'));
-    const after = RAW[id].focuses.filter(f => (f.available ?? []).some(c => c.global_flag === 'zin_volgan_body_destroyed'));
+    const after = RAW[id].focuses.filter(f => (f.available ?? []).some(c => c.global_flag === 'zin_velkhar_body_destroyed'));
     assert.equal(after.length, 1, `${id} aftermath head`);
     const steward = focus(id, 'stand_with_the_steward');
     assert.equal(steward.mutually_exclusive.length, 1);
-    assert(steward.available.some(c => c.subject_of === realm('Volgan')));
+    assert(steward.available.some(c => c.subject_of === realm('Velkhar')));
     assert(RAW[id].focuses.some(f => (f.effects ?? []).some(e => e.call === `zin_${id}_crown_free` || e.call === `zin_regional_${id.slice(9)}_crown_free`)) || RAW[id].scripted_effects[`zin_${id}_crown_free`], `${id} crown_free`);
   }
   assert(focus('regional_nezer', 'the_dominions_vanguard').available.some(c => c.variable?.name === 'zin_dominion_oath'));
@@ -256,7 +256,7 @@ test('Olen and Nan: the three-way answers to Nafeher, the wardens and no one, an
   assert.deepEqual([...n.get('pilots_for_nafeher')].sort(), ['pilots_for_no_one', 'pilots_for_the_wardens']);
   assert(RAW.regional_olen.events.olen_offers_tribute.options.some(op => JSON.stringify(op.effects).includes('zin_dominion_tributary_friend')));
   assert(JSON.stringify(RAW.regional_nan.events.nan_offers_pilots).includes('pilots_of_nafeher'));
-  assert(RAW.regional_nan.spirits.pilots_of_nafeher, 'the idea given to Volgan is written by the Nan tree');
+  assert(RAW.regional_nan.spirits.pilots_of_nafeher, 'the idea given to Velkhar is written by the Nan tree');
   assert.deepEqual(focus('regional_olen', 'the_warden_league').effects, [{ join_faction_of: 'Mirolon' }]);
   assert.deepEqual(Object.keys(RAW.regional_olen.opinion_modifiers), ['healers_sent']);
   assert.deepEqual(Object.keys(RAW.regional_nan.opinion_modifiers), ['pilots_friend', 'exiles_carried']);
@@ -271,7 +271,7 @@ test('On 1 Thaw 4A 1748 no focus declares a war, creates a war goal or claim, st
     if (!WAR.test(JSON.stringify(f.effects ?? []))) continue;
     found.push(`${id}.${f.key}`);
     const gate = JSON.stringify(f.available ?? []);
-    assert(/at_war_with|zin_war_of_last_crowns|zin_volgan_marches|zin_cold_march_war_allowed|dark/.test(gate), `${id}.${f.key} has no war gate`);
+    assert(/at_war_with|zin_war_of_last_crowns|zin_velkhar_marches|zin_cold_march_war_allowed|dark/.test(gate), `${id}.${f.key} has no war gate`);
   }
   assert.deepEqual(found.sort(), ['regional_dondor.the_counterstroke', 'regional_dulundur.strike_the_tributaries', 'regional_isengard.iron_against_the_crown', 'regional_isengard.ride_to_the_forts']);
   for (const id of IDS) for (const f of RAW[id].focuses) assert(!/"(wargoal|claims_on|cores_on|annex|puppet)"/.test(JSON.stringify(f.effects ?? [])), `${id}.${f.key} uses a direct conquest effect`);
@@ -288,10 +288,10 @@ test('Every war-root, war-course and Moot focus the spec marks is closed behind 
   }
 });
 
-test('No text names Afrit, the Hidden Council, Einendil, Kusven or Rush, and Eindil appears only as [zin_loc_eindil]', () => {
+test('No text names Afrit, the Hidden Council, Einendil, Kusven or Rush, and Einar appears only as [zin_loc_einar]', () => {
   for (const id of IDS) for (const x of collectTexts(base.trees.get(id))) {
     assert.doesNotMatch(x.text, /Afrit|Hidden Council|Einendil|Kusven|\bRush\b|Dardan/i, `${id} ${x.where}`);
-    assert.doesNotMatch(x.text.replace(/\[zin_loc_eindil\]/g, ''), /Eindil/, `${id} ${x.where}`);
+    assert.doesNotMatch(x.text.replace(/\[zin_loc_einar\]/g, ''), /Einar/, `${id} ${x.where}`);
   }
 });
 
@@ -304,15 +304,15 @@ test('Cold Lands text never calls giants or yeti Great Folk, Common Folk or beas
   }
 });
 
-test('Ember Lands text never names the King of Demons or says what became of Volgan\'s spirit', () => {
+test('Ember Lands text never names the King of Demons or says what became of Velkhar\'s spirit', () => {
   for (const id of ['regional_nezer', 'regional_demon', 'regional_dolon', 'regional_olen', 'regional_nan']) for (const x of collectTexts(base.trees.get(id))) {
     assert.doesNotMatch(x.text, /King of Demons|is dead|destroyed forever|survives|lives on|Roka/, `${id} ${x.where}`);
   }
 });
 
-test('Dark Lands text never calls a named hold goblin, sizes Volgan\'s hosts or says that fire ends Zol\'s dead', () => {
+test('Dark Lands text never calls a named hold goblin, sizes Velkhar\'s hosts or says that fire ends Zol\'s dead', () => {
   for (const id of ['regional_dondor', 'regional_blackton', 'regional_dulundur', 'regional_bordon', 'regional_dreson', 'regional_troll_forest']) for (const x of collectTexts(base.trees.get(id))) {
-    assert.doesNotMatch(x.text, /goblin hold|hold of goblins|fire ends|ends them with fire|\d+,?\d* (spears|soldiers) of (Nafeher|Volgan)/, `${id} ${x.where}`);
+    assert.doesNotMatch(x.text, /goblin hold|hold of goblins|fire ends|ends them with fire|\d+,?\d* (spears|soldiers) of (Nafeher|Velkhar)/, `${id} ${x.where}`);
   }
   const fire = base.trees.get('regional_dondor').focuses.find(f => f.key === 'fire_breaks_their_shapes');
   assert.match(fire.desc, /It does not end them\./);

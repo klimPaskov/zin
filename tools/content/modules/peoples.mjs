@@ -1,6 +1,6 @@
 // Peoples of Aoaz: one per country, applied as a permanent national spirit plus a country flag at startup.
 // The assignment lives in the owner-editable country table (modules/countries.mjs); defaults come from the
-// drawings and canon (giants of Hiloron, ents of Kilinti, Sunhot elves, the dead of Zol and Volgan...).
+// drawings and canon (giants of Hiloron, ents of Kilinti, Sunhot elves, the dead of Zol and Velkhar...).
 import { cw, assertModifiers, raw } from '../lib/core.mjs';
 import { dds } from '../lib/raster.mjs';
 
@@ -24,7 +24,7 @@ const BY_SCAN = { 'Magical Lands': 'elves', Sunhot: 'sun_elves', 'Dark Lands': '
 export const defaultPeople = c => c.gamePeople ?? BY_NAME[c.name] ?? BY_SCAN[c.scan] ?? 'men';
 
 // Starting minor peoples (03_peoples.md section 4, proposed): a flag zin_people_minor_<key> only, no spirit, at most three per realm.
-// The defaults of the spec by realm name (Volgan's realm Puvulan: demons and orcs, ogres once the key exists; Goldoroth: trolls; Kilinti:
+// The defaults of the spec by realm name (Velkhar's realm Puvulan: demons and orcs, ogres once the key exists; Goldoroth: trolls; Kilinti:
 // men), and goblins, which are not one of the ten peoples (section 3, proposed: a minor people of the orc holds), for every realm whose
 // roster peoples count goblins while its game people is another. A people no realm holds as minor is read through its primary flag only.
 export const MINOR_PEOPLES = { Puvulan: ['demons', 'orcs'], Goldoroth: ['trolls'], Kilinti: ['men'] };

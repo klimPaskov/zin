@@ -18,19 +18,19 @@
 
 The 31 moments, their hook flags, audiences, reports, replaced news events and texts are in spec sections 3 and 8.
 
-**Audiences (K61).** World news, shown to every human player: the Golden King's death, the Deliverer's crowning, the War of the Last Crowns, Volgan's march, the Deliverer's name, the King in the East, the fall of Parim, Volgan's body broken, Kusven, Lorien's fall, Afrit's death, the fall of Nafeher and the eight endings (20 moments). Regional, shown only to the human players whose realm is involved (11 moments):
+**Audiences (K61).** World news, shown to every human player: the Golden King's death, the Deliverer's crowning, the War of the Last Crowns, Velkhar's march, the Deliverer's name, the King in the East, the fall of Parim, Velkhar's body broken, Kusven, Lorien's fall, Afrit's death, the fall of Nafeher and the eight endings (20 moments). Regional, shown only to the human players whose realm is involved (11 moments):
 
 | Id | Moment | Audience | Report to neighbours |
 | --- | --- | --- | --- |
 | 4 | The Heir of Aen | the realm holding the heir and the Gala | Talk from the Gala Court |
 | 6 | The Western Crossing | West, Middle and North Lands | |
 | 7 | The Black North Marches | Cold, North and Middle Lands, the black north, Zol's enemies | |
-| 12 | The Heir Returns | the war of the living (the heir's realm, Middle and Magical Lands, the enemies of Volgan, Zol or Afrit) | |
+| 12 | The Heir Returns | the war of the living (the heir's realm, Middle and Magical Lands, the enemies of Velkhar, Zol or Afrit) | |
 | 13 | Varner Falls | the war of the living | |
 | 27 | The Hall of Horos | the realm holding the heir and the holder of Yeldenne | Lights at Yeldenne |
-| 28 | The Passes of Mirolon Fall | Mirolon, Middle and Ember Lands, Volgan's enemies | Smoke over the Passes |
+| 28 | The Passes of Mirolon Fall | Mirolon, Middle and Ember Lands, Velkhar's enemies | Smoke over the Passes |
 | 29 | The East Crosses the Rift | East and Magical Lands | Trouble across the Rift |
-| 30 | The Black Compact | Volgan, Zol, the heir's realm, their enemies | |
+| 30 | The Black Compact | Velkhar, Zol, the heir's realm, their enemies | |
 | 31 | The Cliff | Afrit's realm, the heir's realm, Middle Lands, Afrit's enemies | |
 | 32 | Without the Heir | the war of the living | |
 

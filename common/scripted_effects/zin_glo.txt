@@ -25,8 +25,8 @@ zin_glo_follow_bearer = {
 	# Glernaen's Light rests on the host that employs the bearer, and moves with him.
 	every_country = { limit = { has_idea = zin_glo_glernaens_light } remove_ideas = zin_glo_glernaens_light }
 	if = {
-		limit = { check_variable = { global.zin_glo_state = 1 } has_variable = global.zin_eindil_host }
-		var:global.zin_eindil_host = {
+		limit = { check_variable = { global.zin_glo_state = 1 } has_variable = global.zin_einar_host }
+		var:global.zin_einar_host = {
 			if = {
 				limit = { exists = yes }
 				add_ideas = zin_glo_glernaens_light
@@ -146,11 +146,11 @@ zin_glo_pick_second_bearer = {
 	}
 }
 zin_glo_transfer = {
-	# Glo moves only here. zin_arg_to: 1 Eindil, 2 a second bearer (ROOT is the claimant), 3 sealed in the hall. Nobody unworthy ever holds it (O3).
+	# Glo moves only here. zin_arg_to: 1 Einar, 2 a second bearer (ROOT is the claimant), 3 sealed in the hall. Nobody unworthy ever holds it (O3).
 	if = {
 		limit = { check_variable = { zin_arg_to = 1 } }
 		set_variable = { global.zin_glo_state = 1 }
-		set_global_flag = zin_glo_with_eindil
+		set_global_flag = zin_glo_with_einar
 		set_variable = { global.zin_glo_power = constant:zin_glo.power_max }
 		zin_glo_follow_bearer = yes
 	}
@@ -356,9 +356,9 @@ zin_glo_wave = {
 zin_glo_wave_battlefield = {
 	# The first wave of the return, on the battlefield state the journey stored (any scope).
 	if = {
-		limit = { has_variable = global.zin_eindil_battlefield }
+		limit = { has_variable = global.zin_einar_battlefield }
 		set_temp_variable = { zin_arg_first = 1 }
-		var:global.zin_eindil_battlefield = {
+		var:global.zin_einar_battlefield = {
 			zin_glo_wave = yes
 		}
 	}
@@ -394,7 +394,7 @@ zin_glo_horos_falls = {
 zin_glo_give_to_heir = {
 	set_temp_variable = { zin_arg_to = 1 }
 	zin_glo_transfer = yes
-	zin_eindil_fire_bearer_leaves = yes
+	zin_einar_fire_bearer_leaves = yes
 }
 zin_glo_hall_holds = {
 	# The attacker is repelled: the wards fall by a fifth, the hall is proved, and its owner keeps Horos.
@@ -405,7 +405,7 @@ zin_glo_hall_holds = {
 	zin_world_add_gathering_dark = yes
 }
 zin_glo_score = {
-	# score = wards + 30 + 10 if forewarned + 10 if unyielding + random(-10..+10) - attacker (zin_arg_case 5: Volgan's hunt, else Afrit's artifacts); sets global.zin_glo_hall_score.
+	# score = wards + 30 + 10 if forewarned + 10 if unyielding + random(-10..+10) - attacker (zin_arg_case 5: Velkhar's hunt, else Afrit's artifacts); sets global.zin_glo_hall_score.
 	set_temp_variable = { glo_score = global.zin_yeldenne_wards }
 	add_to_temp_variable = { glo_score = constant:zin_glo.hall_base }
 	if = {
@@ -420,7 +420,7 @@ zin_glo_score = {
 	add_to_temp_variable = { glo_score = glo_roll }
 	if = {
 		limit = { check_variable = { zin_arg_case = 5 } }
-		subtract_from_temp_variable = { glo_score = constant:zin_glo.volgan_hunt }
+		subtract_from_temp_variable = { glo_score = constant:zin_glo.velkhar_hunt }
 	}
 	else = {
 		set_temp_variable = { glo_art = global.zin_afrit_artifacts }
@@ -442,7 +442,7 @@ zin_glo_show_hall = {
 	}
 }
 zin_glo_resolve_hall = {
-	# zin_arg_case: 1 A (Afrit first, then the heir), 2 B1 (two against one), 3 B2 (the willing gift), 4 C (Afrit alone), 5 D (Volgan's hunt).
+	# zin_arg_case: 1 A (Afrit first, then the heir), 2 B1 (two against one), 3 B2 (the willing gift), 4 C (Afrit alone), 5 D (Velkhar's hunt).
 	set_variable = { global.zin_glo_hall_case = zin_arg_case }
 	if = {
 		limit = { check_variable = { zin_arg_case = 1 } }
@@ -577,13 +577,13 @@ zin_glo_afrit_strikes = {
 	}
 }
 zin_glo_heir_arrives = {
-	# The journey calls this when Eindil reaches the castle. Sealed Glo opens for him; Horos tests him; dimmed Glo is lost to him.
+	# The journey calls this when Einar reaches the castle. Sealed Glo opens for him; Horos tests him; dimmed Glo is lost to him.
 	if = {
 		limit = { check_variable = { global.zin_glo_state = 2 } }
 		if = {
 			limit = { has_global_flag = zin_glo_calls_heir }
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 			1663 = {
 				owner = {
 					country_event = { id = zin_glo.80 }
@@ -621,11 +621,11 @@ zin_glo_second_bearer_claimed = {
 zin_glo_dispatch_hunters = {
 	# The Worshipdom's hunters sail south; the journey's hunters event reaches the island host in 90 days.
 	if = {
-		limit = { has_variable = global.zin_eindil_wreck_host }
-		var:global.zin_eindil_wreck_host = {
+		limit = { has_variable = global.zin_einar_wreck_host }
+		var:global.zin_einar_wreck_host = {
 			if = {
 				limit = { exists = yes }
-				country_event = { id = zin_eindil.46 days = 90 }
+				country_event = { id = zin_einar.46 days = 90 }
 			}
 		}
 	}

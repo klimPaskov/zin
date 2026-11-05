@@ -10,7 +10,7 @@ Gala holds one state and almost no levy. Its tree is about memory, ships and cou
 
 ## Lore basis
 
-**Established** (vault; sources in the mechanic spec): Lorien, king of the Gala elves, led them in the Grand Alliance and fought at Dardan; he remembers the ages since; Edran's folly estranged the elves from Aenor and they refused to fight Elzon's war; Lorien still cares for all Aoaz; late in the Fourth Age he receives a stranger from the Islands of the South, speaks with him for weeks, names him Eindil, son of Ein, warns him with a vision, sends him to Horos, and gives him a ship, armour, a sword and a crew of western friends, islanders and Gala elves; Afrit's agents work even in the Lands of the Sun; Lorien returns with ancient lords and spirits against Zol, challenges him and dies; the Sunhot elves are very tall, strong and peaceful.
+**Established** (vault; sources in the mechanic spec): Lorien, king of the Gala elves, led them in the Grand Alliance and fought at Dardan; he remembers the ages since; Edran's folly estranged the elves from Aenor and they refused to fight Elzon's war; Lorien still cares for all Aoaz; late in the Fourth Age he receives a stranger from the Islands of the South, speaks with him for weeks, names him Einar, son of Ein, warns him with a vision, sends him to Horos, and gives him a ship, armour, a sword and a crew of western friends, islanders and Gala elves; Afrit's agents work even in the Lands of the Sun; Lorien returns with ancient lords and spirits against Zol, challenges him and dies; the Sunhot elves are very tall, strong and peaceful.
 
 **Proposed in the vault:** the Mirror of First Rain, a spring that shows true traces and uncertain futures; Lorien's warning that prophecy can frighten people into the deeds it predicts; the saying "carry it to Gala"; the Lands of Light as leading Sunhot realm.
 
@@ -22,7 +22,7 @@ Gala holds one state and almost no levy. Its tree is about memory, ships and cou
 
 ### The peaceful start
 
-On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, envoys, festivals, the harbour watch or the training of the guard. No focus creates a war goal or a claim at any time: Gala's only war is Lorien's ride against Zol, which the Zol spec's event starts. Story branches open on `zin_eindil_stage` ≥ 5 (the stranger at Gala, historical 4A 1752), `zin_eindil_named`, `zin_glo_with_eindil`, `zin_zol_rising` and `zin_lorien_dead`. Before `zin_eindil_named` the stranger has no name in any focus; the branch calls him "a stranger from the islands".
+On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, envoys, festivals, the harbour watch or the training of the guard. No focus creates a war goal or a claim at any time: Gala's only war is Lorien's ride against Zol, which the Zol spec's event starts. Story branches open on `zin_einar_stage` ≥ 5 (the stranger at Gala, historical 4A 1752), `zin_einar_named`, `zin_glo_with_einar`, `zin_zol_rising` and `zin_lorien_dead`. Before `zin_einar_named` the stranger has no name in any focus; the branch calls him "a stranger from the islands".
 
 ### Branch map
 
@@ -35,8 +35,8 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 | 5 | Watch on the Harbours | 17–19 | 0–4 | 7 | start | Footholds in Gala; the hub's report |
 | 6 | The Sunward Guard | 20–22 | 0–4 | 8 | start | Army, walls, wards |
 | 7 | The Long Estrangement | 23–25 | 0–3 | 6 | start | Relations with Aenor; the Refusal; Wanderers |
-| 8 | The Stranger at Gala | 5–7 | 8–13 | 8 | `zin_eindil_stage` ≥ 5 | The journey's stage 5 at Gala |
-| 9 | The Old Lords Ride | 12–15 | 8–11 | 7 | `zin_gathering_dark` ≥ 50, `zin_eindil_named` or `zin_zol_rising` | `zin_gala_old_lords`; Lorien's ride |
+| 8 | The Stranger at Gala | 5–7 | 8–13 | 8 | `zin_einar_stage` ≥ 5 | The journey's stage 5 at Gala |
+| 9 | The Old Lords Ride | 12–15 | 8–11 | 7 | `zin_gathering_dark` ≥ 50, `zin_einar_named` or `zin_zol_rising` | `zin_gala_old_lords`; Lorien's ride |
 | 10 | After the King | 19–21 | 9–12 | 6 | `zin_lorien_dead` | Gala after Lorien |
 
 *After the King* is a free-standing branch: its root has no prerequisite, because Lorien may fall whatever Gala has done. Every other story branch hangs under the peaceful branches.
@@ -52,7 +52,7 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 - **Equipment** names the warfare spec's archetypes (`zin_elven_arms_equipment`; vanilla `infantry_equipment` until the warfare stage).
 - **Events:** `event zin_gala.n` fires this tree's event `n`; ids with another namespace (`zin_diplo.31`) are owned by the named spec, and the compiler checks they exist (the event counterpart of decision S9's full mechanic idea ids).
 - **AI**: "hist" applies under `zin_rule_historical_path = HISTORICAL`; under `PLAUSIBLE` each "hist" factor f applies as 1 + (f − 1) ÷ 2 (×0 becomes ×0.5); "free" under `FREE`. "N when available" means 0 before the condition and N after.
-- **Secret-safe names.** Focus names are always visible, so none contains "Eindil", "son of Ein" or "Afrit". Before `zin_eindil_named` the branch calls him "a stranger from the islands"; descriptions that need his name use scripted localisation gated on the flag.
+- **Secret-safe names.** Focus names are always visible, so none contains "Einar", "son of Ein" or "Afrit". Before `zin_einar_named` the branch calls him "a stranger from the islands"; descriptions that need his name use scripted localisation gated on the flag.
 
 ### Branch 1: What Lorien Remembers
 
@@ -100,7 +100,7 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 | `sun_harbour` | The Sun Harbour | shipwrights | – | 8,2 | 70 | building naval_base 2 @capital | 15 |
 | `southern_charts` | Charts of the Southern Seas | elven_hulls | – | 10,2 | 35 | add_spirit southern_charts_spirit | 15 |
 | `ships_to_islands` | Ships Calling at the Islands | sun_harbour / southern_charts | – | 9,3 | 70 | call zin_gala_islands_goodwill; counsel +5 | 15 |
-| `ship_beyond_compare` | A Ship Beyond Compare | ships_to_islands | – | 8,4 | 70 | flag zin_gala_great_ship (Lorien's ship: voyage north 120 days, not 150); research [zin_cat_warships] 50% ×1 | 10; ×5 when zin_eindil_stage ≥ 5 |
+| `ship_beyond_compare` | A Ship Beyond Compare | ships_to_islands | – | 8,4 | 70 | flag zin_gala_great_ship (Lorien's ship: voyage north 120 days, not 150); research [zin_cat_warships] 50% ×1 | 10; ×5 when zin_einar_stage ≥ 5 |
 | `warships_of_gala` | Warships of Gala | ships_to_islands | – | 10,4 | 70 | research [zin_cat_warships] 50% ×1; call zin_gala_lay_down_ships(2) | 10 |
 | `fleet_of_sun` | The Fleet of the Sun | ship_beyond_compare / warships_of_gala | – | 9,5 | 70 | add_spirit fleet_of_sun_spirit | 10 |
 
@@ -124,7 +124,7 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 ### Branch 5: Watch on the Harbours
 
-**Purpose:** foreign priests and traders at Gala's quays. Gala does not know what the Deliverer is; it chooses whether to welcome the healing houses or keep a courteous distance. Historically the agents were there and reported the stranger's departure. **Opens:** at start; *No Word Leaves Gala* needs `zin_eindil_stage` ≥ 5. **Mutual exclusions:** A Courteous Distance / Welcome the Healing Houses. **Mechanic:** `zin_afrit_add_footholds` on Gala; the hub's report delay (`zin_gala_word_kept`).
+**Purpose:** foreign priests and traders at Gala's quays. Gala does not know what the Deliverer is; it chooses whether to welcome the healing houses or keep a courteous distance. Historically the agents were there and reported the stranger's departure. **Opens:** at start; *No Word Leaves Gala* needs `zin_einar_stage` ≥ 5. **Mutual exclusions:** A Courteous Distance / Welcome the Healing Houses. **Mechanic:** `zin_afrit_add_footholds` on Gala; the hub's report delay (`zin_gala_word_kept`).
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -134,7 +134,7 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 | `courteous_distance` | A Courteous Distance | harbour_wardens / pilgrim_priests | welcome_priests | 17,2 | 35 | call zin_afrit_add_footholds(-1) on ROOT; political_power 25 | 10; hist ×0; free ×2 |
 | `welcome_priests` | Welcome the Healing Houses | harbour_wardens / pilgrim_priests | courteous_distance | 19,2 | 35 | call zin_afrit_add_footholds(1) on ROOT; stability 0.03; goodwill Worshipdom | 10; hist ×3 |
 | `quiet_questions` | Quiet Questions | courteous_distance / welcome_priests | – | 18,3 | 70 | add_spirit quiet_questions_spirit | 10 |
-| `no_word_leaves` | No Word Leaves Gala | quiet_questions | – | 18,4 | 35 | Avail: zin_eindil_stage ≥ 5; call zin_afrit_add_footholds(-1) on ROOT; flag zin_gala_word_kept (the report to the hub is 60 days later) | 0; hist ×0; free 30 |
+| `no_word_leaves` | No Word Leaves Gala | quiet_questions | – | 18,4 | 35 | Avail: zin_einar_stage ≥ 5; call zin_afrit_add_footholds(-1) on ROOT; flag zin_gala_word_kept (the report to the hub is 60 days later) | 0; hist ×0; free 30 |
 
 ### Branch 6: The Sunward Guard
 
@@ -162,32 +162,32 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 | `refusal_holds` | The Refusal Holds | long_estrangement | letters_to_parim | 25,1 | 35 | stability 0.03; political_power 25 | 15; hist ×3 |
 | `friends_not_allies` | Friends, Not Allies | letters_to_parim / refusal_holds | – | 24,2 | 70 | flag zin_gala_friends_not_allies (Wanderer decisions cost 10 less); counsel +5 | 10 |
 | `healers_of_gala` | Healers of Gala | friends_not_allies | – | 23,3 | 70 | flag zin_gala_healers (Wanderers from Gala give research 0.05 instead of 0.03) | 10 |
-| `care_for_aoaz` | Care for All Aoaz | friends_not_allies | – | 25,3 | 35 | Avail: gathering dark ≥ 40 or zin_eindil_named; war_support 0.03; counsel +5 | 10 |
+| `care_for_aoaz` | Care for All Aoaz | friends_not_allies | – | 25,3 | 35 | Avail: gathering dark ≥ 40 or zin_einar_named; war_support 0.03; counsel +5 | 10 |
 
 ### Branch 8: The Stranger at Gala
 
-**Purpose:** the journey's stage 5 seen from Gala. The journey spec owns the events (`zin_eindil.50` A Stranger at Gala, `.51` Weeks of Memory, `.52` The Mirror of First Rain, `.54` Lorien's Gift, `.60` Lorien's Ship Sails North); these focuses make Gala's part cheaper, surer and faster. **Opens:** `zin_eindil_stage` ≥ 5; *The Name in the Water* needs `zin_eindil_named`; *The Ship Sails North* needs stage 6; *Word From the North* needs `zin_glo_with_eindil`. **Mutual exclusions:** none. **Mechanic:** clarity for the naming; the means to pay the gift; counsel.
+**Purpose:** the journey's stage 5 seen from Gala. The journey spec owns the events (`zin_einar.50` A Stranger at Gala, `.51` Weeks of Memory, `.52` The Mirror of First Rain, `.54` Lorien's Gift, `.60` Lorien's Ship Sails North); these focuses make Gala's part cheaper, surer and faster. **Opens:** `zin_einar_stage` ≥ 5; *The Name in the Water* needs `zin_einar_named`; *The Ship Sails North* needs stage 6; *Word From the North* needs `zin_glo_with_einar`. **Mutual exclusions:** none. **Mechanic:** clarity for the naming; the means to pay the gift; counsel.
 
 **Timing.** The journey's events run: arrival `.50` (day 0, historically 15 Deepwinter 1752), `.51` (day 60), the naming `.52` (day 90), the Gift `.54` (day 120). The branch's 14-day focuses are sized so that the AI finishes the clarity focus before day 90 and both gift focuses before day 120 (35 + 14 + 14 + 14 + 14 = 91 days). *The Name in the Water* follows the naming.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `stranger_from_islands` | A Stranger From the Islands | eldest_court / still_water / sun_harbour | – | 6,8 | 35 | Avail: zin_eindil_stage ≥ 5; counsel +5; political_power 25 | 0; 200 when available |
+| `stranger_from_islands` | A Stranger From the Islands | eldest_court / still_water / sun_harbour | – | 6,8 | 35 | Avail: zin_einar_stage ≥ 5; counsel +5; political_power 25 | 0; 200 when available |
 | `weeks_of_memory` | Weeks of Memory | stranger_from_islands | – | 5,9 | 14 | research [land_doctrine] 50% ×1; flag zin_gala_weeks_of_memory | 0; 200 when available |
 | `mirror_shows_a_name` | The Mirror Shows a Name | stranger_from_islands | – | 7,9 | 14 | clarity +20 (so the naming's cost of 30 leaves the Mirror usable); flag zin_gala_mirror_ready | 0; 200 when available |
-| `armour_and_sword` | Armour and Sword | weeks_of_memory / mirror_shows_a_name | – | 5,10 | 14 | Avail: zin_eindil_stage = 5; equipment zin_elven_arms_equipment 500 (the arms of the Gift); flag zin_gala_gift_armour (Lorien's Gift: regard +5 more, proposed dependency) | 0; 150 when available |
-| `crew_of_many_peoples` | A Crew of Many Peoples | weeks_of_memory / mirror_shows_a_name | – | 7,10 | 14 | Avail: zin_eindil_stage = 5; manpower 1000 (western friends, island navigators and Gala elves sign on); flag zin_gala_crew_chosen | 0; 150 when available |
-| `name_in_the_water` | The Name in the Water | armour_and_sword / crew_of_many_peoples | – | 6,11 | 14 | Avail: zin_eindil_named; event zin_gala.11; stability 0.05; war_support 0.05 | 0; 200 when available |
-| `ship_sails_north` | The Ship Sails North | name_in_the_water | – | 6,12 | 35 | Avail: zin_eindil_stage ≥ 6; political_power 50; counsel +10 | 0; 100 when available |
-| `bearer_of_glo` | Word From the North | ship_sails_north | – | 6,13 | 35 | Avail: zin_glo_with_eindil; event zin_gala.12; war_support 0.05; counsel +5 | 0; 100 when available |
+| `armour_and_sword` | Armour and Sword | weeks_of_memory / mirror_shows_a_name | – | 5,10 | 14 | Avail: zin_einar_stage = 5; equipment zin_elven_arms_equipment 500 (the arms of the Gift); flag zin_gala_gift_armour (Lorien's Gift: regard +5 more, proposed dependency) | 0; 150 when available |
+| `crew_of_many_peoples` | A Crew of Many Peoples | weeks_of_memory / mirror_shows_a_name | – | 7,10 | 14 | Avail: zin_einar_stage = 5; manpower 1000 (western friends, island navigators and Gala elves sign on); flag zin_gala_crew_chosen | 0; 150 when available |
+| `name_in_the_water` | The Name in the Water | armour_and_sword / crew_of_many_peoples | – | 6,11 | 14 | Avail: zin_einar_named; event zin_gala.11; stability 0.05; war_support 0.05 | 0; 200 when available |
+| `ship_sails_north` | The Ship Sails North | name_in_the_water | – | 6,12 | 35 | Avail: zin_einar_stage ≥ 6; political_power 50; counsel +10 | 0; 100 when available |
+| `bearer_of_glo` | Word From the North | ship_sails_north | – | 6,13 | 35 | Avail: zin_glo_with_einar; event zin_gala.12; war_support 0.05; counsel +5 | 0; 100 when available |
 
 ### Branch 9: The Old Lords Ride
 
-**Purpose:** Lorien gathers the ancient lords and spirits who have survived since Dardan, for a war he hopes not to fight. The ride itself is the Zol spec's event `zin_mistake.22`; these focuses decide how many old lords ride and how strong the Old Powers Stand is. **Opens:** under the peaceful branches, with `zin_gathering_dark` ≥ 50, `zin_eindil_named` or `zin_zol_rising`. **Mutual exclusions:** none. **Mechanic:** `zin_gala_old_lords`, `zin_gala_ready_to_ride`. Nothing here is potent magic.
+**Purpose:** Lorien gathers the ancient lords and spirits who have survived since Dardan, for a war he hopes not to fight. The ride itself is the Zol spec's event `zin_mistake.22`; these focuses decide how many old lords ride and how strong the Old Powers Stand is. **Opens:** under the peaceful branches, with `zin_gathering_dark` ≥ 50, `zin_einar_named` or `zin_zol_rising`. **Mutual exclusions:** none. **Mechanic:** `zin_gala_old_lords`, `zin_gala_ready_to_ride`. Nothing here is potent magic.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `old_lords` | The Old Lords | voice_of_memory / wardsong_of_gala / king_beyond_ages | – | 13,8 | 70 | Avail: gathering dark ≥ 50 or zin_eindil_named or zin_zol_rising; old lords +1; event zin_gala.13 | 30; ×5 after zin_zol_rising |
+| `old_lords` | The Old Lords | voice_of_memory / wardsong_of_gala / king_beyond_ages | – | 13,8 | 70 | Avail: gathering dark ≥ 50 or zin_einar_named or zin_zol_rising; old lords +1; event zin_gala.13 | 30; ×5 after zin_zol_rising |
 | `summon_ancient_lords` | Summon the Ancient Lords | old_lords | – | 12,9 | 70 | old lords +1; political_power -50 | 20; ×5 after zin_zol_rising |
 | `spirits_who_remember` | Spirits Who Remember Dardan | old_lords | – | 14,9 | 70 | old lords +1 | 20; ×5 after zin_zol_rising |
 | `kings_last_armour` | The King's Last Armour | summon_ancient_lords / spirits_who_remember | – | 13,10 | 35 | add_spirit kings_last_armour_spirit | 20; ×5 after zin_zol_rising |
@@ -223,7 +223,7 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 Every compiled file is written by `tools/content/modules/focus_compiler.mjs` ([../00_format_and_compiler.md](../00_format_and_compiler.md)) in the builder's one transaction through the shared rewrite engine. Compiled, the tree replaces the interim Long Peace tree (`zin_long_peace_*`, written today by `tools/content/modules/vanilla_removal.mjs`) for the Gala Elves.
 
-Mechanic effects, variables, decisions and events (`zin_sun_*`, namespace `zin_sun`) belong to [lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md) and are only called here. Other owners: `zin_elves_goodwill` and the Wanderer decisions ([elves_wall_and_dragons.md](../../04_mechanics/elves_wall_and_dragons.md)); `zin_afrit_add_footholds` ([afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md)); the stranger's events `zin_eindil.50`–`.60` and `zin_eindil_stage` ([eindil_journey.md](../../04_mechanics/eindil_journey.md)); `zin_mistake.22` ([zols_mistake.md](../../04_mechanics/zols_mistake.md)); `zin_refusal_lifted` and `zin_diplo.31` ([03_diplomacy_and_factions.md](../../03_gameplay/03_diplomacy_and_factions.md)). The tree id `gala` and its event namespace `zin_gala` refer to the Gala Elves, not to the tier C country named Gala.
+Mechanic effects, variables, decisions and events (`zin_sun_*`, namespace `zin_sun`) belong to [lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md) and are only called here. Other owners: `zin_elves_goodwill` and the Wanderer decisions ([elves_wall_and_dragons.md](../../04_mechanics/elves_wall_and_dragons.md)); `zin_afrit_add_footholds` ([afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md)); the stranger's events `zin_einar.50`–`.60` and `zin_einar_stage` ([einar_journey.md](../../04_mechanics/einar_journey.md)); `zin_mistake.22` ([zols_mistake.md](../../04_mechanics/zols_mistake.md)); `zin_refusal_lifted` and `zin_diplo.31` ([03_diplomacy_and_factions.md](../../03_gameplay/03_diplomacy_and_factions.md)). The tree id `gala` and its event namespace `zin_gala` refer to the Gala Elves, not to the tier C country named Gala.
 
 ### Flags the tree sets
 
@@ -232,7 +232,7 @@ All are country flags on the Gala Elves.
 | Flag | Set by | Read by |
 | --- | --- | --- |
 | `zin_gala_audiences`, `zin_gala_mirror_open`, `zin_gala_true_traces`, `zin_gala_cautious_seers`, `zin_gala_share_sight`, `zin_gala_kings_warning`, `zin_gala_mediator`, `zin_gala_courtyard_guarded`, `zin_gala_word_kept`, `zin_gala_ready_to_ride` | the focuses in the tables | The Lands of the Sun mechanic (its decisions, costs and events) |
-| `zin_gala_great_ship`, `zin_gala_gift_armour`, `zin_gala_crew_chosen` | *A Ship Beyond Compare*, *Armour and Sword*, *A Crew of Many Peoples* | Eindil's journey (voyage time, Lorien's Gift), as recorded in the contract additions |
+| `zin_gala_great_ship`, `zin_gala_gift_armour`, `zin_gala_crew_chosen` | *A Ship Beyond Compare*, *Armour and Sword*, *A Crew of Many Peoples* | Einar's journey (voyage time, Lorien's Gift), as recorded in the contract additions |
 | `zin_gala_friends_not_allies`, `zin_gala_healers` | *Friends, Not Allies*, *Healers of Gala* | The elves spec's Wanderer decisions (cost −10; research 0.05 instead of 0.03), requested from that spec |
 | `zin_gala_watching_quays` | zin_gala.8 | This tree's AI (*A Courteous Distance* ×2) |
 | `zin_gala_first_men_records`, `zin_gala_weeks_of_memory`, `zin_gala_mirror_ready`, `zin_gala_fleet_ready`, `zin_gala_mirror_kept` | the focuses in the tables | Record only |
@@ -275,7 +275,7 @@ Ids are `zin_gala_<key>`. Every modifier key exists in the game's modifier docum
 
 ### Events (namespace `zin_gala`)
 
-All are fired by focus or option effects. Text never names Afrit before `zin_afrit_revealed` or Eindil before `zin_eindil_named`, and never states what the Gala elves are to the Sunhot elves.
+All are fired by focus or option effects. Text never names Afrit before `zin_afrit_revealed` or Einar before `zin_einar_named`, and never states what the Gala elves are to the Sunhot elves.
 
 | Id | Title | For | Fired by | Options (effects; AI) |
 | --- | --- | --- | --- | --- |
@@ -289,7 +289,7 @@ All are fired by focus or option effects. Text never names Afrit before `zin_afr
 | .8 | Strangers at the Quays | Gala Elves | Strangers at the Quays | Foreign priests and traders ask many questions. "Watch them" (flag `zin_gala_watching_quays`: Courteous Distance AI ×2) / "Gala is open to all" (stability 0.02); AI 40/60 hist |
 | .9 | The Pilgrim Priests | Gala Elves | The Pilgrim Priests | Priests of the Deliverer ask to open a house of healing by the harbour. "We will consider it" (the next focus decides) |
 | .10 | The Long Estrangement | Gala Elves | The Long Estrangement | Lorien recalls Edran's folly. "The estrangement stands" (stability 0.02) / "Aoaz's fate still matters to us" (counsel +5); AI 60/40 |
-| .11 | The Name in the Water | Gala Elves | The Name in the Water | The court hears the name the water gave: Eindil, son of Ein (text allowed: the focus needs `zin_eindil_named`). "Gala will help him" (war_support 0.03) |
+| .11 | The Name in the Water | Gala Elves | The Name in the Water | The court hears the name the water gave: Einar, son of Ein (text allowed: the focus needs `zin_einar_named`). "Gala will help him" (war_support 0.03) |
 | .12 | Word From the North | Gala Elves | Word From the North | Sailors say the stranger lives and carries a light out of the north. "Then the voyage was not in vain" (counsel +5) |
 | .13 | The Old Lords | Gala Elves | The Old Lords | Lorien sends word to lords and spirits who have lived since Dardan. "Let them remember" |
 
@@ -310,14 +310,14 @@ Every key is from the icon catalog ([../02_icon_catalog.md](../02_icon_catalog.m
 | 9 | old_lords `banner_league`; summon_ancient_lords `war_drums`; spirits_who_remember `rune_stone`; kings_last_armour `sword_shield`; ships_north_for_king `ship_voyage`; what_death_cannot_end `ward_circle`; for_all_the_living `banner_league` |
 | 10 | king_has_fallen `empty_throne`; keep_his_memory `book_lore`; mirror_without_king `mirror_rain`; gala_endures `gala_sun`; new_voice_at_noon `sun_flowers`; home_from_last_war `olive_branch` |
 
-**Event pictures:** `.1`, `.3`, `.4`, `.6`, `.10`, `.13` `gala_court` (`.3` and `.4` would move to `mirror_courtyard`, a requested key in the catalog, if it is ever added); `.2`, `.8`, `.9`, `.12` `generic_sea`; `.5` `generic_court`; `.7` `generic_war`; `.11` `gala_court` (the event needs `zin_eindil_named`; the picture shows no stranger).
+**Event pictures:** `.1`, `.3`, `.4`, `.6`, `.10`, `.13` `gala_court` (`.3` and `.4` would move to `mirror_courtyard`, a requested key in the catalog, if it is ever added); `.2`, `.8`, `.9`, `.12` `generic_sea`; `.5` `generic_court`; `.7` `generic_war`; `.11` `gala_court` (the event needs `zin_einar_named`; the picture shows no stranger).
 
 ### Data checks for this tree
 
 - 82 focuses; unique keys; unique (x,y); x from 0 to 25; every focus's y is greater than every prerequisite's y; every focus has a catalog icon (checked on 19 October 2026 with the review checker).
 - Exclusive pairs listed on both sides. Days 35 or 70, except four 14-day focuses of the Stranger branch (timed to the journey's events). No `raw` blocks.
 - Every `call` names an effect in the mechanic specs, this spec, the Afrit spec (`zin_afrit_add_footholds`) or the diplomacy spec (`zin_diplo_lift_refusal` is never called here; the Zol spec's event lifts the Refusal).
-- Focus names contain no "Eindil", "son of Ein" or "Afrit" (compiler secret scan; names are always visible).
+- Focus names contain no "Einar", "son of Ein" or "Afrit" (compiler secret scan; names are always visible).
 
 ## AI
 
@@ -331,8 +331,8 @@ With `zin_rule_historical_path = HISTORICAL`, factors marked "hist" apply. Dates
 | Fallowing 1748 – Highsun 1749 | The King's Audiences, Envoys to the Lands of Light, The Refusal Holds, Strangers at the Quays, The Sunward Guard, The Keeper of the Mirror | Audiences to the Lands of Light |
 | Goldfield 1749 – Longnight 1750 | The Songs of Dardan, The Eldest Court, A Guest at the Noon Council, The Sun Festivals, The Pilgrim Priests, Welcome the Healing Houses, The Courtyard of Rain, Reading True Traces, Uncertain Futures | The healing houses open (footholds 1: the hub will hear of the stranger in 30 days) |
 | 1751 | Still Water, Visions of the South, Visions of the North, Sulestien's Shipwrights, Elven Hulls, Records of the First Men, Tales From Every Shore | First warnings sent to Mirolon, Selen and the Magical Forest |
-| Deepwinter – Goldfield 1752 (stage 5) | A Stranger From the Islands, Weeks of Memory, The Mirror Shows a Name, Armour and Sword, A Crew of Many Peoples, The Name in the Water, The Ship Sails North | `zin_eindil_named`; Lorien's gift; the ship sails |
-| 1752 – 1753 | The Sun Harbour, Charts of the Southern Seas, Ships Calling at the Islands, A Ship Beyond Compare, Memory Before Aen, The King's Patience, A King Beyond the Ages, Word From the North | `zin_glo_with_eindil` (1753) |
+| Deepwinter – Goldfield 1752 (stage 5) | A Stranger From the Islands, Weeks of Memory, The Mirror Shows a Name, Armour and Sword, A Crew of Many Peoples, The Name in the Water, The Ship Sails North | `zin_einar_named`; Lorien's gift; the ship sails |
+| 1752 – 1753 | The Sun Harbour, Charts of the Southern Seas, Ships Calling at the Islands, A Ship Beyond Compare, Memory Before Aen, The King's Patience, A King Beyond the Ages, Word From the North | `zin_glo_with_einar` (1753) |
 | 1754 – 1756 | Honour the Sunhot Elves, Mediator of the South, Carry It to Gala, The Voice of Memory, Friends, Not Allies, Healers of Gala, Care for All Aoaz, The Old Lords, Summon the Ancient Lords, Spirits Who Remember Dardan, The Walls of Gala, Veterans of Dardan | Old lords 3–4 by 1756 |
 | 1755 – 1757 (after `zin_zol_rising`) | The Wardsong of Gala, The King's Last Armour, What Death Cannot End, For All the Living, Ships North for the King | Old lords 4–5 |
 | 1757 | (the Zol spec's event) Lorien rides; Lorien falls | `zin_lorien_dead`; After the King: the AI picks a steward by weight |
@@ -350,8 +350,8 @@ With `zin_rule_historical_path = HISTORICAL`, factors marked "hist" apply. Dates
 ### General AI notes
 
 - The AI never takes a focus that would lower Gala's footholds under `HISTORICAL` (the vault has the agents report the stranger).
-- Before `zin_eindil_stage` 5 the AI weights court, Mirror, ships and Sun-realm focuses; from stage 5 the Stranger branch comes first.
-- The AI rides with Lorien (Zol spec, option A) under every rule except when Gala is not at peace with Eindil's host.
+- Before `zin_einar_stage` 5 the AI weights court, Mirror, ships and Sun-realm focuses; from stage 5 the Stranger branch comes first.
+- The AI rides with Lorien (Zol spec, option A) under every rule except when Gala is not at peace with Einar's host.
 
 ## Acceptance
 
@@ -359,7 +359,7 @@ With `zin_rule_historical_path = HISTORICAL`, factors marked "hist" apply. Dates
 2. Every focus icon is a catalog key and every event picture a picture key with the standard crop; `.11` uses no gated picture.
 3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` shows ten readable branches within 26 columns.
 4. No focus of the tree ever creates a war goal, claim or war (offline scan of the compiled file).
-5. No focus name contains "Eindil" or "son of Ein"; no focus description, tooltip or event text reachable before `zin_eindil_named` contains them; none names Afrit before `zin_afrit_revealed` (compiler secret check).
+5. No focus name contains "Einar" or "son of Ein"; no focus description, tooltip or event text reachable before `zin_einar_named` contains them; none names Afrit before `zin_afrit_revealed` (compiler secret check).
 6. No text states a relationship between the Gala elves and the Sunhot elves (review checklist).
 7. Isolated Linux run, one in-game year under `HISTORICAL`: AI Gala completes *What Lorien Remembers*, *The Mirror of First Rain*, *Among the Sun Realms*, *The King's Ships* and *The Long Estrangement* by Harvest 4A 1748 (±120 days) and is at war with nobody.
 8. Long historical observer run: the Stranger branch is completed during stage 5 in 4A 1752; *Welcome the Healing Houses* is taken before 4A 1752; old lords ≥ 3 when `zin_zol_manifested` is set; *The King Has Fallen* is taken within 30 days of `zin_lorien_dead`.

@@ -217,7 +217,7 @@ zin_west_end_ford_war = {
 			set_temp_variable = { zin_arg_value = 25 }
 			zin_west_add_unity = yes
 			every_country = {
-				limit = { has_idea = zin_eindil_war_kings_banner }
+				limit = { has_idea = zin_einar_war_kings_banner }
 				set_temp_variable = { zin_arg_value = -5 }
 				zin_west_add_grudge = yes
 				if = { limit = { has_idea = zin_west_old_claims } remove_ideas = zin_west_old_claims }
@@ -2834,7 +2834,7 @@ zin_west_launch_relief = {
 				set_country_flag = zin_lost_cause_member
 			}
 			set_temp_variable = { zin_arg_value = 15 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 		set_temp_variable = { zin_arg_value = 5 }
 		zin_lost_cause_add_strength = yes
@@ -2847,11 +2847,11 @@ zin_west_launch_relief = {
 	}
 }
 zin_west_join_coalition_effects = {
-	# The scope joined Eindil's coalition (after zin_eindil_join_coalition): opinions both ways with the Host and the Aenor realms in it, the spirit, and the old claims are set aside.
+	# The scope joined Einar's coalition (after zin_einar_join_coalition): opinions both ways with the Host and the Aenor realms in it, the spirit, and the old claims are set aside.
 	if = {
-		limit = { has_variable = global.zin_eindil_host }
+		limit = { has_variable = global.zin_einar_host }
 		save_event_target_as = zin_west_joiner
-		var:global.zin_eindil_host = {
+		var:global.zin_einar_host = {
 			add_opinion_modifier = { target = event_target:zin_west_joiner modifier = zin_west_fought_beside }
 			set_country_flag = zin_west_fought_beside_@PREV
 			reverse_add_opinion_modifier = { target = event_target:zin_west_joiner modifier = zin_west_fought_beside }
@@ -2978,7 +2978,7 @@ zin_west_pulse = {
 		zin_west_keys_check = yes
 	}
 	if = {
-		limit = { has_global_flag = zin_western_crossing NOT = { has_global_flag = zin_west_evacuation } has_global_flag = zin_west_parim_taken OR = { zin_west_strain_high = yes AND = { has_global_flag = zin_zol_rising has_global_flag = zin_volgan_marches zin_west_past_shore_calls = yes } zin_west_past_shore_calls_late = yes } NOT = { has_global_flag = zin_west_shore_called } }
+		limit = { has_global_flag = zin_western_crossing NOT = { has_global_flag = zin_west_evacuation } has_global_flag = zin_west_parim_taken OR = { zin_west_strain_high = yes AND = { has_global_flag = zin_zol_rising has_global_flag = zin_velkhar_marches zin_west_past_shore_calls = yes } zin_west_past_shore_calls_late = yes } NOT = { has_global_flag = zin_west_shore_called } }
 		set_global_flag = zin_west_shore_called
 		var:global.zin_west_convener = {
 			country_event = { id = zin_west.60 }
@@ -3102,7 +3102,7 @@ zin_west_monthly = {
 			add_to_temp_variable = { west_d = -0.5 }
 		}
 		if = {
-			limit = { has_country_flag = zin_eindil_heeded }
+			limit = { has_country_flag = zin_einar_heeded }
 			add_to_temp_variable = { west_d = -0.2 }
 		}
 		if = {
@@ -3116,7 +3116,7 @@ zin_west_monthly = {
 		add_to_variable = { zin_west_grudge = west_d }
 		clamp_variable = { var = zin_west_grudge min = 0 max = 100 }
 		if = {
-			limit = { has_country_flag = zin_eindil_heeded NOT = { has_country_flag = zin_west_heed_counted } }
+			limit = { has_country_flag = zin_einar_heeded NOT = { has_country_flag = zin_west_heed_counted } }
 			set_country_flag = zin_west_heed_counted
 			set_temp_variable = { zin_arg_value = -15 }
 			zin_west_add_grudge = yes
@@ -3234,7 +3234,7 @@ zin_west_monthly = {
 			add_to_temp_variable = { west_s = 3 }
 		}
 		if = {
-			limit = { has_global_flag = zin_volgan_marches PUV = { zin_west_has_divisions_in_middle_lands = yes } }
+			limit = { has_global_flag = zin_velkhar_marches PUV = { zin_west_has_divisions_in_middle_lands = yes } }
 			add_to_temp_variable = { west_s = 3 }
 		}
 		if = {

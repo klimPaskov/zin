@@ -19,7 +19,7 @@ This spec says, for each surface, whether it is hidden, replaced or reskinned; t
 | The veiled sun is the Deliverer's public sign | established; sign proposed | [02_icon_catalog.md](../05_focus_trees/02_icon_catalog.md), [02_full_ui_reskin.md](02_full_ui_reskin.md) |
 | Every honour name direction, rank title, weekday name and Annals label below | **proposed** | this spec |
 
-The weekday names and honour motifs use no god's name and no sun disc. They close no open question: the Holy Seven stay unnamed, no honour is tied to Zol's keeper, Volgan's spirit or Dardan, and no honour text states who rules Zol's Mistake.
+The weekday names and honour motifs use no god's name and no sun disc. They close no open question: the Holy Seven stay unnamed, no honour is tied to Zol's keeper, Velkhar's spirit or Dardan, and no honour text states who rules Zol's Mistake.
 
 ## Design
 

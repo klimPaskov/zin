@@ -175,9 +175,9 @@ const PROSE_KEYS = new Set(['replace', 'adjective', 'desc', 'text', 'title', 'su
 const DENY = [
   { file: `${DATA}/banned_words.json`, why: 'banned-word rules (Zol as a replacement word)' },
   { file: `${DATA}/game_rules.json`, why: 'rule option names (Bold is an option, not the old country)' },
-  { file: `${DATA}/mech_powers_volgan_text.json`, path: /^\$\.characters\./, why: 'character names (Volgan the person)' },
+  { file: `${DATA}/mech_powers_velkhar_text.json`, path: /^\$\.characters\./, why: 'character names (Velkhar the person)' },
   { file: `${WORLD}/cultures.json`, path: /\.name$/, why: 'culture names' },
-  // The named portraits are people (Volgan the person, not the old country that became Puvulan).
+  // The named portraits are people (Velkhar the person, not the old country that became Puvulan).
   { file: `${WORLD}/portrait_pools.json`, path: /^\$\.named\[\d+\]\.name$/, why: 'named portraits are people' },
   { file: `${WORLD}/portrait_pools.base.json`, path: /^\$\.named\[\d+\]\.name$/, why: 'named portraits are people' },
 ];
@@ -197,7 +197,7 @@ const pathKey = (p, k) => `${p}.${/^[A-Za-z_]\w*$/.test(k) ? k : JSON.stringify(
 
 // One string value: old tags inside it, and the whole value when it is an old country name in a reference position.
 // Prefixed country tokens of the data languages: capital:Mylunur (east roads), tag:Gunwaith (world events, also with underscores),
-// country:Volgan (unit and template peoples), subject_of:Volgan, war:Volgan.
+// country:Velkhar (unit and template peoples), subject_of:Velkhar, war:Velkhar.
 const OLD_NAMES = [...rowByName.keys()].filter(n => !realmNames.has(n)).sort((a, b) => b.length - a.length);
 const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const PREFIXED_RE = new RegExp(`\\b(capital|tag|country|subject_of|war):(${OLD_NAMES.flatMap(n => [n, n.replace(/ /g, '_')]).map(escRe).join('|')})(?![A-Za-z])`, 'g');
@@ -361,7 +361,7 @@ function demographyCountries() {
 // The regional mechanics check that their data names every realm of their region and count the realms: the counts follow the roster,
 // and the Dark Lands list of other holds names every Dark Lands realm that no other field of the table names (the new Burnikit,
 // Veshazel and Hoorunoron included). Runs after the generic pass.
-const LEGACY_SCAN = { middle_lands: 'Rush Land', north_lands: 'East-Earth', cold_lands: 'Cold Lands', west_lands: 'West-Earth', dark_lands: 'Dark Lands', ember_lands: 'Ember Lands', east_lands: 'South-Earth', south_lands: 'South-Earth', islands_of_the_south: 'Islands of The South', tritons_islands: 'Tritons Islands', lands_of_the_sun: 'Sunhot', magical_lands: 'Magical Lands', zols_mistake: 'Kusmeel' };
+const LEGACY_SCAN = { middle_lands: 'Middle Lands', north_lands: 'East-Earth', cold_lands: 'Cold Lands', west_lands: 'West-Earth', dark_lands: 'Dark Lands', ember_lands: 'Ember Lands', east_lands: 'South-Earth', south_lands: 'South-Earth', islands_of_the_south: 'Islands of The South', tritons_islands: 'Tritons Islands', lands_of_the_sun: 'Sunhot', magical_lands: 'Magical Lands', zols_mistake: 'Kusmeel' };
 const scanOfRealm = r => LEGACY_SCAN[r.region];
 const GAME_PEOPLE = { dwarves: 'men', gnomes: 'men', small_folk: 'men', goblins: 'orcs', hobgoblins: 'orcs', dwarf_goblins: 'orcs', ogres: 'orcs', tree_people: 'ents', mycids: 'elves' };
 function setMember(text, pathKeys, value) {

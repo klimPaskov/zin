@@ -25,7 +25,7 @@ The main menu, bookmark, country selection, credits and game rules screens are s
 
 | Fact | Status | Source |
 | --- | --- | --- |
-| Start on 1 Thaw 4A 1748: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| Start on 1 Thaw 4A 1748: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | Aoaz has known peace for more than seventeen centuries; the realms are crowns, dominions, clans and island lordships, not modern states | proposed (campaign note) | *The Campaign of 4A 1748* |
 | People revere the Deliverer and do not know the name Afrit; the veiled sun is the Deliverer's public sign | established; sign proposed | *Fourth Age Canon Register*, [02_icon_catalog.md](../05_focus_trees/02_icon_catalog.md) |
 | Zol has no body; nothing may show Zol or his servants | established | *Zol*, [zols_mistake.md](../04_mechanics/zols_mistake.md) |
@@ -44,7 +44,7 @@ The chrome is shared by every country, so it must be neutral: no faith, no realm
 2. **Keep the luminance class.** Vanilla text colours are bound to their backgrounds. A replacement keeps the vanilla texture's luminance class (dark, mid or light, measured from the vanilla file's mean luminance), so engine text stays readable without editing a single `.gui`. Parchment is used only where vanilla already sets dark text on a light ground.
 3. **Keep the shape.** Alpha outlines, frame order and the meaning of each frame (normal, hover, pressed, selected, disabled) follow the vanilla sprite. Click areas come from `.gui` sizes and do not change.
 4. **Neutral chrome.** Window chrome uses one shared Aoaz material set (section 3). Faction and mechanic colour appears only in ZIN's own panels ([01_interface.md](01_interface.md) §12) and in content (flags, icons, portraits).
-5. **Spoiler-free at every date.** Chrome is visible from the first frame of the main menu, so it never shows the veiled sun, a demon, a sigil of Zol, Eindil, a battle or a later-state picture. Ornament comes from the neutral vocabulary in section 3.6.
+5. **Spoiler-free at every date.** Chrome is visible from the first frame of the main menu, so it never shows the veiled sun, a demon, a sigil of Zol, Einar, a battle or a later-state picture. Ornament comes from the neutral vocabulary in section 3.6.
 6. **No lettering in art.** Every word on screen is localisation drawn by a game font.
 7. **Measured from the installed game.** Sizes, frames, border sizes and luminance come from the installed game files (game version 1.19.3.0, the `rawVersion` of the installed `launcher-settings.json`), read by the builder as data. Vanilla pixels are measured, never copied, never passed to the image generator and never shipped.
 8. **Everything reachable is themed.** A surface a player can open in ZIN is themed or listed as engine-generic with a reason. Vanilla sprites that no ZIN content can reach (vanilla focus icons, idea pictures, tank designer modules) are classified unreachable and need no art (section 7).
@@ -189,7 +189,7 @@ The emblems are engine sprites with vanilla paths (`gfx/interface/ideologies/<ke
 | Allowed | Forbidden in chrome |
 | --- | --- |
 | Rivets, straps, hinges, bevels, plain mouldings | The veiled sun or any sun disc (the Deliverer's sign) |
-| Oak and laurel leaves, knotwork bands, rope | Demons, horns, skulls, bones, black islands (Zol, Volgan, the Mistake) |
+| Oak and laurel leaves, knotwork bands, rope | Demons, horns, skulls, bones, black islands (Zol, Velkhar, the Mistake) |
 | Compass rose and chart lines (map interface only) | Crowns as ornament (they belong to Dominion and to realms) |
 | Wax seals without imprint, plain enamel lamps | Any figure, face, animal head, letter, number or rune |
 | A small eight-pointed star as the "selected" mark (proposed, no realm owns it) | Modern objects: gears, rivets of steel plating, telephones, rifles, tanks, typewriters |

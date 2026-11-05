@@ -6,9 +6,9 @@ updated: 2026-10-17
 
 # Abyss
 
-**Established:** The **Abyss** lies within the [[Volgans Ember Lands|Ember Lands]]. [[Roka]] and the [[Necklace of the Abyss]] are associated with it. In the **Fourth Age**, [[Afrit]] takes Roka's necklace and uses it. Roka's nature, the necklace's powers, and the Abyss's exact map position are not yet established.
+**Established:** The **Abyss** lies within the [[Velkhars Ember Lands|Ember Lands]]. [[Roka]] and the [[Necklace of the Abyss]] are associated with it. In the **Fourth Age**, [[Afrit]] takes Roka's necklace and uses it. Roka's nature, the necklace's powers, and the Abyss's exact map position are not yet established.
 
-The Abyss is **not the Void** that imprisoned Volgan. It is also distinct from the southern [[Nether]], where the King of Demons resides. The ways in which these realms or locations may connect are open.
+The Abyss is **not the Void** that imprisoned Velkhar. It is also distinct from the southern [[Nether]], where the King of Demons resides. The ways in which these realms or locations may connect are open.
 
 ## Proposed possibilities
 

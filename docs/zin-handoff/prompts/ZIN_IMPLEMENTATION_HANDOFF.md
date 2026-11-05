@@ -24,7 +24,7 @@ Ownership: you never edit the tool repository; the worker never edits the mod. Y
 
 ## 5. Begin the work
 
-Do the first actions of 04, section 2 in order: secure the interrupted work (review it; nothing is lost or blindly committed), send the owner the open questions of 01, section 7 in one message with the proposals, update the sources of truth, run the name migrations (Erdae and Aoaz; Vez'nan is Volgan; Edvoid renamed) with a dry run first, transcribe the bestiary cards (Estonian) into `docs/lore/sources/bestiary_cards.md`. Then work through the tranches of 04, section 3. Use subagents for bounded, parallel work with self-contained prompts (the mod's `AGENTS.md`, "Subagents"); keep at most about six running at once, have them persist work to files early, and review and integrate their output yourself: an agent's "tests pass" is not acceptance until the whole build and suite pass.
+Do the first actions of 04, section 2 in order: secure the interrupted work (review it; nothing is lost or blindly committed), send the owner the open questions of 01, section 7 in one message with the proposals, update the sources of truth, run the name migrations (Erdae and Aoaz; the K7 borrowed name is retired (K78); Edvoid renamed) with a dry run first, transcribe the bestiary cards (Estonian) into `docs/lore/sources/bestiary_cards.md`. Then work through the tranches of 04, section 3. Use subagents for bounded, parallel work with self-contained prompts (the mod's `AGENTS.md`, "Subagents"); keep at most about six running at once, have them persist work to files early, and review and integrate their output yourself: an agent's "tests pass" is not acceptance until the whole build and suite pass.
 
 ## 6. Keep the two loops running
 

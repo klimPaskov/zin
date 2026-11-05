@@ -22,7 +22,7 @@ The tree is also the **module library** for the nine tier B eastern trees ([../r
 
 ## Lore basis
 
-**Established** (vault): the East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; the South Lands are the great desert of the East Lands and run off the southern map; Noris (with Gondolin, the Noris Treaty) and Stabilo (with Drak, the Stabilo Pact) are rivals (working table); the Hidden Council builds ties in East Lands and South Lands courts as a reserve seat of power; in the final war an eastern coalition invades the Magical Lands and threatens the Middle Kingdom, its commanders seeking wealth, territory, revenge or deliverance from their own rulers' crises, some secretly tied to the Deliverer's networks; Afrit takes command of an eastern host and is proclaimed King of the East, though states of the East still resist him; abandoned eastern troops join Eindil's temporary coalition; claims and grievances remain after the war. In the First Age, allied men from eastern and southern lands served in Volgan's army (*Peoples of Aoaz*); this does not mean every eastern people served him.
+**Established** (vault): the East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; the South Lands are the great desert of the East Lands and run off the southern map; Noris (with Gondolin, the Noris Treaty) and Stabilo (with Drak, the Stabilo Pact) are rivals (working table); the Hidden Council builds ties in East Lands and South Lands courts as a reserve seat of power; in the final war an eastern coalition invades the Magical Lands and threatens the Middle Kingdom, its commanders seeking wealth, territory, revenge or deliverance from their own rulers' crises, some secretly tied to the Deliverer's networks; Afrit takes command of an eastern host and is proclaimed King of the East, though states of the East still resist him; abandoned eastern troops join Einar's temporary coalition; claims and grievances remain after the war. In the First Age, allied men from eastern and southern lands served in Velkhar's army (*Peoples of Aoaz*); this does not mean every eastern people served him.
 
 **Proposed in the vault:** the caravan roads (4A 600 to 780) and the rivalry they began; the eastern branch's courtship from about 4A 1300; the Houses of the First Light as the public face of the Deliverer's network.
 
@@ -30,7 +30,7 @@ The tree is also the **module library** for the nine tier B eastern trees ([../r
 
 **Proposed here:** every focus, spirit, event and number; the route flag `zin_east_route_resist`; the audit flag `zin_east_court_audit`.
 
-**Open and kept open:** which eastern kings join Afrit willingly; what becomes of the eastern invaders after Eindil's coronation; what lies beyond the eastern and southern map edges. No focus text states any of these. Who kneels is decided in each game by footholds, the kneel bias, crises and choices (decision S1).
+**Open and kept open:** which eastern kings join Afrit willingly; what becomes of the eastern invaders after Einar's coronation; what lies beyond the eastern and southern map edges. No focus text states any of these. Who kneels is decided in each game by footholds, the kneel bias, crises and choices (decision S1).
 
 ## Design
 
@@ -58,7 +58,7 @@ Every court of the tree is a realm of men today, and every one is Wild (the game
 
 ### Text
 
-Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for example "Markets of the [ROOT.GetAdjective] Towns". Before `zin_afrit_revealed`, no text names Afrit, the Hidden Council or the eastern branch. The Deliverer is `[zin_loc_deliverer]` ("Aurevan the Deliverer" until the reveal, "Afrit" after it), his houses are the kindly **Houses of the First Light**, and his people are "the Deliverer's generous friends" or "the temples". No text in this tree speaks of Eindil or of a stranger: the companies that serve his coalition in E10 serve "another banner". The later E9 focuses speak of "a king in the East" and never say who he is; they become available only after the proclamation, when the world has heard the title (decision D3).
+Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for example "Markets of the [ROOT.GetAdjective] Towns". Before `zin_afrit_revealed`, no text names Afrit, the Hidden Council or the eastern branch. The Deliverer is `[zin_loc_deliverer]` ("Aurevan the Deliverer" until the reveal, "Afrit" after it), his houses are the kindly **Houses of the First Light**, and his people are "the Deliverer's generous friends" or "the temples". No text in this tree speaks of Einar or of a stranger: the companies that serve his coalition in E10 serve "another banner". The later E9 focuses speak of "a king in the East" and never say who he is; they become available only after the proclamation, when the world has heard the title (decision D3).
 
 ### Module map
 
@@ -74,7 +74,7 @@ Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for
 | E7 | The Old Customs | 25–29 | 1–3 | 7 | start; heads by ideology | drift through `zin_politics_add_drift`, government spirits |
 | E8 | Under a Protector | 0–2 | 6–8 | 4 | subject | autonomy, overlord's road |
 | E9 | The Question of the East | 9–18 | 6–9 | 11 | `zin_east_question_open` | `zin_east_pledged`, `zin_east_route_resist`, Free Crowns |
-| E10 | Beyond the Rift | 23–25 | 6–8 | 5 | `zin_east_coalition_member` | coalition war, `zin_east_claim_rift`, `zin_east_companies_with_eindil` |
+| E10 | Beyond the Rift | 23–25 | 6–8 | 5 | `zin_east_coalition_member` | coalition war, `zin_east_claim_rift`, `zin_east_companies_with_einar` |
 
 ### Notation used in the tables
 
@@ -229,15 +229,15 @@ Text is two-faced through scripted localisation. `faith_in_the_deliverers_friend
 
 ### E10. Beyond the Rift
 
-**Purpose:** the court that joined the eastern coalition (`zin_east.42`). Its companies cross the rift, claim elven shores, turn west with the host, and, when the dead and Volgan's hosts make the war a ruin, come home or serve another banner (established: some eastern formations retreated east; abandoned eastern troops joined Eindil's coalition). **Opens:** `answer_the_coalition` needs flag `zin_east_coalition_member`. **Mechanic:** `zin_east_claim_rift`, `zin_east_turns_west`, `zin_east_companies_with_eindil` (read by the journey spec's "Call the Stranded Armies").
+**Purpose:** the court that joined the eastern coalition (`zin_east.42`). Its companies cross the rift, claim elven shores, turn west with the host, and, when the dead and Velkhar's hosts make the war a ruin, come home or serve another banner (established: some eastern formations retreated east; abandoned eastern troops joined Einar's coalition). **Opens:** `answer_the_coalition` needs flag `zin_east_coalition_member`. **Mechanic:** `zin_east_claim_rift`, `zin_east_turns_west`, `zin_east_companies_with_einar` (read by the journey spec's "Call the Stranded Armies").
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `answer_the_coalition` | Answer the Eastern Coalition | courts_of_the_east | – | 24,6 | 35 | Avail: flag zin_east_coalition_member. war_support 0.05; army_experience 10; remove_spirit rift_trade | 300 when available | `war_drums` |
 | `spoils_across_the_rift` | Spoils Across the Rift | answer_the_coalition | – | 23,7 | 70 | Avail: check zin_shared_east_lands_at_war_magical. call zin_east_claim_rift | 80 when available | `map_unrolled` |
 | `with_the_host_to_parim` | With the Host to Parim | answer_the_coalition | – | 25,7 | 70 | Avail: global_flag zin_east_turns_west. army_experience 10; war_support 0.05 | 80 when available | `war_council_map` |
-| `bring_the_companies_home` | Bring the Companies Home | spoils_across_the_rift / with_the_host_to_parim | serve_the_strangers_coalition | 23,8 | 35 | Avail: check zin_shared_east_lands_at_war_west. call zin_shared_east_lands_withdraw; manpower 3000; tooltip "Some companies will not come home." | 30; ×0 not (global_flag zin_zol_rising or global_flag zin_volgan_marches); ×3 refuser | `banner_laid_down` |
-| `serve_the_strangers_coalition` | Serve Another Banner | spoils_across_the_rift / with_the_host_to_parim | bring_the_companies_home | 25,8 | 35 | Avail: global_flag zin_eindil_returned; check zin_shared_east_lands_at_war_west. flag zin_east_companies_with_eindil; army_experience 10; tooltip "Our cut-off companies will fight on under those who stand against the dead." | 30; ×3 refuser; ×0 client | `banner_league` |
+| `bring_the_companies_home` | Bring the Companies Home | spoils_across_the_rift / with_the_host_to_parim | serve_the_strangers_coalition | 23,8 | 35 | Avail: check zin_shared_east_lands_at_war_west. call zin_shared_east_lands_withdraw; manpower 3000; tooltip "Some companies will not come home." | 30; ×0 not (global_flag zin_zol_rising or global_flag zin_velkhar_marches); ×3 refuser | `banner_laid_down` |
+| `serve_the_strangers_coalition` | Serve Another Banner | spoils_across_the_rift / with_the_host_to_parim | bring_the_companies_home | 25,8 | 35 | Avail: global_flag zin_einar_returned; check zin_shared_east_lands_at_war_west. flag zin_east_companies_with_einar; army_experience 10; tooltip "Our cut-off companies will fight on under those who stand against the dead." | 30; ×3 refuser; ×0 client | `banner_league` |
 
 ### Spirits
 
@@ -357,7 +357,7 @@ All are written in the builder's one transaction through the shared atomic rewri
 | `zin_rules_is_historical`, `zin_rules_ai_branch_east_refuse_afrit`, `zin_rules_ai_branch_east_unite_without_afrit` | scripted triggers | defines and rules |
 | `zin_loc_deliverer` | scripted localisation | lore digest |
 | `zin_region_<key>` | country flags | world systems |
-| `zin_afrit_revealed`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_war_of_last_crowns`, `zin_zol_rising`, `zin_volgan_marches`, `zin_eindil_returned`, `zin_golden_king_dead` | global flags | shared contract |
+| `zin_afrit_revealed`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_war_of_last_crowns`, `zin_zol_rising`, `zin_velkhar_marches`, `zin_einar_returned`, `zin_golden_king_dead` | global flags | shared contract |
 
 ### Shared names introduced here
 
@@ -378,7 +378,7 @@ Effects: `add_building_construction`, `add_autonomy_ratio`, `add_opinion_modifie
 - No `raw` block.
 - No spirit key equals a focus key.
 - Every icon is a catalog key in game today; every event picture exists and is ungated.
-- The compiler's secret scan over the localisation file passes; two-faced text uses `[zin_loc_deliverer]`; no text contains "Eindil" or "stranger".
+- The compiler's secret scan over the localisation file passes; two-faced text uses `[zin_loc_deliverer]`; no text contains "Einar" or "stranger".
 - No focus reachable on 1 Thaw 4A 1748 contains `wargoal`, `claims_on`, `cores_on`, `declare_war`, `add_state_claim` or a call that grants a cause.
 
 ## AI
@@ -387,7 +387,7 @@ Effects: `add_building_construction`, `add_autonomy_ratio`, `add_opinion_modifie
 - **Lean.** A court's first E3 choice follows its start lean: positive lean favours `lean_to_furvior`, negative favours `lean_to_postondoroth`, lean within ±15 favours `servant_of_no_road`. On the historical path asks to join a bloc are halved, so the blocs grow mostly through the great powers' own invitations (mechanic: each gains one or two members in 4A 1751 to 1754).
 - **Temples.** Historical weights favour welcoming the friends where footholds are 2 or more, so the eastern network stays deep enough for the King of the East; Light courts audit.
 - **The Question of the East.** Under the historical path pledging is rare (only footholds 4 and bias 20 or more); most courts wait upon events, and Light courts refuse. Which courts kneel is still decided by the Afrit spec's candidate rule and its historical auto-accept, never by this tree alone.
-- **Coalition.** Members take every E10 focus when available; they come home only after the dead or Volgan's hosts are loose.
+- **Coalition.** Members take every E10 focus when available; they come home only after the dead or Velkhar's hosts are loose.
 - **Rule `zin_rule_ai_east`.** REFUSE_AFRIT and UNITE_WITHOUT_AFRIT set pledging to 0 and multiply the resist route by 5.
 
 ## Acceptance
@@ -398,7 +398,7 @@ Effects: `add_building_construction`, `add_autonomy_ratio`, `add_opinion_modifie
 4. `allow_branch` shows E2 only to South Lands courts (Mostok, Obmi, Oreton), E6a only to north-coast courts, E6b only to rift-coast courts; E8 can be taken only by subjects; a scenario test over all 24 courts lists the visible modules per court.
 5. `the_dry_roads` sets `zin_east_wells_unlocked` and gives one owned dry state wells; `count_the_temple_gold` lowers footholds by one and sets `zin_east_court_audit`; `our_court_kneels_to_no_god` sets `zin_east_route_resist` (scripted tests).
 6. On a historical observer run (4A 1748 to 4A 1760), no tier C court of this tree is at war before `zin_war_of_last_crowns`, and E9 is never available before `zin_east_question_open`. A court that kneels becomes a subject of the Worshipdom with `zin_autonomy_eastern_client` and can then take E8.
-7. No text names Afrit before `zin_afrit_revealed`; no text names Eindil or a stranger (compiler secret scan).
+7. No text names Afrit before `zin_afrit_revealed`; no text names Einar or a stranger (compiler secret scan).
 8. Every modifier in the spirits table exists in the modifier documentation; every effect and trigger named exists in the effect and trigger documentation or in a spec's scripted file.
 9. The isolated Linux run (one in-game year) logs no error line from a `zin_shared_east_lands` file.
 

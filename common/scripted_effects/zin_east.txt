@@ -1780,7 +1780,7 @@ zin_east_claim_rift = {
 
 zin_east_serve_stranger = {
 	# the serve option of zin_east.46
-	set_country_flag = zin_east_companies_with_eindil
+	set_country_flag = zin_east_companies_with_einar
 	army_experience = 10
 }
 
@@ -2612,7 +2612,7 @@ zin_east_story_month = {
 	# abandoned companies, when the stranger returns
 	if = {
 		limit = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 			NOT = { has_global_flag = zin_east_stranded_asked }
 		}
 		set_global_flag = zin_east_stranded_asked

@@ -65,7 +65,7 @@ zin_variety_apply = {
 			}
 		}
 		# V5: the strength of the dark
-		PUV = { if = { limit = { has_variable = zin_dominion_strength } set_variable = { zin_dominion_strength = global.zin_sv_volgan } } }
+		PUV = { if = { limit = { has_variable = zin_dominion_strength } set_variable = { zin_dominion_strength = global.zin_sv_velkhar } } }
 		ZOL = { if = { limit = { has_variable = zin_mistake_power } set_variable = { zin_mistake_power = global.zin_sv_zol } } }
 		set_variable = { global.zin_gathering_dark = global.zin_sv_dark }
 		# V7: the Grey Ford truce
@@ -134,8 +134,8 @@ zin_variety_apply = {
 		}
 		# V13: the waking (the historical waking only): the jitter widens.
 		if = {
-			limit = { has_game_rule = { rule = zin_rule_eindil_waking option = HISTORICAL } }
-			add_to_variable = { global.zin_eindil_wake_age = global.zin_sv_wake }
+			limit = { has_game_rule = { rule = zin_rule_einar_waking option = HISTORICAL } }
+			add_to_variable = { global.zin_einar_wake_age = global.zin_sv_wake }
 		}
 		if = {
 			limit = { has_global_flag = zin_start_variety_full }

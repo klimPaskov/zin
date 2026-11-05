@@ -1,5 +1,5 @@
 // The three windows of the power mechanics (docs/specs/07_interface/01_interface.md sections 7 and 9): the Southern Dominion
-// (Volgan), the Watch on the Passes (Mirolon) and the Narrow Strait (Lerendor). The elves' spec writes no window.
+// (Velkhar), the Watch on the Passes (Mirolon) and the Narrow Strait (Lerendor). The elves' spec writes no window.
 //
 //   const r = await buildPowersUi(staged, { countries })
 //
@@ -9,14 +9,14 @@
 // zin_ui_strait_open). They are Chancery panels of the shared layout (lib/mech_court_gui.mjs, design system sections 3 and 6.4):
 // header picture, accent strip, tabs, one primary value per tab, meters with the mechanics' marks, a tooltip on every value. A
 // launcher button sits beside the Realm button until the Aoaz bar takes its place. The windows show; they decide nothing. Meter fills
-// are country variables that the mechanics' pulses compute (zin_dominion_ui_refresh_volgan, zin_dominion_ui_refresh_mirolon,
+// are country variables that the mechanics' pulses compute (zin_dominion_ui_refresh_velkhar, zin_dominion_ui_refresh_mirolon,
 // zin_leren_ui_refresh).
 import { Loc } from '../lib/inst_util.mjs';
 import { Panel, definedText, LAYOUT, FONT, sub } from '../lib/mech_court_gui.mjs';
 import { format } from '../lib/mech_court_lib.mjs';
 import { HEADER, ge, le, lt, gt } from '../lib/mp_kit.mjs';
 
-// The marks of each meter: the band edges the mechanics' triggers use (volgan_southern_dominion.md, lerendor_narrow_strait.md).
+// The marks of each meter: the band edges the mechanics' triggers use (velkhar_southern_dominion.md, lerendor_narrow_strait.md).
 const MARKS = { hosts: [30, 50, 70, 85], veil: [30, 50, 70], nether: [40, 70], proof: [25, 50, 75], passes: [20, 40, 60, 80], standing: [-40, 40], cohesion: [25], hegemony: [20, 40, 60, 80] };
 
 // A second text in the row of a text the panel placed (two columns), with its tooltip and tab gate.
@@ -43,12 +43,12 @@ export async function buildPowersUi(staged, ctx) {
     [ge('zin_dominion_strength', 30), 'ZIN_DOM_HOSTS_30', 'The hosts stir; the second grave musters are open.'],
     [null, 'ZIN_DOM_HOSTS_0', 'The hosts are few and still sleeping.']], loc);
   words('zin_dominion_veil_word', [
-    [ge('zin_volgan_veil', 70), 'ZIN_DOM_VEIL_0', 'Hidden: the storms keep the secret.'],
-    [ge('zin_volgan_veil', 50), 'ZIN_DOM_VEIL_1', 'Rumoured: Mirolon, Herez and the free realms of the south have heard something.'],
-    [ge('zin_volgan_veil', 30), 'ZIN_DOM_VEIL_2', 'Suspected: Mirolon\'s proof grows twice as fast.'],
+    [ge('zin_velkhar_veil', 70), 'ZIN_DOM_VEIL_0', 'Hidden: the storms keep the secret.'],
+    [ge('zin_velkhar_veil', 50), 'ZIN_DOM_VEIL_1', 'Rumoured: Mirolon, Herez and the free realms of the south have heard something.'],
+    [ge('zin_velkhar_veil', 30), 'ZIN_DOM_VEIL_2', 'Suspected: Mirolon\'s proof grows twice as fast.'],
     [null, 'ZIN_DOM_VEIL_3', 'Seen: every court knows the Ember Lands are arming.']], loc);
   words('zin_dominion_muster_word', [
-    ['has_country_flag = zin_volgan_mustered', 'ZIN_DOM_MUSTER_YES', 'A muster was held within the month, and the veil will not mend yet.'],
+    ['has_country_flag = zin_velkhar_mustered', 'ZIN_DOM_MUSTER_YES', 'A muster was held within the month, and the veil will not mend yet.'],
     [null, 'ZIN_DOM_MUSTER_NO', 'No muster this month; the veil mends while the peace holds.']], loc);
   const oathWord = ([t, , k]) => words(`zin_dominion_oath_${k}`, [
     [`${t} = { ${lt('zin_dominion_oath', 25)} }`, `ZIN_DOM_OATH_${k.toUpperCase()}_LOW`, `§R[?${t}.zin_dominion_oath|0]§! (the oath falters)`],
@@ -57,18 +57,18 @@ export async function buildPowersUi(staged, ctx) {
   members.forEach(oathWord);
   // The header picture: the broken-host variant once the Lord of the Ember Lands has lost his body (spec 01 section 7). The scripted
   // localisation returns the sprite name; the window's property image reads it.
-  scriptedLoc.push(format(['defined_text = {', 'name = zin_dominion_header', 'text = {', 'trigger = {', 'has_global_flag = zin_volgan_body_destroyed', '}', 'localization_key = GFX_zin_header_dominion_broken', '}', 'text = { localization_key = GFX_zin_header_dominion }', '}'].join('\n')));
+  scriptedLoc.push(format(['defined_text = {', 'name = zin_dominion_header', 'text = {', 'trigger = {', 'has_global_flag = zin_velkhar_body_destroyed', '}', 'localization_key = GFX_zin_header_dominion_broken', '}', 'text = { localization_key = GFX_zin_header_dominion }', '}'].join('\n')));
   const dom = new Panel({ prefix: 'zin_dominion', gui: 'zin_panel_dominion', window: 'zin_dominion_window', flag: 'zin_ui_dominion_open', bar: 'dominion',title: 'The Southern Dominion', titleKey: 'ZIN_DOM_TITLE', launcher: 'The Dominion', launcherKey: 'ZIN_DOM_BUTTON',
-    launcherTip: 'Open the hosts, the veil, the Nether and the oaths of the Southern Dominion.', visible: 'zin_is_volgan = yes', launcherVisible: 'zin_is_volgan = yes', refresh: 'zin_dominion_ui_refresh_volgan',
+    launcherTip: 'Open the hosts, the veil, the Nether and the oaths of the Southern Dominion.', visible: 'zin_is_velkhar = yes', launcherVisible: 'zin_is_velkhar = yes', refresh: 'zin_dominion_ui_refresh_velkhar',
     accent: 'GFX_zin_accent_dominion', header: 'GFX_zin_header_dominion', headerImage: 'zin_dominion_header',
     tabs: [{ key: 'ZIN_DOM_TAB1', label: 'The Hosts', tip: 'The hosts, the Veil of Storms, the Nether pact and the musters.' }, { key: 'ZIN_DOM_TAB2', label: 'The Sworn', tip: 'The sworn realms and the free holds of the Dark Lands.' }] });
   dom.primary('hosts', 1, 'ZIN_DOM_T1_HOSTS', 'The Hosts: §Y[?ROOT.zin_dominion_strength|0]§! of 100. [ROOT.zin_dominion_hosts_word]', 'Marks at 30 (Stirring), 50 (Ready), 70 (the Great Host) and 85.', { fill: 'zin_ui_hosts_fill', marks: MARKS.hosts });
-  dom.gauge('veil', 1, 'ZIN_DOM_T1_VEIL', 'The Veil of Storms: §Y[?ROOT.zin_volgan_veil|0]§! of 100. [ROOT.zin_dominion_veil_word]', 'Marks at 70, 50 and 30: each fall is told once to the world.', { fill: 'zin_ui_veil_fill', marks: MARKS.veil });
+  dom.gauge('veil', 1, 'ZIN_DOM_T1_VEIL', 'The Veil of Storms: §Y[?ROOT.zin_velkhar_veil|0]§! of 100. [ROOT.zin_dominion_veil_word]', 'Marks at 70, 50 and 30: each fall is told once to the world.', { fill: 'zin_ui_veil_fill', marks: MARKS.veil });
   dom.space(1, 4);
   dom.gauge('nether', 1, 'ZIN_DOM_T1_NETHER', 'The Nether pact: §Y[?ROOT.zin_nether_pact|0]§! of 100', 'At 40 the Netherborn come to your companies. At 70 the gate may be opened in war.', { fill: 'zin_ui_nether_fill', marks: MARKS.nether });
   dom.space(1, 4);
-  dom.text('musters', 1, 'ZIN_DOM_T1_MUSTERS', 'Grave musters held: §Y[?ROOT.zin_volgan_musters|0]§!. [ROOT.zin_dominion_muster_word]', { lines: 2, tip: 'A grave muster raises the hosts and keeps the Veil of Storms from mending for a month.', gap: LAYOUT.gap });
-  dom.text('closed', 1, 'ZIN_DOM_T1_BROKEN', 'What remains of the Lord of the Ember Lands is not known.', { font: 'small', when: 'has_global_flag = zin_volgan_body_destroyed' });
+  dom.text('musters', 1, 'ZIN_DOM_T1_MUSTERS', 'Grave musters held: §Y[?ROOT.zin_velkhar_musters|0]§!. [ROOT.zin_dominion_muster_word]', { lines: 2, tip: 'A grave muster raises the hosts and keeps the Veil of Storms from mending for a month.', gap: LAYOUT.gap });
+  dom.text('closed', 1, 'ZIN_DOM_T1_BROKEN', 'What remains of the Lord of the Ember Lands is not known.', { font: 'small', when: 'has_global_flag = zin_velkhar_body_destroyed' });
   dom.primary('sworn_head', 2, 'ZIN_DOM_T2_HEAD', 'The sworn realms', 'The strength of each oath, from 0 to 100. Below 25 a realm may seek its own road. Summon the Dominion to steady the oaths.');
   members.forEach(([, n, k]) => dom.text(`oath_${k}`, 2, `ZIN_DOM_T2_${k.toUpperCase()}`, `${n}: [ROOT.zin_dominion_oath_${k}]`, { tip: `The strength of ${n}'s oath to the Dominion.` }));
   dom.space(2, 8);
@@ -80,9 +80,9 @@ export async function buildPowersUi(staged, ctx) {
 
   // ============================================================================================ the Watch on the Passes
   words('zin_watch_south_word', [
-    ['check_variable = { global.zin_volgan_veil_band = 3 }', 'ZIN_WATCH_SOUTH_3', 'Seen: the Ember Lands are plainly arming.'],
-    ['check_variable = { global.zin_volgan_veil_band = 2 }', 'ZIN_WATCH_SOUTH_2', 'Suspected: signs are everywhere, though not yet proof for all.'],
-    ['check_variable = { global.zin_volgan_veil_band = 1 }', 'ZIN_WATCH_SOUTH_1', 'Rumoured: whispers have crossed the passes.'],
+    ['check_variable = { global.zin_velkhar_veil_band = 3 }', 'ZIN_WATCH_SOUTH_3', 'Seen: the Ember Lands are plainly arming.'],
+    ['check_variable = { global.zin_velkhar_veil_band = 2 }', 'ZIN_WATCH_SOUTH_2', 'Suspected: signs are everywhere, though not yet proof for all.'],
+    ['check_variable = { global.zin_velkhar_veil_band = 1 }', 'ZIN_WATCH_SOUTH_1', 'Rumoured: whispers have crossed the passes.'],
     [null, 'ZIN_WATCH_SOUTH_0', 'Hidden: the south is quiet, or seems it.']], loc);
   for (const [k, flagName, label] of [['scout', 'zin_dominion_cd_scout', 'Send Scouts South'], ['word', 'zin_dominion_cd_word', 'Send Word to Parim'], ['forts', 'zin_dominion_cd_forts', 'Raise the Pass Forts']]) {
     words(`zin_watch_cd_${k}`, [[`has_country_flag = ${flagName}`, `ZIN_WATCH_CD_${k.toUpperCase()}_WAIT`, `${label}: §Owaiting§!`], [null, `ZIN_WATCH_CD_${k.toUpperCase()}_READY`, `${label}: §Gready§!`]], loc);

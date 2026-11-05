@@ -792,7 +792,7 @@ zin_dark_sway = {
 		targets = { DRK BUN VES BLK BLN BOR DRE DUL TRO HOO DAK SKR DUN BRT WIL }
 		target_trigger = {
 			FROM = {
-				check_variable = { zin_volgan_pact > 0.99 }
+				check_variable = { zin_velkhar_pact > 0.99 }
 				OR = {
 					check_variable = { zin_goldoroth_sway > 29.99 }
 					zin_dark_is_tributary = yes
@@ -808,9 +808,9 @@ zin_dark_sway = {
 			hidden_effect = {
 				set_temp_variable = { zin_arg_target = FROM }
 				set_temp_variable = { zin_arg_value = -1 }
-				zin_dark_add_volgan_pact = yes
+				zin_dark_add_velkhar_pact = yes
 				set_temp_variable = { zin_arg_value = -1 }
-				zin_volgan_add_veil = yes
+				zin_velkhar_add_veil = yes
 				PUV = {
 					country_event = { id = zin_dark.85 }
 					add_opinion_modifier = { target = ROOT modifier = zin_dark_envoys_hunted }
@@ -954,7 +954,7 @@ zin_dark_accord = {
 				is_subject = no
 				NOT = { has_government = communism }
 				check_variable = { zin_goldoroth_sway < 40 }
-				check_variable = { zin_volgan_pact < 1.01 }
+				check_variable = { zin_velkhar_pact < 1.01 }
 			}
 		}
 		cost = 25

@@ -6,20 +6,20 @@
 
 Vanilla world tension measures how close the world is to a world war. ZIN replaces it, as the meter players watch, with **the Gathering Dark** (`zin_gathering_dark`): how near Aoaz is to catastrophe. It starts low because the world seems at peace. It rises through pressures nobody sees whole, jumps at the great moments of the story, and falls when the dark powers are beaten. Engine tension stays underneath and follows it, so the engine's diplomacy keeps working.
 
-This spec also owns the **War of the Last Crowns** flag, the **world tick** that runs ZIN's global logic, and the **endings**: the three canon endings (the Lost Cause, Children of Volgan, the Ashen Throne), the proposed alternative outcomes, how each is detected and how it is shown.
+This spec also owns the **War of the Last Crowns** flag, the **world tick** that runs ZIN's global logic, and the **endings**: the three canon endings (the Lost Cause, Children of Velkhar, the Ashen Throne), the proposed alternative outcomes, how each is detected and how it is shown.
 
 ## Lore basis
 
 **Established:**
 
 - The world seems at peace at the start; the dangers exist but few see them (owner, 18 October 2026).
-- Hidden pressures build at once: the rot at the centre (Aenor ruled by the Hidden Council), the dark in the south (Volgan), the dead in the north (Zol), old grudges in the west and north, ambition in the east (*The Campaign of 4A 1748* frames them; each pressure is established in its own note).
+- Hidden pressures build at once: the rot at the centre (Aenor ruled by the Hidden Council), the dark in the south (Velkhar), the dead in the north (Zol), old grudges in the west and north, ambition in the east (*The Campaign of 4A 1748* frames them; each pressure is established in its own note).
 - The War of the Last Crowns is several overlapping wars, not one attack on one day (*The Fourth Age of Aoaz*, IX). The name is proposed (*War of the Last Crowns*).
 - The original compendium defines three **alternative** endings, not three events that all happen (*Possible Endings*):
-  - **The Lost Cause:** the alliance under Eindil prevails and refuses imperial domination.
-  - **Children of Volgan:** Volgan dominates a ruined world through monsters, grave hosts and client states.
+  - **The Lost Cause:** the alliance under Einar prevails and refuses imperial domination.
+  - **Children of Velkhar:** Velkhar dominates a ruined world through monsters, grave hosts and client states.
   - **The Ashen Throne:** Afrit rules through worship, bargains, corruption and captured institutions.
-- The precise mechanics leading to each ending are **open** in the vault. The established story ends with Eindil's coronation, which is the Lost Cause.
+- The precise mechanics leading to each ending are **open** in the vault. The established story ends with Einar's coronation, which is the Lost Cause.
 
 **Proposed in the vault:** four additional outcomes, explicitly outside canon: the Golden Court endures under a surviving Golden King; a western crown holds Parim; Lerendor becomes master of the strait; the East unites under one king who is not Afrit (*The Campaign of 4A 1748*).
 
@@ -40,7 +40,7 @@ This spec also owns the **War of the Last Crowns** flag, the **world tick** that
 | 3 | 50–74 | **The Gathering Dark** | `zin_cb_against_the_dark`; the Dragon Pact (magic); Wild realms justify from 60 |
 | 4 | 75–100 | **The Last Crowns** | Break the Refusal (diplomacy) |
 
-The first time the meter enters tiers 2, 3 and 4, a news event fires (`zin_world.10`, `.11`, `.12`). Their text describes the mood of courts and markets, never names Afrit, and never mentions Eindil before `zin_eindil_awake`.
+The first time the meter enters tiers 2, 3 and 4, a news event fires (`zin_world.10`, `.11`, `.12`). Their text describes the mood of courts and markets, never names Afrit, and never mentions Einar before `zin_einar_awake`.
 
 ### Changing the meter
 
@@ -55,7 +55,7 @@ The effect clamps to 0–100, stores the change in `zin_gd_last_change`, and fir
 
 - **Display.** The Aoaz bar shows the Gathering Dark; the native world tension widget is relabelled and keeps working ([07_interface/01_interface.md](../07_interface/01_interface.md)). The tooltip lists the active monthly sources by label with their values, last month's change and the tier.
 - **Engine tension follows the meter.** Engine world tension still drives justification, guarantees, faction joining and war support. Its target is (`zin_gathering_dark` − 10) ÷ 100, never below 0, so it is 0 at the start as the foundation's defines require. Each month the world tick:
-  1. if `threat` is below the target by more than 0.02, adds named threat (`add_named_threat = { threat = <2, 5 or 10> name = zin_world_threat_gathering_dark }`, shown as "The Gathering Dark") to the country behind the largest active source (Volgan for the south, Zol for the north, Aenor for the court, council and envoys, the largest aggressor for wars), repeating up to three steps;
+  1. if `threat` is below the target by more than 0.02, adds named threat (`add_named_threat = { threat = <2, 5 or 10> name = zin_world_threat_gathering_dark }`, shown as "The Gathering Dark") to the country behind the largest active source (Velkhar for the south, Zol for the north, Aenor for the court, council and envoys, the largest aggressor for wars), repeating up to three steps;
   2. if `threat` rose by more than 0.02 since last month (engine wars, annexations), adds half of that rise to the meter as "Wars of the Living";
   3. never lets engine tension push a falling meter back up. Engine tension then decays by the foundation's tension defines.
 - Tension defines (time scale, decay, war and annexation values) belong to the foundation ([00_foundation/05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md)); this spec sets none.
@@ -68,12 +68,12 @@ Applied by the world tick. Labels before `zin_afrit_revealed` must not hint at A
 | --- | --- | --- | ---: |
 | `court` | The Court's Excess | Aenor's `zin_court_corruption` ≥ 50 / ≥ 75 | +0.05 / +0.10 |
 | `council` | A Hidden Cause / The Hidden Council | Aenor's `zin_council_influence` ≥ 60; doubled after `zin_aurevan_crowned` | +0.05 / +0.10 |
-| `south` | The South Stirs | Volgan's `zin_dominion_strength` ≥ 50 / ≥ 75 | +0.10 / +0.20 |
+| `south` | The South Stirs | Velkhar's `zin_dominion_strength` ≥ 50 / ≥ 75 | +0.10 / +0.20 |
 | `north` | Black Ships in the North | Zol's `zin_mistake_power` ≥ 40 / ≥ 70 | +0.10 / +0.20 |
 | `envoys` | Restless Envoys / The Deliverer's Web | Sum of all `zin_footholds` ≥ 150 / ≥ 300 | +0.05 / +0.10 |
 | `wars` | Wars of the Living | Each active war with a major on either side | +0.10 each, at most +0.40 |
 | `dead_march` | The Dead March | Zol controls states outside Zol's Mistake | +0.02 per state, at most +0.30 |
-| `dominion_march` | The Dominion Marches | Volgan and its subjects control states outside the Ember Lands | +0.02 per state, at most +0.30 |
+| `dominion_march` | The Dominion Marches | Velkhar and its subjects control states outside the Ember Lands | +0.02 per state, at most +0.30 |
 | `glo` | Glo Carried by the Worthy | `zin_glo_state` 1 or 4 | −0.10 |
 | `league` | The Lost Cause Stands | `zin_aenor_lost_cause` ≥ 60 | −0.10 |
 | `peace` | The Long Peace | `zin_world_peace_holds` (never below 5) | −0.05 |
@@ -88,36 +88,36 @@ Each moment's owner applies its value through `zin_world_add_gathering_dark`. Va
 | Moment | Flag | Change | Applied by |
 | --- | --- | ---: | --- |
 | Fishermen's tales (each, at most +5 in all) | — | +0.5 | Zol's Mistake |
-| Volgan's veil falls to Rumoured / Suspected / Seen | — | +2 / +3 / +5 | Volgan |
+| Velkhar's veil falls to Rumoured / Suspected / Seen | — | +2 / +3 / +5 | Velkhar |
 | Dissenters at court silenced; other Council deeds | — | +1 to +3 | Afrit |
 | The Golden King dies | `zin_golden_king_dead` | +8 | world |
 | Aurevan is crowned | `zin_aurevan_crowned` | +4 | world |
 | Horos dies | `zin_horos_dead` | +5 | Yeldenne and Glo |
 | Horos repels an attacker | `zin_horos_endures` | −3 | Yeldenne and Glo |
 | Glo dims | `zin_glo_dimmed` | +10 | Yeldenne and Glo |
-| Eindil is denounced in Aenor | `zin_aenor_eindil_denounced` | +2 | world |
+| Einar is denounced in Aenor | `zin_aenor_einar_denounced` | +2 | world |
 | The War of the Last Crowns begins | `zin_war_of_last_crowns` | +6 | world |
 | Lerendor leaves the treaty | `zin_leren_withdrawal` | +4 | Lerendor |
 | The Western Crossing (early crossing) | `zin_western_crossing` | +5 (+10) | Western Crossing |
 | The eastern invasion | `zin_eastern_invasion` | +2 | world |
 | Zol's dead rise | `zin_zol_rising` | +10 | Zol's Mistake |
-| Mirolon falls | `zin_mirolon_fallen` | +5 | Volgan |
-| Volgan marches north | `zin_volgan_marches` | +10 | Volgan |
+| Mirolon falls | `zin_mirolon_fallen` | +5 | Velkhar |
+| Velkhar marches north | `zin_velkhar_marches` | +10 | Velkhar |
 | The name Afrit is known (unmasked early) | `zin_afrit_revealed` | +5 (+10) | Afrit |
 | The Host of the East | — | +5 | Afrit |
 | Zol manifests | `zin_zol_manifested` | +10 | Zol's Mistake |
-| Volgan's body is destroyed | `zin_volgan_body_destroyed` | −10 | Volgan |
+| Velkhar's body is destroyed | `zin_velkhar_body_destroyed` | −10 | Velkhar |
 | Zol withdraws | `zin_zol_withdrawn` | −12 | world |
 | Varner, Lorien or Golbran dies (each) | `zin_varner_dead`, `zin_lorien_dead`, `zin_golbran_dead` | +1 | world |
 | Afrit returns from the East | `zin_afrit_returned` | +5 | Afrit |
 | Afrit dies | `zin_afrit_dead` | −15 | world |
-| Eindil is lost to the story | `zin_eindil_lost` | +10 | world |
-| Eindil is crowned | `zin_eindil_crowned` | −15 | world |
+| Einar is lost to the story | `zin_einar_lost` | +10 | world |
+| Einar is crowned | `zin_einar_crowned` | −15 | world |
 | Wall breached / Wall Accord broken / peace-breaker war / dragon corrupted | — | +3 / +3 / +2 / +1 | magic, diplomacy |
 | Wall roads closed / Feud of the Groves / the elven passes lost (once per war) | `zin_elves_feud` (feud) | +1 / +2 / +1 | [elves](../04_mechanics/elves_wall_and_dragons.md) |
 | A heeded warning of Gala turns to fear | — | +1 | [Lands of the Sun](../04_mechanics/lands_of_the_sun.md) |
-| Mirolon's proof reaches 75 / Aenor guarantees Mirolon | — | +3 / +2 | Volgan |
-| A Goldoroth raid on the Accord (at most +3 in all) / a border clash / Goldoroth's war focuses (each) / Goldoroth kneels to Volgan / the truce against the dead | — | +0.25 / +1 / +1 to +3 / +3 / −1 | [Dark Lands](../04_mechanics/dark_lands.md) section 11 |
+| Mirolon's proof reaches 75 / Aenor guarantees Mirolon | — | +3 / +2 | Velkhar |
+| A Goldoroth raid on the Accord (at most +3 in all) / a border clash / Goldoroth's war focuses (each) / Goldoroth kneels to Velkhar / the truce against the dead | — | +0.25 / +1 / +1 to +3 / +3 / −1 | [Dark Lands](../04_mechanics/dark_lands.md) section 11 |
 | A western claimant takes Parim's throne / the West sails as Aenor's relief | `zin_west_throne_claimed` | +3 / −3 | Western Crossing |
 
 The "world" values are applied once per flag (global flags `zin_gd_done_<flag>` record it).
@@ -132,9 +132,9 @@ Design targets under `zin_rule_historical_path = HISTORICAL` and the normal rate
 | Mistfall 1750 | Before the Golden King's death | 18 |
 | Longnight 1750 | After the death and the crowning | 30 |
 | Late 1753 | After Horos's death | 50 |
-| Late 1754 | Eindil denounced | 58 |
+| Late 1754 | Einar denounced | 58 |
 | Late 1755 | The war on every front | 82 |
-| Early 1757 | Before Volgan's body is destroyed | 88 |
+| Early 1757 | Before Velkhar's body is destroyed | 88 |
 | Late 1757 | After Zol withdraws | 73 |
 | 1759 | After Afrit's death | 64 |
 | Thaw 1760 | Coronation | 49 |
@@ -150,7 +150,7 @@ The contract assigns `zin_war_of_last_crowns` to world systems. Event `zin_world
 | `PLAUSIBLE` | The first of: the meter ≥ 65 after 1 Thaw 4A 1754; a dark power (`zin_diplo_is_dark_power`) at war with a major that is not a dark power; 1 Thaw 4A 1756 (both dates moved by the story pace, R2) |
 | `FREE` | The first of the first two conditions above; no date |
 
-The flag marks that the age's great war has begun. It forces no war itself: each front is its owner's (Volgan's war on Mirolon, the Western Crossing, the eastern invasion, Lerendor's withdrawal, Zol's rising). News to everyone; the text speaks of crowns arming on every shore and names no hidden power.
+The flag marks that the age's great war has begun. It forces no war itself: each front is its owner's (Velkhar's war on Mirolon, the Western Crossing, the eastern invasion, Lerendor's withdrawal, Zol's rising). News to everyone; the text speaks of crowns arming on every shore and names no hidden power.
 
 ### The endings
 
@@ -160,8 +160,8 @@ Exactly one ending can be reached per game: global flag `zin_ending_reached`, va
 
 | Ending | `ending` key, flag, number | Detected when |
 | --- | --- | --- |
-| **The Lost Cause** | `lost_cause`, `zin_ending_lost_cause`, 1 | `zin_eindil_crowned` is set (the Aenor spec's coronation, which already requires Afrit dead and Eindil holding Parim). If `zin_lost_cause_with_eindil` is not set yet, the ending sets it: the coronation is the league's victory under Eindil. |
-| **Children of Volgan** | `children_of_volgan`, `zin_ending_children_of_volgan`, 2 | `zin_volgan_children_ready` (Volgan spec: Volgan's body intact, Parim held by Volgan or a subject, at least four subjects, strength ≥ 60, Eindil not crowned), checked from 1 Thaw 4A 1756 |
+| **The Lost Cause** | `lost_cause`, `zin_ending_lost_cause`, 1 | `zin_einar_crowned` is set (the Aenor spec's coronation, which already requires Afrit dead and Einar holding Parim). If `zin_lost_cause_with_einar` is not set yet, the ending sets it: the coronation is the league's victory under Einar. |
+| **Children of Velkhar** | `children_of_velkhar`, `zin_ending_children_of_velkhar`, 2 | `zin_velkhar_children_ready` (Velkhar spec: Velkhar's body intact, Parim held by Velkhar or a subject, at least four subjects, strength ≥ 60, Einar not crowned), checked from 1 Thaw 4A 1756 |
 | **The Ashen Throne** | `ashen_throne`, `zin_ending_ashen_throne`, 3 | `zin_afrit_ashen_throne_ready` (Afrit spec: Afrit alive with the Necklace, holding Parim, 12 countries at footholds 4+, and one of its three late conditions) |
 
 If two canon endings qualify in the same check, the order above decides.
@@ -184,10 +184,10 @@ The vault leaves Zol's intentions open, so **no Zol ending is designed** (open q
 
 ### How an ending is shown
 
-1. **News for everyone** (`zin_world.100`–`.107`, one per ending; events and text written by the [endings spec](../06_events/04_endings.md) in `events/zin_world_endings.txt`): picture (`gfx/event_pictures/zin/zin_ending_*.dds`, image-generated; icon catalog keys `ending_*`), title, two or three sentences. Canon texts paraphrase the established summaries and close nothing open: no word on Volgan's spirit, the Necklace's price, Zol's fate or the Fifth Age. Proposed outcomes say "in this telling of the age".
+1. **News for everyone** (`zin_world.100`–`.107`, one per ending; events and text written by the [endings spec](../06_events/04_endings.md) in `events/zin_world_endings.txt`): picture (`gfx/event_pictures/zin/zin_ending_*.dds`, image-generated; icon catalog keys `ending_*`), title, two or three sentences. Canon texts paraphrase the established summaries and close nothing open: no word on Velkhar's spirit, the Necklace's price, Zol's fate or the Fifth Age. Proposed outcomes say "in this telling of the age".
 2. **The secret.** If `zin_afrit_revealed` is not set when the Ashen Throne is reached, `zin_world_reach_ending` first calls the Afrit spec's `zin_afrit_reveal`; the ending then names him, as the Afrit spec expects. Its private event `zin_afrit.80` goes to the Worshipdom.
 3. **The Chronicle of the Age** (`zin_world.110`, every human player; event and its scripted localisation in `common/scripted_localisation/zin_ending.txt` belong to the endings spec): built from the historical path's checkpoint states (which moments happened as in history, which went another way, which never came), the final meter and the date.
-4. **Lasting marks** (proposed): the winner gets a permanent spirit. Lost Cause: Eindil's Aenor gets **No Crown over Crowns** (`zin_world_no_crown_over_crowns`: `political_power_factor = 0.10`, `annex_cost_factor = 0.50`; the settlement refuses imperial domination). Children of Volgan: Volgan gets **Lord of a Ruined World** (`army_attack_factor = 0.10`, `stability_factor = -0.10`). Ashen Throne: Afrit's realm gets **The Worshipped King** (`stability_factor = 0.15`, `political_power_factor = 0.10`). Each proposed outcome gives its holder a small spirit named after it (`political_power_factor = 0.05`, `stability_factor = 0.05`).
+4. **Lasting marks** (proposed): the winner gets a permanent spirit. Lost Cause: Einar's Aenor gets **No Crown over Crowns** (`zin_world_no_crown_over_crowns`: `political_power_factor = 0.10`, `annex_cost_factor = 0.50`; the settlement refuses imperial domination). Children of Velkhar: Velkhar gets **Lord of a Ruined World** (`army_attack_factor = 0.10`, `stability_factor = -0.10`). Ashen Throne: Afrit's realm gets **The Worshipped King** (`stability_factor = 0.15`, `political_power_factor = 0.10`). Each proposed outcome gives its holder a small spirit named after it (`political_power_factor = 0.05`, `stability_factor = 0.05`).
 5. **After the ending** the meter's label reads "The Age Has Turned"; `age_turns` lowers it toward 10; the sandbox runs to 4A 1800. No other ending can fire.
 
 ## Implementation
@@ -206,12 +206,12 @@ A new content-builder module, `tools/content/modules/world_tension.mjs`, writes 
 | `common/scripted_effects/zin_world_tension.txt` | generated | `zin_world_add_gathering_dark` (arg `value`), `zin_world_tension_tick`, `zin_world_sync_engine_tension`, `zin_world_check_endings`, `zin_world_reach_ending` (arg `ending`), `zin_world_start_last_crowns` |
 | `common/scripted_triggers/zin_world_tension.txt` | generated | `zin_world_gd_tier_1` … `_4`, `zin_world_peace_holds` (meter < 25 and no war with a major on each side), `zin_world_great_war_exists` |
 | `common/scripted_localisation/zin_world_tension.txt` | generated | Source lines (secret-aware), tier names. The Chronicle's lines are the endings spec's (`common/scripted_localisation/zin_ending.txt`) |
-| `common/scripted_triggers/zin_world_dates.txt` | generated | `zin_world_date_last_crowns`, `zin_world_date_plausible_meter`, `zin_world_date_plausible_latest`, `zin_world_date_judgement`, `zin_world_date_unfinished`, `zin_world_date_children` (1 Thaw 4A 1756 for Children of Volgan): one `date >` test per pace value, through `tools/content/lib/story_dates.mjs` (R2) |
+| `common/scripted_triggers/zin_world_dates.txt` | generated | `zin_world_date_last_crowns`, `zin_world_date_plausible_meter`, `zin_world_date_plausible_latest`, `zin_world_date_judgement`, `zin_world_date_unfinished`, `zin_world_date_children` (1 Thaw 4A 1756 for Children of Velkhar): one `date >` test per pace value, through `tools/content/lib/story_dates.mjs` (R2) |
 | `common/ideas/zin_world_endings.txt` | generated | Ending spirits |
 | `common/on_actions/zin_world.txt` | generated | `on_startup` (meter 10) and the monthly and weekly world tick |
 | `events/zin_world.txt` | generated | Namespace `zin_world`: 1–29 tension, tiers and the war (30–69 belong to the magic spec; 100–119 to the endings spec's `events/zin_world_endings.txt`) |
 | `localisation/english/zin_world_tension_l_english.yml` | generated | Text, including the named threat `zin_world_threat_gathering_dark` and the relabelled world tension keys (`WORLD_TENSION_NAME` and its tooltip, under the whole-file rule of the vanilla removal spec §3.5) |
-| `gfx/event_pictures/zin/zin_ending_*.dds` | generated art (presentation module) | Ending pictures, icon catalog keys `ending_*`. Until they exist, the endings use the event pictures already in the game: `coronation` (Lost Cause), `grave_muster` (Children of Volgan), `unmasking` (Ashen Throne) and `chronicle` (proposed outcomes), each shown only after its flag |
+| `gfx/event_pictures/zin/zin_ending_*.dds` | generated art (presentation module) | Ending pictures, icon catalog keys `ending_*`. Until they exist, the endings use the event pictures already in the game: `coronation` (Lost Cause), `grave_muster` (Children of Velkhar), `unmasking` (Ashen Throne) and `chronicle` (proposed outcomes), each shown only after its flag |
 
 The game rule `zin_rule_gathering_dark` and the variable `zin_gathering_dark_rate` are defined by the foundation's rules file ([05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md)).
 
@@ -250,11 +250,11 @@ The meter has no AI of its own. It shapes AI through engine tension (the ideolog
 2. Over 24 months of AI play under HISTORICAL, the meter stays within ±5 of the calibration table and engine `threat` within 0.10 of the target; engine tension stays below 0.10 until `zin_golden_king_dead` (Linux observer run, 3 seeds; the foundation's test).
 3. The tier news events fire once each, in order, never before their tier (Linux observer run log).
 4. `zin_war_of_last_crowns` is set on 1 Rainwake 4A 1755 under HISTORICAL at the standard pace, and by 1 Thaw 4A 1756 under PLAUSIBLE (Linux observer runs under each rule).
-5. Each canon ending is reachable in a scenario run: the Lost Cause on the historical path; Children of Volgan with Volgan given Parim, four subjects and strength 60 by console; the Ashen Throne with the Afrit spec's scenario test.
+5. Each canon ending is reachable in a scenario run: the Lost Cause on the historical path; Children of Velkhar with Velkhar given Parim, four subjects and strength 60 by console; the Ashen Throne with the Afrit spec's scenario test.
 6. Each proposed outcome is reachable in a scenario run by setting its owner's flag and advancing to 1 Deepwinter 4A 1762.
 7. Exactly one ending flag is ever set per game (every scenario and observer run above checks the count).
 8. The Ashen Throne never shows the name Afrit to a player before `zin_afrit_revealed` is set (scenario test reaching it with the flag unset: `zin_world_reach_ending` calls `zin_afrit_reveal` first).
-9. Without any ending, `zin_ending_unfinished` is set on 1 Deepwinter 4A 1770 (scenario run under FREE with `zin_eindil_lost` set and Volgan and Afrit removed by console in 4A 1756).
+9. Without any ending, `zin_ending_unfinished` is set on 1 Deepwinter 4A 1770 (scenario run under FREE with `zin_einar_lost` set and Velkhar and Afrit removed by console in 4A 1756).
 10. Every modifier, trigger and effect named here exists in the 1.19.3 documentation (builder check).
 11. The monthly tick's effect calls, in this order, `zin_path_tick`, `zin_story_tick` and, inside an `is_ai = no` country loop, `zin_ui_refresh` and `zin_chr_count_unread`; `events/zin_world.txt` defines no id from 100 to 119; no `zin_world` script compares a raw date outside the generated `zin_world_date_*` triggers (builder test).
 12. At the slow story pace (`zin_story_pace` 1.5), `zin_war_of_last_crowns` under HISTORICAL and the proposed-outcome judgement fall on the shifted dates (scenario test with the pace rule set).
@@ -265,7 +265,7 @@ All proceed on the labelled proposal; the owner's answers go to [OPEN_QUESTIONS.
 
 1. Are "the Gathering Dark" and the four tier names right for players? **Proposal, in use:** as above.
 2. Should there be a Zol ending (the dead hold the living lands)? **Proposal, in use:** none, because the vault leaves his intentions open (world systems question 9).
-3. Should the Lost Cause ending also require that Eindil's Aenor holds no subjects outside the Middle Lands ("refuses imperial domination")? **Proposal, in use:** no; the coronation is enough (world systems question 10).
+3. Should the Lost Cause ending also require that Einar's Aenor holds no subjects outside the Middle Lands ("refuses imperial domination")? **Proposal, in use:** no; the coronation is enough (world systems question 10).
 4. Should more than one ending be possible in a long sandbox? **Proposal, in use:** no; exactly one ending per game.
 
 Settled: the meter starts at 10 (V1); the interface spec's "8" is corrected there.

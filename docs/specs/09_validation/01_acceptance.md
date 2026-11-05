@@ -12,9 +12,9 @@ The Windows game is never launched, automated or captured. The HOI4 Agent Tools 
 
 | Fact | Status | Source |
 | --- | --- | --- |
-| On 1 Thaw 4A 1748 the Golden King reigns, Eindil has not appeared, Afrit is unrevealed and Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| On 1 Thaw 4A 1748 the Golden King reigns, Einar has not appeared, Afrit is unrevealed and Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | People know only the Deliverer; the name Afrit is secret | established | *Fourth Age Canon Register* |
-| Canonical spellings: Eindil, Zol's Mistake, Aenor, Šodolôrō (game text Šodolôro, S11); never Einendil, Kusven or Rush for places | owner rule | *Canon Policy*, CONVENTIONS |
+| Canonical spellings: Einar, Zol's Mistake, Aenor, Šodolôrō (game text Šodolôro, S11); never Einendil, Kusven or any retired borrowed name for places | owner rule | *Canon Policy*, CONVENTIONS |
 | Established facts are fixed; additions are proposed; open questions stay open | owner rule | *Canon Policy* |
 | Every check, number, case and tool sequence below | **proposed** | this spec |
 
@@ -48,10 +48,10 @@ A commit to `master` needs G1–G3 green. A phase needs G1–G5. Integration dec
 | Tag budget | The tag total is 439 or more, or a tag other than the 305 ZIN tags and D01–D75 is defined ([06_vanilla_removal_and_zero_errors.md](../00_foundation/06_vanilla_removal_and_zero_errors.md), rule 9) | now |
 | Vanilla removal | Checks C1–C5 of the vanilla removal spec, with their negative tests | now |
 | Calendar | Any staged history or dated block still uses a 1936 date; the start is not `1748.3.1.12` | phase 2 |
-| Start state | Generated history sets any story flag of the contract, recruits `zin_eindil`, or creates a war at the start | now |
+| Start state | Generated history sets any story flag of the contract, recruits `zin_einar`, or creates a war at the start | now |
 | Encoding | A localisation file lacks the UTF-8 BOM or uses a character outside Windows-1252 | now |
-| Spellings | Any player-facing text contains "Einendil", "Kusven" or "Rush" as a place | now |
-| Open questions | Any text matches the forbidden-claims list (`forbidden_claims.json`: Zol's keeper named, Volgan's spirit settled, Dardan placed, Gala elves called Sunhot elves, Ein's sons' order stated, the arm Eindil loses) | when the list lands (phase 2) |
+| Spellings | Any player-facing text contains "Einendil", "Kusven" or a retired borrowed name as a place | now |
+| Open questions | Any text matches the forbidden-claims list (`forbidden_claims.json`: Zol's keeper named, Velkhar's spirit settled, Dardan placed, Gala elves called Sunhot elves, Ein's sons' order stated, the arm Einar loses) | when the list lands (phase 2) |
 | Contract | A flag, variable, scripted trigger or scripted effect name used by two systems is missing from the shared contract or its additions, or has a second name | phase 3 |
 | Manifests | A file listed in a manifest is missing or its hash differs; a generated file is missing from its manifest | now |
 | Art | Section 4 of the art pipeline: manifest lines, DDS headers, sizes, provenance acceptance, alpha corners | now |
@@ -66,7 +66,7 @@ The focus compiler's seven checks ([00_format_and_compiler.md](../05_focus_trees
 1. **Coverage:** every roster country has exactly one tree (the interim tree counts until phase 6).
 2. **Catalog:** icon and picture keys exist; gated pictures used only after their gate; two-face icons use global flags only ([02_icon_catalog.md](../05_focus_trees/02_icon_catalog.md)).
 3. **Secrecy:** no localisation reachable before `zin_afrit_revealed` by a country other than the Worshipdom contains "Afrit", calls the Deliverer a demon, or says "Hidden Council". The scan covers focuses, ideas, decisions, events, opinion and dynamic modifiers, party names, character names and titles, country names, bookmark text, game rule text, interface text and every branch of scripted localisation not gated on `zin_afrit_revealed` or `zin_afrit_is_hub`.
-4. **Eindil at the start:** no text or picture reachable at the start names or shows Eindil; text before `zin_eindil_named` uses "the Man from the Ice" or "the stranger".
+4. **Einar at the start:** no text or picture reachable at the start names or shows Einar; text before `zin_einar_named` uses "the Man from the Ice" or "the stranger".
 5. **Events:** every event is fired by something or declares a trigger in a mechanics-owned file; namespaces match the contract; ids are unique; every option has text and an AI chance.
 6. **Decisions:** every decision category has a picture; hub-only categories have `zin_afrit_is_hub` in `visible`.
 7. **Modifiers:** every modifier name exists in the installed `modifiers_documentation.md`.
@@ -83,7 +83,7 @@ Run against the staged mod in the `zin` workspace. Results are offline source mo
 | `hoi4.mod_index` (`overview`, `next_id`) | whole mod | Expected folder and definition counts; no event id collision in any `zin_*` namespace |
 | `hoi4.script_validate` (`path`) | every generated `common/`, `events/`, `history/` file | No syntax, command or scope errors; every unresolved finding listed in the phase report with a reason |
 | `hoi4.source_lookup` | every ZIN override of a vanilla name | Overrides are intended; no accidental shadowing |
-| `hoi4.package_check` | one manifest per system (`tests/packages/<system>.json`: Aenor, Afrit, Eindil, Volgan, Zol, Lerendor, Yeldenne and Glo, world, interface) | `absent` and `shadowed` are 0; `unresolved` reviewed |
+| `hoi4.package_check` | one manifest per system (`tests/packages/<system>.json`: Aenor, Afrit, Einar, Velkhar, Zol, Lerendor, Yeldenne and Glo, world, interface) | `absent` and `shadowed` are 0; `unresolved` reviewed |
 | `hoi4.mechanic_test`, `hoi4.scenario_test` | suites `tests/mechanics/<system>.json` | All cases pass; unsupported effects listed. Minimum cases per system: start values, each threshold crossing, each clamp, each reveal or story flag set by its owner only |
 | `hoi4.decision_inspect` | start scenario per great power; one non-hub viewer | Hub-only categories invisible to non-hubs; no war decision available at the start |
 | `hoi4.event_inspect`, `hoi4.event_render` (`reachability`, `timing`, `unresolved`) | each namespace | Every event reachable; no story event can fire at the start; unresolved edges listed |
@@ -131,7 +131,7 @@ The case passes only if the date the game reports at the end (console `time`, th
 
 | Id | Case | Pass |
 | --- | --- | --- |
-| L1 | Start as each of Aenor, Volgan, Zol, Lerendor, the Magical Forest, the Worshipdom, Mirolon and a tier C country; run under the clock rule | Map reached; the clock rule's time passes; no crash; no war started |
+| L1 | Start as each of Aenor, Velkhar, Zol, Lerendor, the Magical Forest, the Worshipdom, Mirolon and a tier C country; run under the clock rule | Map reached; the clock rule's time passes; no crash; no war started |
 | L2 | Save at the end of L1 (as Aenor), return to the menu, load, unpause for 30 in-game days | Loads; date and meters unchanged at load; no crash |
 | L3 | Start screen and day-1 checks as Aenor (from phase 2) | Date "1 Thaw 1748"; bookmark "The Fourth Age"; no war in the diplomacy view; once the world systems ship, `zin_gathering_dark` is 10 (V1; console) and the Aoaz bar shows it with "4A 1748"; no "Afrit" on any screen opened (Realm, Court, decisions, focus tree, politics) |
 | L4 | Open every ZIN panel and tab for the case's country, with the clock running | Opens, closes, no crash |
@@ -180,11 +180,11 @@ Each row adds to the previous rows; earlier criteria must keep passing.
 
 | Phase | Roadmap "done when" | Concrete checks |
 | --- | --- | --- |
-| 1 Map accuracy and stability | Map table rows "matches" or "accepted"; campaign starts as Aenor, Volgan, Zol, Lerendor and the Magical Forest; no new ZIN errors | G1 guards of section 6; `hoi4.map_inspect` five map checks; key-site triggers generated from one table (`zin_sites.txt`); L1 for the five under the 10-minute clock rule; L9; R1–R3; L8 within the stage-1 budget; political render with region names in the report |
-| 2 Base lore | Game opens on 1 Thaw 4A 1748; every great power has its lore ruler and court; nothing at start reveals Afrit, shows Eindil or starts a war | Calendar and start-state tests; secrecy and Eindil scans; character data complete for tier A; L3; L1 for the eight start cases under the 10-minute clock rule; portraits pass art review; history path start check (no war, no Eindil, no story flag) |
+| 1 Map accuracy and stability | Map table rows "matches" or "accepted"; campaign starts as Aenor, Velkhar, Zol, Lerendor and the Magical Forest; no new ZIN errors | G1 guards of section 6; `hoi4.map_inspect` five map checks; key-site triggers generated from one table (`zin_sites.txt`); L1 for the five under the 10-minute clock rule; L9; R1–R3; L8 within the stage-1 budget; political render with region names in the report |
+| 2 Base lore | Game opens on 1 Thaw 4A 1748; every great power has its lore ruler and court; nothing at start reveals Afrit, shows Einar or starts a war | Calendar and start-state tests; secrecy and Einar scans; character data complete for tier A; L3; L1 for the eight start cases under the 10-minute clock rule; portraits pass art review; history path start check (no war, no Einar, no story flag) |
 | 3 Base gameplay and mechanics | Each great power plays differently; the AI uses each mechanic; the historical path runs 4A 1748 to 4A 1760 without a player | Package checks and mechanic suites for every system green; decisions and events inspected; L1 for all eight start cases under the one-year clock rule; L4 for every mechanic panel that exists; L5 once and L6 three seeds; R5, R6; L8 within the stage-2 or stage-3 budget |
 | 4 Focus trees for the main countries | Each major tree passes the compiler and the focus inspector, renders cleanly, and its historical route is taken by the AI | Compiler green; `hoi4.focus_inspect` clean and `hoi4.focus_render` review image per tier A tree; L5 shows each tree's historical focuses taken in order (focus log from the save); L1 one-year runs |
-| 5 Events and endings | Every ending is reachable in test runs; the historical path reaches Eindil's coronation | Event reachability renders; L5 reaches `zin_eindil_crowned`; one forced test per ending (console flags or rules) reaches its news event; Chronicle event shown |
+| 5 Events and endings | Every ending is reachable in test runs; the historical path reaches Einar's coronation | Event reachability renders; L5 reaches `zin_einar_crowned`; one forced test per ending (console flags or rules) reaches its news event; Chronicle event shown |
 | 6 Every other country | All 305 countries have an Aoaz focus tree | Coverage check; every tier B and C tree inspected; L1 one-year runs for one country of each shared tree (13 runs, may share one session via tag switching); L9 |
 | 7 Interface, art and polish | Themed top bar and panels, loading screens, focus and event art, 3D units | Interface acceptance ([01_interface.md](../07_interface/01_interface.md)); art pipeline acceptance; no placeholder art used; L7; L8 at zero lines outside the allowlist (stage 4); 3D units pass the warfare spec's evidence list |
 | 8 Depth and history | More events, characters and regional history | All earlier gates green; new content passes the same checks; L5, L6 and L10 rerun |

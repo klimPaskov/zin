@@ -21,9 +21,9 @@ test('Aoaz bar: a row, a meter or a panel that names something undefined is left
   const full = resolveAoaz(all, { gol: 'GOL' });
   assert.equal(full.dropped.length, 0, full.dropped.join('; '));
   assert.ok(full.rows.every(r => r.slots.length <= 3), 'at most three meters');
-  const noVolgan = { ...all, triggers: new Set([...all.triggers].filter(t => t !== 'zin_is_volgan')) };
-  const a = resolveAoaz(noVolgan, { gol: 'GOL' });
-  assert.ok(!a.rows.some(r => r.id === 'volgan') && a.dropped.some(d => /row volgan/.test(d)), 'a row whose trigger is undefined is not emitted');
+  const noVelkhar = { ...all, triggers: new Set([...all.triggers].filter(t => t !== 'zin_is_velkhar')) };
+  const a = resolveAoaz(noVelkhar, { gol: 'GOL' });
+  assert.ok(!a.rows.some(r => r.id === 'velkhar') && a.dropped.some(d => /row velkhar/.test(d)), 'a row whose trigger is undefined is not emitted');
   const noRuling = { ...all, triggers: new Set([...all.triggers].filter(t => t !== 'zin_aenor_ruled_by_court')) };
   const b = resolveAoaz(noRuling, { gol: 'GOL' }), throne = b.rows.find(r => r.id === 'aenor_throne');
   assert.deepEqual(throne.slots.map(s => s.join('|')), ['', 'temple_favour|hidden_hand', 'concord'], 'the second and third meters keep their slots');

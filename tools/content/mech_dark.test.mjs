@@ -116,7 +116,7 @@ function secretHits(entries) {
   const out = [];
   for (const [k, v] of Object.entries(entries)) {
     if (FORBIDDEN_TEXT.test(v)) out.push(`${k}: names ${v.match(FORBIDDEN_TEXT)[0]}`);
-    if (/\b\d[\d,]*\b[^.]*\b(host|hosts|legions|dead)\b/i.test(v) && /Volgan|Nafeher|the south/i.test(v)) out.push(`${k}: a size of Volgan's hosts`);
+    if (/\b\d[\d,]*\b[^.]*\b(host|hosts|legions|dead)\b/i.test(v) && /Velkhar|Nafeher|the south/i.test(v)) out.push(`${k}: a size of Velkhar's hosts`);
     if (/fire[^.]*\b(ends?|destroys?|kills?)\b[^.]*\bdead\b/i.test(v)) out.push(`${k}: fire ends the dead`);
     if (/goblin/i.test(v) && holdNames.some(n => v.includes(n))) out.push(`${k}: names a goblin hold`);
   }
@@ -230,7 +230,7 @@ test('Counts: what the module writes matches the spec', () => {
   assert.deepEqual([...dark.holdTags].sort(), HOLDS.map(c => c.tag).sort(), 'every orc and troll realm but Goldoroth'); assert(HOLDS.length > 5);
   assert.deepEqual([...dark.swayTags].sort(), SWAY.map(c => c.tag).sort(), 'the holds and Blackton'); assert(SWAY.includes(countries.find(c => c.name === 'Blackton')));
   for (const c of ['zin_dark_raids', 'zin_dark_horde', 'zin_dark_sway', 'zin_dark_accord', 'zin_dark_free_holds', 'zin_dark_straits']) assert(dark.definitions.categories.includes(c), c);
-  for (const e of ['zin_dark_add_border_tension', 'zin_dark_add_accord_resolve', 'zin_goldoroth_add_temper', 'zin_goldoroth_add_favour', 'zin_goldoroth_add_sway', 'zin_goldoroth_yoke_check', 'zin_goldoroth_take_tributary', 'zin_goldoroth_tribute_on_capitulation', 'zin_goldoroth_refresh_unity', 'zin_goldoroth_crown_heir', 'zin_goldoroth_kneel', 'zin_goldoroth_proclaim_one_kingdom', 'zin_goldoroth_core_dark_lands', 'zin_goldoroth_claim_strait_shores', 'zin_goldoroth_wargoal_defiant', 'zin_goldoroth_wargoal_sworn', 'zin_goldoroth_wargoal_strait_south', 'zin_goldoroth_rally_free_dark', 'zin_goldoroth_offer_access_against_dead', 'zin_goldoroth_warking_takes_field', 'zin_dark_add_volgan_pact', 'zin_dark_start_border_clash', 'zin_dark_resolve_raid', 'zin_dark_found_free_moot', 'zin_dark_join_free_moot']) assert(dark.definitions.effects.includes(e), `the spec's effect ${e}`);
+  for (const e of ['zin_dark_add_border_tension', 'zin_dark_add_accord_resolve', 'zin_goldoroth_add_temper', 'zin_goldoroth_add_favour', 'zin_goldoroth_add_sway', 'zin_goldoroth_yoke_check', 'zin_goldoroth_take_tributary', 'zin_goldoroth_tribute_on_capitulation', 'zin_goldoroth_refresh_unity', 'zin_goldoroth_crown_heir', 'zin_goldoroth_kneel', 'zin_goldoroth_proclaim_one_kingdom', 'zin_goldoroth_core_dark_lands', 'zin_goldoroth_claim_strait_shores', 'zin_goldoroth_wargoal_defiant', 'zin_goldoroth_wargoal_sworn', 'zin_goldoroth_wargoal_strait_south', 'zin_goldoroth_rally_free_dark', 'zin_goldoroth_offer_access_against_dead', 'zin_goldoroth_warking_takes_field', 'zin_dark_add_velkhar_pact', 'zin_dark_start_border_clash', 'zin_dark_resolve_raid', 'zin_dark_found_free_moot', 'zin_dark_join_free_moot']) assert(dark.definitions.effects.includes(e), `the spec's effect ${e}`);
   for (const t of ['zin_goldoroth_war_open', 'zin_goldoroth_may_war_dondor', 'zin_goldoroth_refuses_masters', 'zin_goldoroth_seeks_the_south', 'zin_dark_hold_under_cocanoor', 'zin_dark_hold_in_moot', 'zin_dark_hold_fears_cocanoor', 'zin_dark_took_southern_gifts', 'zin_dark_hold_at_war_with_goldoroth', 'zin_dark_is_hold', 'zin_dark_is_free_hold', 'zin_dark_is_tributary', 'zin_dark_is_accord_member', 'zin_dark_is_sea_master', 'zin_dark_holds_strait_shore', 'zin_dark_shore_barred', 'zin_dark_tension_band_quiet', 'zin_dark_tension_band_uneasy', 'zin_dark_tension_band_bloody', 'zin_dark_tension_band_brink', 'zin_goldoroth_unity_at_least', 'zin_dark_rule_independent', 'zin_dark_rule_sworn', 'zin_dark_date_yoke', 'zin_dark_date_war_floor', 'zin_dark_date_defiance_cb', 'zin_dark_date_clash_historical']) assert(dark.definitions.triggers.includes(t), `the spec's trigger ${t}`);
 });
 
@@ -295,11 +295,11 @@ test('Words: no banned or modern word in the text; the module refuses data with 
   await assert.rejects(buildWith(d => { d.text.zin_dark_raid_marches_desc = 'The tank division moves with its manpower across forty kilometres of road.'; }), /text problems/);
 });
 
-test('Secrets: no Erdae or Arda, no Afrit, the Hidden Council or Eindil, no size of Volgan\'s hosts, no fire that ends the dead, no goblin hold', async () => {
+test('Secrets: no Erdae or Arda, no Afrit, the Hidden Council or Einar, no size of Velkhar\'s hosts, no fire that ends the dead, no goblin hold', async () => {
   assert.deepEqual(secretHits(loc), []);
   for (const v of Object.values(loc)) assert(!/Erdae|Arda\b/.test(v));
-  assert.equal(secretHits({ a: 'The Hidden Council watches.', b: 'Volgan marches with 40,000 dead.', c: 'Fire ends the dead.', d: 'The goblins of Bordon.', e: 'Erdae.' }).length, 5, 'negative: the check finds each');
-  for (const word of ['Erdae', 'Arda', 'Afrit', 'Eindil', 'Hidden Council']) await assert.rejects(buildWith(d => { d.text['zin_dark.10.d'] = `The raiders speak of ${word} at the fires.`; }), /no Dark Lands text may name/, `negative: ${word}`);
+  assert.equal(secretHits({ a: 'The Hidden Council watches.', b: 'Velkhar marches with 40,000 dead.', c: 'Fire ends the dead.', d: 'The goblins of Bordon.', e: 'Erdae.' }).length, 5, 'negative: the check finds each');
+  for (const word of ['Erdae', 'Arda', 'Afrit', 'Einar', 'Hidden Council']) await assert.rejects(buildWith(d => { d.text['zin_dark.10.d'] = `The raiders speak of ${word} at the fires.`; }), /no Dark Lands text may name/, `negative: ${word}`);
 });
 
 test('Engine vocabulary: every command is an engine effect or trigger, a defined helper or a declared dependency', async () => {
@@ -460,10 +460,10 @@ test('Sway and the Iron Yoke: the offer, the answers, tributaries, One Fire and 
   assert(take.includes('autonomy_state = zin_autonomy_tributary_hold') && take.includes('add_ideas = zin_dark_tributary_hold') && take.includes('id = zin_dark.51'));
   const dec = DEC.replace(/^\t/gm, '');
   assert(bodyOf(dec, 'zin_dark_one_fire').includes('zin_dark_tribute_days > 364.99') && bodyOf(dec, 'zin_dark_one_fire_hard').includes('zin_dark_tribute_days > 179.99') && bodyOf(dec, 'zin_dark_one_fire_hard').includes('zin_goldoroth_sway > 69.99'));
-  const pactOk = body => /zin_dark_pact_was < 2\.99[\s\S]*set_variable = \{ zin_volgan_pact = 2 \}/.test(body ?? '');
-  assert(pactOk(bodyOf(EF, 'zin_dark_add_volgan_pact')));
-  assert(!pactOk(bodyOf(EF, 'zin_dark_add_volgan_pact').replace('set_variable = { zin_volgan_pact = 2 }', '')), 'negative: a pact effect without the guard is refused');
-  assert(!/set_variable = \{ zin_volgan_pact = 3 \}/.test(allScript), 'nothing here sets a pact of 3');
+  const pactOk = body => /zin_dark_pact_was < 2\.99[\s\S]*set_variable = \{ zin_velkhar_pact = 2 \}/.test(body ?? '');
+  assert(pactOk(bodyOf(EF, 'zin_dark_add_velkhar_pact')));
+  assert(!pactOk(bodyOf(EF, 'zin_dark_add_velkhar_pact').replace('set_variable = { zin_velkhar_pact = 2 }', '')), 'negative: a pact effect without the guard is refused');
+  assert(!/set_variable = \{ zin_velkhar_pact = 3 \}/.test(allScript), 'nothing here sets a pact of 3');
   const yoke = bodyOf(dec, 'zin_dark_offer_iron_yoke');
   assert(yoke.includes('zin_dark_date_yoke = yes') && yoke.includes('is_in_faction = no'));
   assert(loc.zin_dark_tt_yoke_sway.includes(String(D.numbers.yoke_sway)) && loc.zin_dark_tt_yoke_sway_cheap.includes(String(D.numbers.yoke_sway_cheap)) && loc.zin_dark_tt_one_fire.includes(String(D.numbers.one_fire_sway)), 'the tooltips say the numbers the script checks');
@@ -480,7 +480,7 @@ test('The Free Moot: the call, the tree hooks that act once, the ride, the refus
   const ev71 = eventOf('zin_dark.71');
   assert(ev71.indexOf('add_to_war') < ev71.indexOf('zin_dark_moot_refusals'), 'The Moot rides is the first option') ;
   assert(ev71.includes('zin_dark_moot_refusals > 1.99'));
-  assert(bodyOf(EF, 'zin_dark_pulse').includes('zin_dark_moot_count < 2') && bodyOf(TR, 'zin_dark_moot_eligible').includes('zin_volgan_pact < 2.01'));
+  assert(bodyOf(EF, 'zin_dark_pulse').includes('zin_dark_moot_count < 2') && bodyOf(TR, 'zin_dark_moot_eligible').includes('zin_velkhar_pact < 2.01'));
   assert(bodyOf(TR, 'zin_dark_moot_may_be_called').includes('zin_goldoroth_unity > 29.99'));
   assert(text('common/decisions/zin_dark.txt').includes(`original_tag = ${tagOf('Dulundur')}`), 'Dulundur calls the Moot first');
   const ai = text('common/ai_strategy/zin_dark.txt');
@@ -488,18 +488,18 @@ test('The Free Moot: the call, the tree hooks that act once, the ride, the refus
 });
 
 const KNEEL_NEEDS = ['autonomy_state = zin_autonomy_sworn_realm', `zin_arg_stance = ${stanceCode('zin_shadow_horde')}`, 'zin_politics_set_stance = yes', 'ruling_party = communism', 'zin_goldoroth_sworn_to_nafeher', 'zin_arg_value = 5', 'zin_arg_value = -15', 'zin_arg_value = 3', 'id = zin_dark.62', 'zin_goldoroth_sway > 59.99', 'zin_arg_value = -20'];
-test('Volgan\'s envoys: a kneel that drifts from the spec is found (negative)', async () => {
+test('Velkhar\'s envoys: a kneel that drifts from the spec is found (negative)', async () => {
   const mut = await buildWith(d => { d.numbers.kneel_strength = 6; d.numbers.kneel_stance = 'zin_shadow_dread'; });
   assert.deepEqual(missing(bodyOf(text('common/scripted_effects/zin_dark.txt', mut.s), 'zin_goldoroth_kneel'), KNEEL_NEEDS), [`zin_arg_stance = ${stanceCode('zin_shadow_horde')}`, 'zin_arg_value = 5']);
   assert.throws(() => stanceCode('zin_no_stance'), /Unknown stance/);
 });
 
-test('Volgan\'s envoys: the acceptance triggers, the hunt, the envoy flag and kneeling', () => {
+test('Velkhar\'s envoys: the acceptance triggers, the hunt, the envoy flag and kneeling', () => {
   assert(bodyOf(TR, 'zin_goldoroth_refuses_masters').includes('zin_goldoroth_no_masters') && bodyOf(TR, 'zin_goldoroth_seeks_the_south').includes('zin_goldoroth_southern_bargain'));
   assert(bodyOf(TR, 'zin_dark_hold_fears_cocanoor').includes('zin_goldoroth_sway > 39.99') && bodyOf(TR, 'zin_dark_hold_fears_cocanoor').includes('zin_goldoroth_sway < 80'));
   const hunt = bodyOf(DEC.replace(/^\t/gm, ''), 'zin_dark_hunt_envoys');
-  for (const s of ['zin_arg_value = -1', 'zin_dark_add_volgan_pact = yes', 'zin_volgan_add_veil = yes', 'id = zin_dark.85', 'modifier = zin_dark_envoys_hunted', 'zin_dark_is_tributary = no']) assert(hunt.includes(s), s);
-  assert(bodyOf(EF, 'zin_dark_pulse').includes('has_completed_focus = zin_volgan_goldoroth_question') && bodyOf(EF, 'zin_dark_pulse').includes('set_country_flag = zin_goldoroth_envoy_heard'));
+  for (const s of ['zin_arg_value = -1', 'zin_dark_add_velkhar_pact = yes', 'zin_velkhar_add_veil = yes', 'id = zin_dark.85', 'modifier = zin_dark_envoys_hunted', 'zin_dark_is_tributary = no']) assert(hunt.includes(s), s);
+  assert(bodyOf(EF, 'zin_dark_pulse').includes('has_completed_focus = zin_velkhar_goldoroth_question') && bodyOf(EF, 'zin_dark_pulse').includes('set_country_flag = zin_goldoroth_envoy_heard'));
   const kneel = bodyOf(EF, 'zin_goldoroth_kneel');
   assert.deepEqual(missing(kneel, KNEEL_NEEDS), []);
   assert(eventOf('zin_dark.85') && !eventOf('zin_dark.85').includes('zin_dark_refused_nafeher'), 'the hunt is not a refusal of Nafeher');
@@ -535,7 +535,7 @@ test('Events: every shown event takes 30 days, news events have a news picture, 
 test('Rules: the game rules are read only through the rules module\'s wrappers; RANDOM is drawn once at the start', () => {
   assert.deepEqual(ruleReadProblems(scriptFiles), []);
   assert.deepEqual(ruleReadProblems(new Map([['x.txt', 'has_game_rule = { rule = zin_rule_ai_goldoroth option = RANDOM }']])), ['x.txt reads a game rule directly'], 'negative');
-  const reads = [...allScript.matchAll(/zin_rules_ai_branch_goldoroth_(independent|sworn_to_volgan) = yes/g)];
+  const reads = [...allScript.matchAll(/zin_rules_ai_branch_goldoroth_(independent|sworn_to_velkhar) = yes/g)];
   assert.equal(reads.length, 2, 'only zin_dark_rule_independent and zin_dark_rule_sworn read the branches');
   assert(bodyOf(TR, 'zin_dark_rule_independent').includes('global.zin_dark_rule_roll = 1') && bodyOf(TR, 'zin_dark_rule_sworn').includes('global.zin_dark_rule_roll = 2'));
   const st = bodyOf(EF, 'zin_dark_startup');
@@ -581,7 +581,7 @@ test('Windows: the Horde and Accord panels under the interface spec\'s names; ev
   assert.equal((sg.match(/ai_enabled = \{\s*always = no/g) ?? []).length, 2, 'the AI never opens a panel');
   assert(!gui.includes('zin_accord_button_window') && !sg.includes('zin_accord_launcher = {'), 'the Aoaz bar opens the Accord panel: no launcher of its own');
   assert(!gui.includes('zin_horde_button_window') && !sg.includes('zin_horde_launcher = {'), 'the Aoaz bar opens the Horde panel: no launcher of its own');
-  assert(!/(zin_volgan_pact|Nafeher)/.test(gui + Object.entries(loc).filter(([k]) => /^zin_(horde|accord)_/.test(k)).map(([, v]) => v).join(' ')), 'neither panel shows Volgan\'s pacts');
+  assert(!/(zin_velkhar_pact|Nafeher)/.test(gui + Object.entries(loc).filter(([k]) => /^zin_(horde|accord)_/.test(k)).map(([, v]) => v).join(' ')), 'neither panel shows Velkhar\'s pacts');
   const sway = text('common/scripted_localisation/zin_dark.txt');
   for (const k of ['zin_dark_sway_free', 'zin_dark_sway_courted', 'zin_dark_sway_pressed', 'zin_dark_sway_yoked']) assert(sway.includes(`localization_key = ${k}`));
   assert(sway.includes('zin_goldoroth_sway > 49.99') && sway.includes('zin_goldoroth_sway > 24.99'), 'the bands Free 0-24, Courted 25-49, Pressed 50-79');

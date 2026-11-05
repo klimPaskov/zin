@@ -23,12 +23,12 @@ No ZIN audio exists. The vanilla base-game music, DLC music stations, unit sound
 
 | Fact | Status | Source |
 | --- | --- | --- |
-| Start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace after seventeen centuries | owner-fixed | *The Campaign of 4A 1748* |
+| Start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace after seventeen centuries | owner-fixed | *The Campaign of 4A 1748* |
 | Until `zin_afrit_revealed`, no text a player can read names Afrit or calls the Deliverer a demon | contract rule | [00_shared_contract.md](../04_mechanics/00_shared_contract.md) |
-| Before Lorien names him, Eindil is only "the Man from the Ice" | integration decision D4 | [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) |
+| Before Lorien names him, Einar is only "the Man from the Ice" | integration decision D4 | [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) |
 | The regions of Aoaz: Middle Lands with Aenor Isle, West Lands, Triton's Islands, North Lands, Cold Lands, Dark Lands, Magical Lands, Zol's Mistake, East Lands, South Lands, Ember Lands, Islands of the South, Lands of the Sun | established | vault, *Aoaz and Its Regions* |
-| The Deliverer is publicly worshipped in temples; the Golden Court feasts in Parim; the elves keep apart; Zol's dead stir in the north; Volgan's Southern Dominion arms in the south | established | vault, *The Campaign of 4A 1748*, *Canon Policy* |
-| The three endings: The Lost Cause, Children of Volgan, The Ashen Throne | established | *The Campaign of 4A 1748* |
+| The Deliverer is publicly worshipped in temples; the Golden Court feasts in Parim; the elves keep apart; Zol's dead stir in the north; Velkhar's Southern Dominion arms in the south | established | vault, *The Campaign of 4A 1748*, *Canon Policy* |
+| The three endings: The Lost Cause, Children of Velkhar, The Ashen Throne | established | *The Campaign of 4A 1748* |
 | No firearms, engines or aircraft in Aoaz | design | [05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md) |
 | All art is image-generated; nothing is copied from other mods or games. That authorisation covers pictures, not audio | owner decision, 17 October 2026 | CONVENTIONS |
 | Every production route, track role, title, condition, sound name and synthesis choice below | **proposed** | this spec |
@@ -44,7 +44,7 @@ The vault describes no music. The musical identity below is proposed. It follows
 3. **Not used unless the owner approves it:** third-party library audio, even under CC0 or CC BY (it would be a copied file); AI music or sound generators (outside the owner's image-only authorisation; rights depend on each service's terms).
 4. **Original music only.** Scores are composed for ZIN. They quote no melody of a known work, public domain included, so Aoaz's music is its own; the review rejects anything that sounds borrowed.
 5. **No modern sound.** Nothing a player hears contains gunfire, engines, aircraft, radio, telephones, typewriters, sirens or modern voices. Synthesised choir is wordless.
-6. **No spoilers.** The music player lists every track of a station from the first day, so every track title is spoiler-free for the whole game. No title names Afrit, Eindil, the Hidden Council or a later event. Tracks tied to the story are gated by contract flags in their `chance` blocks.
+6. **No spoilers.** The music player lists every track of a station from the first day, so every track title is spoiler-free for the whole game. No title names Afrit, Einar, the Hidden Council or a later event. Tracks tied to the story are gated by contract flags in their `chance` blocks.
 7. **Engine-generic until replaced.** Until a ZIN cue or track is accepted, the vanilla one plays from the player's own installation; ZIN ships nothing in its place and copies nothing. The one exception is modern unit sound (rule 5): a ZIN entity never names a vanilla gunfire, engine or aircraft effect, and plays no sound for that state until its ZIN sound exists.
 
 ### 2. How ZIN audio is made
@@ -114,15 +114,15 @@ Song ids are `zin_song_<key>`. The song named `maintheme` is ZIN's main theme (3
 | Wild | `zin_song_wild_peace`, `zin_song_wild_war` | 2 | `has_government = neutrality`: factor 2 | first (1), later (1) |
 | Regions | `zin_song_region_<key>`, keys `middle_lands`, `west_lands`, `north_lands`, `cold_lands`, `dark_lands`, `magical_lands`, `east_lands`, `ember_lands`, `zols_mistake`, `lands_of_the_sun`, `islands` | 11 | The player's region of origin: factor 3, through `has_country_flag = zin_region_<key>` (contract additions register; `islands` matches `zin_region_tritons_islands` or `zin_region_islands_of_the_south`) | later |
 | Story | `zin_song_story_last_crowns_1`, `_2` | 2 | `has_global_flag = zin_war_of_last_crowns` and `has_war = yes`: factor 3 | later |
-| Story | `zin_song_story_stranger` | 1 | `has_global_flag = zin_eindil_named`: factor 1.5; factor 0 before | later |
+| Story | `zin_song_story_stranger` | 1 | `has_global_flag = zin_einar_named`: factor 1.5; factor 0 before | later |
 | Story | `zin_song_story_eastern_wind` | 1 | `has_global_flag = zin_afrit_revealed`: factor 1.5; factor 0 before | later |
 | Story | `zin_song_story_gathering_dark` | 1 | `zin_gathering_dark` at 70 or above: factor 3 | later |
-| Endings | `zin_song_end_lost_cause`, `zin_song_end_children_of_volgan`, `zin_song_end_ashen_throne` | 3 | Never in rotation (factor 0). Played by `play_song` in the ending news events ([04_endings.md](../06_events/04_endings.md)) | later |
+| Endings | `zin_song_end_lost_cause`, `zin_song_end_children_of_velkhar`, `zin_song_end_ashen_throne` | 3 | Never in rotation (factor 0). Played by `play_song` in the ending news events ([04_endings.md](../06_events/04_endings.md)) | later |
 | **Total** | | **38** | | **first release: 12** |
 
 Gathering Dark conditions read the global variable with `check_variable = { global.zin_gathering_dark > 39 }` (and `< 40`, `> 69`).
 
-**Titles** (proposed, spoiler-free): "The Long Peace", "Roads of the Concord", "Market Bells of Parim", "Quiet Harbours" (peace); "Smoke on the Horizon", "Watchfires" (unease); "The Muster", "Shield Wall", "Iron and Oath", "The Last Field" (war); "Hymn of the Morning", "Vigil" (Light); "The Crowned Road", "Banners of Command" (Dominion); "Low Ground", "Without Stars" (Shadow); "The Free Hills", "Old Blood" (Wild); region tracks are named for their region ("The Middle Lands", …, "Zol's Mistake"); "Crowns Falling", "The Long War" (War of the Last Crowns); "The Stranger's Road"; "The Eastern Wind"; "The Gathering Dark"; "The Lost Cause", "Children of Volgan", "The Ashen Throne" (endings). "The Stranger's Road" fits D4. "The Eastern Wind" names no one.
+**Titles** (proposed, spoiler-free): "The Long Peace", "Roads of the Concord", "Market Bells of Parim", "Quiet Harbours" (peace); "Smoke on the Horizon", "Watchfires" (unease); "The Muster", "Shield Wall", "Iron and Oath", "The Last Field" (war); "Hymn of the Morning", "Vigil" (Light); "The Crowned Road", "Banners of Command" (Dominion); "Low Ground", "Without Stars" (Shadow); "The Free Hills", "Old Blood" (Wild); region tracks are named for their region ("The Middle Lands", …, "Zol's Mistake"); "Crowns Falling", "The Long War" (War of the Last Crowns); "The Stranger's Road"; "The Eastern Wind"; "The Gathering Dark"; "The Lost Cause", "Children of Velkhar", "The Ashen Throne" (endings). "The Stranger's Road" fits D4. "The Eastern Wind" names no one.
 
 #### 3.3 Main menu theme
 
@@ -264,7 +264,7 @@ Each rendered track or cue gets a listening review before acceptance, recorded a
 2. No audio input is read from outside `tools/content/data/audio/` (route S) or `audio/source/` (route C): no sample, soundfont or recording enters the synthesiser.
 3. Every `soundeffect` and `play_song` name used in ZIN files is defined. Every ZIN sound effect is in a category.
 4. File format, sample rate, channels and loudness match section 5 (read from the file headers and a loudness pass).
-5. No song title or sound name contains "Afrit", "Eindil", "Hidden Council" or a contract story term. Story songs have a factor of 0 before their flag.
+5. No song title or sound name contains "Afrit", "Einar", "Hidden Council" or a contract story term. Story songs have a factor of 0 before their flag.
 6. No ZIN entity or GUI names a vanilla unit sound effect from the forbidden list (gunfire, engine, aircraft, radio).
 7. Report: the vanilla interface sound effects not yet re-pointed, with counts.
 8. Stage 4's `replace_path` lines for `music` are written only when every first-release track is accepted.
@@ -289,7 +289,7 @@ None. Music and sound do not affect the AI.
 3. Every shipped audio file traces to an accepted review line and a render line (route S) or a licence file (route C). `docs/credits/AUDIO.md` lists every file's credit.
 4. No ZIN unit entity plays a vanilla unit sound. The pilot entities play their group's `zin_sfx_<group>_move`.
 5. The ten most used vanilla interface cues of 4.3 and all the notification cues play ZIN sounds.
-6. Before `zin_eindil_named` and `zin_afrit_revealed`, the gated story songs have a chance of 0, and no title in the music player spoils the story.
+6. Before `zin_einar_named` and `zin_afrit_revealed`, the gated story songs have a chance of 0, and no title in the music player spoils the story.
 7. The builder checks above pass, each with a negative test: a file with no render or licence line, a sample file fed to the synthesiser, an undefined sound effect, a spoiler title, a 48 kHz file, and a stage 4 descriptor with an unaccepted track.
 8. Two builds render byte-identical WAV files.
 

@@ -524,7 +524,7 @@ focus_tree = {
 		cost = 5
 		available = {
 			OR = {
-				check_variable = { zin_volgan_pact > 0 }
+				check_variable = { zin_velkhar_pact > 0 }
 				OR = {
 					AND = {
 						check_variable = { global.zin_story_pace = 1 }
@@ -571,7 +571,7 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { zin_arg_target = ROOT }
 			set_temp_variable = { zin_arg_value = -1 }
-			zin_dark_add_volgan_pact = yes
+			zin_dark_add_velkhar_pact = yes
 			PUV = {
 				add_opinion_modifier = {
 					target = ROOT
@@ -603,7 +603,7 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { zin_arg_target = ROOT }
 			set_temp_variable = { zin_arg_value = 1 }
-			zin_dark_add_volgan_pact = yes
+			zin_dark_add_velkhar_pact = yes
 			add_political_power = 50
 			set_country_flag = zin_dark_took_southern_gifts
 		}

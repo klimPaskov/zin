@@ -27,7 +27,7 @@ One focus tree for the three small realms of the Middle Lands that never took th
 
 ## Lore basis
 
-- **Established:** Rush is the old name of Aenor, and the Rush Forest is the Aenor Forest, home of a walking tree people separate from the ents; ents and that people never share a forest (K21). The card name Coniferon is replaced (K27); the dossier's name is the Baelim. The gnome card: gnomes hide their villages, mine gold and give luck to those who bring them gold (bestiary card 38). The Magical Lands were never conquered and the elves withdrew behind the range (vault). No exact age of any being (K18).
+- **Established:** the Aenor Forest keeps its name and is home of a walking tree people separate from the ents; ents and that people never share a forest (K21). The card name Coniferon is replaced (K27); the dossier's name is the Baelim. The gnome card: gnomes hide their villages, mine gold and give luck to those who bring them gold (bestiary card 38). The Magical Lands were never conquered and the elves withdrew behind the range (vault). No exact age of any being (K18).
 - **Proposed in the dossiers and histories (used here):** Olodor, Tovodor and the village-kings, the Stendorler door, the chiromaws ([middle_lands.md](../../../lore/regions/middle_lands.md) 3.7, events "A Gnome in the Bridge"); Dunelaeth, the Staying, the Notch guides, the envoys of Herrodon, the Accord of the Passes (3.8, 7; `history/middle_lands.json` divergences `the_lost_kin_return`, `guides_for_an_army`); the Baelim, the tzikor, the Burnt Edge, the woodcutters of the Order, the Baelim Speak (2.5a, 9; divergences `the_forest_wakes`, `the_forest_shelters`); roster focus notes ("hidden holts, gold for luck, a chance to be found"; "return east, stay as guides, or join the Kindred"; "voices in the wood, the felling question, a stand that moves").
 - **Proposed here:** every focus, spirit, event, opinion modifier and number; the luck count `zin_olodor_luck`; the free-realm stance choice; the edge markets; the gnome door event as a choice for Parim; Herrodon taking the household as a subject when it returns; the guides' request to Kunhrim; Selen's answer to the Baelim.
 - **Kept open:** the Baelim's and the gnomes' own languages beyond the roster's names; whether the Baelim fight beyond their forest (the tree never sends them out).
@@ -88,7 +88,7 @@ At most two permanent tree spirits plus temporary war spirits. `holts_luck` and 
 ### Rules
 
 - **Text.** Shared focuses name the realm with `[ROOT.GetName]`; realm branches name it. Voice as accepted; the text scan reports no finding on this tree's keys.
-- **Secrets.** The Houses, Afrit and Eindil are never named; Parim's events speak of "the crown".
+- **Secrets.** The Houses, Afrit and Einar are never named; Parim's events speak of "the crown".
 - **Peace.** No claim, core or war goal. Herrodon's `puppet` of Dunelaeth happens only by the household's own request and Herrodon's acceptance.
 
 ### Decision families (proposed, for the lead)

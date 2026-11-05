@@ -366,7 +366,7 @@ export async function buildDiplomacy(staged, ctx = {}) {
   const refusal = ['OR = {', 'has_country_flag = zin_people_elves', 'has_country_flag = zin_people_sun_elves', '}', 'NOT = { has_country_flag = zin_refusal_lifted }'];
   const darkPower = ['OR = {', `tag = ${roster.tag('Puvulan')}`, 'has_faction_template = zin_faction_southern_dominion', `tag = ${roster.tag('Zol\'s Mistake')}`, 'AND = {', 'has_global_flag = zin_afrit_revealed', 'OR = {', 'zin_afrit_rules_here = yes', 'zin_afrit_is_hub = yes', '}', '}', '}'];
   scripts.push({ where: 'scripted trigger zin_diplo_refusal_binds', kind: 'trigger', text: render(refusal) }, { where: 'scripted trigger zin_diplo_is_dark_power', kind: 'trigger', text: render(darkPower) });
-  put('common/scripted_triggers/zin_diplomacy.txt', fileText(comment('Scope: a country. True for an elven realm that the Elven Refusal binds: it cannot join the human leagues or send volunteers.'), render(L('zin_diplo_refusal_binds', refusal)), comment('Scope: a country. The dark powers: Volgan, the Southern Dominion, Zol and, once the secret is out, the realm Afrit rules and the Worshipdom.'), render(L('zin_diplo_is_dark_power', darkPower))));
+  put('common/scripted_triggers/zin_diplomacy.txt', fileText(comment('Scope: a country. True for an elven realm that the Elven Refusal binds: it cannot join the human leagues or send volunteers.'), render(L('zin_diplo_refusal_binds', refusal)), comment('Scope: a country. The dark powers: Velkhar, the Southern Dominion, Zol and, once the secret is out, the realm Afrit rules and the Worshipdom.'), render(L('zin_diplo_is_dark_power', darkPower))));
   defs.triggers.push('zin_diplo_refusal_binds', 'zin_diplo_is_dark_power');
   depend('zin_afrit_rules_here', 'scripted trigger', 'afrit_hidden_council'); depend('zin_afrit_is_hub', 'scripted trigger', 'afrit_hidden_council');
   // The Refusal set aside ("How it lifts"): the one setter of zin_refusal_lifted, called on each realm that lifts it (The Old Lords Ride,
@@ -394,7 +394,7 @@ export async function buildDiplomacy(staged, ctx = {}) {
   put('common/scripted_effects/zin_diplomacy_leagues.txt', fileText(comment('Scope: a faction leader (called monthly). Records the size a league had when first seen (that size plus two is the target of Widen the League),\ncounts the days of war in which no member lost a core state (Hold the Line) and, for the Concord, the dominions that keep faith (Common Defence).'), render(L('zin_diplo_league_monthly', effLeague)), comment('Scope: the Concord\'s leader. Writes the two global counters that its oath reads.'), render(L('zin_diplo_concord_counters', effConcord))));
   defs.effects.push('zin_diplo_league_monthly', 'zin_diplo_concord_counters');
   put('common/on_actions/zin_diplomacy_leagues.txt', fileText(render(L('on_actions', L('on_monthly', L('effect', monthly))))));
-  depend('zin_concord_loyalty', 'country variable', 'aenor_court_and_succession'); depend('zin_leren_lean', 'country variable', 'lerendor_narrow_strait'); depend('zin_cold_lean', 'country variable', 'cold_lands'); depend('zin_eindil_regard', 'country variable', 'eindil_journey');
+  depend('zin_concord_loyalty', 'country variable', 'aenor_court_and_succession'); depend('zin_leren_lean', 'country variable', 'lerendor_narrow_strait'); depend('zin_cold_lean', 'country variable', 'cold_lands'); depend('zin_einar_regard', 'country variable', 'einar_journey');
 
   // --------------------------------------------------------------------------------------------- autonomous states
   const autoBlocks = [];
@@ -459,7 +459,7 @@ export async function buildDiplomacy(staged, ctx = {}) {
   });
   put('common/peace_conference/cost_modifiers/zin_peace.txt', fileText(comment('Peace Council prices. All modifiers active for a term are multiplied. ROOT is the negotiator, FROM the taker, FROM.FROM the giver, FROM.FROM.FROM the land.'), render(L('peace_action_modifiers', costBlocks))));
   const desireBlocks = peace.desires.map(d => { defs.desires.push(d.id); return L(d.id, `peace_action_type = ${typeList(d.types)}`, L('enable', track(`desire ${d.id} enable`, 'trigger', d.enable)), `ai_desire = ${d.desire}`); });
-  put('common/peace_conference/ai_peace/zin_peace.txt', fileText(comment('AI desires for peace terms. All active desires add up; a total of 0 or less means the AI will not take the term.\nOne block per alignment, one for Volgan and one for Zol (Zol takes no land).'), render(L('peace_ai_desires', desireBlocks))));
+  put('common/peace_conference/ai_peace/zin_peace.txt', fileText(comment('AI desires for peace terms. All active desires add up; a total of 0 or less means the AI will not take the term.\nOne block per alignment, one for Velkhar and one for Zol (Zol takes no land).'), render(L('peace_ai_desires', desireBlocks))));
   for (const m of peace.desires.map(d => d.enable.join(' ')).join(' ').matchAll(/zin_is_region_[a-z_]+/g)) depend(m[0], 'state trigger', 'sites.mjs (E7)');
 
   // ------------------------------------------------------------------------------------------------ research sharing

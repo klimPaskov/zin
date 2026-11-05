@@ -18,11 +18,11 @@ Out of scope here, and owned elsewhere: the wording of Aoaz objects (technology,
 | --- | --- | --- |
 | Aoaz has known more than seventeen centuries of peace; its realms are crowns, dominions, clans and island lordships, not modern states | proposed (campaign note) | *The Campaign of 4A 1748*, [02_full_ui_reskin.md](02_full_ui_reskin.md) |
 | The Fourth Age is counted from the first restored king; the start is 1 Thaw, 4A 1748 | proposed | *Fourth Age Chronology*, [01_start_and_calendar.md](../00_foundation/01_start_and_calendar.md) |
-| Ordinary people do not know the name Afrit before the reveal; Eindil is "the Man from the Ice" before he is named | established; labels proposed | [03_names_and_terms.md](../02_lore/03_names_and_terms.md), decisions D3, D4 |
-| Proper names, spellings and the retired names (Einendil, Kusven, Rush, Klinti, Gorbat, Huhun, Hierarch, Sovereign Spirit) | established | [03_names_and_terms.md](../02_lore/03_names_and_terms.md) |
+| Ordinary people do not know the name Afrit before the reveal; Einar is "the Man from the Ice" before he is named | established; labels proposed | [03_names_and_terms.md](../02_lore/03_names_and_terms.md), decisions D3, D4 |
+| Proper names, spellings and the retired names (Einendil, Kusven, Klinti, Gorbat, Huhun, Hierarch, Sovereign Spirit) | established | [03_names_and_terms.md](../02_lore/03_names_and_terms.md) |
 | Every common-noun term the glossary introduces (Authority, Calm, Levies, host, company, Art, Study, Reign, and the rest; Orders, the Valour pools, the ranks and the institutions are the institutions spec's proposals) | **proposed** | this spec; each is one glossary entry the owner can change |
 
-The vault names no mechanical term. Nothing in the glossary closes an open question: no entry names Zol's administrator, the King of Demons, Roka's people or Volgan's former patron, and the veiled sun, the Deliverer's public sign, is not used as an image in any term or weekday.
+The vault names no mechanical term. Nothing in the glossary closes an open question: no entry names Zol's administrator, the King of Demons, Roka's people or Velkhar's former patron, and the veiled sun, the Deliverer's public sign, is not used as an image in any term or weekday.
 
 ## Design
 
@@ -96,7 +96,7 @@ The measurements also show three things the design depends on. First, 11,365 key
 | Political power | Authority | The master plan's sketch says favour; Aenor's meter is already Temple Favour, so a second Favour would collide on one screen |
 | Stability, war support, national unity | Calm, Will to War, Unity | The inventory asks for the three statistics in Aoaz words (PS-180); each names what it measures |
 | Manpower | Levies | Master plan section 1 (the top bar names levies). Variants: Horde (orcs), Risen (the dead), Oathbound (demons), after the plan's people rules |
-| Command power; the three experience pools | Orders; Army Valour, Fleet Valour, Sky Valour | The institutions spec. The inventory suggested Renown; Renown is Eindil's gauge, so the pools take Valour |
+| Command power; the three experience pools | Orders; Army Valour, Fleet Valour, Sky Valour | The institutions spec. The inventory suggested Renown; Renown is Einar's gauge, so the pools take Valour |
 | Officer corps window, its chairs, ranks and role names | Council of Captains; Master of the Host, Lord of the Fleet, Master of the Eyries, Marshal of the Council, Master of Lore; Banneret, Warden of Hosts, Captain-General, Marshal of the Crown; Host-Captain, Marshal, Sea-Lord | The institutions spec. [02_full_ui_reskin.md](02_full_ui_reskin.md) section 8 still says War Council for the window; one of the two changes ("Changes this spec asks of other specs") |
 | Division, template, battalion, army group | Host, Host Roll, Company, Grand Army | Master plan section 6 says division to host. Variants for orcs, trolls, the dead, demons and yeti |
 | Technology, research, scientist | Art, Study, Scholar | The research window is titled Scholars ([02_full_ui_reskin.md](02_full_ui_reskin.md) section 8) and the institutions spec calls the people scholars; the folders of the warfare spec keep their names |
@@ -374,7 +374,7 @@ All proceed on the proposal; those only the owner can answer go to [OPEN_QUESTIO
 
 1. May the stage-4 conversion use `replace_path` on the localisation folders instead of about 85 same-name files? **Proposal, in use:** no; same-name overrides and stubs, with probe P3 recording whether `replace_path` would work.
 2. Is the currency Authority? **Proposal, in use:** Authority (the master plan sketch says favour; the glossary entry is one line to change).
-3. Do the three experience pools take Valour (the institutions spec) or the inventory's Renown? **Proposal, in use:** Valour, because Renown is Eindil's gauge.
+3. Do the three experience pools take Valour (the institutions spec) or the inventory's Renown? **Proposal, in use:** Valour, because Renown is Einar's gauge.
 4. Should near-copy detection (X4) block, or only warn? **Proposal, in use:** block at the 85% overlap on five words or more, tunable in `text_scan.mjs`; the vanilla-removal spec's C5 gains the `neutral` list as its allowlist (its present allowlist is proper nouns only).
 5. Should British spelling be a rule for all ZIN text? **Proposal, in use:** yes (every Ready spec already uses it); the review class `us_spelling` enforces it.
 6. How many people variants does the owner want? **Proposal, in use:** two entries now (manpower and division); more are added by data only.

@@ -16,6 +16,6 @@ updated: 2026-10-17
 
 Origin is separate from **rank** and **nature**. A spirit could theoretically be an Elder Great Spirit and also a [[Spirit Natures|Wild Spirit]], if later canon allows that combination.
 
-[[Volgan]] is confirmed to be ancient, and the phrase **Elder Great Spirit** is a useful working descriptor. His literal place of origin is not established. Do not assume he was Worldborn or Godwrought.
+[[Velkhar]] is confirmed to be ancient, and the phrase **Elder Great Spirit** is a useful working descriptor. His literal place of origin is not established. Do not assume he was Worldborn or Godwrought.
 
 See also [[Spirits and Their Ranks]] and [[Spirit Manifestation States]].

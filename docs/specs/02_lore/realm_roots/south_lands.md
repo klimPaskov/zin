@@ -15,7 +15,7 @@
 
 ### Miaed (tree `regional_miaed`)
 
-**Roots.** The gorge-houses found the Hardtmuth paths by following the black ibex, which they never hunt; they sold water and guides to the Kalioth Crown and to the eastern hosts marching north to Volgan, and after Dardan sold water to the starving Kalioth remnant at a price it could not pay, so the law of the passes is water sold to the going and the coming alike.
+**Roots.** The gorge-houses found the Hardtmuth paths by following the black ibex, which they never hunt; they sold water and guides to the Kalioth Crown and to the eastern hosts marching north to Velkhar, and after Dardan sold water to the starving Kalioth remnant at a price it could not pay, so the law of the passes is water sold to the going and the coming alike.
 **Sign.** A black ibex with swept-back horns, the beast of the gorge-mother's tale that showed the first path.
 
 **Focus branches:**

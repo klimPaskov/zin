@@ -4,13 +4,13 @@
 
 ## Purpose
 
-This spec gives the five tier B countries of the Ember Lands their own focus trees: the three demon realms of Volgan's Southern Dominion, **Nezer**, **Demon** and **Dolon**, and the two free human realms **Olen** and **Nan** ([../01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). Volgan ([../major/volgan.md](../major/volgan.md)) and Mirolon ([../major/mirolon.md](../major/mirolon.md)) have major trees; the six small freeholds share [../shared/shared_ember_lands.md](../shared/shared_ember_lands.md).
+This spec gives the five tier B countries of the Ember Lands their own focus trees: the three demon realms of Velkhar's Southern Dominion, **Nezer**, **Demon** and **Dolon**, and the two free human realms **Olen** and **Nan** ([../01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). Velkhar ([../major/velkhar.md](../major/velkhar.md)) and Mirolon ([../major/mirolon.md](../major/mirolon.md)) have major trees; the six small freeholds share [../shared/shared_ember_lands.md](../shared/shared_ember_lands.md).
 
-The trees play [Volgan and the Southern Dominion](../../04_mechanics/volgan_southern_dominion.md) from below:
+The trees play [Velkhar and the Southern Dominion](../../04_mechanics/velkhar_southern_dominion.md) from below:
 
-- **The sworn realms** hold to Nafeher through `zin_dominion_oath`, feed Volgan's strength, deal with the Nether's court, march when Volgan marches, may seek their own road when the oath weakens, and answer the silence after Volgan's body breaks.
+- **The sworn realms** hold to Nafeher through `zin_dominion_oath`, feed Velkhar's strength, deal with the Nether's court, march when Velkhar marches, may seek their own road when the oath weakens, and answer the silence after Velkhar's body breaks.
 - **The free realms** live in Nafeher's shadow: they keep the old quiet with tribute, stand with Mirolon's wardens, or wall themselves in, and they watch the storms.
-- **The Nether** (section "The Nether", proposed design of 25 October 2026, registered by the lead after the roster merge) plays the King of Demons' court: the houses of the Halls, the pacts, the portal rings, the bargain with Nafeher and a choice when Volgan's body breaks.
+- **The Nether** (section "The Nether", proposed design of 25 October 2026, registered by the lead after the roster merge) plays the King of Demons' court: the houses of the Halls, the pacts, the portal rings, the bargain with Nafeher and a choice when Velkhar's body breaks.
 
 | Tree id | Country | Focuses | Grid | Events | Spirits |
 | --- | --- | ---: | --- | --- | --- |
@@ -22,22 +22,22 @@ The trees play [Volgan and the Southern Dominion](../../04_mechanics/volgan_sout
 
 ## Lore basis
 
-**Established** (vault): the Ember Lands lie south of the Middle Lands and are Volgan's principal dominion; they include Mirolon, Nan, Demon, Dolon, Nezer and the Nether (*Volgans Ember Lands*). They were hard to reach because of fierce storms at sea and oppressive heat farther south. Volgan's realm includes grave hosts, Netherborn demons, orcs, ogres, monster clans and necromantic orders; his authority does not extend automatically to independent factions. The Nether, in the south of the Ember Lands, is the seat of the King of Demons, whose name, powers and relation to Volgan are open; demons need not all serve Volgan. The Abyss lies in the Ember Lands and is tied to Roka and the Necklace of the Abyss; Roka's fate and his people's name are open; the Void, the Nether and the Abyss are distinct. Volgan retakes Mirolon and marches north in the Fourth Age; his manifested body is destroyed; whether his spirit survives is open. Seat Nafeher; the Southern Dominion of Demon, Dolon and Nezer; rival Mirolon (working table). The start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace.
+**Established** (vault): the Ember Lands lie south of the Middle Lands and are Velkhar's principal dominion; they include Mirolon, Nan, Demon, Dolon, Nezer and the Nether (*Velkhars Ember Lands*). They were hard to reach because of fierce storms at sea and oppressive heat farther south. Velkhar's realm includes grave hosts, Netherborn demons, orcs, ogres, monster clans and necromantic orders; his authority does not extend automatically to independent factions. The Nether, in the south of the Ember Lands, is the seat of the King of Demons, whose name, powers and relation to Velkhar are open; demons need not all serve Velkhar. The Abyss lies in the Ember Lands and is tied to Roka and the Necklace of the Abyss; Roka's fate and his people's name are open; the Void, the Nether and the Abyss are distinct. Velkhar retakes Mirolon and marches north in the Fourth Age; his manifested body is destroyed; whether his spirit survives is open. Seat Nafeher; the Southern Dominion of Demon, Dolon and Nezer; rival Mirolon (working table). The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
 
-**Proposed elsewhere and used here:** Volgan's strength returns and Demon, Dolon and Nezer swear to him about 4A 1650 (vault chronology); the Burning Gate of Nezer, a portal fought over in the Second Age (vault, *The Second Age of Aoaz*, proposed episode); the rulers Hazarel the Horned, Morvath of the Dead Sea, Queen Nazara of Nezerun, Warlord Dumar of Vez Nan and Olena of the Holy Breeze ([../../02_lore/02_characters.md](../../02_lore/02_characters.md)); every mechanic of the Volgan spec (strength, the veil, oaths, the Nether pact, the Black Compact, the Steward, client crowns, Mirolon's proof and passes, the Warden League); the Abyss-folk as a descriptive name.
+**Proposed elsewhere and used here:** Velkhar's strength returns and Demon, Dolon and Nezer swear to him about 4A 1650 (vault chronology); the Burning Gate of Nezer, a portal fought over in the Second Age (vault, *The Second Age of Aoaz*, proposed episode); the rulers Hazarel the Horned, Morvath of the Dead Sea, Queen Nazara of Nezerun, Warlord Dumar of Nimlol and Olena of the Holy Breeze ([../../02_lore/02_characters.md](../../02_lore/02_characters.md)); every mechanic of the Velkhar spec (strength, the veil, oaths, the Nether pact, the Black Compact, the Steward, client crowns, Mirolon's proof and passes, the Warden League); the Abyss-folk as a descriptive name.
 
 **Proposed here:** every focus, spirit, event, advisor and number; the Ember Coast of Nezer; Dolon's salt "Dead Sea"; Olen's Holy Breeze; Nan's storm pilots and the Stair; all character names below.
 
-**Kept open (no text closes them):** what remains of Volgan after his body breaks; the King of Demons' name, rank and obligations; who owns the Nether; Roka's fate and his people's name; where Dardan lies; how Zol's dead relate to Volgan's. Texts call the Abyss's people "the Abyss-folk" and the thief only "a stranger from the north". No text names Afrit.
+**Kept open (no text closes them):** what remains of Velkhar after his body breaks; the King of Demons' name, rank and obligations; who owns the Nether; Roka's fate and his people's name; where Dardan lies; how Zol's dead relate to Velkhar's. Texts call the Abyss's people "the Abyss-folk" and the thief only "a stranger from the north". No text names Afrit.
 
 ## Design
 
 ### Rules for every tree in this spec
 
-- **Peaceful start.** Nothing available on 1 Thaw 4A 1748 declares war, creates a war goal or a claim. The sworn realms go to war only as Volgan's subjects when Volgan does (his war needs `zin_volgan_war_open`); their war branches need `at_war`. The free realms' war branches need `at_war`.
+- **Peaceful start.** Nothing available on 1 Thaw 4A 1748 declares war, creates a war goal or a claim. The sworn realms go to war only as Velkhar's subjects when Velkhar does (his war needs `zin_velkhar_war_open`); their war branches need `at_war`. The free realms' war branches need `at_war`.
 - **No Houses in the Dominion.** The demon realms' footholds cap is 0 (Afrit spec); no focus touches `zin_footholds` there.
-- **Volgan's numbers stay hidden.** Sworn realms add to `zin_dominion_strength` and the Nether pact through Volgan's effects; their focus text never states the size of his hosts.
-- **Volgan's fate is open.** After `zin_volgan_body_destroyed`, texts say only that "the throne in Nafeher does not answer" and "what remains, no one living can say".
+- **Velkhar's numbers stay hidden.** Sworn realms add to `zin_dominion_strength` and the Nether pact through Velkhar's effects; their focus text never states the size of his hosts.
+- **Velkhar's fate is open.** After `zin_velkhar_body_destroyed`, texts say only that "the throne in Nafeher does not answer" and "what remains, no one living can say".
 - **Prerequisites.** A focus with no "←" in its entry has no prerequisite: every row-0 focus and every branch head in rows 6 and below. A branch head's gate is its `available` (and `allow_branch` where stated). Prerequisites and exclusives name exact focus keys of the same tree; `a + b` means both, `a / b` either; "excl" pairs are written on both focuses.
 - **Key-focus tables** summarise; the branch lists are the definition.
 - **Spirit keys** never repeat a focus key of the same tree (focus and idea localisation keys would collide); where a spirit shares its focus's name the key ends in `_spirit`.
@@ -48,21 +48,21 @@ The trees play [Volgan and the Southern Dominion](../../04_mechanics/volgan_sout
 
 | Shorthand | Effect |
 | --- | --- |
-| oath ±n | `for_country Volgan: call zin_volgan_add_oath(target = ROOT, value = n)` |
+| oath ±n | `for_country Velkhar: call zin_velkhar_add_oath(target = ROOT, value = n)` |
 | oath ≥ n | check `zin_regional_<tree>_oath_at_least` (arg `value`): ROOT's `zin_dominion_oath` ≥ n |
-| strength ±n | `for_country Volgan: call zin_volgan_add_dominion_strength(value = n)` |
-| nether pact ±n | `for_country Volgan: call zin_volgan_add_nether_pact(value = n)` |
+| strength ±n | `for_country Velkhar: call zin_velkhar_add_dominion_strength(value = n)` |
+| nether pact ±n | `for_country Velkhar: call zin_velkhar_add_nether_pact(value = n)` |
 | proof ±n | `for_country Mirolon: call zin_mirolon_add_proof(value = n)` |
 | autonomy +r | `call zin_regional_<tree>_gain_autonomy(value = r)` (`add_autonomy_ratio`) |
-| own road | country flag `zin_dominion_own_road` (proposed: set by the "seek its own road" option of the Volgan spec's `zin_dominion.22`) |
-| regard ±n | `call zin_eindil_add_regard(value = n)` |
-| renown ±n | `call zin_eindil_add_renown(value = n)` |
+| own road | country flag `zin_dominion_own_road` (proposed: set by the "seek its own road" option of the Velkhar spec's `zin_dominion.22`) |
+| regard ±n | `call zin_einar_add_regard(value = n)` |
+| renown ±n | `call zin_einar_add_renown(value = n)` |
 | footholds ±n | `call zin_afrit_add_footholds(value = n)` on ROOT (Afrit spec; respects caps) |
 | opinion X ±n (k) | `call zin_regional_<tree>_opinion(who = X, modifier = k)`: the tree opinion modifier `zin_regional_<tree>_<k>` both ways |
-| Volgan's subject | condition `subject_of: Volgan`; "not a subject" is `not [ is_subject ]` |
+| Velkhar's subject | condition `subject_of: Velkhar`; "not a subject" is `not [ is_subject ]` |
 | oath < n | `not [ check zin_regional_<tree>_oath_at_least(value = n) ]` |
 | own road head | `available`: `or [ oath < 40, flag zin_dominion_own_road ]` |
-| stage | the global contract variable `zin_eindil_stage` (`variable global.zin_eindil_stage above n`) |
+| stage | the global contract variable `zin_einar_stage` (`variable global.zin_einar_stage above n`) |
 
 ---
 
@@ -70,11 +70,11 @@ The trees play [Volgan and the Southern Dominion](../../04_mechanics/volgan_sout
 
 ### Situation in 4A 1748
 
-Nezer is the southern confederacy of the Dominion: two lands of one demon family, Nezer and Nezerun, on a coast of black glass and smoking vents that Nezer's demons call the Ember Coast (proposed). Queen Nazara of Nezerun rules both from a court of ember-lit halls. Nezer swore to Nafeher a century ago, when Volgan's strength returned; its oath is the weakest of the three, and its houses remember older things. In the Second Age a gate of fire was opened in one of its border strongholds and fought over by men, elves and dark soldiers together (vault, proposed episode); Nezer's demons still argue about who opened it, and do not say.
+Nezer is the southern confederacy of the Dominion: two lands of one demon family, Nezer and Nezerun, on a coast of black glass and smoking vents that Nezer's demons call the Ember Coast (proposed). Queen Nazara of Nezerun rules both from a court of ember-lit halls. Nezer swore to Nafeher a century ago, when Velkhar's strength returned; its oath is the weakest of the three, and its houses remember older things. In the Second Age a gate of fire was opened in one of its border strongholds and fought over by men, elves and dark soldiers together (vault, proposed episode); Nezer's demons still argue about who opened it, and do not say.
 
 ### Role
 
-- **Historical path (proposed):** Nezer answers Volgan's summons, sends its war-bands, keeps its oath above 50 through the peace, and joins the war on Mirolon and the march north (4A 1755). When Volgan's body breaks (4A 1757) its oath falls by 30; on the historical path the queen then goes her own way (the Volgan spec's `zin_dominion.18`), as Nezer's oath ends the war below 40. That outcome is a proposal, not lore.
+- **Historical path (proposed):** Nezer answers Velkhar's summons, sends its war-bands, keeps its oath above 50 through the peace, and joins the war on Mirolon and the march north (4A 1755). When Velkhar's body breaks (4A 1757) its oath falls by 30; on the historical path the queen then goes her own way (the Velkhar spec's `zin_dominion.18`), as Nezer's oath ends the war below 40. That outcome is a proposal, not lore.
 - **Alternatives:** a Nezer that keeps the gate sealed and seeks its own road early; a Nezer that opens the gate for Nafeher and stays with the Steward.
 
 ### Ruler and court (proposed)
@@ -115,7 +115,7 @@ Nezer is the southern confederacy of the Dominion: two lands of one demon family
 - `the_oath_weighs_heavy` The Oath Weighs Heavy (13,0) `chain_broken`: autonomy +0.10. AI 0; 20 when available.
 - `quiet_councils` Quiet Councils (12,1; ← the_oath_weighs_heavy) `council_table`: political_power 50. AI 15.
 - `ember_trade` Ember Trade (14,1; ← the_oath_weighs_heavy) `caravan`: add_spirit `ember_trade_spirit`. AI 15.
-- `a_crown_not_a_chain` A Crown, Not a Chain (13,2; ← quiet_councils + ember_trade; 70) `crown_broken`: autonomy +0.15; oath −10. AI 10; hist ×0.2 before `zin_volgan_body_destroyed`.
+- `a_crown_not_a_chain` A Crown, Not a Chain (13,2; ← quiet_councils + ember_trade; 70) `crown_broken`: autonomy +0.15; oath −10. AI 10; hist ×0.2 before `zin_velkhar_body_destroyed`.
 
 **E. Ember Forges** (x 16–18, rows 0–2).
 - `ember_forges` Ember Forges (17,0; 70) `foundry_fire`: building arms_factory 1 @capital. AI 30.
@@ -125,14 +125,14 @@ Nezer is the southern confederacy of the Dominion: two lands of one demon family
 
 **F. The War-Bands Ride** (x 4–6, rows 6–8). Head `available`: `at_war`.
 - `the_war_bands_ride` The War-Bands Ride (5,6; 21) `demon_horn`: war_support 0.10; manpower 2000. AI 0; 300 when available.
-- `nezer_marches_north` Nezer Marches North (4,7; ← the_war_bands_ride; 21) `banner_black`: Avail: global_flag `zin_volgan_marches`. army_experience 15. AI 100.
+- `nezer_marches_north` Nezer Marches North (4,7; ← the_war_bands_ride; 21) `banner_black`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
 - `burning_vanguard` The Burning Vanguard (6,7; ← the_war_bands_ride; 21) `nether_gate`: timed_spirit `burning_vanguard_spirit` 180. AI 100.
 - `the_ember_host` The Ember Host (5,8; ← nezer_marches_north / burning_vanguard) `war_drums`: army_experience 10; oath +5. AI 100.
 
-**G. When the Throne Is Silent** (x 12–14, rows 6–8). Head `available`: global_flag `zin_volgan_body_destroyed`. Exclusive: *Stand with the Steward* / *The Queen's Own Crown*.
+**G. When the Throne Is Silent** (x 12–14, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *The Queen's Own Crown*.
 - `a_name_that_does_not_answer` A Name That Does Not Answer (13,6) `silent_throne`: stability 0.05; event `silent_south`. AI 0; 300 when available.
-- `stand_with_the_steward` Stand with the Steward (12,7; ← a_name_that_does_not_answer; excl the_queens_own_crown) `banner_black`: Avail: ROOT is Volgan's subject. oath +20; stability 0.05. AI 20; ×3 if oath ≥ 40.
-- `the_queens_own_crown` The Queen's Own Crown (14,7; ← a_name_that_does_not_answer; excl stand_with_the_steward) `crown_iron`: call `zin_regional_nezer_crown_free` (if still Volgan's subject: autonomy +0.5; if free: add_spirit `own_crown`). AI 20; ×3 if oath < 40.
+- `stand_with_the_steward` Stand with the Steward (12,7; ← a_name_that_does_not_answer; excl the_queens_own_crown) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20; stability 0.05. AI 20; ×3 if oath ≥ 40.
+- `the_queens_own_crown` The Queen's Own Crown (14,7; ← a_name_that_does_not_answer; excl stand_with_the_steward) `crown_iron`: call `zin_regional_nezer_crown_free` (if still Velkhar's subject: autonomy +0.5; if free: add_spirit `own_crown`). AI 20; ×3 if oath < 40.
 - `the_ember_coast_endures` The Ember Coast Endures (13,8; ← stand_with_the_steward / the_queens_own_crown) `ember_desert`: political_power 50; stability 0.05. AI 100.
 
 ### Key focuses
@@ -140,12 +140,12 @@ Nezer is the southern confederacy of the Dominion: two lands of one demon family
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
 | `answer_the_summons` | Answer the Summons | — | Oath +5 |
-| `war_bands_for_the_dominion` | War-Bands for the Dominion | answer_the_summons | Strength +1 to Volgan; army experience |
+| `war_bands_for_the_dominion` | War-Bands for the Dominion | answer_the_summons | Strength +1 to Velkhar; army experience |
 | `the_dominions_vanguard` | The Dominion's Vanguard | war_bands + tribute; oath ≥ 50 | Attack spirit; oath +10 |
 | `open_the_gate_for_nafeher` | Open the Gate for Nafeher | wardens / lore | Nether pact +5 (toward Netherborn companies and the gate pact); oath +5. Text never says what the King of Demons owes anyone |
 | `keep_the_gate_sealed` | Keep the Gate Sealed | wardens / lore | Defensive spirit; oath −5: Nezer's first step toward its own road |
 | `the_oath_weighs_heavy` | The Oath Weighs Heavy | — (oath < 40 or own road) | Autonomy +10% |
-| `a_name_that_does_not_answer` | A Name That Does Not Answer | — (`zin_volgan_body_destroyed`) | Opens the aftermath choice; the text keeps Volgan's fate open |
+| `a_name_that_does_not_answer` | A Name That Does Not Answer | — (`zin_velkhar_body_destroyed`) | Opens the aftermath choice; the text keeps Velkhar's fate open |
 
 ### Spirits
 
@@ -154,7 +154,7 @@ Nezer is the southern confederacy of the Dominion: two lands of one demon family
 | `one_family_spirit` | One Family | `stability_factor` 0.05 | `one_family`; replaced by the next two |
 | `queens_hand` | The Queen's Hand | `political_power_gain` 0.10, `stability_factor` 0.03 | `the_queens_hand` |
 | `houses_rule` | The Houses Rule | `stability_factor` 0.08, `political_power_factor` −0.05 | `the_houses_rule` |
-| `dominion_vanguard` | The Dominion's Vanguard | `army_attack_factor` 0.05, `war_support_factor` 0.05 | `the_dominions_vanguard`; removed when Nezer leaves Volgan |
+| `dominion_vanguard` | The Dominion's Vanguard | `army_attack_factor` 0.05, `war_support_factor` 0.05 | `the_dominions_vanguard`; removed when Nezer leaves Velkhar |
 | `sealed_gate` | The Gate Kept Sealed | `army_core_defence_factor` 0.10, `drift_defence_factor` 0.10 | `keep_the_gate_sealed` |
 | `ember_trade_spirit` | Ember Trade | `trade_opinion_factor` 0.10 | `ember_trade` |
 | `nezers_furnaces_spirit` | Nezer's Furnaces | `production_speed_arms_factory_factor` 0.05, `production_speed_buildings_factor` 0.05 | `nezers_furnaces` |
@@ -179,7 +179,7 @@ Nezer is the southern confederacy of the Dominion: two lands of one demon family
 
 ### Situation in 4A 1748
 
-Demon is the horned court of the Dominion: one land of cinder plains and vents on the northern edge of the heat that leads toward the Nether (proposed), ruled by Hazarel the Horned. Its houses raise the Netherborn levies that Volgan calls on, and its envoys are the ones who go south into the heat to speak with the Nether's court. What the King of Demons is to Demon's lords, or to Volgan, is a question Demon's own texts do not answer. Demon's oath to Nafeher is the strongest of the three.
+Demon is the horned court of the Dominion: one land of cinder plains and vents on the northern edge of the heat that leads toward the Nether (proposed), ruled by Hazarel the Horned. Its houses raise the Netherborn levies that Velkhar calls on, and its envoys are the ones who go south into the heat to speak with the Nether's court. What the King of Demons is to Demon's lords, or to Velkhar, is a question Demon's own texts do not answer. Demon's oath to Nafeher is the strongest of the three.
 
 ### Role
 
@@ -215,7 +215,7 @@ Demon is the horned court of the Dominion: one land of cinder plains and vents o
 - `the_nethers_edge` The Nether's Edge (9,0) `nether_gate`: event `southern_heat`. AI 25.
 - `envoys_below` Envoys Below (8,1; ← the_nethers_edge) `envoy`: nether pact +3; political_power −25. AI 15; hist ×2.
 - `old_portal_sites` Old Portal Sites (10,1; ← the_nethers_edge) `nether_gate`: research [zin_cat_dark_rites] 50% ×1. AI 15.
-- `the_bargain_of_this_reign` The Bargain of This Reign (9,2; ← envoys_below + old_portal_sites; 70) `scroll_sealed`: Avail: check `zin_regional_demon_volgan_bargained` (Volgan has country flag `zin_volgan_nether_bargain` or `zin_volgan_nether_bent`). nether pact +5; oath +5. AI 20.
+- `the_bargain_of_this_reign` The Bargain of This Reign (9,2; ← envoys_below + old_portal_sites; 70) `scroll_sealed`: Avail: check `zin_regional_demon_velkhar_bargained` (Velkhar has country flag `zin_velkhar_nether_bargain` or `zin_velkhar_nether_bent`). nether pact +5; oath +5. AI 20.
 
 **D. Our Own Road** (x 12–14, rows 0–2). Head `available`: variable `zin_dominion_oath` below 40, or flag own road.
 - `the_horned_crown_alone` The Horned Crown Alone (13,0) `chain_broken`: autonomy +0.10. AI 0; 20 when available.
@@ -231,13 +231,13 @@ Demon is the horned court of the Dominion: one land of cinder plains and vents o
 
 **F. The Horned Host** (x 4–6, rows 6–8). Head `available`: `at_war`.
 - `the_horned_host` The Horned Host (5,6; 21) `demon_horn`: war_support 0.10; manpower 2000. AI 0; 300 when available.
-- `netherborn_vanguard` The Netherborn Vanguard (4,7; ← the_horned_host; 21) `banner_black`: Avail: global_flag `zin_volgan_marches`. army_experience 15. AI 100.
-- `fire_at_the_gate` Fire at the Gate (6,7; ← the_horned_host; 21) `nether_gate`: Avail: check `zin_regional_demon_volgan_gate_pact` (Volgan has country flag `zin_volgan_gate_pact`). nether pact +5. AI 100.
+- `netherborn_vanguard` The Netherborn Vanguard (4,7; ← the_horned_host; 21) `banner_black`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
+- `fire_at_the_gate` Fire at the Gate (6,7; ← the_horned_host; 21) `nether_gate`: Avail: check `zin_regional_demon_velkhar_gate_pact` (Velkhar has country flag `zin_velkhar_gate_pact`). nether pact +5. AI 100.
 - `the_host_returns` The Host Returns (5,8; ← netherborn_vanguard / fire_at_the_gate) `war_drums`: Avail: not at_war. stability 0.05; oath +5. AI 100.
 
-**G. A Silent Throne in the South** (x 12–14, rows 6–8). Head `available`: global_flag `zin_volgan_body_destroyed`. Exclusive: *Stand with the Steward* / *The Horned Crown Free*.
+**G. A Silent Throne in the South** (x 12–14, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *The Horned Crown Free*.
 - `silence_from_nafeher` Silence from Nafeher (13,6) `silent_throne`: stability 0.05; event `silence_from_nafeher`. AI 0; 300 when available.
-- `stand_with_the_steward` Stand with the Steward (12,7; ← silence_from_nafeher; excl the_horned_crown_free) `banner_black`: Avail: ROOT is Volgan's subject. oath +20; stability 0.05. AI 20; ×3 if oath ≥ 40.
+- `stand_with_the_steward` Stand with the Steward (12,7; ← silence_from_nafeher; excl the_horned_crown_free) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20; stability 0.05. AI 20; ×3 if oath ≥ 40.
 - `the_horned_crown_free` The Horned Crown Free (14,7; ← silence_from_nafeher; excl stand_with_the_steward) `crown_iron`: call `zin_regional_demon_crown_free` (as Nezer's). AI 20; ×3 if oath < 40.
 - `cinders_cool` The Cinders Cool (13,8; ← stand_with_the_steward / the_horned_crown_free) `ember_desert`: political_power 50; stability 0.05. AI 100.
 
@@ -247,9 +247,9 @@ Demon is the horned court of the Dominion: one land of cinder plains and vents o
 | --- | --- | --- | --- |
 | `first_of_the_sworn` | First of the Sworn | — | Oath +10 |
 | `netherborn_levies_for_nafeher` | Netherborn Levies for Nafeher | first_of_the_sworn | 2,000 manpower; strength +1 |
-| `envoys_below` | Envoys Below | the_nethers_edge | Nether pact +3 for Volgan |
-| `the_bargain_of_this_reign` | The Bargain of This Reign | envoys + sites; Volgan chose an approach | Nether pact +5; oath +5. Uses the Volgan spec's phrase; never names the King of Demons |
-| `fire_at_the_gate` | Fire at the Gate | the_horned_host; gate pact | Nether pact +5 (more Nether Gate raids for Volgan) |
+| `envoys_below` | Envoys Below | the_nethers_edge | Nether pact +3 for Velkhar |
+| `the_bargain_of_this_reign` | The Bargain of This Reign | envoys + sites; Velkhar chose an approach | Nether pact +5; oath +5. Uses the Velkhar spec's phrase; never names the King of Demons |
+| `fire_at_the_gate` | Fire at the Gate | the_horned_host; gate pact | Nether pact +5 (more Nether Gate raids for Velkhar) |
 | `stand_with_the_steward` | Stand with the Steward | silence_from_nafeher | Oath +20 (stay in the Dominion through `zin_dominion.18`) |
 
 ### Spirits
@@ -258,7 +258,7 @@ Demon is the horned court of the Dominion: one land of cinder plains and vents o
 | --- | --- | --- | --- |
 | `horned_throne` | The Horned Throne | `political_power_gain` 0.10, `war_support_factor` 0.05 | `the_horned_throne` |
 | `house_council` | The House Council | `stability_factor` 0.08 | `the_house_council` |
-| `first_into_the_storm_spirit` | First into the Storm | `army_attack_factor` 0.05, `army_morale_factor` 0.05 | `first_into_the_storm`; removed when Demon leaves Volgan |
+| `first_into_the_storm_spirit` | First into the Storm | `army_attack_factor` 0.05, `army_morale_factor` 0.05 | `first_into_the_storm`; removed when Demon leaves Velkhar |
 | `cinder_trade` | Trade with the Free | `trade_opinion_factor` 0.10 | `trade_with_the_free` |
 | `furnaces_of_demon_spirit` | Furnaces of Demon | `production_speed_arms_factory_factor` 0.05, `production_speed_buildings_factor` 0.05 | `furnaces_of_demon` |
 | `own_crown` | The Horned Crown Free | `stability_factor` 0.10, `drift_defence_factor` 0.15 | `the_horned_crown_free` (free Demon) |
@@ -281,7 +281,7 @@ Demon is the horned court of the Dominion: one land of cinder plains and vents o
 
 ### Situation in 4A 1748
 
-Dolon is the forge of the Dominion: one land of salt flats, ash kilns and black galleys on the shore of a bitter inland water its demons call the Dead Sea (proposed), ruled by Morvath of the Dead Sea from a counting-house as much as a throne. Its forges arm Volgan's hosts; its galleys are among the few that sail the storm coasts, because the storms spare those who were born under them. Morvath keeps the Dominion's ledgers and keeps a few of his own.
+Dolon is the forge of the Dominion: one land of salt flats, ash kilns and black galleys on the shore of a bitter inland water its demons call the Dead Sea (proposed), ruled by Morvath of the Dead Sea from a counting-house as much as a throne. Its forges arm Velkhar's hosts; its galleys are among the few that sail the storm coasts, because the storms spare those who were born under them. Morvath keeps the Dominion's ledgers and keeps a few of his own.
 
 ### Role
 
@@ -313,7 +313,7 @@ Dolon is the forge of the Dominion: one land of salt flats, ash kilns and black 
 - `salt_of_the_dead_sea` Salt of the Dead Sea (4,1; ← forges_of_dolon) `granary`: add_spirit `dead_sea_salt`. AI 15.
 - `ash_kilns` Ash Kilns (6,1; ← forges_of_dolon) `foundry_fire`: building arms_factory 1 @capital. AI 15.
 - `deep_salt_pans` Deep Salt-Pans (4,2; ← salt_of_the_dead_sea) `quarry_stone`: building industrial_complex 1 @capital. AI 10.
-- `arms_for_nafeher` Arms for Nafeher (6,2; ← ash_kilns) `tribute_chest`: Avail: ROOT is Volgan's subject. call `zin_regional_dolon_send_arms` (`send_equipment` 500 `zin_arms_equipment` to Volgan); strength +1; oath +5. AI 20; hist ×2.
+- `arms_for_nafeher` Arms for Nafeher (6,2; ← ash_kilns) `tribute_chest`: Avail: ROOT is Velkhar's subject. call `zin_regional_dolon_send_arms` (`send_equipment` 500 `zin_arms_equipment` to Velkhar); strength +1; oath +5. AI 20; hist ×2.
 - `arms_of_dolon` The Arms of Dolon (5,3; ← deep_salt_pans / arms_for_nafeher; 70) `forge_anvil`: add_spirit `arms_of_dolon_spirit`. AI 15.
 
 **C. Black Galleys of the Storm Coast** (x 8–10, rows 0–3). `allow_branch` and `available` on the head: check `zin_regional_dolon_is_coastal`.
@@ -333,12 +333,12 @@ Dolon is the forge of the Dominion: one land of salt flats, ash kilns and black 
 **E. Dolon Marches** (x 4–6, rows 6–8). Head `available`: `at_war`.
 - `dolon_marches` Dolon Marches (5,6; 21) `banner_black`: war_support 0.10; manpower 1500. AI 0; 300 when available.
 - `forges_never_rest` The Forges Never Rest (4,7; ← dolon_marches; 21) `foundry_fire`: timed_spirit `forges_never_rest_spirit` 365. AI 100.
-- `shields_of_dolon` Shields of Dolon (6,7; ← dolon_marches; 21) `sword_shield`: Avail: global_flag `zin_volgan_marches`. army_experience 15. AI 100.
+- `shields_of_dolon` Shields of Dolon (6,7; ← dolon_marches; 21) `sword_shield`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
 - `dolon_at_peace` Dolon at Peace (5,8; ← forges_never_rest / shields_of_dolon) `olive_branch`: Avail: not at_war. stability 0.05. AI 100.
 
-**F. The Throne That Does Not Answer** (x 12–14, rows 6–8). Head `available`: global_flag `zin_volgan_body_destroyed`. Exclusive: *Stand with the Steward* / *Free Dolon*.
+**F. The Throne That Does Not Answer** (x 12–14, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *Free Dolon*.
 - `a_throne_that_does_not_answer` A Throne That Does Not Answer (13,6) `silent_throne`: stability 0.05; event `silence_on_the_dead_sea`. AI 0; 300 when available.
-- `stand_with_the_steward` Stand with the Steward (12,7; ← a_throne_that_does_not_answer; excl free_dolon) `banner_black`: Avail: ROOT is Volgan's subject. oath +20. AI 20; ×3 if oath ≥ 40.
+- `stand_with_the_steward` Stand with the Steward (12,7; ← a_throne_that_does_not_answer; excl free_dolon) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20. AI 20; ×3 if oath ≥ 40.
 - `free_dolon` Free Dolon (14,7; ← a_throne_that_does_not_answer; excl stand_with_the_steward) `chain_broken`: call `zin_regional_dolon_crown_free` (as Nezer's). AI 20; ×3 if oath < 40.
 - `salt_and_iron_endure` Salt and Iron Endure (13,8; ← stand_with_the_steward / free_dolon) `forge_anvil`: political_power 50; stability 0.05. AI 100.
 
@@ -346,8 +346,8 @@ Dolon is the forge of the Dominion: one land of salt flats, ash kilns and black 
 
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
-| `forges_of_dolon` | The Forges of Dolon | — | An armoury; oath +5 (pairs with Volgan's own *The Forges of Dolon*) |
-| `arms_for_nafeher` | Arms for Nafeher | ash_kilns; Volgan's subject | 500 arms sent to Volgan; strength +1; oath +5 |
+| `forges_of_dolon` | The Forges of Dolon | — | An armoury; oath +5 (pairs with Velkhar's own *The Forges of Dolon*) |
+| `arms_for_nafeher` | Arms for Nafeher | ash_kilns; Velkhar's subject | 500 arms sent to Velkhar; strength +1; oath +5 |
 | `galleys_for_the_dominion` | Galleys for the Dominion | pilots + harbour | Navy experience; oath +3. Ember Lands fleets are spared the storm pulse (magic spec) |
 | `a_ledger_of_our_own` | A Ledger of Our Own | — (oath < 40 or own road) | Autonomy +10% |
 | `free_dolon` | Free Dolon | a_throne_that_does_not_answer | Autonomy +50% or a free realm's spirit |
@@ -385,8 +385,8 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 
 ### Role
 
-- **Historical path (proposed):** Olen stands with Mirolon's wardens when Mirolon invites the free realms, joins the Warden League if Mirolon forms it, and fights in 4A 1755 when Volgan's war comes; how it fares is left to play. Its shrines shelter refugees from the march north. Olen welcomes the Houses' healers (footholds 2) without knowing whose they are.
-- **Alternatives:** keep the old quiet with tribute to Nafeher (Volgan's AI leaves tribute-payers alone before the march); wall in behind the cliffs; keep the shrines free of the Houses.
+- **Historical path (proposed):** Olen stands with Mirolon's wardens when Mirolon invites the free realms, joins the Warden League if Mirolon forms it, and fights in 4A 1755 when Velkhar's war comes; how it fares is left to play. Its shrines shelter refugees from the march north. Olen welcomes the Houses' healers (footholds 2) without knowing whose they are.
+- **Alternatives:** keep the old quiet with tribute to Nafeher (Velkhar's AI leaves tribute-payers alone before the march); wall in behind the cliffs; keep the shrines free of the Houses.
 
 ### Ruler and court (proposed)
 
@@ -418,7 +418,7 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 
 **C. Nafeher's Shadow** (x 8–12, rows 0–2). Three-way exclusive at row 1.
 - `the_southern_storm` The Southern Storm (10,0) `storm_veil`: event `rumours_from_nafeher`. AI 30.
-- `keep_the_old_quiet` Keep the Old Quiet (8,1; ← the_southern_storm; excl stand_with_the_wardens, behind_our_cliffs) `tribute_chest`: Avail: exists Volgan. event_for Volgan `olen_offers_tribute`. AI 20; hist ×0.5.
+- `keep_the_old_quiet` Keep the Old Quiet (8,1; ← the_southern_storm; excl stand_with_the_wardens, behind_our_cliffs) `tribute_chest`: Avail: exists Velkhar. event_for Velkhar `olen_offers_tribute`. AI 20; hist ×0.5.
 - `stand_with_the_wardens` Stand with the Wardens (10,1; ← the_southern_storm; excl keep_the_old_quiet, behind_our_cliffs) `warden_crown`: Avail: exists Mirolon. event_for Mirolon `olen_offers_friendship`; proof +2. AI 20; hist ×2.
 - `behind_our_cliffs` Behind Our Cliffs (12,1; ← the_southern_storm; excl keep_the_old_quiet, stand_with_the_wardens) `fort_wall`: building bunker 2 @capital; building coastal_bunker 1 @random_coastal. AI 15.
 - `the_quiet_kept` The Quiet Kept (8,2; ← keep_the_old_quiet) `olive_branch`: Avail: flag `zin_dominion_tributary_friend`. stability 0.05; political_power 50. AI 20.
@@ -429,7 +429,7 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 - `breeze_healers` The Breeze Healers (15,0) `healer_herbs`: add_spirit `breeze_healers_spirit`. AI 20.
 - `healers_to_mirolon` Healers to Mirolon (14,1; ← breeze_healers) `lake_town`: Avail: exists Mirolon. opinion Mirolon +15 (`healers_sent`); proof +2. AI 15.
 - `healers_to_the_north` Healers to the North (16,1; ← breeze_healers) `envoy`: Avail: exists Aenor. opinion Aenor +10 (`healers_sent`). AI 10.
-- `the_breeze_carries_word` The Breeze Carries Word (15,2; ← healers_to_mirolon / healers_to_the_north) `scout_lantern`: Avail: global_flag `zin_eindil_named`; stage above 7. regard +15; renown +2. Description uses `[zin_loc_eindil]`. AI 0; 50 when available.
+- `the_breeze_carries_word` The Breeze Carries Word (15,2; ← healers_to_mirolon / healers_to_the_north) `scout_lantern`: Avail: global_flag `zin_einar_named`; stage above 7. regard +15; renown +2. Description uses `[zin_loc_einar]`. AI 0; 50 when available.
 
 **E. The Breeze Guard** (x 18–20, rows 0–2).
 - `breeze_guard` The Breeze Guard (19,0; 70) `spear_levy`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 25.
@@ -440,19 +440,19 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 **F. The Breeze Turns** (x 8–10, rows 6–8). Head `available`: `at_war`.
 - `the_breeze_turns` The Breeze Turns (9,6; 21) `storm_sea`: war_support 0.10; manpower 1500. AI 0; 300 when available.
 - `hold_the_cliffs` Hold the Cliffs (8,7; ← the_breeze_turns; 21) `fort_wall`: building bunker 1 @capital; timed_spirit `hold_the_cliffs_spirit` 180. AI 100.
-- `the_shrines_shelter` The Shrines Shelter (10,7; ← the_breeze_turns; 21) `healer_herbs`: Avail: global_flag `zin_volgan_marches`. manpower 2000; stability 0.05. Text: refugees from the north climb to the shrines. AI 100.
+- `the_shrines_shelter` The Shrines Shelter (10,7; ← the_breeze_turns; 21) `healer_herbs`: Avail: global_flag `zin_velkhar_marches`. manpower 2000; stability 0.05. Text: refugees from the north climb to the shrines. AI 100.
 - `the_breeze_returns` The Breeze Returns (9,8; ← hold_the_cliffs / the_shrines_shelter) `olive_branch`: Avail: not at_war. stability 0.10. AI 100.
 
 ### Key focuses
 
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
-| `keep_the_old_quiet` | Keep the Old Quiet | the_southern_storm | Event to Volgan: accept Olen's tribute (non-aggression; Olen gets `zin_dominion_tributary_friend`, so Volgan's AI does not target it before the march) |
+| `keep_the_old_quiet` | Keep the Old Quiet | the_southern_storm | Event to Velkhar: accept Olen's tribute (non-aggression; Olen gets `zin_dominion_tributary_friend`, so Velkhar's AI does not target it before the march) |
 | `stand_with_the_wardens` | Stand with the Wardens | the_southern_storm | Event to Mirolon: friendship (`zin_mirolon_league_friend`; opinion); Mirolon's proof +2 |
 | `the_warden_league` | The Warden League | stand_with_the_wardens; Mirolon leads a faction | Joins Mirolon's faction |
 | `the_breeze_and_the_lamp` | The Breeze and the Lamp | the_breeze_keepers | Footholds +1 (cap 3): the Houses' healers come to Olen |
 | `the_breeze_alone` | The Breeze Alone | the_breeze_keepers | Footholds −1; drift defence |
-| `the_shrines_shelter` | The Shrines Shelter | the_breeze_turns; `zin_volgan_marches` | Manpower and stability from refugees |
+| `the_shrines_shelter` | The Shrines Shelter | the_breeze_turns; `zin_velkhar_marches` | Manpower and stability from refugees |
 
 ### Spirits
 
@@ -475,7 +475,7 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | `breeze_rises` | The Evening Breeze | Olen | The Holy Breeze | `generic_peace` | "Light the shrines." (stability 0.03) / "Open the cisterns." (political_power 25) |
 | 2 | `rumours_from_nafeher` | Rumours from Nafeher | Olen | The Southern Storm | `ember_lands_storm` | One option. Text: the galleys of Dolon buy more salt than a peaceful land eats; the storms over Nafeher have not lifted in a year |
-| 3 | `olen_offers_tribute` | Tribute from Olen | Volgan | Keep the Old Quiet | `generic_court` | "The quiet holds." (non_aggression with Olen; Volgan political_power 25; for_country Olen: political_power −50 and flag `zin_dominion_tributary_friend`; event_for Olen `an_answer_on_the_wind`; AI 80) / "Nafeher takes no gifts from the north." (event_for Olen `the_wind_falls_still`; AI 20) |
+| 3 | `olen_offers_tribute` | Tribute from Olen | Velkhar | Keep the Old Quiet | `generic_court` | "The quiet holds." (non_aggression with Olen; Velkhar political_power 25; for_country Olen: political_power −50 and flag `zin_dominion_tributary_friend`; event_for Olen `an_answer_on_the_wind`; AI 80) / "Nafeher takes no gifts from the north." (event_for Olen `the_wind_falls_still`; AI 20) |
 | 4 | `olen_offers_friendship` | Friendship from Olen | Mirolon | Stand with the Wardens | `mirolon_passes` | "Stand together." (for_country Olen: flag `zin_mirolon_league_friend`; opinion Olen +15 (`healers_sent`); event_for Olen `an_answer_on_the_wind`; AI 80) / "We keep our own counsel." (event_for Olen `the_wind_falls_still`; AI 20) |
 | 5 | `an_answer_on_the_wind` | An Answer on the Wind | Olen | Accepting options of 3 and 4 | `generic_peace` | One option, "So the wind carries it." Text: the answer has come back on the evening wind, and it is yes |
 | 6 | `the_wind_falls_still` | The Wind Falls Still | Olen | Refusing options of 3 and 4 | `ember_lands_storm` | One option, "We keep our cliffs." (stability 0.02). Text: the envoys came back with nothing |
@@ -490,18 +490,18 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 
 ### Situation in 4A 1748
 
-Nan is a warlord's realm of islands and peninsulas: Nan and Vez Nan, held together by Warlord Dumar of Vez Nan and his captains (roster; names proposed). Its sailors are storm pilots who know the reefs and the storm belt of the Ember Lands' coast, where foreign fleets founder; no other men sail those waters for a living. Inland, beyond Vez Nan's hills, the elders say there is a stair that goes down into the dark, and that long ago a stranger from the north went down it and came back up (proposed telling of an established theft; no more is said). Nan answers to no one and sells to anyone.
+Nan is a warlord's realm of islands and peninsulas: Nan and Nimlol, held together by Warlord Dumar of Nimlol and his captains (roster; names proposed). Its sailors are storm pilots who know the reefs and the storm belt of the Ember Lands' coast, where foreign fleets founder; no other men sail those waters for a living. Inland, beyond Nimlol's hills, the elders say there is a stair that goes down into the dark, and that long ago a stranger from the north went down it and came back up (proposed telling of an established theft; no more is said). Nan answers to no one and sells to anyone.
 
 ### Role
 
 - **Historical path (proposed):** Nan keeps its storm for itself: it sells pilots to no power, fortifies its isles, and stays out of the war unless the war comes to it. It listens to Mirolon's invitation and keeps its own counsel.
-- **Alternatives:** pilots for Nafeher (Volgan's fleet and landings gain from Nan's skill; Nan gets coin and is left alone before the march); pilots for the wardens (Nan ferries Mirolon's exiles north when the passes fall).
+- **Alternatives:** pilots for Nafeher (Velkhar's fleet and landings gain from Nan's skill; Nan gets coin and is left alone before the march); pilots for the wardens (Nan ferries Mirolon's exiles north when the passes fall).
 
 ### Ruler and court (proposed)
 
 | Id | Name | Role | Traits |
 | --- | --- | --- | --- |
-| `<Nan>_zin_ruler` | Warlord Dumar of Vez Nan | Country leader, `zin_dom_warlord` | — |
+| `<Nan>_zin_ruler` | Warlord Dumar of Nimlol | Country leader, `zin_dom_warlord` | — |
 | `zin_regional_nan_seska` | Pilot-Master Seska | Political advisor | `zin_adv_envoy` |
 | `zin_regional_nan_rook` | Rook Saltjaw | Political advisor | `zin_adv_war_speaker` |
 | `zin_regional_nan_vennick` | Old Vennick of the Rim | Political advisor | `zin_adv_whisper_master` |
@@ -509,13 +509,13 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Vez Nan, held togeth
 
 ### Tree `regional_nan` (30 focuses)
 
-**A. The Warlord of Vez Nan** (x 0–2, rows 0–3). Exclusive: *One Warlord* / *The Captains' Moot*.
-- `warlord_of_vez_nan` The Warlord of Vez Nan (1,0; 70) `crown_iron`: political_power 50; event `warlord_speaks`. AI 40.
-- `dumars_captains` Dumar's Captains (0,1; ← warlord_of_vez_nan) `war_council_map`: army_experience 5; political_power 25. AI 20.
-- `the_island_lords` The Island Lords (2,1; ← warlord_of_vez_nan) `anchor_rope`: stability 0.05. AI 20.
+**A. The Warlord of Nimlol** (x 0–2, rows 0–3). Exclusive: *One Warlord* / *The Captains' Moot*.
+- `warlord_of_nimlol` The Warlord of Nimlol (1,0; 70) `crown_iron`: political_power 50; event `warlord_speaks`. AI 40.
+- `dumars_captains` Dumar's Captains (0,1; ← warlord_of_nimlol) `war_council_map`: army_experience 5; political_power 25. AI 20.
+- `the_island_lords` The Island Lords (2,1; ← warlord_of_nimlol) `anchor_rope`: stability 0.05. AI 20.
 - `one_warlord` One Warlord (0,2; ← dumars_captains / the_island_lords; excl the_captains_moot) `sword_shield`: add_spirit `one_warlord_spirit`. AI 15; hist ×2.
 - `the_captains_moot` The Captains' Moot (2,2; ← dumars_captains / the_island_lords; excl one_warlord) `council_table`: add_spirit `captains_moot`. AI 10.
-- `nan_and_vez_nan` Nan and Vez Nan (1,3; ← one_warlord / the_captains_moot; 70) `alliance_rings`: add_spirit `nan_and_vez_nan_spirit`; political_power 50. AI 15.
+- `nan_and_nimlol` Nan and Nimlol (1,3; ← one_warlord / the_captains_moot; 70) `alliance_rings`: add_spirit `nan_and_nimlol_spirit`; political_power 50. AI 15.
 
 **B. The Storm Pilots** (x 4–6, rows 0–3).
 - `storm_pilots` The Storm Pilots (5,0; 70) `storm_sea`: add_spirit `storm_pilots_spirit`; navy_experience 10. AI 35.
@@ -532,11 +532,11 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Vez Nan, held togeth
 
 **D. Between Storm and Sea** (x 12–16, rows 0–2). Three-way exclusive at row 1.
 - `between_storm_and_sea` Between Storm and Sea (14,0) `scroll_treaty`: political_power 25. AI 30.
-- `pilots_for_nafeher` Pilots for Nafeher (12,1; ← between_storm_and_sea; excl pilots_for_the_wardens, pilots_for_no_one) `banner_black`: Avail: exists Volgan. event_for Volgan `nan_offers_pilots`. AI 10; hist ×0.3; free ×2.
+- `pilots_for_nafeher` Pilots for Nafeher (12,1; ← between_storm_and_sea; excl pilots_for_the_wardens, pilots_for_no_one) `banner_black`: Avail: exists Velkhar. event_for Velkhar `nan_offers_pilots`. AI 10; hist ×0.3; free ×2.
 - `pilots_for_the_wardens` Pilots for the Wardens (14,1; ← between_storm_and_sea; excl pilots_for_nafeher, pilots_for_no_one) `warden_crown`: Avail: exists Mirolon. event_for Mirolon `nan_pilots_for_the_wardens`. AI 10; hist ×0.5.
 - `pilots_for_no_one` Pilots for No One (16,1; ← between_storm_and_sea; excl pilots_for_nafeher, pilots_for_the_wardens) `storm_sea`: add_spirit `own_storms`. AI 15; hist ×3.
 - `dark_coin` Dark Coin (12,2; ← pilots_for_nafeher) `coin_chest`: political_power 50; equipment zin_arms_equipment 300. AI 20.
-- `the_exiles_road` The Exiles' Road (14,2; ← pilots_for_the_wardens) `ship_voyage`: Avail: check `zin_regional_nan_exiles_road_open` (global flag `zin_mirolon_fallen`, or Mirolon at war with Volgan). event_for Mirolon `ships_for_the_exiles`. AI 100 when available.
+- `the_exiles_road` The Exiles' Road (14,2; ← pilots_for_the_wardens) `ship_voyage`: Avail: check `zin_regional_nan_exiles_road_open` (global flag `zin_mirolon_fallen`, or Mirolon at war with Velkhar). event_for Mirolon `ships_for_the_exiles`. AI 100 when available.
 - `the_warlords_neutrality` The Warlord's Neutrality (16,2; ← pilots_for_no_one) `banner_plain`: stability 0.05; political_power 25. AI 20.
 
 **E. Island Warbands** (x 18–20, rows 0–2).
@@ -556,9 +556,9 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Vez Nan, held togeth
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
 | `storm_pilots` | The Storm Pilots | — | Spirit: Nan's fleets move and fight well in the storm belt |
-| `pilots_for_nafeher` | Pilots for Nafeher | between_storm_and_sea | Event to Volgan: take the pilots (Volgan gets timed idea `zin_regional_nan_pilots_of_nafeher`; Nan gets coin, non-aggression and `zin_dominion_tributary_friend`) |
+| `pilots_for_nafeher` | Pilots for Nafeher | between_storm_and_sea | Event to Velkhar: take the pilots (Velkhar gets timed idea `zin_regional_nan_pilots_of_nafeher`; Nan gets coin, non-aggression and `zin_dominion_tributary_friend`) |
 | `pilots_for_the_wardens` | Pilots for the Wardens | between_storm_and_sea | Event to Mirolon: friendship (`zin_mirolon_league_friend`) and Nan's promise to carry the exiles |
-| `the_exiles_road` | The Exiles' Road | pilots_for_the_wardens; Mirolon at war with Volgan or fallen | Event to Mirolon: Nan's ships carry 3,000 of Mirolon's people north (Mirolon manpower +3,000; opinion) |
+| `the_exiles_road` | The Exiles' Road | pilots_for_the_wardens; Mirolon at war with Velkhar or fallen | Event to Mirolon: Nan's ships carry 3,000 of Mirolon's people north (Mirolon manpower +3,000; opinion) |
 | `pilots_for_no_one` | Pilots for No One | between_storm_and_sea | The historical road: Nan keeps its storm for itself |
 | `tales_of_the_stair` | Tales of the Stair | — | Flavour; nothing names Roka's fate, the thief or his master |
 
@@ -568,22 +568,22 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Vez Nan, held togeth
 | --- | --- | --- | --- |
 | `one_warlord_spirit` | One Warlord | `political_power_gain` 0.10, `war_support_factor` 0.05 | `one_warlord` |
 | `captains_moot` | The Captains' Moot | `stability_factor` 0.05, `naval_detection` 0.05 | `the_captains_moot` |
-| `nan_and_vez_nan_spirit` | Nan and Vez Nan | `stability_factor` 0.05, `political_power_gain` 0.05 | `nan_and_vez_nan` |
+| `nan_and_nimlol_spirit` | Nan and Nimlol | `stability_factor` 0.05, `political_power_gain` 0.05 | `nan_and_nimlol` |
 | `storm_pilots_spirit` | The Storm Pilots | `naval_speed_factor` 0.05, `navy_org_factor` 0.05, `naval_detection` 0.10 | `storm_pilots` |
 | `storm_wall` | The Storm Is Our Wall | `amphibious_invasion_defence` 0.25, `coastal_bunker_effectiveness_factor` 0.10 | `the_storm_is_our_wall` |
 | `rim_watch` | Watchers on the Rim | `army_intel_factor` 0.05, `enemy_operative_detection_chance_factor` 0.10 | `watchers_on_the_rim` |
 | `own_storms` | Pilots for No One | `drift_defence_factor` 0.10, `trade_opinion_factor` 0.05 | `pilots_for_no_one` |
 | `warlords_host` | The Warlord's Host | `army_attack_factor` 0.05, `army_org_factor` 0.03 | `the_warlords_host` |
 | `storm_shelter` | The Storm Shelters Us | `amphibious_invasion_defence` 0.25, `army_defence_factor` 0.05 | timed, 365 days |
-| `pilots_of_nafeher` (given to Volgan, idea `zin_regional_nan_pilots_of_nafeher`) | Pilots of Nan | `naval_speed_factor` 0.05, `naval_invasion_prep_speed` 0.20 | Volgan, timed 730 days (event 3) |
+| `pilots_of_nafeher` (given to Velkhar, idea `zin_regional_nan_pilots_of_nafeher`) | Pilots of Nan | `naval_speed_factor` 0.05, `naval_invasion_prep_speed` 0.20 | Velkhar, timed 730 days (event 3) |
 
 ### Events (namespace `zin_regional_nan`)
 
 | # | Key | Title | To | Trigger | Picture | Options |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | `warlord_speaks` | The Warlord Speaks | Nan | The Warlord of Vez Nan | `generic_court` | "The captains obey." (political_power 25) / "The isles are heard." (stability 0.03) |
-| 2 | `tales_of_the_stair` | Tales of the Stair | Nan | Tales of the Stair | `ember_lands_storm` | One option. Text: inland of Vez Nan a stair goes down into the dark; long ago a stranger from the north went down it and came back up; the elders do not say what he carried, and no one in Nan has gone to look |
-| 3 | `nan_offers_pilots` | Pilots from Nan | Volgan | Pilots for Nafeher | `generic_sea` | "Take the pilots." (timed_spirit `pilots_of_nafeher` 730 days on Volgan; non_aggression with Nan; for_country Nan: political_power 50 and flag `zin_dominion_tributary_friend`; event_for Nan `an_answer_from_the_isles`; AI 70) / "Nafeher needs no ships." (event_for Nan `the_offer_refused`; AI 30) |
+| 1 | `warlord_speaks` | The Warlord Speaks | Nan | The Warlord of Nimlol | `generic_court` | "The captains obey." (political_power 25) / "The isles are heard." (stability 0.03) |
+| 2 | `tales_of_the_stair` | Tales of the Stair | Nan | Tales of the Stair | `ember_lands_storm` | One option. Text: inland of Nimlol a stair goes down into the dark; long ago a stranger from the north went down it and came back up; the elders do not say what he carried, and no one in Nan has gone to look |
+| 3 | `nan_offers_pilots` | Pilots from Nan | Velkhar | Pilots for Nafeher | `generic_sea` | "Take the pilots." (timed_spirit `pilots_of_nafeher` 730 days on Velkhar; non_aggression with Nan; for_country Nan: political_power 50 and flag `zin_dominion_tributary_friend`; event_for Nan `an_answer_from_the_isles`; AI 70) / "Nafeher needs no ships." (event_for Nan `the_offer_refused`; AI 30) |
 | 4 | `ships_for_the_exiles` | Ships for the Exiles | Mirolon | The Exiles' Road | `generic_sea` | One option, "Carry our people north." (manpower 3000; opinion Nan +20 (`exiles_carried`); AI 100) |
 | 5 | `an_answer_from_the_isles` | An Answer from the Isles | Nan | Accepting options of 3 and 6 | `generic_sea` | One option, "The isles are paid." Text: the offer was taken |
 | 6 | `nan_pilots_for_the_wardens` | Pilots for the Wardens | Mirolon | Pilots for the Wardens | `mirolon_passes` | "Take their hands." (for_country Nan: flag `zin_mirolon_league_friend`; opinion Nan +15 (`pilots_friend`); event_for Nan `an_answer_from_the_isles`; AI 70) / "Nan sells to anyone." (event_for Nan `the_offer_refused`; AI 30) |
@@ -591,13 +591,13 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Vez Nan, held togeth
 
 ### Historical AI route
 
-1748–1750: warlord_of_vez_nan, storm_pilots, island_warbands, dumars_captains, the_island_lords, black_reefs_charted, harbour_of_nan, tales_of_the_stair. 1750–1754: one_warlord, the_storm_is_our_wall, between_storm_and_sea, pilots_for_no_one, the_warlords_neutrality, watchers_on_the_rim, reef_raiders, peninsula_forts, nan_and_vez_nan. 1755 onward: war branch only if attacked; the rest.
+1748–1750: warlord_of_nimlol, storm_pilots, island_warbands, dumars_captains, the_island_lords, black_reefs_charted, harbour_of_nan, tales_of_the_stair. 1750–1754: one_warlord, the_storm_is_our_wall, between_storm_and_sea, pilots_for_no_one, the_warlords_neutrality, watchers_on_the_rim, reef_raiders, peninsula_forts, nan_and_nimlol. 1755 onward: war branch only if attacked; the rest.
 
 ---
 
 ## The Nether
 
-**Status of this section:** proposed design of 25 October 2026, written autonomously while the owner is away (handoff [../../../plans/focus_new_trees/burrikkrit_nether_handoff.md](../../../plans/focus_new_trees/burrikkrit_nether_handoff.md)). Every focus, spirit, event, number and route below is **proposed**; the lore it rests on is listed under "Lore basis for this tree". The design data is [docs/design/focus/regional_nether.json](../../../design/focus/regional_nether.json); it compiles with the builder's focus compiler against the new world roster. The roster makes the Nether a country of its own (tag NET), so the Volgan spec's note that the King of Demons' court "is not a country" is superseded for this tree by the [Nether dossier](../../../lore/regions/nether.md) section 11; the Nether pact itself stays on Puvulan (Volgan's realm) and is moved only through `zin_volgan_add_nether_pact`.
+**Status of this section:** proposed design of 25 October 2026, written autonomously while the owner is away (handoff [../../../plans/focus_new_trees/burrikkrit_nether_handoff.md](../../../plans/focus_new_trees/burrikkrit_nether_handoff.md)). Every focus, spirit, event, number and route below is **proposed**; the lore it rests on is listed under "Lore basis for this tree". The design data is [docs/design/focus/regional_nether.json](../../../design/focus/regional_nether.json); it compiles with the builder's focus compiler against the new world roster. The roster makes the Nether a country of its own (tag NET), so the Velkhar spec's note that the King of Demons' court "is not a country" is superseded for this tree by the [Nether dossier](../../../lore/regions/nether.md) section 11; the Nether pact itself stays on Puvulan (Velkhar's realm) and is moved only through `zin_velkhar_add_nether_pact`.
 
 | Item | Value |
 | --- | --- |
@@ -610,13 +610,13 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Vez Nan, held togeth
 
 ### Lore basis for this tree
 
-**Established or owner-decided:** the Nether, in the south of the Ember Lands, is the seat of the King of Demons; demons need not all serve Volgan; demons raided Aenor and other lands through portals in the Second Age, Agon among them (vault *Nether*, *Agon*); the king has an original name that no text gives, his pacts bind the living, and the dead remain Zol's (K15); devils are bound to their bodies, can be killed, and return only through the lava rite with their skull (K15); the Nether, the Void and the Abyss are distinct; Volgan is never Vez'nan; Volgan's manifested body is destroyed and his spiritual fate stays open (B34).
+**Established or owner-decided:** the Nether, in the south of the Ember Lands, is the seat of the King of Demons; demons need not all serve Velkhar; demons raided Aenor and other lands through portals in the Second Age, Agon among them (vault *Nether*, *Agon*); the king has an original name that no text gives, his pacts bind the living, and the dead remain Zol's (K15); devils are bound to their bodies, can be killed, and return only through the lava rite with their skull (K15); the Nether, the Void and the Abyss are distinct; Velkhar's manifested body is destroyed and his spiritual fate stays open (B34).
 
-**Proposed elsewhere and used here:** the Burning Shore, the Halls and Zarath-Nazur; the houses of the Halls with their pact-names; the house of Agon as one of the oldest and least obedient; the bargain with Nafeher renewed each reign and never sworn; the Nether Maw as a border disputed with Puvulan; the fire-galleys of the Sea of Lava; thralls; the dossier events "A Summoner at the Rim", "Agon Raids Alone", "The Gate of Nezer Smoulders" and "The King Will Not Take the Dead" ([Nether dossier](../../../lore/regions/nether.md) sections 2 to 12); the court of Khorvael, Zhorara, Zarek, Vorathael and Thazira (`tools/content/data/world/characters/ember_lands.json`); the Burning Gate of Nezer; the Nether pact mechanic ([Volgan](../../04_mechanics/volgan_southern_dominion.md) section 5).
+**Proposed elsewhere and used here:** the Burning Shore, the Halls and Zarath-Nazur; the houses of the Halls with their pact-names; the house of Agon as one of the oldest and least obedient; the bargain with Nafeher renewed each reign and never sworn; the Nether Maw as a border disputed with Puvulan; the fire-galleys of the Sea of Lava; thralls; the dossier events "A Summoner at the Rim", "Agon Raids Alone", "The Gate of Nezer Smoulders" and "The King Will Not Take the Dead" ([Nether dossier](../../../lore/regions/nether.md) sections 2 to 12); the court of Khorvael, Zhorara, Zarek, Vorathael and Thazira (`tools/content/data/world/characters/ember_lands.json`); the Burning Gate of Nezer; the Nether pact mechanic ([Velkhar](../../04_mechanics/velkhar_southern_dominion.md) section 5).
 
 **Proposed here:** every focus, spirit, event and number; the houses' settlement (the King's Favour or the Houses' Due) and Agon's two fates; the gates for Nafeher or for the houses; the three answers to the envoys; the Nether keeping the lava-rite pits (owner question NET-3); the three answers to the silence in Nafeher.
 
-**Kept open (no text closes them):** the king's name (never written; the dossier's proposed Kherazel is not used), his kind, rank and relation to Volgan; Agon's own fate (the tree names only his house and its lord Khorvael); which Old God the devils served (no text says); what remains of Volgan ("the throne in Nafeher does not answer", "what remains of the master of Nafeher, no one living can say"). A demon's text never says that every demon is the king's subject.
+**Kept open (no text closes them):** the king's name (never written; the dossier's proposed Kherazel is not used), his kind, rank and relation to Velkhar; Agon's own fate (the tree names only his house and its lord Khorvael); which Old God the devils served (no text says); what remains of Velkhar ("the throne in Nafeher does not answer", "what remains of the master of Nafeher, no one living can say"). A demon's text never says that every demon is the king's subject.
 
 ### Situation in 4A 1748
 
@@ -626,8 +626,8 @@ Under Mount Nether, in the obsidian Halls where the heat is greatest, the King o
 
 ### Role in the story
 
-- **Historical path (proposed):** the king favours the houses he chooses and humbles the house of Agon; he renews the bargain, opens the rings for Nafeher's wars and sells companies to the march north; when Volgan's body breaks he holds the Steward to the bargain. This is a proposal, not lore (owner question NET-1).
-- **Divergences offered:** the king refuses Nafeher (the dossier's `nether_refuses_volgan`: the pact falls by 20 and the Maw is fortified); the rings open for the houses alone; mortal pacts that raise the Gathering Dark (`nether_mortal_pact`); after the break, the king calls the freed demon realms of the island home, or seals the Halls.
+- **Historical path (proposed):** the king favours the houses he chooses and humbles the house of Agon; he renews the bargain, opens the rings for Nafeher's wars and sells companies to the march north; when Velkhar's body breaks he holds the Steward to the bargain. This is a proposal, not lore (owner question NET-1).
+- **Divergences offered:** the king refuses Nafeher (the dossier's `nether_refuses_velkhar`: the pact falls by 20 and the Maw is fortified); the rings open for the houses alone; mortal pacts that raise the Gathering Dark (`nether_mortal_pact`); after the break, the king calls the freed demon realms of the island home, or seals the Halls.
 - **Peaceful start:** nothing available on 1 Lumae 4A 1748 declares war, creates a war goal or a claim. The war branch (G) and `fire_from_the_rings` need the Nether to be at war; the AI never invades the surface.
 
 ### Ruler and court
@@ -653,14 +653,14 @@ All are records of `tools/content/data/world/characters/ember_lands.json`; the t
 | D | The Bargain with Nafeher | 14–18, rows 0–3 | Puvulan exists | 7 | Exclusive three-way: renew, raise the price, or refuse; companies for hire or the Maw disputed; `a_bargain_never_an_oath` |
 | E | The Burning Shore | 21–25, rows 0–3 | start | 8 | Galleries, fire-galleys, fire-glass, outer forts, `the_shore_holds`; the devils of the shore and the lava rite |
 | G | The Houses at War | 1–3, rows 7–8 | at war | 3 | Levies, the shore held, companies through the relit rings |
-| F | Silence in Nafeher (the Volgan beat) | 9–13, rows 7–9 | `zin_volgan_body_destroyed` | 5 | Exclusive three-way choice; `the_long_counsel` |
+| F | Silence in Nafeher (the Velkhar beat) | 9–13, rows 7–9 | `zin_velkhar_body_destroyed` | 5 | Exclusive three-way choice; `the_long_counsel` |
 
 Mutual exclusions: A `the_kings_favour` / `the_houses_due`; C `gates_for_nafeher` / `gates_for_the_houses`; D `renew_the_bargain` / `raise_the_price` / `refuse_nafeher`; F `hold_the_steward_to_the_bargain` / `call_the_kin_home` / `seal_the_halls`.
 
-**The choice when Volgan's body breaks (F).** `silence_in_nafeher` is available only after `zin_volgan_body_destroyed` (a refreshed flag of E4, used here in `available` only). Then:
+**The choice when Velkhar's body breaks (F).** `silence_in_nafeher` is available only after `zin_velkhar_body_destroyed` (a refreshed flag of E4, used here in `available` only). Then:
 
 - **Hold the Steward to the Bargain:** the pact with Puvulan rises by 10 and the opinion holds; the Nether stays Nafeher's paid supplier under the Steward. Needs Puvulan and no earlier refusal.
-- **Call the Kin Home:** for each of Nezer, Khorvrath and Dolon that exists and is no longer a subject (the Volgan spec's `zin_dominion.18` frees members whose oath falls below 40), the event `the_king_calls_the_kin` offers friendship; a kin court that answers is guaranteed by the Nether. Available only when at least one of them stands free (`zin_regional_nether_kin_unsworn`).
+- **Call the Kin Home:** for each of Nezer, Khorvrath and Dolon that exists and is no longer a subject (the Velkhar spec's `zin_dominion.18` frees members whose oath falls below 40), the event `the_king_calls_the_kin` offers friendship; a kin court that answers is guaranteed by the Nether. Available only when at least one of them stands free (`zin_regional_nether_kin_unsworn`).
 - **Seal the Halls:** the rings go dark and the pact falls by 10; a strong defensive spirit.
 
 Cross-branch links: the gates branch's `zin_nether_rings_lit` opens `companies_through_the_rings` in war; a refusal in D closes `gates_for_nafeher`, `companies_for_hire` and `hold_the_steward_to_the_bargain`; giving Agon's house the Maw (A) sours Puvulan's opinion, which the bargain (D) must then buy back; the pacts (B) raise the Gathering Dark through events, the gates (C) through `the_rings_relit`, the devils (E) through their bargain.
@@ -691,14 +691,14 @@ Notation as in this file; "Puvulan: call …" is `for_country Puvulan`; "recruit
 | C | `clear_the_old_rings` | Clear the Old Rings | `quarry_stone` | the_portal_rings | — | 10,1 | 70 | — | bld infrastructure 1 @capital; pp 25 | AI 20 |
 | C | `the_gate_of_nezer_smoulders` | The Gate of Nezer Smoulders | `nether_gate` | the_portal_rings | — | 12,1 | 35 | exists Nezer | event_for Nezer `the_broken_ring` | AI 20 |
 | C | `the_rings_relit` | The Rings Relit | `ring_doors` | clear_the_old_rings + the_gate_of_nezer_smoulders | — | 11,2 | 70 | — | flag `zin_nether_rings_lit`; res [zin_cat_dark_rites] 0.5 ×1; call `zin_world_add_gathering_dark`(value 1) | AI 20 |
-| C | `gates_for_nafeher` | Gates for Nafeher | `banner_black` | the_rings_relit | gates_for_the_houses | 10,3 | 35 | exists Puvulan; not_flag zin_nether_refused_nafeher | Puvulan: call `zin_volgan_add_nether_pact`(value 10); opinion Puvulan `bargain_kept` both ways | AI 15; ×3 if `zin_rules_is_historical` |
-| C | `gates_for_the_houses` | Gates for the Houses | `demon_horn` | the_rings_relit | gates_for_nafeher | 12,3 | 35 | — | spirit `houses_gates`; if exists Puvulan: Puvulan: call `zin_volgan_add_nether_pact`(value -5) | AI 10 |
+| C | `gates_for_nafeher` | Gates for Nafeher | `banner_black` | the_rings_relit | gates_for_the_houses | 10,3 | 35 | exists Puvulan; not_flag zin_nether_refused_nafeher | Puvulan: call `zin_velkhar_add_nether_pact`(value 10); opinion Puvulan `bargain_kept` both ways | AI 15; ×3 if `zin_rules_is_historical` |
+| C | `gates_for_the_houses` | Gates for the Houses | `demon_horn` | the_rings_relit | gates_for_nafeher | 12,3 | 35 | — | spirit `houses_gates`; if exists Puvulan: Puvulan: call `zin_velkhar_add_nether_pact`(value -5) | AI 10 |
 | C | `fire_from_the_rings` | Fire from the Rings | `nether_gate` | gates_for_nafeher / gates_for_the_houses | — | 11,4 | 35 | at_war | timed `fire_from_the_rings_spirit` 180; ws 0.05 | AI 100 |
 | D | `envoys_of_nafeher` | Envoys of Nafeher | `envoy` | — | — | 16,0 | 35 | exists Puvulan | pp 25 | AI 30 |
-| D | `renew_the_bargain` | Renew the Bargain | `handshake_oath` | envoys_of_nafeher | raise_the_price, refuse_nafeher | 14,1 | 35 | — | Puvulan: call `zin_volgan_add_nether_pact`(value 10); pp 50; opinion Puvulan `bargain_kept` both ways | AI 20; ×3 if `zin_rules_is_historical` |
-| D | `raise_the_price` | Raise the Price | `tribute_chest` | envoys_of_nafeher | renew_the_bargain, refuse_nafeher | 16,1 | 35 | — | Puvulan: call `zin_volgan_add_nether_pact`(value 5); pp -50; pp 100; opinion Puvulan `price_raised` both ways | AI 15 |
-| D | `refuse_nafeher` | Refuse Nafeher | `chain_broken` | envoys_of_nafeher | renew_the_bargain, raise_the_price | 18,1 | 35 | — | Puvulan: call `zin_volgan_add_nether_pact`(value -20); opinion Puvulan `refused_nafeher` both ways; spirit `kings_own_counsel`; flag `zin_nether_refused_nafeher` | AI 5; ×0 if `zin_rules_is_historical` |
-| D | `companies_for_hire` | Companies for Hire | `levy_muster` | renew_the_bargain / raise_the_price | — | 15,2 | 70 | exists Puvulan; not_flag zin_nether_refused_nafeher | Puvulan: mp 3000; call `zin_volgan_add_dominion_strength`(value 2); pp 50 | AI 20 |
+| D | `renew_the_bargain` | Renew the Bargain | `handshake_oath` | envoys_of_nafeher | raise_the_price, refuse_nafeher | 14,1 | 35 | — | Puvulan: call `zin_velkhar_add_nether_pact`(value 10); pp 50; opinion Puvulan `bargain_kept` both ways | AI 20; ×3 if `zin_rules_is_historical` |
+| D | `raise_the_price` | Raise the Price | `tribute_chest` | envoys_of_nafeher | renew_the_bargain, refuse_nafeher | 16,1 | 35 | — | Puvulan: call `zin_velkhar_add_nether_pact`(value 5); pp -50; pp 100; opinion Puvulan `price_raised` both ways | AI 15 |
+| D | `refuse_nafeher` | Refuse Nafeher | `chain_broken` | envoys_of_nafeher | renew_the_bargain, raise_the_price | 18,1 | 35 | — | Puvulan: call `zin_velkhar_add_nether_pact`(value -20); opinion Puvulan `refused_nafeher` both ways; spirit `kings_own_counsel`; flag `zin_nether_refused_nafeher` | AI 5; ×0 if `zin_rules_is_historical` |
+| D | `companies_for_hire` | Companies for Hire | `levy_muster` | renew_the_bargain / raise_the_price | — | 15,2 | 70 | exists Puvulan; not_flag zin_nether_refused_nafeher | Puvulan: mp 3000; call `zin_velkhar_add_dominion_strength`(value 2); pp 50 | AI 20 |
 | D | `the_maw_disputed` | The Maw Disputed | `fort_wall` | refuse_nafeher | — | 18,2 | 70 | — | bld bunker 2 @capital; army_xp 10; ws 0.05 | AI 20 |
 | D | `a_bargain_never_an_oath` | A Bargain, Never an Oath | `scroll_treaty` | companies_for_hire / the_maw_disputed | — | 16,3 | 70 | — | pp 100; stab 0.05 | AI 15 |
 | E | `the_burning_shore` | The Burning Shore | `ember_desert` | — | — | 22,0 | 70 | — | bld industrial_complex 1 @capital | AI 25 |
@@ -712,10 +712,10 @@ Notation as in this file; "Puvulan: call …" is `for_country Puvulan`; "recruit
 | G | `the_houses_take_the_field` | The Houses Take the Field | `war_drums` | — | — | 2,7 | 35 | at_war | ws 0.1; mp 2000 | AI 100 |
 | G | `hold_the_burning_shore` | Hold the Burning Shore | `beacon` | the_houses_take_the_field | — | 1,8 | 35 | — | bld coastal_bunker 1 @capital; timed `shore_defended` 180 | AI 100 |
 | G | `companies_through_the_rings` | Companies through the Rings | `nether_gate` | the_houses_take_the_field | — | 3,8 | 35 | flag zin_nether_rings_lit | army_xp 15; eq zin_nether_arms_equipment 300 | AI 100 |
-| F | `silence_in_nafeher` | Silence in Nafeher | `silent_throne` | — | — | 11,7 | 35 | global_flag zin_volgan_body_destroyed | stab 0.05; event `silence_in_nafeher` | AI 100 |
-| F | `hold_the_steward_to_the_bargain` | Hold the Steward to the Bargain | `scroll_treaty` | silence_in_nafeher | call_the_kin_home, seal_the_halls | 9,8 | 35 | exists Puvulan; not_flag zin_nether_refused_nafeher | Puvulan: call `zin_volgan_add_nether_pact`(value 10); pp 50; opinion Puvulan `bargain_kept` both ways | AI 20; ×3 if `zin_rules_is_historical` |
+| F | `silence_in_nafeher` | Silence in Nafeher | `silent_throne` | — | — | 11,7 | 35 | global_flag zin_velkhar_body_destroyed | stab 0.05; event `silence_in_nafeher` | AI 100 |
+| F | `hold_the_steward_to_the_bargain` | Hold the Steward to the Bargain | `scroll_treaty` | silence_in_nafeher | call_the_kin_home, seal_the_halls | 9,8 | 35 | exists Puvulan; not_flag zin_nether_refused_nafeher | Puvulan: call `zin_velkhar_add_nether_pact`(value 10); pp 50; opinion Puvulan `bargain_kept` both ways | AI 20; ×3 if `zin_rules_is_historical` |
 | F | `call_the_kin_home` | Call the Kin Home | `banner_league` | silence_in_nafeher | hold_the_steward_to_the_bargain, seal_the_halls | 11,8 | 35 | `zin_regional_nether_kin_unsworn` | call `zin_regional_nether_call_kin`; stab 0.03 | AI 15; ×0.5 if `zin_rules_is_historical` |
-| F | `seal_the_halls` | Seal the Halls | `ward_circle` | silence_in_nafeher | hold_the_steward_to_the_bargain, call_the_kin_home | 13,8 | 35 | — | spirit `halls_sealed`; if exists Puvulan: Puvulan: call `zin_volgan_add_nether_pact`(value -10) | AI 10 |
+| F | `seal_the_halls` | Seal the Halls | `ward_circle` | silence_in_nafeher | hold_the_steward_to_the_bargain, call_the_kin_home | 13,8 | 35 | — | spirit `halls_sealed`; if exists Puvulan: Puvulan: call `zin_velkhar_add_nether_pact`(value -10) | AI 10 |
 | F | `the_long_counsel` | The Long Counsel of the Halls | `throne_ashen` | hold_the_steward_to_the_bargain / call_the_kin_home / seal_the_halls | — | 11,9 | 70 | — | pp 100; stab 0.05 | AI 100 |
 
 ### Spirits
@@ -740,7 +740,7 @@ Spirit lifecycles: `houses_contend` → `kings_favour_spirit` or `houses_due_spi
 
 ### Events (namespace `zin_regional_nether`)
 
-The non-committal option is listed first (E2). `silence_in_nafeher` uses the gated picture `volgan_broken`; it fires only from a focus whose `available` requires `zin_volgan_body_destroyed`.
+The non-committal option is listed first (E2). `silence_in_nafeher` uses the gated picture `velkhar_broken`; it fires only from a focus whose `available` requires `zin_velkhar_body_destroyed`.
 
 | # | Key | Title | Picture | Options |
 | ---: | --- | --- | --- | --- |
@@ -749,7 +749,7 @@ The non-committal option is listed first (E2). `silence_in_nafeher` uses the gat
 | 3 | `the_dead_are_not_his` | The King Will Not Take the Dead | `grave_muster` | "The heir owes nothing." (stab 0.05) AI 50 / "Offer the heir a pact of his own." (pp 25; call `zin_world_add_gathering_dark`(value 1)) AI 50 |
 | 4 | `the_broken_ring` | The Broken Ring | `ember_lands_storm` | "The ring stays broken, and it stays ours." AI 50 / "Let the keepers look, under guard." (pp 25; opinion FROM `kin_courtesy` both ways; FROM: res [zin_cat_dark_rites] 0.5 ×1) AI 50 |
 | 5 | `the_devils_on_the_shore` | Devils on the Burning Shore | `ember_lands_storm` | "Leave them to their lairs." AI 30 / "Strike a bargain with the devils." (army_xp 15; ws 0.03; call `zin_world_add_gathering_dark`(value 1)) AI 70 |
-| 6 | `silence_in_nafeher` | Silence in Nafeher | `volgan_broken` | "The Halls will choose in their own time." (stab 0.03) |
+| 6 | `silence_in_nafeher` | Silence in Nafeher | `velkhar_broken` | "The Halls will choose in their own time." (stab 0.03) |
 | 7 | `the_king_calls_the_kin` | The King Calls the Kin | `ember_lands_storm` | "Our road is our own." AI 40 / "Answer the Halls." (stab 0.03; opinion FROM `kin_courtesy` both ways; FROM: guarantee "ROOT") AI 60 |
 
 ### Tree scripts and opinion modifiers
@@ -766,7 +766,7 @@ The non-committal option is listed first (E2). `silence_in_nafeher` uses the gat
 
 Flags for other owners (proposed hooks): `zin_nether_pacts_open` and `zin_nether_pacts_deep` (the dossier's decision family "Call on the King of Demons" may open and deepen with them), `zin_nether_keeps_lava_rite` (the bestiary's decision "The Lava Rite"), `zin_nether_rings_lit`, `zin_nether_refused_nafeher`, `zin_nether_agon_humbled`, `zin_nether_agon_holds_maw` (a later Agon rebellion may read them).
 
-Mechanic calls: `zin_volgan_add_nether_pact` and `zin_volgan_add_dominion_strength` in Puvulan's scope (Volgan spec sections 1 and 5), `zin_world_add_gathering_dark`.
+Mechanic calls: `zin_velkhar_add_nether_pact` and `zin_velkhar_add_dominion_strength` in Puvulan's scope (Velkhar spec sections 1 and 5), `zin_world_add_gathering_dark`.
 
 ### AI
 
@@ -775,7 +775,7 @@ Mechanic calls: `zin_volgan_add_nether_pact` and `zin_volgan_add_dominion_streng
 | Opening, historical rule | A, B, D and E first; `the_kings_favour` (×2), `renew_the_bargain` (×3), `gates_for_nafeher` (×3); `refuse_nafeher` ×0 |
 | After the break, historical rule | `hold_the_steward_to_the_bargain` (×3), `call_the_kin_home` ×0.5 |
 | War | G and `fire_from_the_rings` weight 100 once at war; no AI strategy toward conquest: the Nether defends its island and sells companies |
-| AI strategies | befriend Puvulan 30 unless `zin_nether_refused_nafeher`; antagonize Puvulan 25 after a refusal; befriend Nezer, Khorvrath and Dolon 15 each after `zin_volgan_body_destroyed` |
+| AI strategies | befriend Puvulan 30 unless `zin_nether_refused_nafeher`; antagonize Puvulan 25 after a refusal; befriend Nezer, Khorvrath and Dolon 15 each after `zin_velkhar_body_destroyed` |
 
 ### Owner questions (proposed elements)
 
@@ -785,7 +785,7 @@ Mechanic calls: `zin_volgan_add_nether_pact` and `zin_volgan_add_dominion_streng
 | NET-2 | May the king call the freed demon realms of the island (Nezer, Khorvrath, Dolon) to the Halls as friends after the break? | Yes, as a divergence, by guarantee and opinion only |
 | NET-3 | Who performs the lava rite (bestiary 1.22, open)? May the Nether's houses keep the pits on the Burning Shore? | The tree lets the Nether keep them (`zin_nether_keeps_lava_rite`) |
 | NET-4 | Does the house of Agon stay a house of the Halls (Nether dossier question 3)? | Yes; the tree names only its lord Khorvael and never Agon's own fate |
-| NET-5 | The stance `zin_shadow_dread` for a realm not sworn to Volgan (characters file, "Owner to confirm") | The tree assumes Shadow |
+| NET-5 | The stance `zin_shadow_dread` for a realm not sworn to Velkhar (characters file, "Owner to confirm") | The tree assumes Shadow |
 
 ### Registration (for the lead)
 
@@ -797,13 +797,13 @@ The tree is written for the merged world roster (the Nether, Puvulan, Khorvrath)
 
 ### Builder and files (per tree)
 
-The content builder's focus compiler, `tools/content/modules/focus_compiler.mjs` ([00_format_and_compiler.md](../00_format_and_compiler.md)), reads each tree's data file and writes these files in the builder's one transaction through the shared rewrite engine (`tools/content/apply.mts`). Names: `nezer`, `demon`, `dolon`, `olen`, `nan`. The builder resolves country names (Volgan, Mirolon, Aenor and the five owners) to tags at build time.
+The content builder's focus compiler, `tools/content/modules/focus_compiler.mjs` ([00_format_and_compiler.md](../00_format_and_compiler.md)), reads each tree's data file and writes these files in the builder's one transaction through the shared rewrite engine (`tools/content/apply.mts`). Names: `nezer`, `demon`, `dolon`, `olen`, `nan`. The builder resolves country names (Velkhar, Mirolon, Aenor and the five owners) to tags at build time.
 
 | Path | Content |
 | --- | --- |
 | `docs/design/focus/regional_<name>.json` | Tree data, `"tier": "regional"`, `"countries": ["<Country>"]` |
 | `common/national_focus/zin_regional_<name>.txt` | Compiled tree; its `country` block selects the owner, so the interim Long Peace tree no longer applies to it |
-| `common/ideas/zin_focus_regional_<name>.txt` | Spirits (Nan's file also holds `zin_regional_nan_pilots_of_nafeher`, given to Volgan) |
+| `common/ideas/zin_focus_regional_<name>.txt` | Spirits (Nan's file also holds `zin_regional_nan_pilots_of_nafeher`, given to Velkhar) |
 | `events/zin_regional_<name>.txt` | Events (effect-triggered only) |
 | `common/scripted_effects/zin_regional_<name>.txt`, `common/scripted_triggers/zin_regional_<name>.txt` | The scripts below |
 | `common/opinion_modifiers/zin_regional_<name>.txt` | Olen: `healers_sent` (+15, decay 0.25). Nan: `pilots_friend` (+15, decay 0.25), `exiles_carried` (+20, decay 0.25). From the tree data's `opinion_modifiers` block |
@@ -818,28 +818,28 @@ The content builder's focus compiler, `tools/content/modules/focus_compiler.mjs`
 | --- | --- | --- | --- |
 | `zin_regional_<tree>_oath_at_least` (`value`) | trigger | Nezer, Demon, Dolon | `check_variable = { zin_dominion_oath >= $value$ }` |
 | `zin_regional_<tree>_gain_autonomy` (`value`) | effect | Nezer, Demon, Dolon | `if = { limit = { is_subject = yes } add_autonomy_ratio = { value = $value$ localization = zin_regional_<tree>_autonomy } }` |
-| `zin_regional_<tree>_crown_free` | effect | Nezer, Demon, Dolon | If ROOT is Volgan's subject: `add_autonomy_ratio` 0.5. If free: `add_ideas = zin_regional_<tree>_own_crown`. The stance stays `zin_shadow_dread` |
-| `zin_regional_dolon_send_arms` | effect | Dolon | `send_equipment = { target = <Volgan tag> type = zin_arms_equipment amount = 500 }` |
+| `zin_regional_<tree>_crown_free` | effect | Nezer, Demon, Dolon | If ROOT is Velkhar's subject: `add_autonomy_ratio` 0.5. If free: `add_ideas = zin_regional_<tree>_own_crown`. The stance stays `zin_shadow_dread` |
+| `zin_regional_dolon_send_arms` | effect | Dolon | `send_equipment = { target = <Velkhar tag> type = zin_arms_equipment amount = 500 }` |
 | `zin_regional_dolon_is_coastal`, `zin_regional_olen_is_coastal` | trigger | Dolon, Olen | `any_owned_state = { is_coastal = yes }` |
-| `zin_regional_demon_volgan_bargained` | trigger | Demon | `<Volgan tag> = { OR = { has_country_flag = zin_volgan_nether_bargain has_country_flag = zin_volgan_nether_bent } }` |
-| `zin_regional_demon_volgan_gate_pact` | trigger | Demon | `<Volgan tag> = { has_country_flag = zin_volgan_gate_pact }` |
+| `zin_regional_demon_velkhar_bargained` | trigger | Demon | `<Velkhar tag> = { OR = { has_country_flag = zin_velkhar_nether_bargain has_country_flag = zin_velkhar_nether_bent } }` |
+| `zin_regional_demon_velkhar_gate_pact` | trigger | Demon | `<Velkhar tag> = { has_country_flag = zin_velkhar_gate_pact }` |
 | `zin_regional_olen_mirolon_leads_faction` | trigger | Olen | `<Mirolon tag> = { is_faction_leader = yes }` |
-| `zin_regional_nan_exiles_road_open` | trigger | Nan | `OR = { has_global_flag = zin_mirolon_fallen <Mirolon tag> = { has_war_with = <Volgan tag> } }` |
+| `zin_regional_nan_exiles_road_open` | trigger | Nan | `OR = { has_global_flag = zin_mirolon_fallen <Mirolon tag> = { has_war_with = <Velkhar tag> } }` |
 | `zin_regional_<tree>_opinion` (`who`, `modifier`) | effect | Olen, Nan | `add_opinion_modifier = { target = $who$ modifier = zin_regional_<tree>_$modifier$ }` and `$who$ = { add_opinion_modifier = { target = ROOT modifier = zin_regional_<tree>_$modifier$ } }` |
 
 ### Names other systems read or this spec needs
 
 | Name | Kind | Owner | Use |
 | --- | --- | --- | --- |
-| `zin_volgan_add_oath` (`target`, `value`), `zin_volgan_add_dominion_strength` (`value`), `zin_volgan_add_nether_pact` (`value`), `zin_mirolon_add_proof` (`value`) | scripted effects | [Volgan spec](../../04_mechanics/volgan_southern_dominion.md) | The shorthands |
-| `zin_dominion_oath` | variable, member country | Volgan spec | Sworn realms' branches |
-| `zin_volgan_nether_bargain`, `zin_volgan_nether_bent`, `zin_volgan_gate_pact` | Volgan country flags | Volgan spec | Demon's branch C and F |
-| `zin_volgan_marches`, `zin_volgan_body_destroyed`, `zin_mirolon_fallen`, `zin_eindil_named`, `zin_eindil_stage` | global flags and variable | contract, Volgan spec | Gates |
-| `zin_dominion_own_road` | country flag (contract additions) | set by the Volgan spec's `zin_dominion.22` option "seek its own road" | Opens the sworn realms' branch D before oath falls below 40 |
-| `zin_dominion_tributary_friend` | country flag (contract additions) | set by Olen's and Nan's events to Volgan, and by the shared Ember Lands tree | Volgan's AI does not plan war on this realm before `zin_volgan_marches`; after the march it offers client-crown terms rather than conquest (dependency on the Volgan spec's AI) |
+| `zin_velkhar_add_oath` (`target`, `value`), `zin_velkhar_add_dominion_strength` (`value`), `zin_velkhar_add_nether_pact` (`value`), `zin_mirolon_add_proof` (`value`) | scripted effects | [Velkhar spec](../../04_mechanics/velkhar_southern_dominion.md) | The shorthands |
+| `zin_dominion_oath` | variable, member country | Velkhar spec | Sworn realms' branches |
+| `zin_velkhar_nether_bargain`, `zin_velkhar_nether_bent`, `zin_velkhar_gate_pact` | Velkhar country flags | Velkhar spec | Demon's branch C and F |
+| `zin_velkhar_marches`, `zin_velkhar_body_destroyed`, `zin_mirolon_fallen`, `zin_einar_named`, `zin_einar_stage` | global flags and variable | contract, Velkhar spec | Gates |
+| `zin_dominion_own_road` | country flag (contract additions) | set by the Velkhar spec's `zin_dominion.22` option "seek its own road" | Opens the sworn realms' branch D before oath falls below 40 |
+| `zin_dominion_tributary_friend` | country flag (contract additions) | set by Olen's and Nan's events to Velkhar, and by the shared Ember Lands tree | Velkhar's AI does not plan war on this realm before `zin_velkhar_marches`; after the march it offers client-crown terms rather than conquest (dependency on the Velkhar spec's AI) |
 | `zin_mirolon_league_friend` | country flag (Mirolon tree, contract additions) | set here by Mirolon's answers | Mirolon's *The Warden League* invites the realm |
 | `zin_afrit_add_footholds` | scripted effect | [Afrit](../../04_mechanics/afrit_hidden_council.md) | Olen's footholds (the demon realms' cap is 0 and they never call it) |
-| `zin_eindil_add_regard`, `zin_eindil_add_renown` | scripted effects | [Eindil's journey](../../04_mechanics/eindil_journey.md) | Olen's *The Breeze Carries Word* |
+| `zin_einar_add_regard`, `zin_einar_add_renown` | scripted effects | [Einar's journey](../../04_mechanics/einar_journey.md) | Olen's *The Breeze Carries Word* |
 | `zin_shadow_dread`, `zin_wild_freeholds`, `zin_dom_warlord`, `zin_adv_*` | stances and advisor traits | [ideologies and politics](../../00_foundation/02_ideologies_and_politics.md) | Rulers and courts |
 | `zin_rules_is_historical`, `zin_rules_is_free` | scripted triggers | [defines and rules](../../00_foundation/05_defines_and_rules.md) | AI factors |
 
@@ -853,32 +853,32 @@ Catalog keys only; none new. Each event's picture is in its table: `ember_lands_
 
 ### Current game state
 
-Today Nezer, Demon and Dolon are Volgan's subjects (roster) but carry the roster's Wild ideology; the politics spec makes them Shadow (`zin_shadow_dread`) before these trees ship. All five run the interim Long Peace tree, their rulers carry generated names until the characters spec ships, and the game still starts in 1936 until the calendar spec ships. The trees call the Volgan, Mirolon, Afrit and journey systems, so they are built in phase 6 after those mechanics (phase 3).
+Today Nezer, Demon and Dolon are Velkhar's subjects (roster) but carry the roster's Wild ideology; the politics spec makes them Shadow (`zin_shadow_dread`) before these trees ship. All five run the interim Long Peace tree, their rulers carry generated names until the characters spec ships, and the game still starts in 1936 until the calendar spec ships. The trees call the Velkhar, Mirolon, Afrit and journey systems, so they are built in phase 6 after those mechanics (phase 3).
 
 ## AI
 
 - Historical routes above apply under `check zin_rules_is_historical`; PLAUSIBLE uses the "hist" factors moved halfway toward 1; FREE uses base weights.
-- **Sworn realms** keep their oath: each takes its oath focuses in 4A 1748–1750, and the "own road" head stays unavailable until oath falls below 40 or the realm seeks its own road. They take the war head the month Volgan's war begins. After the body breaks the aftermath choice follows the oath (×3 toward the side the oath favours), which agrees with the Volgan spec's `zin_dominion.18`.
+- **Sworn realms** keep their oath: each takes its oath focuses in 4A 1748–1750, and the "own road" head stays unavailable until oath falls below 40 or the realm seeks its own road. They take the war head the month Velkhar's war begins. After the body breaks the aftermath choice follows the oath (×3 toward the side the oath favours), which agrees with the Velkhar spec's `zin_dominion.18`.
 - **Olen** takes *Stand with the Wardens* (hist ×2) and joins the Warden League if Mirolon forms it; **Nan** takes *Pilots for No One* (hist ×3).
-- **AI strategies** (tree data `ai_strategies`): sworn realms `befriend` Volgan 50; Olen `befriend` Mirolon 30; Nan none.
+- **AI strategies** (tree data `ai_strategies`): sworn realms `befriend` Velkhar 50; Olen `befriend` Mirolon 30; Nan none.
 
 ## Acceptance
 
 1. The compiler builds the five trees with 32, 30, 30, 32 and 30 focuses, unique positions, every focus below its prerequisites, every exclusive pair written on both focuses, days multiples of 7 and every icon in the catalog; the HOI4 Agent Tools focus inspector and script validator pass on the staged files.
 2. Scan: no focus of the five trees has `wargoal`, `claims_on`, `cores_on` or a war declaration; no Nezer, Demon or Dolon focus calls `zin_afrit_add_footholds`.
 3. No localisation key is shared by a focus and an idea of the same tree; every spirit modifier exists in the 1.19.3 modifier documentation; every called effect and trigger exists in the staged files.
-4. Localisation scan: no `zin_regional_nezer`, `_demon`, `_dolon`, `_olen` or `_nan` text names Afrit or the King of Demons, states Roka's fate, places Dardan, or says that Volgan's spirit died, survived or lives on ("is dead", "destroyed forever", "survives", "lives on").
-5. *Open the Gate for Nafeher*, *Envoys Below*, *The Bargain of This Reign* and *Fire at the Gate* change `zin_nether_pact` only through `zin_volgan_add_nether_pact` (scan).
-6. Scripted tests with forced flags and variables: each sworn realm's own-road head is available only with oath below 40 or `zin_dominion_own_road`; each aftermath head only after `zin_volgan_body_destroyed`; Olen's event 3 accept option sets `zin_dominion_tributary_friend` on Olen; Nan's event 3 accept option gives Volgan `zin_regional_nan_pilots_of_nafeher` for 730 days.
+4. Localisation scan: no `zin_regional_nezer`, `_demon`, `_dolon`, `_olen` or `_nan` text names Afrit or the King of Demons, states Roka's fate, places Dardan, or says that Velkhar's spirit died, survived or lives on ("is dead", "destroyed forever", "survives", "lives on").
+5. *Open the Gate for Nafeher*, *Envoys Below*, *The Bargain of This Reign* and *Fire at the Gate* change `zin_nether_pact` only through `zin_velkhar_add_nether_pact` (scan).
+6. Scripted tests with forced flags and variables: each sworn realm's own-road head is available only with oath below 40 or `zin_dominion_own_road`; each aftermath head only after `zin_velkhar_body_destroyed`; Olen's event 3 accept option sets `zin_dominion_tributary_friend` on Olen; Nan's event 3 accept option gives Velkhar `zin_regional_nan_pilots_of_nafeher` for 730 days.
 7. One in-game year in the isolated Linux run from 1 Thaw 4A 1748 (historical rule): no Ember Lands war starts, the five trees load without errors in the log, Nezer, Demon and Dolon take *Answer the Summons*, *First of the Sworn* and *The Forges of Dolon* in the first year, and their oaths stay at 50 or more.
 
 ## Open questions
 
 Owner questions are listed in [OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md) (regions: dark, magical, dead, 9 to 13); the work proceeds on the proposal given.
 
-1. **Who owns the Nether?** (owner) Works on: the Nether is a court beyond Demon's border, not a country (Volgan spec); Demon's branch C speaks of "the Nether's edge". If the owner gives the Nether to a separate demon realm, branch C becomes diplomacy with that country.
-2. **Vez Nan and the Abyss.** (owner) Works on: the roster, Nan holds Nan and Vez Nan; Nan's branch C speaks of a stair inland of Vez Nan without placing the Abyss.
+1. **Who owns the Nether?** (owner) Works on: the Nether is a court beyond Demon's border, not a country (Velkhar spec); Demon's branch C speaks of "the Nether's edge". If the owner gives the Nether to a separate demon realm, branch C becomes diplomacy with that country.
+2. **Nimlol and the Abyss.** (owner) Works on: the roster, Nan holds Nan and Nimlol; Nan's branch C speaks of a stair inland of Nimlol without placing the Abyss.
 3. **The sworn realms after the body breaks.** (owner) Works on: the oath decides; on the historical path Demon stays with the Steward and Nezer goes its own way.
-4. **Olen's Holy Breeze and the tribute.** (owner) Works on: Olen keeps a faith of the sea wind (proposed) and the Houses' healers may work beside it; free realms may buy Volgan's quiet with tribute before the march.
+4. **Olen's Holy Breeze and the tribute.** (owner) Works on: Olen keeps a faith of the sea wind (proposed) and the Houses' healers may work beside it; free realms may buy Velkhar's quiet with tribute before the march.
 5. **Dolon's Dead Sea.** (owner) Works on: a salt inland water (proposed).
 6. **Nan's storm pilots.** Settled: Nan's men may sail the storm belt, as the magic spec spares the Ember Lands realms; *The Storm Pilots* gives naval modifiers only and changes no storm rule.

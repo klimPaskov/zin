@@ -12,7 +12,7 @@ This is a permanent Hearts of Iron IV overhaul set in Aoaz, published at https:/
 
 - On 17 October 2026 the owner authorized a full content overhaul: mechanics, interface, events, focus trees, decisions, ideologies, units and technologies. The plan is in `docs/design/overhaul.md`.
 - The geography is the owner-approved layout of 17 October 2026 with the central sea widened on 18 October, recorded in `docs/generation/assumptions.md`. Change it only on the owner's request.
-- Mechanics, interface, countries and states come first. The owner's lore vault (`docs/lore/vault/`) is canon: follow its Canon Policy, never present proposed material as established, and use Eindil (not Einendil).
+- Mechanics, interface, countries and states come first. The owner's lore vault (`docs/lore/vault/`) is canon: follow its Canon Policy, never present proposed material as established, and use Einar (formerly Eindil, earlier Einendil).
 - Never copy assets, text or scripts from other mods, including the Lord of the Rings mods. Study them for design only. All art is new and image-generated; code may only slice, resize and convert generated images. Record every generation in `art/source/provenance.jsonl`.
 
 ### Engineering

@@ -6,7 +6,7 @@ updated: 2026-10-24
 
 # Proposed characters of the First Age
 
-The following characters were created as candidate additions on 17 October 2026. Their names, biographies, orders, and actions are **not** established lore unless adopted. The owner already established the king who founded the Grand Alliance, King Lorien of the Gala elves, and Elzon's defense, although the new king's name is undecided. Elzon has since been confirmed as a **Great Spirit**, the **Great Necromancer**, and a loyal servant of Volgan. His earlier biography remains partly unknown.
+The following characters were created as candidate additions on 17 October 2026. Their names, biographies, orders, and actions are **not** established lore unless adopted. The owner already established the king who founded the Grand Alliance, King Lorien of the Gala elves, and Elzon's defense, although the new king's name is undecided. Elzon has since been confirmed as a **Great Spirit**, the **Great Necromancer**, and a loyal servant of Velkhar. His earlier biography remains partly unknown.
 
 | Candidate | Suggested position | Important story function |
 | --- | --- | --- |
@@ -15,10 +15,10 @@ The following characters were created as candidate additions on 17 October 2026.
 | **Taryn of Gunwaith** | West Lands commander | Demands political guarantees before aiding the kingdom that historically colonized the West |
 | **Senra of the Pupor Isles** | Island fleet captain | Makes the multinational alliance's sea supply and far-flung troop movements possible |
 | **Brunek of the Stone Roads** | Dwarven military engineer | Holds the Dardan crossings beside giants without establishing a dwarven homeland |
-| **Rovek of Dondor** | Independent Dark Lands leader | Shows that the Dark Lands were not united behind Volgan |
-| **Ithren of the Threshold** | Allied Great Spirit associated with boundaries | Assists Volgan's banishment and becomes bound to the ward at Dardan |
+| **Rovek of Dondor** | Independent Dark Lands leader | Shows that the Dark Lands were not united behind Velkhar |
+| **Ithren of the Threshold** | Allied Great Spirit associated with boundaries | Assists Velkhar's banishment and becomes bound to the ward at Dardan |
 | **Maerul of the Deep Stone** | Allied Great Spirit | Resists the Damned Spirits and helps seal underground ruptures |
-| **Vareth the Pale** | Commander of corrupted elves | Represents the corruption and divided loyalties of elf peoples in Volgan's host |
+| **Vareth the Pale** | Commander of corrupted elves | Represents the corruption and divided loyalties of elf peoples in Velkhar's host |
 
 ## Story cautions
 

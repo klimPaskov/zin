@@ -472,10 +472,10 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_awake
+			has_global_flag = zin_einar_awake
 		}
 		allow_branch = {
-			has_global_flag = zin_eindil_awake
+			has_global_flag = zin_einar_awake
 		}
 		ai_will_do = {
 			factor = 30
@@ -503,9 +503,9 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			set_temp_variable = { zin_arg_value = 2 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 			custom_effect_tooltip = zin_regional_lambin_a_stranger_on_the_downs_tip_1
 		}
 	}
@@ -554,10 +554,10 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					has_global_flag = zin_eindil_awake
+					has_global_flag = zin_einar_awake
 				}
 				set_temp_variable = { zin_arg_value = 5 }
-				zin_eindil_add_regard = yes
+				zin_einar_add_regard = yes
 			}
 		}
 	}
@@ -572,7 +572,7 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_war_king
+			has_global_flag = zin_einar_war_king
 		}
 		ai_will_do = {
 			factor = 40
@@ -596,7 +596,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			set_temp_variable = { zin_arg_value = 5 }
 			zin_west_add_unity = yes
 		}
@@ -1018,16 +1018,16 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 		}
 		allow_branch = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 		}
 		ai_will_do = {
 			factor = 300
 		}
 		completion_reward = {
-			zin_eindil_join_coalition = yes
+			zin_einar_join_coalition = yes
 			add_war_support = 0.05
 		}
 	}

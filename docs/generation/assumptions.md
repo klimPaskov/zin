@@ -13,7 +13,7 @@ The map is 5120 × 2560 pixels, the largest HOI4 accepts at this height (the eng
 | Triton's Islands | Tritons Islands | West of the West Lands, with added islands |
 | North Lands | East-Earth ("West Earth") | Close north of the Middle Lands, as drawn |
 | Dark Lands | Dark Lands | Between Lerendor and the Middle Lands, across narrow straits |
-| Middle Lands | Rush Land | Centre; includes Aenor Isle (Rush Islands) |
+| Middle Lands | Middle Lands | Centre; includes Aenor Isle |
 | Magical Lands | Magical Lands | East of the Middle Lands on the same landmass, extended toward the East Lands across a rift sea |
 | Zol's Mistake | Ocean of Edvoid | The whole black north: a generated wasteland landmass and black island arcs |
 | East Lands | South-Earth | Mirrored; runs off the east and south edges; open water separates it from the Middle Lands |
@@ -34,20 +34,20 @@ Name anchors, capitals and the Great Wall line pass through the same transform (
 
 ## Countries
 
-- Each drawn region becomes a country unless the owner merged it: Kilinti with the Kilinti Forests, Lerendor with Lerenwaith, and Rush with its central homeland as Aenor, the Middle Kingdom.
+- Each drawn region becomes a country unless the owner merged it: Kilinti with the Kilinti Forests, Lerendor with Lerenwaith, and Aenor with its central homeland, the Middle Kingdom.
 - Bordon, Dreson, Dulundur, Troll Forest, Nolorim and Herez are separate countries at the owner's request.
 - The owner added the Magical Forest elven realm, Afrit's small hidden seat, the Worshipdom (Zilin Hills, Magical Lands; his real power is the Hidden Council inside Aenor), and Horos's Castle of Yeldenne (Mp'E, frozen north of the Cold Lands).
-- Zol holds every province of the black north. Volgan holds the Dead Lands' interior; Demon, Dolon and Nezer are its puppets; Mirolon is its rival.
+- Zol holds every province of the black north. Velkhar holds the Dead Lands' interior; Demon, Dolon and Nezer are its puppets; Mirolon is its rival.
 - Aenor rules its homeland and holds 26 Middle Lands puppets, among them Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Asgard and Herez. Cursed Lands and Bloody Forest stay independent.
 - The Great Wall of Aenor (the brown band drawn from the Organ Mountains past Lunhrim and around Kingson) is a hard border between Middle Lands and Magical Lands countries.
 - Every mainland country is one connected piece; island possessions are allowed, and a small island has one owner.
 - Eight drawn polities still lie beyond the map or more than 90 pixels from land: Tumo, Lands of Burning Men, Morodor, Shindor, Shachihata, Surla Islands, Poolho Cold Lands and Crepon Islands.
 - Each country has a people, an ideology and a stance from the owner-editable table `docs/design/countries.csv`; rows match by country name, because tags follow the politics order.
-- Named rulers follow the lore: the Golden King (Aenor), Volgan, Zol, Afrit (Worshipdom), Horos (Yeldenne) and King Lorien (Gala Elves). Other rulers carry generated regional names.
+- Named rulers follow the lore: the Golden King (Aenor), Velkhar, Zol, Afrit (Worshipdom), Horos (Yeldenne) and King Lorien (Gala Elves). Other rulers carry generated regional names.
 
 ## Capitals and settlements
 
-A capital is a drawn city label inside the country where one exists. Otherwise it, and every unnamed victory-point settlement, gets a name generated from syllables of the same sheet's drawn names. No such name carries an antagonist's name (Zol, Volgan, Afrit, Edvoid), a region's name, an old name (Rush, Klinti, Sunhot) or a near-copy of a drawn name. Generated names are placeholders the owner can replace.
+A capital is a drawn city label inside the country where one exists. Otherwise it, and every unnamed victory-point settlement, gets a name generated from syllables of the same sheet's drawn names. No such name carries an antagonist's name (Zol, Velkhar, Afrit, Edvoid), a region's name, an old name (Klinti, Sunhot) or a near-copy of a drawn name. Generated names are placeholders the owner can replace.
 
 ## States and buildings
 

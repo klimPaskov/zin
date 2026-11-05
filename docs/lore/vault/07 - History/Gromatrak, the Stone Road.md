@@ -6,7 +6,7 @@ updated: 2026-10-25
 
 # Gromatrak, the Stone Road
 
-**Established (owner, 25 October 2026; decision K64):** Gromatrak was the dwarves' realm under the seas, a union of the holds of every great range joined by roads through the deep rock. In the First Age the dwarves let the sea into their own roads to drown the Damned Spirits that Volgan released, and Tromahrim, the Great Hall of the Deep King, lies under the Sea of Monsters. A Sea-Door can be opened in play at great risk.
+**Established (owner, 25 October 2026; decision K64):** Gromatrak was the dwarves' realm under the seas, a union of the holds of every great range joined by roads through the deep rock. In the First Age the dwarves let the sea into their own roads to drown the Damned Spirits that Velkhar released, and Tromahrim, the Great Hall of the Deep King, lies under the Sea of Monsters. A Sea-Door can be opened in play at great risk.
 
 **Status of this note:** owner-adopted on 25 October 2026 (decision K64). The **Disputed** and **Mystery kept** items are not answered in text, and the names in quotation marks are working labels. The details are in the design addendum `docs/plans/deep_history/k62_fallen_realms.md`, and the play-facing summary is `docs/specs/02_lore/10_fallen_realms.md`.
 
@@ -33,7 +33,7 @@ It is the only realm that ever spanned three landmasses, and a dwarf could walk 
 
 ## How it fell
 
-In Volgan's war the Damned Spirits rose from deep beneath the mountains and the underground world, and they came into the Stone Roads. The Deep King ordered the roads under the sea broken and the sea let in, and Tromahrim drowned with the spirits inside it, while Kunhrim's delvers collapsed the tunnels at Dardan.
+In Velkhar's war the Damned Spirits rose from deep beneath the mountains and the underground world, and they came into the Stone Roads. The Deep King ordered the roads under the sea broken and the sea let in, and Tromahrim drowned with the spirits inside it, while Kunhrim's delvers collapsed the tunnels at Dardan.
 
 The four holds were cut off from one another and have had no Deep King since. Each keeps a sealed **Sea-Door** (working label) at the head of its old road.
 
@@ -72,4 +72,4 @@ Brunek of the Stone Roads, the dwarven engineer on the vault's First Age roster,
 The other fallen realms are [[Muzerar, the Low Country]], [[Tarkia, the Bridge Kingdom]], [[Rhabtarkia, the Kalioth Crown]], [[Margorodai, the Sea-Roads]] and [[Heulufaenn, the Sunfields]].
 The dates are in [[Timeline]] and [[Ages of Aoaz]].
 
-[[Battle of Dardan|Dardan]] · [[The First Age of Aoaz]] · [[Grand Alliance]] · [[Volgan]] · [[Damned Spirits]] · [[Peoples of Aoaz]] · [[Timeline]] · [[Ages of Aoaz]]
+[[Battle of Dardan|Dardan]] · [[The First Age of Aoaz]] · [[Grand Alliance]] · [[Velkhar]] · [[Damned Spirits]] · [[Peoples of Aoaz]] · [[Timeline]] · [[Ages of Aoaz]]

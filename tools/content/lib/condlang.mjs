@@ -5,7 +5,7 @@
 //   rev              F:zin_afrit_revealed
 //   hub              the viewer is the Worshipdom (zin_chr_viewer_is_hub)
 //   heir             the heir's name is public to the viewer (zin_chr_heir_known)
-//   S>=<n>           global.zin_eindil_stage is at least n
+//   S>=<n>           global.zin_einar_stage is at least n
 //   D:<loop>         the viewer has passed the knowledge gate of a fallen realm (zin_chr_deep_<loop>)
 //   a, b   a | b   ( ... )     and, or, grouping (',' binds tighter than '|')
 //
@@ -63,7 +63,7 @@ export function condTrigger(ast, names = {}) {
     if (a.startsWith('F:')) return `has_global_flag = ${a.slice(2)}`;
     if (a.startsWith('D:')) return `zin_chr_deep_${a.slice(2)} = yes`;
     const s = /^S>=(\d+)$/.exec(a);
-    if (s) return `check_variable = { global.zin_eindil_stage > ${Number(s[1]) - 1} }`;
+    if (s) return `check_variable = { global.zin_einar_stage > ${Number(s[1]) - 1} }`;
     throw new Error(`unknown atom ${a}`);
   }
   const inner = ast.args.map(x => condTrigger(x, names)).join('\n');

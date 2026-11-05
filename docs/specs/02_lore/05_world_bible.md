@@ -22,8 +22,8 @@ Rules the bible keeps:
 
 1. Where the vault is silent, the bible proposes. Where the vault speaks, the vault wins ([Canon Policy](../../lore/vault/Canon%20Policy.md)).
 2. No New God is named except Glernaen [E]. Faiths describe what mortals believe, and mortals can be wrong (the vault says they mistake Lesser Spirits for gods).
-3. Open questions stay open: the dwarves' homeland, the relation of the Gala and Sunhot elves, who governs Zol's Mistake for Zol, the King of Demons' name, the name of Roka's people, the Golden King's own name, the place of Dardan, whether Volgan's spirit survives, what "Ainu" means, and whether Aenor is named for Aen.
-4. The start is fixed: 1 Thaw 4A 1748, peace, the Golden King reigns, Eindil has not appeared, Afrit is unrevealed.
+3. Open questions stay open: the dwarves' homeland, the relation of the Gala and Sunhot elves, who governs Zol's Mistake for Zol, the King of Demons' name, the name of Roka's people, the Golden King's own name, the place of Dardan, whether Velkhar's spirit survives, what "Ainu" means, and whether Aenor is named for Aen.
+4. The start is fixed: 1 Thaw 4A 1748, peace, the Golden King reigns, Einar has not appeared, Afrit is unrevealed.
 5. Player-facing words avoid modern political terms. This bible uses "council", "league" and "guild" for what other texts would call a republic or a federation.
 
 ## The creative frame in six lines
@@ -32,7 +32,7 @@ Rules the bible keeps:
 2. **Names are dangerous.** The Registers of the Lost, kept after Dardan, taught Elzon's necromancers how to find the dead by their names. Since the Third Age every people of men keeps a **use-name** for the world and a **hearth-name** for the house, and buries the dead under a **grave-name**.
 3. **The long peace is real.** More than seventeen centuries of peace [E] made Aenor rich and fat, filled the Great Lake basin and let the East build its caravan roads. The population is the largest of any age.
 4. **The elves are the old keepers.** They were never conquered [E]. They hold their land by memory, by song and by dragons, and they remember the dead of Dardan.
-5. **The monsters are societies.** Orcs, trolls, giants, yeti and ents are not armies of one dark lord [E]. Each has homes, laws and a faith. Volgan's Dominion is a separate thing.
+5. **The monsters are societies.** Orcs, trolls, giants, yeti and ents are not armies of one dark lord [E]. Each has homes, laws and a faith. Velkhar's Dominion is a separate thing.
 6. **Everything the dead cannot say is left blank.** Zol's dead have no language, no faith and no names in this bible, because the vault gives them none.
 
 ## 1. The ages and the migrations that explain the present map
@@ -45,13 +45,13 @@ Dates inside an age are proposals unless the vault fixes them. The four age leng
 | **The War of Men**, hundreds of years [E] | Aen, fatherless and magical [E], joins the kingdoms by war, oath and submission. The defeated keep their language in the deep woods. | The Peace of the One Crown, Aen's hundreds of sons, and the endless claims of Aenor's noble houses. |
 | **1A 1 to about 800**, the Roads of Aen | Peace in the core [E]. Aenoran ships and settlers reach the Leren coast, the West Lands, the Cold Lands, the East Lands and the southern islands [E]. Settlers meet people already there, and fight in the West [E]. | The Naming of the Charts: *-dor* and *-waith* names on foreign shores; the western grievance; Leren and Aenoran kinship; Windwaith, Coldor and the Cold Lands ports. |
 | **About 800 to 1150** | Bad kings, revolts, a rising West [E]. Colonies fray. The North Lands stay allied; the West goes its own way. | Gunwaith and Girdon become kingdoms in their own right; the Free Crowns of the North settle in. |
-| **About 1150 to 1500** | Volgan invades Mirolon and conquers outward [E]. Refugees move north and east. Orc and goblin hosts rise in the Dark Lands. | Mirolon's lake-country becomes a refuge; Dondor holds its forest; the Dark Lands fragment into holds. |
+| **About 1150 to 1500** | Velkhar invades Mirolon and conquers outward [E]. Refugees move north and east. Orc and goblin hosts rise in the Dark Lands. | Mirolon's lake-country becomes a refuge; Dondor holds its forest; the Dark Lands fragment into holds. |
 | **About 1500 to 1675** | The king dies and the capital falls [E]. Edran gathers the Grand Alliance [E]. Men, elves, giants, islanders and independent Dark Lands men fight under their own banners. Dardan kills millions [E]. Edran's Ember Lands campaign fails [E]. | The Elven Refusal; the Gala elves' long grief; the western commanders' memory of Edran's promises; the wasteland at Dardan (place open [O]). |
-| **2A 1 to 2133**, the Age of Long Grief | Rebuilding and plague [E]. The Registers of the Lost are made. Elzon stirs the Dark Lands, returns Volgan's presence, raises the dead [E]. Refugees flee to the forests of Selen, the steppe of Hunhun and the isle of Asgard. Farming, medicine and fortification advance [E]. | The three refuge cultures of the Middle Lands; the marchers who resettle the south; the Houses of Refuge that become the Houses of the First Light. |
+| **2A 1 to 2133**, the Age of Long Grief | Rebuilding and plague [E]. The Registers of the Lost are made. Elzon stirs the Dark Lands, returns Velkhar's presence, raises the dead [E]. Refugees flee to the forests of Selen, the steppe of Hunhun and the isle of Asgard. Farming, medicine and fortification advance [E]. | The three refuge cultures of the Middle Lands; the marchers who resettle the south; the Houses of Refuge that become the Houses of the First Light. |
 | **3A 1 to 1260**, Elzon's Order [E] | Elzon holds Aenor, never the Magical Lands [E]. The Pale March goes up against the elves. The Black Roots sour the land. Varner and Golbran keep the Lantern Chain [P]. | The Cursed Lands and the Veiled; the Redbark tribes; the Great Wall's line; elven unity. |
 | **4A 1 to 212**, the Restoration | Harion crowns at Parim [P]. The Charters of Parim bind the dominions (4A 3 [P]). The Houses of the First Light get royal charters (4A 11 [P]). The Wall Accord keeps the Pale March as the Great Wall (4A 96 [P]). | The Concord and its 26 dominions; the Wall and Kingson's gate; the roads and Great Lake ports. |
 | **4A 212 to 1000**, the Long Peace | The Concord Council meets (212). Universities open (340). Lerendor and Lerendor's North unite (411). The Treaty of the Narrow Strait is signed (512). The caravan roads open (600 to 780). The Pupor charts are made (702). Coldor unites the interior (850). [P, vault] | The Leren crown; the North's old alliance; Noris and Stabilo; the chart-islanders' wealth; Isengard's refusal. |
-| **4A 1000 to 1729** | The Thousand-Year Jubilee (1000). The Hidden Council takes its shape (about 1100) [secret]. Goldoroth unites (about 1450). The Worshipdom grows in the Zilin Hills (about 1520). The Necklace is taken (1611). Volgan's strength returns (about 1650); Mirolon fortifies. Gunwaith and Girdon fight (1702). [P, vault] | The Dark Lands order; the Zilin valleys; Mirolon's passes; the western wars. |
+| **4A 1000 to 1729** | The Thousand-Year Jubilee (1000). The Hidden Council takes its shape (about 1100) [secret]. Goldoroth unites (about 1450). The Worshipdom grows in the Zilin Hills (about 1520). The Necklace is taken (1611). Velkhar's strength returns (about 1650); Mirolon fortifies. Gunwaith and Girdon fight (1702). [P, vault] | The Dark Lands order; the Zilin valleys; Mirolon's passes; the western wars. |
 | **4A 1729 to 1748**, the Golden King | He is crowned (1729). The Golden Court is built (1733). A Mirolonese envoy is laughed at (1736). The Lost Cause is founded (1741). The Truce of the Grey Ford is signed (1745). [P, vault] | The start of the game. |
 
 ### Migrations and settlements in one table
@@ -61,7 +61,7 @@ Dates inside an age are proposals unless the vault fixes them. The four age leng
 | Aenoran settlers and sailors | The Great Lake | Leren coast, West coast, Cold Lands ports, Triton's harbours, East coast cities | 1A 1 to 800 | Charts, trade, land |
 | Westerners | Hills and rivers of the West Lands | Their own kingdoms, against the settlers | 1A 1 to 800 | Resistance |
 | Refugees of the Fall of Aenor | The Vale of Aenor | Selen wood, Hunhun steppe, Asgard, the Magical Lands border | 2A 2133 and after | Elzon's conquest |
-| Mirolonese | Lake of Mirolon | The north coast of the Ember Lands, then back | 1A 1150 to 1500, then 2A | Volgan's conquest and his storms |
+| Mirolonese | Lake of Mirolon | The north coast of the Ember Lands, then back | 1A 1150 to 1500, then 2A | Velkhar's conquest and his storms |
 | Marchers | The Vale | The southern and south-eastern frontier | 2A | Famine, empty land |
 | Orc clans | The Dark Lands hills | The volcano country and the iron hills | 4A 1100 to 1450 | Warlords, iron |
 | Wall-folk | The Vale | The Great Wall | 4A 96 | Watch-posts for tax-free farms |
@@ -83,7 +83,7 @@ Each country has one primary people ([03_peoples.md](../00_foundation/03_peoples
 | Yeti | 1 | 1 | about 0.3 million | Named [E]; rank open |
 | Ents | 1 | 1 | about 0.1 million | The people of Kilinti Forest [E]; rank open |
 | Trolls | 1 | 1 | under 0.1 million | Named [E]; rank open |
-| The dead | 2 | 2 | not counted | Volgan's grave hosts and Zol's dead; relation between them open [O] |
+| The dead | 2 | 2 | not counted | Velkhar's grave hosts and Zol's dead; relation between them open [O] |
 | Demons | 3 | 1 | about 0.2 million | Corrupted angels in the existing account [E]; Shachihata, Netherborn, Afrit's demons |
 
 **Not among the ten, and not given a culture:** dwarves (Common Folk, homeland open [O], appear nowhere), mycids of the Mushroom Forest (a minor people inside an elven realm [O]), the arcanists of the Zhen Hills (unplaced [O]), the angels (history unwritten [O]), Roka's rhinoceros-headed people (name open [O]), the Forgotten Giants (place open [O]) and the God Forest Keepers (no country named for them [O]). Dragons are not a people and form no country [E].
@@ -102,7 +102,7 @@ They are the strongest and among the most peaceful of the peoples [E]. They live
 
 ### Orcs
 
-The orcs and goblins of the Dark Lands are many societies, not one obedient host [E]. The holds differ and no two are alike [E]. Many fought for Volgan after Dardan, many did not [E]. The bible gives them four cultures (Volcano Clans, Iron Clans, Wild Holds, Sea Orcs) and the goblin warrens as a minor people.
+The orcs and goblins of the Dark Lands are many societies, not one obedient host [E]. The holds differ and no two are alike [E]. Many fought for Velkhar after Dardan, many did not [E]. The bible gives them four cultures (Volcano Clans, Iron Clans, Wild Holds, Sea Orcs) and the goblin warrens as a minor people.
 
 ### Trolls
 
@@ -122,11 +122,11 @@ The tree-folk of Kilinti [E]. Their moot takes years to say a sentence. A few me
 
 ### The dead
 
-Two realms hold the dead: Volgan's Dominion (grave hosts, necromantic orders) and Zol's Mistake (the dead sustained by Zol's own magic, which ordinary weapons cannot end) [E]. The vault gives no relation between them [O]. The living there are few.
+Two realms hold the dead: Velkhar's Dominion (grave hosts, necromantic orders) and Zol's Mistake (the dead sustained by Zol's own magic, which ordinary weapons cannot end) [E]. The vault gives no relation between them [O]. The living there are few.
 
 ### Demons
 
-Corrupted angels in the existing account [E]. The Nether, in the south of the Ember Lands, is the seat of the King of Demons [E]; his name is open [O]. Demon, Dolon and Nezer are sworn to Volgan [W].
+Corrupted angels in the existing account [E]. The Nether, in the south of the Ember Lands, is the seat of the King of Demons [E]; his name is open [O]. Demon, Dolon and Nezer are sworn to Velkhar [W].
 
 ## 3. The cultures
 
@@ -184,7 +184,7 @@ Fifty-three cultures, grouped by people. Each card answers the same questions: h
 | Ice Giants of Titanos | Giants | Giants' Speech (titanos) | Cairn-Faith | 3 | 1 |
 | Yeti Clans | Yeti | Yeti Speech (clan) | The Hum | 2 | 1 |
 | Ents of Kilinti | Ents | the Long Speech (eldest) | Slow Rite | 2 | 1 |
-| Grave Hosts of Volgan | The dead | Rite-Tongue (rite) | Dread Cult | 1 | 1 |
+| Grave Hosts of Velkhar | The dead | Rite-Tongue (rite) | Dread Cult | 1 | 1 |
 | Zol's Dead | The dead | none recorded | (none written) | 1 | 1 |
 | Netherborn | Demons | Infernal (nether) | Pact-Rite | 2 | 3 |
 
@@ -214,7 +214,7 @@ The heirs of Aen's kingdom: farmers, bargemen, scribes and guildsmen of the Grea
 
 *People:* Men. *Language:* Aenoran (ranger). *Faith:* The Green Lords and The Lamp and the Furrow. *Tier:* 2. *Countries (3):* Selen, Vothrim, Svenlor.
 
-Woodland men of Selen and its neighbours, archers and wardens who held the forests through the Third Age. Alleria of Selen is one of them. [E]
+Woodland men of Selen and its neighbours, archers and wardens who held the forests through the Third Age. Luisa of Selen is one of them. [E]
 
 | Topic | Description |
 | --- | --- |
@@ -414,11 +414,11 @@ The big, hard men of Dondor and Blackton, who hold the northern Dark Lands again
 
 *People:* Men. *Language:* Mirolic (warden). *Faith:* The Warden's Vigil and The Lamp and the Furrow. *Tier:* 2. *Countries (1):* Mirolon.
 
-The lake-folk of Mirolon, Volgan's First Age conquest and now a free elective warden-realm that watches the northern passes. [E rivalry; P warden-realm]
+The lake-folk of Mirolon, Velkhar's First Age conquest and now a free elective warden-realm that watches the northern passes. [E rivalry; P warden-realm]
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | Mirolon was the opening of Volgan's First Age campaign [E]. It was freed after Dardan and fortified its northern passes about 4A 1650 [P]. Its envoy warned Parim in 4A 1736 [P] and was laughed at. The lake of Mirolon and the Great Swamp lie in its land. |
+| Homeland, origin and settlement | Mirolon was the opening of Velkhar's First Age campaign [E]. It was freed after Dardan and fortified its northern passes about 4A 1650 [P]. Its envoy warned Parim in 4A 1736 [P] and was laughed at. The lake of Mirolon and the Great Swamp lie in its land. |
 | Language | Mirolic: liquid, with no k, no s and no th. Written in the Common hand; the pass-watch also uses a cord alphabet. |
 | Faith, holy sites, clergy, festivals | The Warden's Vigil: the New Gods as watchers; a vigil each month; a lamp lit toward the south in every tower. **Holy sites:** The beacon towers; the Lake of Mirolon. **Clergy:** Vigil-captains. **Festivals:** The Long Watch, the Beacon-Night. |
 | Rule, inheritance, law | The High Warden is chosen by a council of warden-captains and serves for life, or until the council recalls him. The seat is not hereditary. Land is held by watch-families. Law is martial in the passes and civil in the lake towns. |
@@ -427,7 +427,7 @@ The lake-folk of Mirolon, Volgan's First Age conquest and now a free elective wa
 | Architecture, city shape, dress, colours, heraldry | Stilted towns on the lake, stone beacon towers on the passes. Dress is blue-grey wool and leather. Colours are lake blue and grey; arms bear a beacon, a lamp or a heron. |
 | War traditions, arms, music | Scouts, archers, mounted couriers, forts on the passes. Music is horn calls and the lake-flute. |
 | Magic, dragons, the Wall | Sensitive to the south's warding; they train hedge-wardens. Dragons: only in rumour. Wall: unknown. |
-| Neighbours: friendships, grudges, trade, kinship | Volgan is the enemy they cannot show anyone. The freeholds of the north coast are cousins. Aenor laughed at them. |
+| Neighbours: friendships, grudges, trade, kinship | Velkhar is the enemy they cannot show anyone. The freeholds of the north coast are cousins. Aenor laughed at them. |
 | In the game | **Flags:** Lake blue, a beacon or lamp. **Portraits:** Lean, sun-browned, watchful. **Buildings:** Stilt towns, beacon towers. **Units:** Scouts, archers, couriers. **Music:** Horn calls, flute. **Palette:** #3c5f78, #9fa7ae, #cbbd8e |
 
 #### Ember Lands Freeholders (`ember_lands_freeholds`)
@@ -438,7 +438,7 @@ The small human freeholds of the north coast of the Ember Lands and the Nan hill
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | They are the cousins of Mirolon who stayed on the coast through Volgan's conquest by paying him tolls in silence. In the Fourth Age they are independent; Nan, Olen and the freeholds trade salt and fish. [E independent, roster] |
+| Homeland, origin and settlement | They are the cousins of Mirolon who stayed on the coast through Velkhar's conquest by paying him tolls in silence. In the Fourth Age they are independent; Nan, Olen and the freeholds trade salt and fish. [E independent, roster] |
 | Language | The coast dialect of Mirolic: short, full of sea-words and southern loans. |
 | Faith, holy sites, clergy, festivals | Mourning Customs: quick burial in salt, silence about the dark powers at the grave, trust in the safe-harbour New Gods. **Holy sites:** Salt-graves along the north coast. **Clergy:** Grave-wives. **Festivals:** The Salt Day. |
 | Rule, inheritance, law | Each freehold has a headman or a warlord (Nan). Land is held by families. Law is the headman's word, with tolls. |
@@ -447,7 +447,7 @@ The small human freeholds of the north coast of the Ember Lands and the Nan hill
 | Architecture, city shape, dress, colours, heraldry | Low mud-brick houses against storms, with sea walls. Dress is light linen and sun-hats. Colours are sand and sea; arms bear a boat or a salt-pan. |
 | War traditions, arms, music | Slings, clubs and short swords; little war-making. Music is flute and drum. |
 | Magic, dragons, the Wall | Storms are unmentionable. Dragons never come. They avoid the Nether road. |
-| Neighbours: friendships, grudges, trade, kinship | Mirolon is a cousin; Volgan a landlord who does not appear. |
+| Neighbours: friendships, grudges, trade, kinship | Mirolon is a cousin; Velkhar a landlord who does not appear. |
 | In the game | **Flags:** Sand with a boat or salt-pan. **Portraits:** Sun-tanned, hooded. **Buildings:** Mud-brick, sea walls. **Units:** Slingers, short swords. **Music:** Flute and drum. **Palette:** #c9b58a, #3e6b78, #8a5a3a |
 
 #### Winter-Crown Folk (`winter_crown`)
@@ -478,7 +478,7 @@ The two dozen clan realms of the Cold Lands interior and coast. They herd, hunt 
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | They are the older clans of the north, unchanged by the Aenoran charts. Eindil's awakening happens in their far north-west [E], and Cold Lands tribes nurse him. [E] The Castle of Yeldenne stands in Mp'E. [E] |
+| Homeland, origin and settlement | They are the older clans of the north, unchanged by the Aenoran charts. Einar's awakening happens in their far north-west [E], and Cold Lands tribes nurse him. [E] The Castle of Yeldenne stands in Mp'E. [E] |
 | Language | Coldic in its clan dialect, with many Yeti and Giant loans. |
 | Faith, holy sites, clergy, festivals | The Winter Hearth, with the frost-spirits of each valley as hosts. **Holy sites:** The Clan Fire of each hold; the Frost-Hall at Fandanar. **Clergy:** Fire-keepers, one to each clan and many to the Winter Crown. **Festivals:** The Relighting (the end of the Long Dark, early Thaw), the Frost Moot, the Dead Night. |
 | Rule, inheritance, law | A chieftain chosen by the clan moot. Land is held by clan and herd. Law is the winter moot, where feuds are settled before the Long Dark. |
@@ -558,7 +558,7 @@ The river-folk of Girdon and the water-towns of the West Lands, who keep fords a
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | They live on the rivers that feed the western inland; the Kulolo River is named on the map. Their wardens keep the fords. Eindil is said to hold Girdon's Winter Ford for refugees. [P episode] |
+| Homeland, origin and settlement | They live on the rivers that feed the western inland; the Kulolo River is named on the map. Their wardens keep the fords. Einar is said to hold Girdon's Winter Ford for refugees. [P episode] |
 | Language | Gunwaithic, river dialect: many words for current and crossing. |
 | Faith, holy sites, clergy, festivals | The Warden's Rite: the river is fed a loaf at the flood and kept clear of rot. **Holy sites:** Ford-shrines on the Girdon rivers; the bridge-stones. **Clergy:** Ford-wardens, who are also magistrates. **Festivals:** The First Flood (Rainwake), the Bridge-Night. |
 | Rule, inheritance, law | A Warden-Speaker chosen by the ford-wardens. Land is held by ford-share. Law is the river-court. |
@@ -758,7 +758,7 @@ The people of the Islands of the South: small, poor, hospitable fishers and farm
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | They live on two arcs of islands south of the West Lands. Aen's name is repeated at one shrine without understanding. [P, vault] Eindil is shipwrecked here in 4A 1751. [P] |
+| Homeland, origin and settlement | They live on two arcs of islands south of the West Lands. Aen's name is repeated at one shrine without understanding. [P, vault] Einar is shipwrecked here in 4A 1751. [P] |
 | Language | Yonic: open syllables, final n or ng, y and w glides; plural by repetition. |
 | Faith, holy sites, clergy, festivals | The Wave-Tally: the dead are counted as waves on the reef; shrines repeat names long forgotten. **Holy sites:** Reef-shrines; the shrine beneath the tide (P). **Clergy:** Tally-keepers. **Festivals:** The Reef-Opening (Rainwake), the Calling of Names. |
 | Rule, inheritance, law | An elder or speaker for each harbour. Land is held by family and shared at feasts. Law is the elder's word and the feast. |
@@ -880,7 +880,7 @@ The elves of the high passes: Nolorim and Nolivorak, who watch the southern fron
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | The pass-wardens (Nolorim and Nolivorak) keep the high passes of the south and south-east. The name Nolorim is established and its guard of the passes is proposed [E name; P role]. They tell that the passes were watched before the Wall was raised. In the First Age they watched the road Volgan's eastern allies might take, and in the Third Age they closed the passes to Elzon's orcs. |
+| Homeland, origin and settlement | The pass-wardens (Nolorim and Nolivorak) keep the high passes of the south and south-east. The name Nolorim is established and its guard of the passes is proposed [E name; P role]. They tell that the passes were watched before the Wall was raised. In the First Age they watched the road Velkhar's eastern allies might take, and in the Third Age they closed the passes to Elzon's orcs. |
 | Language | Sylvan, pass dialect: sharp consonants, mountain words. |
 | Faith, holy sites, clergy, festivals | The Kindred Song with the vigil of the passes. **Holy sites:** The Singing Groves; the Living Forest; the Great Wall's elven gates. **Clergy:** Loremasters and song-wardens. **Festivals:** The First Leaf (Thaw), the Long Listening (Longnight), the Dragon-Watch. |
 | Rule, inheritance, law | A Pass-Warden is elected by the post-captains of the Nolorim Passes and holds the office until a vigil is broken. Posts are held by watch-houses, and a watch-house is a family that has kept one pass for centuries. Law is the watch-roll, kept at each fort. |
@@ -1004,7 +1004,7 @@ The orc clans of Goldoroth and the inner Dark Lands, who live beneath the Fire-M
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | The orcs of the Dark Lands are many societies, not one obedient race. [E] Orc warlords united the inner Dark Lands as Goldoroth about 4A 1450. [P] Many orcs and goblins kept fighting for Volgan after his banishment [E, Second Age]; many did not. Goldoroth now wants the whole region. [W] |
+| Homeland, origin and settlement | The orcs of the Dark Lands are many societies, not one obedient race. [E] Orc warlords united the inner Dark Lands as Goldoroth about 4A 1450. [P] Many orcs and goblins kept fighting for Velkhar after his banishment [E, Second Age]; many did not. Goldoroth now wants the whole region. [W] |
 | Language | Orcish, the slow Volcano dialect: deep gh and kh, closed syllables, endings -gor -durg -oth. |
 | Faith, holy sites, clergy, festivals | The Skull and the Fire: skull-cairns for the dead, and a fire for the mountain that never goes out. What lives in the mountain is not said. [O] **Holy sites:** The skull-cairns of every hold; the Fire-Mountain above Cocanoor. **Clergy:** Fire-Speakers (shamans). **Festivals:** The Ember-Night, the Tithe of Iron. |
 | Rule, inheritance, law | A Warking acclaimed by the clan chiefs, who holds the throne until a stronger challenger breaks him in the ring. Inheritance is by strength. Law is the ring and the blood-price. |
@@ -1013,7 +1013,7 @@ The orc clans of Goldoroth and the inner Dark Lands, who live beneath the Fire-M
 | Architecture, city shape, dress, colours, heraldry | Cliff-cities cut into the volcano with forges at every gate; Cocanoor is a town of black stone and red light. Dress is iron plate, furs and ash-paint. Colours are black, red and ash grey; arms bear a flame, a skull or a mountain. |
 | War traditions, arms, music | Mass infantry with heavy axes and hooked polearms, war-beasts, siege forges. Music is war-drums, horns of horn and the roar-chant. |
 | Magic, dragons, the Wall | Fire-Speakers (shamans) are honoured. Dragons: no knowledge. Wall: none. |
-| Neighbours: friendships, grudges, trade, kinship | Dondor is the enemy. The free holds are tributaries or targets. Volgan's envoys court them; the Warking will choose. |
+| Neighbours: friendships, grudges, trade, kinship | Dondor is the enemy. The free holds are tributaries or targets. Velkhar's envoys court them; the Warking will choose. |
 | In the game | **Flags:** Black with a red flame or mountain. **Portraits:** Green-grey skin, tusks, scars, ash-paint. **Buildings:** Black cliff-cities, forges. **Units:** Axe infantry, war-beasts. **Music:** Drums and horns. **Palette:** #2a2a2e, #a83a26, #7a7a74 |
 
 #### Iron Clans (`iron_clans`)
@@ -1024,7 +1024,7 @@ The free orc holds of the middle Dark Lands: Dulundur, Bordon, Dreson and others
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | The Iron Clans live in the middle hills of the Dark Lands where the iron is. Dulundur, Bordon and Dreson are the oldest holds and must stay separate [E map]. In the First Age some of their ancestors fought Volgan's control and some sold to him; both stories are told in the same hall. |
+| Homeland, origin and settlement | The Iron Clans live in the middle hills of the Dark Lands where the iron is. Dulundur, Bordon and Dreson are the oldest holds and must stay separate [E map]. In the First Age some of their ancestors fought Velkhar's control and some sold to him; both stories are told in the same hall. |
 | Language | Orcish, the Iron dialect: clipped, faster than the Volcano speech. |
 | Faith, holy sites, clergy, festivals | The Skull and the Fire, with many hold-gods of iron and forge. **Holy sites:** The skull-cairns of every hold; the Fire-Mountain above Cocanoor. **Clergy:** Fire-Speakers (shamans). **Festivals:** The Ember-Night, the Tithe of Iron. |
 | Rule, inheritance, law | Each hold has a chief who keeps the iron and the ring until challenged. The Free Moot of the holds, held at Dulundur, settles tolls and iron prices. Law is the ring and the blood-price. |
@@ -1033,7 +1033,7 @@ The free orc holds of the middle Dark Lands: Dulundur, Bordon, Dreson and others
 | Architecture, city shape, dress, colours, heraldry | Hold towns of stone and plate-iron, with a forge in every gate. Dress is mail, furs and leather aprons. Colours are iron grey and rust; arms bear an anvil or a chain. |
 | War traditions, arms, music | Mail infantry with axes, javelins and slings; the holds field levies and share a battle-horn. Music is anvil and drum. |
 | Magic, dragons, the Wall | Forge-wise; heat-readers. Dragons: none. |
-| Neighbours: friendships, grudges, trade, kinship | Goldoroth presses them; Dondor needs their iron; Volgan's envoys come with gifts. |
+| Neighbours: friendships, grudges, trade, kinship | Goldoroth presses them; Dondor needs their iron; Velkhar's envoys come with gifts. |
 | In the game | **Flags:** Iron grey, an anvil. **Portraits:** Green-grey, tusked. **Buildings:** Hold towns. **Units:** Mail infantry. **Music:** Anvil and drum. **Palette:** #5a5a60, #8a4a2a, #a8a8a0 |
 
 #### Wild Holds (`wild_holds`)
@@ -1084,7 +1084,7 @@ A minor people of some orc holds: quick, small and clever tunnel-dwellers. No ho
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | Goblins are a distinct people from orcs [E]. Their warrens lie under orc holds and old ruins. Some warrens fought for Volgan after Dardan and some sold lamps to anyone. No hold is named goblin until the owner decides [O]. |
+| Homeland, origin and settlement | Goblins are a distinct people from orcs [E]. Their warrens lie under orc holds and old ruins. Some warrens fought for Velkhar after Dardan and some sold lamps to anyone. No hold is named goblin until the owner decides [O]. |
 | Language | Goblin Cant: quick, clipped words ending -ik -it -ix. |
 | Faith, holy sites, clergy, festivals | The Warren Luck: a lamp kept burning. **Holy sites:** The Lamp-Hole of each warren. **Clergy:** None; the loudest goblin keeps the lamp. **Festivals:** Lamp-Night. |
 | Rule, inheritance, law | The loudest, cleverest goblin leads the warren until someone cleverer arrives. Law is the warren's mood. |
@@ -1093,7 +1093,7 @@ A minor people of some orc holds: quick, small and clever tunnel-dwellers. No ho
 | Architecture, city shape, dress, colours, heraldry | Warrens of tunnels; lamp-holes; trap-rooms. |
 | War traditions, arms, music | Slings, traps, ambush, tunnel assault. Music is clatter and a tin horn. |
 | Magic, dragons, the Wall | Lamp-wise; luck-charms. |
-| Neighbours: friendships, grudges, trade, kinship | The orc holds above them; Volgan's envoys; the dwarves are not part of their world. |
+| Neighbours: friendships, grudges, trade, kinship | The orc holds above them; Velkhar's envoys; the dwarves are not part of their world. |
 | In the game | **Flags:** A lamp. **Portraits:** Small, big-eared. **Buildings:** Warren holes. **Units:** Slingers, trappers. **Music:** Clatter. **Palette:** #5a6a3a, #3a3a2a, #c8b868 |
 
 ### 3.5 Trolls: 1 culture
@@ -1206,18 +1206,18 @@ The tree-folk of Kilinti Forest [E], with a few men living at the edge.
 
 ### 3.9 The dead: 2 cultures
 
-#### Grave Hosts of Volgan (`grave_hosts`)
+#### Grave Hosts of Velkhar (`grave_hosts`)
 
-*People:* The dead. *Language:* Rite-Tongue (rite). *Faith:* The Children of Volgan's Dread. *Tier:* 1. *Countries (1):* Volgan.
+*People:* The dead. *Language:* Rite-Tongue (rite). *Faith:* The Children of Velkhar's Dread. *Tier:* 1. *Countries (1):* Velkhar.
 
-The dead, demons, orcs, ogres and necromantic orders of Volgan's Dominion: raised and held by dark power. [E]
+The dead, demons, orcs, ogres and necromantic orders of Velkhar's Dominion: raised and held by dark power. [E]
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | The Ember Lands hold grave hosts, Netherborn demons, orcs, ogres, monster clans and necromantic orders. [E] Volgan, a Great Spirit, rebuilt them for a century. The dead here and the dead of Zol's Mistake have no settled relation. [O] |
+| Homeland, origin and settlement | The Ember Lands hold grave hosts, Netherborn demons, orcs, ogres, monster clans and necromantic orders. [E] Velkhar, a Great Spirit, rebuilt them for a century. The dead here and the dead of Zol's Mistake have no settled relation. [O] |
 | Language | The Rite-Tongue for offices and gates; the living speak their own tongues. |
 | Faith, holy sites, clergy, festivals | The Dread Cult: a rite of names and gates. **Holy sites:** The Gate of Nafeher; the grave-fields behind the storms. **Clergy:** Necromantic orders; wardens of the Gates. **Festivals:** The Muster of Names, the Opening of the Gates. |
-| Rule, inheritance, law | Volgan commands; the Ember Herald, the Grave-Warden and Ghorvak lead. [P] |
+| Rule, inheritance, law | Velkhar commands; the Ember Herald, the Grave-Warden and Ghorvak lead. [P] |
 | Hospitality, marriage, burial | None. |
 | Calendar, food, crafts, trade | None. |
 | Architecture, city shape, dress, colours, heraldry | Black fortress at Nafeher. |
@@ -1252,11 +1252,11 @@ The dead of Zol's Mistake, sustained by an Old God's own magic. They have no nam
 
 *People:* Demons. *Language:* Infernal (nether). *Faith:* The Pact-Rite of the Nether. *Tier:* 2. *Countries (3):* Nezer, Demon, Dolon.
 
-The demons of the Nether: Demon, Dolon and Nezer, sworn to Volgan. The King of Demons is in the Nether; his name is open. [O]
+The demons of the Nether: Demon, Dolon and Nezer, sworn to Velkhar. The King of Demons is in the Nether; his name is open. [O]
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | The demons of the Nether are corrupted angels in the existing account [E]. The Nether lies in the south of the Ember Lands [E]. The King of Demons dwells there and his name is open [O]. Demon, Dolon and Nezer are sworn to Volgan [W]. Demons need not all serve Volgan [E]. |
+| Homeland, origin and settlement | The demons of the Nether are corrupted angels in the existing account [E]. The Nether lies in the south of the Ember Lands [E]. The King of Demons dwells there and his name is open [O]. Demon, Dolon and Nezer are sworn to Velkhar [W]. Demons need not all serve Velkhar [E]. |
 | Language | Infernal: harsh z, v, th, kh. |
 | Faith, holy sites, clergy, festivals | The Pact-Rite. **Holy sites:** The pact-halls of Demon, Dolon and Nezer. **Clergy:** Pact-heralds. **Festivals:** The Ash Night. |
 | Rule, inheritance, law | Each realm has a Lord or Queen who keeps a pact and a pact-name. Oaths are blood and ash. Law is the pact. |
@@ -1265,7 +1265,7 @@ The demons of the Nether: Demon, Dolon and Nezer, sworn to Volgan. The King of D
 | Architecture, city shape, dress, colours, heraldry | Obsidian halls on the ash plains. |
 | War traditions, arms, music | Shock troops, few and terrible. |
 | Magic, dragons, the Wall | Core. |
-| Neighbours: friendships, grudges, trade, kinship | Volgan, rival demons, the King of Demons. |
+| Neighbours: friendships, grudges, trade, kinship | Velkhar, rival demons, the King of Demons. |
 | In the game | **Flags:** Red and black, a horn. **Portraits:** Horned, ember-eyed. **Buildings:** Obsidian halls. **Units:** Elite demons. **Music:** Brass and bass. **Palette:** #9b2a2a, #2a1a1a, #d8a060 |
 
 ## 4. The faiths
@@ -1275,7 +1275,7 @@ The Faith of the Deliverer is real and widely held [E public worship]. Every oth
 | Faith | Kind | What believers hold | Holy sites | Clergy | Festivals | Kept by |
 | --- | --- | --- | --- | --- | --- | --- |
 | The Faith of the Deliverer [secret hub] | devotion | The Deliverer, a New God of deliverance, protection and renewal, saved Aoaz when the Great Necromancer fell and still keeps the peace. [E public worship; P doctrine] Believers keep a lamp and a loaf for the stranger and give a tenth of the first harvest to the Houses of the First Light. | The House of the First Light at Parim; the pilgrim hostels of the Zilin Hills; a house in every town of Aenor. | Confessors who hear, teach and write the birth rolls; healers of the Houses; the High Confessor at the head, seated in the Zilin Hills. | The Lamp-Lighting (1 Thaw), the Day of Deliverance (the Third Age's end, in Mistfall), the Thousand-Year Jubilee every hundred years (last in 4A 1000). | Lake Aenorans, Zilin Pilgrim-Folk |
-| The Lamp and the Furrow | devotion | Households honour the New Gods in two folk images: a lamp that never goes out, and rain over a ploughed field. These are the pictures people carry; the gods are more than the pictures. [Images taken from Eindil's vision in the chronicle; P as folk images] | Hearth shrines; lamp-posts at crossroads; rain-stones in the fields. | None. Mothers and eldest sons keep the lamp; the village keeps the rain-stone. | Thaw Lamp (1 Thaw), Rain-Feast (Rainwake), Harvest Home (Harvest), the Vigil of Longnight. | Lake Aenorans, Selen Rangers, Steppe Riders, Wall-Folk, March-Folk, Isle Houses of Asgard, Leren of the Strait, Free Crowns of the North, Wardens of Mirolon, Ember Lands Freeholders, Western Guildmen, Chart-Islanders, Goodin Sunfolk |
+| The Lamp and the Furrow | devotion | Households honour the New Gods in two folk images: a lamp that never goes out, and rain over a ploughed field. These are the pictures people carry; the gods are more than the pictures. [Images taken from Einar's vision in the chronicle; P as folk images] | Hearth shrines; lamp-posts at crossroads; rain-stones in the fields. | None. Mothers and eldest sons keep the lamp; the village keeps the rain-stone. | Thaw Lamp (1 Thaw), Rain-Feast (Rainwake), Harvest Home (Harvest), the Vigil of Longnight. | Lake Aenorans, Selen Rangers, Steppe Riders, Wall-Folk, March-Folk, Isle Houses of Asgard, Leren of the Strait, Free Crowns of the North, Wardens of Mirolon, Ember Lands Freeholders, Western Guildmen, Chart-Islanders, Goodin Sunfolk |
 | The Green Lords | spirit | Every old wood has a Wild Spirit, a Lord of the Green, who must be asked before an arrow is loosed. Rangers keep the Quiet Law: no bow is drawn in the forest during the Hallow Month. [Wild Spirits are a proposed nature in the vault] | Hollow oaks; the Moot Tree of Selen; the shrine glades along the Wall's western edge. | Tree-wardens, one for each wood, chosen by the woodland moot. | Hallow Month (Fallowing), Green-Waking (Thaw, when the first leaves are counted), the Three Arrows (midsummer shooting). | Selen Rangers |
 | The Horse-Oath | spirit | The herd and the sky are one thing. A rider swears on a horse, and the horse carries the oath to the sky, where the spirits of the wind listen. An oath broken is a horse lost. | Felt-tents of the oath at the great summer gatherings; horse-barrows facing east. | Oath-riders, old riders who witness oaths and judge their breaking. | The Gathering (Highsun), the Foaling (Thaw), the Last Ride (Mistfall). | Steppe Riders |
 | The Stone Vigil | duty | The Wall is a promise. Those who keep it keep faith with the dead of the Third Age. A watch-family is born to its post, and the post is holy. | The watch-shrines in every tower of the Wall; the Gate at Kingson; the Names Wall of those who fell holding the Pale March. | Watch-chaplains, soldiers who also keep the rolls of the fallen. | The Accord-Day (the Wall Accord, 4A 96), the Night Watch of Longnight, the Reading of Names. | Wall-Folk, March-Folk, Pass-Warden Elves |
@@ -1296,7 +1296,7 @@ The Faith of the Deliverer is real and widely held [E public worship]. Every oth
 | The Lake Litany | devotion | The lakes along the Lake Road keep the memory of the caravans. Merchants and fishers pray together at the water. | The lake-shrines of Mora and Ostoroth. | Lake-readers. | The Fish-Fair (Goldfield), the Lantern Float (Longnight). | Lake Road Cities |
 | The Red Hearth | ancestor | The red clay is the bone of the first mothers. Each house keeps a clay figure of its first mother and re-fires it each spring. | The kiln-shrines of Avalon. | Kiln-mothers. | The Refiring (Thaw), the Clay Night. | Red Lands Tribunes |
 | The Wave-Tally | ancestor | Each island counts its dead as waves on the reef. A shrine repeats a name long forgotten, and the islanders say the name is needed. [one shrine repeats Aen's name without knowing why; vault P] | Reef-shrines; the shrine beneath the tide (P). | Tally-keepers. | The Reef-Opening (Rainwake), the Calling of Names. | Southern Islanders, Isle Sunhot |
-| The Noon Pilgrimage | devotion | The Lands of the Sun are the nearest earthly place to the divine realm that mortals call Heaven. The Sunhot elves keep sanctuaries where visitors may rest and look at the Sea of Gods. [P belief; the vault only says Eindil's spirit reached a divine realm he understood as Heaven] | The Sea of Gods; the sanctuaries of Godland, Heaven and Flame. | Sanctuary-wardens and Keepers of the Noon. | Noon-Day (Highsun), the Gathering at the Sea, the Dreaming Night. | Goodin Sunfolk, Sunhot Elves of the Light, Western Sanctuary Sunhot, Isle Sunhot |
+| The Noon Pilgrimage | devotion | The Lands of the Sun are the nearest earthly place to the divine realm that mortals call Heaven. The Sunhot elves keep sanctuaries where visitors may rest and look at the Sea of Gods. [P belief; the vault only says Einar's spirit reached a divine realm he understood as Heaven] | The Sea of Gods; the sanctuaries of Godland, Heaven and Flame. | Sanctuary-wardens and Keepers of the Noon. | Noon-Day (Highsun), the Gathering at the Sea, the Dreaming Night. | Goodin Sunfolk, Sunhot Elves of the Light, Western Sanctuary Sunhot, Isle Sunhot |
 | The Kindred Song | reverence | Elves tell many stories of how their kind began, and no elf claims the right one. All agree that the world was sung, and that to listen well is a duty. [Great Folk origin is open in the vault; these are tellings, not facts] | The Singing Groves; the Living Forest; the Great Wall's elven gates. | Loremasters and song-wardens. | The First Leaf (Thaw), the Long Listening (Longnight), the Dragon-Watch. | Council Elves of the Magical Forest, Hill-Kingdom Elves, Lake Elves, Pass-Warden Elves, Rift-Coast Elves |
 | The Mirror Vigil | reverence | The Gala remember the oldest days and keep a spring where the past and the possible can be glimpsed. They do not trust prophecy: a vision shown too plainly makes men do what it shows. [Mirror of First Rain is P] | The Mirror of First Rain at Gala (P); the old courts of Dardan's dead. | Keepers of the Mirror. | The First Rain (Rainwake), the Reading of the Dead of Dardan (in Mistfall). | Gala Elves |
 | The Skull and the Fire | ancestor | The clan honours its dead on a cairn of skulls and its mountain with a fire that never goes out. The fire of Goldoroth burns under the Fire-Mountain above Cocanoor. Orcs do not say what lives in the mountain. [the Fire-Mountain is flavour in the Dark Lands spec; its nature is open] | The skull-cairns of every hold; the Fire-Mountain above Cocanoor. | Fire-Speakers (shamans). | The Ember-Night, the Tithe of Iron. | Dondor Brutes, Volcano Clans, Iron Clans, Sea Orcs |
@@ -1307,9 +1307,9 @@ The Faith of the Deliverer is real and widely held [E public worship]. Every oth
 | The Cairn-Faith | ancestor | A giant leaves one stone for each year of life. The great cairns are the giants' memory. Titanos honours the cold itself as an old Elemental Spirit of ice. | The Cairn-Fields of Hiloron; the Ice-Throne of Titanos. | Stone-keepers. | The Stone-Laying (Thaw), the Frost-Hour. | Hill Giants of Hiloron, Ice Giants of Titanos |
 | The Hum | spirit | Yeti hold that the mountain hums and that the hum must be answered at dusk. A clan with no hum is lost. | The Hum-Caves. | Hum-keepers. | The Winter Hum (Longnight). | Yeti Clans |
 | The Slow Rite | spirit | The ents answer to the grove and the grove to the season. They hold no rites a man can see; a moot of ents may take three years to say one sentence. | The Moot-Grove of Kilinti. | None; the Eldest speaks last. | The Ent-Moot (every seventh Thaw). | Ents of Kilinti |
-| The Children of Volgan's Dread | dark | Volgan is worshipped as a god though he is a Great Spirit. The dead of his Dominion keep a rite of Names and Gates. [Volgan's rank is E Great Spirit; mortals' belief is not proof] | The Gate of Nafeher; the grave-fields behind the storms. | Necromantic orders; wardens of the Gates. | The Muster of Names, the Opening of the Gates. | Grave Hosts of Volgan |
+| The Children of Velkhar's Dread | dark | Velkhar is worshipped as a god though he is a Great Spirit. The dead of his Dominion keep a rite of Names and Gates. [Velkhar's rank is E Great Spirit; mortals' belief is not proof] | The Gate of Nafeher; the grave-fields behind the storms. | Necromantic orders; wardens of the Gates. | The Muster of Names, the Opening of the Gates. | Grave Hosts of Velkhar |
 | The Pact-Rite of the Nether | dark | Every lord of the Nether keeps a pact and a pact-name known only to the pact. Oaths are blood and ash. | The pact-halls of Demon, Dolon and Nezer. | Pact-heralds. | The Ash Night. | Netherborn |
-| The Mourning Customs of the Ember Lands | ancestor | People of the Ember Lands bury quickly and bury deep, with salt, and say nothing of Zol or Volgan at the grave. Their gods are the New Gods of safe harbours. | Salt-graves along the north coast. | Grave-wives. | The Salt Day. | Ember Lands Freeholders |
+| The Mourning Customs of the Ember Lands | ancestor | People of the Ember Lands bury quickly and bury deep, with salt, and say nothing of Zol or Velkhar at the grave. Their gods are the New Gods of safe harbours. | Salt-graves along the north coast. | Grave-wives. | The Salt Day. | Ember Lands Freeholders |
 | The Warden's Vigil | duty | Mirolon honours the New Gods as watchers. Every warden keeps a night vigil each month and every watch-tower keeps a lamp lit toward the south. | The beacon towers; the Lake of Mirolon. | Vigil-captains. | The Long Watch, the Beacon-Night. | Wardens of Mirolon |
 | Hearth-Iron | ancestor | A bar of iron is kept at every hearth and passed to the eldest son. The New Gods are honoured as the forges that make iron. Old feuds are settled over the bar. | The iron-halls of Dondor; the beacon forges. | Iron-keepers (smiths). | The Forging (Thaw), the Iron Night. | Dondor Brutes |
 | (none written) | open | The vault does not say what the dead of Zol's Mistake believe, if anything. Nothing is invented. [O] | (open) | (open) | (open) | Zol's Dead |
@@ -1322,7 +1322,7 @@ Fifteen realms carry the story: the nine of the working table [W] and six more w
 
 The kingdom lies where the Great Lake meets the Vale of Aenor, the best-fed ground in Aoaz. Aen's victory in 1A 1 joined the plain kingdoms here [E]. The roads of Aen ran out from the lake in every direction, and the lake has fed the capital ever since. The kingdom has fallen once, in 2A 2133 [E], and was rebuilt from the forests of Selen and the isle of Asgard after Elzon died. Harion's Charters of Parim made the surviving dominions into a Concord of twenty-six, each with its own lord and law. Parim, on the lake bluff where the River Aenar enters, is the Fourth Age seat; the older capital's name is open [O].
 
-Now it is the richest and fattest realm of the world, under a king who sells offices. Its strengths are institutions older than any king: the Concord courts, the universities, the Houses of the First Light that keep the grain, the hospitals and the birth rolls. [secret: the rolls hold every hearth-name, and the Houses answer to a master that no king has ever seen] It trusts its dominions, which it has bought with charters, and the Deliverer, who has never failed it. It fears Lerendor's pride, the West's old claims and, in legend, a Volgan that no one has seen in a hundred years. Its borders follow water and the Wall: the Great Lake and the Aenar make the core, the Wall Accord of 4A 96 fixes the east, the Narrow Strait the north, the Crown Sea the west.
+Now it is the richest and fattest realm of the world, under a king who sells offices. Its strengths are institutions older than any king: the Concord courts, the universities, the Houses of the First Light that keep the grain, the hospitals and the birth rolls. [secret: the rolls hold every hearth-name, and the Houses answer to a master that no king has ever seen] It trusts its dominions, which it has bought with charters, and the Deliverer, who has never failed it. It fears Lerendor's pride, the West's old claims and, in legend, a Velkhar that no one has seen in a hundred years. Its borders follow water and the Wall: the Great Lake and the Aenar make the core, the Wall Accord of 4A 96 fixes the east, the Narrow Strait the north, the Crown Sea the west.
 
 ### The Worshipdom [secret hub]
 
@@ -1336,7 +1336,7 @@ Two northern crowns, one Leren speech, one sea. The Leren sailed with Aenor's fi
 
 The crown is proud, quick to insult and strong at sea. Its Speakers' Hall of shipowners decides what the king may spend, and its fleet decides what the strait costs everyone else. It trusts the little Leren Compact and Eekedor [W]. It fears Aenor's disdain, the orc holds across the Dark Straits and, from the black north, whatever the fishermen report. Its border is water: the Narrow Strait on the south, the Northern Dark Strait on the east, and the Loron highland between its two halves.
 
-### Volgan
+### Velkhar
 
 A Great Spirit of immense age and the main dark lord [E]. He once served a New God and overcame it [E]. His First Age conquest began at Mirolon; he fell at Dardan and was banished to the Void [E]. Elzon freed his presence in the Second Age [E]. Through the Third Age he stayed in the Ember Lands. In the Fourth Age he has rebuilt his strength behind the Ember Lands' storms for a century and means to take Mirolon and march north [E].
 
@@ -1388,17 +1388,17 @@ The kingdom is the northern crown of the West Lands. It is led by clan chiefs an
 
 Orc warlords united the inner Dark Lands about 4A 1450 [P] around the Fire-Mountain above Cocanoor [W]. The Volcano Clans march under a Warking acclaimed by the chiefs. Goldoroth wants the whole region and has not the strength to take it. Its wars with Dondor began at the union and have been an armed peace since.
 
-It trusts nobody. It fears Dondor, who holds the iron road, and the free holds, who will not pay. Volgan's envoys court it and it has not yet chosen. Its borders are the ring of the Goldoroth Mountains and the Darkness ridge on the north.
+It trusts nobody. It fears Dondor, who holds the iron road, and the free holds, who will not pay. Velkhar's envoys court it and it has not yet chosen. Its borders are the ring of the Goldoroth Mountains and the Darkness ridge on the north.
 
 ### Mirolon
 
-The lake-country of Mirolon was Volgan's first conquest in the First Age [E]. Freed after Dardan, it became an elective warden-realm [P] of lake towns and beacon towers. It fortified its northern passes about 4A 1650 [P]. In 4A 1736 [P] its envoy warned Parim that the Ember Lands were arming and was laughed at.
+The lake-country of Mirolon was Velkhar's first conquest in the First Age [E]. Freed after Dardan, it became an elective warden-realm [P] of lake towns and beacon towers. It fortified its northern passes about 4A 1650 [P]. In 4A 1736 [P] its envoy warned Parim that the Ember Lands were arming and was laughed at.
 
-The wardens know what Parim does not. They trust their scouts and their cords. They fear Volgan in silence. Their border is the Mirolon Passes on the north; the Mirolon Sound and the coast to the south; behind them is the Lake of Mirolon and its Great Swamp.
+The wardens know what Parim does not. They trust their scouts and their cords. They fear Velkhar in silence. Their border is the Mirolon Passes on the north; the Mirolon Sound and the coast to the south; behind them is the Lake of Mirolon and its Great Swamp.
 
 ### Dondor
 
-A kingdom of men in the northern Dark Lands, its Brutes hold the forest and the iron road against the orcs [W]. Its seat is Notbuton [W]. Dondor leads the Dark Sea Accord with Belonton [W]. Rovek of Dondor, a proposed commander [P], fought for the Grand Alliance in the First Age, and the kingdom remembers that not all of the Dark Lands served Volgan.
+A kingdom of men in the northern Dark Lands, its Brutes hold the forest and the iron road against the orcs [W]. Its seat is Notbuton [W]. Dondor leads the Dark Sea Accord with Belonton [W]. Rovek of Dondor, a proposed commander [P], fought for the Grand Alliance in the First Age, and the kingdom remembers that not all of the Dark Lands served Velkhar.
 
 It trusts Belonton and its iron. It fears Goldoroth. The map gives it one state today and the working table calls it a great power; the foundation spec proposes growing it [owner short list 8]. Its borders are the Dondor Forest and the Dondor Pass on the south, the straits on its other sides.
 
@@ -1416,7 +1416,7 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 
 | Country | People | Culture | Language | Religion | Founding story | Trusts | Fears | Why the borders lie there |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Aenor | Men | Lake Aenorans | Aenoran (lake) | Faith of the Deliverer | Aen's victory in the War of Men joined the plain kingdoms in 1A 1 [E]; Parim is the Fourth Age seat and the older capital's name is open [O]. | Its chartered dominions; the Houses of the First Light | Lerendor's pride, the West's old claims, a Volgan it calls a legend | The Great Lake and the roads of Aen set the core; the Wall Accord of 4A 96 sets the east; the Cursed Lands and Bloody Forest were never taken. |
+| Aenor | Men | Lake Aenorans | Aenoran (lake) | Faith of the Deliverer | Aen's victory in the War of Men joined the plain kingdoms in 1A 1 [E]; Parim is the Fourth Age seat and the older capital's name is open [O]. | Its chartered dominions; the Houses of the First Light | Lerendor's pride, the West's old claims, a Velkhar it calls a legend | The Great Lake and the roads of Aen set the core; the Wall Accord of 4A 96 sets the east; the Cursed Lands and Bloody Forest were never taken. |
 | Selen | Men | Selen Rangers | Aenoran (ranger) | Green Lords | Forest rangers who hid the survivors of 2A 2133 and outlasted Elzon [E]; a Concord dominion since the Charters of Parim. | Kilinti, Hiloron, the Free Dominions | Parim's office-sellers | The edge of the old forest, where the plough stopped. |
 | Konori | Men | Steppe Riders | Aenoran (rider) | Horse-Oath | Horse-kings of the eastern steppe who took the Charters in 4A 3 to keep their grass. | Hunhun, Kunhrim | Dragons over the Wall, a hard winter | The steppe ends at the foothills; the Wall closes the east. |
 | Kilinti | Ents | Ents of Kilinti (also Selen Rangers) | the Long Speech (eldest) | Slow Rite | The forest of the ents, joined with the Kilinti Forests as one country [E]; a Concord dominion. | Selen, Hiloron | Axes | The tree-line, which has not moved in a thousand years. |
@@ -1443,7 +1443,7 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 | Freshon | Men | Lake Aenorans | Aenoran (lake) | Faith of the Deliverer | A spring-fed market town that bought a Golden Charter [P]. | The Golden Court | Losing its privileges | The spring valley. |
 | Belurithon | Men | March-Folk | Aenoran (march) | Lamp and Furrow | A march dominion on the southern frontier. | Herez | Raiders | A hill-line. |
 | Pazoma | Men | Lake Aenorans | Aenoran (lake) | Faith of the Deliverer | A rich lake town that bought a Golden Charter [P]. | The Golden Court | An audit | The deep bay. |
-| Herez | Men | March-Folk | Aenoran (march) | Lamp and Furrow | The marches facing south, led by a Marcher-Lord [P]. | Noleksun, Mirolon's scouts | Volgan, silently | The southern ridge, where the roads stop. |
+| Herez | Men | March-Folk | Aenoran (march) | Lamp and Furrow | The marches facing south, led by a Marcher-Lord [P]. | Noleksun, Mirolon's scouts | Velkhar, silently | The southern ridge, where the roads stop. |
 | Cursed Lands | Men | The Veiled | Orran (cursed) | Old Knots | Secluded descendants of houses Aen defeated, in land soured by Elzon's Black Roots [P]. | Nobody | Names, the Registers, strangers | The sour ground itself. |
 | Bloody Forest | Men | Redbark Tribes | Orran (forest) | Old Knots | Forest tribes who refused the Charters; red-dyed leather gives the forest its name. | Their clans | Aenoran wardens | The forest edge the crown's roads do not cross. |
 
@@ -1614,9 +1614,9 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 
 | Country | People | Culture | Language | Religion | Founding story | Trusts | Fears | Why the borders lie there |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mirolon | Men | Wardens of Mirolon | Mirolic (warden) | Warden's Vigil | Volgan's First Age conquest, freed after Dardan; now an elective warden-realm facing his border [E rivalry; P]. | Its own scouts | Volgan, silently | The northern passes it fortified about 4A 1650 [P]. |
-| Nan | Men | Ember Lands Freeholders | Mirolic (coast) | Mourning Customs | A hill warlordship of Nan under Warlord Dumar [P]. | Itself | Volgan's road | The Nan Mountains [E label]. |
-| Nezer | Demons | Netherborn | Infernal (nether) | Pact-Rite | A sworn realm of the Southern Dominion [W]; its Queen Nazara [P]. | Volgan | Rival demons | The Nezerun hills. |
+| Mirolon | Men | Wardens of Mirolon | Mirolic (warden) | Warden's Vigil | Velkhar's First Age conquest, freed after Dardan; now an elective warden-realm facing his border [E rivalry; P]. | Its own scouts | Velkhar, silently | The northern passes it fortified about 4A 1650 [P]. |
+| Nan | Men | Ember Lands Freeholders | Mirolic (coast) | Mourning Customs | A hill warlordship of Nan under Warlord Dumar [P]. | Itself | Velkhar's road | The Nan Mountains [E label]. |
+| Nezer | Demons | Netherborn | Infernal (nether) | Pact-Rite | A sworn realm of the Southern Dominion [W]; its Queen Nazara [P]. | Velkhar | Rival demons | The Nezerun hills. |
 | Mirodor | Men | Ember Lands Freeholders | Mirolic (coast) | Mourning Customs | A coast freehold on Mirolon's border, named with the chart ending. | Mirolon | Storms off the Mirolon Sound | The sound and the coast road. |
 | Mencnon | Men | Ember Lands Freeholders | Mirolic (coast) | Mourning Customs | A two-state freehold of salt-makers. | Mirolon | Salt-thieves | The pans. |
 | Luminor | Men | Ember Lands Freeholders | Mirolic (coast) | Mourning Customs | A freehold of lamp-makers on the coast. | Mirolon | Storms | The lamp-cliffs. |
@@ -1624,9 +1624,9 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 | Gelon | Men | Ember Lands Freeholders | Mirolic (coast) | Mourning Customs | A coast freehold on a sheltered bay. | Mirolon | Storms | The bay. |
 | Olen | Men | Ember Lands Freeholders | Mirolic (coast) | Mourning Customs | A three-state freehold under Olena of the Holy Breeze [P]. | Mirolon | Storms | The coast [E label Holy Breeze]. |
 | Dra | Men | Ember Lands Freeholders | Mirolic (coast) | Mourning Customs | A one-state freehold of fishers. | Olen | Storms | The coast. |
-| Demon | Demons | Netherborn | Infernal (nether) | Pact-Rite | A sworn realm of the Southern Dominion [W]; Hazarel the Horned [P]. | Volgan | Rival demons | The Nether foothills. |
-| Dolon | Demons | Netherborn | Infernal (nether) | Pact-Rite | A sworn realm of the Southern Dominion [W]; on the Dead Sea. | Volgan | Rival demons | The salt coast. |
-| Volgan | The dead | Grave Hosts of Volgan (also Netherborn) | Rite-Tongue (rite) | Dread Cult | Volgan, a Great Spirit [E], rebuilt his Dominion behind the Ember Lands' storms; seat Nafeher [W]. Minor peoples: demons, orcs, ogres. [W] | Demon, Dolon, Nezer | Nothing he admits | The storm-girt coast and the Ember Lands' mountains [E]. |
+| Demon | Demons | Netherborn | Infernal (nether) | Pact-Rite | A sworn realm of the Southern Dominion [W]; Hazarel the Horned [P]. | Velkhar | Rival demons | The Nether foothills. |
+| Dolon | Demons | Netherborn | Infernal (nether) | Pact-Rite | A sworn realm of the Southern Dominion [W]; on the Dead Sea. | Velkhar | Rival demons | The salt coast. |
+| Velkhar | The dead | Grave Hosts of Velkhar (also Netherborn) | Rite-Tongue (rite) | Dread Cult | Velkhar, a Great Spirit [E], rebuilt his Dominion behind the Ember Lands' storms; seat Nafeher [W]. Minor peoples: demons, orcs, ogres. [W] | Demon, Dolon, Nezer | Nothing he admits | The storm-girt coast and the Ember Lands' mountains [E]. |
 
 ### 6.8 Zol's Mistake (1)
 
@@ -1818,7 +1818,7 @@ Borders follow the first thing a person cannot cross with a cart. The geography 
 
 | Place | What happened | Where | Status |
 | --- | --- | --- | --- |
-| Dardan | The battle of millions, the wasteland and the binding of Volgan [E] | Not placed [O] | Never named on the map |
+| Dardan | The battle of millions, the wasteland and the binding of Velkhar [E] | Not placed [O] | Never named on the map |
 | The Garden of the Dardan Dead [P] | A memorial garden tended by the Gala elves | At Gala, far from the battle | Proposed |
 | The Pale March [P] | Elzon's fortified line against the Magical Lands | The line of the Great Wall | Rebuilt in stone as the Wall (4A 96) |
 | The Black Roots scar [P] | Where Elzon's anchors soured the ground | The Cursed Lands | The Veiled live there |
@@ -1847,8 +1847,8 @@ All of these are peaceful. They match the start situation's opinion table and ad
 | Goldoroth and Dondor | Armed peace | Border raids [W] |
 | Dondor and Belonton | Accord | The Dark Sea Accord [W] |
 | Herrodon and Andos Enda | Old rivalry | [W] |
-| Mirolon and Volgan | Silent hostility | [E] |
-| Volgan and Demon, Dolon, Nezer | Sworn realms | The Southern Dominion [W] |
+| Mirolon and Velkhar | Silent hostility | [E] |
+| Velkhar and Demon, Dolon, Nezer | Sworn realms | The Southern Dominion [W] |
 | Lerendor and Eekedor | Compact | The Leren Compact [W] |
 | Magical Forest and the Worshipdom | Neighbours | Pilgrims in the Zilin Hills [P] |
 | Windwaith and Gunwaith | Trade | The neck and the western ports [P] |

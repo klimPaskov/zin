@@ -19,9 +19,9 @@ const read = rel => readFileSync(path.join(ZIN, rel), 'utf8');
 
 test('The data registers the great moments with stable ids (live and retired together 1..n), unique keys and unique hook flags', () => {
   assert(EV.length >= 15 && EV.length <= 40, `${EV.length} super events`);
-  assert(EV.some(e => e.hook === 'zin_volgan_withdrawn_south'), 'K59: the annexation of Volgan\'s realm with his body intact is a super event');
-  for (const h of ['zin_horos_dead', 'zin_mirolon_fallen', 'zin_eastern_invasion', 'zin_black_compact', 'zin_eindil_cast_down', 'zin_eindil_lost']) assert(EV.some(e => e.hook === h), `K60: ${h} is a super event`);
-  assert(!EV.some(e => e.hook === 'zin_eindil_awake') && data.retired.some(r => r.id === 1), 'K60, K61: the waking is not a super event, and its id stays retired');
+  assert(EV.some(e => e.hook === 'zin_velkhar_withdrawn_south'), 'K59: the annexation of Velkhar\'s realm with his body intact is a super event');
+  for (const h of ['zin_horos_dead', 'zin_mirolon_fallen', 'zin_eastern_invasion', 'zin_black_compact', 'zin_einar_cast_down', 'zin_einar_lost']) assert(EV.some(e => e.hook === h), `K60: ${h} is a super event`);
+  assert(!EV.some(e => e.hook === 'zin_einar_awake') && data.retired.some(r => r.id === 1), 'K60, K61: the waking is not a super event, and its id stays retired');
   const all = [...EV.map(e => e.id), ...data.retired.map(r => r.id)].sort((a, b) => a - b);
   assert.deepEqual(all, all.map((_, i) => i + 1));
   assert.equal(new Set(EV.map(e => e.key)).size, EV.length);
@@ -50,11 +50,11 @@ test('The module writes every file of the package; scripts parse, have balanced 
 
 test('Each super event is shown once per game to the human players of its audience (K61), with minor reports for their neighbours, and is queued while another is open', () => {
   const t = text(FILES.effects), tr = text(FILES.triggers), ev = text(FILES.events);
-  const WORLD = ['golden_king_dead', 'deliverer_crowned', 'last_crowns', 'volgan_marches', 'name_of_the_deliverer', 'king_of_the_east', 'parim_taken', 'volgan_broken', 'kusven_forth', 'lorien_falls', 'afrit_dead', 'nafeher_falls'];
+  const WORLD = ['golden_king_dead', 'deliverer_crowned', 'last_crowns', 'velkhar_marches', 'name_of_the_deliverer', 'king_of_the_east', 'parim_taken', 'velkhar_broken', 'kusven_forth', 'lorien_falls', 'afrit_dead', 'nafeher_falls'];
   for (const k of WORLD) assert.equal(EV.find(e => e.key === k).audience, 'world', `${k} is world news`);
   for (const e of EV.filter(x => x.key.startsWith('ending_'))) assert.equal(e.audience, 'world', `${e.key}: the endings are world news`);
-  assert.equal(EV.find(e => e.hook === 'zin_eindil_named').audience, 'heir_named', 'K61: the naming is told only to the realm that holds the heir and to Lorien\'s');
-  assert.match(data.audiences.heir_named.trigger, /zin_eindil_is_host = yes/);
+  assert.equal(EV.find(e => e.hook === 'zin_einar_named').audience, 'heir_named', 'K61: the naming is told only to the realm that holds the heir and to Lorien\'s');
+  assert.match(data.audiences.heir_named.trigger, /zin_einar_is_host = yes/);
   assert.match(data.audiences.heir_named.trigger, /original_tag = GAA/);
   for (const e of EV) {
     const b = block(t, effect(e));
@@ -132,7 +132,7 @@ test('Every super event ships its own reviewed picture, and the backdrop ships',
 
 test('The voice and the knowledge layers: no sealed name, no ungated secret, no quoted forbidden voice', () => {
   const all = e => [e.title, ...e.desc, e.quote, e.attribution, e.button].join('\n');
-  const revealAt = EV.find(e => e.hook === 'zin_afrit_revealed').id, namedAt = EV.find(e => e.hook === 'zin_eindil_named').id;
+  const revealAt = EV.find(e => e.hook === 'zin_afrit_revealed').id, namedAt = EV.find(e => e.hook === 'zin_einar_named').id;
   const forthAt = EV.find(e => e.hook === 'zin_kusven_forth').id;
   for (const e of EV) {
     const t = all(e);
@@ -143,14 +143,14 @@ test('The voice and the knowledge layers: no sealed name, no ungated secret, no 
     // Before the reveal the Deliverer's true name is gated (A1): only the label zin_loc_deliverer may carry it.
     if (e.id < revealAt && e.hook !== 'zin_ending_ashen_throne') assert(!/\bAfrit\b|\bHidden Council\b/.test(t), `${e.key}: Afrit before the reveal`);
     // Before Lorien names him the heir is only the Man from the Ice (D4, E1).
-    if (e.id < namedAt) assert(!/\bEindil\b/.test(t), `${e.key}: Eindil before the naming`);
-    assert(!/^\s*(Zol|Kusven|the Deliverer|Horos|Eindil|Volgan)\b/i.test(e.attribution) || /song of the wardens|last song of the wardens/i.test(e.attribution), `${e.key}: a forbidden voice is quoted`);
+    if (e.id < namedAt) assert(!/\bEinar\b/.test(t), `${e.key}: Einar before the naming`);
+    assert(!/^\s*(Zol|Kusven|the Deliverer|Horos|Einar|Velkhar)\b/i.test(e.attribution) || /song of the wardens|last song of the wardens/i.test(e.attribution), `${e.key}: a forbidden voice is quoted`);
     assert(!/\b(thee|thou|thy|hath|doth|forsooth|verily)\b/i.test(t), `${e.key}: archaic grammar`);
     assert(!/\b\d{2,}\s+(years|winters)\s+(old|of age)\b/i.test(t), `${e.key}: an exact age`);
     assert(!/\bOcean\b/.test(t), `${e.key}: no Ocean names`);
   }
-  // Volgan is heard only through Mirolon's songs.
-  for (const e of EV.filter(x => /Volgan/.test(x.attribution))) assert.fail(`${e.key}: Volgan quoted directly`);
+  // Velkhar is heard only through Mirolon's songs.
+  for (const e of EV.filter(x => /Velkhar/.test(x.attribution))) assert.fail(`${e.key}: Velkhar quoted directly`);
 });
 
 test('The spec, the pending-art list, the baseline and the art and audio briefs name every super event', () => {

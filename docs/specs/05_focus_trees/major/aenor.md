@@ -4,7 +4,7 @@
 
 ## Purpose
 
-Aenor's tree is the deepest in ZIN: 140 focuses that carry the Middle Kingdom from the gilded, peaceful court of 4A 1748 through the Golden King's murder, the four-camp succession, the War of the Last Crowns and, on the historical path, Eindil's coronation in 4A 1760. It drives the systems of [../../04_mechanics/aenor_court_and_succession.md](../../04_mechanics/aenor_court_and_succession.md): `zin_court_corruption`, `zin_council_influence`, `zin_concord_loyalty`, the Lost Cause, the death clock and the succession camps. Data file: `docs/design/focus/aenor.json` (tree id `aenor`, tier `major`, countries `["Aenor"]`). The tree is loaded by original tag, so every Aenor civil-war breakaway uses it too. In the game today Aenor runs the interim Long Peace tree; this tree replaces it for Aenor when it is compiled.
+Aenor's tree is the deepest in ZIN: 140 focuses that carry the Middle Kingdom from the gilded, peaceful court of 4A 1748 through the Golden King's murder, the four-camp succession, the War of the Last Crowns and, on the historical path, Einar's coronation in 4A 1760. It drives the systems of [../../04_mechanics/aenor_court_and_succession.md](../../04_mechanics/aenor_court_and_succession.md): `zin_court_corruption`, `zin_council_influence`, `zin_concord_loyalty`, the Lost Cause, the death clock and the succession camps. Data file: `docs/design/focus/aenor.json` (tree id `aenor`, tier `major`, countries `["Aenor"]`). The tree is loaded by original tag, so every Aenor civil-war breakaway uses it too. In the game today Aenor runs the interim Long Peace tree; this tree replaces it for Aenor when it is compiled.
 
 ## Lore basis
 
@@ -14,20 +14,20 @@ Aenor's tree is the deepest in ZIN: 140 focuses that carry the Middle Kingdom fr
 | The temples of the Deliverer and the King's councillors govern behind the throne | established; Houses of the First Light, Chancellor Merovan proposed |
 | Aenor leads the Middle Kingdom Concord of 26 dominions; Selen's rangers, Kilinti's ents, Hiloron's giants, Hunhun's riders, Kingson behind the Great Wall, Asgard on Aenor Isle | established names; charters and Concord constitution proposed |
 | Mirolon warned of the Ember Lands (4A 1736), fishermen saw black ships (4A 1744) | proposed dates for established dangers |
-| The Golden King's murder, Aurevan's crowning, Eindil denounced, Afrit's flight east, westerners in Parim, Eindil hailed and crowned | established outline; dates proposed |
+| The Golden King's murder, Aurevan's crowning, Einar denounced, Afrit's flight east, westerners in Parim, Einar hailed and crowned | established outline; dates proposed |
 | The four succession camps | established; their mechanics proposed |
 | Every focus, name, number, spirit and event below | **proposed** |
 
-Open questions the tree never closes: the Golden King's name and heirs, Merovan's fate, whether the Lost Cause formally survives, what the Necklace of the Abyss does to Eindil, the Huhun/Hunhun spelling.
+Open questions the tree never closes: the Golden King's name and heirs, Merovan's fate, whether the Lost Cause formally survives, what the Necklace of the Abyss does to Einar, the Huhun/Hunhun spelling.
 
 ## Design
 
 ### Rules for the whole tree
 
 - **Peaceful start.** The first-era branches (rows 0–6) are court, economy, Concord, Lost Cause, temples and army preparation. No first-era focus declares war except *Pacify the Bloody Forest*, a deliberate choice against a hostile enclave (AI weight 0 before the King's death).
-- **War branches** unlock only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_western_crossing`, `zin_leren_withdrawal`, `zin_volgan_marches`, `zin_zol_rising`, `zin_eindil_returned`) or a deliberate focus (*Mobilise the Realm*, *Restore the Charters by Force*).
+- **War branches** unlock only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_western_crossing`, `zin_leren_withdrawal`, `zin_velkhar_marches`, `zin_zol_rising`, `zin_einar_returned`) or a deliberate focus (*Mobilise the Realm*, *Restore the Charters by Force*).
 - **The secret.** No focus or event text visible before `zin_afrit_revealed` names Afrit or calls the Deliverer a demon. The Faithful branch reads as a benevolent god-king's reign. Texts that change after the reveal use scripted localisation keyed on that flag.
-- **The stranger's name.** Focus names are visible to every player at every date, so no focus name says "Eindil" or "son of Ein" before `zin_eindil_named` (decision D4). *Son of Ein, Son of Aen* is two-faced (decision D7): before `zin_eindil_named` it reads *The Hailed King's Claim*; its description uses scripted localisation on the same global flag.
+- **The stranger's name.** Focus names are visible to every player at every date, so no focus name says "Einar" or "son of Ein" before `zin_einar_named` (decision D4). *Son of Ein, Son of Aen* is two-faced (decision D7): before `zin_einar_named` it reads *The Hailed King's Claim*; its description uses scripted localisation on the same global flag.
 - **Era gating.** Succession branches open by `zin_aenor_ruling_camp` (the mechanic's scripted triggers `zin_aenor_ruled_by_court`, `_faithful`, `_dominions`, `_host`, `_captains`). They are not mutually exclusive with each other, because the historical path passes through three of them in turn (Faithful, Captains' Regency, Host). A branch whose camp loses power stops: **every** focus of branches H, I, K and L carries its branch condition in `available` (H `check zin_aenor_ruled_by_court`; I `check zin_aenor_ruled_by_faithful`; K `check zin_aenor_ruled_by_host` or `flag zin_aenor_hailed_king`; L `check zin_aenor_ruled_by_captains`), and every focus of branch J after its root carries `not check zin_aenor_ruled_by_faithful`. The tables show the condition only on each root.
 
 ### Effect notation in the tables
@@ -134,7 +134,7 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 
 ### D. The Lost Cause (columns 15–19)
 
-**Purpose.** The King's league against the dark: court branch (columns 15–16), frontier companies (17–18), scholars (19). **Opens:** at start. **Drives:** `zin_aenor_lost_cause`, the death clock's delay, the King's Health decisions, `zin_lost_cause_shield`, `zin_lost_cause_with_eindil`.
+**Purpose.** The King's league against the dark: court branch (columns 15–16), frontier companies (17–18), scholars (19). **Opens:** at start. **Drives:** `zin_aenor_lost_cause`, the death clock's delay, the King's Health decisions, `zin_lost_cause_shield`, `zin_lost_cause_with_einar`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -152,8 +152,8 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 | the_kings_tasters | The King's Tasters | rangers_of_selen \| old_genealogies | — | 19,3 | 35 | available: check zin_aenor_king_alive; timed_spirit zin_aenor_kings_tasters 365; call zin_aenor_delay_death_clock{days: 120}; council(−5); the mechanic's King's Health decisions become visible (they test this focus) | hist 0; alt 30 |
 | shield_of_the_concord | The Shield of the Concord | triumph_of_the_league \| honorary_crowns, black_ships \| southern_warnings | — | 16,4 | 70 | available: variable zin_aenor_lost_cause above 59; call zin_aenor_raise_lost_cause_shield; loyalty_all(5) | hist 0 before `zin_war_of_last_crowns`, 60 after; alt 50 |
 | the_hidden_hand | The Hidden Hand | the_kings_tasters | — | 19,4 | 70 | flag zin_aenor_hidden_hand_seen; council(−5); if flag zin_aenor_audit_done then lost_cause(5); event hidden_hand | hist 0; alt 40 |
-| proof_of_blood | Proof of Blood | old_genealogies | — | 18,5 | 70 | available: global_flag zin_eindil_named; flag zin_aenor_proof_of_blood; camp(host, 15) | 60 unless ruled by the Faithful (0) |
-| lost_cause_reborn | The Lost Cause Reborn | shield_of_the_concord \| proof_of_blood | — | 17,6 | 70 | available: global_flag zin_eindil_named, not check zin_aenor_ruled_by_faithful; global_flag zin_lost_cause_with_eindil; lost_cause(15); camp(host, 20) | 100 once available |
+| proof_of_blood | Proof of Blood | old_genealogies | — | 18,5 | 70 | available: global_flag zin_einar_named; flag zin_aenor_proof_of_blood; camp(host, 15) | 60 unless ruled by the Faithful (0) |
+| lost_cause_reborn | The Lost Cause Reborn | shield_of_the_concord \| proof_of_blood | — | 17,6 | 70 | available: global_flag zin_einar_named, not check zin_aenor_ruled_by_faithful; global_flag zin_lost_cause_with_einar; lost_cause(15); camp(host, 20) | 100 once available |
 
 ### E. The Temples (columns 20–23)
 
@@ -222,7 +222,7 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 
 ### I. The Deliverer's Crown (columns 9–13)
 
-**Purpose.** Aurevan's reign over Aenor: the historical branch of 4A 1750–1756. All text reads as a beloved god-king's rule until the reveal. **Opens:** `check zin_aenor_ruled_by_faithful` (set with `zin_aurevan_crowned`). **Drives:** Council influence, suppression of rival camps, the denunciation of Eindil, eastern ties.
+**Purpose.** Aurevan's reign over Aenor: the historical branch of 4A 1750–1756. All text reads as a beloved god-king's rule until the reveal. **Opens:** `check zin_aenor_ruled_by_faithful` (set with `zin_aurevan_crowned`). **Drives:** Council influence, suppression of rival camps, the denunciation of Einar, eastern ties.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -232,7 +232,7 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 | temple_and_crown | Temple and Crown | seals_of_government | — | 9,10 | 70 | add_spirit altar_and_throne | 80 |
 | deliverers_relief | The Deliverer's Relief | seals_of_government \| silence_the_dissenters | — | 11,10 | 70 | loyalty_all(8); council(5); stability 0.03 | 90 |
 | friends_in_the_east | Friends in the East | silence_the_dissenters | — | 13,10 | 70 | political_power 25; event_for Noris eastern_friends; event_for Stabilo eastern_friends; event_for Alerhia eastern_friends | 70 |
-| denounce_the_impostor | Denounce the Impostor | temple_and_crown | — | 10,11 | 35 | available: global_flag zin_eindil_named; camp(host, −20); flag zin_aenor_eindil_denounced; stability 0.03 | 100 once available |
+| denounce_the_impostor | Denounce the Impostor | temple_and_crown | — | 10,11 | 35 | available: global_flag zin_einar_named; camp(host, −20); flag zin_aenor_einar_denounced; stability 0.03 | 100 once available |
 | shield_of_deliverance | The Shield of Deliverance | deliverers_relief \| friends_in_the_east | — | 12,11 | 70 | add_spirit deliverance_shield; building bunker 2 capital | 60 |
 | oaths_of_the_realm | The Oaths of the Realm | denounce_the_impostor \| shield_of_deliverance | — | 11,12 | 70 | add_spirit sworn_realm; loyalty_all(5); council(10) | 70 |
 | hold_parim | Hold Parim for the Crown | oaths_of_the_realm | — | 11,13 | 70 | available: global_flag zin_war_of_last_crowns; building bunker 3 capital; manpower 20000 | 80 |
@@ -254,18 +254,18 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 
 ### K. The King Without a House (columns 20–24)
 
-**Purpose.** Aenor follows Eindil as the Hailed King: the historical branch of 4A 1757–1760. Until his coronation Eindil stays Selen's general and leads the Host, not Aenor (decisions S2 and O1); Aenor hails him as its king-to-be and fights in his coalition. Only a realm that is itself his Host (the Host camp or its breakaway) has him as leader before the crown. **Opens:** `check zin_aenor_ruled_by_host` (or flag `zin_aenor_hailed_king`); also for a Host breakaway. **Drives:** Host support, the Lost Cause with Eindil, the free peoples' coalition, retaking Parim, the coronation.
+**Purpose.** Aenor follows Einar as the Hailed King: the historical branch of 4A 1757–1760. Until his coronation Einar stays Selen's general and leads the Host, not Aenor (decisions S2 and O1); Aenor hails him as its king-to-be and fights in his coalition. Only a realm that is itself his Host (the Host camp or its breakaway) has him as leader before the crown. **Opens:** `check zin_aenor_ruled_by_host` (or flag `zin_aenor_hailed_king`); also for a Host breakaway. **Drives:** Host support, the Lost Cause with Einar, the free peoples' coalition, retaking Parim, the coronation.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | king_without_a_house | The King Without a House | — | — | 22,8 | 35 | available: check zin_aenor_ruled_by_host \| flag zin_aenor_hailed_king; add_spirit popular_host; remove_spirit captains_command | 100 |
-| son_of_ein | Son of Ein, Son of Aen | king_without_a_house | — | 21,9 | 70 | available: global_flag zin_eindil_named; global_flag zin_lost_cause_with_eindil; loyalty_all(10); stability 0.05 | 100 |
+| son_of_ein | Son of Ein, Son of Aen | king_without_a_house | — | 21,9 | 70 | available: global_flag zin_einar_named; global_flag zin_lost_cause_with_einar; loyalty_all(10); stability 0.05 | 100 |
 | men_of_selen | The Men of Selen | king_without_a_house | — | 23,9 | 35 | event_for Selen men_of_selen; for Selen [ call zin_aenor_add_concord_loyalty(15) ] | 90 |
-| call_the_free_peoples | Call the Free Peoples | son_of_ein | — | 20,10 | 70 | manpower 10000; flag zin_aenor_free_peoples; call zin_aenor_call_free_peoples (event free_peoples to every country at war with Volgan or Zol) | 80 |
-| light_of_glo | The Light of Glo | son_of_ein \| men_of_selen | — | 22,10 | 70 | available: global_flag zin_glo_with_eindil; add_spirit glo_light | 100 |
+| call_the_free_peoples | Call the Free Peoples | son_of_ein | — | 20,10 | 70 | manpower 10000; flag zin_aenor_free_peoples; call zin_aenor_call_free_peoples (event free_peoples to every country at war with Velkhar or Zol) | 80 |
+| light_of_glo | The Light of Glo | son_of_ein \| men_of_selen | — | 22,10 | 70 | available: global_flag zin_glo_with_einar; add_spirit glo_light | 100 |
 | no_crown_by_force | No Crown Taken by Force | men_of_selen | — | 24,10 | 35 | call zin_aenor_set_charter_all{charter: free}; loyalty_all(10); flag zin_aenor_no_crown_by_force | 90 |
 | the_last_alliance | The Last Alliance of Men | call_the_free_peoples | — | 21,11 | 70 | add_spirit last_alliance; if not global_flag zin_lost_cause_shield then call zin_aenor_raise_lost_cause_shield | 80 |
-| dragon_banner | The Dragon Banner | light_of_glo | — | 23,11 | 35 | available: global_flag zin_eindil_returned; add_spirit banner_of_the_dragon | 100 |
+| dragon_banner | The Dragon Banner | light_of_glo | — | 23,11 | 35 | available: global_flag zin_einar_returned; add_spirit banner_of_the_dragon | 100 |
 | retake_parim | Retake Parim | the_last_alliance \| dragon_banner | — | 22,12 | 70 | available: check zin_aenor_parim_lost; bypass: not check zin_aenor_parim_lost; call zin_aenor_wargoal_on_parim_holder; war_support 0.10 | 100 |
 | the_people_choose | The People Choose Their King | retake_parim | — | 22,13 | 35 | available: not check zin_aenor_parim_lost; stability 0.05; call zin_aenor_people_choose | 100 |
 
@@ -273,43 +273,43 @@ The coronation itself is the mechanic event zin_aenor.400; *The People Choose Th
 
 ### L. The Abandoned Throne (columns 26–28)
 
-**Purpose.** Aenor after the god-king's flight east. **Opens:** `check zin_aenor_ruled_by_captains` (zin_aenor.300). **Drives:** recovery, breaking the temples' hold, sending for Eindil.
+**Purpose.** Aenor after the god-king's flight east. **Opens:** `check zin_aenor_ruled_by_captains` (zin_aenor.300). **Drives:** recovery, breaking the temples' hold, sending for Einar.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | abandoned_throne | The Abandoned Throne | — | — | 27,8 | 35 | available: check zin_aenor_ruled_by_captains; stability 0.08; remove_spirit deliverer_crowned; remove_spirit chancery; remove_spirit altar_and_throne; remove_spirit sworn_realm; remove_spirit blessed_realm | 100 |
 | the_captains_rule | The Captains' Rule | abandoned_throne | — | 26,9 | 35 | add_spirit captains_command; army_experience 20 | 90 |
 | open_temple_vaults | Open the Temple Vaults | abandoned_throne | — | 28,9 | 35 | political_power 100; equipment arms 3000; council(−30); remove_spirit first_light_houses | 80 |
-| send_for_the_stranger | Send for the Stranger | the_captains_rule \| open_temple_vaults | — | 27,10 | 35 | available: global_flag zin_eindil_named; camp(host, 25); lost_cause(10) | 100 |
+| send_for_the_stranger | Send for the Stranger | the_captains_rule \| open_temple_vaults | — | 27,10 | 35 | available: global_flag zin_einar_named; camp(host, 25); lost_cause(10) | 100 |
 
 ### M. Aenor Beset (columns 10–18, rows 15–18)
 
-**Purpose.** The War of the Last Crowns: five fronts. **Opens:** global `zin_war_of_last_crowns`, `zin_western_crossing` or `zin_volgan_marches`. Any Aenor ruler may take it. **Drives:** defence on every front.
+**Purpose.** The War of the Last Crowns: five fronts. **Opens:** global `zin_war_of_last_crowns`, `zin_western_crossing` or `zin_velkhar_marches`. Any Aenor ruler may take it. **Drives:** defence on every front.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| aenor_beset | Aenor Beset | — | — | 14,15 | 35 | available: global_flag zin_war_of_last_crowns \| global_flag zin_western_crossing \| global_flag zin_volgan_marches; add_spirit realm_beset; war_support 0.10 | 100 |
+| aenor_beset | Aenor Beset | — | — | 14,15 | 35 | available: global_flag zin_war_of_last_crowns \| global_flag zin_western_crossing \| global_flag zin_velkhar_marches; add_spirit realm_beset; war_support 0.10 | 100 |
 | hold_the_western_shore | Hold the Western Shore | aenor_beset | — | 10,16 | 70 | building coastal_bunker 2 random_coastal (×2) | 80; ×2 with `zin_western_crossing` |
 | the_strait_betrayed | The Strait Betrayed | aenor_beset | — | 12,16 | 70 | available: global_flag zin_leren_withdrawal; building coastal_bunker 1 random_coastal; building naval_base 1 random_coastal; navy_experience 15 | 80 |
 | against_the_deathless | Against the Deathless Dead | aenor_beset | — | 14,16 | 70 | available: global_flag zin_zol_rising; army_experience 15; tooltip "Ordinary weapons break Zol's dead but cannot end them." | 80 |
 | the_wall_holds | The Wall Holds | aenor_beset | — | 16,16 | 70 | building bunker 2 great_wall; for Kingson [ call zin_aenor_add_concord_loyalty(10) ] | 70 |
-| the_southern_front | The Southern Front | aenor_beset | — | 18,16 | 70 | available: global_flag zin_volgan_marches; building bunker 2 random_owned; event_for Mirolon southern_aid | 70 |
+| the_southern_front | The Southern Front | aenor_beset | — | 18,16 | 70 | available: global_flag zin_velkhar_marches; building bunker 2 random_owned; event_for Mirolon southern_aid | 70 |
 | levy_of_the_lake | The Levy of the Lake | hold_the_western_shore \| the_strait_betrayed | — | 11,17 | 35 | add_spirit lake_levy; manpower 25000 | 90 |
 | fortress_parim | Fortress Parim | hold_the_western_shore \| the_strait_betrayed \| against_the_deathless | — | 13,17 | 70 | building bunker 3 capital | 90 |
-| a_common_cause | A Common Cause | the_wall_holds \| the_southern_front | — | 16,17 | 35 | add_spirit common_cause; flag zin_aenor_common_cause; call zin_aenor_offer_common_cause (event common_cause_offer to every country at war with Volgan or Zol) | 70 |
+| a_common_cause | A Common Cause | the_wall_holds \| the_southern_front | — | 16,17 | 35 | add_spirit common_cause; flag zin_aenor_common_cause; call zin_aenor_offer_common_cause (event common_cause_offer to every country at war with Velkhar or Zol) | 70 |
 | last_stand | The Last Stand of the Middle Kingdom | levy_of_the_lake \| fortress_parim, a_common_cause | — | 14,18 | 70 | add_spirit final_stand | 90 |
 
 The southern front builds in `random_owned` states by design: the key sites spec has no site for Aenor's southern marches, and the tree does not need one.
 
 ### N. The Crown of Aen (columns 13–15, rows 20–21)
 
-**Purpose.** The reign after the coronation. **Opens:** global `zin_eindil_crowned` and `check zin_aenor_eindil_rules`.
+**Purpose.** The reign after the coronation. **Opens:** global `zin_einar_crowned` and `check zin_aenor_einar_rules`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| a_kingdom_of_ruins | A Kingdom of Ruins | — | — | 13,20 | 70 | available: global_flag zin_eindil_crowned, check zin_aenor_eindil_rules; add_spirit kingdom_of_ruins; remove_spirit realm_beset; building infrastructure 2 capital | 100 |
-| treaties_not_conquest | Treaties, Not Conquest | — | — | 15,20 | 70 | available: as above; add_spirit peace_of_treaties; call zin_aenor_set_charter_all{charter: free}; call zin_aenor_offer_treaties (event treaties to every country at war with Aenor except Volgan, Zol, the Worshipdom and its subjects) | 100 |
-| the_fourth_age_ends | The Fourth Age Ends | a_kingdom_of_ruins, treaties_not_conquest | — | 14,21 | 70 | available: global_flag zin_eindil_crowned; swap_spirit kingdom_of_ruins→age_of_the_king; call zin_aenor_announce_fourth_age (event fourth_age_ends to every country) | 100 |
+| a_kingdom_of_ruins | A Kingdom of Ruins | — | — | 13,20 | 70 | available: global_flag zin_einar_crowned, check zin_aenor_einar_rules; add_spirit kingdom_of_ruins; remove_spirit realm_beset; building infrastructure 2 capital | 100 |
+| treaties_not_conquest | Treaties, Not Conquest | — | — | 15,20 | 70 | available: as above; add_spirit peace_of_treaties; call zin_aenor_set_charter_all{charter: free}; call zin_aenor_offer_treaties (event treaties to every country at war with Aenor except Velkhar, Zol, the Worshipdom and its subjects) | 100 |
+| the_fourth_age_ends | The Fourth Age Ends | a_kingdom_of_ruins, treaties_not_conquest | — | 14,21 | 70 | available: global_flag zin_einar_crowned; swap_spirit kingdom_of_ruins→age_of_the_king; call zin_aenor_announce_fourth_age (event fourth_age_ends to every country) | 100 |
 
 ## Implementation
 
@@ -331,9 +331,9 @@ The compiler writes every file in the builder's one transaction through the shar
 
 | Effect | Does |
 | --- | --- |
-| `zin_aenor_call_free_peoples` | For every country at war with Volgan or Zol, not at war with ROOT and not ROOT's subject: `country_event = zin_aenor.518` |
-| `zin_aenor_offer_common_cause` | For every country at war with Volgan or Zol and not at war with ROOT: `country_event = zin_aenor.519` |
-| `zin_aenor_offer_treaties` | For every country at war with ROOT that is not Volgan, not Zol, not the Worshipdom and not a subject of the Worshipdom: `country_event = zin_aenor.516` |
+| `zin_aenor_call_free_peoples` | For every country at war with Velkhar or Zol, not at war with ROOT and not ROOT's subject: `country_event = zin_aenor.518` |
+| `zin_aenor_offer_common_cause` | For every country at war with Velkhar or Zol and not at war with ROOT: `country_event = zin_aenor.519` |
+| `zin_aenor_offer_treaties` | For every country at war with ROOT that is not Velkhar, not Zol, not the Worshipdom and not a subject of the Worshipdom: `country_event = zin_aenor.516` |
 | `zin_aenor_announce_fourth_age` | For every country: `country_event = zin_aenor.517` |
 
 Countries are resolved by name to tags at build time; "at war with" is the engine trigger `has_war_with`.
@@ -366,13 +366,13 @@ All are country flags on the Aenor realm unless marked global. Tree-owned flags 
 | `zin_aenor_audit_done` | zin_aenor.501 | *The Hidden Hand* (Lost Cause +5) |
 | `zin_aenor_saw_black_ships` | zin_aenor.507 | Record only |
 | `zin_aenor_hidden_hand_seen` (mechanic) | *The Hidden Hand* | The mechanic relabels Temple Favour |
-| `zin_aenor_eindil_denounced` (mechanic) | *Denounce the Impostor* | The mechanic and Eindil's journey |
+| `zin_aenor_einar_denounced` (mechanic) | *Denounce the Impostor* | The mechanic and Einar's journey |
 | `zin_aenor_regency_secure` | *A Crown Kept for No King* | Record only; the mechanic's `zin_aenor_regency_endures` is set by the mechanic |
 | `zin_aenor_restore_by_force` | *Restore the Charters by Force* | The mechanic's *Restore the Charter of [Dominion]* |
 | `zin_aenor_concord_of_equals` (mechanic outcome) | *The Concord Stands* | World systems' endings |
 | `zin_aenor_free_peoples`, `zin_aenor_common_cause` | *Call the Free Peoples*, *A Common Cause* | Record only (the effects fire the offers) |
 | `zin_aenor_no_crown_by_force` | *No Crown Taken by Force* | AI of *Restore the Charters by Force* |
-| `zin_lost_cause_with_eindil` (global, mechanic) | *The Lost Cause Reborn* | Contract readers |
+| `zin_lost_cause_with_einar` (global, mechanic) | *The Lost Cause Reborn* | Contract readers |
 | `zin_lost_cause_member` (mechanic) | zin_aenor.504 on the accepting crown | The mechanic |
 
 ### Spirits
@@ -452,13 +452,13 @@ All fired by focus effects or tree-declared effects; none declares a mean time t
 | southern_warnings (508) | Warnings from the South | *Heed the Southern Warnings* | Aenor | `southern_warning` | Laugh, as the court did in 4A 1736 (+25 PP, corruption +2) / Listen (Lost Cause +5; event_for Mirolon southern_aid) |
 | hidden_hand (509) | The Hidden Hand | *The Hidden Hand* | Aenor | `generic_court` | The appointments follow a pattern no king set. OK (Temple Favour relabelled; never names who) |
 | deliverer_feast (510) | The Feast of the Deliverer | *The Feast of the Deliverer* | Aenor | `houses` | OK: flavour; stability already granted |
-| ledger_of_heirs (511) | The Ledger of Heirs | *The Ledger of Heirs* | Aenor | `thirty_days` (gate `zin_golden_king_dead`: branch H opens only after it) | Rule in the crown's name (Court +10) / Search the old rolls for an heir (Lost Cause +5; if `zin_eindil_named`, Host +10). Names no relative of the Golden King. |
+| ledger_of_heirs (511) | The Ledger of Heirs | *The Ledger of Heirs* | Aenor | `thirty_days` (gate `zin_golden_king_dead`: branch H opens only after it) | Rule in the crown's name (Court +10) / Search the old rolls for an heir (Lost Cause +5; if `zin_einar_named`, Host +10). Names no relative of the Golden King. |
 | eastern_friends (512) | Gifts from Parim | *Friends in the East* | Noris, Stabilo, Alerhia | `generic_court` | Accept (`zin_aenor_opinion_gifts_accepted`) / Refuse (`zin_aenor_opinion_gifts_refused`) |
 | men_of_selen (513) | The Men of Selen | *The Men of Selen* | Selen | `generic_war` | March with the Hailed King (Selen gives Aenor military access; loyalty +5) / Guard Selen first (loyalty −5) |
 | southern_aid (514) | Aid from Aenor | *Heed the Southern Warnings* (option Listen) or *The Southern Front* | Mirolon | `mirolon_passes` | Accept (Aenor sends 2,000 arms with `send_equipment`; `zin_aenor_opinion_southern_aid`) / Decline |
-| league_invite (515) | The League of Free Crowns | *The League of Free Crowns* | Mirolon, Lerendor, Gunwaith | `concord_council` | Join Aenor's faction (`add_to_faction` from Aenor) / Decline; AI joins when at war with Volgan or Zol |
+| league_invite (515) | The League of Free Crowns | *The League of Free Crowns* | Mirolon, Lerendor, Gunwaith | `concord_council` | Join Aenor's faction (`add_to_faction` from Aenor) / Decline; AI joins when at war with Velkhar or Zol |
 | treaties (516) | Treaties, Not Conquest | `zin_aenor_offer_treaties` | each country it names | `generic_peace` | Accept peace (`white_peace` with Aenor) / Fight on |
-| fourth_age_ends (517) | The Fourth Age Ends | `zin_aenor_announce_fourth_age` | every country | `crown_of_aen` (gate `zin_eindil_crowned`: the focus requires it) | OK. Says the King wears the Necklace of the Abyss and that its price is not known. |
+| fourth_age_ends (517) | The Fourth Age Ends | `zin_aenor_announce_fourth_age` | every country | `crown_of_aen` (gate `zin_einar_crowned`: the focus requires it) | OK. Says the King wears the Necklace of the Abyss and that its price is not known. |
 | free_peoples (518) | The Free Peoples Are Called | `zin_aenor_call_free_peoples` | each country it names | `generic_war` | Fight beside Aenor (`add_to_faction` from Aenor if Aenor leads a faction, else military access both ways) / Stand alone; AI accepts unless at war with an ally of Aenor |
 | common_cause_offer (519) | A Common Cause | `zin_aenor_offer_common_cause` | each country it names | `generic_war` | Open the roads (`give_military_access` to Aenor; Aenor gives it back) / Refuse |
 
@@ -466,7 +466,7 @@ All fired by focus effects or tree-declared effects; none declares a mean time t
 
 ### Icons
 
-Every key is from the icon catalog ([../02_icon_catalog.md](../02_icon_catalog.md)); no new key is needed. Spirits use the icon of the focus that adds them. No icon shows the Deliverer, Eindil or Zol; *The Light of Glo* shows only the crystal.
+Every key is from the icon catalog ([../02_icon_catalog.md](../02_icon_catalog.md)); no new key is needed. Spirits use the icon of the focus that adds them. No icon shows the Deliverer, Einar or Zol; *The Light of Glo* shows only the crystal.
 
 | Branch | Focus → icon |
 | --- | --- |
@@ -499,10 +499,10 @@ Approximate dates; 70-day focuses unless noted.
 | Highsun – Mistfall 1750 | temple_schools, blessed_crown; feast_of_the_deliverer in progress when the King dies |
 | Longnight 1750 – 1751 | first_of_his_name (35), silence_the_dissenters (35), seals_of_government, deliverers_relief, feast_of_the_deliverer, one_faith_one_realm |
 | 1751 – 1753 | temple_and_crown, friends_in_the_east, merchant_princes, golden_tribute, roads_of_parim, market_charters, honorary_crowns, shield_of_deliverance, scholars_of_the_cause, old_genealogies, concord_levies |
-| 1754 | denounce_the_impostor (35; on `zin_eindil_named` and the warning), oaths_of_the_realm, golden_guard |
+| 1754 | denounce_the_impostor (35; on `zin_einar_named` and the warning), oaths_of_the_realm, golden_guard |
 | 1755 | aenor_beset (35), hold_the_western_shore, the_strait_betrayed, hold_parim, mobilise_the_realm, against_the_deathless |
 | 1756 (after zin_aenor.300) | abandoned_throne (35), the_captains_rule (35), open_temple_vaults (35), send_for_the_stranger (35), proof_of_blood, lost_cause_reborn |
-| 1757 (Eindil hailed) | king_without_a_house (35), son_of_ein, men_of_selen (35), light_of_glo, dragon_banner (35), the_wall_holds |
+| 1757 (Einar hailed) | king_without_a_house (35), son_of_ein, men_of_selen (35), light_of_glo, dragon_banner (35), the_wall_holds |
 | 1758 – 1759 | retake_parim, call_the_free_peoples, the_last_alliance, no_crown_by_force (35), fortress_parim, levy_of_the_lake (35), last_stand |
 | 1760 | the_people_choose (35); after zin_aenor.400: a_kingdom_of_ruins, treaties_not_conquest, the_fourth_age_ends |
 
@@ -513,13 +513,13 @@ The historical AI never takes: audit_treasury, charters_renewed, commissions_by_
 | Route | Choices | Leads to |
 | --- | --- | --- |
 | **The reformer** | audit_treasury → court_of_accounts; commissions_by_merit; the_kings_tasters → the_hidden_hand; kings_own_counsel; the King's Health decisions | Plot exposed, the Council's War, branch G, `zin_golden_king_survives` |
-| **The shield of the Concord** | charters_renewed → selen_accord → concord_reborn; frontier_companies → southern_warnings → shield_of_the_concord | A strong Concord and a real Lost Cause before the war; Host support high when Eindil appears |
+| **The shield of the Concord** | charters_renewed → selen_accord → concord_reborn; frontier_companies → southern_warnings → shield_of_the_concord | A strong Concord and a real Lost Cause before the war; Host support high when Einar appears |
 | **The Regency of Gold** | Gild everything, choose the Court at zin_aenor.201, branch H | `zin_aenor_regency_endures` if it survives to 1760 |
 | **The Concord of Equals** | Choose the Dominions at zin_aenor.201, branch J | `zin_aenor_concord_of_equals` |
 | **The Deliverer's kingdom** | Choose the Faithful and keep them in power past 1756 (Afrit spec permitting) | The Ashen Throne (Afrit spec, world systems) |
-| **The early host** | Lost Cause scholars and frontier, shelter Eindil through the journey's warning event `zin_eindil.82` ("Shelter him", flag `zin_eindil_crown_shelters`; the journey owns this one warning, decision O4), back the Host when it rises | Aenor hails Eindil and fights beside his Host before 1757; he becomes its leader only at the coronation (O1), which still waits for `zin_afrit_dead` |
+| **The early host** | Lost Cause scholars and frontier, shelter Einar through the journey's warning event `zin_einar.82` ("Shelter him", flag `zin_einar_crown_shelters`; the journey owns this one warning, decision O4), back the Host when it rises | Aenor hails Einar and fights beside his Host before 1757; he becomes its leader only at the coronation (O1), which still waits for `zin_afrit_dead` |
 
-AI personalities outside the historical rule weigh by situation: corruption above 75 raises the reform focuses ×2; Volgan or Zol bordering an Aenor ally raises Lost Cause frontier focuses ×2; a Free Dominions league raises branch J ×2 and keeps *Restore the Charters by Force* at weight 5.
+AI personalities outside the historical rule weigh by situation: corruption above 75 raises the reform focuses ×2; Velkhar or Zol bordering an Aenor ally raises Lost Cause frontier focuses ×2; a Free Dominions league raises branch J ×2 and keeps *Restore the Charters by Force* at weight 5.
 
 ## Acceptance
 
@@ -527,10 +527,10 @@ AI personalities outside the historical rule weigh by situation: corruption abov
 2. Every focus icon and spirit icon is one of the catalog's 175 keys and every event picture one of its 52 picture keys with the right crop; `ledger_of_heirs` and `fourth_age_ends` pass the gated-picture check.
 3. Every modifier in the spirits table exists in the game's `modifiers_documentation.md`; every `call` and `check` resolves to a scripted effect or trigger of the mechanic's files or of `common/scripted_effects/zin_aenor.txt`; every full mechanic idea id exists in `common/ideas/zin_aenor_court.txt`.
 4. On 1 Thaw 4A 1748 no available focus declares war except *Pacify the Bloody Forest*, and its AI weight is 0; no root of branches G–N is available.
-5. The secret check passes: no text reachable before `zin_afrit_revealed` names Afrit; before `zin_eindil_named` no text names Eindil.
+5. The secret check passes: no text reachable before `zin_afrit_revealed` names Afrit; before `zin_einar_named` no text names Einar.
 6. The HOI4 Agent Tools focus inspector and script validator report no errors in the staged files; `hoi4_focus_render` draws branches A–N in the tabled columns.
 7. Isolated Linux run, one in-game year from 1 Thaw 4A 1748 under the historical rule: AI Aenor completes *The Golden Court*, *The Temples of the Deliverer*, *The Sale of Offices*, *The Oaths of the Lost Cause* and *The King's League* in that order within ±120 days of the tabled period, and nobody is at war.
-8. Long historical observer run (4A 1748–1760): AI Aenor takes *Denounce the Impostor* in 4A 1754, *Send for the Stranger* in 4A 1756 and *The People Choose Their King* before Eindil's coronation in 4A 1760.
+8. Long historical observer run (4A 1748–1760): AI Aenor takes *Denounce the Impostor* in 4A 1754, *Send for the Stranger* in 4A 1756 and *The People Choose Their King* before Einar's coronation in 4A 1760.
 9. A civil-war breakaway of Aenor shows the Aenor tree and can take its camp's branch root.
 10. With `zin_golden_king_plot_exposed` forced, branch G opens; with the Court forced as ruling camp, branch H opens; with the Dominions forced, branch J opens; after the ruling camp changes, the old camp's branch focuses are unavailable.
 
@@ -540,4 +540,4 @@ Settled since the draft: the compiler accepts full mechanic idea ids and an even
 
 Owner question still open ([OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md), aenor 10):
 
-1. Should Alleria appear by name in Aenor's events before the palace battle? Proposal the work proceeds on: no; Aenor's events name only Selen and its rangers.
+1. Should Luisa appear by name in Aenor's events before the palace battle? Proposal the work proceeds on: no; Aenor's events name only Selen and its rangers.

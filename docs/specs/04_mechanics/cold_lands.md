@@ -4,7 +4,7 @@
 
 ## Purpose
 
-The Cold Lands are the largest landmass of Aoaz and the least known. Coldor rules the frozen interior and the western ports from Fandanar and leads the Northern Accord with Horidor; Isengard refuses it. Around them live two dozen clan realms, the yeti of the Yeti Lands, the ice giants of Titanos, the maritime republic of Windwaith and the free towns of the coast. In the far north-west, beyond any court's knowledge, Eindil sleeps in the ice. In Mp'E, the frozen north, Horos keeps the Castle of Yeldenne.
+The Cold Lands are the largest landmass of Aoaz and the least known. Coldor rules the frozen interior and the western ports from Fandanar and leads the Northern Accord with Horidor; Isengard refuses it. Around them live two dozen clan realms, the yeti of the Yeti Lands, the ice giants of Titanos, the maritime republic of Windwaith and the free towns of the coast. In the far north-west, beyond any court's knowledge, Einar sleeps in the ice. In Mp'E, the frozen north, Horos keeps the Castle of Yeldenne.
 
 This spec defines the mechanic that makes the Cold Lands their own world:
 
@@ -12,12 +12,12 @@ This spec defines the mechanic that makes the Cold Lands their own world:
 - **The tribes and the winter moots**: each clan realm's lean between Fandanar and Isengard (`zin_cold_lean`).
 - **The Long Winters**: a yearly winter that hurts everyone and lets a crown buy loyalty with grain.
 - **The Yeti Lands and Titanos**: the old pacts with peoples who answer to no crown.
-- **The far north-west**: the region where Eindil wakes, and the hooks the Cold Lands give his journey, without showing anything at the start.
+- **The far north-west**: the region where Einar wakes, and the hooks the Cold Lands give his journey, without showing anything at the start.
 - **Mp'E and the silent castle**: how the Cold Lands touch the Castle of Yeldenne without taking over its own system.
 - **The western ports and the Neck Road**: the Cold Lands' trade with the West Lands and their part in the Western Crossing.
 - **The Cold Lands in the War of the Last Crowns**: what Coldor may do when the south burns.
 
-The focus tree [../05_focus_trees/major/coldor.md](../05_focus_trees/major/coldor.md) drives most of it; the regional trees are in [../05_focus_trees/regional/cold_lands.md](../05_focus_trees/regional/cold_lands.md) and the shared tree in [../05_focus_trees/shared/shared_cold_lands.md](../05_focus_trees/shared/shared_cold_lands.md). Isengard, Horidor, Windwaith, Fearno, Titanos, the Yeti Lands and Yeldenne act through events here and through their regional trees; the clans through the shared Cold Lands tree. Yeldenne, Horos and Glo belong to [Yeldenne and Glo](yeldenne_and_glo.md); Eindil to [Eindil's journey](eindil_journey.md).
+The focus tree [../05_focus_trees/major/coldor.md](../05_focus_trees/major/coldor.md) drives most of it; the regional trees are in [../05_focus_trees/regional/cold_lands.md](../05_focus_trees/regional/cold_lands.md) and the shared tree in [../05_focus_trees/shared/shared_cold_lands.md](../05_focus_trees/shared/shared_cold_lands.md). Isengard, Horidor, Windwaith, Fearno, Titanos, the Yeti Lands and Yeldenne act through events here and through their regional trees; the clans through the shared Cold Lands tree. Yeldenne, Horos and Glo belong to [Yeldenne and Glo](yeldenne_and_glo.md); Einar to [Einar's journey](einar_journey.md).
 
 ## Lore basis
 
@@ -27,27 +27,27 @@ The focus tree [../05_focus_trees/major/coldor.md](../05_focus_trees/major/coldo
 | Coldor, Isengard, Horidor, the Yeti Lands and the Windwaith arm are in the Cold Lands | established | *Aoaz and Its Regions* |
 | Coldor is the northern great power of the frozen interior and the western ports; seat Fandanar; Northern Accord with Horidor; rival Isengard | established working table (constructed seat name) | *Great Powers and Relations* |
 | Titanos ice giants and yeti are peoples of Aoaz; their rank, mortality and origin are not settled | established (taxonomy open) | *Peoples of Aoaz* |
-| Eindil wakes in the Cold Lands without memory; local tribes find and nurse him; West Lands travellers take him south | established | *Eindil*, *Fourth Age Canon Register* |
+| Einar wakes in the Cold Lands without memory; local tribes find and nurse him; West Lands travellers take him south | established | *Einar*, *Fourth Age Canon Register* |
 | The far north-west, ancient ice, beyond most of Aenor's knowledge | established wording | *The Fourth Age of Aoaz* §IV |
-| Horos keeps the Castle of Yeldenne in the Cold Lands; Afrit's party and Eindil reach it in the late Fourth Age; Eindil goes on through snow after an ambush | established | *Castle of Yeldenne and Glo*, *The Journey of Eindil* |
+| Horos keeps the Castle of Yeldenne in the Cold Lands; Afrit's party and Einar reach it in the late Fourth Age; Einar goes on through snow after an ambush | established | *Castle of Yeldenne and Glo*, *The Journey of Einar* |
 | Aenoran voyages reached the Cold Lands in the First Age | established | history spec digest |
 | Coldor's kings unite the frozen interior in 4A 850; Isengard refuses | proposed | *Fourth Age Chronology* |
-| Eindil wakes early in 4A 1749 | proposed | *Fourth Age Chronology* |
+| Einar wakes early in 4A 1749 | proposed | *Fourth Age Chronology* |
 | The tribes, the Yeti Lands, the giants of Titanos and the free towns live by trade, herding and hunting | proposed | *The Campaign of 4A 1748* |
 
 **Proposed by this spec:** defiance, reach, lean, winters, pacts, the winter moots, the March Forts border war, the Neck Road, the white companies; all numbers, events and decisions. The vault says nothing about the Cold Lands in the War of the Last Crowns; every war route here is play, never history.
 
-**Kept open:** the exact place of Eindil's ice and of the Castle of Yeldenne (vault open; the map step picks proposed states); who lives in the castle besides Horos; what yeti and giants are in the order of beings. Text never states them. Nothing visible at the start mentions a sleeper in the ice (the start-situation spec keeps such foreshadowing out until the owner allows it).
+**Kept open:** the exact place of Einar's ice and of the Castle of Yeldenne (vault open; the map step picks proposed states); who lives in the castle besides Horos; what yeti and giants are in the order of beings. Text never states them. Nothing visible at the start mentions a sleeper in the ice (the start-situation spec keeps such foreshadowing out until the owner allows it).
 
 ## Decisions applied
 
 | Decision | How this spec applies it |
 | --- | --- |
-| D3, D4 | No Cold Lands text names Afrit or Eindil. The temple party in `zin_cold.60` is never given a master; the stranger is "the man from the ice" until `zin_eindil_named`. |
+| D3, D4 | No Cold Lands text names Afrit or Einar. The temple party in `zin_cold.60` is never given a master; the stranger is "the man from the ice" until `zin_einar_named`. |
 | V4 | The historical-path dates here (the March Forts in 4A 1752, the timber sales in 4A 1753 and 1754) are written at the standard pace and scaled by `zin_story_pace` (Implementation, "Dates"). |
 | N9 | Coldor's guides are one more guide term in the journey's ambush formula; the historical path keeps the ambush at 4 or more (section 6). |
 | N11 | Every shared name here is registered once in [00_contract_additions.md](00_contract_additions.md) with this spec as owner. |
-| S9, E4 | Coldor's hidden branches use `allow_branch` only on conditions E4 allows: conditions fixed at the start, and the story flags `zin_eindil_awake` and `zin_horos_dead`, whose layouts refresh at E4's points (the journey's setter; `zin_cold_monthly`) and which the focus repeats in `available` (Coldor tree). `zin_war_of_last_crowns` gates its branch through `available` only, so that branch stays visible. `zin_cold_monthly` refreshes the Cold Lands trees' layouts (Implementation). |
+| S9, E4 | Coldor's hidden branches use `allow_branch` only on conditions E4 allows: conditions fixed at the start, and the story flags `zin_einar_awake` and `zin_horos_dead`, whose layouts refresh at E4's points (the journey's setter; `zin_cold_monthly`) and which the focus repeats in `available` (Coldor tree). `zin_war_of_last_crowns` gates its branch through `available` only, so that branch stays visible. `zin_cold_monthly` refreshes the Cold Lands trees' layouts (Implementation). |
 | R1 | `zin_rule_cold_isengard` sits in `RULE_GROUP_ZIN` with `DEFAULT` first. |
 | R3, R4 | Coldor's and the clans' start values are this spec's; start footholds are the Afrit spec's (every Cold Lands country except Yeldenne 1). |
 | E1 | Effects listed with arguments compile to temporary variables `zin_arg_<name>` (Implementation). |
@@ -170,21 +170,21 @@ The answering event lets the people accept (level 1; AI chance 60 + lean ÷ 2) o
 
 ### 5. The far north-west
 
-The far north-west is a list of Cold Lands states, `zin_is_region_far_northwest` (generated by the map step: the states west and north of a line drawn by the owner or, if none, the 12 Cold Lands states farthest from Fandanar on the north-west edge; proposed). It contains `zin_is_site_eindil_ice` (key sites; a remote state, not a capital).
+The far north-west is a list of Cold Lands states, `zin_is_region_far_northwest` (generated by the map step: the states west and north of a line drawn by the owner or, if none, the 12 Cold Lands states farthest from Fandanar on the north-west edge; proposed). It contains `zin_is_site_einar_ice` (key sites; a remote state, not a capital).
 
 At the start it is only a cold edge of the map. Its states carry state modifier `zin_cold_far_ice` (`local_supplies` −0.30, `attrition` 0.10; proposed). Nothing in its names, modifiers or events hints at a sleeper.
 
 **Charting the far ice.** Coldor's focus *Beyond the Last Steading* sets `zin_cold_far_ice_charted`: −50 % on `zin_cold_far_ice` for Coldor's armies (through a country modifier on Coldor, not the state), lean +5 on every clan realm with a far north-west state.
 
-**When Eindil wakes** (`zin_eindil_awake`, journey stage 1), the Cold Lands give the journey three hooks. The journey stays the owner of every stage event.
+**When Einar wakes** (`zin_einar_awake`, journey stage 1), the Cold Lands give the journey three hooks. The journey stays the owner of every stage event.
 
 | Hook | Who | What |
 | --- | --- | --- |
-| The ice host's lean | the owner of `zin_is_site_eindil_ice` | When it nurses him (journey event 10, "Nurse the stranger"), Coldor's tree may later send provisions (*Provisions for the Stranger*): Coldor regard +10, the host lean +10 toward Fandanar |
+| The ice host's lean | the owner of `zin_is_site_einar_ice` | When it nurses him (journey event 10, "Nurse the stranger"), Coldor's tree may later send provisions (*Provisions for the Stranger*): Coldor regard +10, the host lean +10 toward Fandanar |
 | The wardens' option | Coldor | With `zin_cold_far_ice_charted`, journey event 11 *Talk of a Man from the Ice* gains a fourth option for Coldor: **Send the wardens to watch over him**: regard +10, renown +2, no delay. Historical AI: "Ignore northern tales" (journey) |
 | The Neck Road | Coldor and Gunwaith | If `zin_cold_neck_road` is set when the journey's *The Traders' Road South* fires, its "Give him provisions" option also adds lean +5 toward Fandanar for the host (the traders carry Coldor's goods) |
 
-Coldor's tree branch about these hooks opens on `zin_eindil_awake` through `available` (decision E4: `allow_branch` holds only start-fixed conditions). The journey owns events 10, 11 and 12; the wardens' option and the Neck Road addition are hooks the journey adds to its own events, with the effects written here (`zin_cold_send_wardens`, `zin_cold_reward_ice_host`). The option text calls the stranger "the man from the ice" (D4).
+Coldor's tree branch about these hooks opens on `zin_einar_awake` through `available` (decision E4: `allow_branch` holds only start-fixed conditions). The journey owns events 10, 11 and 12; the wardens' option and the Neck Road addition are hooks the journey adds to its own events, with the effects written here (`zin_cold_send_wardens`, `zin_cold_reward_ice_host`). The option text calls the stranger "the man from the ice" (D4).
 
 ### 6. Mp'E and the silent castle
 
@@ -213,9 +213,9 @@ The vault says nothing about the Cold Lands in the final war. This spec offers t
 | --- | --- | --- |
 | **The Cold Lands Stand Apart** (historical proposal) | `zin_cold_route_apart` | No foreign war; the Accord holds the Cold Lands; trade continues |
 | **Timber and Ships for the West** | `zin_cold_route_crossing` | More timber sales; optionally *A Share of the Plunder*: global flag `zin_cold_joins_crossing`, Coldor joins the Western Crossing faction (joining rule in the western spec) and its war |
-| **The White Companies** | `zin_cold_route_companies` | Coldor joins the Lost Cause and, after `zin_eindil_returned`, Eindil's coalition; `zin_cold_sail_white_companies` lands three divisions in a friendly Middle Lands port |
+| **The White Companies** | `zin_cold_route_companies` | Coldor joins the Lost Cause and, after `zin_einar_returned`, Einar's coalition; `zin_cold_sail_white_companies` lands three divisions in a friendly Middle Lands port |
 
-`zin_cold_sail_white_companies`: Coldor pays 30,000 manpower and 3,000 infantry equipment (the warfare spec's men's infantry equipment; vanilla `infantry_equipment` until that phase); three divisions of template "White Company" (`zin_cold_white_company`) are created in the coastal state controlled by the Host of Eindil (or the Aenor realm in the coalition) nearest the West; Coldor joins the coalition through `zin_eindil_join_coalition`; regard +15. Joining does not make Coldor a subject (established for the coalition). The effect defines the template with the `division_template` effect the first time it runs, with the warfare spec's composition (6 men's line infantry, 2 archers, 1 cavalry; scouts, healers, quartermasters; [03_gameplay/01_warfare.md](../03_gameplay/01_warfare.md) §4.9a); until the warfare phase, nine vanilla `infantry` battalions. The 3,000 equipment Coldor pays is the warfare spec's `zin_arms_equipment`.
+`zin_cold_sail_white_companies`: Coldor pays 30,000 manpower and 3,000 infantry equipment (the warfare spec's men's infantry equipment; vanilla `infantry_equipment` until that phase); three divisions of template "White Company" (`zin_cold_white_company`) are created in the coastal state controlled by the Host of Einar (or the Aenor realm in the coalition) nearest the West; Coldor joins the coalition through `zin_einar_join_coalition`; regard +15. Joining does not make Coldor a subject (established for the coalition). The effect defines the template with the `division_template` effect the first time it runs, with the warfare spec's composition (6 men's line infantry, 2 archers, 1 cavalry; scouts, healers, quartermasters; [03_gameplay/01_warfare.md](../03_gameplay/01_warfare.md) §4.9a); until the warfare phase, nine vanilla `infantry` battalions. The 3,000 equipment Coldor pays is the warfare spec's `zin_arms_equipment`.
 
 If the map gives any Cold Lands country a coast on the Kusmeel, it is on the Zol spec's rumour list; this spec adds nothing for Zol.
 
@@ -224,11 +224,11 @@ If the map gives any Cold Lands country a coast on the Kusmeel, it is on the Zol
 | Date (proposed) | Event |
 | --- | --- |
 | 1 Thaw 4A 1748 | Peace. Defiance 70; reach about 10; Horidor in the Accord. The winter of 1748 is hard. |
-| Ironfrost 4A 1749 | Eindil wakes in the far north-west (journey). The ice host nurses him. Coldor and Isengard hear talk of a man from the ice and ignore it. |
+| Ironfrost 4A 1749 | Einar wakes in the far north-west (journey). The ice host nurses him. Coldor and Isengard hear talk of a man from the ice and ignore it. |
 | Emberleaf 4A 1749 | Western traders take him south over the neck (journey stage 2). Gunwaith and Coldor open the Neck Road about this time. |
 | 4A 1749–1751 | The Accord courts the clans; Coldor feeds the steadings in the hard winter of 1750 and the bitter winter of 1751. |
 | 4A 1752 | The March Forts: a border war with Isengard. Its result sets Isengard's defiance. |
-| 4A 1753 | Eindil lands near Mp'E; the ambush; the hall (journey, Glo spec). Coldor stays out. Coldor sells timber to the West. |
+| 4A 1753 | Einar lands near Mp'E; the ambush; the hall (journey, Glo spec). Coldor stays out. Coldor sells timber to the West. |
 | 4A 1754 | A second timber sale; the old pacts with the yeti and the giants reach level 2. |
 | 4A 1755 | The War of the Last Crowns: the Cold Lands stand apart. |
 | 4A 1756–1760 | Isengard swears if its defiance has fallen to 30; otherwise the rivalry goes on. At the coronation, Coldor's *The North Remembers*. |
@@ -241,7 +241,7 @@ If the map gives any Cold Lands country a coast on the Kusmeel, it is on the Zol
 | Isengard Must Kneel (full war) | Iron Hand, March Forts fought, (`zin_gathering_dark` ≥ 30 or `zin_war_of_last_crowns`) |
 | Protection offers (subjects) | reach ≥ 40 |
 | A Share of the Plunder | `zin_western_crossing` |
-| The White Companies sail | `zin_war_of_last_crowns` (Lost Cause), `zin_eindil_returned` (coalition) |
+| The White Companies sail | `zin_war_of_last_crowns` (Lost Cause), `zin_einar_returned` (coalition) |
 
 ## Implementation
 
@@ -322,7 +322,7 @@ The yearly winter and moot events keep their calendar days: they are seasons, no
 | `zin_cold_winter_is_hard` | any | `zin_cold_winter` ≥ 1 and `zin_cold_winter_season` is set |
 | `zin_cold_date_*` | any | Dates |
 | `zin_cold_historical` | any | `zin_rule_cold_isengard` resolves to `HISTORICAL` |
-| `zin_is_region_cold_lands`, `zin_is_region_far_northwest`, `zin_is_region_mpe_approach`, `zin_is_site_isengard_march`, `zin_is_site_neck_road`, `zin_is_site_fandanar`, `zin_is_site_eindil_ice`, `zin_is_site_yeldenne_landing` | state | site tests generated in `common/scripted_triggers/zin_sites.txt` from the key sites table (owner: [01_map/02_key_sites.md](../01_map/02_key_sites.md)) |
+| `zin_is_region_cold_lands`, `zin_is_region_far_northwest`, `zin_is_region_mpe_approach`, `zin_is_site_isengard_march`, `zin_is_site_neck_road`, `zin_is_site_fandanar`, `zin_is_site_einar_ice`, `zin_is_site_yeldenne_landing` | state | site tests generated in `common/scripted_triggers/zin_sites.txt` from the key sites table (owner: [01_map/02_key_sites.md](../01_map/02_key_sites.md)) |
 
 ### Scripted effects
 
@@ -342,12 +342,12 @@ The yearly winter and moot events keep their calendar days: they are seasons, no
 | `zin_cold_sell_timber` | Coldor | +40 PP; `zin_west_add_fleet` 5 |
 | `zin_cold_sail_white_companies` | Coldor | Section 8 |
 | `zin_cold_chart_far_ice` | Coldor | Sets `zin_cold_far_ice_charted`; lean +5 on every clan realm with a far north-west state |
-| `zin_cold_reward_ice_host` (`value`) | Coldor | Lean +value toward Fandanar for the owner of `zin_is_site_eindil_ice` |
-| `zin_cold_send_wardens` | Coldor | The wardens' option of journey event 11: `zin_eindil_add_regard` +10 on Coldor, `zin_eindil_add_renown` +2, no delay |
+| `zin_cold_reward_ice_host` (`value`) | Coldor | Lean +value toward Fandanar for the owner of `zin_is_site_einar_ice` |
+| `zin_cold_send_wardens` | Coldor | The wardens' option of journey event 11: `zin_einar_add_regard` +10 on Coldor, `zin_einar_add_renown` +2, no delay |
 | `zin_cold_join_crossing` | Coldor | Sets `zin_cold_joins_crossing`; adds Coldor to the Western Crossing faction and to its war on the Aenor realm |
 | `zin_cold_monthly` | Coldor | Drifts, reach, dynamic values, Isengard's counter checks |
 
-Effects owned elsewhere and called here: `zin_west_add_fleet` ([western crossing](western_crossing.md)); `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_join_coalition` ([journey](eindil_journey.md)); `zin_yeldenne_add_wards` ([Yeldenne and Glo](yeldenne_and_glo.md)); `zin_lost_cause_add_strength` ([diplomacy](../03_gameplay/03_diplomacy_and_factions.md)).
+Effects owned elsewhere and called here: `zin_west_add_fleet` ([western crossing](western_crossing.md)); `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_join_coalition` ([journey](einar_journey.md)); `zin_yeldenne_add_wards` ([Yeldenne and Glo](yeldenne_and_glo.md)); `zin_lost_cause_add_strength` ([diplomacy](../03_gameplay/03_diplomacy_and_factions.md)).
 
 Engine effects used: `start_border_war`, `cancel_border_war`, `add_to_faction`, `create_wargoal`, `declare_war_on`, `add_to_war`, `create_unit`, `give_guarantee`, `diplomatic_relation`, `add_opinion_modifier`, `remove_opinion_modifier`, `add_dynamic_modifier`, `add_timed_idea`, `puppet`. Triggers: `is_neighbor_of`, `has_border_war_between`, `is_in_faction_with`, `controls_state`.
 
@@ -424,7 +424,7 @@ New rows for the key sites table ([../01_map/02_key_sites.md](../01_map/02_key_s
 | --- | --- |
 | `zin_is_site_isengard_march` | The Coldor and Isengard border states with Isengard's forts (start spec hook "Isengard's border forts"); level-3 forts on Isengard's side |
 | `zin_is_site_neck_road` | The states across the broad neck between the Cold Lands and the West Lands |
-| `zin_is_region_far_northwest` | The far north-west list (section 5); must include `zin_is_site_eindil_ice` |
+| `zin_is_region_far_northwest` | The far north-west list (section 5); must include `zin_is_site_einar_ice` |
 | `zin_is_region_mpe_approach` | States adjacent to Mp'E |
 | `zin_is_site_yeldenne_landing` | The coastal state nearest Mp'E (journey spec's request) |
 | `zin_is_region_cold_lands` | State-scope region test |
@@ -435,13 +435,13 @@ New rows for the key sites table ([../01_map/02_key_sites.md](../01_map/02_key_s
 - **Accord decisions:** Coldor sends envoys to the three highest-lean clans first; feeds every clan with lean between −20 and 50 in hard and bitter winters while PP ≥ 100; invites at lean ≥ 60; never targets a country Isengard guarantees.
 - **Isengard** uses its counter-decisions on its neighbours; starts the March Forts itself only at defiance ≥ 80 and never under the historical rule (the historical rule has Coldor start it in 1752).
 - **Startup strategies:** Coldor `befriend` Horidor (50) and `antagonize` Isengard (20); Isengard `antagonize` Coldor (30); clans `befriend` the crown they lean to above 50.
-- **The final war:** Coldor stands apart under the historical rule; on `FREE`, the White Companies weight = Coldor's Eindil regard + 25 if Coldor is in the Lost Cause.
+- **The final war:** Coldor stands apart under the historical rule; on `FREE`, the White Companies weight = Coldor's Einar regard + 25 if Coldor is in the Lost Cause.
 
 ## Acceptance
 
 1. A new game on 1 Thaw 4A 1748: defiance 70; reach about 10; leans as tabled; Horidor in the Northern Accord; `zin_opinion_cold_rivalry` both ways; nobody in the Cold Lands at war; no claim or war goal exists.
 2. No effect here starts a war or border war before its peace gate (scan of `start_border_war`, `create_wargoal`, `declare_war_on`).
-3. No text, modifier or state name visible before `zin_eindil_awake` hints at a sleeper in the ice (compiler text check over `zin_cold` and the far north-west state names).
+3. No text, modifier or state name visible before `zin_einar_awake` hints at a sleeper in the ice (compiler text check over `zin_cold` and the far north-west state names).
 4. Under the historical rule the winter list is as given, and Coldor feeds at least three clans in the 1751 winter.
 5. Historical run: the March Forts border war starts in 4A 1752; Coldor never declares a full war; Coldor sells timber twice by the end of 1754 and the western fleet rises by 10; Coldor takes *The Cold Lands Stand Apart* within 120 days of `zin_war_of_last_crowns`.
 6. With `zin_rule_cold_isengard` = `OPEN_HAND`, Isengard swears to the Accord in at least one of three seeds by 1760.
@@ -457,7 +457,7 @@ New rows for the key sites table ([../01_map/02_key_sites.md](../01_map/02_key_s
 
 ## Dependencies on other specs
 
-- [Eindil's journey](eindil_journey.md): event 11 gains Coldor's wardens' option (section 5); the ambush formula counts `zin_cold_guides_north` (section 6); *The Traders' Road South* reads `zin_cold_neck_road`; `zin_eindil_join_coalition`, `zin_eindil_add_regard`, `zin_eindil_add_renown`.
+- [Einar's journey](einar_journey.md): event 11 gains Coldor's wardens' option (section 5); the ambush formula counts `zin_cold_guides_north` (section 6); *The Traders' Road South* reads `zin_cold_neck_road`; `zin_einar_join_coalition`, `zin_einar_add_regard`, `zin_einar_add_renown`.
 - [Yeldenne and Glo](yeldenne_and_glo.md): `zin_cold.60` may set `zin_yeldenne_forewarned`; `zin_cold_hall_respected` turns a Dominion petition into a friendly refusal (proposed); `zin_afrit_at_yeldenne` and `zin_horos_dead` are read.
 - [Western crossing](western_crossing.md): `zin_west_add_fleet`; the joining rule for `zin_cold_joins_crossing`; the Ford Council state.
 - [Diplomacy](../03_gameplay/03_diplomacy_and_factions.md): Northern Accord faction (`zin_faction_northern_accord`); add `zin_opinion_cold_rivalry` to its start opinions.
@@ -472,6 +472,6 @@ All proceed on the labelled proposal; the owner's questions are listed in [OPEN_
 
 1. **Coldor in the final war.** The vault is silent. Proposal: the Cold Lands stand apart and sell timber to the West (west and cold lands 9).
 2. **Isengard.** Does the rivalry end in the Fourth Age? Proposal: it stays open; the historical path leaves it to a border war (west and cold lands 10).
-3. **The far north-west.** Which states, and which clan realm owns Eindil's ice? Proposal: the 12 Cold Lands states farthest from Fandanar on the north-west edge; a north-western clan realm owns the ice (west and cold lands 11).
+3. **The far north-west.** Which states, and which clan realm owns Einar's ice? Proposal: the 12 Cold Lands states farthest from Fandanar on the north-west edge; a north-western clan realm owns the ice (west and cold lands 11).
 4. **Yeti and giants, and the moot.** May a human crown court them, and is a yearly Winter Moot a fit? Proposal: yes to both (west and cold lands 12).
 5. **A queen or a king in Fandanar?** Proposal: Queen Vaestia, as the characters spec proposes (west and cold lands 13).

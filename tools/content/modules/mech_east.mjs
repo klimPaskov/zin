@@ -42,7 +42,7 @@ export const EAST_DEPENDENCIES = [
     templates: ['zin_faction_free_crowns'], dynamicModifiers: ['zin_cb_eastern_ambition'], countryFlags: ['zin_story_war'] },
   { owner: 'world systems (not built)', spec: 'docs/specs/03_gameplay/05_world_tension_and_endings.md', variables: ['zin_gathering_dark'], globalFlags: ['zin_war_of_last_crowns'] },
   { owner: 'Aenor succession (modules/mech_aenor.mjs)', spec: 'docs/specs/04_mechanics/aenor_court_and_succession.md', globalFlags: ['zin_golden_king_dead'] },
-  { owner: 'Eindil journey (modules/mech_eindil.mjs)', spec: 'docs/specs/04_mechanics/eindil_journey.md', globalFlags: ['zin_eindil_returned'] },
+  { owner: 'Einar journey (modules/mech_einar.mjs)', spec: 'docs/specs/04_mechanics/einar_journey.md', globalFlags: ['zin_einar_returned'] },
   { owner: 'war events (modules/events_mech_war.mjs, data/events_mech_east.json)', spec: 'docs/specs/06_events/03_war_of_the_last_crowns.md',
     events: ['zin_east.41', 'zin_east.42', 'zin_east.43', 'zin_east.44', 'zin_east.45', 'zin_east.46', 'zin_east.50', 'zin_east.51', 'zin_east.52', 'zin_east.60'] },
   { owner: 'Noris tree (docs/design/focus/noris.json, focus compiler)', spec: 'docs/specs/05_focus_trees/major/noris.md',
@@ -770,7 +770,7 @@ if = {
   }
 }`);
   E_('zin_east_serve_stranger', `# the serve option of zin_east.46
-set_country_flag = zin_east_companies_with_eindil
+set_country_flag = zin_east_companies_with_einar
 army_experience = ${N.stranded_xp}`);
   E_('zin_east_order_home', `# the home option of zin_east.46
 add_manpower = ${N.stranded_manpower}`);
@@ -1197,7 +1197,7 @@ if = {
 # abandoned companies, when the stranger returns
 if = {
   limit = {
-    has_global_flag = zin_eindil_returned
+    has_global_flag = zin_einar_returned
     NOT = { has_global_flag = zin_east_stranded_asked }
   }
   set_global_flag = zin_east_stranded_asked

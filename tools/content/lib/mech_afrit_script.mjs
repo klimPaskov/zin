@@ -54,7 +54,7 @@ export function afritScripts(D, T) {
     		OVERLORD = {
     			OR = {
     				zin_aenor_is_realm = yes
-    				tag = ${T.volgan}
+    				tag = ${T.velkhar}
     			}
     		}
     	}
@@ -73,7 +73,7 @@ export function afritScripts(D, T) {
     }`);
   triggers.zin_afrit_ashen_throne_ready = dedent(`
     NOT = { has_global_flag = zin_afrit_dead }
-    NOT = { has_global_flag = zin_eindil_crowned }
+    NOT = { has_global_flag = zin_einar_crowned }
     NOT = { has_global_flag = zin_afrit_lost_necklace }
     zin_afrit_holds_parim = yes
     ${ge('global.zin_afrit_deep_count', 12)}
@@ -127,7 +127,7 @@ export function afritScripts(D, T) {
     		}
     		any_state = {
     			zin_is_site_parim = yes
-    			controller = { zin_eindil_coalition_ally = yes }
+    			controller = { zin_einar_coalition_ally = yes }
     		}
     		OR = {
     			check_variable = { global.zin_path_cp24 > 1 }
@@ -624,7 +624,7 @@ export function afritScripts(D, T) {
     ${tt('zin_afrit_tt_refuser', 'A letter is sent to the doubtful court.')}`);
 
   effects.zin_afrit_return = dedent(`
-    # The return from the East (once): Afrit's seat declares war on the controller of Parim and on the country that has Eindil, and
+    # The return from the East (once): Afrit's seat declares war on the controller of Parim and on the country that has Einar, and
     # hears zin_afrit.60. The seat carries the country flag zin_afrit_seat_mark while the wars are chosen, so that its own side is spared.
     ${hidden(
       'if = {', 'limit = { NOT = { has_global_flag = zin_afrit_returned } }',
@@ -633,7 +633,7 @@ export function afritScripts(D, T) {
       'if = {', 'limit = { has_event_target = zin_afrit_seat }',
       `${SEAT} = { set_country_flag = zin_afrit_seat_mark country_event = { id = zin_afrit.60 } }`,
       'every_state = {', 'limit = { zin_is_site_parim = yes }', 'controller = {', 'if = {', `limit = {\nNOT = { has_country_flag = zin_afrit_seat_mark }\nNOT = {\nAND = {\nis_subject = yes\nOVERLORD = { has_country_flag = zin_afrit_seat_mark }\n}\n}\nNOT = { has_war_with = ${SEAT} }\n}`, `${SEAT} = { declare_war_on = { target = PREV type = annex_everything } }`, '}', '}', '}',
-      'every_country = {', `limit = {\nhas_character = zin_eindil\nNOT = { has_country_flag = zin_afrit_seat_mark }\nNOT = { has_war_with = ${SEAT} }\n}`, `${SEAT} = { declare_war_on = { target = PREV type = annex_everything } }`, '}',
+      'every_country = {', `limit = {\nhas_character = zin_einar\nNOT = { has_country_flag = zin_afrit_seat_mark }\nNOT = { has_war_with = ${SEAT} }\n}`, `${SEAT} = { declare_war_on = { target = PREV type = annex_everything } }`, '}',
       `${SEAT} = { clr_country_flag = zin_afrit_seat_mark }`, '}',
       'set_temp_variable = { zin_arg_value = 5 }', 'zin_world_add_gathering_dark = yes', '}')}
     ${tt('zin_afrit_tt_return', 'The pilgrims turn homeward.')}`);
@@ -672,16 +672,16 @@ export function afritScripts(D, T) {
       'else_if = {', 'limit = { check_variable = { zin_kind = 2 } }', 'set_global_flag = zin_afrit_def_necklace', 'set_temp_variable = { zin_arg_value = 3 }', 'zin_world_add_gathering_dark = yes', '}',
       'else_if = {', 'limit = { check_variable = { zin_kind = 3 } }', 'set_global_flag = zin_afrit_def_doors', '}')}
     ${tt('zin_afrit_tt_defend', 'The hermitage answers the intruders.')}`);
-  // One stage of the palace battle: the roll for Eindil's side (zin_arg_stage 1 to 4). Success: the artifact is lost, the journey is told, the next stage follows.
+  // One stage of the palace battle: the roll for Einar's side (zin_arg_stage 1 to 4). Success: the artifact is lost, the journey is told, the next stage follows.
   const stages = D.palace;
   const stageMods = {
-    1: `if = {\n\tlimit = { any_country = { has_character = zin_alleria } }\n\tadd_to_temp_variable = { zin_pc = 20 }\n}\nif = {\n\tlimit = {\n\t\thas_global_flag = zin_afrit_attuned_ring\n\t\tcheck_variable = { global.zin_afrit_seat_relics = 5 }\n\t}\n\tadd_to_temp_variable = { zin_pc = -10 }\n}`,
+    1: `if = {\n\tlimit = { any_country = { has_character = zin_luisa } }\n\tadd_to_temp_variable = { zin_pc = 20 }\n}\nif = {\n\tlimit = {\n\t\thas_global_flag = zin_afrit_attuned_ring\n\t\tcheck_variable = { global.zin_afrit_seat_relics = 5 }\n\t}\n\tadd_to_temp_variable = { zin_pc = -10 }\n}`,
     2: `if = {\n\tlimit = { ${AEN} = { check_variable = { zin_council_influence < 50 } } }\n\tadd_to_temp_variable = { zin_pc = 15 }\n}\nif = {\n\tlimit = { ${HUB} = { has_country_flag = zin_worshipdom_oaths_renewed } }\n\tadd_to_temp_variable = { zin_pc = -10 }\n}`,
-    3: `if = {\n\tlimit = { has_global_flag = zin_glo_with_eindil }\n\tadd_to_temp_variable = { zin_pc = 15 }\n}`,
-    4: `if = {\n\tlimit = { has_global_flag = zin_eindil_golbran_joined }\n\tadd_to_temp_variable = { zin_pc = 30 }\n}\nif = {\n\tlimit = {\n\t\thas_global_flag = zin_afrit_attuned_necklace\n\t\tcheck_variable = { global.zin_afrit_seat_relics = 5 }\n\t}\n\tadd_to_temp_variable = { zin_pc = -10 }\n}`,
+    3: `if = {\n\tlimit = { has_global_flag = zin_glo_with_einar }\n\tadd_to_temp_variable = { zin_pc = 15 }\n}`,
+    4: `if = {\n\tlimit = { has_global_flag = zin_einar_golbran_joined }\n\tadd_to_temp_variable = { zin_pc = 30 }\n}\nif = {\n\tlimit = {\n\t\thas_global_flag = zin_afrit_attuned_necklace\n\t\tcheck_variable = { global.zin_afrit_seat_relics = 5 }\n\t}\n\tadd_to_temp_variable = { zin_pc = -10 }\n}`,
   };
-  // The journey's palace events go to the Host (the country that employs Eindil), whoever that is when the stage falls.
-  const toHost = id => list('if = {', 'limit = { has_variable = global.zin_eindil_host }', `var:global.zin_eindil_host = { country_event = { id = zin_eindil.${id} } }`, '}', 'else = {', 'random_country = {', 'limit = { has_character = zin_eindil }', `country_event = { id = zin_eindil.${id} }`, '}', '}');
+  // The journey's palace events go to the Host (the country that employs Einar), whoever that is when the stage falls.
+  const toHost = id => list('if = {', 'limit = { has_variable = global.zin_einar_host }', `var:global.zin_einar_host = { country_event = { id = zin_einar.${id} } }`, '}', 'else = {', 'random_country = {', 'limit = { has_character = zin_einar }', `country_event = { id = zin_einar.${id} }`, '}', '}');
   const onSuccess = (s, i) => list(
     `set_temp_variable = { zin_arg_artifact = ${D.artifactCodes[s.artifact]} }`, 'zin_afrit_lose_artifact = yes',
     s.journey ? toHost(s.journey) : '',
@@ -700,9 +700,9 @@ export function afritScripts(D, T) {
       'set_temp_variable = { zin_won = 0 }',
       'if = {', `limit = { ${branch('historical')} }`, 'set_temp_variable = { zin_won = 1 }', '}',
       'else = {', 'meta_effect = {', 'text = {', 'random = {', 'chance = [C]', 'set_temp_variable = { zin_won = 1 }', '}', '}', 'C = "[?zin_pc|0]"', '}', '}',
-      // the Ring lets Afrit slip through a door at the first stage; the Necklace stage needs Golbran alive and with Eindil
+      // the Ring lets Afrit slip through a door at the first stage; the Necklace stage needs Golbran alive and with Einar
       'if = {', 'limit = { check_variable = { zin_stage = 1 } has_global_flag = zin_afrit_def_doors has_global_flag = zin_afrit_attuned_ring }', 'set_temp_variable = { zin_won = 0 }', '}',
-      'if = {', 'limit = { check_variable = { zin_stage = 4 } NOT = { has_global_flag = zin_eindil_golbran_joined } }', 'set_temp_variable = { zin_won = 0 }', '}',
+      'if = {', 'limit = { check_variable = { zin_stage = 4 } NOT = { has_global_flag = zin_einar_golbran_joined } }', 'set_temp_variable = { zin_won = 0 }', '}',
       'if = {', 'limit = { has_global_flag = zin_golbran_dead check_variable = { zin_stage = 4 } }', 'set_temp_variable = { zin_won = 0 }', '}',
       'clr_global_flag = zin_afrit_def_doors',
       'if = {', 'limit = { check_variable = { zin_won = 0 } }', 'set_global_flag = zin_afrit_palace_held', atSeat('country_event = { id = zin_afrit.76 }'), '}',
@@ -857,7 +857,7 @@ export function afritScripts(D, T) {
     if = {
     	limit = {
     		${branch('historical')}
-    		check_variable = { global.zin_eindil_stage = 6 }
+    		check_variable = { global.zin_einar_stage = 6 }
     		NOT = { has_global_flag = zin_afrit_voyage_begun }
     		NOT = { has_global_flag = zin_afrit_sent_others }
     		NOT = { has_global_flag = zin_afrit_dead }
@@ -866,7 +866,7 @@ export function afritScripts(D, T) {
     	}
     	${SEAT} = { zin_afrit_northern_voyage = yes }
     }
-    # The return from the East (SL-09): the historical branch returns 120 days after Volgan's body is broken and the dead of the north
+    # The return from the East (SL-09): the historical branch returns 120 days after Velkhar's body is broken and the dead of the north
     # withdraw, or on 1 Ironfrost 4A 1758 at the latest; the free branch returns as soon as the road is open.
     if = {
     	limit = {
@@ -881,7 +881,7 @@ export function afritScripts(D, T) {
     				OR = {
     					zin_afrit_date_return = yes
     					AND = {
-    						has_global_flag = { flag = zin_volgan_body_destroyed days > ${D.returnAfterDays} }
+    						has_global_flag = { flag = zin_velkhar_body_destroyed days > ${D.returnAfterDays} }
     						has_global_flag = { flag = zin_kusven_withdrawn days > ${D.returnAfterDays} }
     					}
     				}
@@ -889,7 +889,7 @@ export function afritScripts(D, T) {
     			AND = {
     				${branch('free')}
     				OR = {
-    					has_global_flag = zin_volgan_body_destroyed
+    					has_global_flag = zin_velkhar_body_destroyed
     					has_global_flag = zin_kusven_withdrawn
     					zin_afrit_date_return_open = yes
     				}
@@ -904,15 +904,15 @@ export function afritScripts(D, T) {
     	limit = {
     		has_global_flag = zin_afrit_returned
     		NOT = { has_global_flag = zin_afrit_brothers_met }
-    		NOT = { has_global_flag = zin_eindil_cast_down }
+    		NOT = { has_global_flag = zin_einar_cast_down }
     		NOT = { has_global_flag = zin_afrit_dead }
     		has_event_target = zin_afrit_seat
     		${seatAi}
-    		any_country = { has_character = zin_eindil }
+    		any_country = { has_character = zin_einar }
     		OR = {
     			AND = {
     				any_country = {
-    					has_character = zin_eindil
+    					has_character = zin_einar
     					has_war_with = ${SEAT}
     				}
     				${SEAT} = { zin_afrit_side_holds_middle = yes }
@@ -931,7 +931,7 @@ export function afritScripts(D, T) {
     if = {
     	limit = {
     		has_global_flag = zin_afrit_returned
-    		has_global_flag = zin_eindil_cast_down
+    		has_global_flag = zin_einar_cast_down
     		NOT = { has_global_flag = zin_afrit_claims_aoaz }
     		NOT = { has_global_flag = zin_afrit_dead }
     		has_event_target = zin_afrit_seat
@@ -950,7 +950,7 @@ export function afritScripts(D, T) {
     if = {
     	limit = {
     		has_global_flag = zin_afrit_returned
-    		has_global_flag = zin_eindil_cast_down
+    		has_global_flag = zin_einar_cast_down
     		NOT = { has_global_flag = zin_afrit_claims_aoaz }
     		NOT = { has_global_flag = zin_afrit_claim_told }
     		NOT = { has_global_flag = zin_afrit_dead }
@@ -998,7 +998,7 @@ export function afritScripts(D, T) {
     # never under 10. It is the one report of the heir leaving Gala.
     if = {
     	limit = {
-    		has_global_flag = zin_eindil_named
+    		has_global_flag = zin_einar_named
     		NOT = { has_global_flag = zin_afrit_word_sent }
     		NOT = { has_global_flag = zin_afrit_dead }
     		has_event_target = zin_afrit_seat
@@ -1144,7 +1144,7 @@ export function afritScripts(D, T) {
     if = {
     	limit = {
     		any_country = {
-    			has_character = zin_eindil
+    			has_character = zin_einar
     			zin_afrit_may_hunt = yes
     		}
     	}
@@ -1153,7 +1153,7 @@ export function afritScripts(D, T) {
     		limit = { NOT = { has_event_target = zin_afrit_hunter } }
     		random_country = {
     			limit = {
-    				has_character = zin_eindil
+    				has_character = zin_einar
     				zin_afrit_may_hunt = yes
     			}
     			save_global_event_target_as = zin_afrit_hunter

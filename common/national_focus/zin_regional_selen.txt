@@ -91,7 +91,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = zin_regional_selen_alleria_s_company
+		id = zin_regional_selen_luisa_s_company
 		icon = GFX_focus_zin_ranger_cloak
 		x = 3
 		y = 1
@@ -173,7 +173,7 @@ focus_tree = {
 		y = 2
 		prerequisite = {
 			focus = zin_regional_selen_the_long_patrol
-			focus = zin_regional_selen_alleria_s_company
+			focus = zin_regional_selen_luisa_s_company
 		}
 		cost = 10
 		ai_will_do = {
@@ -210,7 +210,7 @@ focus_tree = {
 		x = 4
 		y = 2
 		prerequisite = {
-			focus = zin_regional_selen_alleria_s_company
+			focus = zin_regional_selen_luisa_s_company
 		}
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		cost = 5
@@ -1215,7 +1215,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 		}
 		ai_will_do = {
 			factor = 100
@@ -1241,12 +1241,12 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 25
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			set_country_flag = zin_selen_heard_of_heir
 		}
 	}
 	focus = {
-		id = zin_regional_selen_alleria_investigates
+		id = zin_regional_selen_luisa_investigates
 		icon = GFX_focus_zin_footprints_snow
 		x = 19
 		y = 1
@@ -1255,7 +1255,7 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			check_variable = { global.zin_eindil_stage > 7 }
+			check_variable = { global.zin_einar_stage > 7 }
 		}
 		ai_will_do = {
 			factor = 100
@@ -1280,9 +1280,9 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			set_temp_variable = { zin_arg_value = 3 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 			country_event = zin_regional_selen.4
 		}
 	}
@@ -1296,7 +1296,7 @@ focus_tree = {
 		}
 		cost = 10
 		available = {
-			zin_eindil_is_host = yes
+			zin_einar_is_host = yes
 		}
 		ai_will_do = {
 			factor = 100
@@ -1321,7 +1321,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			add_ideas = zin_regional_selen_shelter_of_the_stranger
 		}
 	}
@@ -1331,13 +1331,13 @@ focus_tree = {
 		x = 20
 		y = 2
 		prerequisite = {
-			focus = zin_regional_selen_alleria_investigates
+			focus = zin_regional_selen_luisa_investigates
 			focus = zin_regional_selen_the_rangers_shelter
 		}
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 		cost = 5
 		available = {
-			check_variable = { global.zin_eindil_stage > 7 }
+			check_variable = { global.zin_einar_stage > 7 }
 		}
 		ai_will_do = {
 			factor = 100
@@ -1364,12 +1364,12 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
-						has_country_flag = zin_eindil_heeded
+						has_country_flag = zin_einar_heeded
 					}
 				}
-				set_country_flag = zin_eindil_heeded
+				set_country_flag = zin_einar_heeded
 				add_timed_idea = {
-					idea = zin_eindil_warning_heeded
+					idea = zin_einar_warning_heeded
 					days = 730
 				}
 			}
@@ -1377,7 +1377,7 @@ focus_tree = {
 				add_war_support = 0.03
 			}
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -1386,7 +1386,7 @@ focus_tree = {
 		x = 18
 		y = 3
 		prerequisite = {
-			focus = zin_regional_selen_alleria_investigates
+			focus = zin_regional_selen_luisa_investigates
 		}
 		prerequisite = {
 			focus = zin_regional_selen_scholars_of_the_first_men
@@ -1415,7 +1415,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 			set_temp_variable = { zin_arg_camp = 4 }
 			set_temp_variable = { zin_arg_value = 10 }
 			zin_concord_back_camp = yes
@@ -1434,7 +1434,7 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			zin_eindil_is_host = yes
+			zin_einar_is_host = yes
 		}
 		ai_will_do = {
 			factor = 100
@@ -1486,8 +1486,8 @@ focus_tree = {
 					date > 1753.5.31
 				}
 			}
-			zin_eindil_friend = yes
-			check_variable = { global.zin_eindil_renown > 39 }
+			zin_einar_friend = yes
+			check_variable = { global.zin_einar_renown > 39 }
 		}
 		ai_will_do = {
 			factor = 100
@@ -1511,9 +1511,9 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			set_country_flag = zin_eindil_sworn
+			set_country_flag = zin_einar_sworn
 			set_temp_variable = { zin_arg_value = 15 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -1619,7 +1619,7 @@ focus_tree = {
 			set_temp_variable = { zin_arg_value = 10 }
 			zin_concord_back_camp = yes
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -1663,13 +1663,13 @@ focus_tree = {
 			OR = {
 				OR = {
 					has_global_flag = zin_war_of_last_crowns
-					has_global_flag = zin_volgan_marches
+					has_global_flag = zin_velkhar_marches
 					has_global_flag = zin_zol_rising
 					has_global_flag = zin_western_crossing
 					has_global_flag = zin_eastern_invasion
 					has_war = yes
 				}
-				has_global_flag = zin_eindil_returned
+				has_global_flag = zin_einar_returned
 			}
 		}
 		ai_will_do = {
@@ -1708,7 +1708,7 @@ focus_tree = {
 		}
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 		}
 		ai_will_do = {
 			factor = 100
@@ -1735,16 +1735,16 @@ focus_tree = {
 			if = {
 				limit = {
 					NOT = {
-						zin_eindil_is_host = yes
+						zin_einar_is_host = yes
 					}
 				}
-				zin_eindil_join_coalition = yes
+				zin_einar_join_coalition = yes
 				set_temp_variable = { zin_arg_manpower = 3000 }
 				set_temp_variable = { zin_arg_equipment = 300 }
-				zin_eindil_aid_host = yes
+				zin_einar_aid_host = yes
 			}
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			remove_ideas = zin_regional_selen_shelter_of_the_stranger
 		}
 	}
@@ -1759,7 +1759,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_cast_down
+			has_global_flag = zin_einar_cast_down
 			NOT = {
 				has_global_flag = zin_afrit_dead
 			}
@@ -1788,7 +1788,7 @@ focus_tree = {
 		completion_reward = {
 			army_experience = 10
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -1801,8 +1801,8 @@ focus_tree = {
 		}
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_cast_down
-			zin_regional_selen_employs_alleria = yes
+			has_global_flag = zin_einar_cast_down
+			zin_regional_selen_employs_luisa = yes
 		}
 		ai_will_do = {
 			factor = 100
@@ -1877,7 +1877,7 @@ focus_tree = {
 		cost = 10
 		available = {
 			OR = {
-				has_global_flag = zin_eindil_crowned
+				has_global_flag = zin_einar_crowned
 				has_global_flag = zin_afrit_dead
 				AND = {
 					NOT = {

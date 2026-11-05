@@ -6,10 +6,10 @@ zin_chr_viewer_is_hub = {
 }
 # The heir's name is public to the viewer: named at Gala, and stage 8 (his warnings) or the viewer is his host.
 zin_chr_heir_known = {
-	has_global_flag = zin_eindil_named
+	has_global_flag = zin_einar_named
 	OR = {
-		check_variable = { global.zin_eindil_stage > 7 }
-		zin_eindil_is_host = yes
+		check_variable = { global.zin_einar_stage > 7 }
+		zin_einar_is_host = yes
 	}
 }
 # The viewer has passed the knowledge gate of the fallen realm low_country (the named branch of the deep past's category title).
@@ -201,45 +201,45 @@ zin_chr_unread_702 = {
 	}
 }
 zin_chr_unlocked_703 = {
-	has_global_flag = zin_eindil_awake
+	has_global_flag = zin_einar_awake
 }
 zin_chr_part_703_1 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
-		has_global_flag = zin_glo_with_eindil
+		has_global_flag = zin_einar_awake
+		has_global_flag = zin_glo_with_einar
 	}
 }
 zin_chr_part_703_2 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
+		has_global_flag = zin_einar_awake
 		zin_chr_heir_known = yes
 	}
 }
 zin_chr_part_703_3 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
+		has_global_flag = zin_einar_awake
 		zin_chr_heir_known = yes
 		has_global_flag = zin_afrit_revealed
 	}
 }
 zin_chr_part_703_4 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
-		has_global_flag = zin_eindil_restored
+		has_global_flag = zin_einar_awake
+		has_global_flag = zin_einar_restored
 		zin_chr_heir_known = yes
 	}
 }
 zin_chr_part_703_5 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
-		has_global_flag = zin_eindil_cast_down
+		has_global_flag = zin_einar_awake
+		has_global_flag = zin_einar_cast_down
 		zin_chr_heir_known = yes
 		has_global_flag = zin_afrit_revealed
 	}
 }
 zin_chr_part_703_6 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
+		has_global_flag = zin_einar_awake
 		has_global_flag = zin_afrit_dead
 		has_global_flag = zin_afrit_lost_necklace
 		zin_chr_heir_known = yes
@@ -248,15 +248,15 @@ zin_chr_part_703_6 = {
 }
 zin_chr_part_703_7 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
-		has_global_flag = zin_eindil_wears_necklace
+		has_global_flag = zin_einar_awake
+		has_global_flag = zin_einar_wears_necklace
 		zin_chr_heir_known = yes
 	}
 }
 zin_chr_part_703_8 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
-		has_global_flag = zin_eindil_crowned
+		has_global_flag = zin_einar_awake
+		has_global_flag = zin_einar_crowned
 		zin_chr_heir_known = yes
 	}
 }
@@ -486,20 +486,20 @@ zin_chr_unlocked_709 = {
 zin_chr_part_709_1 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 	}
 }
 zin_chr_part_709_2 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
-		has_global_flag = zin_glo_with_eindil
+		check_variable = { global.zin_einar_stage > 7 }
+		has_global_flag = zin_glo_with_einar
 	}
 }
 zin_chr_part_709_3 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 		has_global_flag = zin_afrit_revealed
 		zin_chr_heir_known = yes
 	}
@@ -584,11 +584,11 @@ zin_chr_unlocked_712 = {
 	always = yes
 }
 zin_chr_part_712_1 = {
-	check_variable = { global.zin_eindil_stage > 7 }
+	check_variable = { global.zin_einar_stage > 7 }
 }
 zin_chr_part_712_2 = {
 	AND = {
-		has_global_flag = zin_eindil_cast_down
+		has_global_flag = zin_einar_cast_down
 		has_global_flag = zin_afrit_revealed
 	}
 }
@@ -624,10 +624,10 @@ zin_chr_unlocked_713 = {
 	always = yes
 }
 zin_chr_part_713_1 = {
-	has_global_flag = zin_volgan_marches
+	has_global_flag = zin_velkhar_marches
 }
 zin_chr_part_713_2 = {
-	has_global_flag = zin_volgan_body_destroyed
+	has_global_flag = zin_velkhar_body_destroyed
 }
 zin_chr_unread_713 = {
 	OR = {
@@ -1526,7 +1526,7 @@ zin_chr_unlocked_926 = {
 zin_chr_part_926_1 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 	}
 }
 zin_chr_unread_926 = {
@@ -1542,12 +1542,12 @@ zin_chr_unread_926 = {
 	}
 }
 zin_chr_unlocked_601 = {
-	has_global_flag = zin_eindil_awake
+	has_global_flag = zin_einar_awake
 }
 zin_chr_part_601_1 = {
 	AND = {
-		has_global_flag = zin_eindil_awake
-		check_variable = { global.zin_eindil_stage > 1 }
+		has_global_flag = zin_einar_awake
+		check_variable = { global.zin_einar_stage > 1 }
 	}
 }
 zin_chr_unread_601 = {
@@ -1563,7 +1563,7 @@ zin_chr_unread_601 = {
 	}
 }
 zin_chr_unlocked_602 = {
-	has_global_flag = zin_eindil_war_king
+	has_global_flag = zin_einar_war_king
 }
 zin_chr_unread_602 = {
 	OR = {
@@ -1647,7 +1647,7 @@ zin_chr_unread_605 = {
 	}
 }
 zin_chr_unlocked_606 = {
-	check_variable = { global.zin_eindil_stage > 4 }
+	check_variable = { global.zin_einar_stage > 4 }
 }
 zin_chr_unread_606 = {
 	OR = {
@@ -1671,22 +1671,22 @@ zin_chr_unread_607 = {
 zin_chr_unlocked_608 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 	}
 }
 zin_chr_part_608_1 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
-		has_global_flag = zin_glo_with_eindil
+		check_variable = { global.zin_einar_stage > 7 }
+		has_global_flag = zin_glo_with_einar
 		has_global_flag = zin_afrit_wounded
 	}
 }
 zin_chr_part_608_2 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
-		has_global_flag = zin_glo_with_eindil
+		check_variable = { global.zin_einar_stage > 7 }
+		has_global_flag = zin_glo_with_einar
 		has_global_flag = zin_afrit_wounded
 		has_global_flag = zin_afrit_revealed
 		zin_chr_heir_known = yes
@@ -1709,17 +1709,17 @@ zin_chr_unread_608 = {
 	}
 }
 zin_chr_unlocked_609 = {
-	check_variable = { global.zin_eindil_stage > 7 }
+	check_variable = { global.zin_einar_stage > 7 }
 }
 zin_chr_part_609_1 = {
 	AND = {
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 		zin_chr_heir_known = yes
 	}
 }
 zin_chr_part_609_2 = {
 	AND = {
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 		has_global_flag = zin_afrit_impostor_denounced
 	}
 }
@@ -1793,11 +1793,11 @@ zin_chr_unread_612 = {
 	}
 }
 zin_chr_unlocked_613 = {
-	has_global_flag = zin_volgan_marches
+	has_global_flag = zin_velkhar_marches
 }
 zin_chr_part_613_1 = {
 	AND = {
-		has_global_flag = zin_volgan_marches
+		has_global_flag = zin_velkhar_marches
 		has_global_flag = zin_mirolon_fallen
 	}
 }
@@ -1830,7 +1830,7 @@ zin_chr_unlocked_615 = {
 zin_chr_part_615_1 = {
 	AND = {
 		has_global_flag = zin_zol_rising
-		has_global_flag = zin_volgan_zol_clash
+		has_global_flag = zin_velkhar_zol_clash
 	}
 }
 zin_chr_unread_615 = {
@@ -1881,12 +1881,12 @@ zin_chr_unread_617 = {
 	}
 }
 zin_chr_unlocked_618 = {
-	has_global_flag = zin_eindil_returned
+	has_global_flag = zin_einar_returned
 }
 zin_chr_part_618_1 = {
 	AND = {
-		has_global_flag = zin_eindil_returned
-		has_global_flag = zin_glo_with_eindil
+		has_global_flag = zin_einar_returned
+		has_global_flag = zin_glo_with_einar
 		has_global_flag = zin_zol_rising
 	}
 }
@@ -1908,7 +1908,7 @@ zin_chr_unlocked_619 = {
 zin_chr_part_619_1 = {
 	AND = {
 		has_global_flag = zin_varner_dead
-		has_global_flag = zin_volgan_struck_down_eindil
+		has_global_flag = zin_velkhar_struck_down_einar
 	}
 }
 zin_chr_unread_619 = {
@@ -1924,7 +1924,7 @@ zin_chr_unread_619 = {
 	}
 }
 zin_chr_unlocked_620 = {
-	has_global_flag = zin_eindil_restored
+	has_global_flag = zin_einar_restored
 }
 zin_chr_unread_620 = {
 	OR = {
@@ -1935,11 +1935,11 @@ zin_chr_unread_620 = {
 	}
 }
 zin_chr_unlocked_621 = {
-	has_global_flag = zin_volgan_body_destroyed
+	has_global_flag = zin_velkhar_body_destroyed
 }
 zin_chr_part_621_1 = {
 	AND = {
-		has_global_flag = zin_volgan_body_destroyed
+		has_global_flag = zin_velkhar_body_destroyed
 		has_global_flag = zin_black_compact
 	}
 }
@@ -1998,22 +1998,22 @@ zin_chr_unread_622 = {
 }
 zin_chr_unlocked_623 = {
 	AND = {
-		has_global_flag = zin_eindil_cast_down
+		has_global_flag = zin_einar_cast_down
 		has_global_flag = zin_afrit_revealed
 	}
 }
 zin_chr_part_623_1 = {
 	AND = {
-		has_global_flag = zin_eindil_cast_down
+		has_global_flag = zin_einar_cast_down
 		has_global_flag = zin_afrit_revealed
 		has_global_flag = zin_afrit_claims_aoaz
 	}
 }
 zin_chr_part_623_2 = {
 	AND = {
-		has_global_flag = zin_eindil_cast_down
+		has_global_flag = zin_einar_cast_down
 		has_global_flag = zin_afrit_revealed
-		check_variable = { global.zin_eindil_stage > 10 }
+		check_variable = { global.zin_einar_stage > 10 }
 	}
 }
 zin_chr_unread_623 = {
@@ -2042,14 +2042,14 @@ zin_chr_part_624_1 = {
 	AND = {
 		has_global_flag = zin_afrit_dead
 		has_global_flag = zin_afrit_revealed
-		has_global_flag = zin_eindil_wears_necklace
+		has_global_flag = zin_einar_wears_necklace
 	}
 }
 zin_chr_part_624_2 = {
 	AND = {
 		has_global_flag = zin_afrit_dead
 		has_global_flag = zin_afrit_revealed
-		has_global_flag = zin_eindil_wears_necklace
+		has_global_flag = zin_einar_wears_necklace
 		has_global_flag = zin_golbran_dead
 	}
 }
@@ -2070,13 +2070,13 @@ zin_chr_unread_624 = {
 	}
 }
 zin_chr_unlocked_625 = {
-	has_global_flag = zin_eindil_crowned
+	has_global_flag = zin_einar_crowned
 }
 zin_chr_part_625_1 = {
 	AND = {
-		has_global_flag = zin_eindil_crowned
+		has_global_flag = zin_einar_crowned
 		has_global_flag = zin_afrit_revealed
-		has_global_flag = zin_eindil_wears_necklace
+		has_global_flag = zin_einar_wears_necklace
 	}
 }
 zin_chr_unread_625 = {
@@ -2092,11 +2092,11 @@ zin_chr_unread_625 = {
 	}
 }
 zin_chr_unlocked_626 = {
-	has_global_flag = zin_eindil_crowned
+	has_global_flag = zin_einar_crowned
 }
 zin_chr_part_626_1 = {
 	AND = {
-		has_global_flag = zin_eindil_crowned
+		has_global_flag = zin_einar_crowned
 		has_global_flag = zin_lorien_dead
 		has_global_flag = zin_varner_dead
 		has_global_flag = zin_golbran_dead
@@ -2105,14 +2105,14 @@ zin_chr_part_626_1 = {
 }
 zin_chr_part_626_2 = {
 	AND = {
-		has_global_flag = zin_eindil_crowned
-		has_global_flag = zin_volgan_body_destroyed
+		has_global_flag = zin_einar_crowned
+		has_global_flag = zin_velkhar_body_destroyed
 	}
 }
 zin_chr_part_626_3 = {
 	AND = {
-		has_global_flag = zin_eindil_crowned
-		has_global_flag = zin_eindil_wears_necklace
+		has_global_flag = zin_einar_crowned
+		has_global_flag = zin_einar_wears_necklace
 	}
 }
 zin_chr_unread_626 = {
@@ -2154,10 +2154,10 @@ zin_chr_unread_627 = {
 	}
 }
 zin_chr_unlocked_628 = {
-	has_global_flag = zin_ending_children_of_volgan
+	has_global_flag = zin_ending_children_of_velkhar
 }
 zin_chr_part_628_1 = {
-	has_global_flag = zin_ending_children_of_volgan
+	has_global_flag = zin_ending_children_of_velkhar
 }
 zin_chr_unread_628 = {
 	OR = {
@@ -2413,7 +2413,7 @@ zin_chr_unlocked_111 = {
 	always = yes
 }
 zin_chr_part_111_1 = {
-	has_global_flag = zin_eindil_restored
+	has_global_flag = zin_einar_restored
 }
 zin_chr_unread_111 = {
 	OR = {
@@ -2511,7 +2511,7 @@ zin_chr_part_1004_1 = {
 	has_global_flag = zin_lost_cause_shield
 }
 zin_chr_part_1004_2 = {
-	has_global_flag = zin_lost_cause_with_eindil
+	has_global_flag = zin_lost_cause_with_einar
 }
 zin_chr_unread_1004 = {
 	OR = {
@@ -2602,7 +2602,7 @@ zin_chr_unlocked_1008 = {
 	always = yes
 }
 zin_chr_part_1008_1 = {
-	has_global_flag = zin_volgan_body_destroyed
+	has_global_flag = zin_velkhar_body_destroyed
 }
 zin_chr_unread_1008 = {
 	OR = {
@@ -2890,7 +2890,7 @@ zin_chr_unlocked_817 = {
 	always = yes
 }
 zin_chr_part_817_1 = {
-	has_global_flag = zin_eindil_dragon_pact
+	has_global_flag = zin_einar_dragon_pact
 }
 zin_chr_unread_817 = {
 	OR = {
@@ -2921,22 +2921,22 @@ zin_chr_unlocked_1101 = {
 zin_chr_part_1101_1 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 	}
 }
 zin_chr_part_1101_2 = {
 	AND = {
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 		zin_chr_heir_known = yes
-		has_global_flag = zin_glo_with_eindil
+		has_global_flag = zin_glo_with_einar
 	}
 }
 zin_chr_part_1101_3 = {
 	AND = {
-		has_global_flag = zin_eindil_restored
+		has_global_flag = zin_einar_restored
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 		zin_chr_heir_known = yes
 	}
 }
@@ -2944,7 +2944,7 @@ zin_chr_part_1101_4 = {
 	AND = {
 		has_global_flag = zin_horos_sword_broken
 		has_global_flag = zin_horos_dead
-		check_variable = { global.zin_eindil_stage > 7 }
+		check_variable = { global.zin_einar_stage > 7 }
 		zin_chr_heir_known = yes
 	}
 }
@@ -2991,15 +2991,15 @@ zin_chr_unlocked_1102 = {
 }
 zin_chr_part_1102_1 = {
 	AND = {
-		has_global_flag = zin_eindil_returned
-		has_global_flag = zin_glo_with_eindil
+		has_global_flag = zin_einar_returned
+		has_global_flag = zin_glo_with_einar
 		zin_chr_heir_known = yes
 	}
 }
 zin_chr_part_1102_2 = {
 	AND = {
-		has_global_flag = zin_volgan_body_destroyed
-		has_global_flag = zin_eindil_restored
+		has_global_flag = zin_velkhar_body_destroyed
+		has_global_flag = zin_einar_restored
 		zin_chr_heir_known = yes
 	}
 }
@@ -3046,7 +3046,7 @@ zin_chr_part_1103_2 = {
 }
 zin_chr_part_1103_3 = {
 	AND = {
-		has_global_flag = zin_eindil_wears_necklace
+		has_global_flag = zin_einar_wears_necklace
 		zin_chr_heir_known = yes
 	}
 }

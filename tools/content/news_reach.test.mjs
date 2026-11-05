@@ -35,7 +35,7 @@ test('Every regional news event gets its show_major; world and owned news are le
     if (D.regional[n.id]) assert(n.showMajor, `${n.id} is regional`);
     else if (D.world[n.id]) assert(!n.showMajor, `${n.id} stays world news`);
   }
-  assert(out.includes(audienceOf(D.regional['zin_eindil.35']).split('\n')[0]));
+  assert(out.includes(audienceOf(D.regional['zin_einar.35']).split('\n')[0]));
   assert(s.files.has(FILE));
   assert.doesNotThrow(() => parse(out));
 });

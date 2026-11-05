@@ -12,7 +12,7 @@ import { NAMES_DOC, NAMES_FILE, buildWorldNames, fontSafe, isGenericName, nameWo
 test('isGenericName: the map tool\'s formulas are generic, canon and derived feature names are not', () => {
   for (const name of ['Southwestern Cold Lands II', 'Central North Lands 20', 'MOO District 2', 'MOO Settlement 2938', 'Region 12', 'Sonargur Town', 'Cape Tinton Coast', 'Northern Cold Lands'])
     assert.equal(isGenericName(name), true, name);
-  for (const name of ['Parim', 'Konorar Valley', 'Great River Valley', 'Olsuaon Massif Foothills', 'Kerhil Water Ford', 'Bay of Sonargur', 'Eindil\'s Ice', 'Mirror of First Rain', 'Zol\'s Mistake'])
+  for (const name of ['Parim', 'Konorar Valley', 'Great River Valley', 'Olsuaon Massif Foothills', 'Kerhil Water Ford', 'Bay of Sonargur', 'Einar\'s Ice', 'Mirror of First Rain', 'Zol\'s Mistake'])
     assert.equal(isGenericName(name), false, name);
 });
 

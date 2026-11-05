@@ -678,14 +678,14 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 5
 		available = {
-			zin_eindil_is_host = yes
+			zin_einar_is_host = yes
 		}
 		ai_will_do = {
 			factor = 200
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 15 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			add_political_power = 25
 		}
 	}
@@ -700,14 +700,14 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_STABILITY }
 		cost = 5
 		available = {
-			zin_eindil_is_host = yes
+			zin_einar_is_host = yes
 		}
 		ai_will_do = {
 			factor = 100
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			add_stability = 0.03
 		}
 	}
@@ -721,16 +721,16 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			zin_eindil_is_host = yes
+			zin_einar_is_host = yes
 		}
 		ai_will_do = {
 			factor = 100
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = -30 }
-			zin_eindil_add_delay = yes
+			zin_einar_add_delay = yes
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {

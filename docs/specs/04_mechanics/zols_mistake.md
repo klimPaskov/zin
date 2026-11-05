@@ -6,7 +6,7 @@
 
 Zol's Mistake is the black north: a near-empty realm of the dead held by Zol, the Old God of Death, who has no body. This spec makes it play unlike any other realm. Zol does not tax, trade or make treaties. He endures the Fading, his unknown servants sustain his presence, and his power grows very slowly. On the historical path his dead rise beyond the Mistake in 4A 1755, he manifests once in 4A 1757 at great cost, and he withdraws. The mechanic gives a player as Zol a full game from the quiet start to the withdrawal and beyond, and gives the AI a reliable historical route.
 
-Related specs: [00_shared_contract.md](00_shared_contract.md), [00_contract_additions.md](00_contract_additions.md), [../INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) (N1, N2, S4, S8, S11, V1, V4, and from the review to Ready E1, E2, F3, O4, O6, R1, R2, R3), [../05_focus_trees/major/zol.md](../05_focus_trees/major/zol.md), [../01_map/01_map_accuracy.md](../01_map/01_map_accuracy.md), [../01_map/02_key_sites.md](../01_map/02_key_sites.md), [../01_map/03_known_issues.md](../01_map/03_known_issues.md), [../00_foundation/01_start_and_calendar.md](../00_foundation/01_start_and_calendar.md), [../00_foundation/02_ideologies_and_politics.md](../00_foundation/02_ideologies_and_politics.md) (Zol's emblem leader), [../00_foundation/05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md) (game rules), [../03_gameplay/01_warfare.md](../03_gameplay/01_warfare.md) (the deathless units), [../03_gameplay/04_magic_and_world_systems.md](../03_gameplay/04_magic_and_world_systems.md) (potent magic, the Fading's invariants), [../03_gameplay/05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md), [../03_gameplay/06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md) (checkpoints 16 and 23), and in this folder [volgan_southern_dominion.md](volgan_southern_dominion.md), [eindil_journey.md](eindil_journey.md), [yeldenne_and_glo.md](yeldenne_and_glo.md), [lands_of_the_sun.md](lands_of_the_sun.md) (Lorien's ride), [elves_wall_and_dragons.md](elves_wall_and_dragons.md), [lerendor_narrow_strait.md](lerendor_narrow_strait.md), [dark_lands.md](dark_lands.md) and [aenor_court_and_succession.md](aenor_court_and_succession.md).
+Related specs: [00_shared_contract.md](00_shared_contract.md), [00_contract_additions.md](00_contract_additions.md), [../INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) (N1, N2, S4, S8, S11, V1, V4, and from the review to Ready E1, E2, F3, O4, O6, R1, R2, R3), [../05_focus_trees/major/zol.md](../05_focus_trees/major/zol.md), [../01_map/01_map_accuracy.md](../01_map/01_map_accuracy.md), [../01_map/02_key_sites.md](../01_map/02_key_sites.md), [../01_map/03_known_issues.md](../01_map/03_known_issues.md), [../00_foundation/01_start_and_calendar.md](../00_foundation/01_start_and_calendar.md), [../00_foundation/02_ideologies_and_politics.md](../00_foundation/02_ideologies_and_politics.md) (Zol's emblem leader), [../00_foundation/05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md) (game rules), [../03_gameplay/01_warfare.md](../03_gameplay/01_warfare.md) (the deathless units), [../03_gameplay/04_magic_and_world_systems.md](../03_gameplay/04_magic_and_world_systems.md) (potent magic, the Fading's invariants), [../03_gameplay/05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md), [../03_gameplay/06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md) (checkpoints 16 and 23), and in this folder [velkhar_southern_dominion.md](velkhar_southern_dominion.md), [einar_journey.md](einar_journey.md), [yeldenne_and_glo.md](yeldenne_and_glo.md), [lands_of_the_sun.md](lands_of_the_sun.md) (Lorien's ride), [elves_wall_and_dragons.md](elves_wall_and_dragons.md), [lerendor_narrow_strait.md](lerendor_narrow_strait.md), [dark_lands.md](dark_lands.md) and [aenor_court_and_succession.md](aenor_court_and_succession.md).
 
 **Depends on:** the calendar spec (today the game still starts on 1936.1.1.12; every date below is an Aoaz engine date such as `1755.5.1`, valid once the game starts on `1748.3.1.12`); the phase 1 fix of Zol's population, industry and resources (today Zol holds 37 million manpower, 82 factories and almost half the world's steel: [../01_map/03_known_issues.md](../01_map/03_known_issues.md)); the magic spec's `zin_has_potent_magic`; the warfare spec's deathless units (until they ship, the fallbacks named below).
 
@@ -16,7 +16,7 @@ Related specs: [00_shared_contract.md](00_shared_contract.md), [00_contract_addi
 
 | Fact | Source |
 | --- | --- |
-| Zol is the only Old God in Aoaz, the God of Death. He arrived before Aen and Volgan. | *Zol*, *Old Gods* |
+| Zol is the only Old God in Aoaz, the God of Death. He arrived before Aen and Velkhar. | *Zol*, *Old Gods* |
 | Zol's Mistake is the whole black north and every black island of the Kusmeel: a barren wasteland, sparsely populated, roamed by the dead. Šodolôrō lies in it. | *Zols Mistake* |
 | The working seat is Furviatlon. Who administers it for Zol (Great Spirit, Lesser Spirit, New God, undead order or other) is **unknown**. | *Zols Mistake*, *Idea Bank* |
 | The dead wandering the land have no established classification or allegiance. Do not assume they all belong to Zol. | *Zols Mistake* |
@@ -25,8 +25,8 @@ Related specs: [00_shared_contract.md](00_shared_contract.md), [00_contract_addi
 | The identities of his servants are unknown. No canon names may be generated for them. | *New Gods*, *Great Powers and Relations* |
 | His dead stir in the islands of the Kusmeel at the start, and ordinary weapons cannot end them. | *The Campaign of 4A 1748* (marks this established) |
 | Late in the Fourth Age his forces emerge from the black north, through islands and straits toward the settled kingdoms. His dead are sustained by his own death-magic. Ordinary weapons break their shapes but cannot end them. Only potent magic, such as Glo's and Horos's sword, can. | *Zol*, *The Fourth Age of Aoaz*, *War of the Last Crowns* |
-| Zol's dead and Volgan's forces first clash, then briefly join against Eindil. Their relationship is otherwise not established. | *War of the Last Crowns*, *Kingdoms Factions and Conflicts* |
-| Zol manifests bodily once, rarely, temporarily and at great cost. He stops Eindil, crushes Horos's sword and drains New God power from him. Eindil wounds the form with a shard. Lorien and ancient spirits die or exhaust themselves forcing him to withdraw. He is wounded and constrained, not killed; his remaining hosts lose coherence or withdraw from the field. | *Zol*, *Fourth Age Canon Register*, *Lorien*, *The Fourth Age of Aoaz* |
+| Zol's dead and Velkhar's forces first clash, then briefly join against Einar. Their relationship is otherwise not established. | *War of the Last Crowns*, *Kingdoms Factions and Conflicts* |
+| Zol manifests bodily once, rarely, temporarily and at great cost. He stops Einar, crushes Horos's sword and drains New God power from him. Einar wounds the form with a shard. Lorien and ancient spirits die or exhaust themselves forcing him to withdraw. He is wounded and constrained, not killed; his remaining hosts lose coherence or withdraw from the field. | *Zol*, *Fourth Age Canon Register*, *Lorien*, *The Fourth Age of Aoaz* |
 | Varner dies shielding the living from Zol's death-magic. | *Varner*, *Fourth Age Canon Register* |
 | What remains of Zol after the battle, and the mechanism of the manifestation, are **open**. | *Open Questions*, *Fourth Age Canon Register* |
 | Aenor is Zol's rival in the working political table. Zol has no named political satellites. | *Great Powers and Relations* |
@@ -39,7 +39,7 @@ Related specs: [00_shared_contract.md](00_shared_contract.md), [00_contract_addi
 | Fishermen's tales of black ships in 4A 1744; at the start only island fishermen see the stirring, and no court believes them | proposed (*Fourth Age Chronology*, *The Campaign of 4A 1748*) |
 | Furviatlon as the seat | working table (*Great Powers and Relations*) |
 | The leader shown as the emblem "The Will of Zol"; armies as numbered hosts | decided (S4); the emblem's name is proposed (foundation spec) |
-| Manifestation explanation: immense death, ancient routes of power prepared by servants, and the breaking of Volgan's forces aligned enough magic | proposed (*The Fourth Age of Aoaz*) |
+| Manifestation explanation: immense death, ancient routes of power prepared by servants, and the breaking of Velkhar's forces aligned enough magic | proposed (*The Fourth Age of Aoaz*) |
 | Every number, variable, decision, event and the gameplay names below (the Presence, servant bonds, the Convergence, Black Hulls, hosts, the Deathfield) | proposed, this spec |
 
 ### Rules this spec must never break
@@ -50,7 +50,7 @@ Related specs: [00_shared_contract.md](00_shared_contract.md), [00_contract_addi
 4. Nothing says Zol's magic differs by place in Aoaz.
 5. The wandering dead of the Mistake are not Zol's soldiers and are never recruited.
 6. Nothing says Zol is destroyed, or states what remains of him after he withdraws.
-7. Nothing at the start reveals Afrit, shows Eindil or begins a great war. Zol is at peace until he rises.
+7. Nothing at the start reveals Afrit, shows Einar or begins a great war. Zol is at peace until he rises.
 8. No character stands for Zol's body or for a keeper of the Mistake. The leader is the emblem "The Will of Zol" (S4); armies are numbered hosts with no named commanders (S4).
 9. Game text writes Šodolôro (S11); this document keeps the vault's Šodolôrō.
 
@@ -201,15 +201,15 @@ Aenor's subjects and faction join by the normal rules. The rising does not itsel
 
 **The northern straits.** Lerendor and the Dark Lands each provide a trigger for a barred crossing: `zin_leren_strait_barred` and `zin_dark_shore_barred`. This spec's answer (proposed): while either is true, Zol's AI drops its `invade` strategy against the country holding that shore and moves the weight to the other route (Aenor's coast first). A player Zol is not restricted; the barred shore's defenders already get their own modifiers from their specs.
 
-### 8. Zol and Volgan
+### 8. Zol and Velkhar
 
-The two powers clash first and later join briefly against Eindil (established). Nothing else about their relationship is stated in text. The Volgan spec ([volgan_southern_dominion.md](volgan_southern_dominion.md), section 11) owns the shared flags and both shared events (decision O4): the clash is Volgan's `zin_dominion.13` with the flag `zin_volgan_zol_clash`, and the Black Compact is offered once, by Volgan's `zin_dominion.14`. This spec is Zol's side of the same steps.
+The two powers clash first and later join briefly against Einar (established). Nothing else about their relationship is stated in text. The Velkhar spec ([velkhar_southern_dominion.md](velkhar_southern_dominion.md), section 11) owns the shared flags and both shared events (decision O4): the clash is Velkhar's `zin_dominion.13` with the flag `zin_velkhar_zol_clash`, and the Black Compact is offered once, by Velkhar's `zin_dominion.14`. This spec is Zol's side of the same steps.
 
 | Step | Trigger | Effect |
 | --- | --- | --- |
-| Clash | Volgan's `zin_dominion.13` "The Dead Against the Dead" (Volgan spec: Volgan declares war on Zol). Zol has no clash event of its own (O4). A player Zol may strike first through the tree's "Two Darknesses Meet", whose helper calls this spec's `zin_zol_strike_volgan` (proposed): `create_wargoal` type `take_state` on a bordering Volgan-controlled state, then `declare_war_on`; no annexation goal; does nothing once `zin_volgan_zol_clash` is set or the two are at war | Either way the Volgan pulse sets `zin_volgan_zol_clash` the first month Volgan and Zol are at war with each other. Zol's AI fights Volgan while both fight the living |
-| The Black Compact (N2, O4) | `zin_eindil_returned`; Zol and Volgan both at war with the country that has character `zin_eindil` (`has_character = zin_eindil`); Volgan's body not destroyed; not `zin_black_compact` | The one offer is Volgan's `zin_dominion.14`, sent by his focus "The Black Compact". Zol's answer is this spec's `zin_mistake.16` "The Brief Accord" (proposed, O4): `zin_dominion.14` fires it for Zol. Accept: `white_peace` between them, military access both ways (`give_military_access` each way), global flag `zin_black_compact`; Volgan gets his `zin_dominion.15`. Refuse: nothing. No shared faction. AI: accept 100 when historical, 70 otherwise. Zol's focus "The Brief Accord" sends no offer: its helper sets the Zol country flag `zin_zol_accord_sought`, which makes Zol's AI accept at 100 and asks the Volgan AI to take its focus (weight ×3). |
-| The compact ends | `zin_volgan_body_destroyed` or `zin_zol_withdrawn` | Volgan's `zin_dominion.23` "The Compact Ends" (to both) sets `zin_black_compact_ended` and revokes the access. No war is declared again. Zol's former `zin_mistake.17` is retired. |
+| Clash | Velkhar's `zin_dominion.13` "The Dead Against the Dead" (Velkhar spec: Velkhar declares war on Zol). Zol has no clash event of its own (O4). A player Zol may strike first through the tree's "Two Darknesses Meet", whose helper calls this spec's `zin_zol_strike_velkhar` (proposed): `create_wargoal` type `take_state` on a bordering Velkhar-controlled state, then `declare_war_on`; no annexation goal; does nothing once `zin_velkhar_zol_clash` is set or the two are at war | Either way the Velkhar pulse sets `zin_velkhar_zol_clash` the first month Velkhar and Zol are at war with each other. Zol's AI fights Velkhar while both fight the living |
+| The Black Compact (N2, O4) | `zin_einar_returned`; Zol and Velkhar both at war with the country that has character `zin_einar` (`has_character = zin_einar`); Velkhar's body not destroyed; not `zin_black_compact` | The one offer is Velkhar's `zin_dominion.14`, sent by his focus "The Black Compact". Zol's answer is this spec's `zin_mistake.16` "The Brief Accord" (proposed, O4): `zin_dominion.14` fires it for Zol. Accept: `white_peace` between them, military access both ways (`give_military_access` each way), global flag `zin_black_compact`; Velkhar gets his `zin_dominion.15`. Refuse: nothing. No shared faction. AI: accept 100 when historical, 70 otherwise. Zol's focus "The Brief Accord" sends no offer: its helper sets the Zol country flag `zin_zol_accord_sought`, which makes Zol's AI accept at 100 and asks the Velkhar AI to take its focus (weight ×3). |
+| The compact ends | `zin_velkhar_body_destroyed` or `zin_zol_withdrawn` | Velkhar's `zin_dominion.23` "The Compact Ends" (to both) sets `zin_black_compact_ended` and revokes the access. No war is declared again. Zol's former `zin_mistake.17` is retired. |
 
 Text never explains why they clash or why they join. It reports only what is seen on the field.
 
@@ -222,7 +222,7 @@ Text never explains why they clash or why they join. It reports only what is see
 | Routes of power prepared by the servants (three focuses) | +10 each |
 | Other focuses ("Šodolôrō Stirs", "Every Black Isle", "Servants at War", "What the War Leaves") | +5 or +10 each |
 | Each month while Zol is at war and `zin_war_of_last_crowns` is set | +2 plus `zin_zol_convergence_rate` |
-| `zin_volgan_body_destroyed` (Volgan's forces are broken) | +35 (+45 with "When Hosts Are Broken") |
+| `zin_velkhar_body_destroyed` (Velkhar's forces are broken) | +35 (+45 with "When Hosts Are Broken") |
 | A major at war with Zol capitulates (with "When Hosts Are Broken") | +10 |
 
 **Come Forth.** Decision `zin_zol_come_forth`, unlocked by the focus "A Fraction of a God" (or for the AI by the catch-up below). Scripted trigger `zin_zol_can_manifest`: `zin_zol_rising`, Zol at war, convergence ≥ 100, power ≥ 60, not `zin_zol_manifested`. Scripted effect `zin_zol_manifest`:
@@ -233,7 +233,7 @@ Text never explains why they clash or why they join. It reports only what is see
 4. Create one division of the template "The Presence" (`zin_zol_the_presence` in this spec's data): 4 `zin_zol_deathless` battalions and the warfare spec's great-being company `zin_zol_manifestation` "Zol Made Flesh" (warfare 4.9: a great being needs a line battalion beside it). The warfare spec's `zin_war_grant_zol_manifestation` adds its one `zin_zol_manifestation_equipment`; nothing can reinforce it. It spawns (`create_unit`, `allow_spawning_on_enemy_provs = no`) in the Zol-controlled state of the Middle Lands (`zin_is_region_middle_lands`) with the most Zol divisions and no `zin_glo_cleansed`, or at Furviatlon if none. The division's name is "The Presence"; it is not a character and has no commander.
 5. Start mission `zin_zol_the_form_endures` (63 days). Each week the form costs `zin_zol_manifest_cost` power (start 3; 2 after "The Cost of Form").
 6. `zin_world_add_gathering_dark` +10 (tension budget "Zol manifests"). News event `zin_mistake.20` "Zol Comes Forth" for every country.
-7. If the Host of Eindil (`global.zin_eindil_host`) is at war with Zol and `zin_glo_with_eindil` is not set, fire the journey's `zin_eindil.101` to the Host 7 days later (with Glo, `zin_mistake.21` fires it instead).
+7. If the Host of Einar (`global.zin_einar_host`) is at war with Zol and `zin_glo_with_einar` is not set, fire the journey's `zin_einar.101` to the Host 7 days later (with Glo, `zin_mistake.21` fires it instead).
 
 Only one manifestation can happen before 4A 1800 (magic spec rule 4): `zin_zol_can_manifest` requires `zin_zol_manifested` unset.
 
@@ -246,11 +246,11 @@ Only one manifestation can happen before 4A 1800 (magic spec rule 4): `zin_zol_c
 | Time | Mission `zin_zol_the_form_endures` times out | Event `zin_mistake.25`. |
 | The form is destroyed | Weekly check: `num_equipment_in_armies@zin_zol_manifestation_equipment` < 1 (the Presence division is gone) | Event `zin_mistake.25`. |
 
-**Eindil and the blue sword** (established sequence). Event `zin_mistake.21` "One Finger" is the one sword-break event (O4) and Zol's side of the journey's battle 4, `zin_eindil.101` "The Old God Comes Forth" ([eindil_journey.md](eindil_journey.md)). It fires once (guard flag `zin_zol_one_finger_done`) for Zol and for Eindil's host (`global.zin_eindil_host`) 7 days after the manifestation, when Zol is manifested, at war with that host, and `zin_glo_with_eindil` is set.
+**Einar and the blue sword** (established sequence). Event `zin_mistake.21` "One Finger" is the one sword-break event (O4) and Zol's side of the journey's battle 4, `zin_einar.101` "The Old God Comes Forth" ([einar_journey.md](einar_journey.md)). It fires once (guard flag `zin_zol_one_finger_done`) for Zol and for Einar's host (`global.zin_einar_host`) 7 days after the manifestation, when Zol is manifested, at war with that host, and `zin_glo_with_einar` is set.
 - Sets global flag `zin_horos_sword_broken` (N1); it is the only setter. Yeldenne and Glo's pulse then drops Glo's power to 25 and caps it at 50; the warfare spec's `zin_war.6` swaps the bearer to the shard.
-- Fires `zin_eindil.101` for the host. The wound to Eindil is the journey's (it applies it in `zin_eindil.101`: his trait unusable for 120 days), so the wound has one owner.
-- If Eindil carries no Glo, `.21` does not fire: `zin_zol_manifest` fires `zin_eindil.101` to the Host itself 7 days after the manifestation, if the Host is at war with Zol; nothing is broken.
-- Zol: +5 power (he drains New God power from Eindil).
+- Fires `zin_einar.101` for the host. The wound to Einar is the journey's (it applies it in `zin_einar.101`: his trait unusable for 120 days), so the wound has one owner.
+- If Einar carries no Glo, `.21` does not fire: `zin_zol_manifest` fires `zin_einar.101` to the Host itself 7 days after the manifestation, if the Host is at war with Zol; nothing is broken.
+- Zol: +5 power (he drains New God power from Einar).
 - Then the shard: Zol −15 power; the mission loses 21 days. Text: "A shard of the broken blade still carried Glernaen's power. The form shook."
 
 **Lorien's stand.** When `zin_zol_manifested` is set and Lorien lives (`zin_lorien_dead` not set), the Gala Elves get event `zin_mistake.22` "The Old Lords Ride". It decides checkpoint 23 for a human Gala player, so B is written first and A second (E2; the AI weights do not change):
@@ -266,7 +266,7 @@ Only one manifestation can happen before 4A 1800 (magic spec rule 4): `zin_zol_c
 5. Before the peace, every foreign state Zol controls gets state dynamic modifier `zin_zol_deathfield` for 1,095 days (`zin_zol_spread_deathfield`). Then Zol makes `white_peace` with every enemy; control returns to the owners.
 6. `set_rule = { can_not_declare_war = yes }` until `zin_zol_after_second_stirring` (1 Deepwinter 4A 1770, `1770.1.1`).
 7. News event `zin_mistake.24` "Zol Withdraws" for every country (after a manifestation; otherwise `zin_mistake.25` "The Presence Recedes"). Text: "He withdrew into the dark of his domain. He was not slain."
-8. The Black Compact ends through Volgan's `zin_dominion.23`, which fires on `zin_zol_withdrawn`. The tension spec applies its −12 for the withdrawal; this spec adds no meter change here.
+8. The Black Compact ends through Velkhar's `zin_dominion.23`, which fires on `zin_zol_withdrawn`. The tension spec applies its −12 for the withdrawal; this spec adds no meter change here.
 
 **If Zol capitulates** (`on_capitulation_immediate`, ROOT = Zol): run `zin_zol_withdraw` at once (event `zin_mistake.25` with the text "The Presence Recedes"), so `white_peace` ends every war before a peace conference can open. If Zol has not manifested, `zin_zol_withdraw` sets `zin_zol_withdrawn` but no manifestation flag, skips steps 1 and 3, and the tree's aftermath focuses stay closed. Zol cannot be annexed or puppeted. This keeps every outcome consistent with "not slain" (magic spec rule 4).
 
@@ -299,7 +299,7 @@ Everything below is written by a new content-builder module, `tools/content/modu
 | Input | What the module reads |
 | --- | --- |
 | `tools/content/data/mechanics/zols_mistake.json` (new) | Every number of this spec (start values, rates, costs, caps, cooldowns, AI weights, the host names list), the template definitions, the event and decision table, and the picture key per event |
-| `tools/content/data/countries.json` | Resolves Zol, Aenor, Lerendor, Volgan, the Gala Elves and the Magical Lands realms to tags |
+| `tools/content/data/countries.json` | Resolves Zol, Aenor, Lerendor, Velkhar, the Gala Elves and the Magical Lands realms to tags |
 | The mod's `history/states/*.txt` (politics step output) | The victory-point provinces of Furviatlon (today state 502, "Fobuler") and Šodolôrō (today VP 1995, "Sodoloro"), and each island state's first province, for `create_unit` muster locations |
 | `presentation-cells.json` (presentation module) | Checks that every picture key named in the data exists with the right crop |
 
@@ -348,8 +348,8 @@ The test file is `tools/content/mech_zols_mistake.test.mjs` (new), added to the 
 | --- | --- | --- |
 | `zin_zol_rising`, `zin_zol_manifested`, `zin_zol_withdrawn` | global | contract; this spec |
 | `zin_horos_sword_broken` | global | N1, O4; only this spec's `zin_mistake.21` (read by Yeldenne and Glo, the journey, warfare and the palace battle) |
-| `zin_volgan_zol_clash` | global | Volgan spec's flag; set by the Volgan pulse once Volgan and Zol are at war (O4) |
-| `zin_black_compact`, `zin_black_compact_ended` | global | N2; Volgan spec's flags. `zin_black_compact` is set by `zin_mistake.16` accept, Zol's answer to Volgan's `zin_dominion.14` |
+| `zin_velkhar_zol_clash` | global | Velkhar spec's flag; set by the Velkhar pulse once Velkhar and Zol are at war (O4) |
+| `zin_black_compact`, `zin_black_compact_ended` | global | N2; Velkhar spec's flags. `zin_black_compact` is set by `zin_mistake.16` accept, Zol's answer to Velkhar's `zin_dominion.14` |
 | `zin_zol_accord_sought` | Zol | the tree's "The Brief Accord" (section 8) |
 | `zin_zol_presence_lapsed` | Zol | power 0 |
 | `zin_zol_one_finger_done` | global | `zin_mistake.21` (once) |
@@ -359,7 +359,7 @@ The test file is `tools/content/mech_zols_mistake.test.mjs` (new), added to the 
 | `zin_zol_forewarned` | other countries | "Tales of Black Ships" option B (only there) |
 | `zin_potent_magic` | Gala Elves, 30 days | `zin_mistake.22` A (the magic spec's fallback flag) |
 
-Retired names are not written anywhere: the names check fails a build that uses any name in the contract register's retired table (N16). This spec's names follow N1 (`zin_horos_sword_broken`), N2 (`zin_black_compact`), O4 (`zin_volgan_zol_clash`; Zol's former clash event id 15 is not used), O6 (the emblem character `zin_zol_will`) and R1 (`zin_rule_dark_powers`). `zin_zol_manifestation` is the warfare sub-unit's id only, never an idea.
+Retired names are not written anywhere: the names check fails a build that uses any name in the contract register's retired table (N16). This spec's names follow N1 (`zin_horos_sword_broken`), N2 (`zin_black_compact`), O4 (`zin_velkhar_zol_clash`; Zol's former clash event id 15 is not used), O6 (the emblem character `zin_zol_will`) and R1 (`zin_rule_dark_powers`). `zin_zol_manifestation` is the warfare sub-unit's id only, never an idea.
 
 ### Scripted effects
 
@@ -373,7 +373,7 @@ Retired names are not written anywhere: the names check fails a build that uses 
 | `zin_zol_harden_wastes` | Zol | Add `zin_zol_black_waste` to every Zol-owned state |
 | `zin_zol_spread_deathfield` | Zol | Add `zin_zol_deathfield` to every foreign state Zol controls |
 | `zin_zol_wargoal_elven_edge` | Zol | War on the Magical Lands realm with most states next to a Zol-owned state |
-| `zin_zol_strike_volgan` | Zol | Section 8: a player Zol's own declaration on Volgan (proposed; called by the tree's "Two Darknesses Meet") |
+| `zin_zol_strike_velkhar` | Zol | Section 8: a player Zol's own declaration on Velkhar (proposed; called by the tree's "Two Darknesses Meet") |
 | `zin_zol_rise`, `zin_zol_second_rise`, `zin_zol_manifest`, `zin_zol_withdraw` | Zol | Sections 7, 9 and 10 |
 | `zin_zol_monthly` | Zol | Power formula, falter roll, lapse check, host recount, `zin_war_feed_deathless`, convergence, `zin_zol_return_the_fallen`, bane upkeep, dynamic modifier values, catch-ups |
 | `zin_zol_weekly_manifest` | Zol | Weekly cost of the form; ends it below 20 power or when the form is destroyed |
@@ -382,7 +382,7 @@ Retired names are not written anywhere: the names check fails a build that uses 
 
 Scripted effects take no parameters (E1): `call` arguments from the focus compiler and from other modules are the temporary variables `zin_arg_value`, `zin_arg_count` (−1 for "all"), `zin_arg_days` and `zin_arg_free` (0 or 1), set just before the call; the effects read and clear them.
 
-Effects of other specs this spec calls: `zin_world_add_gathering_dark` (tension), `zin_war_feed_deathless`, `zin_war_grant_zol_manifestation`, `zin_war_remove_zol_manifestation` (warfare), `zin_diplo_lift_refusal` (diplomacy), `zin_sun_lorien_rides`, `zin_sun_lorien_falls` (Lands of the Sun). Events of other specs it fires: `zin_eindil.101` (journey), `zin_dominion.15` (Volgan, from `.16` accept). The build fails if any is missing.
+Effects of other specs this spec calls: `zin_world_add_gathering_dark` (tension), `zin_war_feed_deathless`, `zin_war_grant_zol_manifestation`, `zin_war_remove_zol_manifestation` (warfare), `zin_diplo_lift_refusal` (diplomacy), `zin_sun_lorien_rides`, `zin_sun_lorien_falls` (Lands of the Sun). Events of other specs it fires: `zin_einar.101` (journey), `zin_dominion.15` (Velkhar, from `.16` accept). The build fails if any is missing.
 
 ### Scripted triggers
 
@@ -447,18 +447,18 @@ Pictures are catalog keys (`GFX_zin_evt_<key>` for country events, `GFX_zin_news
 | `.10` | Whither the Dead | Zol | rising | A Aenor / B Lerendor / C elven edge | `zol_rising` |
 | `.11` | The Dead Come Out of the North | all (news) | rising | A "So the fishermen were right." | `zol_rising` |
 | `.12` | — | — | retired: the warfare spec's `zin_war.4` "Shapes That Will Not Stay Broken" tells each country that ordinary arms fail | — | — |
-| `.15` | — | — | not used: the clash is Volgan's `zin_dominion.13` (O4) | — | — |
-| `.16` | The Brief Accord | Zol | fired by Volgan's `zin_dominion.14` (the one offer, O4) | A accept / B refuse | `generic_war` |
-| `.17` | — | — | retired: Volgan's `zin_dominion.23` ends the compact | — | — |
+| `.15` | — | — | not used: the clash is Velkhar's `zin_dominion.13` (O4) | — | — |
+| `.16` | The Brief Accord | Zol | fired by Velkhar's `zin_dominion.14` (the one offer, O4) | A accept / B refuse | `generic_war` |
+| `.17` | — | — | retired: Velkhar's `zin_dominion.23` ends the compact | — | — |
 | `.20` | Zol Comes Forth | all (news) | manifestation | A accept | `vast_shadow` |
-| `.21` | One Finger | Zol, Eindil's host | section 9 | A accept | `vast_shadow` |
+| `.21` | One Finger | Zol, Einar's host | section 9 | A accept | `vast_shadow` |
 | `.22` | The Old Lords Ride | Gala Elves | manifestation, Lorien lives | CP 23: B stay / A ride | `vast_shadow` |
 | `.23` | Lorien Challenges Zol | all (news) | 14 days after `.22` A | A accept | `vast_shadow` |
 | `.24` | Zol Withdraws | all (news) | withdrawal | A accept | `vast_shadow` |
 | `.25` | The Form Is Spent / The Presence Recedes | Zol; news to all | other withdrawal causes; capitulation | A accept | `vast_shadow` after a manifestation, `zol_rising` after the rising, else `generic_war` |
 | `.30` | A Second Stirring | all (news) | second stirring | A accept | `zol_rising` |
 
-Every event writes `timeout_days = 30` (E2); `.22` carries `checkpoint` 23. No `zin_mistake` text names Afrit or calls the Deliverer anything. Events before `zin_eindil_awake` never mention Eindil, and before `zin_eindil_named` he is "the Man from the Ice" (D4). No text names a servant, a keeper of Furviatlon or what feeding is.
+Every event writes `timeout_days = 30` (E2); `.22` carries `checkpoint` 23. No `zin_mistake` text names Afrit or calls the Deliverer anything. Events before `zin_einar_awake` never mention Einar, and before `zin_einar_named` he is "the Man from the Ice" (D4). No text names a servant, a keeper of Furviatlon or what feeding is.
 
 ### Game rules
 
@@ -479,11 +479,11 @@ The `AGGRESSIVE` and `RESTRAINED` tests use `has_game_rule = { rule = zin_rule_d
 | Date or flag | If not yet | Then |
 | --- | --- | --- |
 | `zin_zol_after_forced_rising` (`_early` under `AGGRESSIVE`) | risen | Forced rising (section 7) |
-| `zin_volgan_body_destroyed` | manifested, and at war | Convergence to 100 and power to 60 if lower; `zin_zol_manifest` within 7 days |
+| `zin_velkhar_body_destroyed` | manifested, and at war | Convergence to 100 and power to 60 if lower; `zin_zol_manifest` within 7 days |
 | `zin_zol_after_late_manifest` (1758.1.1) | manifested, and risen and at war | Same as above |
 | Manifested 63 days | withdrawn | Withdrawal (mission timeout) |
 
-This meets the historical-path checkpoint 23: manifestation within 7 days of Volgan's body falling, withdrawal and Lorien's death the same season.
+This meets the historical-path checkpoint 23: manifestation within 7 days of Velkhar's body falling, withdrawal and Lorien's death the same season.
 
 ### Defines
 
@@ -498,14 +498,14 @@ Strategies are in `common/ai_strategy/zin_mistake.txt` (engine types `conquer`, 
 - **War:** raises hosts up to the cap whenever power ≥ 50; takes "The Dead Endure" (weight 50) while an enemy division stands in a Zol-controlled state; avoids battle against countries with `zin_has_potent_magic` when it can (`front_unit_request` −50 on those fronts).
 - **Manifestation:** only through the historical catch-ups, or under `FREE` when `zin_zol_can_manifest` holds and a country with potent magic is at war with Zol.
 - **After withdrawal:** no war until `zin_zol_after_second_stirring`; then a second stirring only under `FREE`, weight 10.
-- **Other AIs:** treat Zol's Mistake as a hostile wasteland; the AI of Aenor, Lerendor and the Magical Lands does not prepare against Zol before the rising unless forewarned. Answer Volgan's `zin_dominion.14` through `zin_mistake.16` as in section 8.
+- **Other AIs:** treat Zol's Mistake as a hostile wasteland; the AI of Aenor, Lerendor and the Magical Lands does not prepare against Zol before the rising unless forewarned. Answer Velkhar's `zin_dominion.14` through `zin_mistake.16` as in section 8.
 
 ## Acceptance
 
 Each line says how it is decided: **(a)** a build test in `tools/content/mech_zols_mistake.test.mjs` (`npm test` in `tools/`), **(b)** the isolated Linux run (one in-game year from phase 3 on, S8; `error.log` has no new lines from ZIN files), **(c)** a scripted scenario run with HOI4 Agent Tools (`hoi4_scenario_test` / `hoi4_mechanic_test`) on the mod source.
 
 1. **(c)** On 1 Thaw 4A 1748 Zol is at peace with everyone, cannot declare war, has power 35, bonds 1/2/1, no stirring islands, no land division, no advisor and no general or field marshal character; its leader is "The Will of Zol".
-2. **(a)** No `zin_mistake` localisation line names a servant, a keeper of Furviatlon, what feeding is, Afrit, or the Deliverer; the compiler's secret scan passes; no text reachable before `zin_eindil_awake` names Eindil; no line contains "ō" (S11).
+2. **(a)** No `zin_mistake` localisation line names a servant, a keeper of Furviatlon, what feeding is, Afrit, or the Deliverer; the compiler's secret scan passes; no text reachable before `zin_einar_awake` names Einar; no line contains "ō" (S11).
 3. **(a)** Every id this spec defines (effects, triggers, ideas, dynamic modifiers, decisions, events, the names group) is defined once; every effect, trigger and event it calls from another spec is defined somewhere in the build; no decision or idea id equals a focus or spirit id of the Zol tree or a warfare sub-unit id; none of the retired names appears in any generated file.
 4. **(a)** Every modifier key in this spec's ideas and dynamic modifiers is in the 1.19.3 modifier documentation; every picture key exists in `presentation-cells.json` with the crop the event needs (standard for country events, news for news events).
 5. **(a)** Zol's leader portrait sprite is not a people portrait (`GFX_zin_portrait_<people>_*`); `history/general/zin_general.txt` generates no councillor for Zol.
@@ -515,13 +515,13 @@ Each line says how it is decided: **(a)** a build test in `tools/content/mech_zo
 9. **(c)** Before the rising, "Raise a Host" cannot exceed 4 hosts, spawns only inside the Mistake and never in a `zin_glo_cleansed` state; each host has 10 battalions and arrives with 200 manpower and 1,000 bonds.
 10. **(b)** On the historical path with no player, Zol rises between 1755.5.1 and 1755.7.1 and is at war with Aenor; `zin_zol_rising` is set once.
 11. **(c)** After a battle with an enemy without potent magic, Zol regains 60–90% of the manpower lost to that enemy and five bonds per manpower; after a battle with an enemy that has `zin_has_potent_magic`, nothing returns; Glo's Wave losses never return.
-12. **(c)** `zin_volgan_zol_clash` is set once, the first month Volgan and Zol are at war; `zin_black_compact` is set after `zin_eindil_returned` only through `zin_mistake.16` accept, after Volgan's one offer `zin_dominion.14`, and `zin_black_compact_ended` follows the first of `zin_volgan_body_destroyed` and `zin_zol_withdrawn`. `events/zin_mistake.txt` has no event `.15`.
-13. **(c)** On the historical path, Zol manifests within 7 days of `zin_volgan_body_destroyed`; "One Finger" sets `zin_horos_sword_broken` once and fires `zin_eindil.101` once, so Eindil's wound is applied once; the Gala Elves ride (`zin_refusal_lifted` and a 30-day `zin_potent_magic` on them); `zin_lorien_dead` is set before `zin_zol_withdrawn`; all in 4A 1757.
+12. **(c)** `zin_velkhar_zol_clash` is set once, the first month Velkhar and Zol are at war; `zin_black_compact` is set after `zin_einar_returned` only through `zin_mistake.16` accept, after Velkhar's one offer `zin_dominion.14`, and `zin_black_compact_ended` follows the first of `zin_velkhar_body_destroyed` and `zin_zol_withdrawn`. `events/zin_mistake.txt` has no event `.15`.
+13. **(c)** On the historical path, Zol manifests within 7 days of `zin_velkhar_body_destroyed`; "One Finger" sets `zin_horos_sword_broken` once and fires `zin_einar.101` once, so Einar's wound is applied once; the Gala Elves ride (`zin_refusal_lifted` and a 30-day `zin_potent_magic` on them); `zin_lorien_dead` is set before `zin_zol_withdrawn`; all in 4A 1757.
 14. **(c)** After withdrawal Zol has power ≥ 10, no division outside Zol-owned states, no Presence division, is at peace, cannot declare war before `zin_zol_after_second_stirring`, and still exists; a second manifestation is impossible.
 15. **(c)** Zol capitulating triggers `zin_zol_withdraw` and white peace before any peace conference; Zol is never annexed or puppeted.
 16. **(c)** Under `zin_rule_dark_powers = RESTRAINED` the AI never rises unless attacked; under `AGGRESSIVE` it rises by 1754.7.1; under `zin_rule_story_pace = SLOW` the forced rising moves to the shifted date.
 17. **(b)** The one-year Linux run from the start adds no `error.log` line from `zin_mistake` files.
-18. **(c)** A scenario in which Zol manifests while Eindil carries no Glo fires `zin_eindil.101` once, from `zin_zol_manifest`, and never sets `zin_horos_sword_broken`.
+18. **(c)** A scenario in which Zol manifests while Einar carries no Glo fires `zin_einar.101` once, from `zin_zol_manifest`, and never sets `zin_horos_sword_broken`.
 19. **(a)** `zin_mistake.22` carries `checkpoint` and its first option is B.
 
 ### Requested pictures and art

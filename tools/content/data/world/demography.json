@@ -3,7 +3,7 @@
  "status": "Draft",
  "written": "2026-10-19",
  "spec": "docs/specs/02_lore/07_demography_and_settlement.md",
- "labels": "All numbers are proposed design targets. They are living people; the dead of Volgan and Zol are not counted.",
+ "labels": "All numbers are proposed design targets. They are living people; the dead of Velkhar and Zol are not counted.",
  "world": {
   "total_people": 86640400,
   "assumption_range_millions": [
@@ -217,7 +217,7 @@
    "largest": 60,
    "dev": 0.3,
    "density_note": "Hot desert and hills, storm-girt coasts: lake country and the north coast 8 to 15, the interior under one.",
-   "character": "Thin: Mirolon's lake country, coast freeholds, the Nether realms and Volgan's hosts (the dead are not counted).",
+   "character": "Thin: Mirolon's lake country, coast freeholds, the Nether realms and Velkhar's hosts (the dead are not counted).",
    "target_people": 1900000,
    "computed_people": 1900200,
    "states": 30,
@@ -568,7 +568,7 @@
    "the_dead": 0
   },
   "resource_rule": "Resources keep the economy spec's region weights; population does not change them. Essence and Gold stay scarce.",
-  "starting_factories": "workshops = urban_people ÷ 75,000 × (region_dev ÷ 0.60); armouries = workshops × 0.45 in Aenor and Lerendor, × 0.55 in orc and Volgan lands, × 0.5 elsewhere; shipwrights = coastal urban_people ÷ 400,000. Round to the nearest whole building; no factory in a state under 25,000 people.",
+  "starting_factories": "workshops = urban_people ÷ 75,000 × (region_dev ÷ 0.60); armouries = workshops × 0.45 in Aenor and Lerendor, × 0.55 in orc and Velkhar lands, × 0.5 elsewhere; shipwrights = coastal urban_people ÷ 400,000. Round to the nearest whole building; no factory in a state under 25,000 people.",
   "infrastructure": "infrastructure level = 1 + floor(density rank of the state in its region ÷ 0.25); roads follow settlement size (a settlement of 20,000 or more has level 3; of 100,000 or more level 4); the Restoration roads give the Middle Lands +1.",
   "starting_class_targets": [
    {
@@ -588,12 +588,12 @@
     "divisions": "8 to 12"
    },
    {
-    "class": "Orc and dark great powers (Goldoroth, Volgan)",
+    "class": "Orc and dark great powers (Goldoroth, Velkhar)",
     "people": "0.5 to 0.9 million living",
     "workshops": "5 to 6",
     "armouries": "7 to 14",
     "shipwrights": "0 to 1",
-    "divisions": "Goldoroth 8 to 10, Volgan 16"
+    "divisions": "Goldoroth 8 to 10, Velkhar 16"
    },
    {
     "class": "Regional power (tier B)",
@@ -657,7 +657,7 @@
   },
   {
    "region": "Ember Lands",
-   "rows": "Mirolon's wardens, coast freeholders and the Nether realms; Volgan's Dominion holds orcs, ogres and demons beside the dead."
+   "rows": "Mirolon's wardens, coast freeholders and the Nether realms; Velkhar's Dominion holds orcs, ogres and demons beside the dead."
   }
  ],
  "core_and_claim_logic": [
@@ -1175,9 +1175,9 @@
    "country": "Puvulan",
    "culture": "grave_hosts",
    "people": "the_dead",
-   "role": "Seat of Volgan; a great city at most [E working seat]; victory point Neleelon today",
+   "role": "Seat of Velkhar; a great city at most [E working seat]; victory point Neleelon today",
    "population_thousands": 60,
-   "placement": "In Volgan's capital state, on the inland plateau behind the storms."
+   "placement": "In Velkhar's capital state, on the inland plateau behind the storms."
   },
   {
    "name": "Miherta",

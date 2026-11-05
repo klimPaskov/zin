@@ -27,8 +27,8 @@ All checks were by eye on crops of 1,500 pixels or smaller, with a coordinate gr
 | Cold Lands sheets | Four crops: west half, east half, and the two top strips (x 0 to 0.20 and 0.18 to 0.40, y 0 to 0.06) |
 | West-Earth and Triton's sheets | Two crops (x 0.19 to 0.41, y 0.24 to 0.52, and x 0 to 0.21, same y) |
 | East-Earth (North Lands) | Two crops (x 0.52 to 0.70 and 0.66 to 0.84, y 0 to 0.28) |
-| Rush Land | Four crops: north half, south half, the Kingson area (x 0.77 to 0.86, y 0.44 to 0.54 and y 0.52 to 0.67), the west rim (x 0.605 to 0.70) |
-| Rush Islands | One crop |
+| Middle Lands | Four crops: north half, south half, the Kingson area (x 0.77 to 0.86, y 0.44 to 0.54 and y 0.52 to 0.67), the west rim (x 0.605 to 0.70) |
+| Aenor Isle | One crop |
 | Magical Lands | Two crops (north: y 0.28 to 0.51; south: y 0.50 to 0.73) |
 | Kusmeel | One crop |
 | Dark Lands | One crop |
@@ -47,8 +47,8 @@ Each sheet was fitted to the game layout in two steps: a shape fit (the sheet's 
 
 | Sheet | Fit | Notes |
 | --- | --- | --- |
-| Rush Land (Middle Lands) | good | Great Lake, Hiloron, Selen and the Organ coast all line up within 0.01 |
-| Rush Islands | fair | The isle is a small separate sheet; positioned by its coast |
+| Middle Lands | good | Great Lake, Hiloron, Selen and the Organ coast all line up within 0.01 |
+| Aenor Isle | fair | The isle is a small separate sheet; positioned by its coast |
 | East-Earth (North Lands) | good | The Evian lake lines up |
 | Dark Lands | good | The Darkness ridge, the Dark Forests and Goldoroth line up |
 | Triton's Islands | good | The Adel and Raerby arcs line up |
@@ -67,7 +67,7 @@ Accuracy: about 0.015 units (80 pixels) for the good fits, 0.02 to 0.03 for the 
 
 | Item | Doubt | What the model does |
 | --- | --- | --- |
-| Great Wall course | The vault gives only three anchors: the Organ Mountains, Lunhrim and Kingson. The drawing has an Organ Mountains band on the north-east coast of the Rush sheet and a Gigantic Mountains belt round Kingson | The Wall runs on the west foot of the Magic Mountains, from the Organ cape to the south coast; Lunhrim stands mid-wall; Kingson lies in a ring of mountains |
+| Great Wall course | The vault gives only three anchors: the Organ Mountains, Lunhrim and Kingson. The drawing has an Organ Mountains band on the north-east coast of the Middle Lands sheet and a Gigantic Mountains belt round Kingson | The Wall runs on the west foot of the Magic Mountains, from the Organ cape to the south coast; Lunhrim stands mid-wall; Kingson lies in a ring of mountains |
 | Lunhrim | The drawn label reads Kunhrim | Treated as the owner's Lunhrim; reading uncertain |
 | Meridor or Neridor | The name table reads Neridor; the crop reads Meridor | The model keeps the table spelling and notes the other |
 | Gorlab or Cololab Sea | Reading uncertain | Gorlab Sea, with the table reading in the notes |
@@ -86,10 +86,10 @@ The vault wins. Each difference is handled as follows.
 | Drawing | Vault | Model |
 | --- | --- | --- |
 | Gunwaith is drawn white | Snow only near the Cold Lands neck | Plains and forest; snow only at the neck |
-| The Rush interior is drawn khaki and was read as desert | Aenor is very fertile | Vale of Aenor, 85 percent plains |
-| A "Wall of Rush" is drawn on the north-west coast | The Great Wall is in the east, between the Middle Lands and the Magical Lands | The north-west rim is only a coastal ridge (Hiloff Rim) |
+| The Aenor interior is drawn khaki and was read as desert | Aenor is very fertile | Vale of Aenor, 85 percent plains |
+| A "Great Wall of Aenor" is drawn on the north-west coast | The Great Wall is in the east, between the Middle Lands and the Magical Lands | The north-west rim is only a coastal ridge (Hiloff Rim) |
 | No storm belt is drawn | Fierce storms at sea around the Ember Lands | The Tempest Reach is added |
-| The Rush Ocean | Rush is superseded | Crown Ocean, proposed |
+| The Crown Sea | The earlier placeholder name is retired (K78) | Crown Ocean, proposed |
 | Kusven names | Zol names | Kusmeel, Zol's Mistake |
 | The Sunhot place labels | Owner renamed on 19 October | Sun Desert, Sun Gate, Sun Grasslands |
 | South Earth sheet title | The East Lands | East Lands (the sheet is mirrored in the layout) |
@@ -117,9 +117,9 @@ Positions are in the drawing frame (0 to 1 of 3,200 by 2,323) and good to about 
 | Vertical white join in the West-Earth sheet | u about 0.292 to 0.296, v 0.245 to 0.52 |
 | White frame of the West-Earth sheet | top v about 0.250, left u about 0.200 |
 | Pasted purple-blue label squares | Triton's Ocean on the West-Earth sheet (u 0.205 to 0.252, v 0.270 to 0.290) and on the Cold Lands sheet (u 0.103 to 0.146, v 0.210 to 0.235); The Blue Sea (u 0.363 to 0.390, v 0.349 to 0.378) |
-| Vertical black and grey line in the Rush sheet | u about 0.645, v 0.30 to 0.66 |
-| Horizontal black line in the Rush sheet | v about 0.46, u 0.65 to 0.84 |
-| White left edge of the Rush sheet | u about 0.607 |
+| Vertical black and grey line in the Middle Lands sheet | u about 0.645, v 0.30 to 0.66 |
+| Horizontal black line in the Middle Lands sheet | v about 0.46, u 0.65 to 0.84 |
+| White left edge of the Middle Lands sheet | u about 0.607 |
 | Magical Lands sheet frame | left u about 0.848 to 0.853; top v about 0.29; right u about 0.992; a black bar near u 0.84 to 0.85, v 0.659 |
 | Dark Lands sheet frame | top v about 0.667, right u about 0.714, bottom v about 0.862 |
 | Ember Lands sheet frame | left u about 0.801, top v about 0.727 |

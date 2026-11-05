@@ -10,11 +10,11 @@ The imported original compendium defines three principal outcomes. These are **a
 
 ## The Lost Cause
 
-The Lost Cause prevails. Under [[Eindil]], it becomes a settlement seeking peace that refuses imperial domination. This differs from the [[Golden King]]'s original prestige-driven faction.
+The Lost Cause prevails. Under [[Einar]], it becomes a settlement seeking peace that refuses imperial domination. This differs from the [[Golden King]]'s original prestige-driven faction.
 
-## Children of Volgan
+## Children of Velkhar
 
-[[Volgan]] dominates a ruined world through armies of monsters, grave hosts, and client states. His rise is compatible with his status as a **Great Spirit**, not a New or Old God.
+[[Velkhar]] dominates a ruined world through armies of monsters, grave hosts, and client states. His rise is compatible with his status as a **Great Spirit**, not a New or Old God.
 
 ## The Ashen Throne
 

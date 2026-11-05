@@ -10,7 +10,7 @@ The tree has 127 focuses in nine branches, 30 columns wide (x 0–29) and 16 row
 
 ## Lore basis
 
-**Established** (vault): Lerendor and Lerendor's North are one crown; Sonargur is the working seat; Lerendor leads the Leren Compact and is Aenor's rival (working table); the North Lands lie across a narrow strait from the Middle Lands, and the Dark Lands lie between Lerendor and the Middle Lands across narrow straits; in the final war the northern lands withdraw from the old alliance with Aenor, and the North Lands are not one unanimous enemy; Zol's dead come from the black north through islands and straits and cannot be ended by ordinary weapons; northern companies join Eindil's temporary coalition without giving up their independence; competing northern interests remain after the war.
+**Established** (vault): Lerendor and Lerendor's North are one crown; Sonargur is the working seat; Lerendor leads the Leren Compact and is Aenor's rival (working table); the North Lands lie across a narrow strait from the Middle Lands, and the Dark Lands lie between Lerendor and the Middle Lands across narrow straits; in the final war the northern lands withdraw from the old alliance with Aenor, and the North Lands are not one unanimous enemy; Zol's dead come from the black north through islands and straits and cannot be ended by ordinary weapons; northern companies join Einar's temporary coalition without giving up their independence; competing northern interests remain after the war.
 
 **Proposed** (vault proposals this tree builds on): the name Treaty of the Narrow Strait and its date 4A 512; the union of the crowns in 4A 411; the toll quarrel of 4A 1716; the start on 1 Thaw 4A 1748; the withdrawal in 4A 1755; the three routes and the outcome "Lerendor becomes master of the strait".
 
@@ -20,7 +20,7 @@ The tree has 127 focuses in nine branches, 30 columns wide (x 0–29) and 16 row
 
 ### The peaceful start
 
-On 1 Thaw 4A 1748 every available focus is about court, money, ships, envoys or watch-fires. No focus in the first two years can start a war or add a claim. War content opens only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_zol_rising`, `zin_eindil_returned`, `zin_afrit_dead`, `zin_eindil_crowned`) or from the deliberate route choice, and even then the mechanic's peace gates apply.
+On 1 Thaw 4A 1748 every available focus is about court, money, ships, envoys or watch-fires. No focus in the first two years can start a war or add a claim. War content opens only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_zol_rising`, `zin_einar_returned`, `zin_afrit_dead`, `zin_einar_crowned`) or from the deliberate route choice, and even then the mechanic's peace gates apply.
 
 ### Branch map
 
@@ -147,7 +147,7 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 ### Branch 5: Across the Dark Straits
 
-**Purpose:** the Dark Lands coast across the straits. Lerendor charts the Sea of Darkness, chooses between Dondor's Dark Sea Accord and a bargain with Goldoroth, befriends the free human towns of Blackton, and hears that Volgan's agents court the orc holds. **Opens:** at start. **Mutual exclusions:** The Shield of Dondor / Bargain with Goldoroth. **Mechanic:** Dark Lands targets in the Compact decisions (`zin_leren_is_dark_shore`), protection, the Dark Shore war gate (Goldoroth at war with Dondor or Blackton, or `zin_war_of_last_crowns`).
+**Purpose:** the Dark Lands coast across the straits. Lerendor charts the Sea of Darkness, chooses between Dondor's Dark Sea Accord and a bargain with Goldoroth, befriends the free human towns of Blackton, and hears that Velkhar's agents court the orc holds. **Opens:** at start. **Mutual exclusions:** The Shield of Dondor / Bargain with Goldoroth. **Mechanic:** Dark Lands targets in the Compact decisions (`zin_leren_is_dark_shore`), protection, the Dark Shore war gate (Goldoroth at war with Dondor or Blackton, or `zin_war_of_last_crowns`).
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -187,7 +187,7 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 ### Branch 7: Honour the Treaty
 
-**Purpose:** keep the old alliance. Lerendor renews the oaths of 512, guards Aenor's northern coast and answers when Aenor calls. After the Golden King's death it must decide what it is faithful to: **the crown of Parim**, whoever wears it, or **the realm**, Aenor's people, once Eindil is named or the truth is out. **Opens:** Honour the Treaty, from The Question of the Strait, when standing ≥ -30. **Mutual exclusions:** the route focus excludes the other two routes; Faithful to the Crown / Faithful to the Realm. **Mechanic:** `zin_leren_route_honour`, the call to war `zin_leren.20`, `zin_leren_treaty_honoured`, standing.
+**Purpose:** keep the old alliance. Lerendor renews the oaths of 512, guards Aenor's northern coast and answers when Aenor calls. After the Golden King's death it must decide what it is faithful to: **the crown of Parim**, whoever wears it, or **the realm**, Aenor's people, once Einar is named or the truth is out. **Opens:** Honour the Treaty, from The Question of the Strait, when standing ≥ -30. **Mutual exclusions:** the route focus excludes the other two routes; Faithful to the Crown / Faithful to the Realm. **Mechanic:** `zin_leren_route_honour`, the call to war `zin_leren.20`, `zin_leren_treaty_honoured`, standing.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -198,16 +198,16 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 | `answer_the_lost_cause` | Answer the Lost Cause | envoys_to_parim | – | 8,10 | 70 | flag zin_leren_in_lost_cause (read by the Aenor spec); war_support 0.05; army_experience 10 | 30 |
 | `faithful_to_the_crown` | Faithful to the Crown of Parim | joint_squadron / answer_the_lost_cause | faithful_to_the_realm | 5,11 | 70 | standing +10; call zin_afrit_add_footholds(1); political_power 50 | 20; ×0.1 if Faithful to the Realm is available |
 | `shield_the_northern_coast` | Shield Aenor's Northern Coast | joint_squadron | – | 7,11 | 70 | navy_experience 15; flag zin_lerendor_guards_aenor_coast; tooltip "Leren squadrons patrol the strait for Aenor." | 30 |
-| `faithful_to_the_realm` | Faithful to the Realm | answer_the_lost_cause | faithful_to_the_crown | 9,11 | 70 | Avail: global_flag zin_afrit_revealed, or (zin_eindil_named and zin_golden_king_dead); flag zin_lerendor_for_the_realm; call zin_afrit_add_footholds(-1); war_support 0.05 | 100 when available |
+| `faithful_to_the_realm` | Faithful to the Realm | answer_the_lost_cause | faithful_to_the_crown | 9,11 | 70 | Avail: global_flag zin_afrit_revealed, or (zin_einar_named and zin_golden_king_dead); flag zin_lerendor_for_the_realm; call zin_afrit_add_footholds(-1); war_support 0.05 | 100 when available |
 | `when_aenor_calls` | When Aenor Calls | shield_the_northern_coast | – | 7,12 | 35 | Avail: check zin_lerendor_aenor_attacked, or zin_war_of_last_crowns; event zin_leren.20 (if already honoured: war_support 0.10) | 500 when available |
 | `the_crowns_fleet` | The Crown's Fleet | faithful_to_the_crown + when_aenor_calls | – | 5,13 | 70 | navy_experience 25; call zin_lerendor_lay_down_ships(2) | 40 |
 | `relief_of_parim` | The Relief of Parim | when_aenor_calls | – | 7,13 | 70 | Avail: check zin_lerendor_parim_lost; army_experience 25; war_support 0.10; timed_spirit relief_host 365d | 100 when available |
-| `northern_companies` | The Northern Companies | faithful_to_the_realm | – | 9,13 | 70 | Avail: global_flag zin_eindil_returned; flag zin_leren_companies_with_eindil (read by the Eindil spec); army_experience 15; manpower -5000 | 100 when available |
-| `the_old_alliance_restored` | The Old Alliance Restored | the_crowns_fleet / relief_of_parim / northern_companies | – | 7,14 | 70 | Avail: Aenor exists; Lerendor not at war with Aenor; zin_eindil_crowned or zin_afrit_dead or check zin_lerendor_aenor_at_peace; standing +25; add_spirit old_alliance; tooltip "An outcome of this game, not history." | 50 |
+| `northern_companies` | The Northern Companies | faithful_to_the_realm | – | 9,13 | 70 | Avail: global_flag zin_einar_returned; flag zin_leren_companies_with_einar (read by the Einar spec); army_experience 15; manpower -5000 | 100 when available |
+| `the_old_alliance_restored` | The Old Alliance Restored | the_crowns_fleet / relief_of_parim / northern_companies | – | 7,14 | 70 | Avail: Aenor exists; Lerendor not at war with Aenor; zin_einar_crowned or zin_afrit_dead or check zin_lerendor_aenor_at_peace; standing +25; add_spirit old_alliance; tooltip "An outcome of this game, not history." | 50 |
 
 ### Branch 8: The North Stands Apart (historical)
 
-**Purpose:** the historical route. The court counts its grievances, keeps out of Aenor's quarrels and, when the war comes, withdraws from the treaty. It then holds the North against Zol's dead, closes the strait to belligerents, shelters refugees, and lets free companies sail to Eindil's coalition without bending the knee. **Opens:** The North Stands Apart, from The Question of the Strait, when standing ≤ 30. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_leren_route_break`, `zin_leren_withdraw`, `zin_leren_withdrawal`, Close the Strait.
+**Purpose:** the historical route. The court counts its grievances, keeps out of Aenor's quarrels and, when the war comes, withdraws from the treaty. It then holds the North against Zol's dead, closes the strait to belligerents, shelters refugees, and lets free companies sail to Einar's coalition without bending the knee. **Opens:** The North Stands Apart, from The Question of the Strait, when standing ≤ 30. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_leren_route_break`, `zin_leren_withdraw`, `zin_leren_withdrawal`, Close the Strait.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -220,8 +220,8 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 | `no_crown_above_ours` | No Crown Above Ours | withdraw_from_the_treaty | – | 15,11 | 70 | political_power 100; popularity dominion 0.10; cohesion +5; stability 0.03 | 30 |
 | `shelter_the_refugees` | Shelter the Refugees | close_the_northern_seas / armed_neutrality | – | 12,12 | 70 | Avail: zin_war_of_last_crowns; event zin_lerendor.17 | 40 |
 | `hold_the_north_alone` | Hold the North Alone | armed_neutrality / no_crown_above_ours | – | 14,12 | 70 | Avail: zin_zol_rising; add_spirit hold_north | 200 when available |
-| `free_companies` | Free Companies for the Coalition | shelter_the_refugees | – | 12,13 | 70 | Avail: zin_eindil_returned; event zin_lerendor.18; flag zin_leren_companies_with_eindil; army_experience 15 | 300 when available |
-| `a_treaty_among_equals` | A Treaty Among Equals | hold_the_north_alone | – | 14,13 | 70 | Avail: zin_afrit_dead or zin_eindil_crowned; Aenor exists; event_for Aenor zin_lerendor.15; tooltip "An outcome of this game, not history." | 100 when available |
+| `free_companies` | Free Companies for the Coalition | shelter_the_refugees | – | 12,13 | 70 | Avail: zin_einar_returned; event zin_lerendor.18; flag zin_leren_companies_with_einar; army_experience 15 | 300 when available |
+| `a_treaty_among_equals` | A Treaty Among Equals | hold_the_north_alone | – | 14,13 | 70 | Avail: zin_afrit_dead or zin_einar_crowned; Aenor exists; event_for Aenor zin_lerendor.15; tooltip "An outcome of this game, not history." | 100 when available |
 | `the_free_north` | The Free North | free_companies / a_treaty_among_equals | – | 13,14 | 70 | swap_spirit the_north_apart→free_north | 50 |
 
 ### Branch 9: Mastery of the Strait
@@ -365,7 +365,7 @@ All are fired by focus or option effects (`.14` by the mechanic's monthly check)
 | .22 | Molot's Answer | Lerendor | option of .8 | `generic_court` | Result text |
 | .9 | A Leren Envoy | Goldoroth | Bargain with Goldoroth | `leren_envoys` | "Trade and no raids" (non-aggression pact with Lerendor; lean +10) / "Orcs bargain with no one" (lean -10); AI 60/40 |
 | .23 | Goldoroth's Answer | Lerendor | option of .9 | `generic_court` | Result text |
-| .10 | Whispers in the Dark Holds | Lerendor | Whispers in the Dark Holds | `generic_sea` | Leren traders report that agents from the Ember Lands court the orc holds; most of the holds laugh at them. "Note it and watch" (flag) / "Tell Parim" (standing +3; Aenor's court dismisses it). No reveal of Volgan's plans |
+| .10 | Whispers in the Dark Holds | Lerendor | Whispers in the Dark Holds | `generic_sea` | Leren traders report that agents from the Ember Lands court the orc holds; most of the holds laugh at them. "Note it and watch" (flag) / "Tell Parim" (standing +3; Aenor's court dismisses it). No reveal of Velkhar's plans |
 | .11 | What the Scholars Found | Lerendor | Scholars of the Dead | `generic_court` | Old books say the dead of the north were never laid to rest by steel alone. "Keep the books" (research [land_doctrine] 30% ×1) / "Old wives' tales" (political_power 25) |
 | .12 | The Oaths of 512 | Aenor | Renew the Oaths of 512 | `leren_envoys` | "Renew them" (standing +10; Lerendor ↔ Aenor military access; `zin_lerendor_opinion_oaths` toward Lerendor) / "Parim has no time for northern oaths" (standing -10); AI 60/40, ×0.5 if Aenor's `zin_court_corruption` ≥ 60 |
 | .24 | Parim Answers the Oaths | Lerendor | option of .12 | `generic_court` | Result text |
@@ -405,11 +405,11 @@ With `zin_rule_leren_route = historical` or `zin_rule_historical_path`, factors 
 | Longnight 1750 – Fallowing 1751 | The Galley Squadrons, The Crown Ascendant, The King's Peace, The Union Reforms, The Question of the Strait | Standing about -40 |
 | Mistfall 1751 – Highsun 1752 | The North Stands Apart, Count the Grievances, The Neutral North, The Compact Tariff | Route fixed: break |
 | Goldfield 1752 – Thaw 1753 | The Tolvael Question, Mina and The Hold, Open the Compact, The Molot Marches | Two to four crowns join the Compact; hegemony 20–30 |
-| Rainwake 1753 – Mistfall 1754 | The Long Watch, Hear the Fishermen, The Merchant Guilds, Pilots of the Narrow Strait, The Strait Watch, Watch-Fires on the Capes, The King's Army, Muster Rolls, Keeps on the Northern Shore | Fishermen's tales (`zin_leren.50`); Eindil's warning heard and dismissed (`zin_leren.45`) |
+| Rainwake 1753 – Mistfall 1754 | The Long Watch, Hear the Fishermen, The Merchant Guilds, Pilots of the Narrow Strait, The Strait Watch, Watch-Fires on the Capes, The King's Army, Muster Rolls, Keeps on the Northern Shore | Fishermen's tales (`zin_leren.50`); Einar's warning heard and dismissed (`zin_leren.45`) |
 | Longnight 1754 – Thaw 1755 | The Compact Levies, Across the Dark Straits | Standing -60 to -75 |
 | 1755, within 60 days of `zin_war_of_last_crowns` | Withdraw from the Treaty | `zin_leren_withdrawal`; Lerendor does not attack Aenor |
 | 1755 – 1756 | Close the Northern Seas, Scholars of the Dead, Patrol the Black Islands, The Dead Walk, Armed Neutrality, Hold the North Alone, The Levy of the North, Fire and Salt, Shelter the Refugees | `zin_zol_rising`: Lerendor fights Zol on its coasts; closes the strait to belligerents |
-| 1757 | Hold the Capes, Free Companies for the Coalition, Seek the Old Wards, The Watch Holds | `zin_eindil_returned`: free companies join Eindil's coalition |
+| 1757 | Hold the Capes, Free Companies for the Coalition, Seek the Old Wards, The Watch Holds | `zin_einar_returned`: free companies join Einar's coalition |
 | 1758 – 1760 | No Crown Above Ours, economy and Dark Shore focuses, A Treaty Among Equals (after `zin_afrit_dead`), The Free North | Lerendor ends the age independent |
 
 ### Alternative routes

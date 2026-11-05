@@ -57,7 +57,7 @@ On 1 Thaw 4A 1748 no realm of the tree is at war, in a faction or holds a claim.
 
 ### Text
 
-Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `zin_afrit_revealed` the Deliverer's people are "priests from afar", "healers of the Deliverer" and the kindly Houses of the First Light; no text names Afrit. Text about the Gala Elves speaks of neighbours and honour, never of kinship. No text in this tree speaks of Eindil or of a stranger.
+Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `zin_afrit_revealed` the Deliverer's people are "priests from afar", "healers of the Deliverer" and the kindly Houses of the First Light; no text names Afrit. Text about the Gala Elves speaks of neighbours and honour, never of kinship. No text in this tree speaks of Einar or of a stranger.
 
 ### Module map
 

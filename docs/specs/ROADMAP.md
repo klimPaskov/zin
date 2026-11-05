@@ -28,7 +28,7 @@ Specs: [01_map](01_map/).
 - Bring the map in line with the lore: seats, key sites, region and state names, the Great Wall, Dragon Mountain, the Abyss and the Nether, Dardan.
 - Every lore site that a mechanic or event needs exists as a named state or victory point.
 
-**Done when:** every row of the map accuracy table is "matches" or "accepted difference"; a campaign starts as Aenor, Volgan, Zol, Lerendor and the Magical Forest in the Linux run and runs at least 10 minutes with the clock unpaused; no error line from ZIN files, and the stage-1 error budget passes.
+**Done when:** every row of the map accuracy table is "matches" or "accepted difference"; a campaign starts as Aenor, Velkhar, Zol, Lerendor and the Magical Forest in the Linux run and runs at least 10 minutes with the clock unpaused; no error line from ZIN files, and the stage-1 error budget passes.
 
 ## Phase 2: base lore in the game
 
@@ -38,7 +38,7 @@ Specs: [02_lore](02_lore/), [00_foundation/01_start_and_calendar.md](00_foundati
 - The starting characters of the great powers: rulers, councillors, generals and the hidden figures who appear later.
 - Country, state and character names checked against the vault.
 
-**Done when:** the game opens on 1 Thaw 4A 1748, every great power has its lore ruler and court, and nothing at the start reveals Afrit, shows Eindil or starts a great war.
+**Done when:** the game opens on 1 Thaw 4A 1748, every great power has its lore ruler and court, and nothing at the start reveals Afrit, shows Einar or starts a great war.
 
 ## Phase 3: base gameplay and mechanics
 
@@ -48,7 +48,7 @@ Specs: [00_foundation](00_foundation/), [03_gameplay](03_gameplay/), [04_mechani
 - Warfare: fantasy units, equipment, technologies and doctrines replace the modern ones; navies of galleys and warships; beasts and dragons.
 - Economy and diplomacy re-themed for Aoaz.
 - World systems: the Gathering Dark (world tension), Glo, artifacts, Zol's deathless dead, dragons, the Great Wall.
-- Great-power mechanics: Aenor's Golden Court and succession, Afrit's Hidden Council and footholds, Eindil's journey, Volgan's Southern Dominion, Zol's Mistake, Lerendor's Treaty of the Narrow Strait, the Western Crossing, the eastern kings, the elves.
+- Great-power mechanics: Aenor's Golden Court and succession, Afrit's Hidden Council and footholds, Einar's journey, Velkhar's Southern Dominion, Zol's Mistake, Lerendor's Treaty of the Narrow Strait, the Western Crossing, the eastern kings, the elves.
 
 **Done when:** each great power plays differently, the AI uses each mechanic, and the historical path can run from 4A 1748 to 4A 1760 without a player.
 
@@ -57,7 +57,7 @@ Specs: [00_foundation](00_foundation/), [03_gameplay](03_gameplay/), [04_mechani
 Specs: [05_focus_trees](05_focus_trees/).
 
 - The focus compiler and its validation.
-- Major trees, each with branches for every route its mechanic offers: Aenor, Lerendor, Volgan, Zol, the Worshipdom, the Magical Forest, the Gala elves, Coldor, Noris, Stabilo, Gunwaith, Goldoroth, Mirolon.
+- Major trees, each with branches for every route its mechanic offers: Aenor, Lerendor, Velkhar, Zol, the Worshipdom, the Magical Forest, the Gala elves, Coldor, Noris, Stabilo, Gunwaith, Goldoroth, Mirolon.
 
 **Done when:** each major tree passes the compiler's checks and the HOI4 Agent Tools focus inspector, renders cleanly, and its historical route is taken by the AI in a test run.
 
@@ -65,9 +65,9 @@ Specs: [05_focus_trees](05_focus_trees/).
 
 Specs: [06_events](06_events/), [03_gameplay/05_world_tension_and_endings.md](03_gameplay/05_world_tension_and_endings.md).
 
-- The Golden King's death, Eindil's journey, the War of the Last Crowns, the three endings and the proposed alternative outcomes.
+- The Golden King's death, Einar's journey, the War of the Last Crowns, the three endings and the proposed alternative outcomes.
 
-**Done when:** every ending is reachable in test runs and the historical path reaches Eindil's coronation.
+**Done when:** every ending is reachable in test runs and the historical path reaches Einar's coronation.
 
 ## Phase 6: every other country
 

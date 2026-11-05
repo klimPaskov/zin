@@ -7,7 +7,7 @@
 
 The map holds 624 million people today: Zol alone holds 37 million, the Cold Lands 200 million and the East Lands 185 million, while Aenor, the richest realm, holds 12.7 million [foundation spec 04, section 7]. That is a generator artefact. This spec says where Aoaz's people actually live, how many there are, how they sit in terrain and on rivers, which settlements stand where, and how the numbers become states, manpower, resources, infrastructure and factories. A country's strength follows its land, its rivers and its trade, not a table.
 
-All numbers are **proposed (P)** design targets. They count the living. The dead of Volgan and Zol are raised by mechanics and are not part of the population.
+All numbers are **proposed (P)** design targets. They count the living. The dead of Velkhar and Zol are raised by mechanics and are not part of the population.
 
 ## 1. How many people
 
@@ -33,7 +33,7 @@ All numbers are **proposed (P)** design targets. They count the living. The dead
 | Dark Lands | 3.40 M | 3.9% | 47 | 72 k | 7% | 55 k | Orc holds, Dondor, the troll forest, volcano country. |
 | Magical Lands | 2.40 M | 2.8% | 131 | 18 k | 10% | 25 k | Elven realms in groves; the Wall; Dragon Mountain; the Worshipdom valleys. |
 | Triton's Islands | 2.00 M | 2.3% | 45 | 44 k | 14% | 20 k | Chart-houses and corsair isles; harbour towns. |
-| Ember Lands | 1.90 M | 2.2% | 30 | 63 k | 9% | 60 k | Thin: Mirolon's lake country, coast freeholds, the Nether realms and Volgan's hosts (the dead are not counted). |
+| Ember Lands | 1.90 M | 2.2% | 30 | 63 k | 9% | 60 k | Thin: Mirolon's lake country, coast freeholds, the Nether realms and Velkhar's hosts (the dead are not counted). |
 | Islands of the South | 1.30 M | 1.5% | 24 | 54 k | 8% | 8 k | Small, poor and hospitable. |
 | Zol's Mistake | 0.14 M | 0.2% | 104 | 1 k | 10% | 12 k | Nearly empty; only the town of Furviatlon and a few fishers on the islands; the dead are not counted. |
 
@@ -47,7 +47,7 @@ The Middle Lands are the most fertile and populous land by density: the Great La
 | Sunhot elves | 3.56 M | 4.11% |
 | Orcs | 2.60 M | 3.00% |
 | Elves | 2.39 M | 2.76% |
-| Living in Volgan's and Zol's realms | 0.28 M | 0.32% |
+| Living in Velkhar's and Zol's realms | 0.28 M | 0.32% |
 | Yeti | 0.27 M | 0.31% |
 | Demons | 0.18 M | 0.21% |
 | Giants | 0.12 M | 0.14% |
@@ -57,7 +57,7 @@ The Middle Lands are the most fertile and populous land by density: the Great La
 | Ogres | 0.04 M | 0.05% |
 | Mycids | 0.01 M | 0.01% |
 
-Minor peoples carved out of their host country (proposed): goblins 12% of Goldoroth; goblins 8% of Dulundur; orcs 30% of Volgan; ogres 15% of Volgan; demons 10% of Volgan; men 35% of Kilinti; trolls 5% of Goldoroth; mycids 3% of Magical Forest; giants 4% of Hilofrim. The Mushroom Forest sits inside an elven realm and its mycids are a minor people there [O: the vault does not say whether it is a country].
+Minor peoples carved out of their host country (proposed): goblins 12% of Goldoroth; goblins 8% of Dulundur; orcs 30% of Velkhar; ogres 15% of Velkhar; demons 10% of Velkhar; men 35% of Kilinti; trolls 5% of Goldoroth; mycids 3% of Magical Forest; giants 4% of Hilofrim. The Mushroom Forest sits inside an elven realm and its mycids are a minor people there [O: the vault does not say whether it is a country].
 
 ## 2. Density by terrain, climate and fertility
 
@@ -145,7 +145,7 @@ Only cities and above are named in this spec (the 100 settlements of section 8).
 | Bulligon | Gunwaith | 70 k | Seat of the northern crown of the West Lands |
 | Ohitus | Ostoroth | 70 k | Lake Road capital |
 | Dolepar | Aenor | 62 k | Great Lake port and shipyard |
-| Nafeher | Volgan | 60 k | Seat of Volgan; a great city at most [E working seat]; victory point Neleelon today |
+| Nafeher | Velkhar | 60 k | Seat of Velkhar; a great city at most [E working seat]; victory point Neleelon today |
 | Gonnois | Mora | 60 k | Lake-city council town |
 | Silesire | Aenor | 55 k | River-mouth grain port |
 | Cocanoor | Goldoroth | 55 k | Seat of the Warking beneath the Fire-Mountain; victory point Fabdernor today |
@@ -218,8 +218,8 @@ Only cities and above are named in this spec (the 100 settlements of section 8).
 
 - **People:** 1.90 M (2.2% of the world) in 13 countries and 30 states; 63 thousand per state. Urban share 9%; largest city 60 thousand.
 - **Density:** Hot desert and hills, storm-girt coasts: lake country and the north coast 8 to 15, the interior under one.
-- **Dominant cultures:** Wardens of Mirolon 42%, Ember Lands Freeholders 34%, Grave Hosts of Volgan 16%.
-- **Minorities and mixed lands:** Mirolon's wardens, coast freeholders and the Nether realms; Volgan's Dominion holds orcs, ogres and demons beside the dead.
+- **Dominant cultures:** Wardens of Mirolon 42%, Ember Lands Freeholders 34%, Grave Hosts of Velkhar 16%.
+- **Minorities and mixed lands:** Mirolon's wardens, coast freeholders and the Nether realms; Velkhar's Dominion holds orcs, ogres and demons beside the dead.
 
 ### Islands of the South
 
@@ -259,7 +259,7 @@ Category follows the settlement and the people (keys and slots are the engine's;
 
 - **Manpower per state:** state manpower = state_people × 0.11 (the share of men of fighting age who could be raised in a war); a people may multiply it by its recruitable_population_factor.
 - **Share by people:** men 0.11, orcs 0.14, goblins 0.12, trolls 0.09, elves 0.04, sun_elves 0.03, giants 0.05, yeti 0.08, ents 0.02, demons 0.05, the_dead 0.
-- **Starting workshops, armouries, shipwrights:** workshops = urban_people ÷ 75,000 × (region_dev ÷ 0.60); armouries = workshops × 0.45 in Aenor and Lerendor, × 0.55 in orc and Volgan lands, × 0.5 elsewhere; shipwrights = coastal urban_people ÷ 400,000. Round to the nearest whole building; no factory in a state under 25,000 people.
+- **Starting workshops, armouries, shipwrights:** workshops = urban_people ÷ 75,000 × (region_dev ÷ 0.60); armouries = workshops × 0.45 in Aenor and Lerendor, × 0.55 in orc and Velkhar lands, × 0.5 elsewhere; shipwrights = coastal urban_people ÷ 400,000. Round to the nearest whole building; no factory in a state under 25,000 people.
 - **Infrastructure:** infrastructure level = 1 + floor(density rank of the state in its region ÷ 0.25); roads follow settlement size (a settlement of 20,000 or more has level 3; of 100,000 or more level 4); the Restoration roads give the Middle Lands +1.
 - **Resources:** Resources keep the economy spec's region weights; population does not change them. Essence and Gold stay scarce.
 - **Per-people modifiers** stay as in [03_peoples.md](../00_foundation/03_peoples.md); the people factor above only scales how many there are.
@@ -270,7 +270,7 @@ Category follows the settlement and the people (keys and slots are the engine's;
 | --- | --- | ---: | ---: | ---: | --- |
 | Great power of men (Aenor) | 8.5 to 9.5 million | 32 | 14 | 6 | 14 to 18 |
 | Great power of men (Lerendor, Coldor, Noris, Stabilo, Gunwaith) | 1.2 to 3.5 million | 10 to 16 | 6 to 8 | 2 to 6 | 8 to 12 |
-| Orc and dark great powers (Goldoroth, Volgan) | 0.5 to 0.9 million living | 5 to 6 | 7 to 14 | 0 to 1 | Goldoroth 8 to 10, Volgan 16 |
+| Orc and dark great powers (Goldoroth, Velkhar) | 0.5 to 0.9 million living | 5 to 6 | 7 to 14 | 0 to 1 | Goldoroth 8 to 10, Velkhar 16 |
 | Regional power (tier B) | 0.2 to 1.5 million | 2 to 8 | 1 to 4 | 0 to 3 | 2 to 6 |
 | Concord dominion | 0.1 to 0.6 million | 1 to 5 | 0 to 2 | 0 to 2 | 1 to 3 |
 | Minor realm (tier C) | 0.01 to 0.2 million | 0 to 2 | 0 to 1 | 0 to 1 | 1 to 3 |
@@ -328,7 +328,7 @@ Region development (share of building slots filled): Middle Lands 0.60, East Lan
 - **Magical Lands.** Mushroom-forest mycids live inside an elven realm [O]; the Worshipdom valleys are men inside the elven region; the rift coast has Alerhic merchants.
 - **East Lands.** Noric, Stabilic and Alerhic peoples mix at the crossroads; caravan towns host every tongue; the Hidden Council's eastern clients are present in every city. [secret]
 - **Lands of the Sun.** The Sunfolk of Goodin live among the Sunhot; the Gala court has a few men and Sunhot courtiers.
-- **Ember Lands.** Mirolon's wardens, coast freeholders and the Nether realms; Volgan's Dominion holds orcs, ogres and demons beside the dead.
+- **Ember Lands.** Mirolon's wardens, coast freeholders and the Nether realms; Velkhar's Dominion holds orcs, ogres and demons beside the dead.
 
 ### Refugees and old migrations
 
@@ -353,7 +353,7 @@ The Second Age scattered the Aenorans into Selen, the steppe and Asgard; the Thi
 | Coldor | An Ice Clan | low | Fed in hard winters |
 | Goldoroth | A free orc hold | strong | Holds do not pay |
 | Goldoroth | Dondor or Blackton | total | Human towns beside orc hills |
-| Volgan | Mirolon | total | The Watchers of the Passes |
+| Velkhar | Mirolon | total | The Watchers of the Passes |
 | Noris | A Stabilo-led trade city | strong | The caravan rivalry |
 | Any outsider | A Sunhot realm | passive | The Sunhot are strong and unwarlike; they do not rise but they do not serve |
 | Any man | Kilinti or Hiloron | strong | Ents and giants answer to protectors only |
@@ -433,7 +433,7 @@ Placement uses countries, capital states and named features of the geography mod
 | 54 | Doldes | Dark Gate | Orcs | Volcano Clans | Gate hold on the road south | 6 | In Dark Gate's capital state, at the pass. |
 | 55 | Gollonlon | Fondor | Orcs | Iron Clans | Hold town at the Fonoor Forest | 6 | In Fondor's capital state, at the forest edge. |
 | 56 | Dobudo | Dunbulinor | Orcs | Iron Clans | Hold town | 6 | In Dunbulinor's capital state, in the hills. |
-| 57 | Nafeher | Volgan | Living in Volgan's and Zol's realms | Grave Hosts of Volgan | Seat of Volgan; a great city at most [E working seat]; victory point Neleelon today | 60 | In Volgan's capital state, on the inland plateau behind the storms. |
+| 57 | Nafeher | Velkhar | Living in Velkhar's and Zol's realms | Grave Hosts of Velkhar | Seat of Velkhar; a great city at most [E working seat]; victory point Neleelon today | 60 | In Velkhar's capital state, on the inland plateau behind the storms. |
 | 58 | Miherta | Mirolon | Men | Wardens of Mirolon | Warden-town on the lake | 50 | In Mirolon's capital state, on the Lake of Mirolon. |
 | 59 | Gelroze | Nezer | Demons | Netherborn | Hall of Queen Nazara | 22 | In Nezer's capital state, in the Nezerun hills. |
 | 60 | Miherze | Demon | Demons | Netherborn | Hall of Hazarel the Horned | 20 | In Demon's capital state, in the Nether foothills. |
@@ -475,8 +475,8 @@ Placement uses countries, capital states and named features of the geography mod
 | 96 | Sudoni | Heaven | Sunhot elves | Western Sanctuary Sunhot | Pilgrimage town | 6 | In Heaven's capital state, on the shore. |
 | 97 | Menmic | Flame | Sunhot elves | Western Sanctuary Sunhot | Pilgrimage town | 5 | In Flame's capital state, below the Great Volcano [E label]. |
 | 98 | Wefolen | Godland | Sunhot elves | Western Sanctuary Sunhot | Pilgrimage town on the Sea of Gods | 7 | In Godland's capital state, on the shore of the Sea of Gods [E label]. |
-| 99 | Furviatlon | Zol | Living in Volgan's and Zol's realms | Zol's Dead | Seat of Zol's realm; at most a town; who governs it is open [O] | 12 | In Zol's capital state, inland on the black plain. |
-| 100 | Sodoloro | Zol | Living in Volgan's and Zol's realms | Zol's Dead | A named place in the Mistake [E]; written Sodolôrō in documents; the game font cannot draw ō | 1 | On the Šodolôrō label in Zol's Mistake [E]. |
+| 99 | Furviatlon | Zol | Living in Velkhar's and Zol's realms | Zol's Dead | Seat of Zol's realm; at most a town; who governs it is open [O] | 12 | In Zol's capital state, inland on the black plain. |
+| 100 | Sodoloro | Zol | Living in Velkhar's and Zol's realms | Zol's Dead | A named place in the Mistake [E]; written Sodolôrō in documents; the game font cannot draw ō | 1 | On the Šodolôrō label in Zol's Mistake [E]. |
 
 ## 9. Acceptance
 

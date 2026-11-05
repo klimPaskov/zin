@@ -2,7 +2,7 @@
 
 **Status:** Draft for the owner's approval. **Date:** 24 October 2026. **Requirements:** R-30 (pantheon), R-32 (faith in play); the calendar (R-31) is [calendar.md](calendar.md), and the new name for Kusven (Q-10) is [edvoid_name.md](edvoid_name.md).
 **Data:** [tools/content/data/world/pantheon.json](../../../tools/content/data/world/pantheon.json), which the builder reads for the month names, the festivals and the faith links.
-**Sources read:** the vault (`docs/lore/vault/`: Canon Policy; `01 - Cosmology/*`; `03 - Figures/Glernaen.md`, `Zol.md`, `Volgan.md`, `Afrit.md`, `Afrit the Deliverer.md`, `Aurevan the Deliverer.md`; `05 - Geography/Zols Mistake.md`; `07 - History/*`, chiefly `The Fourth Age of Aoaz.md` section XI and `Fourth Age Chronology.md`; `09 - Development/Open Questions.md`), [knowledge_layers.md](knowledge_layers.md), [magic_and_wizards.md](magic_and_wizards.md) section 3.8, the world bible (`docs/specs/02_lore/05_world_bible.md`, section 4 and the culture entries), the faith data (`tools/content/data/world/cultures.json`, `tools/content/data/cultures_game.json`), the languages (`tools/content/data/world/languages.json`, `docs/specs/02_lore/06_languages.md`), the calendar (`tools/content/lib/calendar.mjs`, `docs/specs/00_foundation/01_start_and_calendar.md`) and `tools/content/data/world/reserved_names.json`.
+**Sources read:** the vault (`docs/lore/vault/`: Canon Policy; `01 - Cosmology/*`; `03 - Figures/Glernaen.md`, `Zol.md`, `Velkhar.md`, `Afrit.md`, `Afrit the Deliverer.md`, `Aurevan the Deliverer.md`; `05 - Geography/Zols Mistake.md`; `07 - History/*`, chiefly `The Fourth Age of Aoaz.md` section XI and `Fourth Age Chronology.md`; `09 - Development/Open Questions.md`), [knowledge_layers.md](knowledge_layers.md), [magic_and_wizards.md](magic_and_wizards.md) section 3.8, the world bible (`docs/specs/02_lore/05_world_bible.md`, section 4 and the culture entries), the faith data (`tools/content/data/world/cultures.json`, `tools/content/data/cultures_game.json`), the languages (`tools/content/data/world/languages.json`, `docs/specs/02_lore/06_languages.md`), the calendar (`tools/content/lib/calendar.mjs`, `docs/specs/00_foundation/01_start_and_calendar.md`) and `tools/content/data/world/reserved_names.json`.
 
 This is a design document. It states hidden truths so that the builder can keep them out of player text; a line marked sealed or gated is never copied into localisation outside its gate.
 
@@ -26,9 +26,9 @@ Every god's name, need, symbol, rite, festival and month name below is **P** unl
 - Aoaz has **twelve main New Gods** who answer **the twelve needs of mortals**; the twelve months are named after them, one god per month (E, owner, 24 October 2026).
 - **Glernaen**, New God of power and wisdom, is the mightiest of the twelve; part of his might resides in Glo (E; the Glo link is gated, E3).
 - **Lesser New Gods** exist besides the twelve, have no month, and are stronger than most Great Spirits (E; the comparison is sealed, C27).
-- At least some New Gods serve **Zol**, and **Volgan** once served a New God whom he overpowered (E; both sealed, C9 and C11).
+- At least some New Gods serve **Zol**, and **Velkhar** once served a New God whom he overpowered (E; both sealed, C9 and C11).
 - **Afrit** is publicly recognised as a New God at the end of the Third Age, and his cult adds **a feast, not a month** (E); his true order is not decided (O, C15).
-- The New Gods restore Eindil through Glo in the last war, and they cannot remain in Aoaz to fight it themselves (E restoration; the reason is the chronicle's proposal).
+- The New Gods restore Einar through Glo in the last war, and they cannot remain in Aoaz to fight it themselves (E restoration; the reason is the chronicle's proposal).
 - The gods are born and trained on a continent the people of Aoaz do not know, and traditions place their dwelling in Lao (W6 sealed; W12 belief, W13 kept mystery). Nothing in this file puts either in public text.
 - No being's exact age is stated anywhere (E, owner rule). Dates below are by Age and year, never by a god's years.
 - The twelve, their names and their month order are accepted by the owner (E, decision K28, 24 October 2026).
@@ -57,7 +57,7 @@ The twelve needs below are that list, ordered by the months (section 2 of [calen
 **Coverage.** The list holds survival (bread, shelter, healing, weather), security (protection, justice), belonging (kin, the guest on the road), livelihood (skill, exchange), mortality (death and remembrance), uncertainty (hope and fortune) and order (strength and counsel): every reason the world bible's 38 faiths give for their rites falls under at least one need.
 **Deliberate overlaps.** Rain belongs to Maelwen who sends it and to Aurlan who receives it; fire to Lumae's hearth and Irumas's forge; the bed of birth and the bed of death to Sulethe with Vaelei and with Gaelor; the stranger to Rasthel on the road and to Lumae at the fire; fair measure to Ailtal who judges it and Rasthel who carries it; wisdom to Glernaen, skill to Irumas.
 Each overlap is where two cults share a rite, and where two temples quarrel, so the gods stay distinct by what they ask of the believer: Maelwen is begged, Aurlan is thanked; Lumae's fire is kept, Irumas's is fed.
-**What is absent on purpose.** No god of conquest: conquest is not a need of mortals, so the temples teach that a king who prays for it prays to Kerun in vain (P); the cults that worship strength for its own sake worship Volgan, a Great Spirit (E). No separate god of love or beauty: the bond of lovers is Vaelei's marriage and Lumae's hearth. No god of the dead's power: Death itself is Zol's (E), and Gaelor answers only the need for a good passage and a kept name (the vault's own working idea in `Old Gods.md`).
+**What is absent on purpose.** No god of conquest: conquest is not a need of mortals, so the temples teach that a king who prays for it prays to Kerun in vain (P); the cults that worship strength for its own sake worship Velkhar, a Great Spirit (E). No separate god of love or beauty: the bond of lovers is Vaelei's marriage and Lumae's hearth. No god of the dead's power: Death itself is Zol's (E), and Gaelor answers only the need for a good passage and a kept name (the vault's own working idea in `Old Gods.md`).
 
 ## 2. The twelve at a glance
 
@@ -93,7 +93,7 @@ Every field tincture is a colour and every charge a metal under the heraldry rul
 | Festival | **The Year's Counsel**, 1 Glernaen. Rulers sit with their councils at dawn, the stores are counted aloud and the year's laws are read; in a village the elders count the granary in front of everyone. |
 | Bonds | Ailtal (power under law), Naisa (the year ends with her and begins with him), Kerun (the strong arm that answers to counsel); all eleven in section 4. |
 | Place in the hierarchy | A New God, the mightiest of the twelve (E). The temples teach that his need stands under all the others, because without strength and counsel no other need is met (P). After him the temples hold the eleven equal (P). |
-| History | Before 1A the kings of the Age of Kingdoms claimed many patrons, and no single cult of counsel existed (P). In the First Age Aen's court set his door first in the Reckoning of the Twelve (P). The Second Age's learning in farming, famine prevention and plague treatment (E) is credited in temple tradition to his Counsellors (P). The Necromancer's court abolished the Year's Counsel in the Third Age (P), and the first restored king revived it in 4A 1 (P). In 4A 1748 the Golden King keeps the feast and ignores its counsel (P). In the chronicle's proposed account of 4A 1757 Glernaen speaks last at the gathering that restores Eindil (P; the event is gated). |
+| History | Before 1A the kings of the Age of Kingdoms claimed many patrons, and no single cult of counsel existed (P). In the First Age Aen's court set his door first in the Reckoning of the Twelve (P). The Second Age's learning in farming, famine prevention and plague treatment (E) is credited in temple tradition to his Counsellors (P). The Necromancer's court abolished the Year's Counsel in the Third Age (P), and the first restored king revived it in 4A 1 (P). In 4A 1748 the Golden King keeps the feast and ignores its counsel (P). In the chronicle's proposed account of 4A 1757 Glernaen speaks last at the gathering that restores Einar (P; the event is gated). |
 | Strongest where, and why | Aenor and every court that claims Aen's line, because a crown needs his sanction; the Winter Crown of the Cold Lands, which swears at the Frost-Hall of Fandanar because the north honours strength that keeps a hall alive through winter; the priest-kings of the River Temples. |
 | Favoured and shunned | Favoured by the Lake Aenorans, the Isle Houses of Asgard, the Winter-Crown folk and the River-Kings. Shunned by the Wild Holds, who distrust every priest, and by the Red Lands Tribunes, who distrust a god of kings. |
 | Belief and truth | *Belief:* Counsellors say he sees every counsel given in his name and blinds liars. *Belief:* pilgrims say he dwells in Lao (W12). *Truth (E):* he is the mightiest of the twelve; part of his might resides in Glo (gated, E3). *Truth (P, chronicle):* he cannot remain in Aoaz to act. *Open:* whether he answers temple rites at all ([magic_and_wizards.md](magic_and_wizards.md) question 11). |
@@ -111,7 +111,7 @@ Every field tincture is a colour and every charge a metal under the heraldry rul
 | Place in the hierarchy | One of the twelve; second in the temple order of the months only. |
 | History | In the plagues of the Second Age (E) her spring-houses multiplied and the learned houses studied plague there (P). Late in that age the hidden Houses of Refuge gave medicine without naming their giver (vault P), and her houses could not match them. Under the Necromancer many spring-houses stayed open because the sick still had to be tended (P). In the Fourth Age the healers of the Houses of the First Light serve most Aenoran towns, and the spring-houses dwindle to the countryside, the Lake and the fords (P). |
 | Strongest where, and why | The Lake country of Aenor, the Girdon fords, the Lake Road cities and the Southern Islands: lands of springs and old spring-houses, where the Houses of the First Light came late. |
-| Favoured and shunned | Favoured by the Lake Aenorans, the Girdon Wardens, the Lake Road Cities and the Southern Islanders. The grave hosts of Volgan shun her. |
+| Favoured and shunned | Favoured by the Lake Aenorans, the Girdon Wardens, the Lake Road Cities and the Southern Islanders. The grave hosts of Velkhar shun her. |
 | Belief and truth | *Belief:* Bowl-Bearers say the warm springs are her breath and a fever breaks when she passes. *Truth (gated, A8):* the healing worked by the Houses of the First Light flows from the Deliverer's power, not from her. *Open:* whether she answers her own rites. |
 
 ### 3.3 Lumae, month 3
@@ -144,7 +144,7 @@ Every field tincture is a colour and every charge a metal under the heraldry rul
 | History | The colonists' fleets of the First Age sailed to the North Lands and the West under his name (P). The Treaty of the Narrow Strait of 4A 512 was sworn on the Singing Quay at Sonargur under Maelwen and Ailtal (P treaty, P rite). |
 | Strongest where, and why | The Leren coasts, Triton's Islands, the island houses of Asgard, the river kingdoms of the East and the desert of Noris, where the Well-Oath honours the New Gods in the rain they send: every people whose living hangs on water. |
 | Favoured and shunned | Favoured by the Leren, the Chart-Islanders, the Isle Houses, the River-Kings, the Noris riders and the Windwaith seafarers. The Storm Court bargains with storm spirits and keeps him at arm's length. |
-| Belief and truth | *Belief:* inland folk say storms are his anger; the Leren say the storm is something else. *Truth:* the still seas of the north coast, which sailors fear more than storms, are not his (a sign of Zol's influence, C6, seen only as fishermen's tales). Whether Volgan's storms are Volgan's own working stays open (V22). |
+| Belief and truth | *Belief:* inland folk say storms are his anger; the Leren say the storm is something else. *Truth:* the still seas of the north coast, which sailors fear more than storms, are not his (a sign of Zol's influence, C6, seen only as fishermen's tales). Whether Velkhar's storms are Velkhar's own working stays open (V22). |
 
 ### 3.5 Vaelei, month 5
 
@@ -255,7 +255,7 @@ Every field tincture is a colour and every charge a metal under the heraldry rul
 | Place in the hierarchy | One of the twelve. In the chronicle's proposed gathering of 4A 1757 the voice that speaks for "those whom kings had forgotten" is his (P). |
 | History | The necromantic orders of the Third Age bound the dead instead of letting them pass; his rites were forbidden in occupied Aenor and the names of the dead were read in secret (P). The faithful of the Deliverer set their feast on the last day of his month at the age's end (P). In the Fourth Age the Stone Vigil reads the Names Wall of the Pale March and the Gala read the dead of Dardan in his month (world bible). |
 | Strongest where, and why | The Leren coasts, the Wall marches, the salt-graves of the Ember Lands freeholds, the island houses of Asgard and Gala: peoples who live close to their dead. |
-| Favoured and shunned | Favoured by the Leren, the Wall-Folk, the Ember Lands Freeholders, the Isle Houses and the Gala. Reviled by the grave hosts and necromantic orders of Volgan, whose binding of the dead denies passage, and by the Netherborn. |
+| Favoured and shunned | Favoured by the Leren, the Wall-Folk, the Ember Lands Freeholders, the Isle Houses and the Gala. Reviled by the grave hosts and necromantic orders of Velkhar, whose binding of the dead denies passage, and by the Netherborn. |
 | Belief and truth | *Belief:* Name-Readers say Gaelor carries the named dead to Lao (W12). *Disputed:* in the north some whisper that the Grey serves the black north; the rumour is false of Gaelor (P, authorial). *Sealed:* a lesser goddess honoured as his handmaid, Gaelkuth, serves Zol (section 6; C9, C10). *Open:* what becomes of souls (C22, W13). |
 
 ### 3.12 Naisa, month 12
@@ -276,7 +276,7 @@ Every field tincture is a colour and every charge a metal under the heraldry rul
 
 ## 4. The sixty-six bonds
 
-Each pair of the twelve, as the temples tell it (P). The tellings are mortal: they make the gods kin, rivals and friends in the way men are, and the authorial truth about how the gods stand to one another is not written beyond their acting together for Eindil (E). Rows are ordered by the first god's month.
+Each pair of the twelve, as the temples tell it (P). The tellings are mortal: they make the gods kin, rivals and friends in the way men are, and the authorial truth about how the gods stand to one another is not written beyond their acting together for Einar (E). Rows are ordered by the first god's month.
 
 | Pair | Bond as the temples tell it |
 | --- | --- |
@@ -396,7 +396,7 @@ Names were also checked by hand against the myths and fiction the author knows: 
 
 Lesser New Gods belong to the same divine order as the twelve and are weaker than them, though stronger than most Great Spirits (E; the comparison is sealed, C27). They have no month. Their feasts fall inside the months of the twelve, and believers often make them a child, servant or handmaid of one of the twelve (*belief*). They are not the same as the Lesser Spirits that villages mistake for gods, such as the river-keepers of the River Wardens' Rite and the Lords of the Green (C16).
 
-**Proposed classification.** The New Gods who serve Zol, and the New God whom Volgan once served and overpowered, are **lesser New Gods**, not any of the twelve (P). This keeps the twelve whole for the faith of Aoaz, matches the vault's rule that rank records a kind of being and not victory (Volgan, a Great Spirit, overpowered a lesser god, which "stronger than most Great Spirits" allows), and keeps Zol's divine servants small enough to be hidden among shrines. Which lesser gods serve Zol is still the owner's to decide (C10); the two marked below are proposals for the authorial record and are sealed in every layer.
+**Proposed classification.** The New Gods who serve Zol, and the New God whom Velkhar once served and overpowered, are **lesser New Gods**, not any of the twelve (P). This keeps the twelve whole for the faith of Aoaz, matches the vault's rule that rank records a kind of being and not victory (Velkhar, a Great Spirit, overpowered a lesser god, which "stronger than most Great Spirits" allows), and keeps Zol's divine servants small enough to be hidden among shrines. Which lesser gods serve Zol is still the owner's to decide (C10); the two marked below are proposals for the authorial record and are sealed in every layer.
 
 | Lesser god | Name and language | Domain | Following | Believers place it under | Local feast | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -407,7 +407,7 @@ Lesser New Gods belong to the same divine order as the twelve and are weaker tha
 | **Parethe** | Old Ainic *par* lake + *-ethe*, "she of the lake" | The Great Lake of Parim, its fishers and ferries | The Lake Aenorans | Maelwen | The Lake-Blessing, 1 Vaelei | The lake-place of Parim takes its name from the lake, not from her (`06_languages.md` 3.2); the Lake folk say otherwise (*belief*). |
 | **Lunvat** | Coldic *lun* moon + *vat* water, "moon-water" | Calm seas and windless nights, as sailors pray for them | The Windwaith seafarers; the storm-speakers of the Ice Clans and Isengard | Maelwen | The Calm, 10 Rasthel | **Serves Zol (sealed, P).** Sailors pray to her for calm and fear the still seas of the north; nobody connects the two in any text. |
 | **Gaelkuth** | Old Ainic *gael* grey + *kuth* grave, "grey grave"; Common Speech *Gaelkut*, Leren *Geelkus* | An easy death, the sleep of the old and the sick, the quiet of graves | The grave-wives of the Ember Lands freeholds; hospices of Aenor; old women of the Leren coasts | Gaelor, as his handmaid | The Quiet Night, 15 Gaelor | **Serves Zol (sealed, P).** The dying pray to her for a gentle end. What a servant does for Zol stays open (C8): this file does not say what her service is. |
-| **The Herdsman of the South** (working label; no name proposed) | none | The southern wilds and their beasts | Once the peoples of the south before the numbered ages (unknown); none now | none | none | **The New God Volgan served and overpowered (sealed, C11; P that it was a lesser New God).** Its name and its fate stay open (C12); no shrine or text remembers it. |
+| **The Herdsman of the South** (working label; no name proposed) | none | The southern wilds and their beasts | Once the peoples of the south before the numbered ages (unknown); none now | none | none | **The New God Velkhar served and overpowered (sealed, C11; P that it was a lesser New God).** Its name and its fate stay open (C12); no shrine or text remembers it. |
 
 ## 7. Afrit's feast: the Day of Deliverance
 
@@ -456,7 +456,7 @@ A country whose faith favours the god receives the festival's modifier for 30 da
 | The Last Sheaf | 31 Aurlan | lower consumer-goods share |
 | The Day of the White Stone | 15 Ailtal | small stability gain; slower justification of war goals for the month |
 | The Kindling of the Forges | 1 Irumas | small gain to production efficiency growth |
-| The Night of Names | 1 Gaelor | small gain to recovery and to resistance against raised dead (the Eindil and Zol mechanics' own variables) |
+| The Night of Names | 1 Gaelor | small gain to recovery and to resistance against raised dead (the Einar and Zol mechanics' own variables) |
 | The Star Vigil | 21 Naisa | small gain to war support while at war, to stability at peace |
 | The Day of Deliverance | 30 Gaelor | for the Deliverer's faith: stability and the Afrit mechanic's devotion; after `zin_afrit_revealed`, the effect is chosen by the decision in 8.4 |
 
@@ -480,7 +480,7 @@ A country whose faith favours the god receives the festival's modifier for 30 da
 - **False gods** (the vault's own proposals made playable): a town raises a temple to a river-keeper and calls it a New God; a preacher proclaims a new god of a mountain; a scholar's tract says the Holy Seven never were. Each resolves as belief or dispute, never as a verdict (C16, C2).
 - **The heresy of the Grey**: northern rumour that Gaelor serves the black north; the Name-Readers ask the crown to silence it. The rumour is never confirmed in any branch, and the true servant (Gaelkuth) is never named as one.
 - **The Reckoners' quarrel**: the Houses ask again for a month for the Deliverer; the player's answer moves the Afrit mechanic.
-- **The gathering** (Eindil's chain, 4A 1757 on the historical path): the New Gods restore Eindil; after its flag the codex may name the lamp-bearer, the rain-bringer and the others as the twelve.
+- **The gathering** (Einar's chain, 4A 1757 on the historical path): the New Gods restore Einar; after its flag the codex may name the lamp-bearer, the rain-bringer and the others as the twelve.
 
 ### 8.6 How belief stays apart from truth
 
@@ -489,14 +489,14 @@ A country whose faith favours the god receives the festival's modifier for 30 da
 - **Lao is belief** (W12), always with a believer; **Erdu is never written** (W6); the Holy Seven appear only as the oldest myth, preferably in a sceptic's voice (C2).
 - **Glernaen and Glo** are joined only behind the gate of E3.
 - **The Deliverer** is a New God only in the mouths of his faithful; sceptics and the temples of the twelve may doubt it aloud, and no text settles it (C15).
-- **Zol's divine servants** (Lunvat, Gaelkuth) are worshipped lesser gods in public text and nothing more; their service is sealed (C9, C10). **Volgan's former master** never appears (C11, C12).
+- **Zol's divine servants** (Lunvat, Gaelkuth) are worshipped lesser gods in public text and nothing more; their service is sealed (C9, C10). **Velkhar's former master** never appears (C11, C12).
 - **No age** of any god, lesser god or spirit is stated, in any text (V23).
 
 ### 8.7 Follow-ups for other owners once the names are approved
 
 These changes are outside this file's scope and are listed for the agents who own the files.
 
-1. `docs/lore/references/knowledge_layers.md`: rule `kl_mystery_001` must except the twelve and the publicly named lesser gods; rule `kl_mystery_003` is retired after the calendar keys are renamed; new sealed rules must catch any sentence that ties Lunvat or Gaelkuth to Zol or that names Volgan's former master; C13 and C14 move to *public*.
+1. `docs/lore/references/knowledge_layers.md`: rule `kl_mystery_001` must except the twelve and the publicly named lesser gods; rule `kl_mystery_003` is retired after the calendar keys are renamed; new sealed rules must catch any sentence that ties Lunvat or Gaelkuth to Zol or that names Velkhar's former master; C13 and C14 move to *public*.
 2. `tools/content/data/world/reserved_names.json`: add the twelve, their liturgical styles, the lesser gods and the proposed name of Zol's servant (see [edvoid_name.md](edvoid_name.md)); replace "Any New God other than Glernaen" in `doNotGenerate` with "Any New God not in pantheon.json"; add the twelve old month names to `superseded`.
 3. `tools/content/data/cultures_game.json` and `tools/content/data/world/cultures.json`: festival months by index; the Deliverer's Lamp-Lighting becomes Lumae's festival with the Houses' part as flavour; the faith texts may name their patron gods.
 4. `docs/specs/02_lore/05_world_bible.md` section 4: the sentence "No faith names a New God" and the old month names in the festival column.
@@ -509,7 +509,7 @@ These changes are outside this file's scope and are listed for the agents who ow
 2. **The names.** Do you accept Sulethe, Lumae, Maelwen, Vaelei, Rasthel, Kerun, Aurlan, Ailtal, Irumas, Gaelor and Naisa beside Glernaen, and Old Ainic as the tongue of their canonical names?
 3. **Glernaen's month.** Glernaen holds the first month, the head of the year and the season of counsel. Would you rather he held midsummer (month 6) or another month?
 4. **The gods' sexes.** Six goddesses and six gods are proposed (section 2). Are any of the twelve without sex, or other than proposed?
-5. **Lesser New Gods as Zol's and Volgan's.** Are the New Gods who serve Zol, and the one Volgan overpowered, lesser New Gods rather than any of the twelve? May a lesser god that serves Zol be openly worshipped by people who do not know it, as Lunvat and Gaelkuth are proposed?
+5. **Lesser New Gods as Zol's and Velkhar's.** Are the New Gods who serve Zol, and the one Velkhar overpowered, lesser New Gods rather than any of the twelve? May a lesser god that serves Zol be openly worshipped by people who do not know it, as Lunvat and Gaelkuth are proposed?
 6. **Answered rites.** Do the twelve answer ordinary temple rites in Aoaz despite its resistance to outside power, or only through vessels and rare gifts like Glo?
 7. **Afrit's feast.** Is the Day of Deliverance on 30 Gaelor, "the Day Between", the feast you meant? Should the Lamp-Lighting on 1 Lumae belong to Lumae, with the Houses of the First Light only carrying its fire, as proposed, or remain the Deliverer's own?
 8. **Lesser gods in text.** May the lesser New Gods be named in player text (knowledge layers question 11), or only described ("the lake-goddess of Parim")?

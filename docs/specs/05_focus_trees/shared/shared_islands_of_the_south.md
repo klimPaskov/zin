@@ -22,11 +22,11 @@ The tree is also the **module library** for the four tier B island trees ([../re
 
 ## Lore basis
 
-**Established** (vault): the Islands of the South form two arcs south of the West Lands (*Aoaz and Its Regions*; Howan, Nara, Verde and Enhis Is Rond named); Eindil sails for Aenor, storms carry him to the Islands of the South, he lives among the islanders, helps them settle disputes and survive dangers, and hears of the long-lived elves farther south-west; Lorien's crew includes island navigators; the islanders' saying sends tales too old for any man to explain to Gala (*The Fourth Age of Aoaz* IV; the saying is in the established chronicle text).
+**Established** (vault): the Islands of the South form two arcs south of the West Lands (*Aoaz and Its Regions*; Howan, Nara, Verde and Enhis Is Rond named); Einar sails for Aenor, storms carry him to the Islands of the South, he lives among the islanders, helps them settle disputes and survive dangers, and hears of the long-lived elves farther south-west; Lorien's crew includes island navigators; the islanders' saying sends tales too old for any man to explain to Gala (*The Fourth Age of Aoaz* IV; the saying is in the established chronicle text).
 
 **Proposed in the vault:** the reef of drowned voices and the shrine beneath the tide that repeats Aen's name (proposed island legends); the characterisation "small, poor and hospitable" (*The Campaign of 4A 1748*); the Houses of the First Light as the public face of the Deliverer's network.
 
-**Proposed in other specs and used here:** the journey's stage 4 and ports of call ([../../04_mechanics/eindil_journey.md](../../04_mechanics/eindil_journey.md)); Lorien's counsel ([../../04_mechanics/lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md)); the Western Crossing's fleet ([../../04_mechanics/western_crossing.md](../../04_mechanics/western_crossing.md)); footholds 1 at start and cap 3 ([../../04_mechanics/afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md)); the regional spirit Hospitable Isles (economy spec).
+**Proposed in other specs and used here:** the journey's stage 4 and ports of call ([../../04_mechanics/einar_journey.md](../../04_mechanics/einar_journey.md)); Lorien's counsel ([../../04_mechanics/lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md)); the Western Crossing's fleet ([../../04_mechanics/western_crossing.md](../../04_mechanics/western_crossing.md)); footholds 1 at start and cap 3 ([../../04_mechanics/afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md)); the regional spirit Hospitable Isles (economy spec).
 
 **Proposed here:** every focus, spirit, event and number.
 
@@ -56,7 +56,7 @@ Every realm of the tree is an island realm of men, Wild (the game's `neutrality`
 
 ### Text
 
-Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. **The stranger.** Before `zin_eindil_awake` no text speaks of him at all. Text reachable only after that (tooltips inside effects whose limit needs journey stage 4 or later) calls him "the stranger". Island text never uses his name, and never uses `[zin_loc_eindil]` either, because that key shows his name from `zin_eindil_named` (stage 5) while the naming is not public news until the journey's stage 8. The journey effects' own tooltips are the journey spec's. Focus names and descriptions, which every player can read at any date, never mention him: the I9 focus that aids his host is "Ships for the Gathering Host". **The Deliverer.** Before `zin_afrit_revealed` his people are "priests from the north", "healers of the Deliverer" and the kindly Houses of the First Light; no text names Afrit.
+Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. **The stranger.** Before `zin_einar_awake` no text speaks of him at all. Text reachable only after that (tooltips inside effects whose limit needs journey stage 4 or later) calls him "the stranger". Island text never uses his name, and never uses `[zin_loc_einar]` either, because that key shows his name from `zin_einar_named` (stage 5) while the naming is not public news until the journey's stage 8. The journey effects' own tooltips are the journey spec's. Focus names and descriptions, which every player can read at any date, never mention him: the I9 focus that aids his host is "Ships for the Gathering Host". **The Deliverer.** Before `zin_afrit_revealed` his people are "priests from the north", "healers of the Deliverer" and the kindly Houses of the First Light; no text names Afrit.
 
 ### Module map
 
@@ -75,7 +75,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. **The str
 
 ### Notation
 
-`a + b` and `a / b` for prerequisites; `allow_branch:` and `Avail:` list the focus's conditions. **Footholds ±n** = `call zin_afrit_add_footholds(value = n)`; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Regard +n** = `call zin_eindil_add_regard(value = n)` on ROOT. **stage** = the global variable `zin_eindil_stage`; "stage 4 to 6" compiles to `{ "variable": { "name": "global.zin_eindil_stage", "above": 3 } }` and the `not` form of `above: 6`; "stage 4" is "stage 4 to 4". **footholds** = `zin_footholds` on ROOT; **regard** = `zin_eindil_regard` on ROOT. **AI** is `ai.base`, then factor modifiers; **hist** = `check zin_rules_is_historical`. Research categories are the warfare spec's `zin_cat_*` keys (a build before warfare stage 2 maps `zin_cat_galleys` to `naval_equipment`).
+`a + b` and `a / b` for prerequisites; `allow_branch:` and `Avail:` list the focus's conditions. **Footholds ±n** = `call zin_afrit_add_footholds(value = n)`; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Regard +n** = `call zin_einar_add_regard(value = n)` on ROOT. **stage** = the global variable `zin_einar_stage`; "stage 4 to 6" compiles to `{ "variable": { "name": "global.zin_einar_stage", "above": 3 } }` and the `not` form of `above: 6`; "stage 4" is "stage 4 to 4". **footholds** = `zin_footholds` on ROOT; **regard** = `zin_einar_regard` on ROOT. **AI** is `ai.base`, then factor modifiers; **hist** = `check zin_rules_is_historical`. Research categories are the warfare spec's `zin_cat_*` keys (a build before warfare stage 2 maps `zin_cat_galleys` to `naval_equipment`).
 
 ### Root
 
@@ -98,13 +98,13 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. **The str
 
 ### I2. The Guest-Right
 
-**Purpose:** the islands' custom of shelter: feasts, rescue boats, lamps on the reefs, and the saying that sends old tales to Gala. When the stranger comes (journey stage 4), these focuses give the journey's regard. **Opens:** at start. **Mechanic:** `zin_eindil_add_regard` (only inside an `if` whose limit needs the stranger among the islands or calling at their ports; the engine shows that tooltip only while the limit holds), `zin_sun_add_gala_counsel`.
+**Purpose:** the islands' custom of shelter: feasts, rescue boats, lamps on the reefs, and the saying that sends old tales to Gala. When the stranger comes (journey stage 4), these focuses give the journey's regard. **Opens:** at start. **Mechanic:** `zin_einar_add_regard` (only inside an `if` whose limit needs the stranger among the islands or calling at their ports; the engine shows that tooltip only while the limit holds), `zin_sun_add_gala_counsel`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `the_guest_right` | The Guest-Right | keepers_of_the_shore | – | 5,1 | 70 | add_spirit guest_right | 40; hist ×1.5 | `feast_table` |
 | `island_feasts` | Island Feasts | the_guest_right | – | 4,2 | 35 | event .1 | 25 | `feast_table` |
-| `shelter_for_the_wrecked` | Shelter for the Wrecked | the_guest_right | – | 6,2 | 70 | building naval_base 1 @random_coastal; if stage 4 and check zin_eindil_is_host: Regard +10 | 30 | `shipwreck` |
+| `shelter_for_the_wrecked` | Shelter for the Wrecked | the_guest_right | – | 6,2 | 70 | building naval_base 1 @random_coastal; if stage 4 and check zin_einar_is_host: Regard +10 | 30 | `shipwreck` |
 | `lamps_on_the_reefs` | Lamps on the Reefs | island_feasts / shelter_for_the_wrecked | – | 4,3 | 70 | add_spirit reef_lamps | 20 | `lighthouse` |
 | `carry_it_to_gala` | Carry It to Gala | shelter_for_the_wrecked | – | 6,3 | 35 | Avail: exists Gala Elves. Counsel +3; political_power 25; tooltip "When the tales of men grow too old for any man to explain, carry them to Gala." | 20 | `book_lore` |
 | `a_welcome_on_every_shore` | A Welcome on Every Shore | lamps_on_the_reefs / carry_it_to_gala | – | 5,4 | 70 | stability 0.03; political_power 25; if stage 4 to 6: Regard +10 | 20 | `olive_branch` |
@@ -160,7 +160,7 @@ The journey's option "Sell news of him to the Deliverer's priests" needs priests
 
 ### I7. Ships and Navigators
 
-**Purpose:** the island navigators. They can hire out hulls to the West when its kings decide to cross the sea, and they can sign on with the King of Gala's ships (established: island navigators sailed in Lorien's crew). **Opens:** `allow_branch` on `island_navigators`: `check zin_shared_has_coast` and `people: men`. **Mechanic:** `zin_west_add_fleet` (Western Crossing; island hulls in the crossing are a proposed gameplay link, owner question in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md), "regions: east, south isles, sun" 12), `zin_sun_add_gala_counsel`, `zin_eindil_add_regard`.
+**Purpose:** the island navigators. They can hire out hulls to the West when its kings decide to cross the sea, and they can sign on with the King of Gala's ships (established: island navigators sailed in Lorien's crew). **Opens:** `allow_branch` on `island_navigators`: `check zin_shared_has_coast` and `people: men`. **Mechanic:** `zin_west_add_fleet` (Western Crossing; island hulls in the crossing are a proposed gameplay link, owner question in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md), "regions: east, south isles, sun" 12), `zin_sun_add_gala_counsel`, `zin_einar_add_regard`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
@@ -183,14 +183,14 @@ The journey's option "Sell news of him to the Deliverer's priests" needs priests
 
 ### I9. The Storm Years
 
-**Purpose:** when the War of the Last Crowns begins, the southern isles are far from it. They can keep out of the kings' wars, bind the islands together in pacts of peace, and, when the stranger returns at the head of a host, send it ships and men. **Opens:** `the_storm_years` needs `zin_war_of_last_crowns`. **Mechanic:** `zin_eindil_aid_host`, `zin_eindil_has_host` (journey system: the Host of Eindil, Selen's armies under decision S2 or a dynamic country, exists).
+**Purpose:** when the War of the Last Crowns begins, the southern isles are far from it. They can keep out of the kings' wars, bind the islands together in pacts of peace, and, when the stranger returns at the head of a host, send it ships and men. **Opens:** `the_storm_years` needs `zin_war_of_last_crowns`. **Mechanic:** `zin_einar_aid_host`, `zin_einar_has_host` (journey system: the Host of Einar, Selen's armies under decision S2 or a dynamic country, exists).
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `the_storm_years` | The Storm Years | keepers_of_the_shore | – | 13,6 | 35 | Avail: global_flag zin_war_of_last_crowns. political_power 50; war_support 0.05 | 200 when available | `storm_sea` |
 | `far_from_the_kings_wars` | Far From the Kings' Wars | the_storm_years | – | 11,7 | 70 | timed_spirit far_from_the_war 730 | 40 | `olive_branch` |
 | `the_isles_stand_together` | The Isles Stand Together | the_storm_years | – | 13,7 | 70 | call zin_shared_islands_of_the_south_island_pacts; stability 0.03 | 30 | `alliance_rings` |
-| `ships_for_the_strangers_host` | Ships for the Gathering Host | the_storm_years | – | 15,7 | 35 | Avail: global_flag zin_eindil_returned; check zin_eindil_has_host. call zin_eindil_aid_host(equipment = 100, manpower = 300) (infantry equipment, as the journey spec's effect sends); Regard +10 | 30; ×2 regard ≥ 25 | `ship_voyage` |
+| `ships_for_the_strangers_host` | Ships for the Gathering Host | the_storm_years | – | 15,7 | 35 | Avail: global_flag zin_einar_returned; check zin_einar_has_host. call zin_einar_aid_host(equipment = 100, manpower = 300) (infantry equipment, as the journey spec's effect sends); Regard +10 | 30; ×2 regard ≥ 25 | `ship_voyage` |
 | `watch_the_southern_waves` | Watch the Southern Waves | far_from_the_kings_wars / the_isles_stand_together / ships_for_the_strangers_host | – | 13,8 | 70 | building coastal_bunker 1 @random_coastal; navy_experience 5 | 20 | `beacon` |
 
 `ships_for_the_strangers_host` keeps its key, which the tier B trees copy; only its name and description are neutral ("When a host gathers against the dead, the isles can send it boats and men.").
@@ -250,7 +250,7 @@ All are written in the builder's one transaction through the shared atomic rewri
 | `zin_shared_islands_of_the_south_loyal_isle` | effect, subject | `add_autonomy_ratio = { value = -0.10 localization = zin_shared_islands_of_the_south_loyal_isle }` |
 | `zin_shared_islands_of_the_south_own_shores` | effect, subject | `add_autonomy_ratio = { value = 0.15 localization = zin_shared_islands_of_the_south_own_shores }` |
 
-Calls into other systems: `zin_afrit_add_footholds`, `zin_afrit_purge_houses` (Afrit); `zin_eindil_add_regard`, `zin_eindil_aid_host`, `zin_eindil_is_host`, `zin_eindil_has_host` (journey; arguments in the journey spec's form `equipment`, `manpower`); `zin_sun_add_gala_counsel` (Lands of the Sun); `zin_west_add_fleet` (Western Crossing); `zin_politics_add_drift` (politics); `zin_shared_has_coast` (generic shared-tree trigger in `common/scripted_triggers/zin_shared_trees.txt`, defined by [shared_concord_dominions.md](shared_concord_dominions.md)); `zin_rules_is_historical` (defines and rules). Flags and variables read: `zin_eindil_stage`, `zin_eindil_regard`, `zin_footholds`, `zin_afrit_suspicious`, `zin_region_islands_of_the_south`, and the contract's global flags `zin_afrit_revealed`, `zin_war_of_last_crowns`, `zin_western_crossing`, `zin_eindil_returned`, with the Western Crossing's `zin_west_route_crossing`.
+Calls into other systems: `zin_afrit_add_footholds`, `zin_afrit_purge_houses` (Afrit); `zin_einar_add_regard`, `zin_einar_aid_host`, `zin_einar_is_host`, `zin_einar_has_host` (journey; arguments in the journey spec's form `equipment`, `manpower`); `zin_sun_add_gala_counsel` (Lands of the Sun); `zin_west_add_fleet` (Western Crossing); `zin_politics_add_drift` (politics); `zin_shared_has_coast` (generic shared-tree trigger in `common/scripted_triggers/zin_shared_trees.txt`, defined by [shared_concord_dominions.md](shared_concord_dominions.md)); `zin_rules_is_historical` (defines and rules). Flags and variables read: `zin_einar_stage`, `zin_einar_regard`, `zin_footholds`, `zin_afrit_suspicious`, `zin_region_islands_of_the_south`, and the contract's global flags `zin_afrit_revealed`, `zin_war_of_last_crowns`, `zin_western_crossing`, `zin_einar_returned`, with the Western Crossing's `zin_west_route_crossing`.
 
 ### Engine names
 
@@ -260,7 +260,7 @@ Effects: `add_building_construction` (through `building`), `add_autonomy_ratio`,
 
 - 46 focuses; unique positions; every focus below its prerequisites; `days` multiples of 7; no `raw` block; no spirit key equals a focus key.
 - No `wargoal`, `claims_on`, `cores_on` or war declaration anywhere in the tree.
-- No focus name or description mentions the stranger; no text anywhere contains "Eindil"; no text before `zin_afrit_revealed` names Afrit.
+- No focus name or description mentions the stranger; no text anywhere contains "Einar"; no text before `zin_afrit_revealed` names Afrit.
 
 ## AI
 
@@ -276,7 +276,7 @@ Effects: `add_building_construction` (through `building`), `add_autonomy_ratio`,
 4. `allow_branch` shows I6 only to Agla, Kea and Yumbo; I8 can be taken only by subjects (scenario test over all 15).
 5. `shelter_for_the_wrecked` gives regard only when the island hosts the stranger in stage 4; `a_welcome_on_every_shore` only in stages 4 to 6 (scripted test with forced variables).
 6. `hulls_for_hire` raises `zin_west_fleet` by 3 and is unavailable before the Ford Council chooses the crossing and after the West has crossed.
-7. Text checks: no "Eindil" anywhere; no "stranger" in a focus name or description; no Afrit before the reveal (compiler secret scan).
+7. Text checks: no "Einar" anywhere; no "stranger" in a focus name or description; no Afrit before the reveal (compiler secret scan).
 8. Every modifier in the spirits table exists in the modifier documentation.
 9. The isolated Linux run (one in-game year) logs no error line from a `zin_shared_islands_of_the_south` file.
 

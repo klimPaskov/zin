@@ -37,7 +37,7 @@ Today every one of these countries runs the interim "Long Peace" tree (`zin_long
 
 ## Lore basis
 
-- **Established:** the North Lands lie north of the Middle Lands across a narrow strait; Lerendor leads the Leren Compact; in the final war rulers in the North Lands withdraw from Aenoran alliances, and the North Lands are not one unanimous enemy; Zol's dead come through islands and straits, and ordinary weapons cannot end them; northern companies join Eindil's coalition without surrendering their independence; competing northern interests remain after the war.
+- **Established:** the North Lands lie north of the Middle Lands across a narrow strait; Lerendor leads the Leren Compact; in the final war rulers in the North Lands withdraw from Aenoran alliances, and the North Lands are not one unanimous enemy; Zol's dead come through islands and straits, and ordinary weapons cannot end them; northern companies join Einar's coalition without surrendering their independence; competing northern interests remain after the war.
 - **Proposed in the vault:** the Treaty of the Narrow Strait (4A 512); island fishermen's tales of black ships (4A 1744).
 - **Proposed in the specs:** each crown's lean toward Sonargur or Parim, the Compact decisions and the withdrawal in 4A 1755 (Lerendor spec); footholds (Afrit spec); Tolvael's Free Crowns of the North (North Lands regional file).
 - **Proposed here:** every focus, spirit, event and number; the request for a Compact seat and for Parim's shield.
@@ -60,7 +60,7 @@ Today every one of these countries runs the interim "Long Peace" tree (`zin_long
 
 - **Peace.** No focus makes a war goal, a claim or a core. *The North at War* opens only from `zin_zol_rising`, `zin_war_of_last_crowns`, `zin_leren_withdrawal` or being at war.
 - **The secret.** No text names Afrit, the Hidden Council or Ilvane; Aenor's king after the Golden King's death is "the new king in Parim" (D3).
-- **Eindil.** Focus, spirit and tooltip text is visible to everyone from the first day, so it never refers to Eindil: not by name, not as the Heir or the Man from the Ice (D4; nothing before `zin_eindil_awake`). It speaks only of "the coalition".
+- **Einar.** Focus, spirit and tooltip text is visible to everyone from the first day, so it never refers to Einar: not by name, not as the Heir or the Man from the Ice (D4; nothing before `zin_einar_awake`). It speaks only of "the coalition".
 - **Zol.** The black sails are rumours; no text names a servant of Zol or shows Zol.
 - **Lean.** Every lean change goes through `zin_leren_add_lean` on the crown whose lean changes.
 - **Text.** Names are title-cased; each description is one to three plain sentences, Windows-1252 only.
@@ -76,7 +76,7 @@ The Concord tree's notation ([shared_concord_dominions.md](shared_concord_domini
 | `ask_compact` | `call zin_north_ask_compact_seat` (this tree) |
 | `ask_parim` | `call zin_north_ask_parim_shield` (this tree) |
 | `Shore` | `available`: any of the global flags `zin_zol_rising`, `zin_war_of_last_crowns`, `zin_leren_withdrawal`, or `at_war` |
-| `End` | `available`: any of the global flags `zin_zol_withdrawn`, `zin_eindil_crowned`, `zin_afrit_dead`, or (not `at_war` and `after 1758.3.1`) |
+| `End` | `available`: any of the global flags `zin_zol_withdrawn`, `zin_einar_crowned`, `zin_afrit_dead`, or (not `at_war` and `after 1758.3.1`) |
 
 Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 35 or 70 (5 or 10 weeks).
 
@@ -153,7 +153,7 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | J | `stand_apart_with_sonargur` | Stand Apart with Sonargur | the_north_at_war | keep_faith_with_parim | 12,7 | 35 | `two_crowns` | Avail: global flag `zin_leren_withdrawal`. lean(10); stab 0.03 | 50; ×1.5 if lean ≥ 20; ×0.5 if lean < −20; hist: ×2 if lean ≥ 0, else 0 |
 | J | `keep_faith_with_parim` | Keep Faith with Parim | the_north_at_war | stand_apart_with_sonargur | 14,7 | 35 | `seal_royal` | Avail: global flag `zin_leren_withdrawal`; not `check zin_aenor_parim_lost`; not `check zin_north_with_lerendor`. lean(−20); `call zin_north_keep_faith` | 50; ×1.5 if lean < −19; ×0.5 if lean ≥ 20; hist: ×2 if lean < 0, else 0 |
 | J | `against_the_deathless` | Against the Deathless | the_north_at_war | — | 10,8 | 70 | `lone_sword` | Avail: global flag `zin_zol_rising`. army_xp 10; tooltip "Ordinary arms break Zol's dead; they do not end them." | 80 |
-| J | `northern_companies` | Northern Companies | the_north_at_war | — | 12,8 | 70 | `alliance_rings` | Avail: global flag `zin_eindil_returned`. `if check zin_shared_bound_away_from_host`: aid; else coalition. regard(10); army_xp 5 | 30; ×2 if `check zin_eindil_friend`; ×0.3 if `check zin_eindil_resents`; hist: 40, ×0 if lean ≥ 20 |
+| J | `northern_companies` | Northern Companies | the_north_at_war | — | 12,8 | 70 | `alliance_rings` | Avail: global flag `zin_einar_returned`. `if check zin_shared_bound_away_from_host`: aid; else coalition. regard(10); army_xp 5 | 30; ×2 if `check zin_einar_friend`; ×0.3 if `check zin_einar_resents`; hist: 40, ×0 if lean ≥ 20 |
 | J | `the_shore_quiet` | The Shore Is Quiet | beacons_on_the_capes / stand_apart_with_sonargur / keep_faith_with_parim / against_the_deathless / northern_companies | — | 12,9 | 70 | `olive_branch` | Avail: End. stab 0.10; remove `north_at_war` | 100 |
 
 **Total: 55 focuses.** A coastal Wild crown sees about 44; an inland one about 41.
@@ -195,7 +195,7 @@ All are fired by effects; none has a trigger or mean time. `FROM` is the crown t
 | `a_northern_crown_asks_for_a_shield` (2) | [FROM.GetName] Asks for Parim's Shield | the Aenor realm holding Parim | `generic_court` | `zin_north_ask_parim_shield` | **Guarantee them**: `call zin_north_grant_parim_shield` (AI 40; ×1.75 if `check zin_north_lerendor_supremacy`; ×0.5 if `check zin_aenor_king_alive` and `check zin_north_parim_gilded`) / **The North is Sonargur's affair**: for_country FROM lean(5) (AI 40) |
 | `black_sails_seen` (3) | Black Sails Seen | ROOT | `black_ships_tale` | *Watch the Waters* | Fishermen tell of black sails among the far islands. **Old wives' tales**: nothing (AI 80) / **Send a boat to look**: pp −25; flag `zin_zol_forewarned`, so the Zol mechanic gives ROOT its timed idea `zin_zol_forewarned` at the rising (AI 20). The text never says what the sails are |
 | `the_almoners_in_the_north` (4) | The Almoners in the North | ROOT | `houses` | *Temples and Almshouses* | Flavour; **Welcome them**: stab 0.01 |
-| `whispers_from_the_holds` (5) | Whispers from the Holds | ROOT | `generic_sea` | *Whispers from the Holds* | Traders say gifts come to the orc holds from the south. **Note it**: flag `zin_north_heard_whispers` (AI 60) / **Tell Sonargur**: lean(3) (AI 40). Reveals nothing of Volgan's plans |
+| `whispers_from_the_holds` (5) | Whispers from the Holds | ROOT | `generic_sea` | *Whispers from the Holds* | Traders say gifts come to the orc holds from the south. **Note it**: flag `zin_north_heard_whispers` (AI 60) / **Tell Sonargur**: lean(3) (AI 40). Reveals nothing of Velkhar's plans |
 | `a_northern_crown_keeps_faith` (6) | [FROM.GetName] Keeps Faith | the Aenor realm holding Parim | `generic_court` | `zin_north_keep_faith` | **Accept their companies**: `call zin_north_accept_northern_faith` (AI 70) / **Parim needs no northern swords**: nothing (AI 30) |
 
 Mechanic events also reach these crowns: `zin_leren.51` (the dead on the northern shore, coastal crowns), `zin_leren.70` (Lerendor's invitation), `zin_leren.71` (protection), Zol's rumour `zin_mistake.2` (Kusmeel coasts) and the flavour event `zin_lore.180` (black ships).
@@ -254,7 +254,7 @@ Flags this tree sets that others read: `zin_zol_forewarned` (Zol mechanic), `zin
 
 Everything is applied in the builder's one transaction through `tools/content/apply.mts`. The compiler drops these twenty-two countries from the interim Long Peace tree. Raw blocks: none.
 
-**Names this tree reads from other specs.** Lerendor: `zin_leren_add_lean`, `zin_leren_lean`, `zin_leren_treaty_in_force`, `zin_leren_withdrawal`, `zin_leren_route_supremacy`, `zin_leren_compact_kin`, `zin_is_lerendor`. Aenor: `zin_aenor_is_realm`, `zin_aenor_king_alive`, `zin_aenor_parim_lost`, `zin_court_corruption`. Tolvael's tree: `zin_tolvael_free_crowns`. Zol: `zin_zol_rising`, `zin_zol_withdrawn`, `zin_zol_forewarned`. Afrit: `zin_afrit_add_footholds`, `zin_afrit_suspicious`, `zin_afrit_revealed`, `zin_afrit_dead`. Eindil: `zin_eindil_add_regard`, `zin_eindil_join_coalition`, `zin_eindil_aid_host`, `zin_eindil_friend`, `zin_eindil_resents`, `zin_eindil_returned`, `zin_eindil_crowned`. World: `zin_war_of_last_crowns`, `zin_rules_is_historical`. Map: `zin_is_site_parim`, `zin_region_dark_lands`.
+**Names this tree reads from other specs.** Lerendor: `zin_leren_add_lean`, `zin_leren_lean`, `zin_leren_treaty_in_force`, `zin_leren_withdrawal`, `zin_leren_route_supremacy`, `zin_leren_compact_kin`, `zin_is_lerendor`. Aenor: `zin_aenor_is_realm`, `zin_aenor_king_alive`, `zin_aenor_parim_lost`, `zin_court_corruption`. Tolvael's tree: `zin_tolvael_free_crowns`. Zol: `zin_zol_rising`, `zin_zol_withdrawn`, `zin_zol_forewarned`. Afrit: `zin_afrit_add_footholds`, `zin_afrit_suspicious`, `zin_afrit_revealed`, `zin_afrit_dead`. Einar: `zin_einar_add_regard`, `zin_einar_join_coalition`, `zin_einar_aid_host`, `zin_einar_friend`, `zin_einar_resents`, `zin_einar_returned`, `zin_einar_crowned`. World: `zin_war_of_last_crowns`, `zin_rules_is_historical`. Map: `zin_is_site_parim`, `zin_region_dark_lands`.
 
 **Advisors.** None added. Each crown keeps the three generated councillors `modules/characters.mjs` gives it today, from the North Lands name pool: `zin_adv_road_warden`, `zin_adv_muster_master`, `zin_adv_merchant_prince` (Wild); a crown that turns Light swaps the muster-master for `zin_adv_envoy` (politics spec).
 
@@ -272,7 +272,7 @@ Build test (`npm test` in `tools/`):
 
 1. The compiler builds the tree with 55 focuses, unique positions, every focus below its prerequisites, symmetric exclusions, days that are multiples of 7 within 1–20 weeks, catalog icons and no `raw` blocks; the coverage check maps exactly the twenty-two countries to it.
 2. Every `call` and `check` resolves to a scripted effect or trigger in the built files; every spirit modifier is in the 1.19.3 modifier documentation.
-3. The secret scan finds no "Afrit", "Hidden Council", "Ilvane", "Eindil", "the Heir" or "Man from the Ice" anywhere in this tree's localisation.
+3. The secret scan finds no "Afrit", "Hidden Council", "Ilvane", "Einar", "the Heir" or "Man from the Ice" anywhere in this tree's localisation.
 
 Isolated Linux run (one in-game year from 1 Thaw 4A 1748, decision S8) and scenario tests:
 

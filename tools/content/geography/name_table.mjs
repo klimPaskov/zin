@@ -74,7 +74,7 @@ export const CURATED = Object.freeze([
   C('sea_light_seas', 'Sala Aila', 'sunhot', 'the bright sea', 'the dossier\'s Sunhot form; its Common Speech "Bright Sea" shares the meaning of the vault\'s Sea of Gods (R-13)', 'lands_of_the_sun.md water'),
   // ------------------------------------------------------------------ straits and lakes
   C('strait_leren_mouth', 'Leren Mouth', null, null, 'no water is an Ocean (owner)', 'north_lands.md straits'),
-  C('strait_aenor_isle', 'The Inner Sea', null, null, 'Asgard is a name of Norse myth; the drawn "Inner Seas" of the Rush Islands sheet', 'middle_lands.md water table'),
+  C('strait_aenor_isle', 'The Inner Sea', null, null, 'Asgard is a name of Norse myth; the drawn "Inner Seas" of the Aenor Isle sheet', 'middle_lands.md water table'),
   C('lake_evian', 'Dolpar', 'leren', null, 'Evian is a real place; the lake-realm\'s name', 'north_lands.md; roster Dolpar'),
   // ------------------------------------------------------------------ regions and zones
   C('region_windwaith', 'Vindael', 'coldic', null, 'no "-waith" names (owner)', 'cold_lands.md; roster Vindael (former label Windwaith)'),
@@ -105,7 +105,7 @@ export const CURATED = Object.freeze([
   C('range_hellfire', 'The Smoking Teeth', null, null, '"Hellfire" is a real-world word; the owner chose the Smoking Teeth, a folk name for the burning cones (K48)', 'owner (K48); east_lands.md relief'),
   C('volcano_argon', 'Mount Argul', null, null, 'argon is a chemical element; the owner chose Mount Argul (K48)', 'owner (K48); east_lands.md relief'),
   C('gulf_hellfire', 'The Gulf of the Teeth', null, null, 'the gulf under the Smoking Teeth (K48)', 'owner (K48); east_lands.md water table'),
-  C('range_rush_south', 'Crown Mountains', null, null, 'no brackets; the drawn Rush Mountains on Kingson\'s south edge, renamed Crown', 'middle_lands.md relief table'),
+  C('range_crown_south', 'Crown Mountains', null, null, 'no brackets; the drawn Crown Mountains on Kingson\'s south edge, renamed Crown', 'middle_lands.md relief table'),
   C('range_crown_north', 'Konori Heights', null, null, 'no brackets; the northern foothills on the Konori side', 'geography; middle_lands.md relief table'),
   C('range_titanos_heights', 'Nivaros Heights', 'gigantic', null, 'the Titans are a name of real myth', 'cold_lands.md section 2'),
   C('volcano_good_2', null, 'sunhot', null, 'no brackets; the second of the two Good Volcanoes takes a name of its own', 'geography', { kind: 'mountain' }),
@@ -181,7 +181,7 @@ export const EXTRA_BANNED = Object.freeze([['ocean', /\bocean\b/iu], ['waith', /
 export const REJECTED_LABELS = Object.freeze(new Set(['heaven', 'hel', 'helen', 'eden', 'olympus', 'avalon', 'asgard']));
 /** Drawn labels the dossiers rename: the label names its island under the new name. */
 export const LABEL_RENAMES = Object.freeze({
-  Vez: { name: 'Exhoros', language: 'mirolic', meaning: 'ash isle', reason: 'Vez is the old name of Volgan and no land carries the name of its lord; the isle of Vez', source: 'ember_lands.md renamed labels' },
+  Vez: { name: 'Exhoros', language: 'mirolic', meaning: 'ash isle', reason: 'Vez is the old name of Velkhar and no land carries the name of its lord; the isle of Vez', source: 'ember_lands.md renamed labels' },
 });
 /** Names of other fiction and real myth that a generated or drawn name may not equal or nearly equal (one letter apart). */
 export const FICTION = Object.freeze(['mordor', 'gondor', 'rohan', 'isengard', 'gondolin', 'lorien', 'rivendell', 'moria', 'erebor', 'valinor', 'numenor', 'angmar', 'mirkwood', 'fangorn', 'anduin', 'arnor', 'eriador', 'harad', 'umbar', 'narnia', 'hodor', 'asgard', 'midgard', 'valhalla', 'avalon', 'camelot', 'atlantis', 'olympus', 'hades', 'elysium', 'eden', 'leviathan', 'kraken', 'wonderland', 'neverland', 'azeroth', 'hyrule', 'tamriel', 'westeros', 'eldorado', 'babylon', 'odin', 'thor', 'zeus', 'osiris', 'anubis', 'hengyang', 'helen', 'heaven']);

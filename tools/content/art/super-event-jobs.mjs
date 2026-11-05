@@ -25,7 +25,7 @@ export const BACKDROP = 'backdrop';
 export const STYLE = 'Painted dark-fantasy strategy-game art in a consistent style: rich oil-paint texture, dramatic soft lighting, muted earthy palette with gold accents, fine detail, the finish of a great history painting.';
 export const FRAME = 'A grand 3:2 landscape painting announcing one of the great moments of the age in a fantasy strategy game, filling the whole image edge to edge with no border. The main subject sits inside the central 90 percent of the picture; the corners and the bottom edge hold only plain ground, sky or wall, because a bronze moulding frames the picture.';
 export const RULES = 'No text, no letters, no numbers, no runes, no signature, no maker\'s mark, no watermark, no frame, no label, no logo. No modern objects, no firearms, no gunpowder, no engines, no uniforms. No real-world religious symbol, no cross, no crescent, no star of David. An original world: no character, costume, creature design or place from any existing film, book or game. No gore and no blood.';
-// Owner decision K54: leaders are men; women appear only as canon figures (Alleria) or in a crowd of townsfolk.
+// Owner decision K54: leaders are men; women appear only as canon figures (Luisa) or in a crowd of townsfolk.
 export const ROLES = 'Every lord, king, captain, officer, priest, keeper, envoy, clerk and soldier in the picture is a man; only a crowd of townsfolk or pilgrims may include some women.';
 // Peoples that appear in the moments (docs/specs/08_art_and_assets/07_peoples_appearance.md, K54, K57): inhuman features first.
 export const PEOPLES = [
@@ -43,8 +43,8 @@ export const OVERRIDES = {
   golden_king_dead: { references: [], note: 'The Golden King does not appear anywhere in the picture, not even on the throne seen through the door.' },
   ending_golden_court: { references: [], note: 'No king sits at the feast; the courtiers are many and varied.' },
   kusven_forth: { references: ['art/source/design_refs/kusven_v2_a.png'] },
-  black_compact: { note: 'Volgan\'s grave-warriors wear tattered purple and ember-red war-gear lit by green grave-light; the dead of the black north wear rusted grey mail under black rags; the two kinds stay recognisable as they merge.' },
-  volgan_marches: { note: 'Volgan\'s grave-warriors are skeletal warriors in tattered purple and ember-red war-gear with green grave-light in their eye sockets.' },
+  black_compact: { note: 'Velkhar\'s grave-warriors wear tattered purple and ember-red war-gear lit by green grave-light; the dead of the black north wear rusted grey mail under black rags; the two kinds stay recognisable as they merge.' },
+  velkhar_marches: { note: 'Velkhar\'s grave-warriors are skeletal warriors in tattered purple and ember-red war-gear with green grave-light in their eye sockets.' },
   // Knowledge layers (rule 6): at id 10 the text never says what Afrit is, so his shadow is only wrong, never a demon.
   king_of_the_east: { references: ['art/source/design_refs/aurevan_a.png'], note: 'The shadow on the wall behind the throne is only a shadow: too long, and its outline subtly wrong, with shoulders a little too broad and something folded at its back, but no horns, no wings spread, no eyes and no face. Nothing else in the hall is unnatural.' },
   name_of_the_deliverer: { note: 'The Deliverer himself is not in the square. The confessor in white is an old, bald, grey-bearded priest who looks nothing like the Deliverer. On the wall the great painted face of the radiant Deliverer has its left half scraped away down to bare black darkness, as if the paint had been a mask.' },

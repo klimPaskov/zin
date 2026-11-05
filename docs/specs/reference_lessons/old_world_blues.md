@@ -123,7 +123,7 @@ The changelog says "fixed" 213 times, "AI" 104, rebalance words 116, "missing" 8
 2. **Peoples that change rules, not only skins.** Elves with leaders that never age out; orcs with a horde meter in place of manpower; the dead with no population but upkeep; ents moving by season; giants with few, huge units; demons bound by oaths. Use modifiers, dynamic modifiers and bespoke laws.
 3. **Artifacts as map objects.** The reference uses inventory screens. ZIN can place artifacts on the map, bound to states or characters, with bearers, corruption and a global race to seize them.
 4. **Magic as research.** A spell track in the special-projects slot, tied to leaders and artifacts, with failure risk.
-5. **A shared hidden-hand story state.** The Golden King, Eindil and Afrit threads as visible variables so each event reveals a piece; endings depend on seals broken.
+5. **A shared hidden-hand story state.** The Golden King, Einar and Afrit threads as visible variables so each event reveals a piece; endings depend on seals broken.
 6. **Procedural lore text.** Scripted localisation varies names and titles by people so minor countries feel specific without bespoke trees.
 7. **Data-driven everything.** Generate trees, laws, decisions and templates from one data set per people, checked by the repository's MCP validators on every commit.
 8. **Generated guide.** An in-game hub built from the same data as the mechanics, so it never goes stale.

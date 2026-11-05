@@ -699,7 +699,7 @@ zin_path_role_afrit_seat = {
 	}
 }
 zin_path_role_host = {
-	# R03 The Host of Eindil. Keeps the holder while it qualifies; else the successor order of alternate_history.md section 8.
+	# R03 The Host of Einar. Keeps the holder while it qualifies; else the successor order of alternate_history.md section 8.
 	if = {
 		limit = {
 			NOT = {
@@ -710,8 +710,8 @@ zin_path_role_host = {
 						has_country_flag = zin_role_holder_host
 						exists = yes
 						OR = {
-							NOT = { has_variable = global.zin_eindil_host }
-							var:global.zin_eindil_host = { has_country_flag = zin_role_holder_host }
+							NOT = { has_variable = global.zin_einar_host }
+							var:global.zin_einar_host = { has_country_flag = zin_role_holder_host }
 						}
 					}
 				}
@@ -720,8 +720,8 @@ zin_path_role_host = {
 		clear_global_event_target = zin_role_host_next
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
-			limit = { has_variable = global.zin_eindil_host }
-			var:global.zin_eindil_host = {
+			limit = { has_variable = global.zin_einar_host }
+			var:global.zin_einar_host = {
 				if = {
 					limit = {
 						exists = yes
@@ -759,7 +759,7 @@ zin_path_role_host = {
 			if = {
 				limit = {
 					check_variable = { zin_role_passed = 1 }
-					has_global_flag = zin_eindil_host_raised
+					has_global_flag = zin_einar_host_raised
 				}
 				every_country = {
 					limit = { is_ai = no }
@@ -790,8 +790,8 @@ zin_path_role_gala_host = {
 						has_country_flag = zin_role_holder_gala_host
 						exists = yes
 						OR = {
-							NOT = { has_variable = global.zin_eindil_gala_host }
-							var:global.zin_eindil_gala_host = { has_country_flag = zin_role_holder_gala_host }
+							NOT = { has_variable = global.zin_einar_gala_host }
+							var:global.zin_einar_gala_host = { has_country_flag = zin_role_holder_gala_host }
 						}
 					}
 				}
@@ -800,8 +800,8 @@ zin_path_role_gala_host = {
 		clear_global_event_target = zin_role_gala_host_next
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
-			limit = { has_variable = global.zin_eindil_gala_host }
-			var:global.zin_eindil_gala_host = {
+			limit = { has_variable = global.zin_einar_gala_host }
+			var:global.zin_einar_gala_host = {
 				if = {
 					limit = {
 						exists = yes
@@ -1205,22 +1205,22 @@ zin_path_role_leren_crown = {
 		clear_global_event_target = zin_role_leren_crown_next
 	}
 }
-zin_path_role_volgan_target = {
+zin_path_role_velkhar_target = {
 	# R08 The watch on the southern passes. Keeps the holder while it qualifies; else the successor order of alternate_history.md section 8.
 	if = {
 		limit = {
 			NOT = {
 				AND = {
-					has_event_target = zin_role_volgan_target
-					event_target:zin_role_volgan_target = {
+					has_event_target = zin_role_velkhar_target
+					event_target:zin_role_velkhar_target = {
 						exists = yes
-						has_country_flag = zin_role_holder_volgan_target
+						has_country_flag = zin_role_holder_velkhar_target
 						NOT = { zin_diplo_is_dark_power = yes }
 					}
 				}
 			}
 		}
-		clear_global_event_target = zin_role_volgan_target_next
+		clear_global_event_target = zin_role_velkhar_target_next
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -1229,10 +1229,10 @@ zin_path_role_volgan_target = {
 					exists = yes
 				}
 			}
-			MIR = { save_global_event_target_as = zin_role_volgan_target_next }
+			MIR = { save_global_event_target_as = zin_role_velkhar_target_next }
 		}
 		if = {
-			limit = { NOT = { has_event_target = zin_role_volgan_target_next } }
+			limit = { NOT = { has_event_target = zin_role_velkhar_target_next } }
 			random_state = {
 				limit = {
 					OR = {
@@ -1243,33 +1243,33 @@ zin_path_role_volgan_target = {
 						NOT = { zin_diplo_is_dark_power = yes }
 					}
 				}
-				controller = { save_global_event_target_as = zin_role_volgan_target_next }
+				controller = { save_global_event_target_as = zin_role_velkhar_target_next }
 			}
 		}
 		if = {
-			limit = { has_event_target = zin_role_volgan_target_next }
+			limit = { has_event_target = zin_role_velkhar_target_next }
 			if = {
-				limit = { event_target:zin_role_volgan_target_next = { NOT = { has_country_flag = zin_role_holder_volgan_target } } }
+				limit = { event_target:zin_role_velkhar_target_next = { NOT = { has_country_flag = zin_role_holder_velkhar_target } } }
 				if = {
-					limit = { has_event_target = zin_role_volgan_target }
-					event_target:zin_role_volgan_target = { clr_country_flag = zin_role_holder_volgan_target }
+					limit = { has_event_target = zin_role_velkhar_target }
+					event_target:zin_role_velkhar_target = { clr_country_flag = zin_role_holder_velkhar_target }
 					set_temp_variable = { zin_role_passed = 1 }
 				}
-				event_target:zin_role_volgan_target_next = { set_country_flag = zin_role_holder_volgan_target }
-				log = "ZIN path: role R08 volgan_target passes to [zin_role_volgan_target_next.GetTag]"
+				event_target:zin_role_velkhar_target_next = { set_country_flag = zin_role_holder_velkhar_target }
+				log = "ZIN path: role R08 velkhar_target passes to [zin_role_velkhar_target_next.GetTag]"
 			}
-			event_target:zin_role_volgan_target_next = { save_global_event_target_as = zin_role_volgan_target }
-			clr_global_flag = zin_role_volgan_target_vacant
+			event_target:zin_role_velkhar_target_next = { save_global_event_target_as = zin_role_velkhar_target }
+			clr_global_flag = zin_role_velkhar_target_vacant
 		}
 		else = {
 			if = {
-				limit = { has_event_target = zin_role_volgan_target }
-				event_target:zin_role_volgan_target = { clr_country_flag = zin_role_holder_volgan_target }
+				limit = { has_event_target = zin_role_velkhar_target }
+				event_target:zin_role_velkhar_target = { clr_country_flag = zin_role_holder_velkhar_target }
 			}
-			clear_global_event_target = zin_role_volgan_target
-			set_global_flag = zin_role_volgan_target_vacant
+			clear_global_event_target = zin_role_velkhar_target
+			set_global_flag = zin_role_velkhar_target_vacant
 		}
-		clear_global_event_target = zin_role_volgan_target_next
+		clear_global_event_target = zin_role_velkhar_target_next
 	}
 }
 zin_path_role_hall_holder = {
@@ -1351,8 +1351,8 @@ zin_path_role_stage8_host = {
 						has_country_flag = zin_role_holder_stage8_host
 						NOT = { zin_afrit_rules_here = yes }
 						OR = {
-							NOT = { has_variable = global.zin_eindil_stage8_host }
-							var:global.zin_eindil_stage8_host = { has_country_flag = zin_role_holder_stage8_host }
+							NOT = { has_variable = global.zin_einar_stage8_host }
+							var:global.zin_einar_stage8_host = { has_country_flag = zin_role_holder_stage8_host }
 						}
 					}
 				}
@@ -1361,8 +1361,8 @@ zin_path_role_stage8_host = {
 		clear_global_event_target = zin_role_stage8_host_next
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
-			limit = { has_variable = global.zin_eindil_stage8_host }
-			var:global.zin_eindil_stage8_host = {
+			limit = { has_variable = global.zin_einar_stage8_host }
+			var:global.zin_einar_stage8_host = {
 				if = {
 					limit = {
 						exists = yes
@@ -1424,68 +1424,68 @@ zin_path_role_stage8_host = {
 		clear_global_event_target = zin_role_stage8_host_next
 	}
 }
-zin_path_role_alleria = {
-	# R11 Alleria's employer. Keeps the holder while it qualifies; else the successor order of alternate_history.md section 8.
+zin_path_role_luisa = {
+	# R11 Luisa's employer. Keeps the holder while it qualifies; else the successor order of alternate_history.md section 8.
 	if = {
 		limit = {
 			NOT = {
 				AND = {
-					has_event_target = zin_role_alleria
-					event_target:zin_role_alleria = {
+					has_event_target = zin_role_luisa
+					event_target:zin_role_luisa = {
 						exists = yes
-						has_country_flag = zin_role_holder_alleria
-						has_character = zin_alleria
+						has_country_flag = zin_role_holder_luisa
+						has_character = zin_luisa
 					}
 				}
 			}
 		}
-		clear_global_event_target = zin_role_alleria_next
+		clear_global_event_target = zin_role_luisa_next
 		set_temp_variable = { zin_role_passed = 0 }
 		set_temp_variable = { zin_role_best = -1 }
 		every_country = {
 			limit = {
-				has_character = zin_alleria
+				has_character = zin_luisa
 			}
 			if = {
 				limit = { check_variable = { num_of_controlled_states > zin_role_best } }
 				set_temp_variable = { zin_role_best = num_of_controlled_states }
-				save_global_event_target_as = zin_role_alleria_next
+				save_global_event_target_as = zin_role_luisa_next
 			}
 		}
 		if = {
-			limit = { NOT = { has_event_target = zin_role_alleria_next } }
+			limit = { NOT = { has_event_target = zin_role_luisa_next } }
 			if = {
 				limit = {
-					NOT = { has_event_target = zin_role_alleria_next }
+					NOT = { has_event_target = zin_role_luisa_next }
 					has_event_target = zin_role_host
 				}
-				event_target:zin_role_host = { save_global_event_target_as = zin_role_alleria_next }
+				event_target:zin_role_host = { save_global_event_target_as = zin_role_luisa_next }
 			}
 		}
 		if = {
-			limit = { has_event_target = zin_role_alleria_next }
+			limit = { has_event_target = zin_role_luisa_next }
 			if = {
-				limit = { event_target:zin_role_alleria_next = { NOT = { has_country_flag = zin_role_holder_alleria } } }
+				limit = { event_target:zin_role_luisa_next = { NOT = { has_country_flag = zin_role_holder_luisa } } }
 				if = {
-					limit = { has_event_target = zin_role_alleria }
-					event_target:zin_role_alleria = { clr_country_flag = zin_role_holder_alleria }
+					limit = { has_event_target = zin_role_luisa }
+					event_target:zin_role_luisa = { clr_country_flag = zin_role_holder_luisa }
 					set_temp_variable = { zin_role_passed = 1 }
 				}
-				event_target:zin_role_alleria_next = { set_country_flag = zin_role_holder_alleria }
-				log = "ZIN path: role R11 alleria passes to [zin_role_alleria_next.GetTag]"
+				event_target:zin_role_luisa_next = { set_country_flag = zin_role_holder_luisa }
+				log = "ZIN path: role R11 luisa passes to [zin_role_luisa_next.GetTag]"
 			}
-			event_target:zin_role_alleria_next = { save_global_event_target_as = zin_role_alleria }
-			clr_global_flag = zin_role_alleria_vacant
+			event_target:zin_role_luisa_next = { save_global_event_target_as = zin_role_luisa }
+			clr_global_flag = zin_role_luisa_vacant
 		}
 		else = {
 			if = {
-				limit = { has_event_target = zin_role_alleria }
-				event_target:zin_role_alleria = { clr_country_flag = zin_role_holder_alleria }
+				limit = { has_event_target = zin_role_luisa }
+				event_target:zin_role_luisa = { clr_country_flag = zin_role_holder_luisa }
 			}
-			clear_global_event_target = zin_role_alleria
-			set_global_flag = zin_role_alleria_vacant
+			clear_global_event_target = zin_role_luisa
+			set_global_flag = zin_role_luisa_vacant
 		}
-		clear_global_event_target = zin_role_alleria_next
+		clear_global_event_target = zin_role_luisa_next
 	}
 }
 zin_path_role_dragon_keeper = {
@@ -1542,18 +1542,18 @@ zin_path_role_dragon_keeper = {
 		clear_global_event_target = zin_role_dragon_keeper_next
 	}
 }
-zin_path_role_volgan_steward = {
-	# R14 Volgan's steward. Keeps the holder while it qualifies; else the successor order of alternate_history.md section 8.
+zin_path_role_velkhar_steward = {
+	# R14 Velkhar's steward. Keeps the holder while it qualifies; else the successor order of alternate_history.md section 8.
 	if = {
 		limit = {
 			NOT = {
 				AND = {
-					has_event_target = zin_role_volgan_steward
-					event_target:zin_role_volgan_steward = {
+					has_event_target = zin_role_velkhar_steward
+					event_target:zin_role_velkhar_steward = {
 						exists = yes
-						has_country_flag = zin_role_holder_volgan_steward
+						has_country_flag = zin_role_holder_velkhar_steward
 						OR = {
-							zin_is_volgan = yes
+							zin_is_velkhar = yes
 							AND = {
 								has_country_flag = zin_region_ember_lands
 								zin_diplo_is_dark_power = yes
@@ -1563,21 +1563,21 @@ zin_path_role_volgan_steward = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_volgan_steward_next
+		clear_global_event_target = zin_role_velkhar_steward_next
 		set_temp_variable = { zin_role_passed = 0 }
 		set_temp_variable = { zin_role_best = -1 }
 		every_country = {
 			limit = {
-				zin_is_volgan = yes
+				zin_is_velkhar = yes
 			}
 			if = {
 				limit = { check_variable = { num_of_controlled_states > zin_role_best } }
 				set_temp_variable = { zin_role_best = num_of_controlled_states }
-				save_global_event_target_as = zin_role_volgan_steward_next
+				save_global_event_target_as = zin_role_velkhar_steward_next
 			}
 		}
 		if = {
-			limit = { NOT = { has_event_target = zin_role_volgan_steward_next } }
+			limit = { NOT = { has_event_target = zin_role_velkhar_steward_next } }
 			set_temp_variable = { zin_role_best = -1 }
 			every_country = {
 				limit = {
@@ -1587,34 +1587,34 @@ zin_path_role_volgan_steward = {
 				if = {
 					limit = { check_variable = { num_of_controlled_states > zin_role_best } }
 					set_temp_variable = { zin_role_best = num_of_controlled_states }
-					save_global_event_target_as = zin_role_volgan_steward_next
+					save_global_event_target_as = zin_role_velkhar_steward_next
 				}
 			}
 		}
 		if = {
-			limit = { has_event_target = zin_role_volgan_steward_next }
+			limit = { has_event_target = zin_role_velkhar_steward_next }
 			if = {
-				limit = { event_target:zin_role_volgan_steward_next = { NOT = { has_country_flag = zin_role_holder_volgan_steward } } }
+				limit = { event_target:zin_role_velkhar_steward_next = { NOT = { has_country_flag = zin_role_holder_velkhar_steward } } }
 				if = {
-					limit = { has_event_target = zin_role_volgan_steward }
-					event_target:zin_role_volgan_steward = { clr_country_flag = zin_role_holder_volgan_steward }
+					limit = { has_event_target = zin_role_velkhar_steward }
+					event_target:zin_role_velkhar_steward = { clr_country_flag = zin_role_holder_velkhar_steward }
 					set_temp_variable = { zin_role_passed = 1 }
 				}
-				event_target:zin_role_volgan_steward_next = { set_country_flag = zin_role_holder_volgan_steward }
-				log = "ZIN path: role R14 volgan_steward passes to [zin_role_volgan_steward_next.GetTag]"
+				event_target:zin_role_velkhar_steward_next = { set_country_flag = zin_role_holder_velkhar_steward }
+				log = "ZIN path: role R14 velkhar_steward passes to [zin_role_velkhar_steward_next.GetTag]"
 			}
-			event_target:zin_role_volgan_steward_next = { save_global_event_target_as = zin_role_volgan_steward }
-			clr_global_flag = zin_role_volgan_steward_vacant
+			event_target:zin_role_velkhar_steward_next = { save_global_event_target_as = zin_role_velkhar_steward }
+			clr_global_flag = zin_role_velkhar_steward_vacant
 		}
 		else = {
 			if = {
-				limit = { has_event_target = zin_role_volgan_steward }
-				event_target:zin_role_volgan_steward = { clr_country_flag = zin_role_holder_volgan_steward }
+				limit = { has_event_target = zin_role_velkhar_steward }
+				event_target:zin_role_velkhar_steward = { clr_country_flag = zin_role_holder_velkhar_steward }
 			}
-			clear_global_event_target = zin_role_volgan_steward
-			set_global_flag = zin_role_volgan_steward_vacant
+			clear_global_event_target = zin_role_velkhar_steward
+			set_global_flag = zin_role_velkhar_steward_vacant
 		}
-		clear_global_event_target = zin_role_volgan_steward_next
+		clear_global_event_target = zin_role_velkhar_steward_next
 	}
 }
 zin_path_role_parim_holder = {
@@ -1709,8 +1709,8 @@ zin_path_role_ice_host = {
 						has_country_flag = zin_role_holder_ice_host
 						NOT = { zin_diplo_is_dark_power = yes }
 						OR = {
-							NOT = { has_variable = global.zin_eindil_ice_host }
-							var:global.zin_eindil_ice_host = { has_country_flag = zin_role_holder_ice_host }
+							NOT = { has_variable = global.zin_einar_ice_host }
+							var:global.zin_einar_ice_host = { has_country_flag = zin_role_holder_ice_host }
 						}
 					}
 				}
@@ -1719,8 +1719,8 @@ zin_path_role_ice_host = {
 		clear_global_event_target = zin_role_ice_host_next
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
-			limit = { has_variable = global.zin_eindil_ice_host }
-			var:global.zin_eindil_ice_host = {
+			limit = { has_variable = global.zin_einar_ice_host }
+			var:global.zin_einar_ice_host = {
 				if = {
 					limit = {
 						NOT = { zin_diplo_is_dark_power = yes }
@@ -1733,7 +1733,7 @@ zin_path_role_ice_host = {
 			limit = { NOT = { has_event_target = zin_role_ice_host_next } }
 			random_state = {
 				limit = {
-					zin_is_site_eindil_ice = yes
+					zin_is_site_einar_ice = yes
 					owner = {
 						NOT = { zin_diplo_is_dark_power = yes }
 					}
@@ -1794,8 +1794,8 @@ zin_path_role_wreck_host = {
 						has_country_flag = zin_role_holder_wreck_host
 						NOT = { zin_diplo_is_dark_power = yes }
 						OR = {
-							NOT = { has_variable = global.zin_eindil_wreck_host }
-							var:global.zin_eindil_wreck_host = { has_country_flag = zin_role_holder_wreck_host }
+							NOT = { has_variable = global.zin_einar_wreck_host }
+							var:global.zin_einar_wreck_host = { has_country_flag = zin_role_holder_wreck_host }
 						}
 					}
 				}
@@ -1804,8 +1804,8 @@ zin_path_role_wreck_host = {
 		clear_global_event_target = zin_role_wreck_host_next
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
-			limit = { has_variable = global.zin_eindil_wreck_host }
-			var:global.zin_eindil_wreck_host = {
+			limit = { has_variable = global.zin_einar_wreck_host }
+			var:global.zin_einar_wreck_host = {
 				if = {
 					limit = {
 						NOT = { zin_diplo_is_dark_power = yes }
@@ -1901,12 +1901,12 @@ zin_path_resolve_roles = {
 	zin_path_role_grey_ford_b = yes
 	zin_path_role_crossing_lead = yes
 	zin_path_role_leren_crown = yes
-	zin_path_role_volgan_target = yes
+	zin_path_role_velkhar_target = yes
 	zin_path_role_hall_holder = yes
 	zin_path_role_stage8_host = yes
-	zin_path_role_alleria = yes
+	zin_path_role_luisa = yes
 	zin_path_role_dragon_keeper = yes
-	zin_path_role_volgan_steward = yes
+	zin_path_role_velkhar_steward = yes
 	zin_path_role_parim_holder = yes
 	zin_path_role_ice_host = yes
 	zin_path_role_wreck_host = yes
@@ -1972,8 +1972,8 @@ zin_path_tick = {
 				if = {
 					# diverged B03.D1
 					limit = {
-						has_global_flag = zin_eindil_awake
-						has_game_rule = { rule = zin_rule_eindil_waking option = EARLY }
+						has_global_flag = zin_einar_awake
+						has_game_rule = { rule = zin_rule_einar_waking option = EARLY }
 					}
 					set_temp_variable = { zin_pt_state = 2 }
 					set_temp_variable = { zin_pt_way = 301 }
@@ -1982,8 +1982,8 @@ zin_path_tick = {
 				else_if = {
 					# diverged B03.D2
 					limit = {
-						has_global_flag = zin_eindil_awake
-						has_game_rule = { rule = zin_rule_eindil_waking option = LATE }
+						has_global_flag = zin_einar_awake
+						has_game_rule = { rule = zin_rule_einar_waking option = LATE }
 					}
 					set_temp_variable = { zin_pt_state = 2 }
 					set_temp_variable = { zin_pt_way = 302 }
@@ -1992,7 +1992,7 @@ zin_path_tick = {
 				else_if = {
 					# historical
 					limit = {
-						has_global_flag = zin_eindil_awake
+						has_global_flag = zin_einar_awake
 					}
 					set_temp_variable = { zin_pt_state = 1 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -2063,7 +2063,7 @@ zin_path_tick = {
 					# diverged B05.D2
 					limit = {
 						has_global_flag = zin_west_truce_broken
-						NOT = { has_global_flag = zin_eindil_awake }
+						NOT = { has_global_flag = zin_einar_awake }
 					}
 					set_temp_variable = { zin_pt_state = 2 }
 					set_temp_variable = { zin_pt_way = 502 }
@@ -2120,7 +2120,7 @@ zin_path_tick = {
 				if = {
 					# skipped
 					limit = {
-						has_global_flag = zin_eindil_lost
+						has_global_flag = zin_einar_lost
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -2129,7 +2129,7 @@ zin_path_tick = {
 				else_if = {
 					# historical
 					limit = {
-						has_global_flag = zin_eindil_war_king
+						has_global_flag = zin_einar_war_king
 					}
 					set_temp_variable = { zin_pt_state = 1 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -2138,7 +2138,7 @@ zin_path_tick = {
 				else_if = {
 					# diverged B06.D3
 					limit = {
-						has_global_flag = zin_eindil_stage_3_done
+						has_global_flag = zin_einar_stage_3_done
 					}
 					set_temp_variable = { zin_pt_state = 2 }
 					set_temp_variable = { zin_pt_way = 603 }
@@ -2388,7 +2388,7 @@ zin_path_tick = {
 				if = {
 					# skipped
 					limit = {
-						has_global_flag = zin_eindil_lost
+						has_global_flag = zin_einar_lost
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -2397,7 +2397,7 @@ zin_path_tick = {
 				else_if = {
 					# historical
 					limit = {
-						check_variable = { var = global.zin_eindil_stage value = 4 compare = greater_than_or_equals }
+						check_variable = { var = global.zin_einar_stage value = 4 compare = greater_than_or_equals }
 					}
 					set_temp_variable = { zin_pt_state = 1 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -2445,7 +2445,7 @@ zin_path_tick = {
 				if = {
 					# historical
 					limit = {
-						has_global_flag = zin_eindil_named
+						has_global_flag = zin_einar_named
 						country_exists = GAA
 						NOT = { has_global_flag = zin_lorien_dead }
 					}
@@ -2468,7 +2468,7 @@ zin_path_tick = {
 				else_if = {
 					# skipped
 					limit = {
-						has_global_flag = zin_eindil_lost
+						has_global_flag = zin_einar_lost
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -2517,7 +2517,7 @@ zin_path_tick = {
 					# historical
 					limit = {
 						has_global_flag = zin_horos_dead
-						has_global_flag = zin_glo_with_eindil
+						has_global_flag = zin_glo_with_einar
 						has_global_flag = zin_afrit_wounded
 					}
 					set_temp_variable = { zin_pt_state = 1 }
@@ -2531,7 +2531,7 @@ zin_path_tick = {
 							has_global_flag = zin_glo_sealed
 							has_global_flag = zin_glo_dimmed
 						}
-						check_variable = { global.zin_eindil_stage < 6 }
+						check_variable = { global.zin_einar_stage < 6 }
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 1505 }
@@ -2562,7 +2562,7 @@ zin_path_tick = {
 					# diverged B15.D1
 					limit = {
 						has_global_flag = zin_horos_dead
-						has_global_flag = zin_glo_with_eindil
+						has_global_flag = zin_glo_with_einar
 						has_global_flag = zin_afrit_at_yeldenne
 					}
 					set_temp_variable = { zin_pt_state = 2 }
@@ -2573,7 +2573,7 @@ zin_path_tick = {
 					# diverged B15.D2
 					limit = {
 						has_global_flag = zin_horos_dead
-						has_global_flag = zin_glo_with_eindil
+						has_global_flag = zin_glo_with_einar
 					}
 					set_temp_variable = { zin_pt_state = 2 }
 					set_temp_variable = { zin_pt_way = 1502 }
@@ -2621,7 +2621,7 @@ zin_path_tick = {
 				if = {
 					# skipped
 					limit = {
-						has_global_flag = zin_eindil_lost
+						has_global_flag = zin_einar_lost
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -2631,7 +2631,7 @@ zin_path_tick = {
 					# historical
 					limit = {
 						OR = {
-							has_global_flag = zin_aenor_eindil_denounced
+							has_global_flag = zin_aenor_einar_denounced
 							has_global_flag = zin_afrit_impostor_denounced
 						}
 					}
@@ -2973,7 +2973,7 @@ zin_path_tick = {
 				set_temp_variable = { zin_arg_m = 0 }
 				zin_path_resolve = yes
 			}
-			# CP15 Volgan retakes Mirolon and marches (weight 5).
+			# CP15 Velkhar retakes Mirolon and marches (weight 5).
 			if = {
 				limit = {
 					check_variable = { global.zin_path_cp15 = 0 }
@@ -2984,7 +2984,7 @@ zin_path_tick = {
 					# skipped
 					limit = {
 						NOT = { has_global_flag = zin_mirolon_fallen }
-						NOT = { any_country = { zin_is_volgan = yes } }
+						NOT = { any_country = { zin_is_velkhar = yes } }
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -2994,7 +2994,7 @@ zin_path_tick = {
 					# diverged B22.D2
 					limit = {
 						has_global_flag = zin_mirolon_fallen
-						has_global_flag = zin_volgan_marches
+						has_global_flag = zin_velkhar_marches
 						zin_path_cp15_early = yes
 					}
 					set_temp_variable = { zin_pt_state = 2 }
@@ -3005,7 +3005,7 @@ zin_path_tick = {
 					# historical
 					limit = {
 						has_global_flag = zin_mirolon_fallen
-						has_global_flag = zin_volgan_marches
+						has_global_flag = zin_velkhar_marches
 					}
 					set_temp_variable = { zin_pt_state = 1 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -3310,7 +3310,7 @@ zin_path_tick = {
 				if = {
 					# skipped
 					limit = {
-						has_global_flag = zin_eindil_lost
+						has_global_flag = zin_einar_lost
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -3319,7 +3319,7 @@ zin_path_tick = {
 				else_if = {
 					# diverged B29.D1
 					limit = {
-						has_global_flag = zin_eindil_quiet_return
+						has_global_flag = zin_einar_quiet_return
 					}
 					set_temp_variable = { zin_pt_state = 2 }
 					set_temp_variable = { zin_pt_way = 2901 }
@@ -3328,7 +3328,7 @@ zin_path_tick = {
 				else_if = {
 					# historical
 					limit = {
-						has_global_flag = zin_eindil_returned
+						has_global_flag = zin_einar_returned
 						has_global_flag = zin_war_of_last_crowns
 					}
 					set_temp_variable = { zin_pt_state = 1 }
@@ -3338,7 +3338,7 @@ zin_path_tick = {
 				else_if = {
 					# diverged B29.D1
 					limit = {
-						has_global_flag = zin_eindil_returned
+						has_global_flag = zin_einar_returned
 					}
 					set_temp_variable = { zin_pt_state = 2 }
 					set_temp_variable = { zin_pt_way = 2901 }
@@ -3434,7 +3434,7 @@ zin_path_tick = {
 				set_temp_variable = { zin_arg_m = 0 }
 				zin_path_resolve = yes
 			}
-			# CP21 Volgan casts the heir down; the New Gods restore him (weight 4).
+			# CP21 Velkhar casts the heir down; the New Gods restore him (weight 4).
 			if = {
 				limit = {
 					check_variable = { global.zin_path_cp21 = 0 }
@@ -3444,7 +3444,7 @@ zin_path_tick = {
 				if = {
 					# historical
 					limit = {
-						has_global_flag = zin_eindil_restored
+						has_global_flag = zin_einar_restored
 					}
 					set_temp_variable = { zin_pt_state = 1 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -3453,7 +3453,7 @@ zin_path_tick = {
 				else_if = {
 					# skipped B33.D1
 					limit = {
-						has_global_flag = zin_eindil_lost
+						has_global_flag = zin_einar_lost
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 3301 }
@@ -3463,8 +3463,8 @@ zin_path_tick = {
 					# skipped B33.D2
 					limit = {
 						OR = {
-							has_global_flag = zin_volgan_body_destroyed
-							NOT = { any_country = { zin_is_volgan = yes } }
+							has_global_flag = zin_velkhar_body_destroyed
+							NOT = { any_country = { zin_is_velkhar = yes } }
 						}
 					}
 					set_temp_variable = { zin_pt_state = 3 }
@@ -3503,7 +3503,7 @@ zin_path_tick = {
 				set_temp_variable = { zin_arg_m = 0 }
 				zin_path_resolve = yes
 			}
-			# CP22 Volgan's manifested body is destroyed (weight 5).
+			# CP22 Velkhar's manifested body is destroyed (weight 5).
 			if = {
 				limit = {
 					check_variable = { global.zin_path_cp22 = 0 }
@@ -3513,7 +3513,7 @@ zin_path_tick = {
 				if = {
 					# historical
 					limit = {
-						has_global_flag = zin_volgan_body_destroyed
+						has_global_flag = zin_velkhar_body_destroyed
 					}
 					set_temp_variable = { zin_pt_state = 1 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -3523,8 +3523,8 @@ zin_path_tick = {
 					# skipped B34.D2
 					limit = {
 						OR = {
-							has_global_flag = zin_volgan_withdrawn_south
-							NOT = { any_country = { zin_is_volgan = yes } }
+							has_global_flag = zin_velkhar_withdrawn_south
+							NOT = { any_country = { zin_is_velkhar = yes } }
 						}
 					}
 					set_temp_variable = { zin_pt_state = 3 }
@@ -3653,7 +3653,7 @@ zin_path_tick = {
 					# historical
 					limit = {
 						has_global_flag = zin_afrit_returned
-						has_global_flag = zin_eindil_cast_down
+						has_global_flag = zin_einar_cast_down
 						has_global_flag = zin_afrit_claims_aoaz
 					}
 					set_temp_variable = { zin_pt_state = 1 }
@@ -3742,7 +3742,7 @@ zin_path_tick = {
 				else_if = {
 					# skipped
 					limit = {
-						has_global_flag = zin_eindil_lost
+						has_global_flag = zin_einar_lost
 						NOT = { has_global_flag = zin_afrit_dead }
 					}
 					set_temp_variable = { zin_pt_state = 3 }
@@ -3810,7 +3810,7 @@ zin_path_tick = {
 				if = {
 					# diverged B42.D4
 					limit = {
-						has_global_flag = zin_eindil_crowned
+						has_global_flag = zin_einar_crowned
 						has_global_flag = zin_golden_king_survives
 					}
 					set_temp_variable = { zin_pt_state = 2 }
@@ -3820,7 +3820,7 @@ zin_path_tick = {
 				else_if = {
 					# historical
 					limit = {
-						has_global_flag = zin_eindil_crowned
+						has_global_flag = zin_einar_crowned
 						check_variable = { global.zin_path_cp25 = 1 }
 					}
 					set_temp_variable = { zin_pt_state = 1 }
@@ -3830,7 +3830,7 @@ zin_path_tick = {
 				else_if = {
 					# diverged
 					limit = {
-						has_global_flag = zin_eindil_crowned
+						has_global_flag = zin_einar_crowned
 					}
 					set_temp_variable = { zin_pt_state = 2 }
 					set_temp_variable = { zin_pt_way = 0 }
@@ -3839,8 +3839,8 @@ zin_path_tick = {
 				else_if = {
 					# skipped
 					limit = {
-						has_global_flag = zin_eindil_lost
-						NOT = { has_global_flag = zin_eindil_crowned }
+						has_global_flag = zin_einar_lost
+						NOT = { has_global_flag = zin_einar_crowned }
 					}
 					set_temp_variable = { zin_pt_state = 3 }
 					set_temp_variable = { zin_pt_way = 0 }

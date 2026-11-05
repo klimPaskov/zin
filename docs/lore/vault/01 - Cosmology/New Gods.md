@@ -16,9 +16,9 @@ The **New Gods** are a later divine generation created by the [[Holy Seven]]. Th
 
 **Lesser New Gods (owner, 24 October 2026).** Beside the twelve there are **lesser New Gods**. They are not among the twelve, no month honours them, and they are still stronger than most Great Spirits. Their number and names are not decided.
 
-**At least some New Gods serve [[Zol]].** Being a god does not prevent one from becoming a servant of an older deity. The New Gods who serve Zol, and the New God whom Volgan overpowered, may be lesser New Gods; the vault does not yet say which.
+**At least some New Gods serve [[Zol]].** Being a god does not prevent one from becoming a servant of an older deity. The New Gods who serve Zol, and the New God whom Velkhar overpowered, may be lesser New Gods; the vault does not yet say which.
 
-[[Volgan]] was once in the service of a New God. He ultimately overpowered that god in some unknown way and established his own dominion.
+[[Velkhar]] was once in the service of a New God. He ultimately overpowered that god in some unknown way and established his own dominion.
 
 ## Working ideas, not yet canon
 
@@ -28,7 +28,7 @@ The **New Gods** are a later divine generation created by the [[Holy Seven]]. Th
 
 ## Undecided
 
-The names of the twelve main New Gods and which need of mortals each answers, the number and names of the lesser New Gods, whether the New Gods who serve Zol and Volgan's former patron are main or lesser New Gods, the identity and fate of Volgan's former patron, and the identity of Zol's divine servants are unknown. Do not generate canon names for them without a later decision.
+The names of the twelve main New Gods and which need of mortals each answers, the number and names of the lesser New Gods, whether the New Gods who serve Zol and Velkhar's former patron are main or lesser New Gods, the identity and fate of Velkhar's former patron, and the identity of Zol's divine servants are unknown. Do not generate canon names for them without a later decision.
 
 ## Afrit in Third and Fourth Age religion
 

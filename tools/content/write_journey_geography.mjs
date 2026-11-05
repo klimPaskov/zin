@@ -21,7 +21,7 @@ export async function buildJourneyGeography() {
   const geo = (await readJson('data/forces_geography.json')).countries;
   const states = await readStates();
   const regionOf = tag => { const c = countries.find(x => x.tag === tag); return c ? economy.regionByRoster[c.scan] : null; };
-  const isleTags = new Set(countries.filter(c => c.scan === 'Rush Islands').map(c => c.tag));
+  const isleTags = new Set(countries.filter(c => c.scan === 'Aenor Isle').map(c => c.tag));
   const rows = [];
   for (const [tag, list] of Object.entries(geo)) if (regionOf(tag) === 'middle_lands') for (const s of list) rows.push({ id: s.id, tag, port: s.port, x: s.centre ? s.centre[0] : null, isle: isleTags.has(tag) });
   rows.sort((a, b) => a.id - b.id);

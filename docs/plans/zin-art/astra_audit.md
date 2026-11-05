@@ -53,7 +53,7 @@ Status: step 1 complete (exact audit by sha256). Step 2 (gpt-6-luna regeneration
 | events/dragon_return.png | event picture | presentation | review true | no |
 | events/eastern_court.png | event picture | presentation | review true | no |
 | events/ending_ashen_throne.png | event picture | presentation | review true | no |
-| events/ending_children_of_volgan.png | event picture | presentation | review true | no |
+| events/ending_children_of_velkhar.png | event picture | presentation | review true | no |
 | events/ending_eastern_king.png | event picture | presentation | review true | no |
 | events/ending_golden_court.png | event picture | presentation | review true | no |
 | events/ending_lost_cause.png | event picture | presentation | review true | no |
@@ -86,7 +86,7 @@ Status: step 1 complete (exact audit by sha256). Step 2 (gpt-6-luna regeneration
 | events/traders_road_south.png | event picture | presentation | review true | no |
 | events/unmasking.png | event picture | presentation | review true | no |
 | events/vast_shadow.png | event picture | presentation | review true | no |
-| events/volgan_broken.png | event picture | presentation | review true | no |
+| events/velkhar_broken.png | event picture | presentation | review true | no |
 | events/war_king.png | event picture | presentation | review true | no |
 | events/western_crossing.png | event picture | presentation | review true | no |
 | events/yeldenne_hall.png | event picture | presentation | review true | no |
@@ -198,12 +198,12 @@ Status: step 1 complete (exact audit by sha256). Step 2 (gpt-6-luna regeneration
 | design_refs/afrit_true_v3_c.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/agon_v2_a.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/ailtal_v4_c.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
-| design_refs/alleria_d.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
+| design_refs/luisa_d.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/aurevan_a.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/aurlan_v4_c.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/bastian_v2_b.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/edran_d.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
-| design_refs/eindil_v4_d.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
+| design_refs/einar_v4_d.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/ein_a.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/elzon_v2_c.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/gaelor_v4_c.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
@@ -224,7 +224,7 @@ Status: step 1 complete (exact audit by sha256). Step 2 (gpt-6-luna regeneration
 | design_refs/sulethe_v4_c.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/vaelei_v4_c.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | design_refs/varner_a.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
-| design_refs/volgan_v4_b.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
+| design_refs/velkhar_v4_b.png | design reference | not shipped: reference and source art for generators, pools and super-event briefs; never copied to gfx |
 | flags/flags-sheet-01.png | flag sheet | not shipped: the 155 shipped gfx/flags TGAs are the K68 realm flags (realm-flags-cells.json, accepted 155 of 155); the old debug-roster flag sheets feed no shipped output |
 | flags/flags-sheet-02.png | flag sheet | not shipped: the 155 shipped gfx/flags TGAs are the K68 realm flags (realm-flags-cells.json, accepted 155 of 155); the old debug-roster flag sheets feed no shipped output |
 | flags/flags-sheet-03.png | flag sheet | not shipped: the 155 shipped gfx/flags TGAs are the K68 realm flags (realm-flags-cells.json, accepted 155 of 155); the old debug-roster flag sheets feed no shipped output |

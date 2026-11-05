@@ -6,12 +6,12 @@
 
 This spec gives the six tier B countries of the Dark Lands their own focus trees: **Dondor**, **Blackton**, **Dulundur**, **Bordon**, **Dreson** and the **Troll Forest** ([../01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). Goldoroth has its major tree ([../major/goldoroth.md](../major/goldoroth.md)); the seventeen other holds share [../shared/shared_dark_lands.md](../shared/shared_dark_lands.md).
 
-Every tree here plays the region's mechanic, [The Dark Lands](../../04_mechanics/dark_lands.md), from below: the armed peace, Goldoroth's sway and the Iron Yoke, the Dark Sea Accord, the Free Moot, Volgan's envoys, the Sea of Darkness, the straits and Zol's dead on the shore. Each tree also meets the mechanic spec's minimum hooks ("Hooks for the regional and shared trees"):
+Every tree here plays the region's mechanic, [The Dark Lands](../../04_mechanics/dark_lands.md), from below: the armed peace, Goldoroth's sway and the Iron Yoke, the Dark Sea Accord, the Free Moot, Velkhar's envoys, the Sea of Darkness, the straits and Zol's dead on the shore. Each tree also meets the mechanic spec's minimum hooks ("Hooks for the regional and shared trees"):
 
 | Tree | Required hook | Where |
 | --- | --- | --- |
 | Dondor | Resolve, the beacons, the invitations, a guarantor (Parim or Sonargur) | Branches C and D |
-| Every hold (Dulundur, Bordon, Dreson, Troll Forest) | Defence against sway; a road to the Free Moot; an answer to Volgan's envoys either way | Each tree's defence, Moot and "Strangers from the South" branches |
+| Every hold (Dulundur, Bordon, Dreson, Troll Forest) | Defence against sway; a road to the Free Moot; an answer to Velkhar's envoys either way | Each tree's defence, Moot and "Strangers from the South" branches |
 | Blackton | A road to Lerendor's protection | Branch C |
 | Troll Forest | Selling troll-kin (`zin_dark_trolls_for_pay`) | Branch B |
 
@@ -26,21 +26,21 @@ Every tree here plays the region's mechanic, [The Dark Lands](../../04_mechanics
 
 ## Lore basis
 
-**Established** (vault): the Dark Lands lie between Lerendor and the Middle Lands across narrow straits; they hold Bordon, Dreson, Dulundur, the Troll Forest, Dondor, Goldoroth and the Sea of Darkness (*Aoaz and Its Regions*). Bordon, Dreson, Dulundur and the Troll Forest stay separate polities (*Great Powers and Relations*). Goldoroth is the expansionist power, seat Cocanoor, rival Dondor; Dondor, seat Notbuton, leads the Dark Sea Accord with Belonton (working table). Not all Dark Lands monsters serve Volgan; independent men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers; orcs and goblins do not serve one master by nature (*Kingdoms Factions and Conflicts*, *The Second Age of Aoaz*). Dondor Brutes are a people of men (*Peoples of Aoaz*). Parts of the Dark Lands joined the Grand Alliance against Volgan; others served him (*The First Age of Aoaz*). The great invasions of orcs and goblins had ceased in the Fourth Age (*The Fourth Age of Aoaz*). Zol's dead move "through islands and straits"; ordinary weapons may break their shapes but cannot end them (*The Fourth Age of Aoaz*). The start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace (owner, 18 October 2026).
+**Established** (vault): the Dark Lands lie between Lerendor and the Middle Lands across narrow straits; they hold Bordon, Dreson, Dulundur, the Troll Forest, Dondor, Goldoroth and the Sea of Darkness (*Aoaz and Its Regions*). Bordon, Dreson, Dulundur and the Troll Forest stay separate polities (*Great Powers and Relations*). Goldoroth is the expansionist power, seat Cocanoor, rival Dondor; Dondor, seat Notbuton, leads the Dark Sea Accord with Belonton (working table). Not all Dark Lands monsters serve Velkhar; independent men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers; orcs and goblins do not serve one master by nature (*Kingdoms Factions and Conflicts*, *The Second Age of Aoaz*). Dondor Brutes are a people of men (*Peoples of Aoaz*). Parts of the Dark Lands joined the Grand Alliance against Velkhar; others served him (*The First Age of Aoaz*). The great invasions of orcs and goblins had ceased in the Fourth Age (*The Fourth Age of Aoaz*). Zol's dead move "through islands and straits"; ordinary weapons may break their shapes but cannot end them (*The Fourth Age of Aoaz*). The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace (owner, 18 October 2026).
 
 **Proposed elsewhere and used here:** Goldoroth's uniting about 4A 1450 and its wars with Dondor (vault chronology); Rovek of Dondor in the Grand Alliance (vault, *The First Age of Aoaz*, proposed); the War of the Black Roads (vault, *The Second Age of Aoaz*, proposed episode); the rulers King Dunmar, Lord Haclton, Troy the Old and Chiefs Bordag, Dresk and Dulgash ([../../02_lore/02_characters.md](../../02_lore/02_characters.md)); every mechanic name of the Dark Lands spec (sway, the Iron Yoke, tributary holds, the Free Moot, border tension, Accord resolve, the Dark Straits).
 
 **Proposed here:** every focus, spirit, event, advisor and number; the Five Towns of Blackton and their Town Moot; Dulundur's Four Fires; Bordon as the Road-Hold of the Black Road; Dreson as the Fen-Hold; Troll Silver; all character names below.
 
-**Kept open (no text closes them):** which holds are goblin or ogre holds (texts say "orc and goblin holds" for the region and never call a named hold goblin); where Dardan lies; the relation of Zol's dead to Volgan's; the exact place of the straits; whether the Sea of Darkness opens to the Kusmeel. No text names Afrit, tells the size of Volgan's hosts, or says fire ends Zol's dead.
+**Kept open (no text closes them):** which holds are goblin or ogre holds (texts say "orc and goblin holds" for the region and never call a named hold goblin); where Dardan lies; the relation of Zol's dead to Velkhar's; the exact place of the straits; whether the Sea of Darkness opens to the Kusmeel. No text names Afrit, tells the size of Velkhar's hosts, or says fire ends Zol's dead.
 
 ## Design
 
 ### Rules for every tree in this spec
 
-- **Peaceful start.** Nothing available on 1 Thaw 4A 1748 declares war, creates a war goal or a claim. War branches sit in rows 6 and below and need `at_war`, `zin_war_of_last_crowns`, `zin_volgan_marches` or `zin_zol_rising`. The only claims (Dondor's *The Counterstroke*, Dulundur's *Strike the Tributaries*) need an existing war with Goldoroth.
-- **Secret-safe text.** Before `zin_afrit_revealed` no text names Afrit or calls the Deliverer dark; before `zin_eindil_named` Eindil is `[zin_loc_eindil]` ("the Man from the Ice"). Focus names never contain "Eindil".
-- **Volgan's envoys** are "envoys from Nafeher" or "strangers from the south". No text says the holds serve Volgan.
+- **Peaceful start.** Nothing available on 1 Thaw 4A 1748 declares war, creates a war goal or a claim. War branches sit in rows 6 and below and need `at_war`, `zin_war_of_last_crowns`, `zin_velkhar_marches` or `zin_zol_rising`. The only claims (Dondor's *The Counterstroke*, Dulundur's *Strike the Tributaries*) need an existing war with Goldoroth.
+- **Secret-safe text.** Before `zin_afrit_revealed` no text names Afrit or calls the Deliverer dark; before `zin_einar_named` Einar is `[zin_loc_einar]` ("the Man from the Ice"). Focus names never contain "Einar".
+- **Velkhar's envoys** are "envoys from Nafeher" or "strangers from the south". No text says the holds serve Velkhar.
 - **Prerequisites.** A focus with no "←" in its entry has no prerequisite: every row-0 focus and every branch head in rows 6 and below. A branch head's gate is its `available` (and `allow_branch` where stated).
 - **Days** are 35 unless a focus says 70; war focuses marked 21.
 - **Spirit keys** never repeat a focus key of the same tree (focus and idea localisation keys would collide); where a spirit shares its focus's name the key ends in `_spirit`. A spirit takes the icon of the focus that adds it.
@@ -54,7 +54,7 @@ Every tree here plays the region's mechanic, [The Dark Lands](../../04_mechanics
 | sway ±v | `call zin_goldoroth_add_sway(target = ROOT, value = v)` (caps and halving per the mechanic) |
 | resolve ±v | `call zin_dark_add_accord_resolve(value = v)` |
 | tension ±v | `call zin_dark_add_border_tension(value = v)` |
-| pact ±v | `call zin_dark_add_volgan_pact(target = ROOT, value = v)` (never raises a country to 3) |
+| pact ±v | `call zin_dark_add_velkhar_pact(target = ROOT, value = v)` (never raises a country to 3) |
 | lean ±v | `call zin_leren_add_lean(value = v)` on ROOT |
 | gd ±v | `call zin_world_add_gathering_dark(value = v)` |
 | opinion X ±v (k) | `call zin_regional_<tree>_opinion(who = X, modifier = k)`: tree-declared opinion modifier `zin_regional_<tree>_<k>` (see Implementation) |
@@ -76,7 +76,7 @@ Dondor is a kingdom of men in the northern Dark Lands, a hard country of salt ma
 
 ### Role
 
-- **Historical path (proposed):** Dondor lights the beacons, petitions Parim (the Golden Court sends its blessing and nothing else), and calls on Sonargur, whose *Shield of Dondor* guarantees it. Because of that guarantee Goldoroth never takes *The Accord Must Break*. When Volgan marches (Mistfall 4A 1755), holds sworn to Nafeher (if any) strike Dondor's march; Dondor holds. When Zol's dead rise, Dondor watches the shore and accepts Goldoroth's truce against the dead if it is offered. Dondor exists in 4A 1760.
+- **Historical path (proposed):** Dondor lights the beacons, petitions Parim (the Golden Court sends its blessing and nothing else), and calls on Sonargur, whose *Shield of Dondor* guarantees it. Because of that guarantee Goldoroth never takes *The Accord Must Break*. When Velkhar marches (Mistfall 4A 1755), holds sworn to Nafeher (if any) strike Dondor's march; Dondor holds. When Zol's dead rise, Dondor watches the shore and accepts Goldoroth's truce against the dead if it is offered. Dondor exists in 4A 1760.
 - **War of the Last Crowns:** a side theatre. Dondor defends the Accord and the Dark Sea; it never marches on the Middle Lands.
 - **Alternatives:** a Dondor without friends can be stormed by Goldoroth; a strong Dondor can strike back across the march (*The Counterstroke*) once Goldoroth attacks it.
 
@@ -130,7 +130,7 @@ Country flag `zin_tradition_dondor_brutes` (peoples spec) is set at start.
 - `under_the_lost_causes_banner` Under the Lost Cause's Banner (15,2; ← notbuton_asks_parim) `banner_league`: Avail: check `zin_lost_cause_exists`; not flag `zin_lost_cause_member`. event_for Aenor `dondor_seeks_the_league`. AI 15.
 - `ships_for_notbuton` Ships for Notbuton (17,2; ← notbuton_calls_on_the_north) `warship_sail`: Avail: check `zin_regional_dondor_leren_shield` (Lerendor guarantees Dondor, or `zin_leren_lean` above 29). add_spirit `leren_ship_masters`; lean +10. AI 20.
 - `old_debts_of_the_alliance` Old Debts of the Alliance (16,3; ← under_the_lost_causes_banner / ships_for_notbuton) `scroll_treaty`: Avail: variable global `zin_gathering_dark` above 29 or global_flag `zin_golden_king_dead`. resolve +5; political_power 50. AI 20.
-- `a_strangers_warning` A Stranger's Warning (16,4; ← old_debts_of_the_alliance) `scout_lantern`: Avail: global_flag `zin_eindil_named`; variable global `zin_eindil_stage` above 7. call `zin_eindil_add_regard(value = 25)` (Dondor then receives the journey's Warnings of the Heir); research [zin_cat_wards] 50% ×1. Description uses `[zin_loc_eindil]`. AI 10; hist ×0.
+- `a_strangers_warning` A Stranger's Warning (16,4; ← old_debts_of_the_alliance) `scout_lantern`: Avail: global_flag `zin_einar_named`; variable global `zin_einar_stage` above 7. call `zin_einar_add_regard(value = 25)` (Dondor then receives the journey's Warnings of the Heir); research [zin_cat_wards] 50% ×1. Description uses `[zin_loc_einar]`. AI 10; hist ×0.
 
 **E. The Brutes** (x 19–22, rows 0–4). Army.
 - `brutes_of_dondor` The Brutes of Dondor (20,0; 70) `sword_shield`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 30.
@@ -141,7 +141,7 @@ Country flag `zin_tradition_dondor_brutes` (peoples spec) is set at start.
 - `muster_drill` The Muster Drill (20,3; ← brute_companies + beacon_scouts; 70) `levy_muster`: manpower 2000; flag `zin_regional_dondor_muster_drill`. AI 15; ×2 if tension ≥ 60.
 - `the_unbroken_line` The Unbroken Line (20,4; ← muster_drill) `fort_wall`: research [zin_cat_walls] 50% ×1; add_spirit `unbroken_line`. AI 15.
 
-**F. The Accord at War** (x 9–14, rows 6–9). Opens when the root is available: `at_war` and (at_war_with Goldoroth, or global_flag `zin_volgan_marches`, or global_flag `zin_war_of_last_crowns`).
+**F. The Accord at War** (x 9–14, rows 6–9). Opens when the root is available: `at_war` and (at_war_with Goldoroth, or global_flag `zin_velkhar_marches`, or global_flag `zin_war_of_last_crowns`).
 - `the_accord_at_war` The Accord at War (12,6; no prerequisite) `banner_league`: war_support 0.10; resolve +10. AI 0; 300 when available.
 - `every_beacon_lit` Every Beacon Lit (11,7; ← the_accord_at_war; 21) `beacon`: timed_spirit `every_beacon_lit_spirit` 180. AI 100.
 - `hold_notbuton` Hold Notbuton (13,7; ← the_accord_at_war; 21) `fort_wall`: building bunker 2 @capital; manpower 3000. AI 100.
@@ -172,7 +172,7 @@ Country flag `zin_tradition_dondor_brutes` (peoples spec) is set at start.
 | `the_accord_at_war` | The Accord at War | none (war gate) | War support +10%; resolve +10 |
 | `the_counterstroke` | The Counterstroke | call_the_guarantors; at war with Goldoroth; all Dondor cores held | State claims on every `zin_is_site_goldoroth_march` state; never taken by the historical AI |
 | `stand_with_the_living` | Stand with the Living | dead_on_the_dark_shore; at war with Zol | `zin_regional_dondor_stands_with_living` (Dondor's AI accepts Goldoroth's truce against the dead, `zin_goldoroth.18`, at 100); tension −10 |
-| `a_strangers_warning` | A Stranger's Warning | old_debts_of_the_alliance; `zin_eindil_named`, stage ≥ 8 | Eindil's regard of Dondor +25, so the journey's warnings reach Notbuton |
+| `a_strangers_warning` | A Stranger's Warning | old_debts_of_the_alliance; `zin_einar_named`, stage ≥ 8 | Einar's regard of Dondor +25, so the journey's warnings reach Notbuton |
 
 ### Spirits
 
@@ -200,7 +200,7 @@ Country flag `zin_tradition_dondor_brutes` (peoples spec) is set at start.
 | # | Key | Title | To | Trigger | Picture | Options |
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | `the_hall_assembles` | The Hall Assembles | Dondor | The Brute-King's Hall | `generic_court` | "The King hears the marches." (stability 0.03; AI 50) / "The King hears the harbour." (political_power 25; AI 50) |
-| 2 | `rovek_remembered` | Rovek Remembered | Dondor | Rovek Remembered | `generic_war` | One option, war_support 0.03. Text: the chronicles of Notbuton name a Rovek of Dondor among the free banners against Volgan; the holds tell it differently. Nothing claims that all Dondor joined |
+| 2 | `rovek_remembered` | Rovek Remembered | Dondor | Rovek Remembered | `generic_war` | One option, war_support 0.03. Text: the chronicles of Notbuton name a Rovek of Dondor among the free banners against Velkhar; the holds tell it differently. Nothing claims that all Dondor joined |
 | 3 | `beacons_answered` | Beacons on the Southern Hills | Belonton | Light the Sea Beacons | `generic_sea` | "Belonton lights its hills." (opinion Dondor +10 `beacon_kin`; resolve +2; AI 80) / "Belonton watches." (AI 20) |
 | 4 | `oath_renewed` | The Oath Renewed | Belonton | Belonton's Oath | `generic_court` | "Keep the oath." (country flag `zin_dark_oath_sworn`; resolve +3; AI 70) / "The oath is old." (resolve −3; AI 30) |
 | 5 | `the_accord_asks` | The Accord Asks | Blackton | Brothers of Blackton | `generic_sea` | "Stand with Notbuton." (for_country Dondor: invite Blackton (`add_to_faction`); resolve +5; AI 20 + Blackton's opinion of Dondor ÷ 2; ×0 if Blackton has `zin_regional_blackton_free_harbour`) / "Blackton trades with all." (opinion Dondor +5; AI the rest) |
@@ -277,9 +277,9 @@ Blackton is five walled towns of men on the coast of the Sea of Darkness: the Fi
 - `coin_of_cocanoor` The Coin of Cocanoor (16,2; ← the_corsair_question; excl with_the_accord) `coin_chest`: sway +10; opinion Goldoroth +15 (`good_customers`); equipment zin_arms_equipment 300; political_power 25. AI 5; hist ×0; free ×2.
 - `neither_master_nor_tribute` Neither Master nor Tribute (15,3; ← with_the_accord / coin_of_cocanoor) `chain_broken`: add_spirit `between_two_shores_spirit`; tension −3. AI 20.
 
-**E. Strangers from the South** (x 18–20, rows 0–2). Volgan's envoys. Exclusive: *Hang the Envoys* / *Southern Silver*.
-- `strangers_in_the_harbour` Strangers in the Harbour (19,0) `envoy`: Avail: variable `zin_volgan_pact` above 0 or after 1750.1.1. event `strangers_in_the_harbour`; political_power 25. AI 30.
-- `hang_the_envoys` Send Them Back in Chains (18,1; ← strangers_in_the_harbour; excl southern_silver) `chain_broken`: pact −1; opinion Volgan −15 (`chains_for_envoys`); stability 0.03. AI 30; hist ×3.
+**E. Strangers from the South** (x 18–20, rows 0–2). Velkhar's envoys. Exclusive: *Hang the Envoys* / *Southern Silver*.
+- `strangers_in_the_harbour` Strangers in the Harbour (19,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `strangers_in_the_harbour`; political_power 25. AI 30.
+- `hang_the_envoys` Send Them Back in Chains (18,1; ← strangers_in_the_harbour; excl southern_silver) `chain_broken`: pact −1; opinion Velkhar −15 (`chains_for_envoys`); stability 0.03. AI 30; hist ×3.
 - `southern_silver` Southern Silver (20,1; ← strangers_in_the_harbour; excl hang_the_envoys) `coin_chest`: pact +1; political_power 50; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
 - `watchers_on_the_quay` Watchers on the Quay (19,2; ← hang_the_envoys / southern_silver) `eye_watchful`: add_spirit `quay_watch`. AI 20.
 
@@ -308,7 +308,7 @@ Blackton is five walled towns of men on the coast of the Sea of Darkness: the Fi
 | `our_walls_our_own` | Our Walls, Our Own | between_two_shores | Sway −10 (the mechanic's hold defence; Blackton's cap stays 40) |
 | `the_corsair_question` | The Corsair Question | between_two_shores | Pay the Black-Sails (`zin_regional_blackton_paid_corsairs`: Goldoroth's AI weight for Corsair Raid on Blackton ×0.25 for 730 days) or arm the merchantmen |
 | `with_the_accord` | With the Accord | our_walls_our_own | Event to Dondor; on acceptance Blackton joins the Dark Sea Accord |
-| `hang_the_envoys` / `southern_silver` | — | strangers_in_the_harbour | Answer Volgan's envoys: pact −1 and Volgan's anger, or pact +1 and silver |
+| `hang_the_envoys` / `southern_silver` | — | strangers_in_the_harbour | Answer Velkhar's envoys: pact −1 and Velkhar's anger, or pact +1 and silver |
 
 ### Spirits
 
@@ -359,8 +359,8 @@ Dulundur is the largest free hold of the Dark Lands: four valleys of orc clans u
 
 ### Role
 
-- **Historical path (proposed):** Dulundur refuses the Iron Yoke, and calls the Free Moot once Goldoroth's unity reaches 30 or Goldoroth earns a cause against a hold. When the War of the Last Crowns opens (Rainwake 4A 1755) Goldoroth moves on the defiant holds; Dulundur fights with the Moot. How that war ends is left to play: no text states its outcome as history. Dulundur sends Volgan's envoys away.
-- **Alternatives:** a Dulundur that strikes Goldoroth's tributaries; a Dulundur that takes the south's spoils (pact 2 needs Volgan's own focus); a Dulundur that bends to Cocanoor after a lost war.
+- **Historical path (proposed):** Dulundur refuses the Iron Yoke, and calls the Free Moot once Goldoroth's unity reaches 30 or Goldoroth earns a cause against a hold. When the War of the Last Crowns opens (Rainwake 4A 1755) Goldoroth moves on the defiant holds; Dulundur fights with the Moot. How that war ends is left to play: no text states its outcome as history. Dulundur sends Velkhar's envoys away.
+- **Alternatives:** a Dulundur that strikes Goldoroth's tributaries; a Dulundur that takes the south's spoils (pact 2 needs Velkhar's own focus); a Dulundur that bends to Cocanoor after a lost war.
 
 ### Ruler and court (proposed)
 
@@ -405,8 +405,8 @@ Dulundur is the largest free hold of the Dark Lands: four valleys of orc clans u
 - `the_moot_rides` The Moot Rides (14,3; ← first_among_the_holds) `war_drums`: Avail: at_war, or check `zin_regional_dulundur_moot_threatened` (Goldoroth holds a live `zin_cb_hold_defiance` against a Moot member). war_support 0.05; army_experience 10. AI 100 when available.
 
 **E. Strangers from the South** (x 17–19, rows 0–2). Exclusive: *Send Them South* / *The Price of Spoils*.
-- `envoys_at_the_fires` Envoys at the Fires (18,0) `envoy`: Avail: variable `zin_volgan_pact` above 0 or after 1750.1.1. event `envoys_at_the_fires`. AI 30.
-- `send_them_south` Send Them South (17,1; ← envoys_at_the_fires; excl the_price_of_spoils) `chain_broken`: pact −1; opinion Volgan −15 (`sent_south`); stability 0.03. AI 30; hist ×3.
+- `envoys_at_the_fires` Envoys at the Fires (18,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `envoys_at_the_fires`. AI 30.
+- `send_them_south` Send Them South (17,1; ← envoys_at_the_fires; excl the_price_of_spoils) `chain_broken`: pact −1; opinion Velkhar −15 (`sent_south`); stability 0.03. AI 30; hist ×3.
 - `the_price_of_spoils` The Price of Spoils (19,1; ← envoys_at_the_fires; excl send_them_south) `coin_chest`: pact +1; equipment zin_arms_equipment 300; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
 - `whispers_in_the_hills` Whispers in the Hills (18,2; ← send_them_south / the_price_of_spoils) `eye_watchful`: add_spirit `hill_watch`. AI 20.
 
@@ -432,7 +432,7 @@ Dulundur is the largest free hold of the Dark Lands: four valleys of orc clans u
 | `send_back_the_gifts` | Send Back the Gifts | no_yoke | Sway −5; `zin_dark_gifts_returned` (Goldoroth's Send Gifts of Black Iron gives +5 sway to Dulundur, not +10) |
 | `the_moot_stone` | The Moot Stone | speak_to_the_holds; the Moot is allowed | Calls the Free Moot at no cost (`zin_dark_found_free_moot`); Dulundur is its founder |
 | `gifts_to_the_small_halls` | Gifts to the Small Halls | speak_to_the_holds | Every free hold at sway 40 or more loses 5 sway |
-| `send_them_south` | Send Them South | envoys_at_the_fires | Pact −1; Volgan's opinion −15 |
+| `send_them_south` | Send Them South | envoys_at_the_fires | Pact −1; Velkhar's opinion −15 |
 | `the_moot_answers` | The Moot Answers | defy_cocanoor; Moot member | Sends `zin_dark.71` to every Moot member not yet in the war |
 | `strike_the_tributaries` | Strike the Tributaries | every_hall_a_fortress; at war with Goldoroth | War goals on Goldoroth's tributaries next to Dulundur; never on the historical path |
 | `peace_of_the_hills` | Peace of the Hills | the_moot_answers; cores held | Event to Goldoroth offering white peace |
@@ -480,7 +480,7 @@ Bordon is a single hold astride the Black Road (proposed name), the old track th
 
 ### Role
 
-- **Historical path (proposed):** Bordon leans to Cocanoor's markets and, when the Iron Yoke is offered (4A 1752–1753), bends the knee and becomes a tributary hold under a light yoke. It turns back Volgan's envoys unless its overlord takes the Southern Bargain. It keeps the road in the War of the Last Crowns.
+- **Historical path (proposed):** Bordon leans to Cocanoor's markets and, when the Iron Yoke is offered (4A 1752–1753), bends the knee and becomes a tributary hold under a light yoke. It turns back Velkhar's envoys unless its overlord takes the Southern Bargain. It keeps the road in the War of the Last Crowns.
 - **Alternatives:** a Bordon that stays its own hold, or asks Notbuton for the Accord; a tributary that slips the yoke while Cocanoor is busy.
 
 ### Ruler and court (proposed)
@@ -522,12 +522,12 @@ Bordon is a single hold astride the Black Road (proposed name), the old track th
 - `road_wardens_for_cocanoor` Road-Wardens for Cocanoor (13,1; ← the_iron_tithe_paid) `spear_levy`: army_experience 10; opinion Goldoroth +10 (`road_friends`). AI 30.
 - `a_voice_at_cocanoor` A Voice at Cocanoor (15,1; ← the_iron_tithe_paid) `council_table`: add_spirit `voice_at_cocanoor`. AI 30.
 - `wear_the_light_yoke` Wear the Light Yoke (13,2; ← road_wardens_for_cocanoor / a_voice_at_cocanoor; excl slip_the_yoke) `charter_golden`: sway +10; political_power 50. AI 20; hist ×2.
-- `slip_the_yoke` Slip the Yoke (15,2; ← road_wardens_for_cocanoor / a_voice_at_cocanoor; excl wear_the_light_yoke) `chain_broken`: Avail: Goldoroth at_war with a country other than Bordon, or global_flag `zin_volgan_body_destroyed`. call `zin_regional_bordon_gain_autonomy` (`add_autonomy_ratio` 0.20); sway −15. AI 10; hist ×0.
+- `slip_the_yoke` Slip the Yoke (15,2; ← road_wardens_for_cocanoor / a_voice_at_cocanoor; excl wear_the_light_yoke) `chain_broken`: Avail: Goldoroth at_war with a country other than Bordon, or global_flag `zin_velkhar_body_destroyed`. call `zin_regional_bordon_gain_autonomy` (`add_autonomy_ratio` 0.20); sway −15. AI 10; hist ×0.
 - `the_road_serves` The Road Serves (14,3; ← wear_the_light_yoke / slip_the_yoke) `roads_paved`: building infrastructure 1 @capital; political_power 50. AI 20.
 
 **E. Strangers from the South** (x 17–19, rows 0–1). Exclusive: *Turn Them Back* / *Let Them Pass*.
-- `envoys_on_the_road` Envoys on the Road (18,0) `envoy`: Avail: variable `zin_volgan_pact` above 0 or after 1750.1.1. event `envoys_on_the_road`. AI 30.
-- `turn_them_back` Turn Them Back (17,1; ← envoys_on_the_road; excl let_them_pass) `chain_broken`: pact −1; opinion Volgan −15 (`turned_back`). AI 30; hist ×2; ×0.2 if tributary and south.
+- `envoys_on_the_road` Envoys on the Road (18,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `envoys_on_the_road`. AI 30.
+- `turn_them_back` Turn Them Back (17,1; ← envoys_on_the_road; excl let_them_pass) `chain_broken`: pact −1; opinion Velkhar −15 (`turned_back`). AI 30; hist ×2; ×0.2 if tributary and south.
 - `let_them_pass` Let Them Pass (19,1; ← envoys_on_the_road; excl turn_them_back) `traders_road`: pact +1; political_power 50; flag `zin_dark_took_southern_gifts`. AI 10; ×5 if tributary and south; hist ×0 unless south.
 
 **F. The Moot and the Warband** (x 20–22, rows 0–2).
@@ -547,8 +547,8 @@ Bordon is a single hold astride the Black Road (proposed name), the old track th
 | `a_hold_of_our_own` | A Hold of Our Own | the_bordon_question | Sway −15 and a defensive spirit: the hold's defence against sway |
 | `ask_notbuton` | Ask Notbuton | the_bordon_question | Event to Dondor; on acceptance Bordon joins the Dark Sea Accord |
 | `the_iron_tithe_paid` | The Iron Tithe Paid | — (tributary only) | Opens the tributary branch when Bordon is under the Iron Yoke |
-| `slip_the_yoke` | Slip the Yoke | road_wardens / voice | +20% autonomy toward leaving the yoke while Cocanoor is at war elsewhere or after Volgan's body breaks |
-| `turn_them_back` / `let_them_pass` | — | envoys_on_the_road | Answers Volgan's envoys either way |
+| `slip_the_yoke` | Slip the Yoke | road_wardens / voice | +20% autonomy toward leaving the yoke while Cocanoor is at war elsewhere or after Velkhar's body breaks |
+| `turn_them_back` / `let_them_pass` | — | envoys_on_the_road | Answers Velkhar's envoys either way |
 | `word_from_the_moot` | Word from the Moot | — | Joins an existing Free Moot (only while not a tributary) |
 
 ### Spirits
@@ -585,7 +585,7 @@ Dreson is a hold of the fens: reed islands, eel-weirs and peat fires, joined by 
 
 ### Role
 
-- **Historical path (proposed):** Dreson refuses the Iron Yoke and answers the Free Moot. In 4A 1755 Goldoroth turns on the defiant holds; the fens fight. Dreson sends Volgan's envoys away. The outcome is left to play.
+- **Historical path (proposed):** Dreson refuses the Iron Yoke and answers the Free Moot. In 4A 1755 Goldoroth turns on the defiant holds; the fens fight. Dreson sends Velkhar's envoys away. The outcome is left to play.
 - **Alternatives:** Dreson may bend the knee (its AI only does if its sway passes 60), take the south's coin, or turn smuggler-power on the Sea of Darkness if it holds a coast.
 
 ### Ruler and court (proposed)
@@ -634,8 +634,8 @@ Dreson is a hold of the fens: reed islands, eel-weirs and peat fires, joined by 
 - `the_fens_ride_with_the_moot` The Fens Ride with the Moot (17,2; ← answer_the_moot / moot_scouts) `war_drums`: Avail: flag `zin_dark_moot_member`. war_support 0.05; army_experience 10. AI 30.
 
 **F. Strangers from the South** (x 20–22, rows 0–2). Exclusive: *Drown Their Gifts* / *Southern Coin*.
-- `envoys_in_the_reeds` Envoys in the Reeds (21,0) `envoy`: Avail: variable `zin_volgan_pact` above 0 or after 1750.1.1. event `envoys_in_the_reeds`. AI 30.
-- `drown_their_gifts` Drown Their Gifts (20,1; ← envoys_in_the_reeds; excl southern_coin) `storm_sea`: pact −1; opinion Volgan −15 (`gifts_drowned`). AI 30; hist ×3.
+- `envoys_in_the_reeds` Envoys in the Reeds (21,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `envoys_in_the_reeds`. AI 30.
+- `drown_their_gifts` Drown Their Gifts (20,1; ← envoys_in_the_reeds; excl southern_coin) `storm_sea`: pact −1; opinion Velkhar −15 (`gifts_drowned`). AI 30; hist ×3.
 - `southern_coin` Southern Coin (22,1; ← envoys_in_the_reeds; excl drown_their_gifts) `coin_chest`: pact +1; political_power 50; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
 - `eyes_in_the_reeds` Eyes in the Reeds (21,2; ← drown_their_gifts / southern_coin) `eye_watchful`: add_spirit `reed_eyes`. AI 15.
 
@@ -653,7 +653,7 @@ Dreson is a hold of the fens: reed islands, eel-weirs and peat fires, joined by 
 | `no_chains_in_the_fens` | No Chains in the Fens | fens_swallow_armies | Sway −10; Goldoroth's opinion −5 |
 | `the_drowned_road` | The Drowned Road | hidden_paths + no_chains | Doubles the fen defence spirit |
 | `answer_the_moot` | Answer the Moot | kin_of_the_moot; Moot exists | Joins the Free Moot |
-| `drown_their_gifts` / `southern_coin` | — | envoys_in_the_reeds | Answers Volgan's envoys either way |
+| `drown_their_gifts` / `southern_coin` | — | envoys_in_the_reeds | Answers Velkhar's envoys either way |
 | `call_the_moot_to_the_fens` | Call the Moot to the Fens | the_fens_rise | Sends `zin_dark.71` to every Moot member not in the war |
 
 ### Spirits
@@ -733,8 +733,8 @@ The mechanic's start spirit `zin_dark_forest_nobody_enters` and state modifier `
 - `the_forest_answers_none` The Forest Answers None (12,3; ← nobody_enters) `troll_club`: Avail: flag `zin_dark_refused_yoke` or after 1752.1.1. war_support 0.10. AI 30.
 
 **D. Strangers Under the Eaves** (x 15–17, rows 0–2). Exclusive: *Send Them Back Lighter* / *Stone for the South*.
-- `strangers_under_the_eaves` Strangers Under the Eaves (16,0) `envoy`: Avail: variable `zin_volgan_pact` above 0 or after 1750.1.1. event `strangers_under_the_eaves`. AI 30.
-- `send_them_back_lighter` Send Them Back Lighter (15,1; ← strangers_under_the_eaves; excl stone_for_the_south) `chain_broken`: pact −1; political_power 25 (their gifts stay); opinion Volgan −10 (`lighter_envoys`). AI 30; hist ×3.
+- `strangers_under_the_eaves` Strangers Under the Eaves (16,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `strangers_under_the_eaves`. AI 30.
+- `send_them_back_lighter` Send Them Back Lighter (15,1; ← strangers_under_the_eaves; excl stone_for_the_south) `chain_broken`: pact −1; political_power 25 (their gifts stay); opinion Velkhar −10 (`lighter_envoys`). AI 30; hist ×3.
 - `stone_for_the_south` Stone for the South (17,1; ← strangers_under_the_eaves; excl send_them_back_lighter) `troll_club`: pact +1; equipment zin_troll_gear_equipment 200; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
 - `long_memories` Long Memories (16,2; ← send_them_back_lighter / stone_for_the_south) `book_lore`: stability 0.05; add_spirit `long_memories_spirit`. AI 15.
 
@@ -759,7 +759,7 @@ The mechanic's start spirit `zin_dark_forest_nobody_enters` and state modifier `
 | `kin_for_cocanoor` | Troll-Kin for Cocanoor | troll_silver | The same offer to Goldoroth; sway +5 |
 | `paths_that_wander` | Paths That Wander | — | Sway −10; a fort |
 | `nobody_enters` | Nobody Enters | stone_hides + old_trees_watch | Sway −10; spirit *The Deep Forest* |
-| `send_them_back_lighter` / `stone_for_the_south` | — | strangers_under_the_eaves | Answers Volgan's envoys either way |
+| `send_them_back_lighter` / `stone_for_the_south` | — | strangers_under_the_eaves | Answers Velkhar's envoys either way |
 
 ### Spirits
 
@@ -853,7 +853,7 @@ The content builder's focus compiler, `tools/content/modules/focus_compiler.mjs`
 
 ### Mechanic names called (all defined elsewhere)
 
-`zin_goldoroth_add_sway`, `zin_dark_add_accord_resolve`, `zin_dark_add_border_tension`, `zin_dark_add_volgan_pact`, `zin_dark_is_tributary`, `zin_dark_is_free_hold`, `zin_dark_is_hold`, `zin_dark.20`, `zin_dark.30`, `zin_dark.31`, `zin_dark.70`, `zin_dark.71`, `zin_dark.75` ([dark_lands.md](../../04_mechanics/dark_lands.md)); `zin_leren_add_lean`, `zin_leren_offer_protection` ([lerendor_narrow_strait.md](../../04_mechanics/lerendor_narrow_strait.md)); `zin_world_add_gathering_dark`; `zin_lost_cause_exists`, `zin_lost_cause_add_strength` ([diplomacy](../../03_gameplay/03_diplomacy_and_factions.md), [Aenor](../../04_mechanics/aenor_court_and_succession.md)); `zin_eindil_add_regard` ([eindil_journey.md](../../04_mechanics/eindil_journey.md)); `zin_politics_set_stance` ([politics](../../00_foundation/02_ideologies_and_politics.md)). Two new mechanic effects are needed: `zin_dark_found_free_moot` and `zin_dark_join_free_moot` (see contract additions in the report).
+`zin_goldoroth_add_sway`, `zin_dark_add_accord_resolve`, `zin_dark_add_border_tension`, `zin_dark_add_velkhar_pact`, `zin_dark_is_tributary`, `zin_dark_is_free_hold`, `zin_dark_is_hold`, `zin_dark.20`, `zin_dark.30`, `zin_dark.31`, `zin_dark.70`, `zin_dark.71`, `zin_dark.75` ([dark_lands.md](../../04_mechanics/dark_lands.md)); `zin_leren_add_lean`, `zin_leren_offer_protection` ([lerendor_narrow_strait.md](../../04_mechanics/lerendor_narrow_strait.md)); `zin_world_add_gathering_dark`; `zin_lost_cause_exists`, `zin_lost_cause_add_strength` ([diplomacy](../../03_gameplay/03_diplomacy_and_factions.md), [Aenor](../../04_mechanics/aenor_court_and_succession.md)); `zin_einar_add_regard` ([einar_journey.md](../../04_mechanics/einar_journey.md)); `zin_politics_set_stance` ([politics](../../00_foundation/02_ideologies_and_politics.md)). Two new mechanic effects are needed: `zin_dark_found_free_moot` and `zin_dark_join_free_moot` (see contract additions in the report).
 
 ### Raw blocks
 
@@ -869,7 +869,7 @@ All icons are catalog keys ([../02_icon_catalog.md](../02_icon_catalog.md)); non
 
 ### Current game state
 
-All six countries run the interim Long Peace tree today; their rulers carry generated names until the characters spec ships, and the game still starts in 1936 until the calendar spec ships. The trees call the Dark Lands, Lerendor, Volgan, Aenor and journey systems, so they are built in phase 6 after those mechanics (phase 3).
+All six countries run the interim Long Peace tree today; their rulers carry generated names until the characters spec ships, and the game still starts in 1936 until the calendar spec ships. The trees call the Dark Lands, Lerendor, Velkhar, Aenor and journey systems, so they are built in phase 6 after those mechanics (phase 3).
 
 ## AI
 
@@ -885,7 +885,7 @@ All six countries run the interim Long Peace tree today; their rulers carry gene
 2. Scan: on 1 Thaw 4A 1748 no focus available to any of the six countries declares war, creates a war goal or adds a claim; the only claim and war-goal effects (`zin_regional_dondor_claim_march`, `zin_regional_dulundur_wargoal_tributaries`) sit behind `at_war_with` Goldoroth.
 3. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation; every called scripted effect and trigger exists in the staged files; no localisation key is shared by a focus and an idea of the same tree.
 4. Scripted tests with forced flags and variables: *Notbuton Asks Parim* sets `zin_dark_petitioned_parim` and the decision Petition Parim becomes unavailable; *Troll Silver* sets `zin_dark_trolls_for_pay`; tributary-only focuses (Bordon's branch D) cannot be taken by a free Bordon, and Moot focuses cannot be taken by a tributary; Dulundur's *The Moot Stone* calls `zin_dark_found_free_moot` only when `zin_regional_dulundur_moot_allowed` holds.
-5. The localisation check finds no "Afrit", no named hold called goblin, no size of Volgan's hosts, and no claim that fire ends Zol's dead in any `zin_regional_*` text of this spec.
+5. The localisation check finds no "Afrit", no named hold called goblin, no size of Velkhar's hosts, and no claim that fire ends Zol's dead in any `zin_regional_*` text of this spec.
 6. One in-game year in the isolated Linux run from 1 Thaw 4A 1748 (historical rule): no Dark Lands war starts, the six trees load without errors in the log, and Dondor completes *Notbuton Asks Parim* and *Notbuton Calls on the North* in 4A 1748.
 
 ## Open questions

@@ -24,7 +24,7 @@ aliases:
 
 *The reign of the Great Necromancer, the destruction of Elzon, and the rise of Afrit as the Deliverer*
 
-**Historical opening, fixed:** the Third Age begins immediately after [[Elzon]] captures [[Middle Lands and Aenor|Aenor]] in **year 2133 of the [[The Second Age of Erdae|Second Age]]**. [[Volgan]] has returned to Erdae but remains too weak to leave the [[Volgans Dead Lands|Dead Lands]]. Elzon rules conquered Aenor in practice while continuing to obey Volgan.
+**Historical opening, fixed:** the Third Age begins immediately after [[Elzon]] captures [[Middle Lands and Aenor|Aenor]] in **year 2133 of the [[The Second Age of Erdae|Second Age]]**. [[Velkhar]] has returned to Erdae but remains too weak to leave the [[Velkhars Dead Lands|Dead Lands]]. Elzon rules conquered Aenor in practice while continuing to obey Velkhar.
 
 **Historical ending, fixed in direction:** Elzon does not remain ruler indefinitely. He ultimately **dies permanently**, Aenor is restored under a good king, and the [[The Fourth Age of Erdae|Fourth Age]] begins with long peace. [[Afrit]] takes a decisive part in Elzon's downfall, then becomes publicly celebrated and worshipped as a **New God and savior**. The truth of his cosmic divine rank has not been settled.
 
@@ -36,7 +36,7 @@ The [[The Second Age of Erdae|Second Age]] lasted **2,133 years**, the longest k
 
 The grand king [[King Edran]] had survived the First Age's wars and guided the early recovery. He eventually died of **disease**, not in battle. His successor kings lacked some of his authority, and Elzon's slow rebuilding of his forces exploited each succession, famine, regional quarrel, and outbreak.
 
-The elves **did not send armies to save Aenor when Elzon invaded**. The refusal arose from Edran's earlier decision to invade the Dead Lands after Volgan's banishment. Elven losses in that failed campaign, commanded against their advice, had broken the political trust created by the Grand Alliance. Individual elves could still take pity on refugees, but the elven kingdoms did not renew their old military oath. This distinction matters in the Third Age: the elves of the [[Erdae and Its Regions|Magical Lands]] resist attacks on their *own* territory, without joining a second grand expedition to liberate men.
+The elves **did not send armies to save Aenor when Elzon invaded**. The refusal arose from Edran's earlier decision to invade the Dead Lands after Velkhar's banishment. Elven losses in that failed campaign, commanded against their advice, had broken the political trust created by the Grand Alliance. Individual elves could still take pity on refugees, but the elven kingdoms did not renew their old military oath. This distinction matters in the Third Age: the elves of the [[Erdae and Its Regions|Magical Lands]] resist attacks on their *own* territory, without joining a second grand expedition to liberate men.
 
 The techniques and institutions that survived the Second Age provide the material foundation for Aenor's resistance. Afrit will later receive public praise for relief and recovery, but the achievements of generations of farmers, physicians, builders, and human rulers should not be erased from the real history.
 
@@ -48,7 +48,7 @@ Elzon's practical rule was a military occupation supported by fear and necromanc
 
 He did not take the ancient royal line into his own family, and he could not legitimately become a descendant of [[Aen]]. Whether he publicly styled himself regent or conqueror is open. A possible epithet for historians is **the Regent of the Graves**, while the earlier working name *Pale Regency* can remain an informal term for his regime.
 
-From the Dead Lands, Volgan gave orders through trusted captains and magical communication. Volgan was still weak. He could not travel to Aenor, take the field in person, or regularly exert his former strength outside his own domain. Elzon therefore made most military and administrative decisions himself, but did not renounce his master.
+From the Dead Lands, Velkhar gave orders through trusted captains and magical communication. Velkhar was still weak. He could not travel to Aenor, take the field in person, or regularly exert his former strength outside his own domain. Elzon therefore made most military and administrative decisions himself, but did not renounce his master.
 
 ### The undead begin to fail
 
@@ -100,7 +100,7 @@ The danger is immense. If Elzon succeeds, his occupation could endure without dr
 
 ## V. Afrit builds the appearance of a savior, years 60 to 113 (proposed)
 
-[[Afrit]] spent the First Age secretly arranging forces against Volgan and the Second Age accumulating worship, bargains, and a wider cult network. His late Second Age ascension has already strengthened him, although its metaphysical nature is unknown.
+[[Afrit]] spent the First Age secretly arranging forces against Velkhar and the Second Age accumulating worship, bargains, and a wider cult network. His late Second Age ascension has already strengthened him, although its metaphysical nature is unknown.
 
 For much of the Third Age his open face is different from the necromancer's. Afrit's followers feed the hungry, keep roads open, shelter displaced families, and fund medical care. His organization spreads through households and communities that otherwise receive little help. The system should draw on genuine Second Age advances in medicine, food storage, sanitation, and agriculture. Some relief may come from Afrit's real supernatural gifts, but much of it depends on ordinary knowledge and labor.
 

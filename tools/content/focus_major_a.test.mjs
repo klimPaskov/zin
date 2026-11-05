@@ -153,15 +153,15 @@ test('No player text holds a banned or modern word (errors and reviews)', () => 
   assert(n > 1000, 'a large set of texts was scanned');
 });
 
-test('The secrets hold: no Afrit or Hidden Council anywhere, and Eindil is named in one gated event only', () => {
+test('The secrets hold: no Afrit or Hidden Council anywhere, and Einar is named in one gated event only', () => {
   for (const t of clean.list) for (const [k, v] of Object.entries(compiled.get(t.id).loc)) {
     assert.doesNotMatch(v, /Afrit|Hidden Council|demon/i, k);
-    if (/Eindil|\bson of Ein\b/i.test(v)) assert.equal(k, 'zin_gala.11.d', 'only the naming event says the name');
+    if (/Einar|\bson of Ein\b/i.test(v)) assert.equal(k, 'zin_gala.11.d', 'only the naming event says the name');
   }
   const naming = focus(RAW, 'gala', 'name_in_the_water');
-  assert(naming.available.some(c => c.global_flag === 'zin_eindil_named'), 'the focus that fires the naming needs the flag');
-  assert.doesNotMatch(compiled.get('aenor').loc.zin_aenor_son_of_ein, /Ein|Eindil/, 'the stranger has no name in a visible focus name');
-  assert.doesNotMatch(compiled.get('aenor').loc.zin_aenor_rangers_of_selen_desc + compiled.get('aenor').loc['zin_aenor.506.d'], /Alleria/);
+  assert(naming.available.some(c => c.global_flag === 'zin_einar_named'), 'the focus that fires the naming needs the flag');
+  assert.doesNotMatch(compiled.get('aenor').loc.zin_aenor_son_of_ein, /Ein|Einar/, 'the stranger has no name in a visible focus name');
+  assert.doesNotMatch(compiled.get('aenor').loc.zin_aenor_rangers_of_selen_desc + compiled.get('aenor').loc['zin_aenor.506.d'], /Luisa/);
 });
 
 test('Texts use Windows-1252 only and the secrets of the lore stay closed', () => {
@@ -213,14 +213,14 @@ test('Branch roots follow the branch rules of the specs', () => {
   needs('aenor', 'send_for_the_stranger', 'zin_aenor_ruled_by_captains');
   needs('aenor', 'retake_parim', 'zin_aenor_parim_lost');
   needs('aenor', 'poison_in_the_cup', 'zin_golden_king_plot_exposed');
-  needs('aenor', 'a_kingdom_of_ruins', 'zin_eindil_crowned');
+  needs('aenor', 'a_kingdom_of_ruins', 'zin_einar_crowned');
   needs('gala', 'king_has_fallen', 'zin_lorien_dead');
   needs('gala', 'stranger_from_islands', 'zin_gala_stage_5');
   needs('goldoroth', 'hour_of_the_black_iron', 'zin_goldoroth_war_open');
   needs('goldoroth', 'dead_on_the_dark_shore', 'zin_zol_rising');
   needs('coldor', 'the_world_beyond_the_ice', 'zin_war_of_last_crowns');
   assert.deepEqual(focus(RAW, 'coldor', 'the_empty_hall').allow_branch, [{ global_flag: 'zin_horos_dead' }]);
-  assert.deepEqual(focus(RAW, 'coldor', 'word_from_the_far_ice').allow_branch, [{ global_flag: 'zin_eindil_awake' }]);
+  assert.deepEqual(focus(RAW, 'coldor', 'word_from_the_far_ice').allow_branch, [{ global_flag: 'zin_einar_awake' }]);
   assert.equal(focus(RAW, 'gala', 'king_has_fallen').prerequisite, undefined, 'After the King is free-standing');
 });
 
@@ -334,5 +334,5 @@ test('The merged registry is a superset of the shared one and loadRegistry still
   assert(shared.has('global_flags', 'zin_afrit_revealed') || !shared.has('global_flags', 'zin_golden_king_dead'));
   assert(merged.has('global_flags', 'zin_golden_king_dead'));
   assert(merged.has('scripted_effects', 'zin_aenor_add_court_corruption'));
-  assert(merged.branch.refreshed_flags.has('zin_eindil_awake') && merged.branch.refreshed_flags.has('zin_horos_dead'));
+  assert(merged.branch.refreshed_flags.has('zin_einar_awake') && merged.branch.refreshed_flags.has('zin_horos_dead'));
 });

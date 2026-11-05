@@ -1,6 +1,6 @@
 # Middle Lands regional focus trees
 
-**Status:** Ready. Reviewed 19 October 2026 against CONVENTIONS "Status"; integrated 19 October 2026. **Priority:** 6. **Phase:** 6 (tier B). Selen's branch E may be built early in Phase 5, because Eindil's journey reads its flags.
+**Status:** Ready. Reviewed 19 October 2026 against CONVENTIONS "Status"; integrated 19 October 2026. **Priority:** 6. **Phase:** 6 (tier B). Selen's branch E may be built early in Phase 5, because Einar's journey reads its flags.
 
 ## Purpose
 
@@ -9,8 +9,8 @@ This spec gives each of the eleven tier B countries of the Middle Lands and Aeno
 - the Concord charters and `zin_concord_loyalty` ([Aenor's court and succession](../../04_mechanics/aenor_court_and_succession.md));
 - the Lost Cause's frontier companies and the four-camp succession (same spec);
 - the Deliverer's Houses and `zin_footholds` ([Afrit's Hidden Council](../../04_mechanics/afrit_hidden_council.md));
-- Eindil's stage 8 in Selen and his coalition ([Eindil's journey](../../04_mechanics/eindil_journey.md));
-- Volgan's march and Mirolon's warnings ([Volgan](../../04_mechanics/volgan_southern_dominion.md), [Mirolon tree](../major/mirolon.md));
+- Einar's stage 8 in Selen and his coalition ([Einar's journey](../../04_mechanics/einar_journey.md));
+- Velkhar's march and Mirolon's warnings ([Velkhar](../../04_mechanics/velkhar_southern_dominion.md), [Mirolon tree](../major/mirolon.md));
 - the Great Wall, its customs and the elves ([elves, the Wall and dragons](../../04_mechanics/elves_wall_and_dragons.md));
 - the Western Crossing's landing on Aenor Isle ([Western Crossing](../../04_mechanics/western_crossing.md));
 - Zol's dead, the Gathering Dark and the War of the Last Crowns ([world tension](../../03_gameplay/05_world_tension_and_endings.md)).
@@ -21,9 +21,9 @@ Section 12 adds the tree of **Burrikkrit**, the hobgoblin king's warren-kingdom 
 
 ## Lore basis
 
-**Established** (vault): Aenor leads 26 satellites in the Middle Kingdom Concord, among them Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Asgard and Herez; the Cursed Lands and Bloody Forest resist the crown (working table). Selen is the land of rangers; Alleria of Selen is a ranger and archer who helps Eindil at the palace. Kilinti's people are ents (and forest peoples); Hiloron's are giants; the riders of Hunhun are a regional tradition of men; the Aenor Isle houses are a people of men; Asgard lies on Aenor Isle. The Great Wall of Aenor runs from the Organ Mountains past Lunhrim and around Kingson. Some men believe Eindil's warnings, "especially frontier troops, scholars of the First Men and branches of the Lost Cause"; Alleria investigates and protects him. "Men of Selen" join his temporary coalition. Volgan retakes Mirolon and moves north; Zol's dead come through islands and straits; western rulers seize the capital. The start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace.
+**Established** (vault): Aenor leads 26 satellites in the Middle Kingdom Concord, among them Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Asgard and Herez; the Cursed Lands and Bloody Forest resist the crown (working table). Selen is the land of rangers; Luisa of Selen is a ranger and archer who helps Einar at the palace. Kilinti's people are ents (and forest peoples); Hiloron's are giants; the riders of Hunhun are a regional tradition of men; the Aenor Isle houses are a people of men; Asgard lies on Aenor Isle. The Great Wall of Aenor runs from the Organ Mountains past Lunhrim and around Kingson. Some men believe Einar's warnings, "especially frontier troops, scholars of the First Men and branches of the Lost Cause"; Luisa investigates and protects him. "Men of Selen" join his temporary coalition. Velkhar retakes Mirolon and moves north; Zol's dead come through islands and straits; western rulers seize the capital. The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
 
-**Proposed in the vault, used here:** the Charters of Parim (4A 3); Harion of Selen, the first restored king; the Wall Accord (4A 96); the universities of Parim and Selen (4A 340); Hiloron's memory of Dardan's crossings; Asgard as the first port Aenoran ships reached; Mirolon's warning of 4A 1736; Alleria's earlier role (she investigates, shelters and recovers him).
+**Proposed in the vault, used here:** the Charters of Parim (4A 3); Harion of Selen, the first restored king; the Wall Accord (4A 96); the universities of Parim and Selen (4A 340); Hiloron's memory of Dardan's crossings; Asgard as the first port Aenoran ships reached; Mirolon's warning of 4A 1736; Luisa's earlier role (she investigates, shelters and recovers him).
 
 **Proposed here:** every focus, spirit, event, character, number and route below; the Eight Towns of Noleksun; the Hundreds of Konori; the Great Moot of Kilinti; the four houses of Aenor Isle; the barrows of the Cursed Lands; the Redbark tribes; every leader and advisor named in the court tables (rulers come from [02_characters.md](../../02_lore/02_characters.md)).
 
@@ -33,10 +33,10 @@ Section 12 adds the tree of **Burrikkrit**, the hobgoblin king's warren-kingdom 
 
 ### Rules for every tree in this file
 
-1. **Peace at the start.** On 1 Thaw 4A 1748 every available focus is about courts, charters, fields, roads, forts, herds, envoys or watching. Concord dominions cannot declare war (autonomy `zin_autonomy_chartered_dominion`). The two free enclaves get no war goal before a story flag. War branches open only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_volgan_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, `zin_eindil_returned`) or from being at war.
+1. **Peace at the start.** On 1 Thaw 4A 1748 every available focus is about courts, charters, fields, roads, forts, herds, envoys or watching. Concord dominions cannot declare war (autonomy `zin_autonomy_chartered_dominion`). The two free enclaves get no war goal before a story flag. War branches open only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_velkhar_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, `zin_einar_returned`) or from being at war.
 2. **The secret.** No focus, spirit or event text names Afrit, calls the Deliverer a demon or names the Hidden Council. Text that differs after the reveal uses `zin_afrit_secret_kept`. The Houses of the First Light, the temples and "the Deliverer's almoners" are safe words.
-3. **Eindil.** Focus names and descriptions are visible to everyone from the first day, so they never contain "Eindil". They say "the Stranger" or "the Heir"; descriptions that must name him use `[zin_loc_eindil]`. Event text may name him only in events that cannot fire before `zin_eindil_named`.
-4. **Open questions stay open.** No text gives the Golden King's name or kin, Merovan's fate, Volgan's spiritual fate, who administers Zol's Mistake, or what the Cursed Lands hide.
+3. **Einar.** Focus names and descriptions are visible to everyone from the first day, so they never contain "Einar". They say "the Stranger" or "the Heir"; descriptions that must name him use `[zin_loc_einar]`. Event text may name him only in events that cannot fire before `zin_einar_named`.
+4. **Open questions stay open.** No text gives the Golden King's name or kin, Merovan's fate, Velkhar's spiritual fate, who administers Zol's Mistake, or what the Cursed Lands hide.
 5. **Dominion and free.** Branches that use the charter mechanic carry `check zin_aenor_is_concord_dominion` in `available`, so a dominion that secedes keeps its tree but loses those focuses; the trees offer a free road for that case.
 
 ### Effect notation
@@ -55,13 +55,13 @@ The compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compi
 | `camp(c, v)` | `call zin_concord_back_camp {camp: c, value: v}`: adds to a succession camp in the ruling Aenor realm; does nothing before `zin_golden_king_dead` |
 | `lost_cause(v)` | `call zin_lost_cause_add_strength {value: v}` |
 | `footholds(v)` | `call zin_afrit_add_footholds {value: v}` on ROOT |
-| `regard(v)`, `renown(v)` | `call zin_eindil_add_regard {value: v}` (on ROOT), `call zin_eindil_add_renown {value: v}` |
-| `coalition` | `call zin_eindil_join_coalition` |
+| `regard(v)`, `renown(v)` | `call zin_einar_add_regard {value: v}` (on ROOT), `call zin_einar_add_renown {value: v}` |
+| `coalition` | `call zin_einar_join_coalition` |
 | `gd(v)` | `call zin_world_add_gathering_dark {value: v}` |
 | `grievance(v)` | `call zin_elves_add_wall_grievance {value: v}` |
 | `event k`, `event_for X k` | this tree's event `k` |
-| `Story` | `available`: any of `zin_war_of_last_crowns`, `zin_volgan_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, or `at_war` |
-| `End` | `available`: any of `zin_eindil_crowned`, `zin_afrit_dead`, or (not `at_war` and after `1758.3.1`) |
+| `Story` | `available`: any of `zin_war_of_last_crowns`, `zin_velkhar_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, or `at_war` |
+| `End` | `available`: any of `zin_einar_crowned`, `zin_afrit_dead`, or (not `at_war` and after `1758.3.1`) |
 
 Prerequisites: `a + b` means a and b; `a / b` means a or b; brackets group; every name is a focus key of the same tree. "Excl." lists mutually exclusive focuses, on both sides. **Bold** names mark the key focuses of each tree. Days are 35 or 70. Positions are `x,y`; branches occupy the columns given. The Icon column names a key of the [icon catalog](../02_icon_catalog.md) (sprite `GFX_focus_zin_<key>`); a spirit uses the icon of the first focus that adds it; the Picture column names an event picture key (`GFX_zin_evt_<key>`, standard crop). "Concord dominion" in `available` is `check zin_aenor_is_concord_dominion`; "hist 0" and "hist ×f" are AI modifiers while `check zin_rules_is_historical` holds; `FREE` and `PLAUSIBLE` are values of the game rule `zin_rule_historical_path`.
 
@@ -87,7 +87,7 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 
 ### Role in the story
 
-- **Historical path (proposed timing):** quiet petitions and taxes in 1748–1750; at the Golden King's death Selen keeps order and stays a dominion; in 1754 the Stranger comes ashore on Selen's coast and Alleria shelters him; Selen heeds the warning and swears to the Heir in 1755; in 1757 Selen raises the Host of Eindil (the journey's stage 9); in 1758 its rangers search the ravine; in 1759 Alleria is at the palace; after the coronation Selen drops the Host's name and stays a free realm bound by treaty, not crown.
+- **Historical path (proposed timing):** quiet petitions and taxes in 1748–1750; at the Golden King's death Selen keeps order and stays a dominion; in 1754 the Stranger comes ashore on Selen's coast and Luisa shelters him; Selen heeds the warning and swears to the Heir in 1755; in 1757 Selen raises the Host of Einar (the journey's stage 9); in 1758 its rangers search the ravine; in 1759 Luisa is at the palace; after the coronation Selen drops the Host's name and stays a free realm bound by treaty, not crown.
 - **War of the Last Crowns:** the frontier and scholarly heart of the resistance; the core of the Host; the first realm to refuse the court's denunciation.
 - **Alternatives:** Selen leads the Free Dominions out of the Concord; or it hands the Stranger to the court; or it keeps the charter and fights for Parim's order.
 
@@ -96,7 +96,7 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | Id | Name | Role | Traits / skill |
 | --- | --- | --- | --- |
 | `<Selen>_zin_ruler` | First Warden Daeric Svenlor | Country leader (character spec) | `zin_trait_free_dominion` |
-| `zin_alleria` | Alleria of Selen | Corps commander (contract) | skill 3; `ranger`, `ambusher` |
+| `zin_luisa` | Luisa of Selen | Corps commander (contract) | skill 3; `ranger`, `ambusher` |
 | `zin_regional_selen_morrade` | Provost Ellan Morrade | Political advisor | `zin_adv_sage` |
 | `zin_regional_selen_fenwar` | Granary-Mistress Odile Fenwar | Political advisor | `zin_adv_treasurer` |
 | `zin_regional_selen_talvery` | Ranger-Captain Joss Talvery | Political advisor | `zin_adv_muster_master` |
@@ -106,13 +106,13 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 
 | Br. | Branch | Columns | Opens | Focuses | Drives |
 | --- | --- | --- | --- | ---: | --- |
-| A | The Rangers of Selen | 0–4 | start | 8 | rangers, Alleria's company |
+| A | The Rangers of Selen | 0–4 | start | 8 | rangers, Luisa's company |
 | B | Harion's Country | 5–9 | start | 8 | the Wardens' Moot, the university, petitions |
 | C | Fields and Forges | 10–13 | start | 7 | economy |
 | D | The Frontier Watch | 14–17 | start | 6 | Lost Cause strength, the Houses, the coast |
-| E | The Stranger on the Shore | 18–21 | `zin_eindil_named` | 7 | regard, renown, the oath |
+| E | The Stranger on the Shore | 18–21 | `zin_einar_named` | 7 | regard, renown, the oath |
 | F | The Thirty Days | 5–9 | `zin_golden_king_dead` | 5 | camp backing, secession |
-| G | The Host of the Heir | 15–19 | Story or `zin_eindil_returned` | 6 | the Host, the ravine, the palace |
+| G | The Host of the Heir | 15–19 | Story or `zin_einar_returned` | 6 | the Host, the ravine, the palace |
 
 ### Focuses
 
@@ -120,10 +120,10 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | --- | --- | --- | --- | --- | --- | --- | ---: | --- |
 | A | `rangers_of_selen` | **The Rangers of Selen** | `ranger_cloak` | — | — | 2,0 | 35 | army_xp 10; spirit `ranger_lodges` |
 | A | `the_long_patrol` | The Long Patrol | `scout_lantern` | rangers_of_selen | — | 1,1 | 35 | army_xp 10; res [zin_cat_bows] 0.5 ×1 |
-| A | `alleria_s_company` | **Alleria's Company** | `ranger_cloak` | rangers_of_selen | — | 3,1 | 70 | army_xp 15; `call zin_regional_selen_raise_rangers` (one ranger division, "The Greenwood Company", led by `zin_alleria` while Selen employs her) |
+| A | `luisa_s_company` | **Luisa's Company** | `ranger_cloak` | rangers_of_selen | — | 3,1 | 70 | army_xp 15; `call zin_regional_selen_raise_rangers` (one ranger division, "The Greenwood Company", led by `zin_luisa` while Selen employs her) |
 | A | `woodcraft_and_bow` | Woodcraft and Bow | `bow_archers` | the_long_patrol | — | 0,2 | 70 | res [zin_cat_bows] 0.5 ×2 |
-| A | `lodges_on_every_road` | Lodges on Every Road | `roads_paved` | the_long_patrol / alleria_s_company | — | 2,2 | 70 | swap ranger_lodges→ranger_lodges_2 |
-| A | `hunters_of_the_coast` | Hunters of the Coast | `lighthouse` | alleria_s_company | — | 4,2 | 35 | bld coastal_bunker 1 @random_coastal; event `ranger_reports` |
+| A | `lodges_on_every_road` | Lodges on Every Road | `roads_paved` | the_long_patrol / luisa_s_company | — | 2,2 | 70 | swap ranger_lodges→ranger_lodges_2 |
+| A | `hunters_of_the_coast` | Hunters of the Coast | `lighthouse` | luisa_s_company | — | 4,2 | 35 | bld coastal_bunker 1 @random_coastal; event `ranger_reports` |
 | A | `the_greenwood_ways` | The Greenwood Ways | `forest_ancient` | woodcraft_and_bow / lodges_on_every_road | — | 1,3 | 70 | spirit `greenwood_ways` |
 | A | `warden_host` | The Warden Host | `levy_muster` | lodges_on_every_road + hunters_of_the_coast | — | 3,3 | 70 | mp 3000; spirit `warden_host` |
 | B | `harions_country` | **Harion's Country** | `seal_royal` | — | — | 7,0 | 35 | pp 50; stab 0.03; spirit `the_restorers_land` |
@@ -147,22 +147,22 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | D | `count_the_almoners` | Count the Almoners | `house_first_light` | companies_for_the_league | — | 14,2 | 35 | Avail: flag `zin_selen_genealogies`, after 1749.3.1, `zin_footholds` ≥ 1. `call zin_regional_selen_suspect_houses` (country flag `zin_afrit_suspicious` for 730 days, which opens the world systems' *Close the Houses*; `zin_afrit_add_veil` −2). hist 0 |
 | D | `the_coast_watch` | The Coast Watch | `beacon` | eyes_on_the_south | — | 16,2 | 70 | bld coastal_bunker 1 @random_coastal; bld naval_base 1 @random_coastal |
 | D | `the_frontier_hub` | **The Frontier Hub** | `war_council_map` | companies_for_the_league + eyes_on_the_south | — | 15,3 | 70 | lost_cause(10); spirit `frontier_hub` |
-| E | `rumours_of_an_heir` | Rumours of an Heir | `scroll_sealed` | — | — | 20,0 | 35 | Avail: `zin_eindil_named`. pp 25; regard(5); flag `zin_selen_heard_of_heir` |
-| E | `alleria_investigates` | **Alleria Investigates** | `footprints_snow` | rumours_of_an_heir | — | 19,1 | 35 | Avail: global `zin_eindil_stage` above 7. regard(10); renown(3); event `alleria_reports` |
-| E | `the_rangers_shelter` | The Rangers' Shelter | `ranger_cloak` | rumours_of_an_heir | — | 21,1 | 70 | Avail: `check zin_eindil_is_host`. regard(10); spirit `shelter_of_the_stranger` |
-| E | `heed_the_warning` | Heed the Warning | `beacon` | alleria_investigates / the_rangers_shelter | — | 20,2 | 35 | Avail: `zin_eindil_stage` above 7. If not flag `zin_eindil_heeded`: flag `zin_eindil_heeded`, timed `zin_eindil_warning_heeded` 730; else ws 0.03. regard(10) |
-| E | `proof_in_the_rolls` | **Proof in the Old Rolls** | `heir_rolls` | alleria_investigates + scholars_of_the_first_men | — | 18,3 | 70 | renown(5); camp(host, 10); flag `zin_selen_proof_of_blood`; `call zin_afrit_add_veil {value: -4}` |
-| E | `keep_him_hidden` | Keep Him Hidden | `scout_lantern` | the_rangers_shelter | — | 21,3 | 35 | Avail: `check zin_eindil_is_host`. flag `zin_selen_hidden_paths` (proposed hook: the journey's discovery roll −10 %) |
-| E | `oath_to_the_heir` | **An Oath to the Heir** | `lone_sword` | proof_in_the_rolls / heed_the_warning | — | 19,4 | 70 | Avail: after 1755.3.1; `check zin_eindil_friend`; global `zin_eindil_renown` ≥ 40. flag `zin_eindil_sworn`; regard(15) |
+| E | `rumours_of_an_heir` | Rumours of an Heir | `scroll_sealed` | — | — | 20,0 | 35 | Avail: `zin_einar_named`. pp 25; regard(5); flag `zin_selen_heard_of_heir` |
+| E | `luisa_investigates` | **Luisa Investigates** | `footprints_snow` | rumours_of_an_heir | — | 19,1 | 35 | Avail: global `zin_einar_stage` above 7. regard(10); renown(3); event `luisa_reports` |
+| E | `the_rangers_shelter` | The Rangers' Shelter | `ranger_cloak` | rumours_of_an_heir | — | 21,1 | 70 | Avail: `check zin_einar_is_host`. regard(10); spirit `shelter_of_the_stranger` |
+| E | `heed_the_warning` | Heed the Warning | `beacon` | luisa_investigates / the_rangers_shelter | — | 20,2 | 35 | Avail: `zin_einar_stage` above 7. If not flag `zin_einar_heeded`: flag `zin_einar_heeded`, timed `zin_einar_warning_heeded` 730; else ws 0.03. regard(10) |
+| E | `proof_in_the_rolls` | **Proof in the Old Rolls** | `heir_rolls` | luisa_investigates + scholars_of_the_first_men | — | 18,3 | 70 | renown(5); camp(host, 10); flag `zin_selen_proof_of_blood`; `call zin_afrit_add_veil {value: -4}` |
+| E | `keep_him_hidden` | Keep Him Hidden | `scout_lantern` | the_rangers_shelter | — | 21,3 | 35 | Avail: `check zin_einar_is_host`. flag `zin_selen_hidden_paths` (proposed hook: the journey's discovery roll −10 %) |
+| E | `oath_to_the_heir` | **An Oath to the Heir** | `lone_sword` | proof_in_the_rolls / heed_the_warning | — | 19,4 | 70 | Avail: after 1755.3.1; `check zin_einar_friend`; global `zin_einar_renown` ≥ 40. flag `zin_einar_sworn`; regard(15) |
 | F | `mourning_in_selen` | Mourning in Selen | `empty_throne` | — | — | 7,5 | 35 | Avail: `zin_golden_king_dead`. pp 50; stab 0.03 |
 | F | `for_the_free_dominions` | For the Free Dominions | `chain_broken` | mourning_in_selen | for_order_in_parim, for_the_strangers_host | 5,6 | 35 | Avail: Concord dominion. camp(dominions, 10); loyalty(−5). hist 0 |
 | F | `for_order_in_parim` | For Order in Parim | `palace_parim` | mourning_in_selen | for_the_free_dominions, for_the_strangers_host | 7,6 | 35 | loyalty(8); stab 0.03 |
 | F | `for_the_strangers_host` | For the Stranger's Host | `lone_sword` | mourning_in_selen | for_the_free_dominions, for_order_in_parim | 9,6 | 35 | Avail: `check zin_aenor_host_available`. camp(host, 10); regard(10) |
 | F | `break_the_charter` | Break the Charter | `chain_broken` | for_the_free_dominions | — | 5,7 | 35 | Avail: Concord dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. `call zin_aenor_secede_dominion` (Selen joins the Free Dominions). hist 0 |
-| G | `selen_under_arms` | Selen Under Arms | `war_drums` | — | — | 17,6 | 35 | Avail: Story or `zin_eindil_returned`. ws 0.10; spirit `selen_under_arms` |
-| G | `men_of_selen` | **The Men of Selen** | `banner_league` | selen_under_arms | — | 15,7 | 70 | Avail: `zin_eindil_returned`. If not `check zin_eindil_is_host`: coalition; `call zin_eindil_aid_host {manpower: 3000, equipment: 300}`. regard(10); remove `shelter_of_the_stranger` |
-| G | `the_ravine_road` | The Ravine Road | `cliff_edge` | selen_under_arms | — | 17,7 | 35 | Avail: `zin_eindil_cast_down`, not `zin_afrit_dead`. army_xp 10; regard(10) |
-| G | `the_old_service_passages` | The Old Service Passages | `scout_lantern` | selen_under_arms | — | 19,7 | 70 | Avail: `zin_eindil_cast_down`; Selen employs `zin_alleria`. flag `zin_selen_knows_the_passages` (proposed hook: the Host's *Find the Old Service Passages* takes 15 days, not 30) |
+| G | `selen_under_arms` | Selen Under Arms | `war_drums` | — | — | 17,6 | 35 | Avail: Story or `zin_einar_returned`. ws 0.10; spirit `selen_under_arms` |
+| G | `men_of_selen` | **The Men of Selen** | `banner_league` | selen_under_arms | — | 15,7 | 70 | Avail: `zin_einar_returned`. If not `check zin_einar_is_host`: coalition; `call zin_einar_aid_host {manpower: 3000, equipment: 300}`. regard(10); remove `shelter_of_the_stranger` |
+| G | `the_ravine_road` | The Ravine Road | `cliff_edge` | selen_under_arms | — | 17,7 | 35 | Avail: `zin_einar_cast_down`, not `zin_afrit_dead`. army_xp 10; regard(10) |
+| G | `the_old_service_passages` | The Old Service Passages | `scout_lantern` | selen_under_arms | — | 19,7 | 70 | Avail: `zin_einar_cast_down`; Selen employs `zin_luisa`. flag `zin_selen_knows_the_passages` (proposed hook: the Host's *Find the Old Service Passages* takes 15 days, not 30) |
 | G | `free_banners_of_selen` | Free Banners of Selen | `banner_plain` | men_of_selen / the_ravine_road | — | 16,8 | 70 | spirit `free_banners` |
 | G | `a_treaty_not_a_crown` | **A Treaty, Not a Crown** | `scroll_treaty` | free_banners_of_selen / the_old_service_passages | — | 18,9 | 70 | Avail: End. pp 100; stab 0.10; remove `selen_under_arms`; spirit `peace_of_the_wardens` |
 
@@ -182,7 +182,7 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | `selen_granaries` | The Granaries of Selen | `stability_factor` 0.03, `monthly_population` 0.05 | permanent |
 | `lake_trade` | Trade with the Great Lake | `trade_opinion_factor` 0.15, `consumer_goods_factor` −0.02 | permanent |
 | `frontier_hub` | The Frontier Hub | `experience_gain_army_factor` 0.10, `army_org_factor` 0.03 | permanent |
-| `shelter_of_the_stranger` | The Stranger Sheltered | `civilian_intel_factor` 0.10, `enemy_operative_detection_chance_factor` 0.15 | removed by *The Men of Selen* (after `zin_eindil_returned`) |
+| `shelter_of_the_stranger` | The Stranger Sheltered | `civilian_intel_factor` 0.10, `enemy_operative_detection_chance_factor` 0.15 | removed by *The Men of Selen* (after `zin_einar_returned`) |
 | `selen_under_arms` | Selen Under Arms | `army_core_defence_factor` 0.10, `conscription_factor` 0.05 | until *A Treaty, Not a Crown* |
 | `free_banners` | Free Banners of Selen | `army_morale_factor` 0.10, `war_support_factor` 0.05 | permanent |
 | `peace_of_the_wardens` | The Wardens' Peace | `stability_factor` 0.10, `production_speed_buildings_factor` 0.10 | permanent |
@@ -194,13 +194,13 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | `ranger_reports` (1) | The Rangers' Reports | `generic_wilds` | Selen | *Hunters of the Coast* | A band of landless men camps on the coast road. **Hang the leaders** (stab 0.02, ws 0.02) / **Enlist them** (mp 500, army_xp 5; AI) / **Send them to the Houses** (stab 0.02) |
 | `the_kings_taxes` (2) | The King's Taxes | `generic_court` | Selen | *The King's Taxes* | Parim's tax-farmers ask a new levy. **Pay it** (pp −50, loyalty(5); AI hist) / **Protest to the Moot** (loyalty(−5), stab 0.03) |
 | `southern_rumours` (3) | Rumours from the South | `generic_wilds` | Selen | *Eyes on the South* | Rangers hear of dust on roads beyond Herez. **Send word to Parim** (lost_cause(2); `for_country Mirolon: call zin_mirolon_add_proof {value: 2}` if Mirolon exists; AI) / **Keep the rangers watching** (timed `ranger_watch` 365: `army_intel_factor` 0.10) |
-| `alleria_reports` (4) | Alleria's Report | `generic_wilds` | Selen | *Alleria Investigates* | Only after `zin_eindil_named`. Alleria has walked with the Stranger and believes he is [zin_loc_eindil], son of Ein. **Bring him before the Moot** (regard(5), renown(3); AI) / **Keep it among the rangers** (regard(5); flag `zin_selen_rangers_silent`). Never says who the king in Parim is |
+| `luisa_reports` (4) | Luisa's Report | `generic_wilds` | Selen | *Luisa Investigates* | Only after `zin_einar_named`. Luisa has walked with the Stranger and believes he is [zin_loc_einar], son of Ein. **Bring him before the Moot** (regard(5), renown(3); AI) / **Keep it among the rangers** (regard(5); flag `zin_selen_rangers_silent`). Never says who the king in Parim is |
 
 ### Tree scripts
 
 | Name | Kind | Does |
 | --- | --- | --- |
-| `zin_regional_selen_raise_rangers` | scripted effect | Creates template "The Greenwood Company" (6 × `zin_men_rangers`, 2 × `zin_men_archers`, scouts) and one division at the capital; assigns `zin_alleria` if Selen employs her |
+| `zin_regional_selen_raise_rangers` | scripted effect | Creates template "The Greenwood Company" (6 × `zin_men_rangers`, 2 × `zin_men_archers`, scouts) and one division at the capital; assigns `zin_luisa` if Selen employs her |
 | `zin_regional_selen_suspect_houses` | scripted effect | `set_country_flag = { flag = zin_afrit_suspicious days = 730 }`; `zin_afrit_add_veil = { value = -2 }` |
 
 ### AI
@@ -210,8 +210,8 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | 1748 | harions_country, rangers_of_selen, fields_and_forges, the_wardens_moot, the_long_patrol, university_of_selen |
 | 1749 | the_kings_taxes (pay), granaries_of_selen, river_mills, the_frontier_watch, companies_for_the_league, lodges_on_every_road |
 | 1750 | scholars_of_the_first_men, eyes_on_the_south, woodcraft_and_bow, the_ploughmens_roads; at the King's death mourning_in_selen, for_order_in_parim |
-| 1751–1753 | harions_heirs, the_frontier_hub, smithies_of_selen, trade_with_the_lake, the_greenwood_ways, alleria_s_company, hunters_of_the_coast, warden_host, the_coast_watch, rumours_of_an_heir |
-| 1754 | alleria_investigates, the_rangers_shelter, heed_the_warning, proof_in_the_rolls, keep_him_hidden |
+| 1751–1753 | harions_heirs, the_frontier_hub, smithies_of_selen, trade_with_the_lake, the_greenwood_ways, luisa_s_company, hunters_of_the_coast, warden_host, the_coast_watch, rumours_of_an_heir |
+| 1754 | luisa_investigates, the_rangers_shelter, heed_the_warning, proof_in_the_rolls, keep_him_hidden |
 | 1755–1756 | oath_to_the_heir, selen_under_arms, armouries_of_selen |
 | 1757–1759 | men_of_selen, free_banners_of_selen, the_ravine_road, the_old_service_passages |
 | 1760 | a_treaty_not_a_crown |
@@ -294,7 +294,7 @@ Noleksun is the Concord's south-eastern frontier: eight valley towns that share 
 | E | `the_frontier_burns` | The Frontier Burns | `war_drums` | — | — | 9,6 | 35 | Avail: Story. ws 0.10; spirit `frontier_burns` |
 | E | `hold_the_valleys` | Hold the Valleys | `fort_wall` | the_frontier_burns | — | 8,7 | 70 | bld bunker 2 @capital; mp 3000 |
 | E | `the_free_muster` | The Free Muster | `levy_muster` | the_frontier_burns | — | 10,7 | 70 | Avail: at war. mp 5000; army_xp 10 |
-| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | hold_the_valleys / the_free_muster | — | 8,8 | 70 | Avail: `zin_eindil_returned`. coalition; regard(15) |
+| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | hold_the_valleys / the_free_muster | — | 8,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(15) |
 | E | `the_eight_rebuild` | The Eight Rebuild | `workshop_tools` | hold_the_valleys / the_free_muster | — | 10,8 | 70 | Avail: End. pp 100; stab 0.05; remove `frontier_burns` |
 
 ### Spirits
@@ -356,7 +356,7 @@ Herez holds the southern marches of the Concord, where the Middle Lands fall awa
 
 ### Role in the story
 
-- **Historical path:** Herez hears Mirolon's warnings and may answer them (the Mirolon tree's events); when Volgan retakes Mirolon and marches (4A 1755), his war goal names Herez; the marches burn first. Herez may shelter Mirolon's exiled court. It is occupied or broken by 1756, resists, and is restored after Volgan's body is broken in 1757.
+- **Historical path:** Herez hears Mirolon's warnings and may answer them (the Mirolon tree's events); when Velkhar retakes Mirolon and marches (4A 1755), his war goal names Herez; the marches burn first. Herez may shelter Mirolon's exiled court. It is occupied or broken by 1756, resists, and is restored after Velkhar's body is broken in 1757.
 - **War of the Last Crowns:** the southern front of the Middle Lands.
 - **Alternatives:** a fortified Herez that holds the marches with Mirolon; or a seceded Herez in Mirolon's Warden League.
 
@@ -378,7 +378,7 @@ Herez holds the southern marches of the Concord, where the Middle Lands fall awa
 | B | Friends Across the Border | 5–8 | start (needs Mirolon) | 6 |
 | C | The Marcher Lords | 10–12 | start | 7 |
 | D | Parim and the Charter | 14–16 | start | 4 |
-| E | The Storm from the South | 6–11 | `zin_volgan_marches` or at war with Volgan | 7 |
+| E | The Storm from the South | 6–11 | `zin_velkhar_marches` or at war with Velkhar | 7 |
 
 ### Focuses
 
@@ -409,13 +409,13 @@ Herez holds the southern marches of the Concord, where the Middle Lands fall awa
 | D | `petition_for_shields` | Petition for Shields | `charter_shield` | the_march_charter | — | 14,1 | 35 | Avail: Concord dominion. petition(shield) |
 | D | `the_kings_garrison` | Ask for the King's Garrison | `levy_muster` | the_march_charter | — | 16,1 | 70 | Avail: Concord dominion. event_for overlord `herez_asks_for_garrison` |
 | D | `southern_shield_of_the_concord` | The Southern Shield of the Concord | `concord_circle` | petition_for_shields / the_kings_garrison | — | 15,2 | 70 | loyalty(5); spirit `concord_shield_south` |
-| E | `the_storm_breaks` | **The Storm Breaks** | `war_drums` | — | — | 9,6 | 35 | Avail: `zin_volgan_marches`, or at war with Volgan. ws 0.10; spirit `storm_from_the_south` |
+| E | `the_storm_breaks` | **The Storm Breaks** | `war_drums` | — | — | 9,6 | 35 | Avail: `zin_velkhar_marches`, or at war with Velkhar. ws 0.10; spirit `storm_from_the_south` |
 | E | `hold_every_ford` | Hold Every Ford | `river_ford` | the_storm_breaks | — | 7,7 | 70 | bld bunker 1 @random_owned ×2 |
 | E | `call_the_concord` | Call the Concord | `concord_circle` | the_storm_breaks | — | 9,7 | 35 | ws 0.05; army_xp 10; lost_cause(3) |
 | E | `marches_in_the_dark` | The Marches in the Dark | `scout_lantern` | the_storm_breaks | — | 11,7 | 70 | Avail: `check zin_regional_herez_cores_occupied`. spirit `marcher_resistance` |
 | E | `the_southern_front` | The Southern Front | `war_council_map` | hold_every_ford / call_the_concord | — | 8,8 | 70 | mp 5000; eq 1000 |
-| E | `march_with_the_heir` | March with the Heir | `lone_sword` | call_the_concord / marches_in_the_dark | — | 10,8 | 70 | Avail: `zin_eindil_returned`. coalition; regard(15) |
-| E | `the_marches_restored` | **The Marches Restored** | `olive_branch` | the_southern_front / march_with_the_heir | — | 9,9 | 70 | Avail: `zin_volgan_body_destroyed`, or (not at war with Volgan and Herez controls its capital). pp 100; stab 0.10; remove `storm_from_the_south`, `marcher_resistance` |
+| E | `march_with_the_heir` | March with the Heir | `lone_sword` | call_the_concord / marches_in_the_dark | — | 10,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(15) |
+| E | `the_marches_restored` | **The Marches Restored** | `olive_branch` | the_southern_front / march_with_the_heir | — | 9,9 | 70 | Avail: `zin_velkhar_body_destroyed`, or (not at war with Velkhar and Herez controls its capital). pp 100; stab 0.10; remove `storm_from_the_south`, `marcher_resistance` |
 
 ### Spirits
 
@@ -434,7 +434,7 @@ Herez holds the southern marches of the Concord, where the Middle Lands fall awa
 
 | Key (id) | Title | Picture | To | Options |
 | --- | --- | --- | --- | --- |
-| `what_the_scouts_found` (1) | What the Scouts Found | `ember_lands_storm` | Herez | Dust columns on the southern road. **Tell Parim** (pp 25; Parim laughs) / **Tell Mirolon** (`for_country Mirolon: call zin_mirolon_add_proof {value: 3}`; `for_country Volgan: call zin_volgan_add_veil {value: -2}`; AI hist) / **Build another tower** (bld bunker 1 @random_owned) |
+| `what_the_scouts_found` (1) | What the Scouts Found | `ember_lands_storm` | Herez | Dust columns on the southern road. **Tell Parim** (pp 25; Parim laughs) / **Tell Mirolon** (`for_country Mirolon: call zin_mirolon_add_proof {value: 3}`; `for_country Velkhar: call zin_velkhar_add_veil {value: -2}`; AI hist) / **Build another tower** (bld bunker 1 @random_owned) |
 | `herez_greetings` (2) | Greetings from Herez | `mirolon_passes` | Mirolon | **Welcome the marcher lords** (opinion +15 both ways; AI 80) / **Herez answers to Parim** |
 | `herez_warns_parim` (3) | Herez Warns Parim | `southern_warning` | overlord (Aenor realm) | **Laugh, as in 4A 1736** (pp 25; Herez loyalty(−5); AI = 30 + corruption ÷ 2) / **Listen** (lost_cause(5)) |
 | `the_almoners_come_south` (4) | The Almoners Come South | `houses` | Herez | **Give them a hall** (footholds(1); stab 0.03; AI hist) / **The marches feed their own** (nothing) |
@@ -444,7 +444,7 @@ Tree triggers: `zin_regional_herez_mirolon_friend` (Mirolon exists and has `zin_
 
 ### AI
 
-Historical: A, C, D in order; friends_across_the_border 1749; hear_the_mirolonese 1750; the_marches_pact when available; stand_with_the_lost_cause 1752; shelter_for_mirolon 1753. E when Volgan marches; marches_in_the_dark at once when occupied; march_with_the_heir in 1757; the_marches_restored after the body breaks. a_league_of_the_south only if Herez has seceded (weight 80 then).
+Historical: A, C, D in order; friends_across_the_border 1749; hear_the_mirolonese 1750; the_marches_pact when available; stand_with_the_lost_cause 1752; shelter_for_mirolon 1753. E when Velkhar marches; marches_in_the_dark at once when occupied; march_with_the_heir in 1757; the_marches_restored after the body breaks. a_league_of_the_south only if Herez has seceded (weight 80 then).
 
 
 ### Deep past branch (K64): The Eastern Forts
@@ -535,7 +535,7 @@ Konori is the steppe kingdom of the eastern Middle Lands: five states of grass, 
 | E | `the_steppe_rides_to_war` | **The Steppe Rides to War** | `horse_cavalry` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `war_on_the_steppe` |
 | E | `burn_the_grass` | Burn the Grass | `war_drums` | the_steppe_rides_to_war | — | 5,7 | 70 | Avail: at war. bld bunker 1 @random_owned ×2; army_xp 10 |
 | E | `the_hundreds_muster` | The Hundreds Muster | `levy_muster` | the_steppe_rides_to_war | — | 7,7 | 70 | mp 5000; eq 500 |
-| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | the_steppe_rides_to_war | — | 9,7 | 70 | Avail: `zin_eindil_returned`. coalition (if not already in its war as Aenor's dominion); regard(10) |
+| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | the_steppe_rides_to_war | — | 9,7 | 70 | Avail: `zin_einar_returned`. coalition (if not already in its war as Aenor's dominion); regard(10) |
 | E | `the_steppe_endures` | The Steppe Endures | `olive_branch` | burn_the_grass / the_hundreds_muster / ride_with_the_heir | — | 7,8 | 70 | Avail: End. pp 75; stab 0.10; remove `war_on_the_steppe` |
 
 ### Spirits
@@ -644,7 +644,7 @@ No text states the ents' rank, age or mortality.
 | E | `refuge_in_the_trees` | Refuge in the Trees | `forest_ancient` | the_woods_awake | — | 6,7 | 35 | event `refugees_under_the_eaves` |
 | E | `the_groves_march` | The Groves March | `kilinti_grove` | the_woods_awake | — | 8,7 | 70 | Avail: at war. mp 1000; spirit `groves_march` |
 | E | `against_the_deathless` | Against the Deathless | `grave_host` | the_woods_awake | — | 10,7 | 70 | Avail: `zin_zol_rising`. army_xp 10; tooltip "Root and branch break the dead; they do not end them." |
-| E | `the_heirs_woodsmen` | The Heir's Woodsmen | `lone_sword` | refuge_in_the_trees / the_groves_march | — | 7,8 | 70 | Avail: `zin_eindil_returned`. coalition (if not already in his war); regard(10) |
+| E | `the_heirs_woodsmen` | The Heir's Woodsmen | `lone_sword` | refuge_in_the_trees / the_groves_march | — | 7,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
 | E | `the_forest_heals` | The Forest Heals | `tree_silver` | the_groves_march / against_the_deathless | — | 9,8 | 70 | Avail: End. stab 0.10; remove `woods_awake`, `groves_march`; spirit `forest_heals` |
 
 ### Spirits
@@ -755,7 +755,7 @@ Kingson keeps the gate in the Great Wall of Aenor, east of the Giant Mountains, 
 | E | `the_wall_holds` | The Wall Holds | `fort_wall` | shut_the_gates | — | 6,7 | 70 | bld bunker 2 @great_wall; mp 3000 |
 | E | `refugees_through_the_gate` | Refugees Through the Gate | `alms_bread` | shut_the_gates / open_the_gates | — | 8,7 | 35 | event `refugees_at_the_gate` |
 | E | `companies_beyond_the_wall` | Companies Beyond the Wall | `banner_league` | open_the_gates | — | 10,7 | 70 | army_xp 15; grievance(−10) |
-| E | `the_heirs_gate` | The Heir's Gate | `lone_sword` | the_wall_holds / refugees_through_the_gate / companies_beyond_the_wall | — | 8,8 | 70 | Avail: `zin_eindil_returned`. coalition (if not already in his war); regard(10) |
+| E | `the_heirs_gate` | The Heir's Gate | `lone_sword` | the_wall_holds / refugees_through_the_gate / companies_beyond_the_wall | — | 8,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
 
 ### Spirits
 
@@ -863,7 +863,7 @@ The riders of Hunhun are the Concord's horsemen: three states of open grass wher
 | E | `the_long_ride` | **The Long Ride** | `horse_cavalry` | — | — | 8,5 | 35 | Avail: Story. ws 0.10; spirit `the_long_ride` |
 | E | `harry_the_invaders` | Harry the Invaders | `war_drums` | the_long_ride | — | 6,6 | 70 | Avail: at war. army_xp 15 |
 | E | `riders_at_the_crossings` | Riders at the Crossings | `river_ford` | the_long_ride | — | 8,6 | 70 | mp 3000 |
-| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | the_long_ride | — | 10,6 | 70 | Avail: `zin_eindil_returned`. coalition (if not already in his war); regard(10) |
+| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | the_long_ride | — | 10,6 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
 | E | `home_to_the_grass` | Home to the Grass | `olive_branch` | harry_the_invaders / riders_at_the_crossings / ride_with_the_heir | — | 8,7 | 70 | Avail: End. pp 50; stab 0.10; remove `the_long_ride` |
 
 ### Spirits
@@ -950,9 +950,9 @@ Hirolon's giants keep a ring of grey hills between the Crown Sea and the Great L
 | B | `memory_of_the_crossings` | **Memory of the Crossings** | `river_ford` | — | — | 5,0 | 35 | spirit `memory_of_the_crossings` |
 | B | `songs_of_the_alliance` | Songs of the Alliance | `alliance_rings` | memory_of_the_crossings | — | 4,1 | 35 | ws 0.03; stab 0.02 |
 | B | `keepers_of_the_old_ways` | Keepers of the Old Ways | `scroll_sealed` | memory_of_the_crossings | — | 6,1 | 70 | res [zin_cat_wards] 0.5 ×1 |
-| B | `the_first_men_remembered` | The First Men Remembered | `heir_rolls` | songs_of_the_alliance | — | 4,2 | 70 | pp 25; if `zin_eindil_named`: regard(10) |
-| B | `hear_the_stranger` | **Hear the Stranger** | `lone_sword` | keepers_of_the_old_ways | — | 6,2 | 35 | Avail: `zin_eindil_stage` above 7. If not flag `zin_eindil_heeded`: flag it and timed `zin_eindil_warning_heeded` 730. regard(15) |
-| B | `an_old_debt_repaid` | An Old Debt Repaid | `handshake_oath` | the_first_men_remembered / hear_the_stranger | — | 5,3 | 70 | Avail: `zin_eindil_returned`. coalition (if not already in his war); regard(10) |
+| B | `the_first_men_remembered` | The First Men Remembered | `heir_rolls` | songs_of_the_alliance | — | 4,2 | 70 | pp 25; if `zin_einar_named`: regard(10) |
+| B | `hear_the_stranger` | **Hear the Stranger** | `lone_sword` | keepers_of_the_old_ways | — | 6,2 | 35 | Avail: `zin_einar_stage` above 7. If not flag `zin_einar_heeded`: flag it and timed `zin_einar_warning_heeded` 730. regard(15) |
+| B | `an_old_debt_repaid` | An Old Debt Repaid | `handshake_oath` | the_first_men_remembered / hear_the_stranger | — | 5,3 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
 | C | `the_giant_host` | **The Giant Host** | `giant_hammer` | — | — | 9,0 | 70 | army_xp 10; res [zin_cat_kin] 0.5 ×1 |
 | C | `hurlers_of_stone` | Hurlers of Stone | `siege_trebuchet` | the_giant_host | — | 8,1 | 70 | res [zin_cat_siege] 0.5 ×1 |
 | C | `great_mauls` | Great Mauls | `giant_hammer` | the_giant_host | — | 10,1 | 70 | res [zin_cat_kin] 0.5 ×1 |
@@ -969,7 +969,7 @@ Hirolon's giants keep a ring of grey hills between the Crown Sea and the Great L
 | D | `the_old_charter_of_hiloron` | The Cairn Treaty | `charter_old` | — | — | 16,0 | 35 | loyalty(3); pp 25 |
 | D | `levies_of_giants` | Giants for Hire | `spear_levy` | the_old_charter_of_hiloron | — | 16,1 | 70 | Avail: Concord dominion. loyalty(5); army_xp 5; mp −300 |
 | E | `the_giants_wake` | **The Giants Wake** | `giant_hammer` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `giants_wake` |
-| E | `stones_against_the_dead` | Stones Against the Dead | `bones_risen` | the_giants_wake | — | 5,7 | 70 | Avail: `zin_zol_rising` or `zin_volgan_marches`. army_xp 10; res [zin_cat_siege] 0.5 ×1 |
+| E | `stones_against_the_dead` | Stones Against the Dead | `bones_risen` | the_giants_wake | — | 5,7 | 70 | Avail: `zin_zol_rising` or `zin_velkhar_marches`. army_xp 10; res [zin_cat_siege] 0.5 ×1 |
 | E | `the_lake_holds` | The Ring Holds | `fort_wall` | the_giants_wake | — | 7,7 | 70 | bld bunker 2 @capital |
 | E | `charter_and_shield` | Treaty and Shield | `charter_shield` | the_giants_wake | — | 9,7 | 70 | Avail: Concord dominion. loyalty(5); lost_cause(3) |
 | E | `hiloron_endures` | Hirolon Endures | `olive_branch` | stones_against_the_dead / the_lake_holds / charter_and_shield | — | 7,8 | 70 | Avail: End. stab 0.10; remove `giants_wake` |
@@ -1087,10 +1087,10 @@ The Bloody Forest is a hostile woodland enclave in the north of the Middle Lands
 | D | `outlaws_welcome` | Outlaws Welcome | `exile_court` | the_old_defiance | — | 14,2 | 70 | mp 1500; stab −0.03 |
 | D | `masters_of_our_woods` | Masters of Our Woods | `forest_ancient` | words_with_the_veiled / outlaws_welcome | — | 13,3 | 70 | pp 75; stab 0.05 |
 | E | `the_woods_close` | **The Woods Close** | `fort_wall` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `woods_closed` |
-| E | `blood_for_the_living` | Blood for the Living | `handshake_oath` | the_woods_close | gifts_from_the_south | 5,7 | 70 | Avail: `zin_volgan_marches` or `zin_zol_rising`. flag `zin_bloody_forest_with_the_living`; ws 0.05; event_for the ruling Aenor realm `the_forest_offers_blades` |
+| E | `blood_for_the_living` | Blood for the Living | `handshake_oath` | the_woods_close | gifts_from_the_south | 5,7 | 70 | Avail: `zin_velkhar_marches` or `zin_zol_rising`. flag `zin_bloody_forest_with_the_living`; ws 0.05; event_for the ruling Aenor realm `the_forest_offers_blades` |
 | E | `the_hunters_war` | The Hunters' War | `wild_hunt` | the_woods_close | — | 7,7 | 70 | Avail: at war. army_xp 15; mp 2000 |
-| E | `gifts_from_the_south` | Gifts from the South | `tribute_chest` | the_woods_close | blood_for_the_living | 9,7 | 70 | Avail: `zin_volgan_marches`, not `zin_volgan_body_destroyed`. eq 1000; flag `zin_bloody_forest_took_gifts`; `call zin_politics_add_drift {IDEOLOGY: shadow, VALUE: 5}`. hist 0 |
-| E | `the_forest_follows_the_heir` | The Forest Follows the Heir | `lone_sword` | blood_for_the_living / the_hunters_war | — | 6,8 | 70 | Avail: `zin_eindil_returned`; not flag `zin_bloody_forest_took_gifts`. coalition; regard(10) |
+| E | `gifts_from_the_south` | Gifts from the South | `tribute_chest` | the_woods_close | blood_for_the_living | 9,7 | 70 | Avail: `zin_velkhar_marches`, not `zin_velkhar_body_destroyed`. eq 1000; flag `zin_bloody_forest_took_gifts`; `call zin_politics_add_drift {IDEOLOGY: shadow, VALUE: 5}`. hist 0 |
+| E | `the_forest_follows_the_heir` | The Forest Follows the Heir | `lone_sword` | blood_for_the_living / the_hunters_war | — | 6,8 | 70 | Avail: `zin_einar_returned`; not flag `zin_bloody_forest_took_gifts`. coalition; regard(10) |
 | E | `the_forest_endures` | The Forest Endures | `olive_branch` | the_hunters_war / gifts_from_the_south | — | 8,8 | 70 | Avail: End. stab 0.10; remove `woods_closed` |
 
 ### Spirits
@@ -1183,7 +1183,7 @@ Portraits show veiled or hooded figures; no faces.
 | B | The Barrow-Keepers | 4–6 | start | 6 |
 | C | The Hidden Downs | 8–10 | start | 5 |
 | D | Strangers at the Edge | 11–13 | start | 6 |
-| E | When the Dead Walk | 4–8 | `zin_zol_rising`, `zin_volgan_marches` or `zin_war_of_last_crowns` | 6 |
+| E | When the Dead Walk | 4–8 | `zin_zol_rising`, `zin_velkhar_marches` or `zin_war_of_last_crowns` | 6 |
 | F | The Count Beneath the Sea (K64) | 6–9 | after The Old Tallies | 6 |
 
 ### Focuses
@@ -1214,11 +1214,11 @@ Portraits show veiled or hooded figures; no faces.
 | D | `a_scholar_at_the_edge` | A Scholar at the Edge | `book_lore` | words_with_the_redbarks | — | 11,2 | 35 | Avail: after 1750.3.1 or `zin_lost_cause_shield`. event `a_scholar_asks` |
 | D | `healers_from_outside` | Healers from Outside | `healer_herbs` | tax_men_turned_back | — | 13,2 | 35 | event `almoners_at_the_edge` |
 | D | `a_crack_in_the_veil` | A Crack in the Veil | `scroll_treaty` | a_scholar_at_the_edge / healers_from_outside | — | 12,3 | 70 | pp 50; stab −0.02; spirit `crack_in_the_veil` |
-| E | `when_the_dead_walk` | **When the Dead Walk** | `bones_risen` | — | — | 6,6 | 35 | Avail: `zin_zol_rising`, `zin_volgan_marches` or `zin_war_of_last_crowns`. ws 0.10; spirit `the_dead_walk` |
+| E | `when_the_dead_walk` | **When the Dead Walk** | `bones_risen` | — | — | 6,6 | 35 | Avail: `zin_zol_rising`, `zin_velkhar_marches` or `zin_war_of_last_crowns`. ws 0.10; spirit `the_dead_walk` |
 | E | `bar_the_barrows` | Bar the Barrows | `ward_circle` | when_the_dead_walk | open_the_veil | 4,7 | 70 | res [zin_cat_wards] 0.5 ×1; bld bunker 2 @capital; flag `zin_cursed_lands_barred` |
 | E | `open_the_veil` | Open the Veil | `handshake_oath` | when_the_dead_walk | bar_the_barrows | 8,7 | 70 | remove `the_veil` and `the_veil_2`; stab −0.05; ws 0.05; flag `zin_cursed_lands_open` |
 | E | `the_long_night_watch` | The Long Night Watch | `scout_lantern` | bar_the_barrows | — | 4,8 | 70 | army_xp 10; mp 1000 |
-| E | `with_the_living` | With the Living | `banner_league` | open_the_veil | — | 8,8 | 70 | Avail: `zin_eindil_returned`. coalition; regard(10) |
+| E | `with_the_living` | With the Living | `banner_league` | open_the_veil | — | 8,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
 | E | `the_veil_mended` | The Veil Mended | `ward_circle` | the_long_night_watch / with_the_living | — | 6,9 | 70 | Avail: End. stab 0.10; remove `the_dead_walk`; if flag `zin_cursed_lands_open`: spirit `the_veil` |
 
 ### Spirits
@@ -1247,7 +1247,7 @@ Portraits show veiled or hooded figures; no faces.
 
 ### AI
 
-Historical: A, C, B; tax_men_turned_back; never a_crack_in_the_veil; E: bar_the_barrows (hist 100), the_long_night_watch. Under `FREE`: open_the_veil when Eindil's regard ≥ 25.
+Historical: A, C, B; tax_men_turned_back; never a_crack_in_the_veil; E: bar_the_barrows (hist 100), the_long_night_watch. Under `FREE`: open_the_veil when Einar's regard ≥ 25.
 
 
 ### Deep past branch (K64): The Count Beneath the Sea
@@ -1346,7 +1346,7 @@ Asgard is the kingdom of Aenor Isle, off the Middle Lands' west coast, and the C
 | E | `bar_the_harbours` | Bar the Harbours | `strait_chain` | the_western_sails | spare_the_isle | 4,7 | 70 | Avail: not `zin_western_crossing`. bld coastal_bunker 2 @capital; flag `zin_asgard_harbours_barred` (proposed hook: the West's leader sails straight to the mainland shore when set) |
 | E | `spare_the_isle` | Spare the Isle | `olive_branch` | the_western_sails | bar_the_harbours | 8,7 | 35 | Avail: `zin_western_crossing`, or an enemy controls Asgard's capital. flag `zin_asgard_spared`; stab 0.05; spirit `isle_spared` |
 | E | `the_isle_rises` | The Isle Rises | `spear_levy` | bar_the_harbours | — | 4,8 | 70 | Avail: at war. mp 2000; army_xp 10 |
-| E | `harbours_for_the_heir` | Harbours for the Heir | `lone_sword` | spare_the_isle | — | 8,8 | 70 | Avail: `zin_eindil_returned`. coalition (if not already in his war); regard(10) |
+| E | `harbours_for_the_heir` | Harbours for the Heir | `lone_sword` | spare_the_isle | — | 8,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
 | E | `the_isle_rebuilt` | The Isle Rebuilt | `workshop_tools` | the_isle_rises / harbours_for_the_heir | — | 6,9 | 70 | Avail: End or `zin_west_evacuated`. bld naval_base 1 @capital; stab 0.10; remove `western_sails`, `isle_spared` |
 
 ### Spirits
@@ -1488,10 +1488,10 @@ The notation is this file's ("Effect notation"); "res", "bld" and "eq" are the c
 | C | `the_smugglers_rate` | The Smugglers' Rate | `coin_chest` | the_under_roads | — | 14,1 | 35 | — | spirit `road_tolls`; pp 25 | AI 20 |
 | C | `a_secret_worth_keeping` | A Secret Worth Keeping | `ring_doors` | chalk_marks_in_the_dark + the_smugglers_rate | — | 13,2 | 70 | — | spirit `the_secret_roads` | AI 20 |
 | C | `sell_the_road_south` | Sell the Road to the South | `banner_black` | a_secret_worth_keeping | sell_the_road_to_the_crown, sell_the_road_west, keep_the_road_dark | 10,3 | 35 | (global_flag zin_war_of_last_crowns or at_war); exists Puvulan; not at_war_with Puvulan | flag `zin_burrikkrit_road_sold_south`; event_for Puvulan `a_road_through_the_range`; call `zin_world_add_gathering_dark`(value 2); call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical`; ×3 if global_flag zin_mirolon_fallen |
-| C | `sell_the_road_to_the_crown` | Sell the Road to the Crown | `palace_parim` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_west, keep_the_road_dark | 12,3 | 35 | (global_flag zin_war_of_last_crowns or at_war); exists Aenor; not at_war_with Aenor | flag `zin_burrikkrit_road_sold_crown`; event_for Aenor `goblin_guides_for_the_crown`; call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical`; ×2 if global_flag zin_volgan_marches |
+| C | `sell_the_road_to_the_crown` | Sell the Road to the Crown | `palace_parim` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_west, keep_the_road_dark | 12,3 | 35 | (global_flag zin_war_of_last_crowns or at_war); exists Aenor; not at_war_with Aenor | flag `zin_burrikkrit_road_sold_crown`; event_for Aenor `goblin_guides_for_the_crown`; call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical`; ×2 if global_flag zin_velkhar_marches |
 | C | `sell_the_road_west` | Sell the Road to the West | `ship_voyage` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_to_the_crown, keep_the_road_dark | 14,3 | 35 | global_flag zin_western_crossing; exists Gunwyn; not at_war_with Gunwyn | flag `zin_burrikkrit_road_sold_west`; event_for Gunwyn `guides_for_the_west`; call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical` |
 | C | `keep_the_road_dark` | Keep the Road Dark | `fort_wall` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_to_the_crown, sell_the_road_west | 16,3 | 35 | (global_flag zin_war_of_last_crowns or at_war) | flag `zin_burrikkrit_road_kept`; stab 0.03; if exists Kunhrim: opinion Kunhrim `lamp_truce` both ways | AI 20; ×5 if `zin_rules_is_historical` |
-| C | `hosts_in_the_under_roads` | Hosts in the Under-Roads | `grave_host` | sell_the_road_south | — | 10,4 | 35 | global_flag zin_volgan_marches; exists Puvulan | pp 100; ws 0.05; Puvulan: call `zin_volgan_add_dominion_strength`(value 2); call `zin_world_add_gathering_dark`(value 2) | AI 100 |
+| C | `hosts_in_the_under_roads` | Hosts in the Under-Roads | `grave_host` | sell_the_road_south | — | 10,4 | 35 | global_flag zin_velkhar_marches; exists Puvulan | pp 100; ws 0.05; Puvulan: call `zin_velkhar_add_dominion_strength`(value 2); call `zin_world_add_gathering_dark`(value 2) | AI 100 |
 | C | `nobody_gets_through` | Nobody Gets Through | `fort_wall` | keep_the_road_dark | — | 16,4 | 70 | — | spirit `the_road_dark`; bld bunker 2 @capital | AI 100 |
 | C | `what_the_road_was_worth` | What the Road Was Worth | `tribute_chest` | hosts_in_the_under_roads / sell_the_road_to_the_crown / sell_the_road_west / nobody_gets_through | — | 13,5 | 70 | — | pp 100; stab 0.05 | AI 100 |
 | D | `wurgh_pens_of_darkhere` | Wurgh Pens in Darkhere | `goblin_raiders` | — | — | 19,0 | 35 | — | eq zin_mounts_equipment 100; res [zin_cat_mounts] 0.5 ×1 | AI 25 |
@@ -1551,7 +1551,7 @@ Events to another court list the refusal first, so a timed-out human answer neve
 | 4 | `truce_questioned` | The Lamp Truce Questioned | `generic_wilds` | "Let them come and look, if they dare." (ws 0.03) AI 40 / "Send the captain a lamp and an apology." (pp -25; stab 0.03) AI 60; ×2 if `zin_rules_is_historical` |
 | 5 | `salvage_for_iron` | Salvage for Iron | `generic_court` | "The clans buy nothing from thieves." AI 30 / "Weigh it honestly and pay in iron." (pp 25; opinion FROM `lamp_truce` both ways; FROM: eq zin_arms_equipment 200) AI 70 |
 | 6 | `goblins_at_the_tower` | Goblins at the Tower | `generic_wilds` | "The helmet stays on the wall." AI 50 / "Give them their helmet and their lamp." (stab 0.02; opinion FROM `lamp_truce` both ways) AI 50 |
-| 7 | `a_road_through_the_range` | A Road through the Range | `grave_muster` | "We have roads of our own." AI 30 / "Pay the goblins." (pp -50; call `zin_volgan_add_dominion_strength`(value 3); opinion FROM `road_bought` both ways; FROM: pp 100) AI 70 |
+| 7 | `a_road_through_the_range` | A Road through the Range | `grave_muster` | "We have roads of our own." AI 30 / "Pay the goblins." (pp -50; call `zin_velkhar_add_dominion_strength`(value 3); opinion FROM `road_bought` both ways; FROM: pp 100) AI 70 |
 | 8 | `goblin_guides_for_the_crown` | Goblin Guides for the Crown | `generic_court` | "The crown does not deal with goblins." AI 30 / "Pay for the guides." (pp -50; army_xp 10; opinion FROM `road_bought` both ways; FROM: pp 100) AI 70 |
 | 9 | `guides_for_the_west` | Guides for the West | `generic_war` | "We will take the roads we can see." AI 30 / "Pay for the guides." (pp -50; army_xp 10; opinion FROM `road_bought` both ways; FROM: pp 100) AI 70 |
 
@@ -1567,7 +1567,7 @@ Events to another court list the refusal first, so a timed-out human answer neve
 
 Flags set for other owners to read (proposed hooks): `zin_burrikkrit_road_sold_south`, `zin_burrikkrit_road_sold_crown`, `zin_burrikkrit_road_sold_west`, `zin_burrikkrit_road_kept` (the dossier's hidden adjacency through the range belongs to the map owner, who may open it for the buyer while the flag holds); `zin_burrikkrit_truce_renewed`, `zin_burrikkrit_truce_breaking` (read by the tree's AI strategies).
 
-Mechanic calls: `zin_world_add_gathering_dark` (world systems), `zin_elves_add_pass_watch` ([elves, the Wall and dragons](../../04_mechanics/elves_wall_and_dragons.md) section 7: Nolorim doubles its watch when a road under the range is sold), `zin_volgan_add_dominion_strength` ([Volgan](../../04_mechanics/volgan_southern_dominion.md) section 1, in Puvulan's scope).
+Mechanic calls: `zin_world_add_gathering_dark` (world systems), `zin_elves_add_pass_watch` ([elves, the Wall and dragons](../../04_mechanics/elves_wall_and_dragons.md) section 7: Nolorim doubles its watch when a road under the range is sold), `zin_velkhar_add_dominion_strength` ([Velkhar](../../04_mechanics/velkhar_southern_dominion.md) section 1, in Puvulan's scope).
 
 ### AI
 
@@ -1575,7 +1575,7 @@ Mechanic calls: `zin_world_add_gathering_dark` (world systems), `zin_elves_add_p
 | --- | --- |
 | Opening, historical rule | A, B, D and E first; `relight_the_lamp` (×3), `the_old_custom` (×2), `fill_the_hoard` (×2) |
 | War-years, historical rule | `keep_the_road_dark` (×5), every sale ×0; `stand_with_the_pass_lord` (×3); `let_the_lamp_gutter` and `the_second_tunnel_fight` ×0 |
-| `PLAUSIBLE` and `FREE` | Sales weighted 10 against keeping 20; the southern sale ×3 once `zin_mirolon_fallen` holds, the crown's ×2 once `zin_volgan_marches` holds |
+| `PLAUSIBLE` and `FREE` | Sales weighted 10 against keeping 20; the southern sale ×3 once `zin_mirolon_fallen` holds, the crown's ×2 once `zin_velkhar_marches` holds |
 | AI strategies | befriend Kunhrim 25 while `zin_burrikkrit_truce_renewed`; antagonize Kunhrim 30 while `zin_burrikkrit_truce_breaking`; befriend Kingson 15; befriend Puvulan 20 after the southern sale |
 
 The dossier's AI line ("sells the under-roads to the highest bidder in a war") is the `PLAUSIBLE`/`FREE` behaviour here; under the historical rule the king keeps the roads dark, because no beat of the alternate history makes the sale historical. Owner question BRR-1.
@@ -1616,7 +1616,7 @@ For each tree id `regional_<name>` above (`selen`, `noleksun`, `herez`, `konori`
 
 ### Characters
 
-Rulers keep their generated ids `<TAG>_zin_ruler` (tags resolved by name at build time); their names come from the [characters spec](../../02_lore/02_characters.md). The advisors and generals of every court table, with their traits and skills, are entries in `tools/content/data/characters.json` (characters spec, "Files"), which `tools/content/modules/characters.mjs` writes to `common/characters/zin_rulers.txt` and `common/characters/zin_lore_characters.txt`; every listed character is recruited by its country in the 4A 1748 history. Character ids are `zin_regional_<name>_<who>`; `zin_alleria` is the contract's. Advisor traits are the ideologies spec's `zin_adv_*`; unit leader traits (`ranger`, `ambusher`, `hill_fighter`, `trait_mountaineer`, `cavalry_leader`, `organizer`, `career_officer`, `defensive_doctrine`, `unyielding_defender`, `old_guard`, `inspirational_leader`, `trickster`, `green_water_expert`) are the engine's, re-localised by the warfare spec. Proposed names sit in `zin_name_<key>` localisation keys. Portraits are image-generated and wired by `tools/content/modules/portraits.mjs`; the Cursed Lands' portraits show veiled figures, no faces.
+Rulers keep their generated ids `<TAG>_zin_ruler` (tags resolved by name at build time); their names come from the [characters spec](../../02_lore/02_characters.md). The advisors and generals of every court table, with their traits and skills, are entries in `tools/content/data/characters.json` (characters spec, "Files"), which `tools/content/modules/characters.mjs` writes to `common/characters/zin_rulers.txt` and `common/characters/zin_lore_characters.txt`; every listed character is recruited by its country in the 4A 1748 history. Character ids are `zin_regional_<name>_<who>`; `zin_luisa` is the contract's. Advisor traits are the ideologies spec's `zin_adv_*`; unit leader traits (`ranger`, `ambusher`, `hill_fighter`, `trait_mountaineer`, `cavalry_leader`, `organizer`, `career_officer`, `defensive_doctrine`, `unyielding_defender`, `old_guard`, `inspirational_leader`, `trickster`, `green_water_expert`) are the engine's, re-localised by the warfare spec. Proposed names sit in `zin_name_<key>` localisation keys. Portraits are image-generated and wired by `tools/content/modules/portraits.mjs`; the Cursed Lands' portraits show veiled figures, no faces.
 
 ### Identifiers created
 
@@ -1642,12 +1642,12 @@ Rulers keep their generated ids `<TAG>_zin_ruler` (tags resolved by name at buil
 | `zin_aenor_is_concord_dominion`, `zin_aenor_dominion_restless`, `zin_aenor_dominion_defiant`, `zin_aenor_host_available`, `zin_aenor_secede_dominion`, `zin_aenor_free_dominion` (spirit and flag), `zin_lost_cause_add_strength`, `zin_lost_cause_member`, `zin_lost_cause_shield` | [Aenor court and succession](../../04_mechanics/aenor_court_and_succession.md); [diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) |
 | `zin_autonomy_chartered_dominion` | diplomacy |
 | `zin_afrit_add_footholds`, `zin_afrit_add_veil`, `zin_afrit_suspicious` (flag), `zin_afrit_secret_kept` | [Afrit](../../04_mechanics/afrit_hidden_council.md); start situation |
-| `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_join_coalition`, `zin_eindil_aid_host`, `zin_eindil_is_host`, `zin_eindil_friend`, `zin_eindil_heeded`, `zin_eindil_sworn`, `zin_eindil_warning_heeded`, `zin_eindil_renown`, `zin_eindil_stage`, `zin_eindil_cast_down` | [Eindil's journey](../../04_mechanics/eindil_journey.md) |
-| `zin_mirolon_add_proof`, `zin_mirolon_add_passes`, `zin_mirolon_herez_friend`, `zin_herez_marches_pact`, `zin_mirolon_league_friend`, `zin_volgan_add_veil` | [Volgan and Mirolon](../../04_mechanics/volgan_southern_dominion.md); [Mirolon tree](../major/mirolon.md) |
+| `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_join_coalition`, `zin_einar_aid_host`, `zin_einar_is_host`, `zin_einar_friend`, `zin_einar_heeded`, `zin_einar_sworn`, `zin_einar_warning_heeded`, `zin_einar_renown`, `zin_einar_stage`, `zin_einar_cast_down` | [Einar's journey](../../04_mechanics/einar_journey.md) |
+| `zin_mirolon_add_proof`, `zin_mirolon_add_passes`, `zin_mirolon_herez_friend`, `zin_herez_marches_pact`, `zin_mirolon_league_friend`, `zin_velkhar_add_veil` | [Velkhar and Mirolon](../../04_mechanics/velkhar_southern_dominion.md); [Mirolon tree](../major/mirolon.md) |
 | `zin_elves_add_wall_grievance`, `zin_elves_wall_grievance`, `zin_wall_accord`, `zin_wall_accord_broken`, `zin_eastern_invasion`, `zin_elves.10`, `zin_elves.71` | [elves](../../04_mechanics/elves_wall_and_dragons.md); diplomacy |
 | `zin_economy_add_gold` | [economy](../../03_gameplay/02_economy.md) |
 | `zin_politics_add_drift`, `zin_trait_elected_speaker`, `zin_trait_warband_chief`, `zin_adv_*` | [ideologies and politics](../../00_foundation/02_ideologies_and_politics.md) |
-| `zin_trait_free_dominion`, `zin_trait_warden_of_the_passes`, `zin_trait_lawspeaker`, `zin_trait_port_master`, `zin_loc_eindil` | [characters](../../02_lore/02_characters.md) |
+| `zin_trait_free_dominion`, `zin_trait_warden_of_the_passes`, `zin_trait_lawspeaker`, `zin_trait_port_master`, `zin_loc_einar` | [characters](../../02_lore/02_characters.md) |
 | `zin_west_evacuated`, `zin_west_fleet`, `zin_western_crossing` | [Western Crossing](../../04_mechanics/western_crossing.md) |
 | `zin_world_add_gathering_dark` | [world tension](../../03_gameplay/05_world_tension_and_endings.md) |
 | `zin_men_rangers`, `zin_men_archers` | [warfare](../../03_gameplay/01_warfare.md) (Selen's ranger template) |
@@ -1670,7 +1670,7 @@ All proposed. They are already in the [contract additions register](../../04_mec
 | `zin_selen_genealogies`, `zin_selen_heard_of_heir`, `zin_selen_rangers_silent` | country flags (new) | Selen's tree state, read only inside this tree |
 | `zin_selen_hidden_paths` | country flag | Proposed input to the journey: −10 % to the discovery roll while Selen hosts him |
 | `zin_selen_knows_the_passages` | country flag | Proposed input to the journey: the Host's *Find the Old Service Passages* takes 15 days |
-| `zin_herez_shelters_mirolon`, `zin_herez_heard_mirolon` | country flags | Herez's answers; the Volgan spec's exile rule may prefer a sheltering Herez |
+| `zin_herez_shelters_mirolon`, `zin_herez_heard_mirolon` | country flags | Herez's answers; the Velkhar spec's exile rule may prefer a sheltering Herez |
 | `zin_kingson_gates_shut`, `zin_kingson_gates_open` | country flags | Kingson's choice at the eastern invasion; the elves spec may read `zin_kingson_gates_open` |
 | `zin_asgard_harbours_barred`, `zin_asgard_spared` | country flags | Proposed input to the Western Crossing's landing choice |
 | `zin_noleksun_grievances`, `zin_hunhun_free_riders`, `zin_bloody_forest_with_the_living`, `zin_bloody_forest_took_gifts`, `zin_cursed_lands_barred`, `zin_cursed_lands_open` | country flags (new) | Tree state, read only inside these trees |
@@ -1682,17 +1682,17 @@ The four new traits are written by the characters module to `common/country_lead
 
 - Every focus names its icon in its table's Icon column; all are catalog keys in the game today, so no new focus icon is needed. Story focuses that concern the Heir use object icons only (`lone_sword`, `cliff_edge`, `footprints_snow`, `heir_rolls`), never a figure.
 - Spirits use the icon of the first focus that adds them. Spirits added only by events name theirs: Selen's `ranger_watch` `eye_watchful`, Kingson's `fair_dealing` `market_stalls`, the Bloody Forest's `forest_truce` `olive_branch`.
-- Every event names its picture in its table's Picture column (standard crop); Alleria's report uses `generic_wilds` (no picture of Eindil).
+- Every event names its picture in its table's Picture column (standard crop); Luisa's report uses `generic_wilds` (no picture of Einar).
 - All art is image-generated through the art pipeline; nothing is copied from another mod.
 
 ## Acceptance
 
 1. The compiler builds the eleven trees with these counts: Selen 47, Noleksun 32, Herez 32, Konori 31, Kilinti 32, Kingson 33, Hunhun 31, Hiloron 32, Bloody Forest 32, Cursed Lands 30, Asgard 33. Positions are unique, every focus sits below its prerequisites, exclusions are symmetric, days are multiples of 7, no tree has a `raw` block, and the HOI4 Agent Tools focus inspector and script validator pass.
 2. On 1 Thaw 4A 1748 no available focus in any of the eleven trees declares war, creates a war goal, adds a claim or sends volunteers; every war-branch root is unavailable (scenario check of `available` against the start state).
-3. The compiler's secret scan passes: no text in these trees names Afrit or the Hidden Council; no focus name or description contains "Eindil"; event text naming Eindil sits only in events that cannot fire before `zin_eindil_named`.
+3. The compiler's secret scan passes: no text in these trees names Afrit or the Hidden Council; no focus name or description contains "Einar"; event text naming Einar sits only in events that cannot fire before `zin_einar_named`.
 4. Every modifier in the spirit tables and the new traits exists in the 1.19.3 modifier documentation; every icon and picture is a catalog key; every `call` and `check` resolves to a scripted effect or trigger in its owner's files.
-5. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Selen's loyalty stays between 30 and 50 until the King's death and Selen does not secede; Selen takes *Alleria Investigates*, *Heed the Warning* and *An Oath to the Heir* (sets `zin_eindil_sworn`) before `zin_eindil_returned`; Kingson takes *Shut the Gates* in 4A 1755; Hiloron takes *Hear the Stranger* in 4A 1754; at most two of the eight dominions in this file secede by 4A 1756; Aenor never takes *Pacify the Bloody Forest* before `zin_golden_king_dead` (D8).
-6. Scenario test: forced `zin_volgan_marches` makes Herez's *The Storm Breaks* available within 1 day; forced occupation of a Herez core state makes *The Marches in the Dark* available.
+5. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Selen's loyalty stays between 30 and 50 until the King's death and Selen does not secede; Selen takes *Luisa Investigates*, *Heed the Warning* and *An Oath to the Heir* (sets `zin_einar_sworn`) before `zin_einar_returned`; Kingson takes *Shut the Gates* in 4A 1755; Hiloron takes *Hear the Stranger* in 4A 1754; at most two of the eight dominions in this file secede by 4A 1756; Aenor never takes *Pacify the Bloody Forest* before `zin_golden_king_dead` (D8).
+6. Scenario test: forced `zin_velkhar_marches` makes Herez's *The Storm Breaks* available within 1 day; forced occupation of a Herez core state makes *The Marches in the Dark* available.
 7. Scenario test: forced `zin_western_crossing` with Asgard's capital controlled by the West makes *Spare the Isle* available and *Bar the Harbours* unavailable.
 8. The focus renderer produces a readable image of Selen's tree.
 9. None of the eleven countries loads the interim Long Peace tree.

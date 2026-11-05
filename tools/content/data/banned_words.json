@@ -1063,7 +1063,7 @@
       "severity": "error",
       "pattern": "einendil",
       "caseSensitive": false,
-      "replace": "Eindil",
+      "replace": "Einar",
       "why": "Names spec"
     },
     {
@@ -1081,8 +1081,8 @@
       "severity": "error",
       "pattern": "Rush (?:Kingdom|Lands?|Islands?|Ocean|Forest|Mountains?)|(?:the|of|in) Rush",
       "caseSensitive": true,
-      "replace": "Aenor, Middle Lands, Aenor Isle, Crown Ocean, Crown Forest, Crown Mountains",
-      "why": "Names spec"
+      "replace": "Aenor, Middle Lands, Aenor Isle, Crown Sea, Aenor Forest, Crown Mountains",
+      "why": "Names spec; owner decision K78 (no Kingdom Rush names)"
     },
     {
       "id": "bw_superseded_names_004",
@@ -1092,6 +1092,42 @@
       "caseSensitive": false,
       "replace": "Kilinti",
       "why": "Names spec"
+    },
+    {
+      "id": "bw_superseded_names_005",
+      "class": "superseded_names",
+      "severity": "error",
+      "pattern": "eindil",
+      "caseSensitive": false,
+      "replace": "Einar",
+      "why": "Owner decision K77 (Eindil is renamed Einar)"
+    },
+    {
+      "id": "bw_superseded_names_006",
+      "class": "superseded_names",
+      "severity": "error",
+      "pattern": "alleria",
+      "caseSensitive": false,
+      "replace": "Luisa",
+      "why": "Owner decision K76 (Alleria is renamed Luisa)"
+    },
+    {
+      "id": "bw_superseded_names_008",
+      "class": "superseded_names",
+      "severity": "error",
+      "pattern": "volgan(?:'s)?",
+      "caseSensitive": false,
+      "replace": "Velkhar",
+      "why": "Owner decision K81 (Volgan is renamed Velkhar)"
+    },
+    {
+      "id": "bw_superseded_names_007",
+      "class": "superseded_names",
+      "severity": "error",
+      "pattern": "vez'?\\s?nan",
+      "caseSensitive": false,
+      "replace": "Velkhar",
+      "why": "Owner decision K78 (no Kingdom Rush names; Velkhar has no recorded old name)"
     },
     {
       "id": "bw_superseded_names_005",

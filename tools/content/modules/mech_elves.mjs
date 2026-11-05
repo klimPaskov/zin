@@ -59,7 +59,7 @@ export async function buildElves(staged, ctx) {
   T_('zin_elves_marches_by_rule', `OR = {\nzin_rules_ai_branch_elves_march = yes\nAND = {\nzin_rules_ai_random_elves = yes\nhas_country_flag = zin_elves_ai_marcher\n}\n}`, 'The only reader of the elves\' march rule triggers (section 4.3).');
   trig.push(afterDateTrigger('zin_elves_date_question', D.numbers.dates.refusal_question)); K.def('trigger', 'zin_elves_date_question');
   trig.push(afterDateTrigger('zin_elves_date_feud', D.numbers.dates.feud_after)); K.def('trigger', 'zin_elves_date_feud');
-  T_('zin_elves_refusal_question_open', `OR = {\nhas_global_flag = zin_golden_king_dead\nhas_global_flag = zin_eindil_named\nhas_global_flag = zin_eastern_invasion\nzin_elves_date_question = yes\n}`, 'The question of the Refusal is open (section 4.3).');
+  T_('zin_elves_refusal_question_open', `OR = {\nhas_global_flag = zin_golden_king_dead\nhas_global_flag = zin_einar_named\nhas_global_flag = zin_eastern_invasion\nzin_elves_date_question = yes\n}`, 'The question of the Refusal is open (section 4.3).');
   T_('zin_elves_march_allowed', `zin_elves_date_question = yes\nOR = {\nAND = {\nzin_elves_dark_power_holds_state = yes\n${ge(GD, 75)}\n}\nAND = {\nzin_elves_marches_by_rule = yes\n${ge(GD, 75)}\nany_country = {\nzin_elves_is_elven_country = yes\nany_enemy_country = { zin_diplo_is_dark_power = yes }\n}\n}\nhas_global_flag = zin_kusven_forth\n}`, 'The woods may march (section 4.3); never before the question is open.');
   T_('zin_elves_tends_roosts', `OR = {\nhas_character = zin_magical_forest_perlan\nhas_idea = zin_magical_forest_wyrm_songs\nhas_idea = zin_shared_magical_lands_wyrm_songs\n}`, 'The Keeper employs Perlan or holds Songs for the Wyrms (either tree\'s spirit).');
   T_('zin_elves_wanderers_room', `OR = {\n${lt('zin_elves_wanderers_out', N('wanderers.base_missions'))}\nAND = {\nOR = {\nhas_country_flag = zin_magical_forest_healers\nhas_country_flag = zin_elves_wanderers_extra\n}\n${lt('zin_elves_wanderers_out', N('wanderers.slots'))}\n}\n}`, 'The sender has a free Wanderer mission (2, or 3 with the healer focuses).');
@@ -630,7 +630,7 @@ ${AEN} = { ${lt('zin_court_corruption', N('grievance.low_at'))} }
 }
 ${call('zin_elves_add_wall_grievance', { value: N('grievance.monthly_low') })}
 }
-if = { limit = { has_global_flag = zin_eindil_crowned } ${call('zin_elves_add_wall_grievance', { value: N('grievance.after_crown') })} }
+if = { limit = { has_global_flag = zin_einar_crowned } ${call('zin_elves_add_wall_grievance', { value: N('grievance.after_crown') })} }
 if = {
 limit = {
 has_global_flag = zin_aurevan_crowned
@@ -672,11 +672,11 @@ zin_elves_on_dragon_corrupted = yes
 }
 if = {
 limit = {
-has_global_flag = zin_eindil_dragon_pact
-NOT = { has_global_flag = zin_elves_eindil_dragon_seen }
+has_global_flag = zin_einar_dragon_pact
+NOT = { has_global_flag = zin_elves_einar_dragon_seen }
 }
-set_global_flag = zin_elves_eindil_dragon_seen
-${call('zin_elves_add_roost_bond', { value: N('bond.eindil') })}
+set_global_flag = zin_elves_einar_dragon_seen
+${call('zin_elves_add_roost_bond', { value: N('bond.einar') })}
 }
 # the Refusal, costs, Wanderers, pilgrims
 every_country = {
@@ -843,7 +843,7 @@ ${AEN} = { country_event = { id = zin_elves.5 } }`,
     visible: pilgrimVisible(N('pilgrim.closed')), available: recent('zin_elves_pilgrim_cooldown'), cost: N('cost.pilgrim_close'), complete: pilgrimDone(N('pilgrim.closed')),
     ai: ai(0, [{ add: 80, when: 'has_global_flag = zin_afrit_revealed' }]) }));
   kin.push(K.decision({ id: 'zin_elves_seek_the_wizard', icon: art('wizard_tower'), allowed: magical,
-    available: `${ge(KS, N('varner.min_kinship'))}\nOR = {\n${ge(GD, N('varner.gathering_at'))}\nhas_global_flag = zin_eindil_named\nhas_global_flag = zin_zol_rising\n}\nNOT = { has_global_flag = zin_varner_dead }`,
+    available: `${ge(KS, N('varner.min_kinship'))}\nOR = {\n${ge(GD, N('varner.gathering_at'))}\nhas_global_flag = zin_einar_named\nhas_global_flag = zin_zol_rising\n}\nNOT = { has_global_flag = zin_varner_dead }`,
     cost: N('cost.wizard'), cooldown: N('cooldown.wizard'), days_remove: N('varner.delay_days'),
     complete: 'set_country_flag = zin_elves_varner_sought', remove: 'country_event = { id = zin_elves.50 }',
     ai: ai(0, [{ add: 30, when: ge(GD, 40) }]) }));

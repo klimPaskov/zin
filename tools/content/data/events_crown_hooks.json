@@ -13,7 +13,7 @@
     { "loop": "every_country", "limit": ["zin_aenor_is_concord_dominion"], "do": [ { "fire": "zin_reign.24", "days": 5 }, { "fire": "zin_reign.25", "days": 12 } ] },
     { "in": "parim", "do": [ { "loop": "every_country", "limit": [
         { "or": [ "is_major", { "opinion": "target:zin_aenor_parim_realm", "op": ">", "value": 24 }, { "and": ["zin_east_is_court", "var:zin_footholds>=2"] } ] },
-        "!zin_aenor_is_realm", "!tag:Lerendor", "!zin_is_volgan", "!subject_of:Puvulan", "!zin_is_zol", "!zin_aenor_is_concord_dominion" ],
+        "!zin_aenor_is_realm", "!tag:Lerendor", "!zin_is_velkhar", "!subject_of:Puvulan", "!zin_is_zol", "!zin_aenor_is_concord_dominion" ],
       "do": [ { "fire": "zin_reign.21", "days": 7 } ] } ] }
    ]
   },
@@ -37,7 +37,7 @@
     { "fire": "zin_reign.40", "days": 2, "to": "parim" },
     { "in": "parim", "do": [ { "loop": "every_country", "limit": [
         { "or": [ "is_major", { "opinion": "target:zin_aenor_parim_realm", "op": ">", "value": -1 } ] },
-        "!zin_aenor_is_realm", "!zin_aenor_is_concord_dominion", "!zin_is_volgan", "!subject_of:Puvulan", "!zin_is_zol", "!tag:Lerendor", "!flag:zin_region_west_lands", "!zin_elves_is_wall_realm" ],
+        "!zin_aenor_is_realm", "!zin_aenor_is_concord_dominion", "!zin_is_velkhar", "!subject_of:Puvulan", "!zin_is_zol", "!tag:Lerendor", "!flag:zin_region_west_lands", "!zin_elves_is_wall_realm" ],
       "do": [ { "fire": "zin_reign.41", "days": 7 } ] } ] },
     { "loop": "every_country", "limit": ["zin_aenor_is_concord_dominion"], "do": [ { "fire": "zin_reign.42", "days": 10 } ] },
     { "fire": "zin_reign.43", "days": 60, "to": "parim" },
@@ -47,10 +47,10 @@
    ]
   },
   "zin_ending_heir_lost": {
-   "doc": "For the journey's zin_eindil.140: fires zin_ending.80 fourteen days later to the Host of Eindil if it exists, else the Aenor realm holding Parim, else the original Aenor country.",
+   "doc": "For the journey's zin_einar.140: fires zin_ending.80 fourteen days later to the Host of Einar if it exists, else the Aenor realm holding Parim, else the original Aenor country.",
    "effects": [
-    { "if": [ { "any": "any_country", "limit": ["zin_eindil_is_host"] } ],
-      "then": [ { "loop": "every_country", "limit": ["zin_eindil_is_host"], "do": [ { "fire": "zin_ending.80", "days": 14 } ] } ],
+    { "if": [ { "any": "any_country", "limit": ["zin_einar_is_host"] } ],
+      "then": [ { "loop": "every_country", "limit": ["zin_einar_is_host"], "do": [ { "fire": "zin_ending.80", "days": 14 } ] } ],
       "else": [ { "fire": "zin_ending.80", "days": 14, "to": "parim" } ] }
    ]
   }
@@ -58,16 +58,16 @@
  "epilogue": {
   "doc": "zin_ending_start_epilogue: the keys of the world spec's ending numbers (zin_world_ending). The Chronicle (zin_world.110) is added after these for every human player.",
   "1": [
-   { "loop": "every_country", "limit": ["zin_aenor_eindil_rules"], "do": [ { "save": "zin_ending_t_eindil_aenor" }, { "fire": "zin_ending.10", "days": 7 }, { "if": ["gflag:zin_eindil_wears_necklace"], "then": [ { "fire": "zin_ending.14", "days": 60 } ] } ] },
-   { "loop": "every_country", "limit": [ { "or": ["flag:zin_region_west_lands", "flag:zin_region_north_lands", "flag:zin_region_east_lands"] }, "!zin_aenor_eindil_rules", { "not": [ { "faction_with": "target:zin_ending_t_eindil_aenor" } ] }, "var:zin_eindil_regard<25" ], "do": [ { "fire": "zin_ending.12", "days": 30 } ] },
-   { "loop": "every_country", "limit": ["var:zin_eindil_regard>=50"], "do": [ { "fire": "zin_ending.13", "days": 7 } ] },
+   { "loop": "every_country", "limit": ["zin_aenor_einar_rules"], "do": [ { "save": "zin_ending_t_einar_aenor" }, { "fire": "zin_ending.10", "days": 7 }, { "if": ["gflag:zin_einar_wears_necklace"], "then": [ { "fire": "zin_ending.14", "days": 60 } ] } ] },
+   { "loop": "every_country", "limit": [ { "or": ["flag:zin_region_west_lands", "flag:zin_region_north_lands", "flag:zin_region_east_lands"] }, "!zin_aenor_einar_rules", { "not": [ { "faction_with": "target:zin_ending_t_einar_aenor" } ] }, "var:zin_einar_regard<25" ], "do": [ { "fire": "zin_ending.12", "days": 30 } ] },
+   { "loop": "every_country", "limit": ["var:zin_einar_regard>=50"], "do": [ { "fire": "zin_ending.13", "days": 7 } ] },
    { "loop": "every_country", "limit": ["var:zin_footholds>=2"], "do": [ { "fire": "zin_ending.15", "days": 90 } ] }
   ],
   "2": [
-   { "loop": "every_country", "limit": ["zin_is_volgan"], "do": [ { "fire": "zin_ending.20", "days": 7 } ] },
+   { "loop": "every_country", "limit": ["zin_is_velkhar"], "do": [ { "fire": "zin_ending.20", "days": 7 } ] },
    { "loop": "every_country", "limit": ["subject_of:Puvulan"], "do": [ { "fire": "zin_ending.21", "days": 14 } ] },
-   { "loop": "every_country", "limit": [ { "or": ["zin_aenor_is_realm", "zin_eindil_is_host"] } ], "do": [ { "fire": "zin_ending.22", "days": 7 } ] },
-   { "loop": "every_country", "limit": ["!zin_is_volgan", "!subject_of:Puvulan", "!zin_is_zol", "!zin_aenor_is_realm", "!zin_eindil_is_host"], "do": [ { "fire": "zin_ending.23", "days": 30 } ] }
+   { "loop": "every_country", "limit": [ { "or": ["zin_aenor_is_realm", "zin_einar_is_host"] } ], "do": [ { "fire": "zin_ending.22", "days": 7 } ] },
+   { "loop": "every_country", "limit": ["!zin_is_velkhar", "!subject_of:Puvulan", "!zin_is_zol", "!zin_aenor_is_realm", "!zin_einar_is_host"], "do": [ { "fire": "zin_ending.23", "days": 30 } ] }
   ],
   "3": [
    { "loop": "every_country", "limit": ["zin_afrit_rules_here"], "do": [ { "save": "zin_ending_t_afrit_realm" }, { "fire": "zin_ending.30", "days": 7 } ] },

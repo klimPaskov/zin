@@ -6,7 +6,7 @@
 ## Ground rules for builders
 
 - No new tags; identities are cosmetic (`set_cosmetic_tag`).
-- **Kept open:** which New God Volgan served and overcame, and when; how he came to hold the plateau; whether his essence survives the breaking of his body; the King of Demons' own name (never shown); which Old God the devils served; Roka and the Abyss.
+- **Kept open:** which New God Velkhar served and overcame, and when; how he came to hold the plateau; whether his essence survives the breaking of his body; the King of Demons' own name (never shown); which Old God the devils served; Roka and the Abyss.
 - **Canon guards.** Puvulan alone shows the Gate of Nafeher, and its ring of names is drawn plain (no letters). The Nether alone shows the King's seal, the one five-pointed figure of Aoaz inside a demon sigil, and never a trident. Nezer shows its galley and nothing of Elzon. No living realm carries a device of Elzon's order.
 - Demons are corrupted angels, immortal Great Folk; devils are corrupted Lesser Spirits bound to their bodies, returning only by the lava rite; the King of Demons' pacts bind the living and the dead remain Zol's. No hook lets a pact claim a soul.
 - Mirolon's beacon lamps are open flames in the lore, but no banner shows a lamp with an open flame (a god's device); the heron carries the watch instead.
@@ -14,10 +14,10 @@
 
 ## The realms
 
-### Puvulan (tree `volgan`)
+### Puvulan (tree `velkhar`)
 
-**Roots.** A power's own realm: Volgan, once a New God's servant who overcame that god, holds the plateau behind the Gate of Nafeher, which the orders teach was the first thing raised there; whoever serves is cut into the ring of names round the gateway, a traitor is cut out of it, and the dead are raised under the names of those who served before.
-**Sign.** The Gate of Nafeher within the plain ring of names, Volgan's own sign.
+**Roots.** A power's own realm: Velkhar, once a New God's servant who overcame that god, holds the plateau behind the Gate of Nafeher, which the orders teach was the first thing raised there; whoever serves is cut into the ring of names round the gateway, a traitor is cut out of it, and the dead are raised under the names of those who served before.
+**Sign.** The Gate of Nafeher within the plain ring of names, Velkhar's own sign.
 
 **Focus branches** (the 114-focus tree holds the forges, the grave-fields, the Veil and the court):
 1. *The Ring of Names.* A loyalty system: lieutenants and sworn realms are cut into the ring (stability and compliance), and a traitor cut out of it starts a hunt; the ring's fullness is a counter the Dominion's strength reads.
@@ -34,13 +34,13 @@
 
 ### Mirolon (tree `mirolon`)
 
-**Roots.** The Ainic lake-kingdom lost its kings to Volgan in 1A 1150; the survivors hid in the Great Swamp for five centuries, read the patrols by the herons and became the scouts; Hadric refused the crown and hung it in the beacon tower in 2A 3, and the wardens' laws come from the swamp years.
+**Roots.** The Ainic lake-kingdom lost its kings to Velkhar in 1A 1150; the survivors hid in the Great Swamp for five centuries, read the patrols by the herons and became the scouts; Hadric refused the crown and hung it in the beacon tower in 2A 3, and the wardens' laws come from the swamp years.
 **Sign.** A grey heron standing watchful with its neck drawn back.
 
 **Focus branches** (the 83-focus tree holds the watch, the proof and the exile court):
 1. *The Swamp Years.* A memory branch: the Great Swamp as a refuge (defence, hidden supply caches) that the exile route can use before leaving the peninsula.
 2. *Stand Like the Heron.* Scout doctrine: recon and intelligence bonuses, and the scouts' still-watch as a detection modifier on the Sound.
-3. *The Crown in the Tower.* The lake-kings' crown: a branch that keeps it unworn (the elective crown's legitimacy) and an exile-court option to carry it out of Miherta so that it is never Volgan's again.
+3. *The Crown in the Tower.* The lake-kings' crown: a branch that keeps it unworn (the elective crown's legitimacy) and an exile-court option to carry it out of Miherta so that it is never Velkhar's again.
 4. *The Lamp Never Out.* The beacon law: a warden whose lamp goes out is struck from the rolls; a beacon chain that warns the north, if anyone listens.
 
 **Identity.** *The Free Watch of Mirolon.* Entitled by the swamp years and Hadric's refusal. Mirolon. Requires the Dominion's body broken (the established outcome) with Mirolon unconquered or reconquered, and the crown still unworn. Changes: name and the heron banner; the watch becomes the south's guardian with claims (never cores) on the Nan and Halia coasts only if their people invite it by event.
@@ -113,7 +113,7 @@
 1. *The Seal Burned In.* Pact-bearers: mortals under the seal become agents (intelligence) whom no other house may touch.
 2. *The Houses Below.* Competition of the houses for the king's favour, with the house of Agon as the restless one; a favour mechanic.
 3. *Beyond the Lava Sea.* Mortal pacts in the war years (existing divergence `nether_mortal_pact`): a northern ruler seeks the seal.
-4. *A Bargain, Never an Oath.* The relation with Nafeher: renew, raise the price, or refuse (existing divergence `nether_refuses_volgan`).
+4. *A Bargain, Never an Oath.* The relation with Nafeher: renew, raise the price, or refuse (existing divergence `nether_refuses_velkhar`).
 
 **Identity.** None.
 
@@ -124,13 +124,13 @@
 
 ### Halia (tree `shared_ember_lands`)
 
-**Roots.** The Ainic salt-boilers buried their dead in salt, and when Volgan's necromancers raised the dead of the lake-kingdom, the freeholders believed the salted dead were spared; in 1A 1180 they agreed to pay salt for silence, and in 4A 1655 the five freeholds swore to pay one toll as one league.
+**Roots.** The Ainic salt-boilers buried their dead in salt, and when Velkhar's necromancers raised the dead of the lake-kingdom, the freeholders believed the salted dead were spared; in 1A 1180 they agreed to pay salt for silence, and in 4A 1655 the five freeholds swore to pay one toll as one league.
 **Sign.** An oar standing upright in a white cairn of salt, the freeholds' grave.
 
 **Focus branches** (Halia's own module of the shared tree):
 1. *Salt for the Dead.* The burial custom as a defence against the grave hosts: in a war with Puvulan, Halia's states give the Dominion no grave musters (a modifier on the Dominion's grave-manpower in Halia's land).
 2. *One Toll, One League.* The league's unity: a tribute decision with one payment, and a stability test when one freehold wants to pay alone.
-3. *Silence Broken.* The day the freeholds speak of Volgan at a grave: a branch that ends the silence and shelters Mirolon's scouts (existing divergence `halia_shelters_mirolon`).
+3. *Silence Broken.* The day the freeholds speak of Velkhar at a grave: a branch that ends the silence and shelters Mirolon's scouts (existing divergence `halia_shelters_mirolon`).
 4. *A Client Crown.* The existing divergence `halia_client_crown`.
 
 **Identity.** None.

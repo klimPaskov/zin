@@ -8,7 +8,7 @@ Owner decisions (17 October 2026):
 - Art: every asset is image-generated (owner, 17 October 2026); code only slices, resizes and converts it.
 - Aoaz only: the Crossing to Earth is out of scope.
 - Priority now: mechanics, interface, countries and states.
-- Lore (18 October 2026): the owner's vault, `docs/lore/vault/`, is canon; follow its Canon Policy (established versus proposed). Eindil is the canonical spelling. After the Golden King's murder, Afrit takes the throne openly; the War of the Last Crowns follows on five fronts, ending with Eindil's coronation. The central sea is much wider.
+- Lore (18 October 2026): the owner's vault, `docs/lore/vault/`, is canon; follow its Canon Policy (established versus proposed). Einar is the canonical spelling. After the Golden King's murder, Afrit takes the throne openly; the War of the Last Crowns follows on five fronts, ending with Einar's coronation. The central sea is much wider.
 
 ## Stages
 
@@ -17,7 +17,7 @@ Owner decisions (17 October 2026):
 | 1. Foundation | Calendar and start date, defines, Aoaz ideologies and alignments, peoples, game rules, countries and states pass (names, leaders, flags, resources, categories), themed top bar and panels | A campaign starts, runs 60 days and reloads in the Linux game with no new errors from ZIN files |
 | 2. Warfare | Fantasy unit types, equipment, technologies and doctrines replacing the modern ones; navies of galleys and longships; beasts instead of aircraft where it fits | Every country can recruit, research and fight with the new roster |
 | 3. Aenor | Aenor Unity and Afrit's Influence meters, the Golden Court, satellite charters, the death clock, the hidden murder, the four-camp succession war, Einendil | The succession can resolve each way in test runs |
-| 4. Dark powers | Volgan's dominion and grave musters, Afrit's footholds and the Worshipdom, Zol's Mistake and its roaming dead | Each power plays differently and the AI uses its mechanic |
+| 4. Dark powers | Velkhar's dominion and grave musters, Afrit's footholds and the Worshipdom, Zol's Mistake and its roaming dead | Each power plays differently and the AI uses its mechanic |
 | 5. Every country | Unique trees for the great powers; one tree per region for every other country, with branches by people and alignment; no country falls back to vanilla | All 297 countries have Aoaz content |
 | 6. World systems | The Great Wall of Aenor, Glo and the Castle of Yeldenne, dragons, the Lost Cause council, the three endings | Each ending is reachable |
 
@@ -27,11 +27,11 @@ Owner decisions (17 October 2026):
 - **Ideologies.** Four Aoaz ideologies replace the modern ones, each with stances for different peoples:
   - **Light:** cooperative and protective rule.
   - **Dominion:** crowns and courts that rule by force or wealth (the Golden Court).
-  - **Shadow:** Volgan, Afrit and the dead.
+  - **Shadow:** Velkhar, Afrit and the dead.
   - **Wild:** unaligned, tribal and isolationist peoples.
 - **Peoples.** Each country carries one people (men, elves, giants, ents, dwarves, yeti, orcs and goblins, trolls and ogres, the dead, demons, mycids). Its people decides recruitment, attrition, terrain skill, unit access and some focus branches.
 - **Countries and states.** Every country gets an image-generated flag, a leader, ministers, a people and an ideology. Every state gets a category, manpower, resources and buildings that fit its region, so the Cold Lands, the South Lands desert and the Ember Lands play differently.
-- **Interface.** A themed top bar shows each country's own meters. Mechanic panels open from it: Aenor's court, Afrit's footholds, Volgan's dominion. Custom frames, colours and a loading screen complete it.
+- **Interface.** A themed top bar shows each country's own meters. Mechanic panels open from it: Aenor's court, Afrit's footholds, Velkhar's dominion. Custom frames, colours and a loading screen complete it.
 
 ## Engineering rules
 

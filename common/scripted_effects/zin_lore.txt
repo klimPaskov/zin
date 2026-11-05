@@ -746,13 +746,13 @@ zin_lore_schedule_flavour = {
 		limit = {
 			check_variable = { zin_footholds > 0.999 }
 			NOT = { zin_afrit_is_hub = yes }
-			NOT = { zin_is_volgan = yes }
+			NOT = { zin_is_velkhar = yes }
 			NOT = { zin_is_zol = yes }
 			NOT = {
 				AND = {
 					is_subject = yes
 					OVERLORD = {
-						OR = { zin_is_volgan = yes zin_is_zol = yes }
+						OR = { zin_is_velkhar = yes zin_is_zol = yes }
 					}
 				}
 			}
@@ -768,13 +768,13 @@ zin_lore_schedule_flavour = {
 		limit = {
 			check_variable = { zin_footholds > 0.999 }
 			NOT = { zin_afrit_is_hub = yes }
-			NOT = { zin_is_volgan = yes }
+			NOT = { zin_is_velkhar = yes }
 			NOT = { zin_is_zol = yes }
 			NOT = {
 				AND = {
 					is_subject = yes
 					OVERLORD = {
-						OR = { zin_is_volgan = yes zin_is_zol = yes }
+						OR = { zin_is_velkhar = yes zin_is_zol = yes }
 					}
 				}
 			}
@@ -822,13 +822,13 @@ zin_lore_schedule_flavour = {
 		limit = {
 			check_variable = { zin_footholds > 0.999 }
 			NOT = { zin_afrit_is_hub = yes }
-			NOT = { zin_is_volgan = yes }
+			NOT = { zin_is_velkhar = yes }
 			NOT = { zin_is_zol = yes }
 			NOT = {
 				AND = {
 					is_subject = yes
 					OVERLORD = {
-						OR = { zin_is_volgan = yes zin_is_zol = yes }
+						OR = { zin_is_velkhar = yes zin_is_zol = yes }
 					}
 				}
 			}

@@ -356,13 +356,13 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			check_variable = { global.zin_eindil_stage = 4 }
-			zin_eindil_is_host = yes
+			check_variable = { global.zin_einar_stage = 4 }
+			zin_einar_is_host = yes
 		}
 		bypass = {
 			OR = {
-				check_variable = { global.zin_eindil_stage > 4 }
-				has_global_flag = zin_eindil_lost
+				check_variable = { global.zin_einar_stage > 4 }
+				has_global_flag = zin_einar_lost
 			}
 		}
 		ai_will_do = {
@@ -370,9 +370,9 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			set_temp_variable = { zin_arg_value = 2 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 			custom_effect_tooltip = zin_regional_howan_a_seat_by_the_fire_tip_1
 		}
 	}
@@ -394,11 +394,11 @@ focus_tree = {
 			add_stability = 0.05
 			if = {
 				limit = {
-					check_variable = { global.zin_eindil_stage = 4 }
-					zin_eindil_is_host = yes
+					check_variable = { global.zin_einar_stage = 4 }
+					zin_einar_is_host = yes
 				}
 				set_temp_variable = { zin_arg_value = 3 }
-				zin_eindil_add_renown = yes
+				zin_einar_add_renown = yes
 				custom_effect_tooltip = zin_regional_howan_the_stranger_mends_our_quarrels_tip_1
 			}
 		}
@@ -414,10 +414,10 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 5
 		available = {
-			check_variable = { global.zin_eindil_stage > 4 }
+			check_variable = { global.zin_einar_stage > 4 }
 		}
 		bypass = {
-			has_global_flag = zin_eindil_lost
+			has_global_flag = zin_einar_lost
 		}
 		ai_will_do = {
 			factor = 100
@@ -428,7 +428,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			add_political_power = 25
 		}
 	}
@@ -692,22 +692,22 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_returned
-			zin_eindil_has_host = yes
+			has_global_flag = zin_einar_returned
+			zin_einar_has_host = yes
 		}
 		ai_will_do = {
 			factor = 30
 			modifier = {
 				factor = 2
-				check_variable = { zin_eindil_regard > 24 }
+				check_variable = { zin_einar_regard > 24 }
 			}
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_equipment = 100 }
 			set_temp_variable = { zin_arg_manpower = 300 }
-			zin_eindil_aid_host = yes
+			zin_einar_aid_host = yes
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {

@@ -679,8 +679,8 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_named
-			check_variable = { global.zin_eindil_stage > 7 }
+			has_global_flag = zin_einar_named
+			check_variable = { global.zin_einar_stage > 7 }
 		}
 		ai_will_do = {
 			factor = 10
@@ -691,7 +691,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 25 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			add_tech_bonus = {
 				name = zin_regional_dondor_a_strangers_warning
 				bonus = 0.5
@@ -858,7 +858,7 @@ focus_tree = {
 			has_war = yes
 			OR = {
 				has_war_with = GOL
-				has_global_flag = zin_volgan_marches
+				has_global_flag = zin_velkhar_marches
 				has_global_flag = zin_war_of_last_crowns
 			}
 		}

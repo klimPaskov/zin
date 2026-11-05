@@ -48,7 +48,7 @@ test('Potent magic: only the three named sources, and nothing here sets zin_pote
   assert(!/\bzin_world_varners_shelter\b/.test(b), 'the shelter is not potent');
 });
 
-test('The interventions happen once: Varner\'s wards and the Gods\' Gift keep their own once-flags; the gift needs Glo in Eindil\'s hand', () => {
+test('The interventions happen once: Varner\'s wards and the Gods\' Gift keep their own once-flags; the gift needs Glo in Einar\'s hand', () => {
   const w = block(EFF, 'zin_world_raise_varners_wards');
   assert(w.includes('NOT = { has_global_flag = zin_varner_wards_raised }') && w.includes('set_global_flag = zin_varner_wards_raised'));
   assert(w.includes('idea = zin_world_varners_wards days = 90') && w.includes('idea = zin_world_varners_shelter days = 90') && w.includes('id = zin_world.40'));
@@ -56,7 +56,7 @@ test('The interventions happen once: Varner\'s wards and the Gods\' Gift keep th
   assert(g.includes('NOT = { has_global_flag = zin_world_gods_gift_given }') && g.includes('check_variable = { global.zin_glo_state = 1 }'));
   assert(g.includes('idea = zin_world_new_gods_gift days = 365'));
   const ideas = text('common/ideas/zin_world_magic.txt');
-  assert(/zin_world_new_gods_gift = \{[\s\S]*?targeted_modifier = \{\s*tag = PUV\s*attack_bonus_against = 0\.25/.test(ideas), 'the gift strikes harder at Volgan');
+  assert(/zin_world_new_gods_gift = \{[\s\S]*?targeted_modifier = \{\s*tag = PUV\s*attack_bonus_against = 0\.25/.test(ideas), 'the gift strikes harder at Velkhar');
 });
 
 test('The dragon pool starts at 6, never rises and never goes below 0; every decision checks it', () => {
@@ -125,7 +125,7 @@ test('Dragon Mountain is the capital state of Yavieth; the Keeper owns it and th
 
 test('No public text names a secret, and the Gods\' Gift never names a god', () => {
   const loc = text('localisation/english/zin_world_magic_l_english.yml');
-  assert(!/\bAfrit\b|\bEindil\b|\bZol\b|\bKusven\b|Hidden Council|\bGlernaen\b/.test(loc));
+  assert(!/\bAfrit\b|\bEinar\b|\bZol\b|\bKusven\b|Hidden Council|\bGlernaen\b/.test(loc));
   assert(/zin_world\.45\.t:0 "The Gods' Gift"/.test(loc));
 });
 

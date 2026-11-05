@@ -11,11 +11,11 @@ Set the data standard for all 305 countries and 1,332 states: what every record 
 **Established (vault):**
 
 - Aoaz holds about 280 polities (working figure); the map holds 305 (*Great Powers and Relations*, *The Campaign of 4A 1748*).
-- The working table of great powers, seats, alliances and rivals: Aenor (Parim, Middle Kingdom Concord, 26 satellites), Zol (Furviatlon), Volgan (Nafeher, Southern Dominion: Demon, Dolon, Nezer), Lerendor (Sonargur, Leren Compact), Coldor (Fandanar, Northern Accord), Noris (Furvior, Noris Treaty), Stabilo (Postondoroth, Stabilo Pact), Goldoroth (Cocanoor), Dondor (Notbuton, Dark Sea Accord). It is working map design, not fixed narrative canon.
+- The working table of great powers, seats, alliances and rivals: Aenor (Parim, Middle Kingdom Concord, 26 satellites), Zol (Furviatlon), Velkhar (Nafeher, Southern Dominion: Demon, Dolon, Nezer), Lerendor (Sonargur, Leren Compact), Coldor (Fandanar, Northern Accord), Noris (Furvior, Noris Treaty), Stabilo (Postondoroth, Stabilo Pact), Goldoroth (Cocanoor), Dondor (Notbuton, Dark Sea Accord). It is working map design, not fixed narrative canon.
 - Bordon, Dreson, Dulundur, Troll Forest, Nolorim and Herez stay separate. Kilinti with the Kilinti Forests is one country; Lerendor with Lerendor's North is one country.
 - Cursed Lands and Bloody Forest resist Aenor. Seat names not drawn on the maps are constructed and replaceable; no capital carries an antagonist's or a region's name.
 - Zol's Mistake is a barren wasteland, barely peopled, roamed by the dead. The Ember Lands are hot, storm-girt and hard to reach by sea. Aenor is rich and strong.
-- Start situation (owner, 18 October 2026): the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, nobody who matters is at war.
+- Start situation (owner, 18 October 2026): the Golden King reigns, Einar has not appeared, Afrit is unrevealed, nobody who matters is at war.
 
 **Decided (INTEGRATION_DECISIONS):** D1 and D2 (the Worshipdom's public face), D5 (Aenor 0% Shadow), S4 (Zol's emblem leader), S5 (Andos Enda is not in the Leren Compact at the start), V2 (the seven resources), S6 (dragons use the air layer), S12 (the tag total stays below 439), R3 (a start force of a mechanic's own realm follows that mechanic: Zol and Yeldenne start with no divisions), E3 (factions are made from templates).
 
@@ -87,7 +87,7 @@ Columns added in this order (*proposed*; empty means "use default"). Fields are 
 | Order of battle | `history/units/<TAG>_world.txt`; Aoaz units from the warfare spec, written by its module from stage 2 (the politics step stops writing `history/units` then); none for Zol and Yeldenne (R3) | vanilla infantry, 392 divisions; Yeldenne holds one |
 | Technology | Aoaz technologies from the warfare spec | vanilla `infantry_weapons` and similar |
 | Economy laws | Laws from the economy spec | ZIN laws under the vanilla keys (`common/ideas/00_zin_laws.txt`); histories add `limited_conscription civilian_economy export_focus` |
-| Subjects and factions | As the working table (section 6) | done: 26 Aenor subjects, 3 Volgan subjects, 7 factions |
+| Subjects and factions | As the working table (section 6) | done: 26 Aenor subjects, 3 Velkhar subjects, 7 factions |
 | AI strategy | The peaceful-start strategy (AI section) | interim stub only |
 | Focus tree | One tree per [01_tiers_and_coverage.md](../05_focus_trees/01_tiers_and_coverage.md) | the interim tree "The Long Peace" for every country |
 
@@ -99,7 +99,7 @@ Design targets; history files set them, defines only give fallbacks.
 | --- | --- | ---: | ---: | ---: | --- |
 | Aenor | Aenor | 0.55 (a rotting court) | 0.15 | 4 | 14 to 18 |
 | Great powers of men and orcs | Lerendor, Coldor, Noris, Stabilo, Goldoroth, Gunwaith, Dondor | 0.65 | 0.2 | 4 | 8 to 12 |
-| Volgan | Volgan | 0.8 | 0.6 (a century of rearming) | 3 | 16; more from its mechanic, hidden from others |
+| Velkhar | Velkhar | 0.8 | 0.6 (a century of rearming) | 3 | 16; more from its mechanic, hidden from others |
 | Zol | Zol | 1.0 | per Zol's mechanic | 1 | 0 (R3); hosts come only from Zol's mechanic; no recruitable living armies |
 | Elven powers | Magical Forest, Gala Elves | 0.8 | 0.05 | 4 / 3 | 6 / 2 |
 | Mirolon | Mirolon | 0.6 | 0.45 (only Mirolon takes the signs seriously) | 3 | 6 |
@@ -110,7 +110,7 @@ Design targets; history files set them, defines only give fallbacks.
 | Concord dominions | Aenor's subjects | 0.6 | 0.1 | 2 | 1 to 3 |
 | Minor realms | Tier C | 0.6 | 0.1 | 2 | 1 to 3 |
 
-Major status: the nine working-table powers (Aenor, Zol, Volgan, Lerendor, Coldor, Noris, Stabilo, Goldoroth, Dondor) get `set_major = yes` in history, and `NCountry.MIN_MAJOR_COUNTRIES` is 9 ([05_defines_and_rules.md](05_defines_and_rules.md)). Dondor stays a great power and grows on the map (owner short list 8 proposal).
+Major status: the nine working-table powers (Aenor, Zol, Velkhar, Lerendor, Coldor, Noris, Stabilo, Goldoroth, Dondor) get `set_major = yes` in history, and `NCountry.MIN_MAJOR_COUNTRIES` is 9 ([05_defines_and_rules.md](05_defines_and_rules.md)). Dondor stays a great power and grows on the map (owner short list 8 proposal).
 
 ### 6. The peaceful start: invariants
 
@@ -118,9 +118,9 @@ The build fails if any of these is false at the start date:
 
 1. No country is at war; no history file contains `declare_war`, `create_wargoal`, `add_threat` or `start_civil_war`.
 2. No story flag from the shared contract is set.
-3. `zin_eindil` is not recruited by any country and appears in no starting text.
+3. `zin_einar` is not recruited by any country and appears in no starting text.
 4. No starting text names Afrit or calls the Deliverer a demon (see [00_shared_contract.md](../04_mechanics/00_shared_contract.md), "The secret").
-5. Shadow rulers are only Volgan, Zol, Demon, Dolon and Nezer.
+5. Shadow rulers are only Velkhar, Zol, Demon, Dolon and Nezer.
 6. Factions are exactly the seven working alliances: Middle Kingdom Concord, Southern Dominion, Leren Compact, Northern Accord, Noris Treaty, Stabilo Pact, Dark Sea Accord. Members: the Concord holds Aenor's 26 subjects; the Southern Dominion Demon, Dolon and Nezer; the Leren Compact Eekedor (Andos Enda stays out, S5); the Northern Accord Horidor; the Noris Treaty Gondolin; the Stabilo Pact Drak; the Dark Sea Accord Belonton. The game matches this today. The Lost Cause is an institution of Aenor's mechanic, not a faction (S3).
 7. No claims at start. Cores: every country cores its own states.
 8. The tag total is below 439 (section 2).
@@ -140,10 +140,10 @@ The build fails if any of these is false at the start date:
 | `rural` | most countryside |
 | `town`, `large_town`, `city` | by settlement weight (today's politics-step rule) |
 | `large_city` | capitals of regional powers; at most Nafeher among the dark realms |
-| `metropolis` | capitals of great powers (not Zol, not Volgan) |
+| `metropolis` | capitals of great powers (not Zol, not Velkhar) |
 | `megalopolis` | Parim only |
 
-Today: 450 cities, 17 large cities, 7 metropolises, 1 megalopolis (state 299, in Volgan's realm), and Zol holds a metropolis; no wasteland, enclave or island category is used. Fix: Parim is the only megalopolis; Furviatlon at most a town; Nafeher at most a large city.
+Today: 450 cities, 17 large cities, 7 metropolises, 1 megalopolis (state 299, in Velkhar's realm), and Zol holds a metropolis; no wasteland, enclave or island category is used. Fix: Parim is the only megalopolis; Furviatlon at most a town; Nafeher at most a large city.
 
 **Manpower.** State manpower = category base × people factor × region factor (*proposed*). The people is the owner's primary people at the start. Scaling the Cold Lands and East Lands down by this formula is the foundation 13 proposal.
 
@@ -209,7 +209,7 @@ No state falls below 30,000 (the politics step's `STATE_MANPOWER_FLOOR`, which s
 | States | 1,332 states with owners, cores, categories, manpower, resources, buildings, victory points | names (941), category fixes, manpower formula, resource redistribution, Zol and Ember Lands per lore, removal of air bases, wall and pass forts |
 | Engine data | Strategic regions, supply, railways | strategic region names (map spec N1) |
 | Start | The start crash is fixed (flag sheet, 19 October) | the 1936 bookmark ([01_start_and_calendar.md](01_start_and_calendar.md)) |
-| Data (phase 1) | `countries.csv` and the game agree on every ruling ideology and stance | the roster `tools/content/data/countries.json` carries a stale `ideology` field for 76 countries: Demon, Dolon, Nezer and Zol read Wild (Shadow in `countries.csv`; `zin_shadow_dread` for the three demon realms), Coldor, Lerendor and Dondor Wild (Dominion; Coldor `zin_dom_crown`), Noris Light (Dominion), Hiloron and the Worshipdom Shadow (Light; Hiloron `zin_light_wardens`), Kradlon and Avalon Shadow (Wild), Volgan Dominion (Shadow), Bloody Forest Dominion (Wild), Belonton Light (Wild), and 61 Light realms Wild; `countries.mjs` rewrites the field from `countries.csv`. The `tradition` column does not exist yet; Fotan's row gets `middle_kingdom` when it is added. Yeldenne's one division is removed (R3) |
+| Data (phase 1) | `countries.csv` and the game agree on every ruling ideology and stance | the roster `tools/content/data/countries.json` carries a stale `ideology` field for 76 countries: Demon, Dolon, Nezer and Zol read Wild (Shadow in `countries.csv`; `zin_shadow_dread` for the three demon realms), Coldor, Lerendor and Dondor Wild (Dominion; Coldor `zin_dom_crown`), Noris Light (Dominion), Hiloron and the Worshipdom Shadow (Light; Hiloron `zin_light_wardens`), Kradlon and Avalon Shadow (Wild), Velkhar Dominion (Shadow), Bloody Forest Dominion (Wild), Belonton Light (Wild), and 61 Light realms Wild; `countries.mjs` rewrites the field from `countries.csv`. The `tradition` column does not exist yet; Fotan's row gets `middle_kingdom` when it is added. Yeldenne's one division is removed (R3) |
 
 ## Implementation
 
@@ -237,12 +237,12 @@ The data check reports: a tag total of 439 or more; a roster `ideology` that dif
 ## Acceptance
 
 1. **Build:** the data check passes on the mod and the staged tree, and each rule's negative test fails as planted.
-2. **Linux run (start as Aenor, clock unpaused per [01_acceptance.md](../09_validation/01_acceptance.md)):** the diplomacy view shows no war, the seven factions, Aenor's 26 subjects and Volgan's three, and Andos Enda outside the Leren Compact. No war starts while the clock runs.
+2. **Linux run (start as Aenor, clock unpaused per [01_acceptance.md](../09_validation/01_acceptance.md)):** the diplomacy view shows no war, the seven factions, Aenor's 26 subjects and Velkhar's three, and Andos Enda outside the Leren Compact. No war starts while the clock runs.
 3. **Build:** no state name contains "District"; every role text and every `ZIN_FOURTH_AGE_DESC_<key>` passes the banned-word list and names no Afrit.
 4. **Build:** Aenor ranks first in factories and in the top three in manpower; Zol has under 1 million manpower, no factories and no resources at the start.
 5. **Build:** Parim is the only megalopolis; no air base exists.
 6. **Build:** changing a country's people in `countries.csv` and rebuilding changes only that country's people idea, flag, graphical culture and portraits (determinism test with a planted change).
-7. **Linux run (phase 1):** the game starts as Aenor, Volgan, Zol, Lerendor and the Magical Forest (case L1) and runs with the clock unpaused without a crash, within the error budget of [06_vanilla_removal_and_zero_errors.md](06_vanilla_removal_and_zero_errors.md).
+7. **Linux run (phase 1):** the game starts as Aenor, Velkhar, Zol, Lerendor and the Magical Forest (case L1) and runs with the clock unpaused without a crash, within the error budget of [06_vanilla_removal_and_zero_errors.md](06_vanilla_removal_and_zero_errors.md).
 
 ## Open questions
 

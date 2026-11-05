@@ -6,7 +6,7 @@
 //                                                           864 x 324 (art/source/chronicle/plates/<plate>.png, the tracked source)
 // Plates: one per entry with a plate subject, the after-flag plates, and one per category. The spec's "reuse" plates (crops of catalog
 // event pictures) are painted anew: every catalog event picture they name is a gpt-6-astra generation, which the owner forbids (K-rule of
-// 24 October 2026), so each takes its own subject below. Owner-approval plates (Horos, Eindil, Varner, Golbran and the figures the owner
+// 24 October 2026), so each takes its own subject below. Owner-approval plates (Horos, Einar, Varner, Golbran and the figures the owner
 // drew, K38) are painted but shown as their category plate until the owner approves them (spec section 8).
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import path from 'node:path';
@@ -49,7 +49,7 @@ export const REPAINTED = {
   name_of_afrit: 'a cracked golden mask fallen on a temple floor, toppled lamps and long shadows',
   king_of_east: 'a domed eastern court hall with many kneeling envoys before an empty raised throne',
   dragon_return: 'a great dragon descending over a battlefield under a storm sky, a tiny rider on its back seen from far below',
-  breaking_volgan: 'a vast storm shape shattering into ash and lightning above a battlefield in a red desert',
+  breaking_velkhar: 'a vast storm shape shattering into ash and lightning above a battlefield in a red desert',
   black_sky: 'a black sky over a frozen battlefield, a vast cold shadow on the horizon, small hosts holding their ground',
   second_betrayal: 'a high cliff edge above a deep ravine at dusk, a torn banner caught on the rocks',
   palace_battle: 'a great palace hall in ruins, shattered golden ornaments and a fallen dark necklace on the cracked marble floor',
@@ -68,7 +68,7 @@ export const AFTER = {
 // Subjects the spec rewords for the owner's rules (K41: Golbran is a small magical creature, never a human).
 const REWORD = { golbran: 'a small purple magical creature beside a robed old wizard among standing stones' };
 // Owner-approval plates (spec section 8 and K38): painted, shown as the category plate until approved.
-export const OWNER_GROUP = new Set(['eindil', 'horos', 'varner', 'golbran', 'elzon', 'roka', 'hall_of_horos', 'unheeded_warnings', 'king_without_house', 'dragon_return', 'man_from_ice']);
+export const OWNER_GROUP = new Set(['einar', 'horos', 'varner', 'golbran', 'elzon', 'roka', 'hall_of_horos', 'unheeded_warnings', 'king_without_house', 'dragon_return', 'man_from_ice']);
 
 export function plateList(data = loadChronicle({ withRealms: false })) {
   const out = [];

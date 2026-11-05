@@ -499,7 +499,7 @@ country_event = {
 		name = zin_afrit.33.a
 		ai_chance = { base = 0 }
 		custom_effect_tooltip = zin_afrit.33.a.tt
-		hidden_effect = { set_global_flag = zin_eindil_let_land }
+		hidden_effect = { set_global_flag = zin_einar_let_land }
 	}
 
 	option = {
@@ -732,7 +732,7 @@ country_event = {
 	desc = {
 		text = zin_afrit.60.desc
 		trigger = {
-			has_global_flag = zin_volgan_body_destroyed
+			has_global_flag = zin_velkhar_body_destroyed
 		}
 	}
 	desc = {
@@ -760,13 +760,13 @@ country_event = {
 			limit = { NOT = { has_global_flag = zin_afrit_cliff_sent } }
 			set_global_flag = zin_afrit_cliff_sent
 			if = {
-				limit = { has_variable = global.zin_eindil_host }
-				var:global.zin_eindil_host = { country_event = { id = zin_eindil.110 } }
+				limit = { has_variable = global.zin_einar_host }
+				var:global.zin_einar_host = { country_event = { id = zin_einar.110 } }
 			}
 			else = {
 				random_country = {
-					limit = { AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil } }
-					country_event = { id = zin_eindil.110 }
+					limit = { AND = { has_character = zin_einar has_global_flag = zin_in_play_einar } }
+					country_event = { id = zin_einar.110 }
 				}
 			}
 		}
@@ -1017,13 +1017,13 @@ news_event = {
 			set_global_flag = zin_afrit_death_told
 			zin_afrit_die = yes
 			if = {
-				limit = { has_variable = global.zin_eindil_host }
-				var:global.zin_eindil_host = { country_event = { id = zin_eindil.124 } }
+				limit = { has_variable = global.zin_einar_host }
+				var:global.zin_einar_host = { country_event = { id = zin_einar.124 } }
 			}
 			else = {
 				random_country = {
-					limit = { AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil } }
-					country_event = { id = zin_eindil.124 }
+					limit = { AND = { has_character = zin_einar has_global_flag = zin_in_play_einar } }
+					country_event = { id = zin_einar.124 }
 				}
 			}
 		}
@@ -1047,13 +1047,13 @@ country_event = {
 		ai_chance = { base = 100 }
 		hidden_effect = {
 			if = {
-				limit = { has_variable = global.zin_eindil_host }
-				var:global.zin_eindil_host = { country_event = { id = zin_eindil.127 } }
+				limit = { has_variable = global.zin_einar_host }
+				var:global.zin_einar_host = { country_event = { id = zin_einar.127 } }
 			}
 			else = {
 				random_country = {
-					limit = { AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil } }
-					country_event = { id = zin_eindil.127 }
+					limit = { AND = { has_character = zin_einar has_global_flag = zin_in_play_einar } }
+					country_event = { id = zin_einar.127 }
 				}
 			}
 		}
@@ -1087,7 +1087,7 @@ country_event = {
 	desc = {
 		text = zin_afrit.78.desc
 		trigger = {
-			AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil }
+			AND = { has_character = zin_einar has_global_flag = zin_in_play_einar }
 		}
 	}
 	desc = {
@@ -1103,7 +1103,7 @@ country_event = {
 			base = 90
 			modifier = {
 				add = 100
-				AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil }
+				AND = { has_character = zin_einar has_global_flag = zin_in_play_einar }
 			}
 		}
 		custom_effect_tooltip = zin_afrit.78.a.tt
@@ -1113,7 +1113,7 @@ country_event = {
 	option = {
 		name = zin_afrit.78.b
 		trigger = {
-			NOT = { AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil } }
+			NOT = { AND = { has_character = zin_einar has_global_flag = zin_in_play_einar } }
 		}
 		ai_chance = {
 			base = 10

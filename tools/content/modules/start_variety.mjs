@@ -57,13 +57,13 @@ export function rangeProblems(D) {
   within('V1 clock offset', D.V1.clockOffset, -180, 180);
   within('V2 plot', D.V2.plot, 10, 35); within('V2 veil', D.V2.veil, 70, 90);
   within('V3 camp shift', D.V3.campShift, -10, 10); within('V3 Eronel', D.V3.eronelFavour, 0, 2);
-  within('V5 Volgan', D.V5.volgan, 40, 50); within('V5 Zol', D.V5.zol, 30, 40); within('V5 Gathering Dark', D.V5.dark, 8, 12);
+  within('V5 Velkhar', D.V5.velkhar, 40, 50); within('V5 Zol', D.V5.zol, 30, 40); within('V5 Gathering Dark', D.V5.dark, 8, 12);
   within('V7 truce', D.V7.truce, 30, 50); within('V7 unity', D.V7.unity, 10, 20);
   within('V11 passes', D.V11.passes, -10, 10); within('V11 proof', D.V11.proof, -10, 10);
   within('V12 standing', D.V12.standing, -15, 15);
   within('V13 extra jitter', D.V13.extra, 0, 40);
   if (D.V6.max > 2) out.push('V6: at most two feuds (K34)');
-  for (const [k, vals] of Object.entries({ clock: D.V1.clockOffset, camp: D.V3.campShift, volgan: D.V5.volgan.map(v => v - 45), zol: D.V5.zol.map(v => v - 35), dark: D.V5.dark.map(v => v - 10), truce: D.V7.truce.map(v => v - 40), unity: D.V7.unity.map(v => v - 15), passes: D.V11.passes, proof: D.V11.proof, standing: D.V12.standing })) {
+  for (const [k, vals] of Object.entries({ clock: D.V1.clockOffset, camp: D.V3.campShift, velkhar: D.V5.velkhar.map(v => v - 45), zol: D.V5.zol.map(v => v - 35), dark: D.V5.dark.map(v => v - 10), truce: D.V7.truce.map(v => v - 40), unity: D.V7.unity.map(v => v - 15), passes: D.V11.passes, proof: D.V11.proof, standing: D.V12.standing })) {
     const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
     if (Math.abs(mean) > 1e-9) out.push(`${k}: the draw's mean is ${mean}, not the owner's start value`);
   }
@@ -97,7 +97,7 @@ export function varietyScripts(D, countries) {
     '# V2 the Council\'s readiness', drawList('global.zin_sv_plot', D.V2.plot), drawList('global.zin_sv_veil', D.V2.veil),
     '# V3 the succession field (read by zin_aenor_compute_camps at the King\'s death) and Prince Eronel\'s standing',
     camps.map(k => drawList(`global.zin_sv_camp_${k}`, D.V3.campShift)), drawList('global.zin_sv_eronel', D.V3.eronelFavour),
-    '# V5 the strength of the dark', drawList('global.zin_sv_volgan', D.V5.volgan), drawList('global.zin_sv_zol', D.V5.zol), drawList('global.zin_sv_dark', D.V5.dark),
+    '# V5 the strength of the dark', drawList('global.zin_sv_velkhar', D.V5.velkhar), drawList('global.zin_sv_zol', D.V5.zol), drawList('global.zin_sv_dark', D.V5.dark),
     '# V7 the Grey Ford truce', drawList('global.zin_sv_truce', D.V7.truce), drawList('global.zin_sv_unity', D.V7.unity),
     '# V11 Mirolon\'s watch, V12 Lerendor\'s grievance, V13 the waking', drawList('global.zin_sv_passes', D.V11.passes), drawList('global.zin_sv_proof', D.V11.proof),
     drawList('global.zin_sv_strait', D.V12.standing), drawList('global.zin_sv_wake', D.V13.extra),
@@ -114,7 +114,7 @@ export function varietyScripts(D, countries) {
     'every_country = {', 'limit = {', 'OR = {', 'is_ai = yes', 'has_global_flag = zin_start_variety_full', '}', 'OR = {', 'zin_realm_tier_a = yes', 'zin_realm_tier_b = yes', '}', 'NOT = { zin_realm_is_story_ruler = yes }', '}',
     'random_list = {', `${100 - D.V4.chance} = { }`, `${D.V4.chance} = { zin_variety_add_temper = yes }`, '}', '}');
   apply.push('# V5: the strength of the dark',
-    `${PUV} = { if = { limit = { has_variable = zin_dominion_strength } set_variable = { zin_dominion_strength = global.zin_sv_volgan } } }`,
+    `${PUV} = { if = { limit = { has_variable = zin_dominion_strength } set_variable = { zin_dominion_strength = global.zin_sv_velkhar } } }`,
     `${ZOL} = { if = { limit = { has_variable = zin_mistake_power } set_variable = { zin_mistake_power = global.zin_sv_zol } } }`,
     'set_variable = { global.zin_gathering_dark = global.zin_sv_dark }');
   apply.push('# V7: the Grey Ford truce', 'set_variable = { global.zin_west_truce = global.zin_sv_truce }', 'set_variable = { global.zin_west_unity = global.zin_sv_unity }');
@@ -127,7 +127,7 @@ export function varietyScripts(D, countries) {
   apply.push('# V12: Lerendor\'s grievance', `${LER} = {`, 'if = {', 'limit = { has_variable = zin_strait_standing }', 'add_to_variable = { zin_strait_standing = global.zin_sv_strait }',
     'clamp_variable = { var = zin_strait_standing min = -100 max = 100 }', '}', '}');
   apply.push('# V13: the waking (the historical waking only): the jitter widens.',
-    'if = {', 'limit = { has_game_rule = { rule = zin_rule_eindil_waking option = HISTORICAL } }', 'add_to_variable = { global.zin_eindil_wake_age = global.zin_sv_wake }', '}');
+    'if = {', 'limit = { has_game_rule = { rule = zin_rule_einar_waking option = HISTORICAL } }', 'add_to_variable = { global.zin_einar_wake_age = global.zin_sv_wake }', '}');
   // FULL
   const fullApply = [];
   fullApply.push('# V6: at most two small feuds between minor realms of a feud group (K34), ended within ninety days by zin_variety.2.',

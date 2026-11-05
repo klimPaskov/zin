@@ -34,11 +34,11 @@ This spec owns the loading screens for the whole mod ([07_interface/01_interface
 
 | Fact or rule | Status | Source |
 | --- | --- | --- |
-| The start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748*, CONVENTIONS |
+| The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748*, CONVENTIONS |
 | No text a player can read names Afrit or calls the Deliverer a demon before `zin_afrit_revealed`, except text shown only to the Worshipdom | contract rule | [00_shared_contract.md](../04_mechanics/00_shared_contract.md), "The secret" |
-| "Eindil" never appears in text reachable before `zin_eindil_named`; before that he is "the Man from the Ice" | integration D4 | [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md), [03_names_and_terms.md](../02_lore/03_names_and_terms.md) |
+| "Einar" never appears in text reachable before `zin_einar_named`; before that he is "the Man from the Ice" | integration D4 | [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md), [03_names_and_terms.md](../02_lore/03_names_and_terms.md) |
 | No text names a sleeper in the ice, Ein's sons, Zol's administrator, the King of Demons, Dardan's place, the Gala–Sunhot relationship or Varner's whereabouts | lore rules | [04_fourth_age_history_for_play.md](../02_lore/04_fourth_age_history_for_play.md), [03_names_and_terms.md](../02_lore/03_names_and_terms.md) |
-| Loading screens and the main menu are spoiler-free for the whole game; no Eindil, no Afrit's true form, no Zol, no battles | art and interface rules | [01_art_pipeline.md](01_art_pipeline.md) rule 4, [01_interface.md](../07_interface/01_interface.md) §13 |
+| Loading screens and the main menu are spoiler-free for the whole game; no Einar, no Afrit's true form, no Zol, no battles | art and interface rules | [01_art_pipeline.md](01_art_pipeline.md) rule 4, [01_interface.md](../07_interface/01_interface.md) §13 |
 | All art is image-generated; code only slices, resizes and converts; nothing from other mods or games | owner rule | CONVENTIONS |
 | Region palettes | catalog rule | [02_icon_catalog.md](../05_focus_trees/02_icon_catalog.md) rule 6 |
 | Established facts each quote and picture rests on | established (E), working table (W) or proposed (P), per row | vault notes named in each row |
@@ -109,7 +109,7 @@ The review renders each accepted picture at 1920×1080 (cropped), 1280×720 and 
 
 The clause about marks, corners and religious symbols is decision A4. It came after the first runs, so screens 1–24 were reviewed for it (corners brightened) rather than regenerated.
 
-**Never in any loading picture** (in addition to the art pipeline's checklist): Eindil or any lone heroic stranger from the north; any figure that could be read as the Deliverer, Aurevan or Afrit (no radiant robed figure, no statue or painted image with a face in a temple); demons; the undead; Zol in any form, a skull sigil or ships of the dead; Horos or Glo itself; Volgan; a recognisable face of Lorien, the Golden King or any other lore figure; a battle, siege or burning town; dwarves in a homeland (their homeland is open); Sunhot elves and Gala elves in the same picture.
+**Never in any loading picture** (in addition to the art pipeline's checklist): Einar or any lone heroic stranger from the north; any figure that could be read as the Deliverer, Aurevan or Afrit (no radiant robed figure, no statue or painted image with a face in a temple); demons; the undead; Zol in any form, a skull sigil or ships of the dead; Horos or Glo itself; Velkhar; a recognisable face of Lorien, the Golden King or any other lore figure; a battle, siege or burning town; dwarves in a homeland (their homeland is open); Sunhot elves and Gala elves in the same picture.
 
 ### 5. The 24 loading screens (in game)
 
@@ -184,8 +184,8 @@ l_english:
 
 - **Sayings of peoples** name the people or place: "Saying of the Gunwaith clans", "Fishermen's saying, Kusmeel".
 - **Lines from chronicles** name a source (all titles proposed): *The Chronicle of Aoaz* with its age (the same name as the in-game codex, [04_chronicle_codex.md](../07_interface/04_chronicle_codex.md)), *The Annals of Parim*, *The Annals of Gunwaith*, *The Harbour Rolls of Sonargur*, *The Litany of the Deliverer*, *A western reading of the Chronicle*, *A commentary on the Chronicle*.
-- **Words of figures** name the figure with a title. Every attributed line is **proposed**, including those given to established figures (Aen, King Edran, Lorien, Varner, the Golden King, Alleria). Lines for Aen and Varner are framed as remembered ("Words the heralds give to Aen", "as the elves remember him"), because nobody alive heard them. Proposed characters come from [02_characters.md](../02_lore/02_characters.md) and the vault's proposed First and Second Age characters; the High Confessor is **Ilvane** (integration N10).
-- **Volgan** speaks only through Mirolon's songs. Zol, the Deliverer himself, Horos and Eindil are never quoted.
+- **Words of figures** name the figure with a title. Every attributed line is **proposed**, including those given to established figures (Aen, King Edran, Lorien, Varner, the Golden King, Luisa). Lines for Aen and Varner are framed as remembered ("Words the heralds give to Aen", "as the elves remember him"), because nobody alive heard them. Proposed characters come from [02_characters.md](../02_lore/02_characters.md) and the vault's proposed First and Second Age characters; the High Confessor is **Ilvane** (integration N10).
+- **Velkhar** speaks only through Mirolon's songs. Zol, the Deliverer himself, Horos and Einar are never quoted.
 
 The "Basis" column gives the vault fact each line rests on and its status (E, W, P). Every quote text itself is proposed.
 
@@ -220,10 +220,10 @@ The "Basis" column gives the vault fact each line rests on and its status (E, W,
 | `LOADING_TIP_17` | For centuries the kingdoms of men fought over whether there should be one crown. Aen answered the question. | The Chronicle of Aoaz: the First Age | The War of Men (E) |
 | `LOADING_TIP_18` | The western shores were not empty when Aenor's ships arrived. That is the whole quarrel, and it has lasted four ages. | A western reading of the Chronicle | Aenor's wars in the West (E) |
 | `LOADING_TIP_19` | The Ember Lands guarded themselves. Storms turned back the ships, and the heat turned back the men who landed. | The Chronicle of Aoaz: the First Age | Ember Lands storms and heat (E) |
-| `LOADING_TIP_20` | When the capital fell to Volgan, its archives burned with it. The kingdom lost its memory before it lost its walls. | The Chronicle of Aoaz: the First Age | The capital fell (E); archives (P) |
+| `LOADING_TIP_20` | When the capital fell to Velkhar, its archives burned with it. The kingdom lost its memory before it lost its walls. | The Chronicle of Aoaz: the First Age | The capital fell (E); archives (P) |
 | `LOADING_TIP_21` | Men, elves, dwarves, giants and spirits stood in one alliance. It happened once. The chroniclers still argue about why it worked. | The Chronicle of Aoaz: the Grand Alliance | The Grand Alliance (E) |
 | `LOADING_TIP_22` | Dardan cost millions of lives and left a wasteland. The victory was real. So was the price. | The Chronicle of Aoaz: the First Age | Battle of Dardan (E) |
-| `LOADING_TIP_23` | The spirits did not destroy Volgan. They stripped his strength and cast him into the Void. A banishment is a door, and doors open. | A commentary on the Chronicle | Banishment to the Void, later return (E) |
+| `LOADING_TIP_23` | The spirits did not destroy Velkhar. They stripped his strength and cast him into the Void. A banishment is a door, and doors open. | A commentary on the Chronicle | Banishment to the Void, later return (E) |
 | `LOADING_TIP_24` | King Edran won the war and lost the peace. He would not stop at Dardan, and the elves paid for it in the Ember Lands. | The Chronicle of Aoaz: the First Age | Edran's failed Ember Lands campaign (E) |
 | `LOADING_TIP_25` | They called the Second Age the Long Grief. Yet its farmers learned to keep seed, its healers to end plagues, its builders to raise walls that held. | The Chronicle of Aoaz: the Second Age | Second Age advances (E) |
 | `LOADING_TIP_26` | King Edran, greatest of kings since Aen, died of a sickness no sword could reach. | The Chronicle of Aoaz: the Second Age | Edran died of disease (E) |
@@ -261,7 +261,7 @@ The "Basis" column gives the vault fact each line rests on and its status (E, W,
 | `LOADING_TIP_53` | An army is not a parade that happens to carry swords. | Marshal Corwen Hornan of Aenor | Aenor's honest marshal (P) |
 | `LOADING_TIP_54` | The court branch of the Lost Cause wears the badge. The frontier companies earn it. | Lord-Commander Tarec Belurith | Lost Cause frontier companies are real (E direction) |
 | `LOADING_TIP_55` | Every great house in Parim descends from Aen. I have checked. I have also checked what they paid the heralds. | Master Ilsabet Vothrim, University of Parim | Many lines of Aen (E); scholar (P) |
-| `LOADING_TIP_56` | In Selen we teach children two things: how to read tracks, and how to keep quiet about what they read. | Alleria of Selen | Alleria, ranger of Selen (E); speech (P) |
+| `LOADING_TIP_56` | In Selen we teach children two things: how to read tracks, and how to keep quiet about what they read. | Luisa of Selen | Luisa, ranger of Selen (E); speech (P) |
 | `LOADING_TIP_57` | Selen loves the crown the way the forest loves the road. It lets it through. | First Warden Daeric Svenlor of Selen | Selen's pride (P) |
 | `LOADING_TIP_58` | Hurry is a thing that happens to men. | Eldest Gronnar of Kilinti | Ents of Kilinti (E); ruler (P) |
 | `LOADING_TIP_59` | The temples ask for nothing but your trust. Trust is the only tithe that grows. | Ilvane, High Confessor of the Deliverer | Public worship (E); Ilvane (P) |
@@ -391,9 +391,9 @@ Public faith only. These lines are sincere, and they stay true to what believers
 
 | Key | Text | Attribution | Basis |
 | --- | --- | --- | --- |
-| `LOADING_TIP_134` | Volgan has been quiet longer than Aenor has had kings. Quiet is not the same as gone. | Saying of the watch of Mirolon | Volgan rebuilding (E); phrase (P) |
-| `LOADING_TIP_135` | Mirolon was the first kingdom Volgan took. It means to be the last he ever tries to take. | Saying of the passes | Volgan's First Age conquest of Mirolon (E) |
-| `LOADING_TIP_136` | The kingdoms of men always divide. I have only to wait. | Words that Mirolon's old songs give to Volgan | Volgan's patience (P voice) |
+| `LOADING_TIP_134` | Velkhar has been quiet longer than Aenor has had kings. Quiet is not the same as gone. | Saying of the watch of Mirolon | Velkhar rebuilding (E); phrase (P) |
+| `LOADING_TIP_135` | Mirolon was the first kingdom Velkhar took. It means to be the last he ever tries to take. | Saying of the passes | Velkhar's First Age conquest of Mirolon (E) |
+| `LOADING_TIP_136` | The kingdoms of men always divide. I have only to wait. | Words that Mirolon's old songs give to Velkhar | Velkhar's patience (P voice) |
 | `LOADING_TIP_137` | No ship has seen what lies behind the storms of the Ember Lands. The ships that might have are on the sea floor. | Saying of the southern coasts | Ember Lands storms (E) |
 | `LOADING_TIP_138` | The south is hot, the seas are wild, and the Nether lies farther south than both. Travellers' advice: go north. | Saying of the Herez marches | The Nether in the far south (E) |
 
@@ -420,7 +420,7 @@ Public faith only. These lines are sincere, and they stay true to what believers
 
 ### Gameplay tips (complete text)
 
-Each tip names only systems that the specs define and stays true if their numbers are tuned. The tips describe the target game: today several describe systems not yet built (the Aoaz bar in 150 and 152, the calendar in 154, warfare, economy and mechanic tips from 155 on). They ship now because they spoil nothing; the phase 7 review (Acceptance 7) checks each against the built game and rewrites any that is still untrue. The "Refs" field in the data file (Implementation) lists the spec each tip depends on, so a rename shows up in review. No tip mentions a story flag, a hidden figure or a later-game unit (no bearer of Glo, no Host of Eindil, no manifestation).
+Each tip names only systems that the specs define and stays true if their numbers are tuned. The tips describe the target game: today several describe systems not yet built (the Aoaz bar in 150 and 152, the calendar in 154, warfare, economy and mechanic tips from 155 on). They ship now because they spoil nothing; the phase 7 review (Acceptance 7) checks each against the built game and rewrites any that is still untrue. The "Refs" field in the data file (Implementation) lists the spec each tip depends on, so a rename shows up in review. No tip mentions a story flag, a hidden figure or a later-game unit (no bearer of Glo, no Host of Einar, no manifestation).
 
 | Key | Topic | Text | Refs |
 | --- | --- | --- | --- |
@@ -456,10 +456,10 @@ Each tip names only systems that the specs define and stays true if their number
 | `LOADING_TIP_179` | Aenor | Concord dominions show their loyalty as Steadfast, Loyal, Restless or Defiant. Keep them content, or they will ask for freer charters. | interface §2, shared Concord tree |
 | `LOADING_TIP_180` | Aenor | The Lost Cause begins as the King's ornament inside Aenor. Its frontier companies are real soldiers, and what it becomes is up to you. | integration S3, Aenor |
 | `LOADING_TIP_181` | Lerendor | Playing Lerendor? Your standing under the Treaty of the Narrow Strait decides how far the crowns of the strait trust you. | Lerendor |
-| `LOADING_TIP_182` | Mirolon | Playing Mirolon? Parim will not listen to rumours. Send scouts south and gather proof that no court can laugh away. | Volgan spec, Mirolon's proof |
+| `LOADING_TIP_182` | Mirolon | Playing Mirolon? Parim will not listen to rumours. Send scouts south and gather proof that no court can laugh away. | Velkhar spec, Mirolon's proof |
 | `LOADING_TIP_183` | West Lands | The West Lands are many crowns in an uneasy calm. The Truce of the Grey Ford holds at the start, and whether it lasts shapes the West. | Western Crossing |
 | `LOADING_TIP_184` | East Lands | The caravan roads make Noris and Stabilo rich, and keep them rivals. A price war on the salt road can turn into a real one. | economy, `zin_cb_caravan_roads` |
-| `LOADING_TIP_185` | Dark powers | Playing Volgan? Your grave hosts fray far from the Ember Lands. Necromancers slow the decay; patience serves you better than haste. | warfare §6.5 |
+| `LOADING_TIP_185` | Dark powers | Playing Velkhar? Your grave hosts fray far from the Ember Lands. Necromancers slow the decay; patience serves you better than haste. | warfare §6.5 |
 | `LOADING_TIP_186` | Dark powers | Playing Zol? Your presence in Aoaz grows slowly and can thin away. Tend it, and let the dead do the walking. | Zol's Mistake |
 | `LOADING_TIP_187` | Worshipdom | Playing the Worshipdom? Your three valleys hold almost no army. Your strength lies in pilgrims, temples and friends in other courts. | Worshipdom (public face) |
 | `LOADING_TIP_188` | Events | Read your events. Many options open or close whole roads of history, and the age can end in more than one way. | events, endings |
@@ -547,8 +547,8 @@ Checks 1–10 run today in `presentation.test.mjs` or inside `presentation.mjs`;
 4. Every background entry has a picture in `gfx/loadingscreens/` and a `GFX_<name>_small` sprite whose file exists; no frontend file points at a vanilla picture.
 5. Loading tips: keys `LOADING_TIP_0` to `LOADING_TIP_<N−1>` with no gap or duplicate; quotes 0–149, tips 150–189, quotes again from 190; N ≥ the vanilla count (163; constant fallback 163 when the game is absent).
 6. Every quote and tip text is under 220 characters and every full string under 300; Windows-1252 only; no `"`, `$`, `[` or `]`; `§` only in the tip prefix.
-7. The secret scan with **no** whitelist: no Afrit, Hidden Council, Eindil, Ein (as a word), "the Man from the Ice", sleeper, Necklace, the thief's name, the lesser artifacts, Roka, Glernaen, King of Demons, heart (with Glo or Horos), demon (with Deliverer).
-8. The superseded-name check (Einendil, Edvoid, Rush, Klinti, Gorbat, Sovereign Spirit) and the modern-word check (factory, rifle, democracy, 193x, gunpowder, firearm, tank) pass.
+7. The secret scan with **no** whitelist: no Afrit, Hidden Council, Einar, Ein (as a word), "the Man from the Ice", sleeper, Necklace, the thief's name, the lesser artifacts, Roka, Glernaen, King of Demons, heart (with Glo or Horos), demon (with Deliverer).
+8. The superseded-name check (Einendil, Edvoid, Klinti, Gorbat, Sovereign Spirit) and the modern-word check (factory, rifle, democracy, 193x, gunpowder, firearm, tank) pass.
 9. The four chrome files exist with the exact vanilla case.
 10. Every shipped image has a manifest line and an accepted review line for its exact bytes (or the A5 decision for `load_24`); no shipped file equals the installed vanilla file at the same path; a second build is byte-identical.
 11. Both `.mod` files contain both `replace_path` lines.
@@ -581,7 +581,7 @@ Each proceeds on the proposal; the owner may overrule.
 2. **Thumbnails in the loading folder.** Settled by A5: thumbnails live in `gfx/interface/zin/loadingscreens/`.
 3. **The first launch screen.** Naming the first nine screens `load_1` … `load_9` covers vanilla. If the Linux run shows DLC pictures before `replace_path` takes effect, the builder also ships ZIN copies under the DLC names listed in the installed `common/frontend/backgrounds/base_backgrounds.txt` (`load_lar`, `load_nsb`, `load_nsb2`, `load_bba`, `load_aat`, `load_aat2`, `load_ww`, `load_ncns_chi`, `load_ncns_jap` and the older ones), about 15 files (proposed fallback).
 4. **Size.** Keep the vanilla format; BC1 only if a limit requires it (proposed).
-5. **Attributed lines.** The proposed lines given to Aen, King Edran, Lorien, Varner, the Golden King and Alleria, and the remembered First and Second Age names (Taryn, Senra, Tavriel, Arelon), ship as written (proposed; in game).
+5. **Attributed lines.** The proposed lines given to Aen, King Edran, Lorien, Varner, the Golden King and Luisa, and the remembered First and Second Age names (Taryn, Senra, Tavriel, Arelon), ship as written (proposed; in game).
 6. **Source titles.** "The Chronicle of Aoaz: the First Age" (and the other ages), "The Annals of Parim", "The Annals of Gunwaith", "The Harbour Rolls of Sonargur" and "The Litany of the Deliverer" ship as written (proposed; in game).
 7. **Other languages.** The English text is copied to every language folder (owner answer, 19 October 2026: yes; §7).
 8. **Menu backgrounds.** Settled by A5: only the three menu pictures are offered.

@@ -125,7 +125,7 @@
     "options": [
       { "name": "Sing them.", "ai": 70, "effects": ["add_stability = 0.01"] },
       { "name": "Our court keeps its own hymns.", "ai": 30, "effects": [] } ] },
-  { "id": 402, "title": "Songs of the Grey Ford", "picture": "war_king", "requires": ["zin_eindil_awake"], "who": [{ "all": ["group:west_lands"] }], "story": { "flag": "zin_eindil_war_king", "delay": 60 },
+  { "id": 402, "title": "Songs of the Grey Ford", "picture": "war_king", "requires": ["zin_einar_awake"], "who": [{ "all": ["group:west_lands"] }], "story": { "flag": "zin_einar_war_king", "delay": 60 },
     "desc": "Bards sing of the war-king who made the peace at the Grey Ford and gave the crown back. They call him the King Without a House, and no bard knows more of him than the verse. The song is short, and the bards say that this is because the man was.",
     "options": [{ "name": "Sing it again.", "ai": 100, "effects": ["add_stability = 0.01"] }] },
   { "id": 403, "title": "Silence at the Castle", "picture": "generic_wilds", "who": [{ "names": ["Coldor", "Horidor", "Fearno"] }, { "all": ["group:landing_owner"] }], "story": { "flag": "zin_horos_dead", "delay": 30 },
@@ -147,7 +147,7 @@
     "options": [
       { "name": "Punish the breakers.", "ai": 40, "effects": ["add_stability = 0.01"] },
       { "name": "Leave the images broken.", "ai": 60, "effects": ["add_war_support = 0.01"] } ] },
-  { "id": 408, "title": "The Storms Thin", "picture": "ember_lands_storm", "who": [{ "names": ["Mirolon", "Olen", "Nan"] }, { "all": ["group:ember_lands", "NOT = { zin_is_volgan = yes }", "NOT = { AND = { is_subject = yes OVERLORD = { zin_is_volgan = yes } } }"] }], "story": { "flag": "zin_volgan_body_destroyed", "delay": 30 },
+  { "id": 408, "title": "The Storms Thin", "picture": "ember_lands_storm", "who": [{ "names": ["Mirolon", "Olen", "Nan"] }, { "all": ["group:ember_lands", "NOT = { zin_is_velkhar = yes }", "NOT = { AND = { is_subject = yes OVERLORD = { zin_is_velkhar = yes } } }"] }], "story": { "flag": "zin_velkhar_body_destroyed", "delay": 30 },
     "desc": "Sailors say the storms over the south are thinner this season, and that a ship can stand in to the old coast for half a day before the sky closes. Nobody knows what it means. The masters have begun to chart the gaps.",
     "options": [{ "name": "Watch the south.", "ai": 100, "effects": [] }] },
   { "id": 409, "title": "White Banners in the South", "picture": "generic_peace", "who": [{ "all": ["group:lands_of_the_sun"], "not_names": ["Gala"] }], "story": { "flag": "zin_lorien_dead", "delay": 30 },
@@ -156,12 +156,12 @@
   { "id": 410, "title": "Refugees Come Home", "picture": "generic_peace", "who": [{ "all": ["group:middle_lands"] }], "story": { "flag": "zin_kusven_withdrawn", "delay": 90 },
     "desc": "The roads to the Great Lake are full again, this time going home. Families walk with their bedding on their backs, past the villages where they used to buy bread, and stop to look at the doors that are still standing.",
     "options": [{ "name": "Help them home.", "ai": 100, "effects": ["add_political_power = -10", "add_stability = 0.02"] }] },
-  { "id": 411, "title": "Bells for a New King", "picture": "generic_peace", "who": [{ "all": ["NOT = { zin_aenor_is_realm = yes }", "NOT = { any_enemy_country = { zin_aenor_is_realm = yes } }"] }], "story": { "flag": "zin_eindil_crowned", "delay": 7 },
+  { "id": 411, "title": "Bells for a New King", "picture": "generic_peace", "who": [{ "all": ["NOT = { zin_aenor_is_realm = yes }", "NOT = { any_enemy_country = { zin_aenor_is_realm = yes } }"] }], "story": { "flag": "zin_einar_crowned", "delay": 7 },
     "desc": "Bells ring in Parim for a king of Aen's line. In our own streets, people argue whether that is good news, and the arguments run along the oldest lines of the quarrel: those who say that a king is a king, and those who say that Aen's line has not been good for the West.",
     "options": [
       { "name": "It is.", "ai": 60, "tip": "Aenor will think well of us.", "effects": ["@opinion_of zin_opinion_lore_regard aenor"] },
       { "name": "We will see.", "ai": 40, "effects": [] } ] },
-  { "id": 412, "title": "A Dragon Leaves the Roosts", "picture": "generic_wilds", "who": [{ "all": ["group:magical_lands", "has_country_flag = zin_people_elves"] }], "story": { "flag": "zin_eindil_dragon_pact", "delay": 7 },
+  { "id": 412, "title": "A Dragon Leaves the Roosts", "picture": "generic_wilds", "who": [{ "all": ["group:magical_lands", "has_country_flag = zin_people_elves"] }], "story": { "flag": "zin_einar_dragon_pact", "delay": 7 },
     "desc": "A dragon has left the high roosts with a rider. The roost wardens say it went of its own will, and that no one asked it to, and they have the claw-marks on the ledge to show it. The elder of the roosts has gone out to the ledge and is sitting there alone.",
     "options": [{ "name": "It chose.", "ai": 100, "effects": [] }] },
   { "id": 413, "title": "The Wall Without Its Watch", "picture": "generic_war", "who": [{ "names": ["Kingson"] }, { "all": ["zin_elves_is_wall_realm = yes"] }], "story": { "flag": "zin_afrit_abandoned_aenor", "delay": 30 },

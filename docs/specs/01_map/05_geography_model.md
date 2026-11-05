@@ -48,7 +48,7 @@ The model replaces guessing with named, placed, lore-checked features. The struc
 | Map size | 5,120 by 2,560 pixels, ratio 2 to 1 (the engine limit at this height) |
 | Orientation | North is up, east is right. Aoaz is **flat**: no globe, no poles, no wrap |
 | Layout | The game layout of 18 October 2026: the cleaned reference with the central sea widened |
-| Central sea | The **Crown Ocean** (*proposed*; drawn Rush Ocean is superseded): x 0.30 to 0.52, y 0.40 to 0.80, about 1,150 pixels west to east |
+| Central sea | The **Crown Ocean** (*proposed*; drawn Crown Sea is superseded): x 0.30 to 0.52, y 0.40 to 0.80, about 1,150 pixels west to east |
 | Landmasses | Western Mainland (Cold Lands and West Lands), Central Mainland (Middle Lands, Magical Lands, Mirolon), Eastern Mainland (East Lands and South Lands), Northern Wastes (Zol's Mistake), the North Lands isle, the Dark Lands arms, the Ember Lands island, the Lands of the Sun, and the island groups |
 
 ### The edges (no wrap)
@@ -121,7 +121,7 @@ Northwest, the largest landmass, running off the west and north edges. It is one
 - **Lakes.** Cold Tarn (*proposed*, small). The reference shows only a thin streak.
 - **Coast.** Cape Tinton, Poloto Head, Wonderland Point; the Gulf of Minnolomak (*proposed*) in the north-east; the Pandar sea on the west coast.
 - **Passes.** The Neck Road and the Neridor Gap; the Ormolak Pass into the Yeldenne valley.
-- **Sites.** Fandanar; the Castle of Yeldenne at Mp'E; Eindil's Ice in the far north-west (*proposed*); the Landing below Mp'E (*proposed*).
+- **Sites.** Fandanar; the Castle of Yeldenne at Mp'E; Einar's Ice in the far north-west (*proposed*); the Landing below Mp'E (*proposed*).
 
 ### Windwaith arm
 
@@ -353,15 +353,15 @@ An island group south of the Middle Lands behind a storm belt: the main island (
 | Elevation profile | Volcanic ridges 5, grey plateau 2, chasms. |
 | Terrain targets | hills 25%, mountain 30%, desert 20%, forest 10%, plains 10%, marsh 5% |
 | Provinces per state | 3 / 5 / 8 (min / typical / max), province area about 900 pixels |
-| Peoples | Volgan at Nafeher; Demon, Dolon, Nezer; Mirolon (free); the Nether and the Abyss. |
+| Peoples | Velkhar at Nafeher; Demon, Dolon, Nezer; Mirolon (free); the Nether and the Abyss. |
 | Fertile areas | Mirolon's forest and marsh; elsewhere little. |
 | Major ranges | Mirolon Mountains, Demonic Mountains, Nether Mountains, Nan Mountains |
-| Natural borders | Mirolon and Volgan: Mirolon Sound. The Ember Lands island is bounded by the Tempest Reach. |
+| Natural borders | Mirolon and Velkhar: Mirolon Sound. The Ember Lands island is bounded by the Tempest Reach. |
 
 - **Storm coast.** The Tempest Reach (*proposed*) rings the islands: attrition and port limits (magic spec).
 - **Mountains.** Demonic Mountains, Nether Mountains, Mirolon Mountains, Nan Mountains. **Volcanoes.** Demonic Fire, Nether Maw, Mount Nether.
 - **The Abyss.** A chasm at the east tip of the main island. **The Nether.** The volcanic island to the south.
-- **Mirolon.** Forest, marsh and a neck of land; the sea of Mirolon Sound lies between it and Volgan's island.
+- **Mirolon.** Forest, marsh and a neck of land; the sea of Mirolon Sound lies between it and Velkhar's island.
 
 ### Islands of the South
 
@@ -446,7 +446,7 @@ Each row gives the placement rule and what the map must hold. Coordinates are in
 | Sea of Gods | established | 0.135, 0.935 | The warm pale sea on the north-east shore of the Lands of the Sun. Placement *proposed*. |
 | Kusmeel | established | 0.790, 0.250 | The ocean between Zol's Mistake and the Herrodon coast, scattered with black islands. |
 | Gala and the Mirror of First Rain | Gala established; Mirror *proposed* | 0.094, 0.950 (481, 2432) | Court of Lorien on the mainland of the Lands of the Sun; the Mirror is a spring in an old elven courtyard. |
-| Mirolon passes | *proposed* | 0.664, 0.775 | The passes that close the Mirolon neck. The vault says Volgan takes Mirolon's northern passes; on the map Mirolon is a peninsula, so the passes close its northern neck and a sea crossing (Mirolon Sound) separates it from Volgan. |
+| Mirolon passes | *proposed* | 0.664, 0.775 | The passes that close the Mirolon neck. The vault says Velkhar takes Mirolon's northern passes; on the map Mirolon is a peninsula, so the passes close its northern neck and a sea crossing (Mirolon Sound) separates it from Velkhar. |
 
 Other gates and forts of the Wall: Kingson Gate (0.676, 0.575), Organ Coast Road (0.640, 0.424), South Gate (0.653, 0.690), Lunhrim Notch (0.663, 0.500). Each has a level-5 fort on its Aenor side (`site_great_wall_*_fort`).
 
@@ -459,7 +459,7 @@ Everything in this table is *proposed* unless marked, and links geography to the
 | The Great Wall | Elzon's Order raised a fortified line (the Pale March) against the Magical Lands; the Wall Accord of 4A 96 kept it and rebuilt it in stone | *The Campaign of 4A 1748*, *Fourth Age Chronology* (proposed in the vault) |
 | The Vale of Aenor | Second Age irrigation, crop rotation and soil cures made the plain the richest farmland in Aoaz; Varner cleansed the Third Age grave-fields | *Fourth Age of Aoaz* prologue |
 | The wide central sea | Aenor's rule over the West Lands always depended on ships and ports | *First Age*, *Fourth Age Map* |
-| The Ember Lands storm belt | Fierce storms at sea and heat to the south kept First Age explorers out | *Volgan's Ember Lands* |
+| The Ember Lands storm belt | Fierce storms at sea and heat to the south kept First Age explorers out | *Velkhar's Ember Lands* |
 | Zol's Mistake | A black wasteland that existed before Aen; the reason is not explained | *Zol's Mistake* (open) |
 | The rift sea | A long sea between the Magical Lands and the East Lands | *Aoaz and Its Regions* |
 | Dardan | Not placed; the First Age note proposes a plain in the southern approaches of the Middle Lands | *First Age* (proposal only) |
@@ -517,12 +517,12 @@ Country and state borders follow these lines. A border may leave a line only to 
 | East Lands | Stabilo and Drak: the Drak Mountains. |
 | East Lands | East Lands and the Magical Lands: the Rift Sea. |
 | South Lands | The Ocean of the Sun on the west; the Hardtmuth chain on the east. |
-| Ember Lands | Mirolon and Volgan: Mirolon Sound. |
+| Ember Lands | Mirolon and Velkhar: Mirolon Sound. |
 | Ember Lands | The Ember Lands island is bounded by the Tempest Reach. |
 | Islands of the South | Each island is its own border. |
 | Lands of the Sun | The Sun Mountains and Sukro Mountains split the realms; the Sea of Gods bounds the north. |
 | Aenor and the Dark Lands | The Southern Dark Strait (sea only) |
-| Mirolon and Volgan | Mirolon Sound (sea only) |
+| Mirolon and Velkhar | Mirolon Sound (sea only) |
 | Worshipdom | The ring of the Zilin Hills; the Lake of Mirolon on its west |
 
 ## 7. Names
@@ -567,9 +567,9 @@ Country and state borders follow these lines. A border may leave a line only to 
 | Passes | Dondor Pass, Fog Gap, Great River Gorge, Hardtmuth Pass, Ormolak Pass, Kingson Gate, Lunhrim Notch, Melty Pass, Mirolon Passes, Neridor Gap, Nolorim East Pass, Nolorim West Pass, Noris Gap, Organ Coast Road, South Gate, The Boundary Groves, The Grey Ford, The Neck Road |
 | Capes, gulfs, bays, peninsulas | Abyss Point, Bay of Kradlon, Bay of Safeton, Cape of Elvana, Delbiz Bay, Dondor Head, Furviatlon Cape, Gondolin Cape, Gulf of Darkness, Gulf of Minnolomak, Gulf of the Teeth, Herrodon Head, Hiloron Head, Mushroom Head, Nothingness Peninsula, Novez Bay, Organ Cape, R'en Cape, Selen Point, Sonargur Point, The Night Reef |
 | Roads | The Gold Road, The Lake Road, The Rift Road, The Salt Road, The Sand Road |
-| Sites and places | Bridge of the Three Oaths, Eindil's Ice, Girdon's Winter Ford, Great Lake port (east shore), Great Lake port (north shore), Great Lake port (south shore), Great Lake port (west shore), Kingson Gate Fortress, Lunhrim Fortress, Mirror of First Rain, North Wall Fort (Organ), South Gate Fortress, The Landing below Mp'E, The Palace Cliff, The Three Valleys, The shrine beneath the tide, Varnondor staging port |
+| Sites and places | Bridge of the Three Oaths, Einar's Ice, Girdon's Winter Ford, Great Lake port (east shore), Great Lake port (north shore), Great Lake port (south shore), Great Lake port (west shore), Kingson Gate Fortress, Lunhrim Fortress, Mirror of First Rain, North Wall Fort (Organ), South Gate Fortress, The Landing below Mp'E, The Palace Cliff, The Three Valleys, The shrine beneath the tide, Varnondor staging port |
 
-Renames. The owner renamed the drawn Sunhot place labels to Sun Desert, Sun Gate and Sun Grasslands on 19 October. The drawn Rush Ocean, Rush Mountains and Rush Forest carry the superseded name Rush; the model proposes Crown Ocean, Crown Mountains and Crown Forest (owner question 10 of the names spec). The old records keep the superseded name as `alias`.
+Renames. The owner renamed the drawn Sunhot place labels to Sun Desert, Sun Gate and Sun Grasslands on 19 October. The drawn Crown Sea, Crown Mountains and Aenor Forest carried a superseded placeholder name (retired, K78); the model proposes Crown Ocean, Crown Mountains and Crown Forest (owner question 10 of the names spec). The old records keep the superseded name as `alias`.
 
 ## 8. Coordinates
 
@@ -722,15 +722,15 @@ Each proceeds on its proposal. Copies go to [OPEN_QUESTIONS.md](../OPEN_QUESTION
 | 2 | Where do the Organ Mountains and Lunhrim stand, and which side of the Wall is Kingson? | Organ Mountains at the north end on the Narrow Strait; Lunhrim mid-wall; Kingson inside a ring of mountains on the Aenor side; the Wall on the Magic Mountains' west foot. |
 | 3 | Is the Narrow Strait the water between R'en and the Organ cape (short list 3)? | Yes. The two Dark Straits are the water between the Dark Lands and each neighbour; all three are sea-only crossings. |
 | 4 | Is the Sea of Darkness an inland sea, and what is the drawn grey island of that name? | An inner sea that opens to the Crown Ocean; the grey island is a separate land. |
-| 5 | What is the central sea called? | Crown Ocean (replaces the superseded Rush Ocean). |
+| 5 | What is the central sea called? | Crown Ocean (replaces the superseded Crown Sea). |
 | 6 | How big may the Great Lake be? | About 205 by 200 pixels (the reference shows 124 by 173). |
 | 7 | Should the Ember Lands be larger? In the layout they are small (about 270 by 300 pixels for the main island). | Keep the layout; add the Nether island; scale only on the owner's word. |
 | 8 | Is the Abyss a chasm, a hidden depth, or a boundary of magic? | A geographically accessible chasm at the east tip of the Ember Lands island. |
-| 9 | Is Mirolon joined to Volgan's island by land? | No. Mirolon Sound separates them; Mirolon's passes close its northern neck. |
+| 9 | Is Mirolon joined to Velkhar's island by land? | No. Mirolon Sound separates them; Mirolon's passes close its northern neck. |
 | 10 | Where are the Worshipdom's three valleys in the Zilin Hills? | Three valleys of the brown hills, with the Lake of Mirolon on the west. |
 | 11 | Which island is Howan (the wreck), which has the shrine, which has the night reef? | Howan the wreck island; the ring island Enhis Is Rond the shrine; Nara the reef (all placements *proposed*). |
 | 12 | How far does the South Lands desert reach? | The Sun Desert lobe and the Noris Desert south of the Hot Lake (the spec of 18 October proposed "desert states at or below row 1,550 of 2,560"). |
-| 13 | The drawing shows a Wall of Rush on the Middle Lands' north-west coast. Is it the Great Wall? | No. The vault puts the Great Wall in the east; the north-west rim is only a coastal ridge (Hiloff Rim). |
+| 13 | The drawing shows a Great Wall of Aenor on the Middle Lands' north-west coast. Is it the Great Wall? | No. The vault puts the Great Wall in the east; the north-west rim is only a coastal ridge (Hiloff Rim). |
 | 14 | Are the new river names welcome (Aenar, Selenar, Safen, Fandan, Grey River, Elwen and others)? | Yes; they are placeholders in each region's style. |
 | 15 | What lies beyond the edges? | Nothing: cliffs of ice, basalt, lava and dunes close the map; the vault leaves the beyond open. |
 | 16 | Should the Mushroom Forest be forest terrain or jungle terrain? | Forest with fungal density. |

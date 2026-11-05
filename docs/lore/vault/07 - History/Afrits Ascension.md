@@ -7,9 +7,9 @@ period: Late Second Age
 
 # Afrit's Ascension
 
-**Established:** [[Afrit]] becomes considerably more influential through the Second Age and his **ascension near its end** is one of the age's defining events. In the earlier [[The First Age of Aoaz|First Age]], Afrit secretly rallied demons, spirits, men, and elves against [[Volgan]], materially helping bring about the dark lord's defeat. People did not recognize Afrit's role.
+**Established:** [[Afrit]] becomes considerably more influential through the Second Age and his **ascension near its end** is one of the age's defining events. In the earlier [[The First Age of Aoaz|First Age]], Afrit secretly rallied demons, spirits, men, and elves against [[Velkhar]], materially helping bring about the dark lord's defeat. People did not recognize Afrit's role.
 
-Afrit aided the struggle to remove a rival and weaken Aenor, not because he was a trustworthy ally of the [[Grand Alliance]]. During the Second Age he uses worship, cults, bargains, favors, and corruption to gain power. He remains independent of [[Elzon]] and Volgan.
+Afrit aided the struggle to remove a rival and weaken Aenor, not because he was a trustworthy ally of the [[Grand Alliance]]. During the Second Age he uses worship, cults, bargains, favors, and corruption to gain power. He remains independent of [[Elzon]] and Velkhar.
 
 ## Proposed nature of the ascension
 

@@ -15,9 +15,9 @@ It does three things. It states what the naval and air layers become (hulls, por
 | Fact | Source |
 | --- | --- |
 | Western fleets cross the much wider central sea and take the capital. The Fourth Age map is read with a wider central sea. | *War of the Last Crowns*, *Canon Policy* |
-| The Ember Lands are hot, storm-girt and hard to reach by sea. | *Volgan's Ember Lands* |
+| The Ember Lands are hot, storm-girt and hard to reach by sea. | *Velkhar's Ember Lands* |
 | Cities grew around the Great Lake, ports expanded, and Aenor traded with the islands and the North and West Lands. | *The Fourth Age of Aoaz* |
-| Dragons come chiefly from Dragon Mountain and do not form a country. Elven powers can command them; Afrit can, through corruption. Eindil returns on a dragon. | *Peoples of Aoaz*, *Fourth Age Canon Register* |
+| Dragons come chiefly from Dragon Mountain and do not form a country. Elven powers can command them; Afrit can, through corruption. Einar returns on a dragon. | *Peoples of Aoaz*, *Fourth Age Canon Register* |
 | Lerendor and the North Lands sit at the Narrow Strait; the old alliance is the Treaty of the Narrow Strait. | *Great Powers and Relations*, *War of the Last Crowns* |
 
 ### Proposed elsewhere in the vault (used, still proposals)
@@ -36,7 +36,7 @@ S6 (dragons use the air layer), R1 (the sky rule `zin_rule_skies` sits in `RULE_
 
 - No dragon is in any stockpile or wing at the start (warfare); no air doctrine has a unit to train on at the start, so none is taken.
 - No ship, module, doctrine or fleet text readable before `zin_afrit_revealed` names Afrit. Bound demons' hulls do not exist.
-- Zol starts with three corsairs in its own waters and no other ship, and uses `zin_gd_corsair_fleets` only. Nothing here links Zol's black ships to Volgan's raiders or states what the black ships are.
+- Zol starts with three corsairs in its own waters and no other ship, and uses `zin_gd_corsair_fleets` only. Nothing here links Zol's black ships to Velkhar's raiders or states what the black ships are.
 - No doctrine, module or mission explains the Fading or lifts a division's piercing toward the deathless armour (the deathless invariant of warfare §5).
 
 ## Design
@@ -436,7 +436,7 @@ Described with each part: §10 (fleets, designs, doctrine choice), §4.5 and §1
 9. **AI.** Four named scenarios (the probability tool): Lerendor with a navy at peace (prefers `zin_sub_line_of_battle` then `zin_sub_cog_escorts`), a corsair crown at war with a bigger fleet (prefers `zin_sub_corsair_packs`), a landlocked realm (no naval doctrine), an elven realm with two flights (prefers `zin_sub_fire_from_above`). A Linux observer run of 365 days shows AI fleets of the §10 templates forming and escorting cogs, and no AI with a vanilla ship type.
 10. **The wide sea.** A West Lands naval invasion plan to Aenor's coast is invalid without `zin_tech_deep_water_hulls` and valid with it (shared with warfare acceptance 10).
 11. **Start.** On 1 Thaw 4A 1748 no air doctrine, flight, eyrie or griffin exists; every country with ships has its §8 subdoctrine and no other naval subdoctrine; Zol has its three corsairs and Corsair Fleets; no Black Sails module is available to anyone but Zol after it has the tide technology (Linux run, console).
-12. **No leak.** The names spec check T2 finds no "Afrit" in any text of this spec; no reward text explains the Fading, the black ships or Volgan's spirit.
+12. **No leak.** The names spec check T2 finds no "Afrit" in any text of this spec; no reward text explains the Fading, the black ships or Velkhar's spirit.
 13. **Inventory.** WE-034 and WE-035 are marked `done` (names, rewards, tracks, mastery, start); WE-092 notes the sixteen modules; WE-165 notes the AI templates; WE-195 is noted as removed with the track slot reassigned.
 
 ## Open questions
@@ -446,7 +446,7 @@ All proceed on the labelled proposal; the owner's answers go to [OPEN_QUESTIONS.
 1. **No carriers.** Is it right that nothing replaces carriers (no ship that carries dragons)? **Proposal, in use:** yes; the lore has no such ship, and the fourth track becomes the sea lanes.
 2. **"The winged".** Is this the right player-facing name for the air arm? **Proposal, in use:** yes, as a text term only.
 3. **Dragon mastery multiplier.** 25 is a start value. **Proposal, in use:** tune in the Linux run (acceptance 7).
-4. **Warded hulls and dark ships.** Dark powers use the same hull list; Black Sails are Zol's alone. **Proposal, in use:** as written; no text links Zol's black ships to Volgan's raiders.
+4. **Warded hulls and dark ships.** Dark powers use the same hull list; Black Sails are Zol's alone. **Proposal, in use:** as written; no text links Zol's black ships to Velkhar's raiders.
 5. **Griffin doctrines under `dragons_only`.** Hidden entirely (as written) or shown but locked? **Proposal, in use:** hidden.
 6. **Mine warfare.** Absent. If the owner wants it later, it needs an Aoaz form (chains, fire-rafts) and a mine technology. **Proposal, in use:** none.
 

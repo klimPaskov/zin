@@ -156,13 +156,13 @@ test('A given name or house stem may be shared inside one language but never acr
 });
 
 test('The established vault names are reserved: a generated name may not equal one', () => {
-  for (const name of ['Eindil', 'Lorien', 'Volgan', 'Zol', 'Parim', 'Šodolôro', 'Mp\'E', 'Einendil']) assert(ctx.reserved.has(keyOf(name)), name);
+  for (const name of ['Einar', 'Lorien', 'Volgan', 'Zol', 'Parim', 'Šodolôro', 'Mp\'E', 'Einendil']) assert(ctx.reserved.has(keyOf(name)), name);
   assert(codes(checkName(ctx, 'galic', 'Lorien', { kind: 'given' })).includes('reserved'));
   for (const c of countries.slice(0, 40)) assert(ctx.reserved.has(keyOf(c.name)), c.name);
   for (const c of countries.slice(0, 40)) assert(ctx.reserved.has(keyOf(c.capital)), c.capital);
   assert(ctx.reserved.size > 1000, `${ctx.reserved.size} reserved names`);
   const gen = freshGenerator();
-  assert.equal(gen.registry.claim('Eindil', { language: 'ainic' }).reason, 'reserved');
+  assert.equal(gen.registry.claim('Einar', { language: 'ainic' }).reason, 'reserved');
 });
 
 test('The generator is deterministic: the same inputs give the same names, other inputs other names', () => {

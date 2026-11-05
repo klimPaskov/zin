@@ -293,7 +293,7 @@ function buildCollections(staged, loc) {
 
 // One theater per Aoaz region: a strategic region joins the region (country table scan) that owns most of its
 // land provinces. Regions are listed by id.
-const REGION_NAMES = { 'Cold Lands': 'Cold Lands', 'West-Earth': 'West Lands', 'East-Earth': 'North Lands', 'Tritons Islands': "Triton's Islands", 'Rush Land': 'Middle Lands', 'Rush Islands': 'Aenor Isle', 'Kusmeel': 'Kusmeel', 'Magical Lands': 'Magical Lands', 'Ember Lands': 'Ember Lands', 'South-Earth': 'East Lands', Sunhot: 'Lands of the Sun', 'Dark Lands': 'Dark Lands', 'Islands of The South': 'Islands of the South' };
+const REGION_NAMES = { 'Cold Lands': 'Cold Lands', 'West-Earth': 'West Lands', 'East-Earth': 'North Lands', 'Tritons Islands': "Triton's Islands", 'Middle Lands': 'Middle Lands', 'Aenor Isle': 'Aenor Isle', 'Kusmeel': 'Kusmeel', 'Magical Lands': 'Magical Lands', 'Ember Lands': 'Ember Lands', 'South-Earth': 'East Lands', Sunhot: 'Lands of the Sun', 'Dark Lands': 'Dark Lands', 'Islands of The South': 'Islands of the South' };
 async function buildTheaters(staged, loc, zin, countries) {
   const scanOf = new Map(countries.map(c => [c.tag, c.scan])), provinceScan = new Map(), owners = stateOwners();
   for (const f of (await readdir(`${zin}/history/states`)).filter(f => f.endsWith('.txt')).sort()) {
@@ -401,7 +401,7 @@ function buildInterimRules(staged) {
     ZIN_RULE_SKIES_NONE: 'Empty Skies',
     ZIN_RULE_SKIES_NONE_DESC: 'No wing takes the air. The Eyries folder and the scorpions are hidden, and dragons become a timed boon.',
   });
-  // zin_rule_eindil_waking and the other foundation rules are written by modules/rules.mjs (common/game_rules/zin_game_rules.txt).
+  // zin_rule_einar_waking and the other foundation rules are written by modules/rules.mjs (common/game_rules/zin_game_rules.txt).
 }
 
 function buildOverrides(staged, loc) {

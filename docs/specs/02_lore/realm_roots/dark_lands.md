@@ -7,13 +7,13 @@
 ## Purpose
 
 The owner asked that every realm carry the ancient history that built its culture, and that its sign come out of that history as the Eye came out of Sauron (K67).
-The Dark Lands were never one nation and their peoples are not Volgan's by nature (E), so their roots are not the story of one dark power: they are the stories of peoples who were used by masters, left behind by them, or refused them, and each realm's law grew from the way it met a master.
-Three threads run through the region and tie its realms together without making them alike: Volgan's war and Dardan, which left orcs, rowers and garrisons stranded on both sides; the Necromancer's levies and the Buried Wars, which made the free holds; and the old stones and forests that older peoples keep.
+The Dark Lands were never one nation and their peoples are not Velkhar's by nature (E), so their roots are not the story of one dark power: they are the stories of peoples who were used by masters, left behind by them, or refused them, and each realm's law grew from the way it met a master.
+Three threads run through the region and tie its realms together without making them alike: Velkhar's war and Dardan, which left orcs, rowers and garrisons stranded on both sides; the Necromancer's levies and the Buried Wars, which made the free holds; and the old stones and forests that older peoples keep.
 
 The guards that bind this region are kept.
 No fallen realm is placed in the Dark Lands (E); Hoorunoron is an heir of the drowned Low Country, not a fallen realm.
 The demons of Veshazel use no pentagram, which belongs only to the Nether King's seal.
-No skull, lidless eye, white hand or black tower appears, no god's device is used, and no sign shows Volgan, Elzon or any named person.
+No skull, lidless eye, white hand or black tower appears, no god's device is used, and no sign shows Velkhar, Elzon or any named person.
 Devils are written only as the roosting fires of the mountains and the islands; their origin and the Old God they served stay sealed (knowledge layers C17, C18).
 The Forgotten Giants' name and their stones stay behind the Stone keeping gate in game text (F12); this file and the history data are design data.
 
@@ -27,7 +27,7 @@ The Forgotten Giants' name and their stones stay behind the Stone keeping gate i
 | Burnikit | the Fire at the Door, a tunnel-arch with a fire in its mouth on rust-red | arch and fire | the Unpaid and Snikkit's lie to the Necromancer's recruiters |
 | Veshazel | the Three Scores, three red claw-scores on ash-grey | claw-mark | the lord's break from the Nether's court and the raked bounds |
 | Blackton | the Empty Seat, a tall high seat in white on black | seat | the league of old enemies and the seat no one may take |
-| Belonton | the Broken Shackle, an open shackle on sea-green | fetter | the rowers of Volgan's clients' galleys who broke their benches |
+| Belonton | the Broken Shackle, an open shackle on sea-green | fetter | the rowers of Velkhar's clients' galleys who broke their benches |
 | Bordon | Kargesk's Horn, a banded war-horn on dust-ochre | horn | the night the gorge was taken and the Road-Peace |
 | Dreson | the Three Piles, three black piles over fen-green on reed-yellow | piles | the escaped levies and the three path-elders |
 | Dulundur | the Four Fires, four flames on one hearthstone | fire | the oath of 3A 1150 against the last levy |
@@ -47,27 +47,27 @@ The only beast is Britadon's boar, justified by its story: the boars led the sur
 ### Goldoroth (tree `goldoroth`)
 
 **Roots (P).** The Volcano Clans began in the iron hills, where the oldest orc holds were dug long before Aen.
-Their songs turn on the march to Dardan: the four great clan-lines sent their young to Volgan's host, the orcs held the forward lines and died there, and the masters left them on the field.
+Their songs turn on the march to Dardan: the four great clan-lines sent their young to Velkhar's host, the orcs held the forward lines and died there, and the masters left them on the field.
 The few who came home walked north through hostile country, and the Fire-Speakers chant the Long Walk from Dardan at every Ember-Night.
-From the walk came the ring (a chief who cannot win his place with his own hands may not send others to die) and the saying that no spirit rules the Dark, which many orcs broke by fighting on in Volgan's name through the Second Age.
+From the walk came the ring (a chief who cannot win his place with his own hands may not send others to die) and the saying that no spirit rules the Dark, which many orcs broke by fighting on in Velkhar's name through the Second Age.
 The Fire-Mountain became holy later, as the one master that never left them.
 In 4A 1748 the grief divides the court between those who will never march for a southern master again and those who want the Middle Lands for the orcs themselves.
 
 **Sign (P).** The Crown of Broken Blades: the beaten chiefs' blades, snapped at the hilt, hammered into Skarag's crown at Sungodor in 4A 1452, with one blade added by every Warking.
 
 **Focus-branch ideas.**
-1. **The Long Walk** (beside The Fire-Mountain Speaks): the Fire-Speakers chant the walk's hills; a chain that ends in a choice between *The Vow of the Walk* (refuse every southern bargain; locks Kneel to Nafeher and The Southern Bargain, adds a spirit with defence and war support against Volgan's side) and *This Time for Ourselves* (unlocks claims across the Southern Dark Strait at a stability cost while Volgan stands).
+1. **The Long Walk** (beside The Fire-Mountain Speaks): the Fire-Speakers chant the walk's hills; a chain that ends in a choice between *The Vow of the Walk* (refuse every southern bargain; locks Kneel to Nafeher and The Southern Bargain, adds a spirit with defence and war support against Velkhar's side) and *This Time for Ourselves* (unlocks claims across the Southern Dark Strait at a stability cost while Velkhar stands).
 2. **The Crown Takes a Blade** (after Master of the Clans): each successful ring challenge adds a blade; a counter variable `zin_goldoroth_blades` grows the Warking's legitimacy (political power and army leader skill) and raises the chance of a challenge, so a long reign is strong and dangerous.
 3. **The Ring Before the Moot** (in the moot branch, beside The Law of the Moot): a reform route that turns the ring into a fixed contest each Ember-Night, trading the risk of sudden civil war for a yearly stability check.
 4. **Names of the Fallen Hills** (after The Ash Rites): a pilgrimage branch to the hills of the Long Walk inside the Middle Lands and the North that gives claims only as cultural "memory" modifiers, never cores, and opinion bonuses with free orc holds.
 
 **Formable or restorable identity.**
-- **Gruzgoroth of the Walk** (cosmetic identity of Goldoroth). Entitlement: the realm the walkers would have built had they come home to a free Dark Lands. Who: Goldoroth. Requirements: The Vow of the Walk taken, the Dark Gate and Bordon under the Iron Yoke or allied, no oath to Nafeher at any time, Volgan's envoys hunted (Hunt the Southern Envoys done), the Accord at peace or broken. Changes: the realm takes its own name in the game text, the Warking's title becomes Walk-King, the ring succession gains the yearly contest, and the Free Moot holds' opinion of Goldoroth no longer falls when the Yoke is light.
+- **Gruzgoroth of the Walk** (cosmetic identity of Goldoroth). Entitlement: the realm the walkers would have built had they come home to a free Dark Lands. Who: Goldoroth. Requirements: The Vow of the Walk taken, the Dark Gate and Bordon under the Iron Yoke or allied, no oath to Nafeher at any time, Velkhar's envoys hunted (Hunt the Southern Envoys done), the Accord at peace or broken. Changes: the realm takes its own name in the game text, the Warking's title becomes Walk-King, the ring succession gains the yearly contest, and the Free Moot holds' opinion of Goldoroth no longer falls when the Yoke is light.
 
 **Events and decisions.**
 - Event *The Walk Is Chanted* (yearly at the Ember-Night): the Fire-Speakers ask the Warking to name the fallen hills (stability) or to speak of the south instead (war support, Fire-Speaker anger).
 - Event *A Blade for the Crown* (on every ring challenge): the challenger is broken and his blade added, or the Warking falls and the new one takes the crown with the old blades.
-- Decision *Send Back the Southern Gifts* (Southern question category): costs political power, raises the Vow's spirit for a year and hurts Volgan's opinion.
+- Decision *Send Back the Southern Gifts* (Southern question category): costs political power, raises the Vow's spirit for a year and hurts Velkhar's opinion.
 
 ### Dondor (tree `regional_dondor`)
 
@@ -81,12 +81,12 @@ Living beside orcs taught the men that orcs are neighbours and not one enemy, wh
 
 **Focus-branch ideas.**
 1. **The Pay-Chest** (after The Brute-King's Hall): the Hearth-Iron is counted; a census-like branch that grants manpower and a spirit *Every Hearth a Bar* (recruitable population, stability) and lets the king strip a disloyal house of its bar (a decision below).
-2. **Rovek's Flank** (in the army branch, after The Shield-Line): the doctrine of the veterans who held Dardan's flank against Volgan's scouts; adds recon and defence bonuses and a special-forces-style "beacon scout" template unlock.
+2. **Rovek's Flank** (in the army branch, after The Shield-Line): the doctrine of the veterans who held Dardan's flank against Velkhar's scouts; adds recon and defence bonuses and a special-forces-style "beacon scout" template unlock.
 3. **The Garrison That Stayed** (after Friends Beyond the Straits): Dondor asks Aenor to acknowledge the old garrison; the outcome is either *The Relief Came Late* (an Aenor opinion and trade boost) or *We Relieve Ourselves* (a pride spirit and refusal of foreign guarantees).
 4. **The Gate's Spears** (after Old Debts of the Alliance): the spears of the Burning Gate are carried south again, unlocking the divergence `dnd_helm_south` as a volunteer route to the Middle Lands.
 
 **Formable or restorable identity.**
-- **The Free Banners of the Dark** (restorable identity). Entitlement: the Dark Lands company of the Grand Alliance that fought under the Charter of Free Banners. Who: Dondor, or Belonton if Dondor no longer exists. Requirements: at war with Volgan's side or with the dead, the Accord standing, at least three free holds of the Dark Lands (any of Dulundur, Bordon, Dreson, Britadon, the Darks) in its faction, Rovek's Flank done. Changes: a cosmetic name, a faction named for the Charter, members keep their own flags and governments (no annexation through the identity), and every member gains a shared defence spirit while the war lasts.
+- **The Free Banners of the Dark** (restorable identity). Entitlement: the Dark Lands company of the Grand Alliance that fought under the Charter of Free Banners. Who: Dondor, or Belonton if Dondor no longer exists. Requirements: at war with Velkhar's side or with the dead, the Accord standing, at least three free holds of the Dark Lands (any of Dulundur, Bordon, Dreson, Britadon, the Darks) in its faction, Rovek's Flank done. Changes: a cosmetic name, a faction named for the Charter, members keep their own flags and governments (no annexation through the identity), and every member gains a shared defence spirit while the war lasts.
 
 **Events and decisions.**
 - Event *The Helm Is Set* (at each king's making): the helm fits (stability) or the moot whispers that it sits loose (a rival line's support grows).
@@ -95,7 +95,7 @@ Living beside orcs taught the men that orcs are neighbours and not one enemy, wh
 
 ### Dark Gate (tree `shared_dark_lands`)
 
-**Roots (P).** The pass is the throat of the Goldoroth arm: Volgan's envoys came north by it and the arm's orcs went south by it to the Southern Burning; after Dardan the broken bands came back through it and paid the first toll in food and weapons.
+**Roots (P).** The pass is the throat of the Goldoroth arm: Velkhar's envoys came north by it and the arm's orcs went south by it to the Southern Burning; after Dardan the broken bands came back through it and paid the first toll in food and weapons.
 In the Buried Wars free orcs broke the Necromancer's carts on a smith's chain stretched across the narrows by night, and Zugash, of that band, hung a three-link chain across the narrows in 3A 880.
 The law is that nothing passes unpaid and uncounted, not kin and not a Great Spirit's envoys; since 4A 1470 the chain that made Doldes free has been the yoke it pays.
 
@@ -104,13 +104,13 @@ The law is that nothing passes unpaid and uncounted, not kin and not a Great Spi
 **Focus-branch ideas.**
 1. **The Tally of the Gate** (in module D2, after Forge-Pits): the tally-keepers' notches become intelligence on everyone who uses the pass; gives intel on Goldoroth and the Southern Dominion and a trade income.
 2. **Raise the Chain** (in module D3, after No Master but Our Own): the gate-chief closes the pass to Cocanoor's tribute-takers, the divergence `drk_chain_closed`, which is also the route to the identity below.
-3. **The Old Toll of Dardan** (in module D7, after Strangers from the South): Volgan's envoys are tolled like caravans; choose to toll them double (money, Volgan anger) or to refuse them the pass (Goldoroth's southern contacts cut).
+3. **The Old Toll of Dardan** (in module D7, after Strangers from the South): Velkhar's envoys are tolled like caravans; choose to toll them double (money, Velkhar anger) or to refuse them the pass (Goldoroth's southern contacts cut).
 
 **Formable or restorable identity.**
 - **The Free Gate of Doldes** (restorable). Entitlement: the six centuries before 4A 1470, when the gate-hold tolled the road for nobody's crown. Who: Dark Gate. Requirements: free of the Iron Yoke (not a subject of Goldoroth), Raise the Chain done, Doldes held through one war with Goldoroth. Changes: a cosmetic name, a toll spirit that taxes every army crossing the pass (attrition and supply penalty for armies without military access) and an event each time an army of another realm passes.
 
 **Events and decisions.**
-- Event *An Envoy at the Chain* (when Volgan's envoys pass): toll, double toll or turn back.
+- Event *An Envoy at the Chain* (when Velkhar's envoys pass): toll, double toll or turn back.
 - Decision *Lower the Chain for a Host* (Dark Gate category): grants one realm military access through the pass for a price in iron or gold, the gate's way of choosing a side.
 
 ### Burnikit (tree `shared_dark_lands`)
@@ -178,7 +178,7 @@ The league of 4A 1102 gave the harbour-keys to one moot and set a high seat in t
 
 ### Belonton (tree `shared_dark_lands`)
 
-**Roots (P).** The sea orcs were rowers chained to the benches of Volgan's clients' galleys; stranded in the Belonton waters after Dardan, they broke their shackles, drowned their overseers and took the isles and the coast with the masters' own ships.
+**Roots (P).** The sea orcs were rowers chained to the benches of Velkhar's clients' galleys; stranded in the Belonton waters after Dardan, they broke their shackles, drowned their overseers and took the isles and the coast with the masters' own ships.
 From the benches they kept the Salt Tithe (the masters' share now paid to the sea), the Sea-Chief chosen by voyages won, and the oath never to row for a master again.
 The Accord of 4A 1604 holds because both its peoples were left behind by masters who never came back.
 
@@ -188,7 +188,7 @@ The Accord of 4A 1604 holds because both its peoples were left behind by masters
 1. **The Bench-Oath** (in module D8, after Harbour of the hold): the oath renewed; a naval spirit and a lock on any subject or faction membership under Goldoroth or the Southern Dominion.
 2. **The Salt Tithe** (in module D8): the yearly offering of salt as a navy and trade mechanic; paying it in full keeps the crews' morale, withholding it raises money and risks a mutiny event.
 3. **Left Behind Together** (in module D5, after The Oath of the Accord): the Accord's root told to both peoples; strengthens the Accord's resolve and unlocks the joint identity under Dondor above.
-4. **The Galleys Offered** (in module D7): Volgan's admirals' offer, the divergence `bln_bench_offer`, as a split-the-confederacy choice.
+4. **The Galleys Offered** (in module D7): Velkhar's admirals' offer, the divergence `bln_bench_offer`, as a split-the-confederacy choice.
 
 **Formable or restorable identity.** Belonton may take **The Free Banners of the Dark** if Dondor has fallen (see Dondor).
 
@@ -359,7 +359,7 @@ A promise lasts as long as its price, and the house fears that a buyer who learn
 
 ### Britadon (tree `shared_dark_lands`)
 
-**Roots (P).** The south-east hills sank the deepest shaft of the Dark Lands, the Hollow, and in Volgan's war, when the Damned Spirits rose from beneath the mountains (E), something breathed out of it that the hill-orcs will not describe (P, kept unexplained).
+**Roots (P).** The south-east hills sank the deepest shaft of the Dark Lands, the Hollow, and in Velkhar's war, when the Damned Spirits rose from beneath the mountains (E), something breathed out of it that the hill-orcs will not describe (P, kept unexplained).
 The black boars fled first to the headlands, and the orcs who followed them lived; the survivors sealed the Hollow with slag and stone.
 No shaft goes deeper than the Brakgul measure, and nobody hunts the black boar; the iron goes by sea rather than through Goldoroth's lands.
 
@@ -408,7 +408,7 @@ On the first snow the winter-holder plants a bare pole and every band ties on a 
 These are recorded as lines in the vault's Open Questions.
 
 1. May the demons of Veshazel be a house that broke from the Nether's court in the Third Age, carrying its pact-name away?
-2. May the sea orcs of Belonton descend from the rowers of Volgan's clients' galleys stranded after Dardan?
+2. May the sea orcs of Belonton descend from the rowers of Velkhar's clients' galleys stranded after Dardan?
 3. May Dondor's men have been paid in iron bars, so that the Hearth-Iron is the garrison's last pay-chest?
 4. Who are the giants of the Giant Forest, the people K66 sets apart from the Forgotten Giants, and do they have a realm or only a place?
 5. Was something under Britadon's Hollow one of the Damned Spirits' risings, or should it stay unexplained (the proposal keeps it unexplained)?

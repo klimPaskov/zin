@@ -51,7 +51,7 @@ test('Every old row has a fate, and successor() resolves tags and names to the r
   assert.equal(successor('Tieri').fate, 'merged');
   assert.equal(successor('Tieri').primary, 'aenor');
   assert.equal(successor('Y8D').primary, 'puvulan');
-  assert.deepEqual(successor('Volgan').keys, ['puvulan', 'nether']);
+  assert.deepEqual(successor('Velkhar').keys, ['puvulan', 'nether']);
   assert.equal(successor('Y7Y').primary, 'eldafaen');   // a removed row: the wild land's holder
   assert.equal(successor('Nowhere'), null);
 });

@@ -16,7 +16,7 @@ import { displayText } from './lib/loc_parse.mjs';
 import { Registry, mergeRegistryData, REGISTRY_FILE } from './checks/focus_checks.mjs';
 import { countryTable, successor } from './lib/roster.mjs';
 
-// The realm of the roster that took an old row's role (Volgan's roles went to Puvulan, the first realm of its split).
+// The realm of the roster that took an old row's role (Velkhar's roles went to Puvulan, the first realm of its split).
 const realm = old => countryTable().find(c => c.key === successor(old).primary).name;
 const IDS = ['gunwaith', 'lerendor', 'magical_forest', 'mirolon'];
 const EXPECT = {
@@ -164,19 +164,19 @@ test('No visible text names Afrit or the Hidden Council except behind the reveal
       const text = `${ev.title} ${ev.desc} ${ev.options.map(o => o.name).join(' ')}`;
       if (/Afrit|Hidden Council/.test(text)) assert.equal(ev.text_gate, 'zin_afrit_revealed', `${tree.id} event ${k}`);
     }
-    for (const f of tree.focuses) assert.doesNotMatch(`${f.name} ${f.desc}`, /Afrit|Hidden Council|Eindil/, `${tree.id}.${f.key}`);
+    for (const f of tree.focuses) assert.doesNotMatch(`${f.name} ${f.desc}`, /Afrit|Hidden Council|Einar/, `${tree.id}.${f.key}`);
   }
   assert.equal(raw.magical_forest.events.temple.text_gate, 'zin_afrit_revealed');
 });
 
-test('Mirolon never places Dardan or names Eindil, and starts without war', () => {
+test('Mirolon never places Dardan or names Einar, and starts without war', () => {
   const text = JSON.stringify(raw.mirolon);
-  assert.doesNotMatch(text, /Eindil|Afrit/);
+  assert.doesNotMatch(text, /Einar|Afrit/);
   for (const w of text.match(/Dardan[^"]{0,20}/g) ?? []) assert.fail(`Mirolon text mentions ${w}`);
   const war = f => JSON.stringify(f.effects ?? []).match(/wargoal|claims_on|annex/);
   assert.deepEqual(raw.mirolon.focuses.filter(war).map(f => f.key), []);
-  assert(focus(raw, 'mirolon', 'the_storm_comes').available.some(c => c.at_war_with === realm('Volgan')));
-  assert(focus(raw, 'mirolon', 'mirolon_rises_again').available.some(c => c.global_flag === 'zin_volgan_body_destroyed'));
+  assert(focus(raw, 'mirolon', 'the_storm_comes').available.some(c => c.at_war_with === realm('Velkhar')));
+  assert(focus(raw, 'mirolon', 'mirolon_rises_again').available.some(c => c.global_flag === 'zin_velkhar_body_destroyed'));
   assert(focus(raw, 'mirolon', 'carry_the_war_south').prerequisite[0][0] === 'rebuild_the_gates');
   assert(raw.mirolon.events.carry_war_south.options[0].effects.some(e => e.if?.then?.some(x => x.wargoal)));
 });

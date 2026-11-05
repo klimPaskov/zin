@@ -12,7 +12,7 @@ updated: 2026-10-24
 | --- | --- | --- | --- | --- |
 | **Aenor (Middle Kingdom)** | Parim, Middle Lands | Central mainland power, surrounding regions as satellites, Cursed Lands and Bloody Forest resisting. | 26 satellites including Selen, Kilinti, Kingson, Konori, Hunhun, Asgard, Herez; **Middle Kingdom Concord**. | Lerendor, Zol |
 | **Zol** | Furviatlon, Zol's Mistake | Black northern wastes, Šodolôrō, Kusmeel islands. **No active physical form** (newer lore). | None listed in older table, but newly established to have **Great Spirit, Lesser Spirit and New God servants** whose identities and political status remain unspecified. | Aenor |
-| **Volgan** | Nafeher, Ember Lands | Ancient Great Spirit, principal dark lord. | Demon, Dolon, Nezer; **Southern Dominion**. | Mirolon |
+| **Velkhar** | Nafeher, Ember Lands | Ancient Great Spirit, principal dark lord. | Demon, Dolon, Nezer; **Southern Dominion**. | Mirolon |
 | **Lerendor** | Sonargur, North Lands | United crown of Lerendor and Lerendor's North, northern counterweight to Aenor. | Eekedor, Andos Enda; **Leren Compact**. | Aenor |
 | **Coldor** | Fandanar, Cold Lands | Northern great power of the frozen interior and western ports. | Horidor; **Northern Accord**. | Isengard |
 | **Noris** | Furvior, East Lands | Eastern great power, includes Noris desert. | Gondolin; **Noris Treaty**. | Stabilo |
@@ -28,4 +28,4 @@ Additional polities which must remain separate on the map: **Bordon, Dreson, Dul
 
 Seat names not drawn on the original maps were constructed in local naming styles and can be replaced. No capital is named after an antagonist or an entire region.
 
-[[Aoaz and Its Regions]] · [[Middle Lands and Aenor]] · [[Zol]] · [[Volgan]] · [[Kingdoms Factions and Conflicts]]
+[[Aoaz and Its Regions]] · [[Middle Lands and Aenor]] · [[Zol]] · [[Velkhar]] · [[Kingdoms Factions and Conflicts]]

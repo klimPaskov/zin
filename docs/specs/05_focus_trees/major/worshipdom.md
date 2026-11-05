@@ -10,11 +10,11 @@ Every focus is visible to other players who open the Worshipdom's tree. Until `z
 
 ## Lore basis
 
-- **Established:** Afrit is worshipped as the Deliverer; ordinary people do not know the name Afrit. He rules Aenor through priests, relief houses and councillors; murders the Golden King and is crowned; reaches Yeldenne first and is wounded; abandons Aenor for an eastern kingship that not every eastern state accepts; returns, casts Eindil from a cliff, retakes Aenor and claims all Aoaz; and dies in the palace after his artifacts are stripped. The Necklace of the Abyss is his. The Ashen Throne is one of the three endings.
+- **Established:** Afrit is worshipped as the Deliverer; ordinary people do not know the name Afrit. He rules Aenor through priests, relief houses and councillors; murders the Golden King and is crowned; reaches Yeldenne first and is wounded; abandons Aenor for an eastern kingship that not every eastern state accepts; returns, casts Einar from a cliff, retakes Aenor and claims all Aoaz; and dies in the palace after his artifacts are stripped. The Necklace of the Abyss is his. The Ashen Throne is one of the three endings.
 - **Proposed (vault):** the public name Aurevan; the Worshipdom as a temple-state in the Zilin Hills and the visible hub; the four council duties; the Houses of the First Light; Chancellor Merovan; Sevrin; the Ring of Doors, Crown of Witnesses and Bracelet of the First Seal; the Thousand-Year Jubilee of 4A 1000; the *Night of a Thousand Oaths* (as an idea for Afrit's old ascension).
 - **Proposed (this spec):** every focus name, the public chapter names, Ilvane and Corvel, the attunement of artifacts, the branch name "The Dominion of the East" (the realm's cosmetic name, decision S1), and all numbers.
 
-The tree never states as history which eastern kings join Afrit, Merovan's fate, Sevrin's fate, or where Afrit's private refuge lies. Hub-private text may say "your brother"; no public text names Eindil before `zin_eindil_named` (players read "the Man from the Ice", D4), and the tree's public faces say "the stranger" even after it.
+The tree never states as history which eastern kings join Afrit, Merovan's fate, Sevrin's fate, or where Afrit's private refuge lies. Hub-private text may say "your brother"; no public text names Einar before `zin_einar_named` (players read "the Man from the Ice", D4), and the tree's public faces say "the stranger" even after it.
 
 ## Design
 
@@ -93,7 +93,7 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 
 **Purpose:** spread the Deliverer's charity, and with it the network, across Aoaz.
 **Opens:** at the start (root). The root unlocks the decision *Open a House* (`zin_afrit_open_house`).
-**Drives:** `zin_footholds` in every region; the foothold caps (`zin_worshipdom_cap4`, `zin_worshipdom_cap5`); the debt and famine decisions. *Houses Under the Sun* matters for the story: footholds among the Gala Elves let Afrit learn of Eindil in time.
+**Drives:** `zin_footholds` in every region; the foothold caps (`zin_worshipdom_cap4`, `zin_worshipdom_cap5`); the debt and famine decisions. *Houses Under the Sun* matters for the story: footholds among the Gala Elves let Afrit learn of Einar in time.
 
 | key | name (public / *after reveal*) | prerequisites | exclusive with | x, y | days | effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -107,7 +107,7 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `houses_across_the_sea` | Houses Across the Sea | hospitals_of_parim | - | 2, 3 | 70 | call zin_afrit_spread_footholds {region: West Lands, value: 1, count: 5, below: 3}; for_country Gunwaith: call zin_afrit_add_footholds {value: 1}; for_country Girdon: call zin_afrit_add_footholds {value: 1} | base 8 |
 | `houses_on_the_caravan_roads` | Houses on the Caravan Roads | chairs_at_the_universities | - | 4, 3 | 70 | call zin_afrit_spread_footholds {region: East Lands, value: 1, count: 6, below: 4} | base 15 |
 | `houses_of_the_islands` | Houses of the Islands | houses_in_the_north | - | 0, 4 | 35 | call zin_afrit_spread_footholds {region: Triton's Islands, value: 1, count: 4, below: 2}; call zin_afrit_spread_footholds {region: Islands of the South, value: 1, count: 3, below: 2} | base 5 |
-| `houses_under_the_sun` | Houses Under the Sun | houses_across_the_sea | - | 2, 4 | 35 | call zin_afrit_spread_footholds {region: Lands of the Sun, value: 1, count: 4, below: 2}; for_country Gala Elves: call zin_afrit_add_footholds {value: 1} | base 10; x3 after zin_eindil_war_king; historical: 1751 |
+| `houses_under_the_sun` | Houses Under the Sun | houses_across_the_sea | - | 2, 4 | 35 | call zin_afrit_spread_footholds {region: Lands of the Sun, value: 1, count: 4, below: 2}; for_country Gala Elves: call zin_afrit_add_footholds {value: 1} | base 10; x3 after zin_einar_war_king; historical: 1751 |
 | `the_famine_stores` | The Famine Stores | houses_on_the_caravan_roads | - | 4, 4 | 35 | political_power 25; flag zin_worshipdom_famine_stores (unlocks Open the Famine Stores) | base 8 |
 | `the_great_almonry` | The Great Almonry | (houses_of_the_islands OR houses_under_the_sun) | - | 1, 5 | 70 | add_spirit great_almonry; flag zin_worshipdom_cap4 (footholds abroad may reach 4) | base 10 |
 | `debts_of_gratitude` | Debts of Gratitude | (houses_under_the_sun OR the_famine_stores) | - | 3, 5 | 35 | political_power 50; flag zin_worshipdom_debts (unlocks Call In a Debt) | base 8 |
@@ -117,7 +117,7 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 
 **Purpose:** the Council's couriers, confessors and agents, and the long courtship of the East Lands that becomes Afrit's reserve seat.
 **Opens:** at the start (root).
-**Drives:** `zin_afrit_seat_whispers`; intelligence decisions; the eastern caps (`zin_worshipdom_eastern_chapter`, `zin_worshipdom_eastern_reserve`); early warning of Eindil (`zin_worshipdom_western_ears`, `zin_worshipdom_early_warning`). Its end feeds the Dominion of the East branch.
+**Drives:** `zin_afrit_seat_whispers`; intelligence decisions; the eastern caps (`zin_worshipdom_eastern_chapter`, `zin_worshipdom_eastern_reserve`); early warning of Einar (`zin_worshipdom_western_ears`, `zin_worshipdom_early_warning`). Its end feeds the Dominion of the East branch.
 
 | key | name (public / *after reveal*) | prerequisites | exclusive with | x, y | days | effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -129,7 +129,7 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `the_eastern_chapter` | The Eastern Chapter / *The Eastern Branch* | confessors_abroad | - | 10, 2 | 70 | call zin_afrit_spread_footholds {region: East Lands, value: 1, count: 4, below: 4}; flag zin_worshipdom_eastern_chapter | base 20; historical: 1749 |
 | `ledger_of_debts` | The Ledger of Debts | (ears_in_sonargur OR watchers_of_the_south) | - | 7, 3 | 35 | political_power 50; call zin_afrit_add_veil {value: 5} | base 10 |
 | `gifts_to_eastern_kings` | Gifts to the Eastern Kings | the_eastern_chapter | - | 10, 3 | 35 | political_power -50; call zin_afrit_spread_footholds {region: East Lands, value: 1, count: 3, min: 3, below: 5} | base 15 |
-| `merchants_gossip` | Merchants' Gossip / *Ears in the West* | ledger_of_debts | - | 6, 4 | 35 | flag zin_worshipdom_western_ears (zin_afrit.30 fires; Word from the Lands of the Sun arrives 15 days sooner) | base 5; x4 after zin_eindil_awake |
+| `merchants_gossip` | Merchants' Gossip / *Ears in the West* | ledger_of_debts | - | 6, 4 | 35 | flag zin_worshipdom_western_ears (zin_afrit.30 fires; Word from the Lands of the Sun arrives 15 days sooner) | base 5; x4 after zin_einar_awake |
 | `the_quiet_hands` | Hands of Mercy / *The Silent Knives* | ledger_of_debts | - | 8, 4 | 35 | flag zin_worshipdom_quiet_hands (unlocks Silence a Dissenter); call zin_afrit_add_veil {value: 3} | base 10 |
 | `the_long_courtship` | The Long Courtship | gifts_to_eastern_kings | - | 10, 4 | 70 | call zin_afrit_spread_footholds {region: East Lands, value: 1, count: 10, min: 3, below: 5}; flag zin_worshipdom_eastern_reserve | base 15; historical: 1751 |
 | `every_road_has_ears` | Every Road a Pilgrim Road / *Every Road Has Ears* | the_quiet_hands AND (merchants_gossip OR the_long_courtship) | - | 8, 5 | 70 | swap_spirit couriers -> every_road; call zin_afrit_raise_seat {seat: whispers, value: 1} | base 10 |
@@ -166,7 +166,7 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 
 **Purpose:** worship and the public face. This is where the hub buys back its veil.
 **Opens:** at the start (root).
-**Drives:** `zin_afrit_seat_censers`; `zin_afrit_veil`; `zin_worshipdom_oaths_renewed` (Crown of Witnesses); `zin_worshipdom_proclamation_ready` (a smoother crowning); `zin_afrit_scholars_bought` (read by the Eindil spec).
+**Drives:** `zin_afrit_seat_censers`; `zin_afrit_veil`; `zin_worshipdom_oaths_renewed` (Crown of Witnesses); `zin_worshipdom_proclamation_ready` (a smoother crowning); `zin_afrit_scholars_bought` (read by the Einar spec).
 
 | key | name (public / *after reveal*) | prerequisites | exclusive with | x, y | days | effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -176,7 +176,7 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `tutors_for_princes` | Tutors for Princes | hymns_of_deliverance | - | 22, 2 | 70 | call zin_afrit_raise_seat {seat: censers, value: 1}; call zin_afrit_spread_footholds {region: any, value: 1, count: 4, min: 2, below: 4} | base 15 |
 | `remember_the_jubilee` | Remember the Jubilee | miracles_at_the_wells | - | 24, 2 | 35 | for_country Aenor: stability 0.03, call zin_aenor_add_council_influence {value: 3} | base 10 |
 | `renew_the_thousand_oaths` | Renew the Thousand Oaths | tutors_for_princes AND remember_the_jubilee | - | 23, 3 | 70 | political_power 50; call zin_afrit_add_veil {value: 10}; flag zin_worshipdom_oaths_renewed (Crown of Witnesses graces doubled in the realm Aurevan rules) | base 15 |
-| `endow_the_genealogists` | Endow the Genealogists / *Quiet the Scholars* | renew_the_thousand_oaths | - | 22, 4 | 35 | call zin_afrit_add_veil {value: 5}; global_flag zin_afrit_scholars_bought | base 10; x3 after zin_eindil_named |
+| `endow_the_genealogists` | Endow the Genealogists / *Quiet the Scholars* | renew_the_thousand_oaths | - | 22, 4 | 35 | call zin_afrit_add_veil {value: 5}; global_flag zin_afrit_scholars_bought | base 10; x3 after zin_einar_named |
 | `doctrine_of_deliverance` | The Doctrine of Deliverance | renew_the_thousand_oaths | - | 24, 4 | 35 | add_spirit doctrine_of_deliverance_spirit | base 10 |
 | `the_radiant_face` | The Radiant Face / *The Veil of Aurevan* | endow_the_genealogists AND doctrine_of_deliverance | - | 23, 5 | 70 | add_spirit radiant_face (veil losses halved); call zin_afrit_add_veil {value: 15} | base 15; x3 when zin_afrit_veil < 50 |
 | `a_god_for_an_empty_throne` | The Deliverer Guards the Crown / *A God for an Empty Throne* | the_radiant_face | - | 23, 6 | 35 | flag zin_worshipdom_proclamation_ready (crowning adds +10 council influence and Aenor stability 0.10); call zin_afrit_add_plot {value: 10} | base 15 |
@@ -197,18 +197,18 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `the_first_seal` | The First Seal / *Attune the Bracelet of the First Seal* | a_guest_who_does_not_age | - | 28, 2 | 35 | call zin_afrit_attune_artifact {artifact: bracelet} | base 10 |
 | `the_thiefs_errands` | The Thief's Errands | a_guest_who_does_not_age | - | 29, 2 | 35 | flag zin_worshipdom_thief (unlocks Send the Thief) | base 5 |
 | `lamps_in_the_deep_vault` | Lamps in the Deep Vault / *The Necklace Wakes* | doors_in_the_hermitage_walls AND oaths_in_gold AND the_first_seal | - | 27, 3 | 70 | call zin_afrit_attune_artifact {artifact: necklace}; call zin_afrit_raise_seat {seat: relics, value: 1}; call zin_world_add_gathering_dark {value: 2} | base 15; historical: by 1752 |
-| `rumours_of_a_green_light` | Rumours of a Green Light / *Seek Glo* | lamps_in_the_deep_vault | - | 27, 4 | 35 | flag zin_worshipdom_seeks_glo; private event zin_worshipdom.9 | base 10; x5 after zin_eindil_named |
+| `rumours_of_a_green_light` | Rumours of a Green Light / *Seek Glo* | lamps_in_the_deep_vault | - | 27, 4 | 35 | flag zin_worshipdom_seeks_glo; private event zin_worshipdom.9 | base 10; x5 after zin_einar_named |
 | `ships_for_the_northern_pilgrims` | Ships for the Northern Pilgrims / *Ships for the North* | rumours_of_a_green_light | - | 26, 5 | 35 | flag zin_worshipdom_ships_ready (ambush strength +1) | base 10; x5 after zin_afrit_knows_brother |
 | `maps_of_the_cold_coast` | Maps of the Cold Coast | rumours_of_a_green_light | - | 28, 5 | 35 | flag zin_worshipdom_cold_maps (the voyage north takes 30 days, not 60) | base 10; x5 after zin_afrit_knows_brother |
 | `hunters_on_the_ice` | Guides for the Ice / *The Ambush Prepared* | (ships_for_the_northern_pilgrims OR maps_of_the_cold_coast) | - | 27, 6 | 35 | flag zin_worshipdom_hunters (ambush strength +1) | base 10; x5 after zin_afrit_knows_brother |
 | `rest_at_the_hermitage` | Rest at the Hermitage / *Hide the Wound* | hunters_on_the_ice | - | 27, 7 | 35 | if zin_afrit_wounded: call zin_worshipdom_hide_wound (removes idea zin_afrit_deliverer_rests from the realm Aurevan rules), call zin_afrit_add_veil {value: 5}; else political_power 50 | base 10; x5 when zin_afrit_wounded |
-| `wards_of_the_palace` | Wards of the Palace | rest_at_the_hermitage | - | 27, 8 | 70 | add_spirit palace_wards; flag zin_worshipdom_palace_wards (each palace stage: Eindil side -10%) | base 10; x3 after zin_afrit_returned |
+| `wards_of_the_palace` | Wards of the Palace | rest_at_the_hermitage | - | 27, 8 | 70 | add_spirit palace_wards; flag zin_worshipdom_palace_wards (each palace stage: Einar side -10%) | base 10; x3 after zin_afrit_returned |
 
 ### G. The Crowned Deliverer
 
 **Purpose:** rule Aenor openly as its god-king, silence dissent, prepare for the brother's warnings, and decide whether to stand in Parim.
 **Opens:** after *The Seals Will Pass*, when `zin_aurevan_crowned` is set. *Parim Shall Not Fall* needs `zin_war_of_last_crowns` and is exclusive with *Roads to the Dawn*: stand, or prepare to flee.
-**Drives:** Royal Edicts (`zin_worshipdom_edicts_of_arms`); Merovan's regency during the voyage (`zin_worshipdom_merovan_charge`); `zin_afrit_impostor_denounced` (read by the Eindil spec); `zin_afrit_stand_in_parim` (Ashen Throne path c).
+**Drives:** Royal Edicts (`zin_worshipdom_edicts_of_arms`); Merovan's regency during the voyage (`zin_worshipdom_merovan_charge`); `zin_afrit_impostor_denounced` (read by the Einar spec); `zin_afrit_stand_in_parim` (Ashen Throne path c).
 
 | key | name (public / *after reveal*) | prerequisites | exclusive with | x, y | days | effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -218,7 +218,7 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `peace_for_the_realm` | Peace for the Realm / *Silence the Claimants* | first_of_his_name | - | 19, 9 | 35 | for_country Aenor: call zin_aenor_add_council_influence {value: 10}; call zin_afrit_add_veil {value: -5}; call zin_world_add_gathering_dark {value: 3} | base 20 |
 | `the_chancellors_charge` | The Chancellor's Charge | a_keeper_for_the_hermitage | - | 17, 10 | 35 | flag zin_worshipdom_merovan_charge (Aenor loses no stability while the Deliverer is away at Yeldenne) | base 15; x5 after zin_afrit_knows_brother |
 | `the_coronation_oaths` | Oaths of the Faithful / *The Coronation Oaths* | oaths_of_the_royal_army | - | 18, 10 | 35 | call zin_afrit_attune_artifact {artifact: crown}; for_country Aenor: stability 0.05 | base 15 |
-| `denounce_the_impostor` | Denounce the Impostor | peace_for_the_realm | - | 19, 10 | 35 | available: zin_glo_with_eindil; call zin_afrit_add_veil {value: 10}; global_flag zin_afrit_impostor_denounced | base 40; historical: 1754 |
+| `denounce_the_impostor` | Denounce the Impostor | peace_for_the_realm | - | 19, 10 | 35 | available: zin_glo_with_einar; call zin_afrit_add_veil {value: 10}; global_flag zin_afrit_impostor_denounced | base 40; historical: 1754 |
 | `new_god_of_men` | New God of Men | the_chancellors_charge AND the_coronation_oaths | - | 17, 11 | 70 | swap_spirit crowned_deliverer -> new_god_of_men_spirit; for_country Aenor: stability 0.05 | base 15 |
 | `parim_shall_not_fall` | Parim Shall Not Fall / *Stand in Parim* | (the_coronation_oaths OR denounce_the_impostor) | roads_to_the_dawn | 19, 11 | 35 | available: zin_war_of_last_crowns; global_flag zin_afrit_stand_in_parim; for_country Aenor: add_spirit parim_shall_not_fall_spirit, building bunker 2 site parim | base 0 HISTORICAL; 60 ASHEN; 20 FREE |
 
@@ -241,7 +241,7 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 
 **Purpose:** the reserve seat becomes a kingdom: the flight east, the King of the East, the eastern host and the return.
 **Opens:** *Roads to the Dawn* after *The Long Courtship*, once Aurevan is crowned or revealed. The rest opens on story flags set by the mechanic (`zin_afrit_abandoned_aenor`, `zin_afrit_king_of_east`, `zin_afrit_returned`). The beats themselves are events, so the historical path does not depend on these focuses; the focuses add strength and choices.
-**Drives:** eastern acceptance (`zin_worshipdom_roads_east`, second embassy); `zin_afrit_raise_eastern_host`; `zin_afrit_return`; the field before Parim (the cliff itself is the journey's `zin_eindil.110`). War goals appear only here and only after `zin_war_of_last_crowns` or `zin_afrit_king_of_east`.
+**Drives:** eastern acceptance (`zin_worshipdom_roads_east`, second embassy); `zin_afrit_raise_eastern_host`; `zin_afrit_return`; the field before Parim (the cliff itself is the journey's `zin_einar.110`). War goals appear only here and only after `zin_war_of_last_crowns` or `zin_afrit_king_of_east`.
 
 | key | name (public / *after reveal*) | prerequisites | exclusive with | x, y | days | effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -254,8 +254,8 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `ships_of_the_eastern_seas` | Ships of the Eastern Seas | king_of_the_east | - | 12, 10 | 35 | navy_experience 20; timed_spirit eastern_fleets 365 days | base 15 |
 | `the_host_of_the_east` | Gathering of the Faithful / *The Host of the East* | levies_of_the_caravan_kings AND the_eastern_war_council | - | 10, 11 | 70 | add_spirit host_of_the_east; call zin_afrit_raise_eastern_host {divisions: 6}; call zin_world_add_gathering_dark {value: 5} | base 40; historical: 1757 |
 | `through_the_elven_woods` | Pilgrim Paths Through the Woods / *Strike the Magical Lands* | the_host_of_the_east | - | 9, 12 | 35 | available: zin_war_of_last_crowns; claims_on Magical Forest; wargoal {target: Magical Forest, type: take_state} | base 0 HISTORICAL; 15 FREE and ASHEN |
-| `the_return` | The Pilgrims Return / *The Return from the East* | the_host_of_the_east | - | 11, 12 | 35 | available: zin_afrit_king_of_east and (zin_volgan_body_destroyed or zin_zol_withdrawn or after 1758.1.1); call zin_afrit_return | base 60; historical: early 1758 |
-| `brother_against_brother` | The Field Before Parim / *Brother Against Brother* | the_return | - | 11, 13 | 35 | available: zin_afrit_returned and at war with the country that has zin_eindil; war_support 0.10; army_experience 25 (the cliff itself is the journey's `zin_eindil.110`, which sets `zin_eindil_cast_down`, N3; the first draft's `zin_afrit.61` is retired) | base 60; historical: 1758 |
+| `the_return` | The Pilgrims Return / *The Return from the East* | the_host_of_the_east | - | 11, 12 | 35 | available: zin_afrit_king_of_east and (zin_velkhar_body_destroyed or zin_zol_withdrawn or after 1758.1.1); call zin_afrit_return | base 60; historical: early 1758 |
+| `brother_against_brother` | The Field Before Parim / *Brother Against Brother* | the_return | - | 11, 13 | 35 | available: zin_afrit_returned and at war with the country that has zin_einar; war_support 0.10; army_experience 25 (the cliff itself is the journey's `zin_einar.110`, which sets `zin_einar_cast_down`, N3; the first draft's `zin_afrit.61` is retired) | base 60; historical: 1758 |
 
 ### U. Unmasked
 
@@ -277,7 +277,7 @@ The public faces of this branch read as an ordinary flowering of worship. Its tr
 
 **Purpose:** the endgame. Afrit claims all Aoaz, fortifies the palace, restores the old council everywhere, and reaches the Ashen Throne if he survives.
 **Opens:** after *Brother Against Brother* (the return path) or *Parim Shall Not Fall* (the stand path). *Lord of All Aoaz* needs `zin_afrit_claims_aoaz`, or `zin_afrit_stand_in_parim` with Parim held after 1 Deepwinter 4A 1757.
-**Drives:** palace wards (fewer successful palace stages for Eindil's side); footholds; the ending through `zin_afrit_ashen_throne_ready`.
+**Drives:** palace wards (fewer successful palace stages for Einar's side); footholds; the ending through `zin_afrit_ashen_throne_ready`.
 
 | key | name (public / *after reveal*) | prerequisites | exclusive with | x, y | days | effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -381,7 +381,7 @@ Under `zin_rule_afrit` HISTORICAL the AI follows this order (dates are approxima
 | — | *The Golden King dies; Aurevan is crowned (Mistfall 1750)* | |
 | 26–31 | `first_of_his_name`, `peace_for_the_realm`, `gifts_to_eastern_kings`, `houses_across_the_sea`, `houses_under_the_sun`, `the_long_courtship` | Longnight 1750 – Goldfield 1751 |
 | 32–39 | `seat_of_relics`, `the_reliquary_vaults`, `a_guest_who_does_not_age`, `oaths_of_the_royal_army`, `doors_in_the_hermitage_walls`, `oaths_in_gold`, `the_first_seal`, `lamps_in_the_deep_vault` | to Highsun 1752 |
-| — | *Eindil is named (1752); Afrit learns of it 30 days later* | |
+| — | *Einar is named (1752); Afrit learns of it 30 days later* | |
 | 40–45 | `rumours_of_a_green_light`, `a_keeper_for_the_hermitage`, `the_chancellors_charge`, `ships_for_the_northern_pilgrims`, `maps_of_the_cold_coast`, `hunters_on_the_ice` | to early 1753 |
 | — | *Decision: the Northern Voyage; Yeldenne; the wound (1753)* | |
 | 46–52 | `rest_at_the_hermitage`, `the_coronation_oaths`, `denounce_the_impostor`, `roads_to_the_dawn`, `miracles_at_the_wells`, `remember_the_jubilee`, `renew_the_thousand_oaths` | 1753 – 1755 |
@@ -445,7 +445,7 @@ Every effect that fires a private event wraps it in `hidden_effect` and shows on
 
 **Global flags set by the tree:** `zin_afrit_lost_cause_watched`, `zin_afrit_kingdom_behind_throne`, `zin_afrit_scholars_bought`, `zin_afrit_impostor_denounced`, `zin_afrit_stand_in_parim` (all defined in the Afrit mechanic).
 
-**Read, owned elsewhere:** `zin_afrit_revealed`, `zin_aurevan_crowned`, `zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_afrit_king_of_east`, `zin_eindil_named` (contract); `zin_golden_king_plot_exposed`, `zin_aenor_council_dominant` (Aenor); `zin_afrit_abandoned_aenor`, `zin_afrit_returned`, `zin_afrit_claims_aoaz`, `zin_afrit_at_yeldenne`, `zin_afrit_wounded`, `zin_afrit_knows_brother`, `zin_afrit_holds_parim`, `zin_afrit_ashen_throne_ready`, `zin_afrit_regicide_plot`, `zin_afrit_artifacts`, `zin_afrit_seat_censers`, `zin_afrit_veil` (Afrit); `zin_world_reach_ending`, `zin_world_add_gathering_dark` (world systems).
+**Read, owned elsewhere:** `zin_afrit_revealed`, `zin_aurevan_crowned`, `zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_afrit_king_of_east`, `zin_einar_named` (contract); `zin_golden_king_plot_exposed`, `zin_aenor_council_dominant` (Aenor); `zin_afrit_abandoned_aenor`, `zin_afrit_returned`, `zin_afrit_claims_aoaz`, `zin_afrit_at_yeldenne`, `zin_afrit_wounded`, `zin_afrit_knows_brother`, `zin_afrit_holds_parim`, `zin_afrit_ashen_throne_ready`, `zin_afrit_regicide_plot`, `zin_afrit_artifacts`, `zin_afrit_seat_censers`, `zin_afrit_veil` (Afrit); `zin_world_reach_ending`, `zin_world_add_gathering_dark` (world systems).
 
 ### Compiler notes
 
@@ -489,7 +489,7 @@ Build checks (focus compiler and `npm test` in `tools/`):
 
 1. `worshipdom.json` compiles: 116 focuses, unique keys and positions in columns 0–29 and rows 0–16, every prerequisite and exclusive exists, every focus sits below its prerequisites, the three exclusive pairs (A Vigil / Pray for Patience, The Seals Will Pass / A Pliant Heir, Parim Shall Not Fall / Roads to the Dawn) are symmetric, every `days` is a multiple of 7, every spirit modifier is in the 1.19.3 modifier documentation, every `call` and `check` is defined, no `raw` block.
 2. Every icon is a catalog key; every two-face icon switches only on `zin_afrit_revealed`; every event picture is a picture key, and `council_chamber` is used only by hub-private events.
-3. Secrecy scan: with `zin_afrit_revealed` unset, no public name, description, effect tooltip, spirit name or public event title of this tree contains "Afrit", "Hidden Council", "demon", "murder", "poison" or "plot"; no public text names Eindil. Every private event is fired only through a `zin_worshipdom_private_*` effect.
+3. Secrecy scan: with `zin_afrit_revealed` unset, no public name, description, effect tooltip, spirit name or public event title of this tree contains "Afrit", "Hidden Council", "demon", "murder", "poison" or "plot"; no public text names Einar. Every private event is fired only through a `zin_worshipdom_private_*` effect.
 4. The compiled start matches decision D1: Light, stance `zin_light_sanctuary`, party "The Faithful of the Deliverer", ruler shown as Aurevan the Deliverer, and a country description without Afrit or the Hidden Council.
 5. HOI4 Agent Tools focus inspector reports no errors; the focus renderer's review image shows 30 columns or fewer and no lines crossing focus boxes.
 

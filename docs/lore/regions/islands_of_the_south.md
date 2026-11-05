@@ -29,7 +29,7 @@ Tropical oceanic; warm all year, with trade-wind seasons [GM region_islands_sout
 
 ### Hazards
 
-Storms of the turning wind, which drive ships far off course (as they drive Eindil's [V: The Fourth Age of Aoaz]); reefs; the Night Reef; shark seasons; a volcano islet that may wake (Lua, proposed [WB §6.11]); fire in the mangroves in a dry year.
+Storms of the turning wind, which drive ships far off course (as they drive Einar's [V: The Fourth Age of Aoaz]); reefs; the Night Reef; shark seasons; a volcano islet that may wake (Lua, proposed [WB §6.11]); fire in the mangroves in a dry year.
 
 ## 3. Inhabitants
 
@@ -101,8 +101,8 @@ Other livelihoods: fishing and the lagoon fish-traps; pearl-diving (Howan [WB §
 | 3A, 1 to 1260 (proposed length) | proposed | Elzon's Order does not reach the south; a few Aenoran refugee ships find shelter; Verde's timber trade with Aenor Isle begins. |
 | 4A, about 900 | proposed | The Yong villages swear their ring-council after a feud that burned three of them. |
 | 4A 1748 | established start, proposed characterisation | The islands are small, poor and hospitable; one shrine repeats Aen's name; a reef is feared for drowned voices [SS Islands of the South]. Nothing about a stranger: he has not come. |
-| 4A 1751 | established event, proposed date | Storms carry Eindil's ship far south; after wreck and hardship he reaches the Islands of the South, lives among the islanders, helps settle their disputes and survive dangers, and hears of long-lived elves to the south-west [V: The Fourth Age of Aoaz; V: Fourth Age Chronology §V]. Proposed: he washes ashore on Howan and stays in its house for the shipwrecked; he recovers children stranded on the Night Reef in a storm; he finds the inscription naming Aen in the drowned shrine [V: The Fourth Age of Aoaz] (proposed episodes). |
-| 4A 1752 | established event, proposed date | Eindil leaves for the Gala elves [V: Fourth Age Chronology §V]. |
+| 4A 1751 | established event, proposed date | Storms carry Einar's ship far south; after wreck and hardship he reaches the Islands of the South, lives among the islanders, helps settle their disputes and survive dangers, and hears of long-lived elves to the south-west [V: The Fourth Age of Aoaz; V: Fourth Age Chronology §V]. Proposed: he washes ashore on Howan and stays in its house for the shipwrecked; he recovers children stranded on the Night Reef in a storm; he finds the inscription naming Aen in the drowned shrine [V: The Fourth Age of Aoaz] (proposed episodes). |
+| 4A 1752 | established event, proposed date | Einar leaves for the Gala elves [V: Fourth Age Chronology §V]. |
 | 4A 1753 | established | Island navigators sail in Lorien's crew; all the crew die in the ambush near Yeldenne [V: The Fourth Age of Aoaz]. Proposed: some are from Verde, and their names enter the Wave-Tally. |
 
 **Where the region can diverge** (play): the islands can shelter the stranger or hand him to the first ship that asks; a protector (the Lands of the Sun, a western crown, Aenor) can take an island under its wing; the guest-right can break in a storm year [FT shared_islands_of_the_south].
@@ -111,7 +111,7 @@ Other livelihoods: fishing and the lagoon fish-traps; pearl-diving (Howan [WB §
 
 | Neighbour | Relation (proposed unless marked) |
 | --- | --- |
-| Lands of the Sun | The great neighbour to the south-west [WB §3.1]; Sunhot traders of the eastern isles; the long-lived elves Eindil hears of [V: The Fourth Age of Aoaz]. |
+| Lands of the Sun | The great neighbour to the south-west [WB §3.1]; Sunhot traders of the eastern isles; the long-lived elves Einar hears of [V: The Fourth Age of Aoaz]. |
 | West Lands | Far north across the Long Sea; the West is far [WB §3.1]; storms bring western ships. |
 | Aenor Isle | Buys Verde's hull-timber [WB §6.11]. |
 | The Pupor Isles | Their charts cover the Long Sea routes (proposed). |
@@ -185,13 +185,13 @@ The generated capitals of the current roster (Torsain, Yumhuy, Yonhuy, Jinsain, 
 
 ## 12. Gameplay role
 
-**Already specified:** the shared tree of the island realms (the sea's living, the guest-right, old tales, priests at the quays, the island's rule, two shores, navigators, life under a protector, the storm years) [FT shared_islands_of_the_south]; the regional trees of Howan, Nara, Verde and Enhis Is Rond [FT regional_*]; the start spirit "Hospitable Isles" [EC]; Eindil's journey stage in the south (owned by the journey spec).
+**Already specified:** the shared tree of the island realms (the sea's living, the guest-right, old tales, priests at the quays, the island's rule, two shores, navigators, life under a protector, the storm years) [FT shared_islands_of_the_south]; the regional trees of Howan, Nara, Verde and Enhis Is Rond [FT regional_*]; the start spirit "Hospitable Isles" [EC]; Einar's journey stage in the south (owned by the journey spec).
 
 **Additions proposed here:**
 
 - **The guest-right** as a standing value: sheltering wrecked sailors brings news, goods and sometimes trouble; a realm that breaks it loses standing with every island.
 - **The Reef Road** to the shrine as a yearly pilgrimage event that keeps the Great Isle's three realms at peace with one another.
-- **Storm years** that drive foreign ships ashore, the way the story brings Eindil.
+- **Storm years** that drive foreign ships ashore, the way the story brings Einar.
 - **Iron hunger:** the islands pay well for any iron, so a crown that trades iron gains them as friends.
 - **The navigators:** Verde's and Howan's pilots as hirable sea-knowledge for distant voyages.
 
@@ -202,7 +202,7 @@ The generated capitals of the current roster (Torsain, Yumhuy, Yonhuy, Jinsain, 
 1. **One Great Isle or several islands.** Your drawing puts Verde, Angsutz, Enhis Is Rond, Yowi-yoor and Howan on one main island [NT], while the geography model places Verde and Howan on islands of their own [GM sites]. Which is right?
 2. **Population.** May the islands be revised from 1.3 million to about 1.0 million, distributed by island size (section 3)?
 3. **Demons in the "South Islands".** Your demon card places demons in the "South Islands" [BC 48]. Does that mean these islands, and if so, where and how many?
-4. **The name in the shrine.** Who carved Aen's name in the drowned shrine, and when (proposed here: First Age Aenoran sailors)? The answer touches Eindil's identity and the First Men.
+4. **The name in the shrine.** Who carved Aen's name in the drowned shrine, and when (proposed here: First Age Aenoran sailors)? The answer touches Einar's identity and the First Men.
 5. **The Light Forests of Yang.** The drawing puts them on neighbouring land at the top edge of the sheet; the model puts them on Howan [NT; GM forest_yang]. Where are they?
 6. **Leaders named after islands.** Earlier specs name the rulers Speaker Tich Howa (Howan's River Tich), Elder Ancha (Nara's island Ancha), Chief Lua Verd (the islet Lua and Verde) and Priest-Elder Enhis [Characters spec]. May they get personal names from Yonic stems instead?
 
@@ -224,7 +224,7 @@ Written for the owner's decision K67 (25 October 2026): every realm carries the 
 ## 14. Sources
 
 - **[OD]** owner decisions of 24 October 2026, relayed by the coordinator (renaming of ill-fitting labels; direct replacement of borrowed names; no exact ages; the twelve main and the lesser New Gods).
-- **[V: note §heading]** lore vault `docs/lore/vault/`: `05 - Geography/Aoaz and Its Regions.md`; `07 - History/The First Age of Aoaz.md` §2, §5; `07 - History/The Fourth Age of Aoaz.md` (§IV and §V on Eindil in the south, §VI); `07 - History/Fourth Age Chronology.md` §V; `07 - History/The Campaign of 4A 1748.md`; `01 - Cosmology/New Gods.md`.
+- **[V: note §heading]** lore vault `docs/lore/vault/`: `05 - Geography/Aoaz and Its Regions.md`; `07 - History/The First Age of Aoaz.md` §2, §5; `07 - History/The Fourth Age of Aoaz.md` (§IV and §V on Einar in the south, §VI); `07 - History/Fourth Age Chronology.md` §V; `07 - History/The Campaign of 4A 1748.md`; `01 - Cosmology/New Gods.md`.
 - **[GM id]** `tools/content/data/geography/aoaz.json`; spec `docs/specs/01_map/05_geography_model.md`.
 - **[NT]** `docs/name_table.md`, `tools/content/data/labels.json` (sheet Islands of The South).
 - **[RO]** `tools/content/data/countries.json` (scan Islands of The South).

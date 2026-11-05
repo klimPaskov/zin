@@ -25,17 +25,17 @@ Each tree makes its country play differently inside the [Cold Lands mechanic](..
 - The Cold Lands lie in the north-west, reach off the west and north edges of the map and are the largest landmass. Coldor, Isengard, Horidor, the Yeti Lands and the Windwaith arm are there.
 - Coldor leads the Northern Accord with Horidor; Isengard is Coldor's rival (working table).
 - Titanos ice giants and the yeti are peoples of Aoaz. Their rank, mortality and origin are open.
-- Eindil wakes in the Cold Lands without memory; local tribes find and nurse him; West Lands travellers take him south.
+- Einar wakes in the Cold Lands without memory; local tribes find and nurse him; West Lands travellers take him south.
 - Horos keeps the Castle of Yeldenne in the Cold Lands.
 - Aenoran voyages reached the Cold Lands in the First Age.
 
-**Proposed** (vault proposals): Coldor's kings unite the frozen interior in 4A 850 and Isengard refuses; Eindil wakes early in 4A 1749; the tribes, yeti, giants and free towns live by trade, herding and hunting.
+**Proposed** (vault proposals): Coldor's kings unite the frozen interior in 4A 850 and Isengard refuses; Einar wakes early in 4A 1749; the tribes, yeti, giants and free towns live by trade, herding and hunting.
 
 **Proposed by the specs this file builds on:** the rulers Warlord Ezhan Isenmar, Chieftain Ollon, Speaker Furla Hozen, Lord Esrom of Fearno, Frost-King Huk and Grumhal the Eldest ([characters](../../02_lore/02_characters.md)); lean, defiance, winters, pacts, the March Forts, the Harbour Compact and the Winter Moot ([cold lands mechanic](../../04_mechanics/cold_lands.md)).
 
 **Proposed by this spec:** every focus, spirit, event and number below; the lieutenants and advisors named in each section; Isengard's oath-brothers; Horidor's Cairn Crown; Windwaith's Free Harbours and Council of Sails; Fearno's Free Steadings; the Giants' Toll roads and Frost-King's court; the Eldest's Fire of the yeti.
 
-**Kept open (text never answers):** the exact place of Eindil's ice and of the Castle of Yeldenne; what yeti and giants are in the order of beings (text never calls them Great Folk, Common Folk or beasts); the Cold Lands' part in the final war (the vault is silent, so every war route here is play, never history). Before `zin_eindil_awake` no visible focus mentions a stranger or a sleeper in the ice. Before `zin_afrit_revealed` no text names Afrit.
+**Kept open (text never answers):** the exact place of Einar's ice and of the Castle of Yeldenne; what yeti and giants are in the order of beings (text never calls them Great Folk, Common Folk or beasts); the Cold Lands' part in the final war (the vault is silent, so every war route here is play, never history). Before `zin_einar_awake` no visible focus mentions a stranger or a sleeper in the ice. Before `zin_afrit_revealed` no text names Afrit.
 
 ## Design
 
@@ -46,7 +46,7 @@ Each tree makes its country play differently inside the [Cold Lands mechanic](..
 - **Recruiting.** "recruit `zin_regional_<name>_<person>`" is `call zin_regional_<name>_recruit_<person>`, a tree-declared effect (`recruit_character`, then the role in the court table). The characters themselves are entries in `tools/content/data/characters.json` (characters spec).
 - **Start spirits.** "Start spirit" is a spirit of the tree applied on 1 Thaw 4A 1748 through the start-situation data (`tools/content/data/start_situation.json`, [01_start_situation.md](../../02_lore/01_start_situation.md)); country histories come from the politics step and are never edited by these trees.
 - **Defaults.** Days 35 unless marked 70d. AI base 10 unless given. A focus has no `available` block unless one is given. Focus lines read: `key` **Name** (x,y) ← prerequisites: effects. "a, b" in prerequisites means a **or** b; "a + b" means a **and** b.
-- **Shorthand.** **lean ±n self** is `call zin_cold_add_lean (n)` on ROOT; **lean ±n (Name)** is the same on that country; **lean ±n all** is `call zin_cold_add_lean_all (n)`; **lean ±n neighbours** is `call zin_shared_cold_lands_lean_neighbours (n)` (shared tree effect: every neighbouring country passing `zin_cold_is_clan_realm`); **defiance ±n** is `call zin_cold_add_defiance (n)`; **regard ±n** and **renown ±n** call `zin_eindil_add_regard` (on ROOT) and `zin_eindil_add_renown`; **LC +n** is `flag zin_lost_cause_member` plus `call zin_lost_cause_add_strength (n)`; **aid host {m, e}** is `call zin_eindil_aid_host {manpower m, equipment e}`; **join coalition** is `call zin_eindil_join_coalition`; **friend** is `check zin_eindil_friend`.
+- **Shorthand.** **lean ±n self** is `call zin_cold_add_lean (n)` on ROOT; **lean ±n (Name)** is the same on that country; **lean ±n all** is `call zin_cold_add_lean_all (n)`; **lean ±n neighbours** is `call zin_shared_cold_lands_lean_neighbours (n)` (shared tree effect: every neighbouring country passing `zin_cold_is_clan_realm`); **defiance ±n** is `call zin_cold_add_defiance (n)`; **regard ±n** and **renown ±n** call `zin_einar_add_regard` (on ROOT) and `zin_einar_add_renown`; **LC +n** is `flag zin_lost_cause_member` plus `call zin_lost_cause_add_strength (n)`; **aid host {m, e}** is `call zin_einar_aid_host {manpower m, equipment e}`; **join coalition** is `call zin_einar_join_coalition`; **friend** is `check zin_einar_friend`.
 - **Historical factor.** "hist ×f" applies while `zin_cold_historical` is true (the region's rule is historical or `zin_rule_historical_path` is HISTORICAL).
 - **Research.** Categories are the warfare spec's `zin_cat_*` (arms, bows, armour, mounts, kin, siege, walls, galleys, warships). `research {c} 0.5×1` is one 50 % bonus.
 - **Equipment.** Warfare spec names: `zin_arms_equipment`, `zin_giant_gear_equipment`, `zin_yeti_gear_equipment`.
@@ -59,8 +59,8 @@ Each tree makes its country play differently inside the [Cold Lands mechanic](..
 | Any war goal or declaration | Isengard's *Iron Against the Crown*: the March Forts fought and (`zin_war_of_last_crowns` or `zin_gathering_dark` ≥ 40); never historical |
 | The March Forts border war started by Isengard | the mechanic's `zin_cold_march_war_allowed` and defiance ≥ 80; never historical |
 | Leaving a faction (Horidor) | not at war; never historical |
-| Lost Cause membership | `zin_gathering_dark` ≥ 50, `zin_eindil_named` or `zin_zol_rising` |
-| Joining Eindil's coalition | `zin_eindil_returned` and the country is his friend (regard ≥ 25) |
+| Lost Cause membership | `zin_gathering_dark` ≥ 50, `zin_einar_named` or `zin_zol_rising` |
+| Joining Einar's coalition | `zin_einar_returned` and the country is his friend (regard ≥ 25) |
 
 Everything available on 1 Thaw 4A 1748 is court, economy, forts, envoys, gifts and drill.
 
@@ -81,7 +81,7 @@ Isengard holds twelve states of iron hills and fortified valleys along Coldor's 
 ### Role
 
 - **Historical path (proposed):** Isengard keeps its forts, feeds and gifts the clans along the march, and refuses every approach from Fandanar. In 4A 1752 Coldor brings the rivalry to the March Forts, a border war (Coldor starts it under the historical rule). Its result sets Isengard's defiance. Isengard swears to the Accord only if its defiance falls to 30; otherwise the rivalry goes on to the end of the age.
-- **War of the Last Crowns:** the vault is silent. Proposed historical course: Isengard holds the north and stands apart. Alternatives: send iron companies to the living (Lost Cause, then Eindil's coalition), or strike at a Coldor that looks south (gated, never historical).
+- **War of the Last Crowns:** the vault is silent. Proposed historical course: Isengard holds the north and stands apart. Alternatives: send iron companies to the living (Lost Cause, then Einar's coalition), or strike at a Coldor that looks south (gated, never historical).
 
 ### Court and characters
 
@@ -184,8 +184,8 @@ Start spirit (start-situation data): `refusal_of_850`.
 | `iron_against_the_crown` | Iron Against the Crown | the_free_north | Available: `check zin_regional_isengard_march_fought`; `global_flag zin_war_of_last_crowns` or `variable zin_gathering_dark above 39`; Coldor exists; not at war. `call zin_regional_isengard_wargoal_march` (a `take_state_focus` war goal on each Coldor state with `zin_is_site_isengard_march`); war support 0.05. AI 10, ×3 while Coldor is at war outside the Cold Lands; hist ×0 |
 | `under_the_accords_banner` | Under the Accord's Banner | a_daughter_of_the_hall | Available: `global_flag zin_cold_isengard_sworn`. Political power 100; stability 0.05. AI 100 |
 | `hold_the_north` | Hold the North | beyond_the_march | Exclusive with iron_for_the_living. Spirit `the_north_held`. AI 40; hist ×100 |
-| `iron_for_the_living` | Iron for the Living | beyond_the_march | Exclusive with hold_the_north. Available: `variable zin_gathering_dark above 49` or `global_flag zin_eindil_named`. LC +3. AI 20, ×2 if regard ≥ 25; hist ×0 |
-| `the_iron_companies_march` | The Iron Companies March South | iron_for_the_living | Available: `global_flag zin_eindil_returned`; friend. Aid host {3000, zin_arms_equipment 500}; join coalition. AI 100 |
+| `iron_for_the_living` | Iron for the Living | beyond_the_march | Exclusive with hold_the_north. Available: `variable zin_gathering_dark above 49` or `global_flag zin_einar_named`. LC +3. AI 20, ×2 if regard ≥ 25; hist ×0 |
+| `the_iron_companies_march` | The Iron Companies March South | iron_for_the_living | Available: `global_flag zin_einar_returned`; friend. Aid host {3000, zin_arms_equipment 500}; join coalition. AI 100 |
 
 ### Spirits
 
@@ -308,7 +308,7 @@ Start spirit (start-situation data): `chiefs_of_the_cairns`.
 - `when_the_south_burns` **When the South Burns** (6,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
 - `stand_with_fandanar` **Stand with Fandanar** (5,7) `banner_league` ← when_the_south_burns; exclusive with ride_with_the_white_companies: spirit `beside_fandanar`. AI 40; hist ×100.
 - ★ `ride_with_the_white_companies` **Ride with the White Companies** (7,7) `horse_cavalry` ← when_the_south_burns; exclusive with stand_with_fandanar: see key focuses.
-- `highlanders_beside_the_heir` **Highlanders Beside the Heir** (7,8) `lone_sword` ← ride_with_the_white_companies: available `zin_eindil_returned`, friend; aid host {2000, zin_arms_equipment 400}; join coalition. AI 100.
+- `highlanders_beside_the_heir` **Highlanders Beside the Heir** (7,8) `lone_sword` ← ride_with_the_white_companies: available `zin_einar_returned`, friend; aid host {2000, zin_arms_equipment 400}; join coalition. AI 100.
 
 ### Key focuses
 
@@ -367,7 +367,7 @@ Windwaith holds the long western arm of the Cold Lands: twelve states of fjord h
 ### Role
 
 - **Historical path (proposed):** Windwaith refuses Coldor's Harbour Compact and keeps its harbours free. From 4A 1753 it sells hulls to the West's Ford Council. Its harbours are one of the Cold Lands west-coast ports that Lorien's ship may call at in 4A 1753 (journey stage 6).
-- **War of the Last Crowns:** Windwaith keeps its sails neutral. Alternatives: sail for the living (Lost Cause, convoys to Eindil's host) or harden the coast if Zol's dead rise.
+- **War of the Last Crowns:** Windwaith keeps its sails neutral. Alternatives: sail for the living (Lost Cause, convoys to Einar's host) or harden the coast if Zol's dead rise.
 
 ### Court and characters
 
@@ -432,8 +432,8 @@ Start spirit (start-situation data): `sails_council`.
 - `when_the_south_burns` **When the South Burns** (6,7) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
 - `neutral_sails` **Neutral Sails** (5,8) `ship_voyage` ← when_the_south_burns; exclusive with sails_for_the_living: spirit `sails_neutral`. AI 40; hist ×100.
 - ★ `sails_for_the_living` **Sails for the Living** (7,8) `warship_sail` ← when_the_south_burns; exclusive with neutral_sails: see key focuses.
-- `the_free_harbours_endure` **The Free Harbours Endure** (5,9) `olive_branch` ← neutral_sails: available `zin_afrit_dead` or `zin_eindil_crowned`; political power 50; stability 0.05.
-- `convoys_to_the_heir` **Convoys to the Heir** (7,9) `banner_league` ← sails_for_the_living: available `zin_eindil_returned`, friend; aid host {1000, zin_arms_equipment 500}; join coalition. AI 100.
+- `the_free_harbours_endure` **The Free Harbours Endure** (5,9) `olive_branch` ← neutral_sails: available `zin_afrit_dead` or `zin_einar_crowned`; political power 50; stability 0.05.
+- `convoys_to_the_heir` **Convoys to the Heir** (7,9) `banner_league` ← sails_for_the_living: available `zin_einar_returned`, friend; aid host {1000, zin_arms_equipment 500}; join coalition. AI 100.
 
 **F. The Harbour Levy.**
 
@@ -449,8 +449,8 @@ Start spirit (start-situation data): `sails_council`.
 | `a_harbour_compact` | A Harbour Compact | terms_from_fandanar | Exclusive with free_harbours. Available: Coldor exists; Windwaith lacks idea `zin_cold_harbour_compact`. Event `compact_offer` to Coldor. AI 30, ×2 at lean ≥ 0; hist ×0 |
 | `free_harbours` | Free Harbours | terms_from_fandanar | Exclusive with a_harbour_compact. Spirit `harbours_free`; lean −10 self; flag `zin_regional_windwaith_free_harbours` (the mechanic's `zin_cold.71` AI then refuses). AI 50; hist ×5 |
 | `hulls_for_the_west` | Hulls for the West | free_harbours | Available `global_flag zin_west_council`. `call zin_west_add_fleet (3)`; political power 50. AI 30; hist ×3 |
-| `harbour_for_strangers` | A Harbour for Strangers | hear_the_fishermen, lighthouses_of_the_arm | Flag `zin_eindil_safe_harbour` (proposed journey hook: in stage 6 ports of call, the AI weight of *Resupply the ship* ×2 under the dynamic rule; no effect under the historical rule); stability 0.02. Text speaks only of honest sailors. AI 15 |
-| `sails_for_the_living` | Sails for the Living | when_the_south_burns | Exclusive with neutral_sails. Available: `variable zin_gathering_dark above 49` or `global_flag zin_eindil_named`. LC +3. AI 20, ×2 if regard ≥ 25; hist ×0 |
+| `harbour_for_strangers` | A Harbour for Strangers | hear_the_fishermen, lighthouses_of_the_arm | Flag `zin_einar_safe_harbour` (proposed journey hook: in stage 6 ports of call, the AI weight of *Resupply the ship* ×2 under the dynamic rule; no effect under the historical rule); stability 0.02. Text speaks only of honest sailors. AI 15 |
+| `sails_for_the_living` | Sails for the Living | when_the_south_burns | Exclusive with neutral_sails. Available: `variable zin_gathering_dark above 49` or `global_flag zin_einar_named`. LC +3. AI 20, ×2 if regard ≥ 25; hist ×0 |
 
 ### Spirits
 
@@ -523,7 +523,7 @@ Start spirit (start-situation data): `proud_fearno`.
 | B. Between Two Crowns | 4–9 | 0–4 | start; three-way exclusive | Lean; the Accord, independence or the Free Steadings |
 | C. Furs, Timber and Iron | 10–13 | 0–3 | start | Economy; winter stores |
 | D. Hunters and Wardens | 14–16 | 0–3 | start | Army |
-| E. Tales of the North | 17–19 | 0–3 | start; lower half hidden until `zin_eindil_awake` | Legends; Eindil regard |
+| E. Tales of the North | 17–19 | 0–3 | start; lower half hidden until `zin_einar_awake` | Legends; Einar regard |
 | F. The South Burns | 10–13 | 6–8 | `zin_war_of_last_crowns` or `zin_western_crossing` | The final war |
 
 **A. Lord Esrom's Hall.**
@@ -571,15 +571,15 @@ Start spirit (start-situation data): `proud_fearno`.
 - `tales_of_the_north` **Tales of the North** (18,0) `book_lore`: political power 25.
 - `the_silent_castle_tale` **The Silent Castle** (17,1) `castle_ice` ← tales_of_the_north: stability 0.02; tooltip "A green light in the north, and a castle no hunter reaches."
 - `hunters_of_the_far_ice` **Hunters of the Far Ice** (19,1) `ice_field` ← tales_of_the_north: building infrastructure 1 random_owned; political power 25.
-- `the_stranger_of_the_ice` **The Stranger from the Ice** (18,2) `footprints_snow` ← the_silent_castle_tale, hunters_of_the_far_ice: `allow_branch` `global_flag zin_eindil_awake`; renown +2; regard +5; political power 25.
-- `songs_of_the_houseless_king` **Songs of the King Without a House** (18,3) `banner_laid_down` ← the_stranger_of_the_ice: available `zin_eindil_war_king`; regard +5; war support 0.02.
+- `the_stranger_of_the_ice` **The Stranger from the Ice** (18,2) `footprints_snow` ← the_silent_castle_tale, hunters_of_the_far_ice: `allow_branch` `global_flag zin_einar_awake`; renown +2; regard +5; political power 25.
+- `songs_of_the_houseless_king` **Songs of the King Without a House** (18,3) `banner_laid_down` ← the_stranger_of_the_ice: available `zin_einar_war_king`; regard +5; war support 0.02.
 
 **F. The South Burns.**
 
 - `the_south_burns` **The South Burns** (11,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
 - `fearno_keeps_its_snows` **Fearno Keeps Its Snows** (10,7) `snow_peak` ← the_south_burns; exclusive with hunters_for_the_living: spirit `keeps_its_snows`. AI 40; hist ×100.
-- `hunters_for_the_living` **Hunters for the Living** (12,7) `wild_hunt` ← the_south_burns; exclusive with fearno_keeps_its_snows: available `variable zin_gathering_dark above 49` or `zin_eindil_named`; LC +3. AI 20, ×2 if regard ≥ 25; hist ×0.
-- `the_hunt_rides_south` **The Hunt Rides South** (12,8) `lone_sword` ← hunters_for_the_living: available `zin_eindil_returned`, friend; aid host {4000, zin_arms_equipment 800}; join coalition. AI 100.
+- `hunters_for_the_living` **Hunters for the Living** (12,7) `wild_hunt` ← the_south_burns; exclusive with fearno_keeps_its_snows: available `variable zin_gathering_dark above 49` or `zin_einar_named`; LC +3. AI 20, ×2 if regard ≥ 25; hist ×0.
+- `the_hunt_rides_south` **The Hunt Rides South** (12,8) `lone_sword` ← hunters_for_the_living: available `zin_einar_returned`, friend; aid host {4000, zin_arms_equipment 800}; join coalition. AI 100.
 
 ### Key focuses
 
@@ -708,8 +708,8 @@ Start spirit (start-situation data): `the_frost_kings_court`.
 
 - `the_dark_wakes` **The Dark Wakes** (10,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_zol_rising`; political power 50. AI 200.
 - `the_high_snows_hold` **The High Snows Hold** (9,7) `frozen_gate` ← the_dark_wakes; exclusive with giants_against_the_dark: spirit `high_snows_hold`. AI 40; hist ×100.
-- `giants_against_the_dark` **Giants Against the Dark** (11,7) `giant_hammer` ← the_dark_wakes; exclusive with the_high_snows_hold: available `variable zin_gathering_dark above 49`, `zin_eindil_named` or `zin_zol_rising`; LC +3. AI 15; hist ×0.
-- `giants_on_the_southern_road` **Giants on the Southern Road** (11,8) `lone_sword` ← giants_against_the_dark: available `zin_eindil_returned`, friend; aid host {800, zin_giant_gear_equipment 200}; join coalition. AI 100.
+- `giants_against_the_dark` **Giants Against the Dark** (11,7) `giant_hammer` ← the_dark_wakes; exclusive with the_high_snows_hold: available `variable zin_gathering_dark above 49`, `zin_einar_named` or `zin_zol_rising`; LC +3. AI 15; hist ×0.
+- `giants_on_the_southern_road` **Giants on the Southern Road** (11,8) `lone_sword` ← giants_against_the_dark: available `zin_einar_returned`, friend; aid host {800, zin_giant_gear_equipment 200}; join coalition. AI 100.
 
 ### Key focuses
 
@@ -792,7 +792,7 @@ Start spirit (start-situation data): `eldests_fire`.
 | B. The Hunting Grounds | 4–6 | 0–3 | start | Economy; winter stores |
 | C. The Old Truces | 8–12 | 0–4 | start; exclusive | Coldor's truce, Yeldenne's compact, or the deep snow apart |
 | D. The Deep Snow Host | 13–15 | 0–3 | start | Army |
-| E. The Far Snows | 16–18 | 0–2 | start; one focus hidden until `zin_eindil_awake` | Legends; Eindil regard |
+| E. The Far Snows | 16–18 | 0–2 | start; one focus hidden until `zin_einar_awake` | Legends; Einar regard |
 | F. The Dead and the Snow | 8–12 | 6–8 | `zin_war_of_last_crowns` or `zin_zol_rising` | The final war |
 
 **A. The Eldest's Fire.**
@@ -834,14 +834,14 @@ Start spirit (start-situation data): `eldests_fire`.
 - `the_far_snows` **The Far Snows** (17,0) `ice_field`: political power 25.
 - `tracks_without_end` **Tracks Without End** (16,1) `footprints_snow` ← the_far_snows: building infrastructure 1 random_owned.
 - `the_light_in_the_north` **The Light in the North** (18,1) `snow_peak` ← the_far_snows: stability 0.02; tooltip "The green light in the north does not move with the stars."
-- `the_man_who_walked_from_the_ice` **The Man Who Walked from the Ice** (17,2) `footprints_snow` ← tracks_without_end, the_light_in_the_north: `allow_branch` `global_flag zin_eindil_awake`; renown +2; regard +5.
+- `the_man_who_walked_from_the_ice` **The Man Who Walked from the Ice** (17,2) `footprints_snow` ← tracks_without_end, the_light_in_the_north: `allow_branch` `global_flag zin_einar_awake`; renown +2; regard +5.
 
 **F. The Dead and the Snow.**
 
 - `the_dead_and_the_snow` **The Dead and the Snow** (10,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_zol_rising`; political power 50. AI 200.
 - `the_snows_stay_silent` **The Snows Stay Silent** (9,7) `snow_peak` ← the_dead_and_the_snow; exclusive with hunters_against_the_dead: spirit `silent_snows`. AI 40; hist ×100.
 - `hunters_against_the_dead` **Hunters Against the Dead** (11,7) `bones_risen` ← the_dead_and_the_snow; exclusive with the_snows_stay_silent: available `variable zin_gathering_dark above 49` or `zin_zol_rising`; LC +3. AI 15; hist ×0.
-- `the_storm_walks_south` **The Storm Walks South** (11,8) `lone_sword` ← hunters_against_the_dead: available `zin_eindil_returned`, friend; aid host {1000, zin_yeti_gear_equipment 300}; join coalition. AI 100.
+- `the_storm_walks_south` **The Storm Walks South** (11,8) `lone_sword` ← hunters_against_the_dead: available `zin_einar_returned`, friend; aid host {1000, zin_yeti_gear_equipment 300}; join coalition. AI 100.
 
 ### Key focuses
 
@@ -940,14 +940,14 @@ The shared tree owns `zin_shared_cold_lands_lean_neighbours` (`value`), which th
 
 - Cold Lands mechanic: `zin_cold_add_lean`, `zin_cold_add_lean_all`, `zin_cold_add_defiance`, `zin_cold_start_march_war`; triggers `zin_cold_is_clan_realm`, `zin_cold_march_war_allowed`, `zin_cold_historical`; flags `zin_cold_winter_stores`, `zin_cold_isengard_sworn`, `zin_cold_march_war_fought`, `zin_cold_route_companies`; variables `zin_cold_lean`, `zin_cold_isengard_defiance`, `zin_cold_yeti_pact`, `zin_cold_giant_pact`; idea `zin_cold_harbour_compact`.
 - Western Crossing: `zin_west_add_fleet`; flag `zin_west_council`.
-- Eindil's journey: `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_aid_host` (`manpower`, `equipment`; the equipment type named in each aid is passed as the effect's type, see the journey spec), `zin_eindil_join_coalition`; trigger `zin_eindil_friend`; flags `zin_eindil_awake`, `zin_eindil_war_king`, `zin_eindil_named`, `zin_eindil_returned`; proposed hook flag `zin_eindil_safe_harbour` (contract additions).
+- Einar's journey: `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_aid_host` (`manpower`, `equipment`; the equipment type named in each aid is passed as the effect's type, see the journey spec), `zin_einar_join_coalition`; trigger `zin_einar_friend`; flags `zin_einar_awake`, `zin_einar_war_king`, `zin_einar_named`, `zin_einar_returned`; proposed hook flag `zin_einar_safe_harbour` (contract additions).
 - Shared Cold Lands tree: `zin_shared_cold_lands_lean_neighbours` (`value`).
 - Lost Cause and politics: `zin_lost_cause_add_strength`, flag `zin_lost_cause_member` (diplomacy); `zin_politics_add_drift`, `zin_politics_set_stance`, stances `zin_dom_warlord`, `zin_dom_crown`, `zin_wild_clans`, `zin_light_council`, advisor traits `zin_adv_*` (politics); name key `zin_name_horidor_cairn_king` (contract additions).
 - Coldor's tree: event `zin_coldor.2`.
 
 ### `allow_branch` roots
 
-`the_stranger_of_the_ice` (Fearno) and `the_man_who_walked_from_the_ice` (Yeti Lands) carry `allow_branch = global_flag zin_eindil_awake`. The journey effect that sets `zin_eindil_awake` must call `mark_focus_tree_layout_dirty` for every country (or at least every Cold Lands country) so the branch appears.
+`the_stranger_of_the_ice` (Fearno) and `the_man_who_walked_from_the_ice` (Yeti Lands) carry `allow_branch = global_flag zin_einar_awake`. The journey effect that sets `zin_einar_awake` must call `mark_focus_tree_layout_dirty` for every country (or at least every Cold Lands country) so the branch appears.
 
 ### Game rules and defines
 
@@ -965,7 +965,7 @@ All six countries run the interim Long Peace tree today; their rulers carry gene
 
 - Base weights and "hist" factors are in each section. Peace-time branches come first; the war roots (`beyond_the_march`, `when_the_south_burns`, `the_south_burns`, `the_dark_wakes`, `the_dead_and_the_snow`) have weight 200 so the AI takes them as soon as they open, and the coalition focuses 100.
 - Under `zin_rules_is_free` the exclusive choices follow interest: Isengard *Never Kneel* weight = defiance, *A Seat at Fandanar* = 100 − defiance; Horidor *Shield of the Accord* = lean, *The Highland Crown* = 100 − lean (×0 while Coldor is at war); Windwaith *A Harbour Compact* = 50 + lean, *Free Harbours* = 50 − lean; Fearno *Friends* = 50 + lean, *Lord Among Lords* = 50, *Free Steadings* = 50 − |lean| (×0 if fewer than three clan realms have lean between −30 and 30); Titanos and the Yeti Lands keep the pacts at 70 and stand apart at 30.
-- War-course focuses: the "for the living" option weight = 20 + Eindil regard, ×2 in the Lost Cause; the stand-apart option weight 40.
+- War-course focuses: the "for the living" option weight = 20 + Einar regard, ×2 in the Lost Cause; the stand-apart option weight 40.
 - No tree here ever has the AI declare a war on the historical path.
 
 ## Acceptance

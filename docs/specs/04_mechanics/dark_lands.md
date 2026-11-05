@@ -4,11 +4,11 @@
 
 ## Purpose
 
-The Dark Lands lie between the North Lands and the Middle Lands, across narrow straits on either side. They hold Goldoroth, the orc kingdom that wants the whole region; Dondor, the human kingdom that leads the Dark Sea Accord against it; and a crowd of orc, goblin and troll holds and human freeholds that answer to nobody. Volgan's agents court them all. Most still answer only to themselves.
+The Dark Lands lie between the North Lands and the Middle Lands, across narrow straits on either side. They hold Goldoroth, the orc kingdom that wants the whole region; Dondor, the human kingdom that leads the Dark Sea Accord against it; and a crowd of orc, goblin and troll holds and human freeholds that answer to nobody. Velkhar's agents court them all. Most still answer only to themselves.
 
-This mechanic makes the region play as an **armed peace that can break**. At the start nobody is at war. Goldoroth must feed its restless war-clans without starting a war it cannot win. It bends the free holds with gifts, fear and the Iron Yoke. Dondor keeps the Accord alive with beacons, blood-prices and friends across the straits. The holds choose between Cocanoor, the Accord, the South and their own Free Moot. When the War of the Last Crowns begins, or a hold defies Goldoroth, the region's own wars open: the war for the holds, the war for the Sea of Darkness, and Goldoroth's choice between independence and Volgan.
+This mechanic makes the region play as an **armed peace that can break**. At the start nobody is at war. Goldoroth must feed its restless war-clans without starting a war it cannot win. It bends the free holds with gifts, fear and the Iron Yoke. Dondor keeps the Accord alive with beacons, blood-prices and friends across the straits. The holds choose between Cocanoor, the Accord, the South and their own Free Moot. When the War of the Last Crowns begins, or a hold defies Goldoroth, the region's own wars open: the war for the holds, the war for the Sea of Darkness, and Goldoroth's choice between independence and Velkhar.
 
-The mechanic serves the major tree of [Goldoroth](../05_focus_trees/major/goldoroth.md), the tier B trees of Dondor, Bordon, Dreson, Dulundur, the Troll Forest and Blackton (`regional_*`, [01_tiers_and_coverage.md](../05_focus_trees/01_tiers_and_coverage.md)), and the shared tree `shared_dark_lands`. It reads and writes the Volgan mechanic's Dark Lands pact ([volgan_southern_dominion.md](volgan_southern_dominion.md), section 7) and Lerendor's lean on the Dark Shore ([lerendor_narrow_strait.md](lerendor_narrow_strait.md), section 9).
+The mechanic serves the major tree of [Goldoroth](../05_focus_trees/major/goldoroth.md), the tier B trees of Dondor, Bordon, Dreson, Dulundur, the Troll Forest and Blackton (`regional_*`, [01_tiers_and_coverage.md](../05_focus_trees/01_tiers_and_coverage.md)), and the shared tree `shared_dark_lands`. It reads and writes the Velkhar mechanic's Dark Lands pact ([velkhar_southern_dominion.md](velkhar_southern_dominion.md), section 7) and Lerendor's lean on the Dark Shore ([lerendor_narrow_strait.md](lerendor_narrow_strait.md), section 9).
 
 ## Lore basis
 
@@ -20,19 +20,19 @@ The mechanic serves the major tree of [Goldoroth](../05_focus_trees/major/goldor
 | Goldoroth is an expansionist Dark Lands power, seat Cocanoor (working), no listed alliance, rival Dondor. | *Great Powers and Relations* (working table) |
 | Dondor is the northern Dark Lands kingdom, seat Notbuton (working); with Belonton it forms the **Dark Sea Accord**; rival Goldoroth. | *Great Powers and Relations* (working table) |
 | Bordon, Dreson, Dulundur and the Troll Forest must stay separate polities on the map. | *Great Powers and Relations* |
-| Not all Dark Lands monsters serve Volgan. The Dark Lands have independent men, orcs, goblins, trolls, ogres, giants and demons under separate rulers. | *Kingdoms Factions and Conflicts*, *Peoples of Aoaz* |
-| The independent Dark Lands are not automatically Volgan's subjects. His authority does not extend to independent Dark Lands factions. | *Volgan*, *Volgans Ember Lands* |
+| Not all Dark Lands monsters serve Velkhar. The Dark Lands have independent men, orcs, goblins, trolls, ogres, giants and demons under separate rulers. | *Kingdoms Factions and Conflicts*, *Peoples of Aoaz* |
+| The independent Dark Lands are not automatically Velkhar's subjects. His authority does not extend to independent Dark Lands factions. | *Velkhar*, *Velkhars Ember Lands* |
 | Dondor Brutes are a people of men. Orcs, goblins, trolls and ogres are distinct peoples; monster societies are independent and diverse. | *Peoples of Aoaz* |
-| In the First Age Volgan opened contacts with powers in the Dark Lands; parts of the Dark Lands joined the Grand Alliance against him. | *The First Age of Aoaz*, *Grand Alliance* |
+| In the First Age Velkhar opened contacts with powers in the Dark Lands; parts of the Dark Lands joined the Grand Alliance against him. | *The First Age of Aoaz*, *Grand Alliance* |
 | In the Second Age the Dark Lands were never one nation; orcs and goblins do not serve one master by nature; some supported Elzon and others resisted him. | *The Second Age of Aoaz* |
 | In the Fourth Age the great invasions of orcs and goblins had ceased. | *The Fourth Age of Aoaz* |
 | Late in the Fourth Age Zol's forces move from the black north "through islands and straits" toward the settled kingdoms. | *The Fourth Age of Aoaz*, *War of the Last Crowns* |
-| The start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace. | owner, 18 October 2026 |
+| The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace. | owner, 18 October 2026 |
 
 ### Proposed
 
 - **Vault proposals** (*Fourth Age Chronology*): orc warlords unite the inner Dark Lands as Goldoroth about 4A 1450, and its wars with Dondor begin then. *The First Age of Aoaz* proposes Rovek of Dondor, a Dark Lands leader of the Grand Alliance.
-- **Earlier specs** (proposed): Goldoroth and Dondor in an armed peace with border raids ([02_lore/01_start_situation.md](../02_lore/01_start_situation.md)); the rulers Warking Gorduth of Cocanoor, Bredo the Fire-Speaker, Sungor of the Volcano Clans, Warchief Britag, King Dunmar of Dondor, Chief Belon, Troy the Old, Chiefs Bordag, Dresk and Dulgash, Lord Haclton of Blackton ([02_lore/02_characters.md](../02_lore/02_characters.md)); the Dark Sea Accord's faction rules and `zin_cb_orc_raids` ([03_gameplay/03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)); `zin_volgan_pact` and the envoys ([volgan_southern_dominion.md](volgan_southern_dominion.md)); Lerendor's lean on the Dark Shore ([lerendor_narrow_strait.md](lerendor_narrow_strait.md)).
+- **Earlier specs** (proposed): Goldoroth and Dondor in an armed peace with border raids ([02_lore/01_start_situation.md](../02_lore/01_start_situation.md)); the rulers Warking Gorduth of Cocanoor, Bredo the Fire-Speaker, Sungor of the Volcano Clans, Warchief Britag, King Dunmar of Dondor, Chief Belon, Troy the Old, Chiefs Bordag, Dresk and Dulgash, Lord Haclton of Blackton ([02_lore/02_characters.md](../02_lore/02_characters.md)); the Dark Sea Accord's faction rules and `zin_cb_orc_raids` ([03_gameplay/03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)); `zin_velkhar_pact` and the envoys ([velkhar_southern_dominion.md](velkhar_southern_dominion.md)); Lerendor's lean on the Dark Shore ([lerendor_narrow_strait.md](lerendor_narrow_strait.md)).
 - **This spec** (all proposed): border tension, the Accord's resolve, the horde's temper and the four clan blocs (the Volcano Clans, the Iron Clans, the War-Clans and the Goblin Warrens), sway and the Iron Yoke, tributary holds, Goldoroth's unity, the Free Moot of the holds, the Fire-Mountain above Cocanoor, sea mastery, shore tolls, the Dark Straits as named sites, the new characters Forge-Mistress Ulgra, Snikkit Many-Knives and Rask Black-Sail, and every number and date.
 
 ### Kept open
@@ -40,15 +40,15 @@ The mechanic serves the major tree of [Goldoroth](../05_focus_trees/major/goldor
 - The **status of the independent Dark Lands** in earlier ages beyond the established lines (the vault leaves it to future decisions). Texts speak of old wars and old gifts, never of settled treaties.
 - **Which holds are goblins or ogres** rather than orcs: the owner assigns them ([00_foundation/03_peoples.md](../00_foundation/03_peoples.md)). Until then texts say "orc and goblin holds" for the region and never call a named hold goblin.
 - **Where Dardan lies**: the Dark Lands chronicles may "remember the price paid at Dardan"; no text places the battle.
-- **The relationship of Zol's dead and Volgan's dead**: the Dark Lands texts describe only what the holds see.
+- **The relationship of Zol's dead and Velkhar's dead**: the Dark Lands texts describe only what the holds see.
 - **The exact place of the straits** and whether either is Lerendor's Narrow Strait (see Open questions).
 
 ### Rules this spec keeps
 
-- At the start nobody in the Dark Lands is at war. No Dark Lands war can begin before 1 Deepwinter 4A 1749 (`zin_dark_date_war_floor`). Goldoroth and Dondor cannot go to war before the War of the Last Crowns, Volgan's march, or a casus belli earned through raids while the Gathering Dark is at least 25.
+- At the start nobody in the Dark Lands is at war. No Dark Lands war can begin before 1 Deepwinter 4A 1749 (`zin_dark_date_war_floor`). Goldoroth and Dondor cannot go to war before the War of the Last Crowns, Velkhar's march, or a casus belli earned through raids while the Gathering Dark is at least 25.
 - Raids are decisions and events, never declared wars. Border clashes are engine border wars, which are not wars (`has_war` stays false).
 - Nothing names Afrit. Afrit's footholds in orc, goblin and troll realms start at 0 ([afrit_hidden_council.md](afrit_hidden_council.md)); this spec never raises them.
-- Volgan's envoys are named as envoys from Nafeher. No Dark Lands text tells the size of Volgan's hosts while his veil holds.
+- Velkhar's envoys are named as envoys from Nafeher. No Dark Lands text tells the size of Velkhar's hosts while his veil holds.
 - Fire does not end Zol's dead. Dark Lands texts may say fire "breaks their shapes"; only potent magic ends them (established).
 
 ### Decisions applied
@@ -70,7 +70,7 @@ The mechanic serves the major tree of [Goldoroth](../05_focus_trees/major/goldor
 
 24 countries, 47 states (`tools/content/data/countries.json`, `"scan": "Dark Lands"`). Values are start targets.
 
-| Country | States | People | Stance | Role at the start | Sway | Volgan pact | Leren lean |
+| Country | States | People | Stance | Role at the start | Sway | Velkhar pact | Leren lean |
 | --- | ---: | --- | --- | --- | ---: | ---: | ---: |
 | Goldoroth | 6 | orcs (minor: trolls) | Conquering Host | Orc kingdom of the inner Dark Lands | — | 0 | −20 |
 | Dondor | 1 | men (Dondor Brutes) | Warlordship | Human kingdom; leads the Dark Sea Accord | 0 (never) | 0 | 10 |
@@ -89,8 +89,8 @@ The builder adds +10 sway to every hold that borders Goldoroth at the start (not
 
 | Phase | Historical (proposed) | What happens | Ends when |
 | --- | --- | --- | --- |
-| 1. The armed peace | 4A 1748 to 1755 | Raids, gifts, tribute, beacons, envoys from the south; no war | `zin_war_of_last_crowns`, `zin_volgan_marches`, or a casus belli is used |
-| 2. The war for the Dark Lands | 1755 to 1757 | Goldoroth takes the defiant holds; the Accord stands or breaks; sworn holds open Volgan's northern front | Volgan's body breaks, or Goldoroth's wars end |
+| 1. The armed peace | 4A 1748 to 1755 | Raids, gifts, tribute, beacons, envoys from the south; no war | `zin_war_of_last_crowns`, `zin_velkhar_marches`, or a casus belli is used |
+| 2. The war for the Dark Lands | 1755 to 1757 | Goldoroth takes the defiant holds; the Accord stands or breaks; sworn holds open Velkhar's northern front | Velkhar's body breaks, or Goldoroth's wars end |
 | 3. The dead on the shore | from `zin_zol_rising` | The coasts of the northern strait watch for Zol's dead | `zin_zol_withdrawn` |
 | 4. Aftermath | 1757 to 1760 | Sworn holds lose their master; Goldoroth consolidates | End of game |
 
@@ -169,11 +169,11 @@ Each clash adds +1 to the Gathering Dark and fires the regional news `zin_dark.1
 
 **When war can begin.** Scripted trigger `zin_goldoroth_war_open` is true when any of these holds:
 
-- global flag `zin_war_of_last_crowns` or `zin_volgan_marches`;
+- global flag `zin_war_of_last_crowns` or `zin_velkhar_marches`;
 - Goldoroth holds a live `zin_cb_hold_defiance` or `zin_cb_orc_raids`, and `zin_dark_date_defiance_cb` has passed (1 Deepwinter 4A 1750);
 - Goldoroth is already at war.
 
-`zin_goldoroth_may_war_dondor` is true when `zin_war_of_last_crowns` or `zin_volgan_marches` is set, or Goldoroth holds `zin_cb_orc_raids` against Dondor; and Goldoroth has no truce against the dead with Dondor (`zin_dark_truce_against_dead`, section 9).
+`zin_goldoroth_may_war_dondor` is true when `zin_war_of_last_crowns` or `zin_velkhar_marches` is set, or Goldoroth holds `zin_cb_orc_raids` against Dondor; and Goldoroth has no truce against the dead with Dondor (`zin_dark_truce_against_dead`, section 9).
 
 A Dark Lands war declared while `zin_gathering_dark` < 25 still brings the diplomacy spec's peace-breaker penalty.
 
@@ -214,12 +214,12 @@ The Accord is one of the seven working factions (Dondor leads, Belonton is a mem
 | --- | --- | --- | --- | --- |
 | Light the Sea Beacons | — | 25 PP | Resolve +5 | 180 days (120 with the Dondor tree's flag `zin_regional_dondor_beacon_chain`) |
 | Pay the Blood-Price | Tension ≥ 40 | 40 PP | As the victim's option above | 365 days |
-| Invite [hold] into the Accord | Target: Dark Lands country, in no faction, not a subject, not Shadow, sway < 40, Volgan pact ≤ 1 | 25 PP | `zin_dark.20` to the target | 180 days per target |
+| Invite [hold] into the Accord | Target: Dark Lands country, in no faction, not a subject, not Shadow, sway < 40, Velkhar pact ≤ 1 | 25 PP | `zin_dark.20` to the target | 180 days per target |
 | Muster the Brutes | Tension ≥ 60, or at war with Goldoroth | 50 PP | Timed idea `zin_dark_brutes_mustered` (180 days) | 365 days (240 with the Dondor tree's flag `zin_regional_dondor_muster_drill`) |
 | Petition Parim | Once per game | 25 PP | `zin_dark.30` to Aenor | — |
 | Call on the North | Lerendor exists and is not at war with Dondor | 25 PP | `zin_dark.31` to Lerendor | 365 days |
 
-**Invitation** (`zin_dark.20`). Accept: `add_to_faction`; resolve +5. AI chance: 20 + tension ÷ 2 + max(0, unity − 25) ÷ 2 − sway; ×1.5 if `zin_dark_raided_recently`; ×0.75 if a Free Moot member; ×0 if Volgan pact ≥ 2 or Shadow.
+**Invitation** (`zin_dark.20`). Accept: `add_to_faction`; resolve +5. AI chance: 20 + tension ÷ 2 + max(0, unity − 25) ÷ 2 − sway; ×1.5 if `zin_dark_raided_recently`; ×0.75 if a Free Moot member; ×0 if Velkhar pact ≥ 2 or Shadow.
 
 **Parim's answer** (`zin_dark.30`, Aenor):
 
@@ -289,8 +289,8 @@ A crossing re-arms when temper falls 10 below its threshold (flags `zin_goldorot
 
 **Sway.** `zin_goldoroth_sway` (each Dark Lands country except Goldoroth, 0 to 100): how far that country bends toward Cocanoor. Start values are in the region table.
 
-- **Caps:** Dondor 0 (Goldoroth takes Dondor only by war); Blackton 40; Accord members 30; countries at Volgan pact 3: 20.
-- **Gains are halved** for a target at Volgan pact 2 or in the Free Moot.
+- **Caps:** Dondor 0 (Goldoroth takes Dondor only by war); Blackton 40; Accord members 30; countries at Velkhar pact 3: 20.
+- **Gains are halved** for a target at Velkhar pact 2 or in the Free Moot.
 - **Monthly drift:** independent countries −0.25 (not below their start value − 10). Tributaries +0.5 with `zin_goldoroth_light_yoke`, +0.25 otherwise.
 
 **Sway decisions** (category `zin_dark_sway`, Goldoroth, flag `zin_goldoroth_sway_open`):
@@ -302,13 +302,13 @@ A crossing re-arms when temper falls 10 below its threshold (flags `zin_goldorot
 | Show the Host [target] | Goldoroth has at least three times the target's divisions | 25 PP | Sway +8; target opinion −5; temper −3; tension +2 if the target borders Dondor | 180 days per target |
 | Offer the Iron Yoke [target] | Sway ≥ 50 (≥ 40 with `zin_goldoroth_yoke_cheap`); target in no faction; not at war; `zin_dark_date_yoke` (1 Fallowing 4A 1748) | 50 PP | `zin_dark.50` to the target | 365 days per target |
 | One Fire Under Cocanoor [tributary] | Tributary for 365 days and sway ≥ 80 (180 days and 70 with `zin_goldoroth_hard_yoke`) | 100 PP | `annex_country`; news `zin_dark.52` for the Dark Lands | — |
-| Hunt the Southern Envoys [target] | Flag `zin_goldoroth_hunt_open`; target's Volgan pact ≥ 1 and (sway ≥ 30 or tributary) | 50 PP | See section 7 | 180 days |
+| Hunt the Southern Envoys [target] | Flag `zin_goldoroth_hunt_open`; target's Velkhar pact ≥ 1 and (sway ≥ 30 or tributary) | 50 PP | See section 7 | 180 days |
 
 **The Iron Yoke** (`zin_dark.50`, to the hold):
 
 | Option | Effect | AI chance |
 | --- | --- | --- |
-| "Bend the knee to Cocanoor." | `zin_goldoroth_take_tributary`: Goldoroth `puppet`s the hold, `set_autonomy` to `zin_autonomy_tributary_hold`; the hold gets spirit `zin_dark_tributary_hold` and starts counting `zin_dark_tribute_days`; Goldoroth gets `zin_dark.51` | sway − 20 + unity × 0.3; +10 with `zin_goldoroth_light_yoke`; −20 if a Free Moot member; ×0.5 at Volgan pact 2; ×0 at pact 3 or in the Accord |
+| "Bend the knee to Cocanoor." | `zin_goldoroth_take_tributary`: Goldoroth `puppet`s the hold, `set_autonomy` to `zin_autonomy_tributary_hold`; the hold gets spirit `zin_dark_tributary_hold` and starts counting `zin_dark_tribute_days`; Goldoroth gets `zin_dark.51` | sway − 20 + unity × 0.3; +10 with `zin_goldoroth_light_yoke`; −20 if a Free Moot member; ×0.5 at Velkhar pact 2; ×0 at pact 3 or in the Accord |
 | "Our hall answers to no one." | Sway −10; the hold gets country flag `zin_dark_refused_yoke`; Goldoroth's opinion modifier `zin_dark_yoke_refused` (−20); if `zin_dark_date_defiance_cb` has passed, `zin_diplo_grant_cb` gives Goldoroth `zin_cb_hold_defiance` against the hold for 365 days | the rest |
 
 **Tributary holds.** Autonomy state `zin_autonomy_tributary_hold` "Tributary Hold" (this spec owns it; it joins the diplomacy spec's list of ZIN autonomy states): `min_freedom_level = 0.4`, `can_not_declare_war = yes`, `can_decline_call_to_war = no`, `autonomy_manpower_share = 0.2`, `extra_trade_to_overlord_factor = 0.2`. A tributary that reaches full freedom leaves the yoke; its sway falls by 30.
@@ -328,7 +328,7 @@ The holds are free (established). The mechanic gives them three tools of their o
 
 **The Free Moot** (proposed: a league of the holds, not one of the seven factions). Decision "Call the Free Moot" (category `zin_dark_free_holds`):
 
-- **Who:** an independent orc, goblin or troll Dark Lands country, not Goldoroth, not a subject, Volgan pact ≤ 2, not in the Southern Dominion.
+- **Who:** an independent orc, goblin or troll Dark Lands country, not Goldoroth, not a subject, Velkhar pact ≤ 2, not in the Southern Dominion.
 - **When:** no Moot exists, and Goldoroth's unity ≥ 30, or Goldoroth holds `zin_cb_hold_defiance` against any hold, or Goldoroth is at war with a hold.
 - **Cost:** 50 PP. Sets global flag `zin_dark_free_moot`, the founder's flag `zin_dark_moot_member`, and sends `zin_dark.70` "The Free Moot Is Called" to every eligible hold. Accept: member flag, spirit `zin_dark_free_moot`, opinion `zin_dark_moot_kin` (+15) with every member. AI chance: 30 + (unity − 30) + 20 if `zin_dark_raided_recently` − sway ÷ 2; ×0 for a tributary.
 - **The call:** when a country that is not a member declares war on a member, every other member gets `zin_dark.71` "The Moot Rides": "The Moot rides." (`add_to_war` on the defender's side) / "Not this time." (counter `zin_dark_moot_refusals` +1; at 2 the member leaves). AI: ride 60 if bordering the attacker, else 30.
@@ -339,17 +339,17 @@ The holds are free (established). The mechanic gives them three tools of their o
 
 **Blackton.** The free human towns (roster: 5 states, Freeholds). Sway is capped at 40, so Goldoroth cannot yoke Blackton; only war takes it. Lerendor may protect it ([lerendor_narrow_strait.md](lerendor_narrow_strait.md), section 9). Blackton may join the Accord.
 
-**Bordon, Dreson, Dulundur.** Tier B holds with their own trees. They read sway, Volgan pact, the Moot and the Accord through the triggers in Implementation. Dulundur, the largest hold, is the AI's first choice to call the Free Moot (AI weight ×3).
+**Bordon, Dreson, Dulundur.** Tier B holds with their own trees. They read sway, Velkhar pact, the Moot and the Accord through the triggers in Implementation. Dulundur, the largest hold, is the AI's first choice to call the Free Moot (AI weight ×3).
 
-### 7. Volgan's agents in the Dark Lands
+### 7. Velkhar's agents in the Dark Lands
 
-The Volgan spec owns the envoys, `zin_volgan_pact` and the Dark Lands acceptance table ([volgan_southern_dominion.md](volgan_southern_dominion.md), section 7). This spec owns the Dark Lands side: how the holds and Goldoroth answer.
+The Velkhar spec owns the envoys, `zin_velkhar_pact` and the Dark Lands acceptance table ([velkhar_southern_dominion.md](velkhar_southern_dominion.md), section 7). This spec owns the Dark Lands side: how the holds and Goldoroth answer.
 
-**Acceptance factors** multiplied into the AI chance of `zin_dominion.8` "Envoys from Nafeher" (scripted triggers defined here; the Volgan event reads them):
+**Acceptance factors** multiplied into the AI chance of `zin_dominion.8` "Envoys from Nafeher" (scripted triggers defined here; the Velkhar event reads them):
 
 | Trigger | True when | Factor |
 | --- | --- | ---: |
-| `zin_goldoroth_refuses_masters` | Scope is Goldoroth with flag `zin_goldoroth_no_masters` | ×0 (replaces the Volgan spec's ×0.5) |
+| `zin_goldoroth_refuses_masters` | Scope is Goldoroth with flag `zin_goldoroth_no_masters` | ×0 (replaces the Velkhar spec's ×0.5) |
 | `zin_goldoroth_seeks_the_south` | Scope is Goldoroth with flag `zin_goldoroth_southern_bargain` | ×4 (replaces ×0.5) |
 | `zin_dark_hold_under_cocanoor` | Scope is Goldoroth's tributary | ×0 if Goldoroth refuses masters; ×2 if it seeks the south |
 | `zin_dark_hold_in_moot` | Scope has `zin_dark_moot_member` | ×0.5 |
@@ -359,13 +359,13 @@ The Volgan spec owns the envoys, `zin_volgan_pact` and the Dark Lands acceptance
 
 **Gifts from the South.** The flavour event `zin_lore.161` ([02_lore/04_fourth_age_history_for_play.md](../02_lore/04_fourth_age_history_for_play.md)) uses this hook: "Accept" sets country flag `zin_dark_took_southern_gifts`. It changes no pact.
 
-**Goldoroth and the envoy.** Volgan's tree event `zin_volgan.13` "An Envoy from the South" reaches Goldoroth. Its AI weights are overridden here: with `zin_goldoroth_no_masters`, "Goldoroth bows to no spirit" 100; with `zin_goldoroth_southern_bargain`, "Dondor would make fine spoils" 100; otherwise the Volgan spec's 30/70, and under `zin_rule_ai_goldoroth` = `SWORN_TO_VOLGAN`, 90/10. The monthly pulse sets Goldoroth's flag `zin_goldoroth_envoy_heard` once Volgan has completed `zin_volgan_goldoroth_question` or Goldoroth's pact is at least 1.
+**Goldoroth and the envoy.** Velkhar's tree event `zin_velkhar.13` "An Envoy from the South" reaches Goldoroth. Its AI weights are overridden here: with `zin_goldoroth_no_masters`, "Goldoroth bows to no spirit" 100; with `zin_goldoroth_southern_bargain`, "Dondor would make fine spoils" 100; otherwise the Velkhar spec's 30/70, and under `zin_rule_ai_goldoroth` = `SWORN_TO_VELKHAR`, 90/10. The monthly pulse sets Goldoroth's flag `zin_goldoroth_envoy_heard` once Velkhar has completed `zin_velkhar_goldoroth_question` or Goldoroth's pact is at least 1.
 
-**Hunting the envoys** (Goldoroth decision, section 5). Target's pact −1 (`zin_dark_add_volgan_pact`); Volgan's veil −1 (`zin_volgan_add_veil`, the hunt is noticed); Volgan gets `zin_dark.85` "Envoys Hunted" and opinion −10 of Goldoroth; the target's opinion of Goldoroth −10 unless it is a tributary.
+**Hunting the envoys** (Goldoroth decision, section 5). Target's pact −1 (`zin_dark_add_velkhar_pact`); Velkhar's veil −1 (`zin_velkhar_add_veil`, the hunt is noticed); Velkhar gets `zin_dark.85` "Envoys Hunted" and opinion −10 of Goldoroth; the target's opinion of Goldoroth −10 unless it is a tributary.
 
-**Pact changes from this spec.** `zin_dark_add_volgan_pact` (args `target`, `value`) adds to `zin_volgan_pact`, clamps to 0–3 and never raises a country to 3: level 3 comes only from Volgan's "Sworn to Nafeher", as the Volgan spec says.
+**Pact changes from this spec.** `zin_dark_add_velkhar_pact` (args `target`, `value`) adds to `zin_velkhar_pact`, clamps to 0–3 and never raises a country to 3: level 3 comes only from Velkhar's "Sworn to Nafeher", as the Velkhar spec says.
 
-**Shadow drift.** The ideologies spec's drift source "Volgan's agents" (Dark Lands, Shadow +0.2 a month once the Gathering Dark is 50 or Volgan marches) skips Goldoroth and its tributaries while Goldoroth has `zin_goldoroth_no_shadow_drift`, and doubles for countries at pact 3.
+**Shadow drift.** The ideologies spec's drift source "Velkhar's agents" (Dark Lands, Shadow +0.2 a month once the Gathering Dark is 50 or Velkhar marches) skips Goldoroth and its tributaries while Goldoroth has `zin_goldoroth_no_shadow_drift`, and doubles for countries at pact 3.
 
 ### 8. The Sea of Darkness
 
@@ -387,7 +387,7 @@ The Dark Lands lie between the North Lands and the Middle Lands across narrow st
 
 **Closing a strait** (decision "Close a Dark Strait", flag `zin_goldoroth_strait_wardens`): at war, holds the shore; target is at war with Goldoroth; 50 PP; the target gets `zin_dark_strait_closed` for 180 days. Cooldown 180 days.
 
-**The southern strait and Volgan's march.** When Volgan marches, Dark Lands countries sworn to him (pact 3) attack Dondor or a bordering Concord dominion (Volgan spec, northern front). Goldoroth on the Southern Bargain route crosses the southern strait (`zin_goldoroth_wargoal_strait_south`: a `take_state` war goal on one `zin_is_site_dark_strait_south_far` state owned by Aenor or a Concord dominion).
+**The southern strait and Velkhar's march.** When Velkhar marches, Dark Lands countries sworn to him (pact 3) attack Dondor or a bordering Concord dominion (Velkhar spec, northern front). Goldoroth on the Southern Bargain route crosses the southern strait (`zin_goldoroth_wargoal_strait_south`: a `take_state` war goal on one `zin_is_site_dark_strait_south_far` state owned by Aenor or a Concord dominion).
 
 **The northern strait and Zol's dead.** On `zin_zol_rising` every Dark Lands country with a `zin_is_site_dark_strait_north_shore` state or an Kusmeel coast (`zin_is_site_ocean_of_zol_coast`) gets `zin_dark.80` "Dead on the Dark Shore": "Watch the shore." (timed idea `zin_dark_watch_the_shore`, 365 days; AI 70) / "The dead are the North's trouble." (+25 PP; AI 30).
 
@@ -401,15 +401,15 @@ The vault says nothing of the Dark Lands in the final war. The paths below are p
 
 | Route | How it opens | What follows |
 | --- | --- | --- |
-| **The Black Iron Crown** (independence; historical AI) | Goldoroth refuses Volgan | Goldoroth brings the defiant holds to heel; stands against holds sworn to Volgan once he marches; attacks Dondor only when no outside great power shields it |
-| **The Southern Bargain** (Volgan) | Goldoroth accepts Volgan's envoys and sends its own | Pact 2, then Sworn (Volgan's focus) or Kneel (Goldoroth becomes Volgan's sworn realm); the northern front against Dondor and across the southern strait |
+| **The Black Iron Crown** (independence; historical AI) | Goldoroth refuses Velkhar | Goldoroth brings the defiant holds to heel; stands against holds sworn to Velkhar once he marches; attacks Dondor only when no outside great power shields it |
+| **The Southern Bargain** (Velkhar) | Goldoroth accepts Velkhar's envoys and sends its own | Pact 2, then Sworn (Velkhar's focus) or Kneel (Goldoroth becomes Velkhar's sworn realm); the northern front against Dondor and across the southern strait |
 | **The holds' own war** | A hold refuses the yoke; Goldoroth uses `zin_cb_hold_defiance` | The Free Moot rides; the Accord may invite the defenders |
-| **The Accord's war** | `zin_cb_orc_raids`, the great war, or Volgan's march | Dondor, Belonton and their guarantors against Goldoroth |
+| **The Accord's war** | `zin_cb_orc_raids`, the great war, or Velkhar's march | Dondor, Belonton and their guarantors against Goldoroth |
 | **The living together** | Zol's dead reach the Dark Lands | Truce between old enemies |
 
-**Kneeling** (`zin_goldoroth_kneel`, from `zin_goldoroth.14` when Volgan accepts): Goldoroth first annexes tributaries at sway ≥ 60 and releases the rest from the yoke (sway −20). Volgan then `puppet`s Goldoroth and sets `zin_autonomy_sworn_realm`. Goldoroth's government becomes Shadow with stance `zin_shadow_horde` (`zin_politics_set_stance`), it gets spirit `zin_goldoroth_sworn_to_nafeher`, Volgan gets strength +5 (`zin_volgan_add_dominion_strength`), Volgan's veil −15 if `zin_volgan_marches` is unset, Gathering Dark +3, and news `zin_dark.62` "Cocanoor Kneels". A kneeling Goldoroth counts as a Volgan subject for `zin_volgan_children_ready` and becomes a dark power for the Lost Cause's musters (`zin_diplo_is_dark_power`, Southern Dominion member).
+**Kneeling** (`zin_goldoroth_kneel`, from `zin_goldoroth.14` when Velkhar accepts): Goldoroth first annexes tributaries at sway ≥ 60 and releases the rest from the yoke (sway −20). Velkhar then `puppet`s Goldoroth and sets `zin_autonomy_sworn_realm`. Goldoroth's government becomes Shadow with stance `zin_shadow_horde` (`zin_politics_set_stance`), it gets spirit `zin_goldoroth_sworn_to_nafeher`, Velkhar gets strength +5 (`zin_velkhar_add_dominion_strength`), Velkhar's veil −15 if `zin_velkhar_marches` is unset, Gathering Dark +3, and news `zin_dark.62` "Cocanoor Kneels". A kneeling Goldoroth counts as a Velkhar subject for `zin_velkhar_children_ready` and becomes a dark power for the Lost Cause's musters (`zin_diplo_is_dark_power`, Southern Dominion member).
 
-**When Volgan's body breaks.** The Volgan spec lowers every Dark Lands pact by 2. This spec then fires `zin_dark.82` "The South Falls Silent" for each Dark Lands country that was at pact 3 or Volgan's subject: "Make our own peace." (seek white peace with Goldoroth and the Accord; AI 70) / "Fight on." (AI 30). Goldoroth on the Southern route gets its tree's "When the South Falls Silent".
+**When Velkhar's body breaks.** The Velkhar spec lowers every Dark Lands pact by 2. This spec then fires `zin_dark.82` "The South Falls Silent" for each Dark Lands country that was at pact 3 or Velkhar's subject: "Make our own peace." (seek white peace with Goldoroth and the Accord; AI 70) / "Fight on." (AI 30). Goldoroth on the Southern route gets its tree's "When the South Falls Silent".
 
 ### 11. The Gathering Dark
 
@@ -436,13 +436,13 @@ All changes go through `zin_world_add_gathering_dark`.
 | --- | --- | --- |
 | 1 Thaw 1748 | Start | Tension 35, resolve 40, temper 55, unity 13, no war |
 | 1748 to 1749 | Goldoroth's court, forges and gifts; a few raids when the temper passes 65; Dondor lights the beacons, petitions Parim (the Golden King sends his blessing); Lerendor's Shield of Dondor | Tension 35–55 |
-| 1750 | Volgan's envoys reach the holds and Goldoroth; Goldoroth "bows to no spirit" | Some holds at pact 1 |
+| 1750 | Velkhar's envoys reach the holds and Goldoroth; Goldoroth "bows to no spirit" | Some holds at pact 1 |
 | 1751 | Goldoroth takes The Black Iron Crown and hunts the envoys | `zin_goldoroth_no_masters` |
 | 1752 to 1753 | The Iron Yoke: one to three holds become tributaries; one or two refuse | Unity 20–30 |
 | Deepwinter 1754 | The Long Grudge: claims on Dondor | Tension 55–70 |
 | Rainwake 1755 | The War of the Last Crowns: Goldoroth brings the defiant holds to heel; the Free Moot may ride | Unity 30–45 |
-| Mistfall 1755 | Volgan marches; sworn holds (if any) attack Dondor; Goldoroth stands against them | — |
-| 1757 | Volgan's body breaks; sworn holds make peace | `zin_dark.82` |
+| Mistfall 1755 | Velkhar marches; sworn holds (if any) attack Dondor; Goldoroth stands against them | — |
+| 1757 | Velkhar's body breaks; sworn holds make peace | `zin_dark.82` |
 | 1758 to 1760 | Goldoroth consolidates. Dondor survives under its guarantors | Unity 40–55 |
 
 ## Implementation
@@ -451,7 +451,7 @@ All changes go through `zin_world_add_gathering_dark`.
 
 A new content builder module, `tools/content/modules/mech_dark_lands.mjs`, writes every file below from the data file `tools/content/data/mechanics/dark_lands.json` (the region table by country name, start values of every variable, the blocs, the decision and event tables, dates and text keys) and is called from `tools/content/build.mjs`. It resolves names to tags with `tools/content/data/countries.json`, computes the bordering bonus from the map adjacency and `zin_dark_states_total` from the start owners, and fails the build if a named country is missing or is not a Dark Lands country there. Everything goes through the one transaction of `tools/content/apply.mts`; no game file is hand-edited.
 
-Rows supplied to shared files: the site rows of section 1, which the key sites table already carries (`tools/content/data/sites.json`, written by `tools/content/modules/sites.mjs`); the rule `zin_rule_ai_goldoroth` in the foundation's `common/game_rules/zin_game_rules.txt` and its triggers `zin_rules_ai_branch_goldoroth_independent` and `zin_rules_ai_branch_goldoroth_sworn_to_volgan` in `common/scripted_triggers/zin_rules.txt` ([00_foundation/05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md)).
+Rows supplied to shared files: the site rows of section 1, which the key sites table already carries (`tools/content/data/sites.json`, written by `tools/content/modules/sites.mjs`); the rule `zin_rule_ai_goldoroth` in the foundation's `common/game_rules/zin_game_rules.txt` and its triggers `zin_rules_ai_branch_goldoroth_independent` and `zin_rules_ai_branch_goldoroth_sworn_to_velkhar` in `common/scripted_triggers/zin_rules.txt` ([00_foundation/05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md)).
 
 ### Files
 
@@ -528,7 +528,7 @@ Country, other Dark Lands countries: `zin_dark_refused_yoke`, `zin_dark_raided_r
 | `zin_dark_shore_barred` | Section 9 |
 | `zin_dark_tension_band_<quiet / uneasy / bloody / brink>` | Tension bands |
 | `zin_goldoroth_unity_at_least` | Arg `value` |
-| `zin_rules_ai_branch_goldoroth_independent`, `zin_rules_ai_branch_goldoroth_sworn_to_volgan` | Rule pattern of the defines spec |
+| `zin_rules_ai_branch_goldoroth_independent`, `zin_rules_ai_branch_goldoroth_sworn_to_velkhar` | Rule pattern of the defines spec |
 | `zin_dark_rule_independent`, `zin_dark_rule_sworn` | AI Goldoroth and (the matching `zin_rules_ai_branch_goldoroth_*` trigger, or `RANDOM` with `zin_dark_rule_roll` 1 / 2) |
 | `zin_dark_date_*` | Dates |
 | Site triggers | Section 1, generated in `zin_sites.txt` (owner: key sites) |
@@ -551,18 +551,18 @@ Country, other Dark Lands countries: `zin_dark_refused_yoke`, `zin_dark_raided_r
 | `zin_goldoroth_proclaim_one_kingdom` | — | Sets `zin_goldoroth_one_kingdom`; `set_cosmetic_tag` to Great Goldoroth (proposed name); stability +0.1; political power +100; Gathering Dark +3; news `zin_dark.61` |
 | `zin_goldoroth_core_dark_lands` | — | `add_core_of` on every owned `zin_is_region_dark_lands` |
 | `zin_goldoroth_claim_strait_shores` | — | `add_state_claim` on every `zin_is_site_dark_strait_far_shore` state |
-| `zin_goldoroth_wargoal_defiant` | — | `create_wargoal` `annex_everything` on every hold with `zin_dark_refused_yoke` that borders Goldoroth or a tributary, if Goldoroth holds `zin_cb_hold_defiance` against it, or `zin_war_of_last_crowns` or `zin_volgan_marches` is set (the old refusal is enough once the great war has begun) |
+| `zin_goldoroth_wargoal_defiant` | — | `create_wargoal` `annex_everything` on every hold with `zin_dark_refused_yoke` that borders Goldoroth or a tributary, if Goldoroth holds `zin_cb_hold_defiance` against it, or `zin_war_of_last_crowns` or `zin_velkhar_marches` is set (the old refusal is enough once the great war has begun) |
 | `zin_goldoroth_wargoal_sworn` | — | `annex_everything` war goal on every Dark Lands country at pact 3 that borders Goldoroth or a tributary |
 | `zin_goldoroth_wargoal_strait_south` | — | Section 9 |
 | `zin_goldoroth_rally_free_dark` | — | Every Dark Lands country with sway ≥ 40 and pact ≤ 1 gives Goldoroth military access; opinion +10 |
 | `zin_goldoroth_offer_access_against_dead` | — | Military access both ways with every Dark Lands country at war with Zol |
 | `zin_goldoroth_warking_takes_field` | — | Adds the field marshal role (skill 4) and `zin_trait_black_iron_warlord` to the Warking |
-| `zin_dark_add_volgan_pact` | `target`, `value` | Section 7 |
+| `zin_dark_add_velkhar_pact` | `target`, `value` | Section 7 |
 | `zin_dark_start_border_clash` | `target` | Section 2 |
 | `zin_dark_resolve_raid` | `target`, `kind` (`march`, `hold`, `corsair`) | The raid results in section 2 |
 | `zin_dark_found_free_moot` | — | Section 6 (tree hook) |
 | `zin_dark_join_free_moot` | — | Section 6 (tree hook) |
-| Shared, called | — | `zin_world_add_gathering_dark`, `zin_diplo_grant_cb`, `zin_politics_set_stance`, `zin_volgan_add_dominion_strength`, `zin_volgan_add_veil`, `zin_leren_add_lean` |
+| Shared, called | — | `zin_world_add_gathering_dark`, `zin_diplo_grant_cb`, `zin_politics_set_stance`, `zin_velkhar_add_dominion_strength`, `zin_velkhar_add_veil`, `zin_leren_add_lean` |
 
 **Arguments** (decision E1). Scripted effects take no parameters in 1.19.3: each argument above compiles to a temporary variable `zin_arg_<name>` set just before the call. Keyword arguments are number codes: `bloc` volcano 1, iron 2, war 3, warrens 4; `kind` march 1, hold 2, corsair 3; `strait` north 1, south 2; `target` = `bordering` −1, `holds` −2, otherwise the country itself.
 
@@ -607,9 +607,9 @@ Listed in sections 2 to 9. All have `ai_will_do` blocks from the AI section. Dec
 | `zin_dark_blood_price_paid` | +10 | 1 a month | Goldoroth toward a payer |
 | `zin_dark_yoke_refused` | −20 | none | Goldoroth toward a refuser |
 | `zin_dark_moot_kin` | +15 | none while members | Among Moot members |
-| `zin_dark_refused_nafeher` | −25 | none | Volgan toward Goldoroth |
-| `zin_dark_bargain_struck` | +20 | none | Volgan toward Goldoroth |
-| `zin_dark_envoys_hunted` | −10 | 1 a month | Volgan, and the target, toward Goldoroth |
+| `zin_dark_refused_nafeher` | −25 | none | Velkhar toward Goldoroth |
+| `zin_dark_bargain_struck` | +20 | none | Velkhar toward Goldoroth |
+| `zin_dark_envoys_hunted` | −10 | 1 a month | Velkhar, and the target, toward Goldoroth |
 | `zin_dark_shore_tolls` | −10 | 1 a month | Lerendor or Aenor toward Goldoroth |
 | `zin_dark_against_the_dead` | +25 | none | Truce against the dead, both ways |
 
@@ -666,16 +666,16 @@ New (all proposed; portraits image-generated):
 | 72 | The Moot Breaks | members | Fewer than two members | "Every hall for itself." |
 | 75 | Troll Silver | Troll Forest | Hire the Troll-Kin | "Trolls fight for pay." |
 | 80 | Dead on the Dark Shore | coastal Dark Lands | `zin_zol_rising` | Section 9 |
-| 82 | The South Falls Silent | pact-3 and Volgan-subject Dark Lands countries | `zin_volgan_body_destroyed` | Section 10 |
-| 85 | Envoys Hunted | Volgan | Hunt the Southern Envoys | "Cocanoor has chosen." |
+| 82 | The South Falls Silent | pact-3 and Velkhar-subject Dark Lands countries | `zin_velkhar_body_destroyed` | Section 10 |
+| 85 | Envoys Hunted | Velkhar | Hunt the Southern Envoys | "Cocanoor has chosen." |
 
-News events 15, 52, 60, 61 and 62 name no hidden power. No `zin_dark` text names Afrit, states the size of Volgan's hosts, or says fire ends Zol's dead.
+News events 15, 52, 60, 61 and 62 name no hidden power. No `zin_dark` text names Afrit, states the size of Velkhar's hosts, or says fire ends Zol's dead.
 
 ### Game rules
 
 | Rule | Options (default first) | Effect |
 | --- | --- | --- |
-| `zin_rule_ai_goldoroth` | `DEFAULT`, `INDEPENDENT`, `SWORN_TO_VOLGAN`, `RANDOM` | AI Goldoroth's choice between The Black Iron Crown and The Southern Bargain. `DEFAULT` follows `zin_rule_historical_path` (Black Iron Crown). `RANDOM`: on startup `zin_dark.1` rolls once and stores global `zin_dark_rule_roll` (1 independent, 2 sworn), which `zin_dark_rule_independent` and `zin_dark_rule_sworn` read beside the foundation's `zin_rules_ai_branch_goldoroth_*` triggers. Group `RULE_GROUP_ZIN` (R1); added to the rules table of [00_foundation/05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md). |
+| `zin_rule_ai_goldoroth` | `DEFAULT`, `INDEPENDENT`, `SWORN_TO_VELKHAR`, `RANDOM` | AI Goldoroth's choice between The Black Iron Crown and The Southern Bargain. `DEFAULT` follows `zin_rule_historical_path` (Black Iron Crown). `RANDOM`: on startup `zin_dark.1` rolls once and stores global `zin_dark_rule_roll` (1 independent, 2 sworn), which `zin_dark_rule_independent` and `zin_dark_rule_sworn` read beside the foundation's `zin_rules_ai_branch_goldoroth_*` triggers. Group `RULE_GROUP_ZIN` (R1); added to the rules table of [00_foundation/05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md). |
 
 ### Interface
 
@@ -686,7 +686,7 @@ A Horde panel for Goldoroth (temper, the four blocs, unity, sway per hold, tribu
 The tier B trees (`regional_dondor`, `regional_bordon`, `regional_dreson`, `regional_dulundur`, `regional_troll_forest`, `regional_blackton`) and the shared tree `shared_dark_lands` use only the effects and triggers above. Required minimum:
 
 - Dondor: at least one focus each for resolve, the beacons, the invitation decisions and a guarantor (Parim or Sonargur).
-- Every hold tree: a branch that raises its own defence against sway (focus effect `zin_goldoroth_add_sway` with a negative value on ROOT), a branch toward the Free Moot, and a branch that answers Volgan's envoys either way.
+- Every hold tree: a branch that raises its own defence against sway (focus effect `zin_goldoroth_add_sway` with a negative value on ROOT), a branch toward the Free Moot, and a branch that answers Velkhar's envoys either way.
 - Blackton: a branch toward Lerendor's protection.
 - The Troll Forest: a branch that sells troll-kin (`zin_dark_trolls_for_pay`).
 
@@ -698,13 +698,13 @@ None.
 
 **Goldoroth before the war.** Raids when temper ≥ 65 and the raid is off cooldown (Dondor first if tension < 70, else a free hold; never two raids in 60 days). Holds a Blood Contest when temper ≥ 75 and PP ≥ 50. Feasts when any favour ≤ 30. Holds the Great Moot for the lowest-favour bloc when that bloc is ≤ 25. Sends gifts to the two holds with the highest sway below the yoke threshold; offers the yoke as soon as it can. Shows the host only when temper ≥ 60. Never takes Clash on the March under `zin_rule_historical_path` = `HISTORICAL` before `zin_dark_date_clash_historical` (1 Deepwinter 1754). AI strategies: `antagonize` Dondor 20; `befriend` the three free holds with the highest sway; `influence` every free hold.
 
-**Goldoroth at war.** On `zin_goldoroth_war_open`: wars on defiant holds first. Takes The Accord Must Break only when `zin_goldoroth_may_war_dondor` is true and either no great power outside the Accord guarantees Dondor, or that guarantor is at war elsewhere and Goldoroth's divisions are at least 1.5 times the Accord's; never while `zin_dark_accord_holds` and the ratio is below 2. On the Black Iron route after Volgan marches: `conquer` the sworn holds. Accepts the truce against the dead.
+**Goldoroth at war.** On `zin_goldoroth_war_open`: wars on defiant holds first. Takes The Accord Must Break only when `zin_goldoroth_may_war_dondor` is true and either no great power outside the Accord guarantees Dondor, or that guarantor is at war elsewhere and Goldoroth's divisions are at least 1.5 times the Accord's; never while `zin_dark_accord_holds` and the ratio is below 2. On the Black Iron route after Velkhar marches: `conquer` the sworn holds. Accepts the truce against the dead.
 
 **Dondor.** Lights the beacons when resolve < 50; pays the blood-price when tension ≥ 70 and PP ≥ 100; invites every eligible hold with sway < 30 once; petitions Parim in 1748; calls on the North when tension ≥ 50. AI strategy `prepare_for_war` against Goldoroth (defensive) from tension 60.
 
-**Holds.** Answer the yoke and the Accord by the chances above. Dulundur calls the Free Moot when allowed. Ride with the Moot by the weights above. Volgan's envoys: the Volgan spec's base chances times this spec's factors.
+**Holds.** Answer the yoke and the Accord by the chances above. Dulundur calls the Free Moot when allowed. Ride with the Moot by the weights above. Velkhar's envoys: the Velkhar spec's base chances times this spec's factors.
 
-**Volgan.** Unchanged; the factors above shape who answers.
+**Velkhar.** Unchanged; the factors above shape who answers.
 
 **Lerendor and Aenor.** As their specs; `zin_dark.30` and `zin_dark.31` weights above.
 
@@ -719,10 +719,10 @@ None.
 7. A clan favour at 10 with all conditions fires `zin_dark.44`; a lost challenge replaces the Warking with the named heir's chief.
 8. An accepted Iron Yoke makes the hold Goldoroth's subject under `zin_autonomy_tributary_hold`; a refusal after `zin_dark_date_defiance_cb` gives Goldoroth `zin_cb_hold_defiance`.
 9. Unity equals 100 × (Goldoroth's and its subjects' Dark Lands states) ÷ 47 within one pulse of any change.
-10. `zin_dark_add_volgan_pact` never sets a country to 3; `zin_goldoroth_refuses_masters` makes Goldoroth's acceptance of `zin_dominion.8` zero.
+10. `zin_dark_add_velkhar_pact` never sets a country to 3; `zin_goldoroth_refuses_masters` makes Goldoroth's acceptance of `zin_dominion.8` zero.
 11. In a 12-year historical AI run: Goldoroth takes The Black Iron Crown before 1753, declares no war before `zin_war_of_last_crowns` or a casus belli, gains at least one tributary, and Dondor exists in 4A 1760.
-12. With `zin_rule_ai_goldoroth` = `SWORN_TO_VOLGAN`, the AI takes The Southern Bargain and, after Volgan's march, The Northern Front.
-13. The localisation check finds no "Afrit", no named size of Volgan's hosts, no claim that fire ends Zol's dead, and no named goblin hold in `zin_dark` texts.
+12. With `zin_rule_ai_goldoroth` = `SWORN_TO_VELKHAR`, the AI takes The Southern Bargain and, after Velkhar's march, The Northern Front.
+13. The localisation check finds no "Afrit", no named size of Velkhar's hosts, no claim that fire ends Zol's dead, and no named goblin hold in `zin_dark` texts.
 14. The HOI4 Agent Tools script validator reports no unknown effects, triggers or modifiers in the `zin_dark` files; every modifier, effect and trigger named here exists in the 1.19.3 documentation.
 15. A build test fails if a country named in the data file is missing from `countries.json` or is not a Dark Lands country there; `zin_dark_states_total` equals the number of Dark Lands states in the start owners.
 16. With `zin_rule_story_pace` = `SLOW`, the war floor moves to 1.5 × its standard distance from the start (Highsun 4A 1749).
@@ -738,7 +738,7 @@ All proceed on the labelled proposal; the owner's questions are listed in [OPEN_
 3. **Dondor's size.** Proposal: the map grows it to hold its own against Goldoroth (owner's short list 8; dark lands 3).
 4. **Belonton.** Proposal: an orc confederacy in a human-led Accord, as the roster says (dark lands 4).
 5. **Goblins and ogres.** Proposal: minor peoples of some orc holds, assigned by the owner; until then no text names a goblin hold (owner's short list 12; dark lands 5).
-6. **Goldoroth and Volgan.** Proposal: independence by default ("Goldoroth bows to no spirit") (dark lands 6).
+6. **Goldoroth and Velkhar.** Proposal: independence by default ("Goldoroth bows to no spirit") (dark lands 6).
 7. **The Free Moot.** Proposal: allowed, as a league of free holds that stays free (dark lands 7).
 8. **The great war.** Proposal: on the historical path Goldoroth fights only the defiant holds and Dondor survives to 4A 1760 (dark lands 8).
 9. **Names.** Proposal: the four clan blocs, the Fire-Mountain, the Iron Yoke, Tributary Hold, the Free Moot, Ulgra, Snikkit, Rask Black-Sail, Great Goldoroth and the Dark Straits as written (dark lands 9).

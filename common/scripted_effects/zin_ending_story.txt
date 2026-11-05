@@ -38,7 +38,7 @@ zin_story_tick_ending = {
 			}
 		}
 	}
-	# zin_ending.3: Volgan's readiness at two monthly checks in a row (the first sets zin_ending_volgan_near), before the date from which the world module reaches the ending at once.
+	# zin_ending.3: Velkhar's readiness at two monthly checks in a row (the first sets zin_ending_velkhar_near), before the date from which the world module reaches the ending at once.
 	if = {
 		limit = {
 			NOT = { has_global_flag = zin_ending_reached }
@@ -48,13 +48,13 @@ zin_story_tick_ending = {
 		if = {
 			limit = {
 				any_country = {
-					zin_is_volgan = yes
-					zin_volgan_children_ready = yes
+					zin_is_velkhar = yes
+					zin_velkhar_children_ready = yes
 				}
 			}
 			if = {
 				limit = {
-					has_global_flag = zin_ending_volgan_near
+					has_global_flag = zin_ending_velkhar_near
 				}
 				set_global_flag = zin_story_done_ending_3
 				every_country = {
@@ -66,11 +66,11 @@ zin_story_tick_ending = {
 				}
 			}
 			else = {
-				set_global_flag = zin_ending_volgan_near
+				set_global_flag = zin_ending_velkhar_near
 			}
 		}
 		else = {
-			clr_global_flag = zin_ending_volgan_near
+			clr_global_flag = zin_ending_velkhar_near
 		}
 	}
 	# zin_ending.4: the name is out, Afrit holds Parim, twelve crowns owe him a hearing, and the Ashen Throne is not yet ready.

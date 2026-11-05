@@ -12,11 +12,11 @@ The tree has 111 focuses in ten branches, 30 columns wide (x 0 to 29).
 
 ## Lore basis
 
-**Established** (vault): Stabilo is an eastern great power that competes with Noris for the southern trade routes (working table); its seat is Postondoroth (working table); it leads the Stabilo Pact with Drak and its rival is Noris (working table); the East Lands lie across the rift sea from the Magical Lands; the South Lands are the great desert of the East Lands and run off the southern map; the Hidden Council builds ties in eastern courts as a reserve seat, using commercial connections among other means; an eastern coalition invades the Magical Lands; Afrit takes command of an eastern host and is proclaimed King of the East, while states of the East still resist him; abandoned eastern troops join Eindil's coalition; eastern claims and grievances remain after the war.
+**Established** (vault): Stabilo is an eastern great power that competes with Noris for the southern trade routes (working table); its seat is Postondoroth (working table); it leads the Stabilo Pact with Drak and its rival is Noris (working table); the East Lands lie across the rift sea from the Magical Lands; the South Lands are the great desert of the East Lands and run off the southern map; the Hidden Council builds ties in eastern courts as a reserve seat, using commercial connections among other means; an eastern coalition invades the Magical Lands; Afrit takes command of an eastern host and is proclaimed King of the East, while states of the East still resist him; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
 
 **Proposed** (vault proposals this tree builds on): the caravan roads of 4A 600 to 780 and the rivalry they began; the eastern branch's courtship from about 4A 1300; the start on 1 Thaw 4A 1748; the choices "Noris and Stabilo can fight each other, fight Aenor, or fight him"; the outcome "the East unites under one king who is not Afrit".
 
-**Proposed here:** every focus, spirit, event and number; the great houses (the Prince's own house, the House of Azano that keeps the treasury, the House of Shindor that keeps the companies) named after the proposed characters Prince Cereos, Lady Mylun Azano and General Hardfic Shindor; the Guild of Scales; the Ledger and its debts; the shield-companies. Which eastern kings follow Afrit is **open** in the vault: the tree offers both answers and never states one as history. Before `zin_afrit_revealed` no text names Afrit or the Hidden Council; the King of the East is "the Deliverer" or "King Aurevan" through the scripted localisation `zin_loc_deliverer` (contract additions). Before `zin_eindil_named` no text names Eindil; after it the tree still says "the stranger".
+**Proposed here:** every focus, spirit, event and number; the great houses (the Prince's own house, the House of Azano that keeps the treasury, the House of Shindor that keeps the companies) named after the proposed characters Prince Cereos, Lady Mylun Azano and General Hardfic Shindor; the Guild of Scales; the Ledger and its debts; the shield-companies. Which eastern kings follow Afrit is **open** in the vault: the tree offers both answers and never states one as history. Before `zin_afrit_revealed` no text names Afrit or the Hidden Council; the King of the East is "the Deliverer" or "King Aurevan" through the scripted localisation `zin_loc_deliverer` (contract additions). Before `zin_einar_named` no text names Einar; after it the tree still says "the stranger".
 
 **The King of the East (decision S1).** The King of the East is the Worshipdom under the cosmetic name "the Dominion of the East". A court that kneels becomes its subject with the autonomy state `zin_autonomy_eastern_client` and the flag `zin_afrit_eastern_client`; it does not join a faction. Which courts kneel is decided in each game by footholds, crises and choices.
 
@@ -26,7 +26,7 @@ The tree has 111 focuses in ten branches, 30 columns wide (x 0 to 29).
 
 ### The peaceful start
 
-On 1 Thaw 4A 1748 every available focus is about the houses, credit, caravans, envoys or hired companies. No focus before the route junction can create a war goal, a claim or a war. War content opens only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_eastern_invasion`, `zin_east_turns_west`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_eindil_returned`) or from the mechanic's peace gates. The start opinion between Stabilo and Noris is `zin_opinion_caravan_rivalry` (−25, decision N5).
+On 1 Thaw 4A 1748 every available focus is about the houses, credit, caravans, envoys or hired companies. No focus before the route junction can create a war goal, a claim or a war. War content opens only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_eastern_invasion`, `zin_east_turns_west`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_einar_returned`) or from the mechanic's peace gates. The start opinion between Stabilo and Noris is `zin_opinion_caravan_rivalry` (−25, decision N5).
 
 ### The Ledger of the East (tree mechanic)
 
@@ -224,7 +224,7 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 ### Branch 8: Paymaster of the Free Crowns
 
-**Purpose:** Stabilo refuses the King of the East and pays for those who refuse with it. It closes the temple accounts, subsidises its debtors, arms the elven realms across the rift, buys off the coalition, leads or funds the Free Crowns, and lets its companies serve the stranger's coalition. **Opens:** from the Reckoning. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_stabilo_route_free` (bias −100, coalition weight −100), `zin_east_free_crowns_leader`, `zin_east_grant_free_cb`, `zin_east_offer_coalition_peace`, `zin_east_companies_with_eindil`.
+**Purpose:** Stabilo refuses the King of the East and pays for those who refuse with it. It closes the temple accounts, subsidises its debtors, arms the elven realms across the rift, buys off the coalition, leads or funds the Free Crowns, and lets its companies serve the stranger's coalition. **Opens:** from the Reckoning. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_stabilo_route_free` (bias −100, coalition weight −100), `zin_east_free_crowns_leader`, `zin_east_grant_free_cb`, `zin_east_offer_coalition_peace`, `zin_east_companies_with_einar`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -235,7 +235,7 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 | `the_free_crowns_purse` | The Free Crowns' Purse | subsidies_for_the_courts | – | 8,10 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_stabilo_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Stabilo and fires `zin_east.51`); add_spirit free_crowns_purse | 500 when available |
 | `buy_off_the_coalition` | Buy Off the Coalition | subsidies_for_the_courts / arms_for_the_elder_groves | – | 10,10 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_east_offer_coalition_peace; call zin_stabilo_buy_off; political_power −75 | 60 when available |
 | `war_for_the_free_crowns` | War for the Free Crowns | the_free_crowns_purse | – | 8,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
-| `companies_for_the_stranger` | Companies for the Stranger | buy_off_the_coalition | – | 10,11 | 70 | Avail: `zin_eindil_returned`; flag zin_east_companies_with_eindil; army_experience 15 | 200 when available |
+| `companies_for_the_stranger` | Companies for the Stranger | buy_off_the_coalition | – | 10,11 | 70 | Avail: `zin_einar_returned`; flag zin_east_companies_with_einar; army_experience 15 | 200 when available |
 | `the_free_roads` | The Free Roads | war_for_the_free_crowns / companies_for_the_stranger | – | 9,12 | 70 | Avail: `zin_afrit_dead`, or no East Lands country has `zin_afrit_eastern_client` (no court is the Worshipdom's eastern client); add_spirit free_roads; tooltip "An outcome of this game, not history." | 100 when available |
 
 ### Branch 9: The Prince of All Roads
@@ -256,7 +256,7 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 ### Branch 10: Wars of the Roads
 
-**Purpose:** Stabilo's two possible wars of its own. **The Caravan War** with Noris, only through the mechanic's gate, claims the Salt Road and ends in terms at Postondoroth. **The rift coalition**: if Stabilo joined the eastern coalition, its companies cross the rift, claim spoils for the Ledger, march toward Parim, and are called back when the dead and Volgan's hosts make the war unprofitable. **Opens:** The War Chest of the Pact; each line needs its story flags. **Mutual exclusions:** none. **Mechanic:** `zin_east_caravan_war_open`, `zin_cb_caravan_roads`, `zin_east_claim_road`, `zin_east.26`, `zin_east_coalition_member`, `zin_east_claim_rift`, `zin_east_turns_west`.
+**Purpose:** Stabilo's two possible wars of its own. **The Caravan War** with Noris, only through the mechanic's gate, claims the Salt Road and ends in terms at Postondoroth. **The rift coalition**: if Stabilo joined the eastern coalition, its companies cross the rift, claim spoils for the Ledger, march toward Parim, and are called back when the dead and Velkhar's hosts make the war unprofitable. **Opens:** The War Chest of the Pact; each line needs its story flags. **Mutual exclusions:** none. **Mechanic:** `zin_east_caravan_war_open`, `zin_cb_caravan_roads`, `zin_east_claim_road`, `zin_east.26`, `zin_east_coalition_member`, `zin_east_claim_rift`, `zin_east_turns_west`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -266,7 +266,7 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 | `answer_the_coalition` | Answer the Eastern Coalition | standing_companies / war_chest_of_the_pact | – | 27,7 | 35 | Avail: flag `zin_east_coalition_member`; war_support 0.05; army_experience 10 | 300 when available |
 | `spoils_for_the_ledger` | Spoils for the Ledger | answer_the_coalition | – | 28,8 | 70 | Avail: at war with a Magical Lands realm; call zin_east_claim_rift; political_power 25 | 80 when available |
 | `the_road_to_parim` | The Road to Parim | answer_the_coalition / spoils_for_the_ledger | – | 27,9 | 70 | Avail: `zin_east_turns_west`; war_support 0.05; army_experience 15 | 80 when available |
-| `call_back_the_companies` | Call Back the Companies | the_road_to_parim | – | 27,10 | 35 | Avail: at war with a Magical Lands or Middle Lands country; call zin_stabilo_withdraw_from_rift; manpower 10000; tooltip "Some contracts will never be paid." | 0 before `zin_zol_rising` or `zin_volgan_marches`; then 40, ×3 if Stabilo is a refuser |
+| `call_back_the_companies` | Call Back the Companies | the_road_to_parim | – | 27,10 | 35 | Avail: at war with a Magical Lands or Middle Lands country; call zin_stabilo_withdraw_from_rift; manpower 10000; tooltip "Some contracts will never be paid." | 0 before `zin_zol_rising` or `zin_velkhar_marches`; then 40, ×3 if Stabilo is a refuser |
 
 ## Implementation
 
@@ -437,7 +437,7 @@ Under the historical path the AI follows the weights marked "hist". Which answer
 | 1754 | The Pact of Equals, Pact Garrisons, Rivals of the Temple Banks, The Great Ledger, Contracts of Service, Paid in Full, The War Chest of the Pact (after Thaw 1754) | Envoys speak of the rift |
 | 1755 | Creditor of Kings, Foreign Captains, The Standing Companies, The Army of the Pact (on `zin_war_of_last_crowns`); Answer the Eastern Coalition if Stabilo joined | The coalition crosses the rift |
 | 1756 | The Reckoning of the East (after `zin_afrit_king_of_east`); Treasurer of the East → Kneel with Open Ledgers (client) **or** Paymaster of the Free Crowns → Subsidies for the Courts, The Free Crowns' Purse (refuser) | The King of the East is proclaimed |
-| 1757 | Client: Paymaster of the Eastern Host, The Debts of the Refusers. Refuser: War for the Free Crowns, Buy Off the Coalition, Companies for the Stranger (on `zin_eindil_returned`). Either: Call Back the Companies once the dead and Volgan's hosts strike | Eindil returns |
+| 1757 | Client: Paymaster of the Eastern Host, The Debts of the Refusers. Refuser: War for the Free Crowns, Buy Off the Coalition, Companies for the Stranger (on `zin_einar_returned`). Either: Call Back the Companies once the dead and Velkhar's hosts strike | Einar returns |
 | 1758 | Client: The King's Mint. Refuser: Close the Temple Accounts (after the reveal), Arms for the Elder Groves | The King's host marches west |
 | 1759–1760 | Client: Close the King's Books. Refuser: The Free Roads. Remaining roads and ledger focuses | Afrit dies; the East is divided |
 
@@ -467,7 +467,7 @@ Build checks (focus compiler, `npm test` in `tools/`, including `tools/content/m
 3. Every `call` and `check` resolves to this tree's, the eastern mechanic's, the Afrit spec's or the diplomacy spec's effects and triggers; the mechanic's stubs `zin_stabilo_monthly`, `zin_stabilo_add_debt` and `zin_stabilo_debt` are replaced by the compiled ones.
 4. Offline scan: on 1 Thaw 4A 1748 no available focus can create a war goal, a claim or a war.
 5. The Reckoning of the East is unavailable on day one and opens on `zin_afrit_king_of_east`, on `zin_eastern_invasion`, or after 1 Thaw 4A 1753 once `zin_golden_king_dead` is set.
-6. Text scan: no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; no text names Eindil; no text uses "Sunhot" as a place (compiler secret check).
+6. Text scan: no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; no text names Einar; no text uses "Sunhot" as a place (compiler secret check).
 7. All 22 spirits and the dynamic modifier load; every modifier key is in the 1.19.3 modifier documentation.
 8. HOI4 Agent Tools focus inspector reports no errors; the focus renderer shows ten readable branches within 30 columns.
 

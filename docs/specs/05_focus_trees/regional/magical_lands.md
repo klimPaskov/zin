@@ -18,7 +18,7 @@ Every tree plays the mechanic [The Elves of the Magical Lands, the Wall and the 
 
 ## Lore basis
 
-**Established** (vault): the elves of the Magical Lands were never conquered, not even by Elzon, and through the Third Age resisted him to defend their own lands; after Edran's failed attack on the Ember Lands the elven kingdoms sent no armies to help men, and this must not be rewritten as a new alliance in the final invasion; individual travellers, healers or independent figures may cooperate across peoples (*The Elven Refusal*). The Magical Lands lie east of the Middle Lands on the same landmass, with the Magical Forest, the Mushroom Forest, the Magic Mountains, Herrodon, Andos Enda and Nolorim; a long rift sea separates them from the East Lands (*Aoaz and Its Regions*). Nolorim must stay a separate country (*Great Powers and Relations*). Dragons come chiefly from Dragon Mountain and form no country; elven powers can command them (*Peoples of Aoaz*). Varner is a Lesser Spirit of the Magical Lands (*Varner*). In the final war an eastern coalition crosses seas and mountain approaches to threaten the Magical Lands (*The Fourth Age of Aoaz*). The Great Wall of Aenor separates the Middle Lands from the Magical Lands (owner, 17 October 2026). The start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace (owner, 18 October 2026).
+**Established** (vault): the elves of the Magical Lands were never conquered, not even by Elzon, and through the Third Age resisted him to defend their own lands; after Edran's failed attack on the Ember Lands the elven kingdoms sent no armies to help men, and this must not be rewritten as a new alliance in the final invasion; individual travellers, healers or independent figures may cooperate across peoples (*The Elven Refusal*). The Magical Lands lie east of the Middle Lands on the same landmass, with the Magical Forest, the Mushroom Forest, the Magic Mountains, Herrodon, Andos Enda and Nolorim; a long rift sea separates them from the East Lands (*Aoaz and Its Regions*). Nolorim must stay a separate country (*Great Powers and Relations*). Dragons come chiefly from Dragon Mountain and form no country; elven powers can command them (*Peoples of Aoaz*). Varner is a Lesser Spirit of the Magical Lands (*Varner*). In the final war an eastern coalition crosses seas and mountain approaches to threaten the Magical Lands (*The Fourth Age of Aoaz*). The Great Wall of Aenor separates the Middle Lands from the Magical Lands (owner, 17 October 2026). The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace (owner, 18 October 2026).
 
 **Working table (not fixed canon):** Herrodon and Andos Enda are rivals; the table also lists Andos Enda in Lerendor's Leren Compact (left open here).
 
@@ -26,7 +26,7 @@ Every tree plays the mechanic [The Elves of the Magical Lands, the Wall and the 
 
 **Proposed here:** every focus, spirit, event, advisor and number; Lccimio as "the Long Shore"; the Archive of the End; Herrodon as a crowned realm among councils and its "lost kin" in Sacomananos and Velakton; Andos Enda's federation of groves; all character names below.
 
-**Kept open (no text closes them):** whether Andos Enda belongs to the Leren Compact; whether the black areas of the Magical Lands sheet belong to Zol's Mistake (the "black north" branch opens only where the map makes a realm face it); where Varner is; who keeps Dragon Mountain; whether the Mushroom Forest's mycids form a polity; how the elves fare against the eastern invasion. No text says the elves will march, links the Deliverer to Afrit before `zin_afrit_revealed`, or names Eindil before `zin_eindil_named`.
+**Kept open (no text closes them):** whether Andos Enda belongs to the Leren Compact; whether the black areas of the Magical Lands sheet belong to Zol's Mistake (the "black north" branch opens only where the map makes a realm face it); where Varner is; who keeps Dragon Mountain; whether the Mushroom Forest's mycids form a polity; how the elves fare against the eastern invasion. No text says the elves will march, links the Deliverer to Afrit before `zin_afrit_revealed`, or names Einar before `zin_einar_named`.
 
 ## Design
 
@@ -34,7 +34,7 @@ Every tree plays the mechanic [The Elves of the Magical Lands, the Wall and the 
 
 - **Peaceful start.** Nothing available on 1 Thaw 4A 1748 declares war, creates a war goal or a claim. The start spirit `zin_elves_the_old_refusal` (justify war goal time +100%) stays. War branches sit in rows 6 and below and need `at_war` plus a non-elven enemy holding the realm's state, or `zin_eastern_invasion`. The only war goal in this spec is the Feud of the Groves, behind the mechanic's own gates (rivalry ≥ 90, after 1 Thaw 4A 1750, never by the historical AI).
 - **The Refusal holds.** No focus here joins a human faction, sends volunteers or sets `zin_refusal_lifted`. Elves helping elves (the Kindred) and Wanderers (healers and wardens as individuals) are the only help that crosses borders.
-- **Secret-safe text.** The Deliverer is `[zin_loc_deliverer]`; Eindil is `[zin_loc_eindil]`; focus names never contain either name.
+- **Secret-safe text.** The Deliverer is `[zin_loc_deliverer]`; Einar is `[zin_loc_einar]`; focus names never contain either name.
 - **Prerequisites.** Every prerequisite and exclusive names a focus key of the same tree: `a + b` is and, `a / b` is or; "excl" lists the focuses it excludes, and each pair is listed on both sides. A focus with no "←" in its entry has no prerequisite: every row-0 focus and every branch head in rows 6 and below. A branch head's gate is its `available` (and `allow_branch` where stated).
 - **Entries** read ``- `key` Name (x,y; days; ← prerequisites; excl exclusives) `icon`: effects. AI.`` The icon is a key of the [icon catalog](../02_icon_catalog.md) (sprite `GFX_focus_zin_<key>`); each spirit uses the icon of the focus that adds it.
 - **Days** are 35 unless marked 70; war focuses may be 21.
@@ -53,7 +53,7 @@ Every tree plays the mechanic [The Elves of the Magical Lands, the Wall and the 
 | roads n | `call zin_elves_set_pilgrim_roads(value = n)` (2 open, 1 tolled, 0 closed) |
 | footholds ±n | `call zin_afrit_add_footholds(value = n)` on ROOT (respects the elven cap of 2) |
 | join the Kindred | `call zin_elves_join_kindred` on ROOT (proposed elves effect: the accept option of `zin_elves.31`) |
-| regard ±n, renown ±n | `call zin_eindil_add_regard(value = n)`, `call zin_eindil_add_renown(value = n)` |
+| regard ±n, renown ±n | `call zin_einar_add_regard(value = n)`, `call zin_einar_add_renown(value = n)` |
 | opinion X ±n (k) | `call zin_<tree>_opinion(who = X, modifier = k)` (tree-declared opinion modifier) |
 | @boundary_groves | building location: the state with `zin_is_site_boundary_groves` |
 
@@ -115,7 +115,7 @@ Lccimio is the Long Shore (proposed): fourteen provinces of orchards, wellspring
 
 **E. Healers, Not Hosts** (x 13–15, rows 0–2). The Refusal and the Wanderers.
 - `healers_of_lccimio` Healers of Lccimio (14,0) `healer_herbs`: flag `zin_elves_wanderers_extra`; political_power 25. AI 25.
-- `the_wizards_trail` The Wizard's Trail (13,1; ← healers_of_lccimio) `wizard_tower`: Avail: global variable `zin_gathering_dark` above 24, or global_flag `zin_eindil_named`, or global_flag `zin_zol_rising`. research [zin_cat_wards] 50% ×1; political_power 25. Text never says where Varner is. AI 15.
+- `the_wizards_trail` The Wizard's Trail (13,1; ← healers_of_lccimio) `wizard_tower`: Avail: global variable `zin_gathering_dark` above 24, or global_flag `zin_einar_named`, or global_flag `zin_zol_rising`. research [zin_cat_wards] 50% ×1; political_power 25. Text never says where Varner is. AI 15.
 - `the_refusal_kept` The Refusal Kept (15,1; ← healers_of_lccimio) `banner_plain`: Avail: check `zin_elves_refusal_question_open`. stability 0.05; kinship +3. AI 10; hist ×5.
 - `wardens_for_friends` Wardens for Friends (14,2; ← the_wizards_trail / the_refusal_kept) `ranger_cloak`: Avail: global_flag `zin_war_of_last_crowns`. political_power 50; army_experience 5. AI 30.
 
@@ -190,7 +190,7 @@ The End is the realm at the end of the old roads (proposed), where the Magical L
 
 ### Role
 
-- **Historical path (proposed):** The End watches the rift and its northern waters, copies its archive, and keeps the Refusal. If its shore faces the black north, its fishers tell of black ships and the Warden sends a boat (`zin_zol_forewarned`). It is struck by the eastern coalition in 4A 1755, joins the Kindred and defends its shore. After `zin_eindil_named`, its archive's rolls of the First Men add to the heir's renown.
+- **Historical path (proposed):** The End watches the rift and its northern waters, copies its archive, and keeps the Refusal. If its shore faces the black north, its fishers tell of black ships and the Warden sends a boat (`zin_zol_forewarned`). It is struck by the eastern coalition in 4A 1755, joins the Kindred and defends its shore. After `zin_einar_named`, its archive's rolls of the First Men add to the heir's renown.
 - **Alternatives:** a Warden for life or Wardens by turns; an End that builds a great watch with its manpower.
 
 ### Ruler and court (proposed)
@@ -226,8 +226,8 @@ The End is the realm at the end of the old roads (proposed), where the Magical L
 - `archive_of_the_end` The Archive of the End (8,0) `university_hall`: research [zin_cat_wards] 50% ×1; political_power 25. AI 30.
 - `first_age_rolls` Rolls of the First Age (7,1; ← archive_of_the_end) `book_lore`: research [zin_cat_wards] 50% ×1. AI 15.
 - `star_readers` The Star-Readers (9,1; ← archive_of_the_end) `compass_rose`: add_spirit `star_readers_spirit`. AI 15.
-- `lore_of_the_unbinding` Lore of the Unbinding (8,2; ← first_age_rolls + star_readers) `lantern_chain`: Avail: global variable `zin_gathering_dark` above 24, or global_flag `zin_zol_rising`, or global_flag `zin_eindil_named`. research [zin_cat_wards] 50% ×2. Text: copies of what the Third Age learned about lifting curses; it never says where Varner is. AI 20.
-- `rolls_of_the_first_men` Rolls of the First Men (8,3; ← lore_of_the_unbinding) `heir_rolls`: Avail: global_flag `zin_eindil_named`. renown +5; regard +10. Description uses `[zin_loc_eindil]`. AI 0; 100 when available.
+- `lore_of_the_unbinding` Lore of the Unbinding (8,2; ← first_age_rolls + star_readers) `lantern_chain`: Avail: global variable `zin_gathering_dark` above 24, or global_flag `zin_zol_rising`, or global_flag `zin_einar_named`. research [zin_cat_wards] 50% ×2. Text: copies of what the Third Age learned about lifting curses; it never says where Varner is. AI 20.
+- `rolls_of_the_first_men` Rolls of the First Men (8,3; ← lore_of_the_unbinding) `heir_rolls`: Avail: global_flag `zin_einar_named`. renown +5; regard +10. Description uses `[zin_loc_einar]`. AI 0; 100 when available.
 
 **D. The Last Shore** (x 10–12, rows 0–3). `allow_branch` and `available` on the head: check `zin_elves_is_rift_realm`.
 - `watch_the_last_shore` Watch the Last Shore (11,0; 70) `lighthouse`: add_spirit `last_shore_watch`; navy_experience 5. AI 30.
@@ -266,7 +266,7 @@ The End is the realm at the end of the old roads (proposed), where the Magical L
 | --- | --- | --- | --- |
 | `eyes_on_the_black_north` | Eyes on the Black North | — (faces the Mistake) | Event: send a boat (it does not return; country flag `zin_zol_forewarned`, so The End gets `zin_zol_forewarned` when Zol rises) or disbelieve |
 | `the_edge_of_the_woods` | The Edge of the Woods | wardens_of_the_black_shore; `zin_zol_rising` | Core defence spirit for the realm next to the Mistake |
-| `rolls_of_the_first_men` | Rolls of the First Men | lore_of_the_unbinding; `zin_eindil_named` | Renown +5, regard +10: the archive's old rolls match what Lorien said |
+| `rolls_of_the_first_men` | Rolls of the First Men | lore_of_the_unbinding; `zin_einar_named` | Renown +5, regard +10: the archive's old rolls match what Lorien said |
 | `merchants_whisper` | Merchants Whisper | quays_of_the_end | Event: eastern courts gather ships; warn the kin (kinship +3; the Magical Forest's `zin_magical_forest_forewarned_east`) or sell them timber |
 | `the_kindred_called` | The Kindred Called | with_the_kin; the Kindred exists | Joins the Kindred |
 | `the_great_watch` | The Great Watch | archers + riders | 3,000 manpower and a defensive spirit: The End's numbers as a watch, not a host |
@@ -302,7 +302,7 @@ The End is the realm at the end of the old roads (proposed), where the Magical L
 | 1748–1749 | seat_of_the_warden, wellsprings_of_the_end, archive_of_the_end, with_the_kin, endarils_watch, the_houses_of_the_end, watch_the_last_shore, eyes_on_the_black_north (if shown) |
 | 1750–1752 | the_long_memory, wardens_for_life, deep_orchards, first_age_rolls, star_readers, healers_from_the_end, beacon_towers, wardens_of_the_end |
 | 1752–1754 | merchants_whisper, quays_of_the_end, lore_of_the_unbinding, the_end_keeps_the_refusal, archers_of_the_end, the_end_endures |
-| 1755 onward | war branch; the_kindred_called when raised; rolls_of_the_first_men after `zin_eindil_named`; the shore branch on `zin_zol_rising` |
+| 1755 onward | war branch; the_kindred_called when raised; rolls_of_the_first_men after `zin_einar_named`; the shore branch on `zin_zol_rising` |
 
 
 ### Deep past branch (K64): Rolls of the Two Shores
@@ -555,8 +555,8 @@ Nolorim is the smallest of the five: two high valleys of the southern frontier, 
 
 ### Role
 
-- **Historical path (proposed):** Nolorim rebuilds its pass forts slowly with the kin's help, and the Magical Forest's wardens raise the watch further in 4A 1752–1753. When the eastern coalition comes "across seas and mountain approaches" (established), the passes are a front. If the Magical Forest sends Eindil on rather than sheltering him, Nolorim may become his host (journey spec) and has a small branch for that case.
-- **Alternatives:** wardens first or valleys first; a Nolorim that becomes Eindil's guest-house; passes that hold or fall.
+- **Historical path (proposed):** Nolorim rebuilds its pass forts slowly with the kin's help, and the Magical Forest's wardens raise the watch further in 4A 1752–1753. When the eastern coalition comes "across seas and mountain approaches" (established), the passes are a front. If the Magical Forest sends Einar on rather than sheltering him, Nolorim may become his host (journey spec) and has a small branch for that case.
+- **Alternatives:** wardens first or valleys first; a Nolorim that becomes Einar's guest-house; passes that hold or fall.
 
 ### Ruler and court (proposed)
 
@@ -599,10 +599,10 @@ Nolorim is the smallest of the five: two high valleys of the southern frontier, 
 - `southern_road_watch` The Southern Road Watch (12,1; ← eyes_on_the_south) `fort_wall`: building bunker 1 @capital. AI 15.
 - `herders_of_the_heights` Herders of the Heights (11,2; ← eastern_approaches / southern_road_watch) `herds`: manpower 1000; add_spirit `herders`. AI 15.
 
-**E. A Guest in the Passes** (x 13–15, rows 0–1). `available` on every focus: check `zin_eindil_is_host` (Nolorim is the host). Names are secret-safe; descriptions use `[zin_loc_eindil]`.
+**E. A Guest in the Passes** (x 13–15, rows 0–1). `available` on every focus: check `zin_einar_is_host` (Nolorim is the host). Names are secret-safe; descriptions use `[zin_loc_einar]`.
 - `a_guest_in_the_passes` A Guest in the Passes (14,0) `scout_lantern`: regard +15; political_power 25. AI 0; 200 when available.
 - `hide_the_guest` Hide the Guest (13,1; ← a_guest_in_the_passes) `ice_cavern`: regard +10; stability 0.03. AI 100.
-- `the_mountain_paths` The Mountain Paths (15,1; ← a_guest_in_the_passes) `mountain_pass`: call `zin_eindil_add_delay(value = −30)`; regard +5. AI 100.
+- `the_mountain_paths` The Mountain Paths (15,1; ← a_guest_in_the_passes) `mountain_pass`: call `zin_einar_add_delay(value = −30)`; regard +5. AI 100.
 
 **F. Pass Companies** (x 16–18, rows 0–2).
 - `pass_companies` Pass Companies (17,0; 70) `pass_fort`: army_experience 10; research [zin_cat_bows] 50% ×1. AI 25.
@@ -624,7 +624,7 @@ Nolorim is the smallest of the five: two high valleys of the southern frontier, 
 | `walls_across_the_passes` | Walls Across the Passes | watchtowers_on_the_heights | Pass watch +10 |
 | `wardens_from_the_forest` | Wardens from the Forest | ask_the_kin | Event to the Magical Forest: send wardens (pass watch +10; goodwill) or not |
 | `eastern_approaches` | The Eastern Approaches | eyes_on_the_south; 4A 1752 or Gathering Dark 30 | Herders report strangers measuring the passes; for_country Magical Forest: flag `zin_magical_forest_forewarned_east` (its wardens focuses ×3) |
-| `a_guest_in_the_passes` | A Guest in the Passes | — (Nolorim hosts Eindil) | Regard +15; opens the guest branch |
+| `a_guest_in_the_passes` | A Guest in the Passes | — (Nolorim hosts Einar) | Regard +15; opens the guest branch |
 | `the_mountain_paths` | The Mountain Paths | a_guest_in_the_passes | The journey's accumulated delay −30 days |
 | `the_passes_hold` | The Passes Hold | — (war gate) | Pass watch +10; war support |
 
@@ -717,11 +717,11 @@ The five rulers keep their generated ids `<TAG>_zin_ruler` (tags resolved by nam
 | `zin_zol_forewarned` | country flag | [Zol's Mistake](../../04_mechanics/zols_mistake.md) | Set by The End's event 3 |
 | `zin_is_site_ocean_of_zol_coast` | state trigger (proposed, key sites) | map key sites (register) | The End's black-north branch |
 | `zin_is_region_zols_mistake` | state trigger (proposed) | map key sites; today only in [shared_magical_lands.md](../shared/shared_magical_lands.md) | The End's black-north branch |
-| `zin_eindil_is_host`, `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_add_delay` | trigger, effects | [Eindil's journey](../../04_mechanics/eindil_journey.md) | Nolorim's guest branch, The End's rolls |
+| `zin_einar_is_host`, `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_add_delay` | trigger, effects | [Einar's journey](../../04_mechanics/einar_journey.md) | Nolorim's guest branch, The End's rolls |
 | `zin_afrit_add_footholds` | effect | [Afrit](../../04_mechanics/afrit_hidden_council.md) | Footholds |
 | `zin_region_east_lands` | country flag | [economy](../../03_gameplay/02_economy.md) | Lccimio's peace check |
 | `zin_rules_is_historical`, `zin_rules_is_free`, `zin_rules_ai_branch_elves_march` | scripted triggers | [defines and rules](../../00_foundation/05_defines_and_rules.md), elves mechanic | AI factors |
-| `zin_loc_deliverer`, `zin_loc_eindil` | scripted localisation | [characters spec](../../02_lore/02_characters.md) | Secret-safe text |
+| `zin_loc_deliverer`, `zin_loc_einar` | scripted localisation | [characters spec](../../02_lore/02_characters.md) | Secret-safe text |
 
 ### Raw blocks
 
@@ -746,9 +746,9 @@ Every focus names its icon in its entry; all are catalog keys and in the game to
 3. Historical observer run, 4A 1748 to 1760 (the dates assume the 4A 1748 calendar): Herrodon and Andos Enda are never at war with each other; each of the five realms joins the Kindred within 60 days of its raising if it exists; Lccimio or The End takes its war branch head within 30 days of `zin_eastern_invasion`; no realm takes `the_feud_of_the_groves` or `one_crown_of_the_woods`.
 4. Scenario test: Nolorim's branch B raises `zin_elves_pass_watch` by 35 in total (plus 3 from Nolwe's Watch and 5 from Wardens First), and pass forts follow the mechanic's floor(watch ÷ 20).
 5. Scenario test: The End's event 3 "Send a boat" sets `zin_zol_forewarned`; when `zin_zol_rising` is set The End receives the Zol spec's forewarned idea.
-6. *A Guest in the Passes* is unavailable unless `zin_eindil_is_host` is true for Nolorim.
+6. *A Guest in the Passes* is unavailable unless `zin_einar_is_host` is true for Nolorim.
 7. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation; every icon and picture is a catalog key; every called effect and trigger exists in the staged files.
-8. The compiler's secret scan finds no "Afrit" in text reachable before `zin_afrit_revealed` and no "Eindil" in focus names or before `zin_eindil_named`; review finds no statement that the elves will march, no place for Varner and no settled Leren Compact membership for Andos Enda.
+8. The compiler's secret scan finds no "Afrit" in text reachable before `zin_afrit_revealed` and no "Einar" in focus names or before `zin_einar_named`; review finds no statement that the elves will march, no place for Varner and no settled Leren Compact membership for Andos Enda.
 9. None of the five countries loads the interim Long Peace tree.
 
 ## Open questions
@@ -756,6 +756,6 @@ Every focus names its icon in its entry; all are catalog keys and in the game to
 1. **Andos Enda and the Leren Compact.** OPEN_QUESTIONS, "elves" 1 and "regions: dark, magical, dead" 5. Proceeds on the proposal: friendly letters with Sonargur and no membership; no text settles the question.
 2. **Herrodon's crown and its lost kin.** OPEN_QUESTIONS, "regions: dark, magical, dead" 6. Proceeds on the proposal: a crowned realm (a queen chosen once by its houses, then her line); Sacomananos and Velakton as lost kin; *One Crown of the Woods* kept, never on the historical path.
 3. **The black north.** OPEN_QUESTIONS, owner's short list 4 and "regions: dark, magical, dead" 7. Proceeds on the proposal (the map today): the black areas belong to Zol's Mistake, and The End's branch E opens only where `zin_regional_the_end_faces_the_mistake` holds.
-4. **Nolorim's passes and the guest branch.** OPEN_QUESTIONS, "elves" 8 and "regions: dark, magical, dead" 8. Proceeds on the proposal: the passes face the eastern mountain approach, and Nolorim keeps its small guest branch for the case the journey sends Eindil there.
+4. **Nolorim's passes and the guest branch.** OPEN_QUESTIONS, "elves" 8 and "regions: dark, magical, dead" 8. Proceeds on the proposal: the passes face the eastern mountain approach, and Nolorim keeps its small guest branch for the case the journey sends Einar there.
 
-Decided here (proposed): The End keeps an Archive of rolls older than Aenor's crown, and those rolls add renown and regard after `zin_eindil_named` (`rolls_of_the_first_men`). They name no new fact about the First Men.
+Decided here (proposed): The End keeps an Archive of rolls older than Aenor's crown, and those rolls add renown and regard after `zin_einar_named` (`rolls_of_the_first_men`). They name no new fact about the First Men.

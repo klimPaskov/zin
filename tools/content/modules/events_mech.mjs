@@ -7,14 +7,14 @@
 // Data: tools/content/data/events_mech_afrit.json and events_mech_misc.json ({ kind: "events_mech", sets: [{ namespace, file, events }] }).
 // An event is { id, kind: country|news, private?, checkpoint?, title, desc (text or [{ if, text }], the default last), picture, requires?,
 // named?, immediate?, options: [{ text, hist?, trigger?, ai (number or ai_chance body), aiVar?, tip?, effect? }], palaceStage?, fired_by }.
-// Script lines are Clausewitz text; the macro line "@host <id>" fires zin_eindil.<id> to the Host of the heir (the country stored in
-// global.zin_eindil_host, else the one that employs zin_eindil). The events reuse the court mechanics' writer (lib/mech_court_lib.mjs):
+// Script lines are Clausewitz text; the macro line "@host <id>" fires zin_einar.<id> to the Host of the heir (the country stored in
+// global.zin_einar_host, else the one that employs zin_einar). The events reuse the court mechanics' writer (lib/mech_court_lib.mjs):
 // every event has timeout_days = 30 and a picture of the event catalog (data/presentation-cells.json).
 //
 // Checks (the build fails on any): ids unique and not defined by another staged file; every picture in the catalog with the right crop,
 // its gate required, the hub-only picture only on private events; a checkpoint event lists its non-committal option first and has a
 // historical option (E2, C9); the banned words, the game font, the secrecy of the Deliverer (no public text names Afrit, the Council or
-// the plot before zin_afrit_revealed), the heir's name only after zin_eindil_named, no sealed name; every command in the installed
+// the plot before zin_afrit_revealed), the heir's name only after zin_einar_named, no sealed name; every command in the installed
 // documentation.
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -29,7 +29,7 @@ export const LOC_NAME = 'zin_events_mech';
 const LETTERS = 'abcdefghijklmnopqrs';
 // Names no text may carry (the superseded labels; Kusven is named from the start, owner answer Q-70, K55).
 const SEALED = /\bEdvoid\b|\bEinendil\b|\bErdu\b|\bDunda\b/;
-const NAMES_HEIR = /\bEindil\b/, NAMES_FATHER = /\bEin\b/;
+const NAMES_HEIR = /\bEinar\b/, NAMES_FATHER = /\bEin\b/;
 // The keys of an event block itself, besides the documented effects and triggers.
 const EVENT_KEYS = new Set(['immediate', 'is_triggered_only', 'major', 'option', 'timeout_days', 'fire_only_once', 'show_major', 'hidden', 'rule']);
 const REVEALED = 'has_global_flag = zin_afrit_revealed';
@@ -45,13 +45,13 @@ export async function loadMechEvents(files = DATA_FILES) {
 }
 
 // The Host of the heir receives a journey event (the palace and the cliff, 03_war_of_the_last_crowns.md).
-const toHost = id => list('if = {', 'limit = { has_variable = global.zin_eindil_host }', `var:global.zin_eindil_host = { country_event = { id = zin_eindil.${id} } }`, '}',
-  'else = {', 'random_country = {', 'limit = { has_character = zin_eindil }', `country_event = { id = zin_eindil.${id} }`, '}', '}');
+const toHost = id => list('if = {', 'limit = { has_variable = global.zin_einar_host }', `var:global.zin_einar_host = { country_event = { id = zin_einar.${id} } }`, '}',
+  'else = {', 'random_country = {', 'limit = { has_character = zin_einar }', `country_event = { id = zin_einar.${id} }`, '}', '}');
 export function expand(lines, fired) {
   const out = [];
   for (const l of [].concat(lines ?? [])) {
     const m = /^@host (\d+)$/.exec(l.trim());
-    if (m) { fired.add(`zin_eindil.${m[1]}`); out.push(toHost(m[1])); continue; }
+    if (m) { fired.add(`zin_einar.${m[1]}`); out.push(toHost(m[1])); continue; }
     for (const e of l.matchAll(/\b(?:country_event|news_event) = \{ id = ([a-z_]+\.\d+)/g)) fired.add(e[1]);
     for (const e of l.matchAll(/\b(?:country_event|news_event) = ([a-z_]+\.\d+)\b/g)) fired.add(e[1]);
     out.push(l);
@@ -138,7 +138,7 @@ export function structureProblems(sets, pictures, taken = new Set()) {
 
 // Which texts of an event may name the secret: the private ones, and those shown only after the reveal.
 function texts(s, e) {
-  const id = `${s.namespace}.${e.id}`, after = e.private || (e.requires ?? []).includes('zin_afrit_revealed'), named = e.private || e.named || (e.requires ?? []).includes('zin_eindil_named');
+  const id = `${s.namespace}.${e.id}`, after = e.private || (e.requires ?? []).includes('zin_afrit_revealed'), named = e.private || e.named || (e.requires ?? []).includes('zin_einar_named');
   const out = [{ key: `${id}.t`, text: e.title, after, named }];
   [].concat(typeof e.desc === 'string' ? [{ text: e.desc }] : e.desc).forEach((d, i) => out.push({ key: `${id}.desc${i || ''}`, text: d.text, after: after || String(d.if ?? '').includes(REVEALED), named }));
   const opts = e.palaceStage ? (s.palace?.options ?? []) : (e.options ?? []);
@@ -152,7 +152,7 @@ export async function textProblems(sets) {
     all[t.key] = t.text;
     const shown = readable(t.text);
     if (!t.after && SECRET_WORDS.test(shown)) out.push(`${t.key}: names the secret before zin_afrit_revealed (${shown.match(SECRET_WORDS)[0]})`);
-    if (!t.named && NAMES_HEIR.test(shown)) out.push(`${t.key}: names the heir before zin_eindil_named`);
+    if (!t.named && NAMES_HEIR.test(shown)) out.push(`${t.key}: names the heir before zin_einar_named`);
     if (!t.named && !t.after && NAMES_FATHER.test(shown)) out.push(`${t.key}: names Ein before the naming or the reveal`);
     if (SEALED.test(shown)) out.push(`${t.key}: a sealed or superseded name (${shown.match(SEALED)[0]})`);
     if (/\b(TODO|TBD|lorem|placeholder)\b/i.test(t.text)) out.push(`${t.key}: placeholder text`);

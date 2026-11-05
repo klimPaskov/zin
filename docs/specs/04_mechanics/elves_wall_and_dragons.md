@@ -30,7 +30,7 @@ This spec calls these and never redefines them.
 | Wall customs income | [../03_gameplay/02_economy.md](../03_gameplay/02_economy.md) | Aenor's `zin_aenor_gold`, `zin_economy_add_gold`, "Wall customs" line |
 | The eastern coalition and its crossing | [eastern_kings.md](eastern_kings.md) | `zin_eastern_invasion` (diplomacy spec's name, set by `zin_east.43`), `zin_east_turns_west`, `zin_east_coalition_leader`, `zin_east_coalition_member`, `zin_is_site_rift_west`, `zin_is_region_east_lands` |
 | Footholds and the reveal | [afrit_hidden_council.md](afrit_hidden_council.md) | `zin_footholds`, `zin_afrit_add_footholds` (elven cap 2), `zin_afrit_revealed` |
-| Eindil in the Magical Forest, Varner and Golbran joining him, the dragon entrusted to him, Varner's death | [eindil_journey.md](eindil_journey.md) | `zin_eindil.86`, `.87`, `.88`, `.97`, `zin_eindil_dragon_pact`, `zin_eindil_stage`, `zin_varner_dead` |
+| Einar in the Magical Forest, Varner and Golbran joining him, the dragon entrusted to him, Varner's death | [einar_journey.md](einar_journey.md) | `zin_einar.86`, `.87`, `.88`, `.97`, `zin_einar_dragon_pact`, `zin_einar_stage`, `zin_varner_dead` |
 | Lorien, the Gala Elves, the Sunhot realms | [lands_of_the_sun.md](lands_of_the_sun.md) | `zin_lorien_dead`, `zin_sun_lorien_rides`, `zin_sun_lorien_falls` |
 | Zol's rising and manifestation | [zols_mistake.md](zols_mistake.md) | `zin_zol_rising`, `zin_zol_manifested`, `zin_mistake.10` option C, `zin_mistake.22` |
 | Gathering Dark | [../03_gameplay/05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md) | `zin_world_add_gathering_dark`, `zin_gathering_dark` |
@@ -50,12 +50,12 @@ This spec calls these and never redefines them.
 - Nolorim must stay a separate country (*Great Powers and Relations*, working). Herrodon and Andos Enda are old rivals (*The Campaign of 4A 1748*: "established working rivalry"; roster roles "rival of Andos Enda" / "rival of Herrodon"). The working table also lists Andos Enda in Lerendor's Leren Compact (*Great Powers and Relations*); decision S5 settles play: Andos Enda is bound by the Refusal and is not in the Compact at the start, and Lerendor can court it.
 - The Great Wall of Aenor separates the Middle Lands from the Magical Lands and runs from the Organ Mountains past Lunhrim and around Kingson (owner, 17 October 2026).
 - Dragons come chiefly from Dragon Mountain and do not form a country. Elven powers can command them; Afrit can through corruption (*Peoples of Aoaz*).
-- Volgan's First Age army contained corrupted elves; this does not mean all elves served him (*Peoples of Aoaz*).
-- Varner is a wise wizard and a **Lesser Spirit of the Magical Lands**. He helped the elves and the human resistance withstand Elzon through the Third Age, can undo the curse binding Elzon's dead, and has a small purple servant of unknown origin, Golbran. Late in the Fourth Age he comes to Aenor with Eindil by dragon, shields the living from Zol's death-magic and dies (*Varner*, *Golbran*).
+- Velkhar's First Age army contained corrupted elves; this does not mean all elves served him (*Peoples of Aoaz*).
+- Varner is a wise wizard and a **Lesser Spirit of the Magical Lands**. He helped the elves and the human resistance withstand Elzon through the Third Age, can undo the curse binding Elzon's dead, and has a small purple servant of unknown origin, Golbran. Late in the Fourth Age he comes to Aenor with Einar by dragon, shields the living from Zol's death-magic and dies (*Varner*, *Golbran*).
 - Afrit has no clear dominion and networks everywhere (*The Campaign of 4A 1748*). The Worshipdom's seat is the Zilin Hills (working table, map).
 - In the final war an eastern coalition crosses seas and mountain approaches to threaten the Magical Lands and the Middle Kingdom. Some of its commanders are secretly tied to Aurevan's networks; not all eastern states are united (*The Fourth Age of Aoaz* VIII–IX, *War of the Last Crowns*).
 
-**Proposed in the vault** (stay proposed here): Varner's network of couriers and warding specialists, provisionally the Lantern Chain, which worked beside human rebels but "does not make the Magical Lands' elven armies into Aenor's official rescuers" (*Lantern Chain*, status proposed); the Wall Accord of 4A 96 that kept Elzon's Pale March as the Great Wall, with the elves wanting their old separation and the kings a customs line and a guard against the dragons (*Fourth Age Chronology*); the Magical Forest's elected council of houses; "Nolorim guards the high passes" (the name is established, the role proposed); the Worshipdom as a hermitage of about 4A 1520 and the visible hub of the networks; the dragon Eindil rides as a free ally entrusted by elven allies of the Magical Lands; the start date and peaceful start situation.
+**Proposed in the vault** (stay proposed here): Varner's network of couriers and warding specialists, provisionally the Lantern Chain, which worked beside human rebels but "does not make the Magical Lands' elven armies into Aenor's official rescuers" (*Lantern Chain*, status proposed); the Wall Accord of 4A 96 that kept Elzon's Pale March as the Great Wall, with the elves wanting their old separation and the kings a customs line and a guard against the dragons (*Fourth Age Chronology*); the Magical Forest's elected council of houses; "Nolorim guards the high passes" (the name is established, the role proposed); the Worshipdom as a hermitage of about 4A 1520 and the visible hub of the networks; the dragon Einar rides as a free ally entrusted by elven allies of the Magical Lands; the start date and peaceful start situation.
 
 **Proposed in this spec:** the Kinship, the Kindred of the Woods, the Wanderers, the Wall grievance, the Wall Moot, Dragons over the Wall, the rivalry meter and the Feud of the Groves, the pass watch, the roost bond, Seek the Wizard, the pilgrim-road policies, the elven defence of the rift, every name of a decision, spirit and event, and every number.
 
@@ -183,7 +183,7 @@ The Wall is Aenor's: its forts stand on the Aenor side, its customs fill Aenor's
 | Wall Moot answered: hear the elves / tolls stand | −20 / +10 |
 | Dragon over the Wall: compensation paid / refused | −5 / +5 |
 | The New King's Customs: accepted / refused | −15 / +5 |
-| After `zin_eindil_crowned`, monthly | −1 |
+| After `zin_einar_crowned`, monthly | −1 |
 | Focuses | as tabled |
 
 | Grievance | Effect |
@@ -282,7 +282,7 @@ The magic spec owns the pool (`zin_dragons_free`, proposed 6), the Keeper (`zin_
 | Decision **Tend the Roosts** (Keeper; 25 political power; cooldown 90 days) | +5 |
 | Each Dragon Pact (the runner compares the sum of every country's `zin_world_dragon_pacts` with `zin_elves_pacts_seen`; focus Pacts apply it directly and update the counter) | −10 |
 | Each dragon bound by corruption (`zin_elves_on_dragon_corrupted`) | −20 |
-| Eindil's dragon entrusted (the runner sees `zin_eindil_dragon_pact` once; guard flag `zin_elves_eindil_dragon_seen`) | −5 |
+| Einar's dragon entrusted (the runner sees `zin_einar_dragon_pact` once; guard flag `zin_elves_einar_dragon_seen`) | −5 |
 | The Roost Claim, third option | +5 |
 
 Three rules belong in the magic spec's decisions, which read `zin_elves_roost_bond` ([magic](../03_gameplay/04_magic_and_world_systems.md), "Dragons"):
@@ -306,19 +306,19 @@ The last rule matters: the Afrit spec caps footholds in elven realms at 2, so wi
 
 Before `zin_afrit_revealed` the text never says who called the dragon. After it, the text may say the Deliverer's priests were seen on the mountain roads.
 
-**Eindil's dragon.** The journey's event `zin_eindil.88` goes to the Keeper. The Magical Forest focus *A Free Ally From the Mountain* sets `zin_magical_forest_bearer_dragon_ready`, which the journey's event reads to make the AI take the "entrust" option at once (in the journey spec). Entrusting costs bond −5 and never lifts the Refusal (magic spec: a free ally).
+**Einar's dragon.** The journey's event `zin_einar.88` goes to the Keeper. The Magical Forest focus *A Free Ally From the Mountain* sets `zin_magical_forest_bearer_dragon_ready`, which the journey's event reads to make the AI take the "entrust" option at once (in the journey spec). Entrusting costs bond −5 and never lifts the Refusal (magic spec: a free ally).
 
 ### 9. Varner, a Lesser Spirit of the Magical Lands
 
 At the start Varner is legend: the wizard of the Unbinding and his small purple servant. `zin_varner` is defined and recruited by nobody (characters spec). Text never says where he is.
 
-- **Seek the Wizard** (decision, any Magical Lands elven realm with kinship ≥ 30; available when `zin_gathering_dark` ≥ 25, `zin_eindil_named` or `zin_zol_rising`; 50 political power; once every 1,825 days per realm): sets the country flag `zin_elves_varner_sought`. After 60 days, `zin_elves.50` "Word From the Wizard": an unsigned letter in an old hand; nobody says where it came from. The realm gets **Varner's Counsel** `zin_elves_varners_counsel` for 365 days: `research_speed_factor = 0.05`, `stability_factor = 0.03`, and `add_tech_bonus = { bonus = 0.5 uses = 1 category = zin_cat_wards }` (the builder writes the bonus only when the warfare module stages the category `zin_cat_wards`). He is not recruited.
-- **With Eindil.** The journey's `zin_eindil.87` "Varner and Golbran" (90 days after the bearer reaches the Magical Forest) recruits them as advisors of the Magical Forest for stage 8. With the Magical Forest focus flag `zin_magical_forest_wizard_found` it fires after 30 days instead (proposed; the journey spec owns the delay and reads the flag).
-- **His death.** On `zin_varner_dead` (set by the journey's `zin_eindil.97`), `zin_elves_on_varner_dead` gives every Magical Lands elven realm **The Wizard Is Gone** `zin_elves_wizard_gone` for 365 days: `stability_factor = -0.03`, `war_support_factor = 0.05`; event `zin_elves.51`. No permanent effect: what his death means for the Magical Lands is open in the vault. The Gathering Dark change for his death belongs to the tension spec.
+- **Seek the Wizard** (decision, any Magical Lands elven realm with kinship ≥ 30; available when `zin_gathering_dark` ≥ 25, `zin_einar_named` or `zin_zol_rising`; 50 political power; once every 1,825 days per realm): sets the country flag `zin_elves_varner_sought`. After 60 days, `zin_elves.50` "Word From the Wizard": an unsigned letter in an old hand; nobody says where it came from. The realm gets **Varner's Counsel** `zin_elves_varners_counsel` for 365 days: `research_speed_factor = 0.05`, `stability_factor = 0.03`, and `add_tech_bonus = { bonus = 0.5 uses = 1 category = zin_cat_wards }` (the builder writes the bonus only when the warfare module stages the category `zin_cat_wards`). He is not recruited.
+- **With Einar.** The journey's `zin_einar.87` "Varner and Golbran" (90 days after the bearer reaches the Magical Forest) recruits them as advisors of the Magical Forest for stage 8. With the Magical Forest focus flag `zin_magical_forest_wizard_found` it fires after 30 days instead (proposed; the journey spec owns the delay and reads the flag).
+- **His death.** On `zin_varner_dead` (set by the journey's `zin_einar.97`), `zin_elves_on_varner_dead` gives every Magical Lands elven realm **The Wizard Is Gone** `zin_elves_wizard_gone` for 365 days: `stability_factor = -0.03`, `war_support_factor = 0.05`; event `zin_elves.51`. No permanent effect: what his death means for the Magical Lands is open in the vault. The Gathering Dark change for his death belongs to the tension spec.
 
 ### 10. The Worshipdom in their midst
 
-The Worshipdom holds three valleys of the Zilin Hills inside the Magical Lands. Until `zin_afrit_revealed` it is, to every elf, a hermitage of pilgrims, healers and couriers. Its public face is Light, stance `zin_light_sanctuary`, led by "Aurevan the Deliverer" (D1; in game today). It turns Shadow only with `zin_afrit_revealed`. Pilgrims from every court cross elven roads to reach it. Every country except Volgan, Demon, Dolon, Nezer and Zol starts with the opinion "Pilgrim Road" (`zin_opinion_pilgrim_road`, +10) toward it (start-situation spec).
+The Worshipdom holds three valleys of the Zilin Hills inside the Magical Lands. Until `zin_afrit_revealed` it is, to every elf, a hermitage of pilgrims, healers and couriers. Its public face is Light, stance `zin_light_sanctuary`, led by "Aurevan the Deliverer" (D1; in game today). It turns Shadow only with `zin_afrit_revealed`. Pilgrims from every court cross elven roads to reach it. Every country except Velkhar, Demon, Dolon, Nezer and Zol starts with the opinion "Pilgrim Road" (`zin_opinion_pilgrim_road`, +10) toward it (start-situation spec).
 
 **Pilgrim-road policy** (pilgrim-road realms; country variable `zin_elves_pilgrim_roads`, start 2 = open). Decisions in category `zin_elves_kin`, cooldown 180 days each:
 
@@ -421,7 +421,7 @@ No interim stub is replaced. The test file is `tools/content/mech_elves.test.mjs
 | `zin_elves_cold_roads` | global flag | — | Grievance 50+ (cleared below 40); read by the economy spec's Wall customs |
 | `zin_elves_pass_fort_level` | global variable | 1–5 / 1 | Fort levels granted in the pass states |
 | `zin_elves_pacts_seen`, `zin_elves_corruptions_seen` | global variables | ≥0 / 0 | Dragon Pacts and corruptions the runner has already counted |
-| `zin_elves_eindil_dragon_seen` | global flag | — | The entrusted dragon has cost its bond |
+| `zin_elves_einar_dragon_seen` | global flag | — | The entrusted dragon has cost its bond |
 
 ### Scripted triggers
 
@@ -435,7 +435,7 @@ No interim stub is replaced. The test file is `tools/content/mech_elves.test.mjs
 | `zin_elves_dragon_need` | country | `zin_elves_is_magical_realm`, and at war with a country for which `zin_diplo_is_dark_power` is true, or `zin_elves_eastern_threat` |
 | `zin_elves_march_allowed` | country | Section 4.3 |
 | `zin_elves_marches_by_rule` | country | Section 4.3: `zin_rules_ai_branch_elves_march`, or `zin_rules_ai_random_elves` and `zin_elves_ai_marcher` |
-| `zin_elves_refusal_question_open` | any | `zin_golden_king_dead`, or `zin_eindil_named`, or `zin_eastern_invasion`, or after 1 Thaw 4A 1751 (`1751.3.1`) |
+| `zin_elves_refusal_question_open` | any | `zin_golden_king_dead`, or `zin_einar_named`, or `zin_eastern_invasion`, or after 1 Thaw 4A 1751 (`1751.3.1`) |
 | `zin_is_site_nolorim_passes`, `zin_is_site_boundary_groves` | state | Read, not defined here: key sites table (`common/scripted_triggers/zin_sites.txt`) |
 
 ### Scripted effects
@@ -599,7 +599,7 @@ Owner questions, listed in [../OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md) (section
 2. May the Magical Lands elves march at all in a far-diverged game (the Kindred Marches, also opened by `zin_zol_manifested`)? **Proposal:** yes, as a player choice and under `zin_rule_ai_elves = MARCH`; never under the historical rule, and no text says they marched.
 3. Is an elves-only defensive league (the Kindred of the Woods) acceptable under the Refusal? **Proposal:** yes; it never takes in men and never helps men.
 4. Do timed healers, loremasters and wardens (the Wanderers) fit "individual travellers, healers or independent figures"? **Proposal:** yes, as timed ideas with no troops.
-5. May a realm receive an unsigned letter from Varner before Eindil returns? **Proposal:** yes, if no text says where he is.
+5. May a realm receive an unsigned letter from Varner before Einar returns? **Proposal:** yes, if no text says where he is.
 6. After the reveal, may the elves take the Zilin Hills by war (*Drive Out the Temple*)? **Proposal:** yes, as their own defence; the historical AI only closes its roads.
 7. Which approach do Nolorim's high passes guard? **Proposal:** the eastern coalition's mountain approach (key sites row).
 8. May the elves close the Wall roads (a customs quarrel short of war)? **Proposal:** yes; closing never breaks the Accord, and the historical AI never closes them.

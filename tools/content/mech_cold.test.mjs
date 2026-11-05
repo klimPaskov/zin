@@ -225,8 +225,8 @@ function textProblems(entries) {
   }
   return [...out, ...notCp1252(entries).map(b => `font ${b}`)];
 }
-// Secrecy (D3, D4; cold_lands.md "Kept open", acceptance 3): no Afrit, Council, Eindil or a sleeper in the ice; Glo is never named.
-const SECRET = /Afrit|Hidden Council|Eindil|Einendil|Lorien|King of Demons|\bGlo\b|\bsleep(s|er|ing)?\b|\bslept\b|\bslumber|\bwak(e|es|ing)\b|\bwoke\b/i;
+// Secrecy (D3, D4; cold_lands.md "Kept open", acceptance 3): no Afrit, Council, Einar or a sleeper in the ice; Glo is never named.
+const SECRET = /Afrit|Hidden Council|Einar|Einendil|Lorien|King of Demons|\bGlo\b|\bsleep(s|er|ing)?\b|\bslept\b|\bslumber|\bwak(e|es|ing)\b|\bwoke\b/i;
 const secretProblems = entries => Object.entries(entries).filter(([, v]) => SECRET.test(readable(v))).map(([k, v]) => `${k}: ${v.slice(0, 60)}`);
 function locKeyProblems(scripts, loc) {
   const need = new Set();
@@ -478,14 +478,14 @@ test('Placeholders: number words and month names resolve; anything else is refus
   assert.throws(() => resolveText('{month:13}', { tags: new Map(), numbers: {} }), /No month/);
 });
 
-test('Secrets: no text names Afrit, the Hidden Council, Eindil or Glo, or hints at a sleeper in the ice (D3, D4, acceptance 3)', () => {
+test('Secrets: no text names Afrit, the Hidden Council, Einar or Glo, or hints at a sleeper in the ice (D3, D4, acceptance 3)', () => {
   assert.deepEqual(secretProblems(V.loc), []);
   const party = V.loc['zin_cold.60.d'];
   assert(/temple grey/.test(party) && /did not send a name/.test(party), 'the temple party has no master');
 });
 
 test('Negative: the secrecy check catches each secret', () => {
-  for (const s of ['Afrit waits', 'the Hidden Council', 'Eindil wakes', 'a man asleep... the sleeper', 'Glo shines', 'he woke in the ice', 'Einendil']) assert.equal(secretProblems({ k: s }).length, 1, s);
+  for (const s of ['Afrit waits', 'the Hidden Council', 'Einar wakes', 'a man asleep... the sleeper', 'Glo shines', 'he woke in the ice', 'Einendil']) assert.equal(secretProblems({ k: s }).length, 1, s);
 });
 
 test('Events: every visible event takes 30 days, has a catalog picture with the crop it needs and is ungated; hidden events only act', async () => {
@@ -676,8 +676,8 @@ test('The far north-west, the silent castle, the Neck Road, Windwaith and the fi
   assert(refuseAi.includes('zin_regional_windwaith_free_harbours') && acceptAi.includes('"factor","op":"=","v":"0"') && acceptAi.includes('zin_regional_windwaith_free_harbours'), 'the free harbours always refuse');
   const timber = block(DEC, 'zin_cold_sell_timber_west');
   for (const f of ['zin_west_council', 'zin_west_route_divided', 'zin_west_route_crossing', 'zin_west_route_relief', 'zin_west_route_hold']) assert(timber.includes(`has_global_flag = ${f}`), f);
-  assert(block(EF, 'zin_cold_join_crossing').includes('set_global_flag = zin_cold_joins_crossing') && block(EF, 'zin_cold_sail_white_companies').includes('zin_eindil_join_coalition = yes'));
-  assert(block(EF, 'zin_cold_reward_ice_host').includes('zin_is_site_eindil_ice = yes') && block(EF, 'zin_cold_chart_far_ice').includes('set_country_flag = zin_cold_far_ice_charted'));
+  assert(block(EF, 'zin_cold_join_crossing').includes('set_global_flag = zin_cold_joins_crossing') && block(EF, 'zin_cold_sail_white_companies').includes('zin_einar_join_coalition = yes'));
+  assert(block(EF, 'zin_cold_reward_ice_host').includes('zin_is_site_einar_ice = yes') && block(EF, 'zin_cold_chart_far_ice').includes('set_country_flag = zin_cold_far_ice_charted'));
 });
 
 test('Warfare: the White Company uses sub-units, equipment and a names group the warfare data defines', async () => {

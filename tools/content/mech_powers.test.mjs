@@ -1,4 +1,4 @@
-// Tests of the power mechanics (docs/design/stage2/mech_powers.md): the elves and the Wall, Lerendor and the Narrow Strait, Volgan and
+// Tests of the power mechanics (docs/design/stage2/mech_powers.md): the elves and the Wall, Lerendor and the Narrow Strait, Velkhar and
 // the Southern Dominion, with the three windows. They call the builders directly with the roster (lib/roster.mjs) and assert on
 // the staged files; nothing needs a prior build. The installed game is read for engine vocabulary (effects, triggers, modifiers).
 // Run: node --test tools/content/mech_powers.test.mjs
@@ -12,7 +12,7 @@ import { Staged } from './lib/core.mjs';
 import { parse, tokenize } from './lib/clausewitz.mjs';
 import { buildElves } from './modules/mech_elves.mjs';
 import { buildLerendor } from './modules/mech_lerendor.mjs';
-import { buildVolgan } from './modules/mech_volgan.mjs';
+import { buildVelkhar } from './modules/mech_velkhar.mjs';
 import { buildPowersUi } from './modules/mech_powers_ui.mjs';
 import { isPanelChrome, onGrid } from './lib/mech_court_gui.mjs';
 import { checkCommands } from './lib/mp_check.mjs';
@@ -31,17 +31,17 @@ const { ZIN: ZIN_ROOT } = await import('./lib/paths.mjs');
 const peopleTable = await loadCountryTable(countries, `${ZIN_ROOT}/docs/design/countries.csv`);
 const E0 = await json('mech_powers_elves.json');
 const MAGICAL = countries.filter(c => c.scan === E0.realms.magical_scan && E0.realms.elf_peoples.includes(peopleTable.get(c.tag).people)).map(c => c.tag).sort();
-const E = await json('mech_powers_elves.json'), L = await json('mech_powers_lerendor.json'), V = await json('mech_powers_volgan.json');
+const E = await json('mech_powers_elves.json'), L = await json('mech_powers_lerendor.json'), V = await json('mech_powers_velkhar.json');
 const staged = new Staged();
 const elves = await buildElves(staged, { countries, wards: true });
 const leren = await buildLerendor(staged, { countries });
-const volgan = await buildVolgan(staged, { countries });
+const velkhar = await buildVelkhar(staged, { countries });
 const ui = await buildPowersUi(staged, { countries });
 const text = rel => { const b = staged.files.get(rel); assert(b, `missing staged file ${rel}`); return b.toString('utf8'); };
 const scriptFiles = new Map([...staged.files].filter(([k]) => /\.(txt|gui|gfx)$/.test(k)).map(([k, v]) => [k, v.toString('utf8')]));
 const txtFiles = new Map([...scriptFiles].filter(([k]) => k.endsWith('.txt')));
 const allScript = [...txtFiles.values()].join('\n');
-const kits = [elves.kit, leren.kit, volgan.kit];
+const kits = [elves.kit, leren.kit, velkhar.kit];
 const defined = kind => new Set(kits.flatMap(k => [...(k.defs.get(kind) ?? [])]));
 const externals = key => new Set([E, L, V].flatMap(d => d.externals[key] ?? []));
 const locFiles = ['zin_elves', 'zin_leren', 'zin_dominion', 'zin_mech_powers'].map(n => text(`localisation/english/${n}_l_english.yml`));
@@ -59,13 +59,13 @@ test('Counts: what the modules write matches the specs', () => {
   const northCrowns = countries.filter(c => c.scan === L.realms.north_scan && c.name !== L.realms.lerendor), darkLands = countries.filter(c => c.scan === L.realms.dark_scan);
   assert.equal(leren.counts.leans, northCrowns.length + darkLands.length + 1, 'every North Lands crown but Lerendor, every Dark Lands country and Andos Enda');
   assert.deepEqual([...leren.north].sort(), northCrowns.map(c => c.tag).sort()); assert.deepEqual([...leren.dark].sort(), darkLands.map(c => c.tag).sort());
-  assert.equal(volgan.counts.decisions, 16); assert.equal(volgan.counts.categories, 3); assert.equal(volgan.counts.ideas, 10); assert.equal(volgan.counts.characters, 6); assert.equal(volgan.counts.rules, 2); assert.equal(volgan.counts.events, 16);
+  assert.equal(velkhar.counts.decisions, 16); assert.equal(velkhar.counts.categories, 3); assert.equal(velkhar.counts.ideas, 10); assert.equal(velkhar.counts.characters, 6); assert.equal(velkhar.counts.rules, 2); assert.equal(velkhar.counts.events, 16);
   assert.equal(ui.windows, 3);
 });
 
 test('Determinism: a second build yields the same bytes', async () => {
   const again = new Staged();
-  await buildElves(again, { countries, wards: true }); await buildLerendor(again, { countries }); await buildVolgan(again, { countries }); await buildPowersUi(again, { countries });
+  await buildElves(again, { countries, wards: true }); await buildLerendor(again, { countries }); await buildVelkhar(again, { countries }); await buildPowersUi(again, { countries });
   assert.deepEqual([...again.files.keys()], [...staged.files.keys()]);
   for (const [k, v] of staged.files) assert(v.equals(again.files.get(k)), `${k} differs between builds`);
 });
@@ -122,7 +122,7 @@ test('Ownership: no event of the events slice is defined here, no name is define
   for (const [kind, set] of [['effect', defined('effect')], ['trigger', defined('trigger')], ['idea', defined('idea')], ['decision', defined('decision')], ['event', defined('event')], ['opinion', defined('opinion')], ['character', defined('character')]]) for (const id of set) assert(/^zin_/.test(id), `${kind} ${id} lacks the zin_ prefix`);
   const all = [...kits.flatMap(k => [...k.defs].flatMap(([kind, s]) => [...s].map(id => `${kind}:${id}`)))];
   assert.equal(all.length, new Set(all).size);
-  for (const id of ['zin_elves_the_old_refusal', 'zin_opinion_toll_of_1716', 'zin_opinion_northern_pride', 'zin_faction_kindred', 'zin_faction_rule_join_elven_kin', 'zin_volgan']) assert(![...allScript.matchAll(new RegExp(`^\\t?${id} = \\{`, 'gm'))].length, `${id} belongs to another slice`);
+  for (const id of ['zin_elves_the_old_refusal', 'zin_opinion_toll_of_1716', 'zin_opinion_northern_pride', 'zin_faction_kindred', 'zin_faction_rule_join_elven_kin', 'zin_velkhar']) assert(![...allScript.matchAll(new RegExp(`^\\t?${id} = \\{`, 'gm'))].length, `${id} belongs to another slice`);
   for (const [kind, s] of [['idea', defined('idea')], ['decision', defined('decision')]]) { const clash = [...s].filter(i => defined('opinion').has(i) || defined('dynamic').has(i)); assert.deepEqual(clash, [], kind); }
 });
 
@@ -161,10 +161,10 @@ test('Negative: the text rules catch a modern word, a banned unit and a characte
   assert.deepEqual(notCp1252({ k: 'Šodolôrō' }).length, 1);
 });
 
-test('Secrets: no text names Afrit, the Hidden Council, the King of Demons, Roka, Dardan or Eindil; the Volgan texts never state his fate', () => {
+test('Secrets: no text names Afrit, the Hidden Council, the King of Demons, Roka, Dardan or Einar; the Velkhar texts never state his fate', () => {
   for (const [k, v] of Object.entries(locEntries)) {
-    assert(!/Afrit|Hidden Council|King of Demons|Roka|Dardan|Eindil|Einendil/i.test(v), `${k} names a secret: ${v.slice(0, 60)}`);
-    if (/^zin_dominion\.(17|18|19|23|24|25|26)\b|^ZIN_DOM|^zin_dominion_(broken|silent)/.test(k)) assert(!/is dead|destroyed forever|survives|lives on|his spirit/i.test(v), `${k} states Volgan's fate`);
+    assert(!/Afrit|Hidden Council|King of Demons|Roka|Dardan|Einar|Einendil/i.test(v), `${k} names a secret: ${v.slice(0, 60)}`);
+    if (/^zin_dominion\.(17|18|19|23|24|25|26)\b|^ZIN_DOM|^zin_dominion_(broken|silent)/.test(k)) assert(!/is dead|destroyed forever|survives|lives on|his spirit/i.test(v), `${k} states Velkhar's fate`);
   }
   for (const [k, v] of Object.entries(locEntries)) if (/^zin_elves\.(45|50|51|60)/.test(k) && !/\.d_revealed$/.test(k) && !/\.60\./.test(k)) assert(!/Deliverer|Worshipdom/.test(v), `${k} names the Deliverer before the reveal`);
   for (const k of Object.keys(locEntries)) if (/^zin_elves\.(50|51)\./.test(k) || /^zin_elves_(varners_counsel|wizard_gone)/.test(k)) assert(!/Zilin|Mirror|Forest|Mountain|Hills|Gala/.test(locEntries[k]), `${k} puts Varner in a place`);
@@ -258,27 +258,27 @@ test('Lerendor: the rule has DEFAULT first in the ZIN group; the events of the e
   assert(!text('events/zin_leren.txt').includes('id = zin_leren.45\n\ttitle'), 'zin_leren.45 is fired by the journey only');
 });
 
-test('Volgan: start values, the veil band and its once-only crossings, strength thresholds, the broken body', () => {
+test('Velkhar: start values, the veil band and its once-only crossings, strength thresholds, the broken body', () => {
   const ef = text('common/scripted_effects/zin_dominion_pulse.txt'), core = text('common/scripted_effects/zin_dominion.txt');
   const tagOf = n => countries.find(c => c.name === n).tag;
-  for (const s of ['set_variable = { zin_dominion_strength = 45 }', 'set_variable = { zin_volgan_veil = 85 }', 'set_variable = { zin_nether_pact = 20 }', 'set_variable = { zin_mirolon_proof = 15 }', 'set_variable = { zin_mirolon_passes = 30 }']) assert(ef.includes(s), s);
+  for (const s of ['set_variable = { zin_dominion_strength = 45 }', 'set_variable = { zin_velkhar_veil = 85 }', 'set_variable = { zin_nether_pact = 20 }', 'set_variable = { zin_mirolon_proof = 15 }', 'set_variable = { zin_mirolon_passes = 30 }']) assert(ef.includes(s), s);
   // Khorvrath is the demon realm of the old row Demon (roster of 24 October 2026).
   assert(ef.includes(`${tagOf('Khorvrath')} = { set_variable = { zin_dominion_oath = 60 } }`) && ef.includes(`${tagOf('Dolon')} = { set_variable = { zin_dominion_oath = 55 } }`) && ef.includes(`${tagOf('Nezer')} = { set_variable = { zin_dominion_oath = 50 } }`));
-  const veil = core.slice(core.indexOf('zin_volgan_add_veil = {'), core.indexOf('zin_volgan_add_nether_pact = {'));
-  for (const f of ['zin_volgan_veil_70', 'zin_volgan_veil_50', 'zin_volgan_veil_30']) assert(veil.includes(`NOT = { has_country_flag = ${f} }`) && veil.includes(`set_country_flag = ${f}`), f);
-  assert(veil.includes('zin_dominion.2') && veil.includes('zin_dominion.4') && veil.includes('global.zin_volgan_veil_band'));
-  const strength = core.slice(core.indexOf('zin_volgan_add_dominion_strength = {'), core.indexOf('zin_volgan_add_veil = {'));
-  assert(strength.includes('divide_temp_variable = { zin_volgan_t_gain = 2 }') && strength.includes('max = 40') && strength.includes('zin_dominion_stirred'));
-  const body = core.slice(core.indexOf('zin_volgan_destroy_body = {'));
-  assert(body.startsWith('zin_volgan_destroy_body = {\n\tif = {\n\t\tlimit = { NOT = { has_global_flag = zin_volgan_body_destroyed } }'), 'idempotent');
-  assert(body.includes('remove_country_leader_role') && body.includes('remove_unit_leader_role') && body.includes('zin_volgan_steward_rule = yes') && body.includes('zin_dominion_broken_host') && body.includes('zin_dominion_end_compact = yes'));
+  const veil = core.slice(core.indexOf('zin_velkhar_add_veil = {'), core.indexOf('zin_velkhar_add_nether_pact = {'));
+  for (const f of ['zin_velkhar_veil_70', 'zin_velkhar_veil_50', 'zin_velkhar_veil_30']) assert(veil.includes(`NOT = { has_country_flag = ${f} }`) && veil.includes(`set_country_flag = ${f}`), f);
+  assert(veil.includes('zin_dominion.2') && veil.includes('zin_dominion.4') && veil.includes('global.zin_velkhar_veil_band'));
+  const strength = core.slice(core.indexOf('zin_velkhar_add_dominion_strength = {'), core.indexOf('zin_velkhar_add_veil = {'));
+  assert(strength.includes('divide_temp_variable = { zin_velkhar_t_gain = 2 }') && strength.includes('max = 40') && strength.includes('zin_dominion_stirred'));
+  const body = core.slice(core.indexOf('zin_velkhar_destroy_body = {'));
+  assert(body.startsWith('zin_velkhar_destroy_body = {\n\tif = {\n\t\tlimit = { NOT = { has_global_flag = zin_velkhar_body_destroyed } }'), 'idempotent');
+  assert(body.includes('remove_country_leader_role') && body.includes('remove_unit_leader_role') && body.includes('zin_velkhar_steward_rule = yes') && body.includes('zin_dominion_broken_host') && body.includes('zin_dominion_end_compact = yes'));
   assert(!/kill_country_leader|retire_country_leader|remove_character|set_character_flag = zin_dead/.test(allScript), 'the character is not killed: his fate is not stated');
   assert(body.includes('set_variable = { zin_dominion_strength = 25 }'));
 });
 
-test('Volgan: the Abyss Host unlocks its sub-unit first; the Grave Host uses the warfare sub-unit; the war on Mirolon is called, not declared here', () => {
+test('Velkhar: the Abyss Host unlocks its sub-unit first; the Grave Host uses the warfare sub-unit; the war on Mirolon is called, not declared here', () => {
   const core = text('common/scripted_effects/zin_dominion.txt');
-  const abyss = core.slice(core.indexOf('zin_volgan_spawn_abyss_host = {'));
+  const abyss = core.slice(core.indexOf('zin_velkhar_spawn_abyss_host = {'));
   assert(abyss.indexOf('unlock_subunit = zin_abyss_folk') < abyss.indexOf('create_unit') && abyss.includes('count = 2'));
   assert(core.includes('zin_the_dead_revenant = { x = 0 y = 0 }') && core.includes('division_names_group = ZIN_HOSTS_GRAVE_HOSTS'));
   assert.equal((core.match(/zin_the_dead_revenant = \{ x =/g) ?? []).length, 8, 'eight companies');
@@ -286,11 +286,11 @@ test('Volgan: the Abyss Host unlocks its sub-unit first; the Grave Host uses the
   assert.equal(declares, 2, 'only the Parim war of the march and the clash with Zol');
   assert(!/declare_war_on/.test(text('common/scripted_effects/zin_dominion_pulse.txt')) && !/declare_war_on/.test(text('common/decisions/zin_dominion.txt')));
   const start = core.slice(core.indexOf('zin_dominion_war_started = {'), core.indexOf('zin_dominion_mirolon_falls = {'));
-  assert(start.includes('zin_volgan_patience_of_ages') && start.includes('days = 120') && start.includes('days = 180') && start.includes('zin_dominion_caught_unready') && start.includes('zin_dominion_forewarned'));
+  assert(start.includes('zin_velkhar_patience_of_ages') && start.includes('days = 120') && start.includes('days = 180') && start.includes('zin_dominion_caught_unready') && start.includes('zin_dominion_forewarned'));
   for (const e of ['zin_dominion.10', 'zin_dominion.11', 'zin_dominion.12', 'zin_dominion.13', 'zin_dominion.14', 'zin_dominion.15', 'zin_dominion.16', 'zin_dominion.17', 'zin_dominion.18', 'zin_dominion.19', 'zin_dominion.23', 'zin_dominion.24']) assert(!defined('event').has(e), `${e} is the events slice's`);
 });
 
-test('Volgan: Mirolon\'s pass forts rise by the spec\'s formula; thresholds fire once', () => {
+test('Velkhar: Mirolon\'s pass forts rise by the spec\'s formula; thresholds fire once', () => {
   const core = text('common/scripted_effects/zin_dominion.txt');
   const forts = core.slice(core.indexOf('zin_mirolon_raise_pass_forts = {'), core.indexOf('zin_mirolon_add_passes = {'));
   assert(forts.includes('set_temp_variable = { zin_mirolon_t_level = 1 }') && forts.includes('zin_mirolon_t_cut = 20') && forts.includes('value = 6 compare = less_than'));
@@ -301,10 +301,10 @@ test('Volgan: Mirolon\'s pass forts rise by the spec\'s formula; thresholds fire
   assert(proof.includes('multiply_temp_variable = { zin_mirolon_t_gain = 2 }') && proof.includes('zin_mirolon_unheeded_warnings') && proof.includes('zin_dominion.27'));
 });
 
-test('Volgan: the rules, the stirring event, the tributary friend and the compact', () => {
+test('Velkhar: the rules, the stirring event, the tributary friend and the compact', () => {
   const rules = text('common/game_rules/zin_dominion.txt');
   assert(rules.includes('group = RULE_GROUP_ZIN') && rules.indexOf('name = UNRESOLVED') < rules.indexOf('name = STIRRING'));
-  assert(rules.indexOf('default = {\n\t\tname = DEFAULT') > rules.indexOf('zin_rule_volgan_early_war'), 'early war starts with DEFAULT');
+  assert(rules.indexOf('default = {\n\t\tname = DEFAULT') > rules.indexOf('zin_rule_velkhar_early_war'), 'early war starts with DEFAULT');
   const ev = text('events/zin_dominion.txt');
   const stirring = ev.slice(ev.indexOf('id = zin_dominion.25'));
   assert(stirring.slice(0, stirring.indexOf('immediate')).includes('option = STIRRING'), 'event 25 can never fire with the default rule');
@@ -315,15 +315,15 @@ test('Volgan: the rules, the stirring event, the tributary friend and the compac
   assert.equal([...allScript.matchAll(/zin_dominion\.14/g)].length >= 1 && !defined('event').has('zin_dominion.14'), true);
 });
 
-test('Volgan: the envoys, the Dark Lands acceptance table and the sworn limit', () => {
+test('Velkhar: the envoys, the Dark Lands acceptance table and the sworn limit', () => {
   const ev = text('events/zin_dominion.txt');
   const e8 = ev.slice(ev.indexOf('id = zin_dominion.8'), ev.indexOf('id = zin_dominion.9'));
   for (const t of ['zin_goldoroth_refuses_masters', 'zin_goldoroth_seeks_the_south', 'zin_dark_hold_under_cocanoor', 'zin_dark_hold_in_moot', 'zin_dark_hold_fears_cocanoor', 'zin_dark_took_southern_gifts', 'zin_dark_hold_at_war_with_goldoroth']) assert(e8.includes(t), t);
-  assert(e8.includes('base = 20') && e8.includes('factor = 0') && e8.includes('zin_volgan_envoys_received'));
+  assert(e8.includes('base = 20') && e8.includes('factor = 0') && e8.includes('zin_velkhar_envoys_received'));
   assert(e8.includes('zin_dominion_t_sworn') && e8.includes('value = 3 compare = less_than'), 'at most three sworn');
   const dec = text('common/decisions/zin_dominion.txt');
   const env = dec.slice(dec.indexOf('zin_dominion_send_envoys = {'));
-  assert(env.includes('days_remove = 30') && env.includes('days_re_enable = 180') && env.includes('cost = zin_volgan_envoy_cost'));
+  assert(env.includes('days_remove = 30') && env.includes('days_re_enable = 180') && env.includes('cost = zin_velkhar_envoy_cost'));
 });
 
 test('Decisions: every decision has allowed, a cost or custom cost, an icon sprite and a description; targeted ones have a target trigger', () => {
@@ -361,8 +361,8 @@ test('Windows: the three panels exist under the interface spec\'s names; every e
   assert(sg.includes('ai_enabled = { always = no }') && !/(^|\s)ai_weights\s*=/.test(sg), 'the AI never opens a panel');
 });
 
-test('Windows: no panel text names a secret, and the Dominion window never says what became of Volgan', () => {
-  for (const [k, v] of Object.entries(locEntries)) if (/^ZIN_(DOM|WATCH|STRAIT)/.test(k)) { assert(!/Afrit|Eindil|Hidden Council/.test(v), k); assert(!/is dead|survives|lives on|his spirit/i.test(v), k); }
+test('Windows: no panel text names a secret, and the Dominion window never says what became of Velkhar', () => {
+  for (const [k, v] of Object.entries(locEntries)) if (/^ZIN_(DOM|WATCH|STRAIT)/.test(k)) { assert(!/Afrit|Einar|Hidden Council/.test(v), k); assert(!/is dead|survives|lives on|his spirit/i.test(v), k); }
   assert(locEntries.ZIN_DOM_T1_BROKEN === 'What remains of the Lord of the Ember Lands is not known.');
 });
 

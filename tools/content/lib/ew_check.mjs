@@ -34,7 +34,7 @@ export function structureProblems(data, pictures) {
       }
       if (e.checkpoint !== undefined && e.options?.[0]?.hist) p('a checkpoint event must list its non-committal option first (C9)');
       if (e.checkpoint !== undefined && !e.options?.some(o => o.hist)) p('a checkpoint event needs a hist option');
-      if (e.mtth && !(ns === 'zin_eindil' && e.hidden)) p('only the hidden journey pulse may use mean_time_to_happen (C5)');
+      if (e.mtth && !(ns === 'zin_einar' && e.hidden)) p('only the hidden journey pulse may use mean_time_to_happen (C5)');
       const pic = pictures.get(e.picture);
       if (!pic) { p(`picture ${e.picture} is not in presentation-cells.json`); continue; }
       if (kind === 'news' && !['both', 'news'].includes(pic.crop)) p(`news picture ${e.picture} has no news crop`);
@@ -60,7 +60,7 @@ export function referenceProblems(data, out) {
     if (!e.fired_by && !e.mtth) probs.push(`${id} is fired by no one`);
   }
   for (const id of ext) if (own.has(id)) probs.push(`${id} is listed as external but this module defines it`);
-  const ownEffects = new Set(Object.keys(data.meta.eindil?.effects ?? {}));
+  const ownEffects = new Set(Object.keys(data.meta.einar?.effects ?? {}));
   const extEffects = new Set(data.meta.externals?.effects ?? []);
   for (const f of out.W.used.effects) if (!ownEffects.has(f) && !extEffects.has(f)) probs.push(`effect ${f} is called but neither defined here nor listed in externals.effects`);
   return probs;
@@ -77,7 +77,7 @@ const keyEvent = key => { const m = key.match(/^(zin_[a-z]+)\.(\d+)\.(.+)$/); re
 export async function textProblems(data, locs) {
   const out = [], rs = await rules(), meta = data.meta, sec = meta.secret ?? {};
   const hub = new Set(sec.hubEvents ?? []), phrases = (sec.forbiddenPhrases ?? []).map(f => ({ re: new RegExp(f.re, 'i'), why: f.why }));
-  const preNaming = new Set(sec.preNamingEindil ?? []);
+  const preNaming = new Set(sec.preNamingEinar ?? []);
   const byId = new Map(NAMESPACES.flatMap(ns => eventsOf(data, ns).map(e => [`${ns}.${e.id}`, e])));
   for (const [ns, loc] of Object.entries(locs)) {
     for (const [key, value] of Object.entries(loc)) {
@@ -95,9 +95,9 @@ export async function textProblems(data, locs) {
       if (!privileged && /\bAfrit\b|\bHidden Council\b|Kingdom Behind the Throne/.test(shown)) out.push(`${key}: names Afrit or the Council where the secret holds (C1)`);
       if (!privileged && /demon/i.test(shown) && /Deliverer/i.test(shown)) out.push(`${key}: calls the Deliverer a demon`);
       const mayName = ev.named === true;
-      if (!mayName && /\bEindil\b|\bEin\b/.test(shown)) out.push(`${key}: names Eindil before he is named (C2)`);
-      if (mayName && k.ns === 'zin_eindil' && preNaming.has(k.id)) out.push(`${key}: ${eid} can fire before the naming and may not say Eindil`);
-      if (eid === 'zin_eindil.83' && /brother/i.test(shown)) out.push(`${key}: the warning never says brother (D3)`);
+      if (!mayName && /\bEinar\b|\bEin\b/.test(shown)) out.push(`${key}: names Einar before he is named (C2)`);
+      if (mayName && k.ns === 'zin_einar' && preNaming.has(k.id)) out.push(`${key}: ${eid} can fire before the naming and may not say Einar`);
+      if (eid === 'zin_einar.83' && /brother/i.test(shown)) out.push(`${key}: the warning never says brother (D3)`);
       if (/\b(Ein)\b/.test(shown) && !mayName) out.push(`${key}: Ein before the naming`);
     }
   }

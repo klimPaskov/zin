@@ -26,7 +26,7 @@ The adopted core is short.
 Great realms of men stood before Aen, and none had one crown over all men.
 Muzerar sank because its mothers overdrew the land's magic.
 What broke Tarkia's bridge stays a mystery, with the temple and elven tellings in rivalry.
-The Kalioth Crown ruled Herez, Noleksun and the South Pass for about a century under Volgan, and Erco may take its diadem in play, rare and risky.
+The Kalioth Crown ruled Herez, Noleksun and the South Pass for about a century under Velkhar, and Erco may take its diadem in play, rare and risky.
 Tromahrim lies under the Sea of Monsters, and a Sea-Door can be opened at great risk.
 The Sunfields fell to lengthening winters.
 Dates before Aen appear in game text only as "long before Aen".
@@ -38,7 +38,7 @@ Nothing in K64 answers an open question of the vault (section 6 below).
 ## Ground rules
 
 - **Aen made the first united kingdom of men (E).** No fallen realm of men had one crown over many peoples of men. Muzerar was ruled by a moot of mothers and had no crown. Tarkia and the Sunfields lie so far back, and so far from the Middle Lands, that they were realms of other peoples of men.
-- **Open questions stay open (O).** What "Ainu" means, where Dardan was, why Zol's Mistake is called a mistake, which god Volgan served, where the dwarves first came from, whether the Gala and Sunhot elves are kin, how Eindil came to sleep, who built Castle Yeldenne, who carved Aen's name in the shrine beneath the tide, and how Aen was born. No realm answers them.
+- **Open questions stay open (O).** What "Ainu" means, where Dardan was, why Zol's Mistake is called a mistake, which god Velkhar served, where the dwarves first came from, whether the Gala and Sunhot elves are kin, how Einar came to sleep, who built Castle Yeldenne, who carved Aen's name in the shrine beneath the tide, and how Aen was born. No realm answers them.
 - **No exact age of any being (E, V23).** Dates are given for events and never for the life of a being. The Eldest Cairn's count measures years since an event, and a succession of keepers lays it.
 - **The Magical Lands were never conquered (E), and the Dark Lands were never one nation (E).** No fallen realm is placed in the Dark Lands, in Zol's Mistake or in the burning lands beyond the South Lands (K25).
 - **Aenor reached the West Lands only by ship (E).** The drowned Low Country never joined the West Lands to the Middle Lands, because the Blue Sea always lay between them.
@@ -50,7 +50,7 @@ Nothing in K64 answers an open question of the vault (section 6 below).
 | --- | --- | --- | --- | --- | --- |
 | **Muzerar**, the Low Country (P) | CUR, BLO, ORH, HIR, AEN, HOO | Orran-speaking men, with the hill giants as partners | the Age of Kingdoms, about 1,500 to 900 BA | the overdraw of the land's magic, the Long Settling and the Night of the Sea, 620 BA | a tongue, the cord law, the tide customs, the count in stone |
 | **Tarkia**, the Bridge Kingdom (P) | ALR, DLB, LUV, ELD, LCC, NOL | the one Eastern people before the roads | deep antiquity, about 3,000 to 2,300 BA | the War of the Two Shores and the Breaking, about 2,300 to 2,250 BA | the Eastern tongues, the stair, the treaty of passage |
-| **Rhabtarkia**, the Kalioth Crown (P) | ERC, PLO, MIE, PON, HER, NOL, ALR | Alerhic-speaking mountain kings and their mine-folk | the First Age, height about 1A 900 to 1500 | it took Volgan's side, and died with him at Dardan; the Kalioth kings fell in 2A 12 | the Kalioth halls, the diadem in the wall, the Black Tribute in the chronicles |
+| **Rhabtarkia**, the Kalioth Crown (P) | ERC, PLO, MIE, PON, HER, NOL, ALR | Alerhic-speaking mountain kings and their mine-folk | the First Age, height about 1A 900 to 1500 | it took Velkhar's side, and died with him at Dardan; the Kalioth kings fell in 2A 12 | the Kalioth halls, the diadem in the wall, the Black Tribute in the chronicles |
 | **Gromatrak**, the Stone Road (P) | KUN, HRA, BRU, GRO | the dwarves of every great range, as one realm | the Age of Kingdoms to the end of the First Age | the Letting-In of the Sea, which drowned Tromahrim | one tongue in four holds, four Sea-Doors |
 | **Margorodai**, the Sea-Roads (P) | ADE, RAE, PLL, NND, SEI, LEN, SNT, BEN | the Tritonic chart-islanders | about 1A 1100 to 1675 | the Grey Breath at Halgohavnai, then the gale of 2A 904 | the charts, the banks-court, the strong-room, the Lens's lamp |
 | **Heulufaenn**, the Sunfields (P) | CLD, KVI, HOR, FEA, GNW | the proto-Boreal men of the north-west | deep antiquity, about 3,500 to 2,500 BA | the long winters, over about a thousand years | the shared Boreal words, the Winter Hearth, the Neck Road |
@@ -184,8 +184,8 @@ Noleksun's ditches under its fields.
 
 **Extent at its height.** The southern East, from the Kalioth and the Plutondo valley over the slopes of the Smoking Teeth, the Hardtmuth passes and the northern wells of the South Lands, and through the Melty Pass along the edge road to eastern provinces that sent tribute over the glacier.
 The empire never held Alerhia's river crown or the towns of the Lake Road.
-From about 1A 1500, as Volgan's ally, it held the south-east of the Middle Lands, the downs of Herez and Noleksun and the South Pass, for about a century (adopted, K64).
-Volgan formed alliances with rulers of the eastern and southern lands, and Herez is the march that first feels Volgan's march north.
+From about 1A 1500, as Velkhar's ally, it held the south-east of the Middle Lands, the downs of Herez and Noleksun and the South Pass, for about a century (adopted, K64).
+Velkhar formed alliances with rulers of the eastern and southern lands, and Herez is the march that first feels Velkhar's march north.
 
 **People.** Alerhic-speaking mountain kings, lords of mines and iron, who ruled mine-folk, Noric desert tribes and the pass-houses of the Hardtmuth.
 It was a fortress empire of heavy horse, iron, slave-worked mines and walled upland cities.
@@ -193,9 +193,9 @@ Its kings called themselves the restorers of the Bridge Kingdom and swore to rej
 
 **What made it great.** The greatest eastern power between the Bridge Kingdom and the caravan roads, a road over a glacier pass that nobody has kept since, a name for iron and siege-craft, and the only eastern realm that ruled land in the Middle Lands after the Bridge broke.
 
-**How it fell.** To rejoin the shores its kings took Volgan's side and paid the Black Tribute, which Alerhia refused in 1A 1214.
-Volgan's victories gave them the south-eastern Middle Lands.
-At Dardan their host stood with Volgan's and died there.
+**How it fell.** To rejoin the shores its kings took Velkhar's side and paid the Black Tribute, which Alerhia refused in 1A 1214.
+Velkhar's victories gave them the south-eastern Middle Lands.
+At Dardan their host stood with Velkhar's and died there.
 After Dardan their western garrisons starved, and in 2A 12 the mine-lords of the southern mountains shut the passes against the beaten host and besieged the last king in his hall, and Erco was founded on the ruin.
 The provinces beyond the Melty Pass fell silent. **Open (kept):** what became of them stays a mystery.
 
@@ -203,7 +203,7 @@ The provinces beyond the Melty Pass fell silent. **Open (kept):** what became of
 The last king's iron diadem, walled up in the hall of Barzoth by mine-lords who would neither wear it nor melt it.
 The glacier road over the Melty Pass.
 The Black Tribute in the Alerhic chronicles.
-Miaed's pass-houses, which sold water and guides to Volgan's eastern clients.
+Miaed's pass-houses, which sold water and guides to Velkhar's eastern clients.
 In Herez and Noleksun, a word for eastern raiders and the stone forts that the occupiers built on the downs.
 
 **The diadem in play.** Erco may take the diadem out of the wall. The adopted routes are three: walling it up again, which keeps the realm's peace; melting it, which keeps the mine-lords' oath of 2A 12; and wearing it, which makes the realm a rare and risky claimant to the Kalioth crown. The choice is a play matter, and the knowledge layers below keep its consequences for the mechanic spec.
@@ -223,7 +223,7 @@ In Herez and Noleksun, a word for eastern raiders and the stone forts that the o
 
 | Layer | What it holds |
 | --- | --- |
-| Authorial truth (P) | the Kalioth Crown ruled Herez, Noleksun and the South Pass under Volgan for about a century. |
+| Authorial truth (P) | the Kalioth Crown ruled Herez, Noleksun and the South Pass under Velkhar for about a century. |
 | Belief | the miners of Erco say that the wall in Barzoth's hall is one no miner is allowed to strike. |
 | Mystery (kept) | the provinces beyond the Melty Pass. |
 | Gated by play | the diadem's fate, which the shafts reveal. |
@@ -243,7 +243,7 @@ The realm says nothing about where the dwarves first came from, which stays open
 **What made it great.** It is the only realm that ever spanned three landmasses, and a dwarf could walk from the West Lands to the North Lands without seeing the sky.
 It sold iron to Aenor through the Western Gate and sent its engineers to Dardan.
 
-**How it fell.** In Volgan's war the Damned Spirits rose from beneath the mountains and came into the Stone Roads.
+**How it fell.** In Velkhar's war the Damned Spirits rose from beneath the mountains and came into the Stone Roads.
 The Deep King ordered the roads under the sea broken and the sea let in, and Tromahrim drowned with the spirits inside it, while Kunhrim's delvers collapsed the tunnels at Dardan.
 The four holds were cut off from one another and have had no Deep King since.
 Who gave the order is disputed: Kunhrim says the Deep King ordered it, and the western holds say Kunhrim's lords urged it to save their own gate.
@@ -375,12 +375,12 @@ Game text shows them only as "long before Aen" (see the next section).
 | about 1A 500 | the Kalioth kings rise | Rhabtarkia | P |
 | about 1A 820 | Margorodai is sworn at Halgohavnai | Margorodai | P |
 | about 1A 1000 | the Kalioth kings proclaim Rhabtarkia | Rhabtarkia | P |
-| 1A 1150 | Volgan invades Mirolon | (existing) | E, date P |
+| 1A 1150 | Velkhar invades Mirolon | (existing) | E, date P |
 | 1A 1214 | Alerhia refuses the Black Tribute; the Kalioth kings pay it | Rhabtarkia | P |
 | about 1A 1500 to 1675 | Kalioth garrisons hold Herez, Noleksun and the South Pass | Rhabtarkia | P |
 | late 1A | the Damned Spirits rise and the Letting-In drowns Tromahrim | Gromatrak | E rising, P Letting-In |
 | late 1A | Margorodai's fleets supply the Grand Alliance | Margorodai | E supply, P league |
-| by 1A 1675 | Dardan, where the Kalioth host dies with Volgan's | Rhabtarkia | E battle, P host |
+| by 1A 1675 | Dardan, where the Kalioth host dies with Velkhar's | Rhabtarkia | E battle, P host |
 | 2A 12 | the fall of the Kalioth kings and the founding of Erco | Rhabtarkia | P |
 | about 2A 40 to 130 | the Grey Breath at Halgohavnai and the empty harbours | Margorodai | P |
 | 2A 130 | corsairs take Straton | Margorodai | P |

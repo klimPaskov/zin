@@ -7367,6 +7367,8 @@ zin_chr_resolve_page = {
 		if = { limit = { check_variable = { n = zin_chr_tpage } } set_variable = { zin_chr_apage = 2 } }
 		add_to_temp_variable = { n = 1 }
 		if = { limit = { check_variable = { n = zin_chr_tpage } } set_variable = { zin_chr_apage = 3 } }
+		add_to_temp_variable = { n = 1 }
+		if = { limit = { check_variable = { n = zin_chr_tpage } } set_variable = { zin_chr_apage = 4 } }
 	}
 	if = {
 		limit = { check_variable = { zin_chr_entry = 608 } }

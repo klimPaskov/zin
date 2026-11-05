@@ -42,7 +42,7 @@ The replacement of `names.mjs` is specified in [06_languages.md](06_languages.md
 
 ## 3. Characters and ruler naming
 
-- **Rulers.** `characters.mjs` stops reading syllable pools and calls `resolveName` with kind `given_m` or `given_f`, then the culture's house style. Ruler titles come from `person.titles`. The canon rulers (the Golden King, Volgan, the Will of Zol, Aurevan the Deliverer, Horos, King Lorien) keep their fixed ids and names. Named councillors of the characters spec keep their names; where a name in [02_characters.md](../02_lore/02_characters.md) does not fit its culture's language, the characters spec gives the language-driven alternative in the Chronicle notes and the owner decides.
+- **Rulers.** `characters.mjs` stops reading syllable pools and calls `resolveName` with kind `given_m` or `given_f`, then the culture's house style. Ruler titles come from `person.titles`. The canon rulers (the Golden King, Velkhar, the Will of Zol, Aurevan the Deliverer, Horos, King Lorien) keep their fixed ids and names. Named councillors of the characters spec keep their names; where a name in [02_characters.md](../02_lore/02_characters.md) does not fit its culture's language, the characters spec gives the language-driven alternative in the Chronicle notes and the owner decides.
 - **Sex and age.** Rulers of Great Folk never expire ([03_peoples.md](../00_foundation/03_peoples.md)); rulers of men draw an age from the culture (Gala and Sunhot rulers are old; Steppe Riders young; Wall-Folk middle-aged).
 - **Do-not-generate list.** The Golden King's own name, the King of Demons, Zol's administrator, Roka's people, the dwarves, the angels and every New God but Glernaen have no entry in any language.
 - **Hearth-names.** Not in the game; text may mention that Aenorans have them.
@@ -178,7 +178,7 @@ U = unique to the culture; V = variant of a shared kit; S = shared. "Names" is a
 | Ice Giants of Titanos | 3 | Giants | U | V 4 | V grammar | V region + faith | V giant | S ice_hall | S region | S shared tree | group entry | 1 | V slow_bass |
 | Yeti Clans | 2 | Yeti | U | U 8 | U grammar | U culture | V yeti | V cave_home | V region | V flavour | 1 entry | 2 | U northern_throat |
 | Ents of Kilinti | 2 | Ents | U | U 8 | U grammar | U culture | V ent | V grove | V region | V flavour | 1 entry | 2 | U slow_bass |
-| Grave Hosts of Volgan | 1 | The dead | U | U 12 | U grammar | U culture + faith | U dead | U black_fortress | U | U branch | 2 entries | 3 | U dread |
+| Grave Hosts of Velkhar | 1 | The dead | U | U 12 | U grammar | U culture + faith | U dead | U black_fortress | U | U branch | 2 entries | 3 | U dread |
 | Zol's Dead | 1 | The dead | U | U 12 | U grammar | U culture + faith | U dead | U black_ruin | U | U branch | 2 entries | 3 | U dread |
 | Netherborn | 2 | Demons | U | U 8 | U grammar | U culture | V demon | V obsidian_hall | V region | V flavour | 1 entry | 2 | U dread |
 
@@ -210,9 +210,9 @@ U = unique to the culture; V = variant of a shared kit; S = shared. "Names" is a
 8. **Determinism.** Two builds give identical `names_resolved.json`, `state_population.json` and culture flags.
 9. **Label check.** The bible, the language file and this spec carry no TODO or TBD, and every proposal is either unmarked in a proposal table or marked P.
 
-**Status, 19 October 2026:** checks 1 (leak, with the signature measured on places and on the pools as far as each language's dictionary allows), 6 (the reserved vault names in `data/world/reserved_names.json`, the superseded names and the banned substrings `zol`, `volgan` and `afrit`; the descriptive do-not-generate entries have no name to match) and 7 (the substrings of `names.mjs`, the modern blocklist and `data/banned_words.json`) are built in `tools/content/checks/names_check.mjs` and fail the build; the same file checks Windows-1252, the 250-and-250 reference run and the relatedness of each family by its sound laws. Checks 2 to 5, 8 (`names_resolved.json` and `state_population.json` do not exist yet; `names_report.json` is deterministic and tested) and 9 are not built.
+**Status, 19 October 2026:** checks 1 (leak, with the signature measured on places and on the pools as far as each language's dictionary allows), 6 (the reserved vault names in `data/world/reserved_names.json`, the superseded names and the banned substrings `zol`, `velkhar` and `afrit`; the descriptive do-not-generate entries have no name to match) and 7 (the substrings of `names.mjs`, the modern blocklist and `data/banned_words.json`) are built in `tools/content/checks/names_check.mjs` and fail the build; the same file checks Windows-1252, the 250-and-250 reference run and the relatedness of each family by its sound laws. Checks 2 to 5, 8 (`names_resolved.json` and `state_population.json` do not exist yet; `names_report.json` is deterministic and tested) and 9 are not built.
 
-### Linux run (start as Aenor, Lerendor, Noris, Coldor, the Magical Forest, Volgan)
+### Linux run (start as Aenor, Lerendor, Noris, Coldor, the Magical Forest, Velkhar)
 
 1. A console read of `zin_culture_*`, `zin_language_*` and `zin_faith_*` on the six countries returns the table values.
 2. The state list of each country shows language-driven state and victory-point names with no `District` name.

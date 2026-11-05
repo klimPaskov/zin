@@ -4,16 +4,16 @@
 
 ## Purpose
 
-Aenor is the centre of the story. At the start it is rich, strong and at peace, and rotten inside. This spec defines the systems that make that true in play and carry Aenor from the peaceful year of 4A 1748 to Eindil's coronation in 4A 1760, or to another ending:
+Aenor is the centre of the story. At the start it is rich, strong and at peace, and rotten inside. This spec defines the systems that make that true in play and carry Aenor from the peaceful year of 4A 1748 to Einar's coronation in 4A 1760, or to another ending:
 
 1. **The Golden Court:** the King's extravagance, measured by `zin_court_corruption`.
 2. **Temple Favour:** the Hidden Council's grip on the government, `zin_council_influence`, as Aenor sees it.
 3. **The Concord charters:** the 26 dominions of the Middle Kingdom Concord, their charters and `zin_concord_loyalty`.
-4. **The Lost Cause:** the King's league against the dark, which can stay an ornament, become the Concord's shield or become Eindil's army.
+4. **The Lost Cause:** the King's league against the dark, which can stay an ornament, become the Concord's shield or become Einar's army.
 5. **The death clock:** the hidden countdown to the Golden King's murder.
 6. **The Empty Throne:** the four-camp succession war after his death.
 7. **Civil wars and dynamic countries:** how the camps become countries.
-8. **The abandoned throne, the hailed king and the Crown of Aen:** Afrit's flight, Eindil's return and his crowning.
+8. **The abandoned throne, the hailed king and the Crown of Aen:** Afrit's flight, Einar's return and his crowning.
 
 The focus tree that drives these systems is [../05_focus_trees/major/aenor.md](../05_focus_trees/major/aenor.md). The story events around them are [../06_events/01_golden_king_and_succession.md](../06_events/01_golden_king_and_succession.md). Shared names come from [00_shared_contract.md](00_shared_contract.md) and [00_contract_additions.md](00_contract_additions.md). The Hidden Council's side of every moment below is [afrit_hidden_council.md](afrit_hidden_council.md).
 
@@ -24,19 +24,19 @@ The focus tree that drives these systems is [../05_focus_trees/major/aenor.md](.
 | The Golden King is a famously bad king: greedy, sells offices, rewards flatterers, keeps a strong army, rules badly; strong institutions keep Aenor running | established | *Golden King*, compendium |
 | The Golden King founds and first leads the Lost Cause, against dark powers and for prestige | established | *The Lost Cause* |
 | The Golden King is Afrit's puppet; Afrit secretly engineers his death; the killer stays hidden until uncovered | established | *Golden King*, compendium |
-| After his death a succession war involves the Golden Court, the Free Dominions, Afrit's supporters and Eindil's popular host; the victor is a possible ending, not settled history | established | *Kingdoms Factions and Conflicts* |
+| After his death a succession war involves the Golden Court, the Free Dominions, Afrit's supporters and Einar's popular host; the victor is a possible ending, not settled history | established | *Kingdoms Factions and Conflicts* |
 | Afrit is proclaimed King of Aenor under his public name; most obey; dissenters are silenced | established (public name Aurevan proposed) | *The Fourth Age of Aoaz* |
 | Afrit leaves a council member in charge of Aenor while he goes north | established (name Merovan proposed) | *Afrits Hidden Council* |
-| The Lost Cause survives in altered form; court branches suppress Eindil, frontier and scholarly branches help him | established direction; branch detail proposed | *The Lost Cause* |
+| The Lost Cause survives in altered form; court branches suppress Einar, frontier and scholarly branches help him | established direction; branch detail proposed | *The Lost Cause* |
 | Westerners take the capital; Afrit abandons Aenor for an eastern host | established | *Fourth Age Canon Register* |
-| Survivors hail Eindil; he is crowned King of Aenor after Afrit's death, ending the Fourth Age | established | *The Fourth Age of Aoaz* |
+| Survivors hail Einar; he is crowned King of Aenor after Afrit's death, ending the Fourth Age | established | *The Fourth Age of Aoaz* |
 | Aenor leads the Middle Kingdom Concord of 26 satellites; Cursed Lands and Bloody Forest resist | established working table | *Great Powers and Relations* |
 | The Charters of Parim (4A 3), the Lost Cause founded 4A 1741, the Golden Court completed 4A 1733, the King's death in Mistfall 4A 1750 | proposed dates | *Fourth Age Chronology* |
-| Start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| Start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | Prince Eronel of Arcedor, a collateral cousin, is the Golden Court's candidate | proposed | [02_lore/02_characters.md](../02_lore/02_characters.md); owner's short list 2 |
 | Every number, variable, threshold, charter type, camp mechanic, collective leader and event below | **proposed** | this spec |
 
-Open in the vault and kept open here: the Golden King's personal name, relatives and heirs of his body; who Merovan really is and his fate; whether the Lost Cause formally survives the final war; what becomes of the Golden King's faction and Afrit's followers after the coronation; what the Necklace of the Abyss does to Eindil. Text never answers these. The riders' land is written **Hunhun** (owner's short list 15, proposal).
+Open in the vault and kept open here: the Golden King's personal name, relatives and heirs of his body; who Merovan really is and his fate; whether the Lost Cause formally survives the final war; what becomes of the Golden King's faction and Afrit's followers after the coronation; what the Necklace of the Abyss does to Einar. Text never answers these. The riders' land is written **Hunhun** (owner's short list 15, proposal).
 
 ## Decisions applied
 
@@ -53,8 +53,8 @@ Open in the vault and kept open here: the Golden King's personal name, relatives
 | N12 | `zin_golden_king_plot_exposed` is the one exposure flag and `zin_aenor_expose_plot` the one exposure path (section 5). |
 | N14 | The Faithful camp and a crowned Aenor of the Faithful are Light (`zin_light_sanctuary`) until `zin_afrit_revealed`, Shadow after; never `zin_dom_divine` before the reveal (section 6). |
 | N15 | The King dies only when the Council's `zin_afrit_regicide_ready` and this spec's clock both allow; `zin_reign.19` fires one day before the scheduled death (section 5). |
-| O1, S2 | Eindil moves to an Aenor realm only at his coronation: hailing him changes no leader (section 8). |
-| O4 | The stranger's warning is the journey's `zin_eindil.82`; this spec has no warning event of its own. |
+| O1, S2 | Einar moves to an Aenor realm only at his coronation: hailing him changes no leader (section 8). |
+| O4 | The stranger's warning is the journey's `zin_einar.82`; this spec has no warning event of its own. |
 | O8 | Mirolon is not a Lost Cause member at the start: Parim laughed at its envoy (Mirolon tree). |
 | E1 | Scripted effects take no parameters: arguments compile to `zin_arg_<name>` (codes in "Scripted effects"). |
 | E2 | Every event sets `timeout_days = 30`; a human-facing checkpoint event lists its non-committal option first and the historical option second. |
@@ -70,13 +70,13 @@ Open in the vault and kept open here: the Golden King's personal name, relatives
 | --- | --- | --- |
 | 1 Thaw 1748 – Mistfall 1750 | The Golden King; Chancellor Merovan holds the seals | Court, treasury, Concord charters, the Lost Cause, temples, army. Peaceful. The death clock runs unseen. |
 | Mistfall 1750, 30 days | Interregnum ("the Thirty Days") | Choose and back one of the four camps; the others may rise |
-| 1750 – 1756 (historical) | The Deliverer's Faithful under Aurevan | The Deliverer's Crown branch; the Free Dominions drift; Eindil's warnings (1754) |
+| 1750 – 1756 (historical) | The Deliverer's Faithful under Aurevan | The Deliverer's Crown branch; the Free Dominions drift; Einar's warnings (1754) |
 | 1755 – | Any | The War of the Last Crowns: Aenor Beset |
 | 1756 (historical) | The Captains' Regency after Afrit's flight | Hold on; send for the stranger |
-| 1757 – 1760 (historical) | Eindil, the Hailed King | The King Without a House branch; retake Parim |
-| 1760 (historical) | Eindil crowned | The Crown of Aen |
+| 1757 – 1760 (historical) | Einar, the Hailed King | The King Without a House branch; retake Parim |
+| 1760 (historical) | Einar crowned | The Crown of Aen |
 
-Nothing in the first period reveals Afrit, shows Eindil or starts a great war. Every war branch unlocks from a story flag or a deliberate choice.
+Nothing in the first period reveals Afrit, shows Einar or starts a great war. Every war branch unlocks from a story flag or a deliberate choice.
 
 ### 1. The Golden Court: `zin_court_corruption`
 
@@ -137,7 +137,7 @@ The Charters of Parim (4A 3, proposed) bind the dominions to the crown as self-g
 
 | Dominion | States | People | Ideology | Loyalty | Charter | Note |
 | --- | ---: | --- | --- | ---: | --- | --- |
-| Selen | 7 | men | Light | 45 | Old | Rangers; Alleria; the Lost Cause's frontier hub; the Concord's counterweight |
+| Selen | 7 | men | Light | 45 | Old | Rangers; Luisa; the Lost Cause's frontier hub; the Concord's counterweight |
 | Noleksun | 8 | men | Wild | 40 | Old | South-eastern frontier confederacy |
 | Konori | 5 | men | Wild | 55 | Old | Eastern steppe |
 | Herez | 5 | men | Wild | 50 | Old | Southern marches |
@@ -232,11 +232,11 @@ Three paths, recorded as **global** flags because other specs read them:
 | --- | --- | --- | --- |
 | Ornament | none | default | The King's vanity. Its spirit gives prestige only. |
 | Shield of the Concord | `zin_lost_cause_shield` | Focus *The Shield of the Concord* (`zin_aenor_raise_lost_cause_shield`) | Shield Charters open at once. The faction part waits for the succession (S3): while the Golden King lives the effect sets the country flag `zin_aenor_shield_pending`; zin_aenor.200 then renames the Concord faction **The Lost Cause** (`set_faction_name`) and opens the targeted decision **Call [Crown] to the Shield** (`zin_aenor_invite_to_shield`: an honorary crown joins the faction; AI accepts by opinion and threat). If the King is already dead, both happen at once. |
-| Eindil's army | `zin_lost_cause_with_eindil` | Focus *The Lost Cause Reborn*, the Host branch *Son of Ein, Son of Aen*, or the journey's *Give the Lost Cause to the Heir* | The frontier companies and scholars follow Eindil; Host support +20; the league's lord becomes Eindil's host (diplomacy spec); feeds the Lost Cause ending (world systems) |
+| Einar's army | `zin_lost_cause_with_einar` | Focus *The Lost Cause Reborn*, the Host branch *Son of Ein, Son of Aen*, or the journey's *Give the Lost Cause to the Heir* | The frontier companies and scholars follow Einar; Host support +20; the league's lord becomes Einar's host (diplomacy spec); feeds the Lost Cause ending (world systems) |
 
-Scripted trigger `zin_lost_cause_exists`: the faction named The Lost Cause exists, that is `zin_lost_cause_shield` is set and an Aenor realm leads a faction, or `zin_lost_cause_with_eindil` is set and the country in `global.zin_eindil_host` leads a faction.
+Scripted trigger `zin_lost_cause_exists`: the faction named The Lost Cause exists, that is `zin_lost_cause_shield` is set and an Aenor realm leads a faction, or `zin_lost_cause_with_einar` is set and the country in `global.zin_einar_host` leads a faction.
 
-When Eindil reaches the Middle Lands (journey stage 8), event zin_aenor.160 *The Lost Cause Divided* fires for the Aenor realm: the court branch sides with the government, the frontier and scholarly branches drift to Eindil unless the government is the Host (proposed, after the vault's proposal).
+When Einar reaches the Middle Lands (journey stage 8), event zin_aenor.160 *The Lost Cause Divided* fires for the Aenor realm: the court branch sides with the government, the frontier and scholarly branches drift to Einar unless the government is the Host (proposed, after the vault's proposal).
 
 ### 5. The death clock and the plot
 
@@ -292,7 +292,7 @@ The four camps (established) and their engine ideologies (proposed):
 | Golden Court | Office-buyers, courtiers, merchant houses | Dominion (`fascism`) | Dominion | The Golden Court |
 | Free Dominions | Dominion lords and provincial marches who want their charters back | Wild (`neutrality`) | Wild | The Free Dominions |
 | Afrit's supporters | The temples, the Council, the faithful | Light (`democratic`), as the Worshipdom (D1) | Shadow (`communism`) | `zin_loc_camp_faithful`: **The Deliverer's Faithful** / Afrit's Supporters |
-| Eindil's popular host | Frontier companies, scholars, commoners, Selen | Light (`democratic`) | Light | `zin_loc_camp_host`: The Stranger's Host / Eindil's Host |
+| Einar's popular host | Frontier companies, scholars, commoners, Selen | Light (`democratic`) | Light | `zin_loc_camp_host`: The Stranger's Host / Einar's Host |
 
 Before the reveal the Faithful and the Host share the Light party: its name is "The Deliverer's Faithful" while the Faithful have support, and the Host's support is counted in it. When `zin_afrit_revealed` is set, `set_party_name` gives Shadow the Faithful's name, Light the Host's name, and the Faithful's popularity moves from Light to Shadow. The party names at the start are the foundation's (Light "The Lost Cause", Dominion "The Golden Court", Shadow "Night Cults", Wild "The Free Dominions"); zin_aenor.200 renames them for the succession.
 
@@ -303,11 +303,11 @@ Before the reveal the Faithful and the Host share the Light party: its name is "
 | `zin_aenor_camp_court` | 0.5 × corruption (+10 with the tree spirit *Gilded Parim*; −10 at Honest Court) |
 | `zin_aenor_camp_faithful` | 0.8 × council influence (halved if council ≤ 15) |
 | `zin_aenor_camp_dominions` | 0.6 × (100 − `zin_aenor_concord_avg`) + 5 per Defiant dominion |
-| `zin_aenor_camp_host` | 0 unless `zin_aenor_host_available`; then 0.5 × Lost Cause strength, +20 with `zin_lost_cause_with_eindil` |
+| `zin_aenor_camp_host` | 0 unless `zin_aenor_host_available`; then 0.5 × Lost Cause strength, +20 with `zin_lost_cause_with_einar` |
 
 Party popularities are set in proportion to the camps (`set_popularities`, Faithful and Host summed while they share Light), so the political screen shows the contest.
 
-`zin_aenor_host_available`: `zin_eindil_named` is set and Eindil has reached the Middle Lands (journey stage 8 or later, `zin_eindil_stage` ≥ 8). On the historical path this is false in 4A 1750: the Host cannot rise at the King's death.
+`zin_aenor_host_available`: `zin_einar_named` is set and Einar has reached the Middle Lands (journey stage 8 or later, `zin_einar_stage` ≥ 8). On the historical path this is false in 4A 1750: the Host cannot rise at the King's death.
 
 **Sequence.**
 
@@ -330,7 +330,7 @@ Party popularities are set in proportion to the camps (`set_popularities`, Faith
 | Faithful | The Worshipdom decides in the Afrit spec's `zin_afrit.20`: Aurevan through `zin_afrit_crown_aurevan` (sets `zin_aurevan_crowned`), or Prince Eronel (`zin_eronel`) as a pliant heir through `zin_afrit_raise_pliant_heir` (sets `zin_afrit_kingdom_behind_throne`). If the Worshipdom does not exist, Merovan rules as Lord Protector. | Spirit `zin_aenor_interregnum` removed; council +10 |
 | Court | `zin_aenor_golden_regency` (collective leader: *The Regency of the Golden Court*, ruling "for the crown" with Prince Eronel as its candidate) | No king is named; the events spec may crown Eronel later (`zin_reign_eronel_crowned`) |
 | Dominions | `zin_aenor_concord_speaker` (collective leader: *The Speaker of the Concord*) | Every dominion gets a Free Charter and +15 loyalty |
-| Host | `zin_eindil` as the **Hailed King** (not crowned), through `zin_aenor_receive_eindil` | Country flag `zin_aenor_hailed_king` |
+| Host | `zin_einar` as the **Hailed King** (not crowned), through `zin_aenor_receive_einar` | Country flag `zin_aenor_hailed_king` |
 
 5. **Risings.** Every other camp whose support is **≥ 30** rises at the same moment (section 7). Support below 30 is silenced: event *The Dissenters Silenced* (zin_aenor.215), no war.
 
@@ -346,7 +346,7 @@ How a camp becomes a country:
 | --- | --- | --- | --- |
 | Court | `start_civil_war` with `ideology = fascism` | support / 100, at most 0.45 | States with the state flag `zin_aenor_lean_court`, then nearest to them, until the size is met |
 | Faithful | `start_civil_war` with `ideology = democratic` before the reveal, `communism` after | support / 100, at most 0.5 | `zin_aenor_lean_temple` states |
-| Host | `start_civil_war` with `ideology = democratic`; Eindil is moved to the new country as its leader | support / 100, at most 0.45 | `zin_aenor_lean_march` states, then Selen's border |
+| Host | `start_civil_war` with `ideology = democratic`; Einar is moved to the new country as its leader | support / 100, at most 0.45 | `zin_aenor_lean_march` states, then Selen's border |
 | Dominions | **Not a civil war.** Every Restless and Defiant dominion secedes through `zin_aenor_secede_dominion` and joins the faction **The Free Dominions**, which the largest seceder creates with `create_faction_from_template` (template `zin_faction_free_dominions`, proposed; E3) | — | Their own states |
 
 Every `start_civil_war` passes `ruling_party` = the ruler's ideology, so the original country keeps its government, including when both sides share an ideology (the Faithful and the Host before the reveal), as vanilla scripts do.
@@ -358,7 +358,7 @@ Rules:
 - **Who goes where.** `keep_unit_leaders_trigger` keeps every general without a camp flag; generals with the character flag `zin_aenor_camp_court`, `zin_aenor_camp_faithful` or `zin_aenor_camp_host` go to that camp. Merovan goes with the Faithful. Starting generals' camp flags are listed in [02_lore/02_characters.md](../02_lore/02_characters.md).
 - **Rival breakaways** declare war on each other (`declare_war_on`, type `annex_everything`): each wants the crown. The Free Dominions are at war with nobody unless Aenor takes *Restore the Charters by Force*.
 - **Realm identity.** Breakaways are dynamic countries whose `original_tag` is Aenor's. Every Aenor script tests `zin_aenor_is_realm` (original tag), never a tag. The focus tree is loaded by original tag, so a breakaway uses the Aenor tree; the `start_civil_war` effect block sets `zin_aenor_ruling_camp` and the camp's country flag on the new country, and copies the four camp variables, corruption, council influence and the Lost Cause strength.
-- **Names.** Cosmetic names (proposed): *The Golden Court*, *Aenor of the Faithful* (after the reveal: *Aenor of Afrit*), *The Stranger's Host* (after `zin_eindil_named`: *Eindil's Host*). Flags are generated variants of Aenor's.
+- **Names.** Cosmetic names (proposed): *The Golden Court*, *Aenor of the Faithful* (after the reveal: *Aenor of Afrit*), *The Stranger's Host* (after `zin_einar_named`: *Einar's Host*). Flags are generated variants of Aenor's.
 - **Ending a civil war.** The vanilla rule: the side that capitulates is annexed. The hidden handler zin_aenor.230 (from `on_civil_war_end`) re-subjects every former dominion with loyalty ≥ 50 to the winner (`puppet`, `set_autonomy` to `zin_autonomy_chartered_dominion`) and sets the winner's `zin_aenor_ruling_camp`. If a breakaway wins, it is now the Aenor realm.
 - **Limits.** At most three Aenor breakaways at once. No rising may start while Aenor is capitulating.
 - **The first civil war** removes `zin_aenor_seventeen_centuries`.
@@ -367,48 +367,48 @@ Rules:
 
 **The abandoned throne.** When the Afrit spec sets `zin_afrit_abandoned_aenor` (the flight east or the flight to the hermitage, so the event never waits for a proclamation that may not come) and the Faithful rule an Aenor realm, zin_aenor.300 *The Throne Abandoned* fires there: Aurevan's leader role is removed (the Afrit spec moves the character east); Merovan leaves the government without explanation (his fate is open); the timed spirit `zin_aenor_throne_abandoned` is added; leadership passes to `zin_aenor_captains_regency` (collective leader: *The Captains' Regency*, the Lost Cause's frontier commanders); government becomes Light; `zin_aenor_ruling_camp` = 5; the events spec's `zin_reign.86` follows 1 day later. If the player's Aenor is not ruled by the Faithful, the event is news only.
 
-**The stranger's warning.** Eindil's journey owns the one warning event to Aenor's government, `zin_eindil.82` *The Impostor* (historical 4A 1754; O4). This spec has no warning event of its own. Its options apply Aenor's side through this spec's effects (the journey lists a non-committal first option for checkpoint 10, E2):
+**The stranger's warning.** Einar's journey owns the one warning event to Aenor's government, `zin_einar.82` *The Impostor* (historical 4A 1754; O4). This spec has no warning event of its own. Its options apply Aenor's side through this spec's effects (the journey lists a non-committal first option for checkpoint 10, E2):
 
 | Journey option | Aenor's side | AI |
 | --- | --- | --- |
-| Denounce and hunt the impostor (historical under Aurevan) | `zin_aenor_add_camp_support` (`host`, −20); country flag `zin_aenor_eindil_denounced`; stability +0.03 (the journey also sets the Afrit spec's `zin_afrit_impostor_denounced`) | Faithful and Court rulers |
+| Denounce and hunt the impostor (historical under Aurevan) | `zin_aenor_add_camp_support` (`host`, −20); country flag `zin_aenor_einar_denounced`; stability +0.03 (the journey also sets the Afrit spec's `zin_afrit_impostor_denounced`) | Faithful and Court rulers |
 | Let him speak | Host +10; `zin_aenor_add_lost_cause` +5 | Dominions rulers |
-| Shelter him (Light or Wild government only) | Host +25 (the journey sets its `zin_eindil_crown_shelters`) | Captains' Regency |
+| Shelter him (Light or Wild government only) | Host +25 (the journey sets its `zin_einar_crown_shelters`) | Captains' Regency |
 | Seize him | none here (the journey resolves it) | Court rulers outside the historical path, 30% |
 
-**The hailed king.** On `zin_eindil_returned` (historical 4A 1757). On the historical path Eindil leads Selen's armies as its general and ruler-in-waiting (S2), and he moves to an Aenor realm only at his coronation (O1), so being hailed never makes him Aenor's ruler or changes Aenor's leader:
+**The hailed king.** On `zin_einar_returned` (historical 4A 1757). On the historical path Einar leads Selen's armies as its general and ruler-in-waiting (S2), and he moves to an Aenor realm only at his coronation (O1), so being hailed never makes him Aenor's ruler or changes Aenor's leader:
 
-- If the Captains' Regency or the Dominions rule: zin_aenor.320 *The Hailed King*. "Hail him" (historical): the realm hails him as its king-to-be: spirit `zin_aenor_hailed_king`, flag `zin_aenor_hailed_king`, and it joins his coalition (`zin_eindil_join_coalition`); the ruling camp and the leader do not change. "Refuse": the Host rises (section 7) with support = max(current, 40).
+- If the Captains' Regency or the Dominions rule: zin_aenor.320 *The Hailed King*. "Hail him" (historical): the realm hails him as its king-to-be: spirit `zin_aenor_hailed_king`, flag `zin_aenor_hailed_king`, and it joins his coalition (`zin_einar_join_coalition`); the ruling camp and the leader do not change. "Refuse": the Host rises (section 7) with support = max(current, 40).
 - If the Faithful or the Court rule: zin_aenor.321 *The Host Rises*: the Host rises with support = max(current, 35).
 
-`zin_aenor_receive_eindil` makes Eindil this realm's country leader: Eindil leaves his host (`zin_eindil_set_host`); spirit and flag `zin_aenor_hailed_king`; `zin_aenor_ruling_camp` = 4. It is called by `zin_aenor_crown_eindil` at the coronation (the historical path), and off the historical path only where the realm is itself his Host: the Host camp taking the seals (section 6) and the Host camp's own rising, whose breakaway he already leads.
+`zin_aenor_receive_einar` makes Einar this realm's country leader: Einar leaves his host (`zin_einar_set_host`); spirit and flag `zin_aenor_hailed_king`; `zin_aenor_ruling_camp` = 4. It is called by `zin_aenor_crown_einar` at the coronation (the historical path), and off the historical path only where the realm is itself his Host: the Host camp taking the seals (section 6) and the Host camp's own rising, whose breakaway he already leads.
 
-While Eindil is lost after the cliff (journey stage 10), the journey calls `zin_aenor_regency_while_king_lost` on an Aenor realm he leads: the Captains' Regency leads and zin_aenor.330 *The King Is Lost* fires there. His recovery calls `zin_aenor_restore_hailed_king` and zin_aenor.331 *The King Returns*.
+While Einar is lost after the cliff (journey stage 10), the journey calls `zin_aenor_regency_while_king_lost` on an Aenor realm he leads: the Captains' Regency leads and zin_aenor.330 *The King Is Lost* fires there. His recovery calls `zin_aenor_restore_hailed_king` and zin_aenor.331 *The King Returns*.
 
-**The Crown of Aen.** Eindil's journey finds the crowning realm (stage 12, `zin_eindil_go_to_parim`: the dynamic Host if it is an Aenor realm, else an Aenor realm not at war with the Host and not ruled by `zin_aurevan`, else a new Aenor realm it creates at Parim), stores it in the global variable `zin_eindil_crowning_realm` (journey) and fires `zin_eindil.130` *The Crown Is Offered*, which calls `zin_aenor_people_choose` in that realm. Eindil is still the Host's general at this point (S2, O1). That effect sets `zin_aenor_people_chose` and fires zin_aenor.400 *The Crown of Aen* 7 days later. zin_aenor.400 has one option and runs `zin_aenor_crown_eindil` if `zin_aenor_eindil_can_be_crowned` holds; if not, it fires again 30 days later. Scripted trigger `zin_aenor_eindil_can_be_crowned` (crowning realm scope):
+**The Crown of Aen.** Einar's journey finds the crowning realm (stage 12, `zin_einar_go_to_parim`: the dynamic Host if it is an Aenor realm, else an Aenor realm not at war with the Host and not ruled by `zin_aurevan`, else a new Aenor realm it creates at Parim), stores it in the global variable `zin_einar_crowning_realm` (journey) and fires `zin_einar.130` *The Crown Is Offered*, which calls `zin_aenor_people_choose` in that realm. Einar is still the Host's general at this point (S2, O1). That effect sets `zin_aenor_people_chose` and fires zin_aenor.400 *The Crown of Aen* 7 days later. zin_aenor.400 has one option and runs `zin_aenor_crown_einar` if `zin_aenor_einar_can_be_crowned` holds; if not, it fires again 30 days later. Scripted trigger `zin_aenor_einar_can_be_crowned` (crowning realm scope):
 
-- `zin_afrit_dead`, `zin_eindil_named` and `zin_eindil_returned` are set; `zin_eindil_crowned` and `zin_eindil_lost` are not;
-- the realm is the Aenor realm in `zin_eindil_crowning_realm`, and `zin_eindil` serves the Host, a coalition member or this realm (as Selen's general on the historical path; he need not lead the realm yet) and has `zin_eindil_recovered` if he was cast down;
+- `zin_afrit_dead`, `zin_einar_named` and `zin_einar_returned` are set; `zin_einar_crowned` and `zin_einar_lost` are not;
+- the realm is the Aenor realm in `zin_einar_crowning_realm`, and `zin_einar` serves the Host, a coalition member or this realm (as Selen's general on the historical path; he need not lead the realm yet) and has `zin_einar_recovered` if he was cast down;
 - the realm controls Parim's state (`zin_is_site_parim`), is not capitulated, and no enemy division stands in Parim's state;
 - under `zin_rule_historical_path` = `HISTORICAL`: on or after 1 Thaw 4A 1760 (`zin_aenor_date_coronation`), the journey's stage 12 floor (both read `zin_story_pace`).
 
-zin_aenor.400 uses the picture `coronation` (gate `zin_golden_king_dead`); it cannot use `crown_of_aen`, whose gate `zin_eindil_crowned` is set only inside its option. zin_aenor.401 uses `crown_of_aen`: `zin_aenor_crown_eindil` sets the flag before it fires the event (E5).
+zin_aenor.400 uses the picture `coronation` (gate `zin_golden_king_dead`); it cannot use `crown_of_aen`, whose gate `zin_einar_crowned` is set only inside its option. zin_aenor.401 uses `crown_of_aen`: `zin_aenor_crown_einar` sets the flag before it fires the event (E5).
 
-`zin_aenor_crown_eindil`:
+`zin_aenor_crown_einar`:
 
-- calls `zin_aenor_receive_eindil` first, so Eindil moves to this realm at the coronation and not before (O1);
-- global `zin_eindil_crowned`; then zin_aenor.401 *Eindil Is Crowned* is news to every country;
-- Eindil's title becomes King of Aenor and his portrait the coronation portrait (E7, journey); government Light, stance `zin_light_wardens` (foundation, through `zin_politics_set_stance`); every camp spirit, `zin_aenor_interregnum`, `zin_aenor_hailed_king` and regency spirits removed; spirit `zin_aenor_rightful_king`;
+- calls `zin_aenor_receive_einar` first, so Einar moves to this realm at the coronation and not before (O1);
+- global `zin_einar_crowned`; then zin_aenor.401 *Einar Is Crowned* is news to every country;
+- Einar's title becomes King of Aenor and his portrait the coronation portrait (E7, journey); government Light, stance `zin_light_wardens` (foundation, through `zin_politics_set_stance`); every camp spirit, `zin_aenor_interregnum`, `zin_aenor_hailed_king` and regency spirits removed; spirit `zin_aenor_rightful_king`;
 - zin_aenor.402 *A Charter of Equals* to every Concord dominion, every Free Dominion and Selen: rejoin with a Free Charter, or stay free; neither is forced (the Lost Cause refuses imperial rule);
 - calls the world systems' `zin_world_check_endings`, which sets `zin_ending_lost_cause` ([03_gameplay/05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md)).
 
-The journey's `zin_eindil_after_coronation` then brings a dynamic Host home and gives the friends' rewards. The coronation text says Eindil wears the Necklace of the Abyss and that "its price is not yet known". No modifier represents the Necklace.
+The journey's `zin_einar_after_coronation` then brings a dynamic Host home and gives the friends' rewards. The coronation text says Einar wears the Necklace of the Abyss and that "its price is not yet known". No modifier represents the Necklace.
 
 ### 9. Other outcomes (proposed, outside canon)
 
 | Outcome | Reached by | Recorded as |
 | --- | --- | --- |
-| The Golden King survives | The plot exposed and the Council's War won | global `zin_golden_king_survives`; zin_aenor.460 *The King and the Stranger* later lets the King name Eindil his heir or refuse him ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), aenor 5; work proceeds on offering it) |
+| The Golden King survives | The plot exposed and the Council's War won | global `zin_golden_king_survives`; zin_aenor.460 *The King and the Stranger* later lets the King name Einar his heir or refuse him ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), aenor 5; work proceeds on offering it) |
 | The Regency of Gold endures | The Court rules and survives to 4A 1760 | country flag `zin_aenor_regency_endures` |
 | The Concord of Equals | The Dominions rule, or the Concord is rebuilt by consent | country flag `zin_aenor_concord_of_equals` |
 | The Ashen Throne | The Faithful still rule Aenor at the end | owned by the Afrit spec and world systems |
@@ -471,15 +471,15 @@ Every write goes through an effect below that clamps the range.
 | `zin_golden_king_plot_exposed` | global | The plot against the King is exposed (the only exposure flag) |
 | `zin_golden_king_survives` | global | The King survived the Council's War |
 | `zin_lost_cause_shield` | global | The Lost Cause became the Concord's shield |
-| `zin_lost_cause_with_eindil` | global | The Lost Cause follows Eindil |
+| `zin_lost_cause_with_einar` | global | The Lost Cause follows Einar |
 | `zin_lost_cause_member` | country | Honorary or full Lost Cause member |
 | `zin_aenor_shield_pending` | country | The Shield waits for the succession |
 | `zin_aenor_hidden_hand_seen` | country | Temple Favour relabelled |
 | `zin_aenor_royal_physicians`, `zin_aenor_poisoner_found` | country | Investigation steps |
-| `zin_aenor_hailed_king` | country | Eindil leads as the Hailed King |
-| `zin_aenor_eindil_denounced` | country | The Aenor realm's government denounced Eindil (journey event 82). The temples' own campaign is the Afrit spec's separate global flag `zin_afrit_impostor_denounced`. |
+| `zin_aenor_hailed_king` | country | Einar leads as the Hailed King |
+| `zin_aenor_einar_denounced` | country | The Aenor realm's government denounced Einar (journey event 82). The temples' own campaign is the Afrit spec's separate global flag `zin_afrit_impostor_denounced`. |
 | `zin_aenor_free_dominion` | country | A dominion that seceded |
-| `zin_aenor_people_chose` | country | The crown has been offered (journey `zin_eindil.130`) |
+| `zin_aenor_people_chose` | country | The crown has been offered (journey `zin_einar.130`) |
 | `zin_aenor_regency_endures`, `zin_aenor_concord_of_equals` | country | Outcomes (section 9) |
 | `zin_aenor_lean_court`, `zin_aenor_lean_temple`, `zin_aenor_lean_march` | state | State leanings |
 | `zin_aenor_camp_court`, `zin_aenor_camp_faithful`, `zin_aenor_camp_host` | character | Generals' camps (character flags share the camp variables' names; the engine keeps the two kinds apart) |
@@ -499,9 +499,9 @@ Tree-local flags (`zin_aenor_charters_open`, `zin_aenor_restore_by_force`, `zin_
 | `zin_aenor_dominion_steadfast`, `zin_aenor_dominion_loyal`, `zin_aenor_dominion_restless`, `zin_aenor_dominion_defiant` | dominion | loyalty band |
 | `zin_aenor_host_available` | any | section 6 |
 | `zin_aenor_ruled_by_court`, `zin_aenor_ruled_by_faithful`, `zin_aenor_ruled_by_dominions`, `zin_aenor_ruled_by_host`, `zin_aenor_ruled_by_captains` | Aenor realm | `zin_aenor_ruling_camp` = 1, 2, 3, 4, 5 |
-| `zin_aenor_eindil_can_be_crowned` | any | section 8 |
+| `zin_aenor_einar_can_be_crowned` | any | section 8 |
 | `zin_aenor_parim_lost` | any | no Aenor realm controls Parim |
-| `zin_aenor_eindil_rules` | country | the country leader is `zin_eindil` |
+| `zin_aenor_einar_rules` | country | the country leader is `zin_einar` |
 | `zin_aenor_free_dominions_exist` | any | any country has `zin_aenor_free_dominion` |
 | `zin_lost_cause_exists` | any | section 4 |
 | `zin_aenor_date_death_floor`, `zin_aenor_date_coronation` | any | Dates |
@@ -534,9 +534,9 @@ Tree-local flags (`zin_aenor_charters_open`, `zin_aenor_restore_by_force`, `zin_
 | `zin_aenor_wargoal_on_parim_holder` | Aenor realm | — | `annex_everything` war goal against the controller of Parim if it is not an ally |
 | `zin_aenor_people_choose` | Aenor realm | — | Sets `zin_aenor_people_chose`; fires zin_aenor.400 after 7 days |
 | `zin_aenor_event_for_parim` | any | `event` (an event id written by the compiler) | F7: saves the global event target `zin_aenor_parim_realm` (the Aenor realm controlling Parim's state, else the original Aenor country if it exists). Because effects take no parameters (E1), the builder writes each call as this effect followed by `event_target:zin_aenor_parim_realm = { country_event = { id = <event> days = <days> } }`. Trees and story events use it instead of helpers of their own |
-| `zin_aenor_receive_eindil` | Aenor realm | — | Section 8 |
+| `zin_aenor_receive_einar` | Aenor realm | — | Section 8 |
 | `zin_aenor_regency_while_king_lost`, `zin_aenor_restore_hailed_king` | Aenor realm | — | For the journey (section 8) |
-| `zin_aenor_crown_eindil` | crowning realm | — | Coronation (section 8); calls `zin_aenor_receive_eindil` first |
+| `zin_aenor_crown_einar` | crowning realm | — | Coronation (section 8); calls `zin_aenor_receive_einar` first |
 
 **Arguments (E1).** Each argument is the temporary variable `zin_arg_<name>` set by the caller just before the call (`zin_arg_value`, `zin_arg_days`); the effect reads and clears it. Keyword arguments use number codes: `charter` old 0, golden 1, shield 2, free 3, wall 4; `camp` court 1, faithful 2, dominions 3, host 4 (the values of `zin_aenor_ruling_camp`). The focus compiler and the events modules write calls in this form.
 
@@ -584,16 +584,16 @@ Hidden event zin_aenor.2, fired by `on_monthly` for every Aenor realm: corruptio
 | 260 | The Council's War | after 250 | OK; with the Faithful rising, sets `zin_reign_councils_war` and fires `zin_reign.71` |
 | 261 | The King Endures | rising crushed or Council scattered | OK; fires `zin_reign.73` |
 | 300 | The Throne Abandoned | `zin_afrit_abandoned_aenor` | OK; fires `zin_reign.86` 1 day later when the Captains' Regency takes power |
-| 320 | The Hailed King | `zin_eindil_returned`, regency or Dominions rule | Hail him / Refuse (no leader change, O1) |
-| 321 | The Host Rises | `zin_eindil_returned`, Faithful or Court rule | OK |
+| 320 | The Hailed King | `zin_einar_returned`, regency or Dominions rule | Hail him / Refuse (no leader change, O1) |
+| 321 | The Host Rises | `zin_einar_returned`, Faithful or Court rule | OK |
 | 330 | The King Is Lost | `zin_aenor_regency_while_king_lost` | OK |
 | 331 | The King Returns | `zin_aenor_restore_hailed_king` | OK |
 | 400 | The Crown of Aen | 7 days after `zin_aenor_people_choose`; again every 30 days until the trigger holds | OK; picture `coronation` |
-| 401 | Eindil Is Crowned | `zin_aenor_crown_eindil`, after it sets `zin_eindil_crowned` | OK (news to all); picture `crown_of_aen` (E5) |
-| 402 | A Charter of Equals | `zin_aenor_crown_eindil`, to each dominion and Selen | Rejoin with a Free Charter / Stay free |
+| 401 | Einar Is Crowned | `zin_aenor_crown_einar`, after it sets `zin_einar_crowned` | OK (news to all); picture `crown_of_aen` (E5) |
+| 402 | A Charter of Equals | `zin_aenor_crown_einar`, to each dominion and Selen | Rejoin with a Free Charter / Stay free |
 | 460 | The King and the Stranger | `zin_golden_king_survives` and journey stage 8 | Name him heir / Refuse him |
 
-Mean-time events (10–22, 101, 151, 152) declare `trigger` and `mean_time_to_happen`, because this is a mechanics-owned file. The events spec fixes their text ([06_events/01](../06_events/01_golden_king_and_succession.md)). Id 310 is not used: the warning is the journey's `zin_eindil.82` (O4). Every event writes `timeout_days = 30`; events marked CP carry the data field `checkpoint` and list the non-committal option first (E2).
+Mean-time events (10–22, 101, 151, 152) declare `trigger` and `mean_time_to_happen`, because this is a mechanics-owned file. The events spec fixes their text ([06_events/01](../06_events/01_golden_king_and_succession.md)). Id 310 is not used: the warning is the journey's `zin_einar.82` (O4). Every event writes `timeout_days = 30`; events marked CP carry the data field `checkpoint` and list the non-committal option first (E2).
 
 ### Spirits
 
@@ -607,8 +607,8 @@ Mean-time events (10–22, 101, 151, 152) declare `trigger` and `mean_time_to_ha
 | `zin_aenor_interregnum` | The Empty Throne | `political_power_factor` −0.25, `stability_weekly` −0.002, `drift_defence_factor` −0.3 | zin_aenor.200 / 210 |
 | `zin_aenor_free_dominion` | A Free Dominion (on a seceded dominion) | `stability_factor` +0.05, `war_support_factor` +0.05 | Secession / rejoining |
 | `zin_aenor_throne_abandoned` | The Throne Abandoned | `stability_factor` −0.10, `war_support_factor` −0.05 | zin_aenor.300; 180 days |
-| `zin_aenor_hailed_king` | The Hailed King | `war_support_factor` +0.10, `army_morale_factor` +0.05 | zin_aenor.320 or `zin_aenor_receive_eindil`; removed at the coronation |
-| `zin_aenor_rightful_king` | The Rightful King | `stability_factor` +0.15, `war_support_factor` +0.10, `political_power_gain` +0.5 | `zin_aenor_crown_eindil` |
+| `zin_aenor_hailed_king` | The Hailed King | `war_support_factor` +0.10, `army_morale_factor` +0.05 | zin_aenor.320 or `zin_aenor_receive_einar`; removed at the coronation |
+| `zin_aenor_rightful_king` | The Rightful King | `stability_factor` +0.15, `war_support_factor` +0.10, `political_power_gain` +0.5 | `zin_aenor_crown_einar` |
 | `zin_concord_charter_old`, `_golden`, `_shield`, `_free`, `_wall` | the five charters | section 3 | Decisions |
 
 ### Characters
@@ -618,7 +618,7 @@ Mean-time events (10–22, 101, 151, 152) declare `trigger` and `mean_time_to_ha
 | `<Aenor tag>_zin_ruler` | The Golden King | contract |
 | `zin_merovan` | Chancellor Merovan, head of government at start | contract |
 | `zin_aurevan` | Aurevan | contract; crowned by the Afrit spec |
-| `zin_eindil` | Eindil | contract |
+| `zin_einar` | Einar | contract |
 | `zin_eronel` | Prince Eronel of Arcedor, the Court's candidate and the pliant heir | proposed ([02_characters.md](../02_lore/02_characters.md)) |
 | `zin_aenor_golden_regency` | The Regency of the Golden Court (collective leader, council portrait) | proposed |
 | `zin_aenor_concord_speaker` | The Speaker of the Concord (collective leader) | proposed |
@@ -636,7 +636,7 @@ None.
 | --- | --- |
 | Charters | Golden Charters while the Golden King lives and corruption ≥ 40 (historical); Free Charters for Restless dominions otherwise. Never more than one charter decision per 60 days. |
 | Concord Council | Every 365 days; picks "the old liberties" when average loyalty < 50 |
-| Lost Cause | Raises frontier companies only after `zin_war_of_last_crowns` or when Volgan or Zol borders an Aenor ally |
+| Lost Cause | Raises frontier companies only after `zin_war_of_last_crowns` or when Velkhar or Zol borders an Aenor ally |
 | King's Health | Never under `zin_rule_historical_path` = `HISTORICAL`; otherwise weight 10 when council ≤ 50 |
 | Camp choice | `zin_rule_ai_aenor_succession` (section 6) |
 | Thirty Days | Uses its camp's support decision, then *Silence the Dissenters* |
@@ -654,8 +654,8 @@ None.
 5. With forced values (Court 45, Faithful 60, Dominions 40, Host 0) and the Faithful chosen: one Court civil war (size 0.45) starts; dominions with loyalty < 50 leave and form The Free Dominions; Parim stays with the original country; the two breakaways are at war with each other.
 6. The Host option and Host rising are impossible while `zin_aenor_host_available` is false.
 7. Before `zin_afrit_revealed` the Faithful camp's party is Light and Aenor's Shadow popularity stays 0; on the reveal the Faithful's popularity moves to Shadow and the party names switch.
-8. On `zin_afrit_abandoned_aenor` with the Faithful ruling (by the flight east or to the hermitage), the Captains' Regency leads within one day; on `zin_eindil_returned` the AI hails Eindil and the realm's leader does not change.
-9. The historical scenario run reaches `zin_eindil_crowned` on or after 1 Thaw 4A 1760 with Eindil as ruler of an Aenor realm holding Parim; before the coronation Eindil is Selen's general and no Aenor realm's leader, and he becomes its leader the day `zin_aenor_crown_eindil` runs; `zin_ending_lost_cause` follows.
+8. On `zin_afrit_abandoned_aenor` with the Faithful ruling (by the flight east or to the hermitage), the Captains' Regency leads within one day; on `zin_einar_returned` the AI hails Einar and the realm's leader does not change.
+9. The historical scenario run reaches `zin_einar_crowned` on or after 1 Thaw 4A 1760 with Einar as ruler of an Aenor realm holding Parim; before the coronation Einar is Selen's general and no Aenor realm's leader, and he becomes its leader the day `zin_aenor_crown_einar` runs; `zin_ending_lost_cause` follows.
 10. With `zin_rule_story_pace` = `SLOW`, the King's death falls 1.5 times as far from the start: 1,463 to 1,493 days after 1 Thaw 4A 1748 (Thaw 4A 1752).
 11. The secret check: every localisation key reachable before `zin_afrit_revealed` passes the compiler's Afrit-name check; the Faithful party name changes after the reveal.
 12. Loyalty stays within 0–100 for every dominion over a 12-year AI run; no dominion secedes before `zin_golden_king_dead` or `zin_golden_king_plot_exposed`.
@@ -672,7 +672,7 @@ All proceed on the labelled proposal; the owner's questions are listed in [OPEN_
 1. Which dominions bought privileges at the start? Proposal: Freshon and Pazoma Golden, Kingson Wall (aenor 2).
 2. Mirolon's honorary membership at the start (aenor 3) is settled by decision O8: there is no honorary member at the start.
 3. Is Mistfall 4A 1750 fixed for the King's death, or may the dynamic clock move it? Proposal: fixed under `HISTORICAL`, free under `DYNAMIC` (aenor 4).
-4. May a surviving Golden King name Eindil his heir? Proposal: offered as zin_aenor.460, outside canon (aenor 5).
+4. May a surviving Golden King name Einar his heir? Proposal: offered as zin_aenor.460, outside canon (aenor 5).
 5. Who leads the Council's War? Proposal: Merovan in the Deliverer's name; Aurevan only after the reveal (aenor 6).
 6. Should the collective leaders become named characters? Proposal: no, until the owner names relatives of the Golden King (aenor 11).
 7. Should the Deliverer's Faithful look like Light until the reveal? Proposal: yes, as the Worshipdom does under D1 (aenor 1).

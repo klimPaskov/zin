@@ -244,9 +244,9 @@ zin_magical_forest_join_war_against_dark = {
 				}
 			}
 			else_if = {
-				limit = { any_enemy_country = { zin_eindil_is_host = yes } }
+				limit = { any_enemy_country = { zin_einar_is_host = yes } }
 				random_enemy_country = {
-					limit = { zin_eindil_is_host = yes }
+					limit = { zin_einar_is_host = yes }
 					save_global_event_target_as = zin_magical_forest_dark_friend
 				}
 			}

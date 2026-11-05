@@ -59,14 +59,14 @@ zin_world_player_front_open = {
 			has_global_flag = zin_mirolon_fallen
 			any_country = {
 				is_ai = no
-				zin_is_volgan = yes
+				zin_is_velkhar = yes
 			}
 		}
 		AND = {
-			has_global_flag = zin_volgan_marches
+			has_global_flag = zin_velkhar_marches
 			any_country = {
 				is_ai = no
-				zin_is_volgan = yes
+				zin_is_velkhar = yes
 			}
 		}
 		AND = {
@@ -90,10 +90,10 @@ zin_world_dark_war = {
 }
 zin_world_canon_in_reach = {
 	# E-01: a canon ending is in reach while the heir is at stage 9 to 12, not lost and not yet crowned, and Afrit lives or the palace is pending.
-	check_variable = { var = global.zin_eindil_stage value = 9 compare = greater_than_or_equals }
-	check_variable = { global.zin_eindil_stage < 13 }
-	NOT = { has_global_flag = zin_eindil_lost }
-	NOT = { has_global_flag = zin_eindil_crowned }
+	check_variable = { var = global.zin_einar_stage value = 9 compare = greater_than_or_equals }
+	check_variable = { global.zin_einar_stage < 13 }
+	NOT = { has_global_flag = zin_einar_lost }
+	NOT = { has_global_flag = zin_einar_crowned }
 	OR = {
 		NOT = { has_global_flag = zin_afrit_dead }
 		check_variable = { global.zin_path_cp25 = 0 }

@@ -32,11 +32,11 @@ import { countryTable } from '../lib/roster.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const DATA_DIR = path.join(here, '../data');
 export const NAMESPACES = { zin_reign: { file: 'events/zin_reign.txt', loc: 'zin_reign', lo: 10, hi: 87 }, zin_ending: { file: 'events/zin_ending.txt', loc: 'zin_ending', lo: 1, hi: 89 }, zin_world: { file: 'events/zin_world_endings.txt', loc: 'zin_ending', ids: [[100, 107], [110, 112]] } };
-export const ENDING_CODES = { lost_cause: 1, children_of_volgan: 2, ashen_throne: 3, golden_court: 4, western_crown: 5, strait_master: 6, eastern_king: 7, unfinished: 8 };
+export const ENDING_CODES = { lost_cause: 1, children_of_velkhar: 2, ashen_throne: 3, golden_court: 4, western_crown: 5, strait_master: 6, eastern_king: 7, unfinished: 8 };
 // Gates of the picture catalog (data/presentation-cells.json) in the words of `requires`.
 export const GATE_WORDS = { 'hub-only events': 'hub', 'ending flag': 'zin_ending_reached' };
 // Ids of other namespaces that these events fire or are fired by. Everything else an event fires must be in the three namespaces.
-export const OWNER_NAMESPACES = ['zin_aenor', 'zin_afrit', 'zin_eindil', 'zin_leren', 'zin_west', 'zin_elves', 'zin_east', 'zin_lore'];
+export const OWNER_NAMESPACES = ['zin_aenor', 'zin_afrit', 'zin_einar', 'zin_leren', 'zin_west', 'zin_elves', 'zin_east', 'zin_lore'];
 // "Chancellor" is banned in modern text (rule bw_modern_society_012) and is Merovan's canon title (shared contract, characters);
 // it is the one banned word these events keep.
 export const ALLOWED_WORDS = new Set(['chancellor']);
@@ -211,18 +211,18 @@ function runnerBlocks(items, env) {
 function endingRunner(env) {
   const humans = (id, extra = []) => block('every_country', [...block('limit', ['is_ai = no', ...extra]), `country_event = ${id}`]);
   const dated = (n, key) => block('if', [...block('limit', [`NOT = { has_global_flag = zin_story_done_ending_${n} }`, `zin_ending_date_${key} = yes`]), `set_global_flag = zin_story_done_ending_${n}`, ...block('if', [...block('limit', ['NOT = { has_global_flag = zin_ending_reached }']), ...humans(`zin_ending.${n}`)])]);
-  const volganTag = env.tags.get('Puvulan');
-  env.used.triggers.add('zin_volgan_children_ready'); env.used.triggers.add('zin_is_volgan'); env.used.triggers.add('zin_afrit_holds_parim'); env.used.triggers.add('zin_afrit_ashen_throne_ready'); env.used.triggers.add('zin_afrit_rules_here'); env.used.triggers.add('zin_world_date_children'); env.used.triggers.add('zin_world_date_last_crowns');
+  const velkharTag = env.tags.get('Puvulan');
+  env.used.triggers.add('zin_velkhar_children_ready'); env.used.triggers.add('zin_is_velkhar'); env.used.triggers.add('zin_afrit_holds_parim'); env.used.triggers.add('zin_afrit_ashen_throne_ready'); env.used.triggers.add('zin_afrit_rules_here'); env.used.triggers.add('zin_world_date_children'); env.used.triggers.add('zin_world_date_last_crowns');
   env.used.variables.add('zin_footholds');
   return [
     '# zin_ending.1 and .2: one and two years before the judgement date, to every human player while no ending is reached.',
     ...dated(1, 'lead_1'), ...dated(2, 'lead_2'),
-    '# zin_ending.3: Volgan\'s readiness at two monthly checks in a row (the first sets zin_ending_volgan_near), before the date from which the world module reaches the ending at once.',
+    '# zin_ending.3: Velkhar\'s readiness at two monthly checks in a row (the first sets zin_ending_velkhar_near), before the date from which the world module reaches the ending at once.',
     ...block('if', [...block('limit', ['NOT = { has_global_flag = zin_ending_reached }', 'NOT = { has_global_flag = zin_story_done_ending_3 }', 'NOT = { zin_world_date_children = yes }']),
-      ...block('if', [...block('limit', [...block('any_country', ['zin_is_volgan = yes', 'zin_volgan_children_ready = yes'])]),
-        ...block('if', [...block('limit', ['has_global_flag = zin_ending_volgan_near']), 'set_global_flag = zin_story_done_ending_3', ...humans('zin_ending.3', [`has_war_with = ${volganTag}`])]),
-        ...block('else', ['set_global_flag = zin_ending_volgan_near'])]),
-      ...block('else', ['clr_global_flag = zin_ending_volgan_near'])]),
+      ...block('if', [...block('limit', [...block('any_country', ['zin_is_velkhar = yes', 'zin_velkhar_children_ready = yes'])]),
+        ...block('if', [...block('limit', ['has_global_flag = zin_ending_velkhar_near']), 'set_global_flag = zin_story_done_ending_3', ...humans('zin_ending.3', [`has_war_with = ${velkharTag}`])]),
+        ...block('else', ['set_global_flag = zin_ending_velkhar_near'])]),
+      ...block('else', ['clr_global_flag = zin_ending_velkhar_near'])]),
     '# zin_ending.4: the name is out, Afrit holds Parim, twelve crowns owe him a hearing, and the Ashen Throne is not yet ready.',
     ...block('if', [...block('limit', ['NOT = { has_global_flag = zin_ending_reached }', 'NOT = { has_global_flag = zin_story_done_ending_4 }', 'has_global_flag = zin_afrit_revealed', 'zin_afrit_holds_parim = yes', ...block('NOT', ['zin_afrit_ashen_throne_ready = yes'])]),
       'set_temp_variable = { zin_t_deep = 0 }',
@@ -333,7 +333,7 @@ export async function buildEventsCrown(staged, ctx = {}) {
     ...effects([ { loop: 'every_country', limit: ['human'], do: [ { fire: 'zin_world.110', days: 14 } ] } ], env),
   ];
   env.used.variables.add('zin_world_ending');
-  defEffect('zin_ending_start_epilogue', 'Argument: zin_arg_ending (1 lost_cause, 2 children_of_volgan, 3 ashen_throne, 4 golden_court, 5 western_crown, 6 strait_master, 7 eastern_king, 8 unfinished; 0 reads global.zin_world_ending). Fires the aftermath of the ending and, fourteen days on, the Chronicle for every human player. It sets and clears no ending flag.', epilogue);
+  defEffect('zin_ending_start_epilogue', 'Argument: zin_arg_ending (1 lost_cause, 2 children_of_velkhar, 3 ashen_throne, 4 golden_court, 5 western_crown, 6 strait_master, 7 eastern_king, 8 unfinished; 0 reads global.zin_world_ending). Fires the aftermath of the ending and, fourteen days on, the Chronicle for every human player. It sets and clears no ending flag.', epilogue);
   const reignHooks = ['zin_reign_on_king_dead', 'zin_reign_on_thirty_days', 'zin_reign_on_crowning'];
   put('common/scripted_effects/zin_reign.txt', text([HEADER, ...flat(reignHooks.map(n => [effectDefs.get(n), '']))]));
   put('common/scripted_effects/zin_ending.txt', text([HEADER, effectDefs.get('zin_ending_start_epilogue'), '', effectDefs.get('zin_ending_heir_lost')]));
@@ -368,7 +368,7 @@ export async function buildEventsCrown(staged, ctx = {}) {
   for (const [name, c] of Object.entries(chr.camps)) {
     const sec = `${name}_public`, tru = `${name}_revealed`;
     loc.zin_reign.set(sec, c.secret); loc.zin_reign.set(tru, c.true);
-    const cond = name === 'zin_loc_camp_faithful' ? [ { or: ['zin_afrit_is_hub', '!zin_afrit_secret_kept'] } ] : ['zin_eindil_known_by_name'];
+    const cond = name === 'zin_loc_camp_faithful' ? [ { or: ['zin_afrit_is_hub', '!zin_afrit_secret_kept'] } ] : ['zin_einar_known_by_name'];
     camps.push(definedText(name, [ { cond, key: tru }, { key: sec } ], env).join('\n'));
   }
   put('common/scripted_localisation/zin_reign.txt', text([HEADER, ...camps.flatMap(c => [c, ''])]));
@@ -413,10 +413,10 @@ export async function buildEventsCrown(staged, ctx = {}) {
     const u = chr.unknown;
     const combos = [ [true, true], [true, false], [false, true], [false, false] ];
     const parts = combos.map(([v, z]) => {
-      const key = `zin_chronicle_unknown_${v ? 'v' : ''}${z ? 'z' : ''}`, bits = [v && u.volgan, z && u.zol, u.tail].filter(Boolean);
+      const key = `zin_chronicle_unknown_${v ? 'v' : ''}${z ? 'z' : ''}`, bits = [v && u.velkhar, z && u.zol, u.tail].filter(Boolean);
       const joined = bits.length === 1 ? bits[0] : bits.length === 2 ? `${bits[0]}, and ${bits[1]}` : `${bits[0]}, ${bits[1]}, and ${bits[2]}`;
       L.set(key, joined[0].toUpperCase() + joined.slice(1));
-      return { cond: [v ? 'gflag:zin_volgan_body_destroyed' : '!gflag:zin_volgan_body_destroyed', z ? 'gflag:zin_kusven_withdrawn' : '!gflag:zin_kusven_withdrawn'], key };
+      return { cond: [v ? 'gflag:zin_velkhar_body_destroyed' : '!gflag:zin_velkhar_body_destroyed', z ? 'gflag:zin_kusven_withdrawn' : '!gflag:zin_kusven_withdrawn'], key };
     });
     sl.push(definedText('zin_loc_chronicle_unknown', parts, env).join('\n'));
     // The whole Chronicle of the Age in one call: the last page of the codex entries 627 to 630 (07_interface/04_chronicle_codex.md).
@@ -443,8 +443,8 @@ export async function buildEventsCrown(staged, ctx = {}) {
       subsets.push({ cond: dead.map((d, i) => (mask & (1 << i) ? `gflag:${d.flag}` : `!gflag:${d.flag}`)), key });
     }
     sl.push(definedText('zin_loc_cost_dead', [...subsets, { key: NONE }], env).join('\n'));
-    for (const [n, flag] of [['zol', 'zin_kusven_withdrawn'], ['volgan', 'zin_volgan_body_destroyed'], ['necklace', 'zin_eindil_wears_necklace']]) { L.set(`zin_cost_${n}`, chr.cost[n]); sl.push(definedText(`zin_loc_cost_${n}`, [ { cond: [`gflag:${flag}`], key: `zin_cost_${n}` }, { key: NONE } ], env).join('\n')); }
-    L.set('zin_cost_all', '[zin_loc_cost_dead][zin_loc_cost_zol][zin_loc_cost_volgan][zin_loc_cost_necklace]');
+    for (const [n, flag] of [['zol', 'zin_kusven_withdrawn'], ['velkhar', 'zin_velkhar_body_destroyed'], ['necklace', 'zin_einar_wears_necklace']]) { L.set(`zin_cost_${n}`, chr.cost[n]); sl.push(definedText(`zin_loc_cost_${n}`, [ { cond: [`gflag:${flag}`], key: `zin_cost_${n}` }, { key: NONE } ], env).join('\n')); }
+    L.set('zin_cost_all', '[zin_loc_cost_dead][zin_loc_cost_zol][zin_loc_cost_velkhar][zin_loc_cost_necklace]');
     sl.push(definedText('zin_loc_ending_lost_cause_cost', [ { key: 'zin_cost_all' } ], env).join('\n'));
   }
   put('common/scripted_localisation/zin_ending.txt', text([HEADER, ...sl.flatMap(s => [s, ''])]));
@@ -455,7 +455,7 @@ export async function buildEventsCrown(staged, ctx = {}) {
 
   // names: every zin_ identifier written must be defined here, listed in the register or named by a spec
   const own = new Set([...effectDefs.keys(), 'zin_story_tick', 'zin_story_tick_reign', 'zin_story_tick_ending', ...dateRows.map(r => r[0]), ...Object.keys(hooks.opinion_modifiers), ...Object.keys(hooks.ideas),
-    'zin_story_tick_guard', 'zin_ending_volgan_near', 'zin_ending_cp11_known', 'zin_ending_cp11_early', 'zin_ending_cp11_late', ...blocks.map(b => `zin_story_tick_${b}`), 'zin_ending_t_eindil_aenor', 'zin_ending_t_afrit_realm', 'zin_ending_t_united_crown',
+    'zin_story_tick_guard', 'zin_ending_velkhar_near', 'zin_ending_cp11_known', 'zin_ending_cp11_early', 'zin_ending_cp11_late', ...blocks.map(b => `zin_story_tick_${b}`), 'zin_ending_t_einar_aenor', 'zin_ending_t_afrit_realm', 'zin_ending_t_united_crown',
     'zin_t_deep', 'zin_t_ending', 'zin_arg_ending', 'zin_t_weak', 'zin_t_weak_code', 'zin_t_best', 'zin_t_best_code', 'zin_reign_mourner']);
   for (const code of [1, 2, 3, 4]) own.add(`zin_t_camp_${code}`);
   const problems2 = await checkEngine(files, register, own, spec);

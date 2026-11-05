@@ -6,7 +6,7 @@
 
 Fourteen freeholds of the West Lands share one tree, `shared_west_lands`. It makes a small western lordship play like one: a freehold hall and its moot, horses, grain and timber, the old grudge against Aenor and the coin Parim offers to soften it, the Truce of the Grey Ford on its doorstep, the stranger's road south, and the West's great question. Branches open by people, ideology, overlord, coast and region (`allow_branch`), and the late branches open by the course the West chose at the Ford Council: the Crossing, our own shore, or the Western Relief. Text names the country with `[ROOT.GetName]` and `[ROOT.GetAdjective]`.
 
-The tree implements the small courts' side of [the Western Crossing mechanic](../../04_mechanics/western_crossing.md) and gives small hooks into [Eindil's journey](../../04_mechanics/eindil_journey.md) and [Afrit's Hidden Council](../../04_mechanics/afrit_hidden_council.md). Gunwaith has its major tree ([../major/gunwaith.md](../major/gunwaith.md)); the tier B courts are in [../regional/west_lands.md](../regional/west_lands.md).
+The tree implements the small courts' side of [the Western Crossing mechanic](../../04_mechanics/western_crossing.md) and gives small hooks into [Einar's journey](../../04_mechanics/einar_journey.md) and [Afrit's Hidden Council](../../04_mechanics/afrit_hidden_council.md). Gunwaith has its major tree ([../major/gunwaith.md](../major/gunwaith.md)); the tier B courts are in [../regional/west_lands.md](../regional/west_lands.md).
 
 | Item | Value |
 | --- | --- |
@@ -24,10 +24,10 @@ All fourteen are freeholds of men (`zin_wild_freeholds`) at the start, with grud
 
 ## Lore basis
 
-- **Established:** two dozen kingdoms crowd the West Lands (working figure); every western court remembers Aenor's First Age conquests and claims; western banners fought at Dardan under their own commanders; the stranger was taken south by western travellers and made peace between rivals; western fleets crossed the sea, took Parim and later evacuated; some soldiers were stranded and joined Eindil's coalition without their kingdoms becoming his subjects.
+- **Established:** two dozen kingdoms crowd the West Lands (working figure); every western court remembers Aenor's First Age conquests and claims; western banners fought at Dardan under their own commanders; the stranger was taken south by western travellers and made peace between rivals; western fleets crossed the sea, took Parim and later evacuated; some soldiers were stranded and joined Einar's coalition without their kingdoms becoming his subjects.
 - **Proposed (vault and specs):** the Truce of the Grey Ford (4A 1745); the Bridge of the Three Oaths; Aenoran tariffs and subsidies; grudge, unity, fleet, the Ford Council and the routes ([western crossing](../../04_mechanics/western_crossing.md)).
 - **Proposed (this spec):** every focus, spirit, event and number; the freehold pacts; the league of councils.
-- **Kept open:** who led the Crossing; who claimed the throne of men; which rulers made the stranger war-king; the stranded after the war ("in this telling"). Before `zin_eindil_awake` no visible focus mentions the stranger; before `zin_afrit_revealed` no text names Afrit.
+- **Kept open:** who led the Crossing; who claimed the throne of men; which rulers made the stranger war-king; the stranded after the war ("in this telling"). Before `zin_einar_awake` no visible focus mentions the stranger; before `zin_afrit_revealed` no text names Afrit.
 
 ## Design
 
@@ -42,7 +42,7 @@ All fourteen are freeholds of men (`zin_wild_freeholds`) at the start, with grud
 | T. Between the Banks | 16–18 | 0–2 | borders Gunwaith or Girdon | The truce on the doorstep |
 | H. The Houses of the First Light | 19 | 0 | every country | Afrit's footholds (public face) |
 | C. The Western Shore | 20–22 | 0–3 | owns a coastal state | Navy; ships for the council |
-| S. The Man on the Road South | 24–26 | 0–2 | `zin_eindil_awake` | Regard and renown |
+| S. The Man on the Road South | 24–26 | 0–2 | `zin_einar_awake` | Regard and renown |
 | X. The Crossing | 9–12 | 6–10 | `zin_west_route_crossing` | Pledge, landing, stranded, coalition |
 | D. Our Own Shore | 15–17 | 6–8 | `zin_west_route_divided` | Safety from the bigger crowns |
 | K. The Western Relief | 19–21 | 6–8 | `zin_west_route_relief` | Sail as friends |
@@ -56,14 +56,14 @@ All fourteen are freeholds of men (`zin_wild_freeholds`) at the start, with grud
 | W | `check zin_people_is_common_folk` |
 | T | `check zin_shared_west_lands_by_the_ford` |
 | C | `check zin_shared_west_lands_is_coastal` |
-| S | `global_flag zin_eindil_awake` |
+| S | `global_flag zin_einar_awake` |
 | X | `global_flag zin_west_route_crossing` |
 | D | `global_flag zin_west_route_divided` |
 | K | `global_flag zin_west_route_relief` |
 | O | `is_subject` |
 | L | `ideology light` |
 
-One non-root focus carries its own `allow_branch` (S9): `the_war_kings_peace_kept` (`global_flag zin_eindil_war_king`), so the war-king is not named before that flag.
+One non-root focus carries its own `allow_branch` (S9): `the_war_kings_peace_kept` (`global_flag zin_einar_war_king`), so the war-king is not named before that flag.
 
 ### The peaceful start
 
@@ -79,9 +79,9 @@ Effects and conditions use the compiler vocabulary ([00_format_and_compiler.md](
 | **grudge ±n FROM** | `for_country FROM` → `call zin_west_add_grudge` (`value` n) |
 | **grudge ≥ n** | `variable zin_west_grudge above n−1` |
 | **unity ±n**, **fleet ±n** | `call zin_west_add_unity` (`value` n), `call zin_west_add_fleet` (`value` n) |
-| **regard ±n**, **renown ±n** | `call zin_eindil_add_regard` (`value` n; on ROOT), `call zin_eindil_add_renown` (`value` n) |
+| **regard ±n**, **renown ±n** | `call zin_einar_add_regard` (`value` n; on ROOT), `call zin_einar_add_renown` (`value` n) |
 | **LC +n** | `flag zin_lost_cause_member` (honorary crown of the Lost Cause, decision S3) plus `call zin_lost_cause_add_strength` (`value` n) |
-| **join coalition** | `call zin_eindil_join_coalition` (does nothing if ROOT is already in) |
+| **join coalition** | `call zin_einar_join_coalition` (does nothing if ROOT is already in) |
 | **hist** | AI factor while `check zin_west_historical` is true |
 | **research [c] b ×u** | `research` (categories [c], bonus b, uses u); categories are the warfare spec's `zin_cat_*` |
 
@@ -166,16 +166,16 @@ The Afrit spec starts these countries at footholds 1 with cap 3, so one House (f
 | `the_shore_watch` | The Shore Watch | `fort_wall` | the_harbour | — | 22,2 | 35 | building coastal_bunker 1 random_coastal | 8 |
 | `the_long_voyage` | Ready for the Long Voyage | `ship_voyage` | ships_for_the_council | — | 21,3 | 35 | available: `or` [global_flag zin_west_route_crossing, global_flag zin_west_route_relief]; fleet +2; navy_experience 5 | 30 |
 
-### S. The Man on the Road South (`zin_eindil_awake`)
+### S. The Man on the Road South (`zin_einar_awake`)
 
-Hidden until a man has been found alive in the ice. The journey's own events decide where he walks; these focuses only let [ROOT.GetName] remember him. Text calls him "the Man from the Ice" or "the stranger" until `zin_eindil_named` (decision D4) and names no one.
+Hidden until a man has been found alive in the ice. The journey's own events decide where he walks; these focuses only let [ROOT.GetName] remember him. Text calls him "the Man from the Ice" or "the stranger" until `zin_einar_named` (decision D4) and names no one.
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_man_on_the_road_south` | The Man on the Road South | `traders_road` | — | — | 25,0 | 35 | available: global_flag zin_eindil_awake; renown +1; political_power 25 | 20 |
+| `the_man_on_the_road_south` | The Man on the Road South | `traders_road` | — | — | 25,0 | 35 | available: global_flag zin_einar_awake; renown +1; political_power 25 | 20 |
 | `songs_on_the_road` | Songs on the Road | `traders_road` | the_man_on_the_road_south | — | 24,1 | 35 | regard +5 | 15 |
-| `the_war_kings_peace_kept` | The War-King's Peace Kept | `banner_laid_down` | the_man_on_the_road_south | — | 26,1 | 35 | allow_branch and available: global_flag zin_eindil_war_king; unity +2; regard +5 | 30 |
-| `heed_the_warning_from_the_east` | Heed the Warning | `scroll_sealed` | songs_on_the_road or the_war_kings_peace_kept | — | 25,2 | 35 | available: global_flag zin_eindil_named; flag zin_eindil_heeded (the journey's flag; the mechanic reads it for grudge drift and the relief route); grudge −10 self; regard +10 | 20; hist ×0 |
+| `the_war_kings_peace_kept` | The War-King's Peace Kept | `banner_laid_down` | the_man_on_the_road_south | — | 26,1 | 35 | allow_branch and available: global_flag zin_einar_war_king; unity +2; regard +5 | 30 |
+| `heed_the_warning_from_the_east` | Heed the Warning | `scroll_sealed` | songs_on_the_road or the_war_kings_peace_kept | — | 25,2 | 35 | available: global_flag zin_einar_named; flag zin_einar_heeded (the journey's flag; the mechanic reads it for grudge drift and the relief route); grudge −10 self; regard +10 | 20; hist ×0 |
 
 The warning focus never says what the warning is; per decision D3, any text that quotes it says only that "the king in Parim is not what the temples say".
 
@@ -190,8 +190,8 @@ The warning focus never says what the warning is; per decision D3, any text that
 | `ships_not_men` | Ships, Not Men | `ship_voyage` | the_call_to_cross_heard | — | 12,7 | 35 | available: flag zin_west_ships_only; fleet +2; political_power 25 | 100 |
 | `ashore_beyond_the_sea` | Ashore Beyond the Sea | `sword_shield` | pledge_the_freehold | — | 10,8 | 35 | available: global_flag zin_western_crossing; timed_spirit ashore 180 days | 100 |
 | `those_who_stayed` | Those Who Stayed | `banner_laid_down` | ashore_beyond_the_sea | — | 9,9 | 35 | available: flag zin_west_stranded; stability 0.03 | 60 |
-| `beside_old_foes` | Beside Old Foes | `lone_sword` | ashore_beyond_the_sea | — | 11,9 | 35 | available: flag zin_west_stranded; global_flag zin_eindil_returned; join coalition | 300 |
-| `the_road_home` | The Road Home | `roads_paved` | those_who_stayed or beside_old_foes or ships_not_men | — | 11,10 | 35 | available: `or` [global_flag zin_afrit_dead, global_flag zin_eindil_crowned]; stability 0.05; political_power 50; tooltip "In this telling, some came home and some did not." | 60 |
+| `beside_old_foes` | Beside Old Foes | `lone_sword` | ashore_beyond_the_sea | — | 11,9 | 35 | available: flag zin_west_stranded; global_flag zin_einar_returned; join coalition | 300 |
+| `the_road_home` | The Road Home | `roads_paved` | those_who_stayed or beside_old_foes or ships_not_men | — | 11,10 | 35 | available: `or` [global_flag zin_afrit_dead, global_flag zin_einar_crowned]; stability 0.05; political_power 50; tooltip "In this telling, some came home and some did not." | 60 |
 
 ### D. Our Own Shore (`zin_west_route_divided`)
 
@@ -295,7 +295,7 @@ Requested picture (art phase; the events use the existing key until it is genera
 
 - Each focus `desc` is one to three plain sentences, written in the data file from the focus's name, effects and branch purpose, and names the country with `[ROOT.GetName]` or `[ROOT.GetAdjective]`.
 - No text names Afrit (compiler check 6); Aenor's god-king is "King Aurevan" or "the Deliverer" where text needs him.
-- No text visible before `zin_eindil_awake` mentions the stranger. Before `zin_eindil_named`, he is only "the Man from the Ice" or "the stranger" (decision D4); "war-king" appears only behind `zin_eindil_war_king`. No focus names Eindil.
+- No text visible before `zin_einar_awake` mentions the stranger. Before `zin_einar_named`, he is only "the Man from the Ice" or "the stranger" (decision D4); "war-king" appears only behind `zin_einar_war_king`. No focus names Einar.
 
 ## Implementation
 
@@ -344,7 +344,7 @@ Requested picture (art phase; the events use the existing key until it is genera
 | Owner | Names |
 | --- | --- |
 | [Western Crossing](../../04_mechanics/western_crossing.md) | effects `zin_west_add_grudge`, `zin_west_add_unity`, `zin_west_add_fleet`; trigger `zin_west_historical`; variable `zin_west_grudge`; flags `zin_west_council`, `zin_west_grey_ford_war`, `zin_west_route_crossing`, `zin_west_route_divided`, `zin_west_route_relief`, `zin_west_pledged`, `zin_west_ships_only`, `zin_western_crossing`, `zin_west_stranded`; idea `zin_west_aenoran_gold`; start spirit `zin_west_old_claims` |
-| [Eindil's journey](../../04_mechanics/eindil_journey.md) | effects `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_join_coalition`; flags `zin_eindil_awake`, `zin_eindil_war_king`, `zin_eindil_named`, `zin_eindil_heeded`, `zin_eindil_returned`, `zin_eindil_crowned`; site trigger `zin_is_site_three_oaths` |
+| [Einar's journey](../../04_mechanics/einar_journey.md) | effects `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_join_coalition`; flags `zin_einar_awake`, `zin_einar_war_king`, `zin_einar_named`, `zin_einar_heeded`, `zin_einar_returned`, `zin_einar_crowned`; site trigger `zin_is_site_three_oaths` |
 | [Afrit](../../04_mechanics/afrit_hidden_council.md) | effect `zin_afrit_add_footholds`; flags `zin_afrit_houses_purged`, `zin_afrit_suspicious`, `zin_afrit_revealed`, `zin_aurevan_crowned`, `zin_afrit_dead` |
 | [Diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) | effect `zin_lost_cause_add_strength` |
 | [Peoples](../../00_foundation/03_peoples.md) | trigger `zin_people_is_common_folk` |
@@ -356,7 +356,7 @@ Engine effects named: `add_autonomy_score`, `give_guarantee`, `diplomatic_relati
 
 ### `allow_branch` refresh
 
-The route branches (X, D, K) and the stranger's branch (S) open on global flags set mid-game. `zin_west_set_route` and the journey effects that set `zin_eindil_awake` and `zin_eindil_war_king` call `mark_focus_tree_layout_dirty` for every country with `zin_region_west_lands` (dependency on both specs). Branches by ownership, overlord and ideology refresh through the compiler's shared `common/on_actions/zin_focus_layout.txt` (`on_ruling_party_change`, `on_puppet`, `on_release_as_puppet`, `on_subject_free`, `on_annex`, `on_peaceconference_ended`; decision E4). Every root repeats its condition in `available`, so a stale layout never lets a wrong country take a branch.
+The route branches (X, D, K) and the stranger's branch (S) open on global flags set mid-game. `zin_west_set_route` and the journey effects that set `zin_einar_awake` and `zin_einar_war_king` call `mark_focus_tree_layout_dirty` for every country with `zin_region_west_lands` (dependency on both specs). Branches by ownership, overlord and ideology refresh through the compiler's shared `common/on_actions/zin_focus_layout.txt` (`on_ruling_party_change`, `on_puppet`, `on_release_as_puppet`, `on_subject_free`, `on_annex`, `on_peaceconference_ended`; decision E4). Every root repeats its condition in `available`, so a stale layout never lets a wrong country take a branch.
 
 ### Game rules and defines
 
@@ -375,7 +375,7 @@ None new. The tree reads `zin_west_historical` (which reads `zin_rule_west_route
 2. The focus inspector and script validator report no errors; the renderer produces a full review image and one per sample in the "What one country sees" table with `allow_branch` applied; the visible counts match that table.
 3. On 1 Thaw 4A 1748: branches S, X, D and K are hidden; no focus can create a war goal or join a war; no text names Afrit; no visible text mentions the stranger.
 4. When `zin_west_route_crossing` is set, branch X appears for all fourteen within one day (layout refreshed).
-5. Historical observer run (Linux; one in-game year at the end of phase 6, then the full historical run): at least ten of the fourteen take *Nurse the Grudge* by 1752; every freehold with `zin_west_pledged` takes *Pledge the Freehold*; every stranded freehold takes *Beside Old Foes* within 60 days of `zin_eindil_returned`.
+5. Historical observer run (Linux; one in-game year at the end of phase 6, then the full historical run): at least ten of the fourteen take *Nurse the Grudge* by 1752; every freehold with `zin_west_pledged` takes *Pledge the Freehold*; every stranded freehold takes *Beside Old Foes* within 60 days of `zin_einar_returned`.
 6. Scenario: a freehold completes *Take Parim's Coin* while Aenor owns Parim; Aenor receives event 1; on **Pay**, the freehold carries `zin_west_aenoran_gold` for 180 days and its grudge has fallen by 15 in all.
 7. Scenario: a subject completes *A Voice in the Hall*; its autonomy score rises by 10.
 

@@ -24,9 +24,9 @@ export const IMAGE_SIZE = '1536x1024';           // landscape source; the builde
 export const JOBS_DIR = path.join(ART, 'jobs-i10');
 const STORE_PROVENANCE = path.join(ART, 'jobs', 'provenance.jsonl');
 
-// The subject sentence each chain's prompts carry. The Eindil sentence is the one the first 50 beats were generated with.
+// The subject sentence each chain's prompts carry. The Einar sentence is the one the first 50 beats were generated with.
 const CHAIN_SUBJECT = {
-  eindil: 'Eindil is a tall, pale-skinned man of the old First Men with dark hair and a weathered face; do not show a demon or a crown unless the scene says so.',
+  einar: 'Einar is a tall, pale-skinned man of the old First Men with dark hair and a weathered face; do not show a demon or a crown unless the scene says so.',
   afrit: 'No name, label or demon form appears unless the scene says so; no crosses and no real-world religious symbols.',
   crowns: 'No name, label or demon form appears unless the scene says so; no crosses and no real-world religious symbols.',
 };
@@ -90,7 +90,7 @@ export async function writeCellRows() {
 
 // Event data files and the chain whose beats they carry. Event ids repeat across chains, so each file uses only its chain's beats.
 export const ASSIGN_FILES = [
-  ['events_world_eindil_1.json', 'eindil'], ['events_world_eindil_2.json', 'eindil'], ['events_world_eindil_3.json', 'eindil'],
+  ['events_world_einar_1.json', 'einar'], ['events_world_einar_2.json', 'einar'], ['events_world_einar_3.json', 'einar'],
   ['events_mech_afrit.json', 'afrit'], ['events_world_lastwar.json', 'crowns'],
 ];
 
@@ -103,7 +103,7 @@ export async function assignBeatPictures(files = ASSIGN_FILES) {
     for (const b of beats) if (b.chain === chain) for (const id of b.events) keyOf.set(id, b.key);
     const file = path.join(DATA_DIR, f);
     const data = JSON.parse(await readFile(file, 'utf8'));
-    // Story files keep their events under sets[].events (events_mech_afrit.json); the Eindil files keep them at the top level.
+    // Story files keep their events under sets[].events (events_mech_afrit.json); the Einar files keep them at the top level.
     const lists = [data.events ?? [], ...(data.sets ?? []).map(s => s.events ?? [])];
     for (const e of lists.flat()) {
       const key = keyOf.get(e.id);

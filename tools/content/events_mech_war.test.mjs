@@ -1,6 +1,6 @@
 // Tests of the war-side story fixes (docs/design/alternate_history.md, soft-locks SL-12 to SL-17, SL-19, SL-22, SL-27, SL-34, SL-36 and
 // B34.D2; handoff docs/plans/story/war_side_handoff.md): Kusven in Zol's stead, the narrative events of zin_mistake, zin_dominion, zin_leren
-// and zin_sun (modules/events_mech_war.mjs), the Volgan catch-up and the realm conquered with the body unbroken, the West's readings of the
+// and zin_sun (modules/events_mech_war.mjs), the Velkhar catch-up and the realm conquered with the body unbroken, the West's readings of the
 // treaty, the Western Crown in Parim and the pass accord. They build the slices directly with the roster; nothing needs a prior build.
 // Run: node --test tools/content/events_mech_war.test.mjs
 import test from 'node:test';
@@ -13,7 +13,7 @@ import { countryTable } from './lib/roster.mjs';
 import { ZIN } from './lib/paths.mjs';
 import { loadCountryTable } from './modules/countries.mjs';
 import { buildZol } from './modules/mech_zol.mjs';
-import { buildVolgan } from './modules/mech_volgan.mjs';
+import { buildVelkhar } from './modules/mech_velkhar.mjs';
 import { buildLerendor } from './modules/mech_lerendor.mjs';
 import { buildMechSun } from './modules/mech_sun.mjs';
 import { buildWesternCrossing } from './modules/mech_crossing.mjs';
@@ -29,7 +29,7 @@ const ZOL = tagOf("Zol's Mistake"), VOL = tagOf('Puvulan');
 
 const staged = new Staged();
 const zol = await buildZol(staged, { countries });
-const volgan = await buildVolgan(staged, { countries });
+const velkhar = await buildVelkhar(staged, { countries });
 const leren = await buildLerendor(staged, { countries });
 const sun = await buildMechSun(staged, { countries, assignment });
 const west = await buildWesternCrossing(staged, { countries });
@@ -98,10 +98,10 @@ test('SL-13: the blue sword breaks in zin_mistake.21, the only setter of zin_hor
   assert.equal((all.match(/set_global_flag = zin_horos_sword_broken/g) ?? []).length, 1);
   assert.equal((all.match(/zin_kusven_break_the_sword = yes/g) ?? []).length, 1, 'only .21 calls it');
   const brk = text('common/scripted_effects/zin_mistake.txt').match(/zin_kusven_break_the_sword = \{[\s\S]*?\n\}/)[0];
-  for (const s of ['set_global_flag = zin_kusven_wounded', 'set_global_flag = zin_zol_one_finger_done', 'add_days_mission_timeout', 'id = zin_eindil.101']) assert(brk.includes(s), s);
+  for (const s of ['set_global_flag = zin_kusven_wounded', 'set_global_flag = zin_zol_one_finger_done', 'add_days_mission_timeout', 'id = zin_einar.101']) assert(brk.includes(s), s);
   const send = text('common/scripted_effects/zin_mistake.txt').match(/zin_zol_send_kusven = \{[\s\S]*?\n\}/)[0];
-  assert(/has_global_flag = zin_glo_with_eindil\s*\}\s*country_event = \{ id = zin_mistake\.21 days = 7 \}\s*var:global\.zin_eindil_host = \{ country_event = \{ id = zin_mistake\.21 days = 7 \} \}/.test(send), 'Zol and the Host get .21 seven days later with Glo');
-  assert(/else_if = \{[\s\S]*?zin_eindil\.101 days = 7/.test(send), 'without Glo the heir is struck down and nothing breaks');
+  assert(/has_global_flag = zin_glo_with_einar\s*\}\s*country_event = \{ id = zin_mistake\.21 days = 7 \}\s*var:global\.zin_einar_host = \{ country_event = \{ id = zin_mistake\.21 days = 7 \} \}/.test(send), 'Zol and the Host get .21 seven days later with Glo');
+  assert(/else_if = \{[\s\S]*?zin_einar\.101 days = 7/.test(send), 'without Glo the heir is struck down and nothing breaks');
 });
 
 test('SL-12: Lorien rides and dies forcing Kusven back; the withdrawal takes cause 0', () => {
@@ -125,26 +125,26 @@ test('The withdrawal: Kusven leaves the field wounded, not destroyed; every othe
   assert(/has_global_flag = zin_kusven_forth/.test(block('zin_mistake.25')), 'one text for each end');
 });
 
-test('SL-15 and SL-16: the Black Compact is offered once and answered; Volgan\'s options call the mechanic\'s effects', () => {
+test('SL-15 and SL-16: the Black Compact is offered once and answered; Velkhar\'s options call the mechanic\'s effects', () => {
   assert(/hidden = yes[\s\S]*?NOT = \{ has_global_flag = zin_black_compact \}[\s\S]*?country_event = \{ id = zin_mistake\.16 \}/.test(block('zin_dominion.14')));
   const accord = block('zin_mistake.16');
   for (const s of ['white_peace = PUV', 'give_military_access = PUV', 'PUV = { give_military_access = ZOL }', 'set_global_flag = zin_black_compact', 'id = zin_dominion.15']) assert(accord.includes(s), s);
   assert.equal((all.match(/set_global_flag = zin_black_compact\n/g) ?? []).length, 1, 'only the accept sets the compact');
-  for (const [id, s] of [['zin_dominion.13', 'zin_volgan_strike_zol = yes'], ['zin_dominion.16', 'zin_dominion_champion_falls = yes'], ['zin_dominion.18', 'zin_dominion_member_breaks_free = yes'], ['zin_dominion.19', 'zin_dominion_let_mirolon_go = yes'], ['zin_dominion.19', 'zin_dominion_hold_mirolon = yes']]) assert(block(id).includes(s), `${id}: ${s}`);
+  for (const [id, s] of [['zin_dominion.13', 'zin_velkhar_strike_zol = yes'], ['zin_dominion.16', 'zin_dominion_champion_falls = yes'], ['zin_dominion.18', 'zin_dominion_member_breaks_free = yes'], ['zin_dominion.19', 'zin_dominion_let_mirolon_go = yes'], ['zin_dominion.19', 'zin_dominion_hold_mirolon = yes']]) assert(block(id).includes(s), `${id}: ${s}`);
 });
 
-test('SL-34: under the historical branch an AI Volgan marches 30 days after Mirolon falls', () => {
+test('SL-34: under the historical branch an AI Velkhar marches 30 days after Mirolon falls', () => {
   const pulse = text('common/scripted_effects/zin_dominion_pulse.txt');
-  assert(/is_ai = yes\s*zin_rules_is_historical = yes\s*has_game_rule = \{ rule = zin_rule_dark_powers option = HISTORICAL \}\s*has_global_flag = \{ flag = zin_mirolon_fallen days > 29 \}\s*NOT = \{ has_global_flag = zin_volgan_marches \}[\s\S]*?zin_volgan_begin_march = yes/.test(pulse));
+  assert(/is_ai = yes\s*zin_rules_is_historical = yes\s*has_game_rule = \{ rule = zin_rule_dark_powers option = HISTORICAL \}\s*has_global_flag = \{ flag = zin_mirolon_fallen days > 29 \}\s*NOT = \{ has_global_flag = zin_velkhar_marches \}[\s\S]*?zin_velkhar_begin_march = yes/.test(pulse));
 });
 
-test('B34.D2: a realm annexed with the body unbroken withdraws south; the Children of Volgan close', () => {
+test('B34.D2: a realm annexed with the body unbroken withdraws south; the Children of Velkhar close', () => {
   const oa = text('common/on_actions/zin_dominion.txt');
-  assert(new RegExp(`on_annex = \\{[\\s\\S]*?FROM = \\{ tag = ${VOL} \\}[\\s\\S]*?zin_volgan_withdraws_south = yes`).test(oa));
+  assert(new RegExp(`on_annex = \\{[\\s\\S]*?FROM = \\{ tag = ${VOL} \\}[\\s\\S]*?zin_velkhar_withdraws_south = yes`).test(oa));
   assert(/FROM\.FROM = \{[\s\S]*?zin_dominion_state_changed = yes/.test(oa), 'the state hook runs in the state\'s scope');
   const eff = text('common/scripted_effects/zin_dominion.txt');
-  assert(/zin_volgan_withdraws_south = \{[\s\S]*?set_global_flag = zin_volgan_withdrawn_south[\s\S]*?zin_dominion_end_compact = yes[\s\S]*?news_event = \{ id = zin_dominion\.29 \}/.test(eff));
-  assert(/zin_volgan_children_ready = \{[\s\S]*?NOT = \{ has_global_flag = zin_volgan_withdrawn_south \}/.test(text('common/scripted_triggers/zin_dominion.txt')));
+  assert(/zin_velkhar_withdraws_south = \{[\s\S]*?set_global_flag = zin_velkhar_withdrawn_south[\s\S]*?zin_dominion_end_compact = yes[\s\S]*?news_event = \{ id = zin_dominion\.29 \}/.test(eff));
+  assert(/zin_velkhar_children_ready = \{[\s\S]*?NOT = \{ has_global_flag = zin_velkhar_withdrawn_south \}/.test(text('common/scripted_triggers/zin_dominion.txt')));
 });
 
 test('SL-17: Lerendor decides; the West reads the treaty Lerendor actually keeps', () => {
@@ -222,6 +222,6 @@ test('SL-28 (other slices): every zin_elves, zin_east, zin_dark and zin_diplo ev
     const t = block(id), base = k => Number(t.slice(t.indexOf(`name = ${k}`)).match(/base = (-?\d+)/)[1]);
     assert.equal(base(a) + base(b), 100, id);
   }
-  // No text of these events names Afrit, the Deliverer, Kusven or a bare Eindil.
-  for (const [k, v] of Object.entries(loc)) if (/^zin_(elves|east|dark|diplo|world)\./.test(k)) assert(!/\bAfrit\b|\bDeliverer\b|\bEindil\b/.test(v.replace(/\[[^\]]*\]/g, ' ')) && (!/\bKusven\b/.test(v) || /winter tale/.test(v)), k);
+  // No text of these events names Afrit, the Deliverer, Kusven or a bare Einar.
+  for (const [k, v] of Object.entries(loc)) if (/^zin_(elves|east|dark|diplo|world)\./.test(k)) assert(!/\bAfrit\b|\bDeliverer\b|\bEinar\b/.test(v.replace(/\[[^\]]*\]/g, ' ')) && (!/\bKusven\b/.test(v) || /winter tale/.test(v)), k);
 });

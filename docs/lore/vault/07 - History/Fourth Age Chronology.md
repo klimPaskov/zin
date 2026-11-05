@@ -6,11 +6,11 @@ updated: 2026-10-24
 
 # Fourth Age Chronology
 
-> **Status: proposed.** The owner asked on 18 October 2026 for a deep Fourth Age history, the campaign's start year and how the age plays out. Every date below is a proposal built on the established outline in [[The Fourth Age of Aoaz]] and the [[Fourth Age Canon Register]]. Established events keep their established order. The dates assume the proposed **1,760-year** Fourth Age, so Eindil's coronation falls in **4A 1760**.
+> **Status: proposed.** The owner asked on 18 October 2026 for a deep Fourth Age history, the campaign's start year and how the age plays out. Every date below is a proposal built on the established outline in [[The Fourth Age of Aoaz]] and the [[Fourth Age Canon Register]]. Established events keep their established order. The dates assume the proposed **1,760-year** Fourth Age, so Einar's coronation falls in **4A 1760**.
 
 ## How years are counted
 
-Years are reckoned from the death of [[Elzon]] and the crowning of the first restored king, written **4A** (Fourth Age). 4A 1 is the first year of the restored monarchy. The age ends with Eindil's coronation.
+Years are reckoned from the death of [[Elzon]] and the crowning of the first restored king, written **4A** (Fourth Age). 4A 1 is the first year of the restored monarchy. The age ends with Einar's coronation.
 
 **Calendar.** Aoaz keeps **twelve months, each honouring and named after one of the twelve main [[New Gods]]**, who answer the twelve needs of mortals (established, owner, 24 October 2026). Lesser New Gods have no month, and Afrit's public cult adds a feast, not a month. The gods' names, and so the month names, are not yet written, and dates in this vault give the month by number. The earlier proposed farming-year month names are superseded; see [[Names and Retcons]]. **Proposed:** the months' lengths match the old reckoning of Aen's astronomers, and the seasons fall as below.
 
@@ -31,7 +31,7 @@ Years are reckoned from the death of [[Elzon]] and the crowning of the first res
 
 ## The campaign begins in 4A 1748
 
-**Start: the first day of the third month, 4A 1748** (the owner fixed the situation on 18 October 2026; the date itself is proposed). The Golden King reigns in his nineteenth year. Eindil has not appeared. Afrit is unrevealed: the world knows only the Deliverer it worships. Aoaz seems at peace, as it has been for seventeen centuries. The dangers exist, but only a few people see them: Mirolon's scouts, island fishermen, the Hidden Council itself. Twelve years later, in 4A 1760, the age can end with Eindil's coronation. Eindil's whole journey, the Golden King's murder, Afrit's open kingship and the War of the Last Crowns therefore fit inside one campaign, and the player meets every established event as something that can still go another way.
+**Start: the first day of the third month, 4A 1748** (the owner fixed the situation on 18 October 2026; the date itself is proposed). The Golden King reigns in his nineteenth year. Einar has not appeared. Afrit is unrevealed: the world knows only the Deliverer it worships. Aoaz seems at peace, as it has been for seventeen centuries. The dangers exist, but only a few people see them: Mirolon's scouts, island fishermen, the Hidden Council itself. Twelve years later, in 4A 1760, the age can end with Einar's coronation. Einar's whole journey, the Golden King's murder, Afrit's open kingship and the War of the Last Crowns therefore fit inside one campaign, and the player meets every established event as something that can still go another way.
 
 See [[The Campaign of 4A 1748]] for the world at the start and how the age can unfold.
 
@@ -71,7 +71,7 @@ See [[The Campaign of 4A 1748]] for the world at the start and how the age can u
 | c. 4A 1520 | The Worshipdom grows in the Zilin Hills of the Magical Lands, around a hermitage of the Deliverer. It holds little land; its value lies in the pilgrims, couriers and agents it shelters. |
 | 4A 1611 | **The theft of the Necklace of the Abyss.** The master thief, proposed [[Sevrin the Unending (proposed)|Sevrin]], returns from Roka's domain. Afrit grants him unending life. |
 | 4A 1611 to 1700 | Afrit gathers lesser artifacts: the proposed Ring of Doors, Crown of Witnesses and Bracelet of the First Seal. |
-| c. 4A 1650 | Volgan's strength returns. Demon, Dolon and Nezer swear to him and form the **Southern Dominion**. Mirolon fortifies its northern passes. |
+| c. 4A 1650 | Velkhar's strength returns. Demon, Dolon and Nezer swear to him and form the **Southern Dominion**. Mirolon fortifies its northern passes. |
 | 4A 1702 | The Gunwaith–Girdon wars divide the West Lands. Each side courts Aenoran gold and both resent it. |
 | 4A 1716 | Lerendor's envoys are humiliated in Parim over a disputed toll. The Leren court begins to doubt the Treaty of the Narrow Strait. |
 
@@ -81,7 +81,7 @@ See [[The Campaign of 4A 1748]] for the world at the start and how the age can u
 | --- | --- |
 | 4A 1729 | The [[Golden King]] is crowned. He sells offices within the year. |
 | 4A 1733 | The Golden Court is completed in Parim: a palace district of gilded halls where offices, titles and charters are bought. |
-| 4A 1736 | A Mirolonese envoy warns Parim that the Ember Lands are arming. The court laughs: Volgan has been quiet for longer than Aenor has had kings. |
+| 4A 1736 | A Mirolonese envoy warns Parim that the Ember Lands are arming. The court laughs: Velkhar has been quiet for longer than Aenor has had kings. |
 | 4A 1741 | **The founding of [[The Lost Cause]].** The Golden King proclaims a league of the Concord and willing foreign crowns against "the powers of the dark", names himself its first lord, and spends its first treasury on a triumph. Most of Aoaz treats it as royal vanity against old legends. Its frontier companies and scholars take it seriously. |
 | 4A 1744 | Island fishermen tell of black ships among the islands of the Kusmeel. Nobody in a royal court believes them. |
 | 4A 1745 | Gunwaith and Girdon sign the **Truce of the Grey Ford** after half a century of border war. The West Lands are quiet for the first time in a generation. |
@@ -95,17 +95,17 @@ The established events below are the **historical path**. In play they are what 
 | Year | Event |
 | --- | --- |
 | 4A 1748 | The peaceful year. Nothing visible happens beyond the ordinary quarrels of courts. |
-| 4A 1749 | **Eindil wakes** in the ice of the far Cold Lands, early in the year. Tribes of the north-west find him and nurse him back to strength. Late in the year he travels south with West Lands traders. |
-| 4A 1750 | The Bridge of the Three Oaths, Girdon's Winter Ford and the Gunwaith trial (proposed episodes). When the Truce of the Grey Ford breaks, a western confederation makes Eindil its temporary war-king; he makes peace and lays the title down. **In the eleventh month, the Golden King dies.** The Council and the temples proclaim Aurevan King of Aenor, First of His Name. |
-| 4A 1751 | Eindil sails for Aenor; storms carry him to the Islands of the South. |
-| 4A 1752 | Eindil reaches the Gala elves. Lorien names him. The Mirror of First Rain (proposed). |
+| 4A 1749 | **Einar wakes** in the ice of the far Cold Lands, early in the year. Tribes of the north-west find him and nurse him back to strength. Late in the year he travels south with West Lands traders. |
+| 4A 1750 | The Bridge of the Three Oaths, Girdon's Winter Ford and the Gunwaith trial (proposed episodes). When the Truce of the Grey Ford breaks, a western confederation makes Einar its temporary war-king; he makes peace and lays the title down. **In the eleventh month, the Golden King dies.** The Council and the temples proclaim Aurevan King of Aenor, First of His Name. |
+| 4A 1751 | Einar sails for Aenor; storms carry him to the Islands of the South. |
+| 4A 1752 | Einar reaches the Gala elves. Lorien names him. The Mirror of First Rain (proposed). |
 | 4A 1753 | The voyage north. Afrit leaves Chancellor Merovan (proposed) in Parim. The ambush; the hall of Horos. Horos gives Glo and dies; Afrit is wounded and flees. |
-| 4A 1754 | Eindil warns Aenor and is denounced as an impostor. Alleria of Selen protects him. |
-| 4A 1755 | **The War of the Last Crowns begins.** The Western Crossing, the Leren withdrawal from the Treaty of the Narrow Strait, the eastern invasion of the Magical Lands, Volgan's reconquest of Mirolon and the rising of Zol's dead. |
+| 4A 1754 | Einar warns Aenor and is denounced as an impostor. Luisa of Selen protects him. |
+| 4A 1755 | **The War of the Last Crowns begins.** The Western Crossing, the Leren withdrawal from the Treaty of the Narrow Strait, the eastern invasion of the Magical Lands, Velkhar's reconquest of Mirolon and the rising of Zol's dead. |
 | 4A 1756 | Afrit abandons Aenor and is proclaimed King of the East. Western armies take Parim. |
-| 4A 1757 | Eindil returns on a dragon with Varner and Golbran. Varner dies. The New Gods restore Eindil. Volgan's manifested body is destroyed. Zol's most loyal servant, the Great Spirit [[Kusven]], takes the field and is forced back; Lorien dies. Zol himself does not appear (corrected 24 October 2026). |
-| 4A 1758 | Afrit returns with an eastern host, casts Eindil from the cliff and claims kingship over all Aoaz. |
-| 4A 1759 | The battle in the palace. Afrit dies. Golbran dies saving Eindil. |
-| 4A 1760 | **Eindil is crowned King of Aenor.** The Fourth Age ends. |
+| 4A 1757 | Einar returns on a dragon with Varner and Golbran. Varner dies. The New Gods restore Einar. Velkhar's manifested body is destroyed. Zol's most loyal servant, the Great Spirit [[Kusven]], takes the field and is forced back; Lorien dies. Zol himself does not appear (corrected 24 October 2026). |
+| 4A 1758 | Afrit returns with an eastern host, casts Einar from the cliff and claims kingship over all Aoaz. |
+| 4A 1759 | The battle in the palace. Afrit dies. Golbran dies saving Einar. |
+| 4A 1760 | **Einar is crowned King of Aenor.** The Fourth Age ends. |
 
 [[The Campaign of 4A 1748]] · [[The Fourth Age of Aoaz]] · [[Timeline]] · [[Canon Policy]]

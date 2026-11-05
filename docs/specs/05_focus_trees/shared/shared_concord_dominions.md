@@ -49,7 +49,7 @@ Today every one of these countries runs the interim "Long Peace" tree (`zin_long
 
 ## Lore basis
 
-- **Established:** Aenor leads 26 satellites in the Middle Kingdom Concord (working table); the Golden King founded the Lost Cause; after his death four camps contend (the Golden Court, the Free Dominions, Afrit's supporters, Eindil's popular host) and the victor is a possible ending, not history; the War of the Last Crowns besets Aenor from every side; Zol's dead cannot be ended by ordinary weapons; Eindil's coalition takes men of many realms without making them subjects.
+- **Established:** Aenor leads 26 satellites in the Middle Kingdom Concord (working table); the Golden King founded the Lost Cause; after his death four camps contend (the Golden Court, the Free Dominions, Afrit's supporters, Einar's popular host) and the victor is a possible ending, not history; the War of the Last Crowns besets Aenor from every side; Zol's dead cannot be ended by ordinary weapons; Einar's coalition takes men of many realms without making them subjects.
 - **Proposed in the vault:** the Charters of Parim (4A 3) as the dominions' constitution; the Concord Council (4A 212: a common army in war, free roads in peace); the Houses of the First Light.
 - **Proposed in the specs:** loyalty, charters, camps and the Lost Cause's strength (Aenor spec); footholds (Afrit spec); the chartered-dominion autonomy (diplomacy spec).
 - **Proposed here:** every focus, spirit, event and number; the petition, camp-backing and free-land helpers.
@@ -73,7 +73,7 @@ Today every one of these countries runs the interim "Long Peace" tree (`zin_long
 
 - **Peace.** Dominions cannot declare war (`zin_autonomy_chartered_dominion` sets `can_not_declare_war`). No focus makes a war goal, a claim or a core. *The Dark Comes* and *The Thirty Days* open only from story flags.
 - **The secret.** No text names Afrit, the Hidden Council or Ilvane. The Houses branch speaks of "the Deliverer's almoners" and "the Houses of the First Light". After the King's death text says "the new king in Parim", never who he is (D3).
-- **Eindil.** Focus, spirit and tooltip text is visible to everyone from the first day, so it never refers to Eindil: not by name, not as the Heir, the Stranger or the Man from the Ice (D4; nothing before `zin_eindil_awake`). It speaks only of "the Popular Host" (the Aenor camp's public name) and "the coalition". Event text that can fire only after `zin_eindil_awake` may say "the Man from the Ice", never his name.
+- **Einar.** Focus, spirit and tooltip text is visible to everyone from the first day, so it never refers to Einar: not by name, not as the Heir, the Stranger or the Man from the Ice (D4; nothing before `zin_einar_awake`). It speaks only of "the Popular Host" (the Aenor camp's public name) and "the coalition". Event text that can fire only after `zin_einar_awake` may say "the Man from the Ice", never his name.
 - **The Lost Cause** (S3). `lost_cause(v)` adds to the strength of Aenor's institution. No focus creates, joins or leaves a Lost Cause faction. The faction exists only if Aenor's Shield path renames the Concord (`zin_lost_cause_shield`).
 - **Text.** Names are title-cased; each description is one to three plain sentences, Windows-1252 only.
 
@@ -92,13 +92,13 @@ The compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compi
 | `camp(c, v)` | `call zin_concord_back_camp {camp: c, value: v}` (this tree) |
 | `lost_cause(v)` | `call zin_lost_cause_add_strength {value: v}` (world systems entry to Aenor's `zin_aenor_add_lost_cause`) |
 | `footholds(v)` | `call zin_afrit_add_footholds {value: v}` on ROOT (Afrit spec) |
-| `regard(v)` | `call zin_eindil_add_regard {value: v}` on ROOT (Eindil's journey) |
-| `coalition` | `call zin_eindil_join_coalition` (Eindil's journey) |
-| `aid` | `call zin_eindil_aid_host {equipment: 200, manpower: 1000}` (Eindil's journey) |
+| `regard(v)` | `call zin_einar_add_regard {value: v}` on ROOT (Einar's journey) |
+| `coalition` | `call zin_einar_join_coalition` (Einar's journey) |
+| `aid` | `call zin_einar_aid_host {equipment: 200, manpower: 1000}` (Einar's journey) |
 | `grievance(v)` | `call zin_elves_add_wall_grievance {value: v}` (elves spec) |
 | `event k` | this tree's event `k` |
-| `Story` | `available`: any of the global flags `zin_war_of_last_crowns`, `zin_volgan_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, or `at_war` |
-| `End` | `available`: any of the global flags `zin_eindil_crowned`, `zin_afrit_dead`, or (not `at_war` and `after 1758.3.1`) |
+| `Story` | `available`: any of the global flags `zin_war_of_last_crowns`, `zin_velkhar_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, or `at_war` |
+| `End` | `available`: any of the global flags `zin_einar_crowned`, `zin_afrit_dead`, or (not `at_war` and `after 1758.3.1`) |
 | `allow:` | the branch's `allow_branch`; `Avail:` is `available` |
 | `hist n` | under `check zin_rules_is_historical` the weight is n (a factor n ÷ base); `hist 0` is factor 0 |
 
@@ -183,7 +183,7 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | I | `the_golden_king_is_dead` | **The Golden King Is Dead** | — | — | 8,7 | 35 | `empty_throne` | Avail: global flag `zin_golden_king_dead`; `check zin_aenor_is_concord_dominion` or flag `zin_aenor_free_dominion`. stab 0.02; pp 25 | 100 |
 | I | `for_order_and_the_crown` | For Order and the Crown | the_golden_king_is_dead | for_the_free_dominions, for_the_popular_host | 6,8 | 35 | `crown_gold` | Avail: `check zin_aenor_is_concord_dominion`. loyalty(8) | 60; ×1.5 if `check zin_aenor_dominion_steadfast`; ×0.6 if `_restless`; ×0.2 if `_defiant`; hist 100 |
 | I | `for_the_free_dominions` | For the Free Dominions | the_golden_king_is_dead | for_order_and_the_crown, for_the_popular_host | 8,8 | 35 | `chain_broken` | camp(dominions, 5); loyalty(−5) | 40; ×0.25 if `check zin_aenor_dominion_steadfast`; ×1.5 if `_restless`; ×2.5 if `_defiant`; hist 0 |
-| I | `for_the_popular_host` | For the Popular Host | the_golden_king_is_dead | for_order_and_the_crown, for_the_free_dominions | 10,8 | 35 | `banner_plain` | Avail: `check zin_aenor_host_available`. camp(host, 5); regard(10) | 50; ×1.5 if `check zin_eindil_friend`; ×0.3 if `check zin_eindil_resents` |
+| I | `for_the_popular_host` | For the Popular Host | the_golden_king_is_dead | for_order_and_the_crown, for_the_free_dominions | 10,8 | 35 | `banner_plain` | Avail: `check zin_aenor_host_available`. camp(host, 5); regard(10) | 50; ×1.5 if `check zin_einar_friend`; ×0.3 if `check zin_einar_resents` |
 | J | `temples_and_almshouses` | Temples and Almshouses | charter_of_the_dominion | — | 12,7 | 35 | `house_first_light` | stab 0.03; footholds(1); event `houses_ask_for_land` (7 days) | 20; hist 40 |
 | J | `a_watchful_court` | A Watchful Court | temples_and_almshouses | — | 12,8 | 35 | `eye_watchful` | Avail: global flag `zin_afrit_revealed`, or flag `zin_afrit_suspicious`. spirit `houses_watched` | 100 |
 | K | `the_dark_comes` | **The Dark Comes** | — | — | 18,6 | 35 | `beacon` | Avail: Story. ws 0.10; spirit `the_dark_comes` | 100 |
@@ -191,7 +191,7 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | K | `fortify_the_homeland` | Fortify the Homeland | the_dark_comes | — | 18,7 | 70 | `fort_wall` | bld bunker 2 @capital; mp 2000 | 80 |
 | K | `refugees_on_the_roads` | Refugees on the Roads | the_dark_comes | — | 20,7 | 35 | `alms_bread` | event `refugees` | 60 |
 | K | `against_the_deathless` | Against the Deathless | answer_the_muster / fortify_the_homeland | — | 16,8 | 70 | `lone_sword` | Avail: global flag `zin_zol_rising`. army_xp 10; tooltip "Ordinary arms break Zol's dead; they do not end them." | 80 |
-| K | `swords_for_the_coalition` | Swords for the Coalition | fortify_the_homeland / refugees_on_the_roads | — | 18,8 | 70 | `alliance_rings` | Avail: global flag `zin_eindil_returned`. `if check zin_shared_bound_away_from_host`: aid; else coalition. regard(10) | 20; ×5 if `zin_eindil_regard` above −1 or `check zin_concord_overlord_with_host`; hist ×5 after 1757.1.1 |
+| K | `swords_for_the_coalition` | Swords for the Coalition | fortify_the_homeland / refugees_on_the_roads | — | 18,8 | 70 | `alliance_rings` | Avail: global flag `zin_einar_returned`. `if check zin_shared_bound_away_from_host`: aid; else coalition. regard(10) | 20; ×5 if `zin_einar_regard` above −1 or `check zin_concord_overlord_with_host`; hist ×5 after 1757.1.1 |
 | K | `after_the_last_crowns` | After the Last Crowns | against_the_deathless / swords_for_the_coalition | — | 18,9 | 70 | `olive_branch` | Avail: End. pp 75; stab 0.10; remove `the_dark_comes` | 100 |
 
 **Total: 66 focuses.** Only branches whose `allow_branch` holds are shown, so a coastal Wild dominion on the southern marches sees about 50; landlocked Fotan about 40.
@@ -235,7 +235,7 @@ All are fired by effects; none has a trigger or mean time. `FROM` is the dominio
 | `charter_granted` (2) | Parim Grants the Charter | FROM | `concord_council` | option 1 of event 1 | One option, no effect (the grant is already done) |
 | `a_land_asks_for_a_charter` (3) | [FROM.GetName] Asks for a Charter | the Aenor realm holding Parim | `concord_council` | `zin_concord_ask_for_charter` | **Grant the Charters of Parim**: `call zin_concord_admit_dominion` (AI 70) / **Parim has dominions enough**: nothing (AI 30) |
 | `houses_ask_for_land` (4) | The Almoners Ask for Land | ROOT | `houses` | *Temples and Almshouses*, 7 days later | **Grant it**: stab 0.01 (AI 80) / **Politely refuse**: footholds(−1) (AI 20) |
-| `refugees` (5) | Refugees on the Roads | ROOT | `generic_war` | *Refugees on the Roads* | **Open the gates**: mp 2000; stab −0.02; `if global flag zin_eindil_awake`: regard(5) (AI 60) / **Close the roads**: stab 0.02 (AI 40) |
+| `refugees` (5) | Refugees on the Roads | ROOT | `generic_war` | *Refugees on the Roads* | **Open the gates**: mp 2000; stab −0.02; `if global flag zin_einar_awake`: regard(5) (AI 60) / **Close the roads**: stab 0.02 (AI 40) |
 | `charter_petition_held` (6) | A Petition from [FROM.GetName] | the overlord | `generic_court` | `zin_concord_petition_charter`, when `zin_concord_charter_grantable` fails (charter not open, or changed in the last 180 days) | **Confirm the old charter** and **Refuse**, as in event 1 (AI 60 / 40; Confirm ×3 under the Faithful) |
 | `charter_confirmed` (7) | Parim Confirms the Old Charter | FROM | `generic_court` | Confirm in event 1 or 6 | One option, no effect |
 | `charter_refused` (8) | Parim Refuses | FROM | `generic_court` | Refuse in event 1 or 6 | One option, no effect |
@@ -250,7 +250,7 @@ Tree-declared scripts go to `common/scripted_effects/zin_shared_concord_dominion
 | --- | --- | --- | --- |
 | `zin_concord_add_own_loyalty` | scripted effect | `value` | If ROOT satisfies `zin_aenor_is_concord_dominion`: `zin_aenor_add_concord_loyalty` on ROOT with the same value; otherwise nothing |
 | `zin_concord_petition_charter` | scripted effect | `charter` (`old`, `golden`, `shield`, `free`) | If ROOT is a Concord dominion: sets ROOT variable `zin_concord_petition_code` to the charter code; then `OVERLORD` gets event 1 if ROOT satisfies `zin_concord_charter_grantable`, else event 6. Otherwise nothing |
-| `zin_concord_back_camp` | scripted effect | `camp` (`court`, `faithful`, `dominions`, `host`), `value` | If `zin_golden_king_dead` and not `zin_eindil_crowned`: in ROOT's overlord if it satisfies `zin_aenor_is_realm`, else in the Aenor realm holding Parim, `zin_aenor_add_camp_support` with the same camp and value. Before the King's death it does nothing (the mechanic computes support afresh at his death) |
+| `zin_concord_back_camp` | scripted effect | `camp` (`court`, `faithful`, `dominions`, `host`), `value` | If `zin_golden_king_dead` and not `zin_einar_crowned`: in ROOT's overlord if it satisfies `zin_aenor_is_realm`, else in the Aenor realm holding Parim, `zin_aenor_add_camp_support` with the same camp and value. Before the King's death it does nothing (the mechanic computes support afresh at his death) |
 | `zin_concord_ask_for_charter` | scripted effect | — | Fires event 3 to the Aenor realm that holds Parim, or to the original Aenor if none does, through the Aenor mechanic's `zin_aenor_event_for_parim` (decision F7) |
 | `zin_concord_join_free_dominions` | scripted effect | — | The faction leader with flag `zin_aenor_free_dominion` (the Aenor spec's Free Dominions) runs `add_to_faction = ROOT` |
 | `zin_shared_has_coast` | scripted trigger | — | `any_owned_state = { is_coastal = yes }` |
@@ -272,7 +272,7 @@ Tree-declared scripts go to `common/scripted_effects/zin_shared_concord_dominion
 | `zin_concord_dark_rising` | scripted trigger | any | `check_variable = { global.zin_gathering_dark > 39 }` |
 | `zin_concord_overlord_corrupt` | scripted trigger | dominion | `OVERLORD` has `zin_court_corruption` ≥ 60 |
 | `zin_concord_overlord_with_host` | scripted trigger | dominion | `OVERLORD` is `zin_aenor_ruled_by_host` or `zin_aenor_ruled_by_captains` |
-| `zin_shared_bound_away_from_host` | scripted trigger (generic, `zin_shared_trees.txt`) | country | ROOT is a subject whose overlord is not `is_in_faction_with = var:global.zin_eindil_host`, or ROOT is in a faction that does not include `var:global.zin_eindil_host`. Such a country sends aid instead of joining the coalition |
+| `zin_shared_bound_away_from_host` | scripted trigger (generic, `zin_shared_trees.txt`) | country | ROOT is a subject whose overlord is not `is_in_faction_with = var:global.zin_einar_host`, or ROOT is in a faction that does not include `var:global.zin_einar_host`. Such a country sends aid instead of joining the coalition |
 
 Variables and flags this tree owns: country variable `zin_concord_petition_code` (0–4); timed country flag `zin_concord_charter_recent` (180 days; S9 timed flags). The Aenor spec's reissue (`zin_aenor_set_charter`) sets the same flag when it swaps a charter, so petitions and decisions share one cooldown.
 
@@ -289,7 +289,7 @@ Variables and flags this tree owns: country variable `zin_concord_petition_code`
 
 Everything is applied in the builder's one transaction through `tools/content/apply.mts`. The compiler drops these eighteen countries from the interim Long Peace tree that `modules/vanilla_removal.mjs` writes. Raw blocks: none.
 
-**Names this tree reads from other specs.** Aenor mechanic: `zin_aenor_is_concord_dominion`, `zin_aenor_is_realm`, `zin_aenor_king_alive`, `zin_aenor_host_available`, `zin_aenor_free_dominions_exist`, `zin_aenor_ruled_by_court/_faithful/_dominions/_host/_captains`, `zin_aenor_dominion_steadfast/_restless/_defiant`, `zin_aenor_add_concord_loyalty`, `zin_aenor_add_court_corruption`, `zin_aenor_set_charter`, `zin_aenor_add_camp_support`, `zin_aenor_free_dominion` (flag), `zin_concord_charter_*`, `zin_concord_loyalty`, `zin_court_corruption`, `zin_lost_cause_shield`, `zin_lost_cause_member`, `zin_golden_king_dead`. Aenor tree: flags `zin_aenor_golden_charters_open`, `zin_aenor_free_charters_open`. Diplomacy: `zin_autonomy_chartered_dominion`. World systems: `zin_lost_cause_add_strength`, `zin_gathering_dark`, `zin_rules_is_historical`. Afrit: `zin_afrit_add_footholds`, `zin_afrit_suspicious`, `zin_afrit_revealed`. Eindil: `zin_eindil_add_regard`, `zin_eindil_join_coalition`, `zin_eindil_aid_host`, `zin_eindil_regard`, `zin_eindil_friend`, `zin_eindil_resents`, `global.zin_eindil_host`. Volgan and Mirolon: `zin_mirolon_add_proof`, `zin_mirolon_fallen`. Elves: `zin_elves_add_wall_grievance`. Peoples: `zin_tradition_middle_kingdom`, `zin_people_includes_giants`, `zin_people_includes_ents`. Map: `zin_is_site_parim`, `zin_is_site_great_wall`, `zin_region_<key>`.
+**Names this tree reads from other specs.** Aenor mechanic: `zin_aenor_is_concord_dominion`, `zin_aenor_is_realm`, `zin_aenor_king_alive`, `zin_aenor_host_available`, `zin_aenor_free_dominions_exist`, `zin_aenor_ruled_by_court/_faithful/_dominions/_host/_captains`, `zin_aenor_dominion_steadfast/_restless/_defiant`, `zin_aenor_add_concord_loyalty`, `zin_aenor_add_court_corruption`, `zin_aenor_set_charter`, `zin_aenor_add_camp_support`, `zin_aenor_free_dominion` (flag), `zin_concord_charter_*`, `zin_concord_loyalty`, `zin_court_corruption`, `zin_lost_cause_shield`, `zin_lost_cause_member`, `zin_golden_king_dead`. Aenor tree: flags `zin_aenor_golden_charters_open`, `zin_aenor_free_charters_open`. Diplomacy: `zin_autonomy_chartered_dominion`. World systems: `zin_lost_cause_add_strength`, `zin_gathering_dark`, `zin_rules_is_historical`. Afrit: `zin_afrit_add_footholds`, `zin_afrit_suspicious`, `zin_afrit_revealed`. Einar: `zin_einar_add_regard`, `zin_einar_join_coalition`, `zin_einar_aid_host`, `zin_einar_regard`, `zin_einar_friend`, `zin_einar_resents`, `global.zin_einar_host`. Velkhar and Mirolon: `zin_mirolon_add_proof`, `zin_mirolon_fallen`. Elves: `zin_elves_add_wall_grievance`. Peoples: `zin_tradition_middle_kingdom`, `zin_people_includes_giants`, `zin_people_includes_ents`. Map: `zin_is_site_parim`, `zin_is_site_great_wall`, `zin_region_<key>`.
 
 **Advisors.** None added. Each country keeps the three generated councillors `modules/characters.mjs` gives it today, from the Middle Lands name pool, one of each trait that fits its stance: Wild realms `zin_adv_road_warden`, `zin_adv_muster_master`, `zin_adv_merchant_prince`; Safeton `zin_adv_merchant_prince`, `zin_adv_envoy`, `zin_adv_sage`.
 
@@ -308,7 +308,7 @@ Build test (`npm test` in `tools/`):
 
 1. The compiler builds the tree with 66 focuses, unique positions, every focus below its prerequisites, symmetric exclusions, days that are multiples of 7 within 1–20 weeks, catalog icons and no `raw` blocks; the coverage check maps exactly the eighteen countries to it.
 2. Every `call` and `check` resolves to a scripted effect or trigger in the built files; every spirit modifier is in the 1.19.3 modifier documentation.
-3. The secret scan finds no "Afrit", "Hidden Council", "Ilvane", "Eindil", "the Heir", "the Stranger" or "Man from the Ice" anywhere in this tree's localisation (compiler check 6 plus the Eindil scan of [../../09_validation/](../../09_validation/)).
+3. The secret scan finds no "Afrit", "Hidden Council", "Ilvane", "Einar", "the Heir", "the Stranger" or "Man from the Ice" anywhere in this tree's localisation (compiler check 6 plus the Einar scan of [../../09_validation/](../../09_validation/)).
 4. `zin_concord_back_camp` does nothing before `zin_golden_king_dead` and adds to the named camp of the right Aenor realm afterwards (scenario test).
 
 Isolated Linux run (one in-game year from 1 Thaw 4A 1748, decision S8):

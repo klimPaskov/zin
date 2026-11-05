@@ -145,11 +145,13 @@ test('loc_parse: displayed text, structural values, nesting and Windows-1252', (
 });
 
 // ------------------------------------------------------------------------------------------------ banned words
-test('banned list: 138 rules compile, matching is whole word, possessive and hyphen aware', async () => {
+test('banned list: 142 rules compile, matching is whole word, possessive and hyphen aware', async () => {
   const data = await loadBanned();
-  assert.equal(data.rules.length, 138);
-  assert(compiled.rules.length >= 138 + 8, 'the extra rules and the glossary forbid rules load too');
+  assert.equal(data.rules.length, 142);
+  assert(compiled.rules.length >= 142 + 8, 'the extra rules and the glossary forbid rules load too');
   const hit = t => findBanned(t, compiled).map(h => h.id);
+  // the retired names of K76 to K78
+  for (const [text, id] of [["Eindil's host", 'bw_superseded_names_005'], ['Alleria rides', 'bw_superseded_names_006'], ["Vez'nan rises", 'bw_superseded_names_007'], ["Volgan's host", 'bw_superseded_names_008'], ['Rush Forest', 'bw_superseded_names_003']]) assert(hit(text).includes(id), text);
   assert.deepEqual(hit('The division marches'), ['bw_military_modern_001', 'gl_division']);
   assert.deepEqual(hit('division'), ['bw_military_modern_001', 'gl_division']);
   assert.equal(hit('Hosts march at dawn').length, 0);

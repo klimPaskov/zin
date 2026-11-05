@@ -18,11 +18,11 @@ zin_shared_bound_away_from_host = {
 	OR = {
 		AND = {
 			is_subject = yes
-			NOT = { OVERLORD = { is_in_faction_with = var:global.zin_eindil_host } }
+			NOT = { OVERLORD = { is_in_faction_with = var:global.zin_einar_host } }
 		}
 		AND = {
 			is_in_faction = yes
-			NOT = { is_in_faction_with = var:global.zin_eindil_host }
+			NOT = { is_in_faction_with = var:global.zin_einar_host }
 		}
 	}
 }

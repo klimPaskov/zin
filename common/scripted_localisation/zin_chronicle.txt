@@ -598,7 +598,7 @@ defined_text = {
 		trigger = {
 			check_variable = { zin_chr_entry = 703 }
 			AND = {
-				has_global_flag = zin_eindil_awake
+				has_global_flag = zin_einar_awake
 				zin_chr_heir_known = yes
 			}
 		}
@@ -5977,6 +5977,13 @@ defined_text = {
 			check_variable = { zin_chr_apage = 3 }
 		}
 		localization_key = zin_chr_607_p3
+	}
+	text = {
+		trigger = {
+			check_variable = { zin_chr_entry = 607 }
+			check_variable = { zin_chr_apage = 4 }
+		}
+		localization_key = zin_chr_607_p4
 	}
 	text = {
 		trigger = {
@@ -14545,7 +14552,7 @@ defined_text = {
 			check_variable = { zin_chr_entry = 926 }
 			AND = {
 				has_global_flag = zin_horos_dead
-				check_variable = { global.zin_eindil_stage > 7 }
+				check_variable = { global.zin_einar_stage > 7 }
 			}
 		}
 		localization_key = zin_chr_926_plate_after

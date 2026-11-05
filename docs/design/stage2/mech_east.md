@@ -59,7 +59,7 @@ Flags beyond the spec's table: `zin_east_declined_lead`, `zin_east_rift_target`,
 | Diplomacy, `modules/diplomacy.mjs` | `docs/specs/03_gameplay/03_diplomacy_and_factions.md` | the template `zin_faction_free_crowns`, the cause `zin_cb_eastern_ambition`, the story-war flag `zin_story_war`, and the names and descriptions of `zin_cb_free_east` and `zin_cb_high_king` |
 | World systems (not built) | `docs/specs/03_gameplay/05_world_tension_and_endings.md` | `zin_war_of_last_crowns` (nothing sets it yet), `global.zin_gathering_dark` (nothing sets it yet) |
 | Aenor succession | `docs/specs/04_mechanics/aenor_court_and_succession.md` | `zin_golden_king_dead` |
-| Eindil's journey | `docs/specs/04_mechanics/eindil_journey.md` | `zin_eindil_returned` |
+| Einar's journey | `docs/specs/04_mechanics/einar_journey.md` | `zin_einar_returned` |
 | War events (not built) | `docs/specs/06_events/03_war_of_the_last_crowns.md` | the events below |
 | Noris tree | `docs/specs/05_focus_trees/major/noris.md` | `zin_noris_monthly`; flags `zin_noris_route_shield`, `_route_high_king`, `_envoys`, `_open_treaty`, `_banner`, `_audit`, `_riders_for_host` |
 | Stabilo tree | `docs/specs/05_focus_trees/major/stabilo.md` | `zin_stabilo_monthly`, `zin_stabilo_add_debt`, `zin_stabilo_debt`, events `zin_stabilo.30` and `.31`; flags `zin_stabilo_route_free`, `_route_empire`, `_envoys`, `_open_pact`, `_pact_under_prince`, `_audit`, `_rival_banks`, `_ledger_open`, `_loans_to_kings`, `_collect` |
@@ -78,7 +78,7 @@ Each is fired at its beat by this slice; its options should call the effects nam
 | `zin_east.43` (news) | by `zin_east_cross_rift` to every country, after the declarations | one option |
 | `zin_east.44` (news) | by `zin_east_turn_west` to every country | one option |
 | `zin_east.45` | each month while the King reigns, to every coalition member that refused him; at once by `zin_east_offer_coalition_peace` | Fight on / Make peace: `zin_east_make_coalition_peace`; AI peace 70 for refusers, 30 for others, +20 with `zin_stabilo_bought_off` |
-| `zin_east.46` | once on `zin_eindil_returned`, to every East Lands country at war with a Magical or Middle Lands realm | Order them home: `zin_east_order_home` / Let them serve: `zin_east_serve_stranger`; AI serve 60 for refusers, 10 otherwise |
+| `zin_east.46` | once on `zin_einar_returned`, to every East Lands country at war with a Magical or Middle Lands realm | Order them home: `zin_east_order_home` / Let them serve: `zin_east_serve_stranger`; AI serve 60 for refusers, 10 otherwise |
 | `zin_east.50` | by the hidden `zin_east.5`, 30 days after the first month that sees `zin_afrit_king_of_east`, to every court that is neither client, refuser nor `zin_afrit_eastern_candidate` | Keep silent / Send gifts: `zin_east_gifts_to_king` / Refuse: `zin_east_refuse_king` |
 | `zin_east.51` | by `zin_east_name_first_crown` (the hidden `zin_east.6`, 60 days after) or by a tree's resist focus | one option |
 | `zin_east.52` | once on `zin_afrit_returned`, to every client | Delay: `zin_east_delay_host` / Send levies: `zin_east_send_levies` / Send gold: `zin_east_send_gold`; AI 10 / 60 / 30 |

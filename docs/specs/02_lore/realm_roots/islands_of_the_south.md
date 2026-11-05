@@ -8,7 +8,7 @@
 - No new tags; identities are cosmetic (`set_cosmetic_tag`). The islands are small, poor in metal and ruled by elders and moots: no branch makes a conquering crown of them.
 - **Kept open:** who carved Aen's name in the shrine beneath the tide, and when; what calls from the Night Reef; where the first Yonic canoes came from. The roots say the islanders read the name as Aen and do not know why; nothing says who carved it.
 - The islanders look like the peoples of the real-world Indonesian islands (K54), and their material culture in these signs (stilt houses with upswept roofs, slit-drums, cane fish-traps, hand stencils in caves, water dividers on terraces) follows that look without copying any real people's sacred emblems.
-- The stranger's coming (Eindil, 4A 1751) is established; the hooks below only shape how each island can meet him, and nothing names him before his own gate.
+- The stranger's coming (Einar, 4A 1751) is established; the hooks below only shape how each island can meet him, and nothing names him before his own gate.
 - The guest-right binds every island: a branch may test it, never abolish it without consequence.
 
 ## The realms

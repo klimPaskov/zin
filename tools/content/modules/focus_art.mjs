@@ -30,7 +30,7 @@ export const SUBJECTS_FILE = path.join(here, '..', 'data', 'focus_art_subjects.j
 export const SHARES_FILE = path.join(here, '..', 'data', 'ui', 'icon_shares.json');
 export const FOCUS_DIR = 'gfx/interface/goals/zin/focus';
 export const FOCUS_W = 100, FOCUS_H = 88, PAD_X = 6, INSET = 2, PER_SHEET = 12, COLS = 4;
-export const MAJOR_ORDER = ['aenor', 'lerendor', 'magical_forest', 'worshipdom', 'mirolon', 'goldoroth', 'gala', 'gunwaith', 'noris', 'coldor', 'volgan', 'stabilo', 'zol'];
+export const MAJOR_ORDER = ['aenor', 'lerendor', 'magical_forest', 'worshipdom', 'mirolon', 'goldoroth', 'gala', 'gunwaith', 'noris', 'coldor', 'velkhar', 'stabilo', 'zol'];
 
 // ------------------------------------------------------------------------------------------------ keys and acceptance
 // Focus id of a focus (the name the engine and the share list use): zin_<tree>_<focus key>.
@@ -67,7 +67,7 @@ export const resetFocusPlates = () => USED.clear();
 export const noteFocusPlate = key => USED.add(key);
 
 // ------------------------------------------------------------------------------------------------ plan
-// Production order: the major trees first (the lead's list plus volgan, stabilo and zol), then regional, then shared, each alphabetical.
+// Production order: the major trees first (the lead's list plus velkhar, stabilo and zol), then regional, then shared, each alphabetical.
 export function productionOrder(treeIds) {
   const ids = [...treeIds];
   const major = MAJOR_ORDER.filter(t => ids.includes(t));

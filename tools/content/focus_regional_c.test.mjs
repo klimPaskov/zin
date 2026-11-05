@@ -249,12 +249,12 @@ test('The banned-word scan finds a planted modern word', async () => {
   for (const planted of ['The factory hums.', 'Two divisions march.', 'Steel and coal for the tanks.', 'The government of Germany.']) assert(findBanned(planted, rules, ['error', 'review']).length > 0, planted);
 });
 
-test('Text keeps the secrets: no Eindil, Afrit or Hidden Council in any text, only the scripted names', () => {
+test('Text keeps the secrets: no Einar, Afrit or Hidden Council in any text, only the scripted names', () => {
   let scripted = 0;
   for (const id of IDS) for (const x of collectTexts(BASE[id])) {
-    assert(!/Eindil|Afrit|Hidden Council|Einendil|Kusven|\bRush\b/.test(strip(x.text)), `${id} ${x.where}`);
-    if (/\[zin_loc_(eindil|deliverer)\]/.test(x.text)) scripted++;
-    assert(!/(^|\W)(Eindil|Afrit)/i.test(BASE[id].focuses.map(f => f.name).join(' | ')), `${id} focus names`);
+    assert(!/Einar|Afrit|Hidden Council|Einendil|Kusven|\bRush\b/.test(strip(x.text)), `${id} ${x.where}`);
+    if (/\[zin_loc_(einar|deliverer)\]/.test(x.text)) scripted++;
+    assert(!/(^|\W)(Einar|Afrit)/i.test(BASE[id].focuses.map(f => f.name).join(' | ')), `${id} focus names`);
   }
   assert(scripted >= 5, `scripted names ${scripted}`);
 });
@@ -342,7 +342,7 @@ test('Global variables are read with the global. prefix and no tree writes a raw
   for (const id of IDS) {
     const file = text(id, `common/national_focus/zin_${id}.txt`);
     for (const m of file.matchAll(/check_variable = \{ (global\.)?(zin_[a-z_]+) [<>=]/g)) {
-      if (['zin_elves_kinship', 'zin_elves_rivalry', 'zin_elves_wall_grievance', 'zin_gathering_dark', 'zin_eindil_stage', 'zin_eindil_renown', 'zin_dragons_free', 'zin_world_dragon_pacts', 'zin_west_fleet'].includes(m[2])) { assert(m[1], `${id}: ${m[2]} must be global`); globals++; }
+      if (['zin_elves_kinship', 'zin_elves_rivalry', 'zin_elves_wall_grievance', 'zin_gathering_dark', 'zin_einar_stage', 'zin_einar_renown', 'zin_dragons_free', 'zin_world_dragon_pacts', 'zin_west_fleet'].includes(m[2])) { assert(m[1], `${id}: ${m[2]} must be global`); globals++; }
     }
   }
   assert(globals >= 15, `global reads ${globals}`);
@@ -401,13 +401,13 @@ test('Every Kindred focus has AI weight 300 and is open only once the Kindred ex
 
 test('Nolorim\'s guest branch is open only to its host and Nolorim\'s pass watch adds up as the spec says', () => {
   const t = BASE.regional_nolorim;
-  for (const k of ['a_guest_in_the_passes', 'hide_the_guest', 'the_mountain_paths']) assert(JSON.stringify(focus(BASE, 'regional_nolorim', k).available).includes('zin_eindil_is_host'), k);
+  for (const k of ['a_guest_in_the_passes', 'hide_the_guest', 'the_mountain_paths']) assert(JSON.stringify(focus(BASE, 'regional_nolorim', k).available).includes('zin_einar_is_host'), k);
   const watch = k => (focus(BASE, 'regional_nolorim', k).effects ?? []).filter(e => e.call === 'zin_elves_add_pass_watch').reduce((n, e) => n + e.args.value, 0);
   const branchB = ['stone_in_the_passes', 'watchtowers_on_the_heights', 'the_high_roads', 'walls_across_the_passes', 'the_magic_mountains_road', 'beacons_to_the_kin'].reduce((n, k) => n + watch(k), 0);
   assert.equal(branchB, 35);
   assert.equal(watch('nolwes_watch'), 3);
   assert.equal(watch('wardens_first'), 5);
-  assert.equal(t.focuses.filter(f => f.available && JSON.stringify(f.available).includes('zin_eindil_is_host')).length, 3);
+  assert.equal(t.focuses.filter(f => f.available && JSON.stringify(f.available).includes('zin_einar_is_host')).length, 3);
 });
 
 test('The End\'s boat event sets zin_zol_forewarned and its black-north branch hides behind the Mistake trigger', () => {
@@ -420,7 +420,7 @@ test('The End\'s boat event sets zin_zol_forewarned and its black-north branch h
 });
 
 test('Peaceful start (Middle Lands): the war branches open only from story flags or a war, never from the start', () => {
-  const story = ['zin_war_of_last_crowns', 'zin_volgan_marches', 'zin_zol_rising', 'zin_western_crossing', 'zin_eastern_invasion', 'zin_wall_accord_broken', 'at_war', 'has_war', 'zin_golden_king_dead', 'zin_eindil_returned', 'zin_regional_'];
+  const story = ['zin_war_of_last_crowns', 'zin_velkhar_marches', 'zin_zol_rising', 'zin_western_crossing', 'zin_eastern_invasion', 'zin_wall_accord_broken', 'at_war', 'has_war', 'zin_golden_king_dead', 'zin_einar_returned', 'zin_regional_'];
   const heads = {
     regional_selen: 'selen_under_arms', regional_noleksun: 'the_frontier_burns', regional_herez: 'the_storm_breaks', regional_konori: 'the_steppe_rides_to_war',
     regional_kilinti: 'the_woods_awake', regional_kingson: 'the_gates_are_tested', regional_hunhun: 'the_long_ride', regional_hiloron: 'the_giants_wake',
@@ -448,14 +448,14 @@ test('The Concord charter helpers are called with keyword codes, and only by dom
   assert.match(text2, /set_temp_variable = \{ zin_arg_camp = 3 \}\n\t+set_temp_variable = \{ zin_arg_value = 10 \}\n\t+zin_concord_back_camp = yes/);
 });
 
-test('The secret holds in the Middle Lands: the almoners are the Deliverer\'s and no event names Eindil', () => {
+test('The secret holds in the Middle Lands: the almoners are the Deliverer\'s and no event names Einar', () => {
   for (const id of MIDDLE) {
     const events = JSON.stringify(BASE[id].events ?? {});
-    assert(!/Eindil|Afrit/.test(events.replace(/\[zin_loc_[a-z]+\]/g, '')), id);
+    assert(!/Einar|Afrit/.test(events.replace(/\[zin_loc_[a-z]+\]/g, '')), id);
     const houses = BASE[id].events && Object.values(BASE[id].events).filter(e => /almoners/i.test(e.desc));
     for (const e of houses ?? []) assert.match(e.desc, /Deliverer/, id);
   }
-  assert(JSON.stringify(BASE.regional_selen.events.alleria_reports).includes('[zin_loc_eindil]'));
+  assert(JSON.stringify(BASE.regional_selen.events.luisa_reports).includes('[zin_loc_einar]'));
 });
 
 test('AI: every Middle Lands and Magical Lands tree carries a historical route and the never-historical choices have weight zero', () => {
@@ -486,7 +486,7 @@ test('Strategies: the Magical Lands trees befriend the Magical Forest or prepare
 // ------------------------------------------------------------------------------------------------ registry
 test('The registry file lists every outside name the trees use and nothing a tree defines itself', () => {
   const reg = registryData;
-  for (const name of ['zin_elves_add_kinship', 'zin_concord_petition_charter', 'zin_aenor_event_for_parim', 'zin_eindil_aid_host']) assert(reg.scripted_effects.includes(name), name);
+  for (const name of ['zin_elves_add_kinship', 'zin_concord_petition_charter', 'zin_aenor_event_for_parim', 'zin_einar_aid_host']) assert(reg.scripted_effects.includes(name), name);
   for (const name of ['zin_elves_kindred_exists', 'zin_aenor_is_concord_dominion', 'zin_rules_is_historical', 'zin_shared_bound_away_from_host']) assert(reg.scripted_triggers.includes(name), name);
   assert(reg.faction_templates.includes('zin_faction_free_dominions'));
   assert(reg.branch.refreshed_checks.includes('zin_elves_is_rift_realm'));

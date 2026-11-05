@@ -16,7 +16,7 @@ These roots do not describe the burning lands beyond the last well, which stay a
 
 ## The shape of the South
 
-**Established:** the pass-lords of Miaed sold water and guides on the Hardtmuth passes to Volgan's eastern clients, and the Kalioth Crown's ambition claimed their passes ([[Rhabtarkia, the Kalioth Crown]]); angels exist; sand golems sleep in the dunes; the southernmost mainland may have black peoples (owner, Q-103).
+**Established:** the pass-lords of Miaed sold water and guides on the Hardtmuth passes to Velkhar's eastern clients, and the Kalioth Crown's ambition claimed their passes ([[Rhabtarkia, the Kalioth Crown]]); angels exist; sand golems sleep in the dunes; the southernmost mainland may have black peoples (owner, Q-103).
 
 **Proposed:** the desert's two realms are built on two kinds of water. Miaed sells it, to the going and the coming alike, and remembers selling it to the beaten Kalioth remnant after Dardan; Wahatud gives it, before the name, because of a feather found by a spring on the white dune.
 

@@ -69,7 +69,7 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
   T('zin_glo_hall_owner', `owns_state = ${HALL}`);
   T('zin_glo_is_hall_state', `state = ${HALL}`);
   T('zin_glo_is_bearer_host', L('OR',
-    L('AND', 'check_variable = { global.zin_glo_state = 1 }', 'has_character = zin_eindil'),
+    L('AND', 'check_variable = { global.zin_glo_state = 1 }', 'has_character = zin_einar'),
     L('AND', 'check_variable = { global.zin_glo_state = 4 }', L('any_unit_leader', 'has_character_flag = zin_glo_bearer'))));
   T('zin_glo_heir_in_hall', 'has_global_flag = zin_glo_heir_in_hall', 'zin_horos_alive = yes');
   T('zin_glo_worthy_claimant',
@@ -77,24 +77,24 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
     'NOT = { has_offensive_war = yes }',
     'NOT = { has_country_flag = zin_glo_conqueror }',
     'NOT = { check_variable = { zin_footholds > 2 } }',
-    L('OR', 'check_variable = { zin_eindil_regard > 49 }', 'has_country_flag = zin_lost_cause_member',
-      L('AND', 'has_variable = global.zin_eindil_host', L('var:global.zin_eindil_host', 'exists = yes', 'is_in_faction_with = PREV'))));
+    L('OR', 'check_variable = { zin_einar_regard > 49 }', 'has_country_flag = zin_lost_cause_member',
+      L('AND', 'has_variable = global.zin_einar_host', L('var:global.zin_einar_host', 'exists = yes', 'is_in_faction_with = PREV'))));
   T('zin_glo_lost_cause_leader',
     'NOT = { zin_afrit_rules_here = yes }',
     L('OR',
-      L('AND', 'has_global_flag = zin_lost_cause_with_eindil', 'zin_eindil_is_host = yes'),
-      L('AND', 'NOT = { has_global_flag = zin_lost_cause_with_eindil }', 'has_global_flag = zin_lost_cause_shield', 'is_faction_leader = yes', 'has_country_flag = zin_lost_cause_member'),
-      L('AND', 'NOT = { has_global_flag = zin_lost_cause_with_eindil }', 'NOT = { has_global_flag = zin_lost_cause_shield }', `original_tag = ${TAG.aenor}`)));
-  T('zin_glo_hunt_possible', `original_tag = ${TAG.volgan}`, 'NOT = { has_war = yes }', 'NOT = { has_country_flag = zin_glo_hunt_sent }',
+      L('AND', 'has_global_flag = zin_lost_cause_with_einar', 'zin_einar_is_host = yes'),
+      L('AND', 'NOT = { has_global_flag = zin_lost_cause_with_einar }', 'has_global_flag = zin_lost_cause_shield', 'is_faction_leader = yes', 'has_country_flag = zin_lost_cause_member'),
+      L('AND', 'NOT = { has_global_flag = zin_lost_cause_with_einar }', 'NOT = { has_global_flag = zin_lost_cause_shield }', `original_tag = ${TAG.aenor}`)));
+  T('zin_glo_hunt_possible', `original_tag = ${TAG.velkhar}`, 'NOT = { has_war = yes }', 'NOT = { has_country_flag = zin_glo_hunt_sent }',
     L('OR', 'check_variable = { global.zin_glo_state = 0 }', 'check_variable = { global.zin_glo_state = 2 }'), dateAfter('1753.3.1'));
-  T('zin_glo_dark_power', L('OR', 'zin_afrit_is_hub = yes', 'zin_afrit_rules_here = yes', `original_tag = ${TAG.volgan}`));
-  // a state where the bearer's army stands or is next door: Eindil's HQ, or (second bearer) a state the host that holds the light controls
+  T('zin_glo_dark_power', L('OR', 'zin_afrit_is_hub = yes', 'zin_afrit_rules_here = yes', `original_tag = ${TAG.velkhar}`));
+  // a state where the bearer's army stands or is next door: Einar's HQ, or (second bearer) a state the host that holds the light controls
   T('zin_glo_bearer_near', L('OR',
-    L('AND', 'check_variable = { global.zin_glo_state = 1 }', 'zin_eindil_army_near = yes'),
+    L('AND', 'check_variable = { global.zin_glo_state = 1 }', 'zin_einar_army_near = yes'),
     L('AND', 'check_variable = { global.zin_glo_state = 4 }',
       L('OR', 'controller = { has_idea = zin_glo_glernaens_light }', L('any_neighbor_state', 'controller = { has_idea = zin_glo_glernaens_light }')))));
   T('zin_glo_wave_target', 'zin_glo_bearer_near = yes', `controller = { ${zolHost} }`);
-  for (const [n, o] of [['zin_afrit_is_hub', 'afrit_hidden_council'], ['zin_afrit_rules_here', 'afrit_hidden_council'], ['zin_eindil_is_host', 'eindil_journey (mech_eindil.mjs)'], ['zin_eindil_army_near', 'eindil_journey (mech_eindil.mjs)']]) dep(n, 'scripted trigger', o);
+  for (const [n, o] of [['zin_afrit_is_hub', 'afrit_hidden_council'], ['zin_afrit_rules_here', 'afrit_hidden_council'], ['zin_einar_is_host', 'einar_journey (mech_einar.mjs)'], ['zin_einar_army_near', 'einar_journey (mech_einar.mjs)']]) dep(n, 'scripted trigger', o);
 
   // ---------------------------------------------------------------------------------------------- scripted effects
   const effectDefs = [];
@@ -118,8 +118,8 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
   E('zin_glo_follow_bearer',
     "# Glernaen's Light rests on the host that employs the bearer, and moves with him.",
     'every_country = { limit = { has_idea = zin_glo_glernaens_light } remove_ideas = zin_glo_glernaens_light }',
-    L('if', 'limit = { check_variable = { global.zin_glo_state = 1 } has_variable = global.zin_eindil_host }',
-      L('var:global.zin_eindil_host', L('if', 'limit = { exists = yes }', 'add_ideas = zin_glo_glernaens_light'))),
+    L('if', 'limit = { check_variable = { global.zin_glo_state = 1 } has_variable = global.zin_einar_host }',
+      L('var:global.zin_einar_host', L('if', 'limit = { exists = yes }', 'add_ideas = zin_glo_glernaens_light'))),
     L('if', 'limit = { check_variable = { global.zin_glo_state = 4 } }',
       L('random_country', 'limit = { any_unit_leader = { has_character_flag = zin_glo_bearer } }', 'add_ideas = zin_glo_glernaens_light')));
   E('zin_yeldenne_set_hall_modifier',
@@ -138,9 +138,9 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
       'set_temp_variable = { glo_picked = 1 }',
       L('random_unit_leader', `limit = { is_field_marshal = yes skill > ${n} }`, 'set_character_flag = zin_glo_bearer', 'add_unit_leader_trait = zin_glo_second_bearer'))));
   E('zin_glo_transfer',
-    '# Glo moves only here. zin_arg_to: 1 Eindil, 2 a second bearer (ROOT is the claimant), 3 sealed in the hall. Nobody unworthy ever holds it (O3).',
+    '# Glo moves only here. zin_arg_to: 1 Einar, 2 a second bearer (ROOT is the claimant), 3 sealed in the hall. Nobody unworthy ever holds it (O3).',
     L('if', 'limit = { check_variable = { zin_arg_to = 1 } }',
-      'set_variable = { global.zin_glo_state = 1 }', 'set_global_flag = zin_glo_with_eindil', `set_variable = { global.zin_glo_power = ${K('power_max')} }`,
+      'set_variable = { global.zin_glo_state = 1 }', 'set_global_flag = zin_glo_with_einar', `set_variable = { global.zin_glo_power = ${K('power_max')} }`,
       'zin_glo_follow_bearer = yes'),
     L('else_if', 'limit = { check_variable = { zin_arg_to = 2 } }',
       'set_variable = { global.zin_glo_state = 4 }', `set_variable = { global.zin_glo_power = ${K('power_max')} }`,
@@ -220,9 +220,9 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
     'set_temp_variable = { zin_arg_first = 0 }');
   E('zin_glo_wave_battlefield',
     '# The first wave of the return, on the battlefield state the journey stored (any scope).',
-    L('if', 'limit = { has_variable = global.zin_eindil_battlefield }',
+    L('if', 'limit = { has_variable = global.zin_einar_battlefield }',
       'set_temp_variable = { zin_arg_first = 1 }',
-      L('var:global.zin_eindil_battlefield', 'zin_glo_wave = yes')));
+      L('var:global.zin_einar_battlefield', 'zin_glo_wave = yes')));
   E('zin_glo_wave_decided',
     '# The decision: pay the bearer\'s power, strike a state next to the army that holds the dead.',
     `set_temp_variable = { zin_arg_value = -${C.wave_cost} }`,
@@ -238,21 +238,21 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
     'zin_yeldenne_set_hall_modifier = yes',
     L('every_country', 'limit = { is_ai = no }', 'news_event = { id = zin_glo.30 }'),
     `set_temp_variable = { zin_arg_value = ${K('dark_horos_dies')} }`, 'zin_world_add_gathering_dark = yes');
-  E('zin_glo_give_to_heir', 'set_temp_variable = { zin_arg_to = 1 }', 'zin_glo_transfer = yes', 'zin_eindil_fire_bearer_leaves = yes');
+  E('zin_glo_give_to_heir', 'set_temp_variable = { zin_arg_to = 1 }', 'zin_glo_transfer = yes', 'zin_einar_fire_bearer_leaves = yes');
   E('zin_glo_hall_holds',
     '# The attacker is repelled: the wards fall by a fifth, the hall is proved, and its owner keeps Horos.',
     `set_temp_variable = { zin_arg_value = -${C.repel_wards_cost} }`, 'zin_yeldenne_add_wards = yes',
     'set_global_flag = zin_horos_endures',
     `set_temp_variable = { zin_arg_value = -${C.dark_hall_holds} }`, 'zin_world_add_gathering_dark = yes');
   E('zin_glo_score',
-    '# score = wards + 30 + 10 if forewarned + 10 if unyielding + random(-10..+10) - attacker (zin_arg_case 5: Volgan\'s hunt, else Afrit\'s artifacts); sets global.zin_glo_hall_score.',
+    '# score = wards + 30 + 10 if forewarned + 10 if unyielding + random(-10..+10) - attacker (zin_arg_case 5: Velkhar\'s hunt, else Afrit\'s artifacts); sets global.zin_glo_hall_score.',
     'set_temp_variable = { glo_score = global.zin_yeldenne_wards }',
     `add_to_temp_variable = { glo_score = ${K('hall_base')} }`,
     L('if', 'limit = { has_global_flag = zin_yeldenne_forewarned }', `add_to_temp_variable = { glo_score = ${K('hall_forewarned')} }`),
     L('if', 'limit = { has_global_flag = zin_glo_hall_unyielding }', `add_to_temp_variable = { glo_score = ${K('hall_unyielding')} }`),
     'set_temp_variable_to_random = { var = glo_roll min = -10 max = 11 integer = yes }',
     'add_to_temp_variable = { glo_score = glo_roll }',
-    L('if', 'limit = { check_variable = { zin_arg_case = 5 } }', `subtract_from_temp_variable = { glo_score = ${K('volgan_hunt')} }`),
+    L('if', 'limit = { check_variable = { zin_arg_case = 5 } }', `subtract_from_temp_variable = { glo_score = ${K('velkhar_hunt')} }`),
     L('else', 'set_temp_variable = { glo_art = global.zin_afrit_artifacts }', `multiply_temp_variable = { glo_art = ${K('afrit_per_artifact')} }`, 'subtract_from_temp_variable = { glo_score = glo_art }'),
     'set_variable = { global.zin_glo_hall_score = glo_score }');
   dep('zin_afrit_artifacts', 'global variable', 'afrit_hidden_council');
@@ -262,7 +262,7 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
     hallOwner('country_event = { id = zin_glo.20 }'),
     toEveryHub('NOT = { check_variable = { global.zin_glo_hall_case = 3 } } NOT = { check_variable = { global.zin_glo_hall_case = 5 } }', 'country_event = { id = zin_glo.20 }'));
   E('zin_glo_resolve_hall',
-    "# zin_arg_case: 1 A (Afrit first, then the heir), 2 B1 (two against one), 3 B2 (the willing gift), 4 C (Afrit alone), 5 D (Volgan's hunt).",
+    "# zin_arg_case: 1 A (Afrit first, then the heir), 2 B1 (two against one), 3 B2 (the willing gift), 4 C (Afrit alone), 5 D (Velkhar's hunt).",
     'set_variable = { global.zin_glo_hall_case = zin_arg_case }',
     L('if', 'limit = { check_variable = { zin_arg_case = 1 } }',
       'zin_glo_horos_falls = yes', 'zin_afrit_wound = yes', 'zin_glo_give_to_heir = yes',
@@ -285,14 +285,14 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
       'zin_glo_score = yes',
       L('if', `limit = { check_variable = { global.zin_glo_hall_score > ${C.repel_at - 1} } }`,
         'zin_glo_hall_holds = yes',
-        L(TAG.volgan, 'add_timed_idea = { idea = zin_glo_wound_of_yeldenne days = 365 }', 'country_event = { id = zin_glo.24 days = 1 }'),
+        L(TAG.velkhar, 'add_timed_idea = { idea = zin_glo_wound_of_yeldenne days = 365 }', 'country_event = { id = zin_glo.24 days = 1 }'),
         hallOwner('country_event = { id = zin_glo.24 days = 1 }')),
       L('else', 'zin_glo_horos_falls = yes', 'set_temp_variable = { zin_arg_to = 3 }', 'zin_glo_transfer = yes',
-        L(TAG.volgan, 'country_event = { id = zin_glo.25 days = 1 }'),
+        L(TAG.velkhar, 'country_event = { id = zin_glo.25 days = 1 }'),
         hallOwner('country_event = { id = zin_glo.25 days = 1 }'))),
     'set_temp_variable = { zin_arg_case = 0 }');
   dep('zin_afrit_wound', 'scripted effect', 'afrit_hidden_council');
-  dep('zin_eindil_fire_bearer_leaves', 'scripted effect', 'eindil_journey (mech_eindil.mjs)');
+  dep('zin_einar_fire_bearer_leaves', 'scripted effect', 'einar_journey (mech_einar.mjs)');
   E('zin_glo_hall_historical', '# The journey calls this 14 days after the ambush, when Afrit reached the hall first (case A).', 'set_temp_variable = { zin_arg_case = 1 }', 'zin_glo_resolve_hall = yes');
   E('zin_glo_afrit_strikes',
     "# The Worshipdom's party enters the hall now: alone (case C), or against the heir already inside (case B1).",
@@ -301,15 +301,15 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
       L('else', 'set_temp_variable = { zin_arg_case = 4 }'),
       'zin_glo_resolve_hall = yes'));
   E('zin_glo_heir_arrives',
-    '# The journey calls this when Eindil reaches the castle. Sealed Glo opens for him; Horos tests him; dimmed Glo is lost to him.',
+    '# The journey calls this when Einar reaches the castle. Sealed Glo opens for him; Horos tests him; dimmed Glo is lost to him.',
     L('if', 'limit = { check_variable = { global.zin_glo_state = 2 } }',
       L('if', 'limit = { has_global_flag = zin_glo_calls_heir }',
-        'set_temp_variable = { zin_arg_value = 10 }', 'zin_eindil_add_renown = yes',
+        'set_temp_variable = { zin_arg_value = 10 }', 'zin_einar_add_renown = yes',
         hallOwner('country_event = { id = zin_glo.80 }')),
       L('else', hallOwner(`country_event = { id = zin_glo.80 days = ${C.seal_open_days} }`))),
     L('else_if', 'limit = { check_variable = { global.zin_glo_state = 3 } }', 'set_global_flag = zin_glo_heir_found_dim'),
     L('else_if', 'limit = { zin_horos_alive = yes NOT = { has_global_flag = zin_glo_heir_in_hall } }', 'set_temp_variable = { zin_arg_case = 3 }', 'zin_glo_resolve_hall = yes'));
-  dep('zin_eindil_add_renown', 'scripted effect', 'eindil_journey (mech_eindil.mjs)');
+  dep('zin_einar_add_renown', 'scripted effect', 'einar_journey (mech_einar.mjs)');
   E('zin_glo_second_bearer_claimed',
     "# ROOT is the claimant: the stone judges and the claimant's best marshal carries it.",
     'save_global_event_target_as = zin_glo_claimant',
@@ -317,8 +317,8 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
     L('every_country', 'limit = { is_ai = no }', 'news_event = { id = zin_glo.70 }'));
   E('zin_glo_dispatch_hunters',
     "# The Worshipdom's hunters sail south; the journey's hunters event reaches the island host in 90 days.",
-    L('if', 'limit = { has_variable = global.zin_eindil_wreck_host }', L('var:global.zin_eindil_wreck_host', L('if', 'limit = { exists = yes }', 'country_event = { id = zin_eindil.46 days = 90 }'))));
-  dep('zin_eindil.46', 'event', 'events_eindil (06_events/02_eindil_journey.md)');
+    L('if', 'limit = { has_variable = global.zin_einar_wreck_host }', L('var:global.zin_einar_wreck_host', L('if', 'limit = { exists = yes }', 'country_event = { id = zin_einar.46 days = 90 }'))));
+  dep('zin_einar.46', 'event', 'events_einar (06_events/02_einar_journey.md)');
 
   // ---------------------------------------------------------------------------------------------- startup
   const startup = [
@@ -355,11 +355,11 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
 
   shown(5, EVT('generic_sea'), { trigger: ['zin_afrit_is_hub = yes'], options: opts(5, [
     ['a', ['# The tale is dismissed.'], 70],
-    ['b', ['set_global_flag = zin_glo_hunters_sent', 'zin_glo_dispatch_hunters = yes'], ['base = 30', L('modifier', 'factor = 0', 'zin_eindil_historical = yes'), L('modifier', 'factor = 3', 'check_variable = { zin_footholds > 2 }')]]]) });
-  dep('zin_eindil_historical', 'scripted trigger', 'eindil_journey (mech_eindil.mjs)');
+    ['b', ['set_global_flag = zin_glo_hunters_sent', 'zin_glo_dispatch_hunters = yes'], ['base = 30', L('modifier', 'factor = 0', 'zin_einar_historical = yes'), L('modifier', 'factor = 3', 'check_variable = { zin_footholds > 2 }')]]]) });
+  dep('zin_einar_historical', 'scripted trigger', 'einar_journey (mech_einar.mjs)');
   shown(11, EVT('cold_shore'), { trigger: ['zin_afrit_is_hub = yes', 'zin_horos_alive = yes'], options: opts(11, [
     ['a', ['# The party lies in wait on the approach.'], ['base = 80', L('modifier', 'factor = 0', 'has_global_flag = zin_afrit_hall_at_once')]],
-    ['b', ['zin_glo_afrit_strikes = yes'], ['base = 20', L('modifier', 'factor = 0', 'zin_eindil_historical = yes'), L('modifier', 'factor = 2.5', 'has_global_flag = zin_glo_heir_in_hall')]]]) });
+    ['b', ['zin_glo_afrit_strikes = yes'], ['base = 20', L('modifier', 'factor = 0', 'zin_einar_historical = yes'), L('modifier', 'factor = 2.5', 'has_global_flag = zin_glo_heir_in_hall')]]]) });
   const hubIf = (c, key) => ({ trigger: ['zin_afrit_is_hub = yes', c], key });
   shown(20, EVT('yeldenne_hall'), { desc: [
     hubIf('check_variable = { global.zin_glo_hall_case = 1 }', 'zin_glo.20.d_hub_a'),
@@ -373,8 +373,8 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
   ack(21, EVT('glo_given'), 'The hall is empty.');
   ack(22, EVT('glo_given'), 'The hall is empty.');
   shown(23, EVT('glo_given'), { desc: [{ trigger: ['zin_afrit_is_hub = yes'], key: 'zin_glo.23.d_hub' }, { key: 'zin_glo.23.d' }], options: opts(23, [['a', ['# The hall is empty.'], 100]]) }); descOf(23);
-  shown(24, EVT('yeldenne_hall'), { desc: [{ trigger: ['zin_afrit_is_hub = yes'], key: 'zin_glo.24.d_hub' }, { trigger: [`original_tag = ${TAG.volgan}`], key: 'zin_glo.24.d_volgan' }, { key: 'zin_glo.24.d' }], options: opts(24, [['a', ['# The north keeps its keeper.'], 100]]) }); descOf(24);
-  shown(25, EVT('yeldenne_hall'), { desc: [{ trigger: ['zin_afrit_is_hub = yes'], key: 'zin_glo.25.d_hub' }, { trigger: [`original_tag = ${TAG.volgan}`], key: 'zin_glo.25.d_volgan' }, { key: 'zin_glo.25.d' }], options: opts(25, [['a', ['# The seal holds.'], 100]]) }); descOf(25);
+  shown(24, EVT('yeldenne_hall'), { desc: [{ trigger: ['zin_afrit_is_hub = yes'], key: 'zin_glo.24.d_hub' }, { trigger: [`original_tag = ${TAG.velkhar}`], key: 'zin_glo.24.d_velkhar' }, { key: 'zin_glo.24.d' }], options: opts(24, [['a', ['# The north keeps its keeper.'], 100]]) }); descOf(24);
+  shown(25, EVT('yeldenne_hall'), { desc: [{ trigger: ['zin_afrit_is_hub = yes'], key: 'zin_glo.25.d_hub' }, { trigger: [`original_tag = ${TAG.velkhar}`], key: 'zin_glo.25.d_velkhar' }, { key: 'zin_glo.25.d' }], options: opts(25, [['a', ['# The seal holds.'], 100]]) }); descOf(25);
   addNews(30, NEWS('generic_peace'), 'A hard winter for the north.');
   function addNews(id, picture, note) { descOf(id); shown(id, picture, { kind: 'news', options: opts(id, [['a', [`# ${note}`], 100]]) }); }
   ack(40, EVT('ember_lands_storm'), 'Let them ride.');
@@ -394,11 +394,11 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
   ack(62, EVT('yeldenne_hall'), 'Withdraw.');
   ack(63, EVT('yeldenne_hall'), 'So the north keeps its own king.');
   shown(64, EVT('lost_cause_triumph'), { trigger: ['zin_horos_alive = yes'], options: opts(64, [
-    ['a', [hallOwner('country_event = { id = zin_glo.60 days = 1 }')],['base = 60', L('modifier', 'factor = 0.5', 'has_war = yes'), L('modifier', 'factor = 1.7', 'zin_eindil_historical = yes NOT = { has_war = yes }')]],
+    ['a', [hallOwner('country_event = { id = zin_glo.60 days = 1 }')],['base = 60', L('modifier', 'factor = 0.5', 'has_war = yes'), L('modifier', 'factor = 1.7', 'zin_einar_historical = yes NOT = { has_war = yes }')]],
     ['b', [hallOwner('add_opinion_modifier = { target = ROOT modifier = zin_glo_rebuked }')], 40]]) });
   addNews(70, NEWS('generic_court'), 'The light is carried.');
-  shown(80, EVT('glo_given'), { trigger: ['check_variable = { global.zin_glo_state = 2 }'], options: opts(80, [['a', ['set_temp_variable = { zin_arg_to = 1 }', 'zin_glo_transfer = yes', 'zin_eindil_bearer_effects = yes'], 100]]) });
-  dep('zin_eindil_bearer_effects', 'scripted effect', 'eindil_journey (mech_eindil.mjs)');
+  shown(80, EVT('glo_given'), { trigger: ['check_variable = { global.zin_glo_state = 2 }'], options: opts(80, [['a', ['set_temp_variable = { zin_arg_to = 1 }', 'zin_glo_transfer = yes', 'zin_einar_bearer_effects = yes'], 100]]) });
+  dep('zin_einar_bearer_effects', 'scripted effect', 'einar_journey (mech_einar.mjs)');
 
   for (const e of events) scripts.add(`zin_glo.${e.id}`, 'event', eventLines({ ns: 'zin_glo', ...e }));
   put('events/zin_glo.txt', fileText('add_namespace = zin_glo', ...events.map(e => render(eventLines({ ns: 'zin_glo', ...e })))));
@@ -418,28 +418,28 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
     L('available', 'zin_horos_alive = yes'),
     'cost = 50', 'fire_only_once = yes',
     L('complete_effect', 'set_country_flag = zin_glo_petitioned', `country_event = { id = zin_glo.61 days = ${C.petition_days} }`),
-    L('ai_will_do', 'base = 0', L('modifier', 'add = 3', L('OR', `original_tag = ${TAG.coldor}`, `original_tag = ${TAG.isengard}`), 'zin_eindil_historical = no')));
+    L('ai_will_do', 'base = 0', L('modifier', 'add = 3', L('OR', `original_tag = ${TAG.coldor}`, `original_tag = ${TAG.isengard}`), 'zin_einar_historical = no')));
   D('zin_glo_seekers', 'zin_glo_guard_the_hall',
     'allowed = { always = yes }',
     L('visible', 'zin_glo_lost_cause_leader = yes', 'zin_horos_alive = yes', 'NOT = { has_global_flag = zin_glo_watch_active }'),
     L('available', 'zin_horos_alive = yes', 'NOT = { has_war = yes }'),
     'cost = 100', 'days_re_enable = 180',
     L('complete_effect', 'set_variable = { global.zin_glo_watch_sender = THIS }', hallOwner('country_event = { id = zin_glo.60 }')),
-    L('ai_will_do', 'base = 0', L('modifier', 'add = 3', 'zin_eindil_historical = no', 'NOT = { has_global_flag = zin_golden_king_dead }', 'NOT = { has_war = yes }')));
+    L('ai_will_do', 'base = 0', L('modifier', 'add = 3', 'zin_einar_historical = no', 'NOT = { has_global_flag = zin_golden_king_dead }', 'NOT = { has_war = yes }')));
   D('zin_glo_seekers', 'zin_glo_grave_hunt',
     'allowed = { always = yes }',
     L('visible', 'zin_glo_hunt_possible = yes'),
     L('available', 'zin_glo_hunt_possible = yes'),
     'cost = 150', 'fire_only_once = yes',
     L('complete_effect', 'set_country_flag = zin_glo_hunt_sent', 'country_event = { id = zin_glo.40 }', hallOwner(`country_event = { id = zin_glo.41 days = ${C.grave_hunt_days} }`)),
-    L('ai_will_do', 'base = 0', L('modifier', 'add = 3', 'zin_eindil_historical = no', 'check_variable = { global.zin_eindil_stage > 5 }')));
+    L('ai_will_do', 'base = 0', L('modifier', 'add = 3', 'zin_einar_historical = no', 'check_variable = { global.zin_einar_stage > 5 }')));
   D('zin_glo_seekers', 'zin_glo_enter_the_hall',
     'allowed = { always = yes }',
     L('visible', 'zin_afrit_is_hub = yes', 'zin_horos_alive = yes', 'has_global_flag = zin_afrit_at_yeldenne'),
     L('available', 'zin_horos_alive = yes', 'has_global_flag = zin_afrit_at_yeldenne'),
     'days_re_enable = 365',
     L('complete_effect', 'zin_glo_afrit_strikes = yes'),
-    L('ai_will_do', 'base = 0', L('modifier', 'add = 4', 'zin_eindil_historical = no', 'has_global_flag = zin_glo_heir_in_hall'), L('modifier', 'add = 2', 'zin_eindil_historical = no', 'check_variable = { global.zin_eindil_stage > 6 }')));
+    L('ai_will_do', 'base = 0', L('modifier', 'add = 4', 'zin_einar_historical = no', 'has_global_flag = zin_glo_heir_in_hall'), L('modifier', 'add = 2', 'zin_einar_historical = no', 'check_variable = { global.zin_einar_stage > 6 }')));
   D('zin_glo_seekers', 'zin_glo_defile_seal',
     'allowed = { always = yes }',
     L('visible', 'zin_glo_dark_power = yes', 'check_variable = { global.zin_glo_state = 2 }'),
@@ -453,10 +453,10 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
     L('cancel_trigger', L('OR', `NOT = { controls_state = ${HALL} }`, 'NOT = { has_global_flag = zin_glo_defiling }')),
     L('cancel_effect', 'clr_global_flag = zin_glo_defiling', 'set_variable = { global.zin_glo_defile_end = 0 }'),
     L('remove_trigger', 'has_global_flag = zin_glo_dimmed'),
-    L('ai_will_do', 'base = 0', L('modifier', 'add = 3', 'zin_eindil_historical = no')));
-  const bearerAvail = L('available', 'has_global_flag = zin_eindil_lost', 'zin_glo_worthy_claimant = yes', L('OR', 'check_variable = { global.zin_glo_state = 0 }', 'check_variable = { global.zin_glo_state = 2 }'));
-  const bearerTail = ['days_remove = 180', L('remove_effect', 'zin_glo_second_bearer_claimed = yes'), L('ai_will_do', 'base = 0', L('modifier', 'add = 3', 'zin_eindil_historical = no'))];
-  const bearerVisible = (flag) => L('visible', 'has_global_flag = zin_eindil_lost', flag, L('OR', 'check_variable = { global.zin_glo_state = 0 }', 'check_variable = { global.zin_glo_state = 2 }'));
+    L('ai_will_do', 'base = 0', L('modifier', 'add = 3', 'zin_einar_historical = no')));
+  const bearerAvail = L('available', 'has_global_flag = zin_einar_lost', 'zin_glo_worthy_claimant = yes', L('OR', 'check_variable = { global.zin_glo_state = 0 }', 'check_variable = { global.zin_glo_state = 2 }'));
+  const bearerTail = ['days_remove = 180', L('remove_effect', 'zin_glo_second_bearer_claimed = yes'), L('ai_will_do', 'base = 0', L('modifier', 'add = 3', 'zin_einar_historical = no'))];
+  const bearerVisible = (flag) => L('visible', 'has_global_flag = zin_einar_lost', flag, L('OR', 'check_variable = { global.zin_glo_state = 0 }', 'check_variable = { global.zin_glo_state = 2 }'));
   D('zin_glo_seekers', 'zin_glo_seek_as_bearer', 'allowed = { always = yes }', bearerVisible('NOT = { has_global_flag = zin_glo_calls_bearer }'), bearerAvail, 'cost = 100', ...bearerTail);
   D('zin_glo_seekers', 'zin_glo_seek_as_bearer_called', 'allowed = { always = yes }', bearerVisible('has_global_flag = zin_glo_calls_bearer'), bearerAvail, 'cost = 0', ...bearerTail);
   D('zin_glo_cat_bearer', 'zin_glo_wave_decision',
@@ -479,7 +479,7 @@ export async function buildYeldenneGlo(staged, ctx = {}) {
   put('common/scripted_effects/zin_glo.txt', fileText(comment('Effects of the Yeldenne and Glo mechanic. Arguments are temporary variables zin_arg_<name> set just before the call (E1).'), ...effectDefs.map(d => render(L(d.name, ...d.body)))));
 
   // ---------------------------------------------------------------------------------------------- on actions and AI
-  const notAllowedTargets = `NOT = { OR = { original_tag = ${TAG.zol} original_tag = ${TAG.volgan} is_subject_of = ${TAG.zol} is_subject_of = ${TAG.volgan} AND = { has_global_flag = zin_afrit_revealed OR = { zin_afrit_is_hub = yes zin_afrit_rules_here = yes } } } }`;
+  const notAllowedTargets = `NOT = { OR = { original_tag = ${TAG.zol} original_tag = ${TAG.velkhar} is_subject_of = ${TAG.zol} is_subject_of = ${TAG.velkhar} AND = { has_global_flag = zin_afrit_revealed OR = { zin_afrit_is_hub = yes zin_afrit_rules_here = yes } } } }`;
   put('common/on_actions/zin_glo.txt', fileText(render(L('on_actions',
     L('on_startup', L('effect', ...startup)),
     L('on_state_control_changed', L('effect',

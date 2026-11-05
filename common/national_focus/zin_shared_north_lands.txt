@@ -1400,17 +1400,17 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 		}
 		ai_will_do = {
 			factor = 30
 			modifier = {
 				factor = 2
-				zin_eindil_friend = yes
+				zin_einar_friend = yes
 			}
 			modifier = {
 				factor = 0.3
-				zin_eindil_resents = yes
+				zin_einar_resents = yes
 			}
 			modifier = {
 				factor = 1.333
@@ -1430,13 +1430,13 @@ focus_tree = {
 				limit = {
 					zin_shared_bound_away_from_host = yes
 				}
-				zin_eindil_aid_host = yes
+				zin_einar_aid_host = yes
 			}
 			else = {
-				zin_eindil_join_coalition = yes
+				zin_einar_join_coalition = yes
 			}
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			army_experience = 5
 		}
 	}
@@ -1457,7 +1457,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_global_flag = zin_kusven_withdrawn
-				has_global_flag = zin_eindil_crowned
+				has_global_flag = zin_einar_crowned
 				has_global_flag = zin_afrit_dead
 				AND = {
 					has_war = no

@@ -1,6 +1,6 @@
 // ZIN mechanic module: the West Lands and the Western Crossing (docs/specs/04_mechanics/western_crossing.md). The old grudge, the Truce of the
 // Grey Ford and its feud, the Ford Council, unity, resolve and the course, the fleet, the Call to Cross and the sailings, Parim, the strain,
-// the evacuation and the stranded, Eindil's coalition, and every event of namespace `zin_west`. Integration note: docs/design/stage2/mech_journey.md.
+// the evacuation and the stranded, Einar's coalition, and every event of namespace `zin_west`. Integration note: docs/design/stage2/mech_journey.md.
 //
 //   const result = await buildWesternCrossing(staged, { countries });
 //
@@ -63,7 +63,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
   T('zin_west_historical', 'zin_rules_ai_branch_west_historical = yes');
   T('zin_west_in_crossing', L('OR', 'has_country_flag = zin_west_pledged', L(LEADER, 'tag = PREV')));
   T('zin_west_is_leader', 'has_variable = global.zin_west_convener', L(LEADER, 'tag = PREV'));
-  T('zin_west_council_can_meet', notFlag('zin_west_grey_ford_war'), L('OR', gflag('zin_eindil_war_king'), gflag('zin_west_truce_permanent'), 'date > 1751.3.1'));
+  T('zin_west_council_can_meet', notFlag('zin_west_grey_ford_war'), L('OR', gflag('zin_einar_war_king'), gflag('zin_west_truce_permanent'), 'date > 1751.3.1'));
   T('zin_west_question_open', gflag('zin_west_council'), `check_variable = { global.zin_west_unity > ${C.question_unity - 1} }`);
   T('zin_west_crossing_ready',
     gflag('zin_west_route_crossing'), `check_variable = { global.zin_west_pledged_count > 2 }`,
@@ -79,7 +79,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
   // the anchor: the first existing country of the list
   T('zin_west_is_anchor', L('OR', ...anchors.map((tag, i) => L('AND', `tag = ${tag}`, ...anchors.slice(0, i).map(p => `${p} = { exists = no }`)))));
   for (const [n, k, o] of [['zin_aenor_is_realm', 'scripted trigger', 'aenor_court_and_succession'], ['zin_is_site_parim', 'state trigger', 'key sites (sites.mjs, E7)'], ['zin_controls_sea_central', 'scripted trigger', 'key sites (sites.mjs, E7)'], ['zin_aenor_fallback_seat', 'state trigger', 'key sites (sites.mjs, E7)'], ['zin_afrit_is_hub', 'scripted trigger', 'afrit_hidden_council'], ['zin_afrit_rules_here', 'scripted trigger', 'afrit_hidden_council']]) dep(n, k, o);
-  for (const f of ['zin_war_of_last_crowns', 'zin_eindil_war_king', 'zin_eindil_returned', 'zin_eindil_named', 'zin_golden_king_dead', 'zin_aurevan_crowned', 'zin_afrit_dead', 'zin_eindil_crowned', 'zin_afrit_king_of_east', 'zin_afrit_revealed', 'zin_zol_rising', 'zin_volgan_marches', 'zin_eastern_invasion']) dep(f, 'global flag', 'world systems / the owning mechanic');
+  for (const f of ['zin_war_of_last_crowns', 'zin_einar_war_king', 'zin_einar_returned', 'zin_einar_named', 'zin_golden_king_dead', 'zin_aurevan_crowned', 'zin_afrit_dead', 'zin_einar_crowned', 'zin_afrit_king_of_east', 'zin_afrit_revealed', 'zin_zol_rising', 'zin_velkhar_marches', 'zin_eastern_invasion']) dep(f, 'global flag', 'world systems / the owning mechanic');
   for (const f of ['zin_leren_withdrawal', 'zin_leren_treaty_honoured']) dep(f, 'global flag', 'lerendor_narrow_strait');
   dep('zin_leren_treaty_in_force', 'scripted trigger', 'lerendor_narrow_strait');
   // A Western Crown in Parim holds (SL-19, outcome 5 of the endings): a West Lands realm, or a subject of one, controls Parim, and its
@@ -149,12 +149,12 @@ export async function buildWesternCrossing(staged, ctx = {}) {
       L('else_if', 'limit = { check_variable = { zin_arg_how = 2 } }'),
       L('else',
         'set_temp_variable = { zin_arg_value = 25 }', 'zin_west_add_unity = yes',
-        L('every_country', 'limit = { has_idea = zin_eindil_war_kings_banner }', 'set_temp_variable = { zin_arg_value = -5 }', 'zin_west_add_grudge = yes', 'if = { limit = { has_idea = zin_west_old_claims } remove_ideas = zin_west_old_claims }'),
+        L('every_country', 'limit = { has_idea = zin_einar_war_kings_banner }', 'set_temp_variable = { zin_arg_value = -5 }', 'zin_west_add_grudge = yes', 'if = { limit = { has_idea = zin_west_old_claims } remove_ideas = zin_west_old_claims }'),
         ...pair((A, B) => [[A, B], [B, A]].map(([a, b]) => L(a, `diplomatic_relation = { country = ${b} relation = non_aggression_pact active = yes }`,
           `remove_opinion_modifier = { target = ${b} modifier = zin_west_ford_blood }`)))),
       L('every_country', 'limit = { zin_west_is_western = yes }', 'news_event = { id = zin_west.26 }')),
     'set_temp_variable = { zin_arg_how = 0 }');
-  dep('zin_eindil_war_kings_banner', 'idea', 'eindil_journey (mech_eindil.mjs)'); dep('zin_west_old_claims', 'idea', 'start situation (01_start_situation.md)');
+  dep('zin_einar_war_kings_banner', 'idea', 'einar_journey (mech_einar.mjs)'); dep('zin_west_old_claims', 'idea', 'start situation (01_start_situation.md)');
   E('zin_west_on_war_king',
     '# The one entry point for the war-kingship. zin_arg_event: 1 named, 2 refused, 3 released, 4 fled.',
     L('if', 'limit = { check_variable = { zin_arg_event = 1 } }', 'set_temp_variable = { zin_arg_value = 5 }', 'zin_west_add_unity = yes'),
@@ -322,25 +322,25 @@ export async function buildWesternCrossing(staged, ctx = {}) {
       'set_global_flag = zin_western_relief_sailed',
       L('every_country', 'limit = { has_country_flag = zin_west_pledged }',
         L('if', 'limit = { NOT = { has_government = communism } }', 'set_country_flag = zin_lost_cause_member'),
-        'set_temp_variable = { zin_arg_value = 15 }', 'zin_eindil_add_regard = yes'),
+        'set_temp_variable = { zin_arg_value = 15 }', 'zin_einar_add_regard = yes'),
       'set_temp_variable = { zin_arg_value = 5 }', 'zin_lost_cause_add_strength = yes',
       'set_temp_variable = { zin_arg_value = -3 }', 'zin_world_add_gathering_dark = yes',
       L('every_country', 'limit = { is_ai = no }', 'news_event = { id = zin_west.51 }')));
-  for (const [n, k, o] of [['zin_eindil_add_regard', 'scripted effect', 'eindil_journey (mech_eindil.mjs)'], ['zin_lost_cause_add_strength', 'scripted effect', 'diplomacy slice / aenor_court_and_succession'], ['zin_lost_cause_member', 'country flag', 'aenor_court_and_succession']]) dep(n, k, o);
+  for (const [n, k, o] of [['zin_einar_add_regard', 'scripted effect', 'einar_journey (mech_einar.mjs)'], ['zin_lost_cause_add_strength', 'scripted effect', 'diplomacy slice / aenor_court_and_succession'], ['zin_lost_cause_member', 'country flag', 'aenor_court_and_succession']]) dep(n, k, o);
   E('zin_west_join_coalition_effects',
-    '# The scope joined Eindil\'s coalition (after zin_eindil_join_coalition): opinions both ways with the Host and the Aenor realms in it, the spirit, and the old claims are set aside.',
-    L('if', 'limit = { has_variable = global.zin_eindil_host }',
+    '# The scope joined Einar\'s coalition (after zin_einar_join_coalition): opinions both ways with the Host and the Aenor realms in it, the spirit, and the old claims are set aside.',
+    L('if', 'limit = { has_variable = global.zin_einar_host }',
       'save_event_target_as = zin_west_joiner',
       // Both directions from the Host's scope: the target field of an opinion modifier takes no var: token. has_opinion_modifier
       // cannot name a target, so each holder of the modifier also gets the flag zin_west_fought_beside_<TAG of the other> (a targeted
       // flag); the Gunwaith tree and the endings test that flag. PREV is the joiner here, and the Host inside the joiner's scope.
-      L('var:global.zin_eindil_host', 'add_opinion_modifier = { target = event_target:zin_west_joiner modifier = zin_west_fought_beside }',
+      L('var:global.zin_einar_host', 'add_opinion_modifier = { target = event_target:zin_west_joiner modifier = zin_west_fought_beside }',
         'set_country_flag = zin_west_fought_beside_@PREV',
         'reverse_add_opinion_modifier = { target = event_target:zin_west_joiner modifier = zin_west_fought_beside }',
         'PREV = { set_country_flag = zin_west_fought_beside_@PREV }')),
     'add_ideas = zin_west_beside_former_foes',
     'if = { limit = { has_idea = zin_west_old_claims } remove_ideas = zin_west_old_claims }');
-  dep('zin_eindil_host', 'global variable (country)', 'eindil_journey');
+  dep('zin_einar_host', 'global variable (country)', 'einar_journey');
 
   // ---------------------------------------------------------------------------------------------- pulse and monthly
   E('zin_west_arm_pulse', ...anchors.map((tag, i) => L(i === 0 ? 'if' : 'else_if', `limit = { ${tag} = { exists = yes } }`, L(tag, `country_event = { id = zin_west.2 days = ${C.pulse_days} }`))));
@@ -352,7 +352,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
     L('if', `limit = { ${gflag('zin_western_crossing')} ${notFlag('zin_west_parim_taken')} zin_west_controls_parim = yes }`, 'zin_west_take_parim = yes'),
     L('if', `limit = { ${gflag('zin_western_crossing')} ${notFlag('zin_west_keys_fired')} ${gflag('zin_afrit_king_of_east')} zin_west_past_keys_of_parim = yes check_variable = { global.zin_west_ashore > 7 } }`,
       'zin_west_keys_check = yes'),
-    L('if', `limit = { ${gflag('zin_western_crossing')} ${notFlag('zin_west_evacuation')} ${gflag('zin_west_parim_taken')} OR = { zin_west_strain_high = yes AND = { ${gflag('zin_zol_rising')} ${gflag('zin_volgan_marches')} zin_west_past_shore_calls = yes } zin_west_past_shore_calls_late = yes } ${notFlag('zin_west_shore_called')} }`,
+    L('if', `limit = { ${gflag('zin_western_crossing')} ${notFlag('zin_west_evacuation')} ${gflag('zin_west_parim_taken')} OR = { zin_west_strain_high = yes AND = { ${gflag('zin_zol_rising')} ${gflag('zin_velkhar_marches')} zin_west_past_shore_calls = yes } zin_west_past_shore_calls_late = yes } ${notFlag('zin_west_shore_called')} }`,
       'set_global_flag = zin_west_shore_called', L(LEADER, 'country_event = { id = zin_west.60 }')),
     L('if', `limit = { ${gflag('zin_west_route_hold')} ${notFlag('zin_west_evacuation')} check_variable = { global.zin_west_strain > ${C.strain_break - 1} } }`, 'zin_west_host_breaks = yes'),
     L('if', `limit = { ${gflag('zin_west_route_crossing')} ${notFlag('zin_west_fleet_rumour')} check_variable = { global.zin_west_fleet > ${C.fleet_rumour_at - 1} } }`, 'set_global_flag = zin_west_fleet_rumour', 'zin_west_rumour = yes'),
@@ -382,11 +382,11 @@ export async function buildWesternCrossing(staged, ctx = {}) {
       'set_temp_variable = { west_d = 0 }',
       addD(`${C.grudge_gd_drift / 100}`, `check_variable = { global.zin_gathering_dark > ${C.grudge_gd - 1} }`),
       addD(`-${C.grudge_gold_drift / 100}`, 'has_idea = zin_west_aenoran_gold'),
-      addD(`-${C.grudge_heed_drift / 100}`, 'has_country_flag = zin_eindil_heeded'),
+      addD(`-${C.grudge_heed_drift / 100}`, 'has_country_flag = zin_einar_heeded'),
       addD(`-${C.grudge_home_drift / 100}`, `check_variable = { zin_west_grudge > ${C.grudge_high} }`),
       addD(`${C.grudge_home_drift / 100}`, `check_variable = { zin_west_grudge < ${C.grudge_low} }`),
       'add_to_variable = { zin_west_grudge = west_d }', 'clamp_variable = { var = zin_west_grudge min = 0 max = 100 }',
-      L('if', `limit = { has_country_flag = zin_eindil_heeded NOT = { has_country_flag = zin_west_heed_counted } }`, 'set_country_flag = zin_west_heed_counted', `set_temp_variable = { zin_arg_value = -${C.grudge_heed_once} }`, 'zin_west_add_grudge = yes')),
+      L('if', `limit = { has_country_flag = zin_einar_heeded NOT = { has_country_flag = zin_west_heed_counted } }`, 'set_country_flag = zin_west_heed_counted', `set_temp_variable = { zin_arg_value = -${C.grudge_heed_once} }`, 'zin_west_add_grudge = yes')),
     // the truce
     L('if', `limit = { ${notFlag('zin_west_truce_broken')} ${notFlag('zin_west_truce_permanent')} }`,
       'set_temp_variable = { west_d = 0 }',
@@ -428,7 +428,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
       `add_to_temp_variable = { west_s = ${C.strain_base / 100} }`,
       L('if', `limit = { check_variable = { global.zin_west_fleet < ${C.strain_low_fleet} } }`, `add_to_temp_variable = { west_s = ${C.strain_fleet / 100} }`),
       L('if', `limit = { ${gflag('zin_zol_rising')} ${T_.zol} = { zin_west_has_divisions_in_middle_lands = yes } }`, `add_to_temp_variable = { west_s = ${C.strain_zol / 100} }`),
-      L('if', `limit = { ${gflag('zin_volgan_marches')} ${T_.volgan} = { zin_west_has_divisions_in_middle_lands = yes } }`, `add_to_temp_variable = { west_s = ${C.strain_volgan / 100} }`),
+      L('if', `limit = { ${gflag('zin_velkhar_marches')} ${T_.velkhar} = { zin_west_has_divisions_in_middle_lands = yes } }`, `add_to_temp_variable = { west_s = ${C.strain_velkhar / 100} }`),
       L('if', `limit = { ${gflag('zin_eastern_invasion')} any_country = { has_country_flag = zin_region_east_lands zin_west_has_divisions_in_middle_lands = yes has_war_with = ${FOE} } }`, `add_to_temp_variable = { west_s = ${C.strain_east / 100} }`),
       L('if', 'limit = { any_country = { zin_west_in_crossing = yes has_idea = zin_gunwaith_western_garrison } }', `subtract_from_temp_variable = { west_s = ${C.strain_garrison / 100} }`),
       L('if', 'limit = { any_country = { zin_west_in_crossing = yes has_idea = zin_west_hold_fast } }', `subtract_from_temp_variable = { west_s = ${C.strain_hold / 100} }`),
@@ -439,7 +439,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
         'add_dynamic_modifier = { modifier = zin_west_strain_mod }')),
     L('every_country', 'limit = { zin_west_is_western = yes }', 'mark_focus_tree_layout_dirty = yes'));
   for (const f of ['zin_gunwaith_war_thanes', 'zin_gunwaith_kings_peace', 'zin_gunwaith_western_garrison']) dep(f, 'idea', 'tree gunwaith');
-  dep('zin_eindil_heeded', 'country flag', 'eindil_journey'); dep('zin_region_east_lands', 'country flag', 'economy slice (set on startup)');
+  dep('zin_einar_heeded', 'country flag', 'einar_journey'); dep('zin_region_east_lands', 'country flag', 'economy slice (set on startup)');
 
   // ---------------------------------------------------------------------------------------------- startup
   const grudgeLines = westCountries.map(c => `${c.tag} = { set_variable = { zin_west_grudge = ${data.grudge[c.name] ?? data.grudgeDefault} } country_event = { id = zin_west.1 days = 2 } }`);
@@ -475,7 +475,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
   shown(3, EVT('grey_ford_truce'), { trigger: ['zin_west_question_open = yes', notFlag('zin_west_route_crossing'), notFlag('zin_west_route_divided'), notFlag('zin_west_route_relief')], options: opts(3, [
     ['a', ['set_temp_variable = { zin_arg_route = 2 }', 'zin_west_set_route = yes'], [`base = 40`, L('modifier', 'factor = 0', `check_variable = { global.zin_west_resolve < ${C.route_crossing_resolve} }`)]],
     ['b', ['set_temp_variable = { zin_arg_route = 1 }', 'zin_west_set_route = yes'], [`base = 30`, L('modifier', 'factor = 0', `check_variable = { global.zin_west_resolve > ${C.route_divided_resolve - 1} }`)]],
-    ['c', ['set_temp_variable = { zin_arg_route = 3 }', 'zin_west_set_route = yes'], [`base = 30`, L('modifier', 'factor = 0', gflag('zin_afrit_revealed'), 'NOT = { has_country_flag = zin_eindil_heeded }')]]]) });
+    ['c', ['set_temp_variable = { zin_arg_route = 3 }', 'zin_west_set_route = yes'], [`base = 30`, L('modifier', 'factor = 0', gflag('zin_afrit_revealed'), 'NOT = { has_country_flag = zin_einar_heeded }')]]]) });
   shown(10, EVT('generic_court'), { options: opts(10, [
     ['a', ['add_political_power = -50', 'FROM = { set_temp_variable = { zin_arg_value = -10 } zin_west_add_grudge = yes }'], 20],
     ['b', ['FROM = { set_temp_variable = { zin_arg_value = 10 } zin_west_add_grudge = yes }', 'set_temp_variable = { zin_arg_value = 3 }', 'zin_west_add_unity = yes'], 80]]) });
@@ -540,7 +540,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
     ['a', ['zin_west_bring_home_here = yes'], 60], ['b', ['zin_west_leave_some = yes', L('every_country', 'limit = { zin_aenor_is_realm = yes }', 'add_opinion_modifier = { target = PREV modifier = zin_west_fought_beside }', 'set_country_flag = zin_west_fought_beside_@PREV')].flat(), 40]]) });
   news(71, NEWS('generic_war'), 'A crown across the sea.');
   shown(72, EVT('war_king'), { options: opts(72, [
-    ['a', [L('var:global.zin_eindil_host', 'save_event_target_as = zin_west_heir_host'), L('every_state', 'limit = { zin_is_site_parim = yes }', 'set_state_controller_to = event_target:zin_west_heir_host'), 'white_peace = event_target:zin_west_heir_host', 'set_temp_variable = { zin_arg_value = 25 }', 'zin_eindil_add_regard = yes'].flat(), 50], ['b', ['# Parim stays with its holder.'], 50]]) });
+    ['a', [L('var:global.zin_einar_host', 'save_event_target_as = zin_west_heir_host'), L('every_state', 'limit = { zin_is_site_parim = yes }', 'set_state_controller_to = event_target:zin_west_heir_host'), 'white_peace = event_target:zin_west_heir_host', 'set_temp_variable = { zin_arg_value = 25 }', 'zin_einar_add_regard = yes'].flat(), 50], ['b', ['# Parim stays with its holder.'], 50]]) });
   news(80, NEWS('generic_peace'), 'A quiet year.');
   shown(90, EVT('generic_sea'), { options: opts(90, [
     ['a', ['add_political_power = 25'], [`base = 40`, L('modifier', 'add = 60', hist, 'zin_afrit_rules_here = yes')]],
@@ -625,7 +625,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
     aiBlock('zin_west_the_fleet_calls', [gflag('zin_west_evacuation'), notFlag('zin_west_evacuated'), 'zin_west_in_crossing = yes'], [
       L('ai_strategy', 'type = put_unit_buffers', 'ratio = 1.0', 'order_id = 2', L('states', ...geo.ports.map(p => String(p.id))))]),
     aiBlock('zin_west_the_stranded_hold', [gflag('zin_west_evacuated'), 'has_country_flag = zin_west_stranded'], [
-      L('ai_strategy', 'type = befriend', `id = "${T_.aenor}"`, 'value = 100'), L('ai_strategy', 'type = prepare_for_war', `id = "${T_.volgan}"`, 'value = 100'), L('ai_strategy', 'type = conquer', `id = "${T_.volgan}"`, 'value = 100'),
+      L('ai_strategy', 'type = befriend', `id = "${T_.aenor}"`, 'value = 100'), L('ai_strategy', 'type = prepare_for_war', `id = "${T_.velkhar}"`, 'value = 100'), L('ai_strategy', 'type = conquer', `id = "${T_.velkhar}"`, 'value = 100'),
       L('ai_strategy', 'type = prepare_for_war', `id = "${T_.zol}"`, 'value = 100'), L('ai_strategy', 'type = conquer', `id = "${T_.zol}"`, 'value = 100'), L('ai_strategy', 'type = conquer', `id = "${T_.aenor}"`, 'value = -1000')])));
 
   // ---------------------------------------------------------------------------------------------- interface and text

@@ -12,11 +12,11 @@ The tree has 121 focuses in thirteen groups, 30 columns wide (x 0–29), 15 rows
 
 **Established** (vault; sources in the mechanic spec): the elves of the Magical Lands were never conquered, even by Elzon; after Edran's folly the elven kingdoms sent no armies to help men, and the Refusal must not become a new alliance in the final invasion; individuals may still help; the Magical Forest is friendly, democratic and very old; the mycids live in the Mushroom Forest; dragons come from Dragon Mountain, are not a country, and obey elven powers (and Afrit through corruption); Varner is a Lesser Spirit of the Magical Lands who helped the elves against Elzon and dies in the last war; the eastern coalition threatens the Magical Lands in the last war; the Great Wall separates the Middle Lands from the Magical Lands.
 
-**Proposed in the vault:** the Wall Accord of 4A 96 and the Pale March; the elected council of houses; the Worshipdom as a hermitage of about 4A 1520; the dragon entrusted to Eindil as a free ally by elves of the Magical Lands; the start on 1 Thaw 4A 1748.
+**Proposed in the vault:** the Wall Accord of 4A 96 and the Pale March; the elected council of houses; the Worshipdom as a hermitage of about 4A 1520; the dragon entrusted to Einar as a free ally by elves of the Magical Lands; the start on 1 Thaw 4A 1748.
 
 **Working table (not fixed canon):** Herrodon and Andos Enda are rivals; Nolorim stays a separate country. The table also lists Andos Enda in the Leren Compact; decision S5 settles the game: Andos Enda is not in the Leren Compact at the start (the Elven Refusal), and Lerendor can court it. This tree adds no Leren link.
 
-**Proposed here:** every focus, spirit, event, the proposed general Ithrandel, and every number. The Old Houses and the Open Houses are proposed leanings of the council, not lore parties. The tree never states how the eastern invasion ends for the elves, where Varner lives, or what his death means for the Magical Lands. Before `zin_afrit_revealed` no text names Afrit or the Hidden Council or calls the hermitage dark; before `zin_eindil_named` no text names Eindil (players read "the Man from the Ice", decision D4).
+**Proposed here:** every focus, spirit, event, the proposed general Ithrandel, and every number. The Old Houses and the Open Houses are proposed leanings of the council, not lore parties. The tree never states how the eastern invasion ends for the elves, where Varner lives, or what his death means for the Magical Lands. Before `zin_afrit_revealed` no text names Afrit or the Hidden Council or calls the hermitage dark; before `zin_einar_named` no text names Einar (players read "the Man from the Ice", decision D4).
 
 ## Design
 
@@ -54,7 +54,7 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 - **Mechanic events** (`zin_elves.*`, `zin_diplo.*`) are never fired with the compiler's `event` effect, which names this tree's events; each goes through a tree-declared scripted effect (Implementation).
 - **Where keys:** `@capital`, `@random_owned`, `@random_coastal`, `@elven_wall` (an owned state adjacent to a `zin_is_site_great_wall` state; site trigger `zin_is_site_elven_wall`).
 - **Research categories** are the warfare spec's `zin_cat_*` ([../../03_gameplay/01_warfare.md](../../03_gameplay/01_warfare.md); until warfare stage 2 the builder maps each to its vanilla fallback (proposed): `zin_cat_arms` and `zin_cat_bows` to `infantry_weapons`, `zin_cat_mounts` to `support_tech`, `zin_cat_wards` and `zin_cat_skies` to `electronics`, `zin_cat_galleys` to `naval_equipment`) and vanilla `industry`; equipment is `zin_elven_arms_equipment` (warfare spec; fallback `infantry_equipment`). Doctrines cost experience in 1.19.3, so doctrine bonuses are army experience.
-- **Secret-safe names.** Focus names are visible in the tree from day one, so no focus name contains "Eindil", "son of Ein" or "Afrit". Descriptions of story focuses use the scripted localisation `zin_loc_eindil`, which shows "the Man from the Ice" before `zin_eindil_named` and "Eindil" after (decision D4).
+- **Secret-safe names.** Focus names are visible in the tree from day one, so no focus name contains "Einar", "son of Ein" or "Afrit". Descriptions of story focuses use the scripted localisation `zin_loc_einar`, which shows "the Man from the Ice" before `zin_einar_named` and "Einar" after (decision D4).
 - **AI** is `ai.base` and its main factors. "hist" applies under `zin_rule_historical_path = HISTORICAL` (or `zin_rule_ai_elves = DEFAULT` following it); under `PLAUSIBLE` each "hist" factor f applies as 1 + (f − 1) ÷ 2 (×0 becomes ×0.5); "free" under `FREE`; "mar" when `zin_rule_ai_elves = MARCH`; "hid" when the AI drifts to the Hidden Woods (`FREE` with *The Old Houses Speak* taken). "N when available" means the base before the condition is met is 0 and becomes N once it is.
 
 ### Branch 1: The Council of Houses
@@ -184,15 +184,15 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 ### Branch 8: Varner's Trail
 
-**Purpose:** Varner, the Lesser Spirit of the Magical Lands, as the elves remember him: the tales of the Unbinding, the memory of his Third Age wardens, the search for his counsel, his coming with the bearer, and his death. **Opens:** at start. *Seek the Wizard* needs `zin_gathering_dark` ≥ 25, `zin_eindil_named` or `zin_zol_rising`. **Mutual exclusions:** none. **Mechanic:** `zin_elves_varner_sought`, `zin_elves.50`, the journey's `zin_eindil.87`. Text never says where Varner is.
+**Purpose:** Varner, the Lesser Spirit of the Magical Lands, as the elves remember him: the tales of the Unbinding, the memory of his Third Age wardens, the search for his counsel, his coming with the bearer, and his death. **Opens:** at start. *Seek the Wizard* needs `zin_gathering_dark` ≥ 25, `zin_einar_named` or `zin_zol_rising`. **Mutual exclusions:** none. **Mechanic:** `zin_elves_varner_sought`, `zin_elves.50`, the journey's `zin_einar.87`. Text never says where Varner is.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `tales_of_wizard` | Tales of the Wizard | – | – | 26,0 | 35 | event zin_magical_forest.17; research [zin_cat_wards] 50% ×1 | 25 |
 | `lantern_memory` | The Lantern Memory | tales_of_wizard | – | 26,1 | 70 | add_spirit lantern_memory_spirit | 15 |
 | `wards_against_death` | Wards Against Death | lantern_memory | – | 26,2 | 70 | Avail: zin_zol_rising; research [zin_cat_wards] 100% ×2 | 0; 200 when available |
-| `seek_the_wizard` | Seek the Wizard | lantern_memory | – | 27,2 | 35 | Avail: gathering dark ≥ 25 or zin_eindil_named or zin_zol_rising; flag zin_elves_varner_sought; call zin_magical_forest_seek_wizard (fires the mechanic's `zin_elves.50` in 60 days) | 30 |
-| `wizard_and_servant` | The Wizard and His Servant | seek_the_wizard | – | 27,3 | 35 | Avail: check zin_magical_forest_hosts_bearer; flag zin_magical_forest_wizard_found (Eindil event .87 after 30 days, not 90) | 0; 200 when available |
+| `seek_the_wizard` | Seek the Wizard | lantern_memory | – | 27,2 | 35 | Avail: gathering dark ≥ 25 or zin_einar_named or zin_zol_rising; flag zin_elves_varner_sought; call zin_magical_forest_seek_wizard (fires the mechanic's `zin_elves.50` in 60 days) | 30 |
+| `wizard_and_servant` | The Wizard and His Servant | seek_the_wizard | – | 27,3 | 35 | Avail: check zin_magical_forest_hosts_bearer; flag zin_magical_forest_wizard_found (Einar event .87 after 30 days, not 90) | 0; 200 when available |
 | `wizard_falls` | When the Wizard Falls | wards_against_death / wizard_and_servant | – | 26,4 | 35 | Avail: zin_varner_dead; remove_spirit lantern_memory_spirit; add_spirit wizard_remembered | 0; 200 when available |
 
 ### Branch 9: The Rift Sea
@@ -217,7 +217,7 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 ### Branch 10: The Question of the Refusal
 
-**Purpose:** the council's answer to a darkening world. It sits under the Council of Houses and the Elder Kinship (either branch's last focus leads to it). **Opens:** `zin_elves_refusal_question_open`: after `zin_golden_king_dead`, `zin_eindil_named`, `zin_eastern_invasion`, or from 1 Thaw 4A 1751. Event `zin_magical_forest.19` shows kinship, rivalry, grievance and `zin_gathering_dark`.
+**Purpose:** the council's answer to a darkening world. It sits under the Council of Houses and the Elder Kinship (either branch's last focus leads to it). **Opens:** `zin_elves_refusal_question_open`: after `zin_golden_king_dead`, `zin_einar_named`, `zin_eastern_invasion`, or from 1 Thaw 4A 1751. Event `zin_magical_forest.19` shows kinship, rivalry, grievance and `zin_gathering_dark`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -225,19 +225,19 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 ### Branch 11: The Refusal Stands (historical)
 
-**Purpose:** the established path. The elves keep the Refusal, defend their own woods, send healers rather than hosts, heed the son of Ein, shelter the bearer, entrust him a free dragon, and after the war renew the Accord at the Wall. **Opens:** the route choice. **Mutual exclusions:** with the other two route roots. **Mechanic:** Wanderer decisions (elves spec 4.2), the journey's stage 8 events, `zin_eindil.88`.
+**Purpose:** the established path. The elves keep the Refusal, defend their own woods, send healers rather than hosts, heed the son of Ein, shelter the bearer, entrust him a free dragon, and after the war renew the Accord at the Wall. **Opens:** the route choice. **Mutual exclusions:** with the other two route roots. **Mechanic:** Wanderer decisions (elves spec 4.2), the journey's stage 8 events, `zin_einar.88`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `refusal_stands` | The Refusal Stands | question_of_refusal | hidden_woods, kindred_marches | 9,9 | 35 | add_spirit refusal_stands_spirit; flag zin_magical_forest_route_refusal | 30; hist ×10; free ×2 |
 | `healers_not_hosts` | Healers, Not Hosts | refusal_stands | – | 8,10 | 35 | flag zin_magical_forest_healers (Wanderer decisions -15 PP, 3 active instead of 2); political_power 25 | 20 |
 | `defend_what_is_ours` | Defend What Is Ours | refusal_stands | – | 10,10 | 70 | add_spirit defend_ours; building bunker 1 @capital | 20 |
-| `heed_the_warning` | Heed the Warning | healers_not_hosts / defend_what_is_ours | – | 9,11 | 35 | Avail: zin_eindil_named, zin_eindil_stage ≥ 8; war_support 0.05; kinship +5; research [zin_cat_wards] 50% ×1 | 0; 200 when available |
+| `heed_the_warning` | Heed the Warning | healers_not_hosts / defend_what_is_ours | – | 9,11 | 35 | Avail: zin_einar_named, zin_einar_stage ≥ 8; war_support 0.05; kinship +5; research [zin_cat_wards] 50% ×1 | 0; 200 when available |
 | `shelter_the_bearer` | Shelter the Bearer | heed_the_warning | – | 8,12 | 35 | Avail: check zin_magical_forest_hosts_bearer; flag zin_magical_forest_shelters_bearer (discovery rolls halved); stability 0.03 | 0; 200 when available |
-| `free_ally` | A Free Ally From the Mountain | heed_the_warning | – | 10,12 | 35 | Avail: zin_eindil_named, zin_eindil_stage ≥ 8, check zin_world_is_dragon_keeper or opinion of the Keeper ≥ 50; flag zin_magical_forest_bearer_dragon_ready; bond -5 | 0; 200 when available |
+| `free_ally` | A Free Ally From the Mountain | heed_the_warning | – | 10,12 | 35 | Avail: zin_einar_named, zin_einar_stage ≥ 8, check zin_world_is_dragon_keeper or opinion of the Keeper ≥ 50; flag zin_magical_forest_bearer_dragon_ready; bond -5 | 0; 200 when available |
 | `elder_wanderers` | The Elder Wanderers | shelter_the_bearer / free_ally | – | 9,13 | 70 | Avail: zin_war_of_last_crowns; timed flag zin_magical_forest_free_wanderers 180 days (Wanderer decisions cost 0); political_power 50 | 50 |
-| `refusal_remembered` | The Refusal Remembered | elder_wanderers | – | 8,14 | 70 | Avail: zin_eindil_crowned or after 1760.1.1; swap_spirit refusal_stands_spirit→refusal_remembered_spirit | 50 |
-| `new_accord` | A New Accord at the Wall | elder_wanderers | – | 10,14 | 70 | Avail: zin_afrit_dead or zin_eindil_crowned; not zin_wall_accord_broken; event_for Aenor zin_magical_forest.20 | 50 |
+| `refusal_remembered` | The Refusal Remembered | elder_wanderers | – | 8,14 | 70 | Avail: zin_einar_crowned or after 1760.1.1; swap_spirit refusal_stands_spirit→refusal_remembered_spirit | 50 |
+| `new_accord` | A New Accord at the Wall | elder_wanderers | – | 10,14 | 70 | Avail: zin_afrit_dead or zin_einar_crowned; not zin_wall_accord_broken; event_for Aenor zin_magical_forest.20 | 50 |
 
 ### Branch 12: The Kindred Marches
 
@@ -295,9 +295,9 @@ Mechanic effects, triggers, variables, decisions and events (`zin_elves_*`, name
 | `zin_magical_forest_rift_watch` | effect | For every rift realm that is a Kindred member or has opinion of the Magical Forest ≥ 0 (the Magical Forest itself if it owns a rift state): `add_building_construction` coastal fort level 1 in one `zin_is_site_rift_west` state it owns (`instant_build = yes`) |
 | `zin_magical_forest_purge_footholds` | effect | `zin_afrit_add_footholds(-2)` on ROOT and on every Kindred member |
 | `zin_magical_forest_wargoal_on_invader` | effect | `create_wargoal` type `take_state_focus` against the eastern coalition leader (the East spec's `zin_east_coalition_leader`) on its `zin_is_site_rift_east` states |
-| `zin_magical_forest_join_war_against_dark` | effect | `add_to_war` against the strongest dark power at war (Volgan, then Zol, then Afrit's realm after the reveal) on the side of Aenor if it fights it, else Eindil's host, else the Light country with most Middle Lands states at war with it |
+| `zin_magical_forest_join_war_against_dark` | effect | `add_to_war` against the strongest dark power at war (Velkhar, then Zol, then Afrit's realm after the reveal) on the side of Aenor if it fights it, else Einar's host, else the Light country with most Middle Lands states at war with it |
 | `zin_magical_forest_wandering_paths` | effect | `add_dynamic_modifier` `zin_elves_wandering_paths` (`enemy_attrition = 0.15`, `enemy_army_speed_factor = -0.10`) on every owned state |
-| `zin_magical_forest_hosts_bearer` | trigger | ROOT employs `zin_eindil` (`has_character = zin_eindil`) or is `global.zin_eindil_host` |
+| `zin_magical_forest_hosts_bearer` | trigger | ROOT employs `zin_einar` (`has_character = zin_einar`) or is `global.zin_einar_host` |
 | `zin_magical_forest_call_moot` | effect | `country_event = { id = zin_elves.30 }` (the mechanic's Elder Moot) |
 | `zin_magical_forest_seek_wizard` | effect | `country_event = { id = zin_elves.50 days = 60 }` (Word From the Wizard) |
 | `zin_magical_forest_return_to_refusal` | effect | The diplomacy spec's news `zin_diplo.31` (a realm returns to the Refusal) for every country it names |
@@ -355,7 +355,7 @@ The mechanic's ideas (`zin_elves_the_old_refusal`, `zin_elves_refusal_set_aside`
 
 ### Events (namespace `zin_magical_forest`)
 
-All are fired by focus or option effects. Text before `zin_afrit_revealed` never names Afrit; before `zin_eindil_named` never names Eindil.
+All are fired by focus or option effects. Text before `zin_afrit_revealed` never names Afrit; before `zin_einar_named` never names Einar.
 
 | Id | Title | For | Fired by | Options (effects; AI) |
 | --- | --- | --- | --- | --- |
@@ -406,7 +406,7 @@ Every key is from the icon catalog ([../02_icon_catalog.md](../02_icon_catalog.m
 - Days are multiples of 7 (35 or 70).
 - `raw` blocks: none planned (limit 10).
 - Every `call` and `check` names an effect or trigger in the mechanic spec, this spec, the shared contract or another named spec (`zin_afrit_add_footholds` from the Afrit spec, `zin_diplo_lift_refusal` from the diplomacy spec, `zin_economy_add_gold` from the economy spec; the dragon grants go through the mechanic's `zin_elves_focus_dragon_pact`, which calls the magic spec's `zin_world_give_dragon`).
-- Focus names contain no "Eindil", "son of Ein" or "Afrit" (compiler secret scan; names are always visible).
+- Focus names contain no "Einar", "son of Ein" or "Afrit" (compiler secret scan; names are always visible).
 
 ## AI
 
@@ -422,10 +422,10 @@ With `zin_rule_historical_path = HISTORICAL` (and `zin_rule_ai_elves = DEFAULT`)
 | 1750 | Speakers of Peace, Traders of the Wall Roads, Friends at Kingson, The Wall Moot, Gifts to Lccimio and The End, Tales of the Wizard, Count the Roosts | Mistfall: the Golden King dies; `zin_elves.9` The New King's Customs refused |
 | 1751 | Remember Edran's Folly, Houses in Harmony, Counsel of the Ancients, The Question of the Refusal, The Refusal Stands, Healers, Not Hosts | Route fixed: the Refusal |
 | 1752 – 1753 | Watch the Rift Sea, Beacons on the Eastern Shore, Elven Sails, Merchants Across the Rift, Levies of the Shore, Wardens for Nolorim's Passes, The Boundary Groves, The Elder Moot, Forest Rangers, The Wardsong, Defend What Is Ours, Ask for Fair Tolls | The East talks of the rift; the passes are strengthened |
-| 1754 | The Lantern Memory, Seek the Wizard, Heed the Warning, Eyes on the Roads, Courtesy to the Hermitage, Renew the Accord of 4A 96 | Eindil's warnings: the Magical Forest heeds (journey spec) |
+| 1754 | The Lantern Memory, Seek the Wizard, Heed the Warning, Eyes on the Roads, Courtesy to the Hermitage, Renew the Accord of 4A 96 | Einar's warnings: the Magical Forest heeds (journey spec) |
 | 1755, from `zin_war_of_last_crowns` | Gates in Time of War, Wards Against Death (after `zin_zol_rising`) | War begins elsewhere |
 | 1755, within 60 days of `zin_eastern_invasion` | Sails on the Rift Sea, Call the Kindred, Every Tree a Wall, Hold the High Passes, Wings Over the Woods, Every House a Muster, The Host of the Woods | The Kindred defends the rift; one Dragon Pact (magic spec) |
-| 1755 – 1756 | Shelter the Bearer, The Wizard and His Servant, A Free Ally From the Mountain, Throw Them Into the Sea, No Elf Pursues, The Elder Wanderers | The bearer in the forest; Varner and Golbran join him; the dragon is entrusted (`zin_eindil_dragon_pact`) |
+| 1755 – 1756 | Shelter the Bearer, The Wizard and His Servant, A Free Ally From the Mountain, Throw Them Into the Sea, No Elf Pursues, The Elder Wanderers | The bearer in the forest; Varner and Golbran join him; the dragon is entrusted (`zin_einar_dragon_pact`) |
 | 1754 – 1756 (on the reveal) | The Temple in Our Woods, Close Every Road | Roads to the Zilin Hills closed; no war on the temple |
 | 1757 | When the Wizard Falls (on `zin_varner_dead`), The Woods Stand (after the invaders leave) | Varner dies; Lorien dies (lands of the sun spec news) |
 | 1758 – 1760 | A New Accord at the Wall (after `zin_afrit_dead`), The Refusal Remembered (1760), remaining economy focuses | The Magical Forest ends the age at peace with the Refusal unbroken |
@@ -455,14 +455,14 @@ Build checks (focus compiler and `npm test` in `tools/`):
 2. Every icon is a catalog key; every event picture is a picture key, and `unmasking` is used only by `.16`, whose focus needs `zin_afrit_revealed`.
 3. Every `call` and `check` resolves to this tree's, the elves mechanic's, the Afrit spec's (`zin_afrit_add_footholds`), the diplomacy spec's (`zin_diplo_lift_refusal`) or the economy spec's (`zin_economy_add_gold`) effects and triggers; all 30 spirits load and every modifier key is in the 1.19.3 modifier documentation.
 4. Offline scan: on 1 Thaw 4A 1748 no available focus can create a war goal, a claim or a war (every focus reachable before 4A 1751 without story flags).
-5. The Question of the Refusal is unavailable on day one and becomes available after `zin_golden_king_dead`, `zin_eindil_named`, `zin_eastern_invasion` or on 1 Thaw 4A 1751; *The Kindred Marches* is never available under `HISTORICAL` with `zin_rule_ai_elves = DEFAULT` before `zin_zol_manifested`.
-6. Text scan: no focus name contains "Eindil", "son of Ein" or "Afrit"; no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; none before `zin_eindil_named` names Eindil (compiler secret check).
+5. The Question of the Refusal is unavailable on day one and becomes available after `zin_golden_king_dead`, `zin_einar_named`, `zin_eastern_invasion` or on 1 Thaw 4A 1751; *The Kindred Marches* is never available under `HISTORICAL` with `zin_rule_ai_elves = DEFAULT` before `zin_zol_manifested`.
+6. Text scan: no focus name contains "Einar", "son of Ein" or "Afrit"; no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; none before `zin_einar_named` names Einar (compiler secret check).
 7. HOI4 Agent Tools focus inspector reports no errors; the focus renderer's review image shows thirteen readable groups within 30 columns.
 
 Isolated Linux run:
 
 8. One in-game year from 1 Thaw 4A 1748: the Magical Forest uses this tree (not `zin_long_peace_*`), takes The Council of Houses first, declares no war; `error.log` has no line from `zin_magical_forest` files.
-9. Historical observer run to 4A 1760 (PROGRAM observer run): The Refusal Stands is taken in 4A 1751–1752; Sails on the Rift Sea within 60 days of `zin_eastern_invasion`; Shelter the Bearer and A Free Ally From the Mountain while Eindil is in the forest; `zin_refusal_lifted` is never set on the Magical Forest; `zin_wall_accord_broken` is never set; the realm ends 4A 1760 at peace.
+9. Historical observer run to 4A 1760 (PROGRAM observer run): The Refusal Stands is taken in 4A 1751–1752; Sails on the Rift Sea within 60 days of `zin_eastern_invasion`; Shelter the Bearer and A Free Ally From the Mountain while Einar is in the forest; `zin_refusal_lifted` is never set on the Magical Forest; `zin_wall_accord_broken` is never set; the realm ends 4A 1760 at peace.
 10. `MARCH`-rule run: The Kindred Marches and Against the Dark are taken after `zin_elves_march_allowed`; Home to the Woods clears `zin_refusal_lifted` at peace.
 
 ## Open questions

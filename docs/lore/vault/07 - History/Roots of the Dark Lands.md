@@ -1,7 +1,7 @@
 ---
 type: history
 status: proposed
-updated: 2026-10-25
+updated: 2026-11-05
 ---
 
 # Roots of the Dark Lands
@@ -10,13 +10,17 @@ updated: 2026-10-25
 
 **Status of this note:** proposed (decision K67, 25 October 2026). Everything below is a **Proposed** creative addition under the [[Canon Policy]] unless it is marked **Established**, and nothing here answers an item of [[Open Questions]]. The play hooks are in `docs/specs/02_lore/realm_roots/dark_lands.md` and the data in `tools/content/data/world/history/dark_lands.json`.
 
-**Established background:** the Dark Lands were never one nation; men, orcs, goblins, trolls, ogres, giants and demons live there under separate rulers, and none is [[Volgan]]'s by nature. Volgan opened contacts with Dark Lands powers in the First Age and orcs and goblins marched in his armies, while parts of the Dark Lands joined the [[Grand Alliance]]; Dark Lands soldiers fought on both sides at [[Battle of Dardan|Dardan]]. Many orcs and goblins kept fighting in Volgan's name in the Second Age. [[Elzon]] relied on orc and goblin forces, and the Buried Wars of 3A 431 to 690 eroded his manpower. Smash rules the trolls of his own forest only. Devils are corrupted Lesser Spirits (owner, 24 October 2026); who they served stays unsaid here. The giants of Hoorunoron are the Forgotten Giants of the low hills of [[Muzerar, the Low Country|the Low Country]] (K64), and the giants of the Giant Forest are a different people (K66).
+**Established background:** the Dark Lands were never one nation; men, orcs, goblins, trolls, ogres, giants and demons live there under separate rulers, and none is [[Velkhar]]'s by nature. Velkhar opened contacts with Dark Lands powers in the First Age and orcs and goblins marched in his armies, while parts of the Dark Lands joined the [[Grand Alliance]]; Dark Lands soldiers fought on both sides at [[Battle of Dardan|Dardan]]. Many orcs and goblins kept fighting in Velkhar's name in the Second Age. [[Elzon]] relied on orc and goblin forces, and the Buried Wars of 3A 431 to 690 eroded his manpower. Smash rules the trolls of his own forest only. Devils are corrupted Lesser Spirits (owner, 24 October 2026); who they served stays unsaid here. The giants of Hoorunoron are the Forgotten Giants of the low hills of [[Muzerar, the Low Country|the Low Country]] (K64), and the giants of the Giant Forest are a different people (K66).
 
 The roots of these realms are the stories of peoples who were used by masters, left behind by them, or refused them. Each realm's law grew from the way it met a master, and each sign is the thing at the centre of that meeting.
 
-## Goldoroth: the Long Walk
+## Goldoroth: the king whom dark magic took
 
-**Proposed.** The Volcano Clans began in the iron hills. Their songs turn on Dardan, where the orcs of four great clan-lines held the forward lines of Volgan's host and were left on the field when the battle was lost. The few who lived walked home through hostile country, and the Fire-Speakers chant the Long Walk at every Ember-Night. From it came the ring, in which a chief must win his place with his own hands, and the saying that no spirit rules the Dark. The Fire-Mountain became holy later, as the one master that never left them.
+**Established (owner, 5 November 2026; decision K79):** the Dark Lands were once ruled by men. Dark magic took their king, one of the First Men, and he has been king of Goldoroth ever since; Goldoroth is his realm of men. The Long Walk below no longer describes Goldoroth's roots and is kept as the record of the superseded proposal; the king's name, the source of the magic and the place of the orc clans are open ([[Open Questions]]).
+
+## Goldoroth: the Long Walk (superseded by K79)
+
+**Proposed.** The Volcano Clans began in the iron hills. Their songs turn on Dardan, where the orcs of four great clan-lines held the forward lines of Velkhar's host and were left on the field when the battle was lost. The few who lived walked home through hostile country, and the Fire-Speakers chant the Long Walk at every Ember-Night. From it came the ring, in which a chief must win his place with his own hands, and the saying that no spirit rules the Dark. The Fire-Mountain became holy later, as the one master that never left them.
 
 **Sign (proposed): the Crown of Broken Blades**, the beaten chiefs' blades hammered into Skarag's crown at Sungodor in 4A 1452, with a blade added by every Warking.
 
@@ -28,7 +32,7 @@ The roots of these realms are the stories of peoples who were used by masters, l
 
 ## Dark Gate: the chain
 
-**Proposed.** The pass is the throat of the Goldoroth arm, the road of Volgan's envoys and of the orcs who went south and came back from Dardan. In the Buried Wars free orcs broke the Necromancer's carts on a smith's chain stretched across the narrows at night, and Zugash hung a three-link chain there in 3A 880. Nothing passes unpaid and uncounted; since 4A 1470 the chain that made the gate free has been the yoke it pays Cocanoor.
+**Proposed.** The pass is the throat of the Goldoroth arm, the road of Velkhar's envoys and of the orcs who went south and came back from Dardan. In the Buried Wars free orcs broke the Necromancer's carts on a smith's chain stretched across the narrows at night, and Zugash hung a three-link chain there in 3A 880. Nothing passes unpaid and uncounted; since 4A 1470 the chain that made the gate free has been the yoke it pays Cocanoor.
 
 **Sign (proposed): the Gate-Chain**, three black links in an arc on dull gold.
 
@@ -52,7 +56,7 @@ The roots of these realms are the stories of peoples who were used by masters, l
 
 ## Belonton: the rowers
 
-**Proposed.** The sea orcs were rowers chained to the benches of the galleys of Volgan's eastern and southern clients. Stranded after Dardan, they broke their shackles and took the isles and the coast with the masters' ships. They kept the Salt Tithe, the Sea-Chief chosen by voyages won and the oath never to row for a master again. The Dark Sea Accord holds because both its peoples were left behind by masters.
+**Proposed.** The sea orcs were rowers chained to the benches of the galleys of Velkhar's eastern and southern clients. Stranded after Dardan, they broke their shackles and took the isles and the coast with the masters' ships. They kept the Salt Tithe, the Sea-Chief chosen by voyages won and the oath never to row for a master again. The Dark Sea Accord holds because both its peoples were left behind by masters.
 
 **Sign (proposed): the Broken Shackle**, salt-white on sea-green.
 
@@ -100,13 +104,13 @@ The roots of these realms are the stories of peoples who were used by masters, l
 
 ## Dun: the crooked ancestor
 
-**Proposed.** The Zhaggul boast of a forefather who sold each side of Volgan's war the other's crossing and was paid by neither. The toll-king's sail of two halves is dyed in the colours of paying neighbours and turned when the payment changes.
+**Proposed.** The Zhaggul boast of a forefather who sold each side of Velkhar's war the other's crossing and was paid by neither. The toll-king's sail of two halves is dyed in the colours of paying neighbours and turned when the payment changes.
 
 **Sign (proposed): the Turned Sail**, half red and half white on sea-grey.
 
 ## Britadon: the Hollow
 
-**Established:** the Damned Spirits rose from beneath the mountains in Volgan's war. **Proposed:** something breathed out of the deepest pit of the south-east hills in that war, which the hill-orcs will not describe; the black boars fled first and the orcs who followed them lived. No shaft goes deeper than the Brakgul measure, and nobody hunts the black boar.
+**Established:** the Damned Spirits rose from beneath the mountains in Velkhar's war. **Proposed:** something breathed out of the deepest pit of the south-east hills in that war, which the hill-orcs will not describe; the black boars fled first and the orcs who followed them lived. No shaft goes deeper than the Brakgul measure, and nobody hunts the black boar.
 
 **Sign (proposed): the Running Boar**, black on iron-red.
 

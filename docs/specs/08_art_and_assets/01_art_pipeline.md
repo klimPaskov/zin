@@ -43,11 +43,11 @@ Shipped art: 305 flags in three sizes, 10 people emblems, 40 generic portraits, 
 | No assets, text or scripts from other mods, including the Lord of the Rings mods | owner rule | CONVENTIONS |
 | 3D unit models come from Meshy through the app-owned launcher route | owner decision | CONVENTIONS, [01_warfare.md](../03_gameplay/01_warfare.md) §14 |
 | The owner's original drawings stay private and out of the repository | owner decision | *Horos Visual References*, `.gitignore` |
-| Start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| Start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | Established looks: Horos (yellow-green armour, blue eyes, thorn-like helm, large blue sword, green crystal Glo in his breast); Golbran small, purple, humanoid; Sunhot elves over three metres tall | established | vault figures and peoples |
 | Every style rule, size choice, count, file name and process step below not covered by a decision | **proposed** | this spec |
 
-Art never closes an open question: no picture shows which arm Eindil loses, Zol in any form, Zol's servants, who keeps Furviatlon, Dardan's place, Volgan's spirit after his body breaks, the Gala elves as Sunhot elves, or Ein's sons as elder and younger.
+Art never closes an open question: no picture shows which arm Einar loses, Zol in any form, Zol's servants, who keeps Furviatlon, Dardan's place, Velkhar's spirit after his body breaks, the Gala elves as Sunhot elves, or Ein's sons as elder and younger.
 
 ## Design
 
@@ -56,7 +56,7 @@ Art never closes an open question: no picture shows which arm Eindil loses, Zol 
 1. **Generated only.** Every 2D picture comes from `tools/content/imagegen.mjs` through the owner's gptimage library (ChatGPT plan, model `gpt-6-luna`; never `gpt-6-astra`). Every 3D model comes from Meshy through the HOI4 Mod Setup launcher route (`.tools/3d_pipeline/`). Nothing is drawn, traced or painted by code. Code may find, crop, mask (by colour key, by brightness or by outline), resize, place generated cells side by side (sprite frames), composite generated pixels onto generated pixels (gauge fills), and convert formats.
 2. **No foreign assets.** No image, texture, model, sound or text from another mod or from a game (including vanilla HOI4 art) is used as a reference image or as a source. Vanilla files are measured for sizes and formats only. No game screenshot is ever a reference.
 3. **Private references stay private.** The owner's drawings (`docs/reference/originals/`, the vault's `Maps/` and the Horos drawings) are not passed to the generator today (A6). If the owner allows it for a named subject, provenance records each reference as `private:<file name>` with its SHA-256, and the drawing is never copied into the repository or the mod.
-4. **The story at the start.** No asset used at the start shows Eindil, Afrit's true form, a great war, or a later-state picture. Loading screens, the bookmark and the main menu are spoiler-free for the whole game. The icon catalog's rules apply to all icons and event pictures ([02_icon_catalog.md](../05_focus_trees/02_icon_catalog.md)).
+4. **The story at the start.** No asset used at the start shows Einar, Afrit's true form, a great war, or a later-state picture. Loading screens, the bookmark and the main menu are spoiler-free for the whole game. The icon catalog's rules apply to all icons and event pictures ([02_icon_catalog.md](../05_focus_trees/02_icon_catalog.md)).
 5. **No lettering.** No generated image contains text, letters, numbers or readable runes. Text is always localisation.
 6. **One house style.** Prompts open with the shared style line of `tools/content/art/asset-jobs.mjs`: "Painted dark-fantasy strategy-game art in a consistent style: rich oil-paint texture, dramatic soft lighting, muted earthy palette with gold accents." Region palettes follow the icon catalog.
 
@@ -152,13 +152,13 @@ Each sheet or single gets a contact sheet (the sliced outputs on a grey ground a
 Checklist:
 
 1. Subject matches the key's description; no text or lettering; no frame painted in; corners and bottom edge brightened and checked for a signature or mark (A4).
-2. Rules of the icon catalog: no Afrit or Aurevan face, no Zol, no servant, no New God figure; no Eindil in an icon; no real-world religious symbol.
+2. Rules of the icon catalog: no Afrit or Aurevan face, no Zol, no servant, no New God figure; no Einar in an icon; no real-world religious symbol.
 3. Established looks respected (Horos from the text, Golbran, Sunhot elves' height, Zol's sigil with no figure).
 4. Readable at game size (the 50% view for icons).
 5. Style and palette match the theme.
 6. No resemblance to a known asset of another game or mod (the reviewer rejects anything that looks traced or familiar).
 
-**Owner approval** is required for: tier A ruler portraits; every portrait of Horos, Eindil, Aurevan, Varner and Golbran; loading screens and the main menu; the eight UI themes; every Meshy input image (proposed groups; OPEN_QUESTIONS, interface 10). Agent-accepted art ships during development. Before the phase 7 release, every source in these groups needs a review line with `reviewer: "owner"`; the release check lists the ones still pending.
+**Owner approval** is required for: tier A ruler portraits; every portrait of Horos, Einar, Aurevan, Varner and Golbran; loading screens and the main menu; the eight UI themes; every Meshy input image (proposed groups; OPEN_QUESTIONS, interface 10). Agent-accepted art ships during development. Before the phase 7 release, every source in these groups needs a review line with `reviewer: "owner"`; the release check lists the ones still pending.
 
 ### 7. 3D models
 

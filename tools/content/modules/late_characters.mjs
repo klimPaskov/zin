@@ -17,7 +17,7 @@
 //          slot, token, cost, traits, allowed and firing; the script blocks an added role cannot carry (visible, available, ai_will_do,
 //          on_add, on_remove) are dropped, as vanilla's add_advisor_role examples do;
 //       3. every test of presence outside history/ (has_character = X) also asks the flag of entry, so a waiting character is in play
-//          nowhere: `AND = { has_character = X has_global_flag = zin_in_play_<x> }` (Eindil's "any_country = { has_character = ... }");
+//          nowhere: `AND = { has_character = X has_global_flag = zin_in_play_<x> }` (Einar's "any_country = { has_character = ... }");
 //       4. a recruit_character of a character some history already recruits becomes the move alone.
 //     Returns { calls, moved, waiting, ids, homes }.
 // The flags are global (a character is in play once, wherever it stands); zin_in_play_<character id without zin_>.

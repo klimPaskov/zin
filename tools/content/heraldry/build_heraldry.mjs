@@ -997,7 +997,7 @@ const GRAMMAR_ADDITIONS = {
   river_kings: {
     faith: 'flood_stair',
     charges: [
-      ch('shut_pass', 'landform', 'two mountains with a bar across the pass between them', 'the passes the mine-lords shut against Volgan\'s beaten soldiers in 2A 12'),
+      ch('shut_pass', 'landform', 'two mountains with a bar across the pass between them', 'the passes the mine-lords shut against Velkhar\'s beaten soldiers in 2A 12'),
       ch('ash_sheaf', 'plant', 'a sheaf of grain grown from black ash', 'the ash-grown grain of the Plutondo Vents'),
       ch('fair_horse', 'beast', 'a horse standing', 'the war-horses and the great horse-fair of Furtonlin'),
     ],
@@ -1084,7 +1084,7 @@ const PEOPLE_PATCH = {
   gnomes: { status: 'culture entry exists (holt_gnomes of Olodor, under the Stendorler quarries near Parim)' },
   yeti: { status: 'culture entries exist (yeti_clans of the shelf, height_yeti of Ghaahu)', kinship: 'Old pacts with the ice clans and Nivaros are shown by sharing a snow-white tincture, not a line.' },
   ents: { kinship: 'The men at the forest edge may add one tincture or charge of their own culture as secondary. The Baelim of the Aenor Forest are not kin and never share a forest with the ents; they draw the gnarled line.' },
-  the_dead: { ornament: "No beasts, no plants, no persons. Volgan's realm shows the Gate of Nafeher; Zol's Mistake shows only its emblem leader's sigil, the Will of Zol. Zol's servant never appears." },
+  the_dead: { ornament: "No beasts, no plants, no persons. Velkhar's realm shows the Gate of Nafeher; Zol's Mistake shows only its emblem leader's sigil, the Will of Zol. Zol's servant never appears." },
   demons: { status: 'culture entries exist (netherborn of the sworn realms, nether_houses of the Nether, veshazel_court of Veshazel); Afrit\'s demons are never shown', ornament: 'Original sigils; a pentagram is allowed in a demon sigil (owner, 24 October 2026), never a cross, an inverted cross or a goat\'s head in a star.' },
 };
 
@@ -1143,7 +1143,7 @@ const CHARGE_TAGS = {
   reading_lens: ['disc'],
   cut_gem: ['lozenge'],
   broken_rings_sigil: ['zol_emblem'],
-  nafeher_gate: ['volgan_gate'],
+  nafeher_gate: ['velkhar_gate'],
 };
 
 // A god's arms (pantheon.json symbol) reproduced on a national flag would show a named god. These patterns describe
@@ -1216,7 +1216,7 @@ export const FORBIDDEN = [
 // The hidden-identity deny-list for the public arms of the Worshipdom and Aenor (spec 1.5).
 export const AFRIT_DENY = /\b(eyes?|chains?|ash|ashen|masks?|veils?|serpents?|snakes?|horns?|fire-bird|phoenix|two figures|hidden face|key in a hand|closed door|black flame|afrit|hidden council)\b/i;
 // Named persons that never appear as a charge (spec 1.5).
-export const NAMED_PERSONS = /\b(zol|volgan|afrit|elzon|horos|eindil|lorien|aen|edran|harion|smash)\b/i;
+export const NAMED_PERSONS = /\b(zol|velkhar|afrit|elzon|horos|einar|lorien|aen|edran|harion|smash)\b/i;
 
 // ---------------------------------------------------------------------------------------------------------------
 // The design table: one row per realm of the roster.
@@ -1257,7 +1257,7 @@ export const DESIGNS = [
   d('hunhun', 'per_bend', ['felt white', 'steppe red'], ['horsetail_standard', 'black felt'], null,
     'Hunhun bears the horse-tail standard of the midsummer Gathering where its Horse-Lord is chosen, with the hoof-marks of the host beneath it: the first riders to swear to the One Crown, and the largest horse fair in Aoaz.'),
   d('herez', 'per_chevron', ['chalk white', 'palisade brown'], ['beacon', 'beacon red'], null,
-    'Herez lights the beacon of the march Edran set across the Grey Hills so that the remnants of Volgan\'s host could never again come up the southern road unseen: the realm that will feel the south first, and the only one that expects to.'),
+    'Herez lights the beacon of the march Edran set across the Grey Hills so that the remnants of Velkhar\'s host could never again come up the southern road unseen: the realm that will feel the south first, and the only one that expects to.'),
   d('noleksun', 'base', ['field green', 'march ochre'], ['linked_rings', 'chalk white'], null,
     "Noleksun's three linked rings are the three leagues of free farmers whose eight market towns swore the Oath of Eight Hearths at Saelori: the richest of the frontier dominions, with a Chief Speaker chosen by every hearth.",
     { formNote: 'A confederation of three leagues: the three rings are the members, so the charge is not tripled.' }),
@@ -1393,7 +1393,7 @@ export const DESIGNS = [
   d('belonton', 'per_fess', ['salt teal', 'tar'], ['salt_cone', 'salt white', 3], null,
     'Belonton bears three cones of the Salt Tithe: the sea-orc confederacy sworn at Notle so that its ships would raid others rather than each other, under a Sea-Chief chosen by the voyages he has won.'),
   d('bordon', 'chief', ['coal', 'steel'], ['toll_gate_bar', 'forge orange'], null,
-    "Bordon bears the toll-bar of the Black Road: a hold that turned the barracks of the Buried Wars into caravan inns, takes Volgan's gifts and Goldoroth's threats with the same grin and knows exactly where the Troll Forest begins."),
+    "Bordon bears the toll-bar of the Black Road: a hold that turned the barracks of the Buried Wars into caravan inns, takes Velkhar's gifts and Goldoroth's threats with the same grin and knows exactly where the Troll Forest begins."),
   d('dreson', 'base', ['slag green', 'coal'], ['reed_crown', 'steel'], null,
     'Dreson binds the reeds of the fens where the orcs who would not fight for the Necromancer built a hall on black piles: a fen-hold under a reed-council that lives on eels, peat and bog-iron and swallows the armies that come after it.'),
   d('dulundur', 'plain', ['rust'], ['four_fires', 'steel'], ['moot_ring', 'coal'],
@@ -1417,15 +1417,15 @@ export const DESIGNS = [
   d('burnikit', 'per_fess', ['rust', 'cave black'], ['warren_fuse', 'hoard gold'], null,
     'Burnikit kindles a fuse-flame for the best powder-makers of the Dark Lands: free warrens under a Big Snik, the loudest and cleverest boss, chosen first to lie to the Necromancer\'s recruiters and since to sell to whoever pays most.'),
   d('veshazel', 'plain', ['ash-hall black'], ['ash_flame', 'ash grey'], ['blank_seal', 'ember gold'],
-    'Veshazel bears an ash-grey flame above a blank seal for the pact-name only its pact knows: a demon lordship on the Goldoroth Ash Fields, sworn to neither Volgan nor Goldoroth, shunned by its neighbours and courted by the Southern Dominion.'),
+    'Veshazel bears an ash-grey flame above a blank seal for the pact-name only its pact knows: a demon lordship on the Goldoroth Ash Fields, sworn to neither Velkhar nor Goldoroth, shunned by its neighbours and courted by the Southern Dominion.'),
   // ---- Ember Lands -------------------------------------------------------------------------------------------------
   d('puvulan', 'plain', ['grave black'], ['nafeher_gate', 'bone'], ['ring_of_names', 'ember red'],
     "Puvulan shows the Gate of Nafeher within the ring of names its necromantic orders keep: the Dominion of the dust fields, whose arms show the gate and never the Great Spirit who raised it.",
-    { canon: "Volgan's realm shows the Gate of Nafeher; no figure of Volgan." }),
+    { canon: "Velkhar's realm shows the Gate of Nafeher; no figure of Velkhar." }),
   d('mirolon', 'plain', ['night blue'], ['watch_heron', 'heron white'], null,
     'Mirolon bears the heron that stands watch on one leg by its lake: a free warden-realm whose High Warden is chosen for life, whose beacon towers are manned every night, and which alone takes the signs from the south seriously.'),
   d('khorvrath', 'pile', ['ash black', 'nether red'], ['pact_horn', 'ember gold'], null,
-    'Khorvrath bears the pact-horn of the horn-hold of Khorvazel on the grave-black ground of the Dominion: the horned court of the Southern Dominion, which keeps its oath to Nafeher while Volgan\'s strength stands and still demands the thralls who fled to Olen.'),
+    'Khorvrath bears the pact-horn of the horn-hold of Khorvazel on the grave-black ground of the Dominion: the horned court of the Southern Dominion, which keeps its oath to Nafeher while Velkhar\'s strength stands and still demands the thralls who fled to Olen.'),
   d('dolon', 'per_fess', ['obsidian', 'nether red'], ['maw_fire', 'ember gold'], null,
     'Dolon raises a fire over the sulphur Maw, where the salt of its coast and the sulphur of the Maw make the Dominion\'s black powder: the forge of the Southern Dominion, whose laws are written in salt so that the sea can wash away any oath its queen regrets.'),
   d('nezer', 'per_bend', ['nether red', 'ash black'], ['burning_gate', 'ash white'], null,
@@ -1458,7 +1458,7 @@ export const DESIGNS = [
   d('andos_enda', 'per_fess', ['lake teal', 'deep blue'], ['glass_boat', 'water silver', 3], null,
     'Andos Enda bears three glass boats for the lake groves that swore the Weir Compact to share the water: a federation whose boats carry the letters between Sonargur and the elven realms and whose Water-Court judges at the weir.'),
   d('nolorim', 'per_chevron', ['snow white', 'pass grey-green'], ['mountain_pass', 'pine'], null,
-    'Nolorim bears the pass under the snow that its families have kept for centuries, each counting every pilgrim, merchant and stranger who crosses: the pass-wardenship sworn when Volgan\'s fires burned below the Nolorim East Pass, each family to one post, so that nothing of his would come up through the heights.'),
+    'Nolorim bears the pass under the snow that its families have kept for centuries, each counting every pilgrim, merchant and stranger who crosses: the pass-wardenship sworn when Velkhar\'s fires burned below the Nolorim East Pass, each family to one post, so that nothing of his would come up through the heights.'),
   d('lccimio', 'per_bend', ['rift teal', 'night sea'], ['lantern_tower', 'quay silver'], null,
     'Lccimio bears the lantern tower of its rift-coast quays inside the silver border of its council of elder houses: the elves who know the eastern courts better than any alive, and who will be the first to meet an eastern landing.',
     { council: true }),
@@ -1521,7 +1521,7 @@ export const DESIGNS = [
   d('alerhia', 'plain', ['river gold'], ['temple_stair', 'lapis'], null,
     'Alerhia bears the stair-temple raised above the flood-line so that the River and the Kings Below would each have a place, under the river-diadem and over the river\'s band: an old crown in its own right at the end of the Gold Road, rich in grain and scribes.'),
   d('erco', 'per_bend', ['lapis', 'linen white'], ['shut_pass', 'river gold'], null,
-    'Erco bears the barred pass between two mountains that its mine-lords shut in 2A 12 against Volgan\'s beaten soldiers, under the river-diadem: a mountain kingdom of rich mines and seven manned forts that pays the fire-tithe to the mountain every spring.'),
+    'Erco bears the barred pass between two mountains that its mine-lords shut in 2A 12 against Velkhar\'s beaten soldiers, under the river-diadem: a mountain kingdom of rich mines and seven manned forts that pays the fire-tithe to the mountain every spring.'),
   d('plutondo', 'base', ['flood silt', 'river blue'], ['ash_sheaf', 'linen white'], null,
     'Plutondo bears the sheaf of grain grown in the ash of the Plutondo Vents: a princedom of the warm southern valley, rich in ash-grown grain and ore and deep in Stabilo\'s ledgers since the Vent Year.'),
   d('delbiz', 'per_chevron', ['river gold', 'reed green'], ['fair_horse', 'linen white'], null,
@@ -1589,7 +1589,7 @@ export const DESIGNS = [
 
 const STORY_PARENTS = {
   zin_cosmetic_aenor_golden_court: 'AEN', zin_cosmetic_aenor_faithful: 'AEN', zin_cosmetic_aenor_ashen: 'AEN',
-  zin_cosmetic_aenor_strangers_host: 'AEN', zin_host_of_eindil: 'host realm (SEL, Selen, in the historical path)',
+  zin_cosmetic_aenor_strangers_host: 'AEN', zin_host_of_einar: 'host realm (SEL, Selen, in the historical path)',
   zin_cosmetic_aenor_free_dominions: 'the dominions of the Concord (formed)', zin_cosmetic_aenor_restored: 'AEN',
   zin_cosmetic_worshipdom_east: 'WOR', zin_cosmetic_goldoroth_great: 'GOL',
 };
@@ -1617,7 +1617,7 @@ const STORY_PATCH = {
     meaning: 'A traveller\'s staff carrying a lantern: the host gathered by a stranger from the north whose name is not yet known; nothing shows his blood.',
     primary_charge: { id: 'wayfarer_staff', name: "a wayfarer's staff with a small shuttered lantern hung from its head", tincture: ['lake_aenoran', 'bell bronze'] },
   },
-  zin_host_of_eindil: {
+  zin_host_of_einar: {
     blazon: "A plain field of lake blue. Across the upper half a broad label of three square points in Parim white, large. Beneath it a wayfarer's staff in bell bronze with a small shuttered lantern in lamp gold, upright.",
   },
   zin_cosmetic_goldoroth_great: {
@@ -2022,7 +2022,7 @@ export function build(src = loadSources()) {
   doc.checks.god_devices = 'no country or story record reproduces the device of a named god of pantheon.json (an eye, a brimming bowl, a lamp with an open flame, waves under a cloud, a ring with a shoot, a gate with a staff, a tower on a mount, a sheaf under rain, a bound standing stone, an anvil, a furled sail, a star) and no record names a god';
   doc.forbidden.names_and_canon = [
     'no named New God charge and no god\'s device (pantheon.json symbols: Glernaen, Sulethe, Lumae, Maelwen, Vaelei, Rasthel, Kerun, Aurlan, Ailtal, Irumas, Gaelor and Naisa have names and arms; no national flag shows them)',
-    'no figure of Zol, Volgan, Afrit, Elzon, Horos or any named person',
+    'no figure of Zol, Velkhar, Afrit, Elzon, Horos or any named person',
     'no Afrit or Hidden Council sign on the Worshipdom or Aenor public arms (deny-list in the Worshipdom record); Afrit\'s true nature never appears on public arms, before or after the reveal',
     "Zol's servant (Kusven, formerly Edvoid) never appears on any flag, nor his dwelling of the black oval; Zol's Mistake shows only its emblem leader's sigil, the Will of Zol",
     'Glo, Horos\'s blue sword and its shards are reserved charges: owner approval and a story gate are required',
@@ -2273,7 +2273,7 @@ export function checkForbidden(doc, pantheon) {
     }
   }
   // Charge tags: camel once in the East, skull once per region and never for corsairs or the dead, a sun disc once per
-  // culture, the pentagram only in a demon sigil, the emblem sigil only for Zol's Mistake, the gate only for Volgan's realm.
+  // culture, the pentagram only in a demon sigil, the emblem sigil only for Zol's Mistake, the gate only for Velkhar's realm.
   const tagsOf = (r) => [r.primary_charge, r.secondary_charge].filter(Boolean).flatMap((c) => CHARGE_TAGS[c.id] ?? []);
   const count = (tag, filter) => doc.countries.filter((r) => filter(r) && tagsOf(r).includes(tag)).map((r) => r.key);
   const eastSouth = (r) => ['east_lands', 'south_lands'].includes(r.region);
@@ -2293,7 +2293,7 @@ export function checkForbidden(doc, pantheon) {
     const tags = tagsOf(r);
     if (tags.includes('pentagram') && r.people !== 'demons') f.push(finding('forbidden:pentagram', r.key, 'a pentagram outside a demon sigil'));
     if (tags.includes('zol_emblem') && r.key !== 'zols_mistake') f.push(finding('canon:zol_emblem', r.key, 'the Will of Zol on another realm'));
-    if (tags.includes('volgan_gate') && r.key !== 'puvulan') f.push(finding('canon:volgan_gate', r.key, 'the Gate of Nafeher on another realm'));
+    if (tags.includes('velkhar_gate') && r.key !== 'puvulan') f.push(finding('canon:velkhar_gate', r.key, 'the Gate of Nafeher on another realm'));
     if ((tags.includes('disc') || tags.includes('lozenge')) && r.field.division === 'plain') f.push(finding('forbidden:plain_disc', r.key, 'a large plain disc or lozenge on a plain field'));
     if (r.field.division === 'gyronny' && r.marks.some((m) => ['enclave_orle', 'charter_border'].includes(m.mark))) f.push(finding('forbidden:owner_emblem', r.key, 'a frame over crossed diagonals'));
     if (r.field.division === 'gyronny') {

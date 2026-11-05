@@ -55,7 +55,7 @@ ZIN: **adopt** the cap and the designer-as-creativity-engine; **adapt** dragons 
 **9. A global quest token with intercept mechanics is the spine.**
 Lesson: one shared object moves through a fixed sequence of states; every nation gets decisions, raids or forms to try to seize it, and holders are corrupted. It makes unrelated countries care about one geography, and it gives the player reasons to look at the map.
 Evidence: `events/ring_events.txt` plus a start event with a different intro text per major; `decisions/ring_decisions.txt`; 20 files in `common/raids` including several landmark-bombing and token-destruction raids; 5 interface files in `interface/ring_related`; separate scripted GUIs for corruption and interception.
-ZIN: **adapt**. Aoaz has three planted seeds in the brief (Golden King, Eindil, Afrit). Make each a different kind of global object (a person, a hidden place, a weapon) with different intercept rules, so no two feel alike.
+ZIN: **adapt**. Aoaz has three planted seeds in the brief (Golden King, Einar, Afrit). Make each a different kind of global object (a person, a hidden place, a weapon) with different intercept rules, so no two feel alike.
 
 **10. Event density and consequence.**
 Lesson: about 1,240 country events, 136 news events and 5 other event types across 58 files and 51,407 lines, with the largest 10 files holding about 60 percent. Chains are long (one story is over 1,800 lines, one is over 2,200 lines) and use delays from hours to a year, random jitter, flags and variables for consequence. News events announce capitulation, war and other big beats to everyone.

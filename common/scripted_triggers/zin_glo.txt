@@ -19,7 +19,7 @@ zin_glo_is_bearer_host = {
 	OR = {
 		AND = {
 			check_variable = { global.zin_glo_state = 1 }
-			AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil }
+			AND = { has_character = zin_einar has_global_flag = zin_in_play_einar }
 		}
 		AND = {
 			check_variable = { global.zin_glo_state = 4 }
@@ -39,11 +39,11 @@ zin_glo_worthy_claimant = {
 	NOT = { has_country_flag = zin_glo_conqueror }
 	NOT = { check_variable = { zin_footholds > 2 } }
 	OR = {
-		check_variable = { zin_eindil_regard > 49 }
+		check_variable = { zin_einar_regard > 49 }
 		has_country_flag = zin_lost_cause_member
 		AND = {
-			has_variable = global.zin_eindil_host
-			var:global.zin_eindil_host = {
+			has_variable = global.zin_einar_host
+			var:global.zin_einar_host = {
 				exists = yes
 				is_in_faction_with = PREV
 			}
@@ -54,17 +54,17 @@ zin_glo_lost_cause_leader = {
 	NOT = { zin_afrit_rules_here = yes }
 	OR = {
 		AND = {
-			has_global_flag = zin_lost_cause_with_eindil
-			zin_eindil_is_host = yes
+			has_global_flag = zin_lost_cause_with_einar
+			zin_einar_is_host = yes
 		}
 		AND = {
-			NOT = { has_global_flag = zin_lost_cause_with_eindil }
+			NOT = { has_global_flag = zin_lost_cause_with_einar }
 			has_global_flag = zin_lost_cause_shield
 			is_faction_leader = yes
 			has_country_flag = zin_lost_cause_member
 		}
 		AND = {
-			NOT = { has_global_flag = zin_lost_cause_with_eindil }
+			NOT = { has_global_flag = zin_lost_cause_with_einar }
 			NOT = { has_global_flag = zin_lost_cause_shield }
 			original_tag = AEN
 		}
@@ -113,7 +113,7 @@ zin_glo_bearer_near = {
 	OR = {
 		AND = {
 			check_variable = { global.zin_glo_state = 1 }
-			zin_eindil_army_near = yes
+			zin_einar_army_near = yes
 		}
 		AND = {
 			check_variable = { global.zin_glo_state = 4 }

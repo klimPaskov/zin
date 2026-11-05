@@ -138,7 +138,7 @@ test('all 175 catalog keys have focus, shine and idea sprites, the fallback gene
 
 test('the 52 picture keys have event and news sprites per their crop', async () => {
   const { events } = await loadCells();
-  // 52 catalogue keys plus the 87 beat keys of lane I10 (50 Eindil, 18 Afrit, 19 Last Crowns; tools/content/data/event_beats.json).
+  // 52 catalogue keys plus the 87 beat keys of lane I10 (50 Einar, 18 Afrit, 19 Last Crowns; tools/content/data/event_beats.json).
   assert.equal(events.length, 139); assert.equal(new Set(events.map(e => e.key)).size, 139);
   const s = new Set(sprites('interface/zin_event_pictures.gfx'));
   for (const e of events) {
@@ -146,7 +146,7 @@ test('the 52 picture keys have event and news sprites per their crop', async () 
     assert.equal(s.has(SPRITE.news(e.key)), e.crop !== 'standard', e.key);
   }
   assert(s.has(SPRITE.evt(FALLBACK_PICTURE)) && s.has(SPRITE.news(FALLBACK_PICTURE)));
-  // 43 catalogue event pictures, 50 Eindil, 13 Afrit and 18 Last Crowns beat pictures; 28 catalogue news pictures, 5 Eindil, 5 Afrit and 1 Last Crowns beat pictures with news events.
+  // 43 catalogue event pictures, 50 Einar, 13 Afrit and 18 Last Crowns beat pictures; 28 catalogue news pictures, 5 Einar, 5 Afrit and 1 Last Crowns beat pictures with news events.
   assert.equal(result.counts.eventPictures, 124); assert.equal(result.counts.newsPictures, 39);
 });
 
@@ -175,7 +175,7 @@ test('loading tips: every key, in order, Windows-1252, no gated or modern words'
 });
 
 test('no gated name in any sprite, file name or text this module ships', () => {
-  const gated = /afrit|eindil|hidden_?council|einendil|kusven|man_from_the_ice/i;
+  const gated = /afrit|einar|hidden_?council|einendil|kusven|man_from_the_ice/i;
   for (const rel of files()) assert(!gated.test(rel), rel);
   for (const rel of gfxFiles()) for (const n of sprites(rel)) assert(!gated.test(n), n);
   for (const rel of files().filter(f => /\.(gfx|txt|yml)$/.test(f))) { const t = text(rel); assert(isCp1252(t.replace(/^﻿/, '')), rel); if (!rel.endsWith('.yml')) assert(/^[\x09\x0a\x20-\x7e]*$/.test(t), `${rel}: ASCII`); }
@@ -214,8 +214,8 @@ test('negative: the tip check rejects gated names, gaps, bad characters and shor
   assert.deepEqual(checkTips(tips), []);
   const planted = structuredClone(tips); planted[3].text = 'The Deliverer is Afrit in disguise.';
   assert(checkTips(planted).some(p => /Afrit/.test(p)));
-  const eindil = structuredClone(tips); eindil[160].text = 'Eindil wakes in the ice.';
-  assert(checkTips(eindil).some(p => /Eindil/.test(p)));
+  const einar = structuredClone(tips); einar[160].text = 'Einar wakes in the ice.';
+  assert(checkTips(einar).some(p => /Einar/.test(p)));
   const gap = structuredClone(tips); gap.splice(10, 1);
   assert(checkTips(gap).some(p => /out of order/.test(p)));
   const chars = structuredClone(tips); chars[0].text = 'Šodolôrō knows.';

@@ -129,7 +129,7 @@ for c in C:
             marks.append({'mark': 'host_marks', 'text': 'three small hoof-marks in base: the host', 'tincture': P['tincture']})
         if overlord == 'Aenor':
             marks.append({'mark': 'charter_border', 'text': 'the charter border: a plain border of lamp gold', 'tincture': {'name': 'lamp gold', 'hex': PAL['lake_aenoran']['lamp gold'], 'source': 'lake_aenoran', 'overlord_mark': True}})
-        if overlord == 'Volgan':
+        if overlord == 'Velkhar':
             marks.append({'mark': 'grave_base', 'text': 'a base of grave black: sworn to the Dominion', 'tincture': {'name': 'grave black', 'hex': PAL['grave_hosts']['grave black'], 'source': 'grave_hosts', 'overlord_mark': True}})
         if opts.get('bordure_style'):
             marks.append({'mark': 'bordure_compony', 'text': 'a border compony: ' + opts['bordure_style'], 'tincture': F[1]})

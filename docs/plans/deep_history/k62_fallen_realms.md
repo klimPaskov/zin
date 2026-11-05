@@ -18,8 +18,8 @@ Most of it stays quiet, as K61 requires: a dive at a drowned hall is news for th
 | --- | --- | --- | --- | --- |
 | **Muzerar**, the Low Country | Orran-speaking men with the hill giants as partners | the Age of Kingdoms, the last millennium before the War of Men | its mothers overdrew the magic of the land until the ground gave way and the sea took it | the Cursed Lands, the Bloody Forest, Orohaf, Hirolon (and Aenor, which built over its inheritance) |
 | **Tarkia**, the Bridge Kingdom | the one Eastern people before the roads | deep antiquity, when the East and the central landmass were joined | a war between two heirs, during which the land bridge broke and the Rift Sea opened | Alerhia, Delbiz, Luv-zhise, Eldafaen, Lccimio, Noleksun |
-| **Rhabtarkia**, the Kalioth Crown | Alerhic-speaking mountain kings | the First Age | it took Volgan's side to rejoin the shores, held part of the Middle Lands for a century, and died with him at Dardan | Erco above all, then Plutondo, Miaed, Pornivior, with Herez and Noleksun remembering the occupation |
-| **Gromatrak**, the Stone Road | the dwarves of every great range | the Age of Kingdoms to the end of the First Age | the dwarves let the sea into their own roads to drown the Damned Spirits that Volgan released | Kunhrim, Hrakbrund, Brundahrim, Gromkerm |
+| **Rhabtarkia**, the Kalioth Crown | Alerhic-speaking mountain kings | the First Age | it took Velkhar's side to rejoin the shores, held part of the Middle Lands for a century, and died with him at Dardan | Erco above all, then Plutondo, Miaed, Pornivior, with Herez and Noleksun remembering the occupation |
+| **Gromatrak**, the Stone Road | the dwarves of every great range | the Age of Kingdoms to the end of the First Age | the dwarves let the sea into their own roads to drown the Damned Spirits that Velkhar released | Kunhrim, Hrakbrund, Brundahrim, Gromkerm |
 | **Margorodai**, the Sea-Roads | the Tritonic chart-islanders | the First Age | plague came first to its central harbour and its own fleets carried it to every isle | Adel, Raerby, Pollos, Nondondor, Seite, the Lens, and the corsair isles that took its dead harbours |
 | **Heulufaenn**, the Sunfields | the proto-Boreal men of the north-west | deep antiquity | a slow decline under winters that lengthened for a thousand years | Coldor above all, Kvittumm, Fearno, Horidor, with Gunwyn and the islanders as distant kin |
 
@@ -30,7 +30,7 @@ The six cover every kind of fall the lead asked to vary: drowning by a magical c
 These keep the proposals from colliding with the vault, and the lead should hold the implementation to them.
 
 - **Aen made the first united kingdom of men (E).** No fallen realm of men before Aen had one crown over many peoples of men. Muzerar was ruled by a moot of mothers and never had a crown, and Tarkia and the Sunfields lie so far back, and so far from the Middle Lands, that they are realms of other peoples of men in other lands. The owner may judge this differently (section 8, question G2).
-- **Open questions stay open.** What "Ainu" means (V12), where Dardan was (V1), why Zol's Mistake is called a mistake (V2), which god Volgan served (C11 and C12, sealed), where the dwarves first came from (V11), whether the Gala and the Sunhot are kin (V16), how Eindil came to sleep (E2), who built Castle Yeldenne, who carved Aen's name in the shrine beneath the tide (Islands of the South, owner question 4), and how Aen was born. Nothing below answers them.
+- **Open questions stay open.** What "Ainu" means (V12), where Dardan was (V1), why Zol's Mistake is called a mistake (V2), which god Velkhar served (C11 and C12, sealed), where the dwarves first came from (V11), whether the Gala and the Sunhot are kin (V16), how Einar came to sleep (E2), who built Castle Yeldenne, who carved Aen's name in the shrine beneath the tide (Islands of the South, owner question 4), and how Aen was born. Nothing below answers them.
 - **No exact age of any being (K18, V23).** Dates are given for events, never for the lives of beings. The Eldest Cairn's count (3.1) counts years since an event and is laid by a succession of keepers, never by one giant.
 - **The Magical Lands were never conquered (E)** and **the Dark Lands were never one nation (E).** Tarkia's road crossed the elven shore by treaty, and no fallen realm is placed in the Dark Lands, in Zol's Mistake or in the burning lands beyond the South Lands (K25).
 - **Aenor reached the West Lands only by ship (E).** The drowned Low Country never joined the West Lands to the Middle Lands, because the Blue Sea always lay between them.
@@ -187,7 +187,7 @@ Noleksun's ditches, the Lake Litany of Luv-zhise, and the horse-lines of the rid
 | **Rhabtarkia** | Alerhic *rhab-* "great" + *tarkia*: the Greater Bridge Kingdom, the name of what its kings claimed to be | the empire's own court |
 | **the Kalioth Crown** | after the Kalioth, the dry upland of Erco where its kings sat (Alerhic *kalia* "dark" + *-oth* "high place", the existing name of the upland) | the chroniclers of every other realm |
 | **Barzoth** | Alerhic *barzis* "iron" + *-oth*: the iron height, its seat on the Kalioth | the mine-folk of Erco, who still call the ruin by it |
-| **the Black Tribute** | the existing Alerhic chronicle name for the ships, grain and men the eastern clients gave Volgan | Alerhia's scribes and Noris's tellers |
+| **the Black Tribute** | the existing Alerhic chronicle name for the ships, grain and men the eastern clients gave Velkhar | Alerhia's scribes and Noris's tellers |
 
 **People and culture.** Alerhic-speaking mountain kings (Erco's existing history already names "the old mountain kings of the Kalioth upland"), lords of mines and iron who ruled mine-folk, Noric desert tribes and the pass-houses of the Hardtmuth.
 It was a fortress empire of heavy horse, iron, slave-worked mines and walled upland cities, and its kings called themselves the restorers of the Bridge Kingdom and swore to rejoin the shores.
@@ -196,14 +196,14 @@ It was a fortress empire of heavy horse, iron, slave-worked mines and walled upl
 
 **Extent at its height.** The southern East from the Kalioth and the Plutondo valley over the slopes of the Smoking Teeth, the Hardtmuth passes and the northern wells of the South Lands, and through the Melty Pass along the Burning Rim's edge road to eastern provinces beyond the edge of the charts, which sent tribute over the glacier: this is the empire that reached the very east.
 It never held Alerhia's river crown, which defied it, or the towns of the Lake Road.
-From about 1A 1500 to the end of the age, as Volgan's ally, it held the south-east of the Middle Lands, the downs of Herez and Noleksun and the South Pass, so that its garrisons sat in the old western march of the Bridge Kingdom, and for a century its claim to be Tarkia restored looked like the truth.
-This fits the vault: Volgan formed alliances with rulers of the eastern and southern lands and eastern client rulers gave him ships and landing sites (E and P in *The First Age of Aoaz*), and Herez is the march that first feels Volgan's march north (existing proposal).
+From about 1A 1500 to the end of the age, as Velkhar's ally, it held the south-east of the Middle Lands, the downs of Herez and Noleksun and the South Pass, so that its garrisons sat in the old western march of the Bridge Kingdom, and for a century its claim to be Tarkia restored looked like the truth.
+This fits the vault: Velkhar formed alliances with rulers of the eastern and southern lands and eastern client rulers gave him ships and landing sites (E and P in *The First Age of Aoaz*), and Herez is the march that first feels Velkhar's march north (existing proposal).
 
 **What made it great.** It was the greatest eastern power between the Bridge Kingdom and the caravan roads, it kept a road over a glacier pass that nobody has kept since, it was famous for its iron and its siege-craft, and it is the only eastern realm that ever ruled land in the Middle Lands after the Bridge broke.
 
-**How it fell: the Black Tribute and Dardan.** To rejoin the shores its kings took Volgan's side and paid the Black Tribute, which Alerhia refused in 1A 1214 (Alerhia's existing event already says that the mountain kings to the south gave Volgan what Alerhia would not).
-Volgan's victories gave them the south-eastern Middle Lands.
-At Dardan their host stood with Volgan's and died there.
+**How it fell: the Black Tribute and Dardan.** To rejoin the shores its kings took Velkhar's side and paid the Black Tribute, which Alerhia refused in 1A 1214 (Alerhia's existing event already says that the mountain kings to the south gave Velkhar what Alerhia would not).
+Velkhar's victories gave them the south-eastern Middle Lands.
+At Dardan their host stood with Velkhar's and died there.
 After Dardan their western garrisons starved, and in 2A 12 the mine-lords of the southern mountains shut the passes against the beaten host and besieged the last king in his hall (the existing founding of Erco).
 The provinces beyond the Melty Pass fell silent and were never heard from again, and what became of them is a mystery that stays kept.
 
@@ -211,7 +211,7 @@ The provinces beyond the Melty Pass fell silent and were never heard from again,
 The last king's iron diadem, walled up in the hall of Barzoth by the mine-lords who would neither wear it nor melt it (6.5).
 The glacier road over the Melty Pass.
 The Black Tribute in the Alerhic chronicles.
-Miaed's pass-houses, which sold water and guides to Volgan's eastern clients (existing South Lands proposal).
+Miaed's pass-houses, which sold water and guides to Velkhar's eastern clients (existing South Lands proposal).
 In Herez and Noleksun, a word for eastern raiders and the stone forts the occupiers built on the downs.
 
 **Heirs and shadows.**
@@ -250,7 +250,7 @@ Tromahrim lay deep beneath the low country's northern hills, which are now the f
 It sold Aenor its iron through the Western Gate (the existing proposal of 1A 300) and sent its engineers to Dardan.
 
 **How it fell: the Letting-In of the Sea** (working label).
-In Volgan's war the Damned Spirits rose from deep beneath the mountains and the underground world (E), and they came into the Stone Roads, from wherever the vault leaves them.
+In Velkhar's war the Damned Spirits rose from deep beneath the mountains and the underground world (E), and they came into the Stone Roads, from wherever the vault leaves them.
 The Deep King ordered the roads under the sea broken and the sea let in, and Tromahrim drowned with the spirits inside it, while Kunhrim's delvers collapsed the tunnels at Dardan (existing proposal).
 The four holds were cut off from one another and have had no Deep King since.
 Each keeps a sealed **Sea-Door** (working label) at the head of its old road.
@@ -420,12 +420,12 @@ Dates are proposals unless marked E. The continuous count is the one the realm h
 | about 1A 500 | about 500 | the Kalioth kings rise | Rhabtarkia | P | |
 | about 1A 820 | about 820 | Margorodai is sworn at Halgohavnai | Margorodai | P | Aenor's long weakening (E) |
 | about 1A 1000 | about 1000 | the Kalioth kings proclaim Rhabtarkia | Rhabtarkia | P | |
-| 1A 1150 | 1150 | Volgan invades Mirolon | | E (date P) | |
+| 1A 1150 | 1150 | Velkhar invades Mirolon | | E (date P) | |
 | 1A 1214 | 1214 | Alerhia refuses the Black Tribute and the Kalioth kings pay it | Rhabtarkia | P | Alerhia's existing event |
-| about 1A 1500 to 1675 | 1500 to 1675 | Kalioth garrisons hold Herez, Noleksun and the South Pass | Rhabtarkia | P | Volgan takes the capital (E) |
-| late 1A | before 1675 | the Damned Spirits rise and the Letting-In drowns Tromahrim | Gromatrak | E rising, P Letting-In | Volgan releases the Damned Spirits (E) |
+| about 1A 1500 to 1675 | 1500 to 1675 | Kalioth garrisons hold Herez, Noleksun and the South Pass | Rhabtarkia | P | Velkhar takes the capital (E) |
+| late 1A | before 1675 | the Damned Spirits rise and the Letting-In drowns Tromahrim | Gromatrak | E rising, P Letting-In | Velkhar releases the Damned Spirits (E) |
 | late 1A | before 1675 | Margorodai's fleets supply the Grand Alliance | Margorodai | E supply, P league | island peoples supply the Alliance (E) |
-| by 1A 1675 | 1675 | Dardan, where the Kalioth host dies with Volgan's | Rhabtarkia | E battle, P host | |
+| by 1A 1675 | 1675 | Dardan, where the Kalioth host dies with Velkhar's | Rhabtarkia | E battle, P host | |
 | 2A 12 | 1687 | the fall of the Kalioth kings and the founding of Erco | Rhabtarkia | P (existing) | |
 | about 2A 40 to 130 | about 1715 to 1805 | the Grey Breath at Halgohavnai and the Empty Harbours | Margorodai | P | the plagues of the Long Grief (E) |
 | 2A 130 | 1805 | corsairs take Straton | Margorodai | P (existing) | |
@@ -611,10 +611,10 @@ One object decides what Erco is.
 | Melt it | the mine-lords' oath of 2A 12, kept with grim pride | `zin_deep_diadem_melted` for ever, the art The Kalioth Forge becomes researchable (6.10), the idea *The Mine-Lords' Oath* (working label) with a strong production and fort bonus, Alerhia's opinion up | 25 |
 | Wear it | a court that has waited a long time to be told it is great | the Kalioth Crown ambition (6.6) becomes visible, claims (never cores) on the old lands of the crown in Plutondo, Miaed and Pornivior, `zin_opinion_old_tribute` from Alerhia, Noris, Herez and Noleksun, coalition weight +20 | 5, and only under the AI rule of 6.11 |
 
-**The Old Tribute.** A wearer that holds the diadem when `zin_volgan_marches` is set, or earlier when the Gathering Dark passes a constant, receives an envoy from Nafeher.
-Accepting sends convoys and grain to the south (convoys and a stockpile cost), and in return the wearer gains a war goal on Herez and Noleksun whenever Volgan is at war with Aenor's crown, which is the Black Tribute paid again for the same land.
-Refusing costs only Volgan's regard.
-If the wearer took the Old Tribute and `zin_volgan_body_destroyed` is later set, *The Kalioth Falls Again* (working label) fires: the mine-lords rise through the realm-life rising system (`docs/specs/04_mechanics/realm_life.md` G5), and the claims of the crown are lost.
+**The Old Tribute.** A wearer that holds the diadem when `zin_velkhar_marches` is set, or earlier when the Gathering Dark passes a constant, receives an envoy from Nafeher.
+Accepting sends convoys and grain to the south (convoys and a stockpile cost), and in return the wearer gains a war goal on Herez and Noleksun whenever Velkhar is at war with Aenor's crown, which is the Black Tribute paid again for the same land.
+Refusing costs only Velkhar's regard.
+If the wearer took the Old Tribute and `zin_velkhar_body_destroyed` is later set, *The Kalioth Falls Again* (working label) fires: the mine-lords rise through the realm-life rising system (`docs/specs/04_mechanics/realm_life.md` G5), and the claims of the crown are lost.
 
 #### Gromatrak: the Sea-Doors
 
@@ -809,7 +809,7 @@ Every weight below is a constant, and every weighted surface goes through `hoi4_
 | Aenor | asking the keepings only through its scholars, never taking them | after the Lost Cause scholar's return and before the Western Crossing | taking the eldest barrow or the Eldest Cairn by force |
 | Alerhia | the peaceful bridge | at peace and not in the coalition | the Bridge Remembered while its coalition weight is already above the joining line |
 | Delbiz, Luv-zhise, Eldafaen | consent when paid and at peace | the asker not in the coalition | Eldafaen's treaty to a coalition member or a Dominion realm |
-| Erco | Wall It Up, then Melt when Alerhia is friendly | at peace | Wear the Diadem, except when it rules as Dominion, the Gathering Dark is above its constant and it is not at war with Volgan, and never the Old Tribute while a human ally of Aenor borders it |
+| Erco | Wall It Up, then Melt when Alerhia is friendly | at peace | Wear the Diadem, except when it rules as Dominion, the Gathering Dark is above its constant and it is not at war with Velkhar, and never the Old Tribute while a human ally of Aenor borders it |
 | The dwarf holds | reading the doors, the moot, The Sea Is the Seal | all four exist and none is at war with another | Open the Sea-Door, except a Deep King's hold that has lost its capital's neighbours in war and has the Rites of Unbinding |
 | Adel and Nondondor | the Charter's route (Adel), the crown's route only when Nondondor's fleet is stronger than Raerby's | at peace | relighting the Square without the healers' rolls |
 | Coldor, Kvittumm, Horidor | ice-walks after mild winters and the kin embassies | at peace with Melkgard or after the Accord's settlement | an ice-walk during the War of the Last Crowns |
@@ -821,7 +821,7 @@ Every weight below is a constant, and every weighted surface goes through `hoi4_
 | --- | --- |
 | Cursed Lands at peace in 4A 1750, Aenor hostile | The Last Cord Hidden outranks Shown |
 | Erco at peace, Light, Gathering Dark below its constant | Wall It Up outranks Melt, and Wear is below one in a hundred |
-| Erco ruling as Dominion during Volgan's march, at peace with Volgan | Wear becomes possible but never dominant |
+| Erco ruling as Dominion during Velkhar's march, at peace with Velkhar | Wear becomes possible but never dominant |
 | The four holds at peace with a Deep King chosen | The Sea Is the Seal outranks Open the Sea-Door, which stays at zero outside the desperate case |
 | Alerhia in the coalition with weight above the joining line | The Bridge Remembered never fires, and the existing crossing route keeps its weight |
 | Hirolon with no seeker under the Cairn-Oath | Keep the Silence always |
@@ -837,7 +837,7 @@ Each needs a 64x64 icon in the bronze-medallion style of the focus icons (A3) an
 | `zin_ach_mothers_moot` | mothers' rule again | the Cursed Lands or the Bloody Forest | the Moot of Mothers formed, and Parim never taken by the formed realm | River Names Spoken | the ambition flag and a war check on Parim | two cords tied, red and grey |
 | `zin_ach_bridge_without_war` | a bridge nobody fought for | Alerhia | the Bridge Kingdom formed and the eastern coalition never joined, by 4A 1760 | joining the coalition | a country flag set on joining | a stair rising from two shores |
 | `zin_ach_diadem_melted` | the oath of 2A 12 kept | Erco | the diadem melted and Erco still standing at 4A 1760 after the eastern invasion | wearing it | the melt flag | a diadem in a crucible |
-| `zin_ach_kalioth_restored` | the dark crown that outlived its master | Erco | the Kalioth Crown formed, the Old Tribute taken, and the crown still holding its claims after `zin_volgan_body_destroyed` | the Kalioth falling again | the tribute flag and the fall flag | a crown on an iron height under a broken shadow |
+| `zin_ach_kalioth_restored` | the dark crown that outlived its master | Erco | the Kalioth Crown formed, the Old Tribute taken, and the crown still holding its claims after `zin_velkhar_body_destroyed` | the Kalioth falling again | the tribute flag and the fall flag | a crown on an iron height under a broken shadow |
 | `zin_ach_sea_is_the_seal` | four doors, one king, no key | any dwarf hold | the Deep King chosen and the seal sworn with all four holds standing at 4A 1760 | any door opened | the seal flag | four doors under one lamp |
 | `zin_ach_what_knocks` (hidden) | the door shut again | the Deep King's hold | a door opened, the deep woken, and sealed again before the deadline | the regional crisis starting | the wake and seal flags | a door with the sea behind it |
 | `zin_ach_square_relit` | a harbour of the living again | Adel or Nondondor | the Square relit with no Grey Breath, and the Sea-Roads proclaimed | the Grey Breath in that game | the sickness flag | a lamp over four broken moles |
@@ -905,7 +905,7 @@ The deep past should enrich the present without crowding it.
 - **No fallen realm returns.** None of the six comes back as a new tag or a full country, and the drowned land does not rise again.
 - **No world news.** Discoveries stay regional, and nothing here is a world-audience super event.
 - **No divine judgment.** No god drowns, splits or freezes any of the six, whatever the believers in the world say.
-- **No answers to the open questions** of section 2, and in particular nothing about Aen's birth, the Ainu, Volgan's god, Zol's Mistake, Dardan's place, the dwarves' origin or Eindil's sleep.
+- **No answers to the open questions** of section 2, and in particular nothing about Aen's birth, the Ainu, Velkhar's god, Zol's Mistake, Dardan's place, the dwarves' origin or Einar's sleep.
 - **No restoration for every heir.** One ambition per fallen realm (two routes for the Sea-Roads), and the other heirs gain knowledge, relics or consent roles rather than crowns.
 - **No free cores and no claims on elven land, ever.** The Magical Lands stay unconquered in their own history and in the play this adds.
 - **No scripted GUI.** Plain decision categories carry every loop, which keeps the interface work for the systems that need it.
@@ -953,7 +953,7 @@ Each question is short enough to ask as one multiple-choice question, with the r
 | Id | Question | Options (recommended first) |
 | --- | --- | --- |
 | K1 | Its name? | Rhabtarkia in its own court, the Kalioth Crown to everyone else / the Kalioth Crown only / another Alerhic name |
-| K2 | Did it rule part of the Middle Lands under Volgan? | yes, Herez, Noleksun and the South Pass for about a century / raids only, no rule / it ruled none of the Middle Lands |
+| K2 | Did it rule part of the Middle Lands under Velkhar? | yes, Herez, Noleksun and the South Pass for about a century / raids only, no rule / it ruled none of the Middle Lands |
 | K3 | What became of its provinces beyond the Melty Pass? | a kept mystery / the far-eastern lands that send no travellers today |
 | K4 | Can Erco wear the diadem in play? | yes, as a rare and dangerous route / players only / no, it can only be walled up or melted |
 

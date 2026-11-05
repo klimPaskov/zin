@@ -18,11 +18,11 @@ In the west of the Middle Lands, between the Crown Sea and the Great Lake, a rin
 | Seat | `site_hiloron` (0.560, 0.608) | "Satellite; giants." | [GM] |
 | Hiloron Woods | `forest_hiloron` | Highland woods of the giants of Hiloron (normal density, upland class 2) | [GM] |
 | Grano Mountains | `range_grano` (centre 0.568, 0.579), NW to SE, hills (3) | "Grey hills between Hiloron and the Great Lake" | [GM] |
-| Hiloff Rim | `range_hiloff_rim` (centre 0.550, 0.541), N to S, hills (3), long | "Coastal ridge on the west shore from Selen to Hiloron (the brown rim drawn as the Wall of Rush on the north-west coast)" | [GM]; [GMS] §13 item 13 |
+| Hiloff Rim | `range_hiloff_rim` (centre 0.550, 0.541), N to S, hills (3), long | "Coastal ridge on the west shore from Selen to Hiloron (the brown rim drawn as the Great Wall of Aenor on the north-west coast)" | [GM]; [GMS] §13 item 13 |
 | River Hilorn | `river_hilorn` (0.558, 0.602), stream | "Proposed short river from the Hiloron woods to the Crown Sea" | [GM] |
 | Hirolon Head (former label Hiloron Head) | `cape_hiloron` (0.538, 0.560) | "Westernmost cape of the Middle Lands" | [GM] |
 | Natural border with Aenor | `region_middle_lands` | "Aenor and Hiloron: the Grano hills and River Hilorn" | [GM], [GMS] §6 |
-| Drawn labels | Rush Land sheet: "Hiloron", "Hilofrim", "Grano", "Hiloff Rim"; Magical Lands sheet: "Hiloron Mountains" | | [LBL] |
+| Drawn labels | Middle Lands sheet: "Hiloron", "Hilofrim", "Grano", "Hiloff Rim"; Magical Lands sheet: "Hiloron Mountains" | | [LBL] |
 
 ### 2.2 The enclosure (P)
 
@@ -30,7 +30,7 @@ The task and R-22 describe a kingdom "enclosed by mountains". The current model 
 
 | Side | Ridge | Proposed change | Why |
 | --- | --- | --- | --- |
-| West | **The Hiloff Rim**, the giants' sea wall | Raise the stretch from Hirolon Head to the Hilorn mouth to mountain (4); keep the northern stretch toward Selen at hills (3) | The drawn "Wall of Rush" is a brown rim; giants would choose a sea-cliff to guard their coast |
+| West | **The Hiloff Rim**, the giants' sea wall | Raise the stretch from Hirolon Head to the Hilorn mouth to mountain (4); keep the northern stretch toward Selen at hills (3) | The drawn "Great Wall of Aenor" is a brown rim; giants would choose a sea-cliff to guard their coast |
 | East and north-east | **The Grano Mountains** | Raise to mountain (4) along the crest; keep one saddle at hills (3) | The Grano hills are the model's border with Aenor |
 | South | **Groonar** (P, Giants' Speech *groon* "stone" + *-ar* "peak") | New short ridge, mountain (4), from the Grano's south end to the coast north of Novez Bay | Closes the ring; the model has no feature here |
 | North | The Hiloff Rim's inland spur meeting the Grano's north end | Hills (3) with dense woods | A low, wooded closure toward Selen |
@@ -44,7 +44,7 @@ The task and R-22 describe a kingdom "enclosed by mountains". The current model 
 - **Basin.** A high wooded bowl (class 2) about 60 by 80 pixels (P estimate from the feature positions), with the Hiloron Woods on its upper slopes and three low valleys along the Hilorn and its two head-streams (P).
 - **Climate.** Warm temperate like the rest of the Middle Lands ([GM] `region_middle_lands`), but the ring holds fog: mornings are grey, summers cooler than on the lake, winters mild by the sea. Rain comes in off the Crown Sea and falls on the Rim first, so the western slopes are wet and mossy and the eastern Grano is drier and grey.
 - **Water.** The River Hilorn and its head-streams; springs at the foot of the Grano; no lake. The coast outside the Rim faces the Crown Sea and, to the south-west, the strait to the Dark Lands that the Middle Lands dossier calls the Grey Water (drawn "Sea of Death"; `strait_dark_south` runs from the Goldoroth shore to "the Middle Lands' west cape", [GM]).
-- **Hazards.** Rockfall on the Rim; fog on the Grano road; chiromaws in the Rim's caves ([BC] card 53, "the Wall of Rush"); the occasional storm-surge at the Hilorn mouth; and, from the sea, raiders out of the Dark Lands strait in bad centuries (P).
+- **Hazards.** Rockfall on the Rim; fog on the Grano road; chiromaws in the Rim's caves ([BC] card 53, "the Great Wall of Aenor"); the occasional storm-surge at the Hilorn mouth; and, from the sea, raiders out of the Dark Lands strait in bad centuries (P).
 
 ## 3. Inhabitants
 
@@ -135,7 +135,7 @@ The giants live in clan halls on the upper slopes near their cairn-fields; the s
 
 **Local legends (P).** Every giant child is shown the cairn of the giant who first spoke to men. The small folk say the fog in the valleys is the giants' breath, laid over them at night. The herders say a giant once carried a whole flock over the Grano in a winter storm and asked only for the bell of the lead ram.
 
-**Where history can diverge (L3).** The ring can open to the West, to Volgan or to a false king, or stay shut to all; the small folk can leave for the first time; the giants can march out, which nobody alive has seen.
+**Where history can diverge (L3).** The ring can open to the West, to Velkhar or to a false king, or stay shut to all; the small folk can leave for the first time; the giants can march out, which nobody alive has seen.
 
 ## 8. Neighbours and relations
 
@@ -153,7 +153,7 @@ The giants live in clan halls on the upper slopes near their cairn-fields; the s
 
 | Creature | Habitat | Effect | Source |
 | --- | --- | --- | --- |
-| Chiromaws | Caves of the Hiloff Rim | Night raids on the valleys' stores; the giants block the cave mouths with boulders | [BC] card 53 ("the Wall of Rush") |
+| Chiromaws | Caves of the Hiloff Rim | Night raids on the valleys' stores; the giants block the cave mouths with boulders | [BC] card 53 ("the Great Wall of Aenor") |
 | Great-horned cattle (P) | The giants' upland pastures | Haul stone; the only beasts the giants keep | P |
 | Rim kites (P) | The sea cliffs of the Hiloff Rim | Take lambs on the Grano; the herders' chief complaint | P |
 | Sea serpents | Off Hirolon Head in the Sea of Monsters | Fishermen keep inside the Hilorn mouth | [BC] card 12 (its seas unplaced) |
@@ -237,7 +237,7 @@ Note for the record: "Hiloron" reads in the languages as Aenoran *hil* "hill" wi
 | [WB] | `docs/specs/02_lore/05_world_bible.md` (§1; §2 Giants; §3.6 Hill Giants of Hiloron; §4; §6.1; §7) |
 | [LANG] | `docs/specs/02_lore/06_languages.md` (§3.21 Giants' Speech; §7 How the vault's names fit); `tools/content/data/world/languages.json` (`gigantic`, `aenoran`, `mirolic`) |
 | [ROS] | `tools/content/data/countries.json` (Y0Q Hiloron, Y4T Hilofrim) |
-| [LBL] | `tools/content/data/labels.json` (Rush Land; Magical Lands "Hiloron Mountains") |
+| [LBL] | `tools/content/data/labels.json` (Middle Lands; Magical Lands "Hiloron Mountains") |
 | [BC] | `docs/lore/sources/bestiary_cards_part1.md` (card 12 Seaserpent, card 32 Hobbit), `bestiary_cards_part2.md` (card 53 Chiromaw) |
 | [ACS] | `docs/specs/04_mechanics/aenor_court_and_succession.md` (§3 The 26 dominions; known issue on Hiloron's ideology) |
 | [FT] | `docs/design/focus/regional_hiloron.json` (summary) |

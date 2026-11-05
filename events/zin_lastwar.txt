@@ -2,21 +2,21 @@
 add_namespace = zin_lastwar
 
 # The Warnings Remembered
-# to: every country with zin_eindil_heeded or a zin_sun_heeded_<sight> flag; hist: Rainwake 1755
+# to: every country with zin_einar_heeded or a zin_sun_heeded_<sight> flag; hist: Rainwake 1755
 country_event = {
 	id = zin_lastwar.10
 	title = zin_lastwar.10.t
 	desc = {
 		text = zin_lastwar.10.d_sun
 		trigger = {
-			NOT = { has_country_flag = zin_eindil_heeded }
+			NOT = { has_country_flag = zin_einar_heeded }
 		}
 	}
 	desc = {
 		text = zin_lastwar.10.d
 		trigger = {
 			NOT = {
-				NOT = { has_country_flag = zin_eindil_heeded }
+				NOT = { has_country_flag = zin_einar_heeded }
 			}
 		}
 	}
@@ -702,7 +702,7 @@ country_event = {
 }
 
 # Crushed Between Two Darks
-# to: every Middle Lands country at war with both Zol and Volgan; hist: 1756
+# to: every Middle Lands country at war with both Zol and Velkhar; hist: 1756
 country_event = {
 	id = zin_lastwar.61
 	title = zin_lastwar.61.t
@@ -764,7 +764,7 @@ country_event = {
 		every_country = {
 			limit = {
 				zin_aenor_is_realm = yes
-				check_variable = { zin_eindil_regard > 24.999 }
+				check_variable = { zin_einar_regard > 24.999 }
 			}
 			ROOT = {
 				add_opinion_modifier = { target = PREV modifier = zin_lastwar_beside_former_foes }
@@ -873,7 +873,7 @@ news_event = {
 	option = {
 		name = zin_lastwar.90.a
 		trigger = {
-			check_variable = { zin_eindil_regard > 24.999 }
+			check_variable = { zin_einar_regard > 24.999 }
 		}
 		ai_chance = {
 			base = 100
@@ -897,7 +897,7 @@ news_event = {
 		name = zin_lastwar.90.c
 		trigger = {
 			NOT = {
-				check_variable = { zin_eindil_regard > 24.999 }
+				check_variable = { zin_einar_regard > 24.999 }
 			}
 			NOT = {
 				AND = {
@@ -1086,7 +1086,7 @@ country_event = {
 			base = 25
 			modifier = {
 				add = 45
-				check_variable = { zin_eindil_regard > -0.001 }
+				check_variable = { zin_einar_regard > -0.001 }
 			}
 		}
 		custom_effect_tooltip = zin_lastwar.113.a_tip
@@ -1098,7 +1098,7 @@ country_event = {
 		}
 		hidden_effect = {
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	option = {

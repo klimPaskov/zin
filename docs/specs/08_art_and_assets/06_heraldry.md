@@ -134,10 +134,10 @@ Look-alikes are caught twice: by the vocabulary scan of every record and prompt,
 ### 1.5 Canon guards
 
 - **The twelve gods.** The twelve have names and arms in `pantheon.json` (an open eye beneath a circlet for Glernaen, a white bowl brimming over for Sulethe, a lit lamp with one flame for Lumae, three wavy bars beneath a cloud for Maelwen, a ring with a rising shoot for Vaelei, an open gate with a road-staff for Rasthel, a tower on a mount for Kerun, a sheaf under falling rain for Aurlan, a white standing stone bound with a cord for Ailtal, a flaming anvil for Irumas, a furled grey sail for Gaelor, a six-rayed star for Naisa). No national flag names a god or reproduces a god's device; the build scans every charge drawing for the twelve devices. Lamps with an open flame are therefore gone from national arms (lanterns, which are enclosed, remain), Aenor's bowl-lamp became the lamp-crown of the High Kingdom, and the dwarves of Kunhrim show their rock-cut gate instead of an anvil.
-- No figure of Zol, Volgan, Afrit, Elzon, Horos or any named person.
+- No figure of Zol, Velkhar, Afrit, Elzon, Horos or any named person.
 - No Afrit or Hidden Council sign on the Worshipdom or Aenor public arms (deny-list below); Afrit's true nature never appears on public arms, so the Ashen Throne shows Aenor's bell cracked and nothing of the power behind it.
 - **Zol's servant.** Kusven (formerly Edvoid) never appears on any flag, nor his dwelling of the black oval or his beasts. Zol's Mistake shows only the sigil of its emblem leader, The Will of Zol (broken concentric rings on the void, the same sigil as its leader's portrait); no realm is named after its leader, and no flag shows a leader.
-- Volgan's realm, Puvulan, shows the Gate of Nafeher within the ring of names; the gate appears on no other flag.
+- Velkhar's realm, Puvulan, shows the Gate of Nafeher within the ring of names; the gate appears on no other flag.
 - Glo, Horos's blue sword and its shards are reserved charges: owner approval and a story gate are required.
 - No device of Elzon's Order (the Pale Regency) on any living realm; Nezer, which holds Elzon's old seat, shows its galley and nothing of him.
 - Nothing of the wider world (Erdu, Dunda, Haven, Cerio, Lao and the small neighbouring continent).
@@ -1443,7 +1443,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Breakaway difference:* a border rooted of bark umber (dissent tincture bark umber).
 
-### Grave Hosts of Volgan (`grave_hosts`)
+### Grave Hosts of Velkhar (`grave_hosts`)
 
 *People:* the dead. *Family:* Peoples without kin. *Language:* grave_rite. *Faith:* grave_cult. *Line:* straight. *Realms:* 1 (Puvulan).
 
@@ -2543,9 +2543,9 @@ This revision adds the tree-people (the Baelim of the Aenor Forest, who are not 
 
 *Divisions:* plain, base.
 
-*Ornament:* No beasts, no plants, no persons. Volgan's realm shows the Gate of Nafeher; Zol's Mistake shows only its emblem leader's sigil, the Will of Zol. Zol's servant never appears.
+*Ornament:* No beasts, no plants, no persons. Velkhar's realm shows the Gate of Nafeher; Zol's Mistake shows only its emblem leader's sigil, the Will of Zol. Zol's servant never appears.
 
-*Rank and form:* Sworn realms of Volgan carry a grave black base; nothing in any dead realm's arms states who rules for Zol.
+*Rank and form:* Sworn realms of Velkhar carry a grave black base; nothing in any dead realm's arms states who rules for Zol.
 
 *Kinship:* None: the two realms of the dead share no device, because their relation is open.
 
@@ -2559,7 +2559,7 @@ This revision adds the tree-people (the Baelim of the Aenor Forest, who are not 
 
 *Ornament:* Original sigils; a pentagram is allowed in a demon sigil (owner, 24 October 2026), never a cross, an inverted cross or a goat's head in a star.
 
-*Rank and form:* A lord or queen of a pact-realm shows its pact-charge; sworn realms take Volgan's grave base.
+*Rank and form:* A lord or queen of a pact-realm shows its pact-charge; sworn realms take Velkhar's grave base.
 
 *Kinship:* The rent line; devils use the fracted line and are never confused with demons.
 
@@ -2581,7 +2581,7 @@ This revision adds the tree-people (the Baelim of the Aenor Forest, who are not 
 
 *Ornament:* The fracted line breaks every partition: a service broken.
 
-*Rank and form:* Devils serving Volgan bear the grave black base; free devils bear nothing over the broken collar. The lava revival rite is not shown until Q-07.
+*Rank and form:* Devils serving Velkhar bear the grave black base; free devils bear nothing over the broken collar. The lava revival rite is not shown until Q-07.
 
 *Kinship:* None with demons (demons are corrupted angels; devils corrupted Lesser Spirits).
 
@@ -2930,10 +2930,10 @@ A story flag of the same realm as its parent (the restored Aenor, Great Goldorot
 | `zin_cosmetic_aenor_golden_court` | The Golden Court | AEN | Aenor succession war, court camp (aenor_court_and_succession section 7) | A field divided across, lamp gold above and lake blue below, by a straight line. A great bell in deep lake, outlined in Parim white, large in the centre, under a circlet of five flame-shaped points in deep lake. A plain narrow border of bell bronze. | The court's gold laid over the realm's blue, with Aenor's bell darkened and a bronze border of difference: the party of the gilded halls that sells offices and still claims the crown. |
 | `zin_cosmetic_aenor_faithful` | Aenor of the Faithful | AEN | Aenor succession war, Faithful camp, before zin_afrit_revealed | A field of Parim white with a base of lake blue edged by a straight line. A round loaf in lamp gold, outlined in deep lake, large in the centre; a great bell in bell bronze, small, beneath it. A plain narrow border of slate. | The loaf of the Houses of the First Light's public charity above Aenor's bell: the camp that puts the faith before the crown. Nothing on it shows who leads the faith. |
 | `zin_cosmetic_aenor_ashen` | The Ashen Throne | AEN | zin_afrit_revealed | A field divided diagonally from the upper hoist corner, slate above and deep lake below, by a straight line. A great bell in Parim white with a crack running down its side, large in the centre, under a circlet of five flame-shaped points in lamp gold. | After the reveal Aenor's bell is cracked: the Concord of Aen's kingdoms broken under a throne it did not choose. The arms say nothing of the power behind the throne. |
-| `zin_cosmetic_aenor_strangers_host` | The Stranger's Host | AEN | Aenor succession war, host camp, before zin_eindil_named | A field divided diagonally from the upper hoist corner, Parim white above and lake blue below, by a straight line. A wayfarer's staff bendwise in bell bronze with a small shuttered lantern in lamp gold hung from its head. | A traveller's staff carrying a lantern: the host gathered by a stranger from the north whose name is not yet known; nothing shows his blood. |
-| `zin_host_of_eindil` | The Host of Eindil | host realm (SEL, Selen, in the historical path) | zin_eindil_named | A plain field of lake blue. Across the upper half a broad label of three square points in Parim white, large. Beneath it a wayfarer's staff in bell bronze with a small shuttered lantern in lamp gold, upright. | The label, every Ainic realm's small mark of descent, becomes the whole charge: the host of the son of Ein, son of Aen, whose claim is the line itself; uncrowned until the realm crowns him. |
+| `zin_cosmetic_aenor_strangers_host` | The Stranger's Host | AEN | Aenor succession war, host camp, before zin_einar_named | A field divided diagonally from the upper hoist corner, Parim white above and lake blue below, by a straight line. A wayfarer's staff bendwise in bell bronze with a small shuttered lantern in lamp gold hung from its head. | A traveller's staff carrying a lantern: the host gathered by a stranger from the north whose name is not yet known; nothing shows his blood. |
+| `zin_host_of_einar` | The Host of Einar | host realm (SEL, Selen, in the historical path) | zin_einar_named | A plain field of lake blue. Across the upper half a broad label of three square points in Parim white, large. Beneath it a wayfarer's staff in bell bronze with a small shuttered lantern in lamp gold, upright. | The label, every Ainic realm's small mark of descent, becomes the whole charge: the host of the son of Ein, son of Aen, whose claim is the line itself; uncrowned until the realm crowns him. |
 | `zin_cosmetic_aenor_free_dominions` | The Free Dominions | the dominions of the Concord (formed) | Aenor succession war, Free Dominions | A plain field of lake blue. In chief a narrow label of three short square points in lamp gold. A closed book with clasps in Parim white, large in the centre. A plain narrow border of lamp gold, broken open at the top. | The Charters of Parim held by the dominions themselves: the charter border broken open at the top where the crown once sealed it, and no crown. |
-| `zin_cosmetic_aenor_restored` | Aenor (the crowned heir of Aen) | AEN | zin_eindil_crowned | A plain field of lake blue. A great bell in lamp gold, large in the centre, under an ancient plain circlet of pale gold set with one white stone. | Aenor's own arms under the ancient crown of Aen instead of the lamp-crown: the realm restored to the line it was founded by. Glo and the blue sword are not shown (reserved charges). |
+| `zin_cosmetic_aenor_restored` | Aenor (the crowned heir of Aen) | AEN | zin_einar_crowned | A plain field of lake blue. A great bell in lamp gold, large in the centre, under an ancient plain circlet of pale gold set with one white stone. | Aenor's own arms under the ancient crown of Aen instead of the lamp-crown: the realm restored to the line it was founded by. Glo and the blue sword are not shown (reserved charges). |
 | `zin_cosmetic_worshipdom_east` | The Dominion of the East | WOR | zin_afrit_king_of_east | A field of hostel white with a chief of pilgrim gold edged by a straight line. A hand from the base offering a round loaf in bread brown, large, under a tall plain crown of bread brown; beside it a pilgrim's staff in sky blue, small. | The pilgrims' charity crowned: the realm proclaimed a kingdom of the East. The arms still show only the public faith and nothing of what leads it. |
 | `zin_cosmetic_goldoroth_great` | Great Goldoroth | GOL | zin_goldoroth_one_kingdom | A plain field of ash black. A fire-mountain with a plume of flame in ember orange within a ring of upright stakes in ash grey, large in the centre, under a circlet of upturned tusks in bone. | The Fire-Mountain inside one challenge ring: every hold that bent to the Warking now stands in his ring. |
 <!-- generated:story:end -->
@@ -3067,7 +3067,7 @@ These are proposals made while writing the designs for the new roster; each is r
 ## 11. Open questions for the owner
 
 1. **Aen's label.** The label marks every Ainic realm of men as a younger branch of the kingdoms Aen joined. Is it right for the Leren, the Free Crowns, Dondor, Mirolon, Fotan, Teste and the Ember Lands freeholds, or only for the Aenoran-speaking realms of the Middle Lands? *Proceeds on:* all Ainic realms of men.
-2. **Glo and Horos's blue sword as charges.** They are reserved: no flag uses them. May a story flag (Eindil's crowned Aenor, the Host after `zin_eindil_bearer_of_glo`) show them, and in what form? *Proceeds on:* never; the crowned Aenor uses the ancient crown of Aen instead.
+2. **Glo and Horos's blue sword as charges.** They are reserved: no flag uses them. May a story flag (Einar's crowned Aenor, the Host after `zin_einar_bearer_of_glo`) show them, and in what form? *Proceeds on:* never; the crowned Aenor uses the ancient crown of Aen instead.
 3. **Zol's Mistake.** Its flag repeats the sigil of its emblem leader, The Will of Zol. Accept, or should the realm's arms differ from the leader's emblem? *Proceeds on:* the same sigil.
 4. **The gods' devices.** The twelve gods' arms in `pantheon.json` keep their devices off national flags (Aenor's bell instead of the lamp). Should a temple-state or a story flag ever show a god's device, for example a faith's own banner? *Proceeds on:* never on a realm's flag.
 5. **The Dominion of the East.** After `zin_afrit_king_of_east` the arms stay faith-only (the loaf crowned). *Proceeds on:* yes.

@@ -13,13 +13,13 @@ Each country belongs to a people of Aoaz. The people sets the country's national
 - Beings below the spirits are **Great Folk** (immortal: elves, angels, demons) and **Common Folk** (mortal: men, dwarves). Only Common Folk are mortal.
 - The vault does **not** settle the rank, mortality or origin of giants, ents, yeti, mycids, arcanists, orcs, goblins, trolls, ogres, grave hosts or undead. Do not infer it from their names.
 - Elves: the peaceful democratic elves of the Magical Forest; the **Sunhot elves** of the Lands of the Sun, over three metres tall, among the strongest and most peaceful; the **Gala elves** of the Lands of the Sun under Lorien; the **God Forest Keepers**. The relationship of Gala and Sunhot elves is **open**.
-- Demons are corrupted angels (existing account). They include the Shachihata, the Netherborn serving Volgan, and Afrit's demons.
+- Demons are corrupted angels (existing account). They include the Shachihata, the Netherborn serving Velkhar, and Afrit's demons.
 - Men include the Middle Kingdom peoples, Dondor Brutes, Noris camel warriors, Gunwaith clans, Girdon wardens, Buldor companies, Aenor Isle houses and Goodin Sunfolk; the ancient Ainu are the First Men (exact meaning open).
 - Dwarves are Common Folk; **their homeland is open**.
 - Giants: Hiloron giants, Titanos ice giants, Forgotten Giants. Ents: Kilinti Forest ("Kilinti's ents and forest peoples", *Middle Lands and Aenor*). Yeti; mycids of the Mushroom Forest; arcanists of the Zhen Hills; orcs, goblins, trolls, ogres, grave hosts, undead.
 - Monster societies are independent and diverse, not one obedient faction. Dark Lands men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers.
 - Dragons come from Dragon Mountain and do not form a country. Elven powers can command them; Afrit can through corruption.
-- Volgan's realm holds grave hosts, Netherborn demons, orcs, ogres, monster clans and necromantic orders.
+- Velkhar's realm holds grave hosts, Netherborn demons, orcs, ogres, monster clans and necromantic orders.
 - Zol's dead are sustained by his magic; only potent magic, such as Glo's, can end them. Elzon's dead in Aenor faded and cost magic to renew.
 - Elves and men have been estranged since Edran's attack on the Ember Lands; the Elven Refusal still stands.
 - Roka belongs to a people of large rhinoceros-headed humanoids of the Abyss; **their name is open**.
@@ -40,7 +40,7 @@ Built by `tools/content/modules/peoples.mjs` (`PEOPLES`): each is a permanent na
 | `orcs` | Orcs and Goblins (to be renamed "Orcs") | 21 | Dark Lands holds, Goldoroth | open | yes (warrior) |
 | `demons` | Demons | 3 | Demon, Dolon, Nezer | Great Folk | no |
 | `giants` | Giants | 2 | Hiloron, Titanos | open | no |
-| `the_dead` | Grave Hosts | 2 | Volgan, Zol | open | yes (revenant) |
+| `the_dead` | Grave Hosts | 2 | Velkhar, Zol | open | yes (revenant) |
 | `ents` | Ents | 1 | Kilinti | open | no |
 | `yeti` | Yeti | 1 | Yeti Lands | open | no |
 | `trolls` | Trolls | 1 | Troll Forest | open | yes (brute) |
@@ -57,7 +57,7 @@ Current modifiers stay unless the "target" column changes them. Every modifier n
 | Orcs (split, section 3) | Mass infantry and raiders | Poor, plundering | Tribes and warlords; quarrelsome | `recruitable_population_factor 0.25`, `army_org_factor -0.1`, `stability_factor -0.1`, `army_attack_factor 0.05` | add `equipment_capture_factor 0.1`; rename "Orcs" |
 | Demons | Elite shock troops | Little | Dread lordship | `army_attack_factor 0.2`, `recruitable_population_factor -0.4`, `stability_factor -0.05` | none |
 | Giants | Heavy shock and siege | Quarry and herd | Clans, wardens | `army_attack_factor 0.2`, `army_speed_factor -0.05`, `recruitable_population_factor -0.5` | add `breakthrough_factor 0.1` |
-| Grave Hosts | Hosts raised by mechanics, not by population | None of their own | Grave or dread rule | `recruitable_population_factor 0.4`, `attrition -0.25`, `stability_factor 0.2`, `research_speed_factor -0.2` | `recruitable_population_factor -0.5` (the living are few; Volgan's and Zol's hosts come from their mechanics), add `supply_consumption_factor -0.3` |
+| Grave Hosts | Hosts raised by mechanics, not by population | None of their own | Grave or dread rule | `recruitable_population_factor 0.4`, `attrition -0.25`, `stability_factor 0.2`, `research_speed_factor -0.2` | `recruitable_population_factor -0.5` (the living are few; Velkhar's and Zol's hosts come from their mechanics), add `supply_consumption_factor -0.3` |
 | Ents | Unbreakable forest defence | Forests | Wardens | `army_defence_factor 0.25`, `army_speed_factor -0.2`, `recruitable_population_factor -0.6` | add `army_core_defence_factor 0.1` |
 | Yeti | Winter warfare | Herding, hunting | Clans | `winter_attrition -0.5`, `acclimatization_cold_climate_gain_factor 0.5`, `heat_attrition 0.25`, `recruitable_population_factor -0.25` | none |
 | Trolls | Brutal shock, poorly led | Little | Tribes | `army_attack_factor 0.15`, `army_org_factor -0.1`, `recruitable_population_factor -0.2` | none |
@@ -69,7 +69,7 @@ Current modifiers stay unless the "target" column changes them. Every modifier n
 | People | Vault status | Add when | How (*proposed*) |
 | --- | --- | --- | --- |
 | Goblins | Established, distinct from orcs | Phase 3 | New key `goblins`, "Goblins". Modifiers `recruitable_population_factor 0.3`, `army_speed_factor 0.05`, `army_attack_factor -0.05`, `stability_factor -0.1`. Which Dark Lands holds are goblin holds is the owner's question ([OPEN_QUESTIONS](../OPEN_QUESTIONS.md), short list 12, foundation 8); the work proceeds on its proposal: goblins are a minor people of some orc holds, every Dark Lands hold stays `orcs` as its primary people, and the owner can change a row in `countries.csv`. |
-| Ogres | Established; in Volgan's realm and the Dark Lands | Phase 3 | New key `ogres`, "Ogres". Modifiers `army_attack_factor 0.15`, `army_org_factor -0.05`, `recruitable_population_factor -0.3`. A minor people of Volgan; primary only where the owner assigns it. |
+| Ogres | Established; in Velkhar's realm and the Dark Lands | Phase 3 | New key `ogres`, "Ogres". Modifiers `army_attack_factor 0.15`, `army_org_factor -0.05`, `recruitable_population_factor -0.3`. A minor people of Velkhar; primary only where the owner assigns it. |
 | Dwarves | Established Common Folk; **homeland open** | Only after the owner names a homeland | Reserve key `dwarves`. No dwarven country and no primary assignment until then. The "Dwarc Forest" label on the North Lands sheet is not evidence of a homeland. Modifiers when added: `production_factory_efficiency_gain_factor 0.1`, `army_defence_factor 0.05`, `recruitable_population_factor -0.1`. |
 | Mycids | Established, Mushroom Forest (Magical Lands) | When the map names the Mushroom Forest as a state | Reserve key `mycids`. The Mushroom Forest is a label today; no country holds a region by that name. The work proceeds on the short-list proposal: the Mushroom Forest lies inside an elven realm, and mycids become a minor people of that realm. No modifiers until the vault describes them. |
 | Arcanists | Established, Zhen Hills | When the Zhen Hills are placed on the map | Reserve key `arcanists`. The Zhen Hills are not on any sheet label. Nothing until placed. |
@@ -81,19 +81,19 @@ Current modifiers stay unless the "target" column changes them. Every modifier n
 | --- | --- | --- |
 | Gala elves | `elves` | Their relationship to the Sunhot elves is open: text never states it |
 | God Forest Keepers | `elves` | God Forest is a Lands of the Sun label; which country is theirs is open (foundation 9); until answered no country is named theirs |
-| Netherborn | `demons` | Volgan's demons; minor people of Volgan |
+| Netherborn | `demons` | Velkhar's demons; minor people of Velkhar |
 | Shachihata | `demons` | Beyond the map today (one of eight off-map polities) |
 | Forgotten Giants | `giants` | Place not fixed |
-| Undead | `the_dead` | Same key as grave hosts; Zol's and Volgan's dead differ through their mechanics (foundation 10 proceeds on one key) |
+| Undead | `the_dead` | Same key as grave hosts; Zol's and Velkhar's dead differ through their mechanics (foundation 10 proceeds on one key) |
 | Ainu (First Men) | none | A past lineage, not a living people at the start |
 | Roka's people | none | Unnamed in canon: do not name them; no country |
 | Dragons | none | Not a people or a country; [04_magic_and_world_systems.md](../03_gameplay/04_magic_and_world_systems.md) and the air layer (S6) own them |
 
 ### 4. Minor peoples
 
-Many realms mix peoples (Volgan's especially). A country has **one primary people** (idea and flag `zin_people_<key>`) and up to **three minor peoples** (flag `zin_people_minor_<key>` only, no modifiers). Minor peoples unlock that people's units and focus branches but not its national spirit. The cap is three (*proposed*) so that Volgan can carry every people the vault places in his realm.
+Many realms mix peoples (Velkhar's especially). A country has **one primary people** (idea and flag `zin_people_<key>`) and up to **three minor peoples** (flag `zin_people_minor_<key>` only, no modifiers). Minor peoples unlock that people's units and focus branches but not its national spirit. The cap is three (*proposed*) so that Velkhar can carry every people the vault places in his realm.
 
-Starting minor peoples (*proposed*): Volgan: `demons`, `orcs`, and `ogres` once the key exists; Goldoroth: `trolls`; Kilinti: `men` (its forest peoples); Magical Forest and other elven powers: none; Aenor: none. The owner sets the rest in `countries.csv` (column `minor_peoples`, [04_countries_and_states.md](04_countries_and_states.md) section 3). `peoples.mjs` holds these defaults, as it holds the primary defaults today (`BY_NAME`).
+Starting minor peoples (*proposed*): Velkhar: `demons`, `orcs`, and `ogres` once the key exists; Goldoroth: `trolls`; Kilinti: `men` (its forest peoples); Magical Forest and other elven powers: none; Aenor: none. The owner sets the rest in `countries.csv` (column `minor_peoples`, [04_countries_and_states.md](04_countries_and_states.md) section 3). `peoples.mjs` holds these defaults, as it holds the primary defaults today (`BY_NAME`).
 
 ### 5. Regional traditions of men (*proposed*)
 
@@ -159,7 +159,7 @@ No events of its own. People flavour events belong to regional event specs.
 2. **Build:** `zin_people_is_great_folk` is true only for elves, Sunhot elves and demons; a text scan of `zin_peoples_l_english.yml` finds "mortal", "immortal", "Great Folk" and "Common Folk" only in the descriptions of men, elves, Sunhot elves and demons (negative test: the old Grave Hosts text fails).
 3. **Build:** goblins and ogres exist as ideas with emblems and graphical cultures; no country has them as primary people without an owner row.
 4. **Build:** no dwarven, mycid, arcanist or angel country exists; no country has more than three minor peoples.
-5. **Linux run (start case of Volgan):** a console check (`has_country_flag`) shows `zin_people_the_dead`, `zin_people_minor_demons` and `zin_people_minor_orcs`; Volgan's and Zol's recruitable manpower at the start is below 10% of Aenor's.
+5. **Linux run (start case of Velkhar):** a console check (`has_country_flag`) shows `zin_people_the_dead`, `zin_people_minor_demons` and `zin_people_minor_orcs`; Velkhar's and Zol's recruitable manpower at the start is below 10% of Aenor's.
 6. **Build:** every people modifier exists in the modifier documentation.
 
 ## Open questions
@@ -172,4 +172,4 @@ All proceed on their proposals; the owner's copies are in [OPEN_QUESTIONS.md](..
 4. Which Dark Lands holds are goblins rather than orcs, and which are ogres? Proceeds on: minor peoples of some orc holds; primaries stay `orcs`.
 5. Who lives in the Castle of Yeldenne besides Horos? Proceeds on: the country's people stays `men`.
 6. Which country is the God Forest Keepers'? Proceeds on: none named.
-7. Should Zol's dead and Volgan's grave hosts be separate peoples? Proceeds on: one key, `the_dead`.
+7. Should Zol's dead and Velkhar's grave hosts be separate peoples? Proceeds on: one key, `the_dead`.

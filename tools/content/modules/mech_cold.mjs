@@ -24,7 +24,7 @@ const SPEC = COLD_SPEC;
 /** Names the module uses and does not define, by owner (docs/design/stage2/mech_cold.md lists each with its spec). */
 export const COLD_DEPENDENCIES = [
   { owner: 'key-sites table (modules/sites.mjs, not written yet)', spec: 'docs/specs/01_map/02_key_sites.md', kind: 'scripted trigger (state)',
-    names: ['zin_is_region_cold_lands', 'zin_is_region_far_northwest', 'zin_is_site_yeldenne', 'zin_is_site_isengard_march', 'zin_is_site_eindil_ice', 'zin_is_site_parim'] },
+    names: ['zin_is_region_cold_lands', 'zin_is_region_far_northwest', 'zin_is_site_yeldenne', 'zin_is_site_isengard_march', 'zin_is_site_einar_ice', 'zin_is_site_parim'] },
   { owner: 'foundation game rules (modules/rules.mjs)', spec: 'docs/specs/00_foundation/05_defines_and_rules.md', kind: 'scripted trigger',
     names: ['zin_rules_is_historical', 'zin_rules_ai_branch_cold_historical', 'zin_rules_ai_plausible_cold'] },
   { owner: 'foundation game rules (modules/rules.mjs)', spec: 'docs/specs/00_foundation/05_defines_and_rules.md', kind: 'global variable', names: ['zin_story_pace'] },
@@ -32,8 +32,8 @@ export const COLD_DEPENDENCIES = [
   { owner: 'western crossing (modules/mech_crossing.mjs)', spec: 'docs/specs/04_mechanics/western_crossing.md', kind: 'global flag',
     names: ['zin_west_council', 'zin_west_route_divided', 'zin_west_route_crossing', 'zin_west_route_relief', 'zin_west_route_hold'] },
   { owner: 'western crossing (modules/mech_crossing.mjs)', spec: 'docs/specs/04_mechanics/western_crossing.md', kind: 'global variable', names: ['zin_west_convener'] },
-  { owner: 'Eindil journey (modules/mech_eindil.mjs)', spec: 'docs/specs/04_mechanics/eindil_journey.md', kind: 'scripted effect',
-    names: ['zin_eindil_add_regard', 'zin_eindil_add_renown', 'zin_eindil_join_coalition'] },
+  { owner: 'Einar journey (modules/mech_einar.mjs)', spec: 'docs/specs/04_mechanics/einar_journey.md', kind: 'scripted effect',
+    names: ['zin_einar_add_regard', 'zin_einar_add_renown', 'zin_einar_join_coalition'] },
   { owner: 'Yeldenne and Glo (modules/mech_yeldenne.mjs)', spec: 'docs/specs/04_mechanics/yeldenne_and_glo.md', kind: 'scripted effect', names: ['zin_yeldenne_add_wards'] },
   { owner: 'Yeldenne and Glo (modules/mech_yeldenne.mjs)', spec: 'docs/specs/04_mechanics/yeldenne_and_glo.md', kind: 'global flag', names: ['zin_horos_dead', 'zin_yeldenne_forewarned'] },
   { owner: 'Yeldenne and Glo (modules/mech_yeldenne.mjs)', spec: 'docs/specs/04_mechanics/yeldenne_and_glo.md', kind: 'country flag', names: ['zin_glo_petitioned'] },
@@ -455,10 +455,10 @@ every_country = {
 ${ind(1, call('zin_cold_add_lean', { value: N.chart_lean }))}
 }`, 'Scope Coldor: Beyond the Last Steading (section 5).');
   E_('zin_cold_reward_ice_host', `every_country = {
-  limit = { any_owned_state = { zin_is_site_eindil_ice = yes } }
+  limit = { any_owned_state = { zin_is_site_einar_ice = yes } }
   zin_cold_add_lean = yes
 }`, "zin_arg_value toward Fandanar for the owner of the ice host's state (section 5).");
-  E_('zin_cold_send_wardens', `${call('zin_eindil_add_regard', { value: N.wardens_regard })}\n${call('zin_eindil_add_renown', { value: N.wardens_renown })}`,
+  E_('zin_cold_send_wardens', `${call('zin_einar_add_regard', { value: N.wardens_regard })}\n${call('zin_einar_add_renown', { value: N.wardens_renown })}`,
     "Scope Coldor: the wardens' option of journey event 11 (regard and renown, no delay).");
   E_('zin_cold_join_crossing', `if = {
   limit = {
@@ -507,7 +507,7 @@ ${ind(1, call('zin_cold_add_lean', { value: N.chart_lean }))}
       }
     }
   }
-  zin_eindil_join_coalition = yes
+  zin_einar_join_coalition = yes
   create_unit = {
     division = "name = \\"White Company\\" division_template = \\"White Company\\" start_experience_factor = ${num(N.white_xp)} start_equipment_factor = 1"
     owner = ${COL}
@@ -526,7 +526,7 @@ ${ind(1, call('zin_cold_add_lean', { value: N.chart_lean }))}
       }
     }
   }
-${ind(1, call('zin_eindil_add_regard', { value: N.white_regard }))}
+${ind(1, call('zin_einar_add_regard', { value: N.white_regard }))}
 }`, "Scope Coldor: the White Companies sail (section 8); the template follows the warfare spec's composition.");
 
   // ------------------------------------------------------------------------------------------------ the seasons

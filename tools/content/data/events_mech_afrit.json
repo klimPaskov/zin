@@ -1,6 +1,6 @@
 {
  "kind": "events_mech",
- "source": "docs/specs/04_mechanics/afrit_hidden_council.md (events table), docs/specs/06_events/01_golden_king_and_succession.md (Acts I to VII), 02_eindil_journey.md (N8, N9), 03_war_of_the_last_crowns.md (Acts IX and X) and docs/design/alternate_history.md (SL-04, SL-05, SL-07, SL-09, SL-10, SL-28). Every text is proposed in the accepted voice (02_lore/09_voice_and_style.md); gists marked in the specs are kept. Private events go only to Afrit's seat and may name Afrit; every other text passes the secrecy rules (public names through [zin_loc_deliverer] and [zin_loc_eindil]).",
+ "source": "docs/specs/04_mechanics/afrit_hidden_council.md (events table), docs/specs/06_events/01_golden_king_and_succession.md (Acts I to VII), 02_einar_journey.md (N8, N9), 03_war_of_the_last_crowns.md (Acts IX and X) and docs/design/alternate_history.md (SL-04, SL-05, SL-07, SL-09, SL-10, SL-28). Every text is proposed in the accepted voice (02_lore/09_voice_and_style.md); gists marked in the specs are kept. Private events go only to Afrit's seat and may name Afrit; every other text passes the secrecy rules (public names through [zin_loc_deliverer] and [zin_loc_einar]).",
  "sets": [
   {
    "namespace": "zin_afrit",
@@ -372,13 +372,13 @@
      "title": "Word from the Lands of the Sun",
      "picture": "beat_veil_shore",
      "requires": [
-      "zin_eindil_named"
+      "zin_einar_named"
      ],
-     "fired_by": "zin_afrit_word_of_the_heir (the Council's month, N8), after its delay from zin_eindil_named",
+     "fired_by": "zin_afrit_word_of_the_heir (the Council's month, N8), after its delay from zin_einar_named",
      "immediate": [
       "set_global_flag = zin_afrit_knows_brother"
      ],
-     "desc": "A courier of the Whispers has come up from the south with sea salt still on his cloak. The guest of the Gala court has a name now, and the name is Eindil, son of Ein. Your brother is alive, Afrit, and the elves mean to send him north by sea, towards the silent castle where Horos keeps the crystal you have wanted for so long.",
+     "desc": "A courier of the Whispers has come up from the south with sea salt still on his cloak. The guest of the Gala court has a name now, and the name is Einar, son of Ein. Your brother is alive, Afrit, and the elves mean to send him north by sea, towards the silent castle where Horos keeps the crystal you have wanted for so long.",
      "options": [
       {
        "text": "Stay where you are.",
@@ -447,7 +447,7 @@
       }
      ],
      "requires": [
-      "zin_eindil_named"
+      "zin_einar_named"
      ]
     },
     {
@@ -457,7 +457,7 @@
      "checkpoint": 9,
      "title": "The Ambush on the Shore",
      "picture": "beat_veil_ambush",
-     "fired_by": "zin_eindil.70 (the landfall) while the party waits",
+     "fired_by": "zin_einar.70 (the landfall) while the party waits",
      "desc": "The elven ship is in the bay below the silent castle, and your men are lying in the snow above the landing path. The crew are coming ashore in two boats, and the tall man in the first of them is your brother.",
      "options": [
       {
@@ -466,7 +466,7 @@
        "tip": "No blade is drawn on the shore, and the crew walk up to the castle with him.",
        "effect": [
         "custom_effect_tooltip = zin_afrit.33.a.tt",
-        "hidden_effect = { set_global_flag = zin_eindil_let_land }"
+        "hidden_effect = { set_global_flag = zin_einar_let_land }"
        ]
       },
       {
@@ -665,8 +665,8 @@
      "fired_by": "zin_afrit_return (the focus The Return from the East, or the Council's month for the AI)",
      "desc": [
       {
-       "if": "has_global_flag = zin_volgan_body_destroyed",
-       "text": "Volgan's body is broken in the south, the dead of the north have gone back behind their gate, and your brother is still weak from the field. Aenor lies open, and the Host of the East has been ready to march since the thaw."
+       "if": "has_global_flag = zin_velkhar_body_destroyed",
+       "text": "Velkhar's body is broken in the south, the dead of the north have gone back behind their gate, and your brother is still weak from the field. Aenor lies open, and the Host of the East has been ready to march since the thaw."
       },
       {
        "text": "The Host of the East is ready to march, and Aenor will not wait for a better season. Whoever holds Parim now holds it without you, and the kings who knelt to you would like to see what it was they knelt for."
@@ -801,7 +801,7 @@
        "text": "Afrit, who was worshipped in Parim as the Deliverer, is dead. His brother killed him in the palace after the treasures of the hermitage had been torn from him one by one, and he died as a mortal man dies, without a miracle."
       },
       {
-       "text": "[zin_loc_deliverer] is dead, killed in the palace of Parim by [zin_loc_eindil] after the treasures he wore had been torn from him one by one. He died as a mortal man dies, and the priests who had promised a miracle have stopped promising anything."
+       "text": "[zin_loc_deliverer] is dead, killed in the palace of Parim by [zin_loc_einar] after the treasures he wore had been torn from him one by one. He died as a mortal man dies, and the priests who had promised a miracle have stopped promising anything."
       }
      ],
      "options": [
@@ -863,7 +863,7 @@
      "fired_by": "zin_afrit_hunt_month (K59, Q-66): the hunt for the false god in hiding has run him to ground; to the hunter (the realm that holds the land where he was last seen, else the heir's host)",
      "desc": [
       {
-       "if": "has_character = zin_eindil",
+       "if": "has_character = zin_einar",
        "text": "The heir's scouts found him in a charcoal-burner's hut in the hills, with three priests, a mule and the last of the temple gold. He did not run. He sat by the fire and asked to speak to his brother, and the captain who holds him has sent to ask what he should say."
       },
       {
@@ -875,7 +875,7 @@
        "text": "He dies here, as a man dies.",
        "hist": true,
        "tip": "The false god is killed in the hills, far from the palace.",
-       "ai": "base = 90\nmodifier = {\n\tadd = 100\n\thas_character = zin_eindil\n}",
+       "ai": "base = 90\nmodifier = {\n\tadd = 100\n\thas_character = zin_einar\n}",
        "effect": [
         "zin_afrit_hunt_kill = yes"
        ]
@@ -884,7 +884,7 @@
        "text": "Take the gold and look the other way.",
        "tip": "He escapes again, and we do not hunt him for a year.",
        "trigger": [
-        "NOT = { has_character = zin_eindil }"
+        "NOT = { has_character = zin_einar }"
        ],
        "ai": "base = 10\nmodifier = {\n\tfactor = 0\n\tzin_rules_is_historical = yes\n}",
        "effect": [

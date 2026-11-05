@@ -172,8 +172,8 @@ test('The historical branch heads of the specs are in place with the right gates
   const g = (id, key) => find(BASE, id, key);
   assert.deepEqual(g('regional_tolvael', 'the_free_crowns_of_the_north').available.slice(0, 1), [{ or: [{ global_flag: 'zin_golden_king_dead' }, { after: '1751.3.1' }] }]);
   assert(g('regional_tolvael', 'the_shore_burns').available[0].or.some(c => c.at_war === true));
-  assert.deepEqual(g('regional_girdon', 'the_winter_ford_remembered').allow_branch, [{ global_flag: 'zin_eindil_awake' }]);
-  assert.deepEqual(g('regional_girdon', 'the_winter_ford_remembered').available[0], { global_flag: 'zin_eindil_awake' });
+  assert.deepEqual(g('regional_girdon', 'the_winter_ford_remembered').allow_branch, [{ global_flag: 'zin_einar_awake' }]);
+  assert.deepEqual(g('regional_girdon', 'the_winter_ford_remembered').available[0], { global_flag: 'zin_einar_awake' });
   for (const id of ['regional_adel', 'regional_pollos', 'regional_raerby']) {
     const ship = BASE[id].focuses.find(f => (f.allow_branch ?? []).some(c => c.check === 'zin_tritons_ship_has_sailed'));
     assert(ship && ship.available.some(c => c.check === 'zin_tritons_ship_has_sailed'), `${id}: the southern ship repeats its gate in available`);
@@ -222,15 +222,15 @@ test('No banned word, glossary term or superseded name appears in any compiled t
   assert.deepEqual(hits, []);
 });
 
-test('No text names Afrit, the Hidden Council or Eindil, and no regional focus text names the Deliverer (K56: the Yeldenne pilgrims\' tree is retired)', () => {
+test('No text names Afrit, the Hidden Council or Einar, and no regional focus text names the Deliverer (K56: the Yeldenne pilgrims\' tree is retired)', () => {
   for (const [id, c] of compiled) for (const [k, v] of Object.entries(c.loc)) {
-    assert(!/Afrit|Hidden Council|Eindil|Einendil/i.test(v), `${id} ${k}`);
+    assert(!/Afrit|Hidden Council|Einar|Einendil/i.test(v), `${id} ${k}`);
     assert(!/Deliverer/.test(v), `${id} ${k}`);
   }
 });
 
 test('The returning figure is named (the Heir, the stranger, the war-king) only by focuses that wait for the story flags', () => {
-  const gate = /zin_eindil_|zin_horos_dead|zin_glo_/;
+  const gate = /zin_einar_|zin_horos_dead|zin_glo_/;
   const needle = /(?<![a-z])(?:the stranger|heir|houseless|war-king)(?![a-z])/i;
   let named = 0;
   for (const id of IDS) {

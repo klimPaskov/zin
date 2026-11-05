@@ -715,7 +715,7 @@ focus_tree = {
 			}
 			modifier = {
 				factor = 2
-				has_global_flag = zin_volgan_marches
+				has_global_flag = zin_velkhar_marches
 			}
 		}
 		completion_reward = {
@@ -822,7 +822,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
 		cost = 5
 		available = {
-			has_global_flag = zin_volgan_marches
+			has_global_flag = zin_velkhar_marches
 			country_exists = PUV
 		}
 		ai_will_do = {
@@ -833,7 +833,7 @@ focus_tree = {
 			add_war_support = 0.05
 			PUV = {
 				set_temp_variable = { zin_arg_value = 2 }
-				zin_volgan_add_dominion_strength = yes
+				zin_velkhar_add_dominion_strength = yes
 			}
 			set_temp_variable = { zin_arg_value = 2 }
 			zin_world_add_gathering_dark = yes

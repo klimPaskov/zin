@@ -79,7 +79,7 @@ A single new module writes all ten (internal writers, one test each). §11 lists
 | `zin_hq_scout_master` | `hq_recon` | Master of Scouts | arms 20, camp gear 10 | `terrain_trait_xp_gain_factor` 0.2, `recon_factor` 0.1 | `zin_ab_hold_in_depth` | all |
 | `zin_hq_provost_marshal` | `hq_military_police` | Provost-Marshal | camp gear 10 | `army_speed_factor` 0.05 | none | not orcs |
 | `zin_hq_master_armourer` | `hq_maintenance` | Master Armourer | camp gear 10 | `attrition` −0.1, `equipment_capture_factor` 0.02 | none | all |
-| `zin_hq_healers_tent` | `hq_field_hospital` | The Healers' Tent | camp gear 10 | `wounded_chance_factor` −0.25, `sickness_chance` −0.25, `experience_gain_army_unit_factor` 0.1 (company `casualty_trickleback` 0.20, `experience_loss_factor` −0.15) | `zin_ab_healers_afield` | not orcs, the_dead (Volgan swaps it for the necromantic order) |
+| `zin_hq_healers_tent` | `hq_field_hospital` | The Healers' Tent | camp gear 10 | `wounded_chance_factor` −0.25, `sickness_chance` −0.25, `experience_gain_army_unit_factor` 0.1 (company `casualty_trickleback` 0.20, `experience_loss_factor` −0.15) | `zin_ab_healers_afield` | not orcs, the_dead (Velkhar swaps it for the necromantic order) |
 | `zin_hq_quartermaster_general` | `hq_logistics` | Quartermaster-General | camp gear 10 | `max_commander_army_size` 2, `supply_consumption_factor` −0.05 | `zin_ab_overrun` | all |
 | `zin_hq_horn_master` | `hq_signal` | Master of Horns | camp gear 10 | `max_planning` 0.03, `recon_factor_while_entrenched` 0.1, `enemy_operative_capture_chance_factor` 0.1 | `zin_ab_rotate_reserves` | all |
 | `zin_hq_harbour_liaison` | `hq_naval_liaison` | Harbour Liaison | camp gear 10 | `shore_bombardment_bonus` 0.15, `extra_marine_supply_grace` 24, `amphibious_invasion` 0.05 | none | coastal realms |
@@ -186,7 +186,7 @@ The six air customs have `visible = { zin_rules_skies_present }`. **AI:** the AI
 
 ### 3. Orders and Valour (command power and experience)
 
-**What it becomes.** Command power is **Orders**: the daily trickle of a marshal's attention that pays for the standard's abilities, for promoting a captain and for the mechanics that cost "10 command power" in other specs. The three experience pools are **Army Valour**, **Fleet Valour** and **Sky Valour**: what the host, the fleet and the winged learn from fighting, drilling and sailing, spent on doctrines and designs. The inventory suggested "Renown"; that word is Eindil's gauge (`zin_eindil_renown`, [01_interface.md](../07_interface/01_interface.md)), so the pools take "Valour" (a change the owner can undo, open question 1). The economy spec's workshop policy "Royal Orders" would now clash with "Orders", so it becomes **Royal Warrants** (§9; change request).
+**What it becomes.** Command power is **Orders**: the daily trickle of a marshal's attention that pays for the standard's abilities, for promoting a captain and for the mechanics that cost "10 command power" in other specs. The three experience pools are **Army Valour**, **Fleet Valour** and **Sky Valour**: what the host, the fleet and the winged learn from fighting, drilling and sailing, spent on doctrines and designs. The inventory suggested "Renown"; that word is Einar's gauge (`zin_einar_renown`, [01_interface.md](../07_interface/01_interface.md)), so the pools take "Valour" (a change the owner can undo, open question 1). The economy spec's workshop policy "Royal Orders" would now clash with "Orders", so it becomes **Royal Warrants** (§9; change request).
 
 | Engine thing | Aoaz name | Engine text key family | Icon |
 | --- | --- | --- | --- |
@@ -207,7 +207,7 @@ The six air customs have `visible = { zin_rules_skies_present }`. **AI:** the AI
 | Changing the preferred tactic | 20 (`PREFERRED_TACTIC_COMMAND_POWER_COST`) | |
 | Sending an observer to a friendly host | 50 (`BASE_SEND_ATTACHE_CP_COST`) | The military attaché, read as a herald-observer; mastery transfer stays at 0.1 |
 | Raising a new captain | extra Orders at the engine's factor (`NEW_LEADER_EXTRA_CP_FACTOR` 2.0) | |
-| Mechanic decisions | 10 to 20 each (the Volgan and Dark Lands mechanics, [volgan_southern_dominion.md](../04_mechanics/volgan_southern_dominion.md), [dark_lands.md](../04_mechanics/dark_lands.md)) | Orders are the cost that is neither favour nor treasure |
+| Mechanic decisions | 10 to 20 each (the Velkhar and Dark Lands mechanics, [velkhar_southern_dominion.md](../04_mechanics/velkhar_southern_dominion.md), [dark_lands.md](../04_mechanics/dark_lands.md)) | Orders are the cost that is neither favour nor treasure |
 
 #### 3.1 Where Valour comes from
 
@@ -226,7 +226,7 @@ The cost is wear and stores, not only favour, and a realm short of arms cannot d
 | Class | Army | Fleet | Sky |
 | --- | ---: | ---: | ---: |
 | Tier A, men and orcs | 150 | 100 (coastal only) | 0 |
-| Volgan | 200 | 50 | 0 |
+| Velkhar | 200 | 50 | 0 |
 | Elven powers | 120 | 60 | 50 (dragon holders only) |
 | Tier B | 100 | 50 (coastal only) | 0 |
 | Tier C | 50 | 0 | 0 |
@@ -273,7 +273,7 @@ The top bar shows Orders and the three Valour pools (the Aoaz bar of the interfa
 
 **Rules (what is new).**
 
-- **Stalls carry what a seller has produced.** Granted and rare equipment never trades: every `zin_*` archetype that is granted (deathless bonds, Shachihata, the bearer of Glo and its shard, Volgan's presence, a great spirit, Zol made flesh, dragons) has `can_license = no`, `lend_lease_cost = 0` and `can_be_lend_leased = { always = no }`, and is never in surplus. The Linux run checks that the "add to market" list shows none (acceptance 7).
+- **Stalls carry what a seller has produced.** Granted and rare equipment never trades: every `zin_*` archetype that is granted (deathless bonds, Shachihata, the bearer of Glo and its shard, Velkhar's presence, a great spirit, Zol made flesh, dragons) has `can_license = no`, `lend_lease_cost = 0` and `can_be_lend_leased = { always = no }`, and is never in surplus. The Linux run checks that the "add to market" list shows none (acceptance 7).
 - **People bind what a buyer can use.** A buyer can hold any equipment, but only a sub-unit that needs it can field it; a man's realm that buys elven arms owns arms its hosts cannot carry. The market does not special-case this, and the AI's market purchasing is driven by need (below).
 - **The wide sea costs.** Contracts between West Lands and Middle Lands buyers cross the central sea and need many fleets; with one convoy type (the Merchant Cog) and short naval range before `zin_tech_deep_water_hulls`, such a contract delivers only a fraction and the contract window warns (`MIN_DELIVERY_LIMIT_WARNING_UI` 0.8).
 - **The East's roads.** Noris and Stabilo trade by caravan: their regional spirit's `trade_opinion_factor` (economy spec) helps their charters; the Caravan Quarrel (economy event) can shut a charter.
@@ -298,7 +298,7 @@ The top bar shows Orders and the three Valour pools (the Aoaz bar of the interfa
 | Catapults, trebuchets, ballistae, scorpions | yes | Engines |
 | Galley, warship, raider hulls, convoys, wagon and pack trains | yes | Shipwrights lend plans |
 | Great warship hull | yes | Flagship fittings are the buyer's own gold |
-| Grave arms, nether arms | yes | Passes only between realms that can produce them (Volgan and its sworn realms) |
+| Grave arms, nether arms | yes | Passes only between realms that can produce them (Velkhar and its sworn realms) |
 | Every granted archetype (§4); griffins | **no** | Granted or bred, never copied |
 
 The licence window, the diplomacy action and the production screen's licence pickers are the engine's; the text reads "pattern", "lend", "fee". **Warfare's equipment files** write `can_license` (warfare §3 and §15.2 gain the column above).
@@ -379,7 +379,7 @@ The engine's cost to upgrade is five workshops over 30 days (`AGENCY_UPGRADE_DAY
 | ents | The Slow Roots | moth |
 | yeti | The Snow-Trackers | coin |
 | demons | The Oathbound Ears | ring |
-| the dead (Volgan only) | The Grave-Listeners | closed book |
+| the dead (Velkhar only) | The Grave-Listeners | closed book |
 | Worshipdom (public face) | The Almoners' Roll | hooded lantern |
 
 The Worshipdom's name is its public face and says nothing of the Council. The Council's own "Whispers" seat is the Afrit mechanic, never an agency. **Zol cannot found one:** creation costs five workshops (`AGENCY_CREATION_FACTORIES`) and takes 30 days, and Zol has one (economy spec).
@@ -472,7 +472,7 @@ Phases are the random scenes inside an operation. `common/operation_phases/zin_o
 | `zin_workshop_stud` The Royal Stud | stud | mounts | `zin_cat_mounts` | men, elves, orcs |
 | `zin_workshop_wardsmiths` The Wardsmiths | order | wards | `zin_cat_wards` | men, elves (after their ward techs) |
 | `zin_workshop_elven_forges` The Leaf-Forges | order | elven arms | `zin_cat_arms` | elves, sun_elves |
-| `zin_workshop_dark_forges` The Grave-Forges | order | grave and nether arms | `zin_cat_dark_rites` | Volgan, demons |
+| `zin_workshop_dark_forges` The Grave-Forges | order | grave and nether arms | `zin_cat_dark_rites` | Velkhar, demons |
 
 `allowed` is the economy spec's list, written as people and country tests (P9). The engine creates one instance per allowed country at start; none has unlocked a trait. A kind is a name and a capstone's character (below), not an engine type.
 
@@ -541,7 +541,7 @@ A circle is a building in one state, one per state of a rite (`level_cap` state 
 
 | Class | Scholars at start |
 | --- | --- |
-| Tier A | 3 (elven powers 4), skills by people: men land and one by coast or Deep; elves Deep and Sky; orcs land and Deep; Volgan Deep (3) and land; demons Deep |
+| Tier A | 3 (elven powers 4), skills by people: men land and one by coast or Deep; elves Deep and Sky; orcs land and Deep; Velkhar Deep (3) and land; demons Deep |
 | Tier B | 1 |
 | Tier C | 0 |
 | Zol, Yeldenne | 0 |
@@ -569,13 +569,13 @@ A circle is a building in one state, one per state of a rite (`level_cap` state 
 | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `zin_sp_lantern_ward` The Lantern Ward | War | `zin_tech_lantern_wards` | men, giants | 1 | short | small | Idea: wardens company `max_organisation` +10; `zin_ward_equipment` `build_cost_ic` −0.10, `reliability` 0.10 |
 | `zin_sp_hallowed_ground` Hallowed Ground | War | `zin_tech_lantern_wards` | men, elves, sun_elves, giants | 1 | medium | medium | The circle's state gains `zin_inst_hallowed`: `local_supplies_for_controller` 0.15, `enemy_attrition` 0.10 |
-| `zin_sp_calm_waters` Calm Waters | Tide | `zin_tech_harbour_works` | coastal realms except Volgan and Zol | 1 | short | small | Idea: `navy_weather_penalty` −0.25, `naval_attrition` −0.05 |
+| `zin_sp_calm_waters` Calm Waters | Tide | `zin_tech_harbour_works` | coastal realms except Velkhar and Zol | 1 | short | small | Idea: `navy_weather_penalty` −0.25, `naval_attrition` −0.05 |
 | `zin_sp_sea_sight` Sea-Sight | Tide | `zin_tech_triton_charts` | coastal realms | 1 | medium | medium | Idea: `naval_detection` 0.15; hulls `surface_detection` +0.10 |
 | `zin_sp_dragon_speech` Dragon-Speech | Sky | `zin_tech_dragon_lore`; `zin_dragon_flights` ≥ 1 | Realms holding dragons | 1 | medium | medium | `zin_dragon_equipment` `reliability` 0.10, `air_range` 0.10; `air_accidents_factor` −0.20 |
 | `zin_sp_wind_reading` Wind-Reading | Sky | `zin_tech_horn_chains` | Any, sky rule on | 1 | short | small | Idea: `air_weather_penalty` −0.25, `air_detection` 0.10 |
 | `zin_sp_wellspring_rite` The Wellspring Rite | Deep | `zin_tech_ley_stone_channels` | Any except Zol | 2 | long | large | `country_resource_oil` +4 (Essence) |
-| `zin_sp_lifting_the_curse` Lifting the Curse | Deep | `zin_tech_universities` | Any except Zol and Volgan | 1 | medium | medium | Removes every scar in the circle's state and neighbours; removes `zin_sch_marked` from its scholars |
-| `zin_sp_grave_binding_rite` The Grave-Binding Rite | Deep | `zin_tech_deeper_rites` | Volgan | 2 | long | large | Idea: `army_org_factor` 0.05 and `casualty_trickleback` 0.05 for grave-host templates |
+| `zin_sp_lifting_the_curse` Lifting the Curse | Deep | `zin_tech_universities` | Any except Zol and Velkhar | 1 | medium | medium | Removes every scar in the circle's state and neighbours; removes `zin_sch_marked` from its scholars |
+| `zin_sp_grave_binding_rite` The Grave-Binding Rite | Deep | `zin_tech_deeper_rites` | Velkhar | 2 | long | large | Idea: `army_org_factor` 0.05 and `casualty_trickleback` 0.05 for grave-host templates |
 
 The Deep Rites' large costs and long times are the point: "rare rituals". A realm can run one project at a time per circle, one circle per rite.
 
@@ -608,7 +608,7 @@ The five bad rewards sum to 1.9. **Multipliers on the bad weights:** × (1 + `zi
 
 A scar is a map object: the player sees the state's icon and tooltip, and Lifting the Curse is the way to clear it. The text of a scar never names a cause beyond "the working went wrong".
 
-**AI.** The engine runs projects (`ai_will_do` 1 each). ZIN's strategies `zin_inst_build_<rite>_circle` (`build_building`, value 10) enable on: the realm has a scholar skilled in the rite, at least 15 Guild Workshops, no circle of that rite, and for Tide a coastal state; Deep Rites only for a realm with Essence extracted 5 or more; Sky only with the sky rule on and a dragon or griffin holder. The AI starts the cheaper spell of each rite first (War: the Lantern Ward; Tide: Calm Waters; Sky: Wind-Reading; Deep: the Wellspring Rite). Volgan's AI runs the Grave-Binding Rite once the Dominion is strong.
+**AI.** The engine runs projects (`ai_will_do` 1 each). ZIN's strategies `zin_inst_build_<rite>_circle` (`build_building`, value 10) enable on: the realm has a scholar skilled in the rite, at least 15 Guild Workshops, no circle of that rite, and for Tide a coastal state; Deep Rites only for a realm with Essence extracted 5 or more; Sky only with the sky rule on and a dragon or griffin holder. The AI starts the cheaper spell of each rite first (War: the Lantern Ward; Tide: Calm Waters; Sky: Wind-Reading; Deep: the Wellspring Rite). Velkhar's AI runs the Grave-Binding Rite once the Dominion is strong.
 
 **Interface surface.** The seven project windows (`interface/special_projects/`, kept and re-skinned by the interface spec), the facility cards and blueprints (nine blueprint pictures), the scholar cards, the project windows' reward cards. Art: nine project icons (`GFX_<project id>`), four rite emblems, four circle models or prop sets, ten scholar-trait icons. **Replaces:** the four special-project folders (replace) and `common/scientist_traits`. **Inventory:** WE-149, 150.
 
@@ -704,7 +704,7 @@ Summarised where each institution is described: §1 (camps), §2.3 (customs; chi
 8. **Licences and lend-lease.** The licence fee for a men's arms pattern between two Concord realms reads 2 to 6 workshops (Linux run). A lend-lease from a bound elf to a human realm is refused. Negative: a builder test fails a licensable archetype with a `year` that makes the fee negative.
 9. **Seals and Codes.** The agency file keeps all 21 upgrade ids and level counts; no `has_tech` names a vanilla technology; no `original_tag` remains (builder test over the generated file). The Reading Room can be founded and a reading can begin (Linux run).
 10. **Intrigue.** The operations file holds the 20 ids, every phase and token resolves, no vanilla phase text remains. A scenario test completes "Take Service at Court" between two AI realms and yields the Seat token with no event window error. A builder test finds no Afrit in any operation, phase, token or agency text.
-11. **AI audit.** The probability tool compares four scenarios before and after implementation: Aenor at peace (prefers Market Informants, Weave a Web), Dondor at war with Goldoroth (prefers Enlist on the Roll, Cut the Roads), a Concord dominion (no intrigue), Volgan at start (prefers Barracks Informants). Rankings hold.
+11. **AI audit.** The probability tool compares four scenarios before and after implementation: Aenor at peace (prefers Market Informants, Weave a Web), Dondor at war with Goldoroth (prefers Enlist on the Roll, Cut the Roads), a Concord dominion (no intrigue), Velkhar at start (prefers Barracks Informants). Rankings hold.
 12. **Guilds.** Each of the nine workshops has 10 traits and the initial trait, valid parents, one capstone, and a gate technology that exists (builder test); no trait touches `ap_attack` except the two Wardsmith points; the warfare invariant calculator passes with them. A founded workshop shows its tree (Linux run).
 13. **Spells.** The four specialisations are defined; a scholar in a Warding Circle completes a basic-research breakthrough; the Lantern Ward completes in the Linux run (accelerated by console); across 200 scripted iterations the share of bad rewards at meter 10 is 25 to 31 per cent and one project in five to one in three leaves a scar; Lifting the Curse clears it. No spell is available to Zol.
 14. **No leak.** The names spec check T2 finds no "Afrit" and no Deliverer-as-demon text in any file of this spec.
@@ -715,7 +715,7 @@ Summarised where each institution is described: §1 (camps), §2.3 (customs; chi
 
 All proceed on the labelled proposal; the owner's answers go to [OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md).
 
-1. **Valour or Renown.** Name the three pools Valour (not Renown, which is Eindil's gauge)? **Proposal, in use:** Valour.
+1. **Valour or Renown.** Name the three pools Valour (not Renown, which is Einar's gauge)? **Proposal, in use:** Valour.
 2. **Royal Orders.** Rename the third workshop policy Royal Warrants so that Orders means command power only? **Proposal, in use:** yes.
 3. **A tenth workshop.** The Houses of the First Light as the maker of camp gear? **Proposal, in use:** no; camp gear has no group and the Houses stay a story institution, so that nothing public points to Afrit's network.
 4. **The Officer Corps screen.** It exists only for players with the Gotterdammerung expansion. **Proposal, in use:** the content is written for everyone and the screen is the DLC's; ZIN files carry no DLC test.

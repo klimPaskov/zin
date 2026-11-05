@@ -76,7 +76,7 @@ export function codesFor(codes, effectId, arg) {
 }
 
 const FALLBACK_RETIRED = {
-  ids: ['zin_blue_sword_broken', 'zin_zol_volgan_accord', 'zin_afrit_cast_down_eindil', 'zin_rule_golden_king', 'zin_opinion_caravan_rivals', 'zin_opinion_edrans_folly', 'zin_glo.10', 'zin_hierarch', 'zin_afrit_regicide_exposed', 'zin_afrit_is_secret', 'zin_afrit_name', 'zin_afrit.35', 'zin_glo_with_afrit', 'zin_autonomy_client_crown', 'zin_aenor.310', 'zin_lore.191', 'zin_is_sea_central'],
+  ids: ['zin_blue_sword_broken', 'zin_zol_velkhar_accord', 'zin_afrit_cast_down_einar', 'zin_rule_golden_king', 'zin_opinion_caravan_rivals', 'zin_opinion_edrans_folly', 'zin_glo.10', 'zin_hierarch', 'zin_afrit_regicide_exposed', 'zin_afrit_is_secret', 'zin_afrit_name', 'zin_afrit.35', 'zin_glo_with_afrit', 'zin_autonomy_client_crown', 'zin_aenor.310', 'zin_lore.191', 'zin_is_sea_central'],
   patterns: ['zin_regional_<tree>_event_for_parim', 'zin_shared_<tree>_event_for_parim', 'GFX_zin_focus_<key>'],
   texts: ['Hierarch', 'the Hierarch', 'The Eastern Throne', 'Aldis Veleran'],
 };
@@ -680,8 +680,8 @@ export function checkCollisions(trees, ctx) {
   for (const tree of trees) {
     if (ids.has(tree.id)) out.push(problem('collision_tree', tree.id, `F3: tree id ${tree.id} is used twice`));
     ids.add(tree.id);
-    // A tree id is a focus_tree id, which shares no database and no localisation key with a character: the contract id zin_volgan
-    // (characters spec) and the tree volgan stand side by side. Focus, spirit and opinion ids below are checked against characters too.
+    // A tree id is a focus_tree id, which shares no database and no localisation key with a character: the contract id zin_velkhar
+    // (characters spec) and the tree velkhar stand side by side. Focus, spirit and opinion ids below are checked against characters too.
     for (const id of [tree.id, `zin_${tree.id}`]) if (reg.hasMechanicId(id, { characters: false })) out.push(problem('collision_mechanic', tree.id, `F3: tree id ${tree.id} equals the id ${id} written by a module`));
     const loc = [];
     for (const f of tree.focuses) loc.push([focusId(tree, f.key), 'focus']);

@@ -101,7 +101,7 @@ country_event = {
 	is_triggered_only = yes
 	timeout_days = 30
 	trigger = {
-		zin_aenor_eindil_rules = yes
+		zin_aenor_einar_rules = yes
 	}
 	option = {
 		name = zin_ending.10.opt1
@@ -120,7 +120,7 @@ country_event = {
 				check_variable = { global.zin_path_divergence > 49.999 }
 			}
 		}
-		save_global_event_target_as = zin_ending_t_eindil_aenor
+		save_global_event_target_as = zin_ending_t_einar_aenor
 		every_country = {
 			limit = {
 				OR = {
@@ -170,8 +170,8 @@ country_event = {
 			modifier = {
 				add = 40
 				OR = {
-					zin_eindil_friend = yes
-					event_target:zin_ending_t_eindil_aenor = {
+					zin_einar_friend = yes
+					event_target:zin_ending_t_einar_aenor = {
 						PREV = {
 							has_country_flag = zin_west_fought_beside_@PREV
 						}
@@ -180,16 +180,16 @@ country_event = {
 			}
 		}
 		diplomatic_relation = {
-			country = event_target:zin_ending_t_eindil_aenor
+			country = event_target:zin_ending_t_einar_aenor
 			relation = non_aggression_pact
 			active = yes
 		}
 		add_opinion_modifier = {
-			target = event_target:zin_ending_t_eindil_aenor
+			target = event_target:zin_ending_t_einar_aenor
 			modifier = zin_ending_treaty_of_equals
 		}
 		reverse_add_opinion_modifier = {
-			target = event_target:zin_ending_t_eindil_aenor
+			target = event_target:zin_ending_t_einar_aenor
 			modifier = zin_ending_treaty_of_equals
 		}
 	}
@@ -200,8 +200,8 @@ country_event = {
 			modifier = {
 				add = -40
 				OR = {
-					zin_eindil_friend = yes
-					event_target:zin_ending_t_eindil_aenor = {
+					zin_einar_friend = yes
+					event_target:zin_ending_t_einar_aenor = {
 						PREV = {
 							has_country_flag = zin_west_fought_beside_@PREV
 						}
@@ -226,7 +226,7 @@ country_event = {
 		}
 		add_war_support = 0.03
 		add_opinion_modifier = {
-			target = event_target:zin_ending_t_eindil_aenor
+			target = event_target:zin_ending_t_einar_aenor
 			modifier = zin_ending_old_claims
 		}
 	}
@@ -263,8 +263,8 @@ country_event = {
 	is_triggered_only = yes
 	timeout_days = 30
 	trigger = {
-		zin_aenor_eindil_rules = yes
-		has_global_flag = zin_eindil_wears_necklace
+		zin_aenor_einar_rules = yes
+		has_global_flag = zin_einar_wears_necklace
 	}
 	option = {
 		name = zin_ending.14.opt1
@@ -321,7 +321,7 @@ country_event = {
 	is_triggered_only = yes
 	timeout_days = 30
 	trigger = {
-		zin_is_volgan = yes
+		zin_is_velkhar = yes
 	}
 	option = {
 		name = zin_ending.20.opt1
@@ -330,7 +330,7 @@ country_event = {
 		}
 		set_temp_variable = { zin_arg_target = -1 }
 		set_temp_variable = { zin_arg_value = 10 }
-		zin_volgan_add_oath = yes
+		zin_velkhar_add_oath = yes
 		add_stability = 0.05
 	}
 	option = {
@@ -429,7 +429,7 @@ country_event = {
 			}
 			set_temp_variable = { zin_arg_target = ROOT }
 			set_temp_variable = { zin_arg_value = 1 }
-			zin_dark_add_volgan_pact = yes
+			zin_dark_add_velkhar_pact = yes
 		}
 	}
 }

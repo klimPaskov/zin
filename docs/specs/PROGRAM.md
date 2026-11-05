@@ -6,7 +6,7 @@ This file is the single progress record. The criteria are the A-checks of the ha
 
 ## The goal
 
-ZIN is a complete, playable Hearts of Iron IV 1.19.3 total overhaul set on **Aoaz** (the main setting, formerly called Erdae), delivered as one finished assignment. From the main menu to the end screen, nothing the player sees, hears or reads is vanilla or real-world. The campaign opens in 4A 1748 of the Fourth Age: the Golden King reigns, Eindil has not appeared, Afrit is hidden, and Aoaz seems at peace. The established storyline runs to 4A 1760; the sandbox continues to 4A 1800. Planning, a demo, a first map import, a new main menu or a partly converted game do not count (R-00).
+ZIN is a complete, playable Hearts of Iron IV 1.19.3 total overhaul set on **Aoaz** (the main setting, formerly called Erdae), delivered as one finished assignment. From the main menu to the end screen, nothing the player sees, hears or reads is vanilla or real-world. The campaign opens in 4A 1748 of the Fourth Age: the Golden King reigns, Einar has not appeared, Afrit is hidden, and Aoaz seems at peace. The established storyline runs to 4A 1760; the sandbox continues to 4A 1800. Planning, a demo, a first map import, a new main menu or a partly converted game do not count (R-00).
 
 ## Completion criteria
 

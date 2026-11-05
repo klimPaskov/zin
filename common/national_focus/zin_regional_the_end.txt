@@ -556,7 +556,7 @@ focus_tree = {
 			OR = {
 				check_variable = { global.zin_gathering_dark > 24 }
 				has_global_flag = zin_zol_rising
-				has_global_flag = zin_eindil_named
+				has_global_flag = zin_einar_named
 			}
 		}
 		ai_will_do = {
@@ -599,7 +599,7 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 		}
 		ai_will_do = {
 			factor = 100
@@ -624,9 +624,9 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {

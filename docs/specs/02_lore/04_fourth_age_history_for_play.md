@@ -24,7 +24,7 @@ Vault: *Fourth Age Chronology* (proposed dates), *The Campaign of 4A 1748*, *The
 - More than a thousand years of genuine peace, prosperity, schools, medicine, science and trade followed (E).
 - Through the middle centuries the Deliverer's priests, schools, relief houses and councillors gained effective control of Aenor's government; kings reigned while the god's people governed (E). Ordinary people did not know (E).
 - The Golden King is a famously poor late king who sells offices and founded the Lost Cause (E).
-- The West remembers Aenor's First Age conquests (E). The elves refused to fight for Aenor after Edran's folly (E). Volgan was banished at Dardan and later restored (E).
+- The West remembers Aenor's First Age conquests (E). The elves refused to fight for Aenor after Edran's folly (E). Velkhar was banished at Dardan and later restored (E).
 
 Everything dated below comes from the proposed chronology and is **P** unless marked. "Seventeen centuries of peace" is the vault's proposed public phrase (*The Campaign of 4A 1748*); only "more than a thousand years" is established.
 
@@ -49,7 +49,7 @@ These are safe in any text, for any country, from the first day.
 - Varner, a wizard of the Magical Lands, lifted the curse from the old grave-fields (E that he could undo the curse; P that it happened 4A 4 to 60). People remember him as a legend, with his small purple servant (E).
 - Aenor held a Thousand-Year Jubilee in 4A 1000 (P).
 - The elves were never conquered (E).
-- Volgan was beaten at Dardan long ago and has been quiet for longer than Aenor has had kings (P phrase from the chronology).
+- Velkhar was beaten at Dardan long ago and has been quiet for longer than Aenor has had kings (P phrase from the chronology).
 - Nobody alive remembers a war that threatened everyone (P).
 
 ### Older memories that still matter
@@ -159,25 +159,25 @@ Each region lists what its people remember of the three eras, how they say it, a
 
 | Era | Memory | St. |
 | --- | --- | --- |
-| Older | Some Dark Lands peoples fought for the Grand Alliance; others for Volgan | E |
+| Older | Some Dark Lands peoples fought for the Grand Alliance; others for Velkhar | E |
 | Older | The great invasions of orcs and goblins ended after Elzon (E that they ceased in the Fourth Age) | E |
 | Blessed Centuries | Orc warlords unite the inner Dark Lands as Goldoroth (about 4A 1450); its wars with Dondor begin | P |
 
 **How it is told:** Goldoroth tells of its uniting; Dondor of holding the line; the free holds of answering to nobody. Strangers from the south have offered gifts before.
 
-**Never say:** that the holds serve Volgan (they do not, automatically: E).
+**Never say:** that the holds serve Velkhar (they do not, automatically: E).
 
 #### Ember Lands
 
 | Era | Memory | St. |
 | --- | --- | --- |
-| Older | Volgan's conquest of Mirolon opened the First Age war | E |
-| Blessed Centuries | Mirolon free again; Volgan's strength returns and Demon, Dolon and Nezer swear to him as the Southern Dominion (about 4A 1650); Mirolon fortifies the passes | P dates |
+| Older | Velkhar's conquest of Mirolon opened the First Age war | E |
+| Blessed Centuries | Mirolon free again; Velkhar's strength returns and Demon, Dolon and Nezer swear to him as the Southern Dominion (about 4A 1650); Mirolon fortifies the passes | P dates |
 | Golden King | Mirolon's envoy warns Parim (4A 1736) and is laughed at | P |
 
-**How it is told:** in Mirolon, watchfulness and bitterness at the north's deafness. In Volgan's realm, patience: the kingdoms of men always divide (P voice).
+**How it is told:** in Mirolon, watchfulness and bitterness at the north's deafness. In Velkhar's realm, patience: the kingdoms of men always divide (P voice).
 
-**Never say:** what becomes of Volgan (O); who the King of Demons is.
+**Never say:** what becomes of Velkhar (O); who the King of Demons is.
 
 #### Zol's Mistake and its shores
 
@@ -194,7 +194,7 @@ Each region lists what its people remember of the three eras, how they say it, a
 
 | Era | Memory | St. |
 | --- | --- | --- |
-| Older | Easterlings met by Aenoran traders in the First Age; eastern and southern men in Volgan's army | E |
+| Older | Easterlings met by Aenoran traders in the First Age; eastern and southern men in Velkhar's army | E |
 | Long Peace | The great caravan roads open; Noris and Stabilo grow rich and begin their rivalry (4A 600 to 780) | P |
 | Blessed Centuries | Temples, relief houses and generous friends of the Deliverer arrive in eastern courts (from about 4A 1300) | E direction, P date and public view |
 
@@ -266,9 +266,9 @@ Namespace `zin_lore` (ids 1–20 belong to [01_start_situation.md](01_start_situ
 | `zin_lore.142` | Taryn's Song | Gunwaith | Thaw 1748 to Ironfrost 1749 | A bard sings of Gunwaith's banner at Dardan | One option; `war_support` +0.02 | `generic_court` |
 | `zin_lore.150` | Charts for Sale | Adel, Pollos, Raerby, Nondondor | Thaw 1748 to Ironfrost 1749 | A crown buys the new Pupor charts | Sell (+25 political power) / Keep them (navy experience +5) | `generic_sea` |
 | `zin_lore.160` | Raids on the Border | Goldoroth, Dondor | Thaw 1748 to Ironfrost 1749 | A border raid, no war | Retaliate quietly (`war_support` +0.03; −10 opinion both ways) / Pay blood-price (−25 political power) | `generic_war` |
-| `zin_lore.161` | Gifts from the South | Bordon, Dreson, Dulundur, Troll Forest, Blackton | Thaw 1748 to Ironfrost 1749 | A stranger from the Ember Lands offers gifts | Refuse (stability +0.02) / Accept (+25 political power; country flag `zin_dark_took_southern_gifts`, read by the Dark Lands and Volgan specs) | `southern_warning` |
+| `zin_lore.161` | Gifts from the South | Bordon, Dreson, Dulundur, Troll Forest, Blackton | Thaw 1748 to Ironfrost 1749 | A stranger from the Ember Lands offers gifts | Refuse (stability +0.02) / Accept (+25 political power; country flag `zin_dark_took_southern_gifts`, read by the Dark Lands and Velkhar specs) | `southern_warning` |
 | `zin_lore.170` | What the Scouts Saw | Mirolon | Thaw 1748 to Ironfrost 1749 | Dust columns on the southern road | Send word to Parim (+10 opinion of Aenor; nothing else) / Fortify (one stone fort level in a border province of its capital state: `add_building_construction = { type = bunker level = 1 province = { all_provinces = yes limit_to_border = yes } instant_build = yes }`) | `mirolon_passes` |
-| `zin_lore.171` | Behind the Storms | Volgan | Thaw 1748 | The hosts drill where no ship can see | One option; `zin_volgan_add_dominion_strength` +1 | `ember_lands_storm` |
+| `zin_lore.171` | Behind the Storms | Velkhar | Thaw 1748 | The hosts drill where no ship can see | One option; `zin_velkhar_add_dominion_strength` +1 | `ember_lands_storm` |
 | `zin_lore.180` | Black Ships | Every country with a coast on the Kusmeel (`zin_is_zol_coast_country`, the flavour spec's generated trigger) | Thaw 1748 to Ironfrost 1749, random share 50% | Fishermen tell of black ships | Disbelieve (nothing) / Send a boat (it does not return: −1 convoy if the country has one, else nothing) | `black_ships_tale` |
 | `zin_lore.190` | The Caravan Price War | Noris, Stabilo | Thaw 1748 to Ironfrost 1749 | The other side undercuts the salt road | Undercut back (+15 political power; −10 opinion both ways) / Hold the price (+25 political power) | `generic_peace` |
 | `zin_lore.200` | The Reef of Voices | Every Islands of the South country | Thaw 1748 to Ironfrost 1749, random share 50% | The fisherfolk will not cross the reef at night | One option; nothing | `generic_sea` |
@@ -293,7 +293,7 @@ Memories each major tree should draw on for focus names and descriptions. Names 
 | `aenor` | Harion, the Charters, the Jubilee, the Lost Cause's triumph | Remember the Jubilee; The Restorer's Charters; A Triumph for the Lost Cause |
 | `worshipdom` | The Deliverer's rescue at Elzon's fall (public); the Council's record (own text) | The Pilgrim Road; The Ledger of Kings; Friends in Every Court |
 | `lerendor` | The union of 411, the treaty of 512, the toll of 1716 | Two Crowns, One Kingdom; The Toll Is Not Forgotten; Read the Treaty Again |
-| `volgan` | Mirolon taken in the First Age; quiet longer than kings | Quiet Longer Than Kings; The Road to Mirolon |
+| `velkhar` | Mirolon taken in the First Age; quiet longer than kings | Quiet Longer Than Kings; The Road to Mirolon |
 | `zol` | None of men; the land itself | The Black Shore; The Slow Tide |
 | `magical_forest` | Never conquered; the Refusal; the Wall Accord; the dragons | The Refusal Stands; Keepers of the Roosts |
 | `gala` | Dardan first-hand; Edran's folly | What Lorien Remembers; The Long Estrangement |
@@ -301,7 +301,7 @@ Memories each major tree should draw on for focus names and descriptions. Names 
 | `noris`, `stabilo` | The caravan roads; the rivalry | The Salt Road; Masters of the Caravans |
 | `gunwaith` | Aenor's old conquests; Taryn at Dardan; the Grey Ford | Taryn's Banner; The Grey Ford Holds |
 | `goldoroth` | The uniting of about 1450; the Dondor wars | The Uniting of the Holds; Fire of the Volcano Clans |
-| `mirolon` | Volgan's First Age conquest; the passes; the envoy of 1736 | Watchers of the Passes; The Warning Unheeded |
+| `mirolon` | Velkhar's First Age conquest; the passes; the envoy of 1736 | Watchers of the Passes; The Warning Unheeded |
 
 ## Implementation
 
@@ -323,7 +323,7 @@ All `zin_lore` events are written by one new content-builder module, `tools/cont
 
 ## AI
 
-- AI options follow the cautious, in-character choice (`ai_chance` weights): Aenor's AI sells the office (70) and pays for the parade (60); Lerendor's AI remembers the toll (60); Coldor's AI parades on the border (50); Mirolon's AI fortifies (80); Dark Lands holds refuse Volgan's gifts (70) unless the Volgan mechanic's `zin_volgan_court_dark_lands` has raised the chance; every other two-option event weights its first option 60.
+- AI options follow the cautious, in-character choice (`ai_chance` weights): Aenor's AI sells the office (70) and pays for the parade (60); Lerendor's AI remembers the toll (60); Coldor's AI parades on the border (50); Mirolon's AI fortifies (80); Dark Lands holds refuse Velkhar's gifts (70) unless the Velkhar mechanic's `zin_velkhar_court_dark_lands` has raised the chance; every other two-option event weights its first option 60.
 - No AI option starts a war or a war goal (F1).
 
 ## Acceptance
@@ -331,7 +331,7 @@ All `zin_lore` events are written by one new content-builder module, `tools/cont
 1. Every event in the table exists, has localisation and a picture, fires only for the listed countries, and fires at most once per country (builder test over `lore_events.json` and the staged events).
 2. A 400-day observer run in the Linux run shows each scheduled event firing in its window, and no war starts.
 3. Check T2 passes: only `zin_lore.2`, `.220` and `.221` mention Afrit or the Council, and only in the Worshipdom's scope.
-4. No event text names Eindil, a sleeper in the ice, Zol's administrator, the King of Demons, Dardan's location, or the Gala–Sunhot relationship (phrase scan).
+4. No event text names Einar, a sleeper in the ice, Zol's administrator, the King of Demons, Dardan's location, or the Gala–Sunhot relationship (phrase scan).
 5. Every year in event text matches the proposed chronology (builder test against a year list from *Fourth Age Chronology*).
 6. No `zin_lore` event in this table changes `zin_gathering_dark`, sets a contract flag, or moves a mechanic variable by more than 2 (builder test over the option effects).
 7. No staged file defines or fires `zin_lore.191`; `zin_lore.107` calls `zin_elves_add_wall_grievance` and `zin_lore.141` calls `zin_west_add_grudge` in both options; every `zin_lore` event sets `timeout_days = 30`; no event uses a gated picture before its gate (builder test).

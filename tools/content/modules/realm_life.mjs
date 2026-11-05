@@ -108,7 +108,7 @@ export function realmPlan(countries, D, courts = loadCharacterData()) {
     raiders: tags(D.raiders.realms), corsairs: tags(D.raiders.styles.corsair), steppe: tags(D.raiders.styles.steppe),
     historicalCourts: tags(D.historicalCourts), storyRealms: [...storyRealms],
     shelterGoldenKing: tags(D.goldenKingShelter),
-    aenor: need('Aenor'), worshipdom: need('Worshipdom').tag, volgan: need('Puvulan').tag, zol: need("Zol's Mistake").tag,
+    aenor: need('Aenor'), worshipdom: need('Worshipdom').tag, velkhar: need('Puvulan').tag, zol: need("Zol's Mistake").tag,
     gala: need('Gala').tag, mirolon: need('Mirolon').tag, selen: need('Selen').tag, gunwyn: need('Gunwyn').tag, girdon: need('Girdon').tag, lerendor: need('Lerendor').tag,
     crisisPending: D.crisisPending.map(p => ({ ...p, tag: need(p.realm).tag })),
   };
@@ -135,7 +135,7 @@ const c = k => `constant:zin_realm.${k}`;
 export function realmScripts(D, plan, heirs) {
   const C = D.constants;
   const T = {}, E = {};
-  const AEN = plan.aenor.tag, PUV = plan.volgan, ZOL = plan.zol, WOR = plan.worshipdom;
+  const AEN = plan.aenor.tag, PUV = plan.velkhar, ZOL = plan.zol, WOR = plan.worshipdom;
   const heirRows = plan.rows.filter(r => heirs.has(r.tag));
   const stances = Object.keys(stanceIdeology);
   const groups = ['democratic', 'fascism', 'communism', 'neutrality'];
@@ -153,7 +153,7 @@ export function realmScripts(D, plan, heirs) {
   T.zin_realm_is_monarchy = `# G7: the royal houses that make matches (the forms of rule of data/realm_life.json).\n${tagOr(plan.rows.filter(r => r.monarchy).map(r => r.tag))}`;
   T.zin_realm_story_court = `# Courts the chronicle names (their rulers do not die of age on the historical path).\n${tagOr(plan.historicalCourts)}`;
   T.zin_realm_is_story_ruler = list('# G1 to G4 exemption: a canon figure or a story ruler leads, or the realm\'s rulers are a story mechanic\'s (the Aenor court, the Worshipdom,',
-    '# Volgan, Zol).', 'OR = {',
+    '# Velkhar, Zol).', 'OR = {',
     D.storyRulers.characters.map(id => `has_country_leader = { character = ${id} ruling_only = yes }`),
     D.storyRulers.traits.map(t => `has_country_leader_with_trait = ${t}`),
     'zin_aenor_is_realm = yes', [WOR, PUV, ZOL].map(t => `original_tag = ${t}`), '}');
@@ -165,7 +165,7 @@ export function realmScripts(D, plan, heirs) {
     '# NOT is a NOR (wiki, Triggers), so the pair is held in an AND.',
     'NOT = {', 'AND = {', 'zin_rules_is_historical = yes', 'OR = {', 'zin_realm_tier_a = yes', 'zin_realm_story_court = yes', '}', '}', '}');
   T.zin_realm_crisis_allowed = list('# G3, G4: the crown may fall into crisis. Story realms are exempt while their beat is pending; tier A never on the historical path.',
-    'NOT = { zin_realm_is_story_ruler = yes }', 'NOT = { has_character = zin_eindil }',
+    'NOT = { zin_realm_is_story_ruler = yes }', 'NOT = { has_character = zin_einar }',
     plan.crisisPending.map(p => {
       const who = p.trigger ?? `original_tag = ${p.tag}`;
       return p.until ? `NOT = {\nAND = {\n${who}\nNOT = { has_global_flag = ${p.until} }\n}\n}` : `NOT = { ${who} }`;
@@ -180,16 +180,16 @@ export function realmScripts(D, plan, heirs) {
   T.zin_realm_has_named_heir = list('# G2: a named heir of data/world/characters is recruited and does not rule yet.', heirRows.length ? 'OR = {' : 'always = no',
     heirRows.map(r => `AND = {\noriginal_tag = ${r.tag}\nhas_character = ${r.heir.id}\nNOT = { has_country_leader = { character = ${r.heir.id} ruling_only = no } }\n}`), heirRows.length ? '}' : '');
   T.zin_realm_has_heir = '# G2: an heir waits (a named heir, or a kinsman named by the decision Name an Heir).\nOR = {\nzin_realm_has_named_heir = yes\nhas_country_flag = zin_realm_heir_named\n}';
-  T.zin_realm_alliance_owned = list('# G6, G7: realms whose bonds a story mechanic owns: the Aenor court and its Concord, Volgan and his sworn realms, the clients of the',
+  T.zin_realm_alliance_owned = list('# G6, G7: realms whose bonds a story mechanic owns: the Aenor court and its Concord, Velkhar and his sworn realms, the clients of the',
     '# King of the East, the Kindred of the elves, the Worshipdom and Zol.', 'OR = {', 'zin_aenor_is_realm = yes', 'zin_aenor_is_concord_dominion = yes',
     `original_tag = ${PUV}`, `is_subject_of = ${PUV}`, `original_tag = ${ZOL}`, `is_subject_of = ${ZOL}`, `original_tag = ${WOR}`, 'has_country_flag = zin_afrit_eastern_client', 'zin_elves_in_kindred = yes', '}');
-  T.zin_realm_bond_owned = list('# G5: subjects whose bond a story mechanic owns (the Concord, the Dominion of Volgan, Zol, and the clients of the East before the false',
+  T.zin_realm_bond_owned = list('# G5: subjects whose bond a story mechanic owns (the Concord, the Dominion of Velkhar, Zol, and the clients of the East before the false',
     '# god is dead, whose autonomy rule decides).', 'OR = {', 'zin_aenor_is_concord_dominion = yes', `is_subject_of = ${PUV}`, `is_subject_of = ${ZOL}`,
     'OVERLORD = { zin_aenor_is_realm = yes }', 'AND = {', 'has_country_flag = zin_afrit_eastern_client', 'NOT = { has_global_flag = zin_afrit_dead }', '}', '}');
   T.zin_realm_story_war_side = list('# G6: a party whose wars a story owner ends (the court of Aenor, the Deliverer\'s seat, the dark powers and their sworn realms, Mirolon,',
     '# Gala, Selen, the Grey Ford pair, Lerendor, the heir\'s host, and the clients of the East while the false god lives).', 'OR = {', 'zin_aenor_is_realm = yes',
     [WOR, PUV, ZOL, plan.mirolon, plan.gala, plan.selen, plan.gunwyn, plan.girdon, plan.lerendor].map(t => `original_tag = ${t}`),
-    `is_subject_of = ${PUV}`, `is_subject_of = ${ZOL}`, 'has_character = zin_eindil', 'AND = {', 'has_country_flag = zin_afrit_eastern_client', 'NOT = { has_global_flag = zin_afrit_dead }', '}', '}');
+    `is_subject_of = ${PUV}`, `is_subject_of = ${ZOL}`, 'has_character = zin_einar', 'AND = {', 'has_country_flag = zin_afrit_eastern_client', 'NOT = { has_global_flag = zin_afrit_dead }', '}', '}');
   T.zin_realm_may_pledge = '# G7: the match may be sealed with a guarantee (not where a story mechanic owns the bonds of either house).\nNOT = { zin_realm_alliance_owned = yes }\nevent_target:zin_realm_match_answer = {\nexists = yes\nNOT = { zin_realm_alliance_owned = yes }\n}\nNOT = { has_guaranteed = event_target:zin_realm_match_answer }';
   T.zin_realm_may_answer_kin = '# G7: we can go to war beside our kin.\nhas_capitulated = no\nevent_target:zin_realm_kin_foe = { exists = yes }\nNOT = { has_war_with = event_target:zin_realm_kin_foe }\nNOT = { is_in_faction_with = event_target:zin_realm_kin_foe }';
   T.zin_realm_court_may_flee = list('# G9: the court of THIS realm can go into exile: not on the historical path (story courts only there), not the Aenor court (its own exile',

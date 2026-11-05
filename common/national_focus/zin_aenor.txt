@@ -1521,7 +1521,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 		}
 		ai_will_do = {
 			factor = 60
@@ -1549,7 +1549,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 			NOT = {
 				zin_aenor_ruled_by_faithful = yes
 			}
@@ -1558,7 +1558,7 @@ focus_tree = {
 			factor = 100
 		}
 		completion_reward = {
-			set_global_flag = zin_lost_cause_with_eindil
+			set_global_flag = zin_lost_cause_with_einar
 			set_temp_variable = { zin_arg_value = 15 }
 			zin_aenor_add_lost_cause = yes
 			set_temp_variable = { zin_arg_camp = 4 }
@@ -2651,7 +2651,7 @@ focus_tree = {
 		cost = 5
 		available = {
 			zin_aenor_ruled_by_faithful = yes
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 		}
 		ai_will_do = {
 			factor = 100
@@ -2660,8 +2660,8 @@ focus_tree = {
 			set_temp_variable = { zin_arg_camp = 4 }
 			set_temp_variable = { zin_arg_value = -20 }
 			zin_aenor_add_camp_support = yes
-			set_country_flag = zin_aenor_eindil_denounced
-			set_global_flag = zin_aenor_eindil_denounced
+			set_country_flag = zin_aenor_einar_denounced
+			set_global_flag = zin_aenor_einar_denounced
 			add_stability = 0.03
 		}
 	}
@@ -3005,8 +3005,8 @@ focus_tree = {
 				zin_aenor_ruled_by_host = yes
 				has_country_flag = zin_aenor_hailed_king
 			}
-			has_global_flag = zin_eindil_named
-			has_global_flag = zin_lost_cause_with_eindil
+			has_global_flag = zin_einar_named
+			has_global_flag = zin_lost_cause_with_einar
 		}
 		ai_will_do = {
 			factor = 100
@@ -3087,7 +3087,7 @@ focus_tree = {
 				zin_aenor_ruled_by_host = yes
 				has_country_flag = zin_aenor_hailed_king
 			}
-			has_global_flag = zin_glo_with_eindil
+			has_global_flag = zin_glo_with_einar
 		}
 		ai_will_do = {
 			factor = 100
@@ -3169,7 +3169,7 @@ focus_tree = {
 				zin_aenor_ruled_by_host = yes
 				has_country_flag = zin_aenor_hailed_king
 			}
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 		}
 		ai_will_do = {
 			factor = 100
@@ -3319,7 +3319,7 @@ focus_tree = {
 		cost = 5
 		available = {
 			zin_aenor_ruled_by_captains = yes
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 		}
 		ai_will_do = {
 			factor = 100
@@ -3343,7 +3343,7 @@ focus_tree = {
 			OR = {
 				has_global_flag = zin_war_of_last_crowns
 				has_global_flag = zin_western_crossing
-				has_global_flag = zin_volgan_marches
+				has_global_flag = zin_velkhar_marches
 			}
 		}
 		ai_will_do = {
@@ -3516,7 +3516,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		cost = 10
 		available = {
-			has_global_flag = zin_volgan_marches
+			has_global_flag = zin_velkhar_marches
 		}
 		ai_will_do = {
 			factor = 70
@@ -3635,8 +3635,8 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_crowned
-			zin_aenor_eindil_rules = yes
+			has_global_flag = zin_einar_crowned
+			zin_aenor_einar_rules = yes
 		}
 		ai_will_do = {
 			factor = 100
@@ -3661,8 +3661,8 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_crowned
-			zin_aenor_eindil_rules = yes
+			has_global_flag = zin_einar_crowned
+			zin_aenor_einar_rules = yes
 		}
 		ai_will_do = {
 			factor = 100
@@ -3688,7 +3688,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_crowned
+			has_global_flag = zin_einar_crowned
 		}
 		ai_will_do = {
 			factor = 100

@@ -144,7 +144,7 @@ C.append(dict(id='grave_hosts', crown=None,
   charges=[('nafeher_gate', 'an arched gate standing open, dark within, with ember light at its threshold', 'the Gate of Nafeher and the rite of Names and Gates', 'building'),
            ('ring_of_names', 'a ring of short notches', 'the names the necromantic orders keep', 'token')],
   rows=[
-    ('Y8D', 'kingdom', 'plain', ['grave black'], 'nafeher_gate', 'bone', 'ring_of_names', 'ash violet', "The Dominion bears the open Gate of Nafeher ringed by notched names: the rite of Names and Gates kept by its necromantic orders; it shows no person, because the realm must not be its master's portrait.", {'canon_note': 'R-28: the country gets its own name; the arms never show Volgan, an eye or a crown of a person.'}),
+    ('Y8D', 'kingdom', 'plain', ['grave black'], 'nafeher_gate', 'bone', 'ring_of_names', 'ash violet', "The Dominion bears the open Gate of Nafeher ringed by notched names: the rite of Names and Gates kept by its necromantic orders; it shows no person, because the realm must not be its master's portrait.", {'canon_note': 'R-28: the country gets its own name; the arms never show Velkhar, an eye or a crown of a person.'}),
   ]))
 
 C.append(dict(id='zols_dead', crown=None,

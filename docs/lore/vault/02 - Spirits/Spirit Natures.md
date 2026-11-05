@@ -17,6 +17,6 @@ updated: 2026-10-17
 
 The earlier suggestion **Blighted Spirits** described entities changed by corruption, curses, or disaster. The owner instead introduced **Damned Spirits** and associated them with the deep underground. Corruption may be relevant but has **not** been confirmed as a necessary origin for all Damned Spirits.
 
-"Sovereign Spirits" was an earlier assistant proposal and is explicitly **rejected as a nature category**. Great Spirits may hold dominions, such as [[Volgan]].
+"Sovereign Spirits" was an earlier assistant proposal and is explicitly **rejected as a nature category**. Great Spirits may hold dominions, such as [[Velkhar]].
 
 See [[Spirits and Their Ranks]] for the real two-tier rank distinction, [[Spirit Origins]] for origins, and [[Spirit Manifestation States]] for how spirits appear.

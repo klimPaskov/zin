@@ -33,7 +33,7 @@ export function aenorScripts(D, T) {
   triggers.zin_aenor_dominion_restless = list(ge('zin_concord_loyalty', 25), 'check_variable = { zin_concord_loyalty < 50 }');
   triggers.zin_aenor_dominion_defiant = 'check_variable = { zin_concord_loyalty < 25 }';
   triggers.zin_aenor_hand_known = 'OR = {\n\thas_country_flag = zin_aenor_hidden_hand_seen\n\thas_global_flag = zin_afrit_revealed\n}';
-  triggers.zin_aenor_host_available = list('has_global_flag = zin_eindil_named', ge('global.zin_eindil_stage', 8));
+  triggers.zin_aenor_host_available = list('has_global_flag = zin_einar_named', ge('global.zin_einar_stage', 8));
   [['court', 1], ['faithful', 2], ['dominions', 3], ['host', 4], ['captains', 5]].forEach(([k, n]) => { triggers[`zin_aenor_ruled_by_${k}`] = `check_variable = { zin_aenor_ruling_camp = ${n} }`; });
   triggers.zin_aenor_parim_lost = dedent(`
     NOT = {
@@ -42,7 +42,7 @@ export function aenorScripts(D, T) {
     		any_controlled_state = { zin_is_site_parim = yes }
     	}
     }`);
-  triggers.zin_aenor_eindil_rules = 'has_country_leader = { character = zin_eindil }';
+  triggers.zin_aenor_einar_rules = 'has_country_leader = { character = zin_einar }';
   triggers.zin_aenor_free_dominions_exist = 'any_country = { has_country_flag = zin_aenor_free_dominion }';
   triggers.zin_lost_cause_exists = dedent(`
     OR = {
@@ -54,25 +54,25 @@ export function aenorScripts(D, T) {
     		}
     	}
     	AND = {
-    		has_global_flag = zin_lost_cause_with_eindil
+    		has_global_flag = zin_lost_cause_with_einar
     		any_country = {
     			is_faction_leader = yes
-    			has_character = zin_eindil
+    			has_character = zin_einar
     		}
     	}
     }`);
-  triggers.zin_aenor_eindil_can_be_crowned = dedent(`
+  triggers.zin_aenor_einar_can_be_crowned = dedent(`
     has_global_flag = zin_afrit_dead
-    has_global_flag = zin_eindil_named
-    has_global_flag = zin_eindil_returned
-    NOT = { has_global_flag = zin_eindil_crowned }
-    NOT = { has_global_flag = zin_eindil_lost }
+    has_global_flag = zin_einar_named
+    has_global_flag = zin_einar_returned
+    NOT = { has_global_flag = zin_einar_crowned }
+    NOT = { has_global_flag = zin_einar_lost }
     zin_aenor_is_realm = yes
-    check_variable = { global.zin_eindil_crowning_realm = THIS }
+    check_variable = { global.zin_einar_crowning_realm = THIS }
     OR = {
-    	has_character = zin_eindil
+    	has_character = zin_einar
     	any_other_country = {
-    		has_character = zin_eindil
+    		has_character = zin_einar
     		OR = {
     			is_in_faction_with = PREV
     			is_faction_leader = yes
@@ -80,8 +80,8 @@ export function aenorScripts(D, T) {
     	}
     }
     OR = {
-    	NOT = { has_global_flag = zin_eindil_cast_down }
-    	has_global_flag = zin_eindil_recovered
+    	NOT = { has_global_flag = zin_einar_cast_down }
+    	has_global_flag = zin_einar_recovered
     }
     any_controlled_state = { zin_is_site_parim = yes }
     has_capitulated = no
@@ -355,11 +355,11 @@ export function aenorScripts(D, T) {
     zin_aenor_check_camps_rival = yes
     if = {
     	limit = {
-    		has_global_flag = zin_eindil_returned
+    		has_global_flag = zin_einar_returned
     		has_global_flag = zin_golden_king_dead
     		has_capitulated = no
     		NOT = { has_country_flag = zin_aenor_return_told }
-    		NOT = { has_country_flag = zin_aenor_eindil_crowned_here }
+    		NOT = { has_country_flag = zin_aenor_einar_crowned_here }
     	}
     	set_country_flag = zin_aenor_return_told
     	if = {
@@ -634,7 +634,7 @@ export function aenorScripts(D, T) {
     	set_variable = { zin_aenor_camp_host = zin_aenor_lost_cause }
     	multiply_variable = { zin_aenor_camp_host = 0.5 }
     	if = {
-    		limit = { has_global_flag = zin_lost_cause_with_eindil }
+    		limit = { has_global_flag = zin_lost_cause_with_einar }
     		add_to_variable = { zin_aenor_camp_host = 20 }
     	}
     }
@@ -767,7 +767,7 @@ export function aenorScripts(D, T) {
     		name = zin_aenor_party_faithful_revealed
     	}
     	if = {
-    		limit = { has_global_flag = zin_eindil_named }
+    		limit = { has_global_flag = zin_einar_named }
     		set_party_name = {
     			ideology = democratic
     			long_name = zin_aenor_party_host_named_long
@@ -832,7 +832,7 @@ export function aenorScripts(D, T) {
     }
     else_if = {
     	limit = { zin_aenor_ruled_by_host = yes }
-    	zin_aenor_receive_eindil = yes
+    	zin_aenor_receive_einar = yes
     	country_event = { id = zin_reign.60 }
     }
     zin_aenor_reset_popularities = yes`);
@@ -1246,18 +1246,18 @@ export function aenorScripts(D, T) {
     	}
     }`);
 
-  // ---------------------------------------------------------------------------------------------------- Eindil and the crown
+  // ---------------------------------------------------------------------------------------------------- Einar and the crown
   effects.zin_aenor_people_choose = dedent(`
-    # The crown is offered (journey zin_eindil.130): sets the flag and fires zin_aenor.400 after 7 days.
+    # The crown is offered (journey zin_einar.130): sets the flag and fires zin_aenor.400 after 7 days.
     set_country_flag = zin_aenor_people_chose
     country_event = { id = zin_aenor.400 days = 7 }`);
 
-  effects.zin_aenor_receive_eindil = dedent(`
-    # Eindil leaves his host and leads this realm as the Hailed King.
-    zin_eindil_set_host = yes
-    recruit_character = zin_eindil
+  effects.zin_aenor_receive_einar = dedent(`
+    # Einar leaves his host and leads this realm as the Hailed King.
+    zin_einar_set_host = yes
+    recruit_character = zin_einar
     add_country_leader_role = {
-    	character = zin_eindil
+    	character = zin_einar
     	promote_leader = yes
     	country_leader = {
     		ideology = zin_light_wardens
@@ -1269,7 +1269,7 @@ export function aenorScripts(D, T) {
     set_variable = { zin_aenor_ruling_camp = 4 }
     zin_aenor_set_party_names = yes`);
   effects.zin_aenor_regency_while_king_lost = dedent(`
-    # The Captains' Regency leads while Eindil is lost after the cliff.
+    # The Captains' Regency leads while Einar is lost after the cliff.
     set_variable = { zin_aenor_ruling_camp_before_loss = zin_aenor_ruling_camp }
     set_variable = { zin_aenor_ruling_camp = 5 }
     recruit_character = zin_aenor_captains_regency
@@ -1287,17 +1287,17 @@ export function aenorScripts(D, T) {
     	news_event = { id = zin_aenor.470 }
     }`);
   effects.zin_aenor_restore_hailed_king = dedent(`
-    # Eindil leads again after his recovery.
+    # Einar leads again after his recovery.
     set_variable = { zin_aenor_ruling_camp = 4 }
-    promote_character = zin_eindil
+    promote_character = zin_einar
     country_event = { id = zin_aenor.331 }`);
-  effects.zin_aenor_crown_eindil = dedent(`
+  effects.zin_aenor_crown_einar = dedent(`
     # The coronation (section 8). Scope: the crowning realm.
-    zin_aenor_receive_eindil = yes
-    set_global_flag = zin_eindil_crowned
+    zin_aenor_receive_einar = yes
+    set_global_flag = zin_einar_crowned
     news_event = { id = zin_aenor.401 }
-    set_country_flag = zin_aenor_eindil_crowned_here
-    zin_eindil = { set_character_name = zin_aenor_eindil_king_name }
+    set_country_flag = zin_aenor_einar_crowned_here
+    zin_einar = { set_character_name = zin_aenor_einar_king_name }
     ${setStance('zin_light_wardens')}
     remove_ideas = { zin_aenor_interregnum zin_aenor_hailed_king zin_aenor_throne_abandoned }
     clr_country_flag = zin_aenor_hailed_king

@@ -960,20 +960,20 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_STABILITY }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_awake
-			check_variable = { global.zin_eindil_stage > 2 }
+			has_global_flag = zin_einar_awake
+			check_variable = { global.zin_einar_stage > 2 }
 		}
 		allow_branch = {
-			has_global_flag = zin_eindil_awake
+			has_global_flag = zin_einar_awake
 		}
 		ai_will_do = {
 			factor = 30
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			set_temp_variable = { zin_arg_value = 3 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 			add_stability = 0.03
 		}
 	}
@@ -987,7 +987,7 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_war_king
+			has_global_flag = zin_einar_war_king
 		}
 		ai_will_do = {
 			factor = 20
@@ -996,7 +996,7 @@ focus_tree = {
 			set_temp_variable = { zin_arg_value = 5 }
 			zin_west_add_unity = yes
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -1010,14 +1010,14 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_war_king
+			has_global_flag = zin_einar_war_king
 		}
 		ai_will_do = {
 			factor = 10
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 			add_war_support = 0.02
 		}
 	}
@@ -1033,7 +1033,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 		}
 		ai_will_do = {
 			factor = 10
@@ -1045,7 +1045,7 @@ focus_tree = {
 		completion_reward = {
 			if = {
 				limit = {
-					has_country_flag = zin_eindil_heeded
+					has_country_flag = zin_einar_heeded
 				}
 				GNW = {
 					set_temp_variable = { zin_arg_value = -10 }
@@ -1579,7 +1579,7 @@ focus_tree = {
 			factor = 10
 			modifier = {
 				factor = 3
-				has_global_flag = zin_eindil_named
+				has_global_flag = zin_einar_named
 			}
 			modifier = {
 				factor = 0
@@ -1590,7 +1590,7 @@ focus_tree = {
 			set_temp_variable = { zin_arg_route = 3 }
 			zin_west_set_route = yes
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -2190,7 +2190,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_global_flag = zin_zol_rising
-				has_global_flag = zin_volgan_marches
+				has_global_flag = zin_velkhar_marches
 			}
 		}
 		ai_will_do = {
@@ -2492,7 +2492,7 @@ focus_tree = {
 			set_temp_variable = { zin_arg_value = 5 }
 			zin_lost_cause_add_strength = yes
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -2587,7 +2587,7 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = zin_gunwaith_wardens_beyond_the_sea_spirit
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -2598,20 +2598,20 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 			OR = {
 				has_country_flag = zin_west_stranded
 				has_global_flag = zin_west_route_relief
 			}
 		}
 		allow_branch = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 		}
 		ai_will_do = {
 			factor = 300
 		}
 		completion_reward = {
-			zin_eindil_join_coalition = yes
+			zin_einar_join_coalition = yes
 			army_experience = 10
 		}
 	}
@@ -2633,7 +2633,7 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = zin_gunwaith_old_banner
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -2675,8 +2675,8 @@ focus_tree = {
 		cost = 5
 		available = {
 			OR = {
-				has_global_flag = zin_eindil_restored
-				has_global_flag = zin_volgan_body_destroyed
+				has_global_flag = zin_einar_restored
+				has_global_flag = zin_velkhar_body_destroyed
 			}
 		}
 		ai_will_do = {
@@ -2685,7 +2685,7 @@ focus_tree = {
 		completion_reward = {
 			add_war_support = 0.05
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -2701,7 +2701,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_global_flag = zin_afrit_dead
-				has_global_flag = zin_eindil_crowned
+				has_global_flag = zin_einar_crowned
 			}
 		}
 		ai_will_do = {
@@ -2722,7 +2722,7 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_crowned
+			has_global_flag = zin_einar_crowned
 		}
 		ai_will_do = {
 			factor = 60

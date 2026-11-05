@@ -222,7 +222,7 @@ export const CAPITAL_ANCHORS = Object.freeze({
 // Extra seeds the canon names (separate lands); old-state seeds are added automatically.
 export const SEED_ANCHORS = Object.freeze({
   LER: [{ area: 'ice_lerenwaith', basis: 'Lerendor\'s North (former Lerenwaith) is part of Lerendor (decision K49; roster extent).' }],
-  PUV: [{ land: 'land_island_033', side: 'centre', basis: 'The isle of Exhoros (drawn Vez) off Volgan\'s coast (roster extent).' }, { land: 'land_island_060', side: 'centre', basis: 'Unlo, an isle of Volgan\'s coast (ember_lands.md 2, 11).' }],
+  PUV: [{ land: 'land_island_033', side: 'centre', basis: 'The isle of Exhoros (drawn Vez) off Velkhar\'s coast (roster extent).' }, { land: 'land_island_060', side: 'centre', basis: 'Unlo, an isle of Velkhar\'s coast (ember_lands.md 2, 11).' }],
   MIR: [{ area: 'marsh_mirolon', basis: 'The Great Swamp of Mirolon (roster extent).' }],
   // K56: the Castle of Yeldenne and its valley are Pertolor's land. The valley is no model feature a claim can name (only its ranges and pass are), so the castle is a seed; Omar keeps its seat state and its northern and foothill states.
   PRT: [{ at: [962, 238], basis: 'The Castle of Yeldenne at Mp\x27E, in the high valley between the Yeldenne Heights and the Isengar Mountains (site_yeldenne; decision K56).' }],

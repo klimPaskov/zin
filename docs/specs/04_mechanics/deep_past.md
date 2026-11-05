@@ -59,7 +59,7 @@ Each fallen realm has its own loop and its own decision category, its heirs' foc
 
 1. Erco's Under the Seven Forts opens the category; **Open the Old Shafts** (levies and arms, 90 days) adds `zin_deep_kalioth_halls_opened` to the Kalioth state. Any other owner of that state can open the shafts too.
 2. Erco decides the diadem's fate through its focuses (Wall It Up, Melt the Diadem, Wear the Diadem; `zin_deep.100` tells the court); any other owner decides by `zin_deep.101`. Each outcome calls `zin_deep_diadem_fate` (way 1, 2, 3): walled (Calm), melted (the Mine-Lords' Oath, The Kalioth Forge, Alerhia's goodwill), worn (the relic, The Kalioth Forge, claims, never cores, on the lands of Plutondo, Miaed and Pornivior, `zin_opinion_old_tribute` from Alerhia, Noris, Herez and Noleksun, the coalition's +20, and unrest in the halls under a crown the miners did not choose).
-3. **The Old Tribute:** when Volgan marches or the Gathering Dark passes `tribute_dark`, Nafeher's envoy comes to the wearer (`zin_deep.105`); paying gives the wearer war goals on Herez and Noleksun while Volgan is at war with Aenor's crown. When Volgan's body is destroyed a wearer who paid falls (`zin_deep.108`): claims lost, the name dropped, resistance in the halls.
+3. **The Old Tribute:** when Velkhar marches or the Gathering Dark passes `tribute_dark`, Nafeher's envoy comes to the wearer (`zin_deep.105`); paying gives the wearer war goals on Herez and Noleksun while Velkhar is at war with Aenor's crown. When Velkhar's body is destroyed a wearer who paid falls (`zin_deep.108`): claims lost, the name dropped, resistance in the halls.
 4. **The Kalioth Crown** (Erco, the diadem worn, the valley and the passes held, Calm above `kalioth_crown_stability`, Army Valour): the name Rhabtarkia, The Iron Height, a year of obedience work; **Demand the Old Tribute** gives a cause for war on a holder of the old lands that refuses (`zin_deep.107`). The Glacier Road focus sends scouts over the Melty Pass who find only empty forts (`zin_deep.110`).
 
 ### 3.4 Gromatrak: the Sea-Doors
@@ -144,7 +144,7 @@ Every sprite is registered now and points at a catalog icon until its art ships;
 - **Cold Lands:** the winter roll (`zin_cold.10`, `global.zin_cold_winter`, `zin_cold_winter_season`) decides the Long Light; Horidor in Coldor's league is the Neck Road.
 - **The East:** the coalition weight (`mech_east.mjs`); the eastern invasion (`zin_eastern_invasion`) and coalition membership close the treaty.
 - **The Western Crossing:** the banks of the low fields (`mech_crossing.mjs`).
-- **Volgan:** `zin_volgan_marches`, `zin_volgan_body_destroyed`, the Gathering Dark (`global.zin_gathering_dark`).
+- **Velkhar:** `zin_velkhar_marches`, `zin_velkhar_body_destroyed`, the Gathering Dark (`global.zin_gathering_dark`).
 - **Afrit:** the almoners' copy is told only after `zin_afrit_revealed`.
 - **Realm life:** the raiders' cause `zin_realm_cb_raiders` is reused for the Sea-Roads' cause against the corsair isles.
 - **Lost arts:** the Rites of Unbinding gate the Sea-Door, The Healers' Case-Rolls prevent the Grey Breath, the Lantern wards lower the wake chance.

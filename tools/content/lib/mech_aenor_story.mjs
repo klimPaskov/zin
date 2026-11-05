@@ -134,12 +134,12 @@ export function aenorStory(D, T, tt) {
 		desc: 'The banners of the temples are down and the lords who rose with them have been counted. The King lives, and the court goes on. He does not sleep without a taster, and he has never again drunk what was poured for him.',
 		immediate: list('if = {', 'limit = { NOT = { has_global_flag = zin_golden_king_survives } }', 'set_global_flag = zin_golden_king_survives', 'country_event = { id = zin_reign.73 }', '}'),
 		options: [{ key: 'a', text: 'Long may he reign.' }] });
-	E.push({ id: 460, kind: 'country', title: 'The King and the Stranger', picture: 'dragon_return', requires: ['zin_eindil_returned'],
+	E.push({ id: 460, kind: 'country', title: 'The King and the Stranger', picture: 'dragon_return', requires: ['zin_einar_returned'],
 		desc: 'The Golden King has heard of the man the frontier calls the stranger, and has asked to see the letters that speak of his blood. He is old, he has no heir he would trust with the cup, and he asks the council what a king ought to do about a rival who may be a gift.',
-		trigger: list(realm, 'has_global_flag = zin_golden_king_survives', 'has_global_flag = zin_eindil_returned', 'NOT = { has_country_flag = zin_aenor_stranger_judged }'), mtth: 'days = 30',
+		trigger: list(realm, 'has_global_flag = zin_golden_king_survives', 'has_global_flag = zin_einar_returned', 'NOT = { has_country_flag = zin_aenor_stranger_judged }'), mtth: 'days = 30',
 		immediate: 'set_country_flag = zin_aenor_stranger_judged',
 		options: [
-			{ key: 'a', text: 'Name him heir.', ai: 50, effect: list(lost(10), camp('host', 10), 'add_ideas = zin_aenor_hailed_king', 'set_country_flag = zin_aenor_hailed_king', 'zin_eindil_join_coalition = yes') },
+			{ key: 'a', text: 'Name him heir.', ai: 50, effect: list(lost(10), camp('host', 10), 'add_ideas = zin_aenor_hailed_king', 'set_country_flag = zin_aenor_hailed_king', 'zin_einar_join_coalition = yes') },
 			{ key: 'b', text: 'No stranger sits on this throne.', ai: 50, effect: list(lost(-10), camp('host', -10), stab(0.02)) },
 		] });
 
@@ -223,20 +223,20 @@ export function aenorStory(D, T, tt) {
 			'set_variable = { zin_aenor_ruling_camp = 5 }', 'zin_aenor_set_party_names = yes',
 			'country_event = { id = zin_reign.86 days = 1 }', '}'),
 		options: [{ key: 'a', text: 'The captains hold the seals.' }] });
-	E.push({ id: 320, kind: 'country', title: 'The Hailed King', picture: 'dragon_return', requires: ['zin_eindil_returned'],
+	E.push({ id: 320, kind: 'country', title: 'The Hailed King', picture: 'dragon_return', requires: ['zin_einar_returned'],
 		desc: 'Aenoran survivors who stood with him in the west and in the north have begun to hail him as king. They have not asked leave of anyone. The word has reached our halls, and it is louder than any herald.',
 		options: [
-			{ key: 'a', text: 'Hail him.', ai: 90, effect: list('add_ideas = zin_aenor_hailed_king', 'set_country_flag = zin_aenor_hailed_king', 'zin_eindil_join_coalition = yes') },
+			{ key: 'a', text: 'Hail him.', ai: 90, effect: list('add_ideas = zin_aenor_hailed_king', 'set_country_flag = zin_aenor_hailed_king', 'zin_einar_join_coalition = yes') },
 			{ key: 'b', text: 'No man is king before he is crowned.', ai: 10, effect: list('if = {', 'limit = { check_variable = { zin_aenor_camp_host < 40 } }', 'set_variable = { zin_aenor_camp_host = 40 }', '}', 'set_temp_variable = { zin_arg_camp = 4 }', 'zin_aenor_raise_camp = yes') },
 		] });
-	E.push({ id: 321, kind: 'country', title: 'The Host Rises', picture: 'dragon_return', requires: ['zin_eindil_returned'],
+	E.push({ id: 321, kind: 'country', title: 'The Host Rises', picture: 'dragon_return', requires: ['zin_einar_returned'],
 		desc: 'The soldiers who followed the stranger home have taken the road to the marches, and the captains of the frontier have opened the gates to them. They do not ask our leave. They ask only which side of the wall we will stand on.',
 		immediate: list('if = {', 'limit = { check_variable = { zin_aenor_camp_host < 35 } }', 'set_variable = { zin_aenor_camp_host = 35 }', '}', 'set_temp_variable = { zin_arg_camp = 4 }', 'zin_aenor_raise_camp = yes'),
 		options: [{ key: 'a', text: 'Let the banners be raised.' }] });
 	E.push({ id: 400, kind: 'country', title: 'The Crown of Aen', picture: 'coronation', requires: ['zin_golden_king_dead'],
-		desc: 'The captains, the lords of the dominions and the stranded soldiers of half of Aoaz stand in the ruins of Parim and ask Eindil, son of Ein and grandson of Aen, to take the crown. Around his neck he wears the Necklace of the Abyss. Its price is not yet known.',
-		options: [{ key: 'a', text: 'Long live the King.', effect: list('if = {', 'limit = { zin_aenor_eindil_can_be_crowned = yes }', 'zin_aenor_crown_eindil = yes', '}', 'else = {', 'country_event = { id = zin_aenor.400 days = 30 }', '}') }] });
-	E.push({ id: 401, kind: 'news', title: 'Eindil Is Crowned', picture: 'crown_of_aen', requires: ['zin_eindil_crowned'],
+		desc: 'The captains, the lords of the dominions and the stranded soldiers of half of Aoaz stand in the ruins of Parim and ask Einar, son of Ein and grandson of Aen, to take the crown. Around his neck he wears the Necklace of the Abyss. Its price is not yet known.',
+		options: [{ key: 'a', text: 'Long live the King.', effect: list('if = {', 'limit = { zin_aenor_einar_can_be_crowned = yes }', 'zin_aenor_crown_einar = yes', '}', 'else = {', 'country_event = { id = zin_aenor.400 days = 30 }', '}') }] });
+	E.push({ id: 401, kind: 'news', title: 'Einar Is Crowned', picture: 'crown_of_aen', requires: ['zin_einar_crowned'],
 		desc: 'The Fourth Age has a king of Aen\'s line again. His coronation did not erase the grievances of those who watched it.',
 		options: [
 			{ key: 'a', text: 'Long live the King.', trigger: 'zin_aenor_is_realm = yes' },

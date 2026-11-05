@@ -4,7 +4,7 @@
 
 ## Purpose
 
-ZIN still fights with vanilla rifles, tanks, battleships and aircraft. This spec replaces all of it with the warfare of Aoaz in the Fourth Age: hosts of men, elves, orcs, the dead and the great kin; siege engines and walls; galleys and warships; a small sky of dragons (griffins only under a game rule). It also defines the special units the story needs (Zol's deathless dead, the bearer of Glo, Volgan's own presence, dragons), the Great Wall forts, the technology tree with Fourth Age years, doctrines per people, AI templates, the 3D unit pipeline, and the migration from vanilla.
+ZIN still fights with vanilla rifles, tanks, battleships and aircraft. This spec replaces all of it with the warfare of Aoaz in the Fourth Age: hosts of men, elves, orcs, the dead and the great kin; siege engines and walls; galleys and warships; a small sky of dragons (griffins only under a game rule). It also defines the special units the story needs (Zol's deathless dead, the bearer of Glo, Velkhar's own presence, dragons), the Great Wall forts, the technology tree with Fourth Age years, doctrines per people, AI templates, the 3D unit pipeline, and the migration from vanilla.
 
 The combat engine stays HOI4's. Every Aoaz unit is built from HOI4 sub-units, equipment, technologies and doctrines, so the AI, the division designer and the production screen keep working.
 
@@ -14,23 +14,23 @@ The combat engine stays HOI4's. Every Aoaz unit is built from HOI4 sub-units, eq
 
 | Fact | Source |
 | --- | --- |
-| Start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace. | Owner, 18 Oct 2026 |
+| Start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace. | Owner, 18 Oct 2026 |
 | The Second Age made real progress in warfare and military technology, medicine and farming; the Fourth Age rebuilt on it. | *Second Age Progress and Recovery*, *The Fourth Age of Aoaz* |
 | The Golden King built a strong army (and misgoverns the realm). | *Middle Lands and Aenor* |
 | Dominions with military identities: Selen's rangers, Kilinti's ents and forest peoples, Hiloron's giants, the riders of Hunhun. | *Middle Lands and Aenor* |
 | Peoples of men include Dondor Brutes, Noris camel warriors, Gunwaith clans, Girdon wardens, Buldor companies, Aenor Isle houses, Goodin Sunfolk. Other peoples: elves (Magical Forest, Sunhot, Gala, God Forest Keepers), giants (Hiloron, Titanos ice giants), ents, yeti, orcs, goblins, trolls, ogres, grave hosts, undead, demons (Shachihata, Netherborn, Afrit's demons). Dwarves exist; their homeland is not designated. | *Peoples of Aoaz* |
 | Sunhot elves are over three metres tall, among the strongest and most peaceful peoples. | *Peoples of Aoaz* |
-| Volgan's realm has the largest dark army: grave hosts, Netherborn demons, orcs, ogres, monster clans, necromantic orders. His authority does not extend to independent Dark Lands factions. | *Volgans Ember Lands*, *Kingdoms Factions and Conflicts* |
-| The Ember Lands are hot, storm-girt and hard to reach by sea. | *Volgans Ember Lands* |
+| Velkhar's realm has the largest dark army: grave hosts, Netherborn demons, orcs, ogres, monster clans, necromantic orders. His authority does not extend to independent Dark Lands factions. | *Velkhars Ember Lands*, *Kingdoms Factions and Conflicts* |
+| The Ember Lands are hot, storm-girt and hard to reach by sea. | *Velkhars Ember Lands* |
 | Zol's dead are sustained by the Old God's own magic. Ordinary weapons may break their shapes but cannot end them. Only potent magic, such as Glo and Horos's sword, destroys them. | *Zol*, *The Fourth Age of Aoaz*, *War of the Last Crowns* |
-| The dead of the Ember Lands and the dead of Zol's Mistake have no settled taxonomy or relationship. | *Zols Mistake*, *Volgans Ember Lands* |
+| The dead of the Ember Lands and the dead of Zol's Mistake have no settled taxonomy or relationship. | *Zols Mistake*, *Velkhars Ember Lands* |
 | Elzon's animated corpses faded and needed continuing magic that was hard to replenish outside the Ember Lands. | *Elzons Order*, *The Third Age of Aoaz* |
 | Dragons come chiefly from Dragon Mountain and do not form a country. Elven powers can command them; Afrit can, through corruption. | *Peoples of Aoaz* |
-| Eindil returns on a dragon; with Glo and Horos's blue sword he destroys Zol's dead; Zol later crushes the sword; a shard still wounds Zol's manifestation. | *Fourth Age Canon Register*, *Castle Yeldenne and Glo* |
-| Volgan's manifested body is destroyed; whether his spirit survives is open. | *Canon Policy* |
+| Einar returns on a dragon; with Glo and Horos's blue sword he destroys Zol's dead; Zol later crushes the sword; a shard still wounds Zol's manifestation. | *Fourth Age Canon Register*, *Castle Yeldenne and Glo* |
+| Velkhar's manifested body is destroyed; whether his spirit survives is open. | *Canon Policy* |
 | Western fleets cross the much wider central sea and take the capital. | *War of the Last Crowns*, *Middle Lands and Aenor* |
 | The Great Wall of Aenor separates the Middle Lands from the Magical Lands. | *Fourth Age Chronology* (geography established) |
-| Alleria of Selen is a ranger and archer. | *Alleria of Selen* |
+| Luisa of Selen is a ranger and archer. | *Luisa of Selen* |
 
 ### Proposed elsewhere in the vault (used, still proposals)
 
@@ -46,13 +46,13 @@ Every unit name, equipment name, technology name and year, doctrine, stat, ship 
 
 ### Open (this spec never closes them)
 
-Who administers Zol's Mistake (Zol's armies are numbered hosts, S4); whether Volgan's spirit survives (Volgan's presence company is removed when his body is destroyed, nothing more); the relationship of Gala and Sunhot elves (separate unit families, no shared lineage text); what Glo bestows after the sword breaks (gameplay keeps a reduced effect, see open questions); the dwarves' homeland (no dwarven units at start); the taxonomy of the dead (Volgan's grave hosts and Zol's deathless are separate unit families with no claimed relation).
+Who administers Zol's Mistake (Zol's armies are numbered hosts, S4); whether Velkhar's spirit survives (Velkhar's presence company is removed when his body is destroyed, nothing more); the relationship of Gala and Sunhot elves (separate unit families, no shared lineage text); what Glo bestows after the sword breaks (gameplay keeps a reduced effect, see open questions); the dwarves' homeland (no dwarven units at start); the taxonomy of the dead (Velkhar's grave hosts and Zol's deathless are separate unit families with no claimed relation).
 
 ### Start constraints
 
 - No great war at start. Every army stands inside its own territory.
 - No unit, equipment, technology, doctrine or division name readable before `zin_afrit_revealed` contains "Afrit" or calls the Deliverer a demon. Afrit's bound demons exist only after the reveal.
-- Eindil's units do not exist at start. The bearer of Glo, Eindil's host and Glo's Wave (Yeldenne spec) appear only after `zin_glo_with_eindil`.
+- Einar's units do not exist at start. The bearer of Glo, Einar's host and Glo's Wave (Yeldenne spec) appear only after `zin_glo_with_einar`.
 - Zol's deathless stand only inside the Mistake until `zin_zol_rising`. Wards against death cannot be researched before `zin_zol_rising`.
 - No dragon is in any stockpile or air wing at start.
 
@@ -116,13 +116,13 @@ All are proposed. Variants are `<archetype>_0` to `_6`. The late variants of own
 | `zin_ent_grove_equipment` | Grove wardings (stone, sap, the moot's care) | `infantry` | ents | Ent groves |
 | `zin_yeti_gear_equipment` | Yeti gear (bone and hide) | `infantry` | yeti | Yeti bands |
 | `zin_ogre_gear_equipment` | Ogre gear | `infantry` | orcs, the_dead | Ogre brutes |
-| `zin_grave_arms_equipment` | Grave arms | `infantry` | Volgan only | Grave hosts, grave riders, necromancers |
-| `zin_nether_arms_equipment` | Nether arms | `infantry` | demons, Volgan | Netherborn, bound demons |
+| `zin_grave_arms_equipment` | Grave arms | `infantry` | Velkhar only | Grave hosts, grave riders, necromancers |
+| `zin_nether_arms_equipment` | Nether arms | `infantry` | demons, Velkhar | Netherborn, bound demons |
 | `zin_deathless_equipment` | Deathless bonds | `infantry` | nobody (granted) | Zol's deathless |
 | `zin_shachihata_equipment` | Shachihata | `infantry` | nobody (granted) | Shachihata |
 | `zin_glo_blade_equipment` | The bearer of Glo | `support` | nobody (granted) | Glo bearer company |
 | `zin_glo_blade_equipment_shard` | The bearer of Glo (the broken blade) | `support` | nobody (granted) | Glo bearer company after `zin_horos_sword_broken` (§6.2) |
-| `zin_volgan_presence_equipment` | Volgan's presence | `support` | nobody (granted) | Volgan's presence company |
+| `zin_velkhar_presence_equipment` | Velkhar's presence | `support` | nobody (granted) | Velkhar's presence company |
 | `zin_great_spirit_equipment` | A great spirit | `support` | nobody (granted) | Great spirit company |
 | `motorized_equipment` (kept key) | Pack trains | `motorized` | all | Supply hubs only; no unit needs it |
 | `train_equipment` (kept key) | Wagon trains | `train` | all | High roads (railways) |
@@ -211,9 +211,9 @@ Elven wardens and rangers +20% attack and defence in forest. Sunhot battalions a
 | `zin_ogres_brutes` | Ogre Brutes | armor; zin_monsters, all_armor | ogre gear 40 | 40 | 50 | 12 | 6 | 14 | 14 | 15 | 10 | 4 | 3 | 300 | 120 |
 | `zin_abyss_folk` | Abyss-folk | armor; zin_monsters, all_armor | ogre gear 40 | 40 | 50 | 12 | 6 | 14 | 14 | 15 | 10 | 4 | 3 | 300 | 120 |
 
-Orc mounts are unnamed until the owner decides (open question 2). Orc warbands +10% attack at night (`land_night_attack` through the people idea). Ogres are available to orc realms and to Volgan.
+Orc mounts are unnamed until the owner decides (open question 2). Orc warbands +10% attack at night (`land_night_attack` through the people idea). Ogres are available to orc realms and to Velkhar.
 
-**The Abyss-folk** (proposed descriptive name; their own name is open in the vault) are Roka's rhinoceros-headed people of the Abyss. Only Volgan fields them, and only through the Volgan mechanic's *Abyss Host* (focus "Lords of the Deep", [Volgan](../04_mechanics/volgan_southern_dominion.md)); they are never in a recruitment list, so `allowed` limits the sub-unit to Volgan and the battalion is created only by that spawn. Their stats are the ogre brutes' until the art and lore give them their own (contract additions: "stats of `zin_ogres_brutes` until drawn"). Their text says nothing about Roka's fate.
+**The Abyss-folk** (proposed descriptive name; their own name is open in the vault) are Roka's rhinoceros-headed people of the Abyss. Only Velkhar fields them, and only through the Velkhar mechanic's *Abyss Host* (focus "Lords of the Deep", [Velkhar](../04_mechanics/velkhar_southern_dominion.md)); they are never in a recruitment list, so `allowed` limits the sub-unit to Velkhar and the battalion is created only by that spawn. Their stats are the ogre brutes' until the art and lore give them their own (contract additions: "stats of `zin_ogres_brutes` until drawn"). Their text says nothing about Roka's fate.
 
 #### 4.4 The great kin
 
@@ -231,7 +231,7 @@ Terrain: ents +40% defence and +20% attack in forest, -50% speed elsewhere; yeti
 
 | Key | Name | Who | Role | Needs | Org | HP | SA | HA | Def | Brk | Arm | Prc | Spd | W | MP | Days |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `zin_demons_netherborn` | Netherborn | Demon, Dolon, Nezer, Volgan | infantry; front_line, all_infantry | nether arms 100 | 60 | 35 | 12 | 4 | 16 | 12 | 10 | 12 | 5 | 2 | 400 | 150 |
+| `zin_demons_netherborn` | Netherborn | Demon, Dolon, Nezer, Velkhar | infantry; front_line, all_infantry | nether arms 100 | 60 | 35 | 12 | 4 | 16 | 12 | 10 | 12 | 5 | 2 | 400 | 150 |
 | `zin_demons_shachihata` | Shachihata | granted only | armor; zin_monsters, special_forces | Shachihata 1 | 40 | 150 | 30 | 20 | 20 | 30 | 40 | 40 | 4 | 6 | 50 | 365 |
 | `zin_demons_bound` | Bound Demons | Afrit's country, only after `zin_afrit_revealed` | infantry; front_line, all_infantry | nether arms 100 | 60 | 35 | 12 | 4 | 16 | 12 | 10 | 12 | 5 | 2 | 300 | 120 |
 
@@ -241,13 +241,13 @@ Netherborn ignore heat attrition and suffer +50% winter attrition (people idea).
 
 | Key | Name | Who | Role | Needs | Org | HP | SA | HA | Def | Brk | Arm | Prc | Spd | W | MP | Days |
 | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `zin_the_dead_revenant` | Grave Host | Volgan | infantry; front_line, all_infantry, zin_dead | grave arms 100 | 80 | 30 | 6 | 1 | 24 | 3 | 4 | 4 | 3.5 | 2 | 200 | 30 |
-| `zin_dead_grave_riders` | Grave Riders | Volgan | mobile; cavalry, zin_dead | mounts 80, grave arms 60 | 70 | 28 | 7 | 1 | 14 | 6 | 4 | 5 | 8 | 2 | 200 | 60 |
-| `zin_dead_necromancers` | Necromantic Order | Volgan | support; support_battalions | grave arms 10 | 60 | 5 | 2 | 0 | 3 | 1 | 0 | 8 | - | 0 | 50 | 120 |
+| `zin_the_dead_revenant` | Grave Host | Velkhar | infantry; front_line, all_infantry, zin_dead | grave arms 100 | 80 | 30 | 6 | 1 | 24 | 3 | 4 | 4 | 3.5 | 2 | 200 | 30 |
+| `zin_dead_grave_riders` | Grave Riders | Velkhar | mobile; cavalry, zin_dead | mounts 80, grave arms 60 | 70 | 28 | 7 | 1 | 14 | 6 | 4 | 5 | 8 | 2 | 200 | 60 |
+| `zin_dead_necromancers` | Necromantic Order | Velkhar | support; support_battalions | grave arms 10 | 60 | 5 | 2 | 0 | 3 | 1 | 0 | 8 | - | 0 | 50 | 120 |
 | `zin_zol_deathless` | The Deathless | Zol | infantry; front_line, all_infantry, zin_dead | deathless bonds 100 | 30 | 30 | 7 | 2 | 26 | 5 | 80 | 8 | 4 | 2 | 20 | 30 |
 | `zin_zol_deathless_crews` | Black Ship Crews | Zol | infantry; marines, zin_dead | deathless bonds 100 | 30 | 25 | 7 | 2 | 22 | 5 | 80 | 8 | 4 | 2 | 20 | 30 |
 
-- **Grave hosts** are cheap in manpower and slow. Necromantic orders add `casualty_trickleback` through the Grave Muster doctrine. **Grave-host strain (proposed):** monthly, Volgan's grave-host battalions standing outside the Ember Lands lose 2% strength (section 6.5). This extends the established fading of Elzon's corpses outside the Ember Lands; it says nothing about how Volgan's dead relate to Zol's.
+- **Grave hosts** are cheap in manpower and slow. Necromantic orders add `casualty_trickleback` through the Grave Muster doctrine. **Grave-host strain (proposed):** monthly, Velkhar's grave-host battalions standing outside the Ember Lands lose 2% strength (section 6.5). This extends the established fading of Elzon's corpses outside the Ember Lands; it says nothing about how Velkhar's dead relate to Zol's.
 - **The deathless** have very high armour and low organisation. Ordinary arms break their shapes (they lose organisation and retreat) but barely harm their strength. Zol refills them from his growing power, not from manpower (section 6.1).
 
 #### 4.7 Siege
@@ -278,15 +278,15 @@ Catapults get `fort = { attack = 0.4 }`, trebuchets `fort = { attack = 0.8 }`, b
 | `zin_support_wardens` | Wardens | (new) | wards 20 | piercing 30 (`_1`) to 45 (`_3`); soft attack small |
 | `zin_elves_wardsingers` | Wardsingers | (new) | wards 20 | piercing 50; org +5 for the division |
 
-Ents, yeti and trolls may use scouts only. Orcs may not use healers or heralds. Volgan replaces healers with necromantic orders.
+Ents, yeti and trolls may use scouts only. Orcs may not use healers or heralds. Velkhar replaces healers with necromantic orders.
 
 #### 4.9 Great beings (support companies of one)
 
 | Key | Name | Equipment | Granted by | Effect target |
 | --- | --- | --- | --- | --- |
-| `zin_glo_bearer` | The Bearer of Glo | `zin_glo_blade_equipment` 1 | Eindil's journey, on `zin_glo_with_eindil`, to the country Eindil serves | Piercing 300, SA 20, HA 20; division piercing then passes the deathless armour |
-| `zin_volgan_presence` | Volgan Himself | `zin_volgan_presence_equipment` 1 | Volgan mechanic, on `zin_volgan_marches` | SA 60, HA 30, piercing 200; removed on `zin_volgan_body_destroyed` |
-| `zin_great_spirit` | A Great Spirit | `zin_great_spirit_equipment` 1 each | Volgan mechanic (his "great spirits"), up to 3 | SA 15, piercing 60, org +10 |
+| `zin_glo_bearer` | The Bearer of Glo | `zin_glo_blade_equipment` 1 | Einar's journey, on `zin_glo_with_einar`, to the country Einar serves | Piercing 300, SA 20, HA 20; division piercing then passes the deathless armour |
+| `zin_velkhar_presence` | Velkhar Himself | `zin_velkhar_presence_equipment` 1 | Velkhar mechanic, on `zin_velkhar_marches` | SA 60, HA 30, piercing 200; removed on `zin_velkhar_body_destroyed` |
+| `zin_great_spirit` | A Great Spirit | `zin_great_spirit_equipment` 1 each | Velkhar mechanic (his "great spirits"), up to 3 | SA 15, piercing 60, org +10 |
 | ~~`zin_zol_manifestation`~~ | retired | | | Zol never appears in person (Kusven's Host uses A Great Spirit): the company, its equipment and the template "The Presence" are retired (second error pass, 25 October 2026) |
 
 A great being can only exist in a division that also has at least one line battalion. Each has `category_zin_great_beings` so doctrines and scripts can find it.
@@ -297,11 +297,11 @@ Mechanics create these division templates with the `division_template` effect wh
 
 | Template name | Created by | Composition (regiments; support) | Notes |
 | --- | --- | --- | --- |
-| "The Host of the Ice" (`zin_eindil_host_template`) | `zin_war_grant_glo_bearer` (this spec) | 6 line battalions of the country's people, 2 archers; the bearer company, scouts | §6.2 |
+| "The Host of the Ice" (`zin_einar_host_template`) | `zin_war_grant_glo_bearer` (this spec) | 6 line battalions of the country's people, 2 archers; the bearer company, scouts | §6.2 |
 | "White Company" (`zin_cold_white_company`) | [Cold Lands](../04_mechanics/cold_lands.md), `zin_cold_sail_white_companies` | 6 `zin_men_infantry`, 2 `zin_men_archers`, 1 `zin_men_cavalry`; scouts, healers, quartermasters | Coldor's three companies sailing to the living (proposed); they use men's arms, bows and mounts, so the 3,000 arms Coldor pays are `zin_arms_equipment` |
 | "Host of the East" | [Afrit](../04_mechanics/afrit_hidden_council.md), `zin_afrit_raise_eastern_host` | 6 `zin_men_infantry`, 2 `zin_men_camel_riders` (`zin_men_cavalry` if the hub lacks `zin_tech_camel_corps`), 2 `zin_men_archers`; scouts, sappers | Raised for the hub after the flight east; the name says nothing of Afrit's nature. The hub gains `zin_tech_camel_corps` with the template |
-| "Abyss Host" | Volgan mechanic | 6 `zin_abyss_folk` | See §4.3 |
-| "Grave Host" | Volgan mechanic, `zin_volgan_spawn_grave_host` | 8 `zin_the_dead_revenant` | The AI template `zin_ai_volgan_grave_host` is its fuller form for AI recruitment |
+| "Abyss Host" | Velkhar mechanic | 6 `zin_abyss_folk` | See §4.3 |
+| "Grave Host" | Velkhar mechanic, `zin_velkhar_spawn_grave_host` | 8 `zin_the_dead_revenant` | The AI template `zin_ai_velkhar_grave_host` is its fuller form for AI recruitment |
 | `zin_zol_deathless_host` | Zol mechanic | 10 `zin_zol_deathless` | Raised only at and after the rising |
 | "Buldor Company" | [Economy](02_economy.md), Hire the Buldor Companies | 6 `zin_men_infantry`, 2 `zin_men_archers` | Aenor's hired swords, 365 days |
 | `zin_west_crossing_host` | [Western Crossing](../04_mechanics/western_crossing.md), `zin_west.1` | as that spec sets, from this spec's men's sub-units | Created on every West Lands country |
@@ -321,7 +321,7 @@ Each owner names the template by the exact string in the first column; this spec
 | ents | ent groves, plus men levy, archers, rangers | none | scouts, healers | Kilinti |
 | yeti | yeti bands | none | scouts | |
 | demons | Netherborn | catapults | scouts, sappers | Shachihata by grant |
-| the_dead (Volgan) | grave hosts, grave riders, orcs, ogres, Netherborn | catapults, trebuchets, ballistae | scouts, sappers, necromancers, quartermasters | Great beings by grant; Abyss-folk only through the Volgan mechanic's Abyss Host |
+| the_dead (Velkhar) | grave hosts, grave riders, orcs, ogres, Netherborn | catapults, trebuchets, ballistae | scouts, sappers, necromancers, quartermasters | Great beings by grant; Abyss-folk only through the Velkhar mechanic's Abyss Host |
 | the_dead (Zol) | deathless, black ship crews | none | none | Great being by grant |
 
 ### 5. Armour, piercing and the deathless
@@ -352,7 +352,7 @@ Division piercing is the engine's blend of the best and the average sub-unit pie
 
 #### 6.1 Zol's deathless
 
-- `zin_deathless_equipment` cannot be produced. Each month the Zol mechanic calls `zin_war_feed_deathless`, which adds `zin_mistake_power × 25` bonds to Zol's stockpile (target: 0 at power 0, 2,500 a month at power 100). Zol has no divisions before the rising (Zol spec; R3), so before `zin_zol_rising` the feed stops at the stock the Zol spec's first raising needs (its host cap × 10 battalions × 100 bonds). The Zol spec's raisings take their bonds from this stock; the Zol spec names the same `zin_deathless_equipment` (the two kinds of dead share no equipment; Volgan's `zin_grave_arms_equipment` is never given to Zol).
+- `zin_deathless_equipment` cannot be produced. Each month the Zol mechanic calls `zin_war_feed_deathless`, which adds `zin_mistake_power × 25` bonds to Zol's stockpile (target: 0 at power 0, 2,500 a month at power 100). Zol has no divisions before the rising (Zol spec; R3), so before `zin_zol_rising` the feed stops at the stock the Zol spec's first raising needs (its host cap × 10 battalions × 100 bonds). The Zol spec's raisings take their bonds from this stock; the Zol spec names the same `zin_deathless_equipment` (the two kinds of dead share no equipment; Velkhar's `zin_grave_arms_equipment` is never given to Zol).
 - The deathless sub-units need almost no manpower (20). Zol's realm is "almost empty of the living".
 - Zol's army idea `zin_war_deathless_nature`: `attrition = -0.75`, `winter_attrition_factor = -1`, `heat_attrition_factor = -0.5`, `out_of_supply_factor = -0.8`, `no_supply_grace = 240`, `army_org_regain = 0.25` (they re-form fast).
 - Zol's hosts are led by the Zol spec's numbered host commanders, "The First Host", "The Second Host" and so on (`zin_zol_host_1` … `_12`, [02_characters.md](../02_lore/02_characters.md); S4). Zol's general name list holds only these ordinals, so no personal name and no administrator is ever implied.
@@ -362,7 +362,7 @@ Division piercing is the engine's blend of the best and the average sub-unit pie
 
 The [Yeldenne and Glo](../04_mechanics/yeldenne_and_glo.md) spec owns Glo, its power and **Glo's Wave** (decision `zin_glo_wave_decision`, effect `zin_glo_wave`), which unmakes Zol's dead in a state. This spec only provides the bearer's unit.
 
-- On `zin_glo_with_eindil`, `zin_war_grant_glo_bearer` gives the country holding `zin_eindil` one `zin_glo_blade_equipment`, creates the template "The Host of the Ice" (`zin_eindil_host_template`: 6 men infantry or the country's line battalions, 2 archers, the bearer company, scouts) and spawns one division of it led by Eindil. Eindil's trait is the journey's `zin_eindil_bearer_of_glo`; this spec adds no second trait.
+- On `zin_glo_with_einar`, `zin_war_grant_glo_bearer` gives the country holding `zin_einar` one `zin_glo_blade_equipment`, creates the template "The Host of the Ice" (`zin_einar_host_template`: 6 men infantry or the country's line battalions, 2 archers, the bearer company, scouts) and spawns one division of it led by Einar. Einar's trait is the journey's `zin_einar_bearer_of_glo`; this spec adds no second trait.
 - A second bearer (`zin_glo_state` = 4) gets the same company through the same effect, on the Yeldenne spec's call.
 - On `zin_horos_sword_broken` (set by the Zol spec's `zin_mistake.21`, N1), `zin_war.6` swaps the bearer's equipment to the "Shard" variant `zin_glo_blade_equipment_shard`: piercing 120 instead of 300 (it still wounds the manifestation, established; how much Glo keeps is open, so this is gameplay only, warfare question 5).
 - Warfare defines no shockwave of its own: Glo's Wave (Yeldenne and Glo) is the only one, and the event id `zin_war.3` stays unused.
@@ -370,17 +370,17 @@ The [Yeldenne and Glo](../04_mechanics/yeldenne_and_glo.md) spec owns Glo, its p
 #### 6.3 Dragons
 
 - Dragons use the air layer (S6). Dragon flights are air wings of `zin_dragon_equipment`, a non-modular air equipment of type `cas` with `is_buildable = no`; a flight is a wing of 3 dragons. The Linux run confirms that a granted wing can be deployed; if 1.19.3 refuses non-modular air equipment, the dragon is instead a one-slot airframe with one fixed module and no designer choices (same key).
-- `zin_war_grant_dragons` (country scope, argument `amount`) adds dragons to the stockpile and adds `amount` to `zin_dragon_flights`. Only the magic and world systems spec decides who receives dragons and when: elven realms through pacts with Dragon Mountain, Afrit's country through corruption after the reveal, and the dragon Eindil rides in 4A 1757 (one dragon to the country Eindil serves).
+- `zin_war_grant_dragons` (country scope, argument `amount`) adds dragons to the stockpile and adds `amount` to `zin_dragon_flights`. Only the magic and world systems spec decides who receives dragons and when: elven realms through pacts with Dragon Mountain, Afrit's country through corruption after the reveal, and the dragon Einar rides in 4A 1757 (one dragon to the country Einar serves).
 - Lost dragons are not replaced. A country never holds more dragons than `zin_dragon_flights × 3`.
 - With `zin_rule_skies = none`, dragons are not air wings. `zin_war_grant_dragons` then adds the timed idea `zin_war_dragon_ally` (`army_attack_factor = 0.05`, `army_morale_factor = 0.05`) for 180 days per flight.
 
-#### 6.4 Volgan's presence and great spirits
+#### 6.4 Velkhar's presence and great spirits
 
-`zin_volgan_presence` appears with `zin_volgan_marches` in a division led by `zin_volgan`. On `zin_volgan_body_destroyed`, `zin_war_remove_volgan_presence` removes the equipment from stockpile and divisions, and the company is deleted. Text says only that his body is broken.
+`zin_velkhar_presence` appears with `zin_velkhar_marches` in a division led by `zin_velkhar`. On `zin_velkhar_body_destroyed`, `zin_war_remove_velkhar_presence` removes the equipment from stockpile and divisions, and the company is deleted. Text says only that his body is broken.
 
 #### 6.5 Grave-host strain
 
-Monthly (`zin_war.20`, hidden), for each state outside the Ember Lands (`NOT = { zin_is_region_ember_lands = yes }`) where Volgan has divisions (`divisions_in_state` with `unit = zin_the_dead_revenant`), `damage_units` deals `str_damage = 0.02` to Volgan's grave-host templates there. Necromantic orders halve it (two template families: with and without necromancers). The Volgan mechanic may lift it with `zin_dominion_strength` above 80.
+Monthly (`zin_war.20`, hidden), for each state outside the Ember Lands (`NOT = { zin_is_region_ember_lands = yes }`) where Velkhar has divisions (`divisions_in_state` with `unit = zin_the_dead_revenant`), `damage_units` deals `str_damage = 0.02` to Velkhar's grave-host templates there. Necromantic orders halve it (two template families: with and without necromancers). The Velkhar mechanic may lift it with `zin_dominion_strength` above 80.
 
 ### 7. Navies
 
@@ -428,7 +428,7 @@ Game rule `zin_rule_skies`:
 | `zin_air_griffin_riders` | Griffin Riders | fighter | 20 | 18 | 14 | 45 | 150 | 300 | 2 | 0 | 3 IC each |
 | `zin_air_dragon_flight` | Dragon Flight | cas | 3 | 60 | 150 | 25 | 220 | 900 | 90 | 30 | granted |
 
-Griffins are a proposed creature and appear only under `beasts`. Air bases are **eyries**; no state starts with one (the state pass removes the vanilla levels), and a country may build them once it holds dragons or, under `beasts`, knows `zin_tech_eyries`. Strategic bombing, naval bombers, transports, scouts, carriers and missiles are removed. Air superiority matters less: `NMilitary.ENEMY_AIR_SUPERIORITY_IMPACT = -0.20`, `ENEMY_AIR_SUPERIORITY_SPEED_IMPACT = -0.15`. Volgan and Zol have no fliers unless a mechanic grants dragons (the magic spec grants them none).
+Griffins are a proposed creature and appear only under `beasts`. Air bases are **eyries**; no state starts with one (the state pass removes the vanilla levels), and a country may build them once it holds dragons or, under `beasts`, knows `zin_tech_eyries`. Strategic bombing, naval bombers, transports, scouts, carriers and missiles are removed. Air superiority matters less: `NMilitary.ENEMY_AIR_SUPERIORITY_IMPACT = -0.20`, `ENEMY_AIR_SUPERIORITY_SPEED_IMPACT = -0.15`. Velkhar and Zol have no fliers unless a mechanic grants dragons (the magic spec grants them none).
 
 Griffins follow the dragons' rule of 6.3: non-modular air equipment, or a one-slot airframe if the Linux run shows 1.19.3 needs one.
 
@@ -445,7 +445,7 @@ Building keys stay: `bunker` = stone fort, `coastal_bunker` = sea fort. Forts ar
 | Parim | land 3, sea 2 | Capital |
 | Sonargur and the strait | sea 3 | Key sites |
 | Great Lake ports | sea 1 | Key sites |
-| Nafeher | land 4 | Volgan's seat (proposed) |
+| Nafeher | land 4 | Velkhar's seat (proposed) |
 
 Wall states carry the dynamic modifier `zin_war_great_wall` (state scope): `land_bunker_effectiveness_factor = 0.20`, `local_supply_impact_factor = -0.10`, `enemy_army_speed_factor = -0.10`. It applies to whoever controls the state. The world systems spec owns wall upkeep, garrisons and the wall's story; this spec owns the forts and the modifier. Wall technology: `zin_tech_wall_wardens`, `zin_tech_bastions`, `zin_tech_curtain_walls` (section 11).
 
@@ -457,7 +457,7 @@ Wall states carry the dynamic modifier `zin_war_great_wall` (state scope): `land
 
 ### 11. Technology tree
 
-Owner decision K51 (25 October 2026) lengthened and branched the tree; the rules are in [07_industry_and_electronics_techs.md](07_industry_and_electronics_techs.md) §3 and §5. The rows run from **the Third Age** (year values 1 to 99, ordering values that no text shows; the rows are captioned *The Third Age* and *The Late Third Age*) through *The Early Fourth Age* (4A 100 to 1499) to 4A 1800, the end of the sandbox. Techs at or before 1745 are starting knowledge (by package, section 13), so the old rows hold what each people kept: the elves' arms, songs, steeds and hulls, the men's iron arms, bows, horses, engines, galleys, hedge-fighting and hidden refuges, the kin's crafts, Volgan's grave rites and nether pacts. Rows marked lost knowledge (the Old Horse-Lines, the Old Wall-Craft, the Rites of Unbinding, the Healers' Case-Rolls, the Anchor-Stones, the Old Sea-Roads) are Third Age rows no realm starts with, recovered through their Fourth Age needs. The historical campaign runs 1748 to 1760; the sandbox research runs to 1788. `research_cost` 1.5 for starting-era techs, 2.0 for 1746–1760, 2.5 for 1761–1775, 3.0 from 1776, 2.0 for lost knowledge. Every technology that unlocks equipment uses the large equipment tile. The Requires column lists path parents (drawn connectors; "(all)" marks an AND join, otherwise one parent is enough) and then the needs (dependencies, no connector). Folders are proposed; the interface spec draws them.
+Owner decision K51 (25 October 2026) lengthened and branched the tree; the rules are in [07_industry_and_electronics_techs.md](07_industry_and_electronics_techs.md) §3 and §5. The rows run from **the Third Age** (year values 1 to 99, ordering values that no text shows; the rows are captioned *The Third Age* and *The Late Third Age*) through *The Early Fourth Age* (4A 100 to 1499) to 4A 1800, the end of the sandbox. Techs at or before 1745 are starting knowledge (by package, section 13), so the old rows hold what each people kept: the elves' arms, songs, steeds and hulls, the men's iron arms, bows, horses, engines, galleys, hedge-fighting and hidden refuges, the kin's crafts, Velkhar's grave rites and nether pacts. Rows marked lost knowledge (the Old Horse-Lines, the Old Wall-Craft, the Rites of Unbinding, the Healers' Case-Rolls, the Anchor-Stones, the Old Sea-Roads) are Third Age rows no realm starts with, recovered through their Fourth Age needs. The historical campaign runs 1748 to 1760; the sandbox research runs to 1788. `research_cost` 1.5 for starting-era techs, 2.0 for 1746–1760, 2.5 for 1761–1775, 3.0 from 1776, 2.0 for lost knowledge. Every technology that unlocks equipment uses the large equipment tile. The Requires column lists path parents (drawn connectors; "(all)" marks an AND join, otherwise one parent is enough) and then the needs (dependencies, no connector). Folders are proposed; the interface spec draws them.
 
 | Folder key | Name | Ledger |
 | --- | --- | --- |
@@ -473,7 +473,7 @@ The economy spec re-themes `industry_folder` and `electronics_folder`. No ZIN fo
 
 New technology categories (`common/technology_tags`): `zin_cat_arms`, `zin_cat_bows`, `zin_cat_armour`, `zin_cat_mounts`, `zin_cat_kin`, `zin_cat_siege`, `zin_cat_walls`, `zin_cat_wards`, `zin_cat_dark_rites`, `zin_cat_camp`, `zin_cat_galleys`, `zin_cat_warships`, `zin_cat_skies`. Focus and idea research bonuses name these. The engine categories `industry` and `construction_tech` stay defined in `zin_technology_tags.txt` for the economy spec's re-themed industry technologies, and tree research bonuses may name them. Doctrines cost army, navy or air experience in 1.19.3, so a tree's doctrine boost compiles to `add_doctrine_cost_reduction` and any other research boost to `add_tech_bonus` (E6; the focus compiler writes both).
 
-`allow_branch` limits people branches; the triggers use `has_country_flag = zin_people_<key>` and, for Volgan, Zol and the Worshipdom, the generator-resolved country.
+`allow_branch` limits people branches; the triggers use `has_country_flag = zin_people_<key>` and, for Velkhar, Zol and the Worshipdom, the generator-resolved country.
 
 #### 11.1 Arms and Armour
 
@@ -485,7 +485,7 @@ New technology categories (`common/technology_tags`): `zin_cat_arms`, `zin_cat_b
 | `zin_tech_warlord_retinues` | Warlord Retinues | 50 | - | `zin_men_heavy_infantry` soft_attack +0.05, max_organisation +3 | way:warlords |
 | `zin_tech_hunting_bows` | Hunting Bows | 60 | - | bows `_0`; archers | men, orcs |
 | `zin_tech_iron_arms` | Iron Arms | 60 | - | arms `_0`; levy, line infantry | all with arms |
-| `zin_tech_warband_iron` | Warband Iron | 60 | - | orc warbands, goblins | orcs, trolls, the_dead (Volgan) |
+| `zin_tech_warband_iron` | Warband Iron | 60 | - | orc warbands, goblins | orcs, trolls, the_dead (Velkhar) |
 | `zin_tech_forest_rangers` | Forest Rangers | 70 | elven_arms | elven rangers | elves |
 | `zin_tech_sun_guard` | The Sun Guard | 70 | elven_arms | Sun Guard, Sun Bowmen | sun_elves |
 | `zin_tech_long_watch` | The Long Watch | 80 | elven_arms | `zin_elves_warden` defense +0.05, forest defence +0.05; `zin_elves_archers` defense +0.05 |  |
@@ -540,12 +540,12 @@ New technology categories (`common/technology_tags`): `zin_cat_arms`, `zin_cat_b
 | `zin_tech_great_herds` | The Great Herds | 30 | - | `local_resources_rubber_factor = 0.2`; `zin_men_cavalry` max_organisation +3 | way:steppe |
 | `zin_tech_oasis_wells` | Oasis Wells | 40 | - | `heat_attrition_factor = -0.1`; `supply_consumption_factor = -0.03` | way:desert |
 | `zin_tech_old_horse_lines` | The Old Horse-Lines | 40 | riding_horses, libraries | lost knowledge (Third Age), recovered through its needs; `zin_men_cavalry` defense +0.05, maximum_speed +0.05; `zin_men_knights` defense +0.05 | men |
-| `zin_tech_riding_horses` | Riding Horses | 60 | - | mounts `_0`; cavalry | men, elves, orcs, Volgan |
+| `zin_tech_riding_horses` | Riding Horses | 60 | - | mounts `_0`; cavalry | men, elves, orcs, Velkhar |
 | `zin_tech_troll_brood` | Troll Brood | 60 | - | troll gear `_0`; brutes | trolls |
 | `zin_tech_yeti_hunts` | Yeti Hunts | 60 | - | yeti gear `_0`; bands | yeti |
 | `zin_tech_camel_breeding` | Camel Breeding | 1650 | oasis_wells | `zin_men_camel_riders`; `zin_men_camel_riders` desert attack +0.1 |  |
 | `zin_tech_camel_corps` | Camel Corps | 1650 | riding_horses | camel line; camel riders | men of the East Lands and desert realms |
-| `zin_tech_ogre_pacts` | Ogre Pacts | 1650 | warband_iron | ogre gear `_0`; ogres | orcs, Volgan |
+| `zin_tech_ogre_pacts` | Ogre Pacts | 1650 | warband_iron | ogre gear `_0`; ogres | orcs, Velkhar |
 | `zin_tech_raider_mounts` | Raider Mounts | 1650 | warband_iron | orc raiders | orcs |
 | `zin_tech_steppe_breeds` | Steppe Breeds | 1700 | great_herds | mounts `_1`; `zin_men_horse_archers` |  |
 | `zin_tech_war_horses` | War Horses | 1700 | riding_horses, mail | mounts `_1`; knights | men |
@@ -554,7 +554,7 @@ New technology categories (`common/technology_tags`): `zin_cat_arms`, `zin_cat_b
 | `zin_tech_horse_archery` | Horse Archery | 1740 | war_horses, composite_bows | horse archers | men |
 | `zin_tech_salt_roads` | Salt Roads | 1750 | oasis_wells | `trade_opinion_factor = 0.1`; `local_resources_factor = 0.05` |  |
 | `zin_tech_great_studs` | Great Studs | 1751 | war_horses | mounts `_2` |  |
-| `zin_tech_kin_harness` | Kin Harness | 1752 | - (any kin tech) | all kin gear `_1` | kin peoples, orcs, Volgan |
+| `zin_tech_kin_harness` | Kin Harness | 1752 | - (any kin tech) | all kin gear `_1` | kin peoples, orcs, Velkhar |
 | `zin_tech_steppe_remounts` | Steppe Remounts | 1752 | steppe_breeds, horn_bows (all) | `attrition = -0.03`; `category_cavalry` max_organisation +5, maximum_speed +0.05 |  |
 | `zin_tech_couched_lance` | The Couched Lance | 1755 | great_studs | knights breakthrough +10%; XOR `zin_tech_light_horse` | men |
 | `zin_tech_light_horse` | Light Horse | 1755 | great_studs | `category_cavalry` maximum_speed +0.1, recon +1; XOR `zin_tech_couched_lance` | men |
@@ -599,20 +599,20 @@ New technology categories (`common/technology_tags`): `zin_cat_arms`, `zin_cat_b
 | Key | Name | Year | Requires | Unlocks / effect | Who |
 | --- | --- | ---: | --- | --- | --- |
 | `zin_tech_wardsong` | Wardsong | 10 | elven_arms | wards (elven line, piercing 50); wardsingers | elves |
-| `zin_tech_grave_binding` | Grave Binding | 15 | - | grave arms `_0`, `_1`; grave hosts | Volgan |
-| `zin_tech_nether_pacts` | Nether Pacts | 20 | - | nether arms `_0`, `_1`; Netherborn | demons, Volgan |
-| `zin_tech_anchor_stones` | The Anchor-Stones | 50 | deeper_rites | lost knowledge (Third Age), recovered through its needs; `zin_the_dead_revenant` max_organisation +5, defense +0.05 | Volgan |
+| `zin_tech_grave_binding` | Grave Binding | 15 | - | grave arms `_0`, `_1`; grave hosts | Velkhar |
+| `zin_tech_nether_pacts` | Nether Pacts | 20 | - | nether arms `_0`, `_1`; Netherborn | demons, Velkhar |
+| `zin_tech_anchor_stones` | The Anchor-Stones | 50 | deeper_rites | lost knowledge (Third Age), recovered through its needs; `zin_the_dead_revenant` max_organisation +5, defense +0.05 | Velkhar |
 | `zin_tech_field_healers` | Field Healers | 70 | - | camp gear; healers company | living peoples |
-| `zin_tech_necromantic_orders` | Necromantic Orders | 70 | grave_binding | necromancers | Volgan |
+| `zin_tech_necromantic_orders` | Necromantic Orders | 70 | grave_binding | necromancers | Velkhar |
 | `zin_tech_healers_rolls` | The Healers' Case-Rolls | 75 | field_healers, libraries | lost knowledge (Third Age), recovered through its needs; `casualty_trickleback = 0.05` | healers |
 | `zin_tech_rites_of_unbinding` | Rites of Unbinding | 90 | lantern_wards, universities | lost knowledge (Third Age), recovered through its needs; `zin_support_wardens` max_organisation +5, defense +0.1 | wardmen |
 | `zin_tech_bound_demons` | (hidden name until reveal) | 1700 | - (`zin_afrit_revealed`) | bound demons | Afrit's country; granted by the Afrit mechanic |
 | `zin_tech_lantern_wards` | Lantern Wards | 1700 | field_healers | wards `_1`; wardens company (piercing 30) | men, giants |
-| `zin_tech_deeper_rites` | Deeper Rites | 1752 | necromantic_orders | grave arms `_2`; grave host org +10 | Volgan |
+| `zin_tech_deeper_rites` | Deeper Rites | 1752 | necromantic_orders | grave arms `_2`; grave host org +10 | Velkhar |
 | `zin_tech_hunt_songs` | Songs of the Hunt | 1752 | wardsong | `zin_elves_archers` soft_attack +0.08; `zin_elves_rangers` soft_attack +0.08; `zin_sun_elves_bowmen` soft_attack +0.08; XOR `zin_tech_old_songs` | elven |
 | `zin_tech_old_songs` | The Old Songs | 1752 | wardsong | elven battalions org +5; XOR `zin_tech_hunt_songs` | elves, sun_elves |
-| `zin_tech_nether_forges` | Nether Forges | 1753 | nether_pacts | nether arms `_2` | demons, Volgan |
-| `zin_tech_grave_riders` | Grave Riders | 1754 | deeper_rites, riding_horses | grave riders | Volgan |
+| `zin_tech_nether_forges` | Nether Forges | 1753 | nether_pacts | nether arms `_2` | demons, Velkhar |
+| `zin_tech_grave_riders` | Grave Riders | 1754 | deeper_rites, riding_horses | grave riders | Velkhar |
 | `zin_tech_hallowed_arms` | Hallowed Arms | 1755 | lantern_wards; `has_global_flag = zin_zol_rising` | wards `_2` (piercing 38); arms piercing +2 via `equipment_bonus` | men, giants |
 | `zin_tech_wards_against_death` | Wards Against Death | 1757 | hallowed_arms; `zin_zol_rising` | wards `_3` (piercing 45) | men, giants |
 | `zin_tech_ward_schools` | Ward-Schools | 1770 | lantern_wards | `experience_gain_army_factor = 0.03`; `zin_support_wardens` max_organisation +5, reliability +0.05 |  |
@@ -733,7 +733,7 @@ The equipment rows are in section 3 and the sub-unit rows in sections 4.1 and 4.
 
 ### 12. Doctrines
 
-ZIN uses the doctrine system of grand doctrines, tracks and subdoctrines. All vanilla land, sea and air doctrines are replaced. The special forces subfolder holds one hidden ZIN subdoctrine, `zin_sub_hidden_special_forces` (`visible = { always = no }`), so the replaced folder is not empty (vanilla removal rule 3). Each grand doctrine has `available` and `visible` on the people (and country, for Volgan and Zol).
+ZIN uses the doctrine system of grand doctrines, tracks and subdoctrines. All vanilla land, sea and air doctrines are replaced. The special forces subfolder holds one hidden ZIN subdoctrine, `zin_sub_hidden_special_forces` (`visible = { always = no }`), so the replaced folder is not empty (vanilla removal rule 3). Each grand doctrine has `available` and `visible` on the people (and country, for Velkhar and Zol).
 
 #### 12.1 Land tracks
 
@@ -756,7 +756,7 @@ ZIN uses the doctrine system of grand doctrines, tracks and subdoctrines. All va
 | `zin_gd_warband` | Blood and Warband | orcs, trolls | `army_attack_factor = 0.10`, `land_night_attack = 0.10` | warband attack +10% / catapults +5% / ogres and trolls breakthrough +10% / `org_loss_at_low_org_factor = -0.10` |
 | `zin_gd_strength_of_the_wild` | Strength of the Wild | giants, ents, yeti | `army_defence_factor = 0.10`, `attrition = -0.10` | kin defence +10% / hurlers +10% / kin attack +10% / `dig_in_speed_factor = 0.20` |
 | `zin_gd_nether_fury` | Nether Fury | demons | `army_attack_factor = 0.10`, `army_morale_factor = 0.10` | Netherborn attack +10% / catapults +5% / Shachihata HP +10% / `breakthrough_factor = 0.10` |
-| `zin_gd_grave_muster` | The Grave Muster | Volgan | `army_org_factor = 0.10`, `casualty_trickleback = 0.10` | grave host defence +10% / trebuchets +10% / grave riders speed +10% / `org_damage_multiplier = 0.05` |
+| `zin_gd_grave_muster` | The Grave Muster | Velkhar | `army_org_factor = 0.10`, `casualty_trickleback = 0.10` | grave host defence +10% / trebuchets +10% / grave riders speed +10% / `org_damage_multiplier = 0.05` |
 | `zin_gd_deathless_tide` | The Deathless Tide | Zol | `army_org_regain = 0.15`, `attrition = -0.20` | deathless defence +10% / none / none / `planning_speed = 0.15` |
 
 XP cost 100, as vanilla. Unit-specific bonuses are written as sub-unit or category blocks in the doctrine, not as country modifiers.
@@ -765,7 +765,7 @@ XP cost 100, as vanilla. Unit-specific bonuses are written as sub-unit or catego
 
 | Track | Subdoctrines (key: theme) |
 | --- | --- |
-| Foot | `zin_sub_shield_and_spear` (defence, dig-in); `zin_sub_archer_screens` (archer soft attack, `category_zin_archers`); `zin_sub_levy_drill` (militia org, training time); `zin_sub_skirmish_lines` (speed, recon); `zin_sub_warband_rush` (attack, org loss; orcs, trolls); `zin_sub_forest_ways` (forest attack; elves); `zin_sub_grave_ranks` (grave host org; Volgan) |
+| Foot | `zin_sub_shield_and_spear` (defence, dig-in); `zin_sub_archer_screens` (archer soft attack, `category_zin_archers`); `zin_sub_levy_drill` (militia org, training time); `zin_sub_skirmish_lines` (speed, recon); `zin_sub_warband_rush` (attack, org loss; orcs, trolls); `zin_sub_forest_ways` (forest attack; elves); `zin_sub_grave_ranks` (grave host org; Velkhar) |
 | Siege | `zin_sub_siege_trains` (fort attack); `zin_sub_field_engines` (support catapults); `zin_sub_bolt_walls` (ballistae, scorpions); `zin_sub_sappers_craft` (river and fort crossing) |
 | Mounted and Kin | `zin_sub_heavy_charge` (knights); `zin_sub_raiding_riders` (speed, supply); `zin_sub_horse_archery` (horse archers); `zin_sub_kin_handling` (monster org and attack) |
 | Command | `zin_sub_war_councils` (planning); `zin_sub_hold_the_line` (defence when outnumbered: `dont_lose_dig_in_on_attack`, `recon_factor_while_entrenched`); `zin_sub_long_marches` (attrition, speed); `zin_sub_ambush_and_raid` (night, terrain); `zin_sub_dread` (dark peoples only: `org_damage_multiplier`) |
@@ -799,7 +799,7 @@ All forces are at home and at peace. Most armies have little experience: Aoaz ha
 | Goldoroth | 14 | Warbands, ogres | 0.3 | 2 galleys | Armed peace with Dondor |
 | Dondor | 10 | Brute hosts | 0.3 | 3 galleys | |
 | Mirolon | 10 | Hill and line hosts on the passes | 0.3 | 3 galleys | Watches the passes |
-| Volgan | 40 | 20 grave hosts, 10 dominion vanguards, 10 monster clans | 0.4 | 4 galleys | Low intel for others; all inside the Ember Lands |
+| Velkhar | 40 | 20 grave hosts, 10 dominion vanguards, 10 monster clans | 0.4 | 4 galleys | Low intel for others; all inside the Ember Lands |
 | Demon, Dolon, Nezer | 4 each | Netherborn hosts | 0.3 | none | |
 | Zol | 0 | None at start: the Zol spec raises hosts (template `zin_zol_deathless_host`, 10 deathless battalions) at the rising | — | 3 corsairs (black ships, P) in Zol's waters | The realm is almost empty of the living; nothing stands near another realm's border |
 | Magical Forest | 12 | Warden hosts, riders | 0.1 | none | No dragons deployed |
@@ -814,7 +814,7 @@ All forces are at home and at peace. Most armies have little experience: Aoaz ha
 
 #### 13.2 Every other country
 
-`divisions = clamp(1 + round(states × 0.6), 1, 18)`; tier B × 1.25 (rounded). Templates come from the people and region (section AI). Coastal countries get `ceil(coastal states / 2)` galleys. Equipment stockpile: 1.2 × need (Volgan 1.5). One military factory line producing the people's main arms at 50% efficiency.
+`divisions = clamp(1 + round(states × 0.6), 1, 18)`; tier B × 1.25 (rounded). Templates come from the people and region (section AI). Coastal countries get `ceil(coastal states / 2)` galleys. Equipment stockpile: 1.2 × need (Velkhar 1.5). One military factory line producing the people's main arms at 50% efficiency.
 
 #### 13.3 Technology packages
 
@@ -831,7 +831,7 @@ Every package also knows the Third Age rows of its people (their year values fal
 | Sunhot | sun_elves | elven arms, Sun Guard, torsion engines, camp up to 1700 |
 | Orcs | orc realms | warband iron, raider mounts, catapults, forged steel; Goldoroth also ogre pacts |
 | Kin | trolls, giants, ents, yeti | their kin tech, scouts; giants also mail and catapults |
-| Dominion | Volgan | grave binding, necromantic orders, nether pacts, ogre pacts, warband iron, forged steel, plate and mail, torsion engines, riding horses, camp up to 1720 |
+| Dominion | Velkhar | grave binding, necromantic orders, nether pacts, ogre pacts, warband iron, forged steel, plate and mail, torsion engines, riding horses, camp up to 1720 |
 | Nether | Demon, Dolon, Nezer | nether pacts, catapults, scouts, sappers |
 | Mistake | Zol | deathless tide 1, oared galleys, corsair craft |
 
@@ -848,7 +848,7 @@ Five Meshy models are in the game since commit `ca01fa3` (`tools/content/modules
 | `zin_men_infantry` | men levy, line infantry, heavy infantry, sea soldiers, hill companies, valley wardens (until their own models) | In game |
 | `zin_elves_warden` | all elven and Sunhot foot | In game |
 | `zin_orcs_warrior` | orc warbands, goblins (scaled 0.75), Netherborn (until their own model) | In game |
-| `zin_the_dead_revenant` | grave hosts (Volgan only) | In game |
+| `zin_the_dead_revenant` | grave hosts (Velkhar only) | In game |
 | `zin_trolls_brute` | troll brutes, ogres, giant hosts, ent groves, yeti bands (until their own models) | In game |
 
 From stage 2 every ZIN sub-unit has its own sprite (its asset id or the asset it borrows), so `units3d.mjs` also writes the generic `<asset id>_entity` for each model and keeps the people entities until the vanilla infantry sprite is gone. Zol's deathless get their own model later; they never reuse the revenant, because the vault does not tie the two kinds of dead together. Until their model exists, the deathless and the other sub-units without a model show their generated counter only, and the builder records each such fallback in the 3D report (acceptance 14).
@@ -1026,12 +1026,12 @@ All warfare content is generated by `tools/content/modules/warfare.mjs` from `to
 | Effect | Scope | What it does |
 | --- | --- | --- |
 | `zin_war_feed_deathless` | Zol | Adds `zin_mistake_power × 25` deathless bonds (capped before `zin_zol_rising`) |
-| `zin_war_grant_glo_bearer` | country | Adds the bearer equipment, the Host of the Ice template and its division led by Eindil |
+| `zin_war_grant_glo_bearer` | country | Adds the bearer equipment, the Host of the Ice template and its division led by Einar |
 | `zin_war_grant_dragons` | country | Argument `amount` (temp variable `zin_arg_amount`, flights): adds dragons (3 per flight, `zin_dragon_equipment_0`), raises `zin_dragon_flights` up to 10, grants Dragon Lore and the first air doctrine; or the timed idea `zin_war_dragon_ally` (180 days per flight) when the sky rule is none; fires `zin_war.2`. Implemented in `modules/warfare.mjs` (data `warfare_dragons.json`, constants `zin_warfare`) |
-| `zin_war_grant_volgan_presence` | Volgan | Adds the presence equipment and attaches it to Volgan's division |
-| `zin_war_remove_volgan_presence` | Volgan | Removes it everywhere |
-| `zin_war_grant_great_spirit` | Volgan | Adds one great spirit (max 3) |
-| `zin_war_grant_shachihata` | country | Adds one Shachihata (demons, Volgan) |
+| `zin_war_grant_velkhar_presence` | Velkhar | Adds the presence equipment and attaches it to Velkhar's division |
+| `zin_war_remove_velkhar_presence` | Velkhar | Removes it everywhere |
+| `zin_war_grant_great_spirit` | Velkhar | Adds one great spirit (max 3) |
+| `zin_war_grant_shachihata` | country | Adds one Shachihata (demons, Velkhar) |
 | `zin_war_build_great_wall` | global | Sets fort levels on wall states and adds `zin_war_great_wall` (used by the builder check and by world systems repairs) |
 
 ### Variables and flags
@@ -1050,7 +1050,7 @@ All warfare content is generated by `tools/content/modules/warfare.mjs` from `to
 | `zin_war.4` | "Shapes That Will Not Stay Broken": first war against Zol after `zin_zol_rising`; explains that ordinary arms cannot end the deathless |
 | `zin_war.5` | "Wards Against Death": `zin_zol_rising` opens the ward techs to men |
 | `zin_war.6` | "The Blade Is Broken": on `zin_horos_sword_broken`, swaps the bearer to the shard variant |
-| `zin_war.7` | Hidden: on `zin_volgan_body_destroyed`, removes Volgan's presence |
+| `zin_war.7` | Hidden: on `zin_velkhar_body_destroyed`, removes Velkhar's presence |
 | `zin_war.20` | Hidden monthly: grave-host strain; deathless feed (when the Zol mechanic delegates it) |
 
 `zin_war.3` is unused (§6.2).
@@ -1076,7 +1076,7 @@ All five exist in the installed `common/defines/00_defines.lua` (checked 19 Octo
 
 ### Localisation
 
-Short, plain names as in the tables. Descriptions one or two sentences. Bound demons, their tech and equipment use keys whose text is filled only after `zin_afrit_revealed` (scripted localisation shows "Unknown" before). No Afrit, Einendil, Kusven or Rush (names spec checks T1, T2).
+Short, plain names as in the tables. Descriptions one or two sentences. Bound demons, their tech and equipment use keys whose text is filled only after `zin_afrit_revealed` (scripted localisation shows "Unknown" before). No Afrit, Einendil, Kusven or the retired borrowed names (K78) (names spec checks T1, T2).
 
 ## AI
 
@@ -1103,9 +1103,9 @@ Short, plain names as in the tables. Descriptions one or two sentences. Bound de
 | `zin_ai_ents_grove` | ents | armor | 3 groves, 2 archers (men) |
 | `zin_ai_yeti_bands` | yeti | infantry | 4 bands |
 | `zin_ai_nether_host` | demons | infantry | 5 Netherborn; sappers |
-| `zin_ai_volgan_grave_host` | Volgan | infantry | 8 grave hosts, 1 ogres; necromancers |
-| `zin_ai_volgan_vanguard` | Volgan | armor | 4 Netherborn, 2 ogres, 2 orc warbands; ballistae |
-| `zin_ai_volgan_monster_clan` | Volgan | infantry | 3 ogres, 4 orc warbands, 2 goblins |
+| `zin_ai_velkhar_grave_host` | Velkhar | infantry | 8 grave hosts, 1 ogres; necromancers |
+| `zin_ai_velkhar_vanguard` | Velkhar | armor | 4 Netherborn, 2 ogres, 2 orc warbands; ballistae |
+| `zin_ai_velkhar_monster_clan` | Velkhar | infantry | 3 ogres, 4 orc warbands, 2 goblins |
 | `zin_ai_zol_deathless` | Zol | infantry | 10 deathless (the Zol spec's template `zin_zol_deathless_host`) |
 | `zin_ai_zol_crews` | Zol | marines | 6 black ship crews |
 
@@ -1114,9 +1114,9 @@ Countries next to Troll Forest, the Dark Lands or the Ember Lands add a ballista
 ### Strategy
 
 - **Peace first.** Until a contract story flag or 1 Thaw 4A 1749, the AI builds only to its starting army plus 10% (`ai_strategy = { type = ai_wanted_divisions_factor value = -50 }` in `common/ai_strategy/zin_war.txt`, enabled before 1 Thaw 4A 1749 and while no contract story flag is set). No AI declares war (the start spec's `zin_start_peace`).
-- **Role ratios** by people: men 55% infantry, 15% cavalry, 10% armor (knights), 10% artillery, 10% garrison; elves 60/25/0/15 (archers inside infantry); orcs 70/15/10/5; Volgan 50/10/25/15; Zol 100% deathless.
+- **Role ratios** by people: men 55% infantry, 15% cavalry, 10% armor (knights), 10% artillery, 10% garrison; elves 60/25/0/15 (archers inside infantry); orcs 70/15/10/5; Velkhar 50/10/25/15; Zol 100% deathless.
 - **Production.** Arms first, then bows or armour, then mounts and engines. Zol never orders deathless bonds (cannot). Elves never order dragons.
-- **Zol** keeps all divisions inside the Mistake until `zin_zol_rising` (historical path spec). **Volgan** keeps them inside the Ember Lands until `zin_volgan_marches`.
+- **Zol** keeps all divisions inside the Mistake until `zin_zol_rising` (historical path spec). **Velkhar** keeps them inside the Ember Lands until `zin_velkhar_marches`.
 - **Glo's Wave** is the Yeldenne spec's decision; its AI uses it whenever available and Zol's divisions in the target state total at least 4.
 - **Dragons.** Elven AI uses dragon flights only on close support in states it owns or borders, unless at war.
 - **Doctrines.** `ai_will_do` per grand doctrine: 10 for the people's starting doctrine, 1 for the others, 0 for unavailable ones.
@@ -1128,12 +1128,12 @@ Countries next to Troll Forest, the Dark Lands or the Ember Lands add a ballista
 1. **No vanilla left.** The staged mod defines no vanilla sub-unit, equipment, technology or doctrine key except the kept `convoy`, `train_equipment` and `motorized_equipment`, and no file of §15.2 marked "replace" or "override" loads its vanilla content (vanilla removal checks C1 and C2). The Linux run's `error.log` has no "unknown equipment", "unknown technology" or "unknown sub unit" line.
 2. **Stage 2 budget.** After the stage-2 build, the Linux run's `error.log` has at most 13 lines, all in B12; no line matches the B11 or B14 patterns of `tools/content/data/vanilla/baseline_errors.json` (check C6). C3 reports no reference to an undefined name, and C4 finds no bridge marked "remove in stage 2".
 3. **Everyone can fight.** A builder test over all 305 countries: each can recruit at least one line template from its people, research at least one technology in every folder it sees, and, if coastal, build one ship; every country has a start package.
-4. **Start constraints.** On 1 Thaw 4A 1748: no country at war; no division outside its owner's territory; Zol has no division; no `zin_glo_blade_equipment`, `zin_dragon_equipment`, `zin_volgan_presence_equipment` or `zin_shachihata_equipment` anywhere; the bound-demon tech and unit are invisible to every country (`zin_war.1` with `zin_rule_debug_checks` on, Linux run).
+4. **Start constraints.** On 1 Thaw 4A 1748: no country at war; no division outside its owner's territory; Zol has no division; no `zin_glo_blade_equipment`, `zin_dragon_equipment`, `zin_velkhar_presence_equipment` or `zin_shachihata_equipment` anywhere; the bound-demon tech and unit are invisible to every country (`zin_war.1` with `zin_rule_debug_checks` on, Linux run).
 5. **Secret.** Names spec check T2 finds no "Afrit" or Deliverer-as-demon text in any warfare localisation reachable before `zin_afrit_revealed`.
 6. **Deathless invariant.** An offline calculator in the builder tests computes division piercing for the best template of every people at tech years 1748, 1755, 1760, 1775 and 1790: every ratio against the deathless armour stays below 0.5; with the bearer of Glo it is at least 1.0.
 7. **Deathless in play.** A scenario test (HOI4 Agent Tools scenario tester, then the Linux run): an Aenor host of 10 divisions against 8 deathless divisions for 60 days leaves the deathless with at least 85% strength; one Glo's Wave (Yeldenne spec, later wave) removes at least 50% of the strength in its state.
 8. **Research years.** Every tech's `start_year` is between 1500 and 1790; no starting tech shows an ahead-of-time penalty; a 1750 tech researched in 1748 shows one (Linux run).
-9. **Doctrines.** Each people sees at least one land grand doctrine; only Zol sees the Deathless Tide; only Volgan sees the Grave Muster (builder test on `visible` and `available`).
+9. **Doctrines.** Each people sees at least one land grand doctrine; only Zol sees the Deathless Tide; only Velkhar sees the Grave Muster (builder test on `visible` and `available`).
 10. **Navy and the sea.** A West Lands naval invasion plan to Aenor's coast is invalid without `zin_tech_deep_water_hulls` and valid with it (Linux run).
 11. **Skies rule.** With `dragons_only` (default), no griffin unit or tech is visible and a granted dragon wing can be deployed; with `none`, no air sub-unit, air tech or scorpion is visible; with `beasts`, Aenor can build griffins (Linux run, one start per option).
 12. **Great Wall.** Every `zin_is_site_great_wall` state has forts at level 5 or more on the Aenor side and the `zin_war_great_wall` modifier (builder test on the staged states and the startup effect).
@@ -1143,7 +1143,7 @@ Countries next to Troll Forest, the Dark Lands or the Ember Lands add a ballista
 16. **Script enums.** Every ZIN archetype named in an `equipment_bonus` is listed in `script_enum_equipment_bonus_type` (builder test).
 17. **Resources.** Every equipment cost uses only the six non-Grain resources, and Timber, Horses and Essence each have a consumer (V2; economy acceptance 8).
 18. **Crash tests.** The Aenor start (R1) and the eight L1 start cases do not crash with the stage-2 build (vanilla removal rule 8).
-19. **Story templates and ids.** Every template of §4.9a is valid (its sub-units exist; its people may use them); `zin_abyss_folk` is recruitable by no country and is created only by the Volgan mechanic's spawn; no sub-unit id of this spec equals a focus or spirit id of any tree (decision F3; the build fails on a collision); `zin_rule_skies` sits in `RULE_GROUP_ZIN` with `dragons_only` as its default (builder test).
+19. **Story templates and ids.** Every template of §4.9a is valid (its sub-units exist; its people may use them); `zin_abyss_folk` is recruitable by no country and is created only by the Velkhar mechanic's spawn; no sub-unit id of this spec equals a focus or spirit id of any tree (decision F3; the build fails on a collision); `zin_rule_skies` sits in `RULE_GROUP_ZIN` with `dragons_only` as its default (builder test).
 
 ## Open questions
 
@@ -1151,10 +1151,10 @@ All proceed on the labelled proposal; the owner's answers go to [OPEN_QUESTIONS.
 
 1. **The sky.** Dragons only, griffins under a rule, or no air at all? **Proposal, in use:** dragons only by default; griffins under `beasts`.
 2. **Orc mounts.** What, if anything, do orc raiders ride? **Proposal, in use:** unnamed "mounts" (the raider line uses the generic mounts equipment).
-3. **Dragons and the dark.** May Volgan receive dragons in the Fourth Age? **Proposal, in use:** no route (magic spec).
+3. **Dragons and the dark.** May Velkhar receive dragons in the Fourth Age? **Proposal, in use:** no route (magic spec).
 4. **Gunpowder.** **Owner decision K19 (24 October 2026):** gunpowder weapons are common in some realms, and the ruleset carries black-powder equipment for them (the realms are the roster's `gunpowder` list). **Implemented (second error pass, 25 October 2026; design proposed, section 11.8):** bombards and hand-guns, their sub-units and nine technologies, open only to realms with the country flag `zin_gunpowder` (set in the history of the roster's black-powder realms, and given by the delving holds' `powder_offered` event to a realm that buys their powder). Open: whether other routes spread powder (owner question).
 5. **Glo after the sword.** **Proposal, in use:** a reduced bearer (piercing 120) after `zin_horos_sword_broken`, as gameplay only.
-6. **Two kinds of dead.** **Proposal, in use:** Volgan's grave hosts and Zol's deathless are separate unit families with separate models and equipment, and no stated relation.
+6. **Two kinds of dead.** **Proposal, in use:** Velkhar's grave hosts and Zol's deathless are separate unit families with separate models and equipment, and no stated relation.
 7. **Dwarves.** **Proposal, in use:** no dwarven units until the lore places them (owner short list 12).
 8. **Weapon references.** **Proposal, in use:** models stay weapon-free until the owner approves separate weapon-only reference images.
 9. **Unit sound.** **Proposal, in use:** ZIN units use the engine's generic sound events by name (no audio file is copied or shipped) until the builder's synthesised unit sounds are accepted (A9: sound is synthesised in code from ZIN-written recipes; no samples, library or AI audio; [music and sound](../08_art_and_assets/04_music_and_sound.md)).
@@ -1178,6 +1178,6 @@ Settled: Zol's commanders are numbered hosts (S4); dragons use the air layer (S6
 - [Diplomacy](03_diplomacy_and_factions.md): factions, autonomy, intelligence, occupation, peace and scorer replacements in the same build.
 - [Magic and world systems](04_magic_and_world_systems.md): dragons, the Great Wall's life, the deathless rules, Ember Lands storms.
 - [Historical path and AI](06_historical_path_and_ai.md): war timing, peace-first AI.
-- [Shared contract](../04_mechanics/00_shared_contract.md) and the mechanics specs: Zol (`zin_mistake_power`, hosts, manifestation), Volgan (`zin_dominion_strength`, presence), Afrit (bound demons, corrupted dragons), Eindil's journey (bearer of Glo, the dragon, `zin_eindil_bearer_of_glo`), [Yeldenne and Glo](../04_mechanics/yeldenne_and_glo.md) (Glo's Wave), Western Crossing.
+- [Shared contract](../04_mechanics/00_shared_contract.md) and the mechanics specs: Zol (`zin_mistake_power`, hosts, manifestation), Velkhar (`zin_dominion_strength`, presence), Afrit (bound demons, corrupted dragons), Einar's journey (bearer of Glo, the dragon, `zin_einar_bearer_of_glo`), [Yeldenne and Glo](../04_mechanics/yeldenne_and_glo.md) (Glo's Wave), Western Crossing.
 - [Focus tree format](../05_focus_trees/00_format_and_compiler.md): research bonuses use the new tech categories; equipment effects use ZIN archetypes.
 - 07_interface: technology folder and doctrine GUIs. 08_art_and_assets: icons, counters, 3D pipeline, music (the song lists). 09_validation: Linux run and offline checks.

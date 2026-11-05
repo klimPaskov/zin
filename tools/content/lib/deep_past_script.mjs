@@ -572,16 +572,16 @@ export function deepScripts(D, P) {
       'set_global_flag = zin_deep_treaty_closed', tell(t.ALR, 63), tell(t.ELD, 63),
       IF(gflag('zin_deep_treaty_held'), 'clr_global_flag = zin_deep_treaty_held', B('var:global.zin_deep_treaty_holder', 'clr_country_flag = zin_deep_bridge_treaty'))),
     IF(L(exists(t.ALR), to(t.ALR, flag('zin_east_coalition_member'), NOT(flag('zin_deep_joined_coalition')))), to(t.ALR, 'set_country_flag = zin_deep_joined_coalition')),
-    '# The diadem worn: the envoy from Nafeher, the tribute war goals, and the fall when Volgan\'s body is destroyed.',
+    '# The diadem worn: the envoy from Nafeher, the tribute war goals, and the fall when Velkhar\'s body is destroyed.',
     IF(L('has_variable = global.zin_deep_diadem_wearer', B('var:global.zin_deep_diadem_wearer', 'exists = yes', flag('zin_deep_diadem_worn'), NOT(flag('zin_deep_envoy_came'))),
-      OR(gflag('zin_volgan_marches'), `check_variable = { global.zin_gathering_dark > ${N.tribute_dark} }`), exists(t.PUV)),
+      OR(gflag('zin_velkhar_marches'), `check_variable = { global.zin_gathering_dark > ${N.tribute_dark} }`), exists(t.PUV)),
       B('var:global.zin_deep_diadem_wearer', 'set_country_flag = zin_deep_envoy_came'), to(t.PUV, B('var:global.zin_deep_diadem_wearer', ev(105)))),
     IF(L('has_variable = global.zin_deep_diadem_wearer', exists(t.PUV), exists(t.AEN), to(t.PUV, `has_war_with = ${t.AEN}`)),
       B('var:global.zin_deep_diadem_wearer', IF(L('exists = yes', flag('zin_deep_old_tribute')),
         [t.HER, t.NOL].map(x => IF(L(exists(x), NOT(`has_war_with = ${x}`), NOT(flag(`zin_deep_tribute_goal_${x}`))), `set_country_flag = zin_deep_tribute_goal_${x}`, `create_wargoal = { type = puppet_wargoal_focus target = ${x} }`))))),
     IF(L('has_variable = global.zin_deep_diadem_wearer', exists(t.PUV), exists(t.AEN), to(t.PUV, `NOT = { has_war_with = ${t.AEN} }`)),
       B('var:global.zin_deep_diadem_wearer', [t.HER, t.NOL].map(x => IF(flag(`zin_deep_tribute_goal_${x}`), `clr_country_flag = zin_deep_tribute_goal_${x}`)))),
-    IF(L('has_variable = global.zin_deep_diadem_wearer', gflag('zin_volgan_body_destroyed'), NOT(gflag('zin_deep_kalioth_fallen')), B('var:global.zin_deep_diadem_wearer', 'exists = yes', flag('zin_deep_old_tribute'))),
+    IF(L('has_variable = global.zin_deep_diadem_wearer', gflag('zin_velkhar_body_destroyed'), NOT(gflag('zin_deep_kalioth_fallen')), B('var:global.zin_deep_diadem_wearer', 'exists = yes', flag('zin_deep_old_tribute'))),
       'set_global_flag = zin_deep_kalioth_fallen', B('var:global.zin_deep_diadem_wearer', 'zin_deep_kalioth_falls = yes')),
     '# The Sea-Door: while it stands open, the deep may wake; once awake it spreads one state step a month until the door is sealed.',
     IF(L(gflag('zin_deep_door_open'), NOT(gflag('zin_deep_deep_awake')), B('var:global.zin_deep_door_opener', 'exists = yes')),
@@ -616,7 +616,7 @@ export function deepScripts(D, P) {
     'set_global_flag = zin_deep_deep_awake', 'clear_array = global.zin_deep_awake_states',
     B('capital_scope', 'set_state_flag = zin_deep_awake', 'add_dynamic_modifier = { modifier = zin_deep_the_deep_awake }', 'add_to_array = { global.zin_deep_awake_states = THIS }'),
     'activate_mission = zin_deep_seal_the_door', ev(170), holds.map(h => IF(L(exists(h), NOT(`tag = ${h}`)), to(h, ev(170)))));
-  E.zin_deep_kalioth_falls = L('# Scope: the wearer who paid the Old Tribute when Volgan\'s body is destroyed (zin_deep.108): the mine-lords rise, the crown\'s claims are lost.',
+  E.zin_deep_kalioth_falls = L('# Scope: the wearer who paid the Old Tribute when Velkhar\'s body is destroyed (zin_deep.108): the mine-lords rise, the crown\'s claims are lost.',
     'save_event_target_as = zin_deep_claimant', unclaimAll('zin_deep_plutondo_valley_states'), unclaimAll('zin_deep_miaed_passes_states'), unclaimAll('zin_deep_pornivior_road_states'),
     IF('has_idea = zin_deep_relic_diadem', 'remove_ideas = zin_deep_relic_diadem'), IF('has_idea = zin_deep_kalioth_crown_spirit', 'remove_ideas = zin_deep_kalioth_crown_spirit'),
     IF(flag('zin_deep_kalioth_crown'), 'drop_cosmetic_tag = yes', 'clr_country_flag = zin_deep_kalioth_crown'), 'clr_country_flag = zin_deep_diadem_worn',
@@ -639,7 +639,7 @@ export function deepScripts(D, P) {
     ['zin_ach_mothers_moot', tagIs(t.CUR, t.BLO), L(flag('zin_deep_moot_of_mothers'), NOT(gflag('zin_deep_river_names_spoken')), NOT(gflag('zin_deep_moot_took_parim')))],
     ['zin_ach_bridge_without_war', `original_tag = ${t.ALR}`, L(flag('zin_deep_bridge_kingdom'), NOT(flag('zin_deep_joined_coalition')), `date < ${N.ach_by_year}.1.1`)],
     ['zin_ach_diadem_melted', `original_tag = ${t.ERC}`, L(flag('zin_deep_melted_by_me'), gflag('zin_eastern_invasion'), `date > ${N.ach_by_year - 1}.12.31`, 'has_capitulated = no')],
-    ['zin_ach_kalioth_restored', `original_tag = ${t.ERC}`, L(flag('zin_deep_kalioth_crown'), flag('zin_deep_old_tribute'), gflag('zin_volgan_body_destroyed'), NOT(gflag('zin_deep_kalioth_fallen')))],
+    ['zin_ach_kalioth_restored', `original_tag = ${t.ERC}`, L(flag('zin_deep_kalioth_crown'), flag('zin_deep_old_tribute'), gflag('zin_velkhar_body_destroyed'), NOT(gflag('zin_deep_kalioth_fallen')))],
     ['zin_ach_sea_is_the_seal', tagIs(holds), L(gflag('zin_deep_deep_king_chosen'), gflag('zin_deep_sea_sealed'), holds.map(exists), `date > ${N.ach_by_year - 1}.12.31`)],
     ['zin_ach_what_knocks', tagIs(holds), L(flag('zin_deep_deep_king'), flag('zin_deep_resealed_by_me'), NOT(gflag('zin_deep_deep_crisis')))],
     ['zin_ach_square_relit', tagIs(t.ADE, t.NND), L(flag('zin_deep_sea_roads'), flag('zin_deep_square_relit_by_me'), NOT(gflag('zin_deep_breath_ever')))],
@@ -760,11 +760,11 @@ export function deepEvents(D, P) {
     { ai: { base: 30, mods: [['add', 40, 'has_government = fascism'], ['factor', 0, 'has_war_with = FROM']] },
       effect: [`add_equipment_to_stockpile = { type = convoy amount = -${N.tribute_convoys} }`, `add_equipment_to_stockpile = { type = zin_arms_equipment amount = -${N.tribute_equipment} }`, 'set_country_flag = zin_deep_old_tribute', 'FROM = { country_event = { id = zin_deep.106 } }'] },
     { ai: { base: 70, mods: [['factor', 0.3, 'has_government = fascism']] }, effect: [opin('FROM', 'ROOT', 'zin_opinion_tribute_refused'), 'FROM = { country_event = { id = zin_deep.106 } }'] }]);
-  e(106, 'generic_war', 'zin_deep.105 (the answer, to Volgan\'s realm)', [ok(1)], { descIf: ['FROM = { has_country_flag = zin_deep_old_tribute }'] });
+  e(106, 'generic_war', 'zin_deep.105 (the answer, to Velkhar\'s realm)', [ok(1)], { descIf: ['FROM = { has_country_flag = zin_deep_old_tribute }'] });
   e(107, 'generic_court', 'zin_deep_demand_old_tribute (to the holder of a Kalioth land)', [
     { ai: { base: 30, mods: [['add', 40, 'FROM = { num_divisions > 30 }']] }, effect: [`add_political_power = -${N.tribute_paid_pp}`, `FROM = { add_political_power = ${N.tribute_paid_pp} }`] },
     { ai: 70, effect: ['FROM = { create_wargoal = { type = puppet_wargoal_focus target = ROOT } }'] }], { gate: ['Rhabtarkia'] });
-  e(108, 'volgan_broken', 'zin_deep_kalioth_falls (the wearer, when Volgan\'s body is destroyed)', [ok(1)], { requires: ['zin_volgan_body_destroyed'] });
+  e(108, 'velkhar_broken', 'zin_deep_kalioth_falls (the wearer, when Velkhar\'s body is destroyed)', [ok(1)], { requires: ['zin_velkhar_body_destroyed'] });
   e(109, 'generic_court', 'zin_deep_kalioth_crown (Erco and its neighbours)', [ok(1)], { gate: ['Rhabtarkia'] });
   e(110, 'generic_wilds', 'zin_deep_glacier_road (Erco\'s focus The Glacier Road)', [ok(1, ['army_experience = 10'])]);
   // Sea-Doors

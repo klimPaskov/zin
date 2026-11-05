@@ -116,7 +116,7 @@ zin_dark_date_clash_historical = {
 zin_goldoroth_war_open = {
 	OR = {
 		has_global_flag = zin_war_of_last_crowns
-		has_global_flag = zin_volgan_marches
+		has_global_flag = zin_velkhar_marches
 		GOL = { has_war = yes }
 		AND = {
 			zin_dark_date_defiance_cb = yes
@@ -137,7 +137,7 @@ zin_goldoroth_war_open = {
 zin_goldoroth_may_war_dondor = {
 	OR = {
 		has_global_flag = zin_war_of_last_crowns
-		has_global_flag = zin_volgan_marches
+		has_global_flag = zin_velkhar_marches
 		GOL = { has_dynamic_modifier = { modifier = zin_cb_orc_raids scope = DND } }
 	}
 	NOT = { has_global_flag = zin_dark_truce_against_dead }
@@ -192,7 +192,7 @@ zin_dark_rule_sworn = {
 	original_tag = GOL
 	is_ai = yes
 	OR = {
-		zin_rules_ai_branch_goldoroth_sworn_to_volgan = yes
+		zin_rules_ai_branch_goldoroth_sworn_to_velkhar = yes
 		AND = {
 			zin_rules_ai_random_goldoroth = yes
 			check_variable = { global.zin_dark_rule_roll = 2 }
@@ -255,7 +255,7 @@ zin_dark_shore_barred = {
 
 zin_dark_moot_eligible = {
 	zin_dark_is_free_hold = yes
-	check_variable = { zin_volgan_pact < 2.01 }
+	check_variable = { zin_velkhar_pact < 2.01 }
 	NOT = { is_in_faction_with = PUV }
 }
 

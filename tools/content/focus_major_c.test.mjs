@@ -1,4 +1,4 @@
-// Tests of the tier A trees of content wave C: Noris, Stabilo, Volgan, Worshipdom and Zol
+// Tests of the tier A trees of content wave C: Noris, Stabilo, Velkhar, Worshipdom and Zol
 // (docs/design/focus/<tree>.json, docs/design/stage2/focus_major_c.md). They compile the real tree files through the
 // focus compiler's check API without writing anything, and compare the data with the spec tables.
 //   node --test tools/content/focus_major_c.test.mjs
@@ -18,7 +18,7 @@ import { buildFocusMajorC, DYNAMIC_MODIFIERS, dynamicModifierText } from './modu
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const ZIN = path.resolve(here, '../..');
-const TREES = { noris: { n: 112, spirits: 22 }, stabilo: { n: 111, spirits: 22 }, volgan: { n: 114, spirits: 36 }, worshipdom: { n: 116, spirits: 24 }, zol: { n: 97, spirits: 24 } };
+const TREES = { noris: { n: 112, spirits: 22 }, stabilo: { n: 111, spirits: 22 }, velkhar: { n: 114, spirits: 36 }, worshipdom: { n: 116, spirits: 24 }, zol: { n: 97, spirits: 24 } };
 const IDS = Object.keys(TREES);
 const json = async f => JSON.parse(await readFile(f, 'utf8'));
 const DATA = {};
@@ -109,7 +109,7 @@ for (const id of IDS) {
       const hits = findBanned(shown, banned);
       assert.deepEqual(hits.map(h => h.word), [], `${k}: ${v}`);
       assert(!/lorem|todo|tbd|placeholder|xxx/i.test(shown), `${k} placeholder`);
-      assert(!/Eindil|Einendil|Kusven|\bRush\b|Sunhot/.test(shown), `${k} names a withheld or retired name`);
+      assert(!/Einar|Einendil|Kusven|\bRush\b|Sunhot/.test(shown), `${k} names a withheld or retired name`);
       assert(!/ō/.test(shown), `${k} has o-macron`);
     }
   });
@@ -129,18 +129,18 @@ for (const id of IDS) {
       if (f.available?.length) return true;
       return (f.prerequisite ?? []).flat().some(p => gated(byKey.get(p), seen));
     };
-    const war = e => e.wargoal || e.claims_on || e.cores_on || e.annex || e.puppet || (e.call && /grant_(free|high_king)_cb|claim_(rift|road)|wargoal|strike_volgan/.test(e.call));
+    const war = e => e.wargoal || e.claims_on || e.cores_on || e.annex || e.puppet || (e.call && /grant_(free|high_king)_cb|claim_(rift|road)|wargoal|strike_velkhar/.test(e.call));
     const hit = [];
     const walk = (list, f) => (list ?? []).forEach(e => { if (war(e)) hit.push(f); if (e.if) { walk(e.if.then, f); walk(e.if.else, f); } if (e.for_country) walk(e.for_country.effects, f); });
     for (const f of tree.focuses) walk(f.effects, f);
-    // Volgan's one peace-time claim is the Old Claim on Mirolon (spec: "old_claim is the only claim"); the march claim needs the Mirolon war.
-    const allowed = new Set(id === 'volgan' ? ['old_claim'] : []);
+    // Velkhar's one peace-time claim is the Old Claim on Mirolon (spec: "old_claim is the only claim"); the march claim needs the Mirolon war.
+    const allowed = new Set(id === 'velkhar' ? ['old_claim'] : []);
     for (const f of hit) assert(allowed.has(f.key) || gated(f), `${f.key} reaches a war effect with no gate`);
   });
 }
 
 test('Every first focus of the spec order is available on day one and opens the right branch', () => {
-  const first = { noris: 'desert_throne', stabilo: 'the_merchant_houses', volgan: 'court_of_nafeher', worshipdom: 'zilin_hermitage', zol: 'silence_of_the_north' };
+  const first = { noris: 'desert_throne', stabilo: 'the_merchant_houses', velkhar: 'court_of_nafeher', worshipdom: 'zilin_hermitage', zol: 'silence_of_the_north' };
   for (const [id, key] of Object.entries(first)) {
     const f = focusOf(DATA, id, key);
     assert.equal(f.prerequisite, undefined);
@@ -173,14 +173,14 @@ test('Stabilo: the Reckoning, three routes, the ledger events 30 to 33 and the s
   assert.equal(DATA.stabilo.spirits.credit.icon, 'scroll_sealed');
 });
 
-test('Volgan: the exclusive pairs, exactly the raw blocks the spec allows and the war gate', () => {
+test('Velkhar: the exclusive pairs, exactly the raw blocks the spec allows and the war gate', () => {
   const pairs = [['break_the_veil', 'wait_for_the_storm'], ['rule_through_orders', 'rule_through_warlords'], ['bargain_with_the_king', 'bend_the_nether'], ['dead_garrison', 'client_crown_of_mirolon'], ['dead_against_dead', 'leave_north_to_its_dead'], ['hold_the_ember_lands', 'host_fights_on']];
-  for (const [a, b] of pairs) { assert.deepEqual(focusOf(DATA, 'volgan', a).mutually_exclusive, [b]); assert.deepEqual(focusOf(DATA, 'volgan', b).mutually_exclusive, [a]); }
-  assert.deepEqual(focusOf(DATA, 'volgan', 'silent_throne').allow_branch, [{ global_flag: 'zin_volgan_body_destroyed' }]);
-  assert.deepEqual(focusOf(DATA, 'volgan', 'silent_throne').available, [{ global_flag: 'zin_volgan_body_destroyed' }]);
-  assert.equal(DATA.volgan.events.what_remains.picture, 'volgan_broken');
-  assert(JSON.stringify(focusOf(DATA, 'volgan', 'what_remains').available).includes('zin_volgan_body_destroyed'), 'gated picture is used only behind its flag');
-  assert(JSON.stringify(focusOf(DATA, 'volgan', 'ash_mines').effects).includes('add_resource'));
+  for (const [a, b] of pairs) { assert.deepEqual(focusOf(DATA, 'velkhar', a).mutually_exclusive, [b]); assert.deepEqual(focusOf(DATA, 'velkhar', b).mutually_exclusive, [a]); }
+  assert.deepEqual(focusOf(DATA, 'velkhar', 'silent_throne').allow_branch, [{ global_flag: 'zin_velkhar_body_destroyed' }]);
+  assert.deepEqual(focusOf(DATA, 'velkhar', 'silent_throne').available, [{ global_flag: 'zin_velkhar_body_destroyed' }]);
+  assert.equal(DATA.velkhar.events.what_remains.picture, 'velkhar_broken');
+  assert(JSON.stringify(focusOf(DATA, 'velkhar', 'what_remains').available).includes('zin_velkhar_body_destroyed'), 'gated picture is used only behind its flag');
+  assert(JSON.stringify(focusOf(DATA, 'velkhar', 'ash_mines').effects).includes('add_resource'));
 });
 
 test('Zol: the three route focuses, the gate on every war focus and the Sodoloro spelling', () => {
@@ -207,11 +207,11 @@ test('Worshipdom: two faces, secrecy of the public face and the faces table', ()
     const face = FACES[f.key];
     assert(face.name_public && face.name_true && face.desc_public && face.desc_true);
   }
-  const SECRET = /\b(afrit|hidden council|demons?|murder\w*|poison\w*|plots?|eindil|regicide|assassin\w*)\b/i;
+  const SECRET = /\b(afrit|hidden council|demons?|murder\w*|poison\w*|plots?|einar|regicide|assassin\w*)\b/i;
   for (const [k, f] of Object.entries(FACES)) {
     for (const t of [f.name_public, f.desc_public]) assert(!SECRET.test(t), `${k} public face: ${t}`);
     for (const t of [f.name_public, f.name_true, f.desc_public, f.desc_true]) assert.deepEqual(findBanned(t, banned).map(h => h.word), [], `${k}: ${t}`);
-    assert(!/Eindil/.test(f.desc_true));
+    assert(!/Einar/.test(f.desc_true));
   }
   for (const f of tree.focuses.filter(g => !g.name.startsWith('[zin_wsd_'))) assert(!SECRET.test(`${f.name} ${f.desc}`), `${f.key} is single-face and must be mask-safe`);
   for (const [k, s] of Object.entries(tree.spirits)) assert(!SECRET.test(`${s.name} ${s.desc}`), `spirit ${k}`);
@@ -234,8 +234,8 @@ test('Worshipdom: two faces, secrecy of the public face and the faces table', ()
   assert(!base.problems.some(p => /secret_/.test(p.code)));
 });
 
-test('No public text of any of the five trees names Afrit, the Hidden Council or Eindil', () => {
-  for (const id of IDS) for (const [k, v] of Object.entries(compiled[id].loc)) assert(!/Afrit|Hidden Council|Eindil/.test(v), `${id} ${k}`);
+test('No public text of any of the five trees names Afrit, the Hidden Council or Einar', () => {
+  for (const id of IDS) for (const [k, v] of Object.entries(compiled[id].loc)) assert(!/Afrit|Hidden Council|Einar/.test(v), `${id} ${k}`);
 });
 
 test('No focus name equals a name of the installed game\'s focus localisation', async () => {
@@ -283,7 +283,7 @@ test('Fails: an unknown scripted trigger, a duplicate key, a missing prerequisit
   assert(codes(a).includes('trigger_unresolved'));
   a = await analyse(r => { r.zol.focuses.push({ ...focusOf(r, 'zol', 'servants_unseen'), y: 20 }); });
   assert(codes(a).includes('duplicate_key'));
-  a = await analyse(r => { focusOf(r, 'volgan', 'ash_mines').prerequisite = [['no_such_focus']]; });
+  a = await analyse(r => { focusOf(r, 'velkhar', 'ash_mines').prerequisite = [['no_such_focus']]; });
   assert(codes(a).includes('prerequisite_missing'));
   a = await analyse(r => { focusOf(r, 'stabilo', 'ledger_of_the_east').effects.push({ event: 'zin_east.9999' }); });
   assert(codes(a).includes('event_unresolved'));
@@ -296,7 +296,7 @@ test('Fails: a spirit equal to a focus key, an unknown modifier, an unknown icon
   assert(codes(a).includes('key_collision'));
   a = await analyse(r => { r.zol.spirits.veiled_service.modifier = { no_such_modifier_at_all: 1 }; });
   assert(codes(a).includes('modifier_unknown'));
-  a = await analyse(r => { focusOf(r, 'volgan', 'ash_mines').icon = 'no_such_icon'; });
+  a = await analyse(r => { focusOf(r, 'velkhar', 'ash_mines').icon = 'no_such_icon'; });
   assert(codes(a).includes('icon_unknown'));
   a = await analyse(r => { focusOf(r, 'stabilo', 'west_to_alerhia').effects.push({ for_country: { country: 'Nowhere Land', effects: [] } }); });
   assert(a.problems.some(p => p.code === 'schema'));
@@ -329,7 +329,7 @@ test('Fails: a war goal before the gate is caught by the scan, and the scan pass
   focusOf({ noris: tree }, 'noris', 'salt_road').effects.push({ wargoal: { target: 'Stabilo', type: 'annex_everything' } });
   const f = tree.focuses.find(g => g.key === 'salt_road');
   assert(f.effects.some(e => e.wargoal) && !f.available);
-  for (const id of IDS) assert(!JSON.stringify(DATA[id]).includes('"wargoal"') || id === 'volgan' || id === 'zol' || id === 'worshipdom');
+  for (const id of IDS) assert(!JSON.stringify(DATA[id]).includes('"wargoal"') || id === 'velkhar' || id === 'zol' || id === 'worshipdom');
 });
 
 // ------------------------------------------------------------------------------------------------ dynamic modifiers

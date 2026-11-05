@@ -1,4 +1,4 @@
-// Tests for the mechanic story events (modules/events_mech.mjs) and the soft-lock fixes of the Afrit, Aenor and Eindil slices
+// Tests for the mechanic story events (modules/events_mech.mjs) and the soft-lock fixes of the Afrit, Aenor and Einar slices
 // (docs/design/alternate_history.md: SL-04 to SL-11, SL-18, SL-20, SL-21, SL-25, SL-28, SL-30 to SL-33, SL-35, SL-37). They build the
 // court mechanics, the journey and the story events into one Staged and read the generated script.
 // Run: node --test tools/content/events_mech.test.mjs
@@ -14,7 +14,7 @@ import { buildAenor } from './modules/mech_aenor.mjs';
 import { buildAfrit } from './modules/mech_afrit.mjs';
 import { buildZol } from './modules/mech_zol.mjs';
 import { buildYeldenneGlo } from './modules/mech_yeldenne.mjs';
-import { buildEindilJourney } from './modules/mech_eindil.mjs';
+import { buildEinarJourney } from './modules/mech_einar.mjs';
 import { buildEventsMech, loadMechEvents, renderMechEvents, structureProblems, textProblems, aiFromVariable, definedEventIds } from './modules/events_mech.mjs';
 import { loadPictures, loadWorldData, eventsOf } from './modules/events_world.mjs';
 
@@ -28,7 +28,7 @@ const aenor = await buildAenor(staged, { countries });
 const afrit = await buildAfrit(staged, { countries });
 await buildZol(staged, { countries });
 await buildYeldenneGlo(staged, { countries });
-await buildEindilJourney(staged, { countries, eindil: { hostFlag: false } });
+await buildEinarJourney(staged, { countries, einar: { hostFlag: false } });
 const story = await buildEventsMech(staged, { countries });
 const text = rel => staged.files.get(rel).toString('utf8');
 const strip = t => t.replace(/#.*$/gm, '');
@@ -36,7 +36,7 @@ const all = [...staged.files].filter(([k]) => /\.(txt)$/.test(k)).map(([, v]) =>
 const block = (t, name) => { const i = t.indexOf(`${name} = {`); assert(i >= 0, `${name} is defined`); let d = 0, j = t.indexOf('{', i); for (; j < t.length; j++) { if (t[j] === '{') d++; else if (t[j] === '}' && --d === 0) break; } return t.slice(i, j + 1); };
 const effects = strip(text('common/scripted_effects/zin_afrit.txt')), triggers = strip(text('common/scripted_triggers/zin_afrit.txt'));
 const aenorFx = strip(text('common/scripted_effects/zin_aenor_court.txt'));
-const eindilTr = strip(text('common/scripted_triggers/zin_eindil.txt')), eindilFx = strip(text('common/scripted_effects/zin_eindil.txt'));
+const einarTr = strip(text('common/scripted_triggers/zin_einar.txt')), einarFx = strip(text('common/scripted_effects/zin_einar.txt'));
 const sets = await loadMechEvents();
 const pictures = await loadPictures();
 
@@ -88,7 +88,7 @@ test('Negative: the checks catch a historical first option, a gated picture, a h
   const bad = [{ namespace: 'zin_afrit', events: [
     { id: 900, kind: 'country', checkpoint: 1, title: 'T', desc: 'D', picture: 'unmasking', fired_by: 'x', options: [{ text: 'A', hist: true, ai: 1 }, { text: 'B', ai: 1 }] },
     { id: 901, kind: 'news', title: 'T', desc: 'D', picture: 'council_chamber', fired_by: 'x', options: [{ text: 'A', ai: 1 }] },
-    { id: 902, kind: 'news', title: 'Afrit Is Here', desc: 'Eindil came, and Edvoid.', picture: 'generic_court', fired_by: 'x', options: [{ text: 'A', ai: 1 }] },
+    { id: 902, kind: 'news', title: 'Afrit Is Here', desc: 'Einar came, and Edvoid.', picture: 'generic_court', fired_by: 'x', options: [{ text: 'A', ai: 1 }] },
   ] }];
   const s = structureProblems(bad, pictures).join('\n');
   assert.match(s, /zin_afrit.900: a checkpoint event lists its non-committal option first/);
@@ -96,7 +96,7 @@ test('Negative: the checks catch a historical first option, a gated picture, a h
   assert.match(s, /zin_afrit.901: picture council_chamber is for the hub's private events/);
   const t = (await textProblems(bad)).join('\n');
   assert.match(t, /zin_afrit.902.t: names the secret/);
-  assert.match(t, /zin_afrit.902.desc: names the heir before zin_eindil_named/);
+  assert.match(t, /zin_afrit.902.desc: names the heir before zin_einar_named/);
   assert.match(t, /zin_afrit.902.desc: a sealed or superseded name \(Edvoid\)/);
   assert.deepEqual(structureProblems(sets, pictures), []);
   assert.deepEqual(await textProblems(sets), []);
@@ -133,11 +133,11 @@ test('SL-05, O2, K59 (Q-66): zin_afrit_die is called by the news zin_afrit.75 an
   const i = t.indexOf('id = zin_afrit.75');
   assert(i > 0 && t.indexOf('zin_afrit_die = yes') > i && t.indexOf('zin_afrit_die = yes') < t.indexOf('id = zin_afrit.76'));
   for (const n of [1, 2, 3, 4]) assert(t.includes(`set_temp_variable = { zin_arg_stage = ${n} }`), `stage ${n}`);
-  assert(t.includes('country_event = { id = zin_eindil.124 }') && t.includes('country_event = { id = zin_eindil.127 }'));
+  assert(t.includes('country_event = { id = zin_einar.124 }') && t.includes('country_event = { id = zin_einar.127 }'));
 });
 
 test('SL-06: the palace gate reads the Afrit trigger, never a flag of its name', () => {
-  assert.match(block(eindilTr, 'zin_eindil_ready_11'), /zin_afrit_holds_parim = yes/);
+  assert.match(block(einarTr, 'zin_einar_ready_11'), /zin_afrit_holds_parim = yes/);
   assert(!/has_global_flag = zin_afrit_holds_parim/.test(all));
 });
 
@@ -146,7 +146,7 @@ test('SL-07, SL-21: the word of the heir reaches the seat after its delay, the v
   assert.match(w, /country_event = \{ id = zin_afrit.31 days = zin_wd \}/);
   assert.match(w, /clamp_temp_variable = \{ var = zin_wd min = 10 \}/);
   const fb = block(effects, 'zin_afrit_historical_fallbacks');
-  assert.match(fb, /check_variable = \{ global.zin_eindil_stage = 6 \}[\s\S]*zin_afrit_northern_voyage = yes/);
+  assert.match(fb, /check_variable = \{ global.zin_einar_stage = 6 \}[\s\S]*zin_afrit_northern_voyage = yes/);
   for (const name of ['zin_afrit_northern_voyage', 'zin_afrit_wound']) assert.match(block(effects, name), /set_global_flag = zin_afrit_knows_brother/);
   assert.match(strip(text('events/zin_afrit_story.txt')), /set_global_flag = zin_afrit_knows_brother/);
 });
@@ -167,8 +167,8 @@ test('SL-09: the return and Parim dates are read, and stage 12 opens when Afrit 
   assert.match(fb, /zin_afrit_return = yes/); assert.match(fb, /zin_afrit\.61/); assert.match(fb, /zin_afrit\.62/);
   const r = block(triggers, 'zin_afrit_reduced');
   assert.match(r, /flag = zin_afrit_hidden days > 365/); assert.match(r, /global.zin_path_cp24 > 1/); assert.match(r, /zin_afrit_date_reduced = yes/);
-  assert.match(block(eindilTr, 'zin_eindil_ready_12'), /zin_afrit_reduced = yes/);
-  assert.match(block(aenorFx, 'zin_aenor_crown_eindil'), /set_global_flag = zin_afrit_beyond_the_rift/);
+  assert.match(block(einarTr, 'zin_einar_ready_12'), /zin_afrit_reduced = yes/);
+  assert.match(block(aenorFx, 'zin_aenor_crown_einar'), /set_global_flag = zin_afrit_beyond_the_rift/);
 });
 
 test('SL-10: the fall of Afrit\'s realm sends him to a refuge or into hiding, from three hooks', () => {
@@ -192,9 +192,9 @@ test('SL-11: no Afrit effect acts on the Worshipdom\'s tag directly; the seat re
 
 test('SL-18: the denunciation sets the global flag as well as the realm\'s own', async () => {
   const data = await loadWorldData();
-  const e82 = eventsOf(data, 'zin_eindil').find(e => e.id === 82);
-  assert(e82.options.some(o => o.effects?.includes('@gflag zin_aenor_eindil_denounced') && o.effects.includes('@flag zin_aenor_eindil_denounced')));
-  assert(readFileSync(path.join(ZIN, 'docs/design/focus/aenor.json'), 'utf8').includes('{"global_flag":"zin_aenor_eindil_denounced"}'));
+  const e82 = eventsOf(data, 'zin_einar').find(e => e.id === 82);
+  assert(e82.options.some(o => o.effects?.includes('@gflag zin_aenor_einar_denounced') && o.effects.includes('@flag zin_aenor_einar_denounced')));
+  assert(readFileSync(path.join(ZIN, 'docs/design/focus/aenor.json'), 'utf8').includes('{"global_flag":"zin_aenor_einar_denounced"}'));
 });
 
 test('SL-20: the focus flags are read as country flags of any country', () => {
@@ -223,14 +223,14 @@ test('SL-31, SL-32: the plot is closed once the King survives, and the flight an
 });
 
 test('SL-33, SL-35, SL-37: the battles have a deadline, the naming without Lorien is told, and the lost heir reaches the league', async () => {
-  assert.match(block(eindilFx, 'zin_eindil_battles'), /set_global_flag = zin_eindil_south_unfought/);
-  assert.match(block(eindilFx, 'zin_eindil_stage_runner'), /zin_eindil_name_him = yes[\s\S]*news_event = \{ id = zin_eindil.170 \}/);
-  assert.match(block(eindilFx, 'zin_eindil_lose_heir'), /zin_ending_heir_lost = yes/);
+  assert.match(block(einarFx, 'zin_einar_battles'), /set_global_flag = zin_einar_south_unfought/);
+  assert.match(block(einarFx, 'zin_einar_stage_runner'), /zin_einar_name_him = yes[\s\S]*news_event = \{ id = zin_einar.170 \}/);
+  assert.match(block(einarFx, 'zin_einar_lose_heir'), /zin_ending_heir_lost = yes/);
   const data = await loadWorldData();
-  const e170 = eventsOf(data, 'zin_eindil').find(e => e.id === 170);
-  assert(e170 && e170.news && e170.named, 'zin_eindil.170 is the world news of the naming');
-  assert(!eventsOf(data, 'zin_eindil').find(e => e.id === 140).immediate, 'the league event is left to zin_ending_heir_lost');
-  assert.equal(eventsOf(data, 'zin_eindil').find(e => e.id === 101).title, 'The Heir Struck Down');
+  const e170 = eventsOf(data, 'zin_einar').find(e => e.id === 170);
+  assert(e170 && e170.news && e170.named, 'zin_einar.170 is the world news of the naming');
+  assert(!eventsOf(data, 'zin_einar').find(e => e.id === 140).immediate, 'the league event is left to zin_ending_heir_lost');
+  assert.equal(eventsOf(data, 'zin_einar').find(e => e.id === 101).title, 'The Heir Struck Down');
 });
 
 test('The definitions are reported and the module is wired into the build', () => {

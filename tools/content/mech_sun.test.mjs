@@ -34,8 +34,8 @@ const build = async (data = DATA) => { const s = new Staged(); const r = await b
 const { s: staged, r: sun } = await build();
 
 const tagOf = n => { const c = countries.find(x => x.name === n); assert(c, `${n} is not in the roster`); return c.tag; };
-// Gala is the realm of the Gala Elves (the old rows Gala and North Gala joined it); Puvulan holds the Volgan role of the Southern Dominion.
-const GALA = tagOf('Gala'), LOL = tagOf('The Lands of Light'), AENOR = tagOf('Aenor'), ZOL = tagOf("Zol's Mistake"), VOLGAN = tagOf('Puvulan');
+// Gala is the realm of the Gala Elves (the old rows Gala and North Gala joined it); Puvulan holds the Velkhar role of the Southern Dominion.
+const GALA = tagOf('Gala'), LOL = tagOf('The Lands of Light'), AENOR = tagOf('Aenor'), ZOL = tagOf("Zol's Mistake"), VELKHAR = tagOf('Puvulan');
 const text = rel => { const b = staged.files.get(rel); assert(b, `missing staged file ${rel}`); return b.toString('utf8'); };
 const scriptFiles = new Map([...staged.files].filter(([k]) => k.endsWith('.txt')).map(([k, v]) => [k, v.toString('utf8')]));
 const allScript = [...scriptFiles.values()].join('\n');
@@ -82,9 +82,9 @@ const missingKeys = (files, entries) => namedKeys(files).filter(k => !(k in entr
 const bannedRules = compileBanned(await loadRuleSet({ glossary: await loadGlossary() }));
 const bannedHits = entries => Object.entries(entries).flatMap(([k, v]) => findBanned(readable(v), bannedRules, ['error']).map(h => `${k}: ${h.word} (${h.id})`));
 const settingHits = entries => Object.entries(entries).filter(([, v]) => /\b(Erdae|Arda)\b/.test(v)).map(([k]) => k);
-// The secret and the open questions (spec section 1 and Acceptance 4): no Afrit, no Hidden Council, no Deliverer, no Eindil or line of Aen
+// The secret and the open questions (spec section 1 and Acceptance 4): no Afrit, no Hidden Council, no Deliverer, no Einar or line of Aen
 // before the naming; no kinship, rule or lordship between the Gala elves and the Sunhot elves; no tie to the countries Gala and North Gala.
-const SECRET = /Afrit|Hidden Council|Deliverer|Eindil|Einendil|son of Ein|line of Aen|Aen's line|Man from the Ice/i;
+const SECRET = /Afrit|Hidden Council|Deliverer|Einar|Einendil|son of Ein|line of Aen|Aen's line|Man from the Ice/i;
 const OPEN = /\bkin\b|\bkindred\b|kinsfolk|kinsmen|\bsubjects?\b|\bvassals?\b|their lords|North Gala/i;
 const secretHits = entries => Object.entries(entries).filter(([, v]) => SECRET.test(v) || OPEN.test(v)).map(([k, v]) => `${k}: ${v.slice(0, 60)}`);
 /** The fixed story dates of a script (V4, R2): every `date >` or `date <` must sit in a three-pace story date trigger. */
@@ -280,15 +280,15 @@ test('Setting names: no text says Erdae or Arda; the banned rules and the direct
   assert(hits.some(h => h.includes('bw_setting_names_001')) && hits.some(h => h.includes('bw_setting_names_002')));
 });
 
-test('Secrets and open questions: no text names Afrit, the Hidden Council, the Deliverer or Eindil, or settles the two peoples\' bond', () => {
+test('Secrets and open questions: no text names Afrit, the Hidden Council, the Deliverer or Einar, or settles the two peoples\' bond', () => {
   assert.deepEqual(secretHits(locEntries), []);
   assert(!/\bkin\b|subject/i.test(locEntries['zin_sun.6.d']), 'Gala asks as a neighbour, not as kin or subject');
   for (const k of Object.keys(locEntries).filter(x => /^zin_sun\.(10|20)\./.test(x))) assert(!/\b(he|she|his|her|man|woman|king|queen)\b.*\b(face|hand) (of|was)/i.test(locEntries[k]), `${k} shows no person`);
   assert(/did not show whose hand/.test(locEntries['zin_sun.10.d_centre']) && /did not show whose hand/.test(locEntries['zin_sun.20.d_centre']), 'the centre never shows whose hand (section 5)');
 });
 
-test('Negative: the secret scan refuses Afrit, the Deliverer, Eindil, the son of Ein, kinship and North Gala', () => {
-  const bad = { a: 'Afrit watches the harbour.', b: 'The Deliverer sends priests.', c: 'Eindil sails north.', d: 'The son of Ein stands at the basin.', e: 'Our kin of the sun send timber.', f: 'North Gala answers.', g: 'The Hidden Council hears of it.' };
+test('Negative: the secret scan refuses Afrit, the Deliverer, Einar, the son of Ein, kinship and North Gala', () => {
+  const bad = { a: 'Afrit watches the harbour.', b: 'The Deliverer sends priests.', c: 'Einar sails north.', d: 'The son of Ein stands at the basin.', e: 'Our kin of the sun send timber.', f: 'North Gala answers.', g: 'The Hidden Council hears of it.' };
   assert.equal(secretHits(bad).length, 7);
   assert.equal(secretHits({ ok: 'The King of Gala receives an envoy.' }).length, 0);
 });
@@ -448,7 +448,7 @@ function mirrorProblems(ef, tr) {
   if (!(vision.includes(`zin_sun_cost = ${N.vision_cost}`) && vision.includes(`zin_sun_cost = ${N.vision_cost_true_traces}`) && vision.includes('has_country_flag = zin_gala_true_traces') && vision.includes('multiply_temp_variable = { zin_sun_cost = 0.5 }'))) out.push('vision cost 25, 15 with true traces, half for rain');
   const sight = (k, s) => { if (!blockOf(tr, `zin_sun_sight_true_${k}`).includes(s)) out.push(`sight ${k}: ${s}`); };
   sight('north', `${ZOL} = { check_variable = { zin_mistake_power > 29.99 } }`);
-  sight('south', `${VOLGAN} = { check_variable = { zin_dominion_strength > 39.99 } }`);
+  sight('south', `${VELKHAR} = { check_variable = { zin_dominion_strength > 39.99 } }`);
   sight('seas', 'global.zin_west_resolve > 39.99');
   sight('east', 'any_country = { has_country_flag = zin_east_rift_talk }'); sight('east', 'has_global_flag = zin_war_of_last_crowns');
   sight('centre', 'NOT = { has_global_flag = zin_golden_king_dead }'); sight('centre', 'has_global_flag = zin_afrit_regicide_ready'); sight('centre', `${AENOR} = { check_variable = { zin_council_influence > 69.99 } }`);
@@ -535,7 +535,7 @@ function rideProblems(ef, n = N) {
   has('set_global_flag = zin_lorien_rides', 'the flag');
   has('NOT = { has_country_flag = zin_refusal_lifted }', 'the Refusal safety net'); has('zin_diplo_lift_refusal = yes', 'the Refusal safety net');
   if (ride.indexOf('zin_gala_ready_to_ride') > ride.indexOf('zin_sun_old_powers_stand_1')) out.push('old lords +1 first');
-  has('var:global.zin_eindil_host = { has_war_with', 'Eindil\'s host first');
+  has('var:global.zin_einar_host = { has_war_with', 'Einar\'s host first');
   has(`add_to_war = { targeted_alliance = PREV enemy = ${ZOL} hostility_reason = asked_to_join }`, 'add_to_war');
   has('zin_is_region_middle_lands = yes', 'else the country with the most Middle Lands states');
   has(`declare_war_on = { target = ${ZOL} type = annex_everything }`, 'or a war of its own');

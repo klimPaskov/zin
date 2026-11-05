@@ -99,8 +99,8 @@ Spec: [04_magic_and_world_systems.md](specs/03_gameplay/04_magic_and_world_syste
 
 ### `zin_world_raise_varners_wards` and `zin_world_grant_new_gods_gift`
 
-- **Purpose:** the two one-time interventions: Varner's wards (90 days, potent magic, the shelter and `zin_world.40` for the host's allies at war with Zol's Mistake) and the New Gods' gift (365 days, only while Eindil himself bears Glo).
-- **Scope:** any; both act on `global.zin_eindil_host`, else on the calling country.
+- **Purpose:** the two one-time interventions: Varner's wards (90 days, potent magic, the shelter and `zin_world.40` for the host's allies at war with Zol's Mistake) and the New Gods' gift (365 days, only while Einar himself bears Glo).
+- **Scope:** any; both act on `global.zin_einar_host`, else on the calling country.
 - **Inputs:** none.
 - **Once:** `zin_varner_wards_raised` and `zin_world_gods_gift_given`; a second call changes nothing.
 - **Example:** `zin_world_raise_varners_wards = yes` (the journey's death of Varner).

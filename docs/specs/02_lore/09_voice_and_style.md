@@ -93,7 +93,7 @@ The lengths of the Ages are not ages of beings and may be stated; customs that c
 
 Every line speaks from inside Aoaz and knows only what its speaker's world knows ([knowledge_layers.md](../../lore/references/knowledge_layers.md), sections 1.2 and 3).
 
-1. **Sealed facts never appear,** in any voice, as hint, riddle or joke: the wider world's true shape, Erdu and Dunda, Zol's creator, Zol's divine servants, which god Volgan served, and the name and identity of Zol's servant who appears in the last war.
+1. **Sealed facts never appear,** in any voice, as hint, riddle or joke: the wider world's true shape, Erdu and Dunda, Zol's creator, Zol's divine servants, which god Velkhar served, and the name and identity of Zol's servant who appears in the last war.
 **Kusven is never named in public text** and nothing alludes to his name's meaning; the black north's servant appears only behind its gate and only as "a Great Spirit of the black north" or similar (C24, C25).
 2. **Zol never appears in person** in any text about the War of the Last Crowns (C26); before the war he is spoken of only as the Old God of Death whose name the black north bears, in the voice of people who fear him.
 3. **Gated facts stay behind their gates:** the Deliverer is Aurevan the Deliverer in public text, the Houses of the First Light are a trusted institution, the Royal Council is only the Royal Council, the Man from the Ice is not named, and Varner's whereabouts are legend.
@@ -109,7 +109,7 @@ Each pair shows a line from the current text, what is wrong with it, and the sam
 | --- | --- | --- |
 | Dardan cost millions of lives and left a wasteland. The victory was real. So was the price. | Staccato, two-beat closer, trailer tone | The Grand Alliance won at Dardan, and the chroniclers who counted the dead afterwards gave up long before they reached the end, for the field was a wasteland and half the kingdoms of men had buried their sons in it. |
 | Men, elves, dwarves, giants and spirits stood in one alliance. It happened once. The chroniclers still argue about why it worked. | Clipped fragments, modern explanatory tone | Men, elves, dwarves, giants and spirits once stood together under King Edran's banners, and no age since has managed it again, though the scholars of Parim have spent a good many winters arguing about how he did it. |
-| The spirits did not destroy Volgan. They stripped his strength and cast him into the Void. A banishment is a door, and doors open. | Portentous closer, aphorism machine | The spirits did not kill Volgan when they beat him; they stripped him of his strength and threw him into the Void, and any warden of Mirolon will tell you that what is thrown out can find its way back. |
+| The spirits did not destroy Velkhar. They stripped his strength and cast him into the Void. A banishment is a door, and doors open. | Portentous closer, aphorism machine | The spirits did not kill Velkhar when they beat him; they stripped him of his strength and threw him into the Void, and any warden of Mirolon will tell you that what is thrown out can find its way back. |
 | Nothing lives in Zol's Mistake. Things walk there anyway. | Trailer voice, fishing cliché | My father sailed past the black shore once in his life, and all he would ever say about it was that nothing grows there and something walks there, and that he would thank me not to ask him again. |
 | 4A 1744. Fishermen speak of black ships among the islands of the Ocean of Zol. Entered here as a curiosity. | Fragment, superseded sea name | 4A 1744: the fishermen who came in this spring speak of black ships seen among the islands of the Kusmeel, and the harbour-master has had their tale written down, though he does not believe a word of it. |
 | The New Gods are young, the proverb says. Young as the mountains are young. | Riddling, mock-profound | The priests of the twelve call the New Gods young, which makes the old women laugh, because by that reckoning the mountains behind the village are young as well. |
@@ -242,12 +242,12 @@ The names, needs and rites of the twelve are proposed in [pantheon.md](../../lor
 
 ### 4.12 A dark power
 
-**Who:** Volgan, heard only through Mirolon's songs and the words his envoys carry; the necromantic orders of his dominion; the demon lords of the Nether; orc warkings.
+**Who:** Velkhar, heard only through Mirolon's songs and the words his envoys carry; the necromantic orders of his dominion; the demon lords of the Nether; orc warkings.
 **How:** calm, patient, reasonable and cold; the menace lies in what is said quietly; no ranting, no cackling, no "mortals" and "puny".
 **About:** patience, the divisions of men, debts called in, the way kingdoms forget.
-**Avoid:** quoting Zol, Kusven, the Deliverer himself, Horos or Eindil at all (loading-screen spec, attribution style); claiming Volgan's arming as fact outside Mirolon's own voice before his march (V9).
+**Avoid:** quoting Zol, Kusven, the Deliverer himself, Horos or Einar at all (loading-screen spec, attribution style); claiming Velkhar's arming as fact outside Mirolon's own voice before his march (V9).
 
-- *Volgan does not hate the kingdoms of men, the old song has him say; he has only learned that they quarrel, and he has never been in a hurry.*
+- *Velkhar does not hate the kingdoms of men, the old song has him say; he has only learned that they quarrel, and he has never been in a hurry.*
 - *The lords of the Nether keep every bargain to the letter, and that is exactly what the men who bargain with them forget to fear.*
 
 ### 4.13 Other voices
@@ -284,11 +284,11 @@ Owner rule F7 asks that quotes carry lore, never god-versus-man trivia; this gui
 
 The attribution follows the text after `\n- ` and names who is speaking or where the words come from.
 
-1. **Named speakers** are used where the lore has them: established figures (Aen, King Edran, Varner, Lorien, the Golden King, Alleria of Selen) and the proposed characters of [02_characters.md](02_characters.md), each with a title ("Queen Vaestia of Coldor", "Lawspeaker Ilurda of Gunwyn", "Merovan, Keeper of the Seals").
+1. **Named speakers** are used where the lore has them: established figures (Aen, King Edran, Varner, Lorien, the Golden King, Luisa of Selen) and the proposed characters of [02_characters.md](02_characters.md), each with a title ("Queen Vaestia of Coldor", "Lawspeaker Ilurda of Gunwyn", "Merovan, Keeper of the Seals").
 Words given to the long dead are framed as remembered: "Words the heralds give to Aen, First of His Name", "As the elves remember Varner".
 2. **Sayings are attributed to a people, a trade or a place:** "Saying of the Gunwyn clans", "Carters' saying, Vale of Aenor", "Proverb of the dwarves of Kunhrim", "Market jest of Parim".
 3. **Written sources are named:** *The Chronicle of Aoaz* with its age, *The Annals of Parim*, *The Annals of Gunwyn*, *The Harbour Rolls of Sonargur*, a rule or inscription with its place ("Inscription over the gate of Kingson").
-4. **Some voices are never quoted:** Zol, Kusven, the Deliverer himself, Horos and Eindil; Volgan only through Mirolon's songs.
+4. **Some voices are never quoted:** Zol, Kusven, the Deliverer himself, Horos and Einar; Velkhar only through Mirolon's songs.
 5. **Titles must pass the banned-word scan:** "Chancellor" is banned, so Merovan is "Keeper of the Seals"; "General" is a review word, so use "Marshal" or "Captain-General".
 6. **Attribution lines are short:** a name and a title, or a kind of saying and a place, never a sentence.
 7. **No quotation marks, no `$`, no square brackets,** and only Windows-1252 characters; plain ASCII is preferred (loading-screen spec, section 7).
@@ -298,7 +298,7 @@ Words given to the long dead are framed as remembered: "Words the heralds give t
 | Write | Never write | Note |
 | --- | --- | --- |
 | Aoaz | Erdae, Arda | Erdae is only the small neighbouring continent and needs an allowance |
-| the Ember Lands | the Ember Lands | Volgan's country; the realm is proposed as Puvulan |
+| the Ember Lands | the Ember Lands | Velkhar's country; the realm is proposed as Puvulan |
 | the Kusmeel | the Kusmeel, the Kusmeel | The sea north of Zol's Mistake |
 | the Pupor Isles | Triton's Islands | |
 | Gunwyn | Gunwaith | No "-waith" name anywhere |
@@ -320,7 +320,7 @@ Words given to the long dead are framed as remembered: "Words the heralds give t
 | a sea, a strait, a water, a gulf | any name with "Ocean" | Owner's request of 24 October 2026 for this rewrite; the map's sea names are being renamed by their own owners |
 | Zol, the Old God of Death | Zol in person in the last war | |
 | (nothing) | Kusven, or any hint of his name | Sealed |
-| Eindil | Einendil | |
+| Einar | Einendil | |
 
 ## 9. The reading-aloud test
 

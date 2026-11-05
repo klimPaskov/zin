@@ -2,7 +2,7 @@
 # Triggers of the Council, the Houses and the dates of the story.
 zin_afrit_ashen_throne_ready = {
 	NOT = { has_global_flag = zin_afrit_dead }
-	NOT = { has_global_flag = zin_eindil_crowned }
+	NOT = { has_global_flag = zin_einar_crowned }
 	NOT = { has_global_flag = zin_afrit_lost_necklace }
 	zin_afrit_holds_parim = yes
 	check_variable = { var = global.zin_afrit_deep_count value = 12 compare = greater_than_or_equals }
@@ -128,7 +128,7 @@ zin_afrit_reduced = {
 			}
 			any_state = {
 				zin_is_site_parim = yes
-				controller = { zin_eindil_coalition_ally = yes }
+				controller = { zin_einar_coalition_ally = yes }
 			}
 			OR = {
 				check_variable = { global.zin_path_cp24 > 1 }

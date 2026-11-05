@@ -24,11 +24,11 @@ It does not write story strategies (the [historical path](../03_gameplay/06_hist
 | --- | --- | --- |
 | Aoaz seems at peace on 1 Thaw 4A 1748; no AI country declares war early | owner-fixed | *The Campaign of 4A 1748*, [01_start_situation.md](../02_lore/01_start_situation.md) |
 | The ten peoples differ in war and politics: elves few, patient and long-lived; orcs quarrelsome mass infantry; trolls brutal and poorly led; giants, ents and yeti defensive; the dead raised by mechanics; demons shock troops | established (roles), proposed (temperaments below) | [03_peoples.md](../00_foundation/03_peoples.md) |
-| The story ends with Eindil's coronation; the sandbox runs on to 4A 1800 | established, V3 | [06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md), [05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md) |
+| The story ends with Einar's coronation; the sandbox runs on to 4A 1800 | established, V3 | [06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md), [05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md) |
 | Zol has no body and acts only through its mechanic; no AI rule here targets or names it | established | *Zol*, [zols_mistake.md](../04_mechanics/zols_mistake.md) |
 | Every temperament, number, era, band, check and file below | **proposed** | this spec |
 
-The generic AI never closes an open question: it chooses no ruler for Zol's Mistake, settles no fate for Volgan's spirit, and reveals nothing about Afrit.
+The generic AI never closes an open question: it chooses no ruler for Zol's Mistake, settles no fate for Velkhar's spirit, and reveals nothing about Afrit.
 
 ## Decisions applied and requests to other specs
 
@@ -124,7 +124,7 @@ One data file, `tools/content/data/ai/profiles.json`, holds the whole layer. The
 | ents | 10 | 90 | 0 | 30 | Hold their forests |
 | yeti | 30 | 70 | 5 | 15 | Winter defenders |
 | demons | 75 | 40 | 10 | 40 | Shock realms |
-| the_dead (Volgan, Zol) | 0 | 40 | 0 | 0 | Their mechanics own all intent; defaults only keep their economy and fronts sane |
+| the_dead (Velkhar, Zol) | 0 | 40 | 0 | 0 | Their mechanics own all intent; defaults only keep their economy and fronts sane |
 
 Temperament enters game files three ways: as `common/mtth/zin_ai_mtth.txt` entries (`zin_ai_ambition`, `zin_ai_caution`, `zin_ai_sea_drive`, `zin_ai_scholar_drive`: a `base` per people and tier plus modifiers for stability, war weariness and the dark tier) that decisions and focuses inject through `mtth:`; as strategy values in L1 blocks (section 4); and as `ai_focus_*_factor` modifiers on the people ideas (4.5). Weights are never copied into long ladders: shared ladders live in MTTH ([hoi4-mtth skill](../../../.claude/skills/hoi4-mtth/SKILL.md)).
 
@@ -155,20 +155,20 @@ The roles are the tokens `ai_templates` define and `role_ratio` targets. ZIN use
 | ents | 40 | 0 | 0 | 60 | 0 | 0 | 0 |
 | yeti | 100 | 0 | 0 | 0 | 0 | 0 | 0 |
 | demons | 100 | 0 | 0 | 0 | 0 | 0 | 0 |
-| the_dead: Volgan | 50 | 0 | 10 | 25 | 15 | 0 | 0 |
+| the_dead: Velkhar | 50 | 0 | 10 | 25 | 15 | 0 | 0 |
 | the_dead: Zol | 100 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-The men, elves, orcs, Volgan and Zol rows are warfare's ([01_warfare.md](../03_gameplay/01_warfare.md) AI, "Role ratios"); the other rows are this spec's. Tier deltas add to `garrison` and subtract proportionally from `infantry`. A row is written as `role_ratio` strategies per (people, tier) with `enable = { zin_people_is_<key> = yes }` and `allowed = { zin_ai_is_tier_<t> = yes }`-equivalent tag lists.
+The men, elves, orcs, Velkhar and Zol rows are warfare's ([01_warfare.md](../03_gameplay/01_warfare.md) AI, "Role ratios"); the other rows are this spec's. Tier deltas add to `garrison` and subtract proportionally from `infantry`. A row is written as `role_ratio` strategies per (people, tier) with `enable = { zin_people_is_<key> = yes }` and `allowed = { zin_ai_is_tier_<t> = yes }`-equivalent tag lists.
 
 **Template priority.** `template_prio` follows the technology eras of warfare §11: until the first heavy-infantry technology, `infantry` and `garrison` only; with heavy infantry and knights, `armor` rises; sea soldiers gate on harbours. No block names a date before 1748.
 
 **Templates per people and tier.** The 25 templates of warfare's AI table are the content. This module writes the role-level entries:
 
 - one role-level entry per (people, role); `available_for` is the list of tags of that people (exactly one of `available_for` and `blocked_for`, never neither, never both); a country belongs to the entry of its **primary** people only, so no country has two entries for a role;
-- a minor people's special unit (goblins, ogres) is a target template of the primary people's `infantry` or `armor` role with an `enable` on `zin_people_includes_<key>`, so mixed lands (Volgan's orcs and ogres) do not need a second role entry;
+- a minor people's special unit (goblins, ogres) is a target template of the primary people's `infantry` or `armor` role with an `enable` on `zin_people_includes_<key>`, so mixed lands (Velkhar's orcs and ogres) do not need a second role entry;
 - the tier changes `upgrade_prio` (a tier C country spends experience on the line host first), `reinforce_prio` (garrisons 0, elite 2) and the `enable` of the heavier targets, not the composition;
 - a replace-with chain per role: the line host (6 line infantry, 2 archers) is the first target; heavy hosts and warded hosts follow on technology (`target_min_match` holds the AI at a step until its technology arrives);
-- the story templates of warfare §4.9a (Grave Host, Presence, the Host of Eindil, the Abyss Host) are never targets of the generic layer.
+- the story templates of warfare §4.9a (Grave Host, Presence, the Host of Einar, the Abyss Host) are never targets of the generic layer.
 
 **Division count.** The engine's wanted-division count stays; L1 sets only `garrison_reinforcement_priority`, `garrison` share and `ai_wanted_divisions_factor` (a token the vanilla files use; not in the documentation list, so AIC7 verifies it by parsing the installed vanilla usage). Warfare §13.2 sets the start count (`clamp(1 + round(states × 0.6), 1, 18)`, tier B × 1.25).
 
@@ -179,7 +179,7 @@ The Aoaz economy keeps the engine's building and equipment keys (economy §Build
 | Behaviour | Strategy tokens | Rule |
 | --- | --- | --- |
 | Factory mix | `added_military_to_civilian_factory_ratio`, `dockyard_to_military_factory_ratio` | By people: men 0.5, elves 0.3, sun_elves 0.2, orcs 1.5, trolls/giants/ents/yeti 0.2, demons 0.8, the dead 1.0; times 1.5 in the war and after eras when at war; dockyards by sea drive |
-| Which arms | `equipment_variant_production_factor` per archetype | Men: arms 100, bows 40, armour 25, mounts 30, catapults 15, trebuchets 5; elves: elven arms 100, mounts 30, wards 10; orcs: arms 100, bows 30, mounts 20, catapults 10; trolls, giants, ents, yeti, ogres, demons: their own gear 100 (grave and nether arms only for Volgan and demons); every people: camp gear to the support need. Granted equipment (Zol, Glo, dragons) is never produced |
+| Which arms | `equipment_variant_production_factor` per archetype | Men: arms 100, bows 40, armour 25, mounts 30, catapults 15, trebuchets 5; elves: elven arms 100, mounts 30, wards 10; orcs: arms 100, bows 30, mounts 20, catapults 10; trolls, giants, ents, yeti, ogres, demons: their own gear 100 (grave and nether arms only for Velkhar and demons); every people: camp gear to the support need. Granted equipment (Zol, Glo, dragons) is never produced |
 | How many | `equipment_production_factor` by equipment type (`infantry`, `support`, `artillery`, `anti_tank`, `anti_air`, `motorized`, `convoy`, ship types) | 50 to 100 by era; 0 for `anti_air` when `zin_rule_skies` is `none` |
 | Minimum lines | `equipment_production_min_factories_archetype` | `motorized_equipment` (pack trains) 1 workshop line from 12 armouries; `train_equipment` 1 line; `convoy` 1 line for coastal realms |
 | Surplus | `equipment_production_surplus_management` | Arms, bows, camp gear high; siege low; wards only with the ward technology |
@@ -231,7 +231,7 @@ Research is steered by the **nine postures** the engine reads. All nine are defi
 
 Expansion is the one place a generic layer can wreck the story, so it is built in bands.
 
-**Rivals.** `tools/content/ai/rivals.mjs` builds `data/ai/rivals.json` from the country table and the map: for each country up to three **rivals**, scored by shared border length, a different people (+30), a different ideology stance (+10), a negative start opinion (+20), a claim or core (+30), and minus 100 for the same faction, a subject relation or a charter bond. Never rivals: Zol, Volgan (as target of generic expansion), the Worshipdom and Yeldenne, and any tier A country as the target of a tier C country. The list is deterministic and reviewed with the demography report.
+**Rivals.** `tools/content/ai/rivals.mjs` builds `data/ai/rivals.json` from the country table and the map: for each country up to three **rivals**, scored by shared border length, a different people (+30), a different ideology stance (+10), a negative start opinion (+20), a claim or core (+30), and minus 100 for the same faction, a subject relation or a charter bond. Never rivals: Zol, Velkhar (as target of generic expansion), the Worshipdom and Yeldenne, and any tier A country as the target of a tier C country. The list is deterministic and reviewed with the demography report.
 
 | Era | Rule (strategies enabled by `enable` on the era trigger and the dark tier; values at most 100) |
 | --- | --- |
@@ -403,7 +403,7 @@ The whole spec is AI. In short: every country, from the first day, has sensible 
 Each proceeds on the proposal. Questions only the owner can answer are listed in [OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md) (marked *owner*).
 
 1. **How warlike should the sandbox be after the ending?** The after-era band (4 to 40 wars per decade; 1% to 8% of states changing hands per decade) is a taste. Proceeds on the bands above (*owner*).
-2. **Zol and Volgan in the sandbox.** Generic ambition is 0 for the dead; their mechanics own all intent. If a run shows them idle after the ending, a mechanic spec adds sandbox behaviour; this spec adds none. Proceeds on: yes.
+2. **Zol and Velkhar in the sandbox.** Generic ambition is 0 for the dead; their mechanics own all intent. If a run shows them idle after the ending, a mechanic spec adds sandbox behaviour; this spec adds none. Proceeds on: yes.
 3. **Dynamic tags are tier C** and use the people of their parent. Proceeds on: yes; probe AI-P3 decides the trigger.
 4. **The market ("Great Fairs")** strategies apply only if the economy spec keeps it. Proceeds on: kept (economy question 1).
 5. **Agencies and scholars** port only if the diplomacy and economy specs keep them. Proceeds on: agencies yes (court intrigue), scholars as the economy spec says.

@@ -8,11 +8,11 @@ Places that mechanics, events or focus trees refer to. Each needs a stable, name
 
 ## Lore basis
 
-- Established places (vault, *Aoaz and Its Regions*, *Middle Lands and Aenor*, *Zols Mistake*, *Volgans Ember Lands*, *Abyss*, *Nether*, *Castle of Yeldenne and Glo*, *The Campaign of 4A 1748*): Parim, the Great Lake, the Great Wall of Aenor (from the Organ Mountains past Lunhrim and around Kingson), Kingson, Selen, the Zilin Hills, Dragon Mountain, the Abyss, the Nether, Šodolôrō (game text: Šodolôro, S11), the black islands of the Kusmeel, Mp'E and the Castle of Yeldenne. Working seats (established working table, constructed names, replaceable): Sonargur, Fandanar, Furvior, Postondoroth, Cocanoor, Notbuton, Nafeher, Furviatlon.
-- Established events with open places: Eindil wakes in the Cold Lands; Afrit casts Eindil off a cliff after the palace battle; the battle of Dardan (First Age).
+- Established places (vault, *Aoaz and Its Regions*, *Middle Lands and Aenor*, *Zols Mistake*, *Velkhars Ember Lands*, *Abyss*, *Nether*, *Castle of Yeldenne and Glo*, *The Campaign of 4A 1748*): Parim, the Great Lake, the Great Wall of Aenor (from the Organ Mountains past Lunhrim and around Kingson), Kingson, Selen, the Zilin Hills, Dragon Mountain, the Abyss, the Nether, Šodolôrō (game text: Šodolôro, S11), the black islands of the Kusmeel, Mp'E and the Castle of Yeldenne. Working seats (established working table, constructed names, replaceable): Sonargur, Fandanar, Furvior, Postondoroth, Cocanoor, Notbuton, Nafeher, Furviatlon.
+- Established events with open places: Einar wakes in the Cold Lands; Afrit casts Einar off a cliff after the palace battle; the battle of Dardan (First Age).
 - Proposed in the vault: the Golden Court as the King's party, the Mirror of First Rain, the Bridge of the Three Oaths, the Winter Ford, the southern island episode.
 - **Proposed (this spec):** every trigger name not already in the contract additions, every resolving rule, the global site variables and the data format.
-- Open places stay open: Dardan is not placed; the Organ Mountains, Lunhrim and the Narrow Strait proceed on the owner short-list 3 proposal (the strait lies between the North Lands and the Middle Lands); the Nether proceeds on short-list 5 (Volgan's realm).
+- Open places stay open: Dardan is not placed; the Organ Mountains, Lunhrim and the Narrow Strait proceed on the owner short-list 3 proposal (the strait lies between the North Lands and the Middle Lands); the Nether proceeds on short-list 5 (Velkhar's realm).
 
 ## Design
 
@@ -84,33 +84,33 @@ Sub-region lists (kind `list`):
 
 | Trigger | Site | Lore | Kind, rule | Map requirement | Map today | Read by |
 | --- | --- | --- | --- | --- | --- | --- |
-| `zin_is_site_parim` | Parim | established working seat | state, `capital` Aenor | Aenor capital; victory point 50; palace landmark when landmarks exist | state 238 "Parim"; victory point 25 (raise to 50) | Aenor, Afrit, Volgan, Western Crossing, trees |
+| `zin_is_site_parim` | Parim | established working seat | state, `capital` Aenor | Aenor capital; victory point 50; palace landmark when landmarks exist | state 238 "Parim"; victory point 25 (raise to 50) | Aenor, Afrit, Velkhar, Western Crossing, trees |
 | `zin_is_site_kingson` (new) | Kingson | established | state, `capital` Kingson | Satellite on the wall | Kingson's states named "Kingson District N" | wall, Aenor |
-| `zin_is_site_selen` (new) | Selen | established | state, `capital` Selen | Victory point at its capital | state 202 "Selen" | Aenor, Eindil |
+| `zin_is_site_selen` (new) | Selen | established | state, `capital` Selen | Victory point at its capital | state 202 "Selen" | Aenor, Einar |
 | `zin_is_site_sonargur` | Sonargur | established working seat | state, `capital` Lerendor | Lerendor capital; naval base of level 3 or more on the strait | capital state 6, victory point "Sonargur"; no naval base yet | Lerendor |
 | `zin_is_site_fandanar` | Fandanar | established working seat | state, `capital` Coldor | Coldor capital | matches (state 426) | Cold Lands |
 | `zin_is_site_furvior` | Furvior | established working seat | state, `capital` Noris | Noris capital | matches (state 558) | eastern kings |
 | `zin_is_site_postondoroth` | Postondoroth | established working seat | state, `vp` Postondoroth | Stabilo's seat (map accuracy S5) | a victory point in Drak's state 1107; Stabilo's capital is Fudol (east lands question 2; proceeds on the map accuracy action) | eastern kings, Stabilo |
 | `zin_is_site_cocanoor` | Cocanoor | established working seat | state, `capital` Goldoroth | capital victory point named Cocanoor (S6) | "Fabdernor" (state 1154) | Dark Lands |
 | `zin_is_site_notbuton` | Notbuton | established working seat | state, `capital` Dondor | capital victory point named Notbuton (S7) | "Dunnoor" (state 161) | Dark Lands |
-| `zin_is_site_nafeher` | Nafeher | established working seat | state, `capital` Volgan | capital victory point named Nafeher (S8); a large city, not the megalopolis | "Neleelon" (state 299, the only megalopolis) | Volgan, Volgan tree |
+| `zin_is_site_nafeher` | Nafeher | established working seat | state, `capital` Velkhar | capital victory point named Nafeher (S8); a large city, not the megalopolis | "Neleelon" (state 299, the only megalopolis) | Velkhar, Velkhar tree |
 | `zin_is_site_furviatlon` | Furviatlon | established working seat | state, `capital` Zol | capital victory point named Furviatlon (S9); at most a town | "Fobuler" (state 502) | Zol |
 | `zin_is_site_yeldenne` | Castle of Yeldenne, Mp'E | established | state, `capital` Yeldenne | state named Mp'E; capital victory point named Castle of Yeldenne (S11) | state 1063 "Simoto" | Yeldenne and Glo |
 | `zin_is_site_gala` | Gala and the Mirror of First Rain | Gala established; the Mirror proposed | state, `capital` Gala Elves | Gala Elves' capital; the Mirror is a scripted site here, no separate state | capital "Sodoli" | Lorien, Lands of the Sun |
-| `zin_is_site_mirolon_seat` | Mirolon's seat | constructed name | state, `capital` Mirolon | — | capital "Miherta" (accepted, map accuracy S12) | Volgan |
+| `zin_is_site_mirolon_seat` | Mirolon's seat | constructed name | state, `capital` Mirolon | — | capital "Miherta" (accepted, map accuracy S12) | Velkhar |
 | `zin_is_site_zilin_hills` (new) | The Zilin Hills | established (Worshipdom) | list, `owned` Worshipdom | the Worshipdom's three states | capital state 1034 "Lenlakron" | Afrit, elves |
 
 **Sites of the story**
 
 | Trigger | Site | Lore | Kind, rule | Map requirement | Map today | Read by |
 | --- | --- | --- | --- | --- | --- | --- |
-| `zin_is_site_eindil_ice` | Eindil's ice | region established (the Cold Lands); exact place proposed | state, `farthest` from Fandanar within `zin_is_region_far_northwest`, not a capital | none | resolves | Eindil, Cold Lands |
-| `zin_is_site_yeldenne_landing` | The landing below Mp'E | proposed | state, `nearest` to `zin_is_site_yeldenne`, filter coastal (the coastal state nearest Mp'E) | none | resolves | Eindil (landfall, event `zin_eindil.70`), Cold Lands, flavour events |
+| `zin_is_site_einar_ice` | Einar's ice | region established (the Cold Lands); exact place proposed | state, `farthest` from Fandanar within `zin_is_region_far_northwest`, not a capital | none | resolves | Einar, Cold Lands |
+| `zin_is_site_yeldenne_landing` | The landing below Mp'E | proposed | state, `nearest` to `zin_is_site_yeldenne`, filter coastal (the coastal state nearest Mp'E) | none | resolves | Einar (landfall, event `zin_einar.70`), Cold Lands, flavour events |
 | `zin_is_site_grey_ford` | The Grey Ford | proposed | list, `border` Gunwaith–Girdon: the pair of states (one per side) with the longest shared border | none | resolves | Western Crossing, Gunwaith |
-| `zin_is_site_three_oaths` | Bridge of the Three Oaths | proposed (vault episode) | state, the Gunwaith state of `zin_is_site_grey_ford` | none | resolves | Eindil |
-| `zin_is_site_winter_ford` | Girdon's Winter Ford | proposed (vault episode) | state, the Girdon state of `zin_is_site_grey_ford` | none | resolves | Eindil |
-| `zin_is_site_south_shrine` | The shrine beneath the tide | proposed | state, `capital` Enhis Is Rond (the journey spec's and the Islands of the South trees' proposal: the shrine lies off its southern shore) | none | resolves | Eindil (`zin_eindil.43`), Enhis Is Rond tree |
-| `zin_is_site_palace_cliff` | The palace cliff | established event, place open | state, `same_as` `zin_is_site_parim` | no map change | — | Eindil, Afrit |
+| `zin_is_site_three_oaths` | Bridge of the Three Oaths | proposed (vault episode) | state, the Gunwaith state of `zin_is_site_grey_ford` | none | resolves | Einar |
+| `zin_is_site_winter_ford` | Girdon's Winter Ford | proposed (vault episode) | state, the Girdon state of `zin_is_site_grey_ford` | none | resolves | Einar |
+| `zin_is_site_south_shrine` | The shrine beneath the tide | proposed | state, `capital` Enhis Is Rond (the journey spec's and the Islands of the South trees' proposal: the shrine lies off its southern shore) | none | resolves | Einar (`zin_einar.43`), Enhis Is Rond tree |
+| `zin_is_site_palace_cliff` | The palace cliff | established event, place open | state, `same_as` `zin_is_site_parim` | no map change | — | Einar, Afrit |
 | `zin_aenor_fallback_seat` | Aenor's fallback seat | proposed | list, the three Aenor states with the fewest state steps to Parim, not Parim; resolved once per build and frozen as a fixed state list (E7: this table owns it; the Aenor spec only reads it) | none | resolves | Aenor |
 | `zin_is_site_aenor_court_lands` | Parim's hinterland estates | proposed | list, `owned` Aenor, filter `adjacent_to` Parim | none | resolves | Aenor |
 | `zin_is_site_aenor_temple_cities` | The Great Lake cities | proposed | list, `owned` Aenor, filter `on_sea` the Great Lake, not Parim | the Great Lake as a named water region | resolves once the lake is named | Aenor |
@@ -126,9 +126,9 @@ Sub-region lists (kind `list`):
 | `zin_is_site_nolorim_passes` | Nolorim's high passes | proposed | list, `owned` Nolorim, filter mountain terrain | none | resolves | elves |
 | `zin_is_site_boundary_groves` | The Boundary Groves | proposed | state, the Herrodon state with the longest border with Andos Enda | none | resolves | elves, Magical Lands |
 | `zin_is_site_dragon_mountain` (new) | Dragon Mountain | established; not a country | state, `state_name` Dragon Mountain | a named state in the Magical Lands, owned by the nearest elven realm (K2) | map label only | dragons, world systems |
-| `zin_is_site_mirolon_passes` | Mirolon's northern passes | proposed | list, `owned` Mirolon, filter `adjacent_to` Volgan (Mirolon core states that border a Volgan core state) | forts on the border (K9) | no forts | Volgan, Mirolon, Mirolon tree |
-| `zin_is_site_abyss` | The Abyss | established | state, `state_name` the Abyss (today the state whose name contains "Abyss": 298) | a state named the Abyss in the Ember Lands (K3) | state 298 "Vez Nan / Abyss" | Volgan, Volgan tree |
-| `zin_is_site_nether` | The Nether | established | state, `same_as` `zin_is_site_nafeher` until the map step gives the Nether its own state, then `state_name` the Nether | a named state in the south of the Ember Lands, owned by Volgan (K4, short-list 5 proposal) | part of state 299 (Volgan's capital state), so it shares that state today | Volgan, Volgan tree |
+| `zin_is_site_mirolon_passes` | Mirolon's northern passes | proposed | list, `owned` Mirolon, filter `adjacent_to` Velkhar (Mirolon core states that border a Velkhar core state) | forts on the border (K9) | no forts | Velkhar, Mirolon, Mirolon tree |
+| `zin_is_site_abyss` | The Abyss | established | state, `state_name` the Abyss (today the state whose name contains "Abyss": 298) | a state named the Abyss in the Ember Lands (K3) | state 298 "Nimlol / Abyss" | Velkhar, Velkhar tree |
+| `zin_is_site_nether` | The Nether | established | state, `same_as` `zin_is_site_nafeher` until the map step gives the Nether its own state, then `state_name` the Nether | a named state in the south of the Ember Lands, owned by Velkhar (K4, short-list 5 proposal) | part of state 299 (Velkhar's capital state), so it shares that state today | Velkhar, Velkhar tree |
 | `zin_is_site_troll_forest` | The Troll Forest | established (stays separate) | state, `capital` Troll Forest | — | resolves | Dark Lands |
 | `zin_is_site_goldoroth_march` | Goldoroth's march | proposed | list, `owned` Goldoroth, filter `adjacent_to` Dondor or Belonton | none | resolves | Dark Lands, Goldoroth |
 | `zin_is_site_sea_of_darkness_coast` | The Sea of Darkness coast | drawn sea name | list, every state with a coastal province on the Sea of Darkness sea regions | the sea region named (map accuracy N1) | sea regions unnamed | Dark Lands |
@@ -209,6 +209,6 @@ The six fallen realms of [deep_past.md](../04_mechanics/deep_past.md) read these
 All proceed on their proposals; the owner's copies are in [OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md).
 
 1. Where are Dardan, the Organ Mountains, Lunhrim and the Narrow Strait (short list 3)? Proceeds on: Dardan unplaced; labels at the Wall's two ends; the strait between the North Lands and the Middle Lands.
-2. Who owns the Nether (short list 5)? Proceeds on: Volgan.
+2. Who owns the Nether (short list 5)? Proceeds on: Velkhar.
 3. Where are the Dark Lands straits (Dark Lands question 1)? Proceeds on: the sea regions between the Dark Lands and each neighbouring landmass; the map phase records which straits are land crossings.
 4. Should Stabilo's capital move to Postondoroth (east lands question 2)? Proceeds on the map accuracy action S5: move the capital; the site follows the victory point either way.

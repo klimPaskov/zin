@@ -14,7 +14,7 @@ People in Aoaz are generally familiar with the existence or stories of **New God
 
 ## Working interpretation
 
-A god's place in the divine order comes from its origin, not simply the number of worshippers it receives. For example, the powerful and much-feared [[Volgan]] remains a **Great Spirit**, even if people call him a god. This principle was proposed earlier and fits the current lore, but the exact rule for whether a being can ascend to godhood is undecided.
+A god's place in the divine order comes from its origin, not simply the number of worshippers it receives. For example, the powerful and much-feared [[Velkhar]] remains a **Great Spirit**, even if people call him a god. This principle was proposed earlier and fits the current lore, but the exact rule for whether a being can ascend to godhood is undecided.
 
 ## Possible religious contradictions (proposals)
 

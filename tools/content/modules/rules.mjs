@@ -40,7 +40,7 @@ export function checkRules(data) {
       if (!PATH_OPTIONS.includes(path)) problems.push(`${r.id}: branch key ${path} is not a path option`);
       if (!keys.has(option)) problems.push(`${r.id}: branch option ${option} is not an option`);
     }
-    for (const t of [r.name, r.desc, ...r.options.flatMap(o => [o.name, o.desc])]) if (/\b(Afrit|Eindil|Hidden Council)\b/.test(t ?? '')) problems.push(`${r.id}: the rule text names a secret: ${t}`);
+    for (const t of [r.name, r.desc, ...r.options.flatMap(o => [o.name, o.desc])]) if (/\b(Afrit|Einar|Hidden Council)\b/.test(t ?? '')) problems.push(`${r.id}: the rule text names a secret: ${t}`);
     for (const o of r.options) if (!o.name || !o.desc) problems.push(`${r.id}.${o.key}: missing text`);
   }
   return problems;

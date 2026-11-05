@@ -50,9 +50,9 @@ Builder and game identifiers that carried the name, before the next build regene
 | the politics step `C:/Users/klimp/Documents/Projects/hoi4-agent-tools/.tmp/zin-politics-v4.mts` | moves into the mod as `tools/politics/` with the map tranche and is migrated there |
 | "The Path to Erdae" (`docs/name_table.*`, `docs/specs/01_map/05_geography_overlay.md`) | the drawing's route note in the north of the Cold Lands, toward the neighbouring continent: the one place where the old label already meant the neighbour |
 
-## 2. Vez'nan is Volgan (owner, 24 October 2026)
+## 2. Velkhar has no recorded old name (K7, retired K78)
 
-Vez'nan (also Vez'nanit, any spelling with "veznan") is an old name of Volgan; every reference means Volgan. No text in the repository used it as a name for Volgan. The owner's drawing carries the place labels **Vez Nan** (the island realm of Nan and "the hills of Vez Nan", the state label "Vez Nan Abyss") that the old map and the regional tree `docs/design/focus/regional_nan.json` use. Those labels are renamed with the map and roster rebuild (tranches T2 and T3); this table records the new names when they are chosen. Archaic in-world use of Vez'nan, if any, is labelled proposed.
+The borrowed name recorded under K7 is retired (K78): Velkhar has no recorded old name, and every reference means Velkhar. No text in the repository used it as a name for Velkhar. The owner's drawing carries the place labels **Nimlol** (the island realm of Nan and "the hills of Nimlol", the state label "Nimlol Abyss") that the old map and the regional tree `docs/design/focus/regional_nan.json` use. Those labels are renamed with the map and roster rebuild (tranches T2 and T3); this table records the new names when they are chosen.
 
 ## 3. Edvoid gets a new name (owner, 24 October 2026; question Q-10)
 

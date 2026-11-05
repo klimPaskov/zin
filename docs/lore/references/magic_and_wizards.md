@@ -22,8 +22,8 @@ Rules this file keeps:
 3. Aoaz has **twelve main New Gods** who answer the twelve needs of mortals and name the twelve months; **Glernaen**, god of power and wisdom, is the mightiest (E). **Lesser New Gods** also exist, stronger than most Great Spirits (E). Afrit's cult keeps a feast, not a month (E). No New God other than Glernaen is named here, and months are given by number.
 4. **Zol does not appear in the War of the Last Crowns**; his most loyal servant, a Great Spirit, does (E). That servant is **Kusven** (E, owner, 24 October 2026); the identity is hidden knowledge ([knowledge_layers.md](knowledge_layers.md), C25) and no player text gives it.
 5. **Devils** are corrupted Lesser Spirits who formerly served an Old God and escaped to Aoaz (E); **demons** are corrupted angels (E).
-6. **Vez'nan** is an old name of Volgan; this file writes Volgan. **Edvoid (name to be replaced)** appears only under that label.
-7. **Eindil**, never the superseded spelling.
+6. **Velkhar** is the only name used here; the borrowed name of K7 is retired (K78). **Edvoid (name to be replaced)** appears only under that label.
+7. **Einar**, never the superseded spelling.
 8. No open question is closed. Where a proposal leans toward one answer, it says so and stays a proposal.
 9. **No being's exact age is ever stated** (owner, 24 October 2026). Old Gods are millions of years old and Great Spirits can be very old, but no figure is written; the cards' ages are not used.
 10. **Gunpowder weapons are common in some realms** (E, owner, 24 October 2026); magic is one force of war among others.
@@ -48,8 +48,8 @@ Rules this file keeps:
 | Zol's dead are sustained by his own magic; ordinary weapons may break their shapes but cannot end them; only potent magic, such as Glo's, can. | E, `The Campaign of 4A 1748.md`, `The Fourth Age of Aoaz.md` |
 | Glo, Horos's crystalline heart, holds part of Glernaen's power; the guardian's willing transfer matters. | E, `Castle of Yeldenne and Glo.md`, `Horos.md`; the worthiness rule is a working rule |
 | The Necklace of the Abyss amplifies Afrit's power, most of all in the prepared magical centre of Aenor; Golbran severs it from him by magic. | E, `Necklace of the Abyss.md` |
-| The New Gods revive Eindil through Glo; their intervention is extraordinary and costly. | E revival, `War of the Last Crowns.md`; the "one offering only" rule is P |
-| Rank in the hierarchy records a type of being, not automatic victory: Volgan, a Great Spirit, overcame a New God. | E, `Hierarchy of Being.md` |
+| The New Gods revive Einar through Glo; their intervention is extraordinary and costly. | E revival, `War of the Last Crowns.md`; the "one offering only" rule is P |
+| Rank in the hierarchy records a type of being, not automatic victory: Velkhar, a Great Spirit, overcame a New God. | E, `Hierarchy of Being.md` |
 | Mortals often mistake powerful Lesser Spirits for gods, and a strong mortal or spirit can be worshipped as one. | E, `Religious Knowledge and False Gods.md`, Canon Policy |
 | Afrit's blessings as the Deliverer are real: he can heal, shield, grant wealth and prevent disasters. | E core, `The Fourth Age of Aoaz.md` |
 | The elves of the Magical Lands were never conquered, not even by Elzon; elven powers command dragons, and Afrit can do so through corruption. | E, `Peoples of Aoaz.md`, `Third Age Canon Register.md` |
@@ -69,7 +69,7 @@ These stay open (O), and no tradition below may quietly answer them.
 - The cause of the Fading.
 - How Elzon obtained Zol's magic, and whether Zol willed it.
 - Whether a necromancer commands a soul, or only a body and its memories.
-- The source and limits of Glo, the powers of the Necklace of the Abyss, and what remains in Eindil of the gods' gift.
+- The source and limits of Glo, the powers of the Necklace of the Abyss, and what remains in Einar of the gods' gift.
 - Golbran's species and origin, and how Varner came to be a wizard.
 - What the arcanists of the Zhen Hills are, and where the Zhen Hills lie.
 - How Zol's servant carries Zol's power onto the field in the last war (a proposed explanation exists in `The Fourth Age of Aoaz.md` and stays a proposal).
@@ -85,7 +85,7 @@ The principles below are a proposed reading that makes the established cases con
 | M3 | **Aoaz resists power that comes from outside it.** Zol cannot channel freely, and the New Gods cannot stay in Aoaz to fight. | E for Zol; the chronicle says Aoaz's magic and the limits between divine realms constrained the New Gods (mechanism P). |
 | M4 | **Bindings need anchors, and anchors can be cut.** A great working is held by marks, names, remains, shrines or stones; destroy those and it fails. | The Dardan binding (P rite, E banishment by spirits); the Black Roots (P) and the anchors cut in the War of Unbinding (mixed); Golbran severing the necklace's binding (P detail); Elzon's fading dead (E). |
 | M5 | **Overdrawing is the gravest danger.** A worker who takes more than his purse holds is consumed by the source he drew on. | Elzon and Zol's borrowed magic (owner-favoured); the costly, temporary appearance of Zol's servant (E that it withdraws, P that it was costly). |
-| M6 | **Rank does not decide a contest.** Preparation, place, vessels and many hands can overcome a stronger being. | Volgan and the New God he overcame (E); the Grand Alliance's spirits binding Volgan at Dardan (E); Afrit, a man under his protections, killing the Great Spirit Horos (E). |
+| M6 | **Rank does not decide a contest.** Preparation, place, vessels and many hands can overcome a stronger being. | Velkhar and the New God he overcame (E); the Grand Alliance's spirits binding Velkhar at Dardan (E); Afrit, a man under his protections, killing the Great Spirit Horos (E). |
 | M7 | **Men today have less of the gift than the First Men, and make up for it with knowledge and numbers.** Universities, licensed wardens, guilds and circles of many workers do slowly what one First Man could do alone. | E that the gift weakened; the institutions are P. |
 | M8 | **Magic shows in war as endurance, not slaughter.** It shields, wards, heals, finds the way, calms weather, binds or frees the dead; the great killing workings belong to gods, Great Spirits and divine vessels. | Glo breaking Zol's dead (E) is the exception that proves the rule; Varner shields and opens paths rather than slaying (E). Where gunpowder weapons are common (E), shot and steel do the killing and magic decides whether an army endures. |
 
@@ -101,7 +101,7 @@ The principles below are a proposed reading that makes the established cases con
 | Demons | Corrupted angels (E); pacts and portals (E portals, P pacts). | P: what a demon lends, it can take back. |
 | Men | The gift of the First Men has weakened (E); Aen was born of magic (E). | P: learnt craft, slow and many-handed (M7). |
 | Orcs, giants, yeti, ents, trolls | Their rank and origin are open (E caution). The world bible gives orcs Fire-Speakers, the yeti song and the ents grove-craft (P). | No rank is inferred from their craft. |
-| The dead | Zol's dead are sustained by his magic (E); Volgan's grave hosts are kept by necromantic orders (E orders). | The relation between the two is open (O). |
+| The dead | Zol's dead are sustained by his magic (E); Velkhar's grave hosts are kept by necromantic orders (E orders). | The relation between the two is open (O). |
 
 ## 2. Where magic changes the land, settlement and war
 
@@ -111,13 +111,13 @@ Each row gives the cause and the limit; the status column says how much of each 
 | --- | --- | --- | --- | --- |
 | A black, desolate land roamed by the dead | Zol's Mistake and every black island of the Kusmeel | Zol's presence there since before Aen (E). | The land feeds no army and holds almost no living people (E). Why it is called a "Mistake" is open (O). | E, O |
 | Necromancy is sustained | The Ember Lands | The Ember Lands' native magical conditions sustain necromancy as Aenor's do not (E). | Outside them a necromancer's power runs down and his dead fade (E). | E |
-| Storms at sea and heat inland | The Ember Lands' coasts and interior | They hindered earlier explorers (E). Whether they are Volgan's working is open; the world bible's "Volgan's storms" is P. | The Salt Run behind the storm belt lets Mirolon's salt reach the north (P). | E, P, O |
+| Storms at sea and heat inland | The Ember Lands' coasts and interior | They hindered earlier explorers (E). Whether they are Velkhar's working is open; the world bible's "Velkhar's storms" is P. | The Salt Run behind the storm belt lets Mirolon's salt reach the north (P). | E, P, O |
 | A land that could not be conquered | The Magical Lands | The elves, Varner and stubborn mortal resistance defeated Elzon there (E); its independent living magic kept the Black Roots from completing (P). | P: the elves' craft weakens beyond their own lands, which is one reason the Elven Refusal is also a matter of strength. | E, P |
 | Soured ground where men live under an old wound | The Cursed Lands (the Veiled) | The scar of the Black Roots, Elzon's buried anchors (P). | The anchors were cut in the War of Unbinding, so the scar does not spread; it is lifted only by long rites (P), the special project *Lifting the Curse*. | P |
 | Cursed grave-fields made farmland again | The Quiet Fields around the Vale of Aenor | Varner's Unbinding lifted the curse (E that he could; P that he did so in 4A 4 to 60). | Ploughmen still plough deep, and the earth "remembers" (P, loading tip). | E, P |
 | Three names for every man | Every people of men | The Registers of the Lost taught Elzon's necromancers to find the dead by name (P), so people keep a use-name, a hearth-name and a grave-name (P). | A name alone raises nothing; remains and a link are also needed (P limit). | P |
-| A wasteland where millions died | Dardan | The battle and the binding of Volgan by allied Great Spirits (E banishment; P rite beneath the field). | The place is never named on the map (O). | E, O |
-| A road of power into the Void, closed and reopened | Dardan's binding | Several Great Spirits stripped Volgan's active power and cast him into the Void (E). | Elzon reopened the way in the Second Age at enormous cost (E return, P cost); Volgan came back as presence, not strength (E). | E, P |
+| A wasteland where millions died | Dardan | The battle and the binding of Velkhar by allied Great Spirits (E banishment; P rite beneath the field). | The place is never named on the map (O). | E, O |
+| A road of power into the Void, closed and reopened | Dardan's binding | Several Great Spirits stripped Velkhar's active power and cast him into the Void (E). | Elzon reopened the way in the Second Age at enormous cost (E return, P cost); Velkhar came back as presence, not strength (E). | E, P |
 | A kingdom that leans on a god | Aenor, above all Parim | Centuries of worship and preparation made the Middle Kingdom Afrit's principal seat (E). | His power is greatest there and weaker elsewhere (E for the necklace's potency; P for the rest). | E, P (A for its meaning) |
 | Pilgrim valleys that grew into a temple-state | The Zilin Hills (the Worshipdom) | Real blessings drew pilgrims and healers; hostels became couriers and confessors (P). | The valleys hold almost no army; the elves allow them three valleys (P). | P, A |
 | Dragons in the east | Dragon Mountain | Elven powers command dragons (E). | Dragons form no country (E); the bond is an alliance, not ownership (P); the passes are watched against them (P, Accord of the Passes, 4A 96). | E, P |
@@ -145,7 +145,7 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 | Institution | None formal. A master-and-companion bond, Varner and Golbran (E). The Lantern Chain (P name) was a Third Age network of couriers, refuges and warders, not an order; it dissolved into village healers and wardens in 4A 4 to 60 (P, `Fourth Age Chronology.md`). |
 | Reputation | Among men, a legend: "the wizard of the Unbinding and his small purple servant" (P wording, start spec). Among the elves, living memory: his wisdom stays influential for centuries (E). |
 | Rivalries | Every necromancer (E). The Faith of the Deliverer, which inherited the gratitude for the end of the Third Age (P reading of E events). The Worshipdom fears the elven wardens who remember Varner (P). |
-| History | Third Age resistance against Elzon (E); counterspells spread in 3A 1111 to 1235 and the War of Unbinding in 3A 1236 to 1259 (P dates); the Unbinding of the grave-fields in 4A 4 to 60 (P dates); a long quiet (P); the return with Eindil and death in the last war (E; 4A 1757 is the P date). |
+| History | Third Age resistance against Elzon (E); counterspells spread in 3A 1111 to 1235 and the War of Unbinding in 3A 1236 to 1259 (P dates); the Unbinding of the grave-fields in 4A 4 to 60 (P dates); a long quiet (P); the return with Einar and death in the last war (E; 4A 1757 is the P date). |
 
 ### 3.2 The song-craft of the Kindred
 
@@ -165,7 +165,7 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 
 | Aspect | Description |
 | --- | --- |
-| Who | The Keepers of the Mirror at the Gala court (P, world bible). Lorien uses a vision to warn Eindil (E); that it is the Mirror of First Rain is P. |
+| Who | The Keepers of the Mirror at the Gala court (P, world bible). Lorien uses a vision to warn Einar (E); that it is the Mirror of First Rain is P. |
 | Where | The Gala court in the Lands of the Sun. Gala's relation to the Sunhot elves is open (O); nothing here states one. |
 | Can | Show true traces of the past and uncertain glimpses of what may come (P). |
 | Cannot | Show anything plainly. The Gala distrust prophecy: "a vision shown too plainly makes men do what it shows" (P doctrine). The Mirror cannot be carried; it is a spring (P). |
@@ -173,7 +173,7 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 | Institution | The Keepers of the Mirror; the Mirror Road of scholars and the troubled (P). |
 | Reputation | Scholars of Parim doubt it; troubled pilgrims walk the Mirror Road; Lorien trusts it, and nobody else entirely (P). |
 | Rivalries | The Deliverer's confessors teach that true foresight belongs to the god (P). Afrit's agents watch the Lands of the Sun (E that his agents operate there). |
-| History | Kept since the oldest days (P). The yearly Reading of the Dead of Dardan in the eleventh month (P). The vision for Eindil in 4A 1752 (P date). |
+| History | Kept since the oldest days (P). The yearly Reading of the Dead of Dardan in the eleventh month (P). The vision for Einar in 4A 1752 (P date). |
 
 ### 3.4 Sun-craft of the Sunhot elves
 
@@ -267,7 +267,7 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 
 | Aspect | Description |
 | --- | --- |
-| Who | The iron-keepers of Dondor, who keep the Hearth-Iron (P); the licensed craftsmen of the Western Guildmen (P); the merchant-wizards of Stabilo, licensed by the Hall of Scales (P); the Wardsmiths, who make lantern-glass (P); the elven Leaf-Forges (P). The Grave-Forges of Volgan are their dark counterpart (P, section 3.12). |
+| Who | The iron-keepers of Dondor, who keep the Hearth-Iron (P); the licensed craftsmen of the Western Guildmen (P); the merchant-wizards of Stabilo, licensed by the Hall of Scales (P); the Wardsmiths, who make lantern-glass (P); the elven Leaf-Forges (P). The Grave-Forges of Velkhar are their dark counterpart (P, section 3.12). |
 | Where | Dondor and the Iron Road, the guild-towns of Kradlon and Corogon, Postondoroth, the Magical Lands' forges. |
 | Can | Draw essence from deep springs (P, *The Wellspring Rite*). Quench iron in essence so that it holds an edge and a ward (P). Make lantern-glass and hallowed tokens (P). In the game, essence is the stored-essence resource that armies and fleets consume (economy spec). |
 | Cannot | Make essence from nothing; deep springs are few and slow (P, economy spec: essence stays scarce). Put the gift into a man who lacks it: the craft is in the iron, not the smith (P). |
@@ -284,26 +284,26 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 | Who | Fire-Speakers, the shamans of the Volcano Clans, the Iron Clans and the Sea Orcs (P, world bible); heat-readers of the forge holds (P). Bredo the Fire-Speaker counsels Goldoroth (P, characters spec). |
 | Where | Goldoroth and the Fire-Mountain above Cocanoor (W seat, P mountain); the iron holds; the skerries of the Lestern Isles. |
 | Can | Read heat in forge and mountain, keep the fire that never goes out, speak for the clan before the mountain, sink the salt tithe for a safe season (P). |
-| Cannot | Say what lives in the mountain: orcs do not say (P), and its nature is open (O). Raise the dead: necromancy is not their craft (P). Bind a hold to Volgan: the holds are independent (E). |
+| Cannot | Say what lives in the mountain: orcs do not say (P), and its nature is open (O). Raise the dead: necromancy is not their craft (P). Bind a hold to Velkhar: the holds are independent (E). |
 | Cost | The Tithe of Iron (P). A Fire-Speaker whose fire goes out is cast from the hold (P). |
 | Institution | Hold by hold; Goldoroth's Warking court gathers the greatest (P). Neighbours call their magic "a trade secret of the Fire-Speakers" (P, world bible). |
 | Reputation | Honoured in the holds, distrusted by Dondor (P). |
-| Rivalries | Volgan's envoys court them and they have not chosen (P). The iron-keepers of Dondor (P). |
+| Rivalries | Velkhar's envoys court them and they have not chosen (P). The iron-keepers of Dondor (P). |
 | History | Goldoroth united around the Fire-Mountain about 4A 1450 (P). |
 
 ### 3.12 Necromancy: Elzon's art and its remnants
 
 | Aspect | Description |
 | --- | --- |
-| Who | Elzon, the Great Necromancer, dead permanently since the end of the Third Age (E). The necromantic orders of Volgan's Dominion (E that they exist) and their necromantic officers (P). The Grave-Warden who heads the orders (P, characters spec). Hidden remnants among men, outlawed in the Concord (P). |
+| Who | Elzon, the Great Necromancer, dead permanently since the end of the Third Age (E). The necromantic orders of Velkhar's Dominion (E that they exist) and their necromantic officers (P). The Grave-Warden who heads the orders (P, characters spec). Hidden remnants among men, outlawed in the Concord (P). |
 | Where | The Ember Lands, above all the Gate of Nafeher and the grave-fields behind the storms (P); hidden cells in old Third Age garrison towns (P). |
 | Can | Raise and bind the dead where there are recoverable remains, a link (a name, a mark or a preserved fragment of will) and enough sustained power (P limits, `The Second Age of Aoaz.md`). Keep a grave host standing in war (P, unit *Necromantic Order*). |
-| Cannot | Hold the dead for ever: they fade (E). Work well outside a sustaining land (E). Claim authority over Death itself: Zol is the Old God of Death, and necromancy does not give his rank (E). Command Zol's dead: the relation between Volgan's grave hosts and Zol's dead is open (O), and in the last war they first fight each other (E). |
+| Cannot | Hold the dead for ever: they fade (E). Work well outside a sustaining land (E). Claim authority over Death itself: Zol is the Old God of Death, and necromancy does not give his rank (E). Command Zol's dead: the relation between Velkhar's grave hosts and Zol's dead is open (O), and in the last war they first fight each other (E). |
 | Cost | The necromancer's own power (E for Elzon). Remains, shrines and sustaining sites that defenders can attack (P). The overdraw that consumed Elzon (owner-favoured). |
-| Institution | The orders of Volgan's Dominion, whose offices, binding-names and gate-names are in the Rite-Tongue (P, languages spec); the rite of Names and Gates of the Children of Volgan's Dread (P, world bible); the Grave-Forges (P). |
+| Institution | The orders of Velkhar's Dominion, whose offices, binding-names and gate-names are in the Rite-Tongue (P, languages spec); the rite of Names and Gates of the Children of Velkhar's Dread (P, world bible); the Grave-Forges (P). |
 | Reputation | Dread everywhere outside the Dominion (P). |
 | Rivalries | Varner and every warden (E, P). Mirolon's beacon vigil (P). Between the orders and Zol's dead (E clash). |
-| History | Elzon's First Age defence of the Ember Lands (E); the Ash Networks (P) and the open raising of Aenor's dead in the Second Age (E); Elzon's Order (E) and the Black Roots (P); the War of Unbinding (mixed); the Last Tithe (P name, E death); Volgan's strength returns about 4A 1650 (P date). |
+| History | Elzon's First Age defence of the Ember Lands (E); the Ash Networks (P) and the open raising of Aenor's dead in the Second Age (E); Elzon's Order (E) and the Black Roots (P); the War of Unbinding (mixed); the Last Tithe (P name, E death); Velkhar's strength returns about 4A 1650 (P date). |
 
 ### 3.13 Pact-craft: the bargains of the Nether
 
@@ -316,9 +316,9 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 | Cost | Service after death (C). The pact-name, which gives the lord a hold on the one who gave it (P). The corruption of one's form (E for Afrit). |
 | Institution | The pact-halls and their pact-heralds (P). |
 | Reputation | Forbidden in every land of men and elves; whispered of in the Dark Lands (P). |
-| Rivalries | Golbran, who "kills demons most of all" (C, the Gorbatik card, which is Golbran's, E). The King of Demons and Volgan (relationship O). |
+| Rivalries | Golbran, who "kills demons most of all" (C, the Gorbatik card, which is Golbran's, E). The King of Demons and Velkhar (relationship O). |
 | Art and rite | Demonic rites may echo real-world ritual a little; demon sigils may include the pentagram, never the cross (owner, 24 October 2026). |
-| History | Afrit's demons opposed Volgan at Dardan (E). Agon and the portals of the Second Age (E). The Burning Gate of Nezer closed (P). |
+| History | Afrit's demons opposed Velkhar at Dardan (E). Agon and the portals of the Second Age (E). The Burning Gate of Nezer closed (P). |
 | Hidden layer | (A) The Deliverer is a demon-formed man who built his power this way. Gate: `zin_afrit_revealed`. |
 
 ### 3.14 The arcanists of the Zhen Hills
@@ -356,13 +356,13 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 | Nature | A wise wizard and **Lesser Spirit** of the Magical Lands (E). Not a Great Spirit (E). |
 | Discipline | Spirit-craft (section 3.1): lifting the curse of the dead, shielding the living, opening paths (E). |
 | Limits | His rank; his strength, which he can spend to the last (E); he cannot end Zol's dead (E rule). |
-| Relationships | **Golbran**, his small purple servant of unknown origin (E). The elves and the human resistance of the Third Age (E). Eindil, whom he accompanies to Aenor by dragon (E). The Lantern Chain's couriers (P). |
+| Relationships | **Golbran**, his small purple servant of unknown origin (E). The elves and the human resistance of the Third Age (E). Einar, whom he accompanies to Aenor by dragon (E). The Lantern Chain's couriers (P). |
 | Influence | His wisdom stays influential for centuries (E). The Quiet Fields, the wardens of the Lantern and the elves' memory are his legacy (P). |
-| History | Third Age resistance (E); the Unbinding of 4A 4 to 60 (P dates); the return with Eindil, the last wards, and death in the War of the Last Crowns (E; 4A 1757 is the P date). |
+| History | Third Age resistance (E); the Unbinding of 4A 4 to 60 (P dates); the return with Einar, the last wards, and death in the War of the Last Crowns (E; 4A 1757 is the P date). |
 | At 4A 1748 | (A, P) He lives quietly in the Magic Mountains with Golbran, still weak from the Unbinding's long cost and waiting. **No player text may say where he is** until he appears (start spec, elves spec); to men he is a legend. |
 | Open | His ritual, whether any writings survive, and the nature of his death (E that these are open). |
 
-**Golbran (E).** Small, purple and humanoid; species and origin unknown (E). He exhausts most of his magic sustaining Varner's last wards, is believed dead, and survives with a small reserve (P continuity proposal in the vault); he severs the Necklace of the Abyss from Afrit and dies giving Eindil his last life and magic (E). **Gorbatik is Golbran** (E, owner, 24 October 2026): the card's Varner's helper, a very wise wizard of the Magic Mountains who knows very many spells and kills demons most of all, is Golbran (C details). The card's "immortal" stands beside his established death; this file reads it as "unageing" (P), and the card's age figure is not used.
+**Golbran (E).** Small, purple and humanoid; species and origin unknown (E). He exhausts most of his magic sustaining Varner's last wards, is believed dead, and survives with a small reserve (P continuity proposal in the vault); he severs the Necklace of the Abyss from Afrit and dies giving Einar his last life and magic (E). **Gorbatik is Golbran** (E, owner, 24 October 2026): the card's Varner's helper, a very wise wizard of the Magic Mountains who knows very many spells and kills demons most of all, is Golbran (C details). The card's "immortal" stands beside his established death; this file reads it as "unageing" (P), and the card's age figure is not used.
 
 ### 4.2 Bastian (E; biography proposed)
 
@@ -396,7 +396,7 @@ The owner's card adds that he collects books, magic stones and things for ritual
 | Elzon | E | Necromancy | The greatest necromancer; ran down outside the Ember Lands; consumed by overdraw (owner-favoured). |
 | Afrit | E, A | Pact-craft, artifacts | Built godlike power from demonic magic, bargains, worship and artifacts; mortal beneath them (E). Hidden before `zin_afrit_revealed`. |
 | Horos | E | Guardian of a divine vessel | A Great Spirit whose heart is Glo; strongest in his castle (E). |
-| Lorien | E | The Mirror Vigil (P) | Uses a vision to warn Eindil (E). |
+| Lorien | E | The Mirror Vigil (P) | Uses a vision to warn Einar (E). |
 | Ithren of the Threshold | P (vault) | Spirit binding | Allied Great Spirit who led the binding rite at Dardan (P). |
 | Maerul of the Deep Stone | P (vault) | Spirit binding | Allied Great Spirit who sealed underground ruptures against the Damned Spirits (P). |
 | Tavriel of the Magical Forest | P (vault) | Song-craft | Second Age healer and ward-keeper who helped men against her own isolationists (P). |
@@ -426,9 +426,9 @@ All fourteen are **proposed (P)**. Names follow the person-name stems, endings a
 | Discipline | Beacon wards, the warden's cords, reading the Ember Lands' storms from the passes. |
 | Limits | Mortal; her wards guard passes, not armies; she cannot see past the storm belt. |
 | Relationships | Serves High Warden Maeric (P, characters spec); writes to Ederine Kordalis; hated by the necromancer Palux, whose scouts she has burned. |
-| Influence | Trains Mirolon's hedge-wardens; her reports are the truest account of Volgan's arming outside the Dominion. |
+| Influence | Trains Mirolon's hedge-wardens; her reports are the truest account of Velkhar's arming outside the Dominion. |
 | At 4A 1748 | Miherta and the passes, counting the lights behind the storms. |
-| Knowledge layer | Public in Mirolon; her warnings are disputed elsewhere until `zin_volgan_marches`. |
+| Knowledge layer | Public in Mirolon; her warnings are disputed elsewhere until `zin_velkhar_marches`. |
 | Name | Mirolic: *ven* + *nael* + *-ia*; no *k*, *s* or *th*; Mirolic names use "of X". |
 
 #### Lusithan of Herrodon, stone-singer (Sylvan; song-craft of the Kindred)
@@ -452,7 +452,7 @@ All fourteen are **proposed (P)**. Names follow the person-name stems, endings a
 | Discipline | Reading the Mirror; the refusal of plain prophecy. |
 | Limits | The Mirror shows traces, not certainties; a reading costs her days of sleep. |
 | Relationships | Lorien's counsellor; wary of the Deliverer's pilgrims; corresponds with Helayi of the Noon. |
-| Influence | The vision Lorien gives Eindil (P, 4A 1752). |
+| Influence | The vision Lorien gives Einar (P, 4A 1752). |
 | At 4A 1748 | At the Gala court, keeping readings she does not explain. |
 | Knowledge layer | Public; what she reads is never stated as fact. |
 | Name | Galic: *ond* + *-eya*; no initial *h*, no *th*; Gala uses "of X". |
@@ -529,7 +529,7 @@ All fourteen are **proposed (P)**. Names follow the person-name stems, endings a
 | Background | An orc heat-reader of an iron hold in the Goldoroth Mountains. |
 | Discipline | Reading heat in forge and mountain; the fire-wards of the hold. |
 | Limits | Forge-craft only; the Fire-Mountain's secret is not his to tell. |
-| Relationships | A rival of Bredo the Fire-Speaker at the Warking's court; an enemy of Borgun; courted by Volgan's envoys. |
+| Relationships | A rival of Bredo the Fire-Speaker at the Warking's court; an enemy of Borgun; courted by Velkhar's envoys. |
 | Influence | Whether the Iron Clans sell blades to the Dominion. |
 | At 4A 1748 | His hold in the Goldoroth Mountains. |
 | Knowledge layer | Public. |
@@ -555,10 +555,10 @@ All fourteen are **proposed (P)**. Names follow the person-name stems, endings a
 | Background | A man of the Ember Lands' coast who took the orders long ago; his life-name has shrunk to a binding-name, as the Rite-Tongue's custom is. |
 | Discipline | Binding; the Muster of Names; keeping the gate-names. |
 | Limits | His dead fade; his bindings thin outside the Dominion's sustaining ground; he cannot command Zol's dead. |
-| Relationships | Under the Grave-Warden (P, characters spec) and Volgan; the enemy of Venaelia's wardens. |
+| Relationships | Under the Grave-Warden (P, characters spec) and Velkhar; the enemy of Venaelia's wardens. |
 | Influence | The readiness of the grave hosts (the `zin_dominion_strength` meter). |
 | At 4A 1748 | Nafeher. |
-| Knowledge layer | Named only in Volgan's own text; elsewhere the orders are a rumour. |
+| Knowledge layer | Named only in Velkhar's own text; elsewhere the orders are a rumour. |
 | Name | Rite-Tongue: *pal* + *-x*; no *k*, *s* or *th*; *Gera* is the order's word for warden. |
 
 #### Tanovan Selonis, magister of Selen (Aenoran of Selen; the learned art)
@@ -602,7 +602,7 @@ All fourteen are **proposed (P)**. Names follow the person-name stems, endings a
 
 | Tradition | Special projects (research with failure and scars) | Orders and guilds (MIO slots) | Characters and advisors | Events and decisions | Units |
 | --- | --- | --- | --- | --- | --- |
-| Spirit-craft of the Magical Lands | *Lifting the Curse* (deep rite), only with Varner's counsel or the Lantern memory | none: spirits keep no orders | `zin_varner` (story only, from `zin_eindil.87` or `.90`) | *Seek the Wizard*, *Word From the Wizard*, *The Wizard Is Gone* (elves spec); *Songs of the Unbinding* (`zin_lore.106`) | none of his own; his last wards are an event |
+| Spirit-craft of the Magical Lands | *Lifting the Curse* (deep rite), only with Varner's counsel or the Lantern memory | none: spirits keep no orders | `zin_varner` (story only, from `zin_einar.87` or `.90`) | *Seek the Wizard*, *Word From the Wizard*, *The Wizard Is Gone* (elves spec); *Songs of the Unbinding* (`zin_lore.106`) | none of his own; his last wards are an event |
 | Song-craft of the Kindred | *Dragon-Speech* (sky rite); *Hallowed Ground* | the Leaf-Forges (order) | Perlan, Aenwe Lozari, Lusithan | the Wall Moot, roost bonds (elves spec) | Wardsingers, Elven Wardens, dragon flights |
 | The Mirror Vigil | none: the Mirror is not researched | none | Ondeya (Gala advisor) | Lorien's vision (journey spec); a *Question at the Mirror* decision for the Gala court (P) with an uncertain answer | none |
 | Sun-craft | a warmth-healing project (P) raising recovery | none | Helayi | sanctuary events on the Noon Road (P) | none (peaceful) |
@@ -612,8 +612,8 @@ All fourteen are **proposed (P)**. Names follow the person-name stems, endings a
 | Temple rites | none: blessings are the Deliverer's, not research | none | Norael, Ilvane (Worshipdom) | the Afrit mechanic's footholds and blessings; their meaning flips at `zin_afrit_revealed` | Valley Wardens (Worshipdom) |
 | Weather-craft and wayfinding | *Calm Waters*, *Sea-Sight* (tide rites); *Wind-Reading* (sky rite) | the Shipwrights' Guild | Ezhdok, Seilina, Nurqas | storm-debts that call in a ship (P) | none of their own: they sail with fleets |
 | Essence-craft | *The Wellspring Rite* (deep rite, with the *Blighted Wellspring* scar) | the Smiths' Guild, the Wardsmiths | Borgun | guild licences and the Fair of Contracts (P) | none |
-| Fire-Speakers | a fire-ward project for orc holds (P) | the Smiths' Guild for orc peoples | Bredo, Skarash | Volgan's envoys at the Warking's court (P) | none of their own |
-| Necromancy | *The Grave-Binding Rite* (deep rite, Volgan only) | the Grave-Forges (order) | the Grave-Warden, Palux | Volgan mechanic's musters (P) | Necromantic Order (support), grave riders |
+| Fire-Speakers | a fire-ward project for orc holds (P) | the Smiths' Guild for orc peoples | Bredo, Skarash | Velkhar's envoys at the Warking's court (P) | none of their own |
+| Necromancy | *The Grave-Binding Rite* (deep rite, Velkhar only) | the Grave-Forges (order) | the Grave-Warden, Palux | Velkhar mechanic's musters (P) | Necromantic Order (support), grave riders |
 | Pact-craft | none for players: pacts are events, never research | none | Afrit's council (Afrit spec) | a pact offered to a desperate ruler (P), always with a price that comes due | none |
 | Arcanists | none until the Zhen Hills are placed | none | none | codex and rumour only | none |
 | Spirit-bleeding | a *Bleeding Stone* project (P) for West Lands realms only, fast and strong, with a high failure chance and a *Hollow Ground* scar where it fails | none | Gektor (P, by event in Corogon) | *Gektor's Errand* (P): a decision chain that pays gold for a fetched book or stone; the stone may hold a spirit, and freeing it angers Gektor while pleasing the elves | none |
@@ -623,13 +623,13 @@ All fourteen are **proposed (P)**. Names follow the person-name stems, endings a
 - The Wardens unit description in `warfare_units.json` says that ordinary iron cannot end the dead and that the wardens' wards can. For Zol's dead the vault says only potent magic such as Glo's can end them (E). The description should say that the wards hold or turn the dead, or speak of Elzon's kind of dead, unless the owner rules otherwise (question 6 below).
 - The month names in older specs (for example "Thaw" in `zin_lore.106`) are superseded; months are by number until the twelve gods' names are written.
 - This file names Gunwaith, Windwaith and Lerendor's North under their current map names only. The owner's rule against *-waith* names forbids new ones here; if the existing names are replaced, these references follow the renaming.
-- Older specs that give ages in years for Eindil, Afrit, Horos, Golbran, Gektor or Elzon, or quote the cards' figures, conflict with the owner's rule that no being's exact age is stated.
+- Older specs that give ages in years for Einar, Afrit, Horos, Golbran, Gektor or Elzon, or quote the cards' figures, conflict with the owner's rule that no being's exact age is stated.
 
 ## Questions for the owner
 
 Answered on 24 October 2026 and taken into this file: Bastian's nature and era (Q-09), Gektor's nature, Gorbatik as Golbran, Zol's servant's identity (Q-03), the purpose of the twelve New Gods and Afrit's feast, the lesser New Gods, gunpowder, and the rule against stated ages.
 
-1. **Bastian's place in the story.** Should he take part in the War of the Last Crowns (beside Eindil and Varner, or apart from them), or stay out of the established storyline?
+1. **Bastian's place in the story.** Should he take part in the War of the Last Crowns (beside Einar and Varner, or apart from them), or stay out of the established storyline?
 2. **Gektor.** What kind of being is he (a man, a Lesser Spirit or something else)? What are the "lesser spirits" he traps: minor spirits below Varner's rank, or Lesser Spirits in the formal sense? Where is Sempos (or Lempos)?
 3. **Golbran's "immortal".** The card calls Golbran immortal, and he dies in the palace. Does "immortal" mean unageing, as this file proposes?
 4. **Can mortals learn spirit-craft?** This file proposes that Varner taught men only the parts a mortal can carry. Is that right, or is the wardens' craft a separate human art?
@@ -637,7 +637,7 @@ Answered on 24 October 2026 and taken into this file: Bastian's nature and era (
 6. **Wardens and Zol's dead.** May human wards ever end Zol's dead, or only hold them back, as this file proposes?
 7. **The arcanists.** Where are the Zhen Hills, and what are the arcanists: a people, an order, or something else?
 8. **Pacts and devils.** Do devils bargain as demons do? What original name does the demon king bear, now that the card's real-world name is to be replaced (Q-07)?
-9. **Volgan's storms.** Are the storms and heat that guard the Ember Lands Volgan's working, or the land's own nature?
+9. **Velkhar's storms.** Are the storms and heat that guard the Ember Lands Velkhar's working, or the land's own nature?
 10. **Varner between 4A 60 and the last war.** Where was he, and why did he stay quiet for so long?
 11. **The New Gods and temple rites.** The twelve main New Gods answer the twelve needs of mortals: does that mean they answer ordinary rites in Aoaz despite its resistance to outside power, or that they answer through vessels and rare gifts only? What are the twelve needs?
 12. **Lesser New Gods.** Are any lesser New Gods present or worshipped in Aoaz, and are they among those who serve Zol?

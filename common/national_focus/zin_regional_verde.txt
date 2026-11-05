@@ -302,17 +302,17 @@ focus_tree = {
 			factor = 25
 			modifier = {
 				factor = 4
-				check_variable = { global.zin_eindil_stage = 6 }
+				check_variable = { global.zin_einar_stage = 6 }
 			}
 		}
 		completion_reward = {
 			add_political_power = 25
 			if = {
 				limit = {
-					check_variable = { global.zin_eindil_stage = 6 }
+					check_variable = { global.zin_einar_stage = 6 }
 				}
 				set_temp_variable = { zin_arg_value = 10 }
-				zin_eindil_add_regard = yes
+				zin_einar_add_regard = yes
 			}
 		}
 	}
@@ -328,7 +328,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		cost = 10
 		available = {
-			check_variable = { global.zin_eindil_stage > 4 }
+			check_variable = { global.zin_einar_stage > 4 }
 			country_exists = GAA
 		}
 		ai_will_do = {
@@ -340,7 +340,7 @@ focus_tree = {
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			add_manpower = -100
 			custom_effect_tooltip = zin_regional_verde_a_navigator_sails_north_tip_1
 		}
@@ -431,14 +431,14 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					check_variable = { global.zin_eindil_stage > 3 }
+					check_variable = { global.zin_einar_stage > 3 }
 					NOT = {
-						check_variable = { global.zin_eindil_stage > 4 }
+						check_variable = { global.zin_einar_stage > 4 }
 					}
-					zin_eindil_is_host = yes
+					zin_einar_is_host = yes
 				}
 				set_temp_variable = { zin_arg_value = 10 }
-				zin_eindil_add_regard = yes
+				zin_einar_add_regard = yes
 			}
 		}
 	}
@@ -501,13 +501,13 @@ focus_tree = {
 			add_political_power = 25
 			if = {
 				limit = {
-					check_variable = { global.zin_eindil_stage > 3 }
+					check_variable = { global.zin_einar_stage > 3 }
 					NOT = {
-						check_variable = { global.zin_eindil_stage > 6 }
+						check_variable = { global.zin_einar_stage > 6 }
 					}
 				}
 				set_temp_variable = { zin_arg_value = 10 }
-				zin_eindil_add_regard = yes
+				zin_einar_add_regard = yes
 			}
 		}
 	}
@@ -678,22 +678,22 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_returned
-			zin_eindil_has_host = yes
+			has_global_flag = zin_einar_returned
+			zin_einar_has_host = yes
 		}
 		ai_will_do = {
 			factor = 30
 			modifier = {
 				factor = 2
-				check_variable = { zin_eindil_regard > 24 }
+				check_variable = { zin_einar_regard > 24 }
 			}
 		}
 		completion_reward = {
 			set_temp_variable = { zin_arg_equipment = 100 }
 			set_temp_variable = { zin_arg_manpower = 300 }
-			zin_eindil_aid_host = yes
+			zin_einar_aid_host = yes
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {

@@ -182,7 +182,7 @@
         "Nezer"
       ],
       "start": true,
-      "purpose": "Volgan's dominion of the Ember Lands.",
+      "purpose": "Velkhar's dominion of the Ember Lands.",
       "manifest": "dominion_of_the_south",
       "goals": [
         "grow_the_league",
@@ -337,7 +337,7 @@
       "leader": null,
       "members": [],
       "start": false,
-      "purpose": "Mirolon and the friends who keep the marches against Volgan.",
+      "purpose": "Mirolon and the friends who keep the marches against Velkhar.",
       "manifest": null,
       "goals": [
         "grow_the_league",
@@ -586,9 +586,9 @@
       "name": "Those Who Honour the Heir",
       "trigger": [
         "OR = {",
-        "check_variable = { var = zin_eindil_regard value = 25 compare = greater_than_or_equals }",
+        "check_variable = { var = zin_einar_regard value = 25 compare = greater_than_or_equals }",
         "has_country_flag = zin_west_stranded",
-        "has_country_flag = zin_east_companies_with_eindil",
+        "has_country_flag = zin_east_companies_with_einar",
         "}"
       ]
     },
@@ -1402,7 +1402,7 @@
       "category": "long_term",
       "group": "FOCUS_FILTER_ANNEXATION",
       "name": "The Dominion of the South",
-      "desc": "Raise Volgan's banner over the capital of Mirolon.",
+      "desc": "Raise Velkhar's banner over the capital of Mirolon.",
       "visible": [
         "has_faction_template = zin_faction_southern_dominion"
       ],
@@ -1539,7 +1539,7 @@
     {
       "id": "zin_faction_manifest_dominion_of_the_south",
       "name": "Dominion of the South",
-      "desc": "The Ember Lands lie under one banner, and that banner is Volgan's.",
+      "desc": "The Ember Lands lie under one banner, and that banner is Velkhar's.",
       "region": "ember_lands",
       "rangeMax": 0.67,
       "bonus": {

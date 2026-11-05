@@ -760,10 +760,10 @@
       "y": 8,
       "days": 70,
       "prerequisite": [["the_north_at_war"]],
-      "available": [{"global_flag":"zin_eindil_returned"}],
-      "ai": {"base":30,"modifiers":[{"factor":2,"if":[{"check":"zin_eindil_friend"}]},{"factor":0.3,"if":[{"check":"zin_eindil_resents"}]},{"factor":1.333,"if":[{"check":"zin_rules_is_historical"},{"not":[{"variable":{"name":"zin_leren_lean","above":19}}]}]},{"factor":0,"if":[{"check":"zin_rules_is_historical"},{"variable":{"name":"zin_leren_lean","above":19}}]}]},
+      "available": [{"global_flag":"zin_einar_returned"}],
+      "ai": {"base":30,"modifiers":[{"factor":2,"if":[{"check":"zin_einar_friend"}]},{"factor":0.3,"if":[{"check":"zin_einar_resents"}]},{"factor":1.333,"if":[{"check":"zin_rules_is_historical"},{"not":[{"variable":{"name":"zin_leren_lean","above":19}}]}]},{"factor":0,"if":[{"check":"zin_rules_is_historical"},{"variable":{"name":"zin_leren_lean","above":19}}]}]},
       "filters": ["army"],
-      "effects": [{"if":{"limit":[{"check":"zin_shared_bound_away_from_host"}],"then":[{"call":"zin_eindil_aid_host"}],"else":[{"call":"zin_eindil_join_coalition"}]}},{"call":"zin_eindil_add_regard","args":{"value":10}},{"army_experience":5}]
+      "effects": [{"if":{"limit":[{"check":"zin_shared_bound_away_from_host"}],"then":[{"call":"zin_einar_aid_host"}],"else":[{"call":"zin_einar_join_coalition"}]}},{"call":"zin_einar_add_regard","args":{"value":10}},{"army_experience":5}]
     },
     {
       "key": "the_shore_quiet",
@@ -774,7 +774,7 @@
       "y": 9,
       "days": 70,
       "prerequisite": [["beacons_on_the_capes","stand_apart_with_sonargur","keep_faith_with_parim","against_the_deathless","northern_companies"]],
-      "available": [{"or":[{"global_flag":"zin_kusven_withdrawn"},{"global_flag":"zin_eindil_crowned"},{"global_flag":"zin_afrit_dead"},{"and":[{"at_war":false},{"after":"1758.3.1"}]}]}],
+      "available": [{"or":[{"global_flag":"zin_kusven_withdrawn"},{"global_flag":"zin_einar_crowned"},{"global_flag":"zin_afrit_dead"},{"and":[{"at_war":false},{"after":"1758.3.1"}]}]}],
       "ai": {"base":100},
       "filters": ["stability"],
       "effects": [{"stability":0.1},{"remove_spirit":"north_at_war"}]

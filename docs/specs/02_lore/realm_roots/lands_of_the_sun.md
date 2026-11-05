@@ -10,7 +10,7 @@
 - The Keepers of the God Forest are forest spirits never fully human-shaped (K57); events describe them only as the Sunhot see them.
 - Angels exist and their purpose is unwritten; the watchers record what they see and never prophesy.
 - The Lands of the Sun are reached only by sea, and their history is one of long peace: the branches favour shelter, ships and healers over conquest.
-- Eindil's coming to Gala (4A 1752) is established; nothing here changes it. Lorien's death in 4A 1757 is established.
+- Einar's coming to Gala (4A 1752) is established; nothing here changes it. Lorien's death in 4A 1757 is established.
 
 ## The realms
 

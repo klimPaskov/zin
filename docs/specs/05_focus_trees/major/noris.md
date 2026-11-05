@@ -12,11 +12,11 @@ The tree has 112 focuses in ten branches, 30 columns wide (x 0 to 29).
 
 ## Lore basis
 
-**Established** (vault): Noris is an eastern great power whose realm includes the Noris desert (working table); its seat is Furvior (working table); it leads the Noris Treaty with Gondolin and its rival is Stabilo (working table); Noris camel warriors are a tradition of men; the East Lands lie across the rift sea from the Magical Lands; the South Lands are the great desert of the East Lands and run off the southern map; the Hidden Council builds ties in eastern courts as a reserve seat; an eastern coalition invades the Magical Lands in the final war; Afrit takes command of an eastern host and is proclaimed King of the East, while states of the East still resist him; abandoned eastern troops join Eindil's coalition; eastern claims and grievances remain after the war.
+**Established** (vault): Noris is an eastern great power whose realm includes the Noris desert (working table); its seat is Furvior (working table); it leads the Noris Treaty with Gondolin and its rival is Stabilo (working table); Noris camel warriors are a tradition of men; the East Lands lie across the rift sea from the Magical Lands; the South Lands are the great desert of the East Lands and run off the southern map; the Hidden Council builds ties in eastern courts as a reserve seat; an eastern coalition invades the Magical Lands in the final war; Afrit takes command of an eastern host and is proclaimed King of the East, while states of the East still resist him; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
 
 **Proposed** (vault proposals this tree builds on): the caravan roads opening in 4A 600 to 780 and the rivalry with Stabilo they began; the eastern branch's courtship from about 4A 1300; the start on 1 Thaw 4A 1748; the play choices "Noris and Stabilo can fight each other, fight Aenor, or fight him"; the outcome "the East unites under one king who is not Afrit".
 
-**Proposed here:** every focus, spirit, event and number; the three great clans (the royal House of Esiur, the rider clans of the Furan, the caravan houses of the Kersi), named after the proposed characters King Esiurth II, Rider-General Tumo Furan and Alodar Kersi; the Oasis-Keepers of the deep desert; the Tent Moot; the Indigo Guard; clan accord. Which eastern kings follow Afrit is **open** in the vault: the tree offers both answers and never states one as history. Before `zin_afrit_revealed` no text names Afrit or the Hidden Council; the King of the East is "the Deliverer" or "King Aurevan" through the scripted localisation `zin_loc_deliverer` (contract additions). Before `zin_eindil_named` no text names Eindil; after it the tree still says "the stranger".
+**Proposed here:** every focus, spirit, event and number; the three great clans (the royal House of Esiur, the rider clans of the Furan, the caravan houses of the Kersi), named after the proposed characters King Esiurth II, Rider-General Tumo Furan and Alodar Kersi; the Oasis-Keepers of the deep desert; the Tent Moot; the Indigo Guard; clan accord. Which eastern kings follow Afrit is **open** in the vault: the tree offers both answers and never states one as history. Before `zin_afrit_revealed` no text names Afrit or the Hidden Council; the King of the East is "the Deliverer" or "King Aurevan" through the scripted localisation `zin_loc_deliverer` (contract additions). Before `zin_einar_named` no text names Einar; after it the tree still says "the stranger".
 
 **The King of the East (decision S1).** The King of the East is the Worshipdom under the cosmetic name "the Dominion of the East". A court that kneels becomes its subject with the autonomy state `zin_autonomy_eastern_client` and the flag `zin_afrit_eastern_client`; it does not join a faction. Which courts kneel is decided in each game by footholds, crises and choices.
 
@@ -24,7 +24,7 @@ The tree has 112 focuses in ten branches, 30 columns wide (x 0 to 29).
 
 ### The peaceful start
 
-On 1 Thaw 4A 1748 every available focus is about the court, the clans, caravans, wells, envoys or the army's training. No focus before the route junction can create a war goal, a claim or a war. War content opens only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_eastern_invasion`, `zin_east_turns_west`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_eindil_returned`) or from the mechanic's peace gates (the Caravan War gate). The start opinion between Noris and Stabilo is `zin_opinion_caravan_rivalry` (−25, decision N5).
+On 1 Thaw 4A 1748 every available focus is about the court, the clans, caravans, wells, envoys or the army's training. No focus before the route junction can create a war goal, a claim or a war. War content opens only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_eastern_invasion`, `zin_east_turns_west`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_einar_returned`) or from the mechanic's peace gates (the Caravan War gate). The start opinion between Noris and Stabilo is `zin_opinion_caravan_rivalry` (−25, decision N5).
 
 ### Clan accord (tree mechanic)
 
@@ -207,7 +207,7 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 ### Branch 8: The Shield of the East
 
-**Purpose:** Noris refuses the King of the East and leads the eastern crowns against him. Before the proclamation it closes its ears to the generous friends and guards the rift ports. After it, Noris becomes First of the Free Crowns, aids the elven realms across the rift, breaks the coalition with gold and threats, fights the King of the East, and lets free riders serve the stranger's coalition. **Opens:** from The Question of the East. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_noris_route_shield` (bias −100, coalition weight −100), `zin_east_free_crowns_leader`, `zin_east_grant_free_cb`, `zin_east_offer_coalition_peace`, `zin_east_companies_with_eindil`.
+**Purpose:** Noris refuses the King of the East and leads the eastern crowns against him. Before the proclamation it closes its ears to the generous friends and guards the rift ports. After it, Noris becomes First of the Free Crowns, aids the elven realms across the rift, breaks the coalition with gold and threats, fights the King of the East, and lets free riders serve the stranger's coalition. **Opens:** from The Question of the East. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_noris_route_shield` (bias −100, coalition weight −100), `zin_east_free_crowns_leader`, `zin_east_grant_free_cb`, `zin_east_offer_coalition_peace`, `zin_east_companies_with_einar`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -219,7 +219,7 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 | `aid_to_the_elder_groves` | Aid to the Elder Groves | letters_to_the_eastern_kings / guard_the_rift_ports | – | 11,10 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_noris_guarantee_rift; political_power −25 | 60 when available |
 | `against_the_eastern_throne` | Against the King of the East | first_of_the_free_crowns | – | 8,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
 | `break_the_coalition` | Break the Coalition | first_of_the_free_crowns / aid_to_the_elder_groves | – | 10,11 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_east_offer_coalition_peace; political_power −50 | 60 when available |
-| `free_riders_for_the_coalition` | Free Riders for the Stranger | aid_to_the_elder_groves | – | 12,11 | 70 | Avail: `zin_eindil_returned`; flag zin_east_companies_with_eindil; army_experience 15 | 200 when available |
+| `free_riders_for_the_coalition` | Free Riders for the Stranger | aid_to_the_elder_groves | – | 12,11 | 70 | Avail: `zin_einar_returned`; flag zin_east_companies_with_einar; army_experience 15 | 200 when available |
 | `the_free_east` | The Free East | against_the_eastern_throne / break_the_coalition / free_riders_for_the_coalition | – | 10,12 | 70 | Avail: `zin_afrit_dead`, or no East Lands country has `zin_afrit_eastern_client` (no court is the Worshipdom's eastern client); add_spirit free_east; tooltip "An outcome of this game, not history." | 100 when available |
 
 ### Branch 9: High King of the Sands
@@ -250,7 +250,7 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 | `answer_the_coalition` | Answer the Eastern Coalition | masters_of_the_desert_war / the_war_council | – | 27,7 | 35 | Avail: flag `zin_east_coalition_member`; war_support 0.05; army_experience 10 | 300 when available |
 | `spoils_of_the_elder_groves` | Spoils of the Elder Groves | answer_the_coalition | – | 28,8 | 70 | Avail: at war with a Magical Lands realm; call zin_east_claim_rift | 80 when available |
 | `the_road_to_parim` | The Road to Parim | answer_the_coalition / spoils_of_the_elder_groves | – | 27,9 | 70 | Avail: `zin_east_turns_west`; war_support 0.05; army_experience 15 | 80 when available |
-| `bring_the_riders_home` | Bring the Riders Home | the_road_to_parim | – | 27,10 | 35 | Avail: at war with a Magical Lands or Middle Lands country; call zin_noris_withdraw_from_rift; manpower 10000; tooltip "Some companies will not come home." | 0 before `zin_zol_rising` or `zin_volgan_marches`; then 30, ×3 if Noris is a refuser |
+| `bring_the_riders_home` | Bring the Riders Home | the_road_to_parim | – | 27,10 | 35 | Avail: at war with a Magical Lands or Middle Lands country; call zin_noris_withdraw_from_rift; manpower 10000; tooltip "Some companies will not come home." | 0 before `zin_zol_rising` or `zin_velkhar_marches`; then 30, ×3 if Noris is a refuser |
 
 ## Implementation
 
@@ -412,7 +412,7 @@ Under the historical path the AI follows the weights marked "hist". Which answer
 | 1754 | First Among the Eastern Crowns, Treaty Levies, The Desert-Fox Doctrine, The Long Ride, The Muster of the Tents, The War Council (after Thaw 1754), Desert Wardens | Envoys speak of the rift |
 | 1755 | The Indigo Guard, Masters of the Desert War, The Host of Noris (on `zin_war_of_last_crowns`); Answer the Eastern Coalition if Noris joined | The coalition crosses the rift |
 | 1756 | The Question of the East (after `zin_afrit_king_of_east`); The Deliverer's Sword → Kneel (client) **or** The Shield of the East → First of the Free Crowns, Letters to the Eastern Kings (refuser) | The King of the East is proclaimed |
-| 1757 | Client: Riders for the Eastern Host, Promised Spoils. Refuser: Against the King of the East, Break the Coalition, Free Riders for the Stranger (on `zin_eindil_returned`). Either: Bring the Riders Home once the dead and Volgan's hosts strike | Eindil returns |
+| 1757 | Client: Riders for the Eastern Host, Promised Spoils. Refuser: Against the King of the East, Break the Coalition, Free Riders for the Stranger (on `zin_einar_returned`). Either: Bring the Riders Home once the dead and Velkhar's hosts strike | Einar returns |
 | 1758 | Client: March West with the King. Refuser: Close the Temple Houses (after the reveal), Guard the Rift Ports | The King's host marches west |
 | 1759–1760 | Client: When the King Falls. Refuser: The Free East. Remaining economy and wells focuses | Afrit dies; the East is divided |
 
@@ -442,7 +442,7 @@ Build checks (focus compiler, `npm test` in `tools/`, including `tools/content/m
 3. Every `call` and `check` resolves to this tree's, the eastern mechanic's, the Afrit spec's (`zin_afrit_add_footholds`, `zin_afrit_purge_houses`) or the diplomacy spec's (`zin_diplo_grant_cb`) effects and triggers; the mechanic's stub `zin_noris_monthly` is replaced by the compiled one.
 4. Offline scan: on 1 Thaw 4A 1748 no available focus can create a war goal, a claim or a war (every focus reachable without story flags).
 5. The Question of the East is unavailable on day one and becomes available on `zin_afrit_king_of_east`, on `zin_eastern_invasion`, or after 1 Thaw 4A 1753 once `zin_golden_king_dead` is set.
-6. Text scan: no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; no text names Eindil; no text uses "Sunhot" as a place (compiler secret check).
+6. Text scan: no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; no text names Einar; no text uses "Sunhot" as a place (compiler secret check).
 7. All 22 spirits and the dynamic modifier load; every modifier key is in the 1.19.3 modifier documentation.
 8. HOI4 Agent Tools focus inspector reports no errors; the focus renderer shows ten readable branches within 30 columns.
 

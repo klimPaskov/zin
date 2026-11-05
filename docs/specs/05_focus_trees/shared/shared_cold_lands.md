@@ -6,7 +6,7 @@
 
 Twenty-three clan realms and free towns of the Cold Lands share one tree, `shared_cold_lands`. It makes a small Cold Lands country play like one: a steading hall and its moot, furs and iron, the Long Winters, the pull between Fandanar and Isengard, the cold coast, and the old tales of the far north. Branches open by people, ideology, overlord, coast and region (`allow_branch`), so a coastal free town, a subject of Coldor, a clan of the far north-west and a steading near the silent castle each read a different tree. Text names the country with `[ROOT.GetName]` and `[ROOT.GetAdjective]`.
 
-The tree implements the clan side of [the Cold Lands mechanic](../../04_mechanics/cold_lands.md) (lean, winters, the Accord's invitations) and gives small hooks into [Eindil's journey](../../04_mechanics/eindil_journey.md), [the Western Crossing](../../04_mechanics/western_crossing.md) and [Afrit's Hidden Council](../../04_mechanics/afrit_hidden_council.md). The tier B trees of the region are in [../regional/cold_lands.md](../regional/cold_lands.md); Coldor's tree is [../major/coldor.md](../major/coldor.md).
+The tree implements the clan side of [the Cold Lands mechanic](../../04_mechanics/cold_lands.md) (lean, winters, the Accord's invitations) and gives small hooks into [Einar's journey](../../04_mechanics/einar_journey.md), [the Western Crossing](../../04_mechanics/western_crossing.md) and [Afrit's Hidden Council](../../04_mechanics/afrit_hidden_council.md). The tier B trees of the region are in [../regional/cold_lands.md](../regional/cold_lands.md); Coldor's tree is [../major/coldor.md](../major/coldor.md).
 
 | Item | Value |
 | --- | --- |
@@ -22,11 +22,11 @@ The tree implements the clan side of [the Cold Lands mechanic](../../04_mechanic
 
 ## Lore basis
 
-- **Established:** the Cold Lands are the largest and least known landmass; their tribes live there beside Coldor, Isengard, Horidor, the Yeti Lands and the Windwaith arm; Cold Lands tribes found Eindil alive in the ice, fed and sheltered him and entrusted him to western travellers; Horos keeps the Castle of Yeldenne in the Cold Lands; Aenoran voyages reached the Cold Lands in the First Age.
+- **Established:** the Cold Lands are the largest and least known landmass; their tribes live there beside Coldor, Isengard, Horidor, the Yeti Lands and the Windwaith arm; Cold Lands tribes found Einar alive in the ice, fed and sheltered him and entrusted him to western travellers; Horos keeps the Castle of Yeldenne in the Cold Lands; Aenoran voyages reached the Cold Lands in the First Age.
 - **Proposed (vault):** the tribes, free towns and peoples live by trade, herding and hunting; Coldor's uniting of the interior in 4A 850 and Isengard's refusal.
 - **Proposed (mechanics specs):** lean, the Long Winters, the Winter Moot, the Neck Road, the far north-west state list, the Mp'E approach states.
 - **Proposed (this spec):** every focus, spirit and event, the league of free towns, the steading charters and every number.
-- **Kept open:** which clan realm owns Eindil's ice (the map step records it); the castle's exact place; the nature of yeti and giants (the kin branch speaks only of "the kin of the high snows"). Before `zin_eindil_awake` no visible focus mentions a stranger; before `zin_afrit_revealed` no text names Afrit.
+- **Kept open:** which clan realm owns Einar's ice (the map step records it); the castle's exact place; the nature of yeti and giants (the kin branch speaks only of "the kin of the high snows"). Before `zin_einar_awake` no visible focus mentions a stranger; before `zin_afrit_revealed` no text names Afrit.
 
 ## Design
 
@@ -41,7 +41,7 @@ The tree implements the clan side of [the Cold Lands mechanic](../../04_mechanic
 | H. The Houses of the First Light | 16 | 0 | every country | Afrit's footholds (public face) |
 | C. The Cold Coast | 17–20 | 0–4 | owns a coastal state | Navy, trade, ships for the West, the black water |
 | O. Under a Greater Crown | 21–23 | 0–3 | `is_subject` | Life as a subject |
-| F. The Far Edge | 24–26 | 0–3 | owns a far north-west state | The far ice; the stranger (hidden until `zin_eindil_awake`) |
+| F. The Far Edge | 24–26 | 0–3 | owns a far north-west state | The far ice; the stranger (hidden until `zin_einar_awake`) |
 | Y. Near the Silent Castle | 27–29 | 0–2 | owns a Mp'E approach state or the Yeldenne landing | The castle in peace |
 | T. The Free Towns | 0–2 | 5–7 | ideology `light` | Council towns |
 | N. The Neck Road | 3–5 | 6–7 | owns a Neck Road state | Trade with the West |
@@ -63,11 +63,11 @@ The tree implements the clan side of [the Cold Lands mechanic](../../04_mechanic
 | N | `check zin_shared_cold_lands_on_the_neck` |
 | K | `or` [`check zin_people_includes_yeti`, `check zin_people_includes_giants`] (peoples spec triggers; true only if the country table gives a minor people, which it does for none of the 23 today) |
 
-Two non-root focuses carry their own `allow_branch` (S9: any condition): `the_man_from_the_ice` (`global_flag zin_eindil_awake`) and `songs_of_the_houseless_king` (`global_flag zin_eindil_war_king`; the characters spec allows the epithet "the King Without a House" only after that flag).
+Two non-root focuses carry their own `allow_branch` (S9: any condition): `the_man_from_the_ice` (`global_flag zin_einar_awake`) and `songs_of_the_houseless_king` (`global_flag zin_einar_war_king`; the characters spec allows the epithet "the King Without a House" only after that flag).
 
 ### The peaceful start
 
-No focus in this tree creates a war goal, starts a border war or declares a war. The only military help abroad (`beside_the_heir`) needs `zin_eindil_returned`. Lost Cause membership (`send_spears_south`) needs `zin_gathering_dark` ≥ 50 or `zin_eindil_named`.
+No focus in this tree creates a war goal, starts a border war or declares a war. The only military help abroad (`beside_the_heir`) needs `zin_einar_returned`. Lost Cause membership (`send_spears_south`) needs `zin_gathering_dark` ≥ 50 or `zin_einar_named`.
 
 ### Notation
 
@@ -78,11 +78,11 @@ Effects and conditions use the compiler vocabulary ([00_format_and_compiler.md](
 | **lean ±n self** | `call zin_cold_add_lean` (`value` n) on ROOT |
 | **lean ±n FROM** | `for_country FROM` → `call zin_cold_add_lean` (`value` n) |
 | **lean ≥ n**, **lean ≤ −n** | `variable zin_cold_lean above n−1`, `variable zin_cold_lean below −n+1` |
-| **regard ±n**, **renown ±n** | `call zin_eindil_add_regard` (`value` n; on ROOT), `call zin_eindil_add_renown` (`value` n) |
+| **regard ±n**, **renown ±n** | `call zin_einar_add_regard` (`value` n; on ROOT), `call zin_einar_add_renown` (`value` n) |
 | **LC +n** | `flag zin_lost_cause_member` (honorary crown of the Lost Cause, decision S3) plus `call zin_lost_cause_add_strength` (`value` n) |
-| **aid host {m, e}** | `call zin_eindil_aid_host` (`manpower` m, `equipment` e) |
-| **join coalition** | `call zin_eindil_join_coalition` |
-| **friend** | `check zin_eindil_friend` (regard ≥ 25) |
+| **aid host {m, e}** | `call zin_einar_aid_host` (`manpower` m, `equipment` e) |
+| **join coalition** | `call zin_einar_join_coalition` |
+| **friend** | `check zin_einar_friend` (regard ≥ 25) |
 | **unaligned** | `check zin_shared_cold_lands_unaligned` (not in a faction) |
 | **dark ≥ n** | `variable global.zin_gathering_dark above n−1` |
 | **hist** | AI factor while `check zin_cold_historical` is true |
@@ -162,9 +162,9 @@ The Houses are the public face of the Deliverer's network: a hospital and a grai
 | `ships_for_the_western_yards` | Ships for the Western Yards | `ship_voyage` | the_harbour_wall | — | 19,2 | 35 | available: global_flag zin_west_council; call zin_west_add_fleet (`value` 2); political_power 25 | 10 |
 | `fishermens_tales` | Fishermen's Tales | `lighthouse` | the_carrying_boats or ships_for_the_western_yards | — | 18,3 | 35 | flag zin_shared_cold_lands_heard_fishermen; navy_experience 5; tooltip "Black ships, the old men say. Nobody at court believes them." | 8 |
 | `against_the_black_water` | Against the Black Water | `black_isles` | fishermens_tales | — | 17,4 | 35 | available: global_flag zin_zol_rising; building coastal_bunker 1 random_coastal; building coastal_bunker 1 random_coastal; add_spirit black_water | 100 |
-| `a_harbour_for_strangers` | A Harbour for Strangers | `harbour_lake` | fishermens_tales | — | 19,4 | 35 | flag zin_eindil_safe_harbour; stability 0.02 | 10; hist ×0 |
+| `a_harbour_for_strangers` | A Harbour for Strangers | `harbour_lake` | fishermens_tales | — | 19,4 | 35 | flag zin_einar_safe_harbour; stability 0.02 | 10; hist ×0 |
 
-`zin_eindil_safe_harbour` is a proposed journey hook (contract additions register): in stage 6 (ports of call), *Resupply the ship* gets AI weight ×2 under the dynamic rule. It does nothing under the historical rule, so the historical betrayal of one port still happens.
+`zin_einar_safe_harbour` is a proposed journey hook (contract additions register): in stage 6 (ports of call), *Resupply the ship* gets AI weight ×2 under the dynamic rule. It does nothing under the historical rule, so the historical betrayal of one port still happens.
 
 ### O. Under a Greater Crown (subjects)
 
@@ -178,15 +178,15 @@ The Houses are the public face of the Deliverer's network: a hospital and a grai
 
 ### F. The Far Edge (owns a far north-west state)
 
-**Purpose:** the clans at the edge of the world. In 4A 1748 this is a branch of hunting, ice paths and old ice. Once a man has been found alive in the ice (`zin_eindil_awake`), its hidden focus lets the clan remember him well. The journey's own events (stage 1) decide how the ice host treats him; this branch never replaces them.
+**Purpose:** the clans at the edge of the world. In 4A 1748 this is a branch of hunting, ice paths and old ice. Once a man has been found alive in the ice (`zin_einar_awake`), its hidden focus lets the clan remember him well. The journey's own events (stage 1) decide how the ice host treats him; this branch never replaces them.
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `the_far_edge` | The Far Edge of the World | `ice_field` | — | — | 25,0 | 35 | available: check zin_shared_cold_lands_owns_far_ice; political_power 25 | 15 |
 | `hunters_of_the_old_ice` | Hunters of the Old Ice | `wild_hunt` | the_far_edge | — | 24,1 | 35 | army_experience 5; add_spirit old_ice_hunters | 10 |
 | `the_ice_paths` | The Ice Paths | `footprints_snow` | the_far_edge | — | 26,1 | 35 | building infrastructure 1 random_owned | 10 |
-| `the_man_from_the_ice` | The Man from the Ice | `footprints_snow` | hunters_of_the_old_ice or the_ice_paths | — | 25,2 | 35 | allow_branch and available: global_flag zin_eindil_awake; renown +2; regard +5; political_power 25 | 30 |
-| `songs_of_the_houseless_king` | Songs of the King Without a House | `traders_road` | the_man_from_the_ice | — | 25,3 | 35 | allow_branch and available: global_flag zin_eindil_war_king; regard +5; war_support 0.02 | 15 |
+| `the_man_from_the_ice` | The Man from the Ice | `footprints_snow` | hunters_of_the_old_ice or the_ice_paths | — | 25,2 | 35 | allow_branch and available: global_flag zin_einar_awake; renown +2; regard +5; political_power 25 | 30 |
+| `songs_of_the_houseless_king` | Songs of the King Without a House | `traders_road` | the_man_from_the_ice | — | 25,3 | 35 | allow_branch and available: global_flag zin_einar_war_king; regard +5; war_support 0.02 | 15 |
 
 ### Y. Near the Silent Castle (owns a Mp'E approach state or the Yeldenne landing)
 
@@ -226,8 +226,8 @@ Holdon starts here. A clan realm whose government turns Light gains it.
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `word_from_the_south` | Word from the South | `banner_plain` | — | — | 11,6 | 35 | available: `or` [global_flag zin_war_of_last_crowns, global_flag zin_western_crossing, global_flag zin_zol_rising]; political_power 50 | 200 |
 | `keep_to_the_snows` | Keep to the Snows | `snow_peak` | word_from_the_south | send_spears_south | 10,7 | 35 | add_spirit keep_to_the_snows_spirit | 40; hist ×100 |
-| `send_spears_south` | Send Spears South | `spear_levy` | word_from_the_south | keep_to_the_snows | 12,7 | 35 | available: `or` [dark ≥ 50, global_flag zin_eindil_named]; LC +2 | 15; ×2 if friend; hist ×0 |
-| `beside_the_heir` | Beside the Heir | `lone_sword` | send_spears_south | — | 12,8 | 35 | available: global_flag zin_eindil_returned; friend; aid host {500, zin_arms_equipment 200}; join coalition | 100 |
+| `send_spears_south` | Send Spears South | `spear_levy` | word_from_the_south | keep_to_the_snows | 12,7 | 35 | available: `or` [dark ≥ 50, global_flag zin_einar_named]; LC +2 | 15; ×2 if friend; hist ×0 |
+| `beside_the_heir` | Beside the Heir | `lone_sword` | send_spears_south | — | 12,8 | 35 | available: global_flag zin_einar_returned; friend; aid host {500, zin_arms_equipment 200}; join coalition | 100 |
 
 ### V. The Long Winters (every country)
 
@@ -322,7 +322,7 @@ Requested picture (art phase; the events use the existing key until it is genera
 
 - Each focus `desc` is one to three plain sentences, written in the data file from the focus's name, effects and branch purpose, and names the country with `[ROOT.GetName]` or `[ROOT.GetAdjective]`.
 - No text names Afrit (compiler check 6). The Houses are only "the Houses of the First Light".
-- No text visible before `zin_eindil_awake` mentions a stranger, a sleeper or a man in the ice. Before `zin_eindil_named`, Eindil is only "the Man from the Ice" or "the stranger" (decision D4); "the King Without a House" appears only behind `zin_eindil_war_king`. No focus names Eindil.
+- No text visible before `zin_einar_awake` mentions a stranger, a sleeper or a man in the ice. Before `zin_einar_named`, Einar is only "the Man from the Ice" or "the stranger" (decision D4); "the King Without a House" appears only behind `zin_einar_war_king`. No focus names Einar.
 
 ## Implementation
 
@@ -374,7 +374,7 @@ Requested picture (art phase; the events use the existing key until it is genera
 | `zin_shared_cold_lands_heard_fishermen` | country | Took *Fishermen's Tales* (flavour; read by nothing else) |
 | `zin_shared_cold_lands_friends_of_the_hall` | country | Journey hook, see branch Y |
 | `zin_cold_winter_stores` | country | Mechanic flag, set here by *Winter Stores* |
-| `zin_eindil_safe_harbour` | country | Journey hook, see branch C |
+| `zin_einar_safe_harbour` | country | Journey hook, see branch C |
 | `zin_lost_cause_member` | country | Honorary crown of the Lost Cause (Aenor and diplomacy specs) |
 
 ### Calls and reads
@@ -383,7 +383,7 @@ Requested picture (art phase; the events use the existing key until it is genera
 | --- | --- |
 | [Cold Lands](../../04_mechanics/cold_lands.md) | effects `zin_cold_add_lean`, `zin_cold_add_defiance`; triggers `zin_cold_is_clan_realm`, `zin_cold_historical`, `zin_cold_winter_is_hard`; variable `zin_cold_lean`; flags `zin_cold_winter_stores`, `zin_cold_neck_road`; opinion `zin_cold_accord_kin`; site triggers `zin_is_region_far_northwest`, `zin_is_region_mpe_approach`, `zin_is_site_yeldenne_landing`, `zin_is_site_neck_road` |
 | [Western Crossing](../../04_mechanics/western_crossing.md) | effect `zin_west_add_fleet`; flags `zin_west_council`, `zin_western_crossing` |
-| [Eindil's journey](../../04_mechanics/eindil_journey.md) | effects `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_aid_host`, `zin_eindil_join_coalition`; trigger `zin_eindil_friend`; flags `zin_eindil_awake`, `zin_eindil_war_king`, `zin_eindil_named`, `zin_eindil_returned` |
+| [Einar's journey](../../04_mechanics/einar_journey.md) | effects `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_aid_host`, `zin_einar_join_coalition`; trigger `zin_einar_friend`; flags `zin_einar_awake`, `zin_einar_war_king`, `zin_einar_named`, `zin_einar_returned` |
 | [Afrit](../../04_mechanics/afrit_hidden_council.md) | effect `zin_afrit_add_footholds`; flags `zin_afrit_houses_purged`, `zin_afrit_suspicious`, `zin_afrit_revealed` |
 | [Diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) | effect `zin_lost_cause_add_strength`; the Northern Accord faction and its joining rule |
 | [Peoples](../../00_foundation/03_peoples.md) | triggers `zin_people_is_common_folk`, `zin_people_includes_yeti`, `zin_people_includes_giants` |
@@ -397,7 +397,7 @@ Engine effects named: `add_autonomy_score`, `add_to_faction`, `give_guarantee`, 
 
 Branch roots that depend on states owned (C, F, Y, N), overlord (O), ideology (T) or people (K) are evaluated when the tree loads and again when `mark_focus_tree_layout_dirty` runs. Every root repeats its condition in `available`, so a stale layout never lets a wrong country take a branch.
 
-- The journey effects that set `zin_eindil_awake` and `zin_eindil_war_king` call `mark_focus_tree_layout_dirty` on every country with `zin_region_cold_lands` (dependency on the journey spec, as for Coldor's and the regional trees' hidden focuses).
+- The journey effects that set `zin_einar_awake` and `zin_einar_war_king` call `mark_focus_tree_layout_dirty` on every country with `zin_region_cold_lands` (dependency on the journey spec, as for Coldor's and the regional trees' hidden focuses).
 - For ownership, overlord and government changes, `focus_compiler.mjs` writes one shared file, `common/on_actions/zin_focus_layout.txt`, that calls `mark_focus_tree_layout_dirty` for the countries concerned in `on_ruling_party_change`, `on_puppet`, `on_release_as_puppet`, `on_subject_free`, `on_annex` and `on_peaceconference_ended` (decision E4; all six on_actions exist in 1.19.3).
 
 ### Game rules and defines
@@ -421,13 +421,13 @@ None new. The tree reads `zin_cold_historical` (which reads `zin_rule_cold_iseng
 5. Historical observer run (Linux; one in-game year from 1 Thaw 1748 at the end of phase 6, then the full historical run): by 1752 at least 15 of the 23 have taken their lean choice, matching the sign of their lean; none declares a war before `zin_war_of_last_crowns`; every surviving realm takes *Keep to the Snows* within 180 days of *Word from the South* opening.
 6. Scenario: a clan realm at lean 55, not in a faction, completes *A Place in the Accord*; Coldor's AI accepts; the realm joins the Northern Accord with `zin_cold_accord_kin` both ways; Coldor's reach rises on its next monthly update.
 7. Scenario: a subject completes *A Voice at Court*; its autonomy score rises by 10.
-8. Scenario: set `zin_eindil_awake` by console effect; within one day the far-edge country sees *The Man from the Ice* (layout refreshed).
+8. Scenario: set `zin_einar_awake` by console effect; within one day the far-edge country sees *The Man from the Ice* (layout refreshed).
 
 ## Open questions
 
 None remains open inside this spec. The owner's questions below proceed on the proposal shown; they are listed in [OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md) under "regions: cold, west, tritons" 3.
 
-1. **The ice host.** Which of the 23 realms owns Eindil's ice, and should it get a tier B tree? Proposal: the map step records the owner (`zin_is_site_eindil_ice`); branch F works for any of them, and no tier B tree is added.
+1. **The ice host.** Which of the 23 realms owns Einar's ice, and should it get a tier B tree? Proposal: the map step records the owner (`zin_is_site_einar_ice`); branch F works for any of them, and no tier B tree is added.
 2. **The Houses in the Cold Lands.** Proposal: clan realms may welcome one House (*A House of Healing*), within the Afrit spec's footholds caps (start 1, cap 3).
 
 Settled here (proposed design, no lore closed): Holdon keeps the free-towns identity of branch T, because it is the region's only Light realm; because the Cold Lands mechanic gives it a lean (10), it also sees branch L. The league of free towns (event 5) stays as a non-aggression pact with opinion, not a faction, and needs a second Light Cold Lands country. The Long Winters branch (V) is added to carry the Purpose's winters.

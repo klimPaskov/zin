@@ -226,7 +226,7 @@ export async function buildStoryAi(staged, ctx) {
     )));
   }
   counts.strategies = S.length;
-  staged.text('common/ai_strategy/zin_path.txt', format(`${hdr(MOD, SPEC, 'Standing strategies of the story: the tier rules of the Gathering Dark (05 spec, AI), the Grey Ford border war (CP03) and the march on Parim (CP24). The other war checkpoints are their owners\' (zin_west, zin_east, zin_dominion, zin_mistake, zin_eindil).')}\n${S.join('\n')}\n`));
+  staged.text('common/ai_strategy/zin_path.txt', format(`${hdr(MOD, SPEC, 'Standing strategies of the story: the tier rules of the Gathering Dark (05 spec, AI), the Grey Ford border war (CP03) and the march on Parim (CP24). The other war checkpoints are their owners\' (zin_west, zin_east, zin_dominion, zin_mistake, zin_einar).')}\n${S.join('\n')}\n`));
 
   // ------------------------------------------------------------------------------------------- MTTH
   const pace = (factor, cond) => `modifier = {\nfactor = ${num(factor)}\n${cond}\n}`;

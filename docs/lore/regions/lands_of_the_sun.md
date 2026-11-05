@@ -7,7 +7,7 @@
 
 ## 1. Overview
 
-In the far south-west of the world, at the corner where the map runs off its southern edge, lies a small, sunny, wonderfully fertile land of grasslands, terraces, ash-rich volcanic slopes and warm seas, with a chain of islands to the north ([AR], [GMS] §2 Lands of the Sun). Here live the Sunhot elves, over three metres tall, among the strongest and most peaceful peoples of Aoaz, and among them the Gala elves, whose king Lorien led his host to Dardan in the First Age and still remembers it ([PA], [LO]). Men live here too: the Goodin Sunfolk, who farm the fields and sail the coasts, and who in 4A 1748 far outnumber the tall elves whose sanctuaries they serve (P). The land looks north over the Sea of Gods, which the Sunhot believe is the nearest earthly water to the gods' own realm (belief). In a few years, a stranger driven by storms from the Islands of the South will come to Gala; Lorien will tell him who he is and send him north (E, [4R]; hidden: the stranger is Eindil).
+In the far south-west of the world, at the corner where the map runs off its southern edge, lies a small, sunny, wonderfully fertile land of grasslands, terraces, ash-rich volcanic slopes and warm seas, with a chain of islands to the north ([AR], [GMS] §2 Lands of the Sun). Here live the Sunhot elves, over three metres tall, among the strongest and most peaceful peoples of Aoaz, and among them the Gala elves, whose king Lorien led his host to Dardan in the First Age and still remembers it ([PA], [LO]). Men live here too: the Goodin Sunfolk, who farm the fields and sail the coasts, and who in 4A 1748 far outnumber the tall elves whose sanctuaries they serve (P). The land looks north over the Sea of Gods, which the Sunhot believe is the nearest earthly water to the gods' own realm (belief). In a few years, a stranger driven by storms from the Islands of the South will come to Gala; Lorien will tell him who he is and send him north (E, [4R]; hidden: the stranger is Einar).
 
 ## 2. Physical character
 
@@ -97,7 +97,7 @@ People live on the Sun Grasslands, the ash coast of the Good Volcanoes, the shor
 
 | Faith | Held by | Belief | Truth versus belief |
 | --- | --- | --- | --- |
-| The Noon Pilgrimage | Sunhot, Sunfolk | The Lands of the Sun are the nearest earthly place to the gods' realm that mortals call Heaven; sanctuaries look out over the Sea of Gods (P, [WB] §4) | Belief. Eindil's spirit reaches a divine realm he understands as Heaven ([A4] §XI, E); nothing says it lies near here. The twelve main New Gods answer the twelve needs of mortals and lesser New Gods also exist ([OD]); no names are invented. |
+| The Noon Pilgrimage | Sunhot, Sunfolk | The Lands of the Sun are the nearest earthly place to the gods' realm that mortals call Heaven; sanctuaries look out over the Sea of Gods (P, [WB] §4) | Belief. Einar's spirit reaches a divine realm he understands as Heaven ([A4] §XI, E); nothing says it lies near here. The twelve main New Gods answer the twelve needs of mortals and lesser New Gods also exist ([OD]); no names are invented. |
 | The Far Shore (P) | The isle Sunhot | Beyond the south-western sea lies a land the old songs call Lao, where the gods dwell and souls go | Belief only; interpretations differ ([OC] §3). The dead are Zol's ([OD]). |
 | The Mirror Vigil | Gala | The Mirror of First Rain shows true traces of the past and possible futures; a prophecy shown too plainly makes people do what it shows | E Lorien's vision; P the Mirror ([MF], [A4] §V) |
 | The Sky-Watch | Yeni Alang, the oasis-folk of the far desert | Angels are seen over the terraces on still days (P) | Angels exist (E, [PA]); their purpose is unwritten. |
@@ -112,13 +112,13 @@ People live on the Sun Grasslands, the ash coast of the Good Volcanoes, the shor
 | Before 1A | The Gala elves already keep their court; whether they came from elsewhere is open. | E Lorien's great age ([LO]); O origin and kinship |
 | Before 1A | The standing stones of Tor Luni are raised by nobody the Sunhot remember. | P |
 | Late 1A | Edran's Grand Alliance reaches Lorien; Aenor knew little of the Gala before; one of the first great meetings of their courts. | E ([A1] §5) |
-| Late 1A | Lorien leads his formidable host to Dardan and helps break Volgan's power; the Gala host saves a collapsing flank. | E host at Dardan ([A1] §5, [LO]); P battle detail ([A1] §6) |
+| Late 1A | Lorien leads his formidable host to Dardan and helps break Velkhar's power; the Gala host saves a collapsing flank. | E host at Dardan ([A1] §5, [LO]); P battle detail ([A1] §6) |
 | By 1A 1675 | Edran's invasion of the Ember Lands against elven advice; Lorien's people pay for a decision they opposed. | E ([A1] §7, [ER]) |
 | 2A | The Gala mourn; the elven kingdoms refuse to send armies to save Aenor from Elzon. | E ([ER], [2R]) |
 | 2A, 3A | Sunfolk farmers and boatmen settle the sanctuary shores as guests and stay. | P ([WB] Goodin Sunfolk) |
 | 4A, early | The Noon Council forms. | P |
 | **4A 1748** | **Start: peace.** | owner |
-| 4A 1752 | A stranger driven from the Islands of the South reaches Gala; Lorien speaks with him for weeks, recognises Eindil, son of Ein, son of Aen, and sends him north with a ship, armour, a sword and a crew of westerners, islanders and Gala elves. | E ([4R], [A4] §V); P date; hidden identity |
+| 4A 1752 | A stranger driven from the Islands of the South reaches Gala; Lorien speaks with him for weeks, recognises Einar, son of Ein, son of Aen, and sends him north with a ship, armour, a sword and a crew of westerners, islanders and Gala elves. | E ([4R], [A4] §V); P date; hidden identity |
 | 4A 1757 | Lorien returns with Gala elves and ancient lords and spirits to defend the living, and dies. The vault has him die fighting Zol in person; by the owner's correction, Zol does not appear, and Lorien dies in the struggle with Zol's most loyal servant, Kusven. | E Lorien's death ([LO], [WLC]); owner correction ([OC] §2.4, [OD]); P date |
 | After 4A 1760 | What becomes of Gala after Lorien is open. | O ([A4] follow-up 6) |
 

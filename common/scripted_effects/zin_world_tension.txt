@@ -150,7 +150,7 @@ zin_world_monthly_sources = {
 				AND = {
 					controller = {
 						OR = {
-							zin_is_volgan = yes
+							zin_is_velkhar = yes
 							is_subject_of = PUV
 						}
 					}
@@ -329,11 +329,11 @@ zin_world_one_time_values = {
 	}
 	if = {
 		limit = {
-			has_global_flag = zin_aenor_eindil_denounced
-			NOT = { has_global_flag = zin_gd_done_zin_aenor_eindil_denounced }
+			has_global_flag = zin_aenor_einar_denounced
+			NOT = { has_global_flag = zin_gd_done_zin_aenor_einar_denounced }
 		}
-		set_global_flag = zin_gd_done_zin_aenor_eindil_denounced
-		set_temp_variable = { zin_arg_value = constant:zin_world.once_aenor_eindil_denounced }
+		set_global_flag = zin_gd_done_zin_aenor_einar_denounced
+		set_temp_variable = { zin_arg_value = constant:zin_world.once_aenor_einar_denounced }
 		zin_world_add_gathering_dark = yes
 	}
 	if = {
@@ -401,25 +401,25 @@ zin_world_one_time_values = {
 	}
 	if = {
 		limit = {
-			has_global_flag = zin_eindil_lost
-			NOT = { has_global_flag = zin_gd_done_zin_eindil_lost }
+			has_global_flag = zin_einar_lost
+			NOT = { has_global_flag = zin_gd_done_zin_einar_lost }
 		}
-		set_global_flag = zin_gd_done_zin_eindil_lost
-		set_temp_variable = { zin_arg_value = constant:zin_world.once_eindil_lost }
+		set_global_flag = zin_gd_done_zin_einar_lost
+		set_temp_variable = { zin_arg_value = constant:zin_world.once_einar_lost }
 		zin_world_add_gathering_dark = yes
 	}
 	if = {
 		limit = {
-			has_global_flag = zin_eindil_crowned
-			NOT = { has_global_flag = zin_gd_done_zin_eindil_crowned }
+			has_global_flag = zin_einar_crowned
+			NOT = { has_global_flag = zin_gd_done_zin_einar_crowned }
 		}
-		set_global_flag = zin_gd_done_zin_eindil_crowned
-		set_temp_variable = { zin_arg_value = constant:zin_world.once_eindil_crowned }
+		set_global_flag = zin_gd_done_zin_einar_crowned
+		set_temp_variable = { zin_arg_value = constant:zin_world.once_einar_crowned }
 		zin_world_add_gathering_dark = yes
 	}
 }
 zin_world_pick_threat_country = {
-	# The country behind the largest active source: Volgan for the south, Zol for the north, Aenor for the court, council and envoys; else the runner.
+	# The country behind the largest active source: Velkhar for the south, Zol for the north, Aenor for the court, council and envoys; else the runner.
 	clear_global_event_target = zin_world_threat_country
 	set_temp_variable = { zin_gd_court = global.zin_gd_src_court }
 	add_to_temp_variable = { zin_gd_court = global.zin_gd_src_council }
@@ -581,7 +581,7 @@ zin_world_check_last_crowns = {
 					has_global_flag = zin_western_crossing
 					has_global_flag = zin_eastern_invasion
 					has_global_flag = zin_mirolon_fallen
-					has_global_flag = zin_volgan_marches
+					has_global_flag = zin_velkhar_marches
 					has_global_flag = zin_zol_rising
 				}
 			}
@@ -601,7 +601,7 @@ zin_world_tension_tick = {
 	zin_world_check_last_crowns = yes
 }
 zin_world_reach_ending = {
-	# Argument zin_arg_ending (E1): 1 lost_cause, 2 children_of_volgan, 3 ashen_throne, 4 golden_court, 5 western_crown, 6 strait_master, 7 eastern_king, 8 unfinished.
+	# Argument zin_arg_ending (E1): 1 lost_cause, 2 children_of_velkhar, 3 ashen_throne, 4 golden_court, 5 western_crown, 6 strait_master, 7 eastern_king, 8 unfinished.
 	# Exactly one ending per game: the first call sets zin_ending_reached, global.zin_world_ending and the ending's flag, reveals Afrit first when the
 	# Ashen Throne comes while the secret is kept, sends the ending's news to every country (its option gives the spirit to the holder) and starts
 	# the epilogue (zin_ending_start_epilogue, which fires the Chronicle). Every later call does nothing.
@@ -628,15 +628,15 @@ zin_world_reach_ending = {
 			set_global_flag = zin_ending_lost_cause
 			zin_super_event_ending_lost_cause = yes # super event 18 (modules/super_events.mjs)
 			if = {
-				limit = { NOT = { has_global_flag = zin_lost_cause_with_eindil } }
-				set_global_flag = zin_lost_cause_with_eindil
+				limit = { NOT = { has_global_flag = zin_lost_cause_with_einar } }
+				set_global_flag = zin_lost_cause_with_einar
 			}
 			random_country = { news_event = { id = zin_world.100 days = 1 } }
 		}
 		else_if = {
 			limit = { check_variable = { zin_end = 2 } }
-			set_global_flag = zin_ending_children_of_volgan
-			zin_super_event_ending_children_of_volgan = yes # super event 19 (modules/super_events.mjs)
+			set_global_flag = zin_ending_children_of_velkhar
+			zin_super_event_ending_children_of_velkhar = yes # super event 19 (modules/super_events.mjs)
 			random_country = { news_event = { id = zin_world.101 days = 1 } }
 		}
 		else_if = {
@@ -686,14 +686,14 @@ zin_world_check_endings = {
 	if = {
 		limit = { NOT = { has_global_flag = zin_ending_reached } }
 		if = {
-			limit = { has_global_flag = zin_eindil_crowned }
+			limit = { has_global_flag = zin_einar_crowned }
 			set_temp_variable = { zin_arg_ending = 1 }
 			zin_world_reach_ending = yes
 		}
 		else_if = {
 			limit = {
 				zin_world_date_children = yes
-				zin_volgan_children_ready = yes
+				zin_velkhar_children_ready = yes
 			}
 			set_temp_variable = { zin_arg_ending = 2 }
 			zin_world_reach_ending = yes

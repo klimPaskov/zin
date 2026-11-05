@@ -1,7 +1,7 @@
 ---
 type: reference
 status: established
-updated: 2026-10-24
+updated: 2026-11-05
 ---
 
 # Open Questions
@@ -10,8 +10,8 @@ These are deliberately unresolved. Proposals elsewhere in the vault should not b
 
 ## Family and early history
 
-- [ ] Which of Ein's sons is older, Afrit or Eindil, and why does Ein refuse Afrit the throne?
-- [ ] Exactly how, where and when is Eindil placed in magical sleep, and why does he lose his memory?
+- [ ] Which of Ein's sons is older, Afrit or Einar, and why does Ein refuse Afrit the throne?
+- [ ] Exactly how, where and when is Einar placed in magical sleep, and why does he lose his memory?
 - [ ] How old are the brothers numerically, and how does their long lifetime work across all four ages? *(24 October 2026: no exact age of any being is stated, so the brothers receive no number; how their long lives work stays open.)*
 - [ ] Who is their mother, and what becomes of Ein and Aen's other children?
 - [ ] Are the Ainu a people, a first lineage, or a name for the more powerful ancient men?
@@ -20,17 +20,17 @@ These are deliberately unresolved. Proposals elsewhere in the vault should not b
 
 - [ ] Is the proposed Third Age duration of 1,260 years right, or should it be longer than 1,200 by a different amount?
 - [ ] How long does the Fourth Age last after its thousand-plus prosperous years? Is 1,760 an appropriate model?
-- [ ] Precisely where are Dardan, Castle Yeldenne, the palace battle and Eindil's western temporary kingdom located?
+- [ ] Precisely where are Dardan, Castle Yeldenne, the palace battle and Einar's western temporary kingdom located?
 - [ ] Where do the Western fleets cross the enlarged sea, and which eastern kings join Afrit willingly?
 - [ ] What are the names and institutions of Elzon's regime, Varner's counter-magic network, and Afrit's secret council?
 
 ## Spiritual and magical laws
 
 - [ ] Does Afrit truly acquire one of the original divine ranks, or only comparable supernatural power and widespread worship?
-- [ ] What exactly does Glo bestow upon Eindil and how much remains after the sword is broken and he returns from death?
+- [ ] What exactly does Glo bestow upon Einar and how much remains after the sword is broken and he returns from death?
 - [ ] By what mechanism can Zol temporarily manifest, and what remains of Zol after the final battle? *(24 October 2026: Zol does not appear in the War of the Last Crowns; his most loyal servant, [[Kusven|Edvoid]], does. Why Zol stays away has only a proposed explanation. The question stays open for Zol in general.)*
-- [ ] Is Volgan's spirit destroyed along with his manifested body, or can he survive?
-- [ ] What can the Necklace of the Abyss do, and will Eindil be corrupted by wearing it?
+- [ ] Is Velkhar's spirit destroyed along with his manifested body, or can he survive?
+- [ ] What can the Necklace of the Abyss do, and will Einar be corrupted by wearing it?
 - [ ] What is Roka's fate, and what is the name of the rhinoceros-headed people?
 - [ ] Are the Void, Nether, Abyss and Afrit's private realm physically separate realms or magically connected places?
 
@@ -39,12 +39,12 @@ These are deliberately unresolved. Proposals elsewhere in the vault should not b
 - [ ] Approve or replace **Aurevan** as Afrit's human public name.
 - [ ] Approve or replace **Harion**, **Sevrin**, and **Chancellor Merovan** as proposed supporting names.
 - [ ] What is Golbran's origin, why was he with Varner, and can the final sacrifice establish a lasting magical legacy? *(24 October 2026: the bestiary card's Gorbatik is Golbran; he does not age but can die.)*
-- [ ] What becomes of the Golden King's faction, Afrit's followers, and eastern and western invaders after Eindil's coronation?
+- [ ] What becomes of the Golden King's faction, Afrit's followers, and eastern and western invaders after Einar's coronation?
 - [ ] What form does the Fifth Age take under the restored king of men?
 
 ## Owner questions of 24 October 2026
 
-- [x] **Q-01** What is the purpose of the number twelve for the New Gods? What are the twelve gods' names and domains, and so the names of the months? Are the New Gods who serve Zol, and the New God Volgan once served, counted among the twelve? *(Answered 24 October 2026: the twelve main New Gods exist to answer the twelve needs of mortals, and one month honours each. Lesser New Gods also exist, still stronger than most Great Spirits, and have no month; the New Gods who serve Zol and the god Volgan overpowered may be lesser New Gods, and the vault does not yet say which. The gods' names, which need each answers, and so the month names, are still undecided.)*
+- [x] **Q-01** What is the purpose of the number twelve for the New Gods? What are the twelve gods' names and domains, and so the names of the months? Are the New Gods who serve Zol, and the New God Velkhar once served, counted among the twelve? *(Answered 24 October 2026: the twelve main New Gods exist to answer the twelve needs of mortals, and one month honours each. Lesser New Gods also exist, still stronger than most Great Spirits, and have no month; the New Gods who serve Zol and the god Velkhar overpowered may be lesser New Gods, and the vault does not yet say which. The gods' names, which need each answers, and so the month names, are still undecided.)*
 - [x] **Q-02** How does Afrit, publicly worshipped as a New God, relate to the twelve New Gods and the twelve months? *(Answered 24 October 2026: the months honour the twelve main New Gods; Afrit's public cult adds a feast, not a month. His true classification stays open.)*
 - [x] **Q-03** Who is Zol's most loyal servant, the Great Spirit who appears in the War of the Last Crowns? Is it Edvoid (name to be replaced, Q-10), whom his card calls "a former minion made by Zol", and whose name was once Zol's placeholder? *(Answered 24 October 2026: yes. The servant is Edvoid (name to be replaced, Q-10), a Great Spirit made by Zol and a being of his own, separate from Zol; "former minion" is read as an old title. See [[Kusven|Edvoid]].)*
 - [x] **Q-07** Are devils immortal, and can they be revived? What is the demon king's name? *(Answered 24 October 2026: devils are bound to their bodies and can be killed; a slain devil returns only through the lava rite with its skull. The demon king receives an original name, not chosen yet; his seat is the Nether, his pacts bind the living, and the souls of the dead remain Zol's.)*
@@ -80,10 +80,10 @@ Proposals for the Cold Lands, the Dark Lands, the Magical Lands and Zol's Mistak
 - [ ] Should Glimkit and Pertolor get regional focus trees of their own, or country-gated modules of the shared Cold Lands tree?
 - [ ] Should the Kindled North (Coldor's fire-keepers' route) exclude the Sun Crown of the deep past, or may a crown take both in turn?
 - [ ] May the demons of Veshazel be a house that broke from the Nether's court in the Third Age, carrying its pact-name away?
-- [ ] May the sea orcs of Belonton descend from the chained rowers of the galleys of Volgan's allies, stranded in the Belonton waters after Dardan?
+- [ ] May the sea orcs of Belonton descend from the chained rowers of the galleys of Velkhar's allies, stranded in the Belonton waters after Dardan?
 - [ ] May Aen's garrison on the Dondor plain have been paid in iron bars, so that the Hearth-Iron is its last pay-chest divided among the hearths?
 - [ ] Who are the giants of the Giant Forest, whom K66 sets apart from the Forgotten Giants of Hoorunoron, and do they have a realm or only a place?
-- [ ] What breathed out of Britadon's Hollow in Volgan's war: one of the Damned Spirits' risings, or something that stays unexplained? The proposal keeps it unexplained.
+- [ ] What breathed out of Britadon's Hollow in Velkhar's war: one of the Damned Spirits' risings, or something that stays unexplained? The proposal keeps it unexplained.
 - [ ] May the Magical Forest's banner show the Speaking Bough (a fallen bough, the council's law) instead of the Singing Grove's tree?
 - [ ] May Herrodon's queenship descend from a herd-keeper acclaimed in the White Winter, with the owl as the hill elves' own bird?
 - [ ] Is the Year of the Broken Weirs (1A 476), with Enlire and the drowned children of Ilawen, acceptable as Andos Enda's founding grief?
@@ -100,7 +100,7 @@ Proposals for the Cold Lands, the Dark Lands, the Magical Lands and Zol's Mistak
 
 Proposals for the Middle Lands, the West Lands and the North Lands (K67): [[Roots of the Middle Lands]], [[Roots of the West Lands]], [[Roots of the North Lands]]. Each line asks the owner to adopt, change or reject one choice.
 
-- [ ] May Aen have spread his black and red cloak over the kneeling kings at the end of the War of Men (the Mantling), so that the Mantle of Aen is Aenor's sign and a relic lost when Volgan took the capital in 1A 1612?
+- [ ] May Aen have spread his black and red cloak over the kneeling kings at the end of the War of Men (the Mantling), so that the Mantle of Aen is Aenor's sign and a relic lost when Velkhar took the capital in 1A 1612?
 - [ ] May Kingson's name come from a son of Aen set to keep a fire at the pass, kept as the vale's own telling, and may its sign (an ember in iron tongs) replace the upright sword of the current design?
 - [ ] May the Lord of the Weald, to whom Selen's three broken bands swore the Quiet Law, stay a Wild Spirit whose rank is never stated?
 - [ ] Were Hirolon's giants the Low Country's dike-builders, and was the first stone of the Eldest Cairn a dike-stone carrying the Moot's tally-notch?
@@ -126,7 +126,7 @@ Proposals for the East Lands, the South Lands, the Lands of the Sun, the Islands
 
 - [ ] May the Kalioth Crown have locked the desert wells under iron lids and water-masters, so that Noris's Well-Oath, its Seven Wells dug in common and its king chosen by the well-lords all come from the tribes breaking the lids after Dardan?
 - [ ] May Stabilo's sign be the King's Measure of the Bridge Road, a bronze ox that the hill towns hid from the Kalioth kings behind a false ox of lead?
-- [ ] May the north coast's fleets have sailed for Volgan and never returned, so that Naamis's queens descend from the harbour-mothers and Woqood's sealers from the boat clans who refused to give their boats?
+- [ ] May the north coast's fleets have sailed for Velkhar and never returned, so that Naamis's queens descend from the harbour-mothers and Woqood's sealers from the boat clans who refused to give their boats?
 - [ ] May Drak's forge-houses descend from the Kalioth's collared slave-smiths, with a broken collar as their sign?
 - [ ] May the Kalioth kings have paid the devils of Mount Ergo for their southern road, so that Pornivior's fire-tithe unknowingly continues the payment, and may the Alerhic chronicles be the place where this is learned?
 - [ ] May Mora's lake-folk and Plutondo's valley believe that the Hot Lake and the vents breathe with whatever sleeps beneath the East, kept as belief beside the elven telling and never as an answer to what broke the bridge?
@@ -138,10 +138,19 @@ Proposals for the East Lands, the South Lands, the Lands of the Sun, the Islands
 - [ ] May Yongyong's villages descend from one named founder, Yong the weaver of the first fish-trap, and may Kamu Lamo's first comers have blown their hands in ochre on the cave wall before the first wave of the tally, while where the canoes came from stays open?
 - [ ] May the ring round the Gate of Nafeher be a ring of the names of the Dominion's servants, from which a traitor's name is cut?
 - [ ] May the three demon houses be given one craft each from the Halls (Khorvrath beast-breeders refused a portal, Dolon pact-dealers whose queen wears a crown of salt, Nezer the ferrymen of the Sea of Lava), and is it acceptable that the Nether's houses tell of the first demons coming down corrupted into the heat?
-- [ ] May the salt freeholds believe that dead buried deep with salt were never raised by Volgan's necromancers, and does the owner want this to stay belief or to be true?
+- [ ] May the salt freeholds believe that dead buried deep with salt were never raised by Velkhar's necromancers, and does the owner want this to stay belief or to be true?
 - [ ] May Nan's hill-folk descend from men of the island's old coast who fled the Dominion across the storm belt, and Olen's sign be the sea-kestrel hanging in the Holy Breeze?
 - [ ] May the black sail have been the Sea-Roads' sign for a ship of the dead in the Grey Breath, taken up by Santon's corsairs, and may Pollos's claim to the league's strong-room rest on the last key-holder carrying its three keys home?
 - [ ] May Fineger's pilots descend from Sunfield clans who crossed the frozen channel behind a white ram, as the island kin nearest the old north?
 - [ ] Which of the proposed shared identities should be built: the Twin Sanctuaries of the Moth and the Crane (Elvana or Igara), the Moot of the Two Arcs (the southern isles), the Coast That Kept Its Dead (Halia with Olen) and the Captaincy of the Ransom Tide (Santon or Benan)?
+
+## Raised by the owner's decisions of 5 November 2026
+
+- [x] What is [[Velkhar]]'s new name (K78)? **Answered (owner, 5 November 2026; K81):** Velkhar.
+- [x] What does Velkhar look like (K78)? **Answered (K81):** no human features; only his molten-orange eyes show inside a cloak of ash-black smoke, and he carries a wand of black bone with a glowing tip.
+- [ ] What is the name of Goldoroth's dark king, the First Man whom dark magic took (K79)?
+- [ ] Whose dark magic took him, and when: his own pact, Velkhar's work, Zol's, or something older of the Dark Lands?
+- [ ] Where do the orc Volcano Clans of Goldoroth's former roots stand now: his subjects, his enemies, or a realm of their own elsewhere in the Dark Lands?
+- [ ] How does the dark king stand toward Velkhar: rival, ally, or a power Velkhar never mastered?
 
 [[Fifth Age Seeds]] · [[Canon Policy]] · [[Fourth Age Canon Register]]

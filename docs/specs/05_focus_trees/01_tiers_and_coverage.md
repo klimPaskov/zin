@@ -24,7 +24,7 @@ A tier B tree may reuse modules of its region's shared tree through the compiler
 | --- | --- | ---: | --- | --- | --- |
 | Aenor | Middle Lands | 18 | men | `aenor` | [major/aenor.md](major/aenor.md) |
 | Lerendor | North Lands | 6 | men | `lerendor` | [major/lerendor.md](major/lerendor.md) |
-| Volgan | Ember Lands | 9 | the_dead | `volgan` | [major/volgan.md](major/volgan.md) |
+| Velkhar | Ember Lands | 9 | the_dead | `velkhar` | [major/velkhar.md](major/velkhar.md) |
 | Zol | Kusmeel | 104 | the_dead | `zol` | [major/zol.md](major/zol.md) |
 | Worshipdom | Magical Lands | 3 | men | `worshipdom` | [major/worshipdom.md](major/worshipdom.md) |
 | Magical Forest | Magical Lands | 17 | elves | `magical_forest` | [major/magical_forest.md](major/magical_forest.md) |
@@ -89,7 +89,7 @@ A tier B tree may reuse modules of its region's shared tree through the compiler
 
 ### Ember Lands (13)
 
-- **Tier A:** Volgan, Mirolon.
+- **Tier A:** Velkhar, Mirolon.
 - **Tier B** (own tree `regional_<name>`): Olen (`regional_olen`), Nezer (`regional_nezer`), Demon (`regional_demon`), Dolon (`regional_dolon`), Nan (`regional_nan`).
 - **Tier C** (shared tree `shared_ember_lands`, 6 countries): Mencnon, Bennen, Dra, Gelon, Luminor, Mirodor.
 

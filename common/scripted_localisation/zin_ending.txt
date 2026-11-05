@@ -24,7 +24,7 @@ defined_text = {
 		trigger = {
 			check_variable = { global.zin_path_cp02 = 2 }
 			has_game_rule = {
-				rule = zin_rule_eindil_waking
+				rule = zin_rule_einar_waking
 				option = EARLY
 			}
 		}
@@ -34,7 +34,7 @@ defined_text = {
 		trigger = {
 			check_variable = { global.zin_path_cp02 = 2 }
 			has_game_rule = {
-				rule = zin_rule_eindil_waking
+				rule = zin_rule_einar_waking
 				option = LATE
 			}
 		}
@@ -640,7 +640,7 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_global_flag = zin_ending_children_of_volgan
+			has_global_flag = zin_ending_children_of_velkhar
 		}
 		localization_key = zin_chronicle_heading_2
 	}
@@ -696,14 +696,14 @@ defined_text = {
 	name = zin_loc_chronicle_unknown
 	text = {
 		trigger = {
-			has_global_flag = zin_volgan_body_destroyed
+			has_global_flag = zin_velkhar_body_destroyed
 			has_global_flag = zin_kusven_withdrawn
 		}
 		localization_key = zin_chronicle_unknown_vz
 	}
 	text = {
 		trigger = {
-			has_global_flag = zin_volgan_body_destroyed
+			has_global_flag = zin_velkhar_body_destroyed
 			NOT = {
 				has_global_flag = zin_kusven_withdrawn
 			}
@@ -713,7 +713,7 @@ defined_text = {
 	text = {
 		trigger = {
 			NOT = {
-				has_global_flag = zin_volgan_body_destroyed
+				has_global_flag = zin_velkhar_body_destroyed
 			}
 			has_global_flag = zin_kusven_withdrawn
 		}
@@ -722,7 +722,7 @@ defined_text = {
 	text = {
 		trigger = {
 			NOT = {
-				has_global_flag = zin_volgan_body_destroyed
+				has_global_flag = zin_velkhar_body_destroyed
 			}
 			NOT = {
 				has_global_flag = zin_kusven_withdrawn
@@ -787,7 +787,7 @@ defined_text = {
 		trigger = {
 			has_global_flag = zin_ending_lost_cause
 			any_other_country = {
-				zin_aenor_eindil_rules = yes
+				zin_aenor_einar_rules = yes
 				is_in_faction_with = ROOT
 			}
 		}
@@ -796,7 +796,7 @@ defined_text = {
 	text = {
 		trigger = {
 			check_variable = {
-				var = zin_eindil_regard
+				var = zin_einar_regard
 				value = 50
 				compare = greater_than_or_equals
 			}
@@ -842,10 +842,10 @@ defined_text = {
 	text = {
 		trigger = {
 			NOT = {
-				has_global_flag = zin_eindil_lost
+				has_global_flag = zin_einar_lost
 			}
 			NOT = {
-				has_global_flag = zin_eindil_crowned
+				has_global_flag = zin_einar_crowned
 			}
 		}
 		localization_key = zin_list_possible_lost_cause
@@ -860,10 +860,10 @@ defined_text = {
 	text = {
 		trigger = {
 			any_country = {
-				zin_is_volgan = yes
+				zin_is_velkhar = yes
 			}
 			NOT = {
-				has_global_flag = zin_volgan_body_destroyed
+				has_global_flag = zin_velkhar_body_destroyed
 			}
 		}
 		localization_key = zin_list_possible_children
@@ -1211,12 +1211,12 @@ defined_text = {
 }
 
 defined_text = {
-	name = zin_loc_cost_volgan
+	name = zin_loc_cost_velkhar
 	text = {
 		trigger = {
-			has_global_flag = zin_volgan_body_destroyed
+			has_global_flag = zin_velkhar_body_destroyed
 		}
-		localization_key = zin_cost_volgan
+		localization_key = zin_cost_velkhar
 	}
 	text = {
 		localization_key = zin_chronicle_none
@@ -1227,7 +1227,7 @@ defined_text = {
 	name = zin_loc_cost_necklace
 	text = {
 		trigger = {
-			has_global_flag = zin_eindil_wears_necklace
+			has_global_flag = zin_einar_wears_necklace
 		}
 		localization_key = zin_cost_necklace
 	}

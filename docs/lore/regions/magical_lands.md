@@ -161,7 +161,7 @@ People live along the Elwen, in the forest clearings, the Teste Vale and the qua
 | Before 1A | Established (owner, 25 October 2026; decision K64) | The Breaking leaves Luv-zhise on the drowned road, and its ferries cross the Rift Narrows, the last throat of the old isthmus. Lccimio's shore-houses keep names with foreign sounds from across the shore, the memory of the Bridge Kingdom's neighbours. |
 | Before 1A | The rift coast trades with men of the East for thousands of years. | P ([WB] Rift-Coast Elves) |
 | 1A | Elves of the Magical Lands are courteous strangers to Aen's kingdom; the range is the border. | P |
-| Late 1A | Volgan's army includes corrupted elves and dragons. | E ([A1] §4); which elves is open |
+| Late 1A | Velkhar's army includes corrupted elves and dragons. | E ([A1] §4); which elves is open |
 | Late 1A | Elves of the Magical Lands join Edran's Grand Alliance; their elected war-speaker (proposed Sirael) fights at Dardan beside Lorien. | E that they join ([A1] §5); P name |
 | By 1A 1675 | Edran's invasion of the Ember Lands, against elven advice, kills many elves; trust between elves and men breaks. | E ([A1] §7, [ER]) |
 | 2A | The elves no longer trust every Aenoran request for soldiers; individual healers still help. | E ([A2] §II, [ER]) |
@@ -178,8 +178,8 @@ People live along the Elwen, in the forest clearings, the Teste Vale and the qua
 | about 4A 1520 | The Worshipdom grows around a hermitage of the Deliverer in the Zilin Hills; the elves allow three valleys as pilgrim ground. | P ([FC] III) |
 | 4A 1748 | **Start: peace.** No elven realm is at war ([EWD] §1). | owner, [C48] |
 | 4A 1755 | The eastern coalition crosses the rift and threatens the Magical Lands. | E ([WLC] phase 1, [A4] §IX) |
-| 4A 1757 | Eindil returns on a dragon, which elven allies of the Magical Lands entrust to him as a free ally; Varner dies in the war. | E dragon, Varner's death ([4R]); P that elves entrust it ([A4] §X) |
-| 4A 1760 | Eindil is crowned in Aenor; what Varner's death means for the Magical Lands is open. | E ([4R]); O ([A4] follow-up 6) |
+| 4A 1757 | Einar returns on a dragon, which elven allies of the Magical Lands entrust to him as a free ally; Varner dies in the war. | E dragon, Varner's death ([4R]); P that elves entrust it ([A4] §X) |
+| 4A 1760 | Einar is crowned in Aenor; what Varner's death means for the Magical Lands is open. | E ([4R]); O ([A4] follow-up 6) |
 
 **Trade routes (P).** The Kingson Pass road (silver, herbs, dragon-scale west; iron, grain and glass east); the pilgrim road over the South Pass to the Zilin Hills; the Rift Road and the Luv-zhise ferries across the Rift Narrows; the lake boats of the Andos Water.
 

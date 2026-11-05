@@ -24,11 +24,11 @@ All 28 are clan realms of men (`zin_wild_clans`), almost all with one state and 
 
 ## Lore basis
 
-- **Established:** Triton's Islands lie west of the West Lands and arc around the Pupor Ocean (drawn sheet "Tornado Islands"); Adel, Pollos, Raerby and Nondondor are there. In the First Age island peoples carried the Grand Alliance's supplies across Aoaz's stormy seas. Lorien's crew for Eindil's voyage north included island navigators (which islands is not stated).
+- **Established:** Triton's Islands lie west of the West Lands and arc around the Pupor Ocean (drawn sheet "Tornado Islands"); Adel, Pollos, Raerby and Nondondor are there. In the First Age island peoples carried the Grand Alliance's supplies across Aoaz's stormy seas. Lorien's crew for Einar's voyage north included island navigators (which islands is not stated).
 - **Proposed (vault):** the islanders charted the Pupor Ocean in 4A 702 and sold the charts to every crown; Senra of Triton's Islands, fleet captain of the Grand Alliance.
 - **Proposed (start situation):** the islands live by fishing, piracy and charting; their tensions are piracy, fishing rights and naval frontiers (Nondondor).
 - **Proposed (this spec):** the Pupor Ocean system (piracy, chart houses, corsair havens), the Pupor Charter, the Southern Banks, every focus, spirit, event and number.
-- **Kept open:** which islands sent navigators with Lorien's ship; the islands' part in the War of the Last Crowns (the vault is silent; every war focus here is play). Before `zin_afrit_revealed` no text names Afrit. No focus names Eindil; the hidden *Southern Ship* focus speaks only of a fast ship with elves among its crew.
+- **Kept open:** which islands sent navigators with Lorien's ship; the islands' part in the War of the Last Crowns (the vault is silent; every war focus here is play). Before `zin_afrit_revealed` no text names Afrit. No focus names Einar; the hidden *Southern Ship* focus speaks only of a fast ship with elves among its crew.
 
 ## The Pupor Ocean (regional system, proposed)
 
@@ -81,11 +81,11 @@ The diplomacy spec's joining rule `zin_faction_rule_join_crossing` admits Triton
 | O. Under a Greater Flag | 18–20 | 6–8 | `is_subject` | Life as a subject |
 | L. The Isle Council | 21–23 | 6–7 | ideology `light` | Council isles |
 
-`allow_branch` conditions: W `check zin_people_is_common_folk`; O `is_subject`; L `ideology light`; the focus `the_southern_ship` `check zin_tritons_ship_has_sailed` (global `zin_eindil_stage` ≥ 6). Each root's `available` repeats its condition, so a stale layout never lets a wrong country take a branch.
+`allow_branch` conditions: W `check zin_people_is_common_folk`; O `is_subject`; L `ideology light`; the focus `the_southern_ship` `check zin_tritons_ship_has_sailed` (global `zin_einar_stage` ≥ 6). Each root's `available` repeats its condition, so a stale layout never lets a wrong country take a branch.
 
 ### The peaceful start
 
-No focus in this tree creates a war goal. The only war an island can join is the Western Crossing (`sail_with_the_crossing`, after `zin_western_crossing`, never historical) and Eindil's coalition (`beside_the_heir`, after `zin_eindil_returned`).
+No focus in this tree creates a war goal. The only war an island can join is the Western Crossing (`sail_with_the_crossing`, after `zin_western_crossing`, never historical) and Einar's coalition (`beside_the_heir`, after `zin_einar_returned`).
 
 ### Notation
 
@@ -97,9 +97,9 @@ Effects and conditions use the compiler vocabulary ([00_format_and_compiler.md](
 | **piracy ≥ n** | `variable global.zin_tritons_piracy above n−1` |
 | **side chart / haven** | `call zin_tritons_set_side` (`side` chart / haven) |
 | **fleet ±n** | `call zin_west_add_fleet` (`value` n) |
-| **regard ±n**, **renown ±n** | `call zin_eindil_add_regard` (`value` n; on ROOT), `call zin_eindil_add_renown` (`value` n) |
-| **join coalition** | `call zin_eindil_join_coalition` |
-| **friend** | `check zin_eindil_friend` (regard ≥ 25) |
+| **regard ±n**, **renown ±n** | `call zin_einar_add_regard` (`value` n; on ROOT), `call zin_einar_add_renown` (`value` n) |
+| **join coalition** | `call zin_einar_join_coalition` |
+| **friend** | `check zin_einar_friend` (regard ≥ 25) |
 | **hist** | AI factor while `check zin_rules_is_historical` is true |
 | **research [c] b ×u** | `research` (categories [c], bonus b, uses u); categories are the warfare spec's `zin_cat_*` |
 
@@ -192,10 +192,10 @@ The Afrit spec starts these countries at footholds 1 with cap 3, so one House (f
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `a_harbour_for_any_sail` | A Harbour for Any Sail | `harbour_lake` | — | — | 25,0 | 35 | flag zin_eindil_safe_harbour; stability 0.02 | 10; hist ×0 |
+| `a_harbour_for_any_sail` | A Harbour for Any Sail | `harbour_lake` | — | — | 25,0 | 35 | flag zin_einar_safe_harbour; stability 0.02 | 10; hist ×0 |
 | `the_southern_ship` | The Southern Ship | `ship_voyage` | a_harbour_for_any_sail | — | 25,1 | 35 | allow_branch and available: check zin_tritons_ship_has_sailed; renown +1; regard +5; tooltip "Sailors speak of a fast ship from the south, with elves among its crew." | 20 |
 
-`zin_eindil_safe_harbour` is a proposed journey hook (contract additions register): in stage 6 (ports of call) *Resupply the ship* gets AI weight ×2 under the dynamic rule. It does nothing under the historical rule.
+`zin_einar_safe_harbour` is a proposed journey hook (contract additions register): in stage 6 (ports of call) *Resupply the ship* gets AI weight ×2 under the dynamic rule. It does nothing under the historical rule.
 
 ### X. The Great War at Sea (every country)
 
@@ -207,7 +207,7 @@ The Afrit spec starts these countries at footholds 1 with cap 3, so one House (f
 | `the_isle_keeps_apart` | The Isle Keeps Apart | `island_shrine` | the_great_war_at_sea | sail_with_the_crossing | 12,7 | 35 | add_spirit isle_apart | 40; hist ×100 |
 | `ships_for_the_crossing` | Ships for the Crossing | `ship_voyage` | the_great_war_at_sea | — | 14,7 | 35 | available: global_flag zin_western_crossing; fleet +2; political_power 50 | 20; hist ×0.5 |
 | `sail_with_the_crossing` | Sail with the Crossing | `banner_league` | the_great_war_at_sea | the_isle_keeps_apart | 16,7 | 35 | available: global_flag zin_western_crossing; `not` [at_war]; call zin_tritons_join_crossing; fleet +3 | 5; ×4 if check zin_tritons_likes_convener; hist ×0 |
-| `beside_the_heir` | Beside the Heir | `lone_sword` | the_great_war_at_sea | — | 13,8 | 35 | available: global_flag zin_eindil_returned; friend; join coalition | 100 |
+| `beside_the_heir` | Beside the Heir | `lone_sword` | the_great_war_at_sea | — | 13,8 | 35 | available: global_flag zin_einar_returned; friend; join coalition | 100 |
 | `boats_for_the_evacuation` | Boats for the Evacuation | `anchor_rope` | ships_for_the_crossing or the_isle_keeps_apart | — | 15,8 | 35 | available: global_flag zin_west_evacuation; not global_flag zin_west_evacuated; fleet +3; political_power 25 | 50 |
 
 ### O. Under a Greater Flag (subjects)
@@ -293,7 +293,7 @@ Requested picture (art phase; the events use the existing key until it is genera
 ### Text rules
 
 - Each focus `desc` is one to three plain sentences, written in the data file from the focus's name, effects and branch purpose, and names the country with `[ROOT.GetName]` or `[ROOT.GetAdjective]`.
-- No text names Afrit (compiler check 6). No text names Eindil; *The Southern Ship* speaks only of a fast ship with elves among its crew, and no text says which island sent navigators.
+- No text names Afrit (compiler check 6). No text names Einar; *The Southern Ship* speaks only of a fast ship with elves among its crew, and no text says which island sent navigators.
 
 ## Deep past branch (K64): Benan and the Square
 
@@ -339,7 +339,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | Trigger | Scope | True when |
 | --- | --- | --- |
 | `zin_tritons_is_island_realm` | country | `has_country_flag = zin_region_tritons_islands` |
-| `zin_tritons_ship_has_sailed` | any | `check_variable = { global.zin_eindil_stage > 5 }` |
+| `zin_tritons_ship_has_sailed` | any | `check_variable = { global.zin_einar_stage > 5 }` |
 | `zin_tritons_charter_exists` | any | global flag `zin_tritons_charter_founded`, and the country with flag `zin_tritons_charter_leader` exists and `is_faction_leader = yes` |
 | `zin_tritons_from_is_haven` | country | `FROM = { has_country_flag = zin_tritons_corsair_haven }` |
 | `zin_tritons_banks_pressed` | any | Nondondor exists and `has_completed_focus = zin_regional_nondondor_the_banks_by_right` |
@@ -364,7 +364,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | `zin_tritons_mediation_accepted` | country flag | Accepted the banks mediation |
 | `zin_tritons_banks_accord`, `zin_tritons_banks_yielded` | global flags | The banks dispute ended by accord / by the Seite Islands yielding (the latter set by Nondondor's tree) |
 | `zin_tritons_with_the_crossing` | country flag | Sailed with the Western Crossing |
-| `zin_eindil_safe_harbour` | country flag | Journey hook, see branch S |
+| `zin_einar_safe_harbour` | country flag | Journey hook, see branch S |
 
 ### Calls and reads
 
@@ -372,7 +372,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | --- | --- |
 | [Western Crossing](../../04_mechanics/western_crossing.md) | effect `zin_west_add_fleet`; flags `zin_western_crossing`, `zin_west_evacuation`, `zin_west_evacuated`; variable `zin_west_convener`; the Crossing faction |
 | [Diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) | joining rule `zin_faction_rule_join_crossing`; the Pupor Charter template and joining rule (requested) |
-| [Eindil's journey](../../04_mechanics/eindil_journey.md) | effects `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_join_coalition`; trigger `zin_eindil_friend`; variable `zin_eindil_stage`; flag `zin_eindil_returned` |
+| [Einar's journey](../../04_mechanics/einar_journey.md) | effects `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_join_coalition`; trigger `zin_einar_friend`; variable `zin_einar_stage`; flag `zin_einar_returned` |
 | [Afrit](../../04_mechanics/afrit_hidden_council.md) | effect `zin_afrit_add_footholds`; flags `zin_afrit_houses_purged`, `zin_afrit_suspicious`, `zin_afrit_revealed` |
 | [Defines and rules](../../00_foundation/05_defines_and_rules.md) | trigger `zin_rules_is_historical` |
 | [Peoples](../../00_foundation/03_peoples.md) | trigger `zin_people_is_common_folk` |
@@ -384,7 +384,7 @@ Engine effects named: `create_faction_from_template`, `add_to_faction`, `leave_f
 
 ### `allow_branch` refresh
 
-The journey effect that advances `zin_eindil_stage` to 6 calls `mark_focus_tree_layout_dirty` for every country with `zin_region_tritons_islands` (dependency, as in the regional island trees). Overlord and government changes refresh through the compiler's shared `common/on_actions/zin_focus_layout.txt` (decision E4, [../00_format_and_compiler.md](../00_format_and_compiler.md)). Every root repeats its condition in `available`.
+The journey effect that advances `zin_einar_stage` to 6 calls `mark_focus_tree_layout_dirty` for every country with `zin_region_tritons_islands` (dependency, as in the regional island trees). Overlord and government changes refresh through the compiler's shared `common/on_actions/zin_focus_layout.txt` (decision E4, [../00_format_and_compiler.md](../00_format_and_compiler.md)). Every root repeats its condition in `available`.
 
 ### Game rules and defines
 

@@ -410,7 +410,7 @@ test('focus_arg_codes.json agrees with the specs it copies', async () => {
   }
   assert.deepEqual(codesFor(codes, 'zin_aenor_add_camp_support', 'camp'), { court: 1, faithful: 2, dominions: 3, host: 4 });
   assert.deepEqual(codesFor(codes, 'zin_dark_anything', 'target'), { bordering: -1, holds: -2 });
-  assert.deepEqual(codesFor(codes, 'zin_volgan_anything', 'target'), { all: -1, orcs: -2 });
+  assert.deepEqual(codesFor(codes, 'zin_velkhar_anything', 'target'), { all: -1, orcs: -2 });
   assert.equal(codesFor(codes, 'zin_aenor_x', 'bloc'), undefined);
 });
 
@@ -576,7 +576,7 @@ test('The registry reads the names that earlier modules stage', async () => {
 test('The shipped registry data and catalog load', async () => {
   const catalog = await loadCatalog();
   assert.equal(catalog.icons.size, 175);
-  // 52 catalogue event keys plus the 87 beat keys of lane I10 (50 Eindil, 18 Afrit, 19 Last Crowns; tools/content/data/event_beats.json).
+  // 52 catalogue event keys plus the 87 beat keys of lane I10 (50 Einar, 18 Afrit, 19 Last Crowns; tools/content/data/event_beats.json).
   assert.equal(catalog.events.size, 139);
   assert.equal(catalog.events.get('unmasking').gate, 'zin_afrit_revealed');
   const prepared = prepareTrees(Object.entries(BASE).map(([name, data]) => ({ name, data })), ROSTER);

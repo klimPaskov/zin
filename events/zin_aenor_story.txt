@@ -559,7 +559,7 @@ country_event = {
 	trigger = {
 		zin_aenor_is_realm = yes
 		has_global_flag = zin_golden_king_survives
-		has_global_flag = zin_eindil_returned
+		has_global_flag = zin_einar_returned
 		NOT = { has_country_flag = zin_aenor_stranger_judged }
 	}
 	mean_time_to_happen = {
@@ -586,7 +586,7 @@ country_event = {
 		}
 		add_ideas = zin_aenor_hailed_king
 		set_country_flag = zin_aenor_hailed_king
-		zin_eindil_join_coalition = yes
+		zin_einar_join_coalition = yes
 	}
 
 	option = {
@@ -996,7 +996,7 @@ country_event = {
 		ai_chance = { base = 90 }
 		add_ideas = zin_aenor_hailed_king
 		set_country_flag = zin_aenor_hailed_king
-		zin_eindil_join_coalition = yes
+		zin_einar_join_coalition = yes
 	}
 
 	option = {
@@ -1041,8 +1041,8 @@ country_event = {
 	option = {
 		name = zin_aenor.400.a
 		if = {
-			limit = { zin_aenor_eindil_can_be_crowned = yes }
-			zin_aenor_crown_eindil = yes
+			limit = { zin_aenor_einar_can_be_crowned = yes }
+			zin_aenor_crown_einar = yes
 		}
 		else = {
 			country_event = { id = zin_aenor.400 days = 30 }

@@ -467,7 +467,7 @@ export function zolScripts(D, T) {
     	news_event = { id = zin_mistake.30 }
     }`);
 
-  // ---------------------------------------------------------------------------------------------- Volgan and the elves' edge
+  // ---------------------------------------------------------------------------------------------- Velkhar and the elves' edge
   effects.zin_zol_wargoal_elven_edge = dedent(`
     # War on the Magical Lands realm with the most states next to a Zol-owned state. Scope: Zol.
     save_global_event_target_as = zin_zol_self
@@ -493,24 +493,24 @@ export function zolScripts(D, T) {
     		type = annex_everything
     	}
     }`);
-  effects.zin_zol_strike_volgan = dedent(`
-    # A player Zol strikes Volgan first (section 8): claims on the bordering Volgan-held states, then war. Nothing happens once the clash is on.
+  effects.zin_zol_strike_velkhar = dedent(`
+    # A player Zol strikes Velkhar first (section 8): claims on the bordering Velkhar-held states, then war. Nothing happens once the clash is on.
     if = {
     	limit = {
-    		country_exists = ${T.volgan}
-    		NOT = { has_war_with = ${T.volgan} }
-    		NOT = { has_global_flag = zin_volgan_zol_clash }
+    		country_exists = ${T.velkhar}
+    		NOT = { has_war_with = ${T.velkhar} }
+    		NOT = { has_global_flag = zin_velkhar_zol_clash }
     	}
     	save_global_event_target_as = zin_zol_self
     	every_state = {
     		limit = {
-    			is_controlled_by = ${T.volgan}
+    			is_controlled_by = ${T.velkhar}
     			any_neighbor_state = { is_owned_by = event_target:zin_zol_self }
     		}
     		add_claim_by = ${ZOL}
     	}
     	declare_war_on = {
-    		target = ${T.volgan}
+    		target = ${T.velkhar}
     		type = take_claimed_state
     	}
     }`);
@@ -518,7 +518,7 @@ export function zolScripts(D, T) {
   // ---------------------------------------------------------------------------------------------- the manifestation
   // The one coming forth of the age (section 9 of the spec, re-pointed at Kusven by alternate_history.md section 9). zin_kusven_forth is
   // the only flag of the moment: the retired zin_kusven_forth is no longer set, and every reader reads the Kusven flag.
-  const host = `has_variable = global.zin_eindil_host\nvar:global.zin_eindil_host = { has_war_with = ${ZOL} }`;
+  const host = `has_variable = global.zin_einar_host\nvar:global.zin_einar_host = { has_war_with = ${ZOL} }`;
   effects.zin_zol_send_kusven = dedent(`
     # Zol sends Kusven, his most loyal servant, onto the field. Scope: any (acts on Zol).
     ${ZOL} = {
@@ -580,21 +580,21 @@ export function zolScripts(D, T) {
     		set_temp_variable = { zin_arg_value = 10 }
     		zin_world_add_gathering_dark = yes
     		news_event = { id = zin_mistake.20 }
-    		# Eindil's host meets Kusven: with Glo the blue sword breaks (zin_mistake.21, which fires the journey's event); without it the
+    		# Einar's host meets Kusven: with Glo the blue sword breaks (zin_mistake.21, which fires the journey's event); without it the
     		# journey's event fires here and nothing breaks.
     		if = {
     			limit = {
     				${host}
-    				has_global_flag = zin_glo_with_eindil
+    				has_global_flag = zin_glo_with_einar
     			}
     			country_event = { id = zin_mistake.21 days = ${K.swordDays} }
-    			var:global.zin_eindil_host = { country_event = { id = zin_mistake.21 days = ${K.swordDays} } }
+    			var:global.zin_einar_host = { country_event = { id = zin_mistake.21 days = ${K.swordDays} } }
     		}
     		else_if = {
     			limit = {
     				${host}
     			}
-    			var:global.zin_eindil_host = { country_event = { id = zin_eindil.101 days = ${K.swordDays} } }
+    			var:global.zin_einar_host = { country_event = { id = zin_einar.101 days = ${K.swordDays} } }
     		}
     		# Lorien's stand: the King of Gala is asked whether the old lords ride.
     		if = {
@@ -665,7 +665,7 @@ export function zolScripts(D, T) {
 
   // The blue sword breaks (O4, N1): the immediate block of zin_mistake.21, once. Kusven crushes Horos's blue sword and draws New God power
   // from the heir (+5); the shard the heir drives into him still carries Glernaen's power (-15, and his time on the field is shortened).
-  // It is the only setter of zin_horos_sword_broken; the Glo pulse caps Glo at 50 from it and the journey's zin_eindil.101 wounds the heir.
+  // It is the only setter of zin_horos_sword_broken; the Glo pulse caps Glo at 50 from it and the journey's zin_einar.101 wounds the heir.
   const S2 = K.swordBreak;
   effects.zin_kusven_break_the_sword = dedent(`
     # Scope: any.
@@ -691,8 +691,8 @@ export function zolScripts(D, T) {
     		}
     	}
     	if = {
-    		limit = { has_variable = global.zin_eindil_host }
-    		var:global.zin_eindil_host = { country_event = { id = zin_eindil.101 } }
+    		limit = { has_variable = global.zin_einar_host }
+    		var:global.zin_einar_host = { country_event = { id = zin_einar.101 } }
     	}
     }`);
 
@@ -884,7 +884,7 @@ export function zolScripts(D, T) {
     		NOT = { has_global_flag = zin_kusven_withdrawn }
     		has_war = yes
     		OR = {
-    			has_global_flag = zin_volgan_body_destroyed
+    			has_global_flag = zin_velkhar_body_destroyed
     			zin_zol_after_late_manifest = yes
     		}
     	}

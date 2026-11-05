@@ -6,15 +6,15 @@
 
 Gunwaith is the northern crown of the West Lands: a kingdom of clans and horse-breeders, tired after fifty years of war with Girdon and proud of a grudge older than Aenor's kings. Its tree turns the West's Fourth Age story into play. For the first years it is a tree of clan halls, horse fairs, a fragile truce and envoys to the western courts. Then the truce breaks, a stranger makes the peace, and Gunwaith leads the West in the great question: cross the wide sea for the old claims, keep to its own shore, or sail to Aenor's defence.
 
-Tree id `gunwaith`; country Gunwaith (tier A, [01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). 116 focuses. Mechanic: [The West Lands and the Western Crossing](../../04_mechanics/western_crossing.md); the Grey Ford war-kingship belongs to [Eindil's journey](../../04_mechanics/eindil_journey.md). Data format: [00_format_and_compiler.md](../00_format_and_compiler.md).
+Tree id `gunwaith`; country Gunwaith (tier A, [01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). 116 focuses. Mechanic: [The West Lands and the Western Crossing](../../04_mechanics/western_crossing.md); the Grey Ford war-kingship belongs to [Einar's journey](../../04_mechanics/einar_journey.md). Data format: [00_format_and_compiler.md](../00_format_and_compiler.md).
 
 ## Lore basis
 
-**Established:** Gunwaith and Girdon are rivals of the West Lands; Gunwaith clans are a people of men. Aenor once conquered and settled the West, and every western court remembers it. Western banners fought at Dardan under their own commanders. Eindil is taken south by western travellers, makes peace between rivals and is made temporary war-king by a western confederation; he lays the title down. Western kingdoms plan a great crossing; their fleets cross the widened central sea, seize ports, occupy the capital and claim the human throne; the occupation becomes impossible under Zol's dead and Volgan; the fleet evacuates; some soldiers are stranded and join Eindil's coalition without their kingdoms becoming his subjects.
+**Established:** Gunwaith and Girdon are rivals of the West Lands; Gunwaith clans are a people of men. Aenor once conquered and settled the West, and every western court remembers it. Western banners fought at Dardan under their own commanders. Einar is taken south by western travellers, makes peace between rivals and is made temporary war-king by a western confederation; he lays the title down. Western kingdoms plan a great crossing; their fleets cross the widened central sea, seize ports, occupy the capital and claim the human throne; the occupation becomes impossible under Zol's dead and Velkhar; the fleet evacuates; some soldiers are stranded and join Einar's coalition without their kingdoms becoming his subjects.
 
 **Proposed:** the Truce of the Grey Ford (4A 1745), the Gunwaith trial, the Bridge of the Three Oaths and Girdon's Winter Ford (vault proposals); King Herlic, Lawspeaker Ilurda, Thane Datid Werlen and Captain Sarudo Bolpor ([characters](../../02_lore/02_characters.md)); Taryn of Gunwaith at Dardan (history spec); and, in this spec, every focus, spirit, event and number, the Ford Council, the Neck Road, the Western Purse, the River League, and Admiral Ostra Velk.
 
-**Kept open:** who led the Crossing and who claimed the throne of men (the tree makes Gunwaith the leader on its own path, and the text says "the western claimant"); where the fleets landed; where Dardan lies; what became of the stranded westerners after the war. Before `zin_afrit_revealed` no text names Afrit; Aenor's god-king is "King Aurevan". Before `zin_eindil_awake` no visible focus mentions the stranger: his branch is hidden by `allow_branch`.
+**Kept open:** who led the Crossing and who claimed the throne of men (the tree makes Gunwaith the leader on its own path, and the text says "the western claimant"); where the fleets landed; where Dardan lies; what became of the stranded westerners after the war. Before `zin_afrit_revealed` no text names Afrit; Aenor's god-king is "King Aurevan". Before `zin_einar_awake` no visible focus mentions the stranger: his branch is hidden by `allow_branch`.
 
 ## Design
 
@@ -25,7 +25,7 @@ Tree id `gunwaith`; country Gunwaith (tier A, [01_tiers_and_coverage.md](../01_t
 | 0–3 | 0–6 | A. The Clan Halls (court) | start | Political power; the war-thanes or the king's peace; truce drift |
 | 5–7 | 0–5 | B. Horses and Timber (economy) | start | Industry; the Neck Road; the tariff protest |
 | 9–11 | 0–7 | C. The Grey Ford (Girdon) | start; war half after `zin_west_truce_broken` | `zin_west_truce`; the feud; peace or hegemony over Girdon |
-| 13–15 | 0–5 | D. The Lawspeaker's Rock (law) | start; lower half hidden until `zin_eindil_awake` | The trial; regard; renown |
+| 13–15 | 0–5 | D. The Lawspeaker's Rock (law) | start; lower half hidden until `zin_einar_awake` | The trial; regard; renown |
 | 16–18 | 0–5 | E. The Clans in Arms (army) | start | Army, manpower, spirits |
 | 20–24 | 0–6 | F. The Ford Council (western diplomacy) | start | Grudge, unity, the council, the West's course |
 | 25–29 | 0–6 | G. Ships for a Long Voyage (navy) | start | `zin_west_fleet` |
@@ -33,7 +33,7 @@ Tree id `gunwaith`; country Gunwaith (tier A, [01_tiers_and_coverage.md](../01_t
 | 15–18 | 16–19 | I. The Shore | Parim or the surrenders | Strain, evacuation, the stranded, or holding Parim |
 | 20–22 | 7–10 | L. Our Own Shore | *The West Keeps Its Own Shore* | Western hegemony and trade |
 | 23–25 | 7–11 | K. The Western Relief | *The Western Relief* | Landing as allies against the dark |
-| 26–28 | 12–16 | J. Beside Former Foes | hidden until `zin_eindil_returned` | Eindil's coalition; the way home |
+| 26–28 | 12–16 | J. Beside Former Foes | hidden until `zin_einar_returned` | Einar's coalition; the way home |
 
 The grid is 30 columns wide (x 0 to 29) and 20 rows deep (y 0 to 19).
 
@@ -43,7 +43,7 @@ Rows 0 to 5 hold no war. Before 4A 1750 the only focuses that touch another coun
 
 ### Notation
 
-Prerequisites: "a and b" means both; "a or b" means either. Effects use the compiler vocabulary; `call X (v)` is `{ "call": "X", "args": { "value": v } }`. Shorthand: **grudge +n (Name)** is `for_country Name: call zin_west_add_grudge (n)`; **grudge +n all** is `call zin_west_add_grudge_all (n)`; **truce**, **unity**, **fleet**, **strain** call `zin_west_add_truce`, `zin_west_add_unity`, `zin_west_add_fleet`, `zin_west_add_strain`; **regard** and **renown** call `zin_eindil_add_regard` (on Gunwaith) and `zin_eindil_add_renown`. Spirit keys compile to `zin_gunwaith_<key>`; event keys to `zin_gunwaith.<n>`. Building `where` uses `capital`, `random_owned`, `random_coastal` or a site key (`grey_ford` is `zin_is_site_grey_ford`). AI is the base weight; "hist" is the factor under `zin_rule_historical_path = HISTORICAL` or `zin_rule_west_route = historical`.
+Prerequisites: "a and b" means both; "a or b" means either. Effects use the compiler vocabulary; `call X (v)` is `{ "call": "X", "args": { "value": v } }`. Shorthand: **grudge +n (Name)** is `for_country Name: call zin_west_add_grudge (n)`; **grudge +n all** is `call zin_west_add_grudge_all (n)`; **truce**, **unity**, **fleet**, **strain** call `zin_west_add_truce`, `zin_west_add_unity`, `zin_west_add_fleet`, `zin_west_add_strain`; **regard** and **renown** call `zin_einar_add_regard` (on Gunwaith) and `zin_einar_add_renown`. Spirit keys compile to `zin_gunwaith_<key>`; event keys to `zin_gunwaith.<n>`. Building `where` uses `capital`, `random_owned`, `random_coastal` or a site key (`grey_ford` is `zin_is_site_grey_ford`). AI is the base weight; "hist" is the factor under `zin_rule_historical_path = HISTORICAL` or `zin_rule_west_route = historical`.
 
 More notation:
 
@@ -109,7 +109,7 @@ More notation:
 
 ### Branch D: The Lawspeaker's Rock
 
-**Purpose:** Gunwaith's law, kept by Lawspeaker Ilurda, under which no man stands above judgment; then the stranger who submitted to it, the war-king the West remembers, and his warning. **Opens:** the top four at the start. *A Judgment Remembered* and everything below it carry `allow_branch = global_flag zin_eindil_awake`, so the lower half is invisible at the start. **Mechanic:** flag `zin_gunwaith_law_above_all` raises the AI weight of "Try him fairly" in the journey's *Judgment in Gunwaith* (event 22: ×2) and sets "Make an example of him" to ×0; Eindil regard and renown.
+**Purpose:** Gunwaith's law, kept by Lawspeaker Ilurda, under which no man stands above judgment; then the stranger who submitted to it, the war-king the West remembers, and his warning. **Opens:** the top four at the start. *A Judgment Remembered* and everything below it carry `allow_branch = global_flag zin_einar_awake`, so the lower half is invisible at the start. **Mechanic:** flag `zin_gunwaith_law_above_all` raises the AI weight of "Try him fairly" in the journey's *Judgment in Gunwaith* (event 22: ×2) and sets "Make an example of him" to ×0; Einar regard and renown.
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -117,10 +117,10 @@ More notation:
 | `old_law_rolls` | The Old Law Rolls | lawspeakers_rock | — | 13,1 | 35 | political_power 50 | 10 |
 | `judges_on_circuit` | Judges on Circuit | lawspeakers_rock | — | 15,1 | 35 | stability 0.05 | 10 |
 | `no_man_above_the_law` | No Man Above the Law | old_law_rolls and judges_on_circuit | — | 14,2 | 70 | add_spirit law_above_all; flag zin_gunwaith_law_above_all | 12; hist ×3 |
-| `judgment_remembered` | A Judgment Remembered | no_man_above_the_law | — | 14,3 | 35 | allow_branch: global_flag zin_eindil_awake; available: variable zin_eindil_stage above 2 (global; the Road South and its trial are past); regard +10; renown +3; stability 0.03 | 30 |
-| `war_king_remembered` | The War-King Remembered | judgment_remembered | — | 13,4 | 35 | available: global_flag zin_eindil_war_king; unity +5; regard +5 | 20 |
-| `songs_of_the_houseless_king` | Songs of the King Without a House | judgment_remembered | — | 15,4 | 35 | available: global_flag zin_eindil_war_king; renown +5; war_support 0.02 | 10 |
-| `weigh_the_warning` | Weigh the Warning from the East | war_king_remembered or songs_of_the_houseless_king | — | 14,5 | 35 | available: global_flag zin_eindil_named; if flag zin_eindil_heeded: grudge −10 (Gunwaith), flag zin_gunwaith_weighs_the_warning; else: political_power 25 | 10; hist ×0 |
+| `judgment_remembered` | A Judgment Remembered | no_man_above_the_law | — | 14,3 | 35 | allow_branch: global_flag zin_einar_awake; available: variable zin_einar_stage above 2 (global; the Road South and its trial are past); regard +10; renown +3; stability 0.03 | 30 |
+| `war_king_remembered` | The War-King Remembered | judgment_remembered | — | 13,4 | 35 | available: global_flag zin_einar_war_king; unity +5; regard +5 | 20 |
+| `songs_of_the_houseless_king` | Songs of the King Without a House | judgment_remembered | — | 15,4 | 35 | available: global_flag zin_einar_war_king; renown +5; war_support 0.02 | 10 |
+| `weigh_the_warning` | Weigh the Warning from the East | war_king_remembered or songs_of_the_houseless_king | — | 14,5 | 35 | available: global_flag zin_einar_named; if flag zin_einar_heeded: grudge −10 (Gunwaith), flag zin_gunwaith_weighs_the_warning; else: political_power 25 | 10; hist ×0 |
 
 ### Branch E: The Clans in Arms
 
@@ -204,7 +204,7 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `dead_and_the_south` | Death from the North, Fire from the South | governors_of_parim or accept_the_surrenders | — | 17,16 | 35 | available: global_flag zin_zol_rising or global_flag zin_volgan_marches; event dead_and_south (zin_gunwaith.6); army_experience 10 | 60 |
+| `dead_and_the_south` | Death from the North, Fire from the South | governors_of_parim or accept_the_surrenders | — | 17,16 | 35 | available: global_flag zin_zol_rising or global_flag zin_velkhar_marches; event dead_and_south (zin_gunwaith.6); army_experience 10 | 60 |
 | `sail_home` | Sail Home | dead_and_the_south | hold_what_we_took | 16,17 | 7 | available: global_flag zin_west_evacuation; fleet +5; remove_spirit western_garrison | 200 |
 | `hold_what_we_took` | Hold What We Took | dead_and_the_south | sail_home | 18,17 | 35 | available: global_flag zin_west_route_hold; war_support 0.05; strain −10 | 100 |
 | `fleet_at_the_shore` | The Fleet at the Shore | sail_home | — | 16,18 | 14 | available: global_flag zin_west_evacuation, not global_flag zin_west_evacuated; fleet +10; navy_experience 10 | 200 |
@@ -227,7 +227,7 @@ More notation:
 
 ### Branch K: The Western Relief
 
-**Purpose:** the West sails to defend the Middle Lands against the dark, as allies and not as conquerors. **Opens:** *The Western Relief*. *Land as Friends* needs the War of the Last Crowns; Aenor must have granted passage in `zin_west.50` (*Letters from the West*) for the landing to use friendly ports. **Mechanic:** `zin_west_launch_relief`; the Lost Cause; Eindil regard.
+**Purpose:** the West sails to defend the Middle Lands against the dark, as allies and not as conquerors. **Opens:** *The Western Relief*. *Land as Friends* needs the War of the Last Crowns; Aenor must have granted passage in `zin_west.50` (*Letters from the West*) for the landing to use friendly ports. **Mechanic:** `zin_west_launch_relief`; the Lost Cause; Einar regard.
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -241,16 +241,16 @@ More notation:
 
 ### Branch J: Beside Former Foes
 
-**Purpose:** the stranded host, or the relief army, under the banner of the king the West once made war-king; the fight against Zol's dead and Volgan; the long way home. **Opens:** the root carries `allow_branch = global_flag zin_eindil_returned` and needs `zin_west_stranded` or the relief route. **Mechanic:** `zin_eindil_join_coalition`; the mechanic's *The Long Way Home* (`zin_west.70`); `zin_gunwaith.7`.
+**Purpose:** the stranded host, or the relief army, under the banner of the king the West once made war-king; the fight against Zol's dead and Velkhar; the long way home. **Opens:** the root carries `allow_branch = global_flag zin_einar_returned` and needs `zin_west_stranded` or the relief route. **Mechanic:** `zin_einar_join_coalition`; the mechanic's *The Long Way Home* (`zin_west.70`); `zin_gunwaith.7`.
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `beside_former_foes` | Beside Former Foes | — | — | 27,12 | 35 | allow_branch: global_flag zin_eindil_returned; available: flag zin_west_stranded or global_flag zin_west_route_relief; call zin_eindil_join_coalition; army_experience 10 | 300 |
+| `beside_former_foes` | Beside Former Foes | — | — | 27,12 | 35 | allow_branch: global_flag zin_einar_returned; available: flag zin_west_stranded or global_flag zin_west_route_relief; call zin_einar_join_coalition; army_experience 10 | 300 |
 | `under_the_old_banner` | Under the War-King's Banner | beside_former_foes | — | 26,13 | 35 | available: global_flag zin_west_remembers_war_king; add_spirit old_banner; regard +5 | 60 |
 | `against_the_deathless` | Against the Deathless | beside_former_foes | — | 28,13 | 35 | timed_spirit against_the_deathless_spirit 365; research land_doctrine 0.5 ×1 | 60 |
-| `hailed_by_the_living` | Hailed by the Living | under_the_old_banner or against_the_deathless | — | 27,14 | 35 | available: global_flag zin_eindil_restored or global_flag zin_volgan_body_destroyed; war_support 0.05; regard +10 | 60 |
-| `the_long_way_home` | The Long Way Home | hailed_by_the_living | — | 27,15 | 35 | available: global_flag zin_afrit_dead or global_flag zin_eindil_crowned; stability 0.05; political_power 50 | 60 |
-| `equals_across_the_sea` | Equals Across the Sea | the_long_way_home | — | 27,16 | 35 | available: global_flag zin_eindil_crowned; event_for Aenor equals_across_the_sea (zin_gunwaith.7) | 60 |
+| `hailed_by_the_living` | Hailed by the Living | under_the_old_banner or against_the_deathless | — | 27,14 | 35 | available: global_flag zin_einar_restored or global_flag zin_velkhar_body_destroyed; war_support 0.05; regard +10 | 60 |
+| `the_long_way_home` | The Long Way Home | hailed_by_the_living | — | 27,15 | 35 | available: global_flag zin_afrit_dead or global_flag zin_einar_crowned; stability 0.05; political_power 50 | 60 |
+| `equals_across_the_sea` | Equals Across the Sea | the_long_way_home | — | 27,16 | 35 | available: global_flag zin_einar_crowned; event_for Aenor equals_across_the_sea (zin_gunwaith.7) | 60 |
 
 ### Count
 
@@ -348,8 +348,8 @@ With `zin_rule_historical_path` (or `zin_rule_west_route = historical`), weights
 | 1755 | the_crossing_fleet; launch_the_crossing (within 60 days of `zin_war_of_last_crowns`, about Rainwake); the_isle_first, seize_the_western_ports, clans_in_arms |
 | 1756 | march_on_parim, accept_the_surrenders, keys_of_parim (from Sowing, when the Captains yield), claim_the_throne_of_men, governors_of_parim, dead_and_the_south |
 | Mistfall 1756 to Ironfrost 1757 | sail_home, fleet_at_the_shore (inside the 60-day evacuation), those_left_behind |
-| 1757 | beside_former_foes (on `zin_eindil_returned`), under_the_old_banner, against_the_deathless, hailed_by_the_living |
-| 1758 to 1760 | the_long_way_home (after `zin_afrit_dead`), equals_across_the_sea (after `zin_eindil_crowned`); leftover economy and army focuses |
+| 1757 | beside_former_foes (on `zin_einar_returned`), under_the_old_banner, against_the_deathless, hailed_by_the_living |
+| 1758 to 1760 | the_long_way_home (after `zin_afrit_dead`), equals_across_the_sea (after `zin_einar_crowned`); leftover economy and army focuses |
 
 The AI never takes `the_kings_peace`, `the_ford_holds`, `girdon_must_bend`, `the_river_mouths`, `weigh_the_warning`, `west_keeps_its_own_shore`, `the_western_relief`, `parim_as_pledge` or `hold_what_we_took` on the historical path.
 
@@ -378,12 +378,12 @@ The AI never takes `the_kings_peace`, `the_ford_holds`, `girdon_must_bend`, `the
 | `common/opinion_modifiers/zin_gunwaith.txt` | same | `zin_gunwaith_ford_brothers` (+25, no decay) and `zin_gunwaith_opinion_equals` (+25, no decay), by the tree-declared opinion pattern of [00_contract_additions.md](../../04_mechanics/00_contract_additions.md) |
 | `localisation/english/zin_focus_gunwaith_l_english.yml` | same | All the tree's text |
 
-The compiler writes them in the builder's one transaction through the shared rewrite engine. Compiled, the tree replaces the interim Long Peace tree (`zin_long_peace_*`, written today by `tools/content/modules/vanilla_removal.mjs`) for Gunwaith. Every `zin_west_*` call and check is defined by the Western Crossing mechanic in `common/scripted_effects/zin_west.txt` and `common/scripted_triggers/zin_west.txt`; `zin_eindil_add_regard`, `zin_eindil_add_renown` and `zin_eindil_join_coalition` by [Eindil's journey](../../04_mechanics/eindil_journey.md); `zin_lost_cause_add_strength` by the contract additions.
+The compiler writes them in the builder's one transaction through the shared rewrite engine. Compiled, the tree replaces the interim Long Peace tree (`zin_long_peace_*`, written today by `tools/content/modules/vanilla_removal.mjs`) for Gunwaith. Every `zin_west_*` call and check is defined by the Western Crossing mechanic in `common/scripted_effects/zin_west.txt` and `common/scripted_triggers/zin_west.txt`; `zin_einar_add_regard`, `zin_einar_add_renown` and `zin_einar_join_coalition` by [Einar's journey](../../04_mechanics/einar_journey.md); `zin_lost_cause_add_strength` by the contract additions.
 
 - **Start values.** The start spirit `zin_gunwaith_weary_clans` is added by the mechanic's setup event `zin_west.1` (`on_startup`; requested from the Western Crossing spec, because country histories come from the politics step), which also sets grudge 55.
 - **`raw` blocks:** none.
-- **`allow_branch`:** `judgment_remembered` (`zin_eindil_awake`) and `beside_former_foes` (`zin_eindil_returned`). The journey's flag-setting effects call `mark_focus_tree_layout_dirty` for Gunwaith when they set those flags.
-- **Flags the tree sets:** `zin_gunwaith_law_above_all` (read by the journey's *Judgment in Gunwaith*, `zin_eindil.22`), `zin_gunwaith_weighs_the_warning` (record only); the mechanic's and contract's `zin_west_truce_permanent` (global), `zin_west_buldor_west` (timed, on Buldor) and `zin_lost_cause_member`.
+- **`allow_branch`:** `judgment_remembered` (`zin_einar_awake`) and `beside_former_foes` (`zin_einar_returned`). The journey's flag-setting effects call `mark_focus_tree_layout_dirty` for Gunwaith when they set those flags.
+- **Flags the tree sets:** `zin_gunwaith_law_above_all` (read by the journey's *Judgment in Gunwaith*, `zin_einar.22`), `zin_gunwaith_weighs_the_warning` (record only); the mechanic's and contract's `zin_west_truce_permanent` (global), `zin_west_buldor_west` (timed, on Buldor) and `zin_lost_cause_member`.
 
 ### Icons
 
@@ -414,7 +414,7 @@ Every key is from the icon catalog ([../02_icon_catalog.md](../02_icon_catalog.m
 | `zin_gunwaith_claim_lesser_crowns` | effect | `add_state_claim` on every state of each West Lands country that borders Gunwaith and owns 4 states or fewer |
 | `zin_gunwaith_wargoal_lesser_crown` | effect | `create_wargoal` `puppet_wargoal_focus` on the claimed neighbour with the most claimed states |
 | `zin_gunwaith_recruit` (`character`) | effect | `recruit_character` for the named proposed character; no-op if already recruited |
-| `zin_gunwaith_relief_possible` | trigger | `zin_eindil_named`, or `zin_afrit_revealed`, or `zin_gathering_dark` ≥ 40 |
+| `zin_gunwaith_relief_possible` | trigger | `zin_einar_named`, or `zin_afrit_revealed`, or `zin_gathering_dark` ≥ 40 |
 
 ### Characters (proposed)
 
@@ -428,7 +428,7 @@ The starting court (King Herlic, Lawspeaker Ilurda, Thane Datid Werlen, Captain 
 
 - Base weights are in the tables; "hist" factors apply under the historical rule.
 - Peace-time branches first; war focuses (`launch_the_crossing`, `keys_of_parim`, `beside_former_foes`) have weights of 300 to 500 so the AI takes them as soon as available.
-- After the launch: `add_ai_strategy` `invade` (Aenor, 200), `conquer` (Aenor, 150) and `area_priority` toward the Middle Lands (from the mechanic); after *Terms on the Shore*, `befriend` the Aenor realm and the Host of Eindil.
+- After the launch: `add_ai_strategy` `invade` (Aenor, 200), `conquer` (Aenor, 150) and `area_priority` toward the Middle Lands (from the mechanic); after *Terms on the Shore*, `befriend` the Aenor realm and the Host of Einar.
 - On the dynamic rule (`free`), the three route weights follow resolve and regard as tabled in branch F.
 
 ## Acceptance
@@ -438,7 +438,7 @@ The starting court (King Herlic, Lawspeaker Ilurda, Thane Datid Werlen, Captain 
 3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` draws the tree within 30 columns (x 0 to 29) and 20 rows (y 0 to 19).
 4. On 1 Thaw 4A 1748: no war focus is available; no visible focus name or description mentions the stranger, the Man from the Ice or the war-king (branch D's lower half and branch J are hidden); no text names Afrit.
 5. Isolated Linux run, one in-game year under the historical rule: AI Gunwaith takes *The Clan Halls of Gunwaith*, *The Thanes Speak*, *Thane Datid's Grievance*, *Voices of the West*, *The Grey Ford* and *Garrisons on the Ford* by Longnight 4A 1748 (±120 days) and declares no war.
-6. Long historical observer run: `heed_the_war_thanes` by the end of 4A 1749; `blood_at_the_ford` within 60 days of `zin_west_truce_broken`; `convene_the_ford_council` by 4A 1752; `cross_for_the_old_claims` by 4A 1754; `launch_the_crossing` within 60 days of `zin_war_of_last_crowns`; `keys_of_parim` in 4A 1756; `sail_home` and `fleet_at_the_shore` inside the evacuation window; `beside_former_foes` within 60 days of `zin_eindil_returned` when Gunwaith is stranded.
+6. Long historical observer run: `heed_the_war_thanes` by the end of 4A 1749; `blood_at_the_ford` within 60 days of `zin_west_truce_broken`; `convene_the_ford_council` by 4A 1752; `cross_for_the_old_claims` by 4A 1754; `launch_the_crossing` within 60 days of `zin_war_of_last_crowns`; `keys_of_parim` in 4A 1756; `sail_home` and `fleet_at_the_shore` inside the evacuation window; `beside_former_foes` within 60 days of `zin_einar_returned` when Gunwaith is stranded.
 7. With `zin_rule_west_route = divided`, Gunwaith takes the Our Own Shore branch and never declares war on Aenor.
 
 ## Open questions

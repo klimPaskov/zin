@@ -913,10 +913,10 @@ focus_tree = {
 		}
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 		}
 		allow_branch = {
-			has_global_flag = zin_eindil_returned
+			has_global_flag = zin_einar_returned
 		}
 		ai_will_do = {
 			factor = 100
@@ -924,9 +924,9 @@ focus_tree = {
 		completion_reward = {
 			set_temp_variable = { zin_arg_manpower = 0 }
 			set_temp_variable = { zin_arg_equipment = 500 }
-			zin_eindil_aid_host = yes
+			zin_einar_aid_host = yes
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 		}
 	}
 	focus = {
@@ -943,7 +943,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_global_flag = zin_kusven_withdrawn
-				has_global_flag = zin_eindil_crowned
+				has_global_flag = zin_einar_crowned
 				has_global_flag = zin_afrit_dead
 				AND = {
 					has_war = no

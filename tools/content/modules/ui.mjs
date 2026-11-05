@@ -1,5 +1,5 @@
 // The Realm panel: a themed window opened from a button under the top bar. It shows the country's people,
-// alignment and stance now, and is the frame later mechanic panels (Aenor's court, Afrit's footholds, Volgan's
+// alignment and stance now, and is the frame later mechanic panels (Aenor's court, Afrit's footholds, Velkhar's
 // dominion) are built in. All art is image-generated (modules/art.mjs); code only arranges it.
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -190,8 +190,8 @@ export function aoazMeters(n = aoazNumbers()) {
     hosts: { icon: 'm_hosts', label: 'The Hosts', value: coloured(v('ROOT', 'zin_dominion_strength'), [[null, 'Y']]),
       tip: `The strength of the hosts of the Southern Dominion: §Y${v('ROOT', 'zin_dominion_strength')}§! of 100.` },
     storm_veil: { icon: 'm_storm_veil', label: 'The Veil of Storms',
-      value: coloured(v('ROOT', 'zin_volgan_veil'), [['check_variable = { global.zin_volgan_veil_band > 2 }', 'R'], ['check_variable = { global.zin_volgan_veil_band > 1 }', 'O'], [null, 'Y']]),
-      tip: `How well the storms hide the South from its neighbours: §Y${v('ROOT', 'zin_volgan_veil')}§! of 100.\nThe North sees it as [ROOT.zin_aoaz_south_band].` },
+      value: coloured(v('ROOT', 'zin_velkhar_veil'), [['check_variable = { global.zin_velkhar_veil_band > 2 }', 'R'], ['check_variable = { global.zin_velkhar_veil_band > 1 }', 'O'], [null, 'Y']]),
+      tip: `How well the storms hide the South from its neighbours: §Y${v('ROOT', 'zin_velkhar_veil')}§! of 100.\nThe North sees it as [ROOT.zin_aoaz_south_band].` },
     nether_pact: { icon: 'm_nether_pact', label: 'The Nether Pact', value: coloured(v('ROOT', 'zin_nether_pact'), [[null, 'Y']]),
       tip: `How deep the pact with the Nether runs: §Y${v('ROOT', 'zin_nether_pact')}§! of 100.` },
     proof: { icon: 'm_proof', label: 'Proof', value: coloured(v('ROOT', 'zin_mirolon_proof'), [[null, 'Y']]),
@@ -217,13 +217,13 @@ export function aoazMeters(n = aoazNumbers()) {
       tip: `The dues Lerendor takes at the Strait (level §Y${v('ROOT', 'zin_leren_toll_level')}§! of 4). Higher dues fill the treasury and cost the treaty its standing.` },
     hegemony: { icon: 'm_hegemony', label: 'Hegemony', value: coloured(v('ROOT', 'zin_leren_hegemony'), [[null, 'Y']]),
       tip: `The lead of Sonargur over the North: §Y${v('ROOT', 'zin_leren_hegemony')}§! of 100.` },
-    stranger: { icon: 'm_stranger', label: 'The Stranger', when: nogflag('zin_eindil_named'), value: [[null, '§Y[ROOT.zin_aoaz_stage_name]§!']],
+    stranger: { icon: 'm_stranger', label: 'The Stranger', when: nogflag('zin_einar_named'), value: [[null, '§Y[ROOT.zin_aoaz_stage_name]§!']],
       tip: 'The road of the man from the ice, as far as it has come: [ROOT.zin_aoaz_stage_name].' },
-    eindil: { icon: 'm_stranger', label: 'Eindil', when: gflag('zin_eindil_named'), value: [[null, '§Y[ROOT.zin_aoaz_stage_name]§!']],
-      tip: 'The road of Eindil, as far as it has come: [ROOT.zin_aoaz_stage_name].' },
-    renown: { icon: 'm_renown', label: 'Renown', value: coloured(v('global', 'zin_eindil_renown'), [[null, 'Y']]),
-      tip: `How widely his deeds are told: §Y${v('global', 'zin_eindil_renown')}§! of 100.` },
-    glo: { icon: 'm_glo', label: 'Glo', when: gflag('zin_glo_with_eindil'), value: coloured(v('global', 'zin_glo_power'), [[null, 'Y']]),
+    einar: { icon: 'm_stranger', label: 'Einar', when: gflag('zin_einar_named'), value: [[null, '§Y[ROOT.zin_aoaz_stage_name]§!']],
+      tip: 'The road of Einar, as far as it has come: [ROOT.zin_aoaz_stage_name].' },
+    renown: { icon: 'm_renown', label: 'Renown', value: coloured(v('global', 'zin_einar_renown'), [[null, 'Y']]),
+      tip: `How widely his deeds are told: §Y${v('global', 'zin_einar_renown')}§! of 100.` },
+    glo: { icon: 'm_glo', label: 'Glo', when: gflag('zin_glo_with_einar'), value: coloured(v('global', 'zin_glo_power'), [[null, 'Y']]),
       tip: `The power of Glo in the hands that carry it: §Y${v('global', 'zin_glo_power')}§! of 100.` },
     temper: { icon: 'm_temper', label: 'Temper', value: coloured(v('ROOT', 'zin_goldoroth_temper'), [[null, 'Y']]),
       tip: `The temper of the clans of the Horde: §Y${v('ROOT', 'zin_goldoroth_temper')}§! of 100.` },
@@ -254,7 +254,7 @@ export function aoazMeters(n = aoazNumbers()) {
 export const AOAZ_PANELS = {
   court: { flag: 'zin_ui_court_open', refresh: 'zin_aenor_ui_refresh', label: 'The Golden Court' },
   council: { flag: 'zin_ui_council_open', refresh: 'zin_afrit_ui_refresh', label: 'The Hermitage', hub: true },
-  dominion: { flag: 'zin_ui_dominion_open', refresh: 'zin_dominion_ui_refresh_volgan', label: 'The Southern Dominion' },
+  dominion: { flag: 'zin_ui_dominion_open', refresh: 'zin_dominion_ui_refresh_velkhar', label: 'The Southern Dominion' },
   watch: { flag: 'zin_ui_watch_open', refresh: 'zin_dominion_ui_refresh_mirolon', label: 'The Watch on the Passes' },
   mistake: { flag: 'zin_ui_mistake_open', refresh: 'zin_zol_ui_refresh', label: 'The Presence' },
   strait: { flag: 'zin_ui_strait_open', refresh: 'zin_leren_ui_refresh', label: 'The Narrow Strait' },
@@ -268,11 +268,11 @@ export function aoazRows(gol) {
     { id: 'aenor_court', trigger: `zin_aenor_is_realm = yes\n${nogflag('zin_golden_king_dead')}`, slots: [['court_gold'], ['temple_favour', 'hidden_hand'], ['concord']], panel: 'court' },
     { id: 'aenor_throne', trigger: `zin_aenor_is_realm = yes\n${gflag('zin_golden_king_dead')}`, slots: [['ruling_camp'], ['temple_favour', 'hidden_hand'], ['concord']], panel: 'court' },
     { id: 'hub', trigger: `zin_afrit_is_hub = yes\n${nogflag('zin_afrit_dead')}`, slots: [['veil', 'faithful'], ['plot', 'artifacts'], ['houses']], panel: 'council', hub: true },
-    { id: 'volgan', trigger: 'zin_is_volgan = yes', slots: [['hosts'], ['storm_veil'], ['nether_pact']], panel: 'dominion' },
+    { id: 'velkhar', trigger: 'zin_is_velkhar = yes', slots: [['hosts'], ['storm_veil'], ['nether_pact']], panel: 'dominion' },
     { id: 'mirolon', trigger: 'zin_is_mirolon = yes', slots: [['proof'], ['passes'], ['the_south']], panel: 'watch' },
     { id: 'zol', trigger: 'zin_is_zol = yes', slots: [['presence'], ['service'], ['isles', 'convergence']], panel: 'mistake' },
     { id: 'lerendor', trigger: 'zin_is_lerendor = yes', slots: [['strait'], ['dues'], ['hegemony']], panel: 'strait' },
-    { id: 'eindil_host', trigger: 'zin_eindil_is_host = yes', slots: [['stranger', 'eindil'], ['renown'], ['glo']] },
+    { id: 'einar_host', trigger: 'zin_einar_is_host = yes', slots: [['stranger', 'einar'], ['renown'], ['glo']] },
     ...(gol ? [{ id: 'goldoroth', trigger: `original_tag = ${gol}`, slots: [['temper'], ['unity'], ['border']], panel: 'horde' }] : []),
     { id: 'accord', trigger: 'zin_dark_is_accord_member = yes\nis_faction_leader = yes', slots: [['resolve'], ['border'], ['members']], panel: 'accord' },
     { id: 'hold', trigger: 'zin_dark_is_hold = yes', slots: [['sway']] },
@@ -415,9 +415,9 @@ export async function buildAoazBar(staged, { provenance, rawPath = rawFile, log 
     loc[hubKey(m, `ZIN_AOAZ_${up}_TT`)] = `§H${m.label}§!\n${m.tip}`;
   }
   const bands = ['Hidden', 'Rumoured', 'Suspected', 'Seen'];
-  dt('zin_aoaz_south_band', bands.map((b, i) => { loc[`ZIN_AOAZ_SOUTH_${i}`] = i > 1 ? `§O${b}§!` : `§Y${b}§!`; return [i < bands.length - 1 ? `check_variable = { global.zin_volgan_veil_band < ${i + 1} }` : null, `ZIN_AOAZ_SOUTH_${i}`]; }));
-  const stages = readData('mech_journey_eindil.json').stages;
-  dt('zin_aoaz_stage_name', stages.map((s, i) => [i < stages.length - 1 ? `check_variable = { global.zin_eindil_stage < ${s.n + 1} }` : null, `zin_eindil_stage_${s.n}`]));
+  dt('zin_aoaz_south_band', bands.map((b, i) => { loc[`ZIN_AOAZ_SOUTH_${i}`] = i > 1 ? `§O${b}§!` : `§Y${b}§!`; return [i < bands.length - 1 ? `check_variable = { global.zin_velkhar_veil_band < ${i + 1} }` : null, `ZIN_AOAZ_SOUTH_${i}`]; }));
+  const stages = readData('mech_journey_einar.json').stages;
+  dt('zin_aoaz_stage_name', stages.map((s, i) => [i < stages.length - 1 ? `check_variable = { global.zin_einar_stage < ${s.n + 1} }` : null, `zin_einar_stage_${s.n}`]));
   // The Gathering Dark: value coloured by tier, tooltip with tier, last change and the active sources (secret-aware labels).
   const tiers = n.tiers, warnTier = tiers.length - 1;
   dt('zin_aoaz_gd_value', tiers.slice().reverse().map((t, i) => { const k = `ZIN_AOAZ_GD_V_${t.n}`; loc[k] = `§${t.n > warnTier ? 'R' : t.n === warnTier ? 'O' : 'Y'}[?global.zin_gathering_dark|0]§!`; return [i < tiers.length - 1 ? ge('global.zin_gathering_dark', t.from) : null, k]; }));

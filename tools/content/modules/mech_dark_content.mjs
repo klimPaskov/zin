@@ -98,7 +98,7 @@ every_country = {
     country_event = { id = zin_dark.80 }
   }
 }`);
-  // Section 10: the countries that were sworn (pact 3) or Volgan's subjects hear the south fall silent (zin_dark.82 is the events slice's).
+  // Section 10: the countries that were sworn (pact 3) or Velkhar's subjects hear the south fall silent (zin_dark.82 is the events slice's).
   E_('zin_dark_on_body_destroyed', `if = {
   limit = { NOT = { has_global_flag = zin_dark_south_silent } }
   set_global_flag = zin_dark_south_silent
@@ -108,7 +108,7 @@ every_country = {
       OR = {
         has_country_flag = zin_dark_was_sworn
         is_subject_of = ${VOL}
-        check_variable = { zin_volgan_pact > 2.99 }
+        check_variable = { zin_velkhar_pact > 2.99 }
       }
     }
     country_event = { id = zin_dark.82 }
@@ -202,9 +202,9 @@ every_country = {
   # remembered for zin_dark.82: who was sworn to the south before its fall
   if = {
     limit = {
-      NOT = { has_global_flag = zin_volgan_body_destroyed }
+      NOT = { has_global_flag = zin_velkhar_body_destroyed }
       OR = {
-        check_variable = { zin_volgan_pact > 2.99 }
+        check_variable = { zin_velkhar_pact > 2.99 }
         is_subject_of = ${VOL}
       }
     }
@@ -342,13 +342,13 @@ if = {
     clr_global_flag = zin_dark_free_moot
   }
 }
-# Volgan's envoys, the dead on the shore, the fall of the south
+# Velkhar's envoys, the dead on the shore, the fall of the south
 ${GOL} = {
   if = {
     limit = {
       OR = {
-        check_variable = { zin_volgan_pact > 0.99 }
-        ${VOL} = { has_completed_focus = zin_volgan_goldoroth_question }
+        check_variable = { zin_velkhar_pact > 0.99 }
+        ${VOL} = { has_completed_focus = zin_velkhar_goldoroth_question }
       }
     }
     set_country_flag = zin_goldoroth_envoy_heard
@@ -359,7 +359,7 @@ if = {
   zin_dark_on_zol_rising = yes
 }
 if = {
-  limit = { has_global_flag = zin_volgan_body_destroyed }
+  limit = { has_global_flag = zin_velkhar_body_destroyed }
   zin_dark_on_body_destroyed = yes
 }
 zin_dark_refresh_panel_rows = yes
@@ -595,8 +595,8 @@ zin_goldoroth_tribute_on_capitulation = yes`);
       complete_effect: `annex_country = { target = FROM }\nnews_event = { id = zin_dark.52 }`, ai: { base: 15 } }, 'zin_goldoroth_hard_yoke',
     { available: ctt('zin_dark_tt_one_fire_hard', `FROM = {\n  ${ge('zin_dark_tribute_days', N.one_fire_days_hard)}\n  ${ge('zin_goldoroth_sway', N.one_fire_sway_hard)}\n}`) }),
     { id: 'zin_dark_hunt_envoys', cat: 'zin_dark_sway', icon: 'GFX_idea_zin_eye_watchful', allowed: onlyGol, visible: 'has_country_flag = zin_goldoroth_hunt_open', target_root_trigger: onlyGol, targets: swayTags,
-      target_trigger: `FROM = {\n  check_variable = { zin_volgan_pact > 0.99 }\n  OR = {\n    ${ge('zin_goldoroth_sway', N.hunt_sway)}\n    zin_dark_is_tributary = yes\n  }\n}`, cost: N.hunt_cost, days_re_enable: N.hunt_cooldown,
-      complete_effect: `hidden_effect = {\n  set_temp_variable = { zin_arg_target = FROM }\n  set_temp_variable = { zin_arg_value = -1 }\n  zin_dark_add_volgan_pact = yes\n${indent(call('zin_volgan_add_veil', { value: -N.hunt_veil }))}\n  ${VOL} = {\n    country_event = { id = zin_dark.85 }\n    add_opinion_modifier = { target = ROOT modifier = zin_dark_envoys_hunted }\n  }\n  FROM = {\n    if = {\n      limit = { zin_dark_is_tributary = no }\n      add_opinion_modifier = { target = ROOT modifier = zin_dark_envoys_hunted }\n    }\n  }\n}\ncustom_effect_tooltip = zin_dark_tt_hunt`,
+      target_trigger: `FROM = {\n  check_variable = { zin_velkhar_pact > 0.99 }\n  OR = {\n    ${ge('zin_goldoroth_sway', N.hunt_sway)}\n    zin_dark_is_tributary = yes\n  }\n}`, cost: N.hunt_cost, days_re_enable: N.hunt_cooldown,
+      complete_effect: `hidden_effect = {\n  set_temp_variable = { zin_arg_target = FROM }\n  set_temp_variable = { zin_arg_value = -1 }\n  zin_dark_add_velkhar_pact = yes\n${indent(call('zin_velkhar_add_veil', { value: -N.hunt_veil }))}\n  ${VOL} = {\n    country_event = { id = zin_dark.85 }\n    add_opinion_modifier = { target = ROOT modifier = zin_dark_envoys_hunted }\n  }\n  FROM = {\n    if = {\n      limit = { zin_dark_is_tributary = no }\n      add_opinion_modifier = { target = ROOT modifier = zin_dark_envoys_hunted }\n    }\n  }\n}\ncustom_effect_tooltip = zin_dark_tt_hunt`,
       ai: { base: 0, mods: [{ add: 15, when: 'zin_dark_rule_independent = yes' }, { add: 10, when: 'has_country_flag = zin_goldoroth_no_masters' }, noPP(N.hunt_cost)] } },
     ...variants({ id: 'zin_dark_light_beacons', cat: 'zin_dark_accord', icon: 'GFX_idea_zin_beacon', suffix: 'chain', allowed: onlyDon, cost: N.beacons_cost, days_re_enable: N.beacons_cooldown,
       complete_effect: call('zin_dark_add_accord_resolve', { value: N.beacons_resolve }),
@@ -605,7 +605,7 @@ zin_goldoroth_tribute_on_capitulation = yes`);
       complete_effect: `hidden_effect = { zin_dark_blood_price_paid = yes }\ncustom_effect_tooltip = zin_dark_tt_blood`,
       ai: { base: 0, mods: [{ add: 12, when: `${ge('global.zin_dark_border_tension', N.ai_blood_tension)}\nhas_political_power > ${N.ai_blood_pp - 0.01}` }] } },
     { id: 'zin_dark_invite_to_accord', cat: 'zin_dark_accord', icon: 'GFX_idea_zin_envoy', allowed: onlyDon, target_root_trigger: onlyDon, targets: swayTags,
-      target_trigger: `FROM = {\n  is_in_faction = no\n  is_subject = no\n  NOT = { has_government = communism }\n  check_variable = { zin_goldoroth_sway < ${N.invite_sway_max} }\n  check_variable = { zin_volgan_pact < ${N.invite_pact_max + 0.01} }\n}`, cost: N.invite_cost, days_re_enable: N.invite_cooldown,
+      target_trigger: `FROM = {\n  is_in_faction = no\n  is_subject = no\n  NOT = { has_government = communism }\n  check_variable = { zin_goldoroth_sway < ${N.invite_sway_max} }\n  check_variable = { zin_velkhar_pact < ${N.invite_pact_max + 0.01} }\n}`, cost: N.invite_cost, days_re_enable: N.invite_cooldown,
       complete_effect: 'FROM = { country_event = { id = zin_dark.20 } }',
       ai: { base: 0, mods: [{ add: 10, when: `FROM = { check_variable = { zin_goldoroth_sway < ${N.ai_invite_sway} } }` }, noPP(N.invite_cost + N.ai_pp_margin)] } },
     ...variants({ id: 'zin_dark_muster_brutes', cat: 'zin_dark_accord', icon: 'GFX_idea_zin_levy_muster', suffix: 'drill', allowed: onlyDon, cost: N.muster_cost, days_re_enable: N.muster_cooldown,
@@ -664,11 +664,11 @@ zin_goldoroth_tribute_on_capitulation = yes`);
   const setFavour = (b, v) => `set_temp_variable = { zin_arg_bloc = ${b.code} }\nset_temp_variable = { zin_arg_value = ${v} }\nzin_goldoroth_add_favour = yes`;
   const golDesc = [{ key: 'gol', trigger: `original_tag = ${GOL}` }, { key: 'other', trigger: `NOT = { original_tag = ${GOL} }` }];
   // Accept 20 + tension/2 + (unity - 25)/2 - sway; x1.5 raided, x0.75 in the Moot, x0 at pact 2+ or Shadow. Decline is the rest.
-  const inviteAccept = { base: 20, mods: [...steps(gtTension, 10, 10, 9, 5), ...steps(golUnity, 35, 10, 7, 5), ...steps(sway, 10, 10, 9, -10), { factor: 1.5, when: 'has_country_flag = zin_dark_raided_recently' }, { factor: 0.75, when: 'has_country_flag = zin_dark_moot_member' }, { factor: 0, when: 'check_variable = { zin_volgan_pact > 1.99 }' }, { factor: 0, when: 'has_government = communism' }] };
-  const inviteDecline = { base: 80, mods: [...steps(gtTension, 10, 10, 9, -5), ...steps(golUnity, 35, 10, 7, -5), ...steps(sway, 10, 10, 9, 10), { add: 100, when: 'OR = {\n  check_variable = { zin_volgan_pact > 1.99 }\n  has_government = communism\n}' }] };
+  const inviteAccept = { base: 20, mods: [...steps(gtTension, 10, 10, 9, 5), ...steps(golUnity, 35, 10, 7, 5), ...steps(sway, 10, 10, 9, -10), { factor: 1.5, when: 'has_country_flag = zin_dark_raided_recently' }, { factor: 0.75, when: 'has_country_flag = zin_dark_moot_member' }, { factor: 0, when: 'check_variable = { zin_velkhar_pact > 1.99 }' }, { factor: 0, when: 'has_government = communism' }] };
+  const inviteDecline = { base: 80, mods: [...steps(gtTension, 10, 10, 9, -5), ...steps(golUnity, 35, 10, 7, -5), ...steps(sway, 10, 10, 9, 10), { add: 100, when: 'OR = {\n  check_variable = { zin_velkhar_pact > 1.99 }\n  has_government = communism\n}' }] };
   // Bend sway - 20 + unity x 0.3; +10 light yoke, -20 in the Moot, x0.5 at pact 2, x0 at pact 3 or in the Accord. Refusal is the rest.
-  const yokeBend = { base: -20, mods: [...steps(sway, 10, 10, 10, 10), ...steps(golUnity, 10, 10, 10, 3), { add: N.yoke_light_bonus, when: `${GOL} = { has_country_flag = zin_goldoroth_light_yoke }` }, { add: -N.yoke_moot_malus, when: 'has_country_flag = zin_dark_moot_member' }, { factor: 0.5, when: 'check_variable = { zin_volgan_pact = 2 }' }, { factor: 0, when: 'check_variable = { zin_volgan_pact > 2.99 }' }, { factor: 0, when: 'zin_dark_is_accord_member = yes' }] };
-  const yokeRefuse = { base: 120, mods: [...steps(sway, 10, 10, 10, -10), ...steps(golUnity, 10, 10, 10, -3), { add: -N.yoke_light_bonus, when: `${GOL} = { has_country_flag = zin_goldoroth_light_yoke }` }, { add: N.yoke_moot_malus, when: 'has_country_flag = zin_dark_moot_member' }, { add: 100, when: 'OR = {\n  check_variable = { zin_volgan_pact > 2.99 }\n  zin_dark_is_accord_member = yes\n}' }] };
+  const yokeBend = { base: -20, mods: [...steps(sway, 10, 10, 10, 10), ...steps(golUnity, 10, 10, 10, 3), { add: N.yoke_light_bonus, when: `${GOL} = { has_country_flag = zin_goldoroth_light_yoke }` }, { add: -N.yoke_moot_malus, when: 'has_country_flag = zin_dark_moot_member' }, { factor: 0.5, when: 'check_variable = { zin_velkhar_pact = 2 }' }, { factor: 0, when: 'check_variable = { zin_velkhar_pact > 2.99 }' }, { factor: 0, when: 'zin_dark_is_accord_member = yes' }] };
+  const yokeRefuse = { base: 120, mods: [...steps(sway, 10, 10, 10, -10), ...steps(golUnity, 10, 10, 10, -3), { add: -N.yoke_light_bonus, when: `${GOL} = { has_country_flag = zin_goldoroth_light_yoke }` }, { add: N.yoke_moot_malus, when: 'has_country_flag = zin_dark_moot_member' }, { add: 100, when: 'OR = {\n  check_variable = { zin_velkhar_pact > 2.99 }\n  zin_dark_is_accord_member = yes\n}' }] };
   // Join the Moot 30 + (unity - 30) + 20 if raided - sway/2; x0 for a tributary. Decline is the rest.
   const mootJoin = { base: 0, mods: [...steps(golUnity, 10, 10, 10, 10), { add: 20, when: 'has_country_flag = zin_dark_raided_recently' }, ...steps(sway, 10, 10, 9, -5), { factor: 0, when: 'zin_dark_is_tributary = yes' }] };
   const mootDecline = { base: 100, mods: [...steps(golUnity, 10, 10, 10, -10), { add: -20, when: 'has_country_flag = zin_dark_raided_recently' }, ...steps(sway, 10, 10, 9, 5)] };
@@ -784,9 +784,9 @@ ${runner(DON)}
   const strategies = [
     strat('zin_dark_goldoroth_stance', `original_tag = ${GOL}`, [['antagonize', DON, N.ai_antagonize_dondor], ...befriend.map(t => ['befriend', t, N.ai_befriend]), ...holdTags.map(t => ['influence', t, N.ai_influence])]),
     strat('zin_dark_dondor_ready', `original_tag = ${DON}\n${ge('global.zin_dark_border_tension', N.ai_prepare_tension)}`, [['prepare_for_war', GOL, N.ai_prepare_value]]),
-    // At war, the defiant holds first; on the Black Iron route after Volgan marches, the sworn holds.
+    // At war, the defiant holds first; on the Black Iron route after Velkhar marches, the sworn holds.
     ...holdTags.map(t => strat(`zin_dark_goldoroth_defiant_${t.toLowerCase()}`, `original_tag = ${GOL}\nzin_goldoroth_war_open = yes\n${t} = { has_country_flag = zin_dark_refused_yoke }`, [['conquer', t, N.ai_conquer_defiant]])),
-    ...swayTags.map(t => strat(`zin_dark_goldoroth_conquer_${t.toLowerCase()}`, `original_tag = ${GOL}\nhas_country_flag = zin_goldoroth_no_masters\nhas_global_flag = zin_volgan_marches\n${t} = { check_variable = { zin_volgan_pact > 2.99 } }`, [['conquer', t, N.ai_conquer_sworn]])),
+    ...swayTags.map(t => strat(`zin_dark_goldoroth_conquer_${t.toLowerCase()}`, `original_tag = ${GOL}\nhas_country_flag = zin_goldoroth_no_masters\nhas_global_flag = zin_velkhar_marches\n${t} = { check_variable = { zin_velkhar_pact > 2.99 } }`, [['conquer', t, N.ai_conquer_sworn]])),
   ];
   put('common/ai_strategy/zin_dark.txt', [HEADER('mech_dark', SPEC), ...strategies].join('\n\n'));
   defs.aiStrategies.push('zin_dark_goldoroth_stance', 'zin_dark_dondor_ready', ...holdTags.map(t => `zin_dark_goldoroth_defiant_${t.toLowerCase()}`), ...swayTags.map(t => `zin_dark_goldoroth_conquer_${t.toLowerCase()}`));

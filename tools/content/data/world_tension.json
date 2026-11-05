@@ -31,7 +31,7 @@
  "oneTime": [
   { "flag": "zin_golden_king_dead", "value": 8 },
   { "flag": "zin_aurevan_crowned", "value": 4 },
-  { "flag": "zin_aenor_eindil_denounced", "value": 2 },
+  { "flag": "zin_aenor_einar_denounced", "value": 2 },
   { "flag": "zin_war_of_last_crowns", "value": 6 },
   { "flag": "zin_eastern_invasion", "value": 2 },
   { "flag": "zin_kusven_withdrawn", "value": -12 },
@@ -39,22 +39,22 @@
   { "flag": "zin_lorien_dead", "value": 1 },
   { "flag": "zin_golbran_dead", "value": 1 },
   { "flag": "zin_afrit_dead", "value": -15 },
-  { "flag": "zin_eindil_lost", "value": 10 },
-  { "flag": "zin_eindil_crowned", "value": -15 }
+  { "flag": "zin_einar_lost", "value": 10 },
+  { "flag": "zin_einar_crowned", "value": -15 }
  ],
  "engine": { "offset": 10, "gap": 0.02, "steps": [ [0.10, 10], [0.05, 5], [0.02, 2] ], "repeat": 3, "riseShare": 0.5 },
  "war": {
   "plausibleMeter": 65,
-  "fronts": [ "zin_leren_withdrawal", "zin_western_crossing", "zin_eastern_invasion", "zin_mirolon_fallen", "zin_volgan_marches", "zin_zol_rising" ],
+  "fronts": [ "zin_leren_withdrawal", "zin_western_crossing", "zin_eastern_invasion", "zin_mirolon_fallen", "zin_velkhar_marches", "zin_zol_rising" ],
   "playerFronts": [
    { "flag": "zin_leren_withdrawal", "opener": "zin_is_lerendor = yes" },
    { "flag": "zin_western_crossing", "opener": "zin_west_is_leader = yes" },
    { "flag": "zin_eastern_invasion", "opener": "has_country_flag = zin_east_coalition_leader" },
-   { "flag": "zin_mirolon_fallen", "opener": "zin_is_volgan = yes" },
-   { "flag": "zin_volgan_marches", "opener": "zin_is_volgan = yes" },
+   { "flag": "zin_mirolon_fallen", "opener": "zin_is_velkhar = yes" },
+   { "flag": "zin_velkhar_marches", "opener": "zin_is_velkhar = yes" },
    { "flag": "zin_zol_rising", "opener": "zin_is_zol = yes" }
   ],
-  "playerFrontsNote": "Owner answer Q-80 (K59): under HISTORICAL a front that a player's realm opens starts the war early, piecemeal; the AI's fronts keep the date. Each front names the realm that opens it (proposed): Lerendor its withdrawal, the West's convener the crossing, the eastern coalition's leader the invasion, Volgan the march and the fall of Mirolon, Zol the rising."
+  "playerFrontsNote": "Owner answer Q-80 (K59): under HISTORICAL a front that a player's realm opens starts the war early, piecemeal; the AI's fronts keep the date. Each front names the realm that opens it (proposed): Lerendor its withdrawal, the West's convener the crossing, the eastern coalition's leader the invasion, Velkhar the march and the fall of Mirolon, Zol the rising."
  },
  "dates": {
   "last_crowns": "1755.4.1",
@@ -71,7 +71,7 @@
  "tickGuardDays": 25,
  "endings": [
   { "n": 1, "key": "lost_cause", "flag": "zin_ending_lost_cause", "news": "zin_world.100", "canon": true },
-  { "n": 2, "key": "children_of_volgan", "flag": "zin_ending_children_of_volgan", "news": "zin_world.101", "canon": true },
+  { "n": 2, "key": "children_of_velkhar", "flag": "zin_ending_children_of_velkhar", "news": "zin_world.101", "canon": true },
   { "n": 3, "key": "ashen_throne", "flag": "zin_ending_ashen_throne", "news": "zin_world.102", "canon": true },
   { "n": 4, "key": "golden_court", "flag": "zin_ending_golden_court", "news": "zin_world.103" },
   { "n": 5, "key": "western_crown", "flag": "zin_ending_western_crown", "news": "zin_world.104" },

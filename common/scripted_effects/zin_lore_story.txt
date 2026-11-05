@@ -46,7 +46,7 @@ zin_story_tick_lore = {
 	# zin_lore.402 Songs of the Grey Ford
 	if = {
 		limit = {
-			has_global_flag = zin_eindil_war_king
+			has_global_flag = zin_einar_war_king
 			NOT = { has_global_flag = zin_story_done_lore_402 }
 		}
 		set_global_flag = zin_story_done_lore_402
@@ -205,7 +205,7 @@ zin_story_tick_lore = {
 	# zin_lore.408 The Storms Thin
 	if = {
 		limit = {
-			has_global_flag = zin_volgan_body_destroyed
+			has_global_flag = zin_velkhar_body_destroyed
 			NOT = { has_global_flag = zin_story_done_lore_408 }
 		}
 		set_global_flag = zin_story_done_lore_408
@@ -226,11 +226,11 @@ zin_story_tick_lore = {
 		every_country = {
 			limit = {
 				has_country_flag = zin_region_ember_lands
-				NOT = { zin_is_volgan = yes }
+				NOT = { zin_is_velkhar = yes }
 				NOT = {
 					AND = {
 						is_subject = yes
-						OVERLORD = { zin_is_volgan = yes }
+						OVERLORD = { zin_is_velkhar = yes }
 					}
 				}
 			}
@@ -286,7 +286,7 @@ zin_story_tick_lore = {
 	# zin_lore.411 Bells for a New King
 	if = {
 		limit = {
-			has_global_flag = zin_eindil_crowned
+			has_global_flag = zin_einar_crowned
 			NOT = { has_global_flag = zin_story_done_lore_411 }
 		}
 		set_global_flag = zin_story_done_lore_411
@@ -308,7 +308,7 @@ zin_story_tick_lore = {
 	# zin_lore.412 A Dragon Leaves the Roosts
 	if = {
 		limit = {
-			has_global_flag = zin_eindil_dragon_pact
+			has_global_flag = zin_einar_dragon_pact
 			NOT = { has_global_flag = zin_story_done_lore_412 }
 		}
 		set_global_flag = zin_story_done_lore_412

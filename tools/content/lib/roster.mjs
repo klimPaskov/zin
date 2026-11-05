@@ -27,7 +27,7 @@ const readJson = file => JSON.parse(readFileSync(file, 'utf8'));
 // countries by sheet (economy regions, flag motifs, journey geography) read it as `scan`; a realm whose main former row was
 // scanned from another sheet keeps that row's label (Orohaf on Aenor Isle, Dunelaeth from the Magical Lands sheet).
 export const LEGACY_SCAN = {
-  middle_lands: 'Rush Land', north_lands: 'East-Earth', cold_lands: 'Cold Lands', west_lands: 'West-Earth', dark_lands: 'Dark Lands',
+  middle_lands: 'Middle Lands', north_lands: 'East-Earth', cold_lands: 'Cold Lands', west_lands: 'West-Earth', dark_lands: 'Dark Lands',
   ember_lands: 'Ember Lands', east_lands: 'South-Earth', south_lands: 'South-Earth', islands_of_the_south: 'Islands of The South',
   tritons_islands: 'Tritons Islands', lands_of_the_sun: 'Sunhot', magical_lands: 'Magical Lands', zols_mistake: 'Kusmeel',
 };

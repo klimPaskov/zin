@@ -5,7 +5,7 @@ Transcription, translation and canon check of the owner's 67 photographs of 23 O
 - [bestiary_cards_part1.md](bestiary_cards_part1.md): indices 0 to 32 (15 cards, 18 drawings).
 - [bestiary_cards_part2.md](bestiary_cards_part2.md): indices 33 to 66 (15 cards, 18 drawings and the world map).
 
-Conventions in both parts: the cards' "Arda" is the main setting, now **Aoaz**; Vez'nan is translated "Volgan (written Vez'nan)"; Edvoid keeps its written form with "(name to be replaced, owner question Q-10)". Uncertain readings are `[?word?]`, unreadable parts `[illegible]`.
+Conventions in both parts: the cards' "Arda" is the main setting, now **Aoaz**; the card's name for Velkhar is transcribed as [Velkhar]; Edvoid keeps its written form with "(name to be replaced, owner question Q-10)". Uncertain readings are `[?word?]`, unreadable parts `[illegible]`.
 
 ## Index
 

@@ -113,8 +113,8 @@ The Court-Boat at Enliras is the same boat, rebuilt plank by plank, and it is em
 ### Nolorim (tree `regional_nolorim`)
 
 **Roots (P).** Before the oath the crag families were herders of the heights who traded with Mirolon's shore and counted its people as neighbours.
-On the night Volgan fell on Mirolon in 1A 1150, their eldest herder, Nolanwe, blew the great horn of the heights until its bell split, and the warning still came too late.
-At dawn the families swore, each to one post, that nothing of Volgan's would come up through the heights and that the warning would never come late again.
+On the night Velkhar fell on Mirolon in 1A 1150, their eldest herder, Nolanwe, blew the great horn of the heights until its bell split, and the warning still came too late.
+At dawn the families swore, each to one post, that nothing of Velkhar's would come up through the heights and that the warning would never come late again.
 The cracked horn hangs at Ennaton, every Pass-Warden swears on it, and the wardens stay closer to Mirolon's people than most elves are to any men.
 
 **Sign (P).** A curved war-horn with a split bell, dawn silver on pass grey-green, shown cracked so that every post-captain remembers the warning that came too late.
@@ -130,7 +130,7 @@ The cracked horn hangs at Ennaton, every Pass-Warden swears on it, and the warde
 - **The Lake Wardenship** (cosmetic identity). Entitlement: the Oath of the Posts was sworn for Mirolon's shore as much as for the elves. Who: Nolorim. Requirements: Neighbours of the Shore done, Mirolon exists and has high opinion of Nolorim, the horn kept cracked, the warning of the south sent in time (the divergence `the_wardens_warn`), not at war with Mirolon. Changes: a cosmetic name, a permanent joint watch with Mirolon (shared intel, military access both ways), and the right to garrison the East Pass posts with Mirolon's men; no claim on Mirolon's land.
 
 **Events and decisions.**
-- Event *Fires Round the Lake* (when the south marches or Volgan's arming is reported): blow the horn-calls at once (Mirolon warned, a risk of a false alarm) or wait for proof.
+- Event *Fires Round the Lake* (when the south marches or Velkhar's arming is reported): blow the horn-calls at once (Mirolon warned, a risk of a false alarm) or wait for proof.
 - Event *A Late Word* (if a warning is sent after a hostile army crosses): the Pass-Warden is shamed and may be unmade.
 - Decision *Sound the Horn-Calls* (Nolorim category): send the warning to a chosen neighbour, who gains a defence bonus for 90 days.
 - Decision *Count the Crossing* (yearly): the count of pilgrims and strangers, giving intel on the Worshipdom's traffic without revealing anything gated.
@@ -189,7 +189,7 @@ The unfinished book of 3A 1180 lies in the same hall, and the loremasters say on
 **Roots (P).** Long before Aen elves fleeing a hard winter sheltered under the three spurs, and a dragon came among them, spared them and left one shed scale by their fire.
 Their eldest climbed to give it back and the dragon would not take it, and the bond began with that refused gift.
 From it come the fellowship without a ruler, the eldest who climbs to speak, the keepers' rule of shed scale only and no dragon's blood, the goats that are the dragons' when they want them, and the keepers' word without which no realm asks a dragon for help.
-The bond was wounded when Volgan's corrupted dragons took two roosts of the western spur in 1A 1600, and the keepers will not say how the spur was cleaned.
+The bond was wounded when Velkhar's corrupted dragons took two roosts of the western spur in 1A 1600, and the keepers will not say how the spur was cleaned.
 
 **Sign (P).** A single shed scale, point down, above the three spurs of Dragon Mountain, keeper silver on slope green; the dragon itself is never shown, because a dragon is no one's sign.
 

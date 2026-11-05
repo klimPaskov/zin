@@ -121,7 +121,7 @@ test('The start text and the bookmark date read 1 Lumae 4A 1748', async () => {
   const lua = await read('common/defines/zin_defines.lua');
   assert.match(lua, /NDefines\.NGame\.START_DATE = "1748\.3\.1\.12"/);
   const rules = await locOf('localisation/english/zin_game_rules_l_english.yml');
-  assert.equal(rules.get('ZIN_RULE_EINDIL_WAKING_EARLY_DESC'), 'He wakes in Rasthel of 4A 1748.');
+  assert.equal(rules.get('ZIN_RULE_EINAR_WAKING_EARLY_DESC'), 'He wakes in Rasthel of 4A 1748.');
 });
 
 // ------------------------------------------------------------------------------------------------ seasons

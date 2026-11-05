@@ -18,7 +18,7 @@ Largest staged event files (country events, news events, picture lines):
 
 | Staged file | Country | News | Picture |
 | --- | --- | --- | --- |
-| `zin_eindil.txt` | 167 | 9 | 89 |
+| `zin_einar.txt` | 167 | 9 | 89 |
 | `zin_lore.txt` | 128 | 0 | 124 |
 | `zin_deep.txt` | 108 | 0 | 108 |
 | `zin_reign.txt` | 63 | 1 | 54 |
@@ -30,19 +30,19 @@ Largest staged event files (country events, news events, picture lines):
 
 Most staged files carry one picture line per event, so almost every event has its own picture today. The beat plan replaces that with one picture per beat.
 
-## Budget (provisional until the Eindil grouping is written)
+## Budget (provisional until the Einar grouping is written)
 
-The brief's estimate is 300 to 400 event pictures and about 60 news pictures. One picture per beat gives that range only if beats average three to four events across 1,263 country events. The Eindil grouping (167 country events, 9 news) is the first measurement and sets the real budget; the lane does not claim a final number before it is written.
+The brief's estimate is 300 to 400 event pictures and about 60 news pictures. One picture per beat gives that range only if beats average three to four events across 1,263 country events. The Einar grouping (167 country events, 9 news) is the first measurement and sets the real budget; the lane does not claim a final number before it is written.
 
 ## Inventory from the declared event data (385 events with a picture)
 
 | Source file | Events | Events with a picture | Chain |
 | --- | --- | --- | --- |
-| `events_world_eindil_1.json` | 21 | 21 | Eindil setup and pulse (ids 1, 2, 10 to 35) |
-| `events_world_eindil_2.json` | 23 | 23 | Eindil stage 2 |
-| `events_world_eindil_3.json` | 45 | 45 | Eindil stage 3 (ids 150 to 157 included) |
+| `events_world_einar_1.json` | 21 | 21 | Einar setup and pulse (ids 1, 2, 10 to 35) |
+| `events_world_einar_2.json` | 23 | 23 | Einar stage 2 |
+| `events_world_einar_3.json` | 45 | 45 | Einar stage 3 (ids 150 to 157 included) |
 | `events_world_lastwar.json` | 28 | 28 | War of the Last Crowns |
-| `events_crown_ending.json` | 26 | 26 | Endings (ending pictures: ashen throne, golden court, western crown, eastern king, strait master, children of Volgan, lost cause, unfinished) |
+| `events_crown_ending.json` | 26 | 26 | Endings (ending pictures: ashen throne, golden court, western crown, eastern king, strait master, children of Velkhar, lost cause, unfinished) |
 | `events_crown_reign1.json` | 31 | 31 | Crown reign 1 |
 | `events_crown_reign2.json` | 23 | 23 | Crown reign 2 |
 | `events_crown_world.json` | 11 | 11 | Crown world |
@@ -73,7 +73,7 @@ Beats are groups of consecutive events in one chain that share a scene, a place 
 
 Order of work (main story first, as the brief asks):
 
-1. Eindil (89 events across three files): setup and pulse, the Man in the Ice, stages 1 to 3, and the ending links.
+1. Einar (89 events across three files): setup and pulse, the Man in the Ice, stages 1 to 3, and the ending links.
 2. Afrit (set-based, to be enumerated from `events_mech_afrit`).
 3. War of the Last Crowns (`events_world_lastwar`, 28 events).
 4. Endings (`events_crown_ending`, 26 events, one picture per ending key).
@@ -88,12 +88,12 @@ Order of work (main story first, as the brief asks):
 - Provenance is append-only in `art/source/provenance.jsonl` and in `<art store>/jobs/provenance.jsonl`.
 - No crosses, real-world religious or national symbols (K53). Leaders mostly men, non-human peoples per `docs/specs/08_art_and_assets/07_peoples_appearance.md`, elves never dark-skinned (K54). No modern objects.
 - Pictures show no more than the event text reveals (secrecy rules, `docs/specs/04_mechanics/00_shared_contract.md`, "The secret", and K61 for news).
-- Canon: `docs/lore/vault/` (Canon Policy; use Eindil, not Einendil).
+- Canon: `docs/lore/vault/` (Canon Policy; use Einar, not Einendil).
 
 ## Next steps
 
 1. The lead splits `presentation.mjs` into the three modules named in the plan.
 2. Confirm the event count (385 declared against 1,213 visible) from the staged build.
 3. Write `tools/content/modules/presentation_events.mjs` (or the event builder module named by the lead) that loads the beat plan, cuts and resizes accepted art, and writes the event and news GFX.
-4. Write the beat table `tools/content/data/event_beats.json` covering Eindil first, then the other chains, one row per beat with its picture key, prompt, references and secrecy note.
-5. Generate the Eindil batch, review every picture at final size (210 x 176 and 397 x 153), regenerate failures, and record provenance.
+4. Write the beat table `tools/content/data/event_beats.json` covering Einar first, then the other chains, one row per beat with its picture key, prompt, references and secrecy note.
+5. Generate the Einar batch, review every picture at final size (210 x 176 and 397 x 153), regenerate failures, and record provenance.

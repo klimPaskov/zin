@@ -23,7 +23,7 @@ A moment qualifies when all of these hold:
 2. It happens once per game, at a moment marked by one global story flag that the owning module sets.
 3. Its meaning can be told to its audience without breaking the knowledge layers at the moment it fires.
 
-The man's waking in the ice (B03) is **not** a super event (K60, K61): it is never world news, the journey's own event `zin_eindil.10` tells it to the realm that holds him, and its id 1 is retired.
+The man's waking in the ice (B03) is **not** a super event (K60, K61): it is never world news, the journey's own event `zin_einar.10` tells it to the realm that holds him, and its id 1 is retired.
 Moments still left out: the start (B01), the Council's plot (B02, secret), the road south and the Grey Ford (B04, B05), the Thirty Days (B08, inside the Golden King's death and the crowning), the storm and the islands (B11), Afrit's voyage and the ambush (B13, B14, secret), the warnings and the denunciation (B16), the forest and the dragon pact (B17), Lerendor's withdrawal (B19), the West's evacuation (B28), the wave of Glo (B30), the New Gods' restoration (B33), the field hailing (B37), Afrit's return (B38, told by the cliff), the rescue below the cliff (B40) and the breaking of the blue sword (seven days after Kusven comes forth, and only while Glo is with the heir).
 
 ## 3. The list and the audiences
@@ -36,53 +36,53 @@ Ids are stable registration numbers: an id is never reused for another moment, a
 | Audience | Who sees the super event |
 | --- | --- |
 | `world` | every human player |
-| `heir_named` | the realm that holds the heir (`zin_eindil_is_host`) and Lorien's realm, the Gala (`GAA`) |
+| `heir_named` | the realm that holds the heir (`zin_einar_is_host`) and Lorien's realm, the Gala (`GAA`) |
 | `yeldenne` | the realm that holds the heir and the realm that holds the town and Castle of Yeldenne (`zin_glo_hall_owner`) |
 | `western_war` | the realms of the West Lands, the Middle Lands and the North Lands (startup region flags) |
 | `black_north` | the realms of the Cold Lands, the North Lands, the Middle Lands and the black north, and every realm at war with Zol |
-| `southern_front` | Mirolon, the realms of the Middle Lands and the Ember Lands, and every realm at war with Volgan |
+| `southern_front` | Mirolon, the realms of the Middle Lands and the Ember Lands, and every realm at war with Velkhar |
 | `eastern_front` | the realms of the East Lands and the Magical Lands |
-| `war_of_the_living` | the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Volgan, Zol or Afrit's realm |
-| `dark_alliance` | Volgan, Zol, the realm that holds the heir, and every realm at war with Volgan or Zol |
+| `war_of_the_living` | the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Velkhar, Zol or Afrit's realm |
+| `dark_alliance` | Velkhar, Zol, the realm that holds the heir, and every realm at war with Velkhar or Zol |
 | `afrit_war` | Afrit's realm, the realm that holds the heir, the realms of the Middle Lands, and every realm at war with Afrit's realm |
 
 | Id | Key | Title | Beat | Hook flag (set by) | Audience | Report to neighbours | Replaces for its audience |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 | `golden_king_dead` | The Golden King Is Dead | B07 | `zin_golden_king_dead` (Aenor court) | world | | |
 | 3 | `deliverer_crowned` | The Deliverer Takes the Crown | B09 | `zin_aurevan_crowned` (`zin_afrit_crown_aurevan`) | world | | `zin_afrit.21` |
-| 4 | `heir_of_aen` | The Heir of Aen | B12 | `zin_eindil_named` (`zin_eindil_name_him`) | heir_named | Talk from the Gala Court | |
+| 4 | `heir_of_aen` | The Heir of Aen | B12 | `zin_einar_named` (`zin_einar_name_him`) | heir_named | Talk from the Gala Court | |
 | 5 | `last_crowns` | The War of the Last Crowns | B18 | `zin_war_of_last_crowns` (`zin_world_start_last_crowns`) | world | | `zin_world.20` |
 | 6 | `western_crossing` | The Western Crossing | B20 | `zin_western_crossing` (`zin_west_launch_crossing`) | western_war | | `zin_west.41` |
 | 7 | `black_north_marches` | The Black North Marches | B24 | `zin_zol_rising` (`zin_zol_rise`) | black_north | | `zin_mistake.11` |
-| 8 | `volgan_marches` | Volgan Marches North | B23 | `zin_volgan_marches` (`zin_volgan_begin_march`) | world | | `zin_dominion.12` |
+| 8 | `velkhar_marches` | Velkhar Marches North | B23 | `zin_velkhar_marches` (`zin_velkhar_begin_march`) | world | | `zin_dominion.12` |
 | 9 | `name_of_the_deliverer` | The Name of the Deliverer | B25 | `zin_afrit_revealed` (`zin_afrit_reveal`) | world | | `zin_afrit.43` |
 | 10 | `king_of_the_east` | A King in the East | B26 | `zin_afrit_king_of_east` (`zin_afrit_proclaim_king_of_east`) | world | | |
 | 11 | `parim_taken` | Western Banners over Parim | B27 | `zin_west_parim_taken` (`zin_west_take_parim`) | world | | `zin_west.56` |
-| 12 | `heir_returns` | The Heir Returns | B29 | `zin_eindil_returned` (`zin_eindil_enter_9`) | war_of_the_living | | `zin_eindil.90` |
-| 13 | `varner_falls` | Varner Falls | B32 | `zin_varner_dead` (`zin_eindil.97`) | war_of_the_living | | |
-| 14 | `volgan_broken` | The Body of Volgan Is Broken | B34 | `zin_volgan_body_destroyed` (`zin_volgan_destroy_body`) | world | | `zin_dominion.17` |
+| 12 | `heir_returns` | The Heir Returns | B29 | `zin_einar_returned` (`zin_einar_enter_9`) | war_of_the_living | | `zin_einar.90` |
+| 13 | `varner_falls` | Varner Falls | B32 | `zin_varner_dead` (`zin_einar.97`) | war_of_the_living | | |
+| 14 | `velkhar_broken` | The Body of Velkhar Is Broken | B34 | `zin_velkhar_body_destroyed` (`zin_velkhar_destroy_body`) | world | | `zin_dominion.17` |
 | 15 | `kusven_forth` | The Grave-Wind | B35 | `zin_kusven_forth` (`zin_zol_send_kusven`) | world | | `zin_mistake.20` |
 | 16 | `lorien_falls` | King Lorien Falls | B36 | `zin_lorien_dead` (`zin_sun_lorien_falls`) | world | | |
 | 17 | `afrit_dead` | Afrit Is Dead | B41 | `zin_afrit_dead` (`zin_afrit_die`) | world | | |
 | 18 | `ending_lost_cause` | A King of Aen's Line | B42 | `zin_ending_lost_cause` (`zin_world_reach_ending`) | world | | `zin_world.100` |
-| 19 | `ending_children_of_volgan` | Children of Volgan | B43 | `zin_ending_children_of_volgan` (`zin_world_reach_ending`) | world | | `zin_world.101` |
+| 19 | `ending_children_of_velkhar` | Children of Velkhar | B43 | `zin_ending_children_of_velkhar` (`zin_world_reach_ending`) | world | | `zin_world.101` |
 | 20 | `ending_ashen_throne` | The Ashen Throne | B44 | `zin_ending_ashen_throne` (`zin_world_reach_ending`) | world | | `zin_world.102` |
 | 21 | `ending_golden_court` | The Golden Court Endures | B45 | `zin_ending_golden_court` (`zin_world_reach_ending`) | world | | `zin_world.103` |
 | 22 | `ending_western_crown` | A Western Crown in Parim | B45 | `zin_ending_western_crown` (`zin_world_reach_ending`) | world | | `zin_world.104` |
 | 23 | `ending_strait_master` | Master of the Strait | B45 | `zin_ending_strait_master` (`zin_world_reach_ending`) | world | | `zin_world.105` |
 | 24 | `ending_eastern_king` | One King in the East | B45 | `zin_ending_eastern_king` (`zin_world_reach_ending`) | world | | `zin_world.106` |
 | 25 | `ending_unfinished` | The Age Unfinished | B45 | `zin_ending_unfinished` (`zin_world_reach_ending`) | world | | `zin_world.107` |
-| 26 | `nafeher_falls` | The Fall of Nafeher | B34 divergence | `zin_volgan_withdrawn_south` (`zin_volgan_withdraws_south`) | world | | `zin_dominion.29` |
+| 26 | `nafeher_falls` | The Fall of Nafeher | B34 divergence | `zin_velkhar_withdrawn_south` (`zin_velkhar_withdraws_south`) | world | | `zin_dominion.29` |
 | 27 | `hall_of_horos` | The Hall of Horos | B15 | `zin_horos_dead` (`zin_glo_horos_falls`) | yeldenne | Lights at Yeldenne | `zin_glo.30` |
 | 28 | `mirolon_falls` | The Passes of Mirolon Fall | B22 | `zin_mirolon_fallen` (`zin_dominion_mirolon_falls`) | southern_front | Smoke over the Passes | `zin_dominion.11` |
 | 29 | `east_crosses_the_rift` | The East Crosses the Rift | B21 | `zin_eastern_invasion` (`zin_east_cross_rift`) | eastern_front | Trouble across the Rift | `zin_east.43` |
 | 30 | `black_compact` | The Black Compact | B31 | `zin_black_compact` (`events/zin_mistake_war.txt`) | dark_alliance | | |
-| 31 | `the_cliff` | The Cliff | B39 | `zin_eindil_cast_down` (`zin_eindil.110`) | afrit_war | | |
-| 32 | `without_the_heir` | Without the Heir | divergence | `zin_eindil_lost` (`zin_eindil_lose_heir`) | war_of_the_living | | `zin_eindil.140` |
+| 31 | `the_cliff` | The Cliff | B39 | `zin_einar_cast_down` (`zin_einar.110`) | afrit_war | | |
+| 32 | `without_the_heir` | Without the Heir | divergence | `zin_einar_lost` (`zin_einar_lose_heir`) | war_of_the_living | | `zin_einar.140` |
 
-The ids 2 to 25 follow the historical order of the beats (the Black North before Volgan's march, because the dead rise first on the historical path); ids 26 to 32 were added later and keep the next free numbers, because ids are never renumbered.
+The ids 2 to 25 follow the historical order of the beats (the Black North before Velkhar's march, because the dead rise first on the historical path); ids 26 to 32 were added later and keep the next free numbers, because ids are never renumbered.
 Off the historical path the moments come in whatever order the game produces, and some never come; a super event has no date of its own.
-The Lost Cause ending replaces a separate super event for Eindil's coronation: the coronation calls `zin_world_check_endings`, which reaches the Lost Cause the same day, so one presentation tells both.
+The Lost Cause ending replaces a separate super event for Einar's coronation: the coronation calls `zin_world_check_endings`, which reaches the Lost Cause the same day, so one presentation tells both.
 
 ## 4. Who sees it, and the news it replaces
 
@@ -137,7 +137,7 @@ Each picture is reviewed at 768 x 512 and at full size against its brief, its re
 
 K52 asks for an in-world quote, so each quote is an original line given to a person, a book or a saying of Aoaz, never a real-world quote and never a line from other fiction.
 This replaces the skill's default of a sourced real quote for this mod, by the owner's decision.
-The rules of the voice guide hold: the speaker is someone the lore has (or a proposed character, or an anonymous person of a named trade and place), the words fit that speaker's register, Zol, Kusven, the Deliverer himself, Horos and Eindil are never quoted, Volgan only through the songs of Mirolon, and the long dead only as remembered.
+The rules of the voice guide hold: the speaker is someone the lore has (or a proposed character, or an anonymous person of a named trade and place), the words fit that speaker's register, Zol, Kusven, the Deliverer himself, Horos and Einar are never quoted, Velkhar only through the songs of Mirolon, and the long dead only as remembered.
 The button text is the reader's own reaction, short and in the player's voice.
 
 ## 8. The catalogue
@@ -216,19 +216,19 @@ The button text is the reader's own reaction, short and in the player's voice.
 | --- | --- |
 | Key | `heir_of_aen` (id 4) |
 | Beat and role | B12; first reveal |
-| Fires when | the global flag `zin_eindil_named` is set; owner: Eindil's journey (modules/mech_eindil.mjs, zin_eindil.txt effects) |
+| Fires when | the global flag `zin_einar_named` is set; owner: Einar's journey (modules/mech_einar.mjs, zin_einar.txt effects) |
 | Who sees it | the human players whose realm is in the audience `heir_named`: the realm that holds the heir and Lorien's realm, the Gala; once per game; queued behind another super event that is still open |
 | Neighbours | the human players whose realm borders an audience realm get the minor report `zin_super_event.104` "Talk from the Gala Court" (picture `GFX_zin_evt_traders_road_south`) |
 | Replaces | no news event of the same moment |
 | Picture | `GFX_zin_se_heir_of_aen`, `gfx/event_pictures/zin/super_events/zin_se_heir_of_aen.dds`, 768 x 512; painted (gpt-6-luna), shipped |
 | Song | `zin_se_heir_of_aen`, `music/zin_se_heir_of_aen.ogg`; pending licensed recording |
-| Knowledge layers | Behind `zin_eindil_named` (E1): the name and line of Aen may be said. The brotherhood with Afrit (A9) is not hinted at; the Mirror's showing is the Keepers' word (V18). |
+| Knowledge layers | Behind `zin_einar_named` (E1): the name and line of Aen may be said. The brotherhood with Afrit (A9) is not hinted at; the Mirror's showing is the Keepers' word (V18). |
 
 **Title:** The Heir of Aen
 
 **Description:**
 
-> In the hall of King Lorien, before the oldest lords of the Gala, the stranger who came out of the northern ice has been given back his name: he is Eindil, son of Ein, son of Aen, an heir of the first king of men by his own blood.
+> In the hall of King Lorien, before the oldest lords of the Gala, the stranger who came out of the northern ice has been given back his name: he is Einar, son of Ein, son of Aen, an heir of the first king of men by his own blood.
 >
 > Lorien, who remembers Dardan, says that he knew the face before he heard the voice, and the Keepers of the Mirror say the water showed them the same thing.
 >
@@ -240,7 +240,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** Words the Gala give to King Lorien
 
-**Picture brief:** A sunlit elven hall of the Gala with tall white pillars and gold light: the ancient King Lorien (canon v3 B: withered and ancient, extremely bright yellow glowing eyes, golden and white robe) stands before the black-haired man from the ice and lays a hand on his shoulder; between them a Keeper holds a shallow bowl of still water in which a faint crowned reflection shows; elven lords watch in silence. The man (Eindil v4 D face, black hair, blue eyes faintly glowing) is still in plain travelling clothes, not yet in armour. Painted, reverent and warm. References: `art/source/design_refs/lorien_v3_b.png`, `art/source/design_refs/eindil_v4_d.png`.
+**Picture brief:** A sunlit elven hall of the Gala with tall white pillars and gold light: the ancient King Lorien (canon v3 B: withered and ancient, extremely bright yellow glowing eyes, golden and white robe) stands before the black-haired man from the ice and lays a hand on his shoulder; between them a Keeper holds a shallow bowl of still water in which a faint crowned reflection shows; elven lords watch in silence. The man (Einar v4 D face, black hair, blue eyes faintly glowing) is still in plain travelling clothes, not yet in armour. Painted, reverent and warm. References: `art/source/design_refs/lorien_v3_b.png`, `art/source/design_refs/einar_v4_d.png`.
 
 **Sound brief:** recognition and an old line remembered, reverent and warm; 60 to 120 seconds; harp and voice, or a slow chant for small choir with a plucked string accompaniment. A licensed recording with its licence and source documented (Q-08).
 
@@ -346,25 +346,25 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Sound brief:** relentless cold dread, a dirge that marches; 90 to 120 seconds; low male chant or a Dies irae-like plainchant with deep drum, or a slow funeral march for low strings or low brass. A licensed recording with its licence and source documented (Q-08).
 
-### 8. Volgan Marches North
+### 8. Velkhar Marches North
 
 | Field | Value |
 | --- | --- |
-| Key | `volgan_marches` (id 8) |
+| Key | `velkhar_marches` (id 8) |
 | Beat and role | B23; global threat escalation |
-| Fires when | the global flag `zin_volgan_marches` is set; owner: Volgan (modules/mech_volgan.mjs, zin_dominion.txt effects) |
+| Fires when | the global flag `zin_velkhar_marches` is set; owner: Velkhar (modules/mech_velkhar.mjs, zin_dominion.txt effects) |
 | Who sees it | every human player (world news); once per game; queued behind another super event that is still open |
 | Neighbours | not applicable |
 | Replaces | the news event `zin_dominion.12` for the players who see this super event (K60); everyone else still gets the news |
-| Picture | `GFX_zin_se_volgan_marches`, `gfx/event_pictures/zin/super_events/zin_se_volgan_marches.dds`, 768 x 512; painted (gpt-6-luna), shipped |
-| Song | `zin_se_volgan_marches`, `music/zin_se_volgan_marches.ogg`; pending licensed recording |
-| Knowledge layers | Behind `zin_volgan_marches` (V9): his arming is now fact. His banishment is said as the vault says it; which god he served (C11, C12) is not touched. Volgan is not quoted; the quote is a song of Mirolon. |
+| Picture | `GFX_zin_se_velkhar_marches`, `gfx/event_pictures/zin/super_events/zin_se_velkhar_marches.dds`, 768 x 512; painted (gpt-6-luna), shipped |
+| Song | `zin_se_velkhar_marches`, `music/zin_se_velkhar_marches.ogg`; pending licensed recording |
+| Knowledge layers | Behind `zin_velkhar_marches` (V9): his arming is now fact. His banishment is said as the vault says it; which god he served (C11, C12) is not touched. Velkhar is not quoted; the quote is a song of Mirolon. |
 
-**Title:** Volgan Marches North
+**Title:** Velkhar Marches North
 
 **Description:**
 
-> Mirolon has fallen, and the hosts of the Ember Lands have come up out of the storms behind it: grave-hosts and ogre clans, the beasts of the southern deeps, and at their head Volgan himself, the Great Spirit whom the spirits of an older age stripped of his strength and threw into the Void, crowned and marching north.
+> Mirolon has fallen, and the hosts of the Ember Lands have come up out of the storms behind it: grave-hosts and ogre clans, the beasts of the southern deeps, and at their head Velkhar himself, the Great Spirit whom the spirits of an older age stripped of his strength and threw into the Void, crowned and marching north.
 >
 > The wardens of Mirolon warned every court of Aoaz for years that he was arming, and every court thanked them, gave them supper and sent them home.
 >
@@ -376,7 +376,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** Song of the wardens of Mirolon
 
-**Picture brief:** The southern passes under a sky of dark storm cloud lit from below by ember-red light: an endless host of grave-warriors, ogres with great clubs and monstrous beasts pours north over a broken mountain gate of Mirolon; above them, larger than life and partly made of the storm, Volgan in his canon form (v4 B: a purple cloak filled with darkness in which only two glowing green eyes show, a crown floating above the darkness, green magic at the hem). Painted, epic and menacing, purple, green and ember against black. References: `art/source/design_refs/volgan_v4_b.png`.
+**Picture brief:** The southern passes under a sky of dark storm cloud lit from below by ember-red light: an endless host of grave-warriors, ogres with great clubs and monstrous beasts pours north over a broken mountain gate of Mirolon; above them, larger than life and partly made of the storm, Velkhar in his canon form (v4 B: a purple cloak filled with darkness in which only two glowing green eyes show, a crown floating above the darkness, green magic at the hem). Painted, epic and menacing, purple, green and ember against black. References: `art/source/design_refs/velkhar_v4_b.png`.
 
 **Sound brief:** an overwhelming dark march, heavy and inexorable; 90 to 120 seconds; heavy drums and low brass or a low choir; a dark orchestral march or a slow heavy processional in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -488,21 +488,21 @@ The button text is the reader's own reaction, short and in the player's voice.
 | --- | --- |
 | Key | `heir_returns` (id 12) |
 | Beat and role | B29; global response |
-| Fires when | the global flag `zin_eindil_returned` is set; owner: Eindil's journey (modules/mech_eindil.mjs, zin_eindil.txt effects) |
-| Who sees it | the human players whose realm is in the audience `war_of_the_living`: the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Volgan, Zol or Afrit's realm; once per game; queued behind another super event that is still open |
+| Fires when | the global flag `zin_einar_returned` is set; owner: Einar's journey (modules/mech_einar.mjs, zin_einar.txt effects) |
+| Who sees it | the human players whose realm is in the audience `war_of_the_living`: the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Velkhar, Zol or Afrit's realm; once per game; queued behind another super event that is still open |
 | Neighbours | nothing |
-| Replaces | the news event `zin_eindil.90` for the players who see this super event (K60); everyone else still gets the news |
+| Replaces | the news event `zin_einar.90` for the players who see this super event (K60); everyone else still gets the news |
 | Picture | `GFX_zin_se_heir_returns`, `gfx/event_pictures/zin/super_events/zin_se_heir_returns.dds`, 768 x 512; painted (gpt-6-luna), shipped |
 | Song | `zin_se_heir_returns`, `music/zin_se_heir_returns.ogg`; pending licensed recording |
-| Knowledge layers | Behind `zin_eindil_returned` (E4). The dragon is of the elven roosts (the elves command dragons, established); Varner and Golbran are not mentioned (E5). |
+| Knowledge layers | Behind `zin_einar_returned` (E4). The dragon is of the elven roosts (the elves command dragons, established); Varner and Golbran are not mentioned (E5). |
 
 **Title:** The Heir Returns
 
 **Description:**
 
-> Eindil has come back to the war, and he has not come back on foot: the heir of Aen flew south out of the Magical Forest on the back of a dragon of the elven roosts, and the hosts who saw him pass over the lines say that they heard the dragon before they saw it and the cheering before either.
+> Einar has come back to the war, and he has not come back on foot: the heir of Aen flew south out of the Magical Forest on the back of a dragon of the elven roosts, and the hosts who saw him pass over the lines say that they heard the dragon before they saw it and the cheering before either.
 >
-> His friends have raised their banners to him, and crowns that have no love for one another are sending their captains to the Host of Eindil because it is the one army in the Middle Lands that everyone else's enemies fear.
+> His friends have raised their banners to him, and crowns that have no love for one another are sending their captains to the Host of Einar because it is the one army in the Middle Lands that everyone else's enemies fear.
 >
 > In Parim, the men who called him an impostor not so long ago have become very careful about what they call him now.
 
@@ -512,7 +512,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** Perlan, Warden of the Dragon Roosts
 
-**Picture brief:** A great dragon with wide wings flies low over a field of armed hosts in the Middle Lands, the hosts below raising spears and banners and cheering; on its back rides Eindil in his canon armour (light blue armour and helmet, black hair, blue eyes glowing slightly) holding a blue sword aloft; a forest edge and smoke of war in the distance, bright sky breaking through cloud. Painted, heroic and hopeful. References: `art/source/design_refs/eindil_v4_d.png`.
+**Picture brief:** A great dragon with wide wings flies low over a field of armed hosts in the Middle Lands, the hosts below raising spears and banners and cheering; on its back rides Einar in his canon armour (light blue armour and helmet, black hair, blue eyes glowing slightly) holding a blue sword aloft; a forest edge and smoke of war in the distance, bright sky breaking through cloud. Painted, heroic and hopeful. References: `art/source/design_refs/einar_v4_d.png`.
 
 **Sound brief:** hope returning, soaring and heroic; 90 to 120 seconds; trumpets or horns with full choir, or a bright orchestral or early-Baroque fanfare and chorus in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -522,8 +522,8 @@ The button text is the reader's own reaction, short and in the player's voice.
 | --- | --- |
 | Key | `varner_falls` (id 13) |
 | Beat and role | B32; defeat aftermath |
-| Fires when | the global flag `zin_varner_dead` is set; owner: Eindil's journey (events zin_eindil.97) |
-| Who sees it | the human players whose realm is in the audience `war_of_the_living`: the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Volgan, Zol or Afrit's realm; once per game; queued behind another super event that is still open |
+| Fires when | the global flag `zin_varner_dead` is set; owner: Einar's journey (events zin_einar.97) |
+| Who sees it | the human players whose realm is in the audience `war_of_the_living`: the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Velkhar, Zol or Afrit's realm; once per game; queued behind another super event that is still open |
 | Neighbours | nothing |
 | Replaces | no news event of the same moment |
 | Picture | `GFX_zin_se_varner_falls`, `gfx/event_pictures/zin/super_events/zin_se_varner_falls.dds`, 768 x 512; painted (gpt-6-luna), shipped |
@@ -548,29 +548,29 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Sound brief:** elegy for a protector, sorrowful and luminous; 90 to 120 seconds; slow elegy for strings or viol consort, or a requiem movement for choir, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
-### 14. The Body of Volgan Is Broken
+### 14. The Body of Velkhar Is Broken
 
 | Field | Value |
 | --- | --- |
-| Key | `volgan_broken` (id 14) |
+| Key | `velkhar_broken` (id 14) |
 | Beat and role | B34; defeat aftermath |
-| Fires when | the global flag `zin_volgan_body_destroyed` is set; owner: Volgan (modules/mech_volgan.mjs, zin_dominion.txt effects) |
+| Fires when | the global flag `zin_velkhar_body_destroyed` is set; owner: Velkhar (modules/mech_velkhar.mjs, zin_dominion.txt effects) |
 | Who sees it | every human player (world news); once per game; queued behind another super event that is still open |
 | Neighbours | not applicable |
 | Replaces | the news event `zin_dominion.17` for the players who see this super event (K60); everyone else still gets the news |
-| Picture | `GFX_zin_se_volgan_broken`, `gfx/event_pictures/zin/super_events/zin_se_volgan_broken.dds`, 768 x 512; painted (gpt-6-luna), shipped |
-| Song | `zin_se_volgan_broken`, `music/zin_se_volgan_broken.ogg`; pending licensed recording |
-| Knowledge layers | Behind `zin_volgan_body_destroyed`. What remains of Volgan (C23) stays open: no priest or wizard will say, and the wardens do not sing yet. |
+| Picture | `GFX_zin_se_velkhar_broken`, `gfx/event_pictures/zin/super_events/zin_se_velkhar_broken.dds`, 768 x 512; painted (gpt-6-luna), shipped |
+| Song | `zin_se_velkhar_broken`, `music/zin_se_velkhar_broken.ogg`; pending licensed recording |
+| Knowledge layers | Behind `zin_velkhar_body_destroyed`. What remains of Velkhar (C23) stays open: no priest or wizard will say, and the wardens do not sing yet. |
 
-**Title:** The Body of Volgan Is Broken
+**Title:** The Body of Velkhar Is Broken
 
 **Description:**
 
-> On the field where the hosts of the living at last stood against the Ember Lands, the body that Volgan wore when he came back out of the Void has been broken apart like a burnt log in the hand, and the Great Spirit has gone from the field.
+> On the field where the hosts of the living at last stood against the Ember Lands, the body that Velkhar wore when he came back out of the Void has been broken apart like a burnt log in the hand, and the Great Spirit has gone from the field.
 >
 > His grave-hosts fell where they stood or fled south without orders, the great ones of his court are quarrelling over what is left of his dominion, and the wardens of Mirolon have gone back to their passes to see what remains of their homes.
 >
-> What remains of Volgan himself, no priest or wizard will say for certain, and the old wardens, who have been right about him before, are not yet singing the songs of victory.
+> What remains of Velkhar himself, no priest or wizard will say for certain, and the old wardens, who have been right about him before, are not yet singing the songs of victory.
 
 **Button:** Sing, but not too loudly.
 
@@ -578,7 +578,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** Song of the wardens of Mirolon
 
-**Picture brief:** A scorched battlefield under breaking storm clouds: an empty crown lies in the ash beside a torn purple cloak from which green light is fading and wisps of darkness drift away, while grave-warriors around it collapse into bones; in the background the hosts of the living stand exhausted and silent, a few wardens of Mirolon in grey looking on without celebrating. Painted, solemn, purple and green fading to grey dawn. References: `art/source/design_refs/volgan_v4_b.png`.
+**Picture brief:** A scorched battlefield under breaking storm clouds: an empty crown lies in the ash beside a torn purple cloak from which green light is fading and wisps of darkness drift away, while grave-warriors around it collapse into bones; in the background the hosts of the living stand exhausted and silent, a few wardens of Mirolon in grey looking on without celebrating. Painted, solemn, purple and green fading to grey dawn. References: `art/source/design_refs/velkhar_v4_b.png`.
 
 **Sound brief:** a great darkness broken, solemn relief that does not trust itself; 60 to 120 seconds; a slow hymn or chorale for choir or brass, ending unresolved, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -612,7 +612,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** A serjeant of the living on the northern field
 
-**Picture brief:** A battlefield in the north under a black sky: Kusven, a vast and plainly supernatural Great Spirit (the owner-chosen Kusven redesign A, K41), towers over the host of the black north, which stands straighter around him; the skeletal armoured dead (K57) in ranks at his feet; facing him across the field the banners and spears of the living, small against him, and a few Leren ships on a grey sea at the edge. No lettering, no figure of Zol. Painted, terrible and still, cold blue-grey and black. References: `art/source/design_refs/kusven_v2_a.png`, `art/source/design_refs/eindil_v4_d.png`.
+**Picture brief:** A battlefield in the north under a black sky: Kusven, a vast and plainly supernatural Great Spirit (the owner-chosen Kusven redesign A, K41), towers over the host of the black north, which stands straighter around him; the skeletal armoured dead (K57) in ranks at his feet; facing him across the field the banners and spears of the living, small against him, and a few Leren ships on a grey sea at the edge. No lettering, no figure of Zol. Painted, terrible and still, cold blue-grey and black. References: `art/source/design_refs/kusven_v2_a.png`, `art/source/design_refs/einar_v4_d.png`.
 
 **Sound brief:** the world holding its breath, terror and stillness; 60 to 120 seconds; low choir or bowed strings with sustained tension and a single great drum, or a dark sacred choral piece, in a licensed recording (music, not a drone). A licensed recording with its licence and source documented (Q-08).
 
@@ -680,7 +680,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** The Annals of Parim
 
-**Picture brief:** The throne room of the palace of Parim after battle, shafts of dusty light through broken windows: the true form of Afrit (owner drawing, v3 C: a winged demon with a great nose) lies fallen at the foot of the throne, wings spread and broken, the light of three small broken artifacts fading on the floor around him; at the edge of the light stand the silhouettes of the heir and a ranger with a bow, not triumphant. Painted, grim and quiet. References: `art/source/design_refs/afrit_true_v3_c.png`, `art/source/design_refs/alleria_d.png`, `art/source/design_refs/eindil_v4_d.png`.
+**Picture brief:** The throne room of the palace of Parim after battle, shafts of dusty light through broken windows: the true form of Afrit (owner drawing, v3 C: a winged demon with a great nose) lies fallen at the foot of the throne, wings spread and broken, the light of three small broken artifacts fading on the floor around him; at the edge of the light stand the silhouettes of the heir and a ranger with a bow, not triumphant. Painted, grim and quiet. References: `art/source/design_refs/afrit_true_v3_c.png`, `art/source/design_refs/luisa_d.png`, `art/source/design_refs/einar_v4_d.png`.
 
 **Sound brief:** the fall of a false light, grave and cathartic; 60 to 120 seconds; a solemn choral or orchestral piece that resolves, for example a Renaissance motet or a slow Baroque chorus, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -696,13 +696,13 @@ The button text is the reader's own reaction, short and in the player's voice.
 | Replaces | the news event `zin_world.100` for the players who see this super event (K60); everyone else still gets the news |
 | Picture | `GFX_zin_se_ending_lost_cause`, `gfx/event_pictures/zin/super_events/zin_se_ending_lost_cause.dds`, 768 x 512; painted (gpt-6-luna), shipped |
 | Song | `zin_se_ending_lost_cause`, `music/zin_se_ending_lost_cause.ogg`; pending licensed recording |
-| Knowledge layers | Behind `zin_eindil_crowned`. The Necklace and its price (E7) are not mentioned. |
+| Knowledge layers | Behind `zin_einar_crowned`. The Necklace and its price (E7) are not mentioned. |
 
 **Title:** A King of Aen's Line
 
 **Description:**
 
-> In the great hall of Parim, before the captains of every crown that fought beside him, Eindil, son of Ein, son of Aen, has been crowned King of Aenor, and the Lost Cause that a vain old king founded for his own glory has ended the age as the league of the living.
+> In the great hall of Parim, before the captains of every crown that fought beside him, Einar, son of Ein, son of Aen, has been crowned King of Aenor, and the Lost Cause that a vain old king founded for his own glory has ended the age as the league of the living.
 >
 > The Middle Lands are in ruins, the dead of the war are not yet all buried, and the new king has asked the crowns that stood with him for nothing they did not offer freely.
 >
@@ -714,25 +714,25 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** The Chronicle of Aoaz, Fourth Age
 
-**Picture brief:** The great hall of Parim, scarred by war but hung with the banners of many allied crowns (men, elves, dwarves, giants): Eindil in his canon light blue armour, helmet held at his side, kneels as an old crown is set on his black hair; Alleria of Selen, captains, elven lords and a giant stand witness; light falls through high windows. Painted, solemn and hopeful, not gaudy. References: `art/source/design_refs/eindil_v4_d.png`, `art/source/design_refs/alleria_d.png`.
+**Picture brief:** The great hall of Parim, scarred by war but hung with the banners of many allied crowns (men, elves, dwarves, giants): Einar in his canon light blue armour, helmet held at his side, kneels as an old crown is set on his black hair; Luisa of Selen, captains, elven lords and a giant stand witness; light falls through high windows. Painted, solemn and hopeful, not gaudy. References: `art/source/design_refs/einar_v4_d.png`, `art/source/design_refs/luisa_d.png`.
 
 **Sound brief:** a hard-won coronation, majestic and deeply moving; 90 to 120 seconds; coronation anthem for choir, organ and brass or trumpets, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
-### 19. Children of Volgan
+### 19. Children of Velkhar
 
 | Field | Value |
 | --- | --- |
-| Key | `ending_children_of_volgan` (id 19) |
+| Key | `ending_children_of_velkhar` (id 19) |
 | Beat and role | B43; world-end scenario |
-| Fires when | the global flag `zin_ending_children_of_volgan` is set; owner: World tension (zin_world_reach_ending; news zin_world.101) |
+| Fires when | the global flag `zin_ending_children_of_velkhar` is set; owner: World tension (zin_world_reach_ending; news zin_world.101) |
 | Who sees it | every human player (world news); once per game; queued behind another super event that is still open |
 | Neighbours | not applicable |
 | Replaces | the news event `zin_world.101` for the players who see this super event (K60); everyone else still gets the news |
-| Picture | `GFX_zin_se_ending_children_of_volgan`, `gfx/event_pictures/zin/super_events/zin_se_ending_children_of_volgan.dds`, 768 x 512; painted (gpt-6-luna), shipped |
-| Song | `zin_se_ending_children_of_volgan`, `music/zin_se_ending_children_of_volgan.ogg`; pending licensed recording |
+| Picture | `GFX_zin_se_ending_children_of_velkhar`, `gfx/event_pictures/zin/super_events/zin_se_ending_children_of_velkhar.dds`, 768 x 512; painted (gpt-6-luna), shipped |
+| Song | `zin_se_ending_children_of_velkhar`, `music/zin_se_ending_children_of_velkhar.ogg`; pending licensed recording |
 | Knowledge layers | A proposed telling ("in this telling of the age"). The heir is not mentioned (endings spec). |
 
-**Title:** Children of Volgan
+**Title:** Children of Velkhar
 
 **Description:**
 
@@ -746,7 +746,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** The last song of the wardens of Mirolon
 
-**Picture brief:** Parim under an ember-red storm sky, its gold banners replaced by tattered purple ones; grave-warriors stand guard at the gates, kneeling kings in their own crowns line a ruined avenue, and above the palace hangs Volgan's canon form (purple cloak full of darkness, glowing green eyes, a floating crown). Painted, bleak and final. References: `art/source/design_refs/volgan_v4_b.png`.
+**Picture brief:** Parim under an ember-red storm sky, its gold banners replaced by tattered purple ones; grave-warriors stand guard at the gates, kneeling kings in their own crowns line a ruined avenue, and above the palace hangs Velkhar's canon form (purple cloak full of darkness, glowing green eyes, a floating crown). Painted, bleak and final. References: `art/source/design_refs/velkhar_v4_b.png`.
 
 **Sound brief:** the end of an age in darkness, heavy and final; 90 to 120 seconds; a dark requiem or lament for choir and low orchestra, or a slow dirge with tolling bell, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -948,21 +948,21 @@ The button text is the reader's own reaction, short and in the player's voice.
 | --- | --- |
 | Key | `nafeher_falls` (id 26) |
 | Beat and role | B34 (divergence: the realm annexed with the body intact); defeat aftermath |
-| Fires when | the global flag `zin_volgan_withdrawn_south` is set; owner: Volgan (modules/mech_volgan.mjs, zin_dominion.txt effects: zin_volgan_withdraws_south, with news zin_dominion.29); owner answer Q-74 (K59) |
+| Fires when | the global flag `zin_velkhar_withdrawn_south` is set; owner: Velkhar (modules/mech_velkhar.mjs, zin_dominion.txt effects: zin_velkhar_withdraws_south, with news zin_dominion.29); owner answer Q-74 (K59) |
 | Who sees it | every human player (world news); once per game; queued behind another super event that is still open |
 | Neighbours | not applicable |
 | Replaces | the news event `zin_dominion.29` for the players who see this super event (K60); everyone else still gets the news |
 | Picture | `GFX_zin_se_nafeher_falls`, `gfx/event_pictures/zin/super_events/zin_se_nafeher_falls.dds`, 768 x 512; painted (gpt-6-luna), shipped |
 | Song | `zin_se_nafeher_falls`, `music/zin_se_nafeher_falls.ogg`; pending licensed recording |
-| Knowledge layers | Owner answer Q-74 (K59): the annexation of Volgan's realm with his body intact is a super event. What became of Volgan stays open (C23): nobody saw him fall and the wardens only fear. Volgan is not quoted. The owner's news event `zin_dominion.29` and every effect of `zin_volgan_withdraws_south` stay as they are; the super event is called right after `zin_volgan_withdrawn_south` is set, before the news. |
+| Knowledge layers | Owner answer Q-74 (K59): the annexation of Velkhar's realm with his body intact is a super event. What became of Velkhar stays open (C23): nobody saw him fall and the wardens only fear. Velkhar is not quoted. The owner's news event `zin_dominion.29` and every effect of `zin_velkhar_withdraws_south` stay as they are; the super event is called right after `zin_velkhar_withdrawn_south` is set, before the news. |
 
 **Title:** The Fall of Nafeher
 
 **Description:**
 
-> Nafeher has fallen and the Dominion of the Ember Lands is broken: its grave-hosts are scattered, its sworn realms have torn up their oaths and gone their own way, and the hosts of the living stand in the hall where Volgan held his court.
+> Nafeher has fallen and the Dominion of the Ember Lands is broken: its grave-hosts are scattered, its sworn realms have torn up their oaths and gone their own way, and the hosts of the living stand in the hall where Velkhar held his court.
 >
-> Nobody, though, saw Volgan fall. The last riders out of the south say that he went down into the storms with his crown on his head, and the captains who searched the ruins found his throne cold and empty, with no body before it and no sign of where he went.
+> Nobody, though, saw Velkhar fall. The last riders out of the south say that he went down into the storms with his crown on his head, and the captains who searched the ruins found his throne cold and empty, with no body before it and no sign of where he went.
 >
 > The wardens of Mirolon have gone back to their passes, and they have told every court that will listen that a Great Spirit who came back out of the Void once may well come back out of the storms.
 
@@ -972,7 +972,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** A warden of Mirolon
 
-**Picture brief:** The throne hall of Nafeher in the Ember Lands, half ruined, its roof torn open to a swirling purple and ember-red storm in which a faint green glint can just be made out; the great throne stands empty and cold, with no body and no crown before it; soldiers of the living with torches search the rubble and look up uneasily at the storm, and a grey-cloaked warden of Mirolon stands apart watching the sky. Painted, an uneasy victory, ember, purple and grey. References: `art/source/design_refs/volgan_v4_b.png`.
+**Picture brief:** The throne hall of Nafeher in the Ember Lands, half ruined, its roof torn open to a swirling purple and ember-red storm in which a faint green glint can just be made out; the great throne stands empty and cold, with no body and no crown before it; soldiers of the living with torches search the rubble and look up uneasily at the storm, and a grey-cloaked warden of Mirolon stands apart watching the sky. Painted, an uneasy victory, ember, purple and grey. References: `art/source/design_refs/velkhar_v4_b.png`.
 
 **Sound brief:** an uneasy victory that does not trust itself, the enemy gone but not ended; 60 to 120 seconds; a slow piece for low strings or a small choir that ends unresolved, or a dark folk lament with a drone instrument, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -1006,7 +1006,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** A peat-cutter of Yeldenne
 
-**Picture brief:** The high hall of the Castle of Yeldenne in the far north, cold blue light through tall windows over snow: on the great stone high seat only a drift of grey dust and the faint shape where someone sat; before it stands the heir of Aen (Eindil v4 D: light blue armour, black hair, blue eyes faintly glowing), a blue sword at his side and a softly glowing crystal held in his hand. Horos is not shown as a figure (K56: story only); his absence is the subject. Painted, hushed and holy, blue and silver. References: `art/source/design_refs/eindil_v4_d.png`.
+**Picture brief:** The high hall of the Castle of Yeldenne in the far north, cold blue light through tall windows over snow: on the great stone high seat only a drift of grey dust and the faint shape where someone sat; before it stands the heir of Aen (Einar v4 D: light blue armour, black hair, blue eyes faintly glowing), a blue sword at his side and a softly glowing crystal held in his hand. Horos is not shown as a figure (K56: story only); his absence is the subject. Painted, hushed and holy, blue and silver. References: `art/source/design_refs/einar_v4_d.png`.
 
 **Sound brief:** the passing of an ancient guardian, hushed and holy; 60 to 120 seconds; a slow sacred piece for small choir or for viol consort and organ, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -1018,13 +1018,13 @@ The button text is the reader's own reaction, short and in the player's voice.
 | --- | --- |
 | Key | `mirolon_falls` (id 28) |
 | Beat and role | B22; escalation |
-| Fires when | the global flag `zin_mirolon_fallen` is set; owner: Volgan (modules/mech_volgan.mjs, zin_dominion.txt effects; zin_dominion.11, .24); owner answer K60 |
-| Who sees it | the human players whose realm is in the audience `southern_front`: Mirolon, the realms of the Middle Lands and the Ember Lands, and every realm at war with Volgan; once per game; queued behind another super event that is still open |
+| Fires when | the global flag `zin_mirolon_fallen` is set; owner: Velkhar (modules/mech_velkhar.mjs, zin_dominion.txt effects; zin_dominion.11, .24); owner answer K60 |
+| Who sees it | the human players whose realm is in the audience `southern_front`: Mirolon, the realms of the Middle Lands and the Ember Lands, and every realm at war with Velkhar; once per game; queued behind another super event that is still open |
 | Neighbours | the human players whose realm borders an audience realm get the minor report `zin_super_event.128` "Smoke over the Passes" (picture `GFX_zin_evt_vast_shadow`) |
 | Replaces | the news event `zin_dominion.11` for the players who see this super event (K60); everyone else still gets the news |
 | Picture | `GFX_zin_se_mirolon_falls`, `gfx/event_pictures/zin/super_events/zin_se_mirolon_falls.dds`, 768 x 512; painted (gpt-6-luna), shipped |
 | Song | `zin_se_mirolon_falls`, `music/zin_se_mirolon_falls.ogg`; pending licensed recording |
-| Knowledge layers | Volgan's arming is disputed outside Mirolon until his march (V9), so his leadership is the envoys' word and some courts still doubt it. |
+| Knowledge layers | Velkhar's arming is disputed outside Mirolon until his march (V9), so his leadership is the envoys' word and some courts still doubt it. |
 
 **Title:** The Passes of Mirolon Fall
 
@@ -1034,7 +1034,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 >
 > The court of Mirolon has gone into exile with the few banners it could save, and its envoys, who spent years warning every crown of Aoaz that this day would come, are knocking at the same doors again to say that it has.
 >
-> The envoys say that Volgan himself leads the southern hosts, though there are still courts that would rather not believe it, and the scouts who got out say the hosts are camped in the passes and show no sign of going home.
+> The envoys say that Velkhar himself leads the southern hosts, though there are still courts that would rather not believe it, and the scouts who got out say the hosts are camped in the passes and show no sign of going home.
 
 **Button:** Give the envoys a seat by the fire.
 
@@ -1090,21 +1090,21 @@ The button text is the reader's own reaction, short and in the player's voice.
 | --- | --- |
 | Key | `black_compact` (id 30) |
 | Beat and role | B31; escalation |
-| Fires when | the global flag `zin_black_compact` is set; owner: Zol's Mistake and Volgan (events zin_mistake_war.txt; offered by zin_dominion.14); owner answer K60 |
-| Who sees it | the human players whose realm is in the audience `dark_alliance`: Volgan, Zol, the realm that holds the heir, and every realm at war with Volgan or Zol; once per game; queued behind another super event that is still open |
+| Fires when | the global flag `zin_black_compact` is set; owner: Zol's Mistake and Velkhar (events zin_mistake_war.txt; offered by zin_dominion.14); owner answer K60 |
+| Who sees it | the human players whose realm is in the audience `dark_alliance`: Velkhar, Zol, the realm that holds the heir, and every realm at war with Velkhar or Zol; once per game; queued behind another super event that is still open |
 | Neighbours | nothing |
 | Replaces | no news event of the same moment |
 | Picture | `GFX_zin_se_black_compact`, `gfx/event_pictures/zin/super_events/zin_se_black_compact.dds`, 768 x 512; painted (gpt-6-luna), shipped |
 | Song | `zin_se_black_compact`, `music/zin_se_black_compact.ogg`; pending licensed recording |
-| Knowledge layers | No treaty is claimed: the scouts see the hosts march together and the wardens explain Volgan. Zol does not appear (C26); Volgan is not quoted. |
+| Knowledge layers | No treaty is claimed: the scouts see the hosts march together and the wardens explain Velkhar. Zol does not appear (C26); Velkhar is not quoted. |
 
 **Title:** The Black Compact
 
 **Description:**
 
-> The hosts of the Ember Lands and the dead of the black north, who spent the first years of the war fighting each other as readily as anyone else, have stopped, and scouts on both fronts tell the same story of southern grave-hosts and northern dead marching on the same roads and turning together towards the Host of Eindil.
+> The hosts of the Ember Lands and the dead of the black north, who spent the first years of the war fighting each other as readily as anyone else, have stopped, and scouts on both fronts tell the same story of southern grave-hosts and northern dead marching on the same roads and turning together towards the Host of Einar.
 >
-> Nobody has seen a treaty, and the priests say there could be none, since the dead keep no oaths; the wardens of Mirolon, who know Volgan better than anyone, say only that he has never minded what kind of ally he had, so long as it was pointed the right way.
+> Nobody has seen a treaty, and the priests say there could be none, since the dead keep no oaths; the wardens of Mirolon, who know Velkhar better than anyone, say only that he has never minded what kind of ally he had, so long as it was pointed the right way.
 >
 > Across Aoaz the crowns of the living have begun counting their friends again.
 
@@ -1112,9 +1112,9 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Quote:** The south lot and the north lot used to fight each other over the same graveyard while we cheered them on from the hill, and I want you to know that I miss those days very much.
 
-**Attribution:** A serjeant of the Host of Eindil
+**Attribution:** A serjeant of the Host of Einar
 
-**Picture brief:** A dark plain at dusk under a split sky, ember-red to the south and black to the north: a column of Volgan's grave-warriors and ogres meets a column of the skeletal armoured dead of the black north (K57), and the two merge into one host marching the same way; scouts of the living watch from a ridge in the foreground. No figure of Zol and no figure of Volgan. Painted, ominous and still.
+**Picture brief:** A dark plain at dusk under a split sky, ember-red to the south and black to the north: a column of Velkhar's grave-warriors and ogres meets a column of the skeletal armoured dead of the black north (K57), and the two merge into one host marching the same way; scouts of the living watch from a ridge in the foreground. No figure of Zol and no figure of Velkhar. Painted, ominous and still.
 
 **Sound brief:** two darknesses becoming one, ominous and heavy; 60 to 120 seconds; a dark march for low brass and drums, or a heavy choral piece in a minor key, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -1124,13 +1124,13 @@ The button text is the reader's own reaction, short and in the player's voice.
 | --- | --- |
 | Key | `the_cliff` (id 31) |
 | Beat and role | B39; escalation |
-| Fires when | the global flag `zin_eindil_cast_down` is set; owner: Eindil's journey (events zin_eindil.txt, zin_eindil.110; zin_afrit.61, .62); owner answer K60 |
+| Fires when | the global flag `zin_einar_cast_down` is set; owner: Einar's journey (events zin_einar.txt, zin_einar.110; zin_afrit.61, .62); owner answer K60 |
 | Who sees it | the human players whose realm is in the audience `afrit_war`: Afrit's realm, the realm that holds the heir, the realms of the Middle Lands, and every realm at war with Afrit's realm; once per game; queued behind another super event that is still open |
 | Neighbours | nothing |
 | Replaces | no news event of the same moment |
 | Picture | `GFX_zin_se_the_cliff`, `gfx/event_pictures/zin/super_events/zin_se_the_cliff.dds`, 768 x 512; painted (gpt-6-luna), shipped |
 | Song | `zin_se_the_cliff`, `music/zin_se_the_cliff.ogg`; pending licensed recording |
-| Knowledge layers | After Afrit's return, so after the reveal. The world believes the heir dead (zin_eindil.112); the text keeps it a belief, and the arm (B39) is not mentioned. |
+| Knowledge layers | After Afrit's return, so after the reveal. The world believes the heir dead (zin_einar.112); the text keeps it a belief, and the arm (B39) is not mentioned. |
 
 **Title:** The Cliff
 
@@ -1140,15 +1140,15 @@ The button text is the reader's own reaction, short and in the player's voice.
 >
 > Afrit's heralds are already riding to every court to say that the heir is dead and that the war of the living is over.
 >
-> The Host of Eindil has not broken up, though it does not know what it is waiting for, and in the camps the old soldiers say they will believe the heir is dead when they have seen the body.
+> The Host of Einar has not broken up, though it does not know what it is waiting for, and in the camps the old soldiers say they will believe the heir is dead when they have seen the body.
 
 **Button:** Show us the body.
 
 **Quote:** I have heard the heir declared dead twice in this war already, and both times he turned up for supper, so you will excuse me if I keep his place at the fire a while longer.
 
-**Attribution:** A cook of the Host of Eindil
+**Attribution:** A cook of the Host of Einar
 
-**Picture brief:** A windswept clifftop at dusk above a misty gorge: a dented light blue helmet lies near the broken edge, and a tall winged dark figure (Afrit's true form, v3 C) turns away from the edge with his back to the viewer; storm clouds and the far banners of two armies below. No body is shown. Painted, shocking and grim, cold blue and black. References: `art/source/design_refs/afrit_true_v3_c.png`, `art/source/design_refs/eindil_v4_d.png`.
+**Picture brief:** A windswept clifftop at dusk above a misty gorge: a dented light blue helmet lies near the broken edge, and a tall winged dark figure (Afrit's true form, v3 C) turns away from the edge with his back to the viewer; storm clouds and the far banners of two armies below. No body is shown. Painted, shocking and grim, cold blue and black. References: `art/source/design_refs/afrit_true_v3_c.png`, `art/source/design_refs/einar_v4_d.png`.
 
 **Sound brief:** shock and grief with a held breath of hope; 60 to 120 seconds; a lament for strings or voice that ends on an open, unresolved chord, in a licensed recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -1157,11 +1157,11 @@ The button text is the reader's own reaction, short and in the player's voice.
 | Field | Value |
 | --- | --- |
 | Key | `without_the_heir` (id 32) |
-| Beat and role | divergence (zin_eindil_lost); defeat aftermath |
-| Fires when | the global flag `zin_eindil_lost` is set; owner: Eindil's journey (zin_eindil_lost; news zin_eindil.140, then zin_ending.80); owner answer K60 |
-| Who sees it | the human players whose realm is in the audience `war_of_the_living`: the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Volgan, Zol or Afrit's realm; once per game; queued behind another super event that is still open |
+| Beat and role | divergence (zin_einar_lost); defeat aftermath |
+| Fires when | the global flag `zin_einar_lost` is set; owner: Einar's journey (zin_einar_lost; news zin_einar.140, then zin_ending.80); owner answer K60 |
+| Who sees it | the human players whose realm is in the audience `war_of_the_living`: the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Velkhar, Zol or Afrit's realm; once per game; queued behind another super event that is still open |
 | Neighbours | nothing |
-| Replaces | the news event `zin_eindil.140` for the players who see this super event (K60); everyone else still gets the news |
+| Replaces | the news event `zin_einar.140` for the players who see this super event (K60); everyone else still gets the news |
 | Picture | `GFX_zin_se_without_the_heir`, `gfx/event_pictures/zin/super_events/zin_se_without_the_heir.dds`, 768 x 512; painted (gpt-6-luna), shipped |
 | Song | `zin_se_without_the_heir`, `music/zin_se_without_the_heir.ogg`; pending licensed recording |
 | Knowledge layers | A divergence, told in the endings' manner ("in this telling of the age"); how the heir was lost is left to the soldiers' many versions. |
@@ -1245,7 +1245,7 @@ The asset family rules add `super_event_picture` (family E1, 768 x 512, source `
 Answered by the owner on 25 October 2026 (K60): all six left-out moments added; the super event replaces the news event for the players who see it; recordings on the music channel; the first super event at the naming. The full-screen backdrop and the quote speakers keep their defaults.
 Open:
 
-1. **News events with a wider audience than K61.** Several owners' news events still go to every country although their moment is now regional (for example `zin_eindil.90` the heir's return, `zin_dominion.11` the fall of Mirolon, `zin_east.43` the eastern invasion, `zin_mistake.11` the dead rising). The super event replaces them only for its own audience; should those news events also be narrowed to the regions that would hear?
+1. **News events with a wider audience than K61.** Several owners' news events still go to every country although their moment is now regional (for example `zin_einar.90` the heir's return, `zin_dominion.11` the fall of Mirolon, `zin_east.43` the eastern invasion, `zin_mistake.11` the dead rising). The super event replaces them only for its own audience; should those news events also be narrowed to the regions that would hear?
 2. **More minor reports.** Reports exist for the naming, Yeldenne, Mirolon and the eastern invasion. Should the other regional moments (the Western Crossing, the black north, the heir's return, Varner, the Black Compact, the cliff, the heir lost) also send a rumour to their neighbours?
 
 ## 11. Future work

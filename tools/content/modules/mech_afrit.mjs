@@ -48,7 +48,7 @@ export async function buildAfrit(staged, ctx) {
   const economy = await loadJson('economy.json'), W = await loadJson('warfare_ids.json');
   const byName = new Map(roster.map(c => [c.name, c]));
   const need = n => { const c = byName.get(n); if (!c) throw new Error(`mech_afrit: ${n} is not in the roster`); return c; };
-  const T = { hub: need(D.hub).tag, aenor: need(D.realm).tag, selen: need(D.selen).tag, mirolon: need(D.mirolon).tag, volgan: need('Puvulan').tag };
+  const T = { hub: need(D.hub).tag, aenor: need(D.realm).tag, selen: need(D.selen).tag, mirolon: need(D.mirolon).tag, velkhar: need('Puvulan').tag };
   T.hostGroup = W.hostGroupByCountry[D.hub];
   T.gala = need(D.word.gala).tag;
   // The Worshipdom's capital state: its holder releases the Worshipdom when Afrit flees east and the hub is gone (SL-11).

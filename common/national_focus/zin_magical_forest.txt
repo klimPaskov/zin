@@ -1811,7 +1811,7 @@ focus_tree = {
 		available = {
 			OR = {
 				check_variable = { global.zin_gathering_dark > 24 }
-				has_global_flag = zin_eindil_named
+				has_global_flag = zin_einar_named
 				has_global_flag = zin_zol_rising
 			}
 		}
@@ -2288,8 +2288,8 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_RESEARCH }
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_named
-			check_variable = { global.zin_eindil_stage > 7 }
+			has_global_flag = zin_einar_named
+			check_variable = { global.zin_einar_stage > 7 }
 		}
 		ai_will_do = {
 			factor = 200
@@ -2337,8 +2337,8 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_named
-			check_variable = { global.zin_eindil_stage > 7 }
+			has_global_flag = zin_einar_named
+			check_variable = { global.zin_einar_stage > 7 }
 			zin_magical_forest_keeper_friend = yes
 		}
 		ai_will_do = {
@@ -2386,7 +2386,7 @@ focus_tree = {
 		cost = 10
 		available = {
 			OR = {
-				has_global_flag = zin_eindil_crowned
+				has_global_flag = zin_einar_crowned
 				OR = {
 					AND = {
 						check_variable = { global.zin_story_pace = 1 }
@@ -2425,7 +2425,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_global_flag = zin_afrit_dead
-				has_global_flag = zin_eindil_crowned
+				has_global_flag = zin_einar_crowned
 			}
 			NOT = {
 				has_global_flag = zin_wall_accord_broken

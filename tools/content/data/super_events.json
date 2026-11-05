@@ -19,20 +19,20 @@
   "music": { "folder": "music", "asset": "music/zin_super_events.asset", "volume": 0.8, "format": "ogg" }
  },
  "retired": [
-  { "id": 1, "key": "man_in_the_ice", "decision": "K60 and K61 (25 October 2026)", "why": "The waking is never world news: the owner's journey event zin_eindil.10 tells it to the realm that holds the man, and the first super event is the naming (id 4), shown only to that realm and Lorien's." }
+  { "id": 1, "key": "man_in_the_ice", "decision": "K60 and K61 (25 October 2026)", "why": "The waking is never world news: the owner's journey event zin_einar.10 tells it to the realm that holds the man, and the first super event is the naming (id 4), shown only to that realm and Lorien's." }
  ],
  "audienceNote": "Owner decision K61: a moment the whole world would hear of (great wars, the fall of great capitals, the death or crowning of the great kings, the endings) shows to every human player; any other moment shows only to the human players whose realm is involved, and where it fits the human players next to an involved realm get a minor report event instead. Each audience is a scripted trigger zin_se_audience_<name> in country scope (common/scripted_triggers/zin_super_events.txt). Neighbours are bordering realms (any_neighbor_country), so no radius is needed.",
  "audiences": {
   "world": { "label": "every human player", "trigger": "always = yes" },
-  "heir_named": { "label": "the realm that holds the heir and Lorien's realm, the Gala", "trigger": "OR = { zin_eindil_is_host = yes original_tag = GAA }" },
-  "yeldenne": { "label": "the realm that holds the heir and the realm that holds the town and Castle of Yeldenne", "trigger": "OR = { zin_eindil_is_host = yes zin_glo_hall_owner = yes }" },
+  "heir_named": { "label": "the realm that holds the heir and Lorien's realm, the Gala", "trigger": "OR = { zin_einar_is_host = yes original_tag = GAA }" },
+  "yeldenne": { "label": "the realm that holds the heir and the realm that holds the town and Castle of Yeldenne", "trigger": "OR = { zin_einar_is_host = yes zin_glo_hall_owner = yes }" },
   "western_war": { "label": "the realms of the West Lands, the Middle Lands and the North Lands", "trigger": "OR = { has_country_flag = zin_region_west_lands has_country_flag = zin_region_middle_lands has_country_flag = zin_region_north_lands }" },
   "black_north": { "label": "the realms of the Cold Lands, the North Lands, the Middle Lands and the black north, and every realm at war with Zol", "trigger": "OR = { has_country_flag = zin_region_cold_lands has_country_flag = zin_region_north_lands has_country_flag = zin_region_middle_lands has_country_flag = zin_region_zols_mistake any_enemy_country = { zin_is_zol = yes } }" },
-  "southern_front": { "label": "Mirolon, the realms of the Middle Lands and the Ember Lands, and every realm at war with Volgan", "trigger": "OR = { zin_is_mirolon = yes has_country_flag = zin_region_middle_lands has_country_flag = zin_region_ember_lands any_enemy_country = { zin_is_volgan = yes } }" },
+  "southern_front": { "label": "Mirolon, the realms of the Middle Lands and the Ember Lands, and every realm at war with Velkhar", "trigger": "OR = { zin_is_mirolon = yes has_country_flag = zin_region_middle_lands has_country_flag = zin_region_ember_lands any_enemy_country = { zin_is_velkhar = yes } }" },
   "eastern_front": { "label": "the realms of the East Lands and the Magical Lands", "trigger": "OR = { has_country_flag = zin_region_east_lands has_country_flag = zin_region_magical_lands }" },
-  "war_of_the_living": { "label": "the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Volgan, Zol or Afrit's realm", "trigger": "OR = { zin_eindil_is_host = yes has_country_flag = zin_region_middle_lands has_country_flag = zin_region_magical_lands any_enemy_country = { OR = { zin_is_volgan = yes zin_is_zol = yes zin_afrit_rules_here = yes } } }" },
-  "dark_alliance": { "label": "Volgan, Zol, the realm that holds the heir, and every realm at war with Volgan or Zol", "trigger": "OR = { zin_is_volgan = yes zin_is_zol = yes zin_eindil_is_host = yes any_enemy_country = { OR = { zin_is_volgan = yes zin_is_zol = yes } } }" },
-  "afrit_war": { "label": "Afrit's realm, the realm that holds the heir, the realms of the Middle Lands, and every realm at war with Afrit's realm", "trigger": "OR = { zin_afrit_rules_here = yes zin_eindil_is_host = yes has_country_flag = zin_region_middle_lands any_enemy_country = { zin_afrit_rules_here = yes } }" }
+  "war_of_the_living": { "label": "the realm that holds the heir, the realms of the Middle Lands and the Magical Lands, and every realm at war with Velkhar, Zol or Afrit's realm", "trigger": "OR = { zin_einar_is_host = yes has_country_flag = zin_region_middle_lands has_country_flag = zin_region_magical_lands any_enemy_country = { OR = { zin_is_velkhar = yes zin_is_zol = yes zin_afrit_rules_here = yes } } }" },
+  "dark_alliance": { "label": "Velkhar, Zol, the realm that holds the heir, and every realm at war with Velkhar or Zol", "trigger": "OR = { zin_is_velkhar = yes zin_is_zol = yes zin_einar_is_host = yes any_enemy_country = { OR = { zin_is_velkhar = yes zin_is_zol = yes } } }" },
+  "afrit_war": { "label": "Afrit's realm, the realm that holds the heir, the realms of the Middle Lands, and every realm at war with Afrit's realm", "trigger": "OR = { zin_afrit_rules_here = yes zin_einar_is_host = yes has_country_flag = zin_region_middle_lands any_enemy_country = { zin_afrit_rules_here = yes } }" }
  },
  "events": [
   {
@@ -66,18 +66,18 @@
    "sound": { "mood": "radiant public ceremony, joyful and a little too perfect", "length": "90 to 120 seconds", "instruments": "festive choir with organ, or a processional for choir and brass (Renaissance or early Baroque polyphony)" }
   },
   {
-   "id": 4, "key": "heir_of_aen", "beat": "B12", "role": "first reveal", "hook": "zin_eindil_named", "audience": "heir_named", "owner": "Eindil's journey (modules/mech_eindil.mjs, zin_eindil.txt effects)",
+   "id": 4, "key": "heir_of_aen", "beat": "B12", "role": "first reveal", "hook": "zin_einar_named", "audience": "heir_named", "owner": "Einar's journey (modules/mech_einar.mjs, zin_einar.txt effects)",
    "title": "The Heir of Aen",
    "desc": [
-    "In the hall of King Lorien, before the oldest lords of the Gala, the stranger who came out of the northern ice has been given back his name: he is Eindil, son of Ein, son of Aen, an heir of the first king of men by his own blood.",
+    "In the hall of King Lorien, before the oldest lords of the Gala, the stranger who came out of the northern ice has been given back his name: he is Einar, son of Ein, son of Aen, an heir of the first king of men by his own blood.",
     "Lorien, who remembers Dardan, says that he knew the face before he heard the voice, and the Keepers of the Mirror say the water showed them the same thing.",
     "Outside that hall nobody yet knows it, and the Gala, who are very good at keeping things, have not decided whom to tell."
    ],
    "button": "Then the line of Aen is not ended.",
    "quote": "Men count their kings by the names on the rolls, but we counted the line of Aen by their faces, and I had not seen that face in my halls for a very long time.",
    "attribution": "Words the Gala give to King Lorien",
-   "picture": "A sunlit elven hall of the Gala with tall white pillars and gold light: the ancient King Lorien (canon v3 B: withered and ancient, extremely bright yellow glowing eyes, golden and white robe) stands before the black-haired man from the ice and lays a hand on his shoulder; between them a Keeper holds a shallow bowl of still water in which a faint crowned reflection shows; elven lords watch in silence. The man (Eindil v4 D face, black hair, blue eyes faintly glowing) is still in plain travelling clothes, not yet in armour. Painted, reverent and warm.",
-   "pictureRefs": ["art/source/design_refs/lorien_v3_b.png", "art/source/design_refs/eindil_v4_d.png"],
+   "picture": "A sunlit elven hall of the Gala with tall white pillars and gold light: the ancient King Lorien (canon v3 B: withered and ancient, extremely bright yellow glowing eyes, golden and white robe) stands before the black-haired man from the ice and lays a hand on his shoulder; between them a Keeper holds a shallow bowl of still water in which a faint crowned reflection shows; elven lords watch in silence. The man (Einar v4 D face, black hair, blue eyes faintly glowing) is still in plain travelling clothes, not yet in armour. Painted, reverent and warm.",
+   "pictureRefs": ["art/source/design_refs/lorien_v3_b.png", "art/source/design_refs/einar_v4_d.png"],
    "sound": { "mood": "recognition and an old line remembered, reverent and warm", "length": "60 to 120 seconds", "instruments": "harp and voice, or a slow chant for small choir with a plucked string accompaniment" },
    "report": { "title": "Talk from the Gala Court", "picture": "GFX_zin_evt_traders_road_south", "desc": "Merchants back from the Gala say the elves have taken a great interest in a stranger from the north who is lodged in their king's own hall with more honour than any guest of men in living memory, and that nobody outside the hall will say why.", "button": "Elves will be elves." }
   },
@@ -126,18 +126,18 @@
    "sound": { "mood": "relentless cold dread, a dirge that marches", "length": "90 to 120 seconds", "instruments": "low male chant or a Dies irae-like plainchant with deep drum, or a slow funeral march for low strings or low brass" }
   },
   {
-   "id": 8, "key": "volgan_marches", "beat": "B23", "role": "global threat escalation", "hook": "zin_volgan_marches", "audience": "world", "news": ["zin_dominion.12"], "owner": "Volgan (modules/mech_volgan.mjs, zin_dominion.txt effects)",
-   "title": "Volgan Marches North",
+   "id": 8, "key": "velkhar_marches", "beat": "B23", "role": "global threat escalation", "hook": "zin_velkhar_marches", "audience": "world", "news": ["zin_dominion.12"], "owner": "Velkhar (modules/mech_velkhar.mjs, zin_dominion.txt effects)",
+   "title": "Velkhar Marches North",
    "desc": [
-    "Mirolon has fallen, and the hosts of the Ember Lands have come up out of the storms behind it: grave-hosts and ogre clans, the beasts of the southern deeps, and at their head Volgan himself, the Great Spirit whom the spirits of an older age stripped of his strength and threw into the Void, crowned and marching north.",
+    "Mirolon has fallen, and the hosts of the Ember Lands have come up out of the storms behind it: grave-hosts and ogre clans, the beasts of the southern deeps, and at their head Velkhar himself, the Great Spirit whom the spirits of an older age stripped of his strength and threw into the Void, crowned and marching north.",
     "The wardens of Mirolon warned every court of Aoaz for years that he was arming, and every court thanked them, gave them supper and sent them home.",
     "The few envoys of Mirolon who still live have stopped asking for help and ask only for fresh horses, so that they can carry the warning further north."
    ],
    "button": "Mirolon was right.",
    "quote": "He waited a whole age in the dark beyond the world, the old song of the wardens says, and he will not mind waiting a little longer at your gate while you finish arguing about who should hold it.",
    "attribution": "Song of the wardens of Mirolon",
-   "picture": "The southern passes under a sky of dark storm cloud lit from below by ember-red light: an endless host of grave-warriors, ogres with great clubs and monstrous beasts pours north over a broken mountain gate of Mirolon; above them, larger than life and partly made of the storm, Volgan in his canon form (v4 B: a purple cloak filled with darkness in which only two glowing green eyes show, a crown floating above the darkness, green magic at the hem). Painted, epic and menacing, purple, green and ember against black.",
-   "pictureRefs": ["art/source/design_refs/volgan_v4_b.png"],
+   "picture": "The southern passes under a sky of dark storm cloud lit from below by ember-red light: an endless host of grave-warriors, ogres with great clubs and monstrous beasts pours north over a broken mountain gate of Mirolon; above them, larger than life and partly made of the storm, Velkhar in his canon form (v4 B: a purple cloak filled with darkness in which only two glowing green eyes show, a crown floating above the darkness, green magic at the hem). Painted, epic and menacing, purple, green and ember against black.",
+   "pictureRefs": ["art/source/design_refs/velkhar_v4_b.png"],
    "sound": { "mood": "an overwhelming dark march, heavy and inexorable", "length": "90 to 120 seconds", "instruments": "heavy drums and low brass or a low choir; a dark orchestral march or a slow heavy processional in a licensed recording" }
   },
   {
@@ -186,22 +186,22 @@
    "sound": { "mood": "a conquered capital, grave triumph mixed with loss", "length": "60 to 120 seconds", "instruments": "slow drums and a lament on bagpipe, horns or low winds, or a victory march played slowly in a licensed folk or early-music recording" }
   },
   {
-   "id": 12, "key": "heir_returns", "beat": "B29", "role": "global response", "hook": "zin_eindil_returned", "audience": "war_of_the_living", "news": ["zin_eindil.90"], "owner": "Eindil's journey (modules/mech_eindil.mjs, zin_eindil.txt effects)",
+   "id": 12, "key": "heir_returns", "beat": "B29", "role": "global response", "hook": "zin_einar_returned", "audience": "war_of_the_living", "news": ["zin_einar.90"], "owner": "Einar's journey (modules/mech_einar.mjs, zin_einar.txt effects)",
    "title": "The Heir Returns",
    "desc": [
-    "Eindil has come back to the war, and he has not come back on foot: the heir of Aen flew south out of the Magical Forest on the back of a dragon of the elven roosts, and the hosts who saw him pass over the lines say that they heard the dragon before they saw it and the cheering before either.",
-    "His friends have raised their banners to him, and crowns that have no love for one another are sending their captains to the Host of Eindil because it is the one army in the Middle Lands that everyone else's enemies fear.",
+    "Einar has come back to the war, and he has not come back on foot: the heir of Aen flew south out of the Magical Forest on the back of a dragon of the elven roosts, and the hosts who saw him pass over the lines say that they heard the dragon before they saw it and the cheering before either.",
+    "His friends have raised their banners to him, and crowns that have no love for one another are sending their captains to the Host of Einar because it is the one army in the Middle Lands that everyone else's enemies fear.",
     "In Parim, the men who called him an impostor not so long ago have become very careful about what they call him now."
    ],
    "button": "Then the heir has friends after all.",
    "quote": "I have counted the dragons over the roosts every morning for longer than your kingdoms have kept records, and I have never once seen one carry a man willingly, so you may take it from me that this one chose him.",
    "attribution": "Perlan, Warden of the Dragon Roosts",
-   "picture": "A great dragon with wide wings flies low over a field of armed hosts in the Middle Lands, the hosts below raising spears and banners and cheering; on its back rides Eindil in his canon armour (light blue armour and helmet, black hair, blue eyes glowing slightly) holding a blue sword aloft; a forest edge and smoke of war in the distance, bright sky breaking through cloud. Painted, heroic and hopeful.",
-   "pictureRefs": ["art/source/design_refs/eindil_v4_d.png"],
+   "picture": "A great dragon with wide wings flies low over a field of armed hosts in the Middle Lands, the hosts below raising spears and banners and cheering; on its back rides Einar in his canon armour (light blue armour and helmet, black hair, blue eyes glowing slightly) holding a blue sword aloft; a forest edge and smoke of war in the distance, bright sky breaking through cloud. Painted, heroic and hopeful.",
+   "pictureRefs": ["art/source/design_refs/einar_v4_d.png"],
    "sound": { "mood": "hope returning, soaring and heroic", "length": "90 to 120 seconds", "instruments": "trumpets or horns with full choir, or a bright orchestral or early-Baroque fanfare and chorus in a licensed recording" }
   },
   {
-   "id": 13, "key": "varner_falls", "beat": "B32", "role": "defeat aftermath", "hook": "zin_varner_dead", "audience": "war_of_the_living", "owner": "Eindil's journey (events zin_eindil.97)",
+   "id": 13, "key": "varner_falls", "beat": "B32", "role": "defeat aftermath", "hook": "zin_varner_dead", "audience": "war_of_the_living", "owner": "Einar's journey (events zin_einar.97)",
    "title": "Varner Falls",
    "desc": [
     "Varner the wizard is dead. When the dead of the black north broke the southern front and the hosts of the living began to give way, the old wizard of the Magical Lands raised wards over them such as nobody living had ever seen, and held them up until there was nothing left of him to hold them with, and the living came off the field only because he stayed on it.",
@@ -215,18 +215,18 @@
    "sound": { "mood": "elegy for a protector, sorrowful and luminous", "length": "90 to 120 seconds", "instruments": "slow elegy for strings or viol consort, or a requiem movement for choir, in a licensed recording" }
   },
   {
-   "id": 14, "key": "volgan_broken", "beat": "B34", "role": "defeat aftermath", "hook": "zin_volgan_body_destroyed", "audience": "world", "news": ["zin_dominion.17"], "owner": "Volgan (modules/mech_volgan.mjs, zin_dominion.txt effects)",
-   "title": "The Body of Volgan Is Broken",
+   "id": 14, "key": "velkhar_broken", "beat": "B34", "role": "defeat aftermath", "hook": "zin_velkhar_body_destroyed", "audience": "world", "news": ["zin_dominion.17"], "owner": "Velkhar (modules/mech_velkhar.mjs, zin_dominion.txt effects)",
+   "title": "The Body of Velkhar Is Broken",
    "desc": [
-    "On the field where the hosts of the living at last stood against the Ember Lands, the body that Volgan wore when he came back out of the Void has been broken apart like a burnt log in the hand, and the Great Spirit has gone from the field.",
+    "On the field where the hosts of the living at last stood against the Ember Lands, the body that Velkhar wore when he came back out of the Void has been broken apart like a burnt log in the hand, and the Great Spirit has gone from the field.",
     "His grave-hosts fell where they stood or fled south without orders, the great ones of his court are quarrelling over what is left of his dominion, and the wardens of Mirolon have gone back to their passes to see what remains of their homes.",
-    "What remains of Volgan himself, no priest or wizard will say for certain, and the old wardens, who have been right about him before, are not yet singing the songs of victory."
+    "What remains of Velkhar himself, no priest or wizard will say for certain, and the old wardens, who have been right about him before, are not yet singing the songs of victory."
    ],
    "button": "Sing, but not too loudly.",
    "quote": "When the spirits threw him out of the world the first time, the wardens' song says, the wardens of that age danced in the passes for a week, and it is because we remember the dancing that we will not dance this time.",
    "attribution": "Song of the wardens of Mirolon",
    "picture": "A scorched battlefield under breaking storm clouds: an empty crown lies in the ash beside a torn purple cloak from which green light is fading and wisps of darkness drift away, while grave-warriors around it collapse into bones; in the background the hosts of the living stand exhausted and silent, a few wardens of Mirolon in grey looking on without celebrating. Painted, solemn, purple and green fading to grey dawn.",
-   "pictureRefs": ["art/source/design_refs/volgan_v4_b.png"],
+   "pictureRefs": ["art/source/design_refs/velkhar_v4_b.png"],
    "sound": { "mood": "a great darkness broken, solemn relief that does not trust itself", "length": "60 to 120 seconds", "instruments": "a slow hymn or chorale for choir or brass, ending unresolved, in a licensed recording" }
   },
   {
@@ -241,7 +241,7 @@
    "quote": "I have stood in the line against orcs, trolls and the walking dead, and I never minded any of them half so much as the moment that thing looked down our line and the dead on either side of it stopped moving, as if they were waiting to see what we would do.",
    "attribution": "A serjeant of the living on the northern field",
    "picture": "A battlefield in the north under a black sky: Kusven, a vast and plainly supernatural Great Spirit (the owner-chosen Kusven redesign A, K41), towers over the host of the black north, which stands straighter around him; the skeletal armoured dead (K57) in ranks at his feet; facing him across the field the banners and spears of the living, small against him, and a few Leren ships on a grey sea at the edge. No lettering, no figure of Zol. Painted, terrible and still, cold blue-grey and black.",
-   "pictureRefs": ["art/source/design_refs/kusven_v2_a.png", "art/source/design_refs/eindil_v4_d.png"],
+   "pictureRefs": ["art/source/design_refs/kusven_v2_a.png", "art/source/design_refs/einar_v4_d.png"],
    "sound": { "mood": "the world holding its breath, terror and stillness", "length": "60 to 120 seconds", "instruments": "low choir or bowed strings with sustained tension and a single great drum, or a dark sacred choral piece, in a licensed recording (music, not a drone)" }
   },
   {
@@ -271,27 +271,27 @@
    "quote": "In this year died Afrit, son of Ein, who was called the Deliverer, and the annalist, who served his Council for most of his life without knowing it, has nothing to add except that he is sorry.",
    "attribution": "The Annals of Parim",
    "picture": "The throne room of the palace of Parim after battle, shafts of dusty light through broken windows: the true form of Afrit (owner drawing, v3 C: a winged demon with a great nose) lies fallen at the foot of the throne, wings spread and broken, the light of three small broken artifacts fading on the floor around him; at the edge of the light stand the silhouettes of the heir and a ranger with a bow, not triumphant. Painted, grim and quiet.",
-   "pictureRefs": ["art/source/design_refs/afrit_true_v3_c.png", "art/source/design_refs/alleria_d.png", "art/source/design_refs/eindil_v4_d.png"],
+   "pictureRefs": ["art/source/design_refs/afrit_true_v3_c.png", "art/source/design_refs/luisa_d.png", "art/source/design_refs/einar_v4_d.png"],
    "sound": { "mood": "the fall of a false light, grave and cathartic", "length": "60 to 120 seconds", "instruments": "a solemn choral or orchestral piece that resolves, for example a Renaissance motet or a slow Baroque chorus, in a licensed recording" }
   },
   {
    "id": 18, "key": "ending_lost_cause", "beat": "B42", "role": "campaign-ending signal", "hook": "zin_ending_lost_cause", "audience": "world", "news": ["zin_world.100"], "owner": "World tension (zin_world_reach_ending; news zin_world.100)",
    "title": "A King of Aen's Line",
    "desc": [
-    "In the great hall of Parim, before the captains of every crown that fought beside him, Eindil, son of Ein, son of Aen, has been crowned King of Aenor, and the Lost Cause that a vain old king founded for his own glory has ended the age as the league of the living.",
+    "In the great hall of Parim, before the captains of every crown that fought beside him, Einar, son of Ein, son of Aen, has been crowned King of Aenor, and the Lost Cause that a vain old king founded for his own glory has ended the age as the league of the living.",
     "The Middle Lands are in ruins, the dead of the war are not yet all buried, and the new king has asked the crowns that stood with him for nothing they did not offer freely.",
     "The chroniclers have begun the last pages of the Fourth Age, and for once they find they have very little to complain about."
    ],
    "button": "Long live the king of Aen's line.",
    "quote": "And so the heir of Aen came home to Parim at the end of the Fourth Age, and the annalist, who began this book under a king he did not admire, closes it under one he does.",
    "attribution": "The Chronicle of Aoaz, Fourth Age",
-   "picture": "The great hall of Parim, scarred by war but hung with the banners of many allied crowns (men, elves, dwarves, giants): Eindil in his canon light blue armour, helmet held at his side, kneels as an old crown is set on his black hair; Alleria of Selen, captains, elven lords and a giant stand witness; light falls through high windows. Painted, solemn and hopeful, not gaudy.",
-   "pictureRefs": ["art/source/design_refs/eindil_v4_d.png", "art/source/design_refs/alleria_d.png"],
+   "picture": "The great hall of Parim, scarred by war but hung with the banners of many allied crowns (men, elves, dwarves, giants): Einar in his canon light blue armour, helmet held at his side, kneels as an old crown is set on his black hair; Luisa of Selen, captains, elven lords and a giant stand witness; light falls through high windows. Painted, solemn and hopeful, not gaudy.",
+   "pictureRefs": ["art/source/design_refs/einar_v4_d.png", "art/source/design_refs/luisa_d.png"],
    "sound": { "mood": "a hard-won coronation, majestic and deeply moving", "length": "90 to 120 seconds", "instruments": "coronation anthem for choir, organ and brass or trumpets, in a licensed recording" }
   },
   {
-   "id": 19, "key": "ending_children_of_volgan", "beat": "B43", "role": "world-end scenario", "hook": "zin_ending_children_of_volgan", "audience": "world", "news": ["zin_world.101"], "owner": "World tension (zin_world_reach_ending; news zin_world.101)",
-   "title": "Children of Volgan",
+   "id": 19, "key": "ending_children_of_velkhar", "beat": "B43", "role": "world-end scenario", "hook": "zin_ending_children_of_velkhar", "audience": "world", "news": ["zin_world.101"], "owner": "World tension (zin_world_reach_ending; news zin_world.101)",
+   "title": "Children of Velkhar",
    "desc": [
     "In this telling of the age the Great Spirit of the Ember Lands rules a ruined world. His grave-hosts stand on the plains of the Middle Lands, his client crowns kneel in their own halls and rule in his name, and the beasts of the south walk the roads where the caravans used to run.",
     "The wardens of Mirolon warned every court of Aoaz, and every court thanked them, gave them supper and sent them home, and there are very few of those courts left to be sorry."
@@ -299,8 +299,8 @@
    "button": "The wardens warned us.",
    "quote": "He never hated the kingdoms of men, the last song of the wardens says; he only waited for them to quarrel, and they never once kept him waiting long.",
    "attribution": "The last song of the wardens of Mirolon",
-   "picture": "Parim under an ember-red storm sky, its gold banners replaced by tattered purple ones; grave-warriors stand guard at the gates, kneeling kings in their own crowns line a ruined avenue, and above the palace hangs Volgan's canon form (purple cloak full of darkness, glowing green eyes, a floating crown). Painted, bleak and final.",
-   "pictureRefs": ["art/source/design_refs/volgan_v4_b.png"],
+   "picture": "Parim under an ember-red storm sky, its gold banners replaced by tattered purple ones; grave-warriors stand guard at the gates, kneeling kings in their own crowns line a ruined avenue, and above the palace hangs Velkhar's canon form (purple cloak full of darkness, glowing green eyes, a floating crown). Painted, bleak and final.",
+   "pictureRefs": ["art/source/design_refs/velkhar_v4_b.png"],
    "sound": { "mood": "the end of an age in darkness, heavy and final", "length": "90 to 120 seconds", "instruments": "a dark requiem or lament for choir and low orchestra, or a slow dirge with tolling bell, in a licensed recording" }
   },
   {
@@ -388,18 +388,18 @@
    "sound": { "mood": "an open ending, reflective and gentle", "length": "60 to 120 seconds", "instruments": "a quiet piece for lute, harp or a small consort, or a gentle pastoral, in a licensed recording" }
   },
   {
-   "id": 26, "key": "nafeher_falls", "beat": "B34 (divergence: the realm annexed with the body intact)", "role": "defeat aftermath", "hook": "zin_volgan_withdrawn_south", "audience": "world", "news": ["zin_dominion.29"], "owner": "Volgan (modules/mech_volgan.mjs, zin_dominion.txt effects: zin_volgan_withdraws_south, with news zin_dominion.29); owner answer Q-74 (K59)",
+   "id": 26, "key": "nafeher_falls", "beat": "B34 (divergence: the realm annexed with the body intact)", "role": "defeat aftermath", "hook": "zin_velkhar_withdrawn_south", "audience": "world", "news": ["zin_dominion.29"], "owner": "Velkhar (modules/mech_velkhar.mjs, zin_dominion.txt effects: zin_velkhar_withdraws_south, with news zin_dominion.29); owner answer Q-74 (K59)",
    "title": "The Fall of Nafeher",
    "desc": [
-    "Nafeher has fallen and the Dominion of the Ember Lands is broken: its grave-hosts are scattered, its sworn realms have torn up their oaths and gone their own way, and the hosts of the living stand in the hall where Volgan held his court.",
-    "Nobody, though, saw Volgan fall. The last riders out of the south say that he went down into the storms with his crown on his head, and the captains who searched the ruins found his throne cold and empty, with no body before it and no sign of where he went.",
+    "Nafeher has fallen and the Dominion of the Ember Lands is broken: its grave-hosts are scattered, its sworn realms have torn up their oaths and gone their own way, and the hosts of the living stand in the hall where Velkhar held his court.",
+    "Nobody, though, saw Velkhar fall. The last riders out of the south say that he went down into the storms with his crown on his head, and the captains who searched the ruins found his throne cold and empty, with no body before it and no sign of where he went.",
     "The wardens of Mirolon have gone back to their passes, and they have told every court that will listen that a Great Spirit who came back out of the Void once may well come back out of the storms."
    ],
    "button": "Keep a watch on the passes.",
    "quote": "The old songs said he would come back out of the Void, and he did, so you will forgive us if we keep a fire burning at the passes for as long as there is anyone left in Mirolon to tend it.",
    "attribution": "A warden of Mirolon",
    "picture": "The throne hall of Nafeher in the Ember Lands, half ruined, its roof torn open to a swirling purple and ember-red storm in which a faint green glint can just be made out; the great throne stands empty and cold, with no body and no crown before it; soldiers of the living with torches search the rubble and look up uneasily at the storm, and a grey-cloaked warden of Mirolon stands apart watching the sky. Painted, an uneasy victory, ember, purple and grey.",
-   "pictureRefs": ["art/source/design_refs/volgan_v4_b.png"],
+   "pictureRefs": ["art/source/design_refs/velkhar_v4_b.png"],
    "sound": { "mood": "an uneasy victory that does not trust itself, the enemy gone but not ended", "length": "60 to 120 seconds", "instruments": "a slow piece for low strings or a small choir that ends unresolved, or a dark folk lament with a drone instrument, in a licensed recording" }
   },
   {
@@ -413,18 +413,18 @@
    "button": "Keep the light burning.",
    "quote": "My father carried peat up to the castle every winter of his life, and the old lord thanked him every time, very gravely, as if a sack of peat were a great gift, and I believe now that to him it was.",
    "attribution": "A peat-cutter of Yeldenne",
-   "picture": "The high hall of the Castle of Yeldenne in the far north, cold blue light through tall windows over snow: on the great stone high seat only a drift of grey dust and the faint shape where someone sat; before it stands the heir of Aen (Eindil v4 D: light blue armour, black hair, blue eyes faintly glowing), a blue sword at his side and a softly glowing crystal held in his hand. Horos is not shown as a figure (K56: story only); his absence is the subject. Painted, hushed and holy, blue and silver.",
-   "pictureRefs": ["art/source/design_refs/eindil_v4_d.png"],
+   "picture": "The high hall of the Castle of Yeldenne in the far north, cold blue light through tall windows over snow: on the great stone high seat only a drift of grey dust and the faint shape where someone sat; before it stands the heir of Aen (Einar v4 D: light blue armour, black hair, blue eyes faintly glowing), a blue sword at his side and a softly glowing crystal held in his hand. Horos is not shown as a figure (K56: story only); his absence is the subject. Painted, hushed and holy, blue and silver.",
+   "pictureRefs": ["art/source/design_refs/einar_v4_d.png"],
    "sound": { "mood": "the passing of an ancient guardian, hushed and holy", "length": "60 to 120 seconds", "instruments": "a slow sacred piece for small choir or for viol consort and organ, in a licensed recording" },
    "report": { "title": "Lights at Yeldenne", "picture": "GFX_zin_evt_cold_shore", "desc": "Carters coming down from the far north say that something has happened at the old castle above Yeldenne: the lights in its high windows went out one night, and the townsfolk have gone about with long faces ever since and will not say why.", "button": "The north keeps its secrets." }
   },
   {
-   "id": 28, "key": "mirolon_falls", "beat": "B22", "role": "escalation", "hook": "zin_mirolon_fallen", "audience": "southern_front", "news": ["zin_dominion.11"], "owner": "Volgan (modules/mech_volgan.mjs, zin_dominion.txt effects; zin_dominion.11, .24); owner answer K60",
+   "id": 28, "key": "mirolon_falls", "beat": "B22", "role": "escalation", "hook": "zin_mirolon_fallen", "audience": "southern_front", "news": ["zin_dominion.11"], "owner": "Velkhar (modules/mech_velkhar.mjs, zin_dominion.txt effects; zin_dominion.11, .24); owner answer K60",
    "title": "The Passes of Mirolon Fall",
    "desc": [
     "The passes of Mirolon have fallen. Out of the storms of the Ember Lands came grave-hosts, ogre clans and worse, and the wardens who had held the mountain roads against the south for longer than any kingdom of men has kept records were driven from their towers one by one.",
     "The court of Mirolon has gone into exile with the few banners it could save, and its envoys, who spent years warning every crown of Aoaz that this day would come, are knocking at the same doors again to say that it has.",
-    "The envoys say that Volgan himself leads the southern hosts, though there are still courts that would rather not believe it, and the scouts who got out say the hosts are camped in the passes and show no sign of going home."
+    "The envoys say that Velkhar himself leads the southern hosts, though there are still courts that would rather not believe it, and the scouts who got out say the hosts are camped in the passes and show no sign of going home."
    ],
    "button": "Give the envoys a seat by the fire.",
    "quote": "We held the high gate for nine days on half rations, and on the tenth the captain told us to go down the back road and tell the world, so here I am telling you, and I would be grateful if you listened faster than the last court did.",
@@ -451,37 +451,37 @@
    "report": { "title": "Trouble across the Rift", "picture": "GFX_zin_evt_eastern_court", "desc": "Traders back from the East say that the eastern crowns have taken an army over the great rift into the elves' forests, and that the caravans are waiting at the wells until they know who holds the roads.", "button": "Keep the caravans at the wells." }
   },
   {
-   "id": 30, "key": "black_compact", "beat": "B31", "role": "escalation", "hook": "zin_black_compact", "audience": "dark_alliance", "owner": "Zol's Mistake and Volgan (events zin_mistake_war.txt; offered by zin_dominion.14); owner answer K60",
+   "id": 30, "key": "black_compact", "beat": "B31", "role": "escalation", "hook": "zin_black_compact", "audience": "dark_alliance", "owner": "Zol's Mistake and Velkhar (events zin_mistake_war.txt; offered by zin_dominion.14); owner answer K60",
    "title": "The Black Compact",
    "desc": [
-    "The hosts of the Ember Lands and the dead of the black north, who spent the first years of the war fighting each other as readily as anyone else, have stopped, and scouts on both fronts tell the same story of southern grave-hosts and northern dead marching on the same roads and turning together towards the Host of Eindil.",
-    "Nobody has seen a treaty, and the priests say there could be none, since the dead keep no oaths; the wardens of Mirolon, who know Volgan better than anyone, say only that he has never minded what kind of ally he had, so long as it was pointed the right way.",
+    "The hosts of the Ember Lands and the dead of the black north, who spent the first years of the war fighting each other as readily as anyone else, have stopped, and scouts on both fronts tell the same story of southern grave-hosts and northern dead marching on the same roads and turning together towards the Host of Einar.",
+    "Nobody has seen a treaty, and the priests say there could be none, since the dead keep no oaths; the wardens of Mirolon, who know Velkhar better than anyone, say only that he has never minded what kind of ally he had, so long as it was pointed the right way.",
     "Across Aoaz the crowns of the living have begun counting their friends again."
    ],
    "button": "Then the living must stand together.",
    "quote": "The south lot and the north lot used to fight each other over the same graveyard while we cheered them on from the hill, and I want you to know that I miss those days very much.",
-   "attribution": "A serjeant of the Host of Eindil",
-   "picture": "A dark plain at dusk under a split sky, ember-red to the south and black to the north: a column of Volgan's grave-warriors and ogres meets a column of the skeletal armoured dead of the black north (K57), and the two merge into one host marching the same way; scouts of the living watch from a ridge in the foreground. No figure of Zol and no figure of Volgan. Painted, ominous and still.",
+   "attribution": "A serjeant of the Host of Einar",
+   "picture": "A dark plain at dusk under a split sky, ember-red to the south and black to the north: a column of Velkhar's grave-warriors and ogres meets a column of the skeletal armoured dead of the black north (K57), and the two merge into one host marching the same way; scouts of the living watch from a ridge in the foreground. No figure of Zol and no figure of Velkhar. Painted, ominous and still.",
    "pictureRefs": [],
    "sound": { "mood": "two darknesses becoming one, ominous and heavy", "length": "60 to 120 seconds", "instruments": "a dark march for low brass and drums, or a heavy choral piece in a minor key, in a licensed recording" }
   },
   {
-   "id": 31, "key": "the_cliff", "beat": "B39", "role": "escalation", "hook": "zin_eindil_cast_down", "audience": "afrit_war", "owner": "Eindil's journey (events zin_eindil.txt, zin_eindil.110; zin_afrit.61, .62); owner answer K60",
+   "id": 31, "key": "the_cliff", "beat": "B39", "role": "escalation", "hook": "zin_einar_cast_down", "audience": "afrit_war", "owner": "Einar's journey (events zin_einar.txt, zin_einar.110; zin_afrit.61, .62); owner answer K60",
    "title": "The Cliff",
    "desc": [
     "Afrit has come back out of the East with an army, and the heir of Aen, who went out to meet him, has not come back. The few who were near say that the two of them met on the heights, that the heir was struck down and thrown from the cliff, and that nobody has found him since.",
     "Afrit's heralds are already riding to every court to say that the heir is dead and that the war of the living is over.",
-    "The Host of Eindil has not broken up, though it does not know what it is waiting for, and in the camps the old soldiers say they will believe the heir is dead when they have seen the body."
+    "The Host of Einar has not broken up, though it does not know what it is waiting for, and in the camps the old soldiers say they will believe the heir is dead when they have seen the body."
    ],
    "button": "Show us the body.",
    "quote": "I have heard the heir declared dead twice in this war already, and both times he turned up for supper, so you will excuse me if I keep his place at the fire a while longer.",
-   "attribution": "A cook of the Host of Eindil",
+   "attribution": "A cook of the Host of Einar",
    "picture": "A windswept clifftop at dusk above a misty gorge: a dented light blue helmet lies near the broken edge, and a tall winged dark figure (Afrit's true form, v3 C) turns away from the edge with his back to the viewer; storm clouds and the far banners of two armies below. No body is shown. Painted, shocking and grim, cold blue and black.",
-   "pictureRefs": ["art/source/design_refs/afrit_true_v3_c.png", "art/source/design_refs/eindil_v4_d.png"],
+   "pictureRefs": ["art/source/design_refs/afrit_true_v3_c.png", "art/source/design_refs/einar_v4_d.png"],
    "sound": { "mood": "shock and grief with a held breath of hope", "length": "60 to 120 seconds", "instruments": "a lament for strings or voice that ends on an open, unresolved chord, in a licensed recording" }
   },
   {
-   "id": 32, "key": "without_the_heir", "beat": "divergence (zin_eindil_lost)", "role": "defeat aftermath", "hook": "zin_eindil_lost", "audience": "war_of_the_living", "news": ["zin_eindil.140"], "owner": "Eindil's journey (zin_eindil_lost; news zin_eindil.140, then zin_ending.80); owner answer K60",
+   "id": 32, "key": "without_the_heir", "beat": "divergence (zin_einar_lost)", "role": "defeat aftermath", "hook": "zin_einar_lost", "audience": "war_of_the_living", "news": ["zin_einar.140"], "owner": "Einar's journey (zin_einar_lost; news zin_einar.140, then zin_ending.80); owner answer K60",
    "title": "Without the Heir",
    "desc": [
     "In this telling of the age the heir of Aen does not come back. Whatever happened to him, and the soldiers of his Host tell it a dozen different ways, he is gone out of the war, and the league that gathered round him must decide whether it can stand without him.",

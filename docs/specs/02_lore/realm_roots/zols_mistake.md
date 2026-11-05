@@ -22,7 +22,7 @@ What K67 adds is the sign's story, so that the flag designers draw the rings as 
 
 ## Roots (P)
 
-**Who came first.** Zol, the Old God of Death, came to the black north long before Aen and Volgan, and the land was already black rock, ash and black frost (E).
+**Who came first.** Zol, the Old God of Death, came to the black north long before Aen and Velkhar, and the land was already black rock, ash and black frost (E).
 No people of men lived on the mainland in any memory (E for the chronicles, P as the roots' reading), so the realm has no founder, no first king, no oath and no tongue of its own.
 The oldest sea-words of the north-west, older than any chart, have a word for the black coast that means only "the shore from which nothing comes back" (P); the word stays untranslated into any fallen realm's name.
 

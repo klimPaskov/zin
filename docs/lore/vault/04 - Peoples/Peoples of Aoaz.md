@@ -12,7 +12,7 @@ The snapshot divides ZIN's non-spirit inhabitants into immortal **Great Folk** a
 
 - **Elves:** peaceful democratic elves of the **Magical Forest**, the **Sunhot elves** of the Lands of the Sun (over three metres tall, among the strongest and most peaceful), **Gala elves**, and **God Forest Keepers**.
 - **Angels:** immortal Great Folk. Their history is not yet written.
-- **Demons:** corrupted angels, according to the existing order-of-beings account. Includes **Shachihata** (huge, powerful, and rare), **Netherborn** (serving [[Volgan]]), and [[Afrit]]'s demons. Whether all named demonic peoples share a specific corruption event is unknown. The [[King of Demons]] has his seat in the [[Nether]]; his original name is not chosen yet.
+- **Demons:** corrupted angels, according to the existing order-of-beings account. Includes **Shachihata** (huge, powerful, and rare), **Netherborn** (serving [[Velkhar]]), and [[Afrit]]'s demons. Whether all named demonic peoples share a specific corruption event is unknown. The [[King of Demons]] has his seat in the [[Nether]]; his original name is not chosen yet.
 
 ## Devils
 
@@ -46,13 +46,13 @@ The snapshot divides ZIN's non-spirit inhabitants into immortal **Great Folk** a
 
 **Caution:** The snapshot explicitly classifies men and dwarves, elves, angels, and demons, and the owner has since classified devils as corrupted Lesser Spirits, but the lore does not settle the formal rank, mortality, or origin of every other listed people. Do not infer missing taxonomy from their names.
 
-See also [[Spirits and Their Ranks]], [[Aoaz and Its Regions]], [[Volgans Ember Lands]]. The deep past of the peoples: the dwarves' realm of the Stone Road is [[Gromatrak, the Stone Road]], the Tritonic chart-islanders' league is [[Margorodai, the Sea-Roads]], and the Boreal peoples descend from [[Heulufaenn, the Sunfields]] (owner-adopted, 25 October 2026, decision K64).
+See also [[Spirits and Their Ranks]], [[Aoaz and Its Regions]], [[Velkhars Ember Lands]]. The deep past of the peoples: the dwarves' realm of the Stone Road is [[Gromatrak, the Stone Road]], the Tritonic chart-islanders' league is [[Margorodai, the Sea-Roads]], and the Boreal peoples descend from [[Heulufaenn, the Sunfields]] (owner-adopted, 25 October 2026, decision K64).
 
 ## First Age ethnic and political history
 
 **Established additions:** Men lived for thousands of years before Aen. The early stronger men were more gifted in magic and longer-lived than later generations. [[Aen]] was a uniquely fatherless, magically born human whose bloodline became the highest royal line. During the First Age, elves of the Magical Lands and the **Gala elves** from the Lands of the Sun under **[[Lorien]]** took part in the Grand Alliance. Dwarves, giants, spirits, island peoples, western kingdoms, and some independent Dark Lands forces also joined.
 
-Volgan's army contained **corrupted elves**, allied men from eastern and southern lands, demons, devils, monsters, Great Spirits, dragons, and [[Damned Spirits]]. These facts do not mean all members of any people served Volgan.
+Velkhar's army contained **corrupted elves**, allied men from eastern and southern lands, demons, devils, monsters, Great Spirits, dragons, and [[Damned Spirits]]. These facts do not mean all members of any people served Velkhar.
 
 **Open:** Gala elves and Sunhot elves both appear in the source lore. Their exact relationship is not yet specified.
 

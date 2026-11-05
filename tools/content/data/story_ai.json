@@ -12,7 +12,7 @@
   "lerendor": { "realm": "Lerendor", "rule": { "kind": "branch", "power": "leren", "historical": "zin_rules_ai_branch_leren_historical" },
    "research": { "zin_cat_warships": 1.4, "zin_cat_galleys": 1.3, "zin_cat_beacons": 1.2 },
    "ideas": { "export_focus": 15, "partial_economic_mobilisation": 10 } },
-  "volgan": { "realm": "Puvulan", "rule": { "kind": "dark" },
+  "velkhar": { "realm": "Puvulan", "rule": { "kind": "dark" },
    "research": { "zin_cat_dark_rites": 1.8, "zin_cat_siege": 1.3, "zin_cat_camp": 1.2 },
    "ideas": { "war_economy": 20, "extensive_conscription": 15, "closed_economy": 10 } },
   "zol": { "realm": "Zol's Mistake", "rule": { "kind": "dark" },
@@ -47,7 +47,7 @@
    "ideas": { "partial_economic_mobilisation": 15, "limited_conscription": 15 } }
  },
  "historicalChecks": {
-  "true": ["zin_rules_is_historical", "zin_cold_historical", "zin_west_historical", "zin_eindil_historical", "zin_zol_ai_route_appointed", "zin_zol_ai_keeps_history", "zin_rules_ai_branch_goldoroth_independent"],
+  "true": ["zin_rules_is_historical", "zin_cold_historical", "zin_west_historical", "zin_einar_historical", "zin_zol_ai_route_appointed", "zin_zol_ai_keeps_history", "zin_rules_ai_branch_goldoroth_independent"],
   "truePattern": "^zin_rules_ai_branch_[a-z]+_historical$"
  },
  "tiers": {
@@ -61,7 +61,7 @@
   { "effect": "zin_afrit_ui_refresh", "when": "zin_afrit_is_hub" },
   { "effect": "zin_zol_ui_refresh", "when": "zin_is_zol" },
   { "effect": "zin_leren_ui_refresh", "when": "zin_is_lerendor" },
-  { "effect": "zin_dominion_ui_refresh_volgan", "when": "zin_is_volgan" },
+  { "effect": "zin_dominion_ui_refresh_velkhar", "when": "zin_is_velkhar" },
   { "effect": "zin_dominion_ui_refresh_mirolon", "when": "zin_is_mirolon" },
   { "effect": "zin_aoaz_bar_refresh", "when": "zin_aoaz_bar_shown" }
  ],

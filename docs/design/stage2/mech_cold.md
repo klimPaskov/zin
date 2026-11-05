@@ -47,10 +47,10 @@ Global variables: `zin_cold_winter`, `zin_cold_march_winner`, `zin_cold_invader`
 
 | Owner | Spec | Names |
 | --- | --- | --- |
-| key-sites table, `modules/sites.mjs` (not written yet; inert stubs under I9 until then) | `01_map/02_key_sites.md` | `zin_is_region_cold_lands`, `zin_is_region_far_northwest`, `zin_is_site_yeldenne`, `zin_is_site_isengard_march`, `zin_is_site_eindil_ice`, `zin_is_site_parim` |
+| key-sites table, `modules/sites.mjs` (not written yet; inert stubs under I9 until then) | `01_map/02_key_sites.md` | `zin_is_region_cold_lands`, `zin_is_region_far_northwest`, `zin_is_site_yeldenne`, `zin_is_site_isengard_march`, `zin_is_site_einar_ice`, `zin_is_site_parim` |
 | foundation rules, `modules/rules.mjs` (exists) | `00_foundation/05_defines_and_rules.md` | `zin_rules_is_historical`, `zin_rules_ai_branch_cold_historical`, `global.zin_story_pace`, the rule `zin_rule_cold_isengard` |
 | western crossing, `modules/mech_crossing.mjs` (exists) | `04_mechanics/western_crossing.md` | `zin_west_add_fleet`; global flags `zin_west_council`, `zin_west_route_divided`, `_crossing`, `_relief`, `_hold`; `global.zin_west_convener` |
-| Eindil journey, `modules/mech_eindil*.mjs` (exists) | `04_mechanics/eindil_journey.md` | `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_join_coalition` |
+| Einar journey, `modules/mech_einar*.mjs` (exists) | `04_mechanics/einar_journey.md` | `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_join_coalition` |
 | Yeldenne and Glo, `modules/mech_yeldenne.mjs` (exists) | `04_mechanics/yeldenne_and_glo.md` | `zin_yeldenne_add_wards`, `zin_horos_dead`, `zin_yeldenne_forewarned` (set here), `zin_glo_petitioned` |
 | Afrit, `modules/mech_afrit.mjs` (exists) | `04_mechanics/afrit_hidden_council.md` | `zin_afrit_at_yeldenne` |
 | world systems (not written yet) | `04_mechanics/04_magic_and_world_systems.md` | `global.zin_gathering_dark` (no module sets it today) |

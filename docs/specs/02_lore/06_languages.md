@@ -59,7 +59,7 @@ A sample correspondence set, the Ainic family (Old Ainic / Aenoran / Leren / Don
 | Leren (`leren`) | Leren | ainic | living | Leren of the Strait; Free Crowns of the North; Marchers of Molot | Leren strokes | mod-head, closed | 81 | 60 | 6000 / 6000 |
 | Dondric (`dondric`) | Dondric | ainic | living | Dondor Brutes; Blackton freeholders | Notched marks | mod-head, closed | 78 | 60 | 4010 / 4141 |
 | Mirolic (`mirolic`) | Mirolic | ainic | living | Mirolonese wardens; Ember Lands freeholds | Common hand with warden marks | mod-head, closed | 79 | 60 | 4664 / 6000 |
-| Rite-Tongue (`grave_rite`) | Rite-Tongue | ainic | liturgical | necromantic orders of Volgan; officers of the grave hosts (titles only) | Ash script | mod-head, closed | 85 | 60 | 3572 / 491 |
+| Rite-Tongue (`grave_rite`) | Rite-Tongue | ainic | liturgical | necromantic orders of Velkhar; officers of the grave hosts (titles only) | Ash script | mod-head, closed | 85 | 60 | 3572 / 491 |
 | Coldic (`coldic`) | Koldic | boreal | living | Coldor Winter-Crown folk; Ice clans; Isengard warlords; Windwaith seafarers | Frost-runes | mod-head, closed | 79 | 60 | 5739 / 6000 |
 | Gunwaithic (`gunwaithic`) | Gunwaithic | boreal | living | Gunwaith clans; Girdon wardens; Western guildmen; Buldor companies | Clan-ogham | head-mod, hyphen | 81 | 60 | 4454 / 5902 |
 | Tritonic (`tritonic`) | Tritonic | boreal | living | Triton chart-islanders; Triton corsairs | Chart-hand | mod-head, closed | 84 | 60 | 4013 / 6000 |
@@ -120,7 +120,7 @@ The speech of the First Men. Nobody speaks it now. It is kept for royal names, l
 | Women: stems | ara, sael, nai, lyr, wen, sele, isa, vael, mael, ail |
 | Women: endings | a, ia, ei, ae, ethe, in |
 | Houses (none) | none |
-| Patronymic | dil. Given name + dil + the parent's name: Eindil is "child of Ein" (P reading). |
+| Patronymic | dil. Given name + dil + the parent's name: Einar is "child of Ein" (P reading). |
 | Epithets | dran "the old"; lor "the bright"; mas "the great"; sael "the holy"; kaur "the dark"; tir "the small" |
 | Titles | ruler_m: ar; ruler_f: ara; lord: thel; warden: gera; first: aen |
 | Notes | Regnal names are built from a stem and a royal ending and always take a number in Aenoran use. |
@@ -327,9 +327,9 @@ The liquid speech of the lake-country of the Ember Lands: a southern daughter of
 
 ### 3.6 Rite-Tongue (`grave_rite`)
 
-*Family:* ainic, daughter of ainic. *Status:* liturgical. *Spoken by:* necromantic orders of Volgan; officers of the grave hosts (titles only). *Script:* Ash script, thin straight strokes burned or scratched into bone, slate and lead tablets; no curves.
+*Family:* ainic, daughter of ainic. *Status:* liturgical. *Spoken by:* necromantic orders of Velkhar; officers of the grave hosts (titles only). *Script:* Ash script, thin straight strokes burned or scratched into bone, slate and lead tablets; no curves.
 
-The ritual speech of the necromantic orders of Volgan and, in memory, of Elzon's Order. It is Old Ainic funeral formulas bent into a cold, fixed form. The dead do not speak it: they speak the tongue they spoke alive. Offices, binding-names and gate-names are written in it.
+The ritual speech of the necromantic orders of Velkhar and, in memory, of Elzon's Order. It is Old Ainic funeral formulas bent into a cold, fixed form. The dead do not speak it: they speak the tongue they spoke alive. Offices, binding-names and gate-names are written in it.
 
 | Sound | |
 | --- | --- |
@@ -1287,7 +1287,7 @@ Every draw uses `rng("zin-names:" + kind + ":" + entityId)` (the builder's seede
 
 ### The banned-name filter
 
-- Substrings from `names.mjs` `BANNED`: rush, klinti, sunhot, kusven, zol, volgan, afrit, hell, dead, death, devil, demon, god, sex, ass, tit, cum, dick, cock, kill, rape, slut, piss, shit, fuck, nazi. This spec adds: cunt, twat, whore, bitch, fagg, nigg, spic, kike, chink, anus, arse, boob, porn, turd, crap, damn, hitler, satan, jesus, christ, allah, zeus, gandalf, frodo, sauron, mordor.
+- Substrings from `names.mjs` `BANNED`: rush, klinti, sunhot, kusven, zol, velkhar, afrit, hell, dead, death, devil, demon, god, sex, ass, tit, cum, dick, cock, kill, rape, slut, piss, shit, fuck, nazi. This spec adds: cunt, twat, whore, bitch, fagg, nigg, spic, kike, chink, anus, arse, boob, porn, turd, crap, damn, hitler, satan, jesus, christ, allah, zeus, gandalf, frodo, sauron, mordor.
 - Whole words from `generator.modern_blocklist` (about 140 modern first names and everyday words such as Mark, Maria, Sara, taxi, pizza).
 - Established names are **exempt** from the substring filter (Titanos contains "tit"; Pornivior contains "porn"; Hellekton contains "hell"). The filter applies to generated names only.
 - The **do-not-generate list**: the Golden King, the King of Demons, the administrator of Zol's Mistake, the name of Roka's people, the dwarves, the angels, any New God other than Glernaen. These have no entry in any language.
@@ -1356,10 +1356,10 @@ The vault's names are used exactly as given. This table says which language each
 
 | Name | Kind | Language | Note |
 | --- | --- | --- | --- |
-| Aen, Ein, Eindil, Afrit, Ainu | Persons, people | Old Ainic | *Eindil* can be read "child of Ein" with the Ainic patronymic -dil [P]. What "Ainu" means stays open [O] |
+| Aen, Ein, Einar, Afrit, Ainu | Persons, people | Old Ainic | *Einar* can be read "child of Ein" with the Ainic patronymic -dil [P]. What "Ainu" means stays open [O] |
 | Aenor | Realm | Old Ainic or Aenoran | The reading *Aen + -or* is possible; whether Aenor is named for Aen stays open [O] |
 | Edran, Harion, Merovan, Sevrin, Aurevan | Persons | Aenoran | Aurevan carries an Ainic royal ending [P] |
-| Alleria, Seron, Arelon | Persons | Aenoran (Selen ranger dialect) | |
+| Luisa, Seron, Arelon | Persons | Aenoran (Selen ranger dialect) | |
 | Lorien | Person | Galic | |
 | Sirael, Tavriel, Vareth | Persons | Sylvan | |
 | Taryn | Person | Gunwaithic | |
@@ -1367,7 +1367,7 @@ The vault's names are used exactly as given. This table says which language each
 | Rovek | Person | Dondric | |
 | Avarin | Person | Leren | |
 | Brunek | Person | none | The dwarves have no homeland or language [O] |
-| Elzon, Volgan, Zol, Horos, Varner, Golbran, Agon, Roka, Ithren, Maerul | Spirits, gods, great beings | **Elder names** | The names of Great Spirits, Lesser Spirits, Old Gods and demons are older than any mortal language. They belong to no language, are kept as given and are never built by the generator |
+| Elzon, Velkhar, Zol, Horos, Varner, Golbran, Agon, Roka, Ithren, Maerul | Spirits, gods, great beings | **Elder names** | The names of Great Spirits, Lesser Spirits, Old Gods and demons are older than any mortal language. They belong to no language, are kept as given and are never built by the generator |
 | Glernaen | New God | Elder names | The only New God named [E] |
 | Parim, Selen, Hunhun, Konori, Herez, Asgard | Places | Aenoran | *Parim* "lake-place", *Selen* "forest-dwellers", *Hunhun* "many horses" [P readings] |
 | Kilinti | Place | Long Speech | |
@@ -1416,7 +1416,7 @@ The geography model ([05_geography_model.md](../01_map/05_geography_model.md)) a
 - **Chart forms.** For any people named by Aenor's First Age charts, the country name uses the chart ending (*-dor*, *-waith*) and the people's own name appears only in Chronicle entries and loading tips.
 - **Gala and the Sunhot realms** never share a name stem: Gala names use Galic, Sunhot names use Sunhot, so that no text implies kinship.
 - **Zol's Mistake** has no language. Settlements there keep drawn names, and host ordinals are numbers.
-- **The dead of Volgan** use the Rite-Tongue for offices and gates only.
+- **The dead of Velkhar** use the Rite-Tongue for offices and gates only.
 
 ## 9. Replacing `names.mjs`
 

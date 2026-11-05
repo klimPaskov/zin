@@ -18,7 +18,7 @@ Replace the 1936 industrial economy with an Aoaz economy that a player reads at 
 - Cities grew around the Great Lake, ports expanded, and Aenor traded with the North Lands, West Lands, the islands, the Magical Lands and the eastern states (*The Fourth Age of Aoaz*, prologue).
 - The Golden King hoards treasure, sells offices, rewards flatterers and spends on his own grandeur. Strong institutions keep the kingdom running (*Golden King*).
 - Afrit's Hidden Council uses religious institutions, relief networks, foreign envoys and commercial connections (*Afrit's Hidden Council*).
-- The Ember Lands are hot and storm-girt; Zol's Mistake is a barren, sparsely peopled wasteland; dragons come from Dragon Mountain (*Volgan's Ember Lands*, *Zol's Mistake*, *Peoples of Aoaz*).
+- The Ember Lands are hot and storm-girt; Zol's Mistake is a barren, sparsely peopled wasteland; dragons come from Dragon Mountain (*Velkhar's Ember Lands*, *Zol's Mistake*, *Peoples of Aoaz*).
 
 **Proposed in the vault** (*Fourth Age Chronology*, *The Campaign of 4A 1748*): the Great Lake ports rebuilt 4A 40–120; the East Lands caravan roads that made Noris and Stabilo rich (4A 600–780); the Triton islanders' charts of the Pupor Ocean (4A 702); Gunwaith and Girdon courting Aenoran gold (4A 1702); the Golden Court as a palace district where offices are bought (4A 1733); the Houses of the First Light keeping grain stores; the East Lands as Aoaz's richest and most divided region.
 
@@ -157,7 +157,7 @@ Design targets for the state pass. The countries and states spec requires Aenor 
 | Stabilo | 14 | 7 | 3 | Gold, Stone | |
 | Goldoroth | 5 | 7 | 0 | Iron, Stone | |
 | Dondor | 3 | 2 | 1 | Iron | One state |
-| Volgan | 6 | 14 | 1 | Essence, Iron, Stone | Quietly armed; hidden by the Veil of Storms ([Volgan](../04_mechanics/volgan_southern_dominion.md)) |
+| Velkhar | 6 | 14 | 1 | Essence, Iron, Stone | Quietly armed; hidden by the Veil of Storms ([Velkhar](../04_mechanics/velkhar_southern_dominion.md)) |
 | Mirolon | 5 | 5 | 1 | Iron, Grain | |
 | Gunwaith | 7 | 4 | 2 | Horses, Timber | |
 | Magical Forest | 9 | 4 | 0 | Essence, Timber | |
@@ -179,7 +179,7 @@ Stage 2 replaces the vanilla organisations, which name vanilla tags and equipmen
 | `zin_workshop_engineers`: The Engineers' Lodge | catapults, trebuchets, ballistae, scorpions | men, elves, sun_elves, orcs, giants |
 | `zin_workshop_wardsmiths`: The Wardsmiths | wards | men, elves (after their ward techs) |
 | `zin_workshop_shipwrights`: The Shipwrights' Guild | hulls | every coastal country |
-| `zin_workshop_dark_forges`: The Grave-Forges | grave and nether arms | Volgan, demons |
+| `zin_workshop_dark_forges`: The Grave-Forges | grave and nether arms | Velkhar, demons |
 
 Policies (`common/military_industrial_organization/policies`) are three ZIN policies of the generic kind: **Guild Charters** (cost), **Master's Marks** (reliability), **Royal Orders** (production speed). `ai_bonus_weights` gives each workshop a flat AI weight of 1 and the people's main arms workshop 2.
 

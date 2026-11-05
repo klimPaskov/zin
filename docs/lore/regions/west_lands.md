@@ -35,7 +35,7 @@ Cool temperate and wet, with mild summers and cold wet winters; snow only near t
 - **Rivers:** the drawn **Kulolo River** (`river_kulolo`), between the Bolpor and Boldor ranges, ending in the Ilurdor lagoon, the line between Girdon and Saopon; the proposed **Grey River** (`river_grey`), the border of Gunwyn and Girdon, crossed at the proposed **Grey Ford** (`pass_grey_ford`) where the Neck Road meets the Kulolo road; the proposed **Ronbo Water** (`river_hky`) to the Kradlon Ocean [GM].
 - **Lakes called seas:** the drawn **Ergo Sea** (`lake_ergo_sea`), an inland lake of the Girdon highlands fed by the Kulolo, and the drawn **Ilurdor Sea** (`lake_ilurdor`), a lagoon at the Kulolo's mouth [GM]. The West calls any water too wide to shout across a "sea" (proposed usage), which is why the drawn names are kept.
 - **Marsh:** the drawn **Papz Swamp** (`marsh_papz`, reading uncertain) on the Corogon Peninsula and the proposed **Kulolo Fen** (`marsh_kulolo_fen`) [GM].
-- **Seas, one name each:** the **Blue Sea** (`sea_blue_sea`) between the West's east coast and the central sea; the **Crown Sea** (`sea_crown_ocean`, proposed name for the wide central sea, drawn "Rush Ocean", superseded); the **Kradlon Ocean** (`sea_kradlon_ocean`) in the bay between the Kradlon and Corogon peninsulas and south of it; the **Norrai Ocean** (`sea_tritons_ocean`, former label Triton's Ocean, a name of Greek myth [OD]) to the north-west [GM]. The model also proposes a **Bay of Kradlon** (`bay_kradlon`) for "the drawn Kradlon Ocean": the same water named twice. Proposed: keep the drawn Kradlon Ocean and drop the Bay of Kradlon.
+- **Seas, one name each:** the **Blue Sea** (`sea_blue_sea`) between the West's east coast and the central sea; the **Crown Sea** (`sea_crown_ocean`, proposed name for the wide central sea, drawn "Crown Sea", superseded); the **Kradlon Ocean** (`sea_kradlon_ocean`) in the bay between the Kradlon and Corogon peninsulas and south of it; the **Norrai Ocean** (`sea_tritons_ocean`, former label Triton's Ocean, a name of Greek myth [OD]) to the north-west [GM]. The model also proposes a **Bay of Kradlon** (`bay_kradlon`) for "the drawn Kradlon Ocean": the same water named twice. Proposed: keep the drawn Kradlon Ocean and drop the Bay of Kradlon.
 - **Strait:** the proposed **Corogon Narrows** (`strait_corogon`) between the Corogon and Varnondor peninsulas, about 40 pixels across [GM].
 
 ### Hazards
@@ -86,7 +86,7 @@ Other livelihoods: cattle and wool on the downs; cloth, dye (Sarudon), glass, bo
 
 ## 5. Institutions and political forms
 
-- **Clan kingship** (Gunwyn, Werlendor, Thenon; proposed [WB §3.1]): a king acclaimed at a standing stone and bound by the **Lawspeaker**, judge and priest at once; the clan chiefs hold the real power; inheritance by the clan moot among the king's kin; oath-law and wergild. The Lawspeaker's law is the one Eindil submits to in Gunwyn (proposed episode [V: Fourth Age Chronology §V]).
+- **Clan kingship** (Gunwyn, Werlendor, Thenon; proposed [WB §3.1]): a king acclaimed at a standing stone and bound by the **Lawspeaker**, judge and priest at once; the clan chiefs hold the real power; inheritance by the clan moot among the king's kin; oath-law and wergild. The Lawspeaker's law is the one Einar submits to in Gunwyn (proposed episode [V: Fourth Age Chronology §V]).
 - **The river wardens** (Girdon, Wennarith; proposed [WB §3.1]): a Warden-Speaker chosen by the ford-wardens, who are magistrates; land held by ford-share; a river-court.
 - **Guild leagues** (Kradlon, Saopon) and **the consulate of Corogon** (proposed [WB §3.1; FT regional_corogon]): guild councils elect a First Guildsman or Consul; law is the guild book.
 - **The Buldor companies** (proposed [WB §3.1]): company-lords elect a Captain-General; law is the contract-book; a fallen banner ends a company.
@@ -139,11 +139,11 @@ Other livelihoods: cattle and wool on the downs; cloth, dye (Sarudon), glass, bo
 | 4A 1702 | proposed | The Gunwyn–Girdon wars divide the West; each side courts Aenoran gold and resents it [V: Fourth Age Chronology §III]; Buldor's gunners serve both. |
 | 4A 1745 | proposed | Gunwyn and Girdon sign the **Truce of the Grey Ford** after half a century of war [V: Fourth Age Chronology §IV]. |
 | 4A 1748 | established start, proposed date | The West is divided and at peace; the truce holds [V: The Campaign of 4A 1748]. |
-| 4A 1749 to 1750 | established events, proposed dates and places | Eindil comes south with western travellers; at the **Bridge of the Three Oaths**, **Girdon's Winter Ford** and in **Gunwyn** he keeps the peace (proposed episodes); when the truce breaks, one western confederation makes him its temporary war-king, and he makes peace and lays the title down [V: The Fourth Age of Aoaz; V: Fourth Age Canon Register]. |
-| 4A 1751 | established event, proposed date | Eindil's ship for Aenor is driven south by storms to the Islands of the South [V: Fourth Age Chronology §V]. |
+| 4A 1749 to 1750 | established events, proposed dates and places | Einar comes south with western travellers; at the **Bridge of the Three Oaths**, **Girdon's Winter Ford** and in **Gunwyn** he keeps the peace (proposed episodes); when the truce breaks, one western confederation makes him its temporary war-king, and he makes peace and lays the title down [V: The Fourth Age of Aoaz; V: Fourth Age Canon Register]. |
+| 4A 1751 | established event, proposed date | Einar's ship for Aenor is driven south by storms to the Islands of the South [V: Fourth Age Chronology §V]. |
 | 4A 1755 | established event, proposed date | **The Western Crossing:** western fleets cross the enlarged central ocean; some kings seek revenge for ancient conquests, others want the capital before a weakened Aenor can threaten them again [V: The Fourth Age of Aoaz §IX]. |
 | 4A 1756 | established event, proposed date | Western armies occupy Parim [V: War of the Last Crowns]. |
-| 4A 1756 to 1757 | established | Zol's dead and Volgan make the occupation impossible; the western fleet evacuates; some soldiers are stranded and later join Eindil's coalition without their kingdoms giving up independence [V: The Fourth Age of Aoaz §IX, §X]. |
+| 4A 1756 to 1757 | established | Zol's dead and Velkhar make the occupation impossible; the western fleet evacuates; some soldiers are stranded and later join Einar's coalition without their kingdoms giving up independence [V: The Fourth Age of Aoaz §IX, §X]. |
 | After 4A 1760 | established direction | The West keeps its claims and grievances [V: Fifth Age Seeds]. |
 
 **Where the region can diverge** (play): the truce can hold for ever, break early or end in a decided feud; the West can stay divided, cross for revenge, keep to its own shore or sail to Aenor's relief; a western crown can hold Parim [V: The Campaign of 4A 1748; MS western_crossing §5, §12]; Aenoran gold can buy individual courts out of the Crossing [EC]; the dwarves can sell their guns to the Crossing, to Aenor or to nobody; the Ronbo Watch can fail and open Dolw-Grewn to war (proposed).
@@ -156,7 +156,7 @@ Other livelihoods: cattle and wool on the downs; cloth, dye (Sarudon), glass, bo
 | Cold Lands | The Neck Road to Fandanar; grain and cattle north, furs, iron and timber south; the western dwarves' factors buy Orewell ore. |
 | The Pupor Isles (former label Triton's Islands) | Charts and pilots; Corogon's merchants fear the corsair isles [WB §6.4]; the chart-houses sell to both sides. |
 | North Lands | The dwarves of the West and those of the North Lands' great ranges know of each other and trade by sea at rare intervals (proposed). |
-| Islands of the South | Far south across the Long Sea; storms carry ships there, as they carry Eindil [V: The Fourth Age of Aoaz]. |
+| Islands of the South | Far south across the Long Sea; storms carry ships there, as they carry Einar [V: The Fourth Age of Aoaz]. |
 | Within the region | Gunwyn and Girdon under truce ("Truce of the Grey Ford" −10 [SS Relations]); Buldor hired by both; Kradlon and Corogon trade rivals and tariff allies; Lambin the neutral ground; Varnondor the sea watch; the dwarves trade at their gates and trust no court; the Bykkwyn and the gnomes trusted by few and known by fewer. |
 
 ## 9. Wildlife and creatures
@@ -272,7 +272,7 @@ The owner's card describes a wizard drawn as a green one-eyed creature with an o
 
 ## 12. Gameplay role
 
-**Mechanics already specified** [MS western_crossing]: the old grudge, the Truce of the Grey Ford and the Grey Ford Feud (a border war), Eindil's temporary war-kingship (owned by the journey spec), the Ford Council, unity and resolve, the West's course, the fleet and the wide sea, the Western Crossing, taking Parim, the occupation strain, the evacuation and the stranded armies, joining Eindil's coalition; Aenor's tariffs, subsidies and the hire of Buldor companies [EC]. The specs and focus files still use the former label Gunwaith; renaming them follows the owner's decision.
+**Mechanics already specified** [MS western_crossing]: the old grudge, the Truce of the Grey Ford and the Grey Ford Feud (a border war), Einar's temporary war-kingship (owned by the journey spec), the Ford Council, unity and resolve, the West's course, the fleet and the wide sea, the Western Crossing, taking Parim, the occupation strain, the evacuation and the stranded armies, joining Einar's coalition; Aenor's tariffs, subsidies and the hire of Buldor companies [EC]. The specs and focus files still use the former label Gunwaith; renaming them follows the owner's decision.
 
 **Additions proposed here:**
 

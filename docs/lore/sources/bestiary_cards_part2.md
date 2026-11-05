@@ -10,7 +10,7 @@ Conventions:
 - Line breaks follow the physical lines of the card. Decorative initials (the owner draws large ornamented first letters) are transcribed as ordinary letters.
 - `[?word?]` marks an uncertain reading, `[illegible]` an unreadable part.
 - The main setting was called Erdae (written **Arda** on the cards) and is now named **Aoaz**. English prose here says Aoaz; transcriptions and literal translations keep the original word with a note.
-- **Vez'nan** (any spelling) is an old name of **Volgan** and is translated "Volgan (written Vez'nan)".
+- The card's name for **Velkhar** is transcribed as **[Velkhar]**.
 - **Edvoid** keeps its written form with the note "(name to be replaced, owner question Q-10)".
 - Canon-check labels: `consistent`, `new (no conflict)`, `conflict: ...`, `needs owner`. Card years and life spans are known to be unreliable; each is compared with the Ages chronology (`docs/lore/vault/07 - History/Ages of Aoaz.md`: First Age 1,675 years, Second Age 2,133, Third Age at least 1,200 (1,260 proposed), Fourth Age over 1,000 (1,760 proposed), so roughly 6,800 years of reckoned history, with men living "thousands of years" before Aen).
 - Vault paths are relative to `docs/lore/vault/`. Owner question ids refer to `docs/zin-handoff/OWNER-QUESTIONS.md`.
@@ -79,7 +79,7 @@ Reading notes: "mägedes" is written "mägeder"; "suremata" (immortal) is the ow
 - Magic Mountains: `consistent`; the Magic Mountains are in the Magical Lands (`05 - Geography/Aoaz and Its Regions.md`), Varner's land.
 - Wizard, wise, many spells: `consistent` with Golbran's magic (he strips the Necklace of the Abyss from Afrit by magic).
 - Kills demons most of all: `new (no conflict)`.
-- Immortal: `conflict: Golbran dies in the final palace battle, transferring his last life and magic to Eindil (03 - Figures/Golbran.md, 07 - History/Timeline.md)`. "Immortal" could mean "does not age" rather than "cannot be killed"; `needs owner` if Gorbatik is Golbran.
+- Immortal: `conflict: Golbran dies in the final palace battle, transferring his last life and magic to Einar (03 - Figures/Golbran.md, 07 - History/Timeline.md)`. "Immortal" could mean "does not age" rather than "cannot be killed"; `needs owner` if Gorbatik is Golbran.
 - 197,000 years: `needs owner`. It is about 29 times the reckoned ages (about 6,800 years). An ageless spirit could predate the ages, but Golbran's species and origin are unknown in the vault, and the vault already rejected an analogous 100,000-year figure for the Ainu as "not an active chronology fact" (`Names and Retcons.md`). Treat as unreliable.
 - 1.4 m: `consistent` with "small".
 
@@ -162,7 +162,7 @@ Reading notes: "orgid" is the owner's spelling of "orkid" (orcs). "koobastes" is
 
 **Canon check**:
 
-- Goblins as a people related to orcs: `consistent`; orcs and goblins are listed together and fight in Volgan's and Elzon's forces as well as independently (`04 - Peoples/Peoples of Aoaz.md`, `06 - Politics/Kingdoms Factions and Conflicts.md`).
+- Goblins as a people related to orcs: `consistent`; orcs and goblins are listed together and fight in Velkhar's and Elzon's forces as well as independently (`04 - Peoples/Peoples of Aoaz.md`, `06 - Politics/Kingdoms Factions and Conflicts.md`).
 - Smarter and technologically more advanced than orcs: `new (no conflict)`.
 - Mountain and cave dwellers: `new (no conflict)`; compatible with the Second Age "Opening of the Passes", where orc and goblin armies "rise from deep underground" (`07 - History/The Second Age of Aoaz.md`).
 - Never live in the cold: `conflict: the original compendium snapshot lists goblin peoples among the clans of the Cold Lands around Coldor, Titanos and the Yeti Lands (Sources/ZIN Lore Compendium - original snapshot.md, line 132)`. `needs owner`.
@@ -296,28 +296,28 @@ Lower illustrations: green fern or conifer-frond patterns at the bottom, a large
 ```
 CONIFERON
 Coniferonid on puu sarnased olendid. Neid on raske märgata.
-Elavad nad [?Rush?] Forestis. Coniferonid kasvavad 10-30 m pikkuseks.
+Elavad nad [?Aenor?] Forestis. Coniferonid kasvavad 10-30 m pikkuseks.
 Nende eluigaks on 5000-10000 aastat.
 Coniferonide nahk pole päris puust, vaid
 natuke pehmem. Sees on neil kollane veri, mis on
-vedel, aga kõva. Kui oled [?Rush?] Forestis, siis
+vedel, aga kõva. Kui oled [?Aenor?] Forestis, siis
 võid kuulda nende häält, mis on [?kurjad?] ja
 madalad. Coniferonid on tugevad, aga
 väga aeglased.
 [size bars] 15m | 1,8m
 ```
 
-Reading notes: the forest's first letter looks like a `P` ("Push Forest"), but the owner's cursive `R` has the same loop and part 1 reads the same forest name as "Rush Forest" on the Vinocorne card (index 3); both cards describe plant creatures, so "Rush" is preferred. "puu sarnased" is written as two words. "kurjad" (angry, evil) is written like "karjad" and could also be "karjed" (screams); "kurjad ja madalad" (angry and low) is preferred. "aeglased" is written "aeglared".
+Reading notes: the forest's first letter looks like a `P` ("Push Forest"), but part 1 reads the same forest name as "Aenor Forest" on the Vinocorne card (index 3); both cards describe plant creatures, so "[?Aenor?]" is preferred. "puu sarnased" is written as two words. "kurjad" (angry, evil) is written like "karjad" and could also be "karjed" (screams); "kurjad ja madalad" (angry and low) is preferred. "aeglased" is written "aeglared".
 
 **Translation**:
 
 > CONIFERON
 > Coniferons are tree-like beings. They are hard to notice.
-> They live in [?Rush?] Forest. Coniferons grow 10-30 m tall.
+> They live in [?Aenor?] Forest. Coniferons grow 10-30 m tall.
 > Their lifespan is 5000-10000 years.
 > A Coniferon's skin is not quite made of wood, but
 > a little softer. Inside they have yellow blood, which is
-> liquid, but hard. If you are in [?Rush?] Forest, then
+> liquid, but hard. If you are in [?Aenor?] Forest, then
 > you may hear their voices, which are [?angry?] and
 > low. Coniferons are strong, but
 > very slow.
@@ -326,7 +326,7 @@ Reading notes: the forest's first letter looks like a `P` ("Push Forest"), but t
 **Claims**:
 
 - Coniferons are tree-like beings, hard to notice.
-- Habitat: [?Rush?] Forest.
+- Habitat: [?Aenor?] Forest.
 - Height 10 to 30 m (drawn example 15 m).
 - Lifespan 5,000 to 10,000 years.
 - Skin not quite wood, a little softer.
@@ -337,7 +337,7 @@ Reading notes: the forest's first letter looks like a `P` ("Push Forest"), but t
 **Canon check**:
 
 - Tree-like beings: `needs owner`. The vault lists **Ents** as "the people of Kilinti Forest" (`04 - Peoples/Peoples of Aoaz.md`). Whether Coniferons are those Ents under an original name or a separate people is open; "Ent" is itself a Tolkien word.
-- [?Rush?] Forest: `needs owner`. No Rush Forest exists in the vault; "Rush" is the superseded name of the Middle Lands and of Aenor (`09 - Development/Names and Retcons.md`). If the forest is in the Middle Lands, Kilinti Forest is a candidate, but that is not decided here.
+- [?Aenor?] Forest: `needs owner`. No Aenor Forest exists in the vault; the earlier borrowed name of the Middle Lands and of Aenor is retired (K78; `09 - Development/Names and Retcons.md`). If the forest is in the Middle Lands, Kilinti Forest is a candidate, but that is not decided here.
 - Lifespan 5,000 to 10,000 years: `new (no conflict)`; the upper end exceeds the reckoned ages (about 6,800 years), so the oldest Coniferons would predate Aen's victory, which is possible because men lived thousands of years before Aen. Treat as unreliable per the card-age caution.
 - Height, skin, yellow blood, voices, strength and slowness: `new (no conflict)`.
 
@@ -542,13 +542,13 @@ Nende relvaks on jõud, küüned, hambad,
 sarved, tiivad ning tuli. Kuradid
 tapavad kõiki enda ees.
 Paljud kuradid teenindavad
-Vez'nanit.
+[Velkhar]it.
 Surnuid kuradeid saab ellu äratada
 rituaaliga ja visates kolju laavasse.
 [size bars] 25m | 1,8m
 ```
 
-Reading notes: the first place name reads "Pornyioris" or "Pornjioris" (`y` or `j` unclear); the base form would be "Pornyior". "Ergos" carries no case ending as written. "Death Islandsis" is written "Death Irlandsis". "Goldoroth Mountainsis" is written "Mountainris". "Vez'nanit" is the partitive of "Vez'nan".
+Reading notes: the first place name reads "Pornyioris" or "Pornjioris" (`y` or `j` unclear); the base form would be "Pornyior". "Ergos" carries no case ending as written. "Death Islandsis" is written "Death Irlandsis". "Goldoroth Mountainsis" is written "Mountainris". "[Velkhar]it" is the partitive of "Velkhar".
 
 **Translation**:
 
@@ -561,7 +561,7 @@ Reading notes: the first place name reads "Pornyioris" or "Pornjioris" (`y` or `
 > horns, wings and fire. Devils
 > kill everyone in front of them.
 > Many devils serve
-> Volgan (written Vez'nan).
+> Velkhar.
 > Dead devils can be brought back to life
 > with a ritual and by throwing the skull into lava.
 > [size bars] 25 m | 1.8 m
@@ -575,7 +575,7 @@ Reading notes: the first place name reads "Pornyioris" or "Pornjioris" (`y` or `
 - There are very few of them.
 - Weapons: strength, claws, teeth, horns, wings and fire.
 - They kill everyone before them.
-- Many devils serve Volgan (written Vez'nan).
+- Many devils serve Velkhar.
 - Dead devils can be revived by a ritual that throws the skull into lava.
 
 **Canon check**:
@@ -586,7 +586,7 @@ Reading notes: the first place name reads "Pornyioris" or "Pornjioris" (`y` or `
 - Nether: `consistent`; the Nether is in the south of the Dead Lands and is a demonic seat (`05 - Geography/Nether.md`).
 - Goldoroth Mountains: `new (no conflict)` with a caution: Goldoroth is an established orc kingdom of the Dark Lands (`05 - Geography/Aoaz and Its Regions.md`, `06 - Politics/Great Powers and Relations.md`); mountains of that name and devils living there are new.
 - [?Pornyior?], Ergos, Death Islands: `needs owner`; none is in the vault.
-- Many devils serve Volgan: `consistent`; Volgan's First Age army included devils (`04 - Peoples/Peoples of Aoaz.md`, `07 - History/The First Age of Aoaz.md`). "Many", not all, also fits the vault's rule that no people serves Volgan as a whole.
+- Many devils serve Velkhar: `consistent`; Velkhar's First Age army included devils (`04 - Peoples/Peoples of Aoaz.md`, `07 - History/The First Age of Aoaz.md`). "Many", not all, also fits the vault's rule that no people serves Velkhar as a whole.
 - Weapons and fire: `new (no conflict)`.
 
 ## 47. Demon with a fireball (IMG_20261023_115403)
@@ -657,7 +657,7 @@ Reading notes: "lasevad oma kätest" is written "lasevad oma kätes" with the la
 
 **Canon check**:
 
-- Death Lands: `consistent`, read as the Dead Lands, Volgan's realm, which holds the Nether and its demons (`05 - Geography/Volgans Dead Lands.md`, `05 - Geography/Nether.md`).
+- Death Lands: `consistent`, read as the Dead Lands, Velkhar's realm, which holds the Nether and its demons (`05 - Geography/Velkhars Dead Lands.md`, `05 - Geography/Nether.md`).
 - "Hell" (põrgu): `needs owner`. The vault has no "hell"; the nearest place is the Nether (demonic seat, not to be equated with the Void or the Abyss). Whether "hell" means the Nether is the owner's call.
 - South Islands: `new (no conflict)`; the vault has the "Islands of the South" region south of the West Lands (`05 - Geography/Aoaz and Its Regions.md`) but no demons there.
 - Evil, cunning, horns, claws, fire: `new (no conflict)`.
@@ -789,7 +789,7 @@ Red and brown web-like strands connect the panels.
 
 ```
 CHIROMAW
-Chiromawd elavad Olodoris ja Wall of Rushis. Nad on
+Chiromawd elavad Olodoris ja Wall of Aenoris. Nad on
 ainult koobastes. Nende eluiga on 30-50 aastat. Kasvavad nad
 90-150 cm pikkuseks. Nad näevad vaid
 pimedas ja päikese valguses, nad
@@ -799,12 +799,12 @@ on üldiselt peened ja nõrgad olendid.
 [size bars] 1,2m | 1,8m
 ```
 
-Reading notes: "Rushis" is clear (cursive `s` as `r`, "Rurhis"). "pikkuseks" is written "pikkureks", "päikese valguses" as "päikere valgurel". The comma after "valguses" is as written; the sense is "they see only in the dark, and in sunlight they dry up".
+Reading notes: "Aenoris" is clear (cursive `s` as `r`, "Rurhis"). "pikkuseks" is written "pikkureks", "päikese valguses" as "päikere valgurel". The comma after "valguses" is as written; the sense is "they see only in the dark, and in sunlight they dry up".
 
 **Translation**:
 
 > CHIROMAW
-> Chiromaws live in Olodor and the Wall of Rush. They are
+> Chiromaws live in Olodor and the Great Wall of Aenor. They are
 > only in caves. Their lifespan is 30-50 years. They grow
 > 90-150 cm tall. They see only
 > in the dark, and in sunlight they
@@ -815,7 +815,7 @@ Reading notes: "Rushis" is clear (cursive `s` as `r`, "Rurhis"). "pikkuseks" is 
 
 **Claims**:
 
-- Habitat: Olodor and the Wall of Rush; only in caves.
+- Habitat: Olodor and the Great Wall of Aenor; only in caves.
 - Lifespan 30 to 50 years.
 - Height 90 to 150 cm (drawn example 1.2 m).
 - They see only in darkness; sunlight dries them up.
@@ -824,7 +824,7 @@ Reading notes: "Rushis" is clear (cursive `s` as `r`, "Rurhis"). "pikkuseks" is 
 
 **Canon check**:
 
-- Wall of Rush: `consistent` if read as the Great Wall of Aenor ("Rush" is the earlier name of Aenor, `09 - Development/Names and Retcons.md`). The owner has ruled that the Great Wall of Aenor is a natural mountain range, so caves in it fit. The vault places the Great Wall between the Middle Lands and the Magical Lands (`07 - History/The Campaign of 4A 1748.md`).
+- Great Wall of Aenor: `consistent` if read as the Great Wall of Aenor (`09 - Development/Names and Retcons.md`). The owner has ruled that the Great Wall of Aenor is a natural mountain range, so caves in it fit. The vault places the Great Wall between the Middle Lands and the Magical Lands (`07 - History/The Campaign of 4A 1748.md`).
 - Olodor: `needs owner`; not in the vault (also named on the Gnome card, index 38).
 - Cave life, light sensitivity, life span (fits the ages), size, weakness: `new (no conflict)`.
 - Name "Chiromaw": `needs owner`. A fanged flying creature called the chiromaw appears in Paul Stewart and Chris Riddell's *The Edge Chronicles*; the project forbids borrowing from other works.
@@ -975,7 +975,7 @@ Reading notes: "sobivaid" is written "robivaid" (cursive `s`), "seda" as "reda",
 - Gektor himself: `new (no conflict)`; not in the vault. His rank (a Lesser Spirit like Varner, or another kind of being) is not stated: `needs owner`.
 - Corogon: `consistent`; Corogon is an established West Lands locality (`05 - Geography/Aoaz and Its Regions.md`). [?Sempos?]: `needs owner`; not in the vault (perhaps a town in Corogon).
 - Quest-giver who pays strangers: `new (no conflict)`.
-- Summoning and killing Great Spirits with armies of men: `conflict: Great Spirits are the higher immortal spirit order, among them Volgan, Elzon and Horos (02 - Spirits/Spirits and Their Ranks.md); in the vault their deaths are rare, age-defining events (Elzon's permanent death, Horos's death at Afrit's hand)`. `needs owner` (the phrase may mean "big spirits" in a looser sense).
+- Summoning and killing Great Spirits with armies of men: `conflict: Great Spirits are the higher immortal spirit order, among them Velkhar, Elzon and Horos (02 - Spirits/Spirits and Their Ranks.md); in the vault their deaths are rare, age-defining events (Elzon's permanent death, Horos's death at Afrit's hand)`. `needs owner` (the phrase may mean "big spirits" in a looser sense).
 - Immortal: `new (no conflict)`.
 - 460,000 years: `needs owner`; about 68 times the reckoned ages (about 6,800 years). Unreliable per the card-age caution.
 - Staff as second eye and weapon: `new (no conflict)`.
@@ -1087,9 +1087,9 @@ A small piece of clear tape sits over the word "väga".
 ```
 ELZON
 Elzon on kuulsaim nekromaan. Ta elab Nazerunis ning on
-7 370 000 aastat vana. Tema oligi see, kes äratas Vez'nani uuesti ellu.
+7 370 000 aastat vana. Tema oligi see, kes äratas [Velkhar]i uuesti ellu.
 Elzon on väga tark ja kuri. Ta tihti aitab
-Vez'nanit, et kedagi ellu äratada. Elzon tapab
+[Velkhar]it, et kedagi ellu äratada. Elzon tapab
 kõige rohkem haldjaid ning sunnib neid minna
 tema poolele.
 [size bars] 3,3m | 1,8m
@@ -1101,9 +1101,9 @@ Reading notes: "Nazerunis" is clear (base form "Nazerun"). "kuulsaim" is written
 
 > ELZON
 > Elzon is the most famous necromancer. He lives in Nazerun and is
-> 7,370,000 years old. He was the very one who brought Volgan (written Vez'nan) back to life.
+> 7,370,000 years old. He was the very one who brought Velkhar back to life.
 > Elzon is very wise and evil. He often helps
-> Volgan (written Vez'nan) to bring someone back to life. Elzon kills
+> Velkhar to bring someone back to life. Elzon kills
 > elves most of all and forces them to go over
 > to his side.
 > [size bars] 3.3 m | 1.8 m
@@ -1113,21 +1113,21 @@ Reading notes: "Nazerunis" is clear (base form "Nazerun"). "kuulsaim" is written
 - Elzon is the most famous necromancer.
 - He lives in Nazerun.
 - He is 7,370,000 years old.
-- He brought Volgan back to life.
+- He brought Velkhar back to life.
 - He is very wise and evil.
-- He often helps Volgan to bring someone back to life.
+- He often helps Velkhar to bring someone back to life.
 - He kills elves above all and forces them over to his side.
 - Height 3.3 m.
 
 **Canon check**:
 
 - Most famous necromancer: `consistent`; Elzon is the Great Necromancer (`03 - Figures/Elzon.md`).
-- Nazerun: `needs owner`. Not in the vault. The Dead Lands contain **Nezer**, and Volgan's seat is **Nafeher** (`05 - Geography/Volgans Dead Lands.md`); Nazerun may be either, or a separate place. In the Third Age Elzon rules from Aenor.
+- Nazerun: `needs owner`. Not in the vault. The Dead Lands contain **Nezer**, and Velkhar's seat is **Nafeher** (`05 - Geography/Velkhars Dead Lands.md`); Nazerun may be either, or a separate place. In the Third Age Elzon rules from Aenor.
 - 7,370,000 years: `needs owner`. Elzon is an immortal Great Spirit, so great age is possible, but the figure is about a thousand times the reckoned ages and the vault's pre-First-Age history is undated. Unreliable per the card-age caution.
-- Brought Volgan back to life: `consistent`; Elzon restores Volgan's soul or presence from the Void in the Second Age (`03 - Figures/Elzon.md`, `07 - History/The Return of Volgan.md`).
+- Brought Velkhar back to life: `consistent`; Elzon restores Velkhar's soul or presence from the Void in the Second Age (`03 - Figures/Elzon.md`, `07 - History/The Return of Velkhar.md`).
 - Wise and evil: `consistent` ("powerful and patient necromancer").
-- Often helps Volgan revive someone: `new (no conflict)`.
-- Kills elves most of all and turns them to his side: `consistent` in spirit; Elzon's First Age defense killed many elves (`05 - Geography/Volgans Dead Lands.md`) and Volgan's army had corrupted elves (`04 - Peoples/Peoples of Aoaz.md`). Elzon himself corrupting elves is `new (no conflict)`.
+- Often helps Velkhar revive someone: `new (no conflict)`.
+- Kills elves most of all and turns them to his side: `consistent` in spirit; Elzon's First Age defense killed many elves (`05 - Geography/Velkhars Dead Lands.md`) and Velkhar's army had corrupted elves (`04 - Peoples/Peoples of Aoaz.md`). Elzon himself corrupting elves is `new (no conflict)`.
 - 3.3 m: `new (no conflict)`.
 
 ## 62. Edvoid (name to be replaced, owner question Q-10), charcoal vortex (IMG_20261023_120112)
@@ -1201,7 +1201,7 @@ Reading notes: the place name is written with a háček on the S and marks over 
 - Wants all of Aoaz; feared by all: `new (no conflict)`.
 - Destroys cities daily: `conflict: the vault describes the Fourth Age as more than a thousand years of genuine peace and prosperity (07 - History/Timeline.md, 07 - History/The Fourth Age of Aoaz.md) and Zol's Mistake as a sparsely populated wasteland; daily destruction of cities appears nowhere`. `needs owner` (it may be meant as a slow, hidden menace, as "vaikselt", quietly, suggests).
 - Feeds on souls to grow stronger: `consistent` in kind with Zol's sustenance through servants and the passive consumption of Elzon (`03 - Figures/Zol.md`, `03 - Figures/Elzon.md`); for Edvoid himself it is `new (no conflict)`.
-- 7,945,640 years: `needs owner`. Zol arrived "long before Aen and Volgan" (`05 - Geography/Zols Mistake.md`), so a creation by Zol long before the ages is possible, but the figure is unanchored and card ages are unreliable.
+- 7,945,640 years: `needs owner`. Zol arrived "long before Aen and Velkhar" (`05 - Geography/Zols Mistake.md`), so a creation by Zol long before the ages is possible, but the figure is unanchored and card ages are unreliable.
 - 4.3 m ordinary form: `new (no conflict)`.
 
 ## 64. Corallus (IMG_20261023_120251)
@@ -1332,7 +1332,7 @@ Every place name on the cards (indices 33 to 65) and the map (index 66), as writ
 | Name as read | Written form on the card | Index | Vault status |
 | --- | --- | --- | --- |
 | Magic Mountain (the Magic Mountains) | "Magic Mountaini mägedes" | 34 | established (Magical Lands) |
-| [?Rush?] Forest | "[?Rush?] Forestis" (first letter looks like `P`) | 40 | not in vault; "Rush" is the old name of Aenor and the Middle Lands; also on the Vinocorne card (part 1, index 3) |
+| [?Aenor?] Forest | "[?Aenor?] Forestis" (first letter looks like `P`) | 40 | not in vault; also on the Vinocorne card (part 1, index 3) |
 | Olodor | "Olodoris" | 38, 53 | not in vault |
 | Steadtler | "Steadtleris" | 38 | not in vault |
 | [?Lerendor?] (or Serendor) | "[?Lerendoris?]" | 42 | Lerendor established (North Lands) |
@@ -1352,7 +1352,7 @@ Every place name on the cards (indices 33 to 65) and the map (index 66), as writ
 | South Islands | "South Islandsis" | 48 | possibly the Islands of the South (established region) |
 | Sunhot | "Sunhotis" | 50 | established (drawn-sheet name of the Lands of the Sun) |
 | Sunhot Desert | "Sunhot Desertis" | 50 | established ("former Sunhot Desert", South Lands) |
-| Wall of Rush | "Wall of Rushis" | 53 | read as the Great Wall of Aenor (established) |
+| Great Wall of Aenor | "Wall of Aenoris" | 53 | read as the Great Wall of Aenor (established) |
 | Edvoid's Mistake | "Edvoidi Mistakeis" | 55 | superseded name of Zol's Mistake |
 | Corogon | "Corogonis" | 57 | established (West Lands) |
 | [?Sempos?] (or Lempos) | "[?Sempos?]" | 57 | not in vault |
@@ -1379,14 +1379,14 @@ Each question below comes from a consequential conflict or gap found in photos 3
 1. **Gorbatik and Golbran (index 34).** The vault treats "Gorbat" as a variant spelling of Golbran, Varner's small purple servant. Is "Gorbatik", "Varner's helper", also Golbran? If so, the card's "immortal" conflicts with Golbran's death in the final palace battle, and his 197,000 years need an anchor in the chronology.
 2. **Goblins and the cold (index 36).** The card says goblins never live in the cold; the original compendium lists goblin peoples among the clans of the Cold Lands. Which holds?
 3. **Borrowed names.** Several cards use names from other works, which the project may not copy: "Leprechaun" (Irish folklore, index 38), "Gelbin Mekkatorque" (Warcraft, index 38), "Chiromaw" (The Edge Chronicles, index 53), Blue Mountains, Grey Mountains and Iron Hills (Tolkien, index 44), Trollshaws, Ettenmoors and Angmar, and stone trolls turning to stone in sunlight (Tolkien, index 59). Should each get an original name or trait, and does the owner want to supply them?
-4. **Coniferons and Ents (index 40).** Are Coniferons the Ents of Kilinti Forest under an original name, or a separate tree people? Where is [?Rush?] Forest (shared with the Vinocorne, part 1)?
+4. **Coniferons and Ents (index 40).** Are Coniferons the Ents of Kilinti Forest under an original name, or a separate tree people? Where is [?Aenor?] Forest (shared with the Vinocorne, part 1)?
 5. **Dwarf goblins (index 42).** Are they a kind of dwarf, a kind of goblin, or a people of their own, and is the reading "Lerendor" (a kingdom of men in the North Lands) right for their main home?
 6. **Dwarven homelands (index 44).** The vault leaves them unassigned; the card names six mountains and hills, three of them Tolkien names. Which places, under which names, are the dwarven homelands?
 7. **Devils (index 46), Q-07.** The card calls devils immortal yet describes reviving dead devils by throwing the skull into lava. Is that the rule (ageless, killable, revivable by rite)? Where are [?Pornyior?], Ergos, the Death Islands and the Goldoroth Mountains?
 8. **Demons (index 48).** Is "hell" (põrgu) the Nether or another realm? Are the "South Islands" the Islands of the South? Should the real-world inverted cross and pentagram drawn on the card appear in game art?
 9. **Gektor (index 57).** What is Gektor's rank or kind? The card says he "often summons Great Spirits and kills them with an army of men", which clashes with Great Spirits being the high immortal order whose deaths are rare, age-defining events. Where is [?Sempos?], and how does his age of 460,000 years fit the chronology?
 10. **Edvoid (indices 55, 62, 63), Q-03 and Q-10.** The vault's naming table records Edvoid as Zol's former placeholder name, while the card makes him a separate spirit, "a former minion made by Zol". Confirm that he is a separate being; give or approve his new name; say whether he is Zol's most loyal servant in the War of the Last Crowns despite "former"; and say how "quietly destroys cities every day" fits the long Fourth Age peace. Are the Beasts of Zol's Mistake his main minions?
-11. **Elzon's home (index 61).** Is "Nazerun" the established Nezer, Volgan's seat Nafeher, or a separate place?
+11. **Elzon's home (index 61).** Is "Nazerun" the established Nezer, Velkhar's seat Nafeher, or a separate place?
 12. **Card ages.** Gorbatik 197,000 years, Gektor 460,000, Elzon 7,370,000 and Edvoid 7,945,640 years against about 6,800 reckoned years of the four ages. Should these figures be kept as in-world legend, rescaled, or dropped?
 13. **Unplaced names.** Olodor (gnomes and chiromaws), Steadtler, [?Orewell?], High Mountain, Gigantic Mountain and [?Dorap?] Swamp are not in the vault or the region table: where are they?
 14. **Untitled drawing (index 51).** Which creature is the red winged figure eating a small creature: a demon, a devil, or something else?

@@ -73,7 +73,7 @@ The Windows game is never launched, automated or captured.
 | A-01 | R-01 | migration report; check fails on "Erdae" meaning the main setting and on "Arda"; `names_traceability.md` complete; spot check of localisation, map labels, events, menus, vault |
 | A-02 | R-02 | vault and specs say "natural range"; P4/P13 void; the map shows a continuous range with named passes; no "wall" structure in art or text; supply and attrition behave in a test war |
 | A-03 | R-03 | after Q-03: no text, event, picture or flag shows Zol in person in the war; the servant's events fire in an observer run |
-| A-04 | R-04 | retcon rows for every correction; Vez'nan and Edvoid migrations done |
+| A-04 | R-04 | retcon rows for every correction; the K7 retirement and Edvoid migrations done |
 | A-10 | R-10 | the chosen map imported through MCP; all layers aligned (renders compared with the drawing); `hoi4_map_inspect` and validators pass; the game loads it; a second import with no source change produces identical files; an authored override survives a re-import; a deliberately broken input gives an accurate diagnostic; the tool repository's tests for the other map workflows (reference and procedural worlds, legacy partition hashes, inspect, rewrite, renders) still pass |
 | A-19 | R-19 | a dossier for every region with all required headings filled; spot checks that map, roster, content and art agree with it |
 | A-11 | R-11, R-18 | geography model checker passes (rings, rivers monotone to sea or lake, lakes inside land, no land at the seam); terrain shares per region within 10 points of the model; screenshots of water, ranges, both edges |

@@ -300,13 +300,13 @@ Uncertain spellings remain flagged. Ellipses and uncertain readings must not sil
 | Seas of Lemo | Tritons Islands | sea | 0.16983, 0.41502 | confirmed |  |
 | Amarelo Seas | Tritons Islands | sea | 0.14963, 0.45636 | confirmed |  |
 | ... red island | Tritons Islands | island | 0.06721, 0.35516 | uncertain | Tiny red island west of Zuman label dark; full name unresolved |
-| Rush Islands | Rush Islands | map_heading | 0.53766, 0.42405 | confirmed |  |
-| Inner Seas | Rush Islands | sea | 0.58461, 0.41421 | confirmed |  |
-| Asgard | Rush Islands | land_region | 0.54153, 0.47738 | confirmed |  |
-| Rish | Rush Islands | land_region | 0.55992, 0.47100 | confirmed | Spelled RISH within Rush Islands drawing |
-| Tinta | Rush Islands | land_region | 0.57377, 0.46947 | confirmed |  |
-| Holod | Rush Islands | land_region | 0.55479, 0.48134 | confirmed |  |
-| Faber | Rush Islands | land_region | 0.57232, 0.48312 | confirmed |  |
+| Aenor Isle | Aenor Isle | map_heading | 0.53766, 0.42405 | confirmed |  |
+| Inner Seas | Aenor Isle | sea | 0.58461, 0.41421 | confirmed |  |
+| Asgard | Aenor Isle | land_region | 0.54153, 0.47738 | confirmed |  |
+| Rish | Aenor Isle | land_region | 0.55992, 0.47100 | confirmed | Spelled RISH within Aenor Isle drawing |
+| Tinta | Aenor Isle | land_region | 0.57377, 0.46947 | confirmed |  |
+| Holod | Aenor Isle | land_region | 0.55479, 0.48134 | confirmed |  |
+| Faber | Aenor Isle | land_region | 0.57232, 0.48312 | confirmed |  |
 | Dark Lands | Dark Lands | region_title | 0.69445, 0.72797 | confirmed | Large regional title |
 | Dulundur / The Dark Sea | Dark Lands | sea | 0.57624, 0.67995 | uncertain | First line appears DULUNDUR; sea subtitle clear |
 | Bordon | Dark Lands | region | 0.53924, 0.70375 | confirmed | Western landmass northern tip |
@@ -361,71 +361,71 @@ Uncertain spellings remain flagged. Ellipses and uncertain readings must not sil
 | Dun Sea | Dark Lands | sea | 0.65805, 0.77898 | confirmed | Adjacent water label |
 | Path of Dark | Dark Lands | region | 0.64385, 0.77758 | confirmed | Coastal or channel label |
 | Hills of Dark | Dark Lands | mountains | 0.62565, 0.77158 | confirmed | Red coastal strip south of The Darks |
-| Rush Land | Rush Land | region_title | 0.68292, 0.30421 | confirmed | Large scan title |
-| Lerendor | Rush Land | region | 0.69698, 0.27485 | confirmed | Neighboring territory at top edge |
-| Fotan | Rush Land | region | 0.72787, 0.27533 | confirmed | Top-edge green wedge |
-| Ren | Rush Land | region | 0.76680, 0.27581 | confirmed | Neighboring territory at top edge |
-| Ocean of Edvoid | Rush Land | sea | 0.80070, 0.28447 | confirmed | Top-right sea |
-| Rim Ocean | Rush Land | sea | 0.76629, 0.30999 | confirmed | Between northern neighbor and Rush |
-| Leren Ocean | Rush Land | sea | 0.70452, 0.33214 | confirmed | Upper central ocean |
-| The Sea of Monsters | Rush Land | sea | 0.63470, 0.38028 | confirmed | Western ocean |
-| Lotloren Sea | Rush Land | sea | 0.67564, 0.36921 | uncertain | Narrow coastal label |
-| Ulgus | Rush Land | region | 0.70929, 0.36295 | uncertain | Small northwestern coastal label |
-| Vothrim | Rush Land | region | 0.68317, 0.37932 | confirmed | Northwestern green slope |
-| Stendorler | Rush Land | region | 0.68292, 0.40098 | uncertain | Diagonal pink region label |
-| Selen | Rush Land | region | 0.71506, 0.38895 | confirmed | Large northwestern territory |
-| Olvinc-un | Rush Land | region | 0.74294, 0.38365 | uncertain | Small label east of Selen |
-| Rush Forest | Rush Land | forest | 0.76177, 0.35669 | confirmed | Northern aqua forest |
-| Bloody Forest | Rush Land | forest | 0.80773, 0.32540 | confirmed | Dark green forest on northeastern coast |
-| Svenlor | Rush Land | region | 0.78814, 0.35332 | uncertain | Black narrow terrain south of Bloody Forest |
-| Rush Mountains | Rush Land | mountains | 0.78538, 0.37884 | confirmed | Diagonal ridge under Bloody Forest |
-| Morgan Mountains | Rush Land | mountains | 0.83133, 0.32973 | confirmed | Upper east mountain label |
-| Seco Mountains | Rush Land | mountains | 0.84088, 0.34321 | uncertain | Northeastern gray fringe |
-| Semi Sea | Rush Land | sea | 0.84590, 0.37113 | uncertain | Vertical small sea label at right edge |
-| Konori | Rush Land | region | 0.79266, 0.40483 | confirmed | Ochre territory |
-| Hornan's Kos | Rush Land | region | 0.83184, 0.37835 | uncertain | Small label on eastern ridge |
-| Dewon Wood | Rush Land | forest | 0.84163, 0.39232 | uncertain | Vertical text along green eastern margin |
-| Kingdom Forests | Rush Land | forest | 0.83987, 0.42505 | confirmed | Eastern green strip |
-| Arcedor | Rush Land | region | 0.66559, 0.44479 | confirmed | Western central land |
-| Leimon | Rush Land | region | 0.72184, 0.43228 | confirmed | Small central label |
-| Infous | Rush Land | region | 0.80823, 0.44479 | uncertain | Text on eastern edge of Rush |
-| Rush | Rush Land | region | 0.71456, 0.46549 | confirmed | Large central territory |
-| Rush Ocean | Rush Land | sea | 0.62441, 0.54108 | confirmed | Western sea |
-| Hiloff Rim | Rush Land | mountains | 0.63596, 0.43661 | uncertain | Partly covered by scan seam |
-| Tieri | Rush Land | region | 0.63320, 0.47127 | uncertain | Vertical green coastal strip |
-| Huno | Rush Land | region | 0.64073, 0.49775 | confirmed | Yellow western coast |
-| Eronola | Rush Land | region | 0.66710, 0.51027 | confirmed | Western mountain rim |
-| Hilofrim | Rush Land | region | 0.66584, 0.52327 | uncertain | Small label above Hiloron |
-| Hiloron | Rush Land | region | 0.66936, 0.54156 | confirmed | Western green region |
-| Grano | Rush Land | mountains | 0.68418, 0.52567 | confirmed | Gray region beside Hiloron |
-| Daldar | Rush Land | region | 0.70577, 0.51556 | uncertain | Very small central label |
-| Deodolor | Rush Land | region | 0.72486, 0.49775 | uncertain | Brown ridge above Stone Forest |
-| Stone Forest | Rush Land | forest | 0.72335, 0.51893 | confirmed | Gray central strip |
-| Klinti Forests | Rush Land | forest | 0.76403, 0.48571 | confirmed | Green slope above Klinti |
-| Klinti | Rush Land | region | 0.75524, 0.52038 | confirmed | Central aqua region |
-| Klungori Guard | Rush Land | region | 0.79191, 0.48620 | uncertain | Small northeastern label |
-| Kunhrim | Rush Land | region | 0.81426, 0.48331 | uncertain | Eastern green edge |
-| Hunhun | Rush Land | region | 0.76353, 0.55600 | confirmed | Narrow green region west of mountains |
-| Kingson | Rush Land | region | 0.80597, 0.54349 | confirmed | Large eastern green territory |
-| Gigantic Mountains | Rush Land | mountains | 0.77684, 0.56996 | confirmed | Long diagonal mountain belt |
-| Rush Mountains | Rush Land | mountains | 0.81376, 0.56563 | confirmed | Southern edge of Kingson |
-| Dariap | Rush Land | region | 0.70025, 0.55745 | uncertain | Green strip west of lake |
-| Great Lake | Rush Land | lake | 0.72787, 0.57430 | confirmed | Large blue inland lake |
-| Novez | Rush Land | region | 0.69221, 0.58104 | confirmed | Southwestern green territory |
-| Noloreh | Rush Land | region | 0.70728, 0.58248 | uncertain | Vertical text beside lake |
-| Mondon | Rush Land | region | 0.69497, 0.60992 | uncertain | Diagonal small southern label |
-| The Ocean of Peace | Rush Land | sea | 0.67589, 0.61955 | confirmed | Southwestern open ocean |
-| Safeton | Rush Land | region | 0.72335, 0.63062 | confirmed | Green southern coast |
-| Saeton Swamp | Rush Land | swamp | 0.74118, 0.61329 | uncertain | Small aqua southeast of lake |
-| Freshon | Rush Land | region | 0.76755, 0.63014 | confirmed | Bright green southwest side of southern wedge |
-| Belurithon | Rush Land | region | 0.77759, 0.64651 | uncertain | Diagonal green south coast |
-| Pazoma | Rush Land | region | 0.81200, 0.63399 | confirmed | Gray small region |
-| Dragon Mountain | Rush Land | mountains | 0.82506, 0.62437 | confirmed | Gray diagonal ridge |
-| Magic Mountains | Rush Land | mountains | 0.84113, 0.55985 | confirmed | Vertical yellow eastern fringe |
-| Noleksun | Rush Land | region | 0.80823, 0.64844 | confirmed | Southern green territory |
-| The Grey Hills | Rush Land | mountains | 0.79542, 0.66673 | confirmed | Brown southern coast |
-| Cursed Lands | Rush Land | region | 0.84088, 0.67443 | confirmed | Gray southeastern coast |
-| Herez | Rush Land | region | 0.83510, 0.70428 | confirmed | Yellow southeastern tip |
+| Middle Lands | Middle Lands | region_title | 0.68292, 0.30421 | confirmed | Large scan title |
+| Lerendor | Middle Lands | region | 0.69698, 0.27485 | confirmed | Neighboring territory at top edge |
+| Fotan | Middle Lands | region | 0.72787, 0.27533 | confirmed | Top-edge green wedge |
+| Ren | Middle Lands | region | 0.76680, 0.27581 | confirmed | Neighboring territory at top edge |
+| Ocean of Edvoid | Middle Lands | sea | 0.80070, 0.28447 | confirmed | Top-right sea |
+| Rim Ocean | Middle Lands | sea | 0.76629, 0.30999 | confirmed | Between northern neighbor and Aenor |
+| Leren Ocean | Middle Lands | sea | 0.70452, 0.33214 | confirmed | Upper central ocean |
+| The Sea of Monsters | Middle Lands | sea | 0.63470, 0.38028 | confirmed | Western ocean |
+| Lotloren Sea | Middle Lands | sea | 0.67564, 0.36921 | uncertain | Narrow coastal label |
+| Ulgus | Middle Lands | region | 0.70929, 0.36295 | uncertain | Small northwestern coastal label |
+| Vothrim | Middle Lands | region | 0.68317, 0.37932 | confirmed | Northwestern green slope |
+| Stendorler | Middle Lands | region | 0.68292, 0.40098 | uncertain | Diagonal pink region label |
+| Selen | Middle Lands | region | 0.71506, 0.38895 | confirmed | Large northwestern territory |
+| Olvinc-un | Middle Lands | region | 0.74294, 0.38365 | uncertain | Small label east of Selen |
+| Aenor Forest | Middle Lands | forest | 0.76177, 0.35669 | confirmed | Northern aqua forest |
+| Bloody Forest | Middle Lands | forest | 0.80773, 0.32540 | confirmed | Dark green forest on northeastern coast |
+| Svenlor | Middle Lands | region | 0.78814, 0.35332 | uncertain | Black narrow terrain south of Bloody Forest |
+| Crown Mountains | Middle Lands | mountains | 0.78538, 0.37884 | confirmed | Diagonal ridge under Bloody Forest |
+| Morgan Mountains | Middle Lands | mountains | 0.83133, 0.32973 | confirmed | Upper east mountain label |
+| Seco Mountains | Middle Lands | mountains | 0.84088, 0.34321 | uncertain | Northeastern gray fringe |
+| Semi Sea | Middle Lands | sea | 0.84590, 0.37113 | uncertain | Vertical small sea label at right edge |
+| Konori | Middle Lands | region | 0.79266, 0.40483 | confirmed | Ochre territory |
+| Hornan's Kos | Middle Lands | region | 0.83184, 0.37835 | uncertain | Small label on eastern ridge |
+| Dewon Wood | Middle Lands | forest | 0.84163, 0.39232 | uncertain | Vertical text along green eastern margin |
+| Kingdom Forests | Middle Lands | forest | 0.83987, 0.42505 | confirmed | Eastern green strip |
+| Arcedor | Middle Lands | region | 0.66559, 0.44479 | confirmed | Western central land |
+| Leimon | Middle Lands | region | 0.72184, 0.43228 | confirmed | Small central label |
+| Infous | Middle Lands | region | 0.80823, 0.44479 | uncertain | Text on eastern edge of Aenor |
+| Aenor | Middle Lands | region | 0.71456, 0.46549 | confirmed | Large central territory |
+| Crown Sea | Middle Lands | sea | 0.62441, 0.54108 | confirmed | Western sea |
+| Hiloff Rim | Middle Lands | mountains | 0.63596, 0.43661 | uncertain | Partly covered by scan seam |
+| Tieri | Middle Lands | region | 0.63320, 0.47127 | uncertain | Vertical green coastal strip |
+| Huno | Middle Lands | region | 0.64073, 0.49775 | confirmed | Yellow western coast |
+| Eronola | Middle Lands | region | 0.66710, 0.51027 | confirmed | Western mountain rim |
+| Hilofrim | Middle Lands | region | 0.66584, 0.52327 | uncertain | Small label above Hiloron |
+| Hiloron | Middle Lands | region | 0.66936, 0.54156 | confirmed | Western green region |
+| Grano | Middle Lands | mountains | 0.68418, 0.52567 | confirmed | Gray region beside Hiloron |
+| Daldar | Middle Lands | region | 0.70577, 0.51556 | uncertain | Very small central label |
+| Deodolor | Middle Lands | region | 0.72486, 0.49775 | uncertain | Brown ridge above Stone Forest |
+| Stone Forest | Middle Lands | forest | 0.72335, 0.51893 | confirmed | Gray central strip |
+| Klinti Forests | Middle Lands | forest | 0.76403, 0.48571 | confirmed | Green slope above Klinti |
+| Klinti | Middle Lands | region | 0.75524, 0.52038 | confirmed | Central aqua region |
+| Klungori Guard | Middle Lands | region | 0.79191, 0.48620 | uncertain | Small northeastern label |
+| Kunhrim | Middle Lands | region | 0.81426, 0.48331 | uncertain | Eastern green edge |
+| Hunhun | Middle Lands | region | 0.76353, 0.55600 | confirmed | Narrow green region west of mountains |
+| Kingson | Middle Lands | region | 0.80597, 0.54349 | confirmed | Large eastern green territory |
+| Gigantic Mountains | Middle Lands | mountains | 0.77684, 0.56996 | confirmed | Long diagonal mountain belt |
+| Crown Mountains | Middle Lands | mountains | 0.81376, 0.56563 | confirmed | Southern edge of Kingson |
+| Dariap | Middle Lands | region | 0.70025, 0.55745 | uncertain | Green strip west of lake |
+| Great Lake | Middle Lands | lake | 0.72787, 0.57430 | confirmed | Large blue inland lake |
+| Novez | Middle Lands | region | 0.69221, 0.58104 | confirmed | Southwestern green territory |
+| Noloreh | Middle Lands | region | 0.70728, 0.58248 | uncertain | Vertical text beside lake |
+| Mondon | Middle Lands | region | 0.69497, 0.60992 | uncertain | Diagonal small southern label |
+| The Ocean of Peace | Middle Lands | sea | 0.67589, 0.61955 | confirmed | Southwestern open ocean |
+| Safeton | Middle Lands | region | 0.72335, 0.63062 | confirmed | Green southern coast |
+| Saeton Swamp | Middle Lands | swamp | 0.74118, 0.61329 | uncertain | Small aqua southeast of lake |
+| Freshon | Middle Lands | region | 0.76755, 0.63014 | confirmed | Bright green southwest side of southern wedge |
+| Belurithon | Middle Lands | region | 0.77759, 0.64651 | uncertain | Diagonal green south coast |
+| Pazoma | Middle Lands | region | 0.81200, 0.63399 | confirmed | Gray small region |
+| Dragon Mountain | Middle Lands | mountains | 0.82506, 0.62437 | confirmed | Gray diagonal ridge |
+| Magic Mountains | Middle Lands | mountains | 0.84113, 0.55985 | confirmed | Vertical yellow eastern fringe |
+| Noleksun | Middle Lands | region | 0.80823, 0.64844 | confirmed | Southern green territory |
+| The Grey Hills | Middle Lands | mountains | 0.79542, 0.66673 | confirmed | Brown southern coast |
+| Cursed Lands | Middle Lands | region | 0.84088, 0.67443 | confirmed | Gray southeastern coast |
+| Herez | Middle Lands | region | 0.83510, 0.70428 | confirmed | Yellow southeastern tip |
 | South Earth | South-Earth | region_title | 0.06504, 0.55187 | confirmed | Large upper-left title |
 | South Lands | South-Earth | region_title | 0.19264, 0.95963 | confirmed | Large lower title |
 | Woqood | South-Earth | region | 0.18704, 0.61211 | uncertain | Large pale northern territory; letter Q uncertain |
@@ -646,7 +646,7 @@ Uncertain spellings remain flagged. Ellipses and uncertain readings must not sil
 | Death Forest | Dead Lands | forest | 0.88986, 0.89207 | confirmed | Blue-purple northeast woodland |
 | Deadlands of Vez | Dead Lands | region | 0.88928, 0.90860 | confirmed | Large central-southern title |
 | Nan | Dead Lands | region | 0.90322, 0.92127 | confirmed | Gray southeast mainland |
-| Vez Nan | Dead Lands | region | 0.92544, 0.92292 | confirmed | Purple southeastern rim |
+| Nimlol | Dead Lands | region | 0.92544, 0.92292 | confirmed | Purple southeastern rim |
 | Demonwig | Dead Lands | region | 0.91091, 0.89785 | uncertain | Tall pale gray northeast strip |
 | Demonic Mountains | Dead Lands | mountains | 0.86387, 0.91549 | confirmed | Orange western ridge |
 | The Hell | Dead Lands | region | 0.85239, 0.90723 | confirmed | Pink western coast |

@@ -1197,7 +1197,7 @@ export const K65_OVERRIDES = {
    1
   ],
   "secondary": null,
-  "meaning": "sling in beacon red. Edran set the march across the Grey Hills to stop Volgan's remnants and gave it to Hezar of the lake houses.",
+  "meaning": "sling in beacon red. Edran set the march across the Grey Hills to stop Velkhar's remnants and gave it to Hezar of the lake houses.",
   "noCrown": true
  },
  "noleksun": {
@@ -1973,7 +1973,7 @@ export const K65_OVERRIDES = {
    1
   ],
   "secondary": null,
-  "meaning": "Gate of Nafeher in bone. the Dominion of the plateau is older than any chronicle and Volgan holds it.",
+  "meaning": "Gate of Nafeher in bone. the Dominion of the plateau is older than any chronicle and Velkhar holds it.",
   "noCrown": true
  },
  "mirolon": {
@@ -1983,7 +1983,7 @@ export const K65_OVERRIDES = {
    1
   ],
   "secondary": null,
-  "meaning": "heron standing on one leg in heron white. Mirolon's lake-kingdom lost its kings to Volgan at Miherta and the survivors came back from the swamps to watch him.",
+  "meaning": "heron standing on one leg in heron white. Mirolon's lake-kingdom lost its kings to Velkhar at Miherta and the survivors came back from the swamps to watch him.",
   "regional": true,
   "noCrown": true
  },
@@ -2024,7 +2024,7 @@ export const K65_OVERRIDES = {
    1
   ],
   "secondary": null,
-  "meaning": "pentagram in a demon sigil in pact gold. the court of the King of Demons is older than Volgan's conquest, and its pacts bind the living.",
+  "meaning": "pentagram in a demon sigil in pact gold. the court of the King of Demons is older than Velkhar's conquest, and its pacts bind the living.",
   "noCrown": true
  },
  "halia": {
@@ -2064,7 +2064,7 @@ export const K65_OVERRIDES = {
    1
   ],
   "secondary": null,
-  "meaning": "broken arcs, large in the field in cold grey. Zol came to the black north before Aen and Volgan, and his dead rise through the isles and straits.",
+  "meaning": "broken arcs, large in the field in cold grey. Zol came to the black north before Aen and Velkhar, and his dead rise through the isles and straits.",
   "noCrown": true
  },
  "worshipdom": {
@@ -2116,7 +2116,7 @@ export const K65_OVERRIDES = {
    1
   ],
   "secondary": null,
-  "meaning": "spear-head upright in dawn silver. the elven families of the southern crags swore each family to one post so that Volgan's fires could not come up through the heights.",
+  "meaning": "spear-head upright in dawn silver. the elven families of the southern crags swore each family to one post so that Velkhar's fires could not come up through the heights.",
   "division": "per_chevron",
   "field": [
    "pass grey-green",
@@ -2408,7 +2408,7 @@ export const K65_OVERRIDES = {
    1
   ],
   "secondary": null,
-  "meaning": "mountain goat in flood silt. the mine-lords of the southern mountains gave Volgan grain and men until 2A 12.",
+  "meaning": "mountain goat in flood silt. the mine-lords of the southern mountains gave Velkhar grain and men until 2A 12.",
   "noCrown": true
  },
  "plutondo": {
@@ -2695,5 +2695,5 @@ export const K65_JUSTIFIED = {
  "austklev": "The realm's own culture bears this sign: whaling crews gathered at Vaestia and Jarl Kolim Ezhair took a tithe of every whale brought in 4A 612.",
  "seite_islands": "The realm's own culture bears this sign: every household of the four isles swore at Vesko in 2A 1340 that their fathers' banks belong to them.",
  "kea": "The realm's own culture bears this sign: the terrace families of three isles swore in a dry storm year to share their water.",
- "mirolon": "The realm's own culture bears this sign: Mirolon's lake-kingdom lost its kings to Volgan at Miherta and the survivors came back from the swamps to watch him."
+ "mirolon": "The realm's own culture bears this sign: Mirolon's lake-kingdom lost its kings to Velkhar at Miherta and the survivors came back from the swamps to watch him."
 };

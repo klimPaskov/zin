@@ -262,7 +262,7 @@ test('Spells: four rites, nine spells, rewards resolve, none is potent magic', (
   assert(Math.abs(good - 5.5) < 0.01 && Math.abs(bad - 1.9) < 0.01, `weights ${good} and ${bad}`);
   const zol = countries.find(c => c.name === ZOL), vol = countries.find(c => c.name === DEAD);
   assert(JSON.stringify(projects.find(p => p.k === 'zin_sp_wellspring_rite').v).includes(zol.tag), 'Zol\'s Mistake has no Wellspring Rite');
-  assert(JSON.stringify(projects.find(p => p.k === 'zin_sp_lifting_the_curse').v).includes(vol.tag), 'Puvulan (the Volgan host) cannot lift the curse');
+  assert(JSON.stringify(projects.find(p => p.k === 'zin_sp_lifting_the_curse').v).includes(vol.tag), 'Puvulan (the Velkhar host) cannot lift the curse');
   assert(JSON.stringify(projects.find(p => p.k === 'zin_sp_grave_binding_rite').v).includes(vol.tag), 'only Puvulan binds the grave');
   assert.equal(blocks(tree('common/scientist_traits/zin_scholar_traits.txt')).length, 9);
 });
@@ -287,7 +287,7 @@ test('Hooks: lend trigger, camp trigger, scholar and scar effects, start effects
   assert.equal([...oa.matchAll(/activate_advisor = /g)].length, chiefs);
   const grants = [...oa.matchAll(/zin_inst_grant_scholar = yes/g)].length;
   assert(grants >= chairedA * 3 + tierB && grants <= chairedA * 4 + tierB, `scholars: tier A three or four, tier B one (${grants})`);
-  const volgan = countries.find(c => c.name === DEAD), vb = oa.slice(oa.indexOf(`\t\t\t${volgan.tag} = {`));
+  const velkhar = countries.find(c => c.name === DEAD), vb = oa.slice(oa.indexOf(`\t\t\t${velkhar.tag} = {`));
   assert.equal([...vb.slice(0, vb.indexOf('\n\t\t\t}')).matchAll(/zin_inst_grant_scholar = yes/g)].length, 4, 'Puvulan holds four scholars, three of them Deep');
   assert(!/create_intelligence_agency|start_special_project|add_to_variable = \{ var = zin_inst_camp/.test(oa), 'no agency, spell or camp at the start');
   assert(text('events/zin_inst.txt').includes('zin_inst.1'));

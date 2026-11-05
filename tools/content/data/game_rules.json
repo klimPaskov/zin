@@ -1,5 +1,5 @@
 {
-  "source": "The foundation's game rules (docs/specs/00_foundation/05_defines_and_rules.md section 2) and the rows the Aenor, Afrit, Cold Lands, Dark Lands and start-situation specs supply to the same file. Read by tools/content/modules/rules.mjs. Option keys and order follow the spec; the texts never name Afrit or Eindil (the rules screen is seen before any campaign). zin_rule_gathering_dark is read by modules/world_tension.mjs, whose on_startup sets zin_gathering_dark_rate from it; zin_rule_elections is not written: nothing reads an election switch yet (its owner is the politics module).",
+  "source": "The foundation's game rules (docs/specs/00_foundation/05_defines_and_rules.md section 2) and the rows the Aenor, Afrit, Cold Lands, Dark Lands and start-situation specs supply to the same file. Read by tools/content/modules/rules.mjs. Option keys and order follow the spec; the texts never name Afrit or Einar (the rules screen is seen before any campaign). zin_rule_gathering_dark is read by modules/world_tension.mjs, whose on_startup sets zin_gathering_dark_rate from it; zin_rule_elections is not written: nothing reads an election switch yet (its owner is the politics module).",
   "group": "RULE_GROUP_ZIN",
   "path_rule": "zin_rule_historical_path",
   "rules": [
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "id": "zin_rule_eindil_waking", "owner": "05_defines_and_rules.md",
+      "id": "zin_rule_einar_waking", "owner": "05_defines_and_rules.md",
       "name": "The Man from the Ice",
       "desc": "When the man asleep in the northern ice wakes. He never wakes at the start of a campaign.",
       "options": [
@@ -108,7 +108,7 @@
       "options": [
         { "key": "DEFAULT", "name": "Follow the Course of the Age", "desc": "Goldoroth chooses as the Course of the Age rule leads." },
         { "key": "INDEPENDENT", "name": "Bows to No One", "desc": "Goldoroth keeps its own crown." },
-        { "key": "SWORN_TO_VOLGAN", "name": "Sworn to the South", "desc": "Goldoroth takes the southern bargain and swears to Volgan." },
+        { "key": "SWORN_TO_VELKHAR", "name": "Sworn to the South", "desc": "Goldoroth takes the southern bargain and swears to Velkhar." },
         { "key": "RANDOM", "name": "Chance", "desc": "Goldoroth's course is drawn once, when the campaign begins." }
       ]
     },
@@ -162,6 +162,6 @@
   "ownerRules": [
     { "id": "zin_rule_leren_route", "power": "leren", "owner": "lerendor_narrow_strait.md", "branch": { "HISTORICAL": "historical" } },
     { "id": "zin_rule_west_route", "power": "west", "owner": "western_crossing.md", "branch": { "HISTORICAL": "historical" } },
-    { "id": "zin_rule_eindil_journey", "power": "eindil", "owner": "eindil_journey.md", "branch": { "HISTORICAL": "HISTORICAL" } }
+    { "id": "zin_rule_einar_journey", "power": "einar", "owner": "einar_journey.md", "branch": { "HISTORICAL": "HISTORICAL" } }
   ]
 }

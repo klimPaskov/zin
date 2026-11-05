@@ -115,7 +115,7 @@ Other livelihoods: the **strait dues** at Sonargur, the crown's great wealth [MS
 | 1A, first half | established | Aenor makes an alliance with what older accounts call North Earth, now the North Lands [V: The First Age of Aoaz §2]. |
 | 1A, about 200 | proposed | **The Ship-Bond.** Leren and Aenoran ships chart the strait together; Sonargur is founded at the best harbour of the Leren shore. |
 | 1A, late | established | The Grand Alliance draws on the North Lands; Edran accepts that they remain allies rather than subjects (proposed detail) [V: The First Age of Aoaz §5]. |
-| Late 1A | Established (owner, 25 October 2026; decision K64) | In Volgan's war the Deep King lets the sea into the Stone Road, and Hrakbrund seals its northern Sea-Door under the High Mountains at the age's end. The hold is cut off from the other holds, and it trades more with men than any of them does. |
+| Late 1A | Established (owner, 25 October 2026; decision K64) | In Velkhar's war the Deep King lets the sea into the Stone Road, and Hrakbrund seals its northern Sea-Door under the High Mountains at the age's end. The hold is cut off from the other holds, and it trades more with men than any of them does. |
 | 2A, middle | proposed | **The Raiding Years.** Orc and goblin bands from the Dark Lands cross the Northern Dark Strait; the coast crowns build the hill-forts of the free crowns. |
 | 2A, late | proposed (vault narrative) | **Avarin of Lerendor's North** (the vault's proposed "Avarin of Lerendor's North"), envoy and commander, tries to keep the northern alliance while her own country faces raids [V: The Second Age of Aoaz, figures table]. |
 | 2A 2133 | established event, proposed detail | Elzon takes Aenor [V: The Third Age of Aoaz]. Proposed (vault narrative): the North Lands send help, but it cannot arrive in time [V: The Second Age of Aoaz, third turning point]. |
@@ -129,7 +129,7 @@ Other livelihoods: the **strait dues** at Sonargur, the crown's great wealth [MS
 | 4A 1716 | proposed | Lerendor's envoys are humiliated in Parim over a disputed toll; the court begins to doubt the treaty [V: Fourth Age Chronology §III]. |
 | 4A 1748 | established start, proposed date | The treaty is in force; nobody plans a war [SS North Lands]. |
 | 4A 1755 | established event, proposed date | The North Lands withdraw from Aenor's alliance [V: The Fourth Age of Aoaz §IX; V: Fourth Age Chronology §V]. |
-| 4A 1755 to 1757 | established | Forces associated with Zol move from the black north through islands and straits toward the settled kingdoms [V: The Fourth Age of Aoaz §IX]; northern companies join Eindil's temporary coalition [V: The Fourth Age of Aoaz §X]. |
+| 4A 1755 to 1757 | established | Forces associated with Zol move from the black north through islands and straits toward the settled kingdoms [V: The Fourth Age of Aoaz §IX]; northern companies join Einar's temporary coalition [V: The Fourth Age of Aoaz §X]. |
 | After 4A 1760 | established direction | Northern kingdoms keep political claims and grievances; a settlement recognising their sovereignty is one possible future [V: Fifth Age Seeds]. |
 
 **Where the region can diverge** (play): Lerendor can honour the treaty, stand apart (historical), or seize mastery of the strait; the toll quarrel can end in redress, arbitration or mockery; the Compact can grow into hegemony [MS lerendor_narrow_strait §1, §2, §5]; the dwarves can arm Sonargur or close their doors; the dwarf goblins' roads can carry warnings or theft.
@@ -238,7 +238,7 @@ The Sea of Monsters belongs to the Middle Lands' coast [GM sea_monsters_sea] and
 
 ## 12. Gameplay role
 
-**Mechanics already specified** [MS lerendor_narrow_strait]: strait standing; the toll quarrel and the strait dues (toll levels 0 to 4); the union of the two crowns (cohesion); the Leren Compact, lean and hegemony; the three routes (honour the treaty, the North stands apart, mastery of the strait); the call to war and the withdrawal; closing the strait; the Dark Lands across the straits; Zol's dead from the north; the Deliverer, Aurevan and Eindil. The specs use the former label Lerenwaith; renaming follows the owner's decision.
+**Mechanics already specified** [MS lerendor_narrow_strait]: strait standing; the toll quarrel and the strait dues (toll levels 0 to 4); the union of the two crowns (cohesion); the Leren Compact, lean and hegemony; the three routes (honour the treaty, the North stands apart, mastery of the strait); the call to war and the withdrawal; closing the strait; the Dark Lands across the straits; Zol's dead from the north; the Deliverer, Aurevan and Einar. The specs use the former label Lerenwaith; renaming follows the owner's decision.
 
 **Additions proposed here:**
 

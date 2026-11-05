@@ -113,7 +113,7 @@ The hold spirit is the hold's identity and the only one with a failure form (Kun
 - **Text.** Names use `[ROOT.GetName]` in shared focuses and the hold's own name in its branch. Descriptions follow the accepted voice ([../../02_lore/09_voice_and_style.md](../../02_lore/09_voice_and_style.md)): whole sentences, British spelling, no modern words. The builder's text scan reports no finding on this tree's keys.
 - **Powder words.** The text says "black powder", "powder" and "bombards". The banned-word data bans "gun", "gunpowder", "cannon" and "artillery" but not these words, and decision K19 makes powder common in some realms; the voice spec's sentence "until both are settled no text names a firearm" was written before the roster placed powder in the four holds, so this spec asks the owner to confirm "bombard" (owner question 1).
 - **No bows.** No dwarf focus grants bows or bow research (the dwarf card).
-- **Secrets.** No text names Afrit, the Hidden Council or Eindil; nothing is gated.
+- **Secrets.** No text names Afrit, the Hidden Council or Einar; nothing is gated.
 - **Peace.** No focus creates a claim, a core or a war goal. The holds are defenders and sellers; their wars come to them.
 
 ### Decision families (proposed, for the lead)

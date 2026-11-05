@@ -14,7 +14,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 ## 2. Sources and evidence
 
-- Canon: the vault notes *The Campaign of 4A 1748*, *Fourth Age Chronology*, *The Journey of Eindil*, *War of the Last Crowns*, *The Last Battle in the Palace*, *Possible Endings*, *Fifth Age Seeds*, *Fourth Age Canon Register* and the figures (Golden King, Eindil, Afrit, Volgan, Zol, Kusven, now Kusven, Varner, Golbran, Lorien, Alleria of Selen, Horos).
+- Canon: the vault notes *The Campaign of 4A 1748*, *Fourth Age Chronology*, *The Journey of Einar*, *War of the Last Crowns*, *The Last Battle in the Palace*, *Possible Endings*, *Fifth Age Seeds*, *Fourth Age Canon Register* and the figures (Golden King, Einar, Afrit, Velkhar, Zol, Kusven, now Kusven, Varner, Golbran, Lorien, Luisa of Selen, Horos).
 
 - Owner corrections K1 to K27 in [INTEGRATION_DECISIONS.md](../specs/INTEGRATION_DECISIONS.md) override the vault and the specs, in particular K2 (the Great Wall of Aenor is a natural mountain range), K4 and K11 (Zol does not appear in the war; his most loyal servant does) and K13 (Hirolon is a sovereign giant kingdom).
 
@@ -63,47 +63,47 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | --- | --- | --- | --- | --- | --- | --- |
 | B01 | CP01 | 0 | The peaceful start | 1748.3.1 | - | world systems; historical path (06_historical_path_and_ai.md) |
 | B02 | CP05 | 5 | The Council's verdict and the regicide plot | 1750.10.15 | 1753.1.1 | Afrit (afrit_hidden_council.md), Aenor death clock (aenor_court_and_succession.md section 5) |
-| B03 | CP02 | 2 | Eindil wakes | 1749.2.1 | 1752.1.1 | Eindil's journey (mech_eindil.mjs, mech_eindil_scripts.mjs) |
-| B04 | CP04 | 2 | The road south (Three Oaths, Winter Ford, Gunwaith) | 1749.10.1 | 1751.3.1 | Eindil's journey; Western Crossing |
+| B03 | CP02 | 2 | Einar wakes | 1749.2.1 | 1752.1.1 | Einar's journey (mech_einar.mjs, mech_einar_scripts.mjs) |
+| B04 | CP04 | 2 | The road south (Three Oaths, Winter Ford, Gunwaith) | 1749.10.1 | 1751.3.1 | Einar's journey; Western Crossing |
 | B05 | CP03 | 1 | The Grey Ford truce breaks | 1750.4.1 | 1750.10.1 | Western Crossing (mech_crossing.mjs) |
-| B06 | CP04 | 2 | Eindil, war-king of the West, makes peace | 1750.8.1 | 1751.3.1 | Eindil's journey; Western Crossing |
+| B06 | CP04 | 2 | Einar, war-king of the West, makes peace | 1750.8.1 | 1751.3.1 | Einar's journey; Western Crossing |
 | B07 | CP05 | 5 | The Golden King dies | 1750.11.10 | 1753.1.1 | Aenor (zin_aenor.200, zin_aenor_open_succession) with the crown events (zin_reign.19 to .26) |
 | B08 | CP06 | 5 | The Thirty Days: four camps contend | 1750.12.10 | 1751.2.8 | Aenor (zin_aenor.201, zin_aenor.210 The Seals of Parim, zin_aenor_give_seals); crown events zin_reign.30 to .37 |
 | B09 | CP06 | 5 | Aurevan is crowned | 1750.11.24 | 1751.2.8 | Afrit (zin_afrit.20 to .21, zin_afrit_crown_aurevan, zin_reign_on_crowning) |
 | B10 | CP06 | 5 | The god-king's first year | 1751.1.1 | 1752.1.1 | Afrit, crown events |
-| B11 | CP07 | 1 | The storm and the Islands of the South | 1751.3.1 | 1752.3.1 | Eindil's journey |
-| B12 | CP08 | 3 | Lorien names the Man from the Ice | 1752.1.15 | 1753.1.1 | Eindil's journey; Lands of the Sun |
-| B13 | CP09 | 5 | The voyage north; Afrit learns and sails | 1753.1.1 | 1753.7.1 | Eindil's journey (stage 6); Afrit (zin_afrit.31, .32, zin_afrit_northern_voyage, zin_afrit.8) |
-| B14 | CP09 | 5 | The ambush on the shore | 1753.5.1 | 1753.9.1 | Eindil's journey (zin_eindil.70 to .72); Afrit (zin_afrit.33) |
-| B15 | CP09 | 5 | The hall of Horos: Horos dies, Glo and the blue sword pass to Eindil | 1753.7.1 | 1754.6.1 | Yeldenne and Glo (mech_yeldenne.mjs, zin_glo_resolve_hall) |
-| B16 | CP10 | 3 | The warnings; Aenor denounces the impostor; Alleria protects him | 1754.5.1 | 1755.3.1 | Eindil's journey (stage 8), Aenor, Selen |
-| B17 | CP19 | 5 | The forest, Varner and Golbran, the dragon | 1756.6.1 | 1757.8.1 | Eindil's journey; elves and dragons |
+| B11 | CP07 | 1 | The storm and the Islands of the South | 1751.3.1 | 1752.3.1 | Einar's journey |
+| B12 | CP08 | 3 | Lorien names the Man from the Ice | 1752.1.15 | 1753.1.1 | Einar's journey; Lands of the Sun |
+| B13 | CP09 | 5 | The voyage north; Afrit learns and sails | 1753.1.1 | 1753.7.1 | Einar's journey (stage 6); Afrit (zin_afrit.31, .32, zin_afrit_northern_voyage, zin_afrit.8) |
+| B14 | CP09 | 5 | The ambush on the shore | 1753.5.1 | 1753.9.1 | Einar's journey (zin_einar.70 to .72); Afrit (zin_afrit.33) |
+| B15 | CP09 | 5 | The hall of Horos: Horos dies, Glo and the blue sword pass to Einar | 1753.7.1 | 1754.6.1 | Yeldenne and Glo (mech_yeldenne.mjs, zin_glo_resolve_hall) |
+| B16 | CP10 | 3 | The warnings; Aenor denounces the impostor; Luisa protects him | 1754.5.1 | 1755.3.1 | Einar's journey (stage 8), Aenor, Selen |
+| B17 | CP19 | 5 | The forest, Varner and Golbran, the dragon | 1756.6.1 | 1757.8.1 | Einar's journey; elves and dragons |
 | B18 | CP11 | 5 | The War of the Last Crowns begins | 1755.4.1 | 1756.3.1 | world systems (world_tension.mjs, zin_world.20) |
 | B19 | CP12 | 3 | Lerendor leaves the Treaty of the Narrow Strait | 1755.5.1 | 1755.10.1 | Lerendor (mech_lerendor.mjs) |
 | B20 | CP13 | 4 | The Western Crossing | 1755.5.15 | 1756.4.1 | Western Crossing (mech_crossing.mjs) |
 | B21 | CP14 | 3 | The eastern invasion of the Magical Lands | 1755.6.1 | 1756.4.1 | eastern kings (mech_east.mjs); elves |
-| B22 | CP15 | 5 | Volgan retakes Mirolon | 1755.11.1 | 1756.9.1 | Volgan (mech_volgan.mjs, mp_volgan_*.mjs) |
-| B23 | CP15 | 5 | Volgan marches north | 1755.12.1 | 1756.9.1 | Volgan |
+| B22 | CP15 | 5 | Velkhar retakes Mirolon | 1755.11.1 | 1756.9.1 | Velkhar (mech_velkhar.mjs, mp_velkhar_*.mjs) |
+| B23 | CP15 | 5 | Velkhar marches north | 1755.12.1 | 1756.9.1 | Velkhar |
 | B24 | CP16 | 4 | Zol's dead rise | 1755.7.1 | 1756.3.1 | Zol's Mistake (mech_zol.mjs, lib/mech_zol_script.mjs) |
 | B25 | CP17 | 4 | Afrit abandons Aenor; the name is known | 1756.3.1 | 1757.3.1 | Afrit (zin_afrit.50, zin_afrit_flee_east, zin_afrit_reveal, zin_afrit.43, .45, .53) |
 | B26 | CP17 | 4 | Afrit is proclaimed King of the East | 1756.4.1 | 1757.3.1 | Afrit, eastern kings (S1, O5) |
 | B27 | CP18 | 2 | Western armies take Parim | 1756.6.1 | 1757.3.1 | Western Crossing (zin_west_take_parim); battle result, never forced |
-| B28 | CP18 | 2 | Crushed between two darks; the West evacuates | 1756.9.1 | 1757.6.1 | Volgan (zin_volgan_zol_clash, zin_dominion.13), Western Crossing (evacuation), events (zin_lastwar.61, .62) |
-| B29 | CP19 | 5 | Eindil returns on a dragon; the Host of Eindil | 1757.3.1 | 1758.6.1 | Eindil's journey (stage 9) |
-| B30 | CP19 | 5 | The wave of Glo; the coalition of the living | 1757.4.1 | 1758.6.1 | Eindil's journey; Glo |
-| B31 | CP20 | 3 | The Black Compact | 1757.4.1 | 1757.9.1 | Volgan (zin_dominion.14 offers once, O4), Zol (zin_mistake.16 answer), zin_dominion.15 |
-| B32 | CP20 | 3 | Varner dies shielding the living | 1757.6.1 | 1758.3.1 | Eindil's journey (zin_eindil.96, .97), elves (zin_elves.51) |
-| B33 | CP21 | 4 | Volgan casts Eindil down; the New Gods restore him | 1757.7.1 | 1758.3.1 | Eindil's journey (battles 1 and 2), Volgan (zin_dominion.16) |
-| B34 | CP22 | 5 | Volgan's manifested body is destroyed | 1757.8.1 | 1758.6.1 | Volgan (zin_volgan_destroy_body, zin_dominion.17 to .19, .23) |
+| B28 | CP18 | 2 | Crushed between two darks; the West evacuates | 1756.9.1 | 1757.6.1 | Velkhar (zin_velkhar_zol_clash, zin_dominion.13), Western Crossing (evacuation), events (zin_lastwar.61, .62) |
+| B29 | CP19 | 5 | Einar returns on a dragon; the Host of Einar | 1757.3.1 | 1758.6.1 | Einar's journey (stage 9) |
+| B30 | CP19 | 5 | The wave of Glo; the coalition of the living | 1757.4.1 | 1758.6.1 | Einar's journey; Glo |
+| B31 | CP20 | 3 | The Black Compact | 1757.4.1 | 1757.9.1 | Velkhar (zin_dominion.14 offers once, O4), Zol (zin_mistake.16 answer), zin_dominion.15 |
+| B32 | CP20 | 3 | Varner dies shielding the living | 1757.6.1 | 1758.3.1 | Einar's journey (zin_einar.96, .97), elves (zin_elves.51) |
+| B33 | CP21 | 4 | Velkhar casts Einar down; the New Gods restore him | 1757.7.1 | 1758.3.1 | Einar's journey (battles 1 and 2), Velkhar (zin_dominion.16) |
+| B34 | CP22 | 5 | Velkhar's manifested body is destroyed | 1757.8.1 | 1758.6.1 | Velkhar (zin_velkhar_destroy_body, zin_dominion.17 to .19, .23) |
 | B35 | CP23 | 5 | Kusven, Zol's most loyal servant, comes forth and breaks the blue sword | 1757.8.8 | 1758.9.1 | Zol's Mistake, re-designed (today zin_zol_manifest and zin_mistake.20, .21) |
 | B36 | CP23 | 5 | Lorien and the ancient spirits die; Kusven withdraws | 1757.9.1 | 1758.9.1 | Lands of the Sun (zin_sun_lorien_rides, zin_sun_lorien_falls), Zol (re-designed zin_mistake.22 to .25) |
-| B37 | CP26 | 5 | Hailed as king on the field | 1757.10.1 | 1758.9.1 | Eindil's journey (battle 5, zin_eindil.102) |
+| B37 | CP26 | 5 | Hailed as king on the field | 1757.10.1 | 1758.9.1 | Einar's journey (battle 5, zin_einar.102) |
 | B38 | CP24 | 4 | Afrit returns from the East | 1758.2.1 | 1759.3.1 | Afrit (zin_afrit.60, zin_afrit_return), eastern kings (zin_east.52) |
-| B39 | CP24 | 4 | The cliff: Eindil cast down; Afrit claims all Aoaz | 1758.3.1 | 1759.3.1 | Afrit (zin_afrit.61, .62), journey (zin_eindil.110, .112) |
-| B40 | CP24 | 4 | Below the cliff: Alleria's rescue | 1758.6.1 | 1759.6.1 | Eindil's journey (zin_eindil.111, .113, zin_eindil_recover) |
-| B41 | CP25 | 5 | The palace: the artifacts stripped; Afrit and Golbran die | 1759.3.1 | 1760.3.1 | Afrit (O2: zin_afrit_begin_palace_battle, zin_afrit.70 to .76, zin_afrit_die), journey (zin_eindil.120 to .127) |
-| B42 | CP26 | 5 | Eindil is crowned King of Aenor | 1760.3.1 | 1761.3.1 | Aenor (zin_aenor.400, zin_aenor_crown_eindil), journey (zin_eindil.130 to .132, zin_eindil_go_to_parim) |
-| B43 | ENDING | - | Children of Volgan | - | - | world systems; Volgan (zin_volgan_children_ready) |
+| B39 | CP24 | 4 | The cliff: Einar cast down; Afrit claims all Aoaz | 1758.3.1 | 1759.3.1 | Afrit (zin_afrit.61, .62), journey (zin_einar.110, .112) |
+| B40 | CP24 | 4 | Below the cliff: Luisa's rescue | 1758.6.1 | 1759.6.1 | Einar's journey (zin_einar.111, .113, zin_einar_recover) |
+| B41 | CP25 | 5 | The palace: the artifacts stripped; Afrit and Golbran die | 1759.3.1 | 1760.3.1 | Afrit (O2: zin_afrit_begin_palace_battle, zin_afrit.70 to .76, zin_afrit_die), journey (zin_einar.120 to .127) |
+| B42 | CP26 | 5 | Einar is crowned King of Aenor | 1760.3.1 | 1761.3.1 | Aenor (zin_aenor.400, zin_aenor_crown_einar), journey (zin_einar.130 to .132, zin_einar_go_to_parim) |
+| B43 | ENDING | - | Children of Velkhar | - | - | world systems; Velkhar (zin_velkhar_children_ready) |
 | B44 | ENDING | - | The Ashen Throne | - | - | world systems; Afrit (zin_afrit_ashen_throne_ready) |
 | B45 | ENDING | - | Judgement of the proposed outcomes; the Age Unfinished; the sandbox | 1762.1.1 | 1770.1.1 | world systems |
 
@@ -113,9 +113,9 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established (owner, 18 October 2026).
 
-- **Historical outcome:** On 1 Lumae 4A 1748 the Golden King reigns, Eindil has not appeared, Afrit is unrevealed and no country is at war with anybody who matters.
+- **Historical outcome:** On 1 Lumae 4A 1748 the Golden King reigns, Einar has not appeared, Afrit is unrevealed and no country is at war with anybody who matters.
 
-- **Trigger:** Game start (`1748.3.1`). Start check `zin_path.1` (hidden, path module): no war, no contract story flag, `zin_eindil` recruited by nobody, no reachable text naming Afrit (D1, D3 of INTEGRATION_DECISIONS). Dominion and Shadow carry `generate_wargoal_tension = 0.25` (D6).
+- **Trigger:** Game start (`1748.3.1`). Start check `zin_path.1` (hidden, path module): no war, no contract story flag, `zin_einar` recruited by nobody, no reachable text naming Afrit (D1, D3 of INTEGRATION_DECISIONS). Dominion and Shadow carry `generate_wargoal_tension = 0.25` (D6).
 
 - **Who can diverge:** The start-variety rule (`zin_rule_start_variety`); any player from the first day (only causes allow war while the Gathering Dark is below 25).
 
@@ -148,15 +148,15 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 ### II. The man from the ice
 
-#### B03. Eindil wakes (CP02)
+#### B03. Einar wakes (CP02)
 
 - **Canon:** established (wakes in the Cold Lands, helped by tribes); timing proposed.
 
-- **Historical outcome:** Hunters find a man in the ice; stage 1 starts and `zin_eindil.10` The Man in the Ice goes to the owner of `zin_is_site_eindil_ice`.
+- **Historical outcome:** Hunters find a man in the ice; stage 1 starts and `zin_einar.10` The Man in the Ice goes to the owner of `zin_is_site_einar_ice`.
 
-- **Trigger:** Stage floor 1 `1749.2.1` plus 0 to 20 days of jitter (`wake_jitter` 21), compared with `global.zin_eindil_age` (paced); rule `zin_rule_eindil_waking` (EARLY Rasthel 1748, LATE Sulethe 1751). Sets `zin_eindil_awake`.
+- **Trigger:** Stage floor 1 `1749.2.1` plus 0 to 20 days of jitter (`wake_jitter` 21), compared with `global.zin_einar_age` (paced); rule `zin_rule_einar_waking` (EARLY Rasthel 1748, LATE Sulethe 1751). Sets `zin_einar_awake`.
 
-- **Flags:** `zin_eindil_awake`.
+- **Flags:** `zin_einar_awake`.
 
 - **Who can diverge:** The waking rule; the ice host (`.10` Bind him); Coldor and Isengard (`.11` Summon him).
 
@@ -171,7 +171,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established direction; episodes proposed.
 
-- **Historical outcome:** `zin_eindil.20` The Bridge of the Three Oaths, `.21` Girdon's Winter Ford, `.22` Judgment in Gunwaith, `.23` The King Without a House; renown rises.
+- **Historical outcome:** `zin_einar.20` The Bridge of the Three Oaths, `.21` Girdon's Winter Ford, `.22` Judgment in Gunwaith, `.23` The King Without a House; renown rises.
 
 - **Trigger:** Stage 2 floor `1749.10.1`, at least `stage2_after` 150 days after stage 1; hosts are the owners of `zin_is_site_three_oaths` and `zin_is_site_winter_ford` and Gunwaith (or the owner of its former capital).
 
@@ -199,19 +199,19 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
 | B05.D1 | never | Gunwaith tree, Girdon commission | The truce is made permanent. | 1 | No feud, so no confederation and no war-king. | B06 D3: stage 4 starts by its fallback; CP03 and CP04 diverged; the West's unity starts higher, so the Crossing is likelier (B20). |
-| B05.D2 | early | start variety V7, a raid player | The truce breaks before Eindil arrives. | 0.25 | The confederation forms early and waits. | The confederation offers the crown when he arrives (`.32`). |
+| B05.D2 | early | start variety V7, a raid player | The truce breaks before Einar arrives. | 0.25 | The confederation forms early and waits. | The confederation offers the crown when he arrives (`.32`). |
 | B05.D3 | actor_annexed | any conqueror | Gunwaith or Girdon no longer exists. | 0.5 | CP03 skipped. | Role R05 picks the next feud: the two bordering West Lands realms with the lowest mutual opinion; failing that the stage 4 fallback. |
 | B05.D4 | different | player | A belligerent declares a full war instead of the border war. | 0.5 | Peace-breaker penalty; the war-king can only end it by white peace; western unity falls. | The war-king's terms become a white peace (`zin_west_end_ford_war` how 2); B20 leans toward D1. |
 
-#### B06. Eindil, war-king of the West, makes peace (CP04)
+#### B06. Einar, war-king of the West, makes peace (CP04)
 
 - **Canon:** established.
 
-- **Historical outcome:** `zin_eindil.32` A Crown Offered (checkpoint, non-committal option first, E2), `.33` The War-King's Terms, `.34` The Crown Laid Down, `.35` news; sets `zin_eindil_war_king`.
+- **Historical outcome:** `zin_einar.32` A Crown Offered (checkpoint, non-committal option first, E2), `.33` The War-King's Terms, `.34` The Crown Laid Down, `.35` news; sets `zin_einar_war_king`.
 
-- **Trigger:** Stage 3 floor `1750.4.1`; stage 4 starts on `zin_eindil_stage_3_done`, `zin_eindil_war_king` or `stage4_fallback` 270 days.
+- **Trigger:** Stage 3 floor `1750.4.1`; stage 4 starts on `zin_einar_stage_3_done`, `zin_einar_war_king` or `stage4_fallback` 270 days.
 
-- **Flags:** `zin_eindil_war_king`, `zin_eindil_stage_3_done`.
+- **Flags:** `zin_einar_war_king`, `zin_einar_stage_3_done`.
 
 - **Who can diverge:** The confederation leader (player or AI); Gunwaith and Girdon (terms).
 
@@ -239,7 +239,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | --- | --- | --- | --- | --- | --- | --- |
 | B07.D1 | early | Worshipdom | Hastened death. | 0.25 | The Thirty Days fall before the war-king. | None. |
 | B07.D2 | late | Aenor, rule DELAYED | Delayed death past the target. | 0.25 | Calibration of the Gathering Dark lags. | If alive at the latest date, D3 logic: CP05 diverged. |
-| B07.D3 | never | Aenor (exposure, Council's War won) | The King survives (`zin_golden_king_survives`). | 1 | The Council is broken; the name may be known early; `zin_aenor.460` The King and the Stranger lets the King name Eindil heir or refuse him. | Coronation variant: Eindil crowned as the King's heir after the Afrit chain (B42 D4); the Golden Court Endures is reachable; SL-31 blocks a second plot. |
+| B07.D3 | never | Aenor (exposure, Council's War won) | The King survives (`zin_golden_king_survives`). | 1 | The Council is broken; the name may be known early; `zin_aenor.460` The King and the Stranger lets the King name Einar heir or refuse him. | Coronation variant: Einar crowned as the King's heir after the Afrit chain (B42 D4); the Golden Court Endures is reachable; SL-31 blocks a second plot. |
 | B07.D4 | different | Faithful in the Council's War | The plot is exposed and the Faithful win the civil war. | 1 | Merovan rules as Lord Protector "in the Deliverer's name"; the god-king's crowning comes after the war. | B09 D4 (crowned openly); B25 D3. |
 | B07.D5 | different | clock without the Worshipdom | The King dies without the Council's hand (clock reaches 0 with the hub gone). | 0.5 | The Faithful camp is weaker in the Thirty Days. | New flag `zin_golden_king_natural`; the Chronicle line 05 uses its diverged text. |
 | B07.D6 | actor_annexed | any conqueror | Aenor is annexed with the King alive. | 0.75 | See B02 D6. | `zin_golden_king_exiled`; CP05 skipped. |
@@ -260,7 +260,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | --- | --- | --- | --- | --- | --- | --- |
 | B08.D1 | different | Aenor, rule GOLDEN_COURT | The Court wins: the Regency of Gold (`zin_reign.50` to `.53`). | 1 | Prince Eronel asks for the crown (`.52`); Afrit stays behind the throne or waits. | CP06 diverged; `zin_aenor_regency_endures` counts for the Golden Court Endures (endings fix E-04). |
 | B08.D2 | different | Aenor, rule FREE_DOMINIONS | The Dominions win: the Concord of Equals (`zin_reign.55` to `.57`). | 1 | Charters freed; the Free Dominions league may form; Afrit's grip loosens. | CP06 diverged; the god-king's flight becomes the Council's withdrawal (B25 D4). |
-| B08.D3 | different | Aenor | The Host wins: the Hailed King before his time (`zin_reign.60`). | 1 | Only when `zin_aenor_host_available`; O1 still keeps Eindil out of Aenor's leader slot until the coronation. | CP06 diverged; the crown waits for B42. |
+| B08.D3 | different | Aenor | The Host wins: the Hailed King before his time (`zin_reign.60`). | 1 | Only when `zin_aenor_host_available`; O1 still keeps Einar out of Aenor's leader slot until the coronation. | CP06 diverged; the crown waits for B42. |
 | B08.D4 | different | dominions | Dominions secede during the Thirty Days (`zin_aenor_secede_dominion`). | 0.5 | The Concord shrinks; seceded realms join the Free Dominions. | None. |
 | B08.D5 | actor_annexed | any conqueror | The Worshipdom no longer exists when the Faithful win. | 0.75 | `zin_aenor_give_seals` already recruits Merovan and sets the Faithful stance without a god-king. | CP06 diverged; Afrit's seat by role R02. |
 
@@ -297,7 +297,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | --- | --- | --- | --- | --- | --- | --- |
 | B10.D1 | different | Worshipdom | Dissenters are spared. | 0 | The veil thins; watchers gain. | None. |
 | B10.D2 | different | Aenor court | Ilsabet's genealogy spreads (`zin_reign.44`). | 0.25 | Veil -; Lost Cause +; early suspicion of an impostor god. | None; may hasten B25 D3. |
-| B10.D3 | different | Lost Cause captains | The Lost Cause turns from the crown (`zin_aenor_lost_cause` at 60 or more). | 0.25 | It becomes Eindil's army earlier. | B29 D5. |
+| B10.D3 | different | Lost Cause captains | The Lost Cause turns from the crown (`zin_aenor_lost_cause` at 60 or more). | 0.25 | It becomes Einar's army earlier. | B29 D5. |
 
 ### IV. The heir of Aen
 
@@ -305,7 +305,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established.
 
-- **Historical outcome:** `zin_eindil.40` West Over the Sea, `.41` Wreck on the Southern Isles (wreck host, proposed Howan), `.42` to `.46`, `.158`, `.159`.
+- **Historical outcome:** `zin_einar.40` West Over the Sea, `.41` Wreck on the Southern Isles (wreck host, proposed Howan), `.42` to `.46`, `.158`, `.159`.
 
 - **Trigger:** Stage 4 floor `1751.3.1`.
 
@@ -322,25 +322,25 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established; Mirror of First Rain proposed.
 
-- **Historical outcome:** `zin_eindil.50` A Stranger at Gala (checkpoint), `.51`, `.160`, `.52` The Mirror of First Rain, `.54` Lorien's Gift, `.161`; `zin_eindil_name_him` sets `zin_eindil_named` (D4: before this he is only "the Man from the Ice").
+- **Historical outcome:** `zin_einar.50` A Stranger at Gala (checkpoint), `.51`, `.160`, `.52` The Mirror of First Rain, `.54` Lorien's Gift, `.161`; `zin_einar_name_him` sets `zin_einar_named` (D4: before this he is only "the Man from the Ice").
 
-- **Trigger:** Stage 5 floor `1752.1.15`; host `zin_eindil_pick_gala_host` (Gala Elves, else Lorien's employer, else the owner of Gala's capital); naming fallback after `naming_fallback` 400 days.
+- **Trigger:** Stage 5 floor `1752.1.15`; host `zin_einar_pick_gala_host` (Gala Elves, else Lorien's employer, else the owner of Gala's capital); naming fallback after `naming_fallback` 400 days.
 
-- **Flags:** `zin_eindil_named`.
+- **Flags:** `zin_einar_named`.
 
 - **Who can diverge:** Gala (player or AI); whoever holds Gala; Lorien's survival.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
 | B12.D1 | late | Gala | Turn him away (`.50` B). | 0.25 | +180 days; the naming and Afrit's report move later. | Naming fallback still names him. |
-| B12.D2 | actor_annexed | any conqueror | Gala is annexed or Lorien is dead or held by another realm. | 0.75 | The host falls back to Lorien's employer or Gala's capital owner; without Lorien there is no gift (ship, armour, crew). | New `zin_eindil.170` The Mirror Without Its King (reserved 170 to 199): the Mirror names him; voyage takes `voyage_days` 150; ambush crew weaker; CP08 skipped. |
+| B12.D2 | actor_annexed | any conqueror | Gala is annexed or Lorien is dead or held by another realm. | 0.75 | The host falls back to Lorien's employer or Gala's capital owner; without Lorien there is no gift (ship, armour, crew). | New `zin_einar.170` The Mirror Without Its King (reserved 170 to 199): the Mirror names him; voyage takes `voyage_days` 150; ambush crew weaker; CP08 skipped. |
 | B12.D3 | different | Gala (player) | Gala builds the great ship (focus, `zin_gala_great_ship`). | 0 | The voyage takes 120 days, not 150 (once SL-20 is fixed). | None. |
 
 #### B13. The voyage north; Afrit learns and sails (CP09)
 
 - **Canon:** established (Afrit travels after him); Merovan left in Parim proposed.
 
-- **Historical outcome:** Lorien's ship sails (`zin_eindil.60`), calls at ports (`.61`, `.162`); Afrit hears of the stranger leaving Gala (`zin_afrit.31`, N8), chooses Go north and lie in wait (`zin_afrit.32` hist), sails (60 days, 30 with `zin_worshipdom_cold_maps`) and `zin_afrit.8` sets `zin_afrit_at_yeldenne`.
+- **Historical outcome:** Lorien's ship sails (`zin_einar.60`), calls at ports (`.61`, `.162`); Afrit hears of the stranger leaving Gala (`zin_afrit.31`, N8), chooses Go north and lie in wait (`zin_afrit.32` hist), sails (60 days, 30 with `zin_worshipdom_cold_maps`) and `zin_afrit.8` sets `zin_afrit_at_yeldenne`.
 
 - **Trigger:** Stage 6 floor `1753.1.1` and `stage6_after_named` 70 days after the naming.
 
@@ -360,51 +360,51 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established (all the crew is killed).
 
-- **Historical outcome:** `zin_eindil.70` Landfall, `zin_afrit.33` The Ambush on the Shore, `zin_eindil.71` The Ambush (`zin_eindil_compute_ambush`, N9: base 5 plus terms; result 1 strong, 2 few, 3 failed), `.72` Alone in the Snow.
+- **Historical outcome:** `zin_einar.70` Landfall, `zin_afrit.33` The Ambush on the Shore, `zin_einar.71` The Ambush (`zin_einar_compute_ambush`, N9: base 5 plus terms; result 1 strong, 2 few, 3 failed), `.72` Alone in the Snow.
 
-- **Trigger:** `.71` fires when `zin_afrit_at_yeldenne` or `zin_afrit_sent_others`, and not `zin_eindil_let_land`.
+- **Trigger:** `.71` fires when `zin_afrit_at_yeldenne` or `zin_afrit_sent_others`, and not `zin_einar_let_land`.
 
-- **Flags:** `global.zin_eindil_ambush_result`.
+- **Flags:** `global.zin_einar_ambush_result`.
 
 - **Who can diverge:** The Worshipdom; the landing owner; the ports.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B14.D1 | different | dice, landing owner | The ambush fails (result 3) or few die (2). | 0.5 | Companions `zin_eindil_companion_1/_2` survive and serve the Host later. | Hall case still A if Afrit was first. |
-| B14.D2 | different | Worshipdom | Let them land (`zin_afrit.33` B, `zin_eindil_let_land`). | 0.5 | No ambush; the crew reaches the hall. | Hall case A or B1. |
+| B14.D1 | different | dice, landing owner | The ambush fails (result 3) or few die (2). | 0.5 | Companions `zin_einar_companion_1/_2` survive and serve the Host later. | Hall case still A if Afrit was first. |
+| B14.D2 | different | Worshipdom | Let them land (`zin_afrit.33` B, `zin_einar_let_land`). | 0.5 | No ambush; the crew reaches the hall. | Hall case A or B1. |
 | B14.D3 | different | landing owner | Guides inland (`.70` B). | 0.25 | Ambush -1. | None. |
 | B14.D4 | actor_annexed | any conqueror | The landing site changes owner. | 0 | The landing owner is the state owner. | Role R09 (owner of Mp'E). |
 
-#### B15. The hall of Horos: Horos dies, Glo and the blue sword pass to Eindil (CP09)
+#### B15. The hall of Horos: Horos dies, Glo and the blue sword pass to Einar (CP09)
 
 - **Canon:** established.
 
-- **Historical outcome:** Case A: 14 days after `.71` resolves with 2 or more, `zin_glo.21` The Heart of Horos: `zin_horos_dead`, `zin_glo_with_eindil` (Glo state 1, power 100), `zin_afrit_wounded`; Horos gives the blue sword and turns to dust.
+- **Historical outcome:** Case A: 14 days after `.71` resolves with 2 or more, `zin_glo.21` The Heart of Horos: `zin_horos_dead`, `zin_glo_with_einar` (Glo state 1, power 100), `zin_afrit_wounded`; Horos gives the blue sword and turns to dust.
 
 - **Trigger:** Hall pulse to the owner of Mp'E (state 1063); cases A, B1, B2, C, D; score test for C and D (wards + 30 + 10 + 10 + random(-10..10) - attacker).
 
-- **Flags:** `zin_horos_dead`, `zin_glo_with_eindil`, `zin_afrit_wounded`.
+- **Flags:** `zin_horos_dead`, `zin_glo_with_einar`, `zin_afrit_wounded`.
 
-- **Who can diverge:** Yeldenne (wards decisions, the Warden), the Worshipdom, Volgan (grave hunt), whoever annexes Mp'E.
+- **Who can diverge:** Yeldenne (wards decisions, the Warden), the Worshipdom, Velkhar (grave hunt), whoever annexes Mp'E.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
 | B15.D1 | different | Worshipdom | Case B1 Two Against One (`zin_glo.23`). | 0.5 | Afrit badly wounded; Glo passes. | None. |
 | B15.D2 | different | Worshipdom absent | Case B2 The Willing Gift (`zin_glo.22`). | 0.5 | Afrit unwounded and stronger later. | None. |
-| B15.D3 | different | Yeldenne wards | Case C1 The Hall Holds (`zin_glo.24`, `zin_horos_endures`, Gathering Dark -3). | 0.5 | Horos lives; Eindil arrives later. | Case B2 when he arrives; CP09 diverged. |
-| B15.D4 | actor_dead | Worshipdom or Volgan | Case C2 or D2: Horos slain, Glo sealed (state 2, `zin_glo_sealed`). | 1 | Eindil can open the seal after `seal_open_days` 30; a dark power can defile it in 365 days (545 warded) to Glo dimmed (state 3). | If dimmed: no wave and no restoration (`zin_eindil.99`, `zin_eindil_lost`); a second bearer (state 4) only after the heir is lost; the Lost Cause closes. |
+| B15.D3 | different | Yeldenne wards | Case C1 The Hall Holds (`zin_glo.24`, `zin_horos_endures`, Gathering Dark -3). | 0.5 | Horos lives; Einar arrives later. | Case B2 when he arrives; CP09 diverged. |
+| B15.D4 | actor_dead | Worshipdom or Velkhar | Case C2 or D2: Horos slain, Glo sealed (state 2, `zin_glo_sealed`). | 1 | Einar can open the seal after `seal_open_days` 30; a dark power can defile it in 365 days (545 warded) to Glo dimmed (state 3). | If dimmed: no wave and no restoration (`zin_einar.99`, `zin_einar_lost`); a second bearer (state 4) only after the heir is lost; the Lost Cause closes. |
 | B15.D5 | actor_annexed | any conqueror | Mp'E is annexed before the hall resolves (`zin_glo.63`). | 0.75 | The hall rules follow the state; the Warden leads. | CP09 diverged or skipped by the hall rules (path acceptance 6). |
-| B15.D6 | late | journey delays | Eindil arrives after the latest date with Horos alive. | 0.25 | CP09 diverged by date. | Case B2 when he arrives. |
+| B15.D6 | late | journey delays | Einar arrives after the latest date with Horos alive. | 0.25 | CP09 diverged by date. | Case B2 when he arrives. |
 
-#### B16. The warnings; Aenor denounces the impostor; Alleria protects him (CP10)
+#### B16. The warnings; Aenor denounces the impostor; Luisa protects him (CP10)
 
-- **Canon:** established (warned, not believed); Alleria's earlier role proposed.
+- **Canon:** established (warned, not believed); Luisa's earlier role proposed.
 
-- **Historical outcome:** `zin_eindil.80` A Stranger on Selen's Shore, `.81` Alleria's Watch, `.164`, `.165` Ilsabet's Rolls, `.82` The Impostor (checkpoint; denounce is historical), `.83` Warnings of the Heir (never names Afrit, D3), `.84` to `.85`, `.166`, `.167`.
+- **Historical outcome:** `zin_einar.80` A Stranger on Selen's Shore, `.81` Luisa's Watch, `.164`, `.165` Ilsabet's Rolls, `.82` The Impostor (checkpoint; denounce is historical), `.83` Warnings of the Heir (never names Afrit, D3), `.84` to `.85`, `.166`, `.167`.
 
-- **Trigger:** Stage 8 floor `1754.1.1`; host Selen. Denouncing sets `zin_aenor_eindil_denounced` (today a country flag, SL-18) and `zin_afrit_impostor_denounced`.
+- **Trigger:** Stage 8 floor `1754.1.1`; host Selen. Denouncing sets `zin_aenor_einar_denounced` (today a country flag, SL-18) and `zin_afrit_impostor_denounced`.
 
-- **Flags:** `zin_aenor_eindil_denounced`, `zin_afrit_impostor_denounced`.
+- **Flags:** `zin_aenor_einar_denounced`, `zin_afrit_impostor_denounced`.
 
 - **Who can diverge:** The Aenor realm (player), Selen, every great power (heeding), the Worshipdom.
 
@@ -413,26 +413,26 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | B16.D1 | opposite | Aenor | Aenor heeds him. | 1 | Prepared defences (`zin_lastwar.10`); if Aurevan rules Aenor, a heeding court turns on its god and the veil falls. | CP10 diverged; B25 D3 possible. |
 | B16.D2 | actor_captured | Selen, Aenor | He is handed over or seized (`.81` B, `.82` C). | 0.25 | In chains (`.85`), then An Empty Cell (`.166`), +60 days. | None; he cannot die before stage 9. |
 | B16.D3 | actor_annexed | any conqueror | Selen no longer exists or stands on Afrit's side. | 0.5 | The substitute host takes the stage. | Role R10 (stage 8 host). |
-| B16.D4 | actor_absent | any | Alleria is not available (character retired or her employer gone). | 0.5 | Her rescue and her arrow are missing later. | Role R11; palace stage 1 without her (B41 D3). |
-| B16.D5 | different | great powers | Many crowns heed him (`zin_eindil_heeded`). | 0.25 | Prepared defenders; western grudge drifts down. | None. |
+| B16.D4 | actor_absent | any | Luisa is not available (character retired or her employer gone). | 0.5 | Her rescue and her arrow are missing later. | Role R11; palace stage 1 without her (B41 D3). |
+| B16.D5 | different | great powers | Many crowns heed him (`zin_einar_heeded`). | 0.25 | Prepared defenders; western grudge drifts down. | None. |
 
 #### B17. The forest, Varner and Golbran, the dragon (CP19)
 
 - **Canon:** established (returns on a dragon with Varner and Golbran); the forest stay proposed.
 
-- **Historical outcome:** `zin_eindil.86` The Bearer in the Forest, `.87` Varner and Golbran, `.168`, `.88` A Dragon's Pact (checkpoint), `.169`; `zin_eindil_dragon_pact`.
+- **Historical outcome:** `zin_einar.86` The Bearer in the Forest, `.87` Varner and Golbran, `.168`, `.88` A Dragon's Pact (checkpoint), `.169`; `zin_einar_dragon_pact`.
 
-- **Trigger:** Stage 8 after the warnings; `zin_eindil_to_the_forest` once the war runs.
+- **Trigger:** Stage 8 after the warnings; `zin_einar_to_the_forest` once the war runs.
 
-- **Flags:** `zin_eindil_dragon_pact`.
+- **Flags:** `zin_einar_dragon_pact`.
 
 - **Who can diverge:** The Magical Forest, the Keeper of Dragon Mountain.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B17.D1 | late | Keeper | Refuse the dragon (`.88` B). | 0.25 | The return waits, at most to 1 Kerun 4A 1757, and stage 9 opens on `zin_eindil_date_1758_03` at the latest. | None. |
+| B17.D1 | late | Keeper | Refuse the dragon (`.88` B). | 0.25 | The return waits, at most to 1 Kerun 4A 1757, and stage 9 opens on `zin_einar_date_1758_03` at the latest. | None. |
 | B17.D2 | actor_annexed | any conqueror | The Magical Forest is gone or hostile. | 0.5 | Varner and Golbran come to the host directly. | Role R12. |
-| B17.D3 | never | dragon corrupted (magic spec) | No dragon can carry him. | 0.5 | He returns by land. | Stage 9 by date with the land-return text of `zin_eindil.90`. |
+| B17.D3 | never | dragon corrupted (magic spec) | No dragon can carry him. | 0.5 | He returns by land. | Stage 9 by date with the land-return text of `zin_einar.90`. |
 
 ### V. The War of the Last Crowns
 
@@ -450,7 +450,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B18.D1 | early | PLAUSIBLE or FREE triggers, Volgan AGGRESSIVE | The war begins early (`zin_ending_cp11_early`). | 0.25 | Fronts open before the warnings land. | None. |
+| B18.D1 | early | PLAUSIBLE or FREE triggers, Velkhar AGGRESSIVE | The war begins early (`zin_ending_cp11_early`). | 0.25 | Fronts open before the warnings land. | None. |
 | B18.D2 | late | PLAUSIBLE | The war begins late (`zin_ending_cp11_late`). | 0.25 | The journey waits (stage 9 needs the war or 1758.3.1). | None. |
 | B18.D3 | never | FREE | No dark power fights a major. | 1 | Nothing starts the Last Crowns as one war. | New rule: the first front that becomes historical (CP12 to CP16) sets the flag with `zin_war_piecemeal`; with no front at all, stage 9 is the quiet return and the age goes to judgement. |
 
@@ -512,43 +512,43 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | B21.D3 | different | elves, rule MARCH | The Kindred march (`zin_elves_march`). | 0.5 | The Refusal is laid down for this war only. | Allowed only in a far-diverged game: AI gate `zin_path_divergence` 50 or more, because the vault forbids the Refusal becoming a new alliance (OPEN_QUESTIONS elves 3). |
 | B21.D4 | early | eastern host | The host breaks through the passes of the Great Wall range into the Middle Lands early. | 0.25 | The Wall is a natural range (K2): only its passes fall. | None. |
 
-#### B22. Volgan retakes Mirolon (CP15)
+#### B22. Velkhar retakes Mirolon (CP15)
 
 - **Canon:** established.
 
-- **Historical outcome:** Volgan declares war on Mirolon (`zin_dominion_war_started`, `zin_dominion.10` Out of the Storms); Mirolon falls (`zin_dominion_mirolon_falls`, `zin_dominion.11`, `.24` A Court in Exile) and `zin_mirolon_fallen` is set.
+- **Historical outcome:** Velkhar declares war on Mirolon (`zin_dominion_war_started`, `zin_dominion.10` Out of the Storms); Mirolon falls (`zin_dominion_mirolon_falls`, `zin_dominion.11`, `.24` A Court in Exile) and `zin_mirolon_fallen` is set.
 
-- **Trigger:** Strength `zin_dominion_strength` (start 45) to the great host (70, or 60 for a historical AI after `zin_dominion_after_1755_04`); target `1755.11.1`, latest `1756.9.1`; rules `zin_rule_dark_powers`, `zin_rule_volgan_spirit`.
+- **Trigger:** Strength `zin_dominion_strength` (start 45) to the great host (70, or 60 for a historical AI after `zin_dominion_after_1755_04`); target `1755.11.1`, latest `1756.9.1`; rules `zin_rule_dark_powers`, `zin_rule_velkhar_spirit`.
 
 - **Flags:** `zin_mirolon_fallen`.
 
-- **Who can diverge:** Mirolon (player: passes, proof, Aenor's guarantee), Volgan (player), Herez, the rules.
+- **Who can diverge:** Mirolon (player: passes, proof, Aenor's guarantee), Velkhar (player), Herez, the rules.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B22.D1 | opposite | Mirolon | Mirolon holds the passes (`zin_mirolon_passes_held`). | 1 | The march north is delayed or broken. | CP15 diverged; Children of Volgan less likely. |
-| B22.D2 | early | rule AGGRESSIVE | Volgan strikes a year early. | 0.25 | Stronger hosts. | None. |
-| B22.D3 | different | Volgan | Volgan lets Mirolon go (`zin_dominion_let_mirolon_go`). | 1 | Peace in the south. | CP15 diverged. |
-| B22.D4 | actor_annexed | any conqueror | Mirolon no longer exists. | 0.5 | Volgan's target is the holder of the passes. | Role R08: "Mirolon falls" means Volgan controls `zin_is_site_mirolon_passes`. |
-| B22.D5 | never | rule RESTRAINED | Volgan never strikes first. | 1 | Only an attack on him starts the southern front. | CP15 diverged by date. |
+| B22.D1 | opposite | Mirolon | Mirolon holds the passes (`zin_mirolon_passes_held`). | 1 | The march north is delayed or broken. | CP15 diverged; Children of Velkhar less likely. |
+| B22.D2 | early | rule AGGRESSIVE | Velkhar strikes a year early. | 0.25 | Stronger hosts. | None. |
+| B22.D3 | different | Velkhar | Velkhar lets Mirolon go (`zin_dominion_let_mirolon_go`). | 1 | Peace in the south. | CP15 diverged. |
+| B22.D4 | actor_annexed | any conqueror | Mirolon no longer exists. | 0.5 | Velkhar's target is the holder of the passes. | Role R08: "Mirolon falls" means Velkhar controls `zin_is_site_mirolon_passes`. |
+| B22.D5 | never | rule RESTRAINED | Velkhar never strikes first. | 1 | Only an attack on him starts the southern front. | CP15 diverged by date. |
 
-#### B23. Volgan marches north (CP15)
+#### B23. Velkhar marches north (CP15)
 
 - **Canon:** established.
 
-- **Historical outcome:** `zin_volgan_begin_march` (Volgan focus) sets `zin_volgan_marches`; `zin_dominion.12` The March North; AI conquers the Parim holder and Herez (06 table).
+- **Historical outcome:** `zin_velkhar_begin_march` (Velkhar focus) sets `zin_velkhar_marches`; `zin_dominion.12` The March North; AI conquers the Parim holder and Herez (06 table).
 
 - **Trigger:** After `zin_mirolon_fallen`; today only the focus starts it (SL-34).
 
-- **Flags:** `zin_volgan_marches`.
+- **Flags:** `zin_velkhar_marches`.
 
-- **Who can diverge:** Volgan (player or AI), Herez (`zin_lastwar.41` Herez Holds the Marches), Goldoroth.
+- **Who can diverge:** Velkhar (player or AI), Herez (`zin_lastwar.41` Herez Holds the Marches), Goldoroth.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B23.D1 | never | Volgan (player), FREE | The march never begins. | 1 | The Middle Lands face only the West, the East and the dead. | CP15 diverged; B33 and B34 need Volgan in the field (SL-33 deadline). |
-| B23.D2 | different | Volgan | He turns on the Dark Lands first (Goldoroth sworn, `zin_rule_ai_goldoroth`). | 0.5 | Children of Volgan grows by subjects. | None. |
-| B23.D3 | different | Herez | The march is broken at the marches. | 0.5 | Volgan's strength falls. | None. |
+| B23.D1 | never | Velkhar (player), FREE | The march never begins. | 1 | The Middle Lands face only the West, the East and the dead. | CP15 diverged; B33 and B34 need Velkhar in the field (SL-33 deadline). |
+| B23.D2 | different | Velkhar | He turns on the Dark Lands first (Goldoroth sworn, `zin_rule_ai_goldoroth`). | 0.5 | Children of Velkhar grows by subjects. | None. |
+| B23.D3 | different | Herez | The march is broken at the marches. | 0.5 | Velkhar's strength falls. | None. |
 
 #### B24. Zol's dead rise (CP16)
 
@@ -624,7 +624,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
 | B27.D1 | never | battle | Parim is not taken. | 1 | Aenor holds its capital. | CP18 diverged. |
-| B27.D2 | different | battle | Another power takes Parim (the eastern host, Volgan, the dead). | 0.75 | The Parim holder changes. | Role R15 (`zin_aenor_find_parim_realm`); endings follow the holder. |
+| B27.D2 | different | battle | Another power takes Parim (the eastern host, Velkhar, the dead). | 0.75 | The Parim holder changes. | Role R15 (`zin_aenor_find_parim_realm`); endings follow the holder. |
 | B27.D3 | different | western claimant | A western claimant takes Parim's throne (`zin_west_throne_claimed`, +3). | 0.5 | A Western Crown in Parim reachable (SL-19 fix). | None. |
 
 #### B28. Crushed between two darks; the West evacuates (CP18)
@@ -633,44 +633,44 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Historical outcome:** The dead and the Dominion clash (`zin_dominion.13`); Westerners find the conquest untenable and evacuate (`zin_west_evacuation`, `zin_west_evacuated`); stranded companies remain (`zin_lastwar.62`, `zin_east.46`).
 
-- **Trigger:** Volgan's clash condition (O4); western strain (`strain_*`).
+- **Trigger:** Velkhar's clash condition (O4); western strain (`strain_*`).
 
-- **Flags:** `zin_volgan_zol_clash`, `zin_west_evacuated`.
+- **Flags:** `zin_velkhar_zol_clash`, `zin_west_evacuated`.
 
-- **Who can diverge:** Volgan, Zol, the western leader.
+- **Who can diverge:** Velkhar, Zol, the western leader.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B28.D1 | never | Zol never rose | No clash. | 0.5 | Volgan alone presses Parim. | None. |
+| B28.D1 | never | Zol never rose | No clash. | 0.5 | Velkhar alone presses Parim. | None. |
 | B28.D2 | different | West | The West holds Parim and does not evacuate. | 0.5 | A Western Crown in Parim at judgement. | None. |
 | B28.D3 | different | stranded companies | Stranded armies join the Host. | 0.25 | Coalition of the living larger. | None. |
 
 ### VII. The return of the king without a kingdom
 
-#### B29. Eindil returns on a dragon; the Host of Eindil (CP19)
+#### B29. Einar returns on a dragon; the Host of Einar (CP19)
 
 - **Canon:** established.
 
-- **Historical outcome:** `zin_eindil.90` On Dragon's Wings, `.92` Raise the Host of Eindil (Selen; S2), `.93`, `.94` The Coalition of the Living, `.95` Give the Lost Cause to the Heir; `zin_eindil_returned`.
+- **Historical outcome:** `zin_einar.90` On Dragon's Wings, `.92` Raise the Host of Einar (Selen; S2), `.93`, `.94` The Coalition of the Living, `.95` Give the Lost Cause to the Heir; `zin_einar_returned`.
 
 - **Trigger:** Stage 9 floor `1757.3.1`; ready when the war runs and the dragon pact exists, or on `1758.3.1`.
 
-- **Flags:** `zin_eindil_returned`.
+- **Flags:** `zin_einar_returned`.
 
 - **Who can diverge:** Selen, sworn countries, the Lost Cause leader.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B29.D1 | different | no war | The quiet return (`zin_eindil_quiet_return`). | 0.5 | No battles; a crown in the wrong hands. | CP19 diverged; the palace and coronation still follow. |
+| B29.D1 | different | no war | The quiet return (`zin_einar_quiet_return`). | 0.5 | No battles; a crown in the wrong hands. | CP19 diverged; the palace and coronation still follow. |
 | B29.D2 | late | Keeper | A late return. | 0.25 | Fewer friends. | None. |
-| B29.D3 | actor_annexed | any conqueror | Selen no longer exists. | 0.5 | A dynamic Host of Eindil (`zin_eindil_create_dynamic_host`; tag budget S12). | Role R03. |
+| B29.D3 | actor_annexed | any conqueror | Selen no longer exists. | 0.5 | A dynamic Host of Einar (`zin_einar_create_dynamic_host`; tag budget S12). | Role R03. |
 | B29.D4 | different | Lost Cause leader | The Lost Cause stays Aenor's shield (`zin_lost_cause_shield`) or passes to the heir. | 0.25 | Who leads the faction. | None. |
 
 #### B30. The wave of Glo; the coalition of the living (CP19)
 
 - **Canon:** established (his sword destroys Zol's dead; the people unite).
 
-- **Historical outcome:** `zin_eindil.91` The Wave of Glo unmakes a front of the dead (`zin_glo_wave_battlefield`); `.94` coalition.
+- **Historical outcome:** `zin_einar.91` The Wave of Glo unmakes a front of the dead (`zin_glo_wave_battlefield`); `.94` coalition.
 
 - **Trigger:** Glo state 1 and Zol's dead in the field.
 
@@ -683,28 +683,28 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 #### B31. The Black Compact (CP20)
 
-- **Canon:** established (the darks briefly join against Eindil).
+- **Canon:** established (the darks briefly join against Einar).
 
-- **Historical outcome:** Volgan offers the Black Compact after `zin_eindil_returned`; `zin_black_compact` is set; `zin_lastwar.71` Two Darks, One Field.
+- **Historical outcome:** Velkhar offers the Black Compact after `zin_einar_returned`; `zin_black_compact` is set; `zin_lastwar.71` Two Darks, One Field.
 
-- **Trigger:** Volgan's focus after the return; today `zin_dominion.14` is not written (SL-15).
+- **Trigger:** Velkhar's focus after the return; today `zin_dominion.14` is not written (SL-15).
 
 - **Flags:** `zin_black_compact`.
 
-- **Who can diverge:** Volgan, Zol.
+- **Who can diverge:** Velkhar, Zol.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B31.D1 | never | Zol | Zol refuses; the darks fight each other (`zin_volgan_strike_zol`). | 0.5 | Easier field for the Host. | None. |
+| B31.D1 | never | Zol | Zol refuses; the darks fight each other (`zin_velkhar_strike_zol`). | 0.5 | Easier field for the Host. | None. |
 | B31.D2 | never | Zol never rose | Nothing to offer. | 0.5 | None. | None. |
 
 #### B32. Varner dies shielding the living (CP20)
 
 - **Canon:** established.
 
-- **Historical outcome:** `.96` Volgan at the Southern Front starts `.97` Varner's Last Wards when Zol's dead are in the field; `zin_varner_dead`; `zin_lastwar.72` Where Is Golbran? (his apparent sacrifice, proposed).
+- **Historical outcome:** `.96` Velkhar at the Southern Front starts `.97` Varner's Last Wards when Zol's dead are in the field; `zin_varner_dead`; `zin_lastwar.72` Where Is Golbran? (his apparent sacrifice, proposed).
 
-- **Trigger:** Battle 1 (`1757.6.1` historical; free: the Host near Volgan's ground).
+- **Trigger:** Battle 1 (`1757.6.1` historical; free: the Host near Velkhar's ground).
 
 - **Flags:** `zin_varner_dead`.
 
@@ -714,40 +714,40 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | --- | --- | --- | --- | --- | --- | --- |
 | B32.D1 | never | Zol not at war with the Host | Varner lives. | 1 | CP20 skipped; Golbran's apparent sacrifice does not happen. | Golbran keeps his full reserve for the palace (stage 4 base +10). |
 
-#### B33. Volgan casts Eindil down; the New Gods restore him (CP21)
+#### B33. Velkhar casts Einar down; the New Gods restore him (CP21)
 
 - **Canon:** established.
 
-- **Historical outcome:** Volgan beats Eindil (`zin_dominion.16` Then I Will Bury Them Together; `zin_volgan_struck_down_eindil`); `zin_eindil.98` The Gathering of the New Gods restores him through Glo; `zin_eindil_restored`.
+- **Historical outcome:** Velkhar beats Einar (`zin_dominion.16` Then I Will Bury Them Together; `zin_velkhar_struck_down_einar`); `zin_einar.98` The Gathering of the New Gods restores him through Glo; `zin_einar_restored`.
 
-- **Trigger:** Battle 2 after `battle_gap_days` 30, on `1757.7.1` (historical) or when the Host meets Volgan (free).
+- **Trigger:** Battle 2 after `battle_gap_days` 30, on `1757.7.1` (historical) or when the Host meets Velkhar (free).
 
-- **Flags:** `zin_eindil_restored`.
+- **Flags:** `zin_einar_restored`.
 
-- **Who can diverge:** Volgan, Glo's state.
+- **Who can diverge:** Velkhar, Glo's state.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B33.D1 | actor_dead | Glo not carried | Without Glo the heir does not rise (`zin_eindil.99`, `zin_eindil_lost`). | 1 | Lost Cause closes. | `zin_ending_heir_lost` (today never called, SL-37) fires `zin_ending.80` The League Without the Heir. |
-| B33.D2 | never | Volgan gone or body already destroyed | No fall, so no restoration. | 0.5 | The heir lacks `zin_eindil_blessed_of_the_new_gods`. | CP21 skipped; battles 1 to 3 skipped. |
-| B33.D3 | never | FREE: the Host never meets Volgan | Battle 1 never fires. | 0.5 | Today stage 9 hangs (SL-33). | Deadline: CP21 latest date skips battles 1 to 3. |
+| B33.D1 | actor_dead | Glo not carried | Without Glo the heir does not rise (`zin_einar.99`, `zin_einar_lost`). | 1 | Lost Cause closes. | `zin_ending_heir_lost` (today never called, SL-37) fires `zin_ending.80` The League Without the Heir. |
+| B33.D2 | never | Velkhar gone or body already destroyed | No fall, so no restoration. | 0.5 | The heir lacks `zin_einar_blessed_of_the_new_gods`. | CP21 skipped; battles 1 to 3 skipped. |
+| B33.D3 | never | FREE: the Host never meets Velkhar | Battle 1 never fires. | 0.5 | Today stage 9 hangs (SL-33). | Deadline: CP21 latest date skips battles 1 to 3. |
 
-#### B34. Volgan's manifested body is destroyed (CP22)
+#### B34. Velkhar's manifested body is destroyed (CP22)
 
 - **Canon:** established (spiritual fate unresolved).
 
-- **Historical outcome:** `zin_eindil.100` The Blue Sword Through Volgan calls `zin_volgan_destroy_body`; `zin_volgan_body_destroyed`; `zin_dominion.17` The Body Breaks, `.18` Old Allegiances, `.23` The Compact Ends, `.19` The Steward's Choice.
+- **Historical outcome:** `zin_einar.100` The Blue Sword Through Velkhar calls `zin_velkhar_destroy_body`; `zin_velkhar_body_destroyed`; `zin_dominion.17` The Body Breaks, `.18` Old Allegiances, `.23` The Compact Ends, `.19` The Steward's Choice.
 
-- **Trigger:** Battle 3 on `1757.8.1` (historical) or near Volgan's ground (free).
+- **Trigger:** Battle 3 on `1757.8.1` (historical) or near Velkhar's ground (free).
 
-- **Flags:** `zin_volgan_body_destroyed`.
+- **Flags:** `zin_velkhar_body_destroyed`.
 
-- **Who can diverge:** Battles; Volgan.
+- **Who can diverge:** Battles; Velkhar.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B34.D1 | never | battle | The body survives. | 1 | Children of Volgan stays open. | CP22 diverged. |
-| B34.D2 | actor_annexed | any conqueror | Volgan's realm is annexed with the body intact. | 0.75 | His spirit's fate stays open (canon). | New `zin_volgan_withdrawn_south` (proposed): Children of Volgan closes; the Steward's Choice (`zin_dominion.19`) runs for the remnant; CP22 skipped. |
+| B34.D1 | never | battle | The body survives. | 1 | Children of Velkhar stays open. | CP22 diverged. |
+| B34.D2 | actor_annexed | any conqueror | Velkhar's realm is annexed with the body intact. | 0.75 | His spirit's fate stays open (canon). | New `zin_velkhar_withdrawn_south` (proposed): Children of Velkhar closes; the Steward's Choice (`zin_dominion.19`) runs for the remnant; CP22 skipped. |
 
 ### VIII. Kusven
 
@@ -755,7 +755,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established (owner corrections K4 and K11 and the owner decision of 24 October 2026): Kusven (formerly Edvoid), a Great Spirit and Zol's most loyal servant; Zol himself does not appear.
 
-- **Historical outcome:** Kusven takes the field (re-designed `zin_mistake.20`), overpowers the renewed champion and shatters Horos's blue sword (`zin_mistake.21` sets `zin_horos_sword_broken`; Glo power cap 50); Eindil wounds Kusven with a shard (`zin_kusven_wounded`); `zin_eindil.101` The Heir Struck Down (retitled).
+- **Historical outcome:** Kusven takes the field (re-designed `zin_mistake.20`), overpowers the renewed champion and shatters Horos's blue sword (`zin_mistake.21` sets `zin_horos_sword_broken`; Glo power cap 50); Einar wounds Kusven with a shard (`zin_kusven_wounded`); `zin_einar.101` The Heir Struck Down (retitled).
 
 - **Trigger:** CP22 + 7 days; servant power 60 and convergence 100 (`mech_zol.json` manifestPower, manifestConvergence); late hour `1758.1.1`; latest `1758.9.1`.
 
@@ -767,8 +767,8 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | --- | --- | --- | --- | --- | --- | --- |
 | B35.D1 | never | Zol never rose, RESTRAINED, power too low | Kusven never comes forth. | 1 | Lorien lives; no sword-break. | CP23 skipped; battle 5 on 1 Naisa 4A 1757. |
 | B35.D2 | different | Host not at war with Zol | Kusven ravages elsewhere. | 0.5 | No sword-break; withdrawal only by cost (deathfield). | CP23 diverged. |
-| B35.D3 | early | power reached early | He comes forth before Volgan's body breaks. | 0.25 | Battle order changes. | Battle 4 is noticed on his coming. |
-| B35.D4 | different | Glo not with Eindil | Without Glo the sword-break has no bearer to wound him. | 0.5 | `zin_eindil.101` fires from the coming forth itself; Kusven is not wounded. | None. |
+| B35.D3 | early | power reached early | He comes forth before Velkhar's body breaks. | 0.25 | Battle order changes. | Battle 4 is noticed on his coming. |
+| B35.D4 | different | Glo not with Einar | Without Glo the sword-break has no bearer to wound him. | 0.5 | `zin_einar.101` fires from the coming forth itself; Kusven is not wounded. | None. |
 
 #### B36. Lorien and the ancient spirits die; Kusven withdraws (CP23)
 
@@ -790,11 +790,11 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established (the surviving peoples unite); the hailing proposed.
 
-- **Historical outcome:** After the servant withdraws, or on 1 Naisa 4A 1757 if he never came, `zin_eindil_hail_the_king` fires `.102` to the Host and the coalition; `zin_eindil_stage_9_done`.
+- **Historical outcome:** After the servant withdraws, or on 1 Naisa 4A 1757 if he never came, `zin_einar_hail_the_king` fires `.102` to the Host and the coalition; `zin_einar_stage_9_done`.
 
 - **Trigger:** Battle 3 or 4 done and `zin_zol_withdrawn` (renamed) or the date.
 
-- **Flags:** `zin_eindil_stage_9_done`.
+- **Flags:** `zin_einar_stage_9_done`.
 
 - **Who can diverge:** The coalition.
 
@@ -808,7 +808,7 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established.
 
-- **Historical outcome:** `zin_afrit.60` The Return from the East; `zin_afrit_return` declares war on the holder of Parim and on the country employing Eindil; `zin_afrit_returned`; `zin_lastwar.90` news.
+- **Historical outcome:** `zin_afrit.60` The Return from the East; `zin_afrit_return` declares war on the holder of Parim and on the country employing Einar; `zin_afrit_returned`; `zin_lastwar.90` news.
 
 - **Trigger:** Dates `zin_afrit_date_return_open` `1758.1.1` and `zin_afrit_date_return` `1758.2.1` (defined, unused: SL-09); today only a Worshipdom focus calls `zin_afrit_return`.
 
@@ -822,15 +822,15 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | B38.D2 | early | Worshipdom | He returns early (the darks broken early). | 0.25 | None. | None. |
 | B38.D3 | actor_annexed | any conqueror | His realm is destroyed before he returns. | 0.75 | Today nothing happens (SL-10). | New `zin_afrit_hidden` successor: The Hunt for the False God (`zin_afrit.77`, proposed) with a 365-day hunt. |
 
-#### B39. The cliff: Eindil cast down; Afrit claims all Aoaz (CP24)
+#### B39. The cliff: Einar cast down; Afrit claims all Aoaz (CP24)
 
 - **Canon:** established (arm severed, thrown from a cliff).
 
-- **Historical outcome:** `zin_afrit.61` Brother Against Brother; `zin_eindil.110` The Cliff (`zin_eindil_cliff_effects`, `zin_eindil_cast_down`), `.112` Word of the King's Death; `zin_afrit.62` Lord of All Aoaz sets `zin_afrit_claims_aoaz` (forced under the historical rule by 1 Ailtal 4A 1758, `zin_afrit_date_parim` `1758.9.1`).
+- **Historical outcome:** `zin_afrit.61` Brother Against Brother; `zin_einar.110` The Cliff (`zin_einar_cliff_effects`, `zin_einar_cast_down`), `.112` Word of the King's Death; `zin_afrit.62` Lord of All Aoaz sets `zin_afrit_claims_aoaz` (forced under the historical rule by 1 Ailtal 4A 1758, `zin_afrit_date_parim` `1758.9.1`).
 
-- **Trigger:** The hub at war with Eindil's employer and its side controlling a Middle Lands state.
+- **Trigger:** The hub at war with Einar's employer and its side controlling a Middle Lands state.
 
-- **Flags:** `zin_eindil_cast_down`, `zin_afrit_claims_aoaz`.
+- **Flags:** `zin_einar_cast_down`, `zin_afrit_claims_aoaz`.
 
 - **Who can diverge:** The Worshipdom; the Host's guard.
 
@@ -839,21 +839,21 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 | B39.D1 | never | no war between the brothers | No cliff. | 0.5 | Stage 10 skipped. | Stage 11 from stage 9 (already allowed). |
 | B39.D2 | never | battle | Afrit cannot hold Parim. | 0.5 | No claim of all Aoaz. | Stage 11 needs `zin_afrit_holds_parim` or the stand-in; otherwise the reduced-Afrit gate (SL-09). |
 
-#### B40. Below the cliff: Alleria's rescue (CP24)
+#### B40. Below the cliff: Luisa's rescue (CP24)
 
-- **Canon:** established (he survives); rescue by Alleria proposed.
+- **Canon:** established (he survives); rescue by Luisa proposed.
 
-- **Historical outcome:** `.111` Below the Cliff to Alleria's employer; `.113` The King Returns from the Dead; `zin_eindil_recovered`.
+- **Historical outcome:** `.111` Below the Cliff to Luisa's employer; `.113` The King Returns from the Dead; `zin_einar_recovered`.
 
 - **Trigger:** After the cliff; `recovery_fallback` 400 days.
 
-- **Flags:** `zin_eindil_recovered`.
+- **Flags:** `zin_einar_recovered`.
 
-- **Who can diverge:** Alleria's employer.
+- **Who can diverge:** Luisa's employer.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B40.D1 | actor_absent | any | Alleria is not available. | 0.25 | The rangers of Selen find him (variant text). | Recovery fallback 400 days. |
+| B40.D1 | actor_absent | any | Luisa is not available. | 0.25 | The rangers of Selen find him (variant text). | Recovery fallback 400 days. |
 
 ### X. The palace
 
@@ -861,9 +861,9 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 - **Canon:** established.
 
-- **Historical outcome:** `zin_afrit.70` The Palace Wards, `.71` the Ring (Alleria's arrow, `zin_eindil.120`), `.72`, `.73` the Crown and the Bracelet (`.121`), `.74` the Necklace (Golbran, `.123`), `.75` The False God Falls (news; `zin_afrit_die` sets `zin_afrit_dead`; `.124`), `.125` Golbran's Gift (`zin_golbran_dead`), `.126` The Necklace (`zin_eindil_wears_necklace`).
+- **Historical outcome:** `zin_afrit.70` The Palace Wards, `.71` the Ring (Luisa's arrow, `zin_einar.120`), `.72`, `.73` the Crown and the Bracelet (`.121`), `.74` the Necklace (Golbran, `.123`), `.75` The False God Falls (news; `zin_afrit_die` sets `zin_afrit_dead`; `.124`), `.125` Golbran's Gift (`zin_golbran_dead`), `.126` The Necklace (`zin_einar_wears_necklace`).
 
-- **Trigger:** `zin_eindil_ready_11`: stage 10 (or 9 done without a cliff), `zin_eindil_recovered`, Afrit holds Parim or stands in Parim, Afrit alive. Stage chances from `mech_afrit.json` palace rows (60, 55, 55, 50).
+- **Trigger:** `zin_einar_ready_11`: stage 10 (or 9 done without a cliff), `zin_einar_recovered`, Afrit holds Parim or stands in Parim, Afrit alive. Stage chances from `mech_afrit.json` palace rows (60, 55, 55, 50).
 
 - **Flags:** `zin_afrit_dead`, `zin_golbran_dead`, `global.zin_afrit_artifacts = 0`.
 
@@ -871,46 +871,46 @@ It extends the checkpoint frame of [06_historical_path_and_ai.md](../specs/03_ga
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B41.D1 | late | dice | The palace holds once (`zin_afrit.76`, `zin_eindil.127`). | 0.25 | Host stability -25% for 180 days; Afrit restarts after 180 days (R6). | A second attempt. |
-| B41.D2 | opposite | dice | The palace holds twice. | 1 | `zin_eindil_lost`. | Ashen Throne path (a) if its conditions hold; otherwise judgement. |
-| B41.D3 | actor_absent | any | Alleria or Golbran is not available. | 0.5 | Their stage loses its journey bonus. | Stage 1 without Alleria at base 60; stage 4 without Golbran: Eindil grips the necklace alone (base 30, proposed) and Golbran's death is not set. |
+| B41.D1 | late | dice | The palace holds once (`zin_afrit.76`, `zin_einar.127`). | 0.25 | Host stability -25% for 180 days; Afrit restarts after 180 days (R6). | A second attempt. |
+| B41.D2 | opposite | dice | The palace holds twice. | 1 | `zin_einar_lost`. | Ashen Throne path (a) if its conditions hold; otherwise judgement. |
+| B41.D3 | actor_absent | any | Luisa or Golbran is not available. | 0.5 | Their stage loses its journey bonus. | Stage 1 without Luisa at base 60; stage 4 without Golbran: Einar grips the necklace alone (base 30, proposed) and Golbran's death is not set. |
 
-#### B42. Eindil is crowned King of Aenor (CP26)
+#### B42. Einar is crowned King of Aenor (CP26)
 
 - **Canon:** established.
 
-- **Historical outcome:** `zin_eindil.130` The Crown Is Offered; `zin_aenor_crown_eindil` sets `zin_eindil_crowned` and calls `zin_world_check_endings`: the Lost Cause.
+- **Historical outcome:** `zin_einar.130` The Crown Is Offered; `zin_aenor_crown_einar` sets `zin_einar_crowned` and calls `zin_world_check_endings`: the Lost Cause.
 
-- **Trigger:** `zin_aenor_eindil_can_be_crowned`: Afrit dead, named, returned, not lost, crowning realm of Aenor, Parim controlled with no enemy divisions, `zin_aenor_date_coronation` under HISTORICAL (target `1760.3.1`).
+- **Trigger:** `zin_aenor_einar_can_be_crowned`: Afrit dead, named, returned, not lost, crowning realm of Aenor, Parim controlled with no enemy divisions, `zin_aenor_date_coronation` under HISTORICAL (target `1760.3.1`).
 
-- **Flags:** `zin_eindil_crowned`, `zin_ending_lost_cause`.
+- **Flags:** `zin_einar_crowned`, `zin_ending_lost_cause`.
 
 - **Who can diverge:** The Aenor realm (accept), the Parim holder, the coalition.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
 | B42.D1 | late | Parim held by an enemy | The Crown Withheld (`.132`), retried every 30 days. | 0.25 | None. | Judgement on 1 Glernaen 4A 1762 (deferred to 1764 while the heir is at stage 12, see endings). |
-| B42.D2 | actor_annexed | any conqueror | No Aenor realm exists. | 0.5 | `zin_eindil_found_parim_realm` creates one when a coalition member owns Parim. | Otherwise The Crown Withheld until Parim is retaken. |
+| B42.D2 | actor_annexed | any conqueror | No Aenor realm exists. | 0.5 | `zin_einar_found_parim_realm` creates one when a coalition member owns Parim. | Otherwise The Crown Withheld until Parim is retaken. |
 | B42.D3 | early | FREE | No coronation date gate. | 0.25 | Crowned as soon as Afrit is dead. | None. |
 | B42.D4 | different | B07 D3 | Crowned as the Golden King's chosen heir. | 0.5 | Lost Cause variant: the King abdicates or dies and names him. | None. |
 
 ### XI. Endings
 
-#### B43. Children of Volgan (ENDING)
+#### B43. Children of Velkhar (ENDING)
 
 - **Canon:** established ending (one of three alternatives).
 
 - **Historical outcome:** Not on the historical path.
 
-- **Trigger:** From `1756.3.1` (`zin_world_date_children`): Volgan's body intact, Parim held by Volgan or a subject, at least four subjects, strength 60, Eindil not crowned.
+- **Trigger:** From `1756.3.1` (`zin_world_date_children`): Velkhar's body intact, Parim held by Velkhar or a subject, at least four subjects, strength 60, Einar not crowned.
 
-- **Flags:** `zin_ending_children_of_volgan`.
+- **Flags:** `zin_ending_children_of_velkhar`.
 
-- **Who can diverge:** Volgan, every defender of Parim.
+- **Who can diverge:** Velkhar, every defender of Parim.
 
 | Id | Kind | Who | Divergence | m | Consequence | Successor or fallback |
 | --- | --- | --- | --- | --- | --- | --- |
-| B43.D1 | different | Volgan | Volgan reaches the ending. | 1 | `zin_world.101`; Lord of a Ruined World. | Sandbox to 4A 1800. |
+| B43.D1 | different | Velkhar | Velkhar reaches the ending. | 1 | `zin_world.101`; Lord of a Ruined World. | Sandbox to 4A 1800. |
 
 #### B44. The Ashen Throne (ENDING)
 
@@ -961,7 +961,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Kind:** flag never set. **Beats:** B18, B19, B20, B21, B25, B29.
 
-- **Where:** tools/content/modules/events_world.mjs (lastwar runner, line 253); tools/content/modules/mech_lerendor.mjs (lines 396, 408); tools/content/modules/mech_eindil_scripts.mjs (zin_eindil_ready_9, line 74); tools/content/lib/mech_afrit_script.mjs (flight fallback); tools/content/modules/mech_crossing.mjs (line 320); staged:events/*, common/* (82 readers)
+- **Where:** tools/content/modules/events_world.mjs (lastwar runner, line 253); tools/content/modules/mech_lerendor.mjs (lines 396, 408); tools/content/modules/mech_einar_scripts.mjs (zin_einar_ready_9, line 74); tools/content/lib/mech_afrit_script.mjs (flight fallback); tools/content/modules/mech_crossing.mjs (line 320); staged:events/*, common/* (82 readers)
 
 - **Ids:** `zin_war_of_last_crowns`, `zin_world.20`
 
@@ -1005,7 +1005,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-04. The Deliverer is never crowned
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_afrit.20 (CP06: wait, take the crown, a pliant heir, rule from Parim in person), .21, .22 and .23 (its immediate block crowns Eronel once) are written in events_mech.mjs; the Council's month crowns an AI seat 30 days after zin_aenor_faithful_rule by its branch (historical and ambitious the crown, patient the heir, free 80 to 20). Test tools/content/events_mech.test.mjs; handoff docs/plans/story/afrit_aenor_eindil_handoff.md.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_afrit.20 (CP06: wait, take the crown, a pliant heir, rule from Parim in person), .21, .22 and .23 (its immediate block crowns Eronel once) are written in events_mech.mjs; the Council's month crowns an AI seat 30 days after zin_aenor_faithful_rule by its branch (historical and ambitious the crown, patient the heir, free 80 to 20). Test tools/content/events_mech.test.mjs; handoff docs/plans/story/afrit_aenor_einar_handoff.md.
 
 - **Kind:** event undefined; effect never called. **Beats:** B09, B10, B25, B26.
 
@@ -1021,7 +1021,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-05. Afrit can never die
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_afrit.70 to .76 are written; .70 starts stage 1 (.71), each stage offers the hub's defences and rolls zin_afrit_palace_roll; the news .75 calls zin_afrit_die once (its only caller, O2) and fires zin_eindil.124; .76 fires zin_eindil.127. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_afrit.70 to .76 are written; .70 starts stage 1 (.71), each stage offers the hub's defences and rolls zin_afrit_palace_roll; the news .75 calls zin_afrit_die once (its only caller, O2) and fires zin_einar.124; .76 fires zin_einar.127. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** event undefined; effect never called. **Beats:** B41, B42.
 
@@ -1029,7 +1029,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Ids:** `zin_afrit.70`, `zin_afrit.72`, `zin_afrit.73`, `zin_afrit.74`, `zin_afrit.75`, `zin_afrit.76`, `zin_afrit_die`
 
-- **Problem:** The palace stages fire `zin_afrit.70` and `.72` to `.76`, none of which exist; `zin_afrit_die` is "called once by the immediate block of zin_afrit.75" and so never runs. `zin_afrit_dead` is never set, `zin_aenor_eindil_can_be_crowned` is never true, stage 12 never opens, and the Lost Cause cannot be reached.
+- **Problem:** The palace stages fire `zin_afrit.70` and `.72` to `.76`, none of which exist; `zin_afrit_die` is "called once by the immediate block of zin_afrit.75" and so never runs. `zin_afrit_dead` is never set, `zin_aenor_einar_can_be_crowned` is never true, stage 12 never opens, and the Lost Cause cannot be reached.
 
 - **Fix:** Write `zin_afrit.70` to `.76` (06_events/03 Act VIII). Build check: a fired event id must be defined (SL-28).
 
@@ -1037,43 +1037,43 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-06. The palace never opens on the historical path
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_eindil_ready_11 reads zin_afrit_holds_parim = yes. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_einar_ready_11 reads zin_afrit_holds_parim = yes. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** trigger used as a flag. **Beats:** B41.
 
-- **Where:** tools/content/modules/mech_eindil_scripts.mjs (zin_eindil_ready_11, line 72: gflag('zin_afrit_holds_parim')); staged:common/scripted_triggers/zin_eindil.txt (line 670); staged:common/scripted_triggers/zin_afrit.txt (line 71)
+- **Where:** tools/content/modules/mech_einar_scripts.mjs (zin_einar_ready_11, line 72: gflag('zin_afrit_holds_parim')); staged:common/scripted_triggers/zin_einar.txt (line 670); staged:common/scripted_triggers/zin_afrit.txt (line 71)
 
-- **Ids:** `zin_eindil_ready_11`, `zin_afrit_holds_parim`
+- **Ids:** `zin_einar_ready_11`, `zin_afrit_holds_parim`
 
 - **Problem:** `zin_afrit_holds_parim` is a scripted trigger in the Afrit slice, but stage 11 tests `has_global_flag = zin_afrit_holds_parim`, a flag nothing sets. The palace starts only when Afrit stands in Parim, never on the historical path where he returns and claims all Aoaz.
 
-- **Fix:** Use `zin_afrit_holds_parim = yes` in `zin_eindil_ready_11`. Build check: a name defined as a scripted trigger may not appear in `has_global_flag` (SL-29).
+- **Fix:** Use `zin_afrit_holds_parim = yes` in `zin_einar_ready_11`. Build check: a name defined as a scripted trigger may not appear in `has_global_flag` (SL-29).
 
-- **Owner:** Eindil's journey
+- **Owner:** Einar's journey
 
 #### SL-09. A living Afrit who never returns holds the heir for ever
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_afrit.60 to .62 are written; the Council's month returns an AI seat on zin_afrit_date_return (or 120 days after the south is won) under the historical branch and as soon as the road is open under the free one, fires .61 after the return and forces Parim and .62 on zin_afrit_date_parim; stage 12 opens on zin_afrit_reduced (no Afrit realm in the Middle Lands, the Host's side in Parim, CP24 resolved or its latest date passed, or a year in hiding) and the coronation then sets zin_afrit_beyond_the_rift (Q1). Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_afrit.60 to .62 are written; the Council's month returns an AI seat on zin_afrit_date_return (or 120 days after the south is won) under the historical branch and as soon as the road is open under the free one, fires .61 after the return and forces Parim and .62 on zin_afrit_date_parim; stage 12 opens on zin_afrit_reduced (no Afrit realm in the Middle Lands, the Host's side in Parim, CP24 resolved or its latest date passed, or a year in hiding) and the coronation then sets zin_afrit_beyond_the_rift (Q1). Test tools/content/events_mech.test.mjs.
 
 - **Kind:** no dated fallback; gate can never open. **Beats:** B38, B39, B41, B42.
 
-- **Where:** staged:common/scripted_effects/zin_afrit.txt (zin_afrit_return: one caller, a Worshipdom focus); staged:common/scripted_triggers/zin_afrit.txt (zin_afrit_date_return_open, zin_afrit_date_return, zin_afrit_date_parim: defined, unused); tools/content/modules/mech_eindil_scripts.mjs (zin_eindil_ready_12, line 73)
+- **Where:** staged:common/scripted_effects/zin_afrit.txt (zin_afrit_return: one caller, a Worshipdom focus); staged:common/scripted_triggers/zin_afrit.txt (zin_afrit_date_return_open, zin_afrit_date_return, zin_afrit_date_parim: defined, unused); tools/content/modules/mech_einar_scripts.mjs (zin_einar_ready_12, line 73)
 
-- **Ids:** `zin_afrit.60`, `zin_afrit.61`, `zin_afrit.62`, `zin_afrit_return`, `zin_eindil_ready_12`, `zin_eindil_afrit_foes_exist`
+- **Ids:** `zin_afrit.60`, `zin_afrit.61`, `zin_afrit.62`, `zin_afrit_return`, `zin_einar_ready_12`, `zin_einar_afrit_foes_exist`
 
-- **Problem:** Afrit returns only if the Worshipdom takes its focus; the paced return and Parim dates are written and never read. Stage 12 needs `zin_afrit_dead` or no Afrit realm at all, so a living Afrit who never returns (focus skipped, DORMANT, hermitage, a strong King of the East) holds Eindil at stage 9 for ever, and no canon ending can follow.
+- **Problem:** Afrit returns only if the Worshipdom takes its focus; the paced return and Parim dates are written and never read. Stage 12 needs `zin_afrit_dead` or no Afrit realm at all, so a living Afrit who never returns (focus skipped, DORMANT, hermitage, a strong King of the East) holds Einar at stage 9 for ever, and no canon ending can follow.
 
 - **Fix:** Write `zin_afrit.60` to `.62` and read the dates: under the historical branch the AI returns on `zin_afrit_date_return`; `zin_afrit.62` is forced on `zin_afrit_date_parim`. Replace the stage 12 gate with "Afrit dead, or Afrit reduced": no Afrit realm controls a Middle Lands state, the Host and its coalition hold Parim, and CP24 has resolved (diverged or skipped). The coronation then sets `zin_afrit_beyond_the_rift` (owner question Q1).
 
-- **Owner:** Afrit; Eindil's journey
+- **Owner:** Afrit; Einar's journey
 
 #### SL-10. Afrit outlives the destruction of his realm
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). on_capitulation, on_annex and the Council's month call zin_afrit_lose_realm: a crowned Afrit takes the flight east, otherwise he goes to the Worshipdom or the eastern client with most footholds, or into hiding (zin_afrit_hidden); every country hears zin_afrit.77 The Hunt for the False God (proposed). Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). on_capitulation, on_annex and the Council's month call zin_afrit_lose_realm: a crowned Afrit takes the flight east, otherwise he goes to the Worshipdom or the eastern client with most footholds, or into hiding (zin_afrit_hidden); every country hears zin_afrit.77 The Hunt for the False God (proposed). Test tools/content/events_mech.test.mjs.
 
 - **Kind:** actor removed without a successor. **Beats:** B38, B41, B42.
 
-- **Where:** staged:common/on_actions/zin_afrit.txt (only on_state_control_changed); staged:common/scripted_triggers/zin_aenor_court.txt (zin_aenor_eindil_can_be_crowned needs zin_afrit_dead)
+- **Where:** staged:common/on_actions/zin_afrit.txt (only on_state_control_changed); staged:common/scripted_triggers/zin_aenor_court.txt (zin_aenor_einar_can_be_crowned needs zin_afrit_dead)
 
 - **Ids:** `zin_aurevan`, `zin_afrit_dead`, `on_annex`, `on_capitulation`
 
@@ -1085,41 +1085,41 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-33. The return battles wait without a deadline
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). battles 1 to 3 are skipped on CP21's latest date (1758.3.1) or a year after the return (zin_eindil_south_unfought), and battle 5 follows by B37's latest date (1758.9.1) at the latest. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). battles 1 to 3 are skipped on CP21's latest date (1758.3.1) or a year after the return (zin_einar_south_unfought), and battle 5 follows by B37's latest date (1758.9.1) at the latest. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** wait without deadline. **Beats:** B32, B33, B34, B37.
 
-- **Where:** tools/content/modules/mech_eindil_scripts.mjs (zin_eindil_battles, battle 1 under the free rule needs the Host near a Volgan-held state)
+- **Where:** tools/content/modules/mech_einar_scripts.mjs (zin_einar_battles, battle 1 under the free rule needs the Host near a Velkhar-held state)
 
-- **Ids:** `zin_eindil_battles`, `zin_eindil_stage_9_done`
+- **Ids:** `zin_einar_battles`, `zin_einar_stage_9_done`
 
-- **Problem:** Under PLAUSIBLE and FREE, battle 1 waits for the Host to stand near Volgan's ground and has no deadline. If Volgan stays in the Ember Lands, stage 9 never finishes and stages 10 to 12 never open.
+- **Problem:** Under PLAUSIBLE and FREE, battle 1 waits for the Host to stand near Velkhar's ground and has no deadline. If Velkhar stays in the Ember Lands, stage 9 never finishes and stages 10 to 12 never open.
 
-- **Fix:** When CP21's latest date passes (or 365 days after the return), battles 1 to 3 are skipped (`global.zin_eindil_battle = 3`), CP21 and CP22 resolve diverged, and battle 4 and 5 follow.
+- **Fix:** When CP21's latest date passes (or 365 days after the return), battles 1 to 3 are skipped (`global.zin_einar_battle = 3`), CP21 and CP22 resolve diverged, and battle 4 and 5 follow.
 
-- **Owner:** Eindil's journey
+- **Owner:** Einar's journey
 
 ### High
 
 #### SL-07. Afrit never sails north
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). the Council's month sends zin_afrit.31 (CP09) to the seat once after its N8 delay from zin_eindil_named; .32, .33 and .34 are written; under the historical branch an AI seat sails on stage 6 if it has not sailed or sent others. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). the Council's month sends zin_afrit.31 (CP09) to the seat once after its N8 delay from zin_einar_named; .32, .33 and .34 are written; under the historical branch an AI seat sails on stage 6 if it has not sailed or sent others. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** event undefined; effect never called. **Beats:** B13, B14, B15.
 
-- **Where:** staged:common/scripted_effects/zin_afrit.txt (zin_afrit_northern_voyage, line 600: no caller); staged:events/zin_eindil.txt (zin_eindil.71 guard); staged:common/scripted_effects/zin_eindil.txt (lines 1073, 1086)
+- **Where:** staged:common/scripted_effects/zin_afrit.txt (zin_afrit_northern_voyage, line 600: no caller); staged:events/zin_einar.txt (zin_einar.71 guard); staged:common/scripted_effects/zin_einar.txt (lines 1073, 1086)
 
-- **Ids:** `zin_afrit.30`, `zin_afrit.31`, `zin_afrit.32`, `zin_afrit.33`, `zin_afrit.34`, `zin_afrit_northern_voyage`, `zin_afrit_hall_at_once`, `zin_afrit_sent_others`, `zin_eindil_let_land`
+- **Ids:** `zin_afrit.30`, `zin_afrit.31`, `zin_afrit.32`, `zin_afrit.33`, `zin_afrit.34`, `zin_afrit_northern_voyage`, `zin_afrit_hall_at_once`, `zin_afrit_sent_others`, `zin_einar_let_land`
 
-- **Problem:** Afrit never sails north: the report (`zin_afrit.31`, N8) and the choice (`.32`) are unwritten and `zin_afrit_northern_voyage` has no caller. `zin_afrit_at_yeldenne` is never set, the ambush `.71` never fires, case A is impossible, Afrit is never wounded, and CP09 always diverges. `zin_afrit_hall_at_once`, `zin_afrit_sent_others` and `zin_eindil_let_land` are never set.
+- **Problem:** Afrit never sails north: the report (`zin_afrit.31`, N8) and the choice (`.32`) are unwritten and `zin_afrit_northern_voyage` has no caller. `zin_afrit_at_yeldenne` is never set, the ambush `.71` never fires, case A is impossible, Afrit is never wounded, and CP09 always diverges. `zin_afrit_hall_at_once`, `zin_afrit_sent_others` and `zin_einar_let_land` are never set.
 
-- **Fix:** Write `zin_afrit.30` to `.34`. Fallback: the Afrit month calls `zin_afrit_northern_voyage` when `global.zin_eindil_stage = 6` and the hub is AI under `zin_rules_ai_branch_afrit_historical`.
+- **Fix:** Write `zin_afrit.30` to `.34`. Fallback: the Afrit month calls `zin_afrit_northern_voyage` when `global.zin_einar_stage = 6` and the hub is AI under `zin_rules_ai_branch_afrit_historical`.
 
 - **Owner:** Afrit; mechanic events
 
 #### SL-08. The flight fallback ignores the default rule
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). every zin_rule_afrit test in the Afrit slice, the Council's decisions and the Worshipdom tree (130 tests) goes through zin_rules_ai_branch_afrit_*. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). every zin_rule_afrit test in the Afrit slice, the Council's decisions and the Worshipdom tree (130 tests) goes through zin_rules_ai_branch_afrit_*. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** game rule tested directly. **Beats:** B25, B26.
 
@@ -1135,7 +1135,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-11. The Worshipdom tag is hard-coded
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_afrit_resolve_seat saves zin_afrit_seat (the Worshipdom, else Afrit's employer, else the strongest eastern client); every Afrit effect and zin_aenor_give_seals act on it, the flight releases the Worshipdom from the holder of its capital when it is gone, and the month runs in one carrier (zin_afrit_pulse_here). Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_afrit_resolve_seat saves zin_afrit_seat (the Worshipdom, else Afrit's employer, else the strongest eastern client); every Afrit effect and zin_aenor_give_seals act on it, the flight releases the Worshipdom from the holder of its capital when it is gone, and the month runs in one carrier (zin_afrit_pulse_here). Test tools/content/events_mech.test.mjs.
 
 - **Kind:** hard-coded tag. **Beats:** B02, B13, B25, B26, B38.
 
@@ -1167,39 +1167,39 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-13. The blue sword never breaks
 
-- **Status:** fixed on 25 October 2026 (war-side agent). `zin_mistake.21` The Blue Sword Breaks goes to Zol and the Host 7 days after Kusven comes forth while Glo is with the heir; its immediate block `zin_kusven_break_the_sword` is the only setter of `zin_horos_sword_broken`, sets `zin_kusven_wounded` and fires `zin_eindil.101`.
+- **Status:** fixed on 25 October 2026 (war-side agent). `zin_mistake.21` The Blue Sword Breaks goes to Zol and the Host 7 days after Kusven comes forth while Glo is with the heir; its immediate block `zin_kusven_break_the_sword` is the only setter of `zin_horos_sword_broken`, sets `zin_kusven_wounded` and fires `zin_einar.101`.
 
 - **Kind:** flag never set. **Beats:** B35.
 
-- **Where:** staged:common/scripted_effects/zin_eindil.txt, staged:common/scripted_effects/zin_glo.txt (readers); tools/content/lib/mech_zol_script.mjs (zin_zol_manifest)
+- **Where:** staged:common/scripted_effects/zin_einar.txt, staged:common/scripted_effects/zin_glo.txt (readers); tools/content/lib/mech_zol_script.mjs (zin_zol_manifest)
 
-- **Ids:** `zin_mistake.21`, `zin_horos_sword_broken`, `zin_eindil.101`
+- **Ids:** `zin_mistake.21`, `zin_horos_sword_broken`, `zin_einar.101`
 
-- **Problem:** The sword-break (O4: `zin_mistake.21` sets `zin_horos_sword_broken`) is unwritten. Glo's cap never drops to 50, the shard wound never happens, and with Glo the heir's wound (`zin_eindil.101`) is never fired.
+- **Problem:** The sword-break (O4: `zin_mistake.21` sets `zin_horos_sword_broken`) is unwritten. Glo's cap never drops to 50, the shard wound never happens, and with Glo the heir's wound (`zin_einar.101`) is never fired.
 
-- **Fix:** Write `zin_mistake.21` as Kusven breaking the blue sword; it sets `zin_horos_sword_broken` and `zin_kusven_wounded` and fires `zin_eindil.101`.
+- **Fix:** Write `zin_mistake.21` as Kusven breaking the blue sword; it sets `zin_horos_sword_broken` and `zin_kusven_wounded` and fires `zin_einar.101`.
 
 - **Owner:** Zol's Mistake; mechanic events
 
 #### SL-14. Zol in person, against the owner corrections
 
-- **Status:** fixed in the war-side files on 25 October 2026: the Kusven re-design of section 9 is in `mech_zol` (flags, effects, trigger, character `zin_kusven`, ideas, decision, Kusven's Host) and `zin_lastwar.73` names Kusven and Zol's victory. Still open: `zin_zol_manifested` and `zin_zol_withdrawn` are set beside the new flags until their readers in other slices move (they are not retired yet), and `zin_eindil.101` and the cp23 Chronicle lines belong to other agents' files (handoff).
+- **Status:** fixed in the war-side files on 25 October 2026: the Kusven re-design of section 9 is in `mech_zol` (flags, effects, trigger, character `zin_kusven`, ideas, decision, Kusven's Host) and `zin_lastwar.73` names Kusven and Zol's victory. Still open: `zin_zol_manifested` and `zin_zol_withdrawn` are set beside the new flags until their readers in other slices move (they are not retired yet), and `zin_einar.101` and the cp23 Chronicle lines belong to other agents' files (handoff).
 
-- **Status (wiring completion):** Retired 25 October 2026 (story wiring completion): zin_zol_manifested and zin_zol_withdrawn are no longer set; every reader (the focus designs and registries, the journey, the Afrit return, the crown and world events, the elves, Volgan, the pictures) reads zin_kusven_forth and zin_kusven_withdrawn, which zin_kusven_withdraw now sets on every route that ends the war of the north. The Chronicle cost line reads "The dead of the black north were driven back, not destroyed."
+- **Status (wiring completion):** Retired 25 October 2026 (story wiring completion): zin_zol_manifested and zin_zol_withdrawn are no longer set; every reader (the focus designs and registries, the journey, the Afrit return, the crown and world events, the elves, Velkhar, the pictures) reads zin_kusven_forth and zin_kusven_withdrawn, which zin_kusven_withdraw now sets on every route that ends the war of the north. The Chronicle cost line reads "The dead of the black north were driven back, not destroyed."
 
 - **Kind:** Zol-in-person content void (K4, K11). **Beats:** B35, B36.
 
-- **Where:** tools/content/data/mech_zol.json (ideas zin_zol_form_taken, zin_zol_wounded; decision zin_zol_come_forth); tools/content/lib/mech_zol_script.mjs (zin_zol_manifest, zin_zol_withdraw, template "The Presence"); tools/content/data/events_world_eindil_3.json (zin_eindil.101 "The Old God Comes Forth"); tools/content/data/events_world_lastwar.json (zin_lastwar.73 "an Old God's victory"); tools/content/data/events_crown_chronicle.json (cp23 lines); docs/specs/04_mechanics/00_shared_contract.md (zin_zol_manifested "Zol has manifested bodily"); docs/specs/06_events/03_war_of_the_last_crowns.md (zin_mistake.20 to .25); docs/specs/03_gameplay/05_world_tension_and_endings.md (Zol manifests, Zol withdraws)
+- **Where:** tools/content/data/mech_zol.json (ideas zin_zol_form_taken, zin_zol_wounded; decision zin_zol_come_forth); tools/content/lib/mech_zol_script.mjs (zin_zol_manifest, zin_zol_withdraw, template "The Presence"); tools/content/data/events_world_einar_3.json (zin_einar.101 "The Old God Comes Forth"); tools/content/data/events_world_lastwar.json (zin_lastwar.73 "an Old God's victory"); tools/content/data/events_crown_chronicle.json (cp23 lines); docs/specs/04_mechanics/00_shared_contract.md (zin_zol_manifested "Zol has manifested bodily"); docs/specs/06_events/03_war_of_the_last_crowns.md (zin_mistake.20 to .25); docs/specs/03_gameplay/05_world_tension_and_endings.md (Zol manifests, Zol withdraws)
 
-- **Ids:** `zin_zol_manifested`, `zin_zol_withdrawn`, `zin_zol_manifest`, `zin_zol_withdraw`, `zin_zol_can_manifest`, `zin_zol_form_taken`, `zin_zol_wounded`, `zin_zol_come_forth`, `zin_eindil.101`, `zin_lastwar.73`, `zin_chronicle_cp23_1`, `zin_chronicle_cp23_2`
+- **Ids:** `zin_zol_manifested`, `zin_zol_withdrawn`, `zin_zol_manifest`, `zin_zol_withdraw`, `zin_zol_can_manifest`, `zin_zol_form_taken`, `zin_zol_wounded`, `zin_zol_come_forth`, `zin_einar.101`, `zin_lastwar.73`, `zin_chronicle_cp23_1`, `zin_chronicle_cp23_2`
 
-- **Problem:** The owner corrected the canon on 24 October 2026: Zol does not appear in the war; Kusven (formerly Edvoid), his most loyal servant and a Great Spirit, breaks the blue sword, is wounded by Eindil with a shard and withdraws when Lorien and ancient spirits die. The data still has the Old God taking a shape, a "Wounded, Not Slain" Zol, a decision that sends Zol himself, a news title "The Old God Comes Forth", Chronicle lines "The Old God came forth", and a contract flag that says Zol manifested bodily.
+- **Problem:** The owner corrected the canon on 24 October 2026: Zol does not appear in the war; Kusven (formerly Edvoid), his most loyal servant and a Great Spirit, breaks the blue sword, is wounded by Einar with a shard and withdraws when Lorien and ancient spirits die. The data still has the Old God taking a shape, a "Wounded, Not Slain" Zol, a decision that sends Zol himself, a news title "The Old God Comes Forth", Chronicle lines "The Old God came forth", and a contract flag that says Zol manifested bodily.
 
 - **Fix:** Re-design as Kusven (section 9): flags `zin_kusven_forth`, `zin_kusven_withdrawn`, `zin_kusven_wounded`; character `zin_kusven` (Zol's field marshal, unit leader only; no country leader role, S4 stands); effects `zin_zol_send_kusven`, `zin_kusven_withdraw`; trigger `zin_kusven_can_come_forth`; ideas `zin_zol_kusven_in_field`, `zin_zol_kusven_wounded`; template "Kusven's Host"; retire the old names in the N16 retired list so `checks/names.mjs` fails on them. Text: "Kusven, Zol's most loyal servant"; "Zol's victory" where the stake is named.
 
 - **Owner:** Zol's Mistake; events; contract
 
-#### SL-16. Volgan's narrative and its option effects are missing
+#### SL-16. Velkhar's narrative and its option effects are missing
 
 - **Status:** fixed on 25 October 2026 (war-side agent): `zin_dominion.10` to `.19`, `.23` and `.24` are written with the option effects of mech_powers.md, and `zin_dominion.29` covers B34.D2.
 
@@ -1209,11 +1209,11 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Ids:** `zin_dominion.10`, `zin_dominion.11`, `zin_dominion.12`, `zin_dominion.13`, `zin_dominion.16`, `zin_dominion.17`, `zin_dominion.18`, `zin_dominion.19`, `zin_dominion.23`, `zin_dominion.24`, `zin_dominion_champion_falls`
 
-- **Problem:** Volgan's narrative is unwritten. Flags are set by effects, so the chain advances, but the options that should call `zin_dominion_champion_falls`, `zin_dominion_member_breaks_free`, `zin_dominion_hold_mirolon` and the Steward's Choice never run: no successor is chosen after the body breaks and Mirolon's court in exile never forms.
+- **Problem:** Velkhar's narrative is unwritten. Flags are set by effects, so the chain advances, but the options that should call `zin_dominion_champion_falls`, `zin_dominion_member_breaks_free`, `zin_dominion_hold_mirolon` and the Steward's Choice never run: no successor is chosen after the body breaks and Mirolon's court in exile never forms.
 
-- **Fix:** Write the Volgan events listed in mech_powers.md with the option effects named there.
+- **Fix:** Write the Velkhar events listed in mech_powers.md with the option effects named there.
 
-- **Owner:** Volgan; mechanic events
+- **Owner:** Velkhar; mechanic events
 
 #### SL-17. Lerendor waits on a flag that never comes
 
@@ -1235,7 +1235,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Status (world systems):** World side fixed 25 October 2026 (story framework, commit 794e1fd9). the Golden Court Endures (zin_world_golden_court_holds) needs an Aenor realm controlling Parim with the King alive or the Regency of Gold, and never holds after zin_golden_king_exiled; CP05 resolves skipped (B07 D6) when the King is exiled or no Aenor realm is left; the other outcomes and the Age Unfinished stay open.
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). on_capitulation and on_annex of the original Aenor with the King alive call zin_aenor_exile_king (zin_golden_king_exiled, news zin_aenor.470, proposed); the clock sets zin_golden_king_natural when the King dies with no Council left; the Chronicle's line 05 and the Golden Court outcome read both. Open: zin_realm.50 (the realm-life module) and the endings' outcome 4 reader (story framework). Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). on_capitulation and on_annex of the original Aenor with the King alive call zin_aenor_exile_king (zin_golden_king_exiled, news zin_aenor.470, proposed); the clock sets zin_golden_king_natural when the King dies with no Council left; the Chronicle's line 05 and the Golden Court outcome read both. Open: zin_realm.50 (the realm-life module) and the endings' outcome 4 reader (story framework). Test tools/content/events_mech.test.mjs.
 
 - **Kind:** actor removed without a successor. **Beats:** B02, B07, B45.
 
@@ -1253,7 +1253,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Status (wiring check):** Check in place 25 October 2026 (story framework, commit 794e1fd9). tools/content/checks/story_wiring.mjs reports every fired id that no event file defines (a pending stand-in does not count) per owner in docs/design/validation/story_wiring_report.json; it fails the build only for the owners data/story_wiring.json enforces.
 
-- **Status:** fixed for zin_afrit and zin_aenor on 25 October 2026 (Afrit, Aenor and Eindil pass). events_mech.mjs writes zin_afrit.10, .11, .14 to .17, .20 to .23, .31 to .34, .43, .45, .51 to .53, .60 to .62, .70 to .77 and zin_aenor.470; no zin_afrit, zin_aenor or zin_eindil event is fired and undefined in the staged tree. The other namespaces are the war-side pass's. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed for zin_afrit and zin_aenor on 25 October 2026 (Afrit, Aenor and Einar pass). events_mech.mjs writes zin_afrit.10, .11, .14 to .17, .20 to .23, .31 to .34, .43, .45, .51 to .53, .60 to .62, .70 to .77 and zin_aenor.470; no zin_afrit, zin_aenor or zin_einar event is fired and undefined in the staged tree. The other namespaces are the war-side pass's. Test tools/content/events_mech.test.mjs.
 
 - **Status (wiring completion):** Fixed for every owner 25 October 2026 (story wiring completion): events_mech_war.mjs writes zin_elves.9, .51, .70, .71, zin_east.41 to .46, .50 to .52, .60, zin_dark.80, .82, zin_diplo.23, .31 and zin_world.45 (data/events_mech_elves.json, _east, _dark, _diplo, _world); the wiring check finds no fired event without a definition, and data/story_wiring.json enforces every owner (enforceAll).
 
@@ -1277,7 +1277,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Kind:** event undefined; flag never set. **Beats:** B31.
 
-- **Where:** staged:common/scripted_effects/zin_dominion.txt (fires zin_dominion.14); staged:common/national_focus/zin_volgan.txt, zin_zol.txt, staged:common/scripted_effects/zin_lastwar_story.txt (read zin_black_compact)
+- **Where:** staged:common/scripted_effects/zin_dominion.txt (fires zin_dominion.14); staged:common/national_focus/zin_velkhar.txt, zin_zol.txt, staged:common/scripted_effects/zin_lastwar_story.txt (read zin_black_compact)
 
 - **Ids:** `zin_dominion.14`, `zin_mistake.16`, `zin_dominion.15`, `zin_black_compact`
 
@@ -1285,23 +1285,23 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Fix:** Write `zin_dominion.14`, `zin_mistake.16` (Zol's answer, by the Will of Zol emblem), `zin_dominion.15`.
 
-- **Owner:** Volgan; mechanic events
+- **Owner:** Velkhar; mechanic events
 
 #### SL-18. The denunciation sets the wrong kind of flag
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_eindil.82 Denounce and hunt and the Aenor focus Denounce the Impostor set the global flag as well as the country flag. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_einar.82 Denounce and hunt and the Aenor focus Denounce the Impostor set the global flag as well as the country flag. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** flag scope mismatch. **Beats:** B16.
 
-- **Where:** staged:events/zin_eindil.txt (line 2769); staged:common/national_focus/zin_aenor.txt (line 2663); docs/specs/03_gameplay/06_historical_path_and_ai.md (CP10)
+- **Where:** staged:events/zin_einar.txt (line 2769); staged:common/national_focus/zin_aenor.txt (line 2663); docs/specs/03_gameplay/06_historical_path_and_ai.md (CP10)
 
-- **Ids:** `zin_aenor_eindil_denounced`
+- **Ids:** `zin_aenor_einar_denounced`
 
-- **Problem:** CP10 resolves on the global flag `zin_aenor_eindil_denounced`; the journey and the Aenor tree set a country flag of that name.
+- **Problem:** CP10 resolves on the global flag `zin_aenor_einar_denounced`; the journey and the Aenor tree set a country flag of that name.
 
 - **Fix:** Set the global flag as well (keep the country flag for the realm's own triggers); the path reads the global one.
 
-- **Owner:** Eindil's journey; Aenor tree
+- **Owner:** Einar's journey; Aenor tree
 
 #### SL-19. A Western Crown in Parim can never hold
 
@@ -1325,7 +1325,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-21. Afrit never learns he has a brother
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_afrit_knows_brother is set by zin_afrit.31, the voyage, zin_afrit_wound (the hall cases in which Afrit meets him) and zin_afrit.61. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_afrit_knows_brother is set by zin_afrit.31, the voyage, zin_afrit_wound (the hall cases in which Afrit meets him) and zin_afrit.61. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** flag never set. **Beats:** B15, B39.
 
@@ -1373,19 +1373,19 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-26. The crown can be withheld for ever
 
-- **Status:** Fixed on the world side 25 October 2026 (story framework, commit 794e1fd9). the judgement on 1 Glernaen 4A 1762 ends the age, deferred once to 1764 while a canon ending is in reach (zin_world_canon_in_reach, zin_world_judgement_deferred); the Age Unfinished in 1770. Not checked: whether zin_eindil.132 stops retrying after an ending (the journey's code).
+- **Status:** Fixed on the world side 25 October 2026 (story framework, commit 794e1fd9). the judgement on 1 Glernaen 4A 1762 ends the age, deferred once to 1764 while a canon ending is in reach (zin_world_canon_in_reach, zin_world_judgement_deferred); the Age Unfinished in 1770. Not checked: whether zin_einar.132 stops retrying after an ending (the journey's code).
 
 - **Kind:** wait without deadline. **Beats:** B42.
 
-- **Where:** staged:common/scripted_effects/zin_eindil.txt (zin_eindil_go_to_parim, zin_eindil_found_parim_realm)
+- **Where:** staged:common/scripted_effects/zin_einar.txt (zin_einar_go_to_parim, zin_einar_found_parim_realm)
 
-- **Ids:** `zin_eindil.132`, `zin_eindil_crowning_realm`
+- **Ids:** `zin_einar.132`, `zin_einar_crowning_realm`
 
 - **Problem:** With no Aenor realm and Parim held by an enemy, The Crown Withheld retries every 30 days without end; nothing judges the age.
 
 - **Fix:** The judgement date (SL-03) ends the wait; while the heir is at stage 12 the judgement is deferred two years (endings).
 
-- **Owner:** Eindil's journey; world systems
+- **Owner:** Einar's journey; world systems
 
 #### SL-27. Zol's identity uses tag, not original_tag
 
@@ -1407,7 +1407,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Status:** Fixed 25 October 2026 (story framework, commit 794e1fd9). tools/content/checks/story_wiring.mjs runs on the finished tree in every build: read-never-set flags (allowance list with owners), triggers tested as flags, flag scope, per-power rules outside their wrappers, the beats' latest dates and successors.
 
-- **Status (wiring completion):** Enforced for every owner 25 October 2026 (story wiring completion): enforceAll is set in data/story_wiring.json, so any fired-undefined event, unset flag, flag-scope mismatch, trigger read as an unset flag or unwrapped per-power rule fails the build; the one allowance left is zin_aenor_regency_endures (Afrit, Aenor and Eindil).
+- **Status (wiring completion):** Enforced for every owner 25 October 2026 (story wiring completion): enforceAll is set in data/story_wiring.json, so any fired-undefined event, unset flag, flag-scope mismatch, trigger read as an unset flag or unwrapped per-power rule fails the build; the one allowance left is zin_aenor_regency_endures (Afrit, Aenor and Einar).
 
 - **Kind:** no wiring check. **Beats:** all.
 
@@ -1425,9 +1425,9 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Status (wiring check):** Check in place 25 October 2026 (story framework, commit 794e1fd9). the wrappers are the generated zin_rules_ai_branch_<power>_<option> of modules/rules.mjs; the wiring check reports each direct has_game_rule test of a per-power rule outside zin_rules.txt (rule_unwrapped).
 
-- **Status:** fixed for the Aenor succession 25 October 2026 (Afrit, Aenor and Eindil pass): zin_aenor_pick_ai_camp reads zin_rules_ai_branch_aenor_golden_court, _free_dominions and zin_rules_ai_random_aenor. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed for the Aenor succession 25 October 2026 (Afrit, Aenor and Einar pass): zin_aenor_pick_ai_camp reads zin_rules_ai_branch_aenor_golden_court, _free_dominions and zin_rules_ai_random_aenor. Test tools/content/events_mech.test.mjs.
 
-- **Status (wiring completion):** Fixed for every owner 25 October 2026 (story wiring completion): zin_eindil_historical reads zin_rules_ai_branch_eindil_historical and zin_west_historical reads zin_rules_ai_branch_west_historical; no per-power rule is tested outside zin_rules.txt.
+- **Status (wiring completion):** Fixed for every owner 25 October 2026 (story wiring completion): zin_einar_historical reads zin_rules_ai_branch_einar_historical and zin_west_historical reads zin_rules_ai_branch_west_historical; no per-power rule is tested outside zin_rules.txt.
 
 - **Kind:** rule wrappers unused. **Beats:** B08, B21, B25.
 
@@ -1443,7 +1443,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-31. The King can both survive and die
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_afrit_add_plot does nothing once zin_golden_king_survives is set. The generic mortality that may still end a surviving King belongs to the realm-life module. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_afrit_add_plot does nothing once zin_golden_king_survives is set. The generic mortality that may still end a surviving King belongs to the realm-life module. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** mutually exclusive outcomes both reachable. **Beats:** B07.
 
@@ -1459,7 +1459,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-32. Afrit can both stand in Parim and flee
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_afrit_flee_east does nothing after the stand in Parim, and the focus Parim Shall Not Fall needs zin_afrit_abandoned_aenor unset. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_afrit_flee_east does nothing after the stand in Parim, and the focus Parim Shall Not Fall needs zin_afrit_abandoned_aenor unset. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** mutually exclusive outcomes both reachable. **Beats:** B25.
 
@@ -1473,47 +1473,47 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Owner:** Worshipdom tree; Afrit
 
-#### SL-34. Volgan's march has no catch-up
+#### SL-34. Velkhar's march has no catch-up
 
-- **Status:** fixed on 25 October 2026 (war-side agent): the Dominion pulse calls `zin_volgan_begin_march` for an AI Volgan under the historical branch 30 days after `zin_mirolon_fallen`.
+- **Status:** fixed on 25 October 2026 (war-side agent): the Dominion pulse calls `zin_velkhar_begin_march` for an AI Velkhar under the historical branch 30 days after `zin_mirolon_fallen`.
 
 - **Kind:** no dated fallback. **Beats:** B23.
 
-- **Where:** staged:common/national_focus/zin_volgan.txt (only caller of zin_volgan_begin_march)
+- **Where:** staged:common/national_focus/zin_velkhar.txt (only caller of zin_velkhar_begin_march)
 
-- **Ids:** `zin_volgan_begin_march`, `zin_volgan_marches`
+- **Ids:** `zin_velkhar_begin_march`, `zin_velkhar_marches`
 
-- **Problem:** The march north starts only from Volgan's focus; an AI that misses it under HISTORICAL never marches.
+- **Problem:** The march north starts only from Velkhar's focus; an AI that misses it under HISTORICAL never marches.
 
-- **Fix:** Under the historical branch the Dominion pulse calls `zin_volgan_begin_march` 30 days after `zin_mirolon_fallen` if it has not run.
+- **Fix:** Under the historical branch the Dominion pulse calls `zin_velkhar_begin_march` 30 days after `zin_mirolon_fallen` if it has not run.
 
-- **Owner:** Volgan
+- **Owner:** Velkhar
 
 #### SL-37. The league without the heir is never told
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). zin_eindil_lose_heir calls zin_ending_heir_lost, and zin_eindil.140 no longer fires the league event itself. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). zin_einar_lose_heir calls zin_ending_heir_lost, and zin_einar.140 no longer fires the league event itself. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** effect never called. **Beats:** B33, B41.
 
 - **Where:** staged:common/scripted_effects/zin_ending.txt (zin_ending_heir_lost: no caller); docs/design/stage2/events_crown.md section 4
 
-- **Ids:** `zin_ending_heir_lost`, `zin_ending.80`, `zin_eindil.140`
+- **Ids:** `zin_ending_heir_lost`, `zin_ending.80`, `zin_einar.140`
 
-- **Problem:** `zin_eindil_lose_heir` fires the news `.140` but never calls `zin_ending_heir_lost`, so The League Without the Heir (`zin_ending.80`) never reaches the right realm.
+- **Problem:** `zin_einar_lose_heir` fires the news `.140` but never calls `zin_ending_heir_lost`, so The League Without the Heir (`zin_ending.80`) never reaches the right realm.
 
-- **Fix:** `zin_eindil_lose_heir` calls `zin_ending_heir_lost`.
+- **Fix:** `zin_einar_lose_heir` calls `zin_ending_heir_lost`.
 
-- **Owner:** Eindil's journey
+- **Owner:** Einar's journey
 
 ### Low
 
 #### SL-20. Focus flags read in the wrong scope
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). the journey reads zin_gala_great_ship, zin_worshipdom_ships_ready and zin_worshipdom_hunters as any_country = { has_country_flag = ... }. Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). the journey reads zin_gala_great_ship, zin_worshipdom_ships_ready and zin_worshipdom_hunters as any_country = { has_country_flag = ... }. Test tools/content/events_mech.test.mjs.
 
 - **Kind:** flag scope mismatch. **Beats:** B12, B14.
 
-- **Where:** staged:common/national_focus/zin_gala.txt (line 569), staged:common/scripted_triggers/zin_eindil.txt (line 623); staged:common/national_focus/zin_worshipdom.txt (lines 2410, 2473), staged:common/scripted_effects/zin_eindil.txt (lines 1041, 1045)
+- **Where:** staged:common/national_focus/zin_gala.txt (line 569), staged:common/scripted_triggers/zin_einar.txt (line 623); staged:common/national_focus/zin_worshipdom.txt (lines 2410, 2473), staged:common/scripted_effects/zin_einar.txt (lines 1041, 1045)
 
 - **Ids:** `zin_gala_great_ship`, `zin_worshipdom_ships_ready`, `zin_worshipdom_hunters`
 
@@ -1521,7 +1521,7 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 - **Fix:** Read them as `any_country = { has_country_flag = ... }` (or set global flags in the focuses).
 
-- **Owner:** Eindil's journey
+- **Owner:** Einar's journey
 
 #### SL-22. The pass accord flags are never set
 
@@ -1541,19 +1541,19 @@ The second is that the Afrit chain has no way out except his death in the palace
 
 #### SL-35. The naming without Lorien is silent
 
-- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Eindil pass). the naming fallback sends the news zin_eindil.170 The Mirror Without Its King (a variant for Lorien's death). Test tools/content/events_mech.test.mjs.
+- **Status:** fixed on 25 October 2026 (Afrit, Aenor and Einar pass). the naming fallback sends the news zin_einar.170 The Mirror Without Its King (a variant for Lorien's death). Test tools/content/events_mech.test.mjs.
 
 - **Kind:** missing successor text. **Beats:** B12.
 
-- **Where:** tools/content/modules/mech_eindil_scripts.mjs (naming fallback, line 577)
+- **Where:** tools/content/modules/mech_einar_scripts.mjs (naming fallback, line 577)
 
-- **Ids:** `zin_eindil_name_him`, `zin_eindil.170`
+- **Ids:** `zin_einar_name_him`, `zin_einar.170`
 
-- **Problem:** When Lorien is dead or Gala is gone the fallback names Eindil silently; no event tells the world who named him.
+- **Problem:** When Lorien is dead or Gala is gone the fallback names Einar silently; no event tells the world who named him.
 
-- **Fix:** New `zin_eindil.170` The Mirror Without Its King (reserved range 170 to 199).
+- **Fix:** New `zin_einar.170` The Mirror Without Its King (reserved range 170 to 199).
 
-- **Owner:** Eindil's journey
+- **Owner:** Einar's journey
 
 #### SL-36. Old names and an Old God's victory remain
 
@@ -1660,13 +1660,13 @@ The rule `zin_rule_start_variety` ("The Shape of the Age", group `RULE_GROUP_ZIN
 
 - The Golden King reigns on 1 Lumae 4A 1748.
 
-- Eindil has not appeared and `zin_eindil` is recruited by nobody.
+- Einar has not appeared and `zin_einar` is recruited by nobody.
 
 - Afrit is unrevealed; no variety text names him.
 
 - No war between realms that matter: no great power at war, no faction changes, the seven start factions stand.
 
-- No canon figure changes: Lorien, Horos, Volgan, the Will of Zol, the Golden King's vices, Alleria, Varner and Golbran.
+- No canon figure changes: Lorien, Horos, Velkhar, the Will of Zol, the Golden King's vices, Luisa, Varner and Golbran.
 
 - Every drawn value stays inside the owner's documented range and the owning mechanic's start value (V1) is the midpoint.
 
@@ -1678,15 +1678,15 @@ All draws happen once in `on_startup` (which runs once, not per country) after t
 | V2 | LIGHT | The Council's readiness | Regicide plot start 10 to 35 (start 20), veil 70 to 90 (start 80). | B02, B07, B25 | Afrit |
 | V3 | LIGHT | The succession field | Camp support at the King's death shifted -10 to +10 per camp; Prince Eronel's standing (`zin_aenor_eronel_favour` 0 to 2). | B08, B09 | Aenor |
 | V4 | LIGHT | Rulers' tempers | Tier A and B rulers that are not canon figures draw 0 or 1 temper trait from `zin_trait_temper_*` (eight proposed traits: bold, cautious, pious, grasping, scholarly, vengeful, generous, weary). | B05, B19, B20, B21 | characters |
-| V5 | LIGHT | The strength of the dark | Volgan's strength 40 to 50 (45), Zol's power 30 to 40 (35), the Gathering Dark start 8 to 12 (10). | B22, B23, B24, B35 | Volgan; Zol; world |
+| V5 | LIGHT | The strength of the dark | Velkhar's strength 40 to 50 (45), Zol's power 30 to 40 (35), the Gathering Dark start 8 to 12 (10). | B22, B23, B24, B35 | Velkhar; Zol; world |
 | V6 | FULL | Small feuds | At most two border feuds (`start_border_war`, ended by 90 days) between tier C realms with a documented grudge: orc holds of the Dark Lands, Triton island lordships, the Troll Forest and its neighbours. | B01 | start_variety.mjs |
 | V7 | LIGHT | The Grey Ford truce | Truce start 30 to 50 (40); western unity 10 to 20 (15). | B05, B06, B20 | Western Crossing |
 | V8 | FULL | Disputed lands | For each pair one contested state may start with the other claimant (both keep cores or claims): Gunwaith and Girdon (the ford lands), Coldor and Isengard (a March Fort), Noris and Stabilo (a caravan town), Goldoroth and Dondor (a border hold), Herrodon and Andos Enda (a grove), Lerendor and R'en (a strait cape). | B04, B05, B19, B21 | start_variety.mjs (state transfers on startup) |
 | V9 | FULL | Loose bonds | At most one of: a Leren marriage courting Andos Enda (opinion +25; S5 still keeps it outside the Compact), a Stabilo guarantee of Alerhia, a Coldor pact with Titanos. | B19, B21 | realm life (marriages) |
 | V10 | LIGHT | The Deliverer's network | Footholds +1 in two random eastern candidates and -1 in two others, within each country's cap (zero caps stay zero). | B21, B26, B44 | Afrit |
-| V11 | LIGHT | Mirolon's watch | Mirolon passes readiness and proof -10 to +10. | B22 | Volgan |
+| V11 | LIGHT | Mirolon's watch | Mirolon passes readiness and proof -10 to +10. | B22 | Velkhar |
 | V12 | LIGHT | Lerendor's grievance | `zin_strait_standing` start -15 to +15. | B19 | Lerendor |
-| V13 | LIGHT | The waking | Under `zin_rule_eindil_waking = HISTORICAL` only: wake jitter widened from 0 to 20 days to 0 to 60 days. | B03 | Eindil's journey |
+| V13 | LIGHT | The waking | Under `zin_rule_einar_waking = HISTORICAL` only: wake jitter widened from 0 to 20 days to 0 to 60 days. | B03 | Einar's journey |
 
 **Status (start variety, 25 October 2026):** V1 to V13 and the rule are implemented in `tools/content/modules/start_variety.mjs` from `tools/content/data/start_variety.json` (the rule in `tools/content/data/game_rules.json`, wrappers `zin_rules_ai_branch_variety_off`, `_light`, `_full`). The draws are made once in `on_startup` (`common/on_actions/zin_start_variety.txt`, after `zin_rules.txt`) and applied by the hidden `zin_variety.1` on day 3, after every owner's start values; the changes that land on one realm (V4, V6, V8, V9) are made between AI realms only; V3's shifts are read by `zin_aenor_compute_camps` and V1's tempers by the AI of `zin_reign.10`, `.14` and `.16`. Every value and text beyond the design's ranges is proposed. Spec: [realm_life.md](../specs/04_mechanics/realm_life.md); tests `tools/content/realm_life.test.mjs`; handoff `docs/plans/story/realm_life_handoff.md`.
 
@@ -1698,9 +1698,9 @@ When the story leaves its road, the realms around it must keep living: rulers ag
 
 | Id | System | How it works | Exempt | AI, historical | AI, plausible and free |
 | --- | --- | --- | --- | --- | --- |
-| G1 | Rulers' years | Each country's ruler has a hidden `zin_ruler_vigour` (0 to 100) that falls each pulse by a people rate (men 1, orcs and goblins 1.3, dwarves 0.6, giants 0.5, elves 0.05) and by war losses; at 0, or by a small chance below 20, the ruler dies (`kill_country_leader`) and G2 runs. | Canon figures and story rulers (`zin_realm_is_story_ruler`): the Golden King while the clock runs, Aurevan, Lorien, Volgan, Horos, the Will of Zol, the Warden of Yeldenne, the King of Demons, every `zin_trait_ancient_king`. | Tier A rulers never die of age; tier B and C do. | All but the exempt. |
+| G1 | Rulers' years | Each country's ruler has a hidden `zin_ruler_vigour` (0 to 100) that falls each pulse by a people rate (men 1, orcs and goblins 1.3, dwarves 0.6, giants 0.5, elves 0.05) and by war losses; at 0, or by a small chance below 20, the ruler dies (`kill_country_leader`) and G2 runs. | Canon figures and story rulers (`zin_realm_is_story_ruler`): the Golden King while the clock runs, Aurevan, Lorien, Velkhar, Horos, the Will of Zol, the Warden of Yeldenne, the King of Demons, every `zin_trait_ancient_king`. | Tier A rulers never die of age; tier B and C do. | All but the exempt. |
 | G2 | Heirs and regencies | Tier A and B countries start with a designated heir (pre-built characters `<TAG>_zin_heir`, names from the country's language, flag `zin_char_heir`); tier C heirs are made with `generate_character` (token base `zin_heir`, verify in the Linux run). Adult heir: `zin_realm.10` The Crown Passes. Child heir: `zin_realm.11` A Child on the Throne, timed idea `zin_realm_regency` (two to five years), a regent advisor. No heir: `zin_realm.12` No Heir of the Body (G3). | As G1. | Heirs succeed quietly; no crisis in tier A. | Crises allowed everywhere. |
-| G3 | Succession crises | `zin_realm.12` and `.13` The Claimants: candidates from the ruling party, a strong general or advisor, and a married foreign house (G7). Outcomes: a council election (elves, democratic realms), a contested crown (`start_civil_war` when the realm has at least `constant:zin_realm.crisis_min_states` states and the tag budget S12 allows), or a neighbour's candidate (puppet). `zin_realm.15` The Crisis Settled. | Story realms while their beat is pending (Aenor before CP06, the Worshipdom, Volgan, Zol, Gala before CP23, Selen while it hosts Eindil). | Off for tier A; tier B by election only. | All outcomes by situation. |
+| G3 | Succession crises | `zin_realm.12` and `.13` The Claimants: candidates from the ruling party, a strong general or advisor, and a married foreign house (G7). Outcomes: a council election (elves, democratic realms), a contested crown (`start_civil_war` when the realm has at least `constant:zin_realm.crisis_min_states` states and the tag budget S12 allows), or a neighbour's candidate (puppet). `zin_realm.15` The Crisis Settled. | Story realms while their beat is pending (Aenor before CP06, the Worshipdom, Velkhar, Zol, Gala before CP23, Selen while it hosts Einar). | Off for tier A; tier B by election only. | All outcomes by situation. |
 | G4 | Usurpation | Stability below 25 and a general or advisor with `zin_char_ambitious`: `zin_realm.20` A Captain's Ambition; the coup uses the institutions' Raise the Captains operation (`operation_coup_government`) for foreign plots; `zin_realm.21` The Usurper Crowned, `.22` The Usurper Fails. | Story realms while their beat is pending. | Off. | On. |
 | G5 | Rebellions and secessions | A subject with overlord opinion below -25 while the overlord is at war: `zin_realm.30` The Subject Stirs (break free, demand autonomy, stay); occupied cores with resistance above 50: `zin_realm.31` A Rising in Occupied Lands, ended by `.32`. The Concord's own secession (`zin_aenor_secede_dominion`) and the Dominion's `zin_dominion_member_breaks_free` are the model. | Eastern clients of the Dominion of the East before `zin_afrit_dead` (their autonomy rule decides). | Risings only in occupied cores. | On. |
 | G6 | Peace deals | After 12 months without a war goal moving: `zin_realm.40` Terms Offered (white peace, a claimed state, tribute); a war whose target or cause is gone: `zin_realm.42` War Without Purpose (white peace). After `zin_afrit_dead` every AI still at war only because of Afrit's realm accepts white peace (06 spec). | Wars started by a story owner keep their own peace (Terms on the Shore, the Steward's peace, Kusven's withdrawal). | AI accepts terms that match the chronicle. | AI accepts by war score. |
@@ -1721,33 +1721,33 @@ Every story role is resolved when it is needed, not fixed to a tag. The resolver
 
 | Role | What | Default holder | Successor order | Beats |
 | --- | --- | --- | --- | --- |
-| R01 | Aenor realm and crowning realm | Y0L | `zin_aenor_find_parim_realm`; `zin_eindil_found_parim_realm` (a coalition member owning Parim creates a dynamic Aenor) | B07, B08, B42 |
+| R01 | Aenor realm and crowning realm | Y0L | `zin_aenor_find_parim_realm`; `zin_einar_found_parim_realm` (a coalition member owning Parim creates a dynamic Aenor) | B07, B08, B42 |
 | R02 | Afrit's seat | Y8G (Worshipdom) | the country employing `zin_aurevan`, else the eastern client with the most footholds, else `zin_afrit_hidden` | B02, B09, B13, B25, B26, B38, B41 |
-| R03 | Host of Eindil | Selen (S2) | `zin_eindil_create_dynamic_host`, else the sworn country (regard 25, renown 40) | B29 to B42 |
-| R04 | Gala host (the naming) | Gala Elves | `zin_eindil_pick_gala_host`: Lorien's employer, the owner of Gala's capital; else the Mirror alone (`zin_eindil.170`) | B12 |
+| R03 | Host of Einar | Selen (S2) | `zin_einar_create_dynamic_host`, else the sworn country (regard 25, renown 40) | B29 to B42 |
+| R04 | Gala host (the naming) | Gala Elves | `zin_einar_pick_gala_host`: Lorien's employer, the owner of Gala's capital; else the Mirror alone (`zin_einar.170`) | B12 |
 | R05 | The Grey Ford pair | Gunwaith, Girdon | two bordering West Lands realms with the lowest mutual opinion | B04, B05, B06 |
 | R06 | Leader of the Western Crossing | Gunwaith | the Ford Council member with the most states, then the largest fleet | B20, B27 |
 | R07 | The Leren crown | Lerendor | the North Lands realm controlling Sonargur, else the strait shore | B19 |
-| R08 | Volgan's first target | Mirolon | the holder of `zin_is_site_mirolon_passes` | B22 |
+| R08 | Velkhar's first target | Mirolon | the holder of `zin_is_site_mirolon_passes` | B22 |
 | R09 | Mp'E holder (the hall) | Yeldenne | the owner of state 1063 (already in the Glo slice) | B14, B15 |
 | R10 | Stage 8 host | Selen | the Middle Lands realm with the highest regard that Afrit does not rule | B16 |
-| R11 | Alleria's employer | Selen | the Host of Eindil | B16, B40, B41 |
+| R11 | Luisa's employer | Selen | the Host of Einar | B16, B40, B41 |
 | R12 | Keeper of Dragon Mountain | the dragon keeper (`zin_world_is_dragon_keeper`) | none: return by land | B17 |
 | R13 | Eastern candidates | by footholds | `zin_afrit_eastern_candidate` at fire time | B26 |
-| R14 | Volgan's steward | the Dominion's lieutenants (the Ember Herald, the Grave-Warden, Ghorvak) | `zin_dominion.19` The Steward's Choice | B34 |
+| R14 | Velkhar's steward | the Dominion's lieutenants (the Ember Herald, the Grave-Warden, Ghorvak) | `zin_dominion.19` The Steward's Choice | B34 |
 | R15 | The Parim holder | Aenor | `zin_aenor_find_parim_realm` (`zin_aenor_parim_realm`) | B27, B38, B42 |
-| R16 | The ice host | owner of `zin_is_site_eindil_ice` | the nearest Cold Lands realm that is not a dark power | B03 |
+| R16 | The ice host | owner of `zin_is_site_einar_ice` | the nearest Cold Lands realm that is not a dark power | B03 |
 | R17 | The wreck host | Howan (proposed) | Nara, then Verde, then any Islands of the South realm | B11 |
 
 ## 9. Kusven: the re-design of the "Zol manifests" content
 
-The owner corrected the canon on 24 October 2026: Zol does not appear in the War of the Last Crowns. Kusven, his most loyal servant and a Great Spirit made by Zol, comes forth, overpowers the renewed champion, shatters Horos's blue sword, is wounded by Eindil with a shard of it, and withdraws when Lorien and ancient spirits die opposing him; he is not destroyed. The mechanic of `zols_mistake.md` (power, convergence, the form's weekly cost, the deathfield, the withdrawal) is kept and re-pointed at him.
+The owner corrected the canon on 24 October 2026: Zol does not appear in the War of the Last Crowns. Kusven, his most loyal servant and a Great Spirit made by Zol, comes forth, overpowers the renewed champion, shatters Horos's blue sword, is wounded by Einar with a shard of it, and withdraws when Lorien and ancient spirits die opposing him; he is not destroyed. The mechanic of `zols_mistake.md` (power, convergence, the form's weekly cost, the deathfield, the withdrawal) is kept and re-pointed at him.
 
 | Old name | New name | Kind | Note |
 | --- | --- | --- | --- |
 | `zin_zol_manifested` | `zin_kusven_forth` | global flag | Kusven has taken the field (contract; retired name in the N16 list) |
 | `zin_zol_withdrawn` | `zin_kusven_withdrawn` | global flag | Kusven has withdrawn, wounded, not destroyed |
-| (none) | `zin_kusven_wounded` | global flag | Eindil wounded him with a shard of the blue sword (`zin_mistake.21`) |
+| (none) | `zin_kusven_wounded` | global flag | Einar wounded him with a shard of the blue sword (`zin_mistake.21`) |
 | `zin_zol_manifest` | `zin_zol_send_kusven` | scripted effect | Same body: power -25, convergence 0, the host, the mission, +10 Gathering Dark, news `zin_mistake.20` |
 | `zin_zol_withdraw` | `zin_kusven_withdraw` | scripted effect | Same body; `zin_arg_cause` 0 Lorien's stand (news `.24`), 1 the cost (news `.25`) |
 | `zin_zol_can_manifest` | `zin_kusven_can_come_forth` | scripted trigger | Power 60, convergence 100 |
@@ -1757,7 +1757,7 @@ The owner corrected the canon on 24 October 2026: Zol does not appear in the War
 | template "The Presence" | "Kusven's Host" | division template | The dynamic modifier `zin_zol_presence` keeps its name: it measures Zol's presence through his servants |
 | (none) | `zin_kusven` | character | Zol's field marshal (unit leader only); Zol's country leader stays the emblem `zin_zol_will` (S4, O6) |
 
-Events (written by `events_mech.mjs`): `zin_mistake.20` "Kusven Comes Forth" (news), `.21` "The Blue Sword Breaks" (Kusven and the Host: sets `zin_horos_sword_broken` and `zin_kusven_wounded`, fires `zin_eindil.101`), `.22` "The Old Lords Ride" (Gala, checkpoint), `.23` "Lorien's Stand" (news; calls `zin_sun_lorien_falls`, then `zin_kusven_withdraw` with cause 0), `.24` "Kusven Withdraws", `.25` "The Servant's Strength Is Spent". `zin_eindil.101` becomes "The Heir Struck Down"; `zin_lastwar.73` says "Zol's victory"; the Chronicle lines `zin_chronicle_cp23_1` and `_2` read "Kusven, Zol's servant, came forth, and Lorien died forcing him back" and "Kusven came forth and withdrew without the death of the King of Gala"; the world-tension table reads "Kusven comes forth" (+10) and "Kusven withdraws" (-12). Nothing says what his wound cost him, whether he governs the Mistake or Furviatlon, or how his feeding on souls relates to Zol's claim (open in the vault).
+Events (written by `events_mech.mjs`): `zin_mistake.20` "Kusven Comes Forth" (news), `.21` "The Blue Sword Breaks" (Kusven and the Host: sets `zin_horos_sword_broken` and `zin_kusven_wounded`, fires `zin_einar.101`), `.22` "The Old Lords Ride" (Gala, checkpoint), `.23` "Lorien's Stand" (news; calls `zin_sun_lorien_falls`, then `zin_kusven_withdraw` with cause 0), `.24` "Kusven Withdraws", `.25` "The Servant's Strength Is Spent". `zin_einar.101` becomes "The Heir Struck Down"; `zin_lastwar.73` says "Zol's victory"; the Chronicle lines `zin_chronicle_cp23_1` and `_2` read "Kusven, Zol's servant, came forth, and Lorien died forcing him back" and "Kusven came forth and withdrew without the death of the King of Gala"; the world-tension table reads "Kusven comes forth" (+10) and "Kusven withdraws" (-12). Nothing says what his wound cost him, whether he governs the Mistake or Furviatlon, or how his feeding on souls relates to Zol's claim (open in the vault).
 
 ## 10. Ending conditions and the sandbox
 
@@ -1765,8 +1765,8 @@ Exactly one ending per game (`zin_ending_reached`, `zin_world_ending`). Canon en
 
 | No. | Ending | Status | Condition | Reachable from | Needs |
 | --- | --- | --- | --- | --- | --- |
-| 1 | The Lost Cause | established | `zin_eindil_crowned` (B42). | Historical path; any game where the heir lives, Glo is carried (state 1), Parim is held by the Host's side and Afrit is dead (or reduced, after Q1). Variants: crowned as the Golden King's heir (B07 D3), crowned with Lorien alive (B36 D1), crowned without the cliff (B39 D1). | SL-05, SL-06, SL-09, SL-10, SL-33. |
-| 2 | Children of Volgan | established | `zin_volgan_children_ready` from 1 Lumae 4A 1756: body intact, Parim held by Volgan or a subject, four subjects, strength 60, Eindil not crowned. | Mirolon falls early, the march is not broken, the body survives (B34 D1), the West and the East exhaust Aenor; also after the heir is lost. | SL-03 (the date trigger and the check). |
+| 1 | The Lost Cause | established | `zin_einar_crowned` (B42). | Historical path; any game where the heir lives, Glo is carried (state 1), Parim is held by the Host's side and Afrit is dead (or reduced, after Q1). Variants: crowned as the Golden King's heir (B07 D3), crowned with Lorien alive (B36 D1), crowned without the cliff (B39 D1). | SL-05, SL-06, SL-09, SL-10, SL-33. |
+| 2 | Children of Velkhar | established | `zin_velkhar_children_ready` from 1 Lumae 4A 1756: body intact, Parim held by Velkhar or a subject, four subjects, strength 60, Einar not crowned. | Mirolon falls early, the march is not broken, the body survives (B34 D1), the West and the East exhaust Aenor; also after the heir is lost. | SL-03 (the date trigger and the check). |
 | 3 | The Ashen Throne | established | `zin_afrit_ashen_throne_ready`: Afrit alive with the Necklace, Parim held, 12 deep footholds, and the palace held (from 4A 1759), all Aoaz claimed (from 4A 1760) or the stand-in with the war (from 4A 1760). | The palace holds twice (B41 D2), the stand-in (B25 D1), a strong King of the East (B26 D2); `zin_world_reach_ending` reveals him first. | SL-03, SL-11. |
 | 4 | The Golden Court Endures | proposed outcome (vault, outside canon) | Judged in 4A 1762: an Aenor realm controls Parim and the Golden King rules it (`zin_golden_king_survives`, or the Kingdom Behind the Throne with the King alive) or the Regency of Gold rules it (`zin_aenor_regency_endures`). | B02 D3 and D4, B07 D3, B08 D1. | SL-25, SL-31 (endings fix E-04 adds the Regency). |
 | 5 | A Western Crown in Parim | proposed outcome | Judged in 4A 1762: `zin_west_holds_parim` as a trigger. | B27 D3, B28 D2. | SL-19. |
@@ -1780,7 +1780,7 @@ Exactly one ending per game (`zin_ending_reached`, `zin_world_ending`). Canon en
 
 - E-02 The reduced-Afrit gate (SL-09, Q1): if the owner accepts it, the Lost Cause can follow a coronation with Afrit beyond the rift or in hiding, and its epilogue says the false god's fate is not yet written (no canon closed).
 
-- E-03 Heir lost: `zin_ending_heir_lost` sends The League Without the Heir; the Lost Cause closes; Children of Volgan, the Ashen Throne and the outcomes stay open.
+- E-03 Heir lost: `zin_ending_heir_lost` sends The League Without the Heir; the Lost Cause closes; Children of Velkhar, the Ashen Throne and the outcomes stay open.
 
 - E-04 The Golden Court Endures also holds for the Regency of Gold (`zin_aenor_regency_endures`), and needs an Aenor realm in Parim (SL-25).
 
@@ -1798,25 +1798,25 @@ Nothing here edits a gameplay file; each row names the file that will own the ch
 | Data | `tools/content/data/path_checkpoints.json` (new) | Generated from `docs/design/alternate_history.json` by the module's loader; the test compares them | SL-02 |
 | Library | `tools/content/lib/story_dates.mjs` (new) | `paceDate(date, pace)`; replaces the per-slice pace helpers (`mp_kit.mjs`, crown dates, `mech_journey_lib.mjs`) over time (V4, R2) | SL-01 |
 | Module | `tools/content/modules/world_tension.mjs` (new) | The Gathering Dark, `zin_world.1` to `.29` (including `.20`), `zin_world_add_gathering_dark`, `zin_world_check_endings`, `zin_world_reach_ending`, the date triggers, the ending spirits, the monthly world tick (step 8 `zin_path_tick`, step 9 `zin_story_tick`); `zin_rule_gathering_dark` in `game_rules.json` | SL-01, SL-03 |
-| Module | `tools/content/modules/events_mech.mjs` (new) and `data/events_mech_{afrit,mistake,dominion,leren,misc}.json` | The 61 narrative events of the mechanic namespaces (SL-28), Kusven's events, `zin_afrit.77`, `zin_eindil.170` stays with events_world | SL-04, SL-05, SL-07, SL-12, SL-13, SL-15, SL-16, SL-17, SL-28 |
+| Module | `tools/content/modules/events_mech.mjs` (new) and `data/events_mech_{afrit,mistake,dominion,leren,misc}.json` | The 61 narrative events of the mechanic namespaces (SL-28), Kusven's events, `zin_afrit.77`, `zin_einar.170` stays with events_world | SL-04, SL-05, SL-07, SL-12, SL-13, SL-15, SL-16, SL-17, SL-28 |
 | Module | `tools/content/modules/realm_life.mjs` (new) and `data/realm_life.json` | Namespace `zin_realm` (events `.10` to `.15`, `.20` to `.22`, `.30` to `.32`, `.40` to `.42`, `.50`, `.51`, `.60` to `.63`, `.70`, `.71`, `.80`); decisions category `zin_realm_court` (Name an Heir, Seek a Match, Offer Terms, Shelter the Exiles, Punish the Raiders); effects `zin_realm_pulse`, `zin_realm_succeed`, `zin_realm_open_crisis`, `zin_realm_settle_crisis`, `zin_realm_offer_terms`, `zin_realm_found_exile_court`; triggers `zin_realm_is_story_ruler`, `zin_realm_crisis_allowed`; constants `common/script_constants/zin_realm.txt` | G1 to G10 |
 | Module | `tools/content/modules/start_variety.mjs` (new) and `data/start_variety.json` | On-startup draws V1 to V13 (inside `zin_rules.txt` order: after the pace is set); flag `zin_start_variety_drawn`; temper traits | variety |
 | Rule | `zin_rule_start_variety` in `tools/content/data/game_rules.json` | Options DEFAULT, OFF, LIGHT, FULL; branch HISTORICAL OFF, PLAUSIBLE LIGHT, FREE FULL (R1) | variety |
 | Module | `tools/content/modules/story_ai.mjs` (new) and `data/story_ai.json` | The tier A strategy plans (historical, plausible), the Gathering Dark's tier rules, the Grey Ford and Parim strategies, the paced MTTH, the peace after Afrit's death, `zin_ui_refresh` (tick step 10), the world tension widget relabelled. Implemented 25 October 2026 (`docs/plans/story/ai_magic_handoff.md`) | 05 and 06 AI rows |
 | Module | `tools/content/modules/world_magic.mjs` (new), `data/world_magic.json`, `data/storm_seas.json` | Potent magic, the interventions (once), dragons, the Wall, the storms and the heat, `zin_world.30` to `.65`, the weekly magic tick, A Letter to Bastian (proposed). Implemented 25 October 2026 (`docs/plans/story/ai_magic_handoff.md`) | 04 spec |
-| Fix | `tools/content/modules/mech_eindil_scripts.mjs` | `zin_eindil_ready_11` uses the trigger; `zin_eindil_ready_12` reduced-Afrit gate; battle deadline; `zin_eindil_lose_heir` calls `zin_ending_heir_lost`; global reads of the focus country flags; `zin_eindil.170` | SL-06, SL-09, SL-20, SL-33, SL-35, SL-37 |
+| Fix | `tools/content/modules/mech_einar_scripts.mjs` | `zin_einar_ready_11` uses the trigger; `zin_einar_ready_12` reduced-Afrit gate; battle deadline; `zin_einar_lose_heir` calls `zin_ending_heir_lost`; global reads of the focus country flags; `zin_einar.170` | SL-06, SL-09, SL-20, SL-33, SL-35, SL-37 |
 | Fix | `tools/content/lib/mech_afrit_script.mjs`, `modules/mech_afrit.mjs` | Branch wrappers; return and Parim dates read; voyage fallback; seat target `zin_afrit_seat`; annex and capitulation hooks (`zin_afrit_hidden`, `zin_afrit.77`); crowning timeout; plot closed after survival; `zin_afrit_knows_brother` | SL-04, SL-07, SL-08, SL-09, SL-10, SL-11, SL-21, SL-31 |
 | Fix | `tools/content/lib/mech_zol_script.mjs`, `modules/mech_zol.mjs`, `data/mech_zol.json` | Kusven re-design: `zin_zol_send_kusven`, `zin_kusven_withdraw`, `zin_kusven_can_come_forth`, flags `zin_kusven_forth`, `zin_kusven_withdrawn`, `zin_kusven_wounded`, character `zin_kusven`, ideas, template; `zin_is_zol` by original tag | SL-13, SL-14, SL-27 |
-| Fix | `tools/content/lib/mp_volgan_core.mjs`, `mp_volgan_pulse.mjs` | March catch-up under the historical branch; annexation with the body intact (`zin_volgan_withdrawn_south`) | SL-34, B34 D2 |
+| Fix | `tools/content/lib/mp_velkhar_core.mjs`, `mp_velkhar_pulse.mjs` | March catch-up under the historical branch; annexation with the body intact (`zin_velkhar_withdrawn_south`) | SL-34, B34 D2 |
 | Fix | `tools/content/modules/mech_lerendor.mjs`, `mech_crossing.mjs` | Gates read the war flag once it exists; the West reads `zin_leren_treaty_honoured` and `zin_leren_treaty_in_force`; `zin_west_holds_parim` trigger | SL-17, SL-19 |
 | Fix | `tools/content/lib/mech_aenor_script.mjs` | Exile of the living King (`zin_golden_king_exiled`); `zin_golden_king_natural`; the branch wrappers for the succession rule | SL-25, SL-30 |
-| Fix | `tools/content/data/events_world_eindil_3.json`, `events_world_lastwar.json`, `events_crown_chronicle.json`, `events_crown_reign1.json` | `zin_eindil.101` "The Heir Struck Down"; `zin_lastwar.73` "Zol's victory"; cp23 lines name Kusven; denounce sets the global flag; `zin_reign.19` title follows the calendar (the feast of Gaelor) | SL-14, SL-18 |
+| Fix | `tools/content/data/events_world_einar_3.json`, `events_world_lastwar.json`, `events_crown_chronicle.json`, `events_crown_reign1.json` | `zin_einar.101` "The Heir Struck Down"; `zin_lastwar.73` "Zol's victory"; cp23 lines name Kusven; denounce sets the global flag; `zin_reign.19` title follows the calendar (the feast of Gaelor) | SL-14, SL-18 |
 | Fix | politics step (country table) | Hirolon without overlord; Zol row labels Kusmeel; Ember Lands region labels | SL-24, SL-36 |
 | Check | `tools/content/checks/story_wiring.mjs` (new) | Fired events defined; read flags set (allowance list with owners); trigger-as-flag; flag scope; per-power rule options only through wrappers; every beat in the JSON has a latest date and a successor for every divergence | SL-28, SL-29, SL-30 |
 | Test | `tools/content/alternate_history.test.mjs` (new) | Schema of `docs/design/alternate_history.json`; CP01 to CP26 covered; weights sum 93; every soft-lock's file path exists; `path_checkpoints.json` equals the JSON's checkpoints | A-46 |
-| Contract | `docs/specs/04_mechanics/00_shared_contract.md`, `00_contract_additions.md` | Add `zin_kusven_forth`, `zin_kusven_withdrawn`, `zin_kusven_wounded`, `zin_kusven`, `zin_path_cpNN_way`, `zin_path_departure`, `zin_golden_king_exiled`, `zin_golden_king_natural`, `zin_afrit_hidden`, `zin_afrit_beyond_the_rift`, `zin_volgan_withdrawn_south`, `zin_war_piecemeal`, `zin_start_variety_drawn`; retire `zin_zol_manifested`, `zin_zol_withdrawn` (N16 list) | SL-14 |
+| Contract | `docs/specs/04_mechanics/00_shared_contract.md`, `00_contract_additions.md` | Add `zin_kusven_forth`, `zin_kusven_withdrawn`, `zin_kusven_wounded`, `zin_kusven`, `zin_path_cpNN_way`, `zin_path_departure`, `zin_golden_king_exiled`, `zin_golden_king_natural`, `zin_afrit_hidden`, `zin_afrit_beyond_the_rift`, `zin_velkhar_withdrawn_south`, `zin_war_piecemeal`, `zin_start_variety_drawn`; retire `zin_zol_manifested`, `zin_zol_withdrawn` (N16 list) | SL-14 |
 
-**Order.** 1 the wiring check (so the next build reports what dangles), 2 `world_tension.mjs`, 3 `historical_path.mjs` with the measure and the roles, 4 `events_mech.mjs` (Afrit first, then Kusven, Volgan, Lerendor, the rest), 5 the fixes to existing slices, 6 `realm_life.mjs`, 7 `start_variety.mjs` and the rule, 8 the test and the observer runs.
+**Order.** 1 the wiring check (so the next build reports what dangles), 2 `world_tension.mjs`, 3 `historical_path.mjs` with the measure and the roles, 4 `events_mech.mjs` (Afrit first, then Kusven, Velkhar, Lerendor, the rest), 5 the fixes to existing slices, 6 `realm_life.mjs`, 7 `start_variety.mjs` and the rule, 8 the test and the observer runs.
 
 ## 12. Acceptance (A-46)
 
@@ -1829,11 +1829,11 @@ A-46 requires the divergence table and the soft-lock audit to be complete, and o
 | A3 | FREE, start variety FULL | As A2; no `zin_path_stalled`; the generic systems run (at least one succession, one marriage or crisis) |
 | A4 | Console: expose the plot in 4A 1749 | CP05 diverged; `zin_golden_king_survives` or the Faithful's war; never both `_survives` and `_dead` |
 | A5 | Console: annex the Worshipdom in 4A 1752 | Afrit's seat moves (R02) or `zin_afrit_hidden`; the coronation is still possible (after Q1) or the age reaches judgement |
-| A6 | Console: annex Gala in 4A 1751 | `zin_eindil.170`; the voyage at 150 days; CP08 skipped |
+| A6 | Console: annex Gala in 4A 1751 | `zin_einar.170`; the voyage at 150 days; CP08 skipped |
 | A7 | Console: annex Yeldenne in 4A 1750 | CP09 by the hall rules; checkpoints 10 to 26 resolve |
-| A8 | Console: annex Aenor by a western crown in 4A 1756 | R01 and R15; `zin_eindil_found_parim_realm` or The Crown Withheld; a Western Crown at judgement |
-| A9 | Console: annex Volgan in 4A 1754 | CP15, CP21, CP22 skipped; `zin_volgan_withdrawn_south`; battles skipped by deadline |
-| A10 | Console: `zin_eindil_lost` in 4A 1756 | `zin_ending.80`; another ending or the Age Unfinished |
+| A8 | Console: annex Aenor by a western crown in 4A 1756 | R01 and R15; `zin_einar_found_parim_realm` or The Crown Withheld; a Western Crown at judgement |
+| A9 | Console: annex Velkhar in 4A 1754 | CP15, CP21, CP22 skipped; `zin_velkhar_withdrawn_south`; battles skipped by deadline |
+| A10 | Console: `zin_einar_lost` in 4A 1756 | `zin_ending.80`; another ending or the Age Unfinished |
 | A11 | `zin_rule_dark_powers` RESTRAINED | CP16, CP20, CP23 skipped; Lorien alive; the heir hailed on 1 Naisa 4A 1757 (paced) |
 | A12 | Pace SLOW and FAST | Every target and latest date shifted; no checkpoint early |
 
@@ -1841,7 +1841,7 @@ Every run fails on `zin_path_stalled`, on a ZIN error line in `error.log`, on tw
 
 ## 13. Owner questions
 
-- **Q1.** If Afrit is not killed in the palace (he never returns, flees beyond the rift, or his realm is destroyed and he hides), may Eindil still be crowned and the Lost Cause be reached, with the false god's fate left open? Proposal in use: yes, after the gate of SL-09 (his realm holds nothing in the Middle Lands and the Host holds Parim) or 365 days of hunting; on the historical path he always dies in the palace.
+- **Q1.** If Afrit is not killed in the palace (he never returns, flees beyond the rift, or his realm is destroyed and he hides), may Einar still be crowned and the Lost Cause be reached, with the false god's fate left open? Proposal in use: yes, after the gate of SL-09 (his realm holds nothing in the Middle Lands and the Host holds Parim) or 365 days of hunting; on the historical path he always dies in the palace.
 
 - **Q2.** May the generic realm systems visit every country once a month, in four weekly batches inside the existing world tick (project rule 8)? Without permission they run only for the tier A and B realms.
 
@@ -1861,4 +1861,4 @@ Every run fails on `zin_path_stalled`, on a ZIN error line in `error.log`, on tw
 
 ## Icons and assets
 
-No new art is needed for this design itself. The new events reuse existing pictures until the art track supplies more: `zin_realm.*` use `generic_court`, `generic_war` and `concord_council`; `zin_mistake.20` to `.25` use `zol_rising`, `dead_ranks_far` and `ashen_waste`; `zin_afrit.77` uses `mask_veiled`; `zin_eindil.170` uses the Mirror crop. The rule `zin_rule_start_variety` has no icon, like the other ZIN rules (`docs/plans/zin-art/pending_from_integration.md`). New temper traits need trait icons registered in `interface/zin_characters.gfx` as `GFX_trait_zin_temper_<key>` before art is requested; new decision category `zin_realm_court` needs `GFX_decision_category_zin_realm_court` in `interface/zin_realm.gfx`.
+No new art is needed for this design itself. The new events reuse existing pictures until the art track supplies more: `zin_realm.*` use `generic_court`, `generic_war` and `concord_council`; `zin_mistake.20` to `.25` use `zol_rising`, `dead_ranks_far` and `ashen_waste`; `zin_afrit.77` uses `mask_veiled`; `zin_einar.170` uses the Mirror crop. The rule `zin_rule_start_variety` has no icon, like the other ZIN rules (`docs/plans/zin-art/pending_from_integration.md`). New temper traits need trait icons registered in `interface/zin_characters.gfx` as `GFX_trait_zin_temper_<key>` before art is requested; new decision category `zin_realm_court` needs `GFX_decision_category_zin_realm_court` in `interface/zin_realm.gfx`.

@@ -3,14 +3,14 @@
  "source": "docs/design/alternate_history.md section 7 (V1 to V13) and docs/specs/04_mechanics/realm_life.md. The ranges are the design's; the values of each draw, the chances, the temper traits and their texts are proposed (25 October 2026). The owner allowed at most two small border feuds between minor realms under the full rule (K34). modules/start_variety.mjs builds the game files from this file.",
  "rule": "zin_rule_start_variety",
  "applyDays": 3,
- "applyNote": "The draws are made once in on_startup (common/on_actions/zin_start_variety.txt sorts after zin_rules.txt, which sets the story pace). They are applied three days later by the hidden event zin_variety.1, after the owners' own start values: Aenor, the Council and Zol set theirs from on_startup events, Volgan and Lerendor on day 1, the heir's waking on day 2, and the West and the Gathering Dark in on_startup files that sort after this one.",
+ "applyNote": "The draws are made once in on_startup (common/on_actions/zin_start_variety.txt sorts after zin_rules.txt, which sets the story pace). They are applied three days later by the hidden event zin_variety.1, after the owners' own start values: Aenor, the Council and Zol set theirs from on_startup events, Velkhar and Lerendor on day 1, the heir's waking on day 2, and the West and the Gathering Dark in on_startup files that sort after this one.",
  "runners": ["Aenor", "Lerendor", "Coldor", "Noris", "Stabilo"],
  "aiOnly": "Under LIGHT a drawn change that lands on one realm (a temper) is made only for AI realms. Under FULL (owner answer Q-92, K59) the tempers, feuds, disputed lands and bonds reach player realms too.",
  "V1": { "clockOffset": [-180, -120, -60, 0, 60, 120, 180], "clockMin": 30, "tempers": ["gilded", "restless", "fearful"] },
  "V2": { "plot": [10, 15, 20, 25, 30, 35], "veil": [70, 75, 80, 85, 90] },
  "V3": { "campShift": [-10, -5, 0, 5, 10], "camps": ["court", "faithful", "dominions", "host"], "eronelFavour": [0, 1, 2], "eronelCampStep": 5 },
  "V4": { "chance": 50, "weightDefault": 10, "weightNote": "Owner answer Q-91 (K59): a larger set of tempers with rarer ones. Each temper is drawn by its weight (default 10; the uncommon 4, the rare 2, the rarest 1)." },
- "V5": { "volgan": [40, 42, 45, 48, 50], "zol": [30, 32, 35, 38, 40], "dark": [8, 9, 10, 11, 12] },
+ "V5": { "velkhar": [40, 42, 45, 48, 50], "zol": [30, 32, 35, 38, 40], "dark": [8, 9, 10, 11, 12] },
  "V6": {
   "max": 2, "chance": 50, "days": 90, "provinces": 2, "width": 40, "minimumDays": 14,
   "groups": {

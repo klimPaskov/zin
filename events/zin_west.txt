@@ -68,7 +68,7 @@ country_event = {
 			modifier = {
 				factor = 0
 				has_global_flag = zin_afrit_revealed
-				NOT = { has_country_flag = zin_eindil_heeded }
+				NOT = { has_country_flag = zin_einar_heeded }
 			}
 		}
 	}
@@ -1194,7 +1194,7 @@ country_event = {
 	timeout_days = 30
 	option = {
 		name = zin_west.72.a
-		var:global.zin_eindil_host = {
+		var:global.zin_einar_host = {
 			save_event_target_as = zin_west_heir_host
 		}
 		every_state = {
@@ -1203,7 +1203,7 @@ country_event = {
 		}
 		white_peace = event_target:zin_west_heir_host
 		set_temp_variable = { zin_arg_value = 25 }
-		zin_eindil_add_regard = yes
+		zin_einar_add_regard = yes
 		ai_chance = {
 			base = 50
 		}

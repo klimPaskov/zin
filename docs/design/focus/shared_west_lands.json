@@ -553,11 +553,11 @@
       "x": 25,
       "y": 0,
       "days": 35,
-      "allow_branch": [{"global_flag":"zin_eindil_awake"}],
-      "available": [{"global_flag":"zin_eindil_awake"}],
+      "allow_branch": [{"global_flag":"zin_einar_awake"}],
+      "available": [{"global_flag":"zin_einar_awake"}],
       "ai": {"base":20},
       "filters": ["political"],
-      "effects": [{"call":"zin_eindil_add_renown","args":{"value":1}},{"political_power":25}]
+      "effects": [{"call":"zin_einar_add_renown","args":{"value":1}},{"political_power":25}]
     },
     {
       "key": "songs_on_the_road",
@@ -569,7 +569,7 @@
       "days": 35,
       "prerequisite": [["the_man_on_the_road_south"]],
       "ai": {"base":15},
-      "effects": [{"call":"zin_eindil_add_regard","args":{"value":5}}]
+      "effects": [{"call":"zin_einar_add_regard","args":{"value":5}}]
     },
     {
       "key": "the_war_kings_peace_kept",
@@ -580,10 +580,10 @@
       "y": 1,
       "days": 35,
       "prerequisite": [["the_man_on_the_road_south"]],
-      "allow_branch": [{"global_flag":"zin_eindil_war_king"}],
-      "available": [{"global_flag":"zin_eindil_war_king"}],
+      "allow_branch": [{"global_flag":"zin_einar_war_king"}],
+      "available": [{"global_flag":"zin_einar_war_king"}],
       "ai": {"base":30},
-      "effects": [{"call":"zin_west_add_unity","args":{"value":2}},{"call":"zin_eindil_add_regard","args":{"value":5}}]
+      "effects": [{"call":"zin_west_add_unity","args":{"value":2}},{"call":"zin_einar_add_regard","args":{"value":5}}]
     },
     {
       "key": "heed_the_warning_from_the_east",
@@ -594,9 +594,9 @@
       "y": 2,
       "days": 35,
       "prerequisite": [["songs_on_the_road","the_war_kings_peace_kept"]],
-      "available": [{"global_flag":"zin_eindil_named"}],
+      "available": [{"global_flag":"zin_einar_named"}],
       "ai": {"base":20,"modifiers":[{"factor":0,"if":[{"check":"zin_rules_is_historical"}]}]},
-      "effects": [{"flag":"zin_eindil_heeded"},{"call":"zin_west_add_grudge","args":{"value":-10}},{"call":"zin_eindil_add_regard","args":{"value":10}}]
+      "effects": [{"flag":"zin_einar_heeded"},{"call":"zin_west_add_grudge","args":{"value":-10}},{"call":"zin_einar_add_regard","args":{"value":10}}]
     },
     {
       "key": "the_call_to_cross_heard",
@@ -676,9 +676,9 @@
       "y": 9,
       "days": 35,
       "prerequisite": [["ashore_beyond_the_sea"]],
-      "available": [{"flag":"zin_west_stranded"},{"global_flag":"zin_eindil_returned"}],
+      "available": [{"flag":"zin_west_stranded"},{"global_flag":"zin_einar_returned"}],
       "ai": {"base":300},
-      "effects": [{"call":"zin_eindil_join_coalition"}]
+      "effects": [{"call":"zin_einar_join_coalition"}]
     },
     {
       "key": "the_road_home",
@@ -689,7 +689,7 @@
       "y": 10,
       "days": 35,
       "prerequisite": [["those_who_stayed","beside_old_foes","ships_not_men"]],
-      "available": [{"or":[{"global_flag":"zin_afrit_dead"},{"global_flag":"zin_eindil_crowned"}]}],
+      "available": [{"or":[{"global_flag":"zin_afrit_dead"},{"global_flag":"zin_einar_crowned"}]}],
       "ai": {"base":60},
       "filters": ["stability","political"],
       "effects": [{"stability":0.05},{"political_power":50},{"tooltip":"In this telling, some came home and some did not."}]
@@ -769,7 +769,7 @@
       "days": 35,
       "prerequisite": [["letters_of_the_relief"]],
       "ai": {"base":50},
-      "effects": [{"flag":"zin_lost_cause_member"},{"call":"zin_lost_cause_add_strength","args":{"value":2}},{"call":"zin_eindil_add_regard","args":{"value":5}}]
+      "effects": [{"flag":"zin_lost_cause_member"},{"call":"zin_lost_cause_add_strength","args":{"value":2}},{"call":"zin_einar_add_regard","args":{"value":5}}]
     },
     {
       "key": "sail_as_friends",

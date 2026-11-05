@@ -107,7 +107,7 @@ Other livelihoods: fishing and salting (cod-like white fish of the Windy Seas, h
 | 4A about 900 | proposed | **The Pupor Charter** is sworn by the chart-houses of Adel, Pollos and Raerby; the corsair isles stay outside it. |
 | 4A about 1400 | proposed | Nondondor's kings claim the **Southern Banks**; the banks quarrel with Seite and Raerby begins [FT regional_nondondor; FT regional_raerby]. |
 | 4A 1748 | established start, proposed date | Adel, Pollos, Raerby, Nondondor and many island lordships live by fishing, piracy and charting [V: The Campaign of 4A 1748]. |
-| 4A 1753 | established event, proposed detail | Lorien's ship carries "island navigators" among Eindil's crew; all the crew are killed in the ambush near Yeldenne [V: The Fourth Age of Aoaz; V: Fourth Age Canon Register]. Proposed: the navigators are pilots of Adel's chart-houses, and their names are read among the Drowned Names. |
+| 4A 1753 | established event, proposed detail | Lorien's ship carries "island navigators" among Einar's crew; all the crew are killed in the ambush near Yeldenne [V: The Fourth Age of Aoaz; V: Fourth Age Canon Register]. Proposed: the navigators are pilots of Adel's chart-houses, and their names are read among the Drowned Names. |
 | 4A 1755 to 1757 | proposed | The Western Crossing hires island pilots and charts; corsairs prey on the evacuation; the regional trees end in "the war at sea" [FT shared_tritons_islands]. |
 
 **Where the region can diverge** (play): the charts can go to the West, to Aenor or to nobody; Nondondor can press or share the Southern Banks and hang or license the corsairs; Halenor can choose wreckers or wayfinders; the Pupor Charter can bind the corsair isles or break [FT regional_adel; FT regional_nondondor; FT regional_halenor].

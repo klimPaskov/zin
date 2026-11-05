@@ -6,15 +6,15 @@
 
 Coldor is the great crown of the frozen interior and the western ports of the Cold Lands. Its tree plays the Cold Lands as their own world: a queen's court pulled between the harbours and the steadings, iron and furs, the Northern Accord and its pull on two dozen clans, the old rivalry with Isengard, the yeti and the giants who answer to no crown, the silent castle in the frozen north, and the far north-west beyond the last steading. When the War of the Last Crowns breaks out far to the south, Coldor chooses whether the Cold Lands stand apart, sell their timber to the West, or send their White Companies to the living.
 
-Tree id `coldor`; country Coldor (tier A, [01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). 102 focuses. Mechanic: [The Cold Lands](../../04_mechanics/cold_lands.md); it touches [Eindil's journey](../../04_mechanics/eindil_journey.md), [Yeldenne and Glo](../../04_mechanics/yeldenne_and_glo.md) and [the Western Crossing](../../04_mechanics/western_crossing.md) only through their flags and effects. Data format: [00_format_and_compiler.md](../00_format_and_compiler.md).
+Tree id `coldor`; country Coldor (tier A, [01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). 102 focuses. Mechanic: [The Cold Lands](../../04_mechanics/cold_lands.md); it touches [Einar's journey](../../04_mechanics/einar_journey.md), [Yeldenne and Glo](../../04_mechanics/yeldenne_and_glo.md) and [the Western Crossing](../../04_mechanics/western_crossing.md) only through their flags and effects. Data format: [00_format_and_compiler.md](../00_format_and_compiler.md).
 
 ## Lore basis
 
-**Established:** the Cold Lands are the largest landmass, in the north-west, reaching off the map; Coldor is their great power, seat Fandanar, leader of the Northern Accord with Horidor, rival of Isengard (working table); the Yeti Lands and the Titanos ice giants live there, and their place in the order of beings is open; Eindil wakes in the Cold Lands without memory, is nursed by tribes and taken south by western travellers; Horos keeps the Castle of Yeldenne in the Cold Lands, where Afrit and Eindil come in the late Fourth Age.
+**Established:** the Cold Lands are the largest landmass, in the north-west, reaching off the map; Coldor is their great power, seat Fandanar, leader of the Northern Accord with Horidor, rival of Isengard (working table); the Yeti Lands and the Titanos ice giants live there, and their place in the order of beings is open; Einar wakes in the Cold Lands without memory, is nursed by tribes and taken south by western travellers; Horos keeps the Castle of Yeldenne in the Cold Lands, where Afrit and Einar come in the late Fourth Age.
 
 **Proposed:** the uniting of the interior in 4A 850 and Isengard's refusal (vault proposal); Queen Vaestia, Chancellor Essen Hendair, Harbour-Master Alorio Siul and Marshal Grindok Azlen ([characters](../../02_lore/02_characters.md)); in this spec, every focus, spirit, event and number, the Winter Moot, the March Forts, the Neck Road, the White Companies, and Warden Ysolde of the Far Ice.
 
-**Kept open:** the exact place of Eindil's ice and of the castle; what yeti and giants are; the Cold Lands' part in the final war (the vault is silent, so every route here is play). Before `zin_eindil_awake` no visible focus mentions the stranger; his focuses are hidden by `allow_branch`. No text names Afrit before `zin_afrit_revealed`; the party camped near the castle is "temple pilgrims with too many swords".
+**Kept open:** the exact place of Einar's ice and of the castle; what yeti and giants are; the Cold Lands' part in the final war (the vault is silent, so every route here is play). Before `zin_einar_awake` no visible focus mentions the stranger; his focuses are hidden by `allow_branch`. No text names Afrit before `zin_afrit_revealed`; the party camped near the castle is "temple pilgrims with too many swords".
 
 ## Design
 
@@ -30,7 +30,7 @@ Tree id `coldor`; country Coldor (tier A, [01_tiers_and_coverage.md](../01_tiers
 | 22–24 | 0–5 | F. The Old Peoples | start | Yeti and giant pacts |
 | 26–28 | 0–5 | G. The Silent Castle | start; one part hidden until `zin_horos_dead` | Mp'E hooks |
 | 0–4 | 7–11 | H. The Winter Army | start | Army |
-| 27–29 | 6–10 | I. The Far Ice | start; one part hidden until `zin_eindil_awake` | The far north-west; journey hooks |
+| 27–29 | 6–10 | I. The Far Ice | start; one part hidden until `zin_einar_awake` | The far north-west; journey hooks |
 | 10–15 | 8–12 | J. The World Beyond the Ice | `zin_war_of_last_crowns` or `zin_western_crossing` | Coldor's course in the final war |
 
 The grid is 30 columns wide (x 0 to 29) and 13 rows deep (y 0 to 12).
@@ -41,7 +41,7 @@ Every focus available in 4A 1748 is court, industry, ports, envoys, pacts or wat
 
 ### Notation
 
-Prerequisites: "a and b" means both; "a or b" means either. Effects use the compiler vocabulary; `call X (v)` is `{ "call": "X", "args": { "value": v } }`. Shorthand: **lean +n (Name)** is `for_country Name: call zin_cold_add_lean (n)`; **lean +n all** is `call zin_cold_add_lean_all (n)`; **defiance −n** is `call zin_cold_add_defiance (−n)`; **regard** and **renown** call `zin_eindil_add_regard` (on Coldor) and `zin_eindil_add_renown`. Spirit keys compile to `zin_coldor_<key>`; event keys to `zin_coldor.<n>`. Building `where` may be the site key `isengard_march` (`zin_is_site_isengard_march`, Coldor's side). AI is the base weight; "hist" is the factor under `zin_rule_historical_path = HISTORICAL` or `zin_rule_cold_isengard = historical`.
+Prerequisites: "a and b" means both; "a or b" means either. Effects use the compiler vocabulary; `call X (v)` is `{ "call": "X", "args": { "value": v } }`. Shorthand: **lean +n (Name)** is `for_country Name: call zin_cold_add_lean (n)`; **lean +n all** is `call zin_cold_add_lean_all (n)`; **defiance −n** is `call zin_cold_add_defiance (−n)`; **regard** and **renown** call `zin_einar_add_regard` (on Coldor) and `zin_einar_add_renown`. Spirit keys compile to `zin_coldor_<key>`; event keys to `zin_coldor.<n>`. Building `where` may be the site key `isengard_march` (`zin_is_site_isengard_march`, Coldor's side). AI is the base weight; "hist" is the factor under `zin_rule_historical_path = HISTORICAL` or `zin_rule_cold_isengard = historical`.
 
 More notation:
 
@@ -191,7 +191,7 @@ More notation:
 
 ### Branch I: The Far Ice
 
-**Purpose:** the far north-west beyond the last steading: wardens, hunters, the White Road; and, once a man has been found alive in the ice, word of him, provisions for him and the tale of the King Without a House. **Opens:** the top four at the start. *Word from the Far Ice* carries `allow_branch = global_flag zin_eindil_awake` (an E4 refresh point), repeated in its `available`; its children stay hidden with it. **Mechanic:** `zin_cold_chart_far_ice` (and with it the wardens' option in the journey's *Talk of a Man from the Ice*); `zin_cold_reward_ice_host`; regard and renown. The historical AI ignores the northern tales (journey) and takes none of the hidden focuses before 4A 1750.
+**Purpose:** the far north-west beyond the last steading: wardens, hunters, the White Road; and, once a man has been found alive in the ice, word of him, provisions for him and the tale of the King Without a House. **Opens:** the top four at the start. *Word from the Far Ice* carries `allow_branch = global_flag zin_einar_awake` (an E4 refresh point), repeated in its `available`; its children stay hidden with it. **Mechanic:** `zin_cold_chart_far_ice` (and with it the wardens' option in the journey's *Talk of a Man from the Ice*); `zin_cold_reward_ice_host`; regard and renown. The historical AI ignores the northern tales (journey) and takes none of the hidden focuses before 4A 1750.
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -199,13 +199,13 @@ More notation:
 | `wardens_of_the_far_ice` | Wardens of the Far Ice | beyond_the_last_steading | — | 27,7 | 35 | add_spirit far_ice_wardens | 6 |
 | `the_hunters_trade` | The Hunters' Trade | beyond_the_last_steading | — | 29,7 | 35 | political_power 25; lean +5 all | 6 |
 | `the_white_road` | The White Road | wardens_of_the_far_ice or the_hunters_trade | — | 28,8 | 70 | building infrastructure 1 random_owned; building infrastructure 1 random_owned | 6 |
-| `word_from_the_far_ice` | Word from the Far Ice | the_white_road | — | 28,9 | 35 | allow_branch and available: global_flag zin_eindil_awake; renown +2; political_power 25 | 20 |
-| `provisions_for_the_stranger` | Provisions for the Stranger | word_from_the_far_ice | — | 27,10 | 35 | available: variable zin_eindil_stage below 3; regard +10; renown +2; call zin_cold_reward_ice_host (10) | 15; hist ×0 |
-| `the_houseless_king` | The King Without a House | word_from_the_far_ice | — | 29,10 | 35 | available: global_flag zin_eindil_war_king; regard +5; war_support 0.02 | 10 |
+| `word_from_the_far_ice` | Word from the Far Ice | the_white_road | — | 28,9 | 35 | allow_branch and available: global_flag zin_einar_awake; renown +2; political_power 25 | 20 |
+| `provisions_for_the_stranger` | Provisions for the Stranger | word_from_the_far_ice | — | 27,10 | 35 | available: variable zin_einar_stage below 3; regard +10; renown +2; call zin_cold_reward_ice_host (10) | 15; hist ×0 |
+| `the_houseless_king` | The King Without a House | word_from_the_far_ice | — | 29,10 | 35 | available: global_flag zin_einar_war_king; regard +5; war_support 0.02 | 10 |
 
 ### Branch J: The World Beyond the Ice
 
-**Purpose:** Coldor's course when the south burns: stand apart (historical proposal), sell timber and ships to the West and perhaps join its Crossing, or send the White Companies to the living. **Opens:** *The World Beyond the Ice* needs `zin_war_of_last_crowns` or `zin_western_crossing`. **Mutual exclusions:** *The Cold Lands Stand Apart* / *Timber and Ships for the West* / *The White Companies*. *A Share of the Plunder* needs the Western Crossing and peace at home; *Answer the Heir's Call* needs `zin_eindil_returned`. **Mechanic:** route flags; `zin_cold_sell_timber`, `zin_cold_join_crossing`, `zin_cold_sail_white_companies`; the Lost Cause. None of these routes is history; the vault says nothing of the Cold Lands in the war.
+**Purpose:** Coldor's course when the south burns: stand apart (historical proposal), sell timber and ships to the West and perhaps join its Crossing, or send the White Companies to the living. **Opens:** *The World Beyond the Ice* needs `zin_war_of_last_crowns` or `zin_western_crossing`. **Mutual exclusions:** *The Cold Lands Stand Apart* / *Timber and Ships for the West* / *The White Companies*. *A Share of the Plunder* needs the Western Crossing and peace at home; *Answer the Heir's Call* needs `zin_einar_returned`. **Mechanic:** route flags; `zin_cold_sell_timber`, `zin_cold_join_crossing`, `zin_cold_sail_white_companies`; the Lost Cause. None of these routes is history; the vault says nothing of the Cold Lands in the war.
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -218,9 +218,9 @@ More notation:
 | `the_cold_endures` | The Cold Endures | close_the_ports_to_war or the_winter_wall | — | 11,11 | 70 | stability 0.05; political_power 100 | 30 |
 | `the_western_contracts` | The Western Contracts | timber_and_ships | — | 13,10 | 35 | call zin_cold_sell_timber; political_power 25 | 30 |
 | `a_share_of_the_plunder` | A Share of the Plunder | the_western_contracts | — | 13,11 | 35 | available: global_flag zin_western_crossing, not at_war; call zin_cold_join_crossing | 10 |
-| `answer_the_heirs_call` | Answer the Heir's Call | the_white_companies | — | 15,10 | 35 | available: global_flag zin_eindil_returned; call zin_cold_sail_white_companies | 100 |
+| `answer_the_heirs_call` | Answer the Heir's Call | the_white_companies | — | 15,10 | 35 | available: global_flag zin_einar_returned; call zin_cold_sail_white_companies | 100 |
 | `the_white_companies_hold` | The White Companies Hold | answer_the_heirs_call | — | 15,11 | 35 | timed_spirit white_companies_abroad 365; army_experience 15 | 40 |
-| `the_north_remembers` | The North Remembers | the_cold_endures or a_share_of_the_plunder or the_white_companies_hold | — | 13,12 | 35 | available: global_flag zin_eindil_crowned or global_flag zin_afrit_dead; political_power 50; stability 0.05 | 50 |
+| `the_north_remembers` | The North Remembers | the_cold_endures or a_share_of_the_plunder or the_white_companies_hold | — | 13,12 | 35 | available: global_flag zin_einar_crowned or global_flag zin_afrit_dead; political_power 50; stability 0.05 | 50 |
 
 ### Count
 
@@ -298,7 +298,7 @@ Pictures are catalog keys ([../02_icon_catalog.md](../02_icon_catalog.md)).
 | 2 | `fearno_question` | Fandanar Asks for Friendship (to Fearno) | Focus | `generic_court` | "Friends of the Winter Crown." (lean +20; `zin_coldor_opinion_friendship` both ways; AI chance lean + 50) / "Fearno stands alone." (lean −10) |
 | 3 | `empty_hall` | The Empty Hall | Focus | `generic_wilds` | If `zin_glo_sealed`: "No one passes the seal while we watch." (stability +2 %). Otherwise: "The castle is silent now." (political power +25). The text says only that the guardian is gone; it never says who struck him. |
 
-Mechanic events fired by the tree: `zin_cold.30`, `.33`, `.51`, `.52`, `.61`, `.71` (texts and pictures in the mechanic file). Journey and Glo events that reach Coldor (`zin_eindil.11` *Talk of a Man from the Ice*, `zin_cold.60`) are owned by those specs.
+Mechanic events fired by the tree: `zin_cold.30`, `.33`, `.51`, `.52`, `.61`, `.71` (texts and pictures in the mechanic file). Journey and Glo events that reach Coldor (`zin_einar.11` *Talk of a Man from the Ice*, `zin_cold.60`) are owned by those specs.
 
 ## Historical AI route
 
@@ -315,7 +315,7 @@ With `zin_rule_historical_path` (or `zin_rule_cold_isengard = historical`), the 
 | 1754 | trackers_in_the_snow, giants_on_the_passes, high_crown_of_the_north, the_frozen_crown (if reach ≥ 25), snow_runners, grindoks_drill (timber sold again) |
 | 1755 | the_world_beyond_the_ice (on `zin_war_of_last_crowns`), stand_apart, the_winter_wall, close_the_ports_to_war |
 | 1756 | the_cold_endures, isengard_swears and kin_of_the_north (if Isengard has sworn), the_fur_trade, sledge_roads, forges_of_fandanar |
-| 1757 to 1760 | the_cold_lands_at_peace (if sworn), economy and army leftovers; the_north_remembers (on `zin_afrit_dead` or `zin_eindil_crowned`) |
+| 1757 to 1760 | the_cold_lands_at_peace (if sworn), economy and army leftovers; the_north_remembers (on `zin_afrit_dead` or `zin_einar_crowned`) |
 
 The AI never takes `favour_the_steadings`, `the_open_hand`, `isengard_must_kneel`, `guides_of_the_snow`, `guard_outside_the_hall`, `provisions_for_the_stranger`, `timber_and_ships` or `the_white_companies` on the historical path.
 
@@ -329,7 +329,7 @@ The AI never takes `favour_the_steadings`, `the_open_hand`, `isengard_must_kneel
 | The Frozen Crown | Accord decisions, protection offers, reach 60 | Most of the Cold Lands under one banner |
 | Friends of the Hall | *Leave the Hall in Peace*, *Guides of the Snow*, *Watch-Fires of the North*, *Stand Guard Outside the Hall* | Weaker ambush and a forewarned castle: a divergence in the race to Yeldenne |
 | Timber and Ships | *Timber and Ships for the West*, *A Share of the Plunder* | Coldor joins the Western Crossing against Aenor |
-| The White Companies | *The White Companies*, *Answer the Heir's Call* | Three Coldor divisions fight in Eindil's coalition |
+| The White Companies | *The White Companies*, *Answer the Heir's Call* | Three Coldor divisions fight in Einar's coalition |
 
 ## Implementation
 
@@ -345,11 +345,11 @@ The AI never takes `favour_the_steadings`, `the_open_hand`, `isengard_must_kneel
 | `common/opinion_modifiers/zin_coldor.txt` | same | `zin_coldor_opinion_friendship` (+20, no decay), by the tree-declared opinion pattern of [00_contract_additions.md](../../04_mechanics/00_contract_additions.md) |
 | `localisation/english/zin_focus_coldor_l_english.yml` | same | All the tree's text |
 
-The compiler writes them in the builder's one transaction through the shared rewrite engine. Compiled, the tree replaces the interim Long Peace tree (`zin_long_peace_*`, written today by `tools/content/modules/vanilla_removal.mjs`) for Coldor. Every `call` and `check` named `zin_cold_*` is defined by the Cold Lands mechanic ([cold_lands.md](../../04_mechanics/cold_lands.md)) in `common/scripted_effects/zin_cold.txt` and `common/scripted_triggers/zin_cold.txt`; `zin_eindil_add_regard` and `zin_eindil_add_renown` by [Eindil's journey](../../04_mechanics/eindil_journey.md); `zin_lost_cause_add_strength` by the contract additions (Aenor's Lost Cause entry point).
+The compiler writes them in the builder's one transaction through the shared rewrite engine. Compiled, the tree replaces the interim Long Peace tree (`zin_long_peace_*`, written today by `tools/content/modules/vanilla_removal.mjs`) for Coldor. Every `call` and `check` named `zin_cold_*` is defined by the Cold Lands mechanic ([cold_lands.md](../../04_mechanics/cold_lands.md)) in `common/scripted_effects/zin_cold.txt` and `common/scripted_triggers/zin_cold.txt`; `zin_einar_add_regard` and `zin_einar_add_renown` by [Einar's journey](../../04_mechanics/einar_journey.md); `zin_lost_cause_add_strength` by the contract additions (Aenor's Lost Cause entry point).
 
 - **Start spirit.** `zin_coldor_ports_against_interior` is added to Coldor at game start by the mechanic's hidden setup event `zin_cold.1` (requested from the Cold Lands spec); country histories come from the politics step and are not edited by the builder.
 - **`raw` blocks:** one, in *The Deep Iron Mines*: `random_owned_state = { limit = { is_coastal = no } add_resource = { type = steel amount = 8 } }` (Iron is the engine resource `steel`, economy spec). The limit is ten.
-- **`allow_branch`:** only `the_empty_hall` (`zin_horos_dead`) and `word_from_the_far_ice` (`zin_eindil_awake`), each repeated in that focus's `available` (E4; compiler check 8). Both are refresh points E4 names: the journey's `zin_eindil_advance_stage` refreshes layouts when it sets `zin_eindil_awake`, and the Cold Lands region runner `zin_cold_monthly` marks every Cold Lands layout dirty each month, which covers `zin_horos_dead`. Every other changing condition of this tree is in `available` only.
+- **`allow_branch`:** only `the_empty_hall` (`zin_horos_dead`) and `word_from_the_far_ice` (`zin_einar_awake`), each repeated in that focus's `available` (E4; compiler check 8). Both are refresh points E4 names: the journey's `zin_einar_advance_stage` refreshes layouts when it sets `zin_einar_awake`, and the Cold Lands region runner `zin_cold_monthly` marks every Cold Lands layout dirty each month, which covers `zin_horos_dead`. Every other changing condition of this tree is in `available` only.
 - **Flags the tree sets:** `zin_coldor_accord_decisions` (*Envoys to the Steadings*; the mechanic's Accord decisions are visible with it), `zin_coldor_cheap_envoys` (*Steading Charters*; the mechanic's `zin_cold_send_envoys` costs 15 PP with it, requested from the Cold Lands spec), `zin_coldor_accord_open` (*Open the Accord*; the mechanic's `zin_cold_invite_to_accord` reads the focus, and this flag is the same fact), `zin_coldor_forts_counted` (record only). The mechanic's own flags the tree sets are `zin_cold_winter_stores`, `zin_cold_timber_market`, `zin_cold_iron_hand`, `zin_cold_open_hand`, `zin_cold_conquest`, `zin_cold_hall_respected`, `zin_cold_guides_north`, `zin_cold_watch_fires`, `zin_cold_route_apart`, `zin_cold_route_crossing`, `zin_cold_route_companies`, and the contract's `zin_lost_cause_member`.
 
 ### Icons

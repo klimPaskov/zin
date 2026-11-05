@@ -20,21 +20,21 @@ The tree is also the **module library** for the Dark Lands tier B trees. Its mod
 
 ## Lore basis
 
-**Established** (vault): the Dark Lands lie between Lerendor and the Middle Lands across narrow straits and hold the Sea of Darkness; the independent Dark Lands are not Volgan's by right, and independent men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers; orcs and goblins do not serve one master by nature; the Dark Lands were never one nation; some Dark Lands peoples fought in the Grand Alliance and others for Volgan; the great invasions of orcs and goblins had ceased in the Fourth Age; Zol's dead move through islands and straits and only potent magic ends them; Dondor leads the Dark Sea Accord with Belonton; Goldoroth is the expansionist power (working table).
+**Established** (vault): the Dark Lands lie between Lerendor and the Middle Lands across narrow straits and hold the Sea of Darkness; the independent Dark Lands are not Velkhar's by right, and independent men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers; orcs and goblins do not serve one master by nature; the Dark Lands were never one nation; some Dark Lands peoples fought in the Grand Alliance and others for Velkhar; the great invasions of orcs and goblins had ceased in the Fourth Age; Zol's dead move through islands and straits and only potent magic ends them; Dondor leads the Dark Sea Accord with Belonton; Goldoroth is the expansionist power (working table).
 
-**Proposed elsewhere and used here:** every mechanic of the Dark Lands spec (sway, the Iron Yoke, tributary holds, the Free Moot, border tension, Accord resolve, the Dark Straits, sea mastery); Volgan's pact levels ([../../04_mechanics/volgan_southern_dominion.md](../../04_mechanics/volgan_southern_dominion.md)); the minor-people triggers `zin_people_includes_<key>` ([../../00_foundation/03_peoples.md](../../00_foundation/03_peoples.md)); the region flag `zin_region_dark_lands` ([../../03_gameplay/02_economy.md](../../03_gameplay/02_economy.md)); the key site `zin_is_site_ocean_of_zol_coast` ([../../04_mechanics/00_contract_additions.md](../../04_mechanics/00_contract_additions.md)).
+**Proposed elsewhere and used here:** every mechanic of the Dark Lands spec (sway, the Iron Yoke, tributary holds, the Free Moot, border tension, Accord resolve, the Dark Straits, sea mastery); Velkhar's pact levels ([../../04_mechanics/velkhar_southern_dominion.md](../../04_mechanics/velkhar_southern_dominion.md)); the minor-people triggers `zin_people_includes_<key>` ([../../00_foundation/03_peoples.md](../../00_foundation/03_peoples.md)); the region flag `zin_region_dark_lands` ([../../03_gameplay/02_economy.md](../../03_gameplay/02_economy.md)); the key site `zin_is_site_ocean_of_zol_coast` ([../../04_mechanics/00_contract_additions.md](../../04_mechanics/00_contract_additions.md)).
 
 **Proposed here:** every focus, spirit, event and number; the tree's own triggers and effects (Implementation).
 
 **Goblins and ogres.** The vault names goblins and ogres among the Dark Lands peoples, but the build has only ten peoples (men, elves, sun_elves, orcs, trolls, giants, yeti, ents, the_dead, demons). Goblins and ogres are not peoples in the game today; the peoples spec adds the keys `goblins` and `ogres` in phase 3 (before this tree, phase 6) but assigns no country to them without an owner row in `countries.csv`. Which holds have goblins or ogres is owner question 12 in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md); the work proceeds on its working proposal (goblins and ogres as minor peoples of some orc holds). Until the owner answers, D10's goblin and ogre heads stay hidden in every game.
 
-**Kept open:** which holds are goblin or ogre holds (no text calls a named hold goblin or ogre); the relation of Zol's dead to Volgan's; where Dardan lies; the place of the straits (owner question 3). No text names Afrit, names Eindil, states the size of Volgan's hosts, or says fire ends Zol's dead.
+**Kept open:** which holds are goblin or ogre holds (no text calls a named hold goblin or ogre); the relation of Zol's dead to Velkhar's; where Dardan lies; the place of the straits (owner question 3). No text names Afrit, names Einar, states the size of Velkhar's hosts, or says fire ends Zol's dead.
 
 ## Design
 
 ### The peaceful start
 
-On 1 Thaw 4A 1748 every available focus concerns the hall, the forge-pits, herds, walls, the Accord's beacons, boats and envoys. No focus available at start creates a war goal, a claim or a war. The war module (D12) needs `at_war`; the shore module (D9) needs `zin_zol_rising`; *The Southern Road* needs `zin_volgan_marches`. The tree contains no war goal and no claim at all: holds fight only wars that come to them.
+On 1 Thaw 4A 1748 every available focus concerns the hall, the forge-pits, herds, walls, the Accord's beacons, boats and envoys. No focus available at start creates a war goal, a claim or a war. The war module (D12) needs `at_war`; the shore module (D9) needs `zin_zol_rising`; *The Southern Road* needs `zin_velkhar_marches`. The tree contains no war goal and no claim at all: holds fight only wars that come to them.
 
 ### Who sees what
 
@@ -55,7 +55,7 @@ All 17 holds are orcs today, Wild (`zin_wild_tribes`, Tribal Chieftaincy), with 
 
 ### Text
 
-Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall of [ROOT.GetName]", "Warbands of [ROOT.GetName] for Cocanoor". Volgan's people are "strangers from the south" or "envoys from Nafeher". Zol's dead are "the dead from the black north". Fire "breaks their shapes"; it never ends them.
+Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall of [ROOT.GetName]", "Warbands of [ROOT.GetName] for Cocanoor". Velkhar's people are "strangers from the south" or "envoys from Nafeher". Zol's dead are "the dead from the black north". Fire "breaks their shapes"; it never ends them.
 
 ### Module map
 
@@ -68,7 +68,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 | D4 | Under the Iron Yoke | 13–15 | 1–4 | 6 | tributary | sway, autonomy |
 | D5 | The Dark Sea Accord | 16–18 | 1–3 | 4 | Accord member | resolve, `zin_dark_oath_sworn` |
 | D6 | The Free Moot | 20–22 | 1–3 | 4 | free hold | `zin_dark_found_free_moot`, `zin_dark_join_free_moot` |
-| D7 | Strangers from the South | 23–25 | 1–4 | 6 | start | `zin_volgan_pact` either way |
+| D7 | Strangers from the South | 23–25 | 1–4 | 6 | start | `zin_velkhar_pact` either way |
 | D8 | The Sea of Darkness | 27–29 | 1–4 | 5 | Sea of Darkness coast | naval bases (sea mastery), trade |
 | D9 | The Dead on the Shore | 31 | 1–3 | 3 | north coast; `zin_zol_rising` | coastal forts, access against the dead |
 | D10 | Kin of the Hold | 0–5 | 6–7 | 4 | people | goblin, troll and ogre content |
@@ -80,7 +80,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 - **Prerequisites:** `a + b` means a and b; `a / b` means a or b.
 - **x,y:** grid column and row.
 - **Effects** use the compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compiler.md). Spirit keys are short and compile to `zin_shared_dark_lands_<key>`.
-- **Shorthands:** **Sway ±n** = `call zin_goldoroth_add_sway(target = ROOT, value = n)`. **Resolve ±n** = `call zin_dark_add_accord_resolve(value = n)`. **Tension ±n** = `call zin_dark_add_border_tension(value = n)`. **Pact ±n** = `call zin_dark_add_volgan_pact(target = ROOT, value = n)` (never raises a country to 3). **Opinion X ±n (k)** = `for_country X: call zin_shared_dark_lands_opinion_of_root(modifier = k)`: X's opinion of ROOT changes by the tree's opinion modifier `zin_shared_dark_lands_<k>` (table in Implementation). The compiler wraps every Opinion and `for_country` effect in `if exists X`.
+- **Shorthands:** **Sway ±n** = `call zin_goldoroth_add_sway(target = ROOT, value = n)`. **Resolve ±n** = `call zin_dark_add_accord_resolve(value = n)`. **Tension ±n** = `call zin_dark_add_border_tension(value = n)`. **Pact ±n** = `call zin_dark_add_velkhar_pact(target = ROOT, value = n)` (never raises a country to 3). **Opinion X ±n (k)** = `for_country X: call zin_shared_dark_lands_opinion_of_root(modifier = k)`: X's opinion of ROOT changes by the tree's opinion modifier `zin_shared_dark_lands_<k>` (table in Implementation). The compiler wraps every Opinion and `for_country` effect in `if exists X`.
 - **Avail:** the focus's `available` list. **Text:** what the focus description says. Country names in conditions and effects are resolved to tags by the compiler.
 - **AI** is `ai.base` and its factors. "0; N when available" means `ai.base` N: the focus is gated by `available`, so it carries no weight before. **hist** = factor applied with `check zin_rules_is_historical`. **south** = `check zin_shared_dark_lands_south_bargain` (Goldoroth has `zin_goldoroth_southern_bargain`). **free** = `check zin_rules_is_free`. **tributary** = `check zin_dark_is_tributary`. **sway ≥ 50** = `variable zin_goldoroth_sway above 49` on ROOT.
 - Research categories and equipment are the warfare spec's `zin_cat_*` and `zin_*_equipment` keys ([../../03_gameplay/01_warfare.md](../../03_gameplay/01_warfare.md)).
@@ -140,7 +140,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 | `warbands_for_cocanoor` | Warbands of [ROOT.GetName] for Cocanoor | the_iron_tithe | – | 13,2 | 35 | army_experience 10; Opinion Goldoroth +10 (warbands_sent) | 20 | `orc_axe` |
 | `a_chief_at_cocanoor` | A Chief at Cocanoor | the_iron_tithe | – | 15,2 | 35 | add_spirit chief_at_cocanoor | 20 | `council_table` |
 | `bear_the_yoke` | Bear the Yoke | warbands_for_cocanoor / a_chief_at_cocanoor | slip_the_yoke | 13,3 | 70 | Sway +10; political_power 50 | 20; hist ×2; ×0 if flag zin_dark_moot_member | `charter_golden` |
-| `slip_the_yoke` | Slip the Yoke | warbands_for_cocanoor / a_chief_at_cocanoor | bear_the_yoke | 15,3 | 70 | Avail: check zin_shared_dark_lands_goldoroth_busy, or global_flag zin_volgan_body_destroyed. call zin_shared_dark_lands_gain_autonomy; Sway −15 | 10; hist ×0; free ×2 | `chain_broken` |
+| `slip_the_yoke` | Slip the Yoke | warbands_for_cocanoor / a_chief_at_cocanoor | bear_the_yoke | 15,3 | 70 | Avail: check zin_shared_dark_lands_goldoroth_busy, or global_flag zin_velkhar_body_destroyed. call zin_shared_dark_lands_gain_autonomy; Sway −15 | 10; hist ×0; free ×2 | `chain_broken` |
 | `the_yoke_lies_lighter` | The Yoke Lies Lighter | bear_the_yoke / slip_the_yoke | – | 14,4 | 35 | stability 0.05; political_power 25 | 15 | `scroll_treaty` |
 
 ### D5. The Dark Sea Accord
@@ -167,16 +167,16 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 ### D7. Strangers from the South
 
-**Purpose:** Volgan's envoys reach every hold. The hold answers either way. **Opens:** at start; `strangers_from_the_south` needs `zin_volgan_pact` ≥ 1 or 1 Deepwinter 4A 1750. **Mutual exclusions:** `send_them_back_south` / `spoils_from_the_south`. **Mechanic:** `zin_dark_add_volgan_pact`; `zin_dark_took_southern_gifts` (×1.5 to the envoy acceptance chance); pact 2 and 3 come only from Volgan's own focuses.
+**Purpose:** Velkhar's envoys reach every hold. The hold answers either way. **Opens:** at start; `strangers_from_the_south` needs `zin_velkhar_pact` ≥ 1 or 1 Deepwinter 4A 1750. **Mutual exclusions:** `send_them_back_south` / `spoils_from_the_south`. **Mechanic:** `zin_dark_add_velkhar_pact`; `zin_dark_took_southern_gifts` (×1.5 to the envoy acceptance chance); pact 2 and 3 come only from Velkhar's own focuses.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `strangers_from_the_south` | Strangers from the South | hall_of_the_hold | – | 24,1 | 35 | Avail: variable zin_volgan_pact above 0 or after 1750.1.1. event `strangers_at_the_hall` | 30 | `envoy` |
-| `send_them_back_south` | Send Them Back South | strangers_from_the_south | spoils_from_the_south | 23,2 | 35 | Pact −1; Opinion Volgan −15 (south_refused); stability 0.03 | 30; hist ×3; ×0.2 if tributary and south | `chain_broken` |
+| `strangers_from_the_south` | Strangers from the South | hall_of_the_hold | – | 24,1 | 35 | Avail: variable zin_velkhar_pact above 0 or after 1750.1.1. event `strangers_at_the_hall` | 30 | `envoy` |
+| `send_them_back_south` | Send Them Back South | strangers_from_the_south | spoils_from_the_south | 23,2 | 35 | Pact −1; Opinion Velkhar −15 (south_refused); stability 0.03 | 30; hist ×3; ×0.2 if tributary and south | `chain_broken` |
 | `spoils_from_the_south` | Spoils from the South | strangers_from_the_south | send_them_back_south | 25,2 | 35 | Pact +1; equipment zin_arms_equipment 300; flag zin_dark_took_southern_gifts | 10; hist ×0.3; ×5 if tributary and south | `coin_chest` |
 | `the_long_memory` | The Long Memory | send_them_back_south | – | 23,3 | 35 | add_spirit long_memory | 20 | `book_lore` |
-| `the_southern_road` | The Southern Road | spoils_from_the_south | – | 25,3 | 35 | Avail: global_flag zin_volgan_marches; variable zin_volgan_pact above 1. war_support 0.10; army_experience 10 | 100 when available | `banner_black` |
-| `when_the_south_falls_silent` | When the South Falls Silent | the_long_memory / the_southern_road | – | 24,4 | 35 | Avail: global_flag zin_volgan_body_destroyed. stability 0.05; war_support −0.05. Text: the southern camps are quiet; what remains of their master, no one at the hall can say | 100 when available | `silent_throne` |
+| `the_southern_road` | The Southern Road | spoils_from_the_south | – | 25,3 | 35 | Avail: global_flag zin_velkhar_marches; variable zin_velkhar_pact above 1. war_support 0.10; army_experience 10 | 100 when available | `banner_black` |
+| `when_the_south_falls_silent` | When the South Falls Silent | the_long_memory / the_southern_road | – | 24,4 | 35 | Avail: global_flag zin_velkhar_body_destroyed. stability 0.05; war_support −0.05. Text: the southern camps are quiet; what remains of their master, no one at the hall can say | 100 when available | `silent_throne` |
 
 ### D8. The Sea of Darkness
 
@@ -282,7 +282,7 @@ Every modifier above exists in the 1.19.3 modifier documentation (checked 19 Oct
 | --- | --- | --- | --- |
 | `orc_hall` | Orc chiefs around a fire-pit in a long timber hall; no faces in close view | — | `generic_court` |
 
-The mechanic's events reach these holds directly: `zin_dark.12` (raids), `.13` (corsairs), `.20` (Accord invitation), `.50` (the Iron Yoke), `.70`–`.72` (the Moot), `.80` (the dead on the shore), `.82` (the South falls silent); Goldoroth's `zin_goldoroth.8` and `.19` reach Belonton; Volgan's `zin_dominion.8` reaches every hold.
+The mechanic's events reach these holds directly: `zin_dark.12` (raids), `.13` (corsairs), `.20` (Accord invitation), `.50` (the Iron Yoke), `.70`–`.72` (the Moot), `.80` (the dead on the shore), `.82` (the South falls silent); Goldoroth's `zin_goldoroth.8` and `.19` reach Belonton; Velkhar's `zin_dominion.8` reaches every hold.
 
 ## Implementation
 
@@ -313,18 +313,18 @@ The tree is data, compiled by the focus compiler module `tools/content/modules/f
 | `zin_shared_dark_lands_gifts_returned` | −10 | 1 a month | Goldoroth toward a hold that returned its gifts |
 | `zin_shared_dark_lands_warbands_sent` | +10 | 0.5 a month | Goldoroth toward a tributary that sent warbands |
 | `zin_shared_dark_lands_accord_oath` | +10 | none | Dondor toward a hold that swore the Accord oath |
-| `zin_shared_dark_lands_south_refused` | −15 | 1 a month | Volgan toward a hold that sent its envoys back |
+| `zin_shared_dark_lands_south_refused` | −15 | 1 a month | Velkhar toward a hold that sent its envoys back |
 | `zin_shared_dark_lands_hold_kin` | +10 | 0.5 a month | Free holds toward each other (Speak at the Moot Stone) |
 
 ### Tree-declared scripted triggers
 
-The compiler writes Goldoroth's, Volgan's and Dulundur's tags into these bodies from the roster.
+The compiler writes Goldoroth's, Velkhar's and Dulundur's tags into these bodies from the roster.
 
 | Trigger | Scope | True when |
 | --- | --- | --- |
 | `zin_shared_dark_lands_on_dark_sea` | country | `any_owned_state = { zin_is_site_sea_of_darkness_coast = yes }` |
 | `zin_shared_dark_lands_faces_the_north` | country | `any_owned_state = { OR = { zin_is_site_dark_strait_north_shore = yes zin_is_site_ocean_of_zol_coast = yes } }` (the first is the Dark Lands mechanic's `_north_shore` subset of `zin_is_site_dark_strait_shore`; the second is the Kusmeel coast list that the mechanic's `zin_dark.80` also reaches) |
-| `zin_shared_dark_lands_moot_allowed` | country | The mechanic's Call the Free Moot conditions without the cost: `zin_dark_is_free_hold = yes`; `check_variable = { zin_volgan_pact < 3 }`; `NOT = { is_in_faction_with = <Volgan> }`; and `<Goldoroth>` exists and `OR = { <Goldoroth> = { check_variable = { zin_goldoroth_unity > 29 } } any_country = { zin_dark_is_hold = yes OR = { has_war_with = <Goldoroth> <Goldoroth> = { has_dynamic_modifier = { modifier = zin_cb_hold_defiance scope = PREV } } } } }` |
+| `zin_shared_dark_lands_moot_allowed` | country | The mechanic's Call the Free Moot conditions without the cost: `zin_dark_is_free_hold = yes`; `check_variable = { zin_velkhar_pact < 3 }`; `NOT = { is_in_faction_with = <Velkhar> }`; and `<Goldoroth>` exists and `OR = { <Goldoroth> = { check_variable = { zin_goldoroth_unity > 29 } } any_country = { zin_dark_is_hold = yes OR = { has_war_with = <Goldoroth> <Goldoroth> = { has_dynamic_modifier = { modifier = zin_cb_hold_defiance scope = PREV } } } } }` |
 | `zin_shared_dark_lands_south_bargain` | any | `<Goldoroth>` exists and has country flag `zin_goldoroth_southern_bargain` |
 | `zin_shared_dark_lands_goldoroth_busy` | country (the hold) | `<Goldoroth>` exists and `<Goldoroth> = { has_war = yes NOT = { has_war_with = ROOT } }` |
 | `zin_shared_dark_lands_dulundur_free` | any | `<Dulundur>` exists and `<Dulundur> = { zin_dark_is_free_hold = yes }` |
@@ -344,9 +344,9 @@ Every engine effect and trigger named here (`add_opinion_modifier`, `add_autonom
 
 | Name | Kind | Owner |
 | --- | --- | --- |
-| `zin_dark_is_free_hold`, `zin_dark_is_tributary`, `zin_dark_is_accord_member`, `zin_dark_is_hold`, `zin_goldoroth_add_sway`, `zin_dark_add_accord_resolve`, `zin_dark_add_border_tension`, `zin_dark_add_volgan_pact`; variables `zin_goldoroth_sway`, `zin_goldoroth_unity`; flags `zin_dark_refused_yoke`, `zin_dark_moot_member`, `zin_dark_took_southern_gifts`, `zin_dark_free_moot`, `zin_goldoroth_southern_bargain`; CB `zin_cb_hold_defiance`; sites `zin_is_site_sea_of_darkness_coast`, `zin_is_site_dark_strait_north_shore` | mechanic names | Dark Lands mechanic |
+| `zin_dark_is_free_hold`, `zin_dark_is_tributary`, `zin_dark_is_accord_member`, `zin_dark_is_hold`, `zin_goldoroth_add_sway`, `zin_dark_add_accord_resolve`, `zin_dark_add_border_tension`, `zin_dark_add_velkhar_pact`; variables `zin_goldoroth_sway`, `zin_goldoroth_unity`; flags `zin_dark_refused_yoke`, `zin_dark_moot_member`, `zin_dark_took_southern_gifts`, `zin_dark_free_moot`, `zin_goldoroth_southern_bargain`; CB `zin_cb_hold_defiance`; sites `zin_is_site_sea_of_darkness_coast`, `zin_is_site_dark_strait_north_shore` | mechanic names | Dark Lands mechanic |
 | `zin_dark_found_free_moot`, `zin_dark_join_free_moot`, `zin_dark_oath_sworn`, `zin_dark_gifts_returned` | proposed mechanic names (contract additions, regions spec) | Dark Lands mechanic implements them |
-| `zin_volgan_pact`, `zin_volgan_marches`, `zin_volgan_body_destroyed` | variable, story flags | Volgan |
+| `zin_velkhar_pact`, `zin_velkhar_marches`, `zin_velkhar_body_destroyed` | variable, story flags | Velkhar |
 | `zin_zol_rising`, `zin_zol_withdrawn` | story flags | Zol's Mistake |
 | `zin_is_site_ocean_of_zol_coast` | key site (contract additions; needs a key-sites row) | key sites table, generated in `common/scripted_triggers/zin_sites.txt` |
 | `zin_people_includes_trolls`, `zin_people_includes_goblins`, `zin_people_includes_ogres` | peoples triggers (goblins and ogres added in phase 3) | peoples spec |
@@ -358,7 +358,7 @@ Every engine effect and trigger named here (`add_opinion_modifier`, `add_autonom
 1. Each of the 17 countries maps to this tree and no other.
 2. No focus has an effect that creates a war goal, a claim or a declaration of war.
 3. Every `allow_branch` head repeats its condition in `available`.
-4. No text names a hold of this tree as goblin or ogre; no text names Afrit or Eindil; no text says fire ends Zol's dead.
+4. No text names a hold of this tree as goblin or ogre; no text names Afrit or Einar; no text says fire ends Zol's dead.
 
 ## AI
 
@@ -379,10 +379,10 @@ Under PLAUSIBLE every "hist" factor f becomes 1 + (f − 1) ÷ 2; under FREE the
 2. The coverage check maps each of the 17 countries to `shared_dark_lands` and to no other tree; none of them still shows the interim `zin_long_peace_*` tree.
 3. On 1 Thaw 4A 1748, for each country, the focus inspector shows D4 hidden (no tributaries yet), D5 visible only for Belonton, D10 and D11 hidden, and no available focus that declares war or claims.
 4. In a scripted test, a hold made Goldoroth's tributary sees D4 and loses D3 and D6 within 30 days (the next `zin_dark.1` pulse); a tributary cannot take *Answer the Moot*.
-5. *Send Them Back South* lowers `zin_volgan_pact` by 1; *Spoils from the South* raises it by 1 and never to 3 (scripted test from pact 2).
+5. *Send Them Back South* lowers `zin_velkhar_pact` by 1; *Spoils from the South* raises it by 1 and never to 3 (scripted test from pact 2).
 6. Belonton with `zin_dark_oath_sworn` takes Goldoroth's gold (`zin_goldoroth.8`) at half the base AI chance in a scripted test.
 7. Every modifier in the spirit table exists in the modifier documentation; every called effect and checked trigger exists in the staged files.
-8. The localisation check finds no "Afrit", no "Eindil", no hold of this tree called goblin or ogre, and no claim that fire ends Zol's dead.
+8. The localisation check finds no "Afrit", no "Einar", no hold of this tree called goblin or ogre, and no claim that fire ends Zol's dead.
 9. With no `countries.csv` row assigning goblins or ogres, the goblin and ogre heads are hidden for all 17 holds for the whole Linux run.
 10. The isolated Linux run (one in-game year from phase 3 on) logs no error line that names a `zin_shared_dark_lands` file, focus, idea or event.
 

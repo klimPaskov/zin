@@ -165,7 +165,7 @@ const ATTRIBUTED = /\b(spoke of|warned|warnings?|said|says|told|claimed|feared|r
 // kl_mystery_001 to _003: the vault's New Gods note names the twelve gods, owner 24 October 2026; place rules and belief and dispute
 // rules need a reviewer, not a pattern).
 const KL_SKIP = new Set(['kl_gated_012', 'kl_gated_013', 'kl_gated_015', 'kl_gated_016', 'kl_mystery_001', 'kl_mystery_002', 'kl_mystery_003', 'kl_mystery_009']);
-const KL_GATES = { zin_afrit_revealed: 'rev | hub', zin_eindil_named: 'heir', zin_horos_dead: 'F:zin_horos_dead | hub', zin_eindil_returned: 'F:zin_eindil_returned', zin_volgan_marches: 'F:zin_volgan_marches' };
+const KL_GATES = { zin_afrit_revealed: 'rev | hub', zin_einar_named: 'heir', zin_horos_dead: 'F:zin_horos_dead | hub', zin_einar_returned: 'F:zin_einar_returned', zin_velkhar_marches: 'F:zin_velkhar_marches' };
 const KL_MANIFEST = { kl_gated_008: 'rev | hub', kl_gated_017: 'F:zin_afrit_dead', kl_gated_018: 'F:zin_kusven_forth' };
 export function knowledgeRules(file = path.join(ZIN_ROOT, 'docs/lore/references/knowledge_layers.md')) {
   if (!existsSync(file)) return [];
@@ -204,7 +204,7 @@ export function secrecyFindings(text, cond, ctx) {
     if (/\bGlo\b/.test(s) && /\bheart\b/i.test(s)) needs('F:zin_horos_dead, S>=8', 'Glo called a heart');
   }
   if (DELIV.test(text) && /\bfalse gods?\b/i.test(text)) needs('rev | hub', '"false god" beside the Deliverer');
-  if (/\bEindil\b/.test(text)) needs('heir', '"Eindil"');
+  if (/\bEinar\b/.test(text)) needs('heir', '"Einar"');
   // "son of Ein" (or "grandson of Aen") names the heir, or Afrit's descent when the sentence names Afrit or the Deliverer
   for (const s of sents) if (/\b(son of Ein|grandson of Aen)\b/i.test(s)) needs(/\b(Afrit|Deliverer|Aurevan)\b/.test(s) ? 'rev | hub' : 'heir', '"son of Ein"');
   if (/\b(Horos(['’]s)? (own )?heart|heart of Horos)\b/i.test(text)) needs('F:zin_horos_dead, S>=8', 'Horos’s heart');
@@ -439,7 +439,7 @@ export async function emitChronicle(data, { names = {}, deepGates = {}, plateOf 
   // 2. triggers
   const T = (name, b, note) => trig.push(`${note ? `# ${note}\n` : ''}${block(name, b)}`);
   T('zin_chr_viewer_is_hub', names.hubTrigger ? `${names.hubTrigger} = yes` : 'always = no', 'The viewer is the Worshipdom (zin_afrit_is_hub); it reads its own private record from the start.');
-  T('zin_chr_heir_known', `has_global_flag = zin_eindil_named\nOR = {\n\tcheck_variable = { global.zin_eindil_stage > 7 }${names.hostTrigger ? `\n\t${names.hostTrigger} = yes` : ''}\n}`, 'The heir’s name is public to the viewer: named at Gala, and stage 8 (his warnings) or the viewer is his host.');
+  T('zin_chr_heir_known', `has_global_flag = zin_einar_named\nOR = {\n\tcheck_variable = { global.zin_einar_stage > 7 }${names.hostTrigger ? `\n\t${names.hostTrigger} = yes` : ''}\n}`, 'The heir’s name is public to the viewer: named at Gala, and stage 8 (his warnings) or the viewer is his host.');
   for (const [loop, body2] of Object.entries(deepGates)) T(`zin_chr_deep_${loop}`, body2 ?? 'always = no', `The viewer has passed the knowledge gate of the fallen realm ${loop} (the named branch of the deep past’s category title).`);
   for (const e of data.entries) {
     T(`zin_chr_unlocked_${e.id}`, ct(parseCond(e.unlock)));
@@ -663,7 +663,7 @@ export async function buildChronicle(staged, { provenance = null, log = s => pro
 
   // text, triggers, effects, scripted localisation, scripted GUI
   const trig = definedNames(staged, 'common/scripted_triggers/');
-  const names = { hubTrigger: trig.has('zin_afrit_is_hub') ? 'zin_afrit_is_hub' : null, hostTrigger: trig.has('zin_eindil_is_host') ? 'zin_eindil_is_host' : null, panelFlags };
+  const names = { hubTrigger: trig.has('zin_afrit_is_hub') ? 'zin_afrit_is_hub' : null, hostTrigger: trig.has('zin_einar_is_host') ? 'zin_einar_is_host' : null, panelFlags };
   if (!names.hubTrigger) log('Chronicle: zin_afrit_is_hub is not defined; the Worshipdom reads no private record');
   const deepGates = deepGatesFrom(staged);
   for (const [l, b] of Object.entries(deepGates)) if (!b) log(`Chronicle: no knowledge gate for the fallen realm ${l}; its named part stays hidden`);

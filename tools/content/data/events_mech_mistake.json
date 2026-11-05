@@ -34,7 +34,7 @@
     },
     {
       "id": 16, "kind": "country", "title": "The Brief Accord", "picture": "black_isles_lights",
-      "note": "Zol's answer to Volgan's one offer of the Black Compact (decision N2, O4); fired by the hidden zin_dominion.14. Acceptance is the only setter of zin_black_compact.",
+      "note": "Zol's answer to Velkhar's one offer of the Black Compact (decision N2, O4); fired by the hidden zin_dominion.14. Acceptance is the only setter of zin_black_compact.",
       "trigger": "country_exists = {{VOL}}\nNOT = { has_global_flag = zin_black_compact }",
       "desc": "A herald of Nafeher has ridden to the edge of the black plain under a grey banner, and he waits there as the living wait, for an answer. The hosts of the south will stop fighting the dead of the north if the dead will do the same, for as long as the heir and his coalition still stand in the field.",
       "options": [
@@ -51,7 +51,7 @@
     },
     {
       "id": 21, "kind": "country", "title": "The Blue Sword Breaks", "picture": "vast_shadow", "requires": ["zin_kusven_forth"],
-      "note": "The one sword-break event (O4, N1), shown to Zol and to the Host seven days after Kusven comes forth while Glo is with the heir. Its immediate block (zin_kusven_break_the_sword) is the only setter of zin_horos_sword_broken and fires zin_eindil.101 to the Host.",
+      "note": "The one sword-break event (O4, N1), shown to Zol and to the Host seven days after Kusven comes forth while Glo is with the heir. Its immediate block (zin_kusven_break_the_sword) is the only setter of zin_horos_sword_broken and fires zin_einar.101 to the Host.",
       "trigger": "zin_kusven_is_forth = yes",
       "immediate": "zin_kusven_break_the_sword = yes",
       "desc": "The heir charged, and Kusven stopped him with one finger. He took the blue sword of Horos out of the heir's hand and crushed it into glittering shards, then caught him by the throat until the light in his armour dimmed. With what strength he had left the heir closed his hand on a shard of the broken blade and drove it into the servant's side, and because the shard still carried Glernaen's power, Kusven shook.",

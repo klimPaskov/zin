@@ -811,7 +811,7 @@ zin_deep_ice_find = {
 	}
 }
 zin_deep_kalioth_falls = {
-	# Scope: the wearer who paid the Old Tribute when Volgan's body is destroyed (zin_deep.108): the mine-lords rise, the crown's claims are lost.
+	# Scope: the wearer who paid the Old Tribute when Velkhar's body is destroyed (zin_deep.108): the mine-lords rise, the crown's claims are lost.
 	save_event_target_as = zin_deep_claimant
 	for_each_scope_loop = {
 		array = global.zin_deep_plutondo_valley_states
@@ -2114,7 +2114,7 @@ zin_story_tick_deep = {
 			set_country_flag = zin_deep_joined_coalition
 		}
 	}
-	# The diadem worn: the envoy from Nafeher, the tribute war goals, and the fall when Volgan's body is destroyed.
+	# The diadem worn: the envoy from Nafeher, the tribute war goals, and the fall when Velkhar's body is destroyed.
 	if = {
 		limit = {
 			has_variable = global.zin_deep_diadem_wearer
@@ -2126,7 +2126,7 @@ zin_story_tick_deep = {
 				}
 			}
 			OR = {
-				has_global_flag = zin_volgan_marches
+				has_global_flag = zin_velkhar_marches
 				check_variable = { global.zin_gathering_dark > 50 }
 			}
 			country_exists = PUV
@@ -2211,7 +2211,7 @@ zin_story_tick_deep = {
 	if = {
 		limit = {
 			has_variable = global.zin_deep_diadem_wearer
-			has_global_flag = zin_volgan_body_destroyed
+			has_global_flag = zin_velkhar_body_destroyed
 			NOT = {
 				has_global_flag = zin_deep_kalioth_fallen
 			}

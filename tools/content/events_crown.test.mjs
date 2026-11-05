@@ -159,14 +159,14 @@ test('The secret (C1, C3): no public key names Afrit, a demon, the Hidden Counci
   for (const [k, v] of loc) if (/King \[zin_loc_deliverer\]/.test(v)) assert(/^zin_reign\.(41|43|81)\./.test(k), k);
 });
 
-test('The stranger (C2): the heir is written through [zin_loc_eindil] wherever the name could still be hidden', () => {
+test('The stranger (C2): the heir is written through [zin_loc_einar] wherever the name could still be hidden', () => {
   for (const [k, v] of loc) {
     if (/^zin_chronicle_cp(08|26)_/.test(k) || /^zin_your_part/.test(k) || /^zin_ending\.(1[0-5]|80)/.test(k) || /^zin_world\.(10[0-7]|11)/.test(k)) continue;
-    if (/^zin_(reign|ending|world)\./.test(k) && !/_hub|revealed/.test(k)) assert(!/\bEindil\b/.test(v), `${k} names Eindil: ${v}`);
+    if (/^zin_(reign|ending|world)\./.test(k) && !/_hub|revealed/.test(k)) assert(!/\bEinar\b/.test(v), `${k} names Einar: ${v}`);
   }
-  assert(loc.get('zin_reign.33.d').includes('[zin_loc_eindil]'));
-  assert(loc.get('zin_reign.60.d').includes('[zin_loc_eindil]'));
-  assert(loc.get('zin_chronicle_cp09_1').includes('[zin_loc_eindil]'));
+  assert(loc.get('zin_reign.33.d').includes('[zin_loc_einar]'));
+  assert(loc.get('zin_reign.60.d').includes('[zin_loc_einar]'));
+  assert(loc.get('zin_chronicle_cp09_1').includes('[zin_loc_einar]'));
   assert(!/\bheir\b/i.test(loc.get('zin_reign.44.opt3_tip1')), 'the heir is not mentioned in 1751');
 });
 
@@ -174,7 +174,7 @@ test('Open questions stay open (C4) and the phrase scan holds', () => {
   const reign = [...loc].filter(([k]) => /^zin_reign\./.test(k)).map(([, v]) => v).join('\n');
   assert(!/poison|murder|Afrit killed/i.test(reign));
   for (const [k, v] of loc) {
-    assert(!/Volgan is dead|Zol is destroyed|the Necklace grants|(?<!what )(?<!What )the Fifth Age will\b/.test(v), `${k}: closes an open question`);
+    assert(!/Velkhar is dead|Zol is destroyed|the Necklace grants|(?<!what )(?<!What )the Fifth Age will\b/.test(v), `${k}: closes an open question`);
     assert(!/\bEinendil|Edvoid|Gorbat|Klinti\b|Huhun|Hierarch|Sovereign Spirit|[\u014d]/.test(v), `${k}: a superseded name or a glyph the font lacks`);
   }
   // the Golden King has no name, no heir and no kin in these texts
@@ -242,7 +242,7 @@ test('Kinds: a name written as a trigger is a scripted trigger in the register, 
 });
 
 test('Engine: every key of the staged scripts is an effect, trigger or argument of 1.19.4.1 or a ZIN name', async () => {
-  const own = new Set([...summary.definitions.effects, ...summary.definitions.triggers, ...Object.keys(data.hooks.opinion_modifiers), ...Object.keys(data.hooks.ideas), 'zin_arg_ending', 'zin_t_ending', 'zin_t_deep', 'zin_t_weak', 'zin_t_weak_code', 'zin_t_best', 'zin_t_best_code', 'zin_t_camp_1', 'zin_t_camp_2', 'zin_t_camp_3', 'zin_t_camp_4', 'zin_story_tick_guard', 'zin_ending_volgan_near', 'zin_ending_cp11_known', 'zin_ending_cp11_early', 'zin_ending_cp11_late']);
+  const own = new Set([...summary.definitions.effects, ...summary.definitions.triggers, ...Object.keys(data.hooks.opinion_modifiers), ...Object.keys(data.hooks.ideas), 'zin_arg_ending', 'zin_t_ending', 'zin_t_deep', 'zin_t_weak', 'zin_t_weak_code', 'zin_t_best', 'zin_t_best_code', 'zin_t_camp_1', 'zin_t_camp_2', 'zin_t_camp_3', 'zin_t_camp_4', 'zin_story_tick_guard', 'zin_ending_velkhar_near', 'zin_ending_cp11_known', 'zin_ending_cp11_early', 'zin_ending_cp11_late']);
   assert.deepEqual(await checkEngine(summary.scripts, register, own, specNames), []);
   // a planted bad key is caught
   const planted = new Map([['events/x.txt', Buffer.from('country_event = { id = zin_reign.10 add_politcal_power = 5 }')]]);
@@ -341,8 +341,8 @@ test('Runner: the story tick guards itself, calls the blocks it is given and has
 test('Lead-up: .1 and .2 by date, .3 on two checks in a row, .4 on twelve crowns at footholds 4 (04_endings)', () => {
   const s = text('common/scripted_effects/zin_ending_story.txt');
   assert(s.includes('zin_ending_date_lead_1 = yes') && s.includes('zin_ending_date_lead_2 = yes'));
-  assert(s.includes('zin_volgan_children_ready = yes') && s.includes('zin_ending_volgan_near'));
-  assert(s.includes('clr_global_flag = zin_ending_volgan_near'), 'a gap in readiness starts the count again');
+  assert(s.includes('zin_velkhar_children_ready = yes') && s.includes('zin_ending_velkhar_near'));
+  assert(s.includes('clr_global_flag = zin_ending_velkhar_near'), 'a gap in readiness starts the count again');
   assert(s.includes('zin_world_date_children'), 'before 1 Thaw 1756 only');
   assert(s.includes('zin_t_deep > 11') && s.includes('zin_afrit_ashen_throne_ready'));
   assert(s.includes(`has_war_with = ${tags.get('Puvulan')}`));
@@ -370,13 +370,13 @@ test('Epilogue: every ending fires its aftermath on the days of the table, then 
   assert.equal(branch(8), null, 'The Age Unfinished has no aftermath, only the Chronicle');
   const all = new Map(); collect(parse(eff), all);
   assert.deepEqual(all.get('zin_world.110'), [14]);
-  assert.deepEqual(ENDING_CODES, { lost_cause: 1, children_of_volgan: 2, ashen_throne: 3, golden_court: 4, western_crown: 5, strait_master: 6, eastern_king: 7, unfinished: 8 });
+  assert.deepEqual(ENDING_CODES, { lost_cause: 1, children_of_velkhar: 2, ashen_throne: 3, golden_court: 4, western_crown: 5, strait_master: 6, eastern_king: 7, unfinished: 8 });
   assert(eff.includes('global.zin_world_ending'), 'an unset argument reads the world spec\'s variable');
 });
 
 test('Epilogue: the saved targets are written before the events that read them', () => {
   const eff = text('common/scripted_effects/zin_ending.txt');
-  assert(eff.indexOf('save_global_event_target_as = zin_ending_t_eindil_aenor') < eff.indexOf('event_target:zin_ending_t_eindil_aenor'));
+  assert(eff.indexOf('save_global_event_target_as = zin_ending_t_einar_aenor') < eff.indexOf('event_target:zin_ending_t_einar_aenor'));
   assert(eff.indexOf('save_global_event_target_as = zin_ending_t_afrit_realm') < eff.indexOf('event_target:zin_ending_t_afrit_realm'));
   assert(eff.includes('zin_ending_t_united_crown'));
   const heir = hookFires(eff, 'zin_ending_heir_lost');
@@ -427,7 +427,7 @@ test('AI: situational weights follow the spec (loyalty bands, ruling camp, East 
   assert.deepEqual(w('zin_reign.42', 'historical', []), [100, 0, 0], 'a dominion swears gladly on the historical path');
   assert.deepEqual(w('zin_reign.42', 'historical', [`original_tag ${tags.get('Selen')}`]), [0, 100, 0], 'Selen swears by the Charters');
   assert.deepEqual(w('zin_reign.33', 'free', ['zin_aenor_ruled_by_host = yes']), [60, 40]);
-  assert.deepEqual(w('zin_ending.11', 'free', ['zin_eindil_friend = yes']), [70, 30]);
+  assert.deepEqual(w('zin_ending.11', 'free', ['zin_einar_friend = yes']), [70, 30]);
   assert.deepEqual(w('zin_ending.23', 'free', []), [70, 30]);
   assert.deepEqual(w('zin_ending.23', 'free', ['has_government democratic']), [70, 0], 'envoys south are weighted zero for Light');
   assert.deepEqual(w('zin_ending.31', 'free', ['has_government democratic']), [70, 60], 'Light refuses the temple twice as often');
@@ -451,11 +451,11 @@ test('Two-face text: the camps\' names are scripted localisation keyed on the re
   const sl = text('common/scripted_localisation/zin_reign.txt');
   assert(sl.includes('name = zin_loc_camp_faithful') && sl.includes('name = zin_loc_camp_host'));
   assert(sl.includes('zin_afrit_is_hub = yes') && sl.includes('zin_afrit_secret_kept = yes'), 'the Worshipdom sees the true name at once');
-  assert(sl.includes('zin_eindil_known_by_name = yes'));
+  assert(sl.includes('zin_einar_known_by_name = yes'));
   assert.equal(loc.get('zin_loc_camp_faithful_public'), 'The Deliverer\'s Faithful');
   assert.equal(loc.get('zin_loc_camp_faithful_revealed'), 'Afrit\'s Supporters');
   assert.equal(loc.get('zin_loc_camp_host_public'), 'The Stranger\'s Host');
-  assert.equal(loc.get('zin_loc_camp_host_revealed'), 'Eindil\'s Host');
+  assert.equal(loc.get('zin_loc_camp_host_revealed'), 'Einar\'s Host');
   const e31 = text('events/zin_reign.txt');
   assert(e31.includes('text = zin_reign.31.d_hub') && e31.includes('zin_afrit_is_hub = yes'));
   assert(e31.includes('text = zin_reign.85.d_revealed_ruled'));
@@ -482,8 +482,8 @@ test('Chronicle: the lines of the table, the reveal rule for lines 17, 24 and 25
   assert.equal(L('zin_chronicle_cp01_1').startsWith('The age began in peace'), true);
   assert.equal(L('zin_chronicle_cp06_1'), 'The temples laid the crown before [zin_loc_deliverer].');
   assert.equal(L('zin_chronicle_cp17_2'), '[zin_loc_deliverer] stood in Parim instead.');
-  assert(L('zin_chronicle_cp08_1').includes('named him Eindil, son of Ein'));
-  assert(L('zin_chronicle_cp26_1').includes('Eindil, son of Ein, was crowned King of Aenor'));
+  assert(L('zin_chronicle_cp08_1').includes('named him Einar, son of Ein'));
+  assert(L('zin_chronicle_cp26_1').includes('Einar, son of Ein, was crowned King of Aenor'));
   assert.equal(L('zin_chronicle_cp05_1').includes('died in his sleep'), true);
   assert(L('zin_chronicle_cp05_2').includes('foretold') && !/Council/.test(L('zin_chronicle_cp05_2')), 'the diverged line 05 does not name the Council while the secret holds');
   assert(/Council/.test(L('zin_chronicle_cp05_2_revealed')));
@@ -494,10 +494,10 @@ test('Chronicle: the lines of the table, the reveal rule for lines 17, 24 and 25
   }
   assert(L('zin_chronicle_cp02_2_early').includes('early') && L('zin_chronicle_cp02_2_late').includes('late'));
   assert(L('zin_chronicle_cp11_2_early').includes('early') && L('zin_chronicle_cp11_2_late').includes('late'));
-  assert(sl.includes('zin_rule_eindil_waking') && sl.includes('option = EARLY'));
+  assert(sl.includes('zin_rule_einar_waking') && sl.includes('option = EARLY'));
   for (const [k, v] of loc) if (/^zin_chronicle_cp/.test(k) && !/_revealed$/.test(k)) assert(!/\bAfrit\b/.test(v) || /^zin_chronicle_cp(24|25)_1$/.test(k) || k === 'zin_chronicle_cp17_1' || false, `${k} names Afrit outside the reveal-only lines`);
   // the closing line and the meter
-  assert.equal(L('zin_chronicle_unknown_vz'), 'What remains of Volgan, what the Old God keeps in the dark, and what the Fifth Age will be, no chronicle of this age can say.');
+  assert.equal(L('zin_chronicle_unknown_vz'), 'What remains of Velkhar, what the Old God keeps in the dark, and what the Fifth Age will be, no chronicle of this age can say.');
   assert(L('zin_chronicle_unknown_').startsWith('What the Fifth Age will be'));
   assert.equal(L('zin_chronicle_meter'), 'The Gathering Dark stood at [?global.zin_gathering_dark|0] of a hundred.');
   assert(/\[GetDateText\]/.test(L('zin_chronicle_heading_1')));
@@ -540,7 +540,7 @@ test('The Lost Cause cost: one sentence per fact that holds, every subset of the
   assert.equal(loc.get('zin_cost_dead_15'), ' Lorien, Varner, Horos and Golbran did not live to see it.');
   assert.equal(loc.get('zin_cost_dead_1'), ' Lorien did not live to see it.');
   assert.equal(loc.get('zin_cost_zol'), ' The dead of the black north were driven back, not destroyed.');
-  assert(loc.get('zin_cost_volgan').includes('what remains of him, no one can say'));
+  assert(loc.get('zin_cost_velkhar').includes('what remains of him, no one can say'));
   assert(loc.get('zin_cost_necklace').includes('its price is not yet known'));
   assert(loc.get('zin_world.100.d').endsWith('[zin_loc_ending_lost_cause_cost]'));
   const sentences = displayText(loc.get('zin_world.100.d')).replace(/\[[^\]]*\]/g, '').split(/(?<=[.!?])\s+/).filter(Boolean).length + 4;
@@ -602,7 +602,7 @@ test('Effects: the numbers of the spec tables reach the script', () => {
   assert(ev('zin_reign.45').includes('zin_reign_league_to_frontier') && ev('zin_reign.45').includes('-10'));
   assert(ev('zin_reign.52').includes('zin_eronel') && ev('zin_reign.52').includes('zin_reign_eronel_crowned') && ev('zin_reign.52').includes('zin_trait_gilded_heir'));
   assert(ev('zin_reign.70').includes('zin_aenor_kings_tasters') && ev('zin_reign.70').includes('365'));
-  assert(ev('zin_reign.60').includes('zin_lost_cause_with_eindil'));
+  assert(ev('zin_reign.60').includes('zin_lost_cause_with_einar'));
   assert(ev('zin_ending.22').includes('white_peace_by'));
   assert(ev('zin_ending.50').includes('resistance') && ev('zin_ending.50').includes('compliance'));
   const t = text('events/zin_reign.txt');
@@ -706,7 +706,7 @@ test('Negative: the checkpoint rule and the text scan stand alone', async () => 
 
 test('Dependencies: the names these events use and other modules own are listed with their kinds', () => {
   const names = new Set(summary.dependencies.map(d => d.name));
-  for (const n of ['zin_aenor_add_court_corruption', 'zin_aenor_add_camp_support', 'zin_aenor_event_for_parim', 'zin_aenor_is_realm', 'zin_afrit_add_veil', 'zin_afrit_purge_houses', 'zin_afrit_rules_here', 'zin_world_add_gathering_dark', 'zin_east_is_court', 'zin_volgan_children_ready', 'zin_aenor_secede_dominion', 'zin_afrit_add_footholds', 'zin_eindil_add_regard', 'zin_lost_cause_with_eindil', 'zin_eronel', 'zin_aldovan']) assert(names.has(n), n);
+  for (const n of ['zin_aenor_add_court_corruption', 'zin_aenor_add_camp_support', 'zin_aenor_event_for_parim', 'zin_aenor_is_realm', 'zin_afrit_add_veil', 'zin_afrit_purge_houses', 'zin_afrit_rules_here', 'zin_world_add_gathering_dark', 'zin_east_is_court', 'zin_velkhar_children_ready', 'zin_aenor_secede_dominion', 'zin_afrit_add_footholds', 'zin_einar_add_regard', 'zin_lost_cause_with_einar', 'zin_eronel', 'zin_aldovan']) assert(names.has(n), n);
   assert(!names.has('zin_story_tick'), 'a name this module defines is not a dependency');
   assert(!names.has('zin_reign_on_king_dead'));
   const kinds = new Set(summary.dependencies.map(d => d.kind));

@@ -10,7 +10,7 @@ List every engine define ZIN changes, with its vanilla and ZIN value and the rea
 
 **Established:** Aoaz has known peace for more than a thousand years; the Fourth Age lasts more than a thousand years (vault, *Canon Policy*, *Fourth Age Canon Register*). The vault describes no firearms, aircraft or atomic weapons (the absence is design, not a canon statement); dragons come from Dragon Mountain and serve elven powers or Afrit through corruption.
 
-**Owner-fixed start (18 October 2026):** the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace.
+**Owner-fixed start (18 October 2026):** the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
 
 **Decided (INTEGRATION_DECISIONS):** N4 (`zin_rule_golden_king_death` replaces `zin_rule_golden_king`), N15 (its options `DYNAMIC`, `HISTORICAL`, `DELAYED`, `NO_AI_PLOT`), V3 (the sandbox runs to 4A 1800), V4 and R2 (every story date reads `zin_story_pace`), S6 (dragons use the air layer), R1 (one rule group `RULE_GROUP_ZIN`; every per-power rule opens with `DEFAULT`; `zin_rule_ai_lerendor`, `zin_rule_ai_west` and `zin_rule_zol_behaviour` retired; `zin_rule_skies` defaults to `dragons_only`).
 
@@ -116,7 +116,7 @@ zin_rule_historical_path = {
 
 Scripts check rules with `has_game_rule = { rule = <rule> option = <OPTION> }`, wrapped in scripted triggers so a rename touches one file.
 
-**Precedence (R1).** The path rule `zin_rule_historical_path` is the umbrella. Every per-power AI rule has a first option `DEFAULT` that follows the umbrella; any other option forces that branch for the AI whatever the umbrella says. The foundation trigger `zin_rules_ai_branch_<power>_<option>` is true when the per-power rule forces that option, or when it is `DEFAULT` and the umbrella leads there (HISTORICAL leads to the historical option; FREE to the AI's own weights; PLAUSIBLE to the historical option at the reduced weights of [06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md)). For Volgan and Zol, `zin_rule_dark_powers` sits between the two: its first option `HISTORICAL` plays the part of `DEFAULT` (it follows the path rule), Volgan's own rule's `DEFAULT` follows it, and Zol has no rule of its own (it reads `zin_rule_dark_powers` through `zin_zol_ai_route_*`). Rules never act on a player's country. Story events outside any AI choice (Eindil waking, the Council's plot clock) run under every option unless their own rule changes them.
+**Precedence (R1).** The path rule `zin_rule_historical_path` is the umbrella. Every per-power AI rule has a first option `DEFAULT` that follows the umbrella; any other option forces that branch for the AI whatever the umbrella says. The foundation trigger `zin_rules_ai_branch_<power>_<option>` is true when the per-power rule forces that option, or when it is `DEFAULT` and the umbrella leads there (HISTORICAL leads to the historical option; FREE to the AI's own weights; PLAUSIBLE to the historical option at the reduced weights of [06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md)). For Velkhar and Zol, `zin_rule_dark_powers` sits between the two: its first option `HISTORICAL` plays the part of `DEFAULT` (it follows the path rule), Velkhar's own rule's `DEFAULT` follows it, and Zol has no rule of its own (it reads `zin_rule_dark_powers` through `zin_zol_ai_route_*`). Rules never act on a player's country. Story events outside any AI choice (Einar waking, the Council's plot clock) run under every option unless their own rule changes them.
 
 **`RANDOM` options (*proposed*).** Four rules offer `RANDOM`: `zin_rule_ai_aenor_succession`, `zin_rule_ai_east`, `zin_rule_ai_elves` and `zin_rule_ai_goldoroth`. Under `RANDOM` every `zin_rules_ai_branch_<power>_<option>` trigger of that power is false, and the generated trigger `zin_rules_ai_random_<power>` is true. The rule's owner draws once on startup with `random_list` and stores the result where its own triggers read it (for example the eastern kings' global `zin_east_rule_roll`: 0 `DEFAULT`, 1 `REFUSE_AFRIT`, 2 `UNITE_WITHOUT_AFRIT`; the elves' per-realm flag `zin_elves_ai_marcher`). A drawn `DEFAULT` follows the umbrella as above. The draw is made once per game, so a save keeps it.
 
@@ -126,9 +126,9 @@ Scripts check rules with `has_game_rule = { rule = <rule> option = <OPTION> }`, 
 | --- | --- | --- | --- |
 | `zin_rule_historical_path` | `HISTORICAL`, `PLAUSIBLE`, `FREE` | HISTORICAL: the AI takes the established path inside the chronology's date windows. PLAUSIBLE: AI weights favour history but can choose other routes. FREE: the AI follows its own interests. | [06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md), every mechanic |
 | `zin_rule_story_pace` | `STANDARD`, `SLOW`, `FAST` | Sets the global variable `zin_story_pace` to 1.0, 1.5 or 0.75; story date windows, floors and mean times stretch by it (V4, R2; every builder module computes its dates through `tools/content/lib/story_dates.mjs`) | historical path, every floor date |
-| `zin_rule_eindil_waking` | `HISTORICAL`, `EARLY`, `LATE` | Eindil wakes early in 4A 1749; in Highsun 4A 1748; or in 4A 1751. Never at the start. | [eindil_journey.md](../04_mechanics/eindil_journey.md) |
+| `zin_rule_einar_waking` | `HISTORICAL`, `EARLY`, `LATE` | Einar wakes early in 4A 1749; in Highsun 4A 1748; or in 4A 1751. Never at the start. | [einar_journey.md](../04_mechanics/einar_journey.md) |
 | `zin_rule_gathering_dark` | `NORMAL`, `SLOW`, `FAST` | Sets the global variable `zin_gathering_dark_rate` to 1.0, 0.5 or 1.5, which multiplies Gathering Dark gains | [05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md) |
-| `zin_rule_dark_powers` | `HISTORICAL`, `AGGRESSIVE`, `RESTRAINED` | AI Volgan and Zol keep history; move a year early with stronger hosts; or never attack unless attacked (the dark endings become unlikely). The default of each power's own rule follows it. | Volgan, Zol's Mistake |
+| `zin_rule_dark_powers` | `HISTORICAL`, `AGGRESSIVE`, `RESTRAINED` | AI Velkhar and Zol keep history; move a year early with stronger hosts; or never attack unless attacked (the dark endings become unlikely). The default of each power's own rule follows it. | Velkhar, Zol's Mistake |
 | `zin_rule_ai_aenor_succession` | `DEFAULT`, `GOLDEN_COURT`, `FREE_DOMINIONS`, `RANDOM` | Which camp the AI drives toward after the King's death (`RANDOM` as above; the Aenor spec draws) | [aenor_court_and_succession.md](../04_mechanics/aenor_court_and_succession.md) |
 | `zin_rule_ai_east` | `DEFAULT`, `REFUSE_AFRIT`, `UNITE_WITHOUT_AFRIT`, `RANDOM` | Whether eastern kings follow Afrit when he flees east. Option texts read "Refuse the Deliverer" and "Unite without the Deliverer". | [eastern_kings.md](../04_mechanics/eastern_kings.md) |
 | `zin_rule_ai_elves` | `DEFAULT`, `MARCH`, `RANDOM` | The Elven Refusal: the elves stay apart and send individuals, or march in a far-diverged game | [elves_wall_and_dragons.md](../04_mechanics/elves_wall_and_dragons.md) |
@@ -140,7 +140,7 @@ Scripts check rules with `has_game_rule = { rule = <rule> option = <OPTION> }`, 
 | --- | --- | --- |
 | `zin_rule_golden_king_death` | `DYNAMIC`, `HISTORICAL`, `DELAYED`, `NO_AI_PLOT` (N15). The King dies only when both the Council's `zin_afrit_regicide_ready` and Aenor's clock allow; `zin_reign.19` fires one day before the scheduled death | [aenor_court_and_succession.md](../04_mechanics/aenor_court_and_succession.md) (N4, N15) |
 | `zin_rule_afrit` | `DEFAULT`, `HISTORICAL`, `FREE`, `ASHEN`, `DORMANT` | [afrit_hidden_council.md](../04_mechanics/afrit_hidden_council.md) |
-| `zin_rule_ai_goldoroth` | `DEFAULT`, `INDEPENDENT`, `SWORN_TO_VOLGAN`, `RANDOM` | [dark_lands.md](../04_mechanics/dark_lands.md) |
+| `zin_rule_ai_goldoroth` | `DEFAULT`, `INDEPENDENT`, `SWORN_TO_VELKHAR`, `RANDOM` | [dark_lands.md](../04_mechanics/dark_lands.md) |
 | `zin_rule_cold_isengard` | `DEFAULT`, `HISTORICAL`, `OPEN_HAND`, `CONQUEST`, `FREE` | [cold_lands.md](../04_mechanics/cold_lands.md) |
 | `zin_rule_debug_checks` | `OFF`, `ON`; the Linux acceptance runs set it on | [01_start_situation.md](../02_lore/01_start_situation.md) |
 
@@ -148,19 +148,19 @@ Scripts check rules with `has_game_rule = { rule = <rule> option = <OPTION> }`, 
 
 | Rule | Options (default first) | File | Owner |
 | --- | --- | --- | --- |
-| `zin_rule_eindil_journey` | `DEFAULT`, `HISTORICAL`, `FREE` | `zin_eindil.txt` | [eindil_journey.md](../04_mechanics/eindil_journey.md) |
+| `zin_rule_einar_journey` | `DEFAULT`, `HISTORICAL`, `FREE` | `zin_einar.txt` | [einar_journey.md](../04_mechanics/einar_journey.md) |
 | `zin_rule_leren_route` | `DEFAULT`, `historical`, `honour`, `supremacy`, `free` | `zin_leren.txt` | [lerendor_narrow_strait.md](../04_mechanics/lerendor_narrow_strait.md) |
 | `zin_rule_west_route` | `DEFAULT`, `historical`, `crossing_hold`, `relief`, `divided`, `free` | `zin_west.txt` | [western_crossing.md](../04_mechanics/western_crossing.md) |
-| `zin_rule_volgan_early_war` | `DEFAULT` (R1; follows `zin_rule_dark_powers`), `AI_HISTORICAL`, `AI_FREE` | `zin_dominion.txt` | [volgan_southern_dominion.md](../04_mechanics/volgan_southern_dominion.md) |
-| `zin_rule_volgan_spirit` | `UNRESOLVED`, `STIRRING` | `zin_dominion.txt` | Volgan |
+| `zin_rule_velkhar_early_war` | `DEFAULT` (R1; follows `zin_rule_dark_powers`), `AI_HISTORICAL`, `AI_FREE` | `zin_dominion.txt` | [velkhar_southern_dominion.md](../04_mechanics/velkhar_southern_dominion.md) |
+| `zin_rule_velkhar_spirit` | `UNRESOLVED`, `STIRRING` | `zin_dominion.txt` | Velkhar |
 | `zin_rule_skies` | `dragons_only`, `beasts`, `none` (R1) | `zin_war_rules.txt` | [01_warfare.md](../03_gameplay/01_warfare.md) |
 | `zin_rule_deathless` | `canon`, `softened` | `zin_war_rules.txt` | warfare |
 
-Every per-power AI rule of the register opens with `DEFAULT` (R1): `zin_rule_afrit`, `zin_rule_ai_aenor_succession`, `zin_rule_ai_east`, `zin_rule_ai_elves`, `zin_rule_ai_goldoroth`, `zin_rule_cold_isengard`, `zin_rule_eindil_journey`, `zin_rule_leren_route`, `zin_rule_west_route` and `zin_rule_volgan_early_war`. `zin_rule_volgan_spirit`, `zin_rule_skies`, `zin_rule_deathless`, `zin_rule_golden_king_death`, `zin_rule_eindil_waking`, `zin_rule_debug_checks` and the umbrella rules are not per-power AI rules and keep their own first option. Build check 7 fails when a per-power rule's first option is not `DEFAULT`.
+Every per-power AI rule of the register opens with `DEFAULT` (R1): `zin_rule_afrit`, `zin_rule_ai_aenor_succession`, `zin_rule_ai_east`, `zin_rule_ai_elves`, `zin_rule_ai_goldoroth`, `zin_rule_cold_isengard`, `zin_rule_einar_journey`, `zin_rule_leren_route`, `zin_rule_west_route` and `zin_rule_velkhar_early_war`. `zin_rule_velkhar_spirit`, `zin_rule_skies`, `zin_rule_deathless`, `zin_rule_golden_king_death`, `zin_rule_einar_waking`, `zin_rule_debug_checks` and the umbrella rules are not per-power AI rules and keep their own first option. Build check 7 fails when a per-power rule's first option is not `DEFAULT`.
 
 **Retired:** `zin_rule_golden_king` (replaced by `zin_rule_golden_king_death`, N4; its `NO_AI_PLOT` option lives on there, N15); `zin_rule_ai_lerendor` and `zin_rule_ai_west` (R1: replaced by the owners' `zin_rule_leren_route` and `zin_rule_west_route`); `zin_rule_zol_behaviour` (R1: Zol reads `zin_rule_dark_powers`). The build's name check fails on all four.
 
-**Rule text.** Rule and option texts must not reveal Afrit or Eindil: the rule screen is visible before any game starts. The interface spec gives the titles ("The Man from the Ice" for `zin_rule_eindil_waking`, "The Stranger's Road" for `zin_rule_eindil_journey`).
+**Rule text.** Rule and option texts must not reveal Afrit or Einar: the rule screen is visible before any game starts. The interface spec gives the titles ("The Man from the Ice" for `zin_rule_einar_waking`, "The Stranger's Road" for `zin_rule_einar_journey`).
 
 ### 3. Vanilla game rules
 
@@ -184,7 +184,7 @@ The vanilla `common/game_rules/00_game_rules.txt` is **overridden since stage 1 
 3. `HANDS_OFF_START_TAG` resolves to a defined ZIN tag.
 4. Every `has_game_rule` in a ZIN file names a rule and option that exist; every rule of the register exists exactly once across `common/game_rules/zin_*.txt`, in group `RULE_GROUP_ZIN`, with every text key defined.
 5. No loaded file (kept vanilla or ZIN) has a `has_game_rule` for a vanilla rule the override dropped.
-6. No rule text contains "Afrit", "Eindil", "Einendil", "Kusven" or "Rush".
+6. No rule text contains "Afrit", "Einar", "Einendil", "Kusven" or the retired borrowed names (K78).
 7. Every per-power AI rule's first option is `DEFAULT`, and no file names a retired rule (`zin_rule_golden_king`, `zin_rule_ai_lerendor`, `zin_rule_ai_west`, `zin_rule_zol_behaviour`).
 
 ## AI
@@ -201,7 +201,7 @@ The vanilla `common/game_rules/00_game_rules.txt` is **overridden since stage 1 
 4. **Linux run:** the rules screen shows the Aoaz group with every rule of the register and its default selected (capture `p<phase>_rules`).
 5. **Linux observer run (phase 3, one in-game year on defaults):** engine world tension stays below 10% and no war starts before `zin_golden_king_dead`.
 6. **Linux observer run to 4A 1761 (L5 of the acceptance spec):** no country gains a nuclear bomb, a rocket site, a radar station or a reactor.
-7. **Offline scenario test:** with `zin_rule_eindil_waking = EARLY`, `zin_eindil_awake` is set in Highsun 4A 1748 and not before; with `HISTORICAL`, not before Ironfrost 4A 1749.
+7. **Offline scenario test:** with `zin_rule_einar_waking = EARLY`, `zin_einar_awake` is set in Highsun 4A 1748 and not before; with `HISTORICAL`, not before Ironfrost 4A 1749.
 8. **Offline scenario test** (`hoi4.mechanic_test`, `tests/mechanics/rules.json`): with `zin_rule_ai_east = RANDOM`, every `zin_rules_ai_branch_east_*` trigger is false and `zin_rules_ai_random_east` is true; with `REFUSE_AFRIT`, `zin_rules_ai_branch_east_refuse_afrit` is true and `zin_rules_ai_branch_east_unite_without_afrit` false under every path option.
 
 ## Open questions

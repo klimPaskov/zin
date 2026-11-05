@@ -25,10 +25,10 @@ Path: `music/zin_se_<key>.ogg` in the mod root (the names the music entries of `
 | 10 | king_of_the_east | 55.0 s | Oud, *maqam Sabā*; `File:عزف مقام الصبا.webm` (https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B2%D9%81_%D9%85%D9%82%D8%A7%D9%85_%D8%A7%D9%84%D8%B5%D8%A8%D8%A7.webm) | Traditional maqam | Faisal al-Otaibi (فيصل العتيبي), uploader Abo Yemen, 2025 | CC BY 3.0 | Medium-high on the licence; not heard |
 | 11 | parim_taken | 41.4 s | Carolan, *Lament for Owen Roe O'Neill*, bagpipe arrangement by Emmett Jordan; Internet Archive `FranciscanFuneralLamentOneill1649`, file `No.13-Track001_20140226-050936.ogg` (https://archive.org/details/FranciscanFuneralLamentOneill1649) | Carolan, d. 1738, public domain | Emmett Jordan (uploader and performer), 2014 | CC0 (item licenseurl, stated by the uploader) | Medium-high |
 | 13 | varner_falls | 50.0 s | Byrd, *Mass for four voices*, Agnus Dei; `File:Byrd 4-Part Mass - Agnus Dei.ogg` | Byrd, d. 1623, public domain | Ensemble Morales | CC BY 3.0 | High |
-| 14 | volgan_broken | 50.0 s | Byrd, *Mass for four voices*, Kyrie; `File:Byrd 4-Part Mass - Kyrie.ogg` | Byrd, d. 1623, public domain | Ensemble Morales | CC BY 3.0 | Medium-high; the Kyrie resolves, so the fit to "unresolved" is weak |
+| 14 | velkhar_broken | 50.0 s | Byrd, *Mass for four voices*, Kyrie; `File:Byrd 4-Part Mass - Kyrie.ogg` | Byrd, d. 1623, public domain | Ensemble Morales | CC BY 3.0 | Medium-high; the Kyrie resolves, so the fit to "unresolved" is weak |
 | 15 | kusven_forth | 50.0 s | Palestrina, *Missa Papae Marcelli*, Kyrie; `File:Missa Papae Marcelli - I. Kyrie.flac` | Palestrina | European Archive / Musopen | CC0 | Medium-high; polyphonic Kyrie, a weak fit to "dark sacred choral" |
 | 17 | afrit_dead | 50.0 s | Bach, *Cantata BWV 147*, chorale "Jesus bleibet meine Freude"; `File:Bach, BWV 147, 10. Jesus bleibet meine Freude.ogg` | Bach, d. 1750 | Orchestra Gli Armonici, Musopen upload | CC0 | Medium-high |
-| 19 | ending_children_of_volgan | 50.0 s | Palestrina, *Missa Papae Marcelli*, Agnus Dei II; `File:Missa Papae Marcelli - VI. Agnus Dei II.flac` | Palestrina | European Archive / Musopen | CC0 | Medium-high |
+| 19 | ending_children_of_velkhar | 50.0 s | Palestrina, *Missa Papae Marcelli*, Agnus Dei II; `File:Missa Papae Marcelli - VI. Agnus Dei II.flac` | Palestrina | European Archive / Musopen | CC0 | Medium-high |
 | 21 | ending_golden_court | 50.0 s | Handel, Suite HWV 427 No. 2, Allegro; `File:Handel - Suite Vol.1 No. 2 in F major HWV 427 - 4. Allegro.oga` | Handel, d. 1759, public domain | Musopen (harpsichord) | Public domain (Musopen) | Medium-high; Baroque court music, not the Renaissance dance the brief names |
 | 25 | ending_unfinished | 49.9 s | Minuet in G, Anh. 114; `File:Minuet in G major, Anh. 114 - Notebook for Anna Magdalena Bach.ogg` | Attributed to Bach (disputed), public domain | Aaron Dunn (uploader; performance not described) | PDM-owner | Medium |
 | 27 | hall_of_horos | 50.0 s | Palestrina, *Missa Papae Marcelli*, Agnus Dei I; `File:Missa Papae Marcelli - V. Agnus Dei I.flac` | Palestrina | European Archive / Musopen | CC0 | Medium-high |
@@ -51,7 +51,7 @@ Production note for the owner (K72 and the coordinator's direction): these are c
 | 5 | last_crowns | Crusade | 50.0 s | USUAN1100884 | Horns, trombones, trumpets, percussion; epic, dark, somber; "travelling music" | Composer says it was written for a video game (title unidentified); medium |
 | 6 | western_crossing | Crossing the Chasm | 50.0 s | USUAN1700026 | Drums, low strings, a singer; action, dark, driving; a sea-crossing war host | The composer's note ties it to his "Adventure, Ho!" show (not a broadcast theme); owner to check; medium |
 | 7 | black_north_marches | Oppressive Gloom | 50.0 s | USUAN1100885 | Strings, bass clarinet, percussion; "almost a death march" | Composer's note: loops, needs trimming; medium-high |
-| 8 | volgan_marches | Wretched Destroyer | 50.0 s | USUAN1700041 | Basses, cellos, bassoons, pipe organ; dark, driving, eerie | Listed on filmmusic.io (licensed for film use; not a famous film); medium |
+| 8 | velkhar_marches | Wretched Destroyer | 50.0 s | USUAN1700041 | Basses, cellos, bassoons, pipe organ; dark, driving, eerie | Listed on filmmusic.io (licensed for film use; not a famous film); medium |
 | 9 | name_of_the_deliverer | Intrepid | 50.0 s | USUAN1500062 | Strings, tuba, trombones, prepared piano, voice, drums; eerie, somber; "early music flair" | Contains a vocal; medium |
 | 12 | heir_returns | Heroic Age | 50.0 s | USUAN1100848 | Flutes, clarinets, oboes, brass, strings; epic, bright, heroic (the source is 1:37) | Listed on filmmusic.io; medium |
 | 18 | ending_lost_cause | Noble Race | 50.0 s | USUAN1100888 | Full orchestra; epic, semi-heroic | No choir or organ, so a weak fit to a coronation anthem; owner to judge; medium-low |
@@ -78,7 +78,7 @@ Section 2c. SHA-256 of the MacLeod originals (staging `originals/incompetech/`):
 - mirolon_falls.mp3: 758885b7f934885ce9b89f5ab08596032ea46ad6c49d01967e874426e2d4de02
 - nafeher_falls.mp3: 9a6eb66618aca51f2775aa2c7371a8a8f1d3dde65dda6ed4d2ae156781215f86
 - name_of_the_deliverer.mp3: 3135ebcc2046ad41a14036f590b4ab55d675093aa0658b41bff4984f19d0814e
-- volgan_marches.mp3: f7002ab851fffe2e26f2fdca06677e2f09bb883787f0371365390c784f90ed12
+- velkhar_marches.mp3: f7002ab851fffe2e26f2fdca06677e2f09bb883787f0371365390c784f90ed12
 - western_crossing.mp3: f11f2a010704e404531f1cfb7549152dc58f62cae556eaec1f066eac3588f8c2
 
 ## 3. Candidates rejected or unplaced
@@ -106,7 +106,7 @@ The table below is the record of the search before the Kevin MacLeod pass. Every
 | 5 | last_crowns | No martial early-music recording (drums, sackbuts, shawms, estampie) found with an open or CC BY-SA licence. |
 | 6 | western_crossing | No rowing-rhythm or work-song recording found. |
 | 7 | black_north_marches | Only the Dies irae (Membeth, PD by the uploader's own declaration), withdrawn. |
-| 8 | volgan_marches | No heavy dark march found. |
+| 8 | velkhar_marches | No heavy dark march found. |
 | 9 | name_of_the_deliverer | No dissonant minor-key choral or unsettled strings recording found. |
 | 12 | heir_returns | Only the Charpentier prelude, withdrawn (recognisable broadcast theme). |
 | 18 | ending_lost_cause | No coronation anthem for choir, organ and brass found. |
@@ -129,10 +129,10 @@ Audition every file below in the mod before accepting it. Nothing was heard by t
 3. `music/zin_se_king_of_the_east.ogg`
 4. `music/zin_se_parim_taken.ogg`
 5. `music/zin_se_varner_falls.ogg`
-6. `music/zin_se_volgan_broken.ogg`
+6. `music/zin_se_velkhar_broken.ogg`
 7. `music/zin_se_kusven_forth.ogg`
 8. `music/zin_se_afrit_dead.ogg`
-9. `music/zin_se_ending_children_of_volgan.ogg`
+9. `music/zin_se_ending_children_of_velkhar.ogg`
 10. `music/zin_se_ending_golden_court.ogg`
 11. `music/zin_se_ending_unfinished.ogg`
 12. `music/zin_se_hall_of_horos.ogg`
@@ -144,7 +144,7 @@ Audition every file below in the mod before accepting it. Nothing was heard by t
 18. `music/zin_se_last_crowns.ogg` (MacLeod, Crusade)
 19. `music/zin_se_western_crossing.ogg` (MacLeod, Crossing the Chasm; check the composer's show link)
 20. `music/zin_se_black_north_marches.ogg` (MacLeod, Oppressive Gloom)
-21. `music/zin_se_volgan_marches.ogg` (MacLeod, Wretched Destroyer)
+21. `music/zin_se_velkhar_marches.ogg` (MacLeod, Wretched Destroyer)
 22. `music/zin_se_name_of_the_deliverer.ogg` (MacLeod, Intrepid)
 23. `music/zin_se_heir_returns.ogg` (MacLeod, Heroic Age)
 24. `music/zin_se_ending_lost_cause.ogg` (MacLeod, Noble Race; a weak coronation fit)
@@ -169,20 +169,20 @@ Other actions:
 Attribution lines for the credits. CC0 and public-domain items need no attribution line but are listed for completeness. The canonical machine-readable form of every line is in `tools/content/data/super_event_music.json` (field `attribution`) and the grouped paste-ready list is in `docs/plans/super_events/CREDITS_music.md`; those two files are generated from one table, and this section matches them apart from markdown italics and the "Used in" tails.
 
 - Byrd, Mass for four voices: Agnus Dei, performed by Ensemble Morales. CC BY 3.0. Via Wikimedia Commons. Used in `varner_falls`.
-- Byrd, Mass for four voices: Kyrie, performed by Ensemble Morales. CC BY 3.0. Via Wikimedia Commons. Used in `volgan_broken`.
+- Byrd, Mass for four voices: Kyrie, performed by Ensemble Morales. CC BY 3.0. Via Wikimedia Commons. Used in `velkhar_broken`.
 - Oud performance, *Maqam al-Sabā* (عزف مقام الصبا), by Faisal al-Otaibi. CC BY 3.0. Via Wikimedia Commons. Used in `king_of_the_east`.
 - Oud music, by Andy R. Jordan (commissioned by the Wikimedia Foundation, per the file's credit line). CC BY-SA 3.0. Via Wikimedia Commons. Used in `ending_eastern_king`. Share-alike applies to this file.
 - Schumann, *Nänie* Op. 113, sung by the dwsChorale. CC BY-SA 3.0. Via Wikimedia Commons. Used in `the_cliff`. Share-alike applies to this file.
 - *O Lord God* (Luther chorale), sung by Musicatluther. CC BY-SA 4.0. Via Wikimedia Commons. Used in `ending_ashen_throne`. Share-alike applies to this file.
 - Carolan (Turlough O'Carolan), *Lament for Owen Roe O'Neill*, bagpipe arrangement by Emmett Jordan. CC0 (stated by the uploader). Via the Internet Archive. Used in `parim_taken`.
-- Palestrina, *Missa Papae Marcelli* (Sanctus, Kyrie, Agnus Dei I and II): European Archive recording, released by Musopen. CC0. Used in `deliverer_crowned`, `kusven_forth`, `ending_children_of_volgan`, and `hall_of_horos`.
+- Palestrina, *Missa Papae Marcelli* (Sanctus, Kyrie, Agnus Dei I and II): European Archive recording, released by Musopen. CC0. Used in `deliverer_crowned`, `kusven_forth`, `ending_children_of_velkhar`, and `hall_of_horos`.
 - Bach, *Komm, süsser Tod* BWV 478: Musopen upload, PDM-owner. Used in `golden_king_dead`.
 - Bach, *Cantata BWV 147*, chorale "Jesus bleibet meine Freude": Orchestra Gli Armonici, Musopen upload. CC0. Used in `afrit_dead`.
 - Handel, Suite HWV 427 No. 2: Musopen, public domain. Used in `ending_golden_court`.
 - Bach, Minuet in G, Anh. 114: uploader Aaron Dunn, PDM-owner. Used in `ending_unfinished`.
 - Beethoven, *Symphony No. 3* (Eroica), II. Marcia funebre: Musopen Symphony, public domain. Used in `without_the_heir`.
 
-- Kevin MacLeod, incompetech (CC BY 4.0): each cue carries the attribution line `"<Title>" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/`. Titles and cue files: Teller of the Tales (`zin_se_heir_of_aen`), Crusade (`zin_se_last_crowns`), Crossing the Chasm (`zin_se_western_crossing`), Oppressive Gloom (`zin_se_black_north_marches`), Wretched Destroyer (`zin_se_volgan_marches`), Intrepid (`zin_se_name_of_the_deliverer`), Heroic Age (`zin_se_heir_returns`), Noble Race (`zin_se_ending_lost_cause`), Village Consort (`zin_se_ending_western_crown`), Royal Coupling (`zin_se_ending_strait_master`), Plaint (`zin_se_nafeher_falls`), Death of Kings (`zin_se_mirolon_falls`), Tabuk (`zin_se_east_crosses_the_rift`), The Descent (`zin_se_black_compact`), Past the Edge (`zin_se_lorien_falls`).
+- Kevin MacLeod, incompetech (CC BY 4.0): each cue carries the attribution line `"<Title>" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/`. Titles and cue files: Teller of the Tales (`zin_se_heir_of_aen`), Crusade (`zin_se_last_crowns`), Crossing the Chasm (`zin_se_western_crossing`), Oppressive Gloom (`zin_se_black_north_marches`), Wretched Destroyer (`zin_se_velkhar_marches`), Intrepid (`zin_se_name_of_the_deliverer`), Heroic Age (`zin_se_heir_returns`), Noble Race (`zin_se_ending_lost_cause`), Village Consort (`zin_se_ending_western_crown`), Royal Coupling (`zin_se_ending_strait_master`), Plaint (`zin_se_nafeher_falls`), Death of Kings (`zin_se_mirolon_falls`), Tabuk (`zin_se_east_crosses_the_rift`), The Descent (`zin_se_black_compact`), Past the Edge (`zin_se_lorien_falls`).
 
 ## 7. Withdrawals and the second pass
 
@@ -197,4 +197,4 @@ The 31 files are `music/zin_se_<key>.ogg`, one per moment key in `docs/plans/sup
 
 ## 8a. Earlier placement record (16 cues)
 
-`zin_se_afrit_dead.ogg`, `zin_se_deliverer_crowned.ogg`, `zin_se_ending_ashen_throne.ogg`, `zin_se_ending_children_of_volgan.ogg`, `zin_se_ending_eastern_king.ogg`, `zin_se_ending_golden_court.ogg`, `zin_se_ending_unfinished.ogg`, `zin_se_golden_king_dead.ogg`, `zin_se_hall_of_horos.ogg`, `zin_se_king_of_the_east.ogg`, `zin_se_kusven_forth.ogg`, `zin_se_parim_taken.ogg`, `zin_se_the_cliff.ogg`, `zin_se_varner_falls.ogg`, `zin_se_volgan_broken.ogg`, `zin_se_without_the_heir.ogg`. The `music/` folder is new and untracked; nothing was committed.
+`zin_se_afrit_dead.ogg`, `zin_se_deliverer_crowned.ogg`, `zin_se_ending_ashen_throne.ogg`, `zin_se_ending_children_of_velkhar.ogg`, `zin_se_ending_eastern_king.ogg`, `zin_se_ending_golden_court.ogg`, `zin_se_ending_unfinished.ogg`, `zin_se_golden_king_dead.ogg`, `zin_se_hall_of_horos.ogg`, `zin_se_king_of_the_east.ogg`, `zin_se_kusven_forth.ogg`, `zin_se_parim_taken.ogg`, `zin_se_the_cliff.ogg`, `zin_se_varner_falls.ogg`, `zin_se_velkhar_broken.ogg`, `zin_se_without_the_heir.ogg`. The `music/` folder is new and untracked; nothing was committed.

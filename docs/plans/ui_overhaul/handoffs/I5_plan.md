@@ -28,8 +28,8 @@ Pictures per family group:
 
 | Group | Sheets | Pictures |
 | --- | ---: | ---: |
-| Major realms (aenor, lerendor, magical_forest, worshipdom, mirolon, goldoroth, gala, gunwaith, noris, coldor, volgan, stabilo, zol) | 39 | 396 |
-| Other families (culture, faith, deep, econ, dark, elves, eindil, officer-corps spirits, …) | 41 | 305 |
+| Major realms (aenor, lerendor, magical_forest, worshipdom, mirolon, goldoroth, gala, gunwaith, noris, coldor, velkhar, stabilo, zol) | 39 | 396 |
+| Other families (culture, faith, deep, econ, dark, elves, einar, officer-corps spirits, …) | 41 | 305 |
 | Regional trees (`regional_*`) | 79 | 699 |
 | Shared trees (`shared_*`) | 26 | 235 |
 | **Total** | **185** | **1,635** |
@@ -39,7 +39,7 @@ Sheets are per family, so a family with 61 pictures becomes 6 sheets of 10 or 11
 ## (c) Order
 
 1. Aenor (61 pictures, 6 sheets) first, as the pilot for the style and the wiring.
-2. Major realms in the order of `MAJOR_ORDER` (lerendor, magical_forest, worshipdom, mirolon, goldoroth, gala, gunwaith, noris, coldor, volgan, stabilo, zol).
+2. Major realms in the order of `MAJOR_ORDER` (lerendor, magical_forest, worshipdom, mirolon, goldoroth, gala, gunwaith, noris, coldor, velkhar, stabilo, zol).
 3. The other families, alphabetically.
 4. Regional trees, then shared trees, alphabetically.
 5. Laws (18), after the owner or lead says whether ZIN law pictures replace the vanilla law textures (see (f)).

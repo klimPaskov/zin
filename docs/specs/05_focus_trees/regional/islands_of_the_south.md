@@ -4,17 +4,17 @@
 
 ## Purpose
 
-This spec defines the four tier B focus trees of the Islands of the South: **Howan, Nara, Verde and Enhis Is Rond**, the four islands the vault names (*Aoaz and Its Regions*). Each tree has a unique core and copies whole modules of the shared tree [../shared/shared_islands_of_the_south.md](../shared/shared_islands_of_the_south.md) (modules I1 to I9). The islands have no great-power mechanic. They matter because in 4A 1751 a storm carries a stranger to them, they shelter him, and they send him to Gala (established). The trees tie the islands to stage 4 of [Eindil's journey](../../04_mechanics/eindil_journey.md) (the wreck host, the reef, the shrine, "Stay and Rule Us"), to the ports of call of stage 6, to Lorien's counsel ([lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md)), to the Deliverer's priests ([afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md)) and, through their ships, to the [Western Crossing](../../04_mechanics/western_crossing.md).
+This spec defines the four tier B focus trees of the Islands of the South: **Howan, Nara, Verde and Enhis Is Rond**, the four islands the vault names (*Aoaz and Its Regions*). Each tree has a unique core and copies whole modules of the shared tree [../shared/shared_islands_of_the_south.md](../shared/shared_islands_of_the_south.md) (modules I1 to I9). The islands have no great-power mechanic. They matter because in 4A 1751 a storm carries a stranger to them, they shelter him, and they send him to Gala (established). The trees tie the islands to stage 4 of [Einar's journey](../../04_mechanics/einar_journey.md) (the wreck host, the reef, the shrine, "Stay and Rule Us"), to the ports of call of stage 6, to Lorien's counsel ([lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md)), to the Deliverer's priests ([afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md)) and, through their ships, to the [Western Crossing](../../04_mechanics/western_crossing.md).
 
 ## Lore basis
 
-**Established** (vault): the Islands of the South form two arcs south of the West Lands; Howan, Nara, Verde and Enhis Is Rond are named there; Eindil's ship is carried there by storms; he lives among the islanders, helps them settle disputes and survive dangers, and hears of the long-lived elves farther south-west; the islanders' saying sends tales too old for any man to explain to Gala; Lorien's crew includes island navigators.
+**Established** (vault): the Islands of the South form two arcs south of the West Lands; Howan, Nara, Verde and Enhis Is Rond are named there; Einar's ship is carried there by storms; he lives among the islanders, helps them settle disputes and survive dangers, and hears of the long-lived elves farther south-west; the islanders' saying sends tales too old for any man to explain to Gala; Lorien's crew includes island navigators.
 
 **Roster facts** (`tools/content/data/countries.json`): Howan is a western rice-island maritime republic (Light council); Nara is an island polity on Ancha, independent of the other southern islands (Light council); Verde and Enhis Is Rond are independent island realms (Wild freeholds); all four are realms of men with one state each.
 
-**Proposed in the vault:** the reef of drowned voices (fisherfolk will not cross it at night; Eindil recovers children stranded there in a storm; afterwards the sea goes silent); the ruined shrine beneath the tide with an inscription naming Aen, which island priests repeat without understanding; "small, poor and hospitable".
+**Proposed in the vault:** the reef of drowned voices (fisherfolk will not cross it at night; Einar recovers children stranded there in a storm; afterwards the sea goes silent); the ruined shrine beneath the tide with an inscription naming Aen, which island priests repeat without understanding; "small, poor and hospitable".
 
-**Proposed in other specs and used here:** Howan as the wreck host, Nara or Verde for the reef, the shrine site `zin_is_site_south_shrine` on Enhis Is Rond (journey spec); the rulers' names ([characters](../../02_lore/02_characters.md)); the journey's events `zin_eindil.41` to `.46`.
+**Proposed in other specs and used here:** Howan as the wreck host, Nara or Verde for the reef, the shrine site `zin_is_site_south_shrine` on Enhis Is Rond (journey spec); the rulers' names ([characters](../../02_lore/02_characters.md)); the journey's events `zin_einar.41` to `.46`.
 
 **Proposed here:** every focus, spirit, event and number; the island customs and offices below.
 
@@ -25,9 +25,9 @@ This spec defines the four tier B focus trees of the Islands of the South: **How
 ### Rules for every tree in this spec
 
 - **The peaceful start.** No focus in these trees declares war, creates a war goal or claims land, at any date.
-- **The stranger.** Until `zin_eindil_named` he is "the stranger" or `[zin_loc_eindil]`. Island text never uses his name before `zin_eindil_stage` ≥ 8 (the naming is not public news until he warns the courts). Help to him gives regard and renown; it never makes him faster than history (journey rule).
+- **The stranger.** Until `zin_einar_named` he is "the stranger" or `[zin_loc_einar]`. Island text never uses his name before `zin_einar_stage` ≥ 8 (the naming is not public news until he warns the courts). Help to him gives regard and renown; it never makes him faster than history (journey rule).
 - **The secret.** Before `zin_afrit_revealed` the Deliverer's people are "priests from the north" or "healers of the Deliverer"; no text names Afrit (decision D3).
-- **Shorthands** as in the shared tree: **Footholds ±n** = `call zin_afrit_add_footholds(value = n)` on ROOT; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Regard +n** = `call zin_eindil_add_regard(value = n)` on ROOT; **Renown +n** = `call zin_eindil_add_renown(value = n)`. **Stage** is the global variable `zin_eindil_stage`: "stage = 4" compiles to `variable global.zin_eindil_stage above 3` and `not` above 4; "stage ≥ n" to above n − 1. **hist ×f** is an `ai` modifier with factor f under `check zin_rules_is_historical`.
+- **Shorthands** as in the shared tree: **Footholds ±n** = `call zin_afrit_add_footholds(value = n)` on ROOT; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Regard +n** = `call zin_einar_add_regard(value = n)` on ROOT; **Renown +n** = `call zin_einar_add_renown(value = n)`. **Stage** is the global variable `zin_einar_stage`: "stage = 4" compiles to `variable global.zin_einar_stage above 3` and `not` above 4; "stage ≥ n" to above n − 1. **hist ×f** is an `ai` modifier with factor f under `check zin_rules_is_historical`.
 - **Days** are 70 unless marked 35d.
 - **Copied modules.** A tree that copies I4 takes that module of `shared_islands_of_the_south` whole: the same keys (ids become `zin_regional_<name>_<key>`), the same effects, icons, days and inner prerequisites, `allow_branch` dropped unless stated. The module root sits where the copy line says, every other focus at its shared offset from the root; the root's prerequisite becomes the tree's root focus. Copied spirits are re-declared under the tree's prefix with the shared modifiers and take the icon of the shared focus that adds them; a copied spirit whose key equals a focus key of the tree takes the suffix `_spirit`, so focus and idea localisation keys never collide (Nara: `island_navigators_spirit`; Enhis Is Rond: `island_markets_spirit`). Events of a module are referenced by full id (`zin_shared_islands_of_the_south.n`).
 - **Root.** Each tree's root sits at (10,0). The copied I9 sits with its root at (13,6) and uses rows 6 to 8 of columns 11 to 15 alone.
@@ -106,9 +106,9 @@ Speaker Tich Howa (`<Howan>_zin_ruler`), Light `zin_light_council`, trait `zin_t
 
 - `the_house_of_castaways` **The House of Castaways** (13,1; ← howan_the_rice_isle) `shipwreck`: stability 0.02; tooltip "Howan has kept a house for the shipwrecked for as long as there have been storms." AI 40; hist ×2.
 - `the_rescue_boats` **The Rescue Boats** (12,2; ← the_house_of_castaways) `fishing_boats`: navy_experience 5; add_spirit rescue_boats. AI 25.
-- `a_seat_by_the_fire` **A Seat by the Fire** (14,2; ← the_house_of_castaways; 35d) `feast_table`: Avail: stage = 4; check zin_eindil_is_host. Bypass: stage ≥ 5, or `global_flag` zin_eindil_lost. Regard +10; Renown +2; tooltip "A stranger from the wreck sits by our fire and asks the way to the old kingdom." AI 200 when available.
-- `the_stranger_mends_our_quarrels` **Mending Old Quarrels** (12,3; ← the_rescue_boats / a_seat_by_the_fire) `olive_branch`: stability 0.05; if stage = 4 and check zin_eindil_is_host: Renown +3 and tooltip "The stranger among us helped the Speakers settle them." (established: he helped the islanders settle disputes). The description speaks only of the Speakers settling an old quarrel between the terraces and the harbour. AI 25.
-- `honour_his_choice` **Honour His Choice** (14,3; ← a_seat_by_the_fire; 35d) `banner_laid_down`: Avail: stage ≥ 5. Bypass: `global_flag` zin_eindil_lost. Regard +5; political_power 25. AI 100 when available; hist ×2.
+- `a_seat_by_the_fire` **A Seat by the Fire** (14,2; ← the_house_of_castaways; 35d) `feast_table`: Avail: stage = 4; check zin_einar_is_host. Bypass: stage ≥ 5, or `global_flag` zin_einar_lost. Regard +10; Renown +2; tooltip "A stranger from the wreck sits by our fire and asks the way to the old kingdom." AI 200 when available.
+- `the_stranger_mends_our_quarrels` **Mending Old Quarrels** (12,3; ← the_rescue_boats / a_seat_by_the_fire) `olive_branch`: stability 0.05; if stage = 4 and check zin_einar_is_host: Renown +3 and tooltip "The stranger among us helped the Speakers settle them." (established: he helped the islanders settle disputes). The description speaks only of the Speakers settling an old quarrel between the terraces and the harbour. AI 25.
+- `honour_his_choice` **Honour His Choice** (14,3; ← a_seat_by_the_fire; 35d) `banner_laid_down`: Avail: stage ≥ 5. Bypass: `global_flag` zin_einar_lost. Regard +5; political_power 25. AI 100 when available; hist ×2.
 - `the_road_to_gala` **The Road to Gala** (13,4; ← the_stranger_mends_our_quarrels / honour_his_choice) `compass_rose`: Counsel +3; stability 0.02; tooltip "When the tales of men grow too old for any man to explain, carry them to Gala." AI 25.
 
 **E. Priests at the Quays.** Copy of I4, root `priests_at_the_quays` at (17,1), prerequisite `howan_the_rice_isle`. Focuses: `priests_at_the_quays` (17,1), `welcome_the_healers` (16,2), `send_them_on_their_way` (18,2), `close_the_houses_of_the_isle` (17,3).
@@ -144,7 +144,7 @@ Speaker Tich Howa (`<Howan>_zin_ruler`), Light `zin_light_council`, trait `zin_t
 | --- | --- | --- | --- | --- | --- |
 | .1 | The Harvest Festival | Howan | the_harvest_festival | `generic_peace` | The terraces are cut and the boats come for rice. "Sell to every ship" (political_power 50) / "Fill the island's granary first" (stability 0.03). AI 50/50 |
 
-The journey's events `zin_eindil.41` (Wreck on the Southern Isles), `.44` (Stay and Rule Us) and `.45` (Carry the Old Tales to Gala) reach Howan as the proposed wreck host; this tree does not duplicate them.
+The journey's events `zin_einar.41` (Wreck on the Southern Isles), `.44` (Stay and Rule Us) and `.45` (Carry the Old Tales to Gala) reach Howan as the proposed wreck host; this tree does not duplicate them.
 
 ---
 
@@ -191,7 +191,7 @@ Elder Ancha (`<Nara>_zin_ruler`), Light `zin_light_council`, trait `zin_trait_el
 - `no_boat_at_night` **No Boat at Night** (5,2; ← the_reef_of_voices) `anchor_rope`: add_spirit night_custom (the custom is honoured; the fleet is smaller but safe). AI 25.
 - `lights_on_the_reef` **Lights on the Reef** (7,2; ← the_reef_of_voices) `lighthouse`: add_spirit reef_lights; building naval_base 1 @capital. AI 20.
 - `the_reef_pilots` **The Reef Pilots** (6,3; ← no_boat_at_night / lights_on_the_reef) `sea_charts`: navy_experience 10; political_power 25. AI 20.
-- `the_silent_reef` **The Silent Reef** (6,4; ← the_reef_pilots) `fishing_boats`: Avail: flag zin_eindil_reef_island (country flag set by the journey's event `zin_eindil.42` on the island that receives it). event zin_regional_nara.2; remove_spirit night_custom; stability 0.05; Renown +2. AI 100 when available.
+- `the_silent_reef` **The Silent Reef** (6,4; ← the_reef_pilots) `fishing_boats`: Avail: flag zin_einar_reef_island (country flag set by the journey's event `zin_einar.42` on the island that receives it). event zin_regional_nara.2; remove_spirit night_custom; stability 0.05; Renown +2. AI 100 when available.
 
 **C. Fisherfolk of Ancha.**
 
@@ -215,7 +215,7 @@ Elder Ancha (`<Nara>_zin_ruler`), Light `zin_light_council`, trait `zin_trait_el
 | `the_reef_of_voices` | The Reef of Voices | root | event .1. AI 35 |
 | `no_boat_at_night` | No Boat at Night | the_reef_of_voices | add_spirit night_custom |
 | `lights_on_the_reef` | Lights on the Reef | the_reef_of_voices | add_spirit reef_lights; naval base +1 |
-| `the_silent_reef` | The Silent Reef | the_reef_pilots | Only on the island that carries `zin_eindil_reef_island`. event .2; remove_spirit night_custom; stability 0.05; Renown +2. AI 100 when available |
+| `the_silent_reef` | The Silent Reef | the_reef_pilots | Only on the island that carries `zin_einar_reef_island`. event .2; remove_spirit night_custom; stability 0.05; Renown +2. AI 100 when available |
 | `navigators_for_gala` (I7) | Navigators for Gala | I7 | Counsel +3; Regard +5 while the stranger is at Gala (stage 5) |
 
 ### Spirits
@@ -319,7 +319,7 @@ Chief Lua Verd (`<Verde>_zin_ruler`), Wild `zin_wild_freeholds`, trait `zin_trai
 | `navigators_guild` | The Navigators' Guild | naval_speed_factor 0.05, navy_max_range_factor 0.15, experience_gain_navy_factor 0.10 | `guild_hall` | the_navigators_guild |
 | copies | I2, I4, I9 spirits (`guest_right`, `reef_lamps`, `healers_at_the_quays`, `far_from_the_war`) | as the shared tree | as the adding focus | copied modules |
 
-Verde has no tree events; the journey's reef event (`zin_eindil.42`) may reach it.
+Verde has no tree events; the journey's reef event (`zin_einar.42`) may reach it.
 
 ---
 
@@ -332,7 +332,7 @@ Enhis Is Rond is the most peopled of the four named isles (roster manpower 0.7):
 ### Role
 
 - **Historical path.** During the stranger's year in the islands he finds the inscription naming Aen (journey event 43 to the shrine owner). It does not identify him, but it makes his search harder to abandon (established direction). The islanders' saying sends him on to Gala.
-- **Later.** When, in the journey's stage 8, the stranger names himself as Eindil, son of Ein, grandson of Aen, the priests learn whose name they have chanted. The island can send its shrine-tale south to Gala, guard the shrine, or let the Deliverer's scholars copy it.
+- **Later.** When, in the journey's stage 8, the stranger names himself as Einar, son of Ein, grandson of Aen, the priests learn whose name they have chanted. The island can send its shrine-tale south to Gala, guard the shrine, or let the Deliverer's scholars copy it.
 
 ### Ruler
 
@@ -367,9 +367,9 @@ Priest-Elder Enhis (`<Enhis Is Rond>_zin_ruler`), Wild `zin_wild_freeholds`, tra
 - `copy_the_inscription` **Copy the Inscription** (4,3; ← the_low_tide_rite / divers_of_the_shrine) `scroll_sealed`: research [industry] 50% ×1; tooltip "The priests copy a name they repeat but do not understand." AI 20.
 - `scholars_at_the_shrine` **Scholars at the Shrine** (6,3; ← divers_of_the_shrine; 35d) `book_lore`: event zin_regional_enhis_is_rond.2 (scholars from the Deliverer's temples ask to copy the inscription). AI 25.
 - `the_shrine_wardens` **The Shrine Wardens** (8,3; ← divers_of_the_shrine) `eye_watchful`: add_spirit shrine_wardens. AI 20.
-- `the_stranger_reads_the_stones` **The Stranger Reads the Stones** (5,4; ← copy_the_inscription / scholars_at_the_shrine) `rune_stone`: Avail: stage ≥ 5 (stage 4, when event `zin_eindil.43` reaches the shrine owner, is over). Bypass: `global_flag` zin_eindil_lost. stability 0.03; Renown +2; tooltip "A stranger from the sea read the old stones with our priests and went away quiet." AI 100 when available.
+- `the_stranger_reads_the_stones` **The Stranger Reads the Stones** (5,4; ← copy_the_inscription / scholars_at_the_shrine) `rune_stone`: Avail: stage ≥ 5 (stage 4, when event `zin_einar.43` reaches the shrine owner, is over). Bypass: `global_flag` zin_einar_lost. stability 0.03; Renown +2; tooltip "A stranger from the sea read the old stones with our priests and went away quiet." AI 100 when available.
 - `carry_the_name_to_gala` **Carry the Name to Gala** (7,4; ← scholars_at_the_shrine / the_shrine_wardens; 35d) `ship_voyage`: Avail: exists Gala Elves. Counsel +5; political_power 25; tooltip "A tale too old for any man to explain goes south to Gala." AI 25.
-- `the_name_is_answered` **The Name Is Answered** (6,5; ← the_stranger_reads_the_stones / carry_the_name_to_gala) `crown_aen`: Avail: stage ≥ 8 (he has named himself to the courts). Bypass: `global_flag` zin_eindil_lost. event zin_regional_enhis_is_rond.3; Regard +10; stability 0.05. AI 100 when available.
+- `the_name_is_answered` **The Name Is Answered** (6,5; ← the_stranger_reads_the_stones / carry_the_name_to_gala) `crown_aen`: Avail: stage ≥ 8 (he has named himself to the courts). Bypass: `global_flag` zin_einar_lost. event zin_regional_enhis_is_rond.3; Regard +10; stability 0.05. AI 100 when available.
 
 **C. The Most Peopled Isle.**
 
@@ -413,7 +413,7 @@ If the map places the shrine elsewhere, branch B hides and the island sees 24 of
 | --- | --- | --- | --- | --- | --- |
 | .1 | The Low-Tide Rite | Enhis Is Rond | the_shrine_beneath_the_tide | `generic_sea` | At the lowest tide the priests walk down to the drowned shrine and chant the old name. "Keep the rite as our fathers did" (stability 0.02) / "Ask the old ones what the name means" (political_power 15; text: nobody knows). AI 60/40. Complements the lore spec's flavour event `zin_lore.201` and does not replace it |
 | .2 | Scholars at the Shrine | Enhis Is Rond | scholars_at_the_shrine | `houses` | Scholars from the Deliverer's temples ask to copy the old inscription for their libraries. "Let them copy it" (Footholds +1; political_power 50) / "The shrine is ours" (stability 0.03). AI 50/50; hist 60/40. Text never names Afrit and never says why they want it |
-| .3 | The Name Is Answered | Enhis Is Rond | the_name_is_answered | `generic_peace` | Word comes that the stranger has named himself in the courts of the north: Eindil, son of Ein, grandson of Aen. The priests at last know whose name they chanted. "Carve his name beside it" (stability 0.03) / "Send our priests to tell the world" (Renown +3). AI 50/50. Allowed text: the focus needs stage ≥ 8 |
+| .3 | The Name Is Answered | Enhis Is Rond | the_name_is_answered | `generic_peace` | Word comes that the stranger has named himself in the courts of the north: Einar, son of Ein, grandson of Aen. The priests at last know whose name they chanted. "Carve his name beside it" (stability 0.03) / "Send our priests to tell the world" (Renown +3). AI 50/50. Allowed text: the focus needs stage ≥ 8 |
 
 ---
 
@@ -444,14 +444,14 @@ Names: `howan`, `nara`, `verde`, `enhis_is_rond`. Copies use the tree data's `"c
 
 | Name | Kind | Owner |
 | --- | --- | --- |
-| `zin_eindil_stage` (global), `zin_eindil_named`, `zin_war_of_last_crowns`, `zin_afrit_revealed`, `zin_eindil_returned`, `zin_western_crossing` | contract variable and global flags | shared contract |
-| `zin_eindil_is_host`, `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_aid_host`, `zin_eindil_lost`, `zin_is_site_south_shrine`, events `zin_eindil.41` to `.46` | triggers, effects, flag, site trigger, events | [Eindil's journey](../../04_mechanics/eindil_journey.md) |
-| `zin_eindil_reef_island` | country flag, permanent | contract additions; set by `zin_eindil.42` (journey) |
+| `zin_einar_stage` (global), `zin_einar_named`, `zin_war_of_last_crowns`, `zin_afrit_revealed`, `zin_einar_returned`, `zin_western_crossing` | contract variable and global flags | shared contract |
+| `zin_einar_is_host`, `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_aid_host`, `zin_einar_lost`, `zin_is_site_south_shrine`, events `zin_einar.41` to `.46` | triggers, effects, flag, site trigger, events | [Einar's journey](../../04_mechanics/einar_journey.md) |
+| `zin_einar_reef_island` | country flag, permanent | contract additions; set by `zin_einar.42` (journey) |
 | `zin_sun_add_gala_counsel` | scripted effect | [Lands of the Sun](../../04_mechanics/lands_of_the_sun.md) |
 | `zin_west_add_fleet`, `zin_west_route_crossing` | scripted effect, global flag | [Western Crossing](../../04_mechanics/western_crossing.md) |
 | `zin_afrit_add_footholds`, `zin_afrit_purge_houses`, `zin_afrit_suspicious` | scripted effects, country flag (copied I4) | [Afrit](../../04_mechanics/afrit_hidden_council.md) |
 | `zin_politics_add_drift`, `zin_light_council`, `zin_wild_freeholds`, `zin_trait_elected_speaker`, `zin_trait_warband_chief` | effect, stances, traits | [ideologies and politics](../../00_foundation/02_ideologies_and_politics.md) |
-| `zin_trait_lawspeaker`, `<TAG>_zin_ruler` names, `zin_loc_eindil` | trait, rulers, scripted localisation | [characters](../../02_lore/02_characters.md) |
+| `zin_trait_lawspeaker`, `<TAG>_zin_ruler` names, `zin_loc_einar` | trait, rulers, scripted localisation | [characters](../../02_lore/02_characters.md) |
 | `zin_rules_is_historical` | scripted trigger | [defines and rules](../../00_foundation/05_defines_and_rules.md) |
 | `zin_lore.201` | flavour event | [history for play](../../02_lore/04_fourth_age_history_for_play.md) |
 
@@ -475,8 +475,8 @@ The journey's own events decide the historical choices (shelter, honour his choi
 1. The compiler builds the four trees with 34, 35, 32 and 33 focuses (copies expanded), unique positions, every focus below its prerequisites, every exclusive pair symmetric, days multiples of 7, and every icon in the catalog; the HOI4 Agent Tools focus inspector and script validator pass on the staged files.
 2. Each of Howan, Nara, Verde and Enhis Is Rond is assigned exactly its tree (coverage check).
 3. No focus of the four trees declares war or creates a war goal or claim (scan for `wargoal`, `claims_on`, `cores_on`, `declare_war`).
-4. No text reachable before `zin_eindil_named` contains "Eindil"; the only text that names him (`zin_regional_enhis_is_rond.3`) is reachable only at `zin_eindil_stage` ≥ 8 (compiler secret scan; gated-text check).
-5. Scripted test with forced variables: `a_seat_by_the_fire` is available only to the stranger's host in stage 4 and is bypassed at stage 5; `the_silent_reef` only on the island that carries `zin_eindil_reef_island`; `the_name_is_answered` only at stage ≥ 8.
+4. No text reachable before `zin_einar_named` contains "Einar"; the only text that names him (`zin_regional_enhis_is_rond.3`) is reachable only at `zin_einar_stage` ≥ 8 (compiler secret scan; gated-text check).
+5. Scripted test with forced variables: `a_seat_by_the_fire` is available only to the stranger's host in stage 4 and is bypassed at stage 5; `the_silent_reef` only on the island that carries `zin_einar_reef_island`; `the_name_is_answered` only at stage ≥ 8.
 6. No text names Afrit before `zin_afrit_revealed`; "Scholars at the Shrine" makes no charge (review).
 7. No localisation key is shared by a focus and an idea of the same tree (build test).
 8. On a historical observer run in the Linux run Howan takes A Seat by the Fire in 4A 1751 and Honour His Choice in 4A 1752; Verde takes A Navigator Sails North while the stranger is at Gala.
@@ -484,10 +484,10 @@ The journey's own events decide the historical choices (shelter, honour his choi
 
 ## Open questions
 
-All are owner questions already listed in [OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md) (regions: east, south isles, sun, 9 to 12; eindil and glo, 3). The work proceeds on the proposal given.
+All are owner questions already listed in [OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md) (regions: east, south isles, sun, 9 to 12; einar and glo, 3). The work proceeds on the proposal given.
 
 1. **Elder Ancha.** The characters spec names Nara's ruler "Elder Ancha", and the roster says Nara lies on the island of Ancha. Works on: a custom where Nara's eldest takes the island's name.
 2. **The shrine's island.** The vault does not fix it. Works on: Enhis Is Rond holds `zin_is_site_south_shrine` (journey proposal; the key-sites table must place the site in Enhis Is Rond's state). If the map places it elsewhere, branch B hides.
-3. **The reef's island.** Works on: the journey's event 42 reaches Nara or Verde; Nara's tree is written around the reef and reads `zin_eindil_reef_island`.
+3. **The reef's island.** Works on: the journey's event 42 reaches Nara or Verde; Nara's tree is written around the reef and reads `zin_einar_reef_island`.
 4. **The scholars at the shrine.** Works on: the Deliverer's scholars may ask to copy an inscription naming Aen before the reveal; the text hints at nothing.
 5. **Island ships for the West.** Works on: Howan and Verde may add hulls to the Western Crossing's fleet (`zin_west_add_fleet`; the fleet already counts "island charters").

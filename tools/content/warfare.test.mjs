@@ -168,7 +168,7 @@ test('Every id the technology slice names is defined, and the unlock path of eve
 });
 function mods() { return entriesOf('common/units/equipment/modules/zin_ship_modules.txt').find(x => x.k === 'equipment_modules').v; }
 test('Granted equipment cannot be produced, lent or bought, and no technology unlocks the great beings', () => {
-  const granted = ['zin_deathless_equipment', 'zin_shachihata_equipment', 'zin_glo_blade_equipment', 'zin_volgan_presence_equipment', 'zin_great_spirit_equipment', 'zin_dragon_equipment'];
+  const granted = ['zin_deathless_equipment', 'zin_shachihata_equipment', 'zin_glo_blade_equipment', 'zin_velkhar_presence_equipment', 'zin_great_spirit_equipment', 'zin_dragon_equipment'];
   for (const id of granted) {
     const b = eqBlocks.get(id);
     assert.equal(field(field(b, 'can_be_produced'), 'always'), 'no', id);
@@ -176,7 +176,7 @@ test('Granted equipment cannot be produced, lent or bought, and no technology un
     if (id !== 'zin_dragon_equipment' || true) assert(field(b, 'can_be_lend_leased') || id === 'zin_dragon_equipment', `${id} lend-lease`);
   }
   const unlockedEq = new Set(raw0.techs.technologies.flatMap(t => t.unlocks?.equipment ?? []));
-  for (const id of ['zin_dragon_equipment_0', 'zin_glo_blade_equipment_0', 'zin_glo_blade_equipment_shard', 'zin_volgan_presence_equipment_0', 'zin_great_spirit_equipment_0', 'zin_shachihata_equipment_0']) { assert(!unlockedEq.has(id), `${id} must be granted, not researched`); assert(eqBlocks.has(id), id); assert.equal(field(eqBlocks.get(id), 'active') ?? field(eqBlocks.get('zin_' + id.split('_').slice(1, -1).join('_')), 'active'), 'yes', id); }
+  for (const id of ['zin_dragon_equipment_0', 'zin_glo_blade_equipment_0', 'zin_glo_blade_equipment_shard', 'zin_velkhar_presence_equipment_0', 'zin_great_spirit_equipment_0', 'zin_shachihata_equipment_0']) { assert(!unlockedEq.has(id), `${id} must be granted, not researched`); assert(eqBlocks.has(id), id); assert.equal(field(eqBlocks.get(id), 'active') ?? field(eqBlocks.get('zin_' + id.split('_').slice(1, -1).join('_')), 'active'), 'yes', id); }
   assert(eqBlocks.has('zin_glo_blade_equipment_shard') && field(eqBlocks.get('zin_glo_blade_equipment_shard'), 'archetype') === 'zin_glo_blade_equipment');
   assert.equal(field(eqBlocks.get('zin_glo_blade_equipment_shard'), 'ap_attack'), '120');
   assert.equal(field(eqBlocks.get('zin_glo_blade_equipment'), 'ap_attack'), '300');
@@ -286,11 +286,11 @@ test('The deathless invariant: no mortal or elven division comes within half of 
     elves_host: ['zin_elves_warden', 'zin_elves_warden', 'zin_elves_warden', 'zin_elves_warden', 'zin_elves_archers', 'zin_elves_archers', 'zin_elves_archers', 'zin_elves_wardsingers', 'zin_support_scouts'],
     sun_guard: ['zin_sun_elves_guard', 'zin_sun_elves_guard', 'zin_sun_elves_guard', 'zin_sun_elves_guard', 'zin_sun_elves_bowmen', 'zin_sun_elves_bowmen', 'zin_support_scorpions'],
     orc_brute: ['zin_ogres_brutes', 'zin_ogres_brutes', 'zin_orcs_warrior', 'zin_orcs_warrior', 'zin_orcs_warrior', 'zin_orcs_warrior', 'zin_orcs_warrior'],
-    volgan_vanguard: ['zin_demons_netherborn', 'zin_demons_netherborn', 'zin_demons_netherborn', 'zin_demons_netherborn', 'zin_ogres_brutes', 'zin_ogres_brutes', 'zin_orcs_warrior', 'zin_orcs_warrior', 'zin_support_ballistae'],
+    velkhar_vanguard: ['zin_demons_netherborn', 'zin_demons_netherborn', 'zin_demons_netherborn', 'zin_demons_netherborn', 'zin_ogres_brutes', 'zin_ogres_brutes', 'zin_orcs_warrior', 'zin_orcs_warrior', 'zin_support_ballistae'],
     giants: ['zin_giants_host', 'zin_giants_host', 'zin_giants_host', 'zin_giants_hurlers', 'zin_support_ballistae'],
     shachihata: ['zin_demons_shachihata', 'zin_demons_netherborn', 'zin_demons_netherborn', 'zin_demons_netherborn'],
   };
-  const WHO = { men_warded: ['men'], men_ballista: ['men'], elves_host: ['elves'], sun_guard: ['sun_elves'], orc_brute: ['orcs'], volgan_vanguard: ['country:Puvulan', 'demons', 'orcs'], giants: ['giants'], shachihata: ['demons'] };
+  const WHO = { men_warded: ['men'], men_ballista: ['men'], elves_host: ['elves'], sun_guard: ['sun_elves'], orc_brute: ['orcs'], velkhar_vanguard: ['country:Puvulan', 'demons', 'orcs'], giants: ['giants'], shachihata: ['demons'] };
   for (const year of [1748, 1755, 1760, 1775, 1790]) for (const [name, ids] of Object.entries(templates)) {
     const prcs = ids.map(id => unitPiercing(model, id, year, WHO[name]));
     const dp = divisionPiercing(prcs);
@@ -406,7 +406,7 @@ test('Every people can recruit a line unit whose gear its people can produce, an
     const buildable = list.filter(id => Object.keys(model.unitById.get(id).needs).every(a => (people === 'the_dead' ? ['Puvulan', "Zol's Mistake"].some(c => producers.get(a)?.has(`country:${c}`) || producers.get(a)?.size === 0) : producers.get(a)?.has(people) || producers.get(a)?.has(`country:${people}`))) || ['zin_zol_deathless', 'zin_zol_deathless_crews'].includes(id));
     assert(buildable.length > 0, `${people} cannot produce the gear of any of its units`);
   }
-  for (const id of ['zin_abyss_folk', 'zin_demons_shachihata', 'zin_demons_bound', 'zin_glo_bearer', 'zin_volgan_presence', 'zin_great_spirit']) {
+  for (const id of ['zin_abyss_folk', 'zin_demons_shachihata', 'zin_demons_bound', 'zin_glo_bearer', 'zin_velkhar_presence', 'zin_great_spirit']) {
     assert(!Object.values(raw0.units.recruit.line).flat().includes(id), `${id} is recruited by someone`);
     assert.deepEqual(model.unitById.get(id).people, [], id);
   }
@@ -415,11 +415,11 @@ test('Every people can recruit a line unit whose gear its people can produce, an
 });
 test('The producers of the spec are written as people flags and the three named countries', () => {
   const t = text('common/units/equipment/zin_equipment_land.txt');
-  const volgan = countries.find(c => c.name === 'Puvulan').tag;
-  assert.match(t, new RegExp(`tag = ${volgan}`));
+  const velkhar = countries.find(c => c.name === 'Puvulan').tag;
+  assert.match(t, new RegExp(`tag = ${velkhar}`));
   assert.match(t, /has_country_flag = zin_people_trolls/);
   const grave = eqBlocks.get('zin_grave_arms_equipment');
-  assert.equal(field(field(grave, 'can_be_produced'), 'tag'), volgan, 'grave arms are Volgan\'s alone');
+  assert.equal(field(field(grave, 'can_be_produced'), 'tag'), velkhar, 'grave arms are Velkhar\'s alone');
   const deathless = text('common/units/equipment/zin_equipment_granted.txt');
   assert.doesNotMatch(deathless, /zin_people_the_dead/, 'Zol\'s deathless are never produced');
 });

@@ -23,7 +23,7 @@
 
 ## 4. Under HISTORICAL a player's own front opens the war early (K59, Q-80)
 
-- `modules/world_tension.mjs`: in `zin_world_check_last_crowns`, under HISTORICAL the date still starts the war; else `zin_world_player_front_open` (a front's flag is set and the realm that opens that front is a human realm) starts it piecemeal (`zin_war_piecemeal`, `zin_war_opened_by_player`). The openers are data (`data/world_tension.json` `war.playerFronts`, proposed): Lerendor its withdrawal, the West's convener the crossing, the eastern coalition's leader the invasion, Volgan the march and the fall of Mirolon, Zol the rising. The AI's fronts keep the date. Spec: `05_world_tension_and_endings.md`. Test: `alternate_history.test.mjs`.
+- `modules/world_tension.mjs`: in `zin_world_check_last_crowns`, under HISTORICAL the date still starts the war; else `zin_world_player_front_open` (a front's flag is set and the realm that opens that front is a human realm) starts it piecemeal (`zin_war_piecemeal`, `zin_war_opened_by_player`). The openers are data (`data/world_tension.json` `war.playerFronts`, proposed): Lerendor its withdrawal, the West's convener the crossing, the eastern coalition's leader the invasion, Velkhar the march and the fall of Mirolon, Zol the rising. The AI's fronts keep the date. Spec: `05_world_tension_and_endings.md`. Test: `alternate_history.test.mjs`.
 
 ## 5. A surviving Golden King may die of old age (K59, Q-86)
 
@@ -59,7 +59,7 @@
 ## 11. Most things remain unheard (K61)
 
 - `modules/news_reach.mjs` (new, run by `build.mjs` before the late characters) and `data/news_reach.json`: every major news event the build stages must be classified as world, owned (its mechanic writes its own `show_major`) or regional; an unclassified one stops the build. Regional news gets `show_major` with the lands where it happens and the realms it involves. Reusable triggers (`common/scripted_triggers/zin_news_reach.txt`, documented in `docs/zin_dynamic_effects.md`): `zin_hears_in_<land>` for the thirteen lands (a realm of the land or one bordering it) and `zin_realm_hears_of` (ROOT, its neighbours, its land, its enemies, its league, its overlord and sworn realms; ROOT is the original recipient in `show_major`). Test: `news_reach.test.mjs`.
-- The man in the ice: his waking events already go to the ice host only (`zin_eindil.10` and the journey events); no waking event is world news.
+- The man in the ice: his waking events already go to the ice host only (`zin_einar.10` and the journey events); no waking event is world news.
 - World news kept (37): the deaths and crownings of the great kings and gods (`zin_aenor.200`, `.401`, `.470`; `zin_afrit.21`, `.23`, `.43` the reveal, `.52`, `.62`, `.75`, `.77`, `.79`; `zin_dominion.17`; `zin_mistake.23`), the great war and its fronts and the falls of great capitals (`zin_dominion.11`, `.12`, `.29`; `zin_east.43`, `.44`; `zin_lastwar.90`; `zin_leren.32`; `zin_mistake.11`, `.20`, `.24`, `.25`; `zin_sun.40`; `zin_world.20`), the meter (`zin_world.10` to `.12`) and the endings (`zin_world.100` to `.107`). Owned by their mechanics (10): `zin_cold.32`, `zin_dark.15`, `.45`, `.52`, `.60`, `zin_east.24`, `.25`, `.27`, `.80`, `zin_sun.30`. The only every-country firings without a limit are the start-up lore dispatcher (`zin_lore.100`) and the Fourth Age proclamation at the crowning (`zin_aenor.517`), both world moments.
 
 Changed audiences (old: every country, as major news):
@@ -71,10 +71,10 @@ Changed audiences (old: every country, as major news):
 | `zin_afrit.17` (treason in the Golden Court) | the Middle Lands and their borderers, the Concord dominions, the Worshipdom |
 | `zin_dark.61` (the Dark Lands are one) | the Dark Lands and their borderers |
 | `zin_dark.62` (Cocanoor kneels) | the Dark Lands and the Ember Lands and their borderers |
-| `zin_eindil.35` (the war-king lays down his crown) | the West Lands and their borderers |
-| `zin_eindil.90` (on dragon's wings) | the Middle and North Lands and their borderers, and the heir's league (regard 25 or more) |
-| `zin_eindil.99`, `.112`, `.140` (the heir does not rise, the word of the cliff, the heir is lost) | the Middle Lands and their borderers, and the heir's league |
-| `zin_eindil.170` (the Mirror without its king) | the Lands of the Sun and their borderers, and the heir's league |
+| `zin_einar.35` (the war-king lays down his crown) | the West Lands and their borderers |
+| `zin_einar.90` (on dragon's wings) | the Middle and North Lands and their borderers, and the heir's league (regard 25 or more) |
+| `zin_einar.99`, `.112`, `.140` (the heir does not rise, the word of the cliff, the heir is lost) | the Middle Lands and their borderers, and the heir's league |
+| `zin_einar.170` (the Mirror without its king) | the Lands of the Sun and their borderers, and the heir's league |
 | `zin_leren.33` (the old alliance holds) | the North and Middle Lands and their borderers |
 | `zin_mistake.30` (a second stirring) | the North Lands, the Cold Lands, Zol's Mistake and their borderers |
 | `zin_reign.72` (the Golden King rides out) | the Middle Lands and their borderers, and the Concord dominions |

@@ -93,7 +93,7 @@ const duplicateKeys = raw => {
 };
 const compiledBanned = compileBanned(await loadRuleSet({ glossary: await loadGlossary() }));
 const bannedHits = entries => Object.entries(entries).flatMap(([k, v]) => findBanned(readable(v), compiledBanned, ['error']).map(h => `${k}: ${h.word} (${h.id})`));
-const SECRET = /Afrit|Hidden Council|demon|Sunhot|Eindil|Einendil|Erdae|\bArda\b/i;
+const SECRET = /Afrit|Hidden Council|demon|Sunhot|Einar|Einendil|Erdae|\bArda\b/i;
 const secretHits = entries => Object.entries(entries).filter(([k, v]) => SECRET.test(v) || /afrit|demon/i.test(k)).map(([k]) => k);
 const HUB_TEXT = /^zin_east\.31\.|^zin_east_(feed_the_quarrel|whisper_of_the_rift|report)(_desc)?$/;
 // "the Council" (capitalised) is the Hidden Council's short name; a lower-case council hall is an ordinary room
@@ -286,7 +286,7 @@ test('Negative: the data may hold no unused text and no duplicate key (JSON keep
   await assert.rejects(() => build(d), /text nothing uses: zin_east_never_shown/);
 });
 
-test('Secrets: no text names Afrit, the Hidden Council, a demon, Eindil, Erdae or Arda; the Deliverer only through zin_loc_deliverer; the Council only in hub texts', () => {
+test('Secrets: no text names Afrit, the Hidden Council, a demon, Einar, Erdae or Arda; the Deliverer only through zin_loc_deliverer; the Council only in hub texts', () => {
   assert.deepEqual(secretHits(loc), []);
   assert.deepEqual(Object.entries(loc).filter(([, v]) => /\bDeliverer\b|Aurevan|(?<!High )King of the East/.test(v.replace(/\[zin_loc_deliverer\]/g, ''))).map(([k]) => k), [], 'the master is named only through [zin_loc_deliverer]');
   assert.deepEqual(councilOutsideHub(loc), []);
@@ -295,8 +295,8 @@ test('Secrets: no text names Afrit, the Hidden Council, a demon, Eindil, Erdae o
   assert.equal([...allScript.matchAll(/id = zin_east\.31\b/g)].length, 2, 'defined once and fired once');
 });
 
-test('Negative: the secret rules catch the name, a key with the name, the Council in public text and Eindil', () => {
-  assert.deepEqual(secretHits({ a: 'Afrit smiles.', zin_east_afrit_note: 'x', b: 'The stranger is Eindil.', c: 'Old roads of Arda.', d: 'Nothing secret.' }), ['a', 'zin_east_afrit_note', 'b', 'c']);
+test('Negative: the secret rules catch the name, a key with the name, the Council in public text and Einar', () => {
+  assert.deepEqual(secretHits({ a: 'Afrit smiles.', zin_east_afrit_note: 'x', b: 'The stranger is Einar.', c: 'Old roads of Arda.', d: 'Nothing secret.' }), ['a', 'zin_east_afrit_note', 'b', 'c']);
   assert.deepEqual(councilOutsideHub({ 'zin_east.40.d': 'The Council sends word.', 'zin_east.31.d': 'The Council sends word.', 'zin_east.15.d': 'The Eastern Branch pays.', 'zin_east.16.d': 'The council hall is cold.' }), ['zin_east.40.d', 'zin_east.15.d']);
 });
 
@@ -372,7 +372,7 @@ test('Events: choice events put the non-committal option first (E2), and the AI 
 
 test('Negative: the event pictures check refuses a gated picture and the build refuses a picture outside the catalog', async () => {
   const cells = await json('presentation-cells.json');
-  assert.equal(cells.events.find(e => e.key === 'traders_road_south')?.gate, 'zin_eindil_awake', 'the catalog marks its gated pictures');
+  assert.equal(cells.events.find(e => e.key === 'traders_road_south')?.gate, 'zin_einar_awake', 'the catalog marks its gated pictures');
   assert(cells.events.find(e => e.key === 'eastern_court')?.gate, 'the eastern court picture is gated');
   const { renderEvent } = await import('./lib/mech_kit.mjs');
   assert.throws(() => renderEvent({ id: 'zin_east.99', options: [{ key: 'a' }] }, { use: k => k }), /no picture/);

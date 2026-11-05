@@ -13,11 +13,11 @@ The North Lands' one question is what the North owes Aenor. These trees play the
 - R'en's gateway and the strait, the supremacy route's first target;
 - the toll quarrel and its arbitration at Eekedor;
 - the black ships and Zol's dead on the northern shore ([Zol's Mistake](../../04_mechanics/zols_mistake.md));
-- the withdrawal from the old alliance in 4A 1755 and the northern companies in Eindil's coalition ([Eindil's journey](../../04_mechanics/eindil_journey.md)).
+- the withdrawal from the old alliance in 4A 1755 and the northern companies in Einar's coalition ([Einar's journey](../../04_mechanics/einar_journey.md)).
 
 ## Lore basis
 
-**Established** (vault): the North Lands lie north of the Middle Lands across a narrow strait; Lerendor and Lerendor's North are one crown and lead the Leren Compact with Eekedor (working table); Eekedor, Molot and R'en are named North Lands polities; in the final war rulers in the North Lands withdraw from Aenoran alliances, and the North Lands are not one unanimous enemy; Zol's dead come from the black north through islands and straits and ordinary weapons cannot end them; northern companies join Eindil's temporary coalition without surrendering their independence; competing northern interests remain after the war. The start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace.
+**Established** (vault): the North Lands lie north of the Middle Lands across a narrow strait; Lerendor and Lerendor's North are one crown and lead the Leren Compact with Eekedor (working table); Eekedor, Molot and R'en are named North Lands polities; in the final war rulers in the North Lands withdraw from Aenoran alliances, and the North Lands are not one unanimous enemy; Zol's dead come from the black north through islands and straits and ordinary weapons cannot end them; northern companies join Einar's temporary coalition without surrendering their independence; competing northern interests remain after the war. The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
 
 **Proposed in the vault, used here:** the Treaty of the Narrow Strait (4A 512); the union of the Leren crowns (4A 411); the toll quarrel of 4A 1716; island fishermen's tales of black ships (4A 1744); the withdrawal in 4A 1755.
 
@@ -31,9 +31,9 @@ The North Lands' one question is what the North owes Aenor. These trees play the
 
 ### Rules for every tree in this file
 
-1. **Peace at the start.** On 1 Thaw 4A 1748 every available focus is about courts, timber, mines, harbours, envoys, ledgers or watch-fires. No focus makes a war goal or a claim. War branches open only from `zin_zol_rising`, `zin_war_of_last_crowns`, `zin_leren_withdrawal`, `zin_eindil_returned` or being at war.
+1. **Peace at the start.** On 1 Thaw 4A 1748 every available focus is about courts, timber, mines, harbours, envoys, ledgers or watch-fires. No focus makes a war goal or a claim. War branches open only from `zin_zol_rising`, `zin_war_of_last_crowns`, `zin_leren_withdrawal`, `zin_einar_returned` or being at war.
 2. **The secret.** No text names Afrit or the Hidden Council. Aenor's new king is "King Aurevan" or "the new king in Parim".
-3. **Eindil.** Focus text never contains "Eindil"; it says "the Heir".
+3. **Einar.** Focus text never contains "Einar"; it says "the Heir".
 4. **Zol.** The black ships are rumours; no text names a servant of Zol, an administrator of the Mistake, or Zol in a form. Before `zin_zol_rising` the shore branches give flags and forts, never a war.
 5. **Lean.** Every change to a crown's lean goes through `zin_leren_add_lean` on that crown.
 
@@ -49,8 +49,8 @@ The compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compi
 | `res [cat] 0.5 ×n` | `research` bonus on the warfare spec's categories (`zin_cat_*`) |
 | `eq n` | `equipment` `zin_arms_equipment` n (the warfare spec's arms) |
 | `footholds(v)` | `call zin_afrit_add_footholds {value: v}` on ROOT |
-| `regard(v)` | `call zin_eindil_add_regard {value: v}` on ROOT |
-| `coalition` | `call zin_eindil_join_coalition` |
+| `regard(v)` | `call zin_einar_add_regard {value: v}` on ROOT |
+| `coalition` | `call zin_einar_join_coalition` |
 | `event k`, `event_for X k` | this tree's event `k` to ROOT or to country X |
 | `event_for` the Aenor realm holding Parim | `call zin_aenor_event_for_parim {event: k}`: the Aenor mechanic's `zin_aenor_event_for_parim` (decision F7) fires this tree's event `k` to the Aenor realm that controls Parim's state, else to the original Aenor country if it exists. "That realm" and "the Aenor realm" in event rows mean the same country |
 | `lean(v)` | `call zin_leren_add_lean {value: v}` on ROOT (positive toward Sonargur) |
@@ -59,7 +59,7 @@ The compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compi
 | `ask_compact` | `call zin_north_ask_compact_seat`: fires `zin_shared_north_lands.1` to Lerendor (shared spec) |
 | `ask_parim` | `call zin_north_ask_parim_shield`: fires `zin_shared_north_lands.2` to the Aenor realm holding Parim (shared spec) |
 | `Shore` | `available`: any of `zin_zol_rising`, `zin_war_of_last_crowns`, `zin_leren_withdrawal`, or `at_war` |
-| `End` | `available`: any of `zin_zol_withdrawn`, `zin_eindil_crowned`, `zin_afrit_dead`, or (not `at_war` and after `1758.3.1`) |
+| `End` | `available`: any of `zin_zol_withdrawn`, `zin_einar_crowned`, `zin_afrit_dead`, or (not `at_war` and after `1758.3.1`) |
 
 Prerequisites: `a + b` and; `a / b` or; brackets group; every name is a focus key of the same tree. "Excl." lists mutually exclusive focuses, on both sides. **Bold** names are key focuses. Days are 35 or 70. The Icon column names a key of the [icon catalog](../02_icon_catalog.md) (sprite `GFX_focus_zin_<key>`); a spirit uses the icon of the first focus that adds it; the Picture column names an event picture key (`GFX_zin_evt_<key>`, standard crop).
 
@@ -145,7 +145,7 @@ Tolvael is the most populous crown of the North Lands: seven states of forest, t
 | E | `fire_on_the_beaches` | Fire on the Beaches | `beacon` | the_shore_burns | — | 6,7 | 70 | Avail: `zin_zol_rising`. bld coastal_bunker 1 @random_coastal ×2; army_xp 10 |
 | E | `stand_with_sonargur` | Stand with Sonargur | `handshake_oath` | the_shore_burns | keep_faith_with_parim | 8,7 | 35 | Avail: `zin_leren_withdrawal`. lean(15); stab 0.03 |
 | E | `keep_faith_with_parim` | Keep Faith with Parim | `palace_parim` | the_shore_burns | stand_with_sonargur | 10,7 | 35 | Avail: `zin_leren_withdrawal`; an Aenor realm holds Parim. lean(−20); event_for that realm `tolvael_keeps_faith` |
-| E | `northern_companies` | Northern Companies | `lone_sword` | fire_on_the_beaches / stand_with_sonargur | — | 7,8 | 70 | Avail: `zin_eindil_returned`. coalition; regard(10); army_xp 10 |
+| E | `northern_companies` | Northern Companies | `lone_sword` | fire_on_the_beaches / stand_with_sonargur | — | 7,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(10); army_xp 10 |
 | E | `the_shore_holds` | The Shore Holds | `olive_branch` | stand_with_sonargur / keep_faith_with_parim | — | 9,8 | 70 | Avail: End. stab 0.10; remove `shore_burns` |
 
 ### Spirits
@@ -270,7 +270,7 @@ Mina is a crown of hills and mines: four states where the Delvings of Mina (prop
 | E | `the_hills_arm` | **The Hills Arm** | `war_drums` | — | — | 7,5 | 35 | Avail: Shore. ws 0.10; spirit `hills_arm` |
 | E | `iron_for_the_watch` | Iron for the Watch | `forge_anvil` | the_hills_arm | — | 5,6 | 70 | eq 1500; if in a faction with Lerendor: `for_country Lerendor: equipment zin_arms_equipment 1000` |
 | E | `hold_the_hills` | Hold the Hills | `fort_wall` | the_hills_arm | — | 7,6 | 70 | bld bunker 2 @capital |
-| E | `miners_with_the_heir` | Miners with the Heir | `lone_sword` | the_hills_arm | — | 9,6 | 70 | Avail: `zin_eindil_returned`. coalition; regard(10) |
+| E | `miners_with_the_heir` | Miners with the Heir | `lone_sword` | the_hills_arm | — | 9,6 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
 | E | `the_delvings_reopen` | The Delvings Reopen | `olive_branch` | iron_for_the_watch / hold_the_hills / miners_with_the_heir | — | 7,7 | 70 | Avail: End. stab 0.10; remove `hills_arm` |
 
 ### Spirits
@@ -380,7 +380,7 @@ R'en holds the southern gateway between the Leren sea and the Aenoran sea: three
 | E | `hold_the_gateway` | Hold the Gateway | `fort_wall` | the_strait_closes | — | 6,7 | 70 | bld coastal_bunker 1 @random_coastal ×2; mp 2000 |
 | E | `a_price_for_passage` | A Price for Passage | `coin_chest` | the_strait_closes | — | 8,7 | 35 | Avail: `zin_leren_withdrawal`. pp 75; timed `wartime_pilots` 365 |
 | E | `against_the_black_hulls` | Against the Black Hulls | `black_hulls` | the_strait_closes | — | 10,7 | 70 | Avail: `zin_zol_rising`. army_xp 10; navy_xp 10; bld coastal_bunker 1 @random_coastal |
-| E | `gateway_companies` | Gateway Companies for the Heir | `lone_sword` | hold_the_gateway / a_price_for_passage | — | 7,8 | 70 | Avail: `zin_eindil_returned`. coalition; regard(10) |
+| E | `gateway_companies` | Gateway Companies for the Heir | `lone_sword` | hold_the_gateway / a_price_for_passage | — | 7,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
 | E | `the_gateway_reopens` | The Gateway Reopens | `olive_branch` | a_price_for_passage / against_the_black_hulls | — | 9,8 | 70 | Avail: End. stab 0.10; remove `gateway_at_war` |
 
 ### Spirits
@@ -494,7 +494,7 @@ Molot is the northern march: two states of towers and garrisons whose watch-fire
 | E | `fire_the_beacons` | Fire the Beacons | `beacon` | the_march_holds | — | 6,6 | 70 | Avail: `zin_zol_rising`. bld coastal_bunker 1 @random_coastal ×2; army_xp 10 |
 | E | `the_march_stands_apart` | The March Stands Apart | `banner_plain` | the_march_holds | the_march_with_parim | 8,6 | 35 | Avail: `zin_leren_withdrawal`. lean(10); stab 0.05 |
 | E | `the_march_with_parim` | The March with Parim | `palace_parim` | the_march_holds | the_march_stands_apart | 10,6 | 35 | Avail: `zin_leren_withdrawal`; an Aenor realm holds Parim. lean(−20); event_for that realm `molot_offers_the_march` |
-| E | `march_companies_with_the_heir` | March Companies with the Heir | `lone_sword` | fire_the_beacons / the_march_stands_apart | — | 7,7 | 70 | Avail: `zin_eindil_returned`. coalition; regard(10) |
+| E | `march_companies_with_the_heir` | March Companies with the Heir | `lone_sword` | fire_the_beacons / the_march_stands_apart | — | 7,7 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
 | E | `the_watch_ends` | The Watch Ends | `olive_branch` | the_march_stands_apart / the_march_with_parim | — | 9,7 | 70 | Avail: End. stab 0.10; remove `march_at_war` |
 
 ### Spirits
@@ -601,7 +601,7 @@ Eekedor is the commercial republic of the North Lands' east shore: one rich stat
 | E | `war_loans` | War Loans | `coin_chest` | ledgers_at_war | — | 5,7 | 70 | lean(5); `for_country Lerendor: political_power 50` if Lerendor exists |
 | E | `convoy_the_compact` | Convoy the Compact | `warship_sail` | ledgers_at_war | — | 7,7 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
 | E | `neutral_counting_houses` | Neutral Counting Houses | `banner_plain` | ledgers_at_war | — | 9,7 | 35 | Avail: `zin_leren_withdrawal`. spirit `neutral_houses` |
-| E | `coin_for_the_coalition` | Coin for the Coalition | `lone_sword` | war_loans / convoy_the_compact | — | 6,8 | 70 | Avail: `zin_eindil_returned`. `call zin_eindil_aid_host {manpower: 0, equipment: 500}`; regard(10) |
+| E | `coin_for_the_coalition` | Coin for the Coalition | `lone_sword` | war_loans / convoy_the_compact | — | 6,8 | 70 | Avail: `zin_einar_returned`. `call zin_einar_aid_host {manpower: 0, equipment: 500}`; regard(10) |
 | E | `the_ledgers_balance` | The Ledgers Balance | `olive_branch` | convoy_the_compact / neutral_counting_houses | — | 8,8 | 70 | Avail: End. pp 100; stab 0.10; remove `war_ledgers` |
 
 ### Spirits
@@ -683,7 +683,7 @@ Events to the Aenor realm holding Parim go through the Aenor mechanic's `zin_aen
 | `zin_north_ask_compact_seat`, `zin_north_ask_parim_shield`, `zin_shared_north_lands.1`, `zin_shared_north_lands.2` | [shared_north_lands.md](../shared/shared_north_lands.md) |
 | `zin_aenor_is_realm`, `zin_is_site_parim`, `zin_court_corruption` | [Aenor](../../04_mechanics/aenor_court_and_succession.md); key sites; shared contract |
 | `zin_afrit_add_footholds` | [Afrit](../../04_mechanics/afrit_hidden_council.md) |
-| `zin_eindil_add_regard`, `zin_eindil_join_coalition`, `zin_eindil_aid_host` | [Eindil's journey](../../04_mechanics/eindil_journey.md) |
+| `zin_einar_add_regard`, `zin_einar_join_coalition`, `zin_einar_aid_host` | [Einar's journey](../../04_mechanics/einar_journey.md) |
 | `zin_zol_rising`, `zin_zol_withdrawn` | [Zol's Mistake](../../04_mechanics/zols_mistake.md); shared contract |
 | `zin_region_north_lands` (country flag) | [economy](../../03_gameplay/02_economy.md) (`zin_region_<key>`, set on startup) |
 | `zin_trait_lawspeaker`, `zin_trait_caravan_broker`, `zin_trait_port_master`, `zin_trait_warden_of_the_passes`; `zin_trait_elected_speaker`, `zin_adv_*` | [characters](../../02_lore/02_characters.md); [ideologies and politics](../../00_foundation/02_ideologies_and_politics.md) |
@@ -718,8 +718,8 @@ The Free Crowns of the North is not the Leren Compact, so its members do not cou
 1. The compiler builds the five trees with these counts: Tolvael 36, Mina 32, R'en 36, Molot 33, Eekedor 33. Positions are unique, every focus sits below its prerequisites, exclusions are symmetric, days are multiples of 7, no tree has a `raw` block, and the HOI4 Agent Tools focus inspector and script validator pass.
 2. On 1 Thaw 4A 1748 no available focus in these trees declares war, makes a claim or a war goal; *The Free Crowns of the North* is unavailable before `zin_golden_king_dead` or 1 Thaw 4A 1751 (scenario check).
 3. Every lean change in these trees goes through `zin_leren_add_lean` (text scan of the compiled effects for direct `zin_leren_lean` writes finds none).
-4. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation (with the templated `production_speed_dockyard_factor`); every icon and picture is a catalog key; the secret scan finds no "Afrit" and no "Eindil" in these trees' text.
-5. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Mina is in Lerendor's faction by 1 Deepwinter 4A 1754; Tolvael and R'en are not; Molot takes *Play One Against the Other*; after `zin_zol_rising` every coastal tree's shore root becomes available within 1 day; after `zin_eindil_returned` at least two of the five crowns join the Heir's coalition.
+4. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation (with the templated `production_speed_dockyard_factor`); every icon and picture is a catalog key; the secret scan finds no "Afrit" and no "Einar" in these trees' text.
+5. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Mina is in Lerendor's faction by 1 Deepwinter 4A 1754; Tolvael and R'en are not; Molot takes *Play One Against the Other*; after `zin_zol_rising` every coastal tree's shore root becomes available within 1 day; after `zin_einar_returned` at least two of the five crowns join the Heir's coalition.
 6. Scenario test: Eekedor's *An Impartial Bench* at lean 60 leaves lean 30; Lerendor's `zin_leren.13` ruling chance falls from 65 % to about 57 %.
 7. None of the five countries loads the interim Long Peace tree.
 

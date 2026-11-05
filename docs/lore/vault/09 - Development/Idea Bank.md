@@ -37,13 +37,13 @@ The map-design capital **Furviatlon** might house a hierarchy of priests, New Go
 
 ## Possible rule for divinity
 
-A spirit that attracts worship is often mistaken for a god, but worship alone may never grant true godhood. This would make the difference between [[Volgan]] and the [[New Gods]] clear while still allowing one to surpass another in effective might. **Ascension rules remain undecided.**
+A spirit that attracts worship is often mistaken for a god, but worship alone may never grant true godhood. This would make the difference between [[Velkhar]] and the [[New Gods]] clear while still allowing one to surpass another in effective might. **Ascension rules remain undecided.**
 
 ## Possible ongoing story hooks
 
 - Different religions disagree on the nature of Zol's growing power and dependence on servants.
 - A god who serves Zol has reasons to conceal that allegiance.
-- Remnants of the cult of the unknown New God overpowered by Volgan survive in a forgotten region.
+- Remnants of the cult of the unknown New God overpowered by Velkhar survive in a forgotten region.
 - A Damned Spirit emerges from the deep underground and is worshipped as a New God.
 
 All these hooks are optional and should not be interpreted as events that already happened.
@@ -52,10 +52,10 @@ All these hooks are optional and should not be interpreted as events that alread
 
 - [[Second Age Proposed Timeline]] now reflects the **established 2,133-year length**. Only internal phase dates remain proposals; no lifespan of any being is calculated (see [[Canon Policy#Ages of beings]]).
 - [[The Second Age of Aoaz]] contains possible named events including the *Council of Empty Chairs*, *War of the Black Roads*, *Burning Gate of Nezer*, *War of the Hollow Crown*, and optional plague names.
-- Possible mechanisms for the [[The Return of Volgan|return from the Void]] include weakening the Dardan boundary and using magic Elzon drew from [[Zol]]. The mechanism is not established even though the return itself is.
+- Possible mechanisms for the [[The Return of Velkhar|return from the Void]] include weakening the Dardan boundary and using magic Elzon drew from [[Zol]]. The mechanism is not established even though the return itself is.
 - *Night of a Thousand Oaths* is a proposed explanation for [[Afrits Ascension|Afrit's ascension]].
 - *Pale Regency* is a suggested later name for [[Elzons Order|Elzon's Order]].
-- An escaped royal archivist could provide genealogical continuity into the Fourth Age, when [[Eindil]] appears as Aen's direct grandson.
+- An escaped royal archivist could provide genealogical continuity into the Fourth Age, when [[Einar]] appears as Aen's direct grandson.
 
 ## Third Age ideas now developed
 

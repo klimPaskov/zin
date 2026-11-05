@@ -245,7 +245,7 @@ zin_goldoroth_apply_sway = {
 		limit = {
 			check_variable = { zin_dark_gain > 0 }
 			OR = {
-				check_variable = { zin_volgan_pact = 2 }
+				check_variable = { zin_velkhar_pact = 2 }
 				has_country_flag = zin_dark_moot_member
 			}
 		}
@@ -262,7 +262,7 @@ zin_goldoroth_apply_sway = {
 	}
 	if = {
 		limit = {
-			check_variable = { zin_volgan_pact > 2.99 }
+			check_variable = { zin_velkhar_pact > 2.99 }
 			check_variable = { zin_goldoroth_sway > 20 }
 		}
 		set_variable = { zin_goldoroth_sway = 20 }
@@ -599,11 +599,11 @@ zin_goldoroth_kneel = {
 			add_ideas = zin_goldoroth_sworn_to_nafeher
 		}
 		set_temp_variable = { zin_arg_value = 5 }
-		zin_volgan_add_dominion_strength = yes
+		zin_velkhar_add_dominion_strength = yes
 		if = {
-			limit = { NOT = { has_global_flag = zin_volgan_marches } }
+			limit = { NOT = { has_global_flag = zin_velkhar_marches } }
 			set_temp_variable = { zin_arg_value = -15 }
-			zin_volgan_add_veil = yes
+			zin_velkhar_add_veil = yes
 		}
 		set_temp_variable = { zin_arg_value = 3 }
 		zin_world_add_gathering_dark = yes
@@ -611,17 +611,17 @@ zin_goldoroth_kneel = {
 	}
 }
 
-zin_dark_add_volgan_pact = {
+zin_dark_add_velkhar_pact = {
 	var:zin_arg_target = {
-		set_temp_variable = { zin_dark_pact_was = zin_volgan_pact }
-		add_to_variable = { zin_volgan_pact = zin_arg_value }
-		clamp_variable = { var = zin_volgan_pact min = 0 max = 3 }
+		set_temp_variable = { zin_dark_pact_was = zin_velkhar_pact }
+		add_to_variable = { zin_velkhar_pact = zin_arg_value }
+		clamp_variable = { var = zin_velkhar_pact min = 0 max = 3 }
 		if = {
 			limit = {
-				check_variable = { zin_volgan_pact > 2.99 }
+				check_variable = { zin_velkhar_pact > 2.99 }
 				check_variable = { zin_dark_pact_was < 2.99 }
 			}
-			set_variable = { zin_volgan_pact = 2 }
+			set_variable = { zin_velkhar_pact = 2 }
 		}
 	}
 }
@@ -658,7 +658,7 @@ zin_goldoroth_wargoal_defiant = {
 				}
 				OR = {
 					has_global_flag = zin_war_of_last_crowns
-					has_global_flag = zin_volgan_marches
+					has_global_flag = zin_velkhar_marches
 					GOL = { has_dynamic_modifier = { modifier = zin_cb_hold_defiance scope = PREV } }
 				}
 			}
@@ -673,7 +673,7 @@ zin_goldoroth_wargoal_sworn = {
 			limit = {
 				zin_dark_is_dark = yes
 				NOT = { original_tag = GOL }
-				check_variable = { zin_volgan_pact > 2.99 }
+				check_variable = { zin_velkhar_pact > 2.99 }
 				NOT = { has_war_with = GOL }
 				OR = {
 					is_neighbor_of = GOL
@@ -726,7 +726,7 @@ zin_goldoroth_rally_free_dark = {
 			zin_dark_is_dark = yes
 			NOT = { original_tag = GOL }
 			check_variable = { zin_goldoroth_sway > 39.99 }
-			check_variable = { zin_volgan_pact < 1.01 }
+			check_variable = { zin_velkhar_pact < 1.01 }
 		}
 		give_military_access = GOL
 		add_opinion_modifier = { target = GOL modifier = zin_dark_gifts }
@@ -1215,7 +1215,7 @@ zin_dark_on_body_destroyed = {
 				OR = {
 					has_country_flag = zin_dark_was_sworn
 					is_subject_of = PUV
-					check_variable = { zin_volgan_pact > 2.99 }
+					check_variable = { zin_velkhar_pact > 2.99 }
 				}
 			}
 			country_event = { id = zin_dark.82 }
@@ -1330,9 +1330,9 @@ zin_dark_pulse = {
 		# remembered for zin_dark.82: who was sworn to the south before its fall
 		if = {
 			limit = {
-				NOT = { has_global_flag = zin_volgan_body_destroyed }
+				NOT = { has_global_flag = zin_velkhar_body_destroyed }
 				OR = {
-					check_variable = { zin_volgan_pact > 2.99 }
+					check_variable = { zin_velkhar_pact > 2.99 }
 					is_subject_of = PUV
 				}
 			}
@@ -1472,13 +1472,13 @@ zin_dark_pulse = {
 			clr_global_flag = zin_dark_free_moot
 		}
 	}
-	# Volgan's envoys, the dead on the shore, the fall of the south
+	# Velkhar's envoys, the dead on the shore, the fall of the south
 	GOL = {
 		if = {
 			limit = {
 				OR = {
-					check_variable = { zin_volgan_pact > 0.99 }
-					PUV = { has_completed_focus = zin_volgan_goldoroth_question }
+					check_variable = { zin_velkhar_pact > 0.99 }
+					PUV = { has_completed_focus = zin_velkhar_goldoroth_question }
 				}
 			}
 			set_country_flag = zin_goldoroth_envoy_heard
@@ -1489,7 +1489,7 @@ zin_dark_pulse = {
 		zin_dark_on_zol_rising = yes
 	}
 	if = {
-		limit = { has_global_flag = zin_volgan_body_destroyed }
+		limit = { has_global_flag = zin_velkhar_body_destroyed }
 		zin_dark_on_body_destroyed = yes
 	}
 	zin_dark_refresh_panel_rows = yes

@@ -35,7 +35,7 @@ export const IDEA_DIR = 'gfx/interface/ideas/zin/picture';
 export const IDEA_W = 64, IDEA_H = 64, INSET = 2, PER_SHEET = 12, COLS = 4;
 export const GFX_FILE = 'interface/zin_idea_art.gfx';
 // Major realms first (the same order as the focus lane), then the other families, the regional trees and the shared trees.
-export const MAJOR_ORDER = ['aenor', 'lerendor', 'magical_forest', 'worshipdom', 'mirolon', 'goldoroth', 'gala', 'gunwaith', 'noris', 'coldor', 'volgan', 'stabilo', 'zol'];
+export const MAJOR_ORDER = ['aenor', 'lerendor', 'magical_forest', 'worshipdom', 'mirolon', 'goldoroth', 'gala', 'gunwaith', 'noris', 'coldor', 'velkhar', 'stabilo', 'zol'];
 
 // ------------------------------------------------------------------------------------------------ keys
 export const ideaKey = id => id.replace(/^zin_/, '');

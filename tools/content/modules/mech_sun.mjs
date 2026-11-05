@@ -29,7 +29,7 @@ export const SUN_DEPENDENCIES = {
   factionTemplates: ['zin_faction_noon_league'],
   events: ['zin_sun.40', 'zin_sun.42'],
   globalFlags: ['zin_golden_king_dead', 'zin_afrit_regicide_ready', 'zin_war_of_last_crowns', 'zin_zol_rising', 'zin_aurevan_crowned'],
-  variables: ['zin_mistake_power', 'zin_dominion_strength', 'zin_west_resolve', 'zin_council_influence', 'zin_gathering_dark', 'zin_eindil_host'],
+  variables: ['zin_mistake_power', 'zin_dominion_strength', 'zin_west_resolve', 'zin_council_influence', 'zin_gathering_dark', 'zin_einar_host'],
   countryFlags: ['zin_gala_audiences', 'zin_gala_mirror_open', 'zin_gala_true_traces', 'zin_gala_cautious_seers', 'zin_gala_share_sight', 'zin_gala_kings_warning', 'zin_gala_mediator', 'zin_gala_courtyard_guarded', 'zin_gala_ready_to_ride', 'zin_refusal_lifted', 'zin_story_war', 'zin_east_rift_talk', 'zin_people_elves', 'zin_people_sun_elves', 'zin_region_islands_of_the_south'],
   ideas: ['zin_gala_still_water_spirit', 'zin_gala_gala_endures_spirit'],
 };
@@ -38,7 +38,7 @@ export async function buildMechSun(staged, ctx) {
   const data = ctx.data ?? await loadSunData();
   const N = data.numbers, T = new Texts(data.text);
   const R = data.roster;
-  const names = [R.gala, R.lands_of_light, R.elvana, R.igara, R.magical_forest, R.aenor, R.zol, R.volgan, R.worshipdom, ...R.heeders];
+  const names = [R.gala, R.lands_of_light, R.elvana, R.igara, R.magical_forest, R.aenor, R.zol, R.velkhar, R.worshipdom, ...R.heeders];
   const found = resolveCountries(ctx.countries, names);
   const sunCountries = ctx.countries.filter(c => c.scan === R.scan);
   if (sunCountries.length !== R.expectedCountries) throw new Error(`The roster has ${sunCountries.length} ${R.scan} countries, the data expects ${R.expectedCountries}`);
@@ -46,7 +46,7 @@ export async function buildMechSun(staged, ctx) {
   const realms = sunCountries.filter(c => people(c) === 'sun_elves');
   if (realms.length !== R.expectedSunhotRealms) throw new Error(`The roster has ${realms.length} Sunhot realms, the data expects ${R.expectedSunhotRealms}`);
   const tag = n => found.get(n).tag;
-  const GALA = tag(R.gala), LOL = tag(R.lands_of_light), AENOR = tag(R.aenor), ZOL = tag(R.zol), VOLGAN = tag(R.volgan), FOREST = tag(R.magical_forest);
+  const GALA = tag(R.gala), LOL = tag(R.lands_of_light), AENOR = tag(R.aenor), ZOL = tag(R.zol), VELKHAR = tag(R.velkhar), FOREST = tag(R.magical_forest);
   const ELVANA = tag(R.elvana), IGARA = tag(R.igara), WORSHIPDOM = tag(R.worshipdom);
   for (const [n, t] of [[R.gala, GALA], [R.lands_of_light, LOL], [R.elvana, ELVANA], [R.igara, IGARA]]) if (!sunCountries.some(c => c.tag === t)) throw new Error(`${n} is not a ${R.scan} country of the roster`);
   if (!found.get(R.gala).capitalState) throw new Error(`${R.gala} has no capital state in the roster`);
@@ -76,7 +76,7 @@ export async function buildMechSun(staged, ctx) {
   // Counsel grows while Lorien leads; after his death only once the court endures (section 3).
   T_('zin_sun_counsel_grows', `OR = {\n  zin_sun_lorien_leads = yes\n  ${GALA} = { has_idea = zin_gala_gala_endures_spirit }\n}`);
   T_('zin_sun_sight_true_north', `${ZOL} = { check_variable = { zin_mistake_power > ${num(N.sight_north - 0.01)} } }`);
-  T_('zin_sun_sight_true_south', `${VOLGAN} = { check_variable = { zin_dominion_strength > ${num(N.sight_south - 0.01)} } }`);
+  T_('zin_sun_sight_true_south', `${VELKHAR} = { check_variable = { zin_dominion_strength > ${num(N.sight_south - 0.01)} } }`);
   T_('zin_sun_sight_true_seas', `check_variable = { global.zin_west_resolve > ${num(N.sight_seas - 0.01)} }`);
   T_('zin_sun_sight_true_east', 'OR = {\n  has_global_flag = zin_war_of_last_crowns\n  any_country = { has_country_flag = zin_east_rift_talk }\n}');
   T_('zin_sun_sight_true_centre', `NOT = { has_global_flag = zin_golden_king_dead }\nOR = {\n  has_global_flag = zin_afrit_regicide_ready\n  ${AENOR} = { check_variable = { zin_council_influence > ${num(N.sight_centre - 0.01)} } }\n}`);
@@ -211,10 +211,10 @@ if = {
   limit = { NOT = { has_war_with = ${ZOL} } }
   if = {
     limit = {
-      has_variable = global.zin_eindil_host
-      var:global.zin_eindil_host = { has_war_with = ${ZOL} }
+      has_variable = global.zin_einar_host
+      var:global.zin_einar_host = { has_war_with = ${ZOL} }
     }
-    var:global.zin_eindil_host = {
+    var:global.zin_einar_host = {
       ${GALA} = { add_to_war = { targeted_alliance = PREV enemy = ${ZOL} hostility_reason = asked_to_join } }
     }
   }
@@ -698,6 +698,6 @@ on_actions = {
     files: outFiles, text: entries, definitions: defs, dependencies: SUN_DEPENDENCIES,
     externalEvents: SUN_DEPENDENCIES.events,
     counts: { effects: defs.effects.length, triggers: defs.triggers.length, events: defs.events.length, decisions: defs.decisions.length, categories: defs.categories.length, ideas: defs.ideas.length, opinions: defs.opinions.length, textKeys: Object.keys(entries).length },
-    tags: { gala: GALA, landsOfLight: LOL, aenor: AENOR, zol: ZOL, volgan: VOLGAN, sunhotRealms: realms.length },
+    tags: { gala: GALA, landsOfLight: LOL, aenor: AENOR, zol: ZOL, velkhar: VELKHAR, sunhotRealms: realms.length },
   };
 }

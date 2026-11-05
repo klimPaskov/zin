@@ -29,7 +29,7 @@
   },
   "scripted_triggers": {
     "zin_tritons_is_island_realm": {"conditions":[{"flag":"zin_region_tritons_islands"}]},
-    "zin_tritons_ship_has_sailed": {"conditions":[{"raw":"check_variable = { global.zin_eindil_stage > 5 }"}]},
+    "zin_tritons_ship_has_sailed": {"conditions":[{"raw":"check_variable = { global.zin_einar_stage > 5 }"}]},
     "zin_tritons_charter_exists": {"conditions":[{"global_flag":"zin_tritons_charter_founded"},{"raw":"any_country = {\n\thas_country_flag = zin_tritons_charter_leader\n\tis_faction_leader = yes\n}"}]},
     "zin_tritons_from_is_haven": {"conditions":[{"raw":"FROM = { has_country_flag = zin_tritons_corsair_haven }"}]},
     "zin_tritons_banks_pressed": {"conditions":[{"raw":"any_country = {\n\tzin_tritons_is_nondondor = yes\n\thas_completed_focus = zin_regional_nondondor_the_banks_by_right\n}"}]},
@@ -539,7 +539,7 @@
       "days": 35,
       "ai": {"base":10,"modifiers":[{"factor":0,"if":[{"check":"zin_rules_is_historical"}]}]},
       "filters": ["stability"],
-      "effects": [{"flag":"zin_eindil_safe_harbour"},{"stability":0.02}]
+      "effects": [{"flag":"zin_einar_safe_harbour"},{"stability":0.02}]
     },
     {
       "key": "the_southern_ship",
@@ -553,7 +553,7 @@
       "allow_branch": [{"check":"zin_tritons_ship_has_sailed"}],
       "available": [{"check":"zin_tritons_ship_has_sailed"}],
       "ai": {"base":20},
-      "effects": [{"call":"zin_eindil_add_renown","args":{"value":1}},{"call":"zin_eindil_add_regard","args":{"value":5}},{"tooltip":"Sailors speak of a fast ship from the south, with elves among its crew."}]
+      "effects": [{"call":"zin_einar_add_renown","args":{"value":1}},{"call":"zin_einar_add_regard","args":{"value":5}},{"tooltip":"Sailors speak of a fast ship from the south, with elves among its crew."}]
     },
     {
       "key": "the_great_war_at_sea",
@@ -618,9 +618,9 @@
       "y": 8,
       "days": 35,
       "prerequisite": [["the_great_war_at_sea"]],
-      "available": [{"global_flag":"zin_eindil_returned"},{"check":"zin_eindil_friend"}],
+      "available": [{"global_flag":"zin_einar_returned"},{"check":"zin_einar_friend"}],
       "ai": {"base":100},
-      "effects": [{"call":"zin_eindil_join_coalition"}]
+      "effects": [{"call":"zin_einar_join_coalition"}]
     },
     {
       "key": "boats_for_the_evacuation",

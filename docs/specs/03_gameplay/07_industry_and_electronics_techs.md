@@ -17,7 +17,7 @@ It designs 82 researchable technologies in the two civilian folders (54 before o
 | The Second Age made real progress in warfare and military technology, disease treatment and cures, and farming and famine prevention. These came from engineers, farmers, healers and soldiers, not from a god. | *Second Age Progress and Recovery* |
 | The Fourth Age had more than a thousand years of peace, prosperity, education, science, medicine and strong institutions. | *Fourth Age Canon Register* |
 | Cities grew around the Great Lake, ports expanded, and Aenor traded with the North Lands, West Lands, the islands, the Magical Lands and the eastern states. | *The Fourth Age of Aoaz* (prologue) |
-| Dragons come from Dragon Mountain; the Ember Lands are hot and storm-girt; the Great Wall of Aenor divides the Middle Lands from the Magical Lands. | *Peoples of Aoaz*, *Volgan's Ember Lands* |
+| Dragons come from Dragon Mountain; the Ember Lands are hot and storm-girt; the Great Wall of Aenor divides the Middle Lands from the Magical Lands. | *Peoples of Aoaz*, *Velkhar's Ember Lands* |
 | Magic in Aoaz is constrained. Ordinary craft magic is not potent magic. | *Magic and Sustenance in Aoaz*, [04_magic_and_world_systems.md](04_magic_and_world_systems.md) rule 1 |
 
 ### Proposed elsewhere in the vault (used, still proposals)
@@ -122,7 +122,7 @@ Every other vanilla category (`nuclear`, `rocketry`, `radar_tech`, `electronics`
 #### 3.1 Years, costs and the bands
 
 - **Span (owner decision K51, 25 October 2026).** The tree reaches from the Third Age to the end of the sandbox. Engine years are numbers, so the rows of the old age use small ordering values: **1 to 49** is the row *The Third Age*, **50 to 99** the row *The Late Third Age*. They are not dates, no text states them, and no caption or description gives an age of an old age a number (K13; the test "K51 span" enforces it). From **100** on a year is a Fourth Age year: **100 to 1499** is the row *The Early Fourth Age* (the long peace: scriptoria, the stone forts, the merchant cogs, the caravan roads, the island charts), and from 1500 the rows carry Fourth Age years. The last row, 4A 1785 to 1800, ends with the sandbox (decision V3). The validator accepts years 1 to 1800 (`YEAR_MIN`, `YEAR_MAX`, `FOURTH_AGE_FROM` in `technologies.mjs`).
-- **Starting knowledge and the eras.** A technology at or before 1745 is starting knowledge for the realms whose package covers it (§3.3); most Third Age rows are therefore what a people kept through the dark age: the elves' arms and songs, the men's hedge-fighting, hidden refuges and crop rotation, the kin's old crafts, Volgan's grave rites, the dwarf holds' hall-delving. 1746 to 1760 is the campaign window, 1761 to 1775 the sandbox, 1776 to 1800 the late sandbox.
+- **Starting knowledge and the eras.** A technology at or before 1745 is starting knowledge for the realms whose package covers it (§3.3); most Third Age rows are therefore what a people kept through the dark age: the elves' arms and songs, the men's hedge-fighting, hidden refuges and crop rotation, the kin's old crafts, Velkhar's grave rites, the dwarf holds' hall-delving. 1746 to 1760 is the campaign window, 1761 to 1775 the sandbox, 1776 to 1800 the late sandbox.
 - **Lost knowledge.** A row marked `lost` is Third Age knowledge that no realm starts with: the Refuge Granaries, the Couriers' Ciphers, the Old Horse-Lines, the Old Wall-Craft, the Rites of Unbinding, the Healers' Case-Rolls, the Anchor-Stones and the Old Sea-Roads. Its tile shows from the start (where its people may see it), and its `needs` name the Fourth Age learning that recovers it (Libraries, Universities, Arch and Vault, Deeper Rites), so a realm rediscovers it once its scholars can read what survives. Lost rows are never in a start package, never exclusive and always in a Third Age row (validation).
 - **Elder knowledge (owner decision K64).** A row with `recovered: { flag, tip }` is a craft of a fallen realm, older than the tree's oldest row, recovered only by a discovery of the deep past ([deep_past.md](../04_mechanics/deep_past.md) section 5). Its tile sits in the band of the campaign years in which it can first be recovered (the tile's year is the year of its recovery, not of its making), its `allow` is a tooltip over `has_country_flag = <flag>` (`<key>_recovered_tt` holds the tip), its description says whose craft it was without the fallen realm's own name, and it is never lost, locked, exclusive or in a start package (validation). Six rows: Cord-Reckoning, Dike-Craft of the Low Country, The Stair-Builders' Measure, The Kalioth Forge, Deep-Road Shoring and Sunfields Hull-Craft.
 - **Research cost** is a multiplier of `NDefines.NTechnology.BASE_TECH_COST` (165, [05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md)). Rule: **1.5** for 1745 and earlier (the Third Age rows included), **2.0** for 1746 to 1760, **2.5** for 1761 to 1775, **3.0** from 1776 (`costRule.late`, `lateFrom`), and **2.0** for lost knowledge (`costRule.lost`: no ahead-of-time penalty can apply to a Third Age row, so the price of recovery is the cost itself). Exceptions are written in the `cost` column: the scriptorium root 1.0, seals 1.0, codes 1.5, beacon craft 1.25 and Mirror Signals 1.5 (the vanilla ratios).
@@ -137,7 +137,7 @@ Every other vanilla category (`nuclear`, `rocketry`, `radar_tech`, `electronics`
 - **Reachability.** No technology may need, through its dependencies and AND parents, both sides of an exclusive pair (validation: `mandatory()` in `technologies.mjs`); an OR join needs only one side.
 - **XOR.** `XOR` is written on both sides, and the two sit side by side in one row, two slots apart, where the engine draws its exclusion marker between them. Eleven pairs: Great Halls and Village Forges, Pattern Books and Masters' Benches (this spec), and nine in warfare's folders (Harness of Proof and Half-Harness, Pike Squares and Sword-and-Buckler Men, Blackened Iron and Goblin Swarms, the Couched Lance and Light Horse, Engine Crews and Field Engine Trains, the Old Songs and the Songs of the Hunt, Winter Quarters and Water Caravans, Fireships and Bronze Rams, Sky Lances and Far-Flying Eyries). Each side gives different bonuses and carries an AI weight that reads the realm (its people, its region, its wars or what it already knows). **An exclusive technology is never starting knowledge** (§3.3), so every realm makes the choice itself.
 - **Grant-only.** A technology with `grantOnly` has `allow = { always = no }`, no folder and no position. Only the seven gate technologies are grant-only in this spec, and the script grants none of them.
-- **People-restricted.** `who` becomes `allow_branch`: the tile and its descendants are hidden from everyone else. Peoples are tested with `has_country_flag = zin_people_<key>`; named countries are resolved from the roster at build time (Volgan and Zol are never matched by people, because both are `the_dead`).
+- **People-restricted.** `who` becomes `allow_branch`: the tile and its descendants are hidden from everyone else. Peoples are tested with `has_country_flag = zin_people_<key>`; named countries are resolved from the roster at build time (Velkhar and Zol are never matched by people, because both are `the_dead`).
 
 #### 3.3 Start knowledge
 
@@ -152,7 +152,7 @@ The politics step writes `set_technology` from the package export. The caps belo
 | Elves, Sunhot | Year ≤ 1700; Scholarship, Essence-Craft, Beacon Craft and their own craft to 1745 |
 | Orcs | Year ≤ 1650 in Masonry, Mining and Guild Methods; Scriptoria only; Forge-Pits |
 | Kin (trolls, giants, ents, yeti) | Year ≤ 1600 (Dressed Stone, Scriptoria); giants also Quarry-Songs |
-| Dominion (Volgan) | Year ≤ 1730 in every line; Vent-Forges; Wellspring Tapping and Ley-Stone Channels |
+| Dominion (Velkhar) | Year ≤ 1730 in every line; Vent-Forges; Wellspring Tapping and Ley-Stone Channels |
 | Nether (Demon, Dolon, Nezer) | Year ≤ 1650 in Masonry, Mining; Vent-Forges for demons |
 | Mistake (Zol) | None |
 
@@ -285,7 +285,7 @@ Keys are shown without `zin_tech_`. `x, y` is the absolute slot in the folder (�
 | `leaf_craft` | Leaf-Craft | Peoples' Crafts | 16, 0 | 20 | 1.5 | - | - | - | local_resources_aluminium_factor 0.2; production_speed_buildings_factor 0.05 | - | elves, sun_elves | - |
 | `forge_pits` | Forge-Pits | Peoples' Crafts | 16, 2 | 60 | 1.5 | - | - | - | production_speed_arms_factory_factor 0.1; local_resources_steel_factor 0.1 | - | orcs, trolls | - |
 | `quarry_songs` | Quarry-Songs | Peoples' Crafts | 18, 0 | 25 | 1.5 | - | - | - | local_resources_tungsten_factor 0.25 | - | giants | - |
-| `vent_forges` | Vent-Forges | Peoples' Crafts | 18, 2 | 80 | 1.5 | - | - | - | local_resources_oil_factor 0.2; production_speed_arms_factory_factor 0.1 | - | Volgan, demons | - |
+| `vent_forges` | Vent-Forges | Peoples' Crafts | 18, 2 | 80 | 1.5 | - | - | - | local_resources_oil_factor 0.2; production_speed_arms_factory_factor 0.1 | - | Velkhar, demons | - |
 | `hall_delving` | Hall-Delving | Peoples' Crafts | 20, 0 | 25 | 1.5 | - | - | - | production_speed_buildings_factor 0.1; local_resources_steel_factor 0.1 | - | dwarf holds | - |
 | `deep_forges` | Deep Forges | Peoples' Crafts | 20, 2 | 70 | 1.5 | hall_delving | - | - | production_speed_arms_factory_factor 0.1; local_resources_chromium_factor 0.1 | - | all | - |
 | `hold_engineers` | Hold Engineers | Peoples' Crafts | 20, 14 | 1752 | 2 | deep_forges | - | - | - | - | all | - |
@@ -503,7 +503,7 @@ The file is `{ "schema": 1, "bands": [...], "costRule": {...}, "folders": [...],
 - **Peace first.** Seals, Codes and Beacon Craft stay at weight 2 and 1 until `zin_gathering_dark` reaches 25 or the realm is at war, so a peaceful AI builds libraries and mills before it builds watch fires.
 - **Slots.** The AI researches the Great Library when it is the cheapest unlocked Scholarship tile (base 50); it is never forced.
 - **Zol and Yeldenne** do not research here.
-- **Probability audit.** The hoi4 probability tool compares the weights above before and after implementation for four named scenarios: a Concord dominion at peace, Aenor at peace, Lerendor with a navy, Volgan at start. Expected: libraries and masonry outrank Beacon Craft in all four; Shipwrights outrank Mining for Lerendor; Essence-Craft outranks Mining for Volgan.
+- **Probability audit.** The hoi4 probability tool compares the weights above before and after implementation for four named scenarios: a Concord dominion at peace, Aenor at peace, Lerendor with a navy, Velkhar at start. Expected: libraries and masonry outrank Beacon Craft in all four; Shipwrights outrank Mining for Lerendor; Essence-Craft outranks Mining for Velkhar.
 
 ## Acceptance
 

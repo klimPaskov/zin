@@ -160,7 +160,7 @@ test('The localisation: UTF-8 with BOM, an entry for every idea, no secret, no b
   for (const k of model.cultureKeys) for (const key of [`zin_culture_${k}`, `zin_culture_${k}_desc`, `zin_culture2_${k}`, `zin_culture2_${k}_desc`, `zin_cname_${k}`, `zin_ctext_${k}`]) assert(entries[key] && yml.includes(` ${key}:0 "`), key);
   for (const k of model.faithKeys) assert(entries[`zin_fname_${k}`], k);
   for (const [k, f] of Object.entries(model.game.faiths)) if (f.spirit_desc) assert(entries[`zin_faith_${k}`] && entries[`zin_faith_${k}_desc`], k);
-  assert.doesNotMatch(yml, /Afrit|Eindil|Einendil|Hidden Council|birth roll|hearth-name/i, 'no secret before the reveals');
+  assert.doesNotMatch(yml, /Afrit|Einar|Einendil|Hidden Council|birth roll|hearth-name/i, 'no secret before the reveals');
   assert.doesNotMatch(yml, /\[(?:E|P|O|W|secret)[ ,\]]/, 'no bible label');
   assert.equal(C.faithName(model, 'deliverer'), 'The Faith of the Deliverer');
   assert.doesNotMatch(entries.zin_faith_deliverer_desc + entries.zin_ftext_deliverer + entries.zin_ctext_zilin_pilgrims, /rolls|Council|secret/i, 'the public Deliverer text keeps the secret');
@@ -399,7 +399,7 @@ test('Negative: a culture nobody keeps, a language that does not exist, a faith 
 test('Negative: text that leaks the secret, uses a banned word, breaks Windows-1252 or carries a bible label', async () => {
   const leak = await check(mutated(m => { m.game.faiths.deliverer.text = 'Afrit is the Deliverer.'; }));
   assert(leak.errors.some(e => e.code === 'secret' && /Afrit/.test(e.detail)));
-  assert((await check(mutated(m => { m.game.cultures.gala_court.text = 'Eindil is not here.'; }))).errors.some(e => e.code === 'secret'));
+  assert((await check(mutated(m => { m.game.cultures.gala_court.text = 'Einar is not here.'; }))).errors.some(e => e.code === 'secret'));
   assert((await check(mutated(m => { m.game.faiths.deliverer.spirit_desc = 'The Hidden Council keeps the faith.'; }))).errors.some(e => e.code === 'secret'));
   assert((await check(mutated(m => { m.game.faiths.deliverer.spirit_desc = 'Confessors write the birth rolls.'; }))).errors.some(e => e.code === 'secret'));
   const word = await check(mutated(m => { m.game.cultures.dondor_brutes.spirit_desc = 'The factory pays the blood-price.'; }));

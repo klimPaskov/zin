@@ -8,7 +8,7 @@ Conventions:
 - Card text is transcribed line by line as written, keeping the owner's spelling. The owner's cursive `s` often looks like `r` or `v`; where the intended letter is clear from Estonian it is transcribed as `s`, and the shape is noted only when the reading is in doubt.
 - `[?word?]` marks an uncertain reading, `[illegible]` an unreadable part.
 - The main setting was called Erdae (written **Arda** on the cards) and is now named **Aoaz**. English prose here says Aoaz; transcriptions and literal translations keep the original word with a note.
-- **Vez'nan** (any spelling) is an old name of **Volgan** and is translated "Volgan (written Vez'nan)".
+- The card's name for **Velkhar** is transcribed as **[Velkhar]**.
 - **Edvoid** keeps its written form with the note "(name to be replaced, owner question Q-10)".
 - Canon-check labels: `consistent`, `new (no conflict)`, `conflict: ...`, `needs owner`. Card years and life spans are known to be unreliable; each is compared with the Ages chronology (`docs/lore/vault/07 - History/Ages of Aoaz.md`: First Age 1,675 years, Second Age 2,133, Third Age at least 1,200 (1,260 proposed), Fourth Age over 1,000 (1,760 proposed), so roughly 6,800 years of reckoned history, with men living "thousands of years" before Aen).
 - Owner question ids refer to `docs/zin-handoff/OWNER-QUESTIONS.md`. Map-label checks use `docs/name_table.md` (transcription of the drawn map). Vault paths use the file names current on 24 October 2026 (the vault files were renamed from "Erdae" to "Aoaz" that day).
@@ -71,7 +71,7 @@ Lower-right illustration: a Vinocorne's thorny green arm and flower head strikin
 
 ```
 VINOCORNE
-Vinocorne on taim, kes liigub. Nad elavad Rush Forestis.
+Vinocorne on taim, kes liigub. Nad elavad Aenor Forestis.
 Nende eluiga on 1000-3000 aastat. Vinocornerid on väga
 raske märgata metsas, kuna nad on väga lille moodi. Nende veri on
 väga mürgine ja kui see puudutab nahka, nahk läheb mädanema.
@@ -83,12 +83,12 @@ nende teravad [?okkad?].
 [size bars] 4m | 1,8m
 ```
 
-Reading notes: "Rush" could also be read "Kush"; "Rush" is preferred because Rush is the owner's earlier name for the Middle Lands. "lasevad" is written with an unclear middle (it looks like "lavvad"). "okkad" looks like "okrad". "kes", "raske", "metsas", "nendest" use the cursive `s` that resembles `r`.
+Reading notes: the word could also be read "Kush"; the canon name is shown in brackets, [Aenor], as the transcription convention requires. "lasevad" is written with an unclear middle (it looks like "lavvad"). "okkad" looks like "okrad". "kes", "raske", "metsas", "nendest" use the cursive `s` that resembles `r`.
 
 **Translation**:
 
 > VINOCORNE
-> The Vinocorne is a plant that moves. They live in Rush Forest.
+> The Vinocorne is a plant that moves. They live in Aenor Forest.
 > Their lifespan is 1000-3000 years. Vinocornes are very
 > hard to notice in the forest, because they look very much like flowers. Their blood is
 > very poisonous, and if it touches skin, the skin starts to rot.
@@ -102,7 +102,7 @@ Reading notes: "Rush" could also be read "Kush"; "Rush" is preferred because Rus
 **Claims**:
 
 - A Vinocorne is a moving (walking) plant.
-- Habitat: Rush Forest.
+- Habitat: Aenor Forest.
 - Lifespan 1,000 to 3,000 years.
 - Camouflaged: hard to spot in forest because they look like flowers.
 - Blood is highly poisonous; on skin it causes the skin to rot.
@@ -114,7 +114,7 @@ Reading notes: "Rush" could also be read "Kush"; "Rush" is preferred because Rus
 **Canon check**:
 
 - Moving plant creature: `new (no conflict)`. The vault lists Ents of Kilinti Forest as a separate tree people (`04 - Peoples/Peoples of Aoaz.md`); Vinocornes are not mentioned.
-- Rush Forest: `consistent` with the owner's drawn map, which labels a "Rush Forest" (northern aqua forest of the Rush Land sheet, the Middle Lands; `docs/name_table.md`, confirmed reading). The vault itself does not name it. "Rush" is a superseded name (Rush Land = Middle Lands, Rush = earlier name of the kingdom of Aenor; `09 - Development/Names and Retcons.md`), so whether the forest keeps the name "Rush Forest" is `needs owner` (naming only, not location).
+- Aenor Forest: `consistent` with the owner's drawn map, which labels a "Aenor Forest" (northern aqua forest of the Middle Lands sheet; `docs/name_table.md`, confirmed reading). The vault itself does not name it. The kingdom's earlier borrowed name is retired (K78; `09 - Development/Names and Retcons.md`), so whether the forest keeps the name "Aenor Forest" is `needs owner` (naming only, not location).
 - Lifespan 1,000 to 3,000 years: `new (no conflict)`; it fits inside the roughly 6,800 reckoned years of the Ages chronology.
 - Camouflage, poisonous blood, woody stems, poison-shooting blossoms, height, thorns: `new (no conflict)`.
 
@@ -444,7 +444,7 @@ Reading notes: "Belegaeri..." is cut at the right edge (probably "Belegaeris", i
 
 **Canon check**:
 
-- Sea monster: `new (no conflict)`. The map has "The Sea of Monsters" west of the Rush Land sheet and "Londolo - The Great Sea of the Leviathan" (`docs/name_table.md`), which fit sea monsters but are not linked by the card.
+- Sea monster: `new (no conflict)`. The map has "The Sea of Monsters" west of the Middle Lands sheet and "Londolo - The Great Sea of the Leviathan" (`docs/name_table.md`), which fit sea monsters but are not linked by the card.
 - "Belegaer": `needs owner`. It is not in the vault or the map labels, and it is a Tolkien name (the Great Sea west of Middle-earth); under the project rule against copying other works it should be replaced or confirmed by the owner, like "The Shire" (Q-06).
 - "Trenin/Irenin Sea": `needs owner`; not in the vault or the map labels; the reading is uncertain.
 - Colours, length, armoured scales, speed: `new (no conflict)`. The speed of 350 km/h is extreme but not contradicted by canon.
@@ -497,7 +497,7 @@ Reading notes: "Ta väga tugev" lacks the verb "on" (sic). "öösel" and "külas
 **Canon check**:
 
 - King of the trolls: `needs owner`. The vault lists trolls as a people and stresses that monster peoples are regional, diverse and not one obedient species-wide faction (`04 - Peoples/Peoples of Aoaz.md`, `06 - Politics/Kingdoms Factions and Conflicts.md`); a single king of all trolls conflicts with that unless he rules only one troll realm. The Troll Forest of the Dark Lands is an established separate polity that belongs to nobody (`07 - History/The Campaign of 4A 1748.md`).
-- "Holos/Holo": `needs owner`. Not in the vault; the nearest map label is "Holod" on the Rush Islands (Aenor Isle, `docs/name_table.md`), which would put a troll king inside the Middle Lands' island; the identity is uncertain.
+- "Holos/Holo": `needs owner`. Not in the vault; the nearest map label is "Holod" on the Aenor Isle (Aenor Isle, `docs/name_table.md`), which would put a troll king inside the Middle Lands' island; the identity is uncertain.
 - Great cave with many trolls who serve him: `new (no conflict)`.
 - Turning slowly to stone in sunlight, nocturnal: `new (no conflict)` within the vault; note that troll petrification in sunlight is a well-known motif of Tolkien and Norse folklore, so its distinctive treatment is worth the owner's attention.
 - Night raids on castles and villages: `new (no conflict)`.
@@ -752,7 +752,7 @@ Reading notes: "Dark Landis" is the English name "Dark Land(s)" with the Estonia
 
 **Canon check**:
 
-- Common, widespread monsters: `consistent`; orcs appear across the vault's history in the Dark Lands, Middle Lands and Volgan's armies.
+- Common, widespread monsters: `consistent`; orcs appear across the vault's history in the Dark Lands, Middle Lands and Velkhar's armies.
 - Most numerous in the Dark Lands: `consistent`; the Dark Lands hold orc warbands and the orc kingdom of Goldoroth (`07 - History/Fourth Age Chronology.md` c. 4A 1450, `07 - History/The Campaign of 4A 1748.md`).
 - Height 1.6 to 2.1 m, lifespan 40 to 65 years: `new (no conflict)`; the lifespan fits the chronology.
 - Many kinds: `consistent` with the vault's "regional orcs ... no two alike" (`Sources/ZIN Lore Compendium - original snapshot.md`).
@@ -968,13 +968,13 @@ HUMAN
 Inimesi on igas maailmajaos. Nad on palju targemad kui
 orkid, trollid, goblinid, wargid, [?wuukid?], ologid, küklobid jne. Inimesed
 võitlevad kõige rohkem orkide vastu.
-Kõige rohkem on inimesi Rushis.
+Kõige rohkem on inimesi Aenoris.
 Inimesed kasvavad 1,6-1,9m pikkuseks ning
 nende eluiga on 80-100 aastat.
 [size bars] 1,8m | 1,8m
 ```
 
-Reading notes: "[?wuukid?]" is a creature name read as "wuukid" or "wnukid"; it is not in the vault. "ologid" (Ologs) and "küklobid" (sic, for "kükloobid", cyclopes) are clear. "Inimesi", "igas", "Rushis", "Inimesed", "pikkuseks" use the cursive `s` that resembles `r`.
+Reading notes: "[?wuukid?]" is a creature name read as "wuukid" or "wnukid"; it is not in the vault. "ologid" (Ologs) and "küklobid" (sic, for "kükloobid", cyclopes) are clear. "Inimesi", "igas", "Aenoris", "Inimesed", "pikkuseks" use the cursive `s` that resembles `r`.
 
 **Translation**:
 
@@ -982,7 +982,7 @@ Reading notes: "[?wuukid?]" is a creature name read as "wuukid" or "wnukid"; it 
 > There are humans in every part of the world. They are much smarter than
 > orcs, trolls, goblins, wargs, [?wuuks?], ologs, cyclopes and so on. Humans
 > fight most of all against orcs.
-> Humans are most numerous in Rush.
+> Humans are most numerous in [Aenor].
 > Humans grow 1.6-1.9 m tall and
 > their lifespan is 80-100 years.
 > [size bars] 1.8 m | 1.8 m
@@ -992,7 +992,7 @@ Reading notes: "[?wuukid?]" is a creature name read as "wuukid" or "wnukid"; it 
 - Humans live in every part of the world (every continent).
 - Much smarter than orcs, trolls, goblins, wargs, "wuuks", ologs, cyclopes and others.
 - Fight orcs most of all.
-- Most numerous in Rush.
+- Most numerous in [Aenor].
 - Height 1.6 to 1.9 m.
 - Lifespan 80 to 100 years.
 - (Drawing) Humans use knights, shields, siege engines and stone castles.
@@ -1002,8 +1002,8 @@ Reading notes: "[?wuukid?]" is a creature name read as "wuukid" or "wnukid"; it 
 - Humans everywhere: `consistent`; men are listed across many regions (`04 - Peoples/Peoples of Aoaz.md`). "Every part of the world" reaches beyond Aoaz; `new (no conflict)` for other continents.
 - Smarter than the monster peoples: `new (no conflict)`.
 - Fight orcs most: `consistent` with the orc wars of the vault (Aenor and the Dark Lands, Goldoroth against Dondor).
-- Most numerous in Rush: `consistent`: Rush is the earlier name of Aenor, the Middle Kingdom of men, and Rush Land the drawn name of the Middle Lands (`09 - Development/Names and Retcons.md`, `05 - Geography/Aoaz and Its Regions.md`); the current name is Aenor or the Middle Lands.
-- Lifespan 80 to 100 years: `consistent` for ordinary later men; the vault notes that early men were longer-lived and that Aen's line (Ein, Eindil, Afrit) has exceptional lifetimes (`04 - Peoples/Peoples of Aoaz.md`, `09 - Development/Open Questions.md`).
+- Most numerous in [Aenor]: `consistent`: [Aenor] is the Middle Kingdom of men, and Middle Lands the drawn name of the Middle Lands (`09 - Development/Names and Retcons.md`, `05 - Geography/Aoaz and Its Regions.md`); the current name is Aenor or the Middle Lands.
+- Lifespan 80 to 100 years: `consistent` for ordinary later men; the vault notes that early men were longer-lived and that Aen's line (Ein, Einar, Afrit) has exceptional lifetimes (`04 - Peoples/Peoples of Aoaz.md`, `09 - Development/Open Questions.md`).
 - Height: `new (no conflict)`.
 - Creature names: "wuukid" `needs owner` (unknown, uncertain reading); "ologid" (Ologs) `needs owner` because "Olog" is a Tolkien troll name (Olog-hai); cyclopes `new (no conflict)` (a classical, generic creature not in the vault).
 - Siege engines: `new (no conflict)`.
@@ -1217,21 +1217,21 @@ Every place name written on cards 0 to 32, with the card index and its status ag
 
 | Place name as written | Card | Reading | Status |
 | --- | --- | --- | --- |
-| Rush Forest ("Rush Forestis") | 3 | probable ("Kush" possible) | on the drawn map (Rush Land sheet, Middle Lands); not in the vault; "Rush" is a superseded name |
+| Aenor Forest ("Aenor Forestis") | 3 | probable ("Kush" possible) | on the drawn map (Middle Lands sheet, Middle Lands); not in the vault |
 | Teiton / Triton ("Teitonis" / "Tritonis") | 5 | uncertain | not in the vault; possibly Triton's Islands; conflicts with the King of Demons' seat in the Nether |
 | Noris Desert ("Noris Desertis") | 7 | clear | consistent (vault and map: South Lands) |
 | Abyss ("kuristik", "King of the Abyss", "stone of Abyss") | 8, 18 | clear | consistent (vault: Abyss in the Dead Lands; map: Abyss, Dead Lands) |
 | Belegaer ("Belegaeri...") | 12 | clear, ending cut off | not in the vault or map; a Tolkien name |
 | Trenin or Irenin Sea ("Trenini meres") | 12 | uncertain first letter | not in the vault or map |
-| Holos (or Holo) ("Holos") | 13 | clear word, base form uncertain | not in the vault; nearest map label "Holod" (Rush Islands, Aenor Isle) |
+| Holos (or Holo) ("Holos") | 13 | clear word, base form uncertain | not in the vault; nearest map label "Holod" (Aenor Isle, Aenor Isle) |
 | Dark Lands ("Dark Landis") | 20 | clear | consistent (vault and map) |
 | Tol Hithi ("Tol Hithi lossis") | 25 | clear | not in the vault or map; conflicts with Castle Yeldenne; Tolkien-derived (Sindarin) |
-| Rush ("Rushis") | 27 | clear | consistent as the earlier name of Aenor / Rush Land (Middle Lands) |
+| [Aenor] ("Aenoris") | 27 | clear | consistent as the kingdom of Aenor / Middle Lands |
 | Ellenmoor ("Ellenmoori koobastes") | 29 | clear, ending cut off | not in the vault or map |
 | Salomonanos ("Salomonanoses") | 30 | clear | not in the vault or map |
 | The Shire ("The Shires", "The Shirei", "The Shirest") | 32 | clear | not in the vault or map; a Tolkien name (Q-06) |
 
-None of cards 0 to 32 uses the words Arda, Vez'nan (or Vez'nanit) or Edvoid, so the Aoaz, Volgan and Q-10 notes do not apply to this part.
+None of cards 0 to 32 uses the words Arda or Edvoid, so the Aoaz, Velkhar and Q-10 notes do not apply to this part.
 Several cards say a creature lives in "every part of the world" ("kõikides maailmajagudes", "igas maailmajaos") or call something the strongest "in this part of the world" ("selles maailmajaos"); these imply the other continents of the owner's world map and are not place names.
 
 ## Questions for the owner
@@ -1245,7 +1245,7 @@ Consequential conflicts and open choices raised by cards 0 to 32. None is decide
 5. **Kings of whole peoples** (cards 13, 29). Smash is "king of the trolls" and a hobgoblin is "king of the goblins", but the vault says trolls, orcs and goblins are independent, regional and serve no single master (the Troll Forest and the goblin holds belong to nobody). Are these kings of one realm each, or overlords of their whole kind? Where is Smash's "Holos"?
 6. **Borrowed names** (cards 12, 15, 25, 27, 32; extends Q-06). Belegaer, Tol Hithi, The Shire, hobbit/kääbik, warg and Olog come from Tolkien. Which are kept, and which get original names?
 7. **Gunpowder** (card 20). Orcs use cannons "when they can". Gunpowder appears nowhere in the vault. Does it exist in Aoaz, since which age, and who has it? This affects the HOI4 technology model.
-8. **Unplaced places** (cards 12, 13, 29, 30). Where on the map are the Trenin/Irenin Sea, Holos, the caves of Ellenmoor and Salomonanos? Should Rush Forest keep the superseded "Rush" in its name?
+8. **Unplaced places** (cards 12, 13, 29, 30). Where on the map are the Trenin/Irenin Sea, Holos, the caves of Ellenmoor and Salomonanos? Should Aenor Forest keep its name?
 9. **Immortal creatures outside the spirit ranks** (cards 7, 8, 30). Sand Golems, Krors and Roka are called immortal. Are they spirits (and of which rank), made beings, or immortal Great Folk?
 10. **Unidentified drawings and names** (drawings 0, 1, 4, 26; card 27). Drawing 0 is a classical statue study and drawing 1 a pointed-eared portrait; drawings 4 and 26 are small armed warriors. Do any of them depict ZIN peoples? What is the creature written "wuukid" on the Human card?
 

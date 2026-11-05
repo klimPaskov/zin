@@ -18,9 +18,9 @@ import { allowanceCovers } from './lib/banned.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const countries = countryTable();
-// The realm that took a retired row's role (the spec tables were written for the old roster: Volgan is Puvulan, Zol is Zol's Mistake).
+// The realm that took a retired row's role (the spec tables were written for the old roster: Velkhar is Puvulan, Zol is Zol's Mistake).
 const heir = name => countries.find(c => c.key === successor(name).primary).name;
-const ZOL = heir('Zol'), VOLGAN = heir('Volgan');
+const ZOL = heir('Zol'), VELKHAR = heir('Velkhar');
 const banned = JSON.parse(await readFile(path.join(here, 'data/banned_words.json'), 'utf8'));
 const bannedRules = banned.rules.map(r => ({ ...r, re: new RegExp(`(?<![\\p{L}\\p{N}'])(?:${r.pattern})(?![\\p{L}\\p{N}'])`, r.caseSensitive ? 'u' : 'iu') }));
 const staged = new Staged();
@@ -106,7 +106,7 @@ test('Spec 4.2 and 4.3: the tables equal the data field by field (name, line, sl
     assert.deepEqual(t.modifiers, mods, `${k} effects`);
     const buildings = unlocks.startsWith('radar_station') ? [{ building: 'radar_station', level: Number(unlocks.match(/L(\d+)/)[1]) }] : [];
     assert.deepEqual(t.unlocks.buildings ?? [], buildings, `${k} unlocks`);
-    const whoWant = who === 'all' ? [] : who.split(',').map(w => w.trim()).flatMap(w => (w === 'Volgan' ? [{ country: VOLGAN }] : w === 'dwarf holds' ? DWARF_HOLDS : w.startsWith('way:') ? [{ way: w.slice(4) }] : [{ people: w }]));
+    const whoWant = who === 'all' ? [] : who.split(',').map(w => w.trim()).flatMap(w => (w === 'Velkhar' ? [{ country: VELKHAR }] : w === 'dwarf holds' ? DWARF_HOLDS : w.startsWith('way:') ? [{ way: w.slice(4) }] : [{ people: w }]));
     assert.deepEqual(t.whoOwn, whoWant, `${k} who`);
   }
 });
@@ -196,7 +196,7 @@ test('The seven gate technologies are grant-only, list their building at level 1
 test('People-restricted rows carry allow_branch with the people wrappers; Zol sees none of the craft rows but its own tide', () => {
   const text = allTechText();
   assert(/zin_tech_leaf_craft = \{[^]*?allow_branch = \{\s+zin_tech_not_zol = yes\s+OR = \{\s+zin_tech_people_elves = yes\s+zin_tech_people_sun_elves = yes/.test(text));
-  assert(new RegExp(`zin_tech_vent_forges = \\{[^]*?original_tag = ${model.tags.get(VOLGAN)}`).test(text), 'Puvulan (the Volgan row) is matched by tag, never by people');
+  assert(new RegExp(`zin_tech_vent_forges = \\{[^]*?original_tag = ${model.tags.get(VELKHAR)}`).test(text), 'Puvulan (the Velkhar row) is matched by tag, never by people');
   const zol = model.tags.get(ZOL);
   assert(new RegExp(`zin_tech_deathless_tide_1 = \\{[^]*?allow_branch = \\{\\s+original_tag = ${zol}\\s+\\}`).test(text));
   for (const t of model.techs.filter(x => !x.requires.length && x.key !== 'zin_tech_deathless_tide_1')) {
@@ -270,7 +270,7 @@ test('Every roster country has a closed start package; none grants an exclusive 
   assert.equal(starts.Aenor.navalGrandDoctrine, 'zin_gd_command_of_the_sea');
   assert.equal(starts.Aenor.navalSubDoctrine, 'zin_sub_line_of_battle');
   assert.equal(starts[ZOL].navalGrandDoctrine, 'zin_gd_corsair_fleets');
-  assert.equal(starts[VOLGAN].landGrandDoctrine, 'zin_gd_grave_muster');
+  assert.equal(starts[VELKHAR].landGrandDoctrine, 'zin_gd_grave_muster');
   assert.equal(starts.Goldoroth.landGrandDoctrine, 'zin_gd_warband');
   assert(starts.Goldoroth.technologies.includes('ogre_pacts'));
   for (const c of countries) { const s = starts[c.name]; if (c.name !== ZOL) assert(!s.technologies.includes('deathless_tide_1'), `${c.name} must not hold the deathless tide`); if (s.people !== 'elves' && s.people !== 'sun_elves') assert(!s.technologies.includes('dragon_lore'), `${c.name} must not start with dragon lore`); }
@@ -322,7 +322,7 @@ test('Doctrine objects resolve: tracks, folders, subdoctrine tracks, XOR pairs, 
   assert(/zin_track_sea_lanes = \{[^]*?sub_units = \{ zin_ship_galley zin_ship_raider \}/.test(file(DOCTRINE_FILES.tracks)), 'sea lanes draw on galleys and raiders, not convoys');
 });
 
-test('Each people sees a land grand doctrine, only Zol sees the Deathless Tide, only Volgan the Grave Muster, and Zol sees only the Corsair Fleets at sea', () => {
+test('Each people sees a land grand doctrine, only Zol sees the Deathless Tide, only Velkhar the Grave Muster, and Zol sees only the Corsair Fleets at sea', () => {
   const d = model.doctrines.grand;
   const sees = (g, profile) => {
     const who = g.whoClauses;
@@ -331,7 +331,7 @@ test('Each people sees a land grand doctrine, only Zol sees the Deathless Tide, 
   };
   for (const people of ['men', 'elves', 'sun_elves', 'orcs', 'trolls', 'giants', 'ents', 'yeti', 'demons']) assert(d.some(g => g.folder === 'land' && sees(g, { people })), `${people} sees a land doctrine`);
   assert.deepEqual(d.filter(g => g.folder === 'land' && sees(g, { people: 'the_dead', country: ZOL })).map(g => g.key), ['zin_gd_deathless_tide']);
-  assert.deepEqual(d.filter(g => g.folder === 'land' && sees(g, { people: 'the_dead', country: VOLGAN })).map(g => g.key), ['zin_gd_grave_muster']);
+  assert.deepEqual(d.filter(g => g.folder === 'land' && sees(g, { people: 'the_dead', country: VELKHAR })).map(g => g.key), ['zin_gd_grave_muster']);
   assert.deepEqual(d.filter(g => g.folder === 'naval' && sees(g, { people: 'the_dead', country: ZOL })).map(g => g.key), ['zin_gd_corsair_fleets']);
   assert.equal(d.filter(g => g.folder === 'naval' && sees(g, { people: 'men', country: 'Aenor' })).length, 3);
   const text = file(DOCTRINE_FILES.grand);
@@ -350,7 +350,7 @@ test('zin_inst_air_start sets the first air doctrine only when the receiver has 
 test('Research sharing: one group per faction at 0.10 per member, tied to the faction leader tags, plus a faction group for the rest', () => {
   const text = file('common/technology_sharing/zin_tech_sharing.txt');
   assert.equal([...text.matchAll(/^technology_sharing_group = \{$/gm)].length, 8);
-  for (const [name, id] of [['Aenor', 'zin_research_concord'], ['Lerendor', 'zin_research_leren_compact'], ['Coldor', 'zin_research_northern_accord'], ['Noris', 'zin_research_noris_treaty'], ['Stabilo', 'zin_research_stabilo_pact'], ['Dondor', 'zin_research_dark_sea_accord'], [VOLGAN, 'zin_research_southern_dominion']])
+  for (const [name, id] of [['Aenor', 'zin_research_concord'], ['Lerendor', 'zin_research_leren_compact'], ['Coldor', 'zin_research_northern_accord'], ['Noris', 'zin_research_noris_treaty'], ['Stabilo', 'zin_research_stabilo_pact'], ['Dondor', 'zin_research_dark_sea_accord'], [VELKHAR, 'zin_research_southern_dominion']])
     assert(new RegExp(`id = ${id}\\n[^]*?research_sharing_per_country_bonus = 0\\.1\\n\\tavailable = \\{\\s+is_in_faction_with = ${model.tags.get(name)}`).test(text), id);
   assert(/id = zin_research_leagues[^]*?is_faction_sharing = yes/.test(text));
   const fx = file('common/scripted_effects/zin_technologies.txt');

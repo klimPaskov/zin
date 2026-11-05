@@ -462,7 +462,7 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.01
 			set_temp_variable = { zin_arg_value = 5 }
-			zin_eindil_add_renown = yes
+			zin_einar_add_renown = yes
 		}
 	}
 	focus = {
@@ -517,19 +517,19 @@ focus_tree = {
 		}
 		cost = 5
 		available = {
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 		}
 		ai_will_do = {
 			factor = 30
 			modifier = {
 				factor = 0
-				zin_eindil_historical = yes
+				zin_einar_historical = yes
 			}
 		}
 		completion_reward = {
 			set_global_flag = zin_pertolor_beacon
 			set_temp_variable = { zin_arg_value = 10 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			custom_effect_tooltip = zin_regional_pertolor_light_the_shore_beacon_tip_1
 		}
 	}
@@ -543,7 +543,7 @@ focus_tree = {
 		}
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_named
+			has_global_flag = zin_einar_named
 		}
 		ai_will_do = {
 			factor = 60
@@ -568,7 +568,7 @@ focus_tree = {
 		completion_reward = {
 			set_global_flag = zin_glo_awaits_heir
 			set_temp_variable = { zin_arg_value = 20 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			custom_effect_tooltip = zin_regional_pertolor_await_the_worthy_tip_1
 		}
 	}
@@ -589,14 +589,14 @@ focus_tree = {
 			factor = 40
 			modifier = {
 				factor = 0
-				zin_eindil_historical = yes
+				zin_einar_historical = yes
 			}
 		}
 		completion_reward = {
 			set_global_flag = zin_pertolor_guides
 			add_manpower = -500
 			set_temp_variable = { zin_arg_value = 15 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			custom_effect_tooltip = zin_regional_pertolor_send_guides_to_the_landing_tip_1
 		}
 	}
@@ -650,7 +650,7 @@ focus_tree = {
 		cost = 5
 		available = {
 			NOT = {
-				has_global_flag = zin_eindil_lost
+				has_global_flag = zin_einar_lost
 			}
 			zin_regional_pertolor_glo_dormant = yes
 		}
@@ -660,7 +660,7 @@ focus_tree = {
 		completion_reward = {
 			set_global_flag = zin_glo_calls_heir
 			set_temp_variable = { zin_arg_value = 20 }
-			zin_eindil_add_regard = yes
+			zin_einar_add_regard = yes
 			custom_effect_tooltip = zin_regional_pertolor_open_for_the_heir_tip_1
 		}
 	}
@@ -677,7 +677,7 @@ focus_tree = {
 		}
 		cost = 10
 		available = {
-			has_global_flag = zin_eindil_lost
+			has_global_flag = zin_einar_lost
 			zin_regional_pertolor_glo_dormant = yes
 		}
 		ai_will_do = {

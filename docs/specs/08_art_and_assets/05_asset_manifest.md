@@ -23,8 +23,8 @@ The other art specs keep their roles. This spec adds no new art style; it adds t
 | Fact | Status | Source |
 | --- | --- | --- |
 | All art is image-generated; code only finds, crops, resizes, packs and converts; 3D is Meshy; audio is synthesised from ZIN-written scores and recipes; nothing is copied from another mod or from the game | owner decisions | [CONVENTIONS](../CONVENTIONS.md), [01_art_pipeline.md](01_art_pipeline.md) §1, [04_music_and_sound.md](04_music_and_sound.md) §1, decision A9 |
-| The start is peaceful: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed | owner-fixed | *The Campaign of 4A 1748* |
-| Art never closes an open question: no asset shows Zol or his servants, a New God's face, Afrit's or Aurevan's true face before the reveal, Eindil in an icon, Dardan's place, the arm Eindil loses, Volgan's spirit after his body breaks, or a dwarf, mycid, arcanist or angel | established, from the asset inventory's lore basis | [03_full_asset_inventory.md](03_full_asset_inventory.md) |
+| The start is peaceful: the Golden King reigns, Einar has not appeared, Afrit is unrevealed | owner-fixed | *The Campaign of 4A 1748* |
+| Art never closes an open question: no asset shows Zol or his servants, a New God's face, Afrit's or Aurevan's true face before the reveal, Einar in an icon, Dardan's place, the arm Einar loses, Velkhar's spirit after his body breaks, or a dwarf, mycid, arcanist or angel | established, from the asset inventory's lore basis | [03_full_asset_inventory.md](03_full_asset_inventory.md) |
 | Every family, count, layout, rule, probe and name introduced below | **proposed** | this spec |
 
 The new families add no lore. Template icons show heraldic charges that belong to no country and to no real-world arms; tactic pictures show manoeuvres, never a named figure; no medal, particle or road picture carries a face.
@@ -187,7 +187,7 @@ The engine answers a missing idea, focus, portrait or technology picture with a 
 | AC12 | **Headers.** Every shipped texture's DDS or TGA header matches the format table of section 6 and, for a `replaces` file, the measured vanilla header: size, frames, format class, mip count. For a flag, three sizes |
 | AC13 | **Extension twins.** No path stem exists with two image extensions in the loaded set, except the vanilla files the 125-sprite rule of section 6 lists |
 | AC14 | **Provenance.** Every `accepted` or `shipped` image has a review line for its exact bytes; no `source.route` is `imagegen` with a reference outside `art/source/`; `private:` references only for allowed subjects; no shipped file equals the installed vanilla file at its path (art pipeline checks 2 to 4 and 7, extended to every module) |
-| AC15 | **Gates.** Every `gate` is respected: a gated asset is used only by content that cannot show before the flag (compiler rule 4, extended to portraits and pictures in events fired by mechanics); no start-reachable file names an Eindil portrait or Afrit's third and fourth portraits |
+| AC15 | **Gates.** Every `gate` is respected: a gated asset is used only by content that cannot show before the flag (compiler rule 4, extended to portraits and pictures in events fired by mechanics); no start-reachable file names an Einar portrait or Afrit's third and fourth portraits |
 | AC16 | **Uniqueness** (section 5) |
 | AC17 | **Budgets.** Meshy spend per asset is recorded with task ids and the total does not exceed `meshy_budget.json`; no `blocked` asset is referenced; a release has no `planned` or `generated` asset in a release-core family |
 | AC18 | **Hidden means hidden.** No visible window or reachable script references an asset whose state is `hidden`; hidden-feature windows are listed in the reskin spec's `H` rows and each is confirmed by the Linux click-through |

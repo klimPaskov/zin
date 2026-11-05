@@ -38,18 +38,18 @@ zin_aenor_dominion_restless = {
 zin_aenor_dominion_steadfast = {
 	check_variable = { var = zin_concord_loyalty value = 75 compare = greater_than_or_equals }
 }
-zin_aenor_eindil_can_be_crowned = {
+zin_aenor_einar_can_be_crowned = {
 	has_global_flag = zin_afrit_dead
-	has_global_flag = zin_eindil_named
-	has_global_flag = zin_eindil_returned
-	NOT = { has_global_flag = zin_eindil_crowned }
-	NOT = { has_global_flag = zin_eindil_lost }
+	has_global_flag = zin_einar_named
+	has_global_flag = zin_einar_returned
+	NOT = { has_global_flag = zin_einar_crowned }
+	NOT = { has_global_flag = zin_einar_lost }
 	zin_aenor_is_realm = yes
-	check_variable = { global.zin_eindil_crowning_realm = THIS }
+	check_variable = { global.zin_einar_crowning_realm = THIS }
 	OR = {
-		AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil }
+		AND = { has_character = zin_einar has_global_flag = zin_in_play_einar }
 		any_other_country = {
-			AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil }
+			AND = { has_character = zin_einar has_global_flag = zin_in_play_einar }
 			OR = {
 				is_in_faction_with = PREV
 				is_faction_leader = yes
@@ -57,8 +57,8 @@ zin_aenor_eindil_can_be_crowned = {
 		}
 	}
 	OR = {
-		NOT = { has_global_flag = zin_eindil_cast_down }
-		has_global_flag = zin_eindil_recovered
+		NOT = { has_global_flag = zin_einar_cast_down }
+		has_global_flag = zin_einar_recovered
 	}
 	any_controlled_state = { zin_is_site_parim = yes }
 	has_capitulated = no
@@ -75,8 +75,8 @@ zin_aenor_eindil_can_be_crowned = {
 		zin_aenor_date_coronation = yes
 	}
 }
-zin_aenor_eindil_rules = {
-	has_country_leader = { character = zin_eindil }
+zin_aenor_einar_rules = {
+	has_country_leader = { character = zin_einar }
 }
 zin_aenor_free_dominions_exist = {
 	any_country = { has_country_flag = zin_aenor_free_dominion }
@@ -88,8 +88,8 @@ zin_aenor_hand_known = {
 	}
 }
 zin_aenor_host_available = {
-	has_global_flag = zin_eindil_named
-	check_variable = { var = global.zin_eindil_stage value = 8 compare = greater_than_or_equals }
+	has_global_flag = zin_einar_named
+	check_variable = { var = global.zin_einar_stage value = 8 compare = greater_than_or_equals }
 }
 zin_aenor_is_concord_dominion = {
 	is_subject = yes
@@ -136,10 +136,10 @@ zin_lost_cause_exists = {
 			}
 		}
 		AND = {
-			has_global_flag = zin_lost_cause_with_eindil
+			has_global_flag = zin_lost_cause_with_einar
 			any_country = {
 				is_faction_leader = yes
-				AND = { has_character = zin_eindil has_global_flag = zin_in_play_eindil }
+				AND = { has_character = zin_einar has_global_flag = zin_in_play_einar }
 			}
 		}
 	}

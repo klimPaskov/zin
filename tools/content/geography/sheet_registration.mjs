@@ -78,7 +78,7 @@ export const REGISTRATION = Object.freeze({
  */
 export const SCAN_SHEETS = Object.freeze({
   'Cold Lands': 'cold', 'West-Earth': 'west', 'Tritons Islands': 'tritons', 'East-Earth': 'north', 'Dark Lands': 'dark',
-  'Rush Land': 'rush', 'Rush Islands': 'risle', 'Magical Lands': 'mag', 'Kusmeel': 'edv', 'Ocean of Edvoid': 'edv',
+  'Middle Lands': 'middle', 'Aenor Isle': 'risle', 'Magical Lands': 'mag', 'Kusmeel': 'edv', 'Ocean of Edvoid': 'edv',
   'South-Earth': 'east', 'Ember Lands': 'dead', 'Dead Lands': 'dead', 'Sunhot': 'sun',
 });
 

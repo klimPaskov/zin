@@ -6,7 +6,7 @@ updated: 2026-10-18
 
 # Fourth Age Map of Aoaz
 
-The supplied regional map represents **Aoaz in the Fourth Age**, the age in which [[Eindil]] awakens, comes to Aenor, and becomes its king after participating in a war. The map is an approximate overview of the regions rather than a fully accurate distance or historical boundary chart.
+The supplied regional map represents **Aoaz in the Fourth Age**, the age in which [[Einar]] awakens, comes to Aenor, and becomes its king after participating in a war. The map is an approximate overview of the regions rather than a fully accurate distance or historical boundary chart.
 
 ![[Fourth Age - Erdae (reference).png]]
 

@@ -6,8 +6,8 @@ import { Staged } from './lib/core.mjs';
 import { parse, scriptText } from './lib/clausewitz.mjs';
 import { buildRules, loadRules, checkRules } from './modules/rules.mjs';
 
-// The three owners' rule files the branch triggers read, in the owners' option order (mech_lerendor, mech_crossing, mech_eindil).
-const OWNER_RULES = { zin_rule_leren_route: ['DEFAULT', 'historical', 'honour', 'supremacy', 'free'], zin_rule_west_route: ['DEFAULT', 'historical', 'crossing_hold', 'relief', 'divided', 'free'], zin_rule_eindil_journey: ['DEFAULT', 'HISTORICAL', 'FREE'] };
+// The three owners' rule files the branch triggers read, in the owners' option order (mech_lerendor, mech_crossing, mech_einar).
+const OWNER_RULES = { zin_rule_leren_route: ['DEFAULT', 'historical', 'honour', 'supremacy', 'free'], zin_rule_west_route: ['DEFAULT', 'historical', 'crossing_hold', 'relief', 'divided', 'free'], zin_rule_einar_journey: ['DEFAULT', 'HISTORICAL', 'FREE'] };
 const ownerFile = rules => Object.entries(rules).map(([id, opts]) => `${id} = {\n\tgroup = RULE_GROUP_ZIN\n${opts.map((o, i) => `\t${i ? 'option' : 'default'} = { name = ${o} }`).join('\n')}\n}`).join('\n');
 const build = async (data, owners = OWNER_RULES) => {
   const staged = new Staged();
@@ -40,20 +40,20 @@ test('Every rule of the data is written once, in the ZIN group, with its options
 
 test('The register of 05_defines_and_rules.md: the rules the slices read exist, the per-power ones open with DEFAULT', () => {
   const ids = new Set(DATA.rules.map(r => r.id));
-  for (const id of ['zin_rule_historical_path', 'zin_rule_story_pace', 'zin_rule_eindil_waking', 'zin_rule_dark_powers', 'zin_rule_ai_aenor_succession', 'zin_rule_ai_east', 'zin_rule_ai_elves', 'zin_rule_ai_goldoroth', 'zin_rule_golden_king_death', 'zin_rule_afrit', 'zin_rule_cold_isengard', 'zin_rule_debug_checks']) assert(ids.has(id), id);
+  for (const id of ['zin_rule_historical_path', 'zin_rule_story_pace', 'zin_rule_einar_waking', 'zin_rule_dark_powers', 'zin_rule_ai_aenor_succession', 'zin_rule_ai_east', 'zin_rule_ai_elves', 'zin_rule_ai_goldoroth', 'zin_rule_golden_king_death', 'zin_rule_afrit', 'zin_rule_cold_isengard', 'zin_rule_debug_checks']) assert(ids.has(id), id);
   for (const r of DATA.rules.filter(x => x.perPower)) assert.equal(r.options[0].key, 'DEFAULT', r.id);
   const opts = id => DATA.rules.find(r => r.id === id).options.map(o => o.key);
   assert.deepEqual(opts('zin_rule_golden_king_death'), ['DYNAMIC', 'HISTORICAL', 'DELAYED', 'NO_AI_PLOT'], 'N15');
   assert.deepEqual(opts('zin_rule_afrit'), ['DEFAULT', 'HISTORICAL', 'FREE', 'ASHEN', 'DORMANT']);
   assert.deepEqual(opts('zin_rule_cold_isengard'), ['DEFAULT', 'HISTORICAL', 'OPEN_HAND', 'CONQUEST', 'FREE']);
   assert.deepEqual(opts('zin_rule_debug_checks'), ['OFF', 'ON']);
-  assert.deepEqual(opts('zin_rule_eindil_waking'), ['HISTORICAL', 'EARLY', 'LATE'], 'the journey reads EARLY and LATE');
+  assert.deepEqual(opts('zin_rule_einar_waking'), ['HISTORICAL', 'EARLY', 'LATE'], 'the journey reads EARLY and LATE');
   assert(!ids.has('zin_rule_golden_king') && !ids.has('zin_rule_ai_lerendor') && !ids.has('zin_rule_ai_west') && !ids.has('zin_rule_zol_behaviour'), 'retired rules (R1, N4)');
 });
 
-test('Rule texts name neither Afrit, Eindil nor the Hidden Council; the waking rule is "The Man from the Ice"', () => {
-  for (const [, v] of loc.matchAll(/:0 "(.+)"$/gm)) assert.doesNotMatch(v, /Afrit|Eindil|Hidden Council|Erdae|Arda\b/);
-  assert.match(loc, /ZIN_RULE_EINDIL_WAKING:0 "The Man from the Ice"/);
+test('Rule texts name neither Afrit, Einar nor the Hidden Council; the waking rule is "The Man from the Ice"', () => {
+  for (const [, v] of loc.matchAll(/:0 "(.+)"$/gm)) assert.doesNotMatch(v, /Afrit|Einar|Hidden Council|Erdae|Arda\b/);
+  assert.match(loc, /ZIN_RULE_EINAR_WAKING:0 "The Man from the Ice"/);
   assert.match(loc, /ZIN_RULE_AFRIT:0 "The Deliverer's Path"/);
   assert.match(loc, /ZIN_RULE_AI_EAST_REFUSE_AFRIT:0 "Refuse the Deliverer"/);
 });
@@ -67,7 +67,7 @@ test('The path wrappers: historical and free read the path rule; PLAUSIBLE is ne
 test('Branch triggers: a forced option, or DEFAULT where the path leads there; RANDOM makes every branch false', () => {
   const gold = flat(triggers.get('zin_rules_ai_branch_goldoroth_independent'));
   assert.match(gold, /zin_rule_ai_goldoroth.*INDEPENDENT/); assert.match(gold, /DEFAULT/); assert.match(gold, /HISTORICAL/); assert.match(gold, /PLAUSIBLE/); assert.doesNotMatch(gold, /"FREE"/);
-  const sworn = flat(triggers.get('zin_rules_ai_branch_goldoroth_sworn_to_volgan'));
+  const sworn = flat(triggers.get('zin_rules_ai_branch_goldoroth_sworn_to_velkhar'));
   assert.doesNotMatch(sworn, /DEFAULT/, 'DEFAULT never leads to the southern bargain');
   assert.doesNotMatch(flat(triggers.get('zin_rules_ai_branch_elves_march')), /DEFAULT/, 'the elves march only when forced');
   for (const o of ['refuse_afrit', 'unite_without_afrit']) assert.doesNotMatch(flat(triggers.get(`zin_rules_ai_branch_east_${o}`)), /DEFAULT/);
@@ -108,7 +108,7 @@ test('Negative: the build refuses a missing owner rule, an owner option that is 
   await assert.rejects(build(undefined, noLeren), /zin_rule_leren_route: the owner's rule file is not staged/);
   await assert.rejects(build(undefined, { ...OWNER_RULES, zin_rule_west_route: ['DEFAULT', 'free'] }), /branch option historical is not one of the owner's options/);
   await assert.rejects(build(undefined, { ...OWNER_RULES, zin_rule_afrit: ['DEFAULT'] }), /zin_rule_afrit: already defined/);
-  await assert.rejects(build(undefined, { ...OWNER_RULES, zin_rule_eindil_journey: ['HISTORICAL', 'DEFAULT', 'FREE'] }), /opens with DEFAULT/);
+  await assert.rejects(build(undefined, { ...OWNER_RULES, zin_rule_einar_journey: ['HISTORICAL', 'DEFAULT', 'FREE'] }), /opens with DEFAULT/);
 });
 
 test('Determinism: a second build gives the same bytes', async () => {

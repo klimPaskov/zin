@@ -10,7 +10,7 @@ Every focus, national spirit and event in ZIN names its art by a short key from 
 
 | Fact | Status | Source |
 | --- | --- | --- |
-| Start: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| Start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | People know the Deliverer, not Afrit; his true form is not shown to the world before the reveal | established | *Fourth Age Canon Register* |
 | Zol has no body; nothing may name, rank or show his servants; the three orders are Great Spirits, Lesser Spirits and New Gods | established | *Zol*, *Spirits and Their Ranks*, [zols_mistake.md](../04_mechanics/zols_mistake.md) |
 | Horos: yellow-green armour, blue eyes, thorn-like helm, large blue sword, green crystal (Glo) in his breast. The owner's drawings are not used as generation references until the owner agrees (decision A6; owner question 14); pictures follow the established text | established | *Horos Visual References* |
@@ -20,13 +20,13 @@ Every focus, national spirit and event in ZIN names its art by a short key from 
 | The Mirror of First Rain, the Houses of the First Light, the Lantern Chain, the Bridge of the Three Oaths, griffins | proposed | vault notes and specs |
 | Every key, every description and every picture subject below | **proposed** | this spec |
 
-Open questions stay open in art: no picture shows Dardan's location, which arm Eindil loses, Volgan's spirit after his body breaks, who keeps Furviatlon, the Gala elves as Sunhot elves (or not), Ein's sons as elder and younger, or Zol in any form.
+Open questions stay open in art: no picture shows Dardan's location, which arm Einar loses, Velkhar's spirit after his body breaks, who keeps Furviatlon, the Gala elves as Sunhot elves (or not), Ein's sons as elder and younger, or Zol in any form.
 
 ## Design
 
 ### Rules for all art in the catalog
 
-1. **No forbidden figure.** No icon or picture shows the face or figure of Afrit or Aurevan, Zol, a servant of Zol, or the New Gods. Eindil appears only in event pictures gated on his flags (table below), never in a focus or idea icon. Afrit's demonic form appears only in pictures gated on `zin_afrit_revealed`.
+1. **No forbidden figure.** No icon or picture shows the face or figure of Afrit or Aurevan, Zol, a servant of Zol, or the New Gods. Einar appears only in event pictures gated on his flags (table below), never in a focus or idea icon. Afrit's demonic form appears only in pictures gated on `zin_afrit_revealed`.
 2. **Every icon is safe for every viewer.** Players can view any country's focus tree and spirits. So every focus and idea icon is safe to show to anyone at any date. An icon whose meaning could hint at the secret (`necklace_deep`, `throne_ashen`, `eastern_throne`, `mask_veiled`) shows only an object, and the tree uses it on a focus whose text is two-faced (the Worshipdom spec's scripted localisation).
 3. **Two-face and story icons.** A focus may name two icons: `"icon": { "default": "censer", "after": [ { "global_flag": "zin_afrit_revealed", "icon": "throne_ashen" } ] }`. The compiler writes a dynamic focus icon (`icon = { GFX_… = { has_global_flag = … } GFX_… = yes }`, `dynamic = yes`). Global flags only, so every viewer sees the same face.
 4. **Gated pictures.** An event picture with a gate flag may only be used by an event that cannot fire before that flag: the event's trigger requires the flag, every effect that fires it sits behind the flag, or the effect that fires it sets the flag first (decision E5). The compiler checks this; anything it cannot prove is a reviewed warning.
@@ -289,7 +289,7 @@ Non-figurative where they touch Zol: sigils, islands, hulls, ranks of the dead s
 
 #### 10. Exploration and the journey (15)
 
-No icon shows Eindil.
+No icon shows Einar.
 
 | Key | Shows |
 | --- | --- |
@@ -341,12 +341,12 @@ Standard pictures are 210 × 176; news pictures 397 × 153. "Both" means one gen
 | `king_is_dead` | A black-draped royal bed and an empty crown cushion | both | `zin_golden_king_dead` |
 | `coronation` | A coronation in Parim's temple; the crowned figure seen from far behind | both | `zin_golden_king_dead` |
 | `thirty_days` | An empty throne with four seals on it | standard | `zin_golden_king_dead` |
-| `man_in_ice` | Tribesfolk breaking open blue ice; the shape inside unclear | standard | `zin_eindil_awake` |
-| `traders_road_south` | A trading caravan leaving the snows | standard | `zin_eindil_awake` |
-| `war_king` | A western army acclaiming a cloaked leader seen from behind | standard | `zin_eindil_awake` |
-| `storm_wreck` | A ship wrecked on a southern shore | standard | `zin_eindil_war_king` |
+| `man_in_ice` | Tribesfolk breaking open blue ice; the shape inside unclear | standard | `zin_einar_awake` |
+| `traders_road_south` | A trading caravan leaving the snows | standard | `zin_einar_awake` |
+| `war_king` | A western army acclaiming a cloaked leader seen from behind | standard | `zin_einar_awake` |
+| `storm_wreck` | A ship wrecked on a southern shore | standard | `zin_einar_war_king` |
 | `gala_court` | Gala's white court; an ancient elf king on his seat, nobody before him | standard | — |
-| `cold_shore` | A landing on a frozen shore; bodies of the crew in snow | standard | `zin_eindil_named` |
+| `cold_shore` | A landing on a frozen shore; bodies of the crew in snow | standard | `zin_einar_named` |
 | `yeldenne_hall` | The dark throne hall of Yeldenne, stone pillars, the green light of Glo, Horos seated, drawn from the established description only (decision A6) | standard | — (Horos is known at the start) |
 | `glo_given` | Green light passing from an armoured giant to a kneeling man; the giant becoming dust | standard | `zin_horos_dead` |
 | `last_crowns` | Five war banners converging on a city | news | `zin_war_of_last_crowns` |
@@ -354,14 +354,14 @@ Standard pictures are 210 × 176; news pictures 397 × 153. "Both" means one gen
 | `zol_rising` | The dead coming ashore from black hulls, seen from a cliff | both | `zin_zol_rising` |
 | `eastern_court` | A crowned figure in eastern robes before kneeling kings, face hidden by a veil | both | `zin_afrit_abandoned_aenor` |
 | `unmasking` | A veil torn from a golden mask, darkness behind it | both | `zin_afrit_revealed` |
-| `dragon_return` | A dragon flying over an army, its rider tiny | both | `zin_eindil_returned` |
-| `volgan_broken` | A vast dark armour shattering on a plain | both | `zin_volgan_body_destroyed` |
+| `dragon_return` | A dragon flying over an army, its rider tiny | both | `zin_einar_returned` |
+| `velkhar_broken` | A vast dark armour shattering on a plain | both | `zin_velkhar_body_destroyed` |
 | `vast_shadow` | A shadow eclipsing the sky over a battlefield; no form, no face | both | `zin_zol_manifested` |
-| `cliff` | A cliff in storm, a broken banner below | standard | `zin_eindil_cast_down` |
+| `cliff` | A cliff in storm, a broken banner below | standard | `zin_einar_cast_down` |
 | `palace_battle` | Fire and light in a palace hall | both | `zin_afrit_returned` |
-| `crown_of_aen` | A crown lowered onto a cloaked head, seen from behind | both | `zin_eindil_crowned` |
+| `crown_of_aen` | A crown lowered onto a cloaked head, seen from behind | both | `zin_einar_crowned` |
 | `ending_lost_cause` | Free banners around Parim at sunrise | news | ending flag |
-| `ending_children_of_volgan` | A ruined world under storm, grave hosts on the plains | news | ending flag |
+| `ending_children_of_velkhar` | A ruined world under storm, grave hosts on the plains | news | ending flag |
 | `ending_ashen_throne` | A grey throne in a temple of ash, the faithful kneeling | news | ending flag |
 | `ending_golden_court` | Parim gilded and loud, an old king at a feast | news | ending flag |
 | `ending_western_crown` | Western banners on Parim's walls | news | ending flag |
@@ -379,7 +379,7 @@ Other specs ask for these picture keys. They are **not** keys yet: until each go
 | Wanted key | Shows | Gate | Use until added | Asked by |
 | --- | --- | --- | --- | --- |
 | `temple_parim_interior` | A white temple nave with sun windows, no figure | — | `hermitage` | [06_events/01_golden_king_and_succession.md](../06_events/01_golden_king_and_succession.md), [06_events/05_flavour_and_world.md](../06_events/05_flavour_and_world.md) |
-| `gods_gathering` | Shafts of light from clouds over a fallen armoured man; no figures, no faces | `zin_volgan_struck_down_eindil` | `dragon_return` | [06_events/03_war_of_the_last_crowns.md](../06_events/03_war_of_the_last_crowns.md) (`zin_eindil.98`, `zin_world.45`) |
+| `gods_gathering` | Shafts of light from clouds over a fallen armoured man; no figures, no faces | `zin_velkhar_struck_down_einar` | `dragon_return` | [06_events/03_war_of_the_last_crowns.md](../06_events/03_war_of_the_last_crowns.md) (`zin_einar.98`, `zin_world.45`) |
 | `passes_burning` | Watchtowers burning on a mountain pass at dusk | `zin_war_of_last_crowns` | `mirolon_passes` | same |
 | `rift_sails` | Sails on a narrow sea seen from a wooded shore | `zin_eastern_invasion` | `generic_sea` | same; [04_mechanics/elves_wall_and_dragons.md](../04_mechanics/elves_wall_and_dragons.md) |
 | `dragon_roosts` | Dragons circling a smoking peak, seen from elven woods | — | `generic_wilds` | [04_mechanics/elves_wall_and_dragons.md](../04_mechanics/elves_wall_and_dragons.md) |
@@ -392,7 +392,7 @@ Other specs ask for these picture keys. They are **not** keys yet: until each go
 | `west_freehold_hall` | A freehold's timber hall with horses in the yard | — | the events' current keys | [shared/shared_west_lands.md](shared/shared_west_lands.md) |
 | `tritons_pirate_trial` | A corsair crew in chains on an island quay before chart-house galleys | — | the events' current keys | [shared/shared_tritons_islands.md](shared/shared_tritons_islands.md) |
 | `mistake_wastes` | Grey waste under a white sky; no figure | — | `black_isles_lights` | [major/zol.md](major/zol.md) |
-| `nafeher_hall` | A dark hall at Nafeher in storm light, an empty seat; no figure of Volgan | — | the events' current keys | [major/volgan.md](major/volgan.md) |
+| `nafeher_hall` | A dark hall at Nafeher in storm light, an empty seat; no figure of Velkhar | — | the events' current keys | [major/velkhar.md](major/velkhar.md) |
 | `abyss_depths` | A stair into red-lit darkness | — | the events' current keys | same |
 | `desert_court` | Furvior's tented court in the desert | — | `generic_court` | [major/noris.md](major/noris.md) |
 | `caravan_road` | A camel caravan on a desert road | — | `generic_wilds` | same |
@@ -403,8 +403,8 @@ Other specs also ask for new crops or a wider gate of existing keys. These chang
 
 | Key | Change | Gate | Use until changed | Asked by |
 | --- | --- | --- | --- | --- |
-| `war_king` | Add a news crop (becomes "both") | `zin_eindil_awake` | `GFX_zin_news_generic_peace` | [06_events/02_eindil_journey.md](../06_events/02_eindil_journey.md) (`zin_eindil.35`) |
-| `cliff` | Add a news crop (becomes "both") | `zin_eindil_cast_down` | `GFX_zin_news_generic_war` | [06_events/03_war_of_the_last_crowns.md](../06_events/03_war_of_the_last_crowns.md) (`zin_eindil.112`) |
+| `war_king` | Add a news crop (becomes "both") | `zin_einar_awake` | `GFX_zin_news_generic_peace` | [06_events/02_einar_journey.md](../06_events/02_einar_journey.md) (`zin_einar.35`) |
+| `cliff` | Add a news crop (becomes "both") | `zin_einar_cast_down` | `GFX_zin_news_generic_war` | [06_events/03_war_of_the_last_crowns.md](../06_events/03_war_of_the_last_crowns.md) (`zin_einar.112`) |
 | the eight `ending_*` keys | Add standard 210 × 176 crops `GFX_zin_evt_ending_<key>` (each becomes "both") | ending flag | the keys named in the asking spec (`chronicle`, `crown_of_aen`, `ember_lands_storm`, `unmasking`, `court_feast`, `generic_war`, `strait_toll`, `generic_peace`) | [06_events/04_endings.md](../06_events/04_endings.md) |
 | `palace_battle` | Widen the gate to `zin_afrit_returned` **or** `zin_afrit_stand_in_parim` (the cell map's gate becomes a list; rule 4 accepts either flag) | either flag | `generic_war` on the stand-in-Parim route | [06_events/03_war_of_the_last_crowns.md](../06_events/03_war_of_the_last_crowns.md) |
 
@@ -461,7 +461,7 @@ None.
 2. The key lists in this spec equal the cell map: the same 175 icon keys in the same order and the same 52 picture keys with the same crops and gates. A new test in `tools/content/presentation.test.mjs` parses this spec's key tables and compares them.
 3. Every icon key named in a tree spec's Icons section, and every picture key named by an event spec, is a catalog key or a requested key with its fallback; the compiler enforces it on the JSON data.
 4. The compiler builds every tree; with any key's art removed, it still builds and lists the missing art by key.
-5. The art review of the accepted images finds no figure of Afrit, Aurevan, Zol, a servant of Zol or a New God, no Eindil in any icon, and no lettering (recorded in `provenance.jsonl`).
+5. The art review of the accepted images finds no figure of Afrit, Aurevan, Zol, a servant of Zol or a New God, no Einar in any icon, and no lettering (recorded in `provenance.jsonl`).
 6. In the Linux run, a focus tree and an idea using catalog keys show their icons, not the fallback; from phase 7, `hoi4_focus_render` of each major tree shows its icons, not the fallback.
 
 ## Open questions

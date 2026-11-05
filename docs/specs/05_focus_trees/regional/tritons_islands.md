@@ -21,13 +21,13 @@ All six are realms of men with very small populations: manpower effects are hund
 
 ## Lore basis
 
-**Established** (vault: *Aoaz and Its Regions*, *The First Age of Aoaz*, *The Fourth Age of Aoaz*): Triton's Islands lie west of the West Lands and arc around the Pupor Ocean; Adel, Pollos, Raerby and Nondondor are there. In the First Age island peoples carried the Grand Alliance's supplies and escorts across Aoaz's stormy seas. Lorien's crew for Eindil's voyage north included island navigators (which islands is not stated).
+**Established** (vault: *Aoaz and Its Regions*, *The First Age of Aoaz*, *The Fourth Age of Aoaz*): Triton's Islands lie west of the West Lands and arc around the Pupor Ocean; Adel, Pollos, Raerby and Nondondor are there. In the First Age island peoples carried the Grand Alliance's supplies and escorts across Aoaz's stormy seas. Lorien's crew for Einar's voyage north included island navigators (which islands is not stated).
 
 **Proposed (vault and earlier specs):** the Pupor charts of 4A 702; Senra of Triton's Islands; that the islands live by fishing, piracy and charting, with tensions of piracy, fishing rights and naval frontiers (start situation); the rulers Speaker Sanderz, Guild-Master Hesos Pol, Captain-Speaker Lemo Raer and King Benan of Nondondor ([characters](../../02_lore/02_characters.md)); Gunwaith's *Charts of the Pupor Ocean* and its charter event to Adel; the journey's ports of call in Triton's Islands.
 
 **Proposed by this spec:** every focus, spirit, event and number; the rulers of Halenor (Sea-Lord Orvak Halen) and the Seite Islands (Elder Tamsa of the Seite); the named captains and advisors; the identities of each island (Adel's Chart Hall, Pollos's market, Raerby's brokers, Nondondor's banks, Halenor's storm isles and wreck-right, the Seite moot).
 
-**Kept open (text never answers):** which islands sent navigators with Lorien; the islands' part in the War of the Last Crowns (the vault is silent; every war route here is play). No focus names Eindil. Before `zin_afrit_revealed` no text names Afrit.
+**Kept open (text never answers):** which islands sent navigators with Lorien; the islands' part in the War of the Last Crowns (the vault is silent; every war route here is play). No focus names Einar. Before `zin_afrit_revealed` no text names Afrit.
 
 ## Design
 
@@ -36,7 +36,7 @@ All six are realms of men with very small populations: manpower effects are hund
 - **Ids.** Tree id `regional_<name>`; focus ids `zin_regional_<name>_<key>`; spirits `zin_regional_<name>_<key>`; events namespace `zin_regional_<name>`; characters `zin_regional_<name>_<person>`. Spirit keys never repeat a focus key of the same tree.
 - **Defaults.** Days 35 unless marked 70d; AI base 10 unless given; no `available` block unless given. Lines read `key` **Name** (x,y) ← prerequisites: effects. "a, b" means a **or** b; every name is a focus key of the same tree; "exclusive with" pairs are listed on both sides. ★ marks a focus whose effects are in its tree's "Key focuses" table. Each tree's `### Icons` table gives every focus its catalog icon (sprite `GFX_focus_zin_<key>`); event pictures are in the events tables (`GFX_zin_evt_<key>`, standard crop).
 - **Effects** use the compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compiler.md): "research {cat} 0.5×1" is the `research` effect on a warfare category; "building X 1 random_coastal" is `building` with `where` `random_coastal`; "recruit `id`" is `call zin_regional_<name>_recruit {character: id}`; "event `k` to X" is `event_for`.
-- **Shorthand.** **piracy ±n** is `call zin_tritons_add_piracy (n)`; **side chart / haven** is `call zin_tritons_set_side {side}`; **fleet ±n** is `call zin_west_add_fleet (n)`; **regard**, **renown** call `zin_eindil_add_regard` (ROOT) and `zin_eindil_add_renown`; **join coalition** is `call zin_eindil_join_coalition`; **friend** is `check zin_eindil_friend`; **safe harbour** is `flag zin_eindil_safe_harbour` (proposed journey hook: ×2 AI weight for *Resupply the ship* under the dynamic rule only).
+- **Shorthand.** **piracy ±n** is `call zin_tritons_add_piracy (n)`; **side chart / haven** is `call zin_tritons_set_side {side}`; **fleet ±n** is `call zin_west_add_fleet (n)`; **regard**, **renown** call `zin_einar_add_regard` (ROOT) and `zin_einar_add_renown`; **join coalition** is `call zin_einar_join_coalition`; **friend** is `check zin_einar_friend`; **safe harbour** is `flag zin_einar_safe_harbour` (proposed journey hook: ×2 AI weight for *Resupply the ship* under the dynamic rule only).
 - **Historical factor.** "hist ×f" applies while `zin_rules_is_historical` is true.
 - **The southern ship.** Each tree has one focus with `allow_branch = check zin_tritons_ship_has_sailed` (journey stage ≥ 6): it speaks only of "a fast ship from the south, with elves among its crew".
 
@@ -46,7 +46,7 @@ All six are realms of men with very small populations: manpower effects are hund
 | --- | --- |
 | Any war goal | Nondondor's *The Banks by Force* and Halenor's *The Isles by the Sword*: `zin_gathering_dark` ≥ 40 (≥ 50 for Nondondor) or `zin_war_of_last_crowns`; never historical |
 | Joining the Western Crossing | `zin_western_crossing`; never historical |
-| Joining Eindil's coalition | `zin_eindil_returned` and friend |
+| Joining Einar's coalition | `zin_einar_returned` and friend |
 
 ---
 
@@ -135,7 +135,7 @@ Start spirit (country history): `chart_hall_pride`.
 - `the_great_war_at_sea` **The Great War at Sea** (9,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
 - `the_charter_stays_neutral` **The Charter Stays Neutral** (8,6) ← the_great_war_at_sea; exclusive with charts_for_the_crossing: spirit `charter_neutral`. AI 40; hist ×100.
 - `charts_for_the_crossing` **Charts for the Crossing** (10,6) ← the_great_war_at_sea; exclusive with the_charter_stays_neutral: available `zin_western_crossing`, not at war; `call zin_tritons_join_crossing`; fleet +3. AI 5; hist ×0.
-- `pilots_for_the_living` **Pilots for the Living** (9,7) ← the_charter_stays_neutral, charts_for_the_crossing: available `zin_eindil_returned`, friend; join coalition; regard +5. AI 100.
+- `pilots_for_the_living` **Pilots for the Living** (9,7) ← the_charter_stays_neutral, charts_for_the_crossing: available `zin_einar_returned`, friend; join coalition; regard +5. AI 100.
 
 ### Icons
 
@@ -431,7 +431,7 @@ Start spirit (country history): `broker_captains`.
 - `the_great_war_at_sea` **The Great War at Sea** (8,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
 - `brokers_of_peace` **Brokers of Peace** (7,6) ← the_great_war_at_sea: spirit `brokers_of_peace_spirit`. AI 50; hist ×10.
 - `ships_for_the_crossing` **Ships for the Crossing** (9,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +3; political power 50. AI 20; hist ×0.5.
-- `envoys_to_the_heir` **Envoys to the Heir** (8,7) ← brokers_of_peace, ships_for_the_crossing: available `zin_eindil_returned`; regard +10; if friend: join coalition. AI 100.
+- `envoys_to_the_heir` **Envoys to the Heir** (8,7) ← brokers_of_peace, ships_for_the_crossing: available `zin_einar_returned`; regard +10; if friend: join coalition. AI 100.
 
 ### Icons
 
@@ -483,7 +483,7 @@ The mediation itself uses the shared event `zin_shared_tritons_islands.3`. The S
 | 1751–1752 | fishing_rights_registry, the_moot_of_captains, brokers_of_charters, raers_compass, raerby_yards |
 | 1753–1754 | peace_of_the_pupor, the_brokers_seal, fast_hulls, the_broker_fleet, the_long_patrol |
 | 1755 | the_great_war_at_sea, brokers_of_peace |
-| 1756–1760 | corsair_hunters, envoys_to_the_heir on `zin_eindil_returned` |
+| 1756–1760 | corsair_hunters, envoys_to_the_heir on `zin_einar_returned` |
 
 
 ### Deep past branch (K64): The Banks-Court
@@ -581,7 +581,7 @@ Start spirit (country history): `the_contested_banks`.
 - `the_great_war_at_sea` **The Great War at Sea** (8,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
 - `the_banks_stay_quiet` **The Banks Stay Quiet** (7,6) ← the_great_war_at_sea: spirit `banks_quiet`. AI 50; hist ×10.
 - `galleys_for_hire` **Galleys for Hire** (9,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +3; political power 50. AI 20; hist ×0.
-- `the_kings_galleys_for_the_living` **The King's Galleys for the Living** (8,7) ← the_banks_stay_quiet, galleys_for_hire: available `zin_eindil_returned`, friend; join coalition. AI 100.
+- `the_kings_galleys_for_the_living` **The King's Galleys for the Living** (8,7) ← the_banks_stay_quiet, galleys_for_hire: available `zin_einar_returned`, friend; join coalition. AI 100.
 
 **G. Strangers.**
 
@@ -749,7 +749,7 @@ Start spirit (country history): `wreck_right`.
 - `the_great_war_at_sea` **The Great War at Sea** (8,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
 - `the_storm_isles_apart` **The Storm Isles Keep Apart** (7,6) ← the_great_war_at_sea; exclusive with pilots_for_the_crossing: spirit `storm_isles_apart`. AI 40; hist ×100.
 - `pilots_for_the_crossing` **Pilots for the Crossing** (9,6) ← the_great_war_at_sea; exclusive with the_storm_isles_apart: available `zin_western_crossing`, not at war; `call zin_tritons_join_crossing`; fleet +3. AI 10; hist ×0.
-- `storm_pilots_for_the_living` **Storm Pilots for the Living** (8,7) ← the_storm_isles_apart, pilots_for_the_crossing: available `zin_eindil_returned`, friend; join coalition. AI 100.
+- `storm_pilots_for_the_living` **Storm Pilots for the Living** (8,7) ← the_storm_isles_apart, pilots_for_the_crossing: available `zin_einar_returned`, friend; join coalition. AI 100.
 
 ### Icons
 
@@ -890,7 +890,7 @@ Start spirit (country history): `isle_moot_custom`.
 - `the_great_war_at_sea` **The Great War at Sea** (8,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
 - `the_isles_keep_apart` **The Isles Keep Apart** (7,6) ← the_great_war_at_sea: spirit `isles_apart`. AI 50; hist ×10.
 - `boats_for_the_crossing` **Boats for the Crossing** (9,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +2; political power 25. AI 15; hist ×0.5.
-- `fishers_for_the_living` **Fishers for the Living** (8,7) ← the_isles_keep_apart, boats_for_the_crossing: available `zin_eindil_returned`, friend; join coalition. AI 100.
+- `fishers_for_the_living` **Fishers for the Living** (8,7) ← the_isles_keep_apart, boats_for_the_crossing: available `zin_einar_returned`, friend; join coalition. AI 100.
 
 **G. Strangers.**
 
@@ -1019,7 +1019,7 @@ For each tree `<t>` in `regional_adel`, `regional_pollos`, `regional_raerby`, `r
 | `zin_tritons_add_piracy`, `zin_tritons_set_side`, `zin_tritons_found_charter`, `zin_tritons_join_charter`, `zin_tritons_offer_banks_mediation`, `zin_tritons_make_banks_accord`, `zin_tritons_join_crossing`; trigger `zin_tritons_ship_has_sailed`; flags `zin_tritons_charter_invited`, `zin_tritons_charter_founded`, `zin_tritons_mediation_accepted`, `zin_tritons_banks_accord`, `zin_tritons_banks_yielded`; opinion modifier `zin_tritons_banks_quarrel`; event `zin_shared_tritons_islands.3` | the Pupor Ocean system of the [shared Triton's tree](../shared/shared_tritons_islands.md) (no 04_mechanics spec exists for the islands; the focus compiler writes these from the shared tree's data) |
 | `zin_west_add_fleet`; flags `zin_west_council`, `zin_western_crossing`, `zin_west_evacuation`, `zin_west_evacuated`; `zin_gunwaith.5` | [Western Crossing](../../04_mechanics/western_crossing.md); [Gunwaith's tree](../major/gunwaith.md) |
 | `zin_regional_corogon.3`, `zin_regional_corogon.4` | [West Lands trees](west_lands.md) (Corogon's embassy to Raerby and island routes to Pollos) |
-| `zin_eindil_add_regard`, `zin_eindil_add_renown`, `zin_eindil_join_coalition`, `zin_eindil_friend`; journey hook flag `zin_eindil_safe_harbour` | [Eindil's journey](../../04_mechanics/eindil_journey.md); contract additions register |
+| `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_join_coalition`, `zin_einar_friend`; journey hook flag `zin_einar_safe_harbour` | [Einar's journey](../../04_mechanics/einar_journey.md); contract additions register |
 | `zin_aenor_is_realm`, `zin_is_site_parim` | [Aenor](../../04_mechanics/aenor_court_and_succession.md); key sites |
 | `zin_light_council`, `zin_wild_clans`, `zin_adv_*` | [ideologies and politics](../../00_foundation/02_ideologies_and_politics.md) |
 | `zin_lore.150` | [Fourth Age history for play](../../02_lore/04_fourth_age_history_for_play.md) |
@@ -1027,7 +1027,7 @@ For each tree `<t>` in `regional_adel`, `regional_pollos`, `regional_raerby`, `r
 
 ### `allow_branch` roots
 
-Each tree's southern-ship focus carries `allow_branch = check zin_tritons_ship_has_sailed`. The journey effect that advances `zin_eindil_stage` to 6 calls `mark_focus_tree_layout_dirty` for every Triton's Islands country (request to the journey spec).
+Each tree's southern-ship focus carries `allow_branch = check zin_tritons_ship_has_sailed`. The journey effect that advances `zin_einar_stage` to 6 calls `mark_focus_tree_layout_dirty` for every Triton's Islands country (request to the journey spec).
 
 ### Game rules and defines
 
@@ -1046,7 +1046,7 @@ Every focus names its icon in its tree's `### Icons` table; all are catalog keys
 ## Acceptance
 
 1. The compiler builds the six trees with these counts: Adel 31, Pollos 31, Raerby 31, Nondondor 32, Halenor 33, Seite Islands 31. Keys and positions are unique, prerequisites sit above their focuses, exclusives are symmetric, days are multiples of 7, no tree has a `raw` block, and the HOI4 Agent Tools focus inspector and script validator pass; each tree renders cleanly.
-2. On 1 Thaw 4A 1748: no focus in these trees can create a war goal or claim; no island is a chart house or a haven; no visible focus mentions the southern ship; no text names Afrit or Eindil (compiler secret scan); each island carries its start spirit.
+2. On 1 Thaw 4A 1748: no focus in these trees can create a war goal or claim; no island is a chart house or a haven; no visible focus mentions the southern ship; no text names Afrit or Einar (compiler secret scan); each island carries its start spirit.
 3. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Pollos founds the Pupor Charter by the end of 1752 with at least Adel and Raerby as members; the banks accord is set by the end of 1753; piracy is below 25 by 1755; no island declares a war; every island takes its stand-apart focus within 180 days of the war root opening.
 4. Scenario test: Nondondor presses the banks and the Seite Islands refuse: the quarrel modifier exists both ways; after both accept Raerby's mediation it is removed, `zin_regional_nondondor_the_contested_banks` is gone and the accord flag is set.
 5. Scenario test: Halenor at `zin_gathering_dark` 45 under the free rule completes *The Isles by the Sword*: it gains a war goal on one small isle and no other.

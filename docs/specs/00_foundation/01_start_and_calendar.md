@@ -8,8 +8,8 @@ Move the game from 1936 to the Fourth Age of Aoaz, so every date the player read
 
 ## Lore basis
 
-- Owner, 18 October 2026: the campaign starts with the Golden King on the throne, Eindil not yet appeared, Afrit unrevealed, and the world seemingly at peace.
-- Vault, *Fourth Age Chronology* (proposed): the Fourth Age is counted from the first restored king; the start is **1 Thaw, 4A 1748**; Eindil wakes about 4A 1749; the historical coronation falls in 4A 1760. Month names are proposed in the same note.
+- Owner, 18 October 2026: the campaign starts with the Golden King on the throne, Einar not yet appeared, Afrit unrevealed, and the world seemingly at peace.
+- Vault, *Fourth Age Chronology* (proposed): the Fourth Age is counted from the first restored king; the start is **1 Thaw, 4A 1748**; Einar wakes about 4A 1749; the historical coronation falls in 4A 1760. Month names are proposed in the same note.
 
 ## Design
 

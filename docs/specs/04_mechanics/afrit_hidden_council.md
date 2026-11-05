@@ -8,7 +8,7 @@ Afrit is the hidden power of the Fourth Age. At the start he is not a visible en
 
 The Worshipdom in the Zilin Hills is the playable hub of the whole system. A player who picks it plays the Hidden Council: patient, deniable and rich in favours, with almost no army. The design goal is that the Worshipdom is fun precisely because it must not be seen.
 
-The Worshipdom's focus tree is specified in [05_focus_trees/major/worshipdom.md](../05_focus_trees/major/worshipdom.md). Aenor's side of the murder, the crowning and the flight is [aenor_court_and_succession.md](aenor_court_and_succession.md); the heir's side of Yeldenne, the cliff and the palace is [eindil_journey.md](eindil_journey.md); the hall is [yeldenne_and_glo.md](yeldenne_and_glo.md); the eastern courts are [eastern_kings.md](eastern_kings.md). Shared names come from [00_shared_contract.md](00_shared_contract.md) and [00_contract_additions.md](00_contract_additions.md).
+The Worshipdom's focus tree is specified in [05_focus_trees/major/worshipdom.md](../05_focus_trees/major/worshipdom.md). Aenor's side of the murder, the crowning and the flight is [aenor_court_and_succession.md](aenor_court_and_succession.md); the heir's side of Yeldenne, the cliff and the palace is [einar_journey.md](einar_journey.md); the hall is [yeldenne_and_glo.md](yeldenne_and_glo.md); the eastern courts are [eastern_kings.md](eastern_kings.md). Shared names come from [00_shared_contract.md](00_shared_contract.md) and [00_contract_additions.md](00_contract_additions.md).
 
 ## Lore basis
 
@@ -25,15 +25,15 @@ The Worshipdom's focus tree is specified in [05_focus_trees/major/worshipdom.md]
 | The Worshipdom is a temple-state in the Zilin Hills and the visible hub of the networks | proposed (Afrit having no clear dominion and networks everywhere is established) | *The Campaign of 4A 1748* |
 | Afrit holds Roka's Necklace of the Abyss; the thief received unending life | established | *Necklace of the Abyss* |
 | The Necklace is strongest in the prepared magical centre of Aenor | established | *Necklace of the Abyss* |
-| Lesser artifacts: a ring taken by Eindil is established; the names Ring of Doors, Crown of Witnesses, Bracelet of the First Seal and their effects are proposed; the theft dated 4A 1611 and the gathering 4A 1611–1700 are proposed | mixed | *Afrit's Collected Artifacts*, *Fourth Age Chronology* |
+| Lesser artifacts: a ring taken by Einar is established; the names Ring of Doors, Crown of Witnesses, Bracelet of the First Seal and their effects are proposed; the theft dated 4A 1611 and the gathering 4A 1611–1700 are proposed | mixed | *Afrit's Collected Artifacts*, *Fourth Age Chronology* |
 | The thief's name **Sevrin** | proposed | *Sevrin the Unending (proposed)* |
 | The Council concludes in 4A 1746 that the Golden King is a liability | proposed date | *Fourth Age Chronology* |
 | Afrit arranges the Golden King's death, hides his part, and is proclaimed King of Aenor, First of His Name | established | Canon Register |
-| Afrit's agents operate in the Lands of the Sun; one reports Eindil's departure from Lorien | chronicle | *The Fourth Age of Aoaz*, VI |
-| Afrit reaches Yeldenne first, has Eindil's crew killed, fights Horos, is wounded by Eindil and escapes | established | Canon Register |
+| Afrit's agents operate in the Lands of the Sun; one reports Einar's departure from Lorien | chronicle | *The Fourth Age of Aoaz*, VI |
+| Afrit reaches Yeldenne first, has Einar's crew killed, fights Horos, is wounded by Einar and escapes | established | Canon Register |
 | Afrit abandons Aenor and takes power over an eastern host; not every eastern state submits | established | Canon Register, *War of the Last Crowns* |
-| Afrit returns, casts Eindil from a cliff, retakes Aenor and claims universal kingship | established | Canon Register |
-| Alleria shoots his eye; Eindil cuts off a finger and takes a ring; allies disable artifacts; Golbran removes the Necklace; Eindil kills Afrit; his death is literal | established (staging details proposed) | *The Last Battle in the Palace* |
+| Afrit returns, casts Einar from a cliff, retakes Aenor and claims universal kingship | established | Canon Register |
+| Luisa shoots his eye; Einar cuts off a finger and takes a ring; allies disable artifacts; Golbran removes the Necklace; Einar kills Afrit; his death is literal | established (staging details proposed) | *The Last Battle in the Palace* |
 | The **Ashen Throne** ending: Afrit rules through worship, bargains, corruption and captured institutions | established ending; mechanics open | *Possible Endings* |
 
 Open in the vault and **not** closed here: whether Afrit is truly a New God; which eastern kings join him willingly; Merovan's fate; Sevrin's fate after Afrit; where Afrit's private refuge is and whether it touches the Nether, the Abyss or the Void; Afrit's relationship with the King of Demons; the original betrayal and the brothers' birth order. Gameplay may offer outcomes for some of these; text never states them as history.
@@ -47,9 +47,9 @@ All mechanics, numbers, names of seats, seat holders other than Merovan and Sevr
 | D1 | The Worshipdom starts Light, stance `zin_light_sanctuary`, party "The Faithful of the Deliverer"; its ruler is shown as Aurevan the Deliverer; its description never names Afrit or the Council. It turns Shadow (`zin_shadow_worship`) only on `zin_afrit_revealed`. |
 | D2 | Already in the game: the builder names the ruler "Aurevan the Deliverer" and the owner table gives the Worshipdom Light Sanctuary. The politics output (`countries.json`) still records `communism`; the phase 1 fix makes it match ([01_map/03_known_issues.md](../01_map/03_known_issues.md)). |
 | D3 | On every path the world learns the name at the flight east, or earlier only through a human player's action (section "The veil"). |
-| D4 | Hub-private text may say "your brother"; no text other countries read names Eindil before `zin_eindil_named`; before that he is "the Man from the Ice". |
+| D4 | Hub-private text may say "your brother"; no text other countries read names Einar before `zin_einar_named`; before that he is "the Man from the Ice". |
 | D7 | Hub focuses have public and true faces (text secrecy rule 2). |
-| N3 | The cliff flag is the journey's `zin_eindil_cast_down`, set by the journey's `zin_eindil.110`; this spec's `zin_afrit.61` only starts that event. |
+| N3 | The cliff flag is the journey's `zin_einar_cast_down`, set by the journey's `zin_einar.110`; this spec's `zin_afrit.61` only starts that event. |
 | N8 | `zin_afrit.31` is the one report of the heir leaving Gala, with the options of both specs; the Glo spec has no report event of its own. |
 | N9 | Ambush strength is the journey's formula plus 1 for each term of this spec. |
 | N10 | The seat of worship is one person, Ilvane, High Confessor. |
@@ -94,7 +94,7 @@ The established path, with proposed dates from the *Fourth Age Chronology*. "Own
 | Afrit abandons Aenor; the name is known | `zin_afrit_abandoned_aenor`, `zin_afrit_revealed` | early 1756 | Afrit | Event `zin_afrit.50`; the flight calls `zin_afrit_reveal` | Stand in Parim instead |
 | King of the East | `zin_afrit_king_of_east` | 1756 | Afrit | Event `zin_afrit.52` | — |
 | The return | `zin_afrit_returned` | early 1758 | Afrit | `zin_afrit_return` | Time it |
-| Eindil cast from the cliff | `zin_eindil_cast_down` | 1758 | Eindil's journey (stage 10) | `zin_afrit.61` fires the journey's `zin_eindil.110` | — |
+| Einar cast from the cliff | `zin_einar_cast_down` | 1758 | Einar's journey (stage 10) | `zin_afrit.61` fires the journey's `zin_einar.110` | — |
 | Lord of all Aoaz | `zin_afrit_claims_aoaz` | 1758 | Afrit | Event `zin_afrit.62` | — |
 | The palace battle | `zin_afrit_lost_*` | 1759 | Afrit (started by the journey's *Enter the Palace*) | Chain `zin_afrit.70`–`.76` | Resist each stage |
 | Afrit dies | `zin_afrit_dead` | 1759 | Afrit | `zin_afrit_die` | — |
@@ -127,7 +127,7 @@ The Council has four seats (proposed structure, vault). Each seat is a global le
 | **Seals** (`zin_afrit_seat_seals`) | The Chapter of Friends at Court | Royal administration of Aenor | Chancellor Merovan (`zin_merovan`, Aenor's head of government; his seat is secret) | 3 | Council influence drifts up 0.25 a month while it is below 50 + 10 × level; plot +0.5 a month once the verdict is given; Royal Edicts cost 5% less |
 | **Censers** (`zin_afrit_seat_censers`) | The Censer Chapter | Worship, temples, the public face | `zin_ilvane`, the High Confessor (N10) | 2 | Veil regenerates 0.4 a month; Open a House costs 4% less |
 | **Whispers** (`zin_afrit_seat_whispers`) | The Couriers' Chapter | Foreign agents, couriers, confessors | `zin_corvel`, Master of Couriers; his eastern branch is led by `zin_kessarion`, Kessarion the Envoy | 1 | Open a House succeeds 3% more often; news from the Lands of the Sun comes 5 days sooner; at 4+ the ambush gains 1 strength |
-| **Relics** (`zin_afrit_seat_relics`) | The Reliquary Chapter | Recovering and keeping artifacts | `zin_sevrin`, the unending thief; while he stays hidden the Reliquary's scholar `zin_ossar`, Magister Velan Ossar, keeps its work | 2 | Artifact graces +5%; each palace stage -2% for Eindil's side; Draw on the Necklace cooldown 20 days shorter |
+| **Relics** (`zin_afrit_seat_relics`) | The Reliquary Chapter | Recovering and keeping artifacts | `zin_sevrin`, the unending thief; while he stays hidden the Reliquary's scholar `zin_ossar`, Magister Velan Ossar, keeps its work | 2 | Artifact graces +5%; each palace stage -2% for Einar's side; Draw on the Necklace cooldown 20 days shorter |
 
 Seat holders and their staff are advisors of the Worshipdom, recruited only by it. Ilvane, Corvel, Kessarion and Ossar are hireable from the start. Sevrin is hidden until the focus *A Guest of the Reliquary* (`a_guest_who_does_not_age`). This spec owns all five (N13): Kessarion and Ossar are lesser characters under the Whispers and Relics seats; the characters spec ([02_lore/02_characters.md](../02_lore/02_characters.md)) lists them with the traits it gives them and follows this table. Advisor traits defined here:
 
@@ -157,12 +157,12 @@ Tithe income is capped at 10 PP a month. Aenor is not counted in tithes; it pays
 | Country | Cap |
 | --- | ---: |
 | Aenor | 5 |
-| Volgan, Demon, Dolon, Nezer (the Southern Dominion), Zol, Yeldenne, and any country with `zin_people_the_dead` | 0 |
+| Velkhar, Demon, Dolon, Nezer (the Southern Dominion), Zol, Yeldenne, and any country with `zin_people_the_dead` | 0 |
 | Countries with `zin_people_elves` or `zin_people_sun_elves` (including the Gala Elves and the Magical Forest) | 2 |
 | Everyone else | 3; 4 with `zin_worshipdom_cap4`; 5 with `zin_worshipdom_cap5` |
 | East Lands countries | +1 with `zin_worshipdom_eastern_chapter`; 5 with `zin_worshipdom_eastern_reserve` |
 
-The zero caps follow the vault: Afrit stays independent of Volgan and Zol, and Horos admits no one ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), afrit 7).
+The zero caps follow the vault: Afrit stays independent of Velkhar and Zol, and Horos admits no one ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), afrit 7).
 
 **Start values (proposed).** Set by `zin_afrit.1` from the data file. The builder resolves names to tags. Rows are matched from the top; the first row that matches a country gives its start (R4).
 
@@ -174,7 +174,7 @@ The zero caps follow the vault: Afrit stays independent of Volgan and Zol, and H
 | Selen | 1 |
 | Fotan (Middle Lands, outside the Concord) | 1 |
 | Cursed Lands, Bloody Forest | 0 |
-| The six Ember Lands freeholds (the Ember Lands countries outside Volgan's Southern Dominion; their cap stays as below, the start sits above it) | 1 |
+| The six Ember Lands freeholds (the Ember Lands countries outside Velkhar's Southern Dominion; their cap stays as below, the start sits above it) | 1 |
 | Every Cold Lands country except Yeldenne | 1 |
 | Alerhia, Erco, Plutondo, Miaed, Noris, Stabilo | 3 |
 | Other East Lands countries (including the South Lands desert band) | 2 |
@@ -221,8 +221,8 @@ These numbers say how deep the network is. They do not say which eastern kings w
 | The thief caught | -10 |
 | *Silence the Tasters* | -3 |
 | *Silence the Claimants* | -5 |
-| Afrit wounded at Yeldenne (Horos named him; Eindil knows) | -15 |
-| Each warning Eindil gives at a Middle Lands court (the journey calls `zin_afrit_add_veil`) | -8, or -4 with `zin_afrit_impostor_denounced` |
+| Afrit wounded at Yeldenne (Horos named him; Einar knows) | -15 |
+| Each warning Einar gives at a Middle Lands court (the journey calls `zin_afrit_add_veil`) | -8, or -4 with `zin_afrit_impostor_denounced` |
 | The Lost Cause follows the poisoner's coin (Aenor calls it) | -10 |
 | A purge while secret | -5 |
 | Hub has the spirit *The Radiant Face* | all losses halved |
@@ -345,25 +345,25 @@ With `zin_worshipdom_edicts_unc` (the Kingdom Behind the Throne) the same edicts
 
 ### The Yeldenne expedition
 
-1. **The news (N8).** After `zin_eindil_named`, `zin_afrit.31` (Word from the Lands of the Sun) fires to the hub. Delay: 30 days if the Gala Elves have footholds 1 or more, else 120 days; minus 5 days per Whispers level; minus 15 days each for `zin_worshipdom_western_ears` and `zin_worshipdom_early_warning`; plus 60 days with the Gala Elves' `zin_gala_word_kept`; never under 10 days. It sets `zin_afrit_knows_brother`. The private text may say "your brother"; the hub alone reads it. It is the only report of the heir leaving Gala (N8). It decides checkpoint 09 for a human hub, so the non-committal option is first (E2). Options:
+1. **The news (N8).** After `zin_einar_named`, `zin_afrit.31` (Word from the Lands of the Sun) fires to the hub. Delay: 30 days if the Gala Elves have footholds 1 or more, else 120 days; minus 5 days per Whispers level; minus 15 days each for `zin_worshipdom_western_ears` and `zin_worshipdom_early_warning`; plus 60 days with the Gala Elves' `zin_gala_word_kept`; never under 10 days. It sets `zin_afrit_knows_brother`. The private text may say "your brother"; the hub alone reads it. It is the only report of the heir leaving Gala (N8). It decides checkpoint 09 for a human hub, so the non-committal option is first (E2). Options:
 
 | Option | Effect | AI |
 | --- | --- | --- |
-| Stay in Parim | nothing; no ambush; Eindil meets Horos alone | 10% |
+| Stay in Parim | nothing; no ambush; Einar meets Horos alone | 10% |
 | Go north and lie in wait (historical) | `zin_afrit_northern_voyage` | historical: always; otherwise 60% |
 | Go north and take Glo at once | `zin_afrit_northern_voyage`, and the global flag `zin_afrit_hall_at_once`: on arrival the party enters the hall at once (the Glo spec's case C) | 20% |
 | Send others | the global flag `zin_afrit_sent_others`: the Council's agents wait for the crew (ambush term -1); Afrit stays; the hall is resolved without him | 10% |
 
 2. **The voyage** (`zin_afrit_northern_voyage`, 100 PP) fires `zin_afrit.32` (The Northern Voyage), which sets `zin_aurevan_went_north` (its one setter) and, if Aurevan rules Aenor, fires the events spec's `zin_reign.81` to Aenor. If Aurevan rules Aenor, Merovan governs while Afrit is away; with `zin_worshipdom_merovan_charge` Aenor loses no stability, otherwise Aenor gets stability -0.05 until he returns. The voyage takes 60 days, 30 with `zin_worshipdom_cold_maps`. On arrival `zin_afrit_at_yeldenne` is set and the Glo spec takes over: its `zin_glo.11` (The Approach to Yeldenne) and the wait at the approach, or the strike with `zin_afrit_hall_at_once`.
-3. **The ambush (N9).** When the heir lands while Afrit's party (or, with "Send others", the Council's agents) waits, the journey's landfall (`zin_eindil.70`) fires the hub's private `zin_afrit.33` (The Ambush on the Shore; checkpoint 09, E2): "Let them land" (first: no ambush; Eindil arrives with his crew) or "Spare none" (historical; the journey's `zin_eindil.71` resolves the ambush). The strength is the journey's formula (base 5 and its terms) plus 1 for each of this spec's terms: `zin_worshipdom_ships_ready`, `zin_worshipdom_hunters`, Whispers ≥ 4; minus 1 with `zin_afrit_sent_others`.
-4. **The hall** is owned by the Yeldenne and Glo spec. On the historical path it sets `zin_horos_dead` and `zin_glo_with_eindil` and calls `zin_afrit_wound`.
+3. **The ambush (N9).** When the heir lands while Afrit's party (or, with "Send others", the Council's agents) waits, the journey's landfall (`zin_einar.70`) fires the hub's private `zin_afrit.33` (The Ambush on the Shore; checkpoint 09, E2): "Let them land" (first: no ambush; Einar arrives with his crew) or "Spare none" (historical; the journey's `zin_einar.71` resolves the ambush). The strength is the journey's formula (base 5 and its terms) plus 1 for each of this spec's terms: `zin_worshipdom_ships_ready`, `zin_worshipdom_hunters`, Whispers ≥ 4; minus 1 with `zin_afrit_sent_others`.
+4. **The hall** is owned by the Yeldenne and Glo spec. On the historical path it sets `zin_horos_dead` and `zin_glo_with_einar` and calls `zin_afrit_wound`.
 5. **The return** (`zin_afrit.34`): `zin_afrit_wound` (optional `days`, 365 by default) sets `zin_afrit_wounded`, adds the idea `zin_afrit_deliverer_rests` (public name "The Deliverer Rests": `political_power_factor` -0.15, `stability_factor` -0.05) for that many days to the realm Afrit leads, and veil -15. `zin_afrit_at_yeldenne` stays set (it records that he went). The wound flag is `zin_afrit_wounded`, the only one for this moment. `zin_afrit.34` fires the events spec's `zin_reign.82` to Aenor if Aurevan rules it and `zin_afrit_secret_kept` holds.
 
 "Send others" and "Stay in Parim" never reveal Afrit through Horos, so the veil loss in step 5 does not happen.
 
 ### The flight east and the King of the East
 
-**Pressure.** `zin_afrit.50` (Aenor Cannot Hold) fires to the hub when Aurevan rules Aenor, `zin_war_of_last_crowns` is set, and at least three of `zin_western_crossing`, `zin_leren_withdrawal`, `zin_volgan_marches`, `zin_zol_rising` and "Aenor at war with an East Lands country" (`zin_east_turns_west`) hold. Under the historical rule it fires on 1 Thaw 4A 1756 (`zin_afrit_date_flight`) at the latest. It decides checkpoint 17 for a human hub, so the non-committal option is first (E2).
+**Pressure.** `zin_afrit.50` (Aenor Cannot Hold) fires to the hub when Aurevan rules Aenor, `zin_war_of_last_crowns` is set, and at least three of `zin_western_crossing`, `zin_leren_withdrawal`, `zin_velkhar_marches`, `zin_zol_rising` and "Aenor at war with an East Lands country" (`zin_east_turns_west`) hold. Under the historical rule it fires on 1 Thaw 4A 1756 (`zin_afrit_date_flight`) at the latest. It decides checkpoint 17 for a human hub, so the non-committal option is first (E2).
 
 | Option | Condition | Effect |
 | --- | --- | --- |
@@ -372,7 +372,7 @@ With `zin_worshipdom_edicts_unc` (the Kingdom Behind the Throne) the same edicts
 | Flee to the hermitage | fewer than 2 candidates | `zin_afrit_flee_east` without a proclamation |
 | Stand in Parim | not under `HISTORICAL` | sets `zin_afrit_stand_in_parim`; Afrit stays king of Aenor |
 
-An **eastern candidate** (`zin_afrit_eastern_candidate`) is an East Lands country (`zin_region_east_lands`, which includes the South Lands desert band; owner's short list 6, proposal) with footholds 4 or more, or 3 or more with `zin_east_pledged`; not at war with the hub, not Volgan's and not a subject of Aenor.
+An **eastern candidate** (`zin_afrit_eastern_candidate`) is an East Lands country (`zin_region_east_lands`, which includes the South Lands desert band; owner's short list 6, proposal) with footholds 4 or more, or 3 or more with `zin_east_pledged`; not at war with the hub, not Velkhar's and not a subject of Aenor.
 
 `zin_afrit_flee_east`:
 
@@ -406,35 +406,35 @@ Under the historical rule the two AI candidates with the highest footholds kneel
 
 `zin_afrit_return` (the focus *The Return from the East*, or for the AI the event `zin_afrit.60`):
 
-- available when `zin_afrit_king_of_east` and (`zin_volgan_body_destroyed` or `zin_zol_withdrawn` or on or after 1 Deepwinter 4A 1758, `zin_afrit_date_return_open`);
-- under the historical rule it fires 120 days after both `zin_volgan_body_destroyed` and `zin_zol_withdrawn`, or on 1 Ironfrost 4A 1758 (`zin_afrit_date_return`), whichever is first;
-- sets `zin_afrit_returned` (the one flag for the return; the journey and the war events read it); the hub declares war on the controller of Parim (if not its subject) and on the country that has `zin_eindil`; its subjects join; Gathering Dark +5.
+- available when `zin_afrit_king_of_east` and (`zin_velkhar_body_destroyed` or `zin_zol_withdrawn` or on or after 1 Deepwinter 4A 1758, `zin_afrit_date_return_open`);
+- under the historical rule it fires 120 days after both `zin_velkhar_body_destroyed` and `zin_zol_withdrawn`, or on 1 Ironfrost 4A 1758 (`zin_afrit_date_return`), whichever is first;
+- sets `zin_afrit_returned` (the one flag for the return; the journey and the war events read it); the hub declares war on the controller of Parim (if not its subject) and on the country that has `zin_einar`; its subjects join; Gathering Dark +5.
 
-**Brother against brother** (`zin_afrit.61`, hub, private): fires when `zin_afrit_returned` is set, the hub is at war with the country that has `zin_eindil`, and the hub's side controls at least one Middle Lands state; or through the focus. It fires the journey's `zin_eindil.110` *The Cliff* (stage 10), which sets `zin_eindil_cast_down` (N3) and owns the cliff, Eindil's wounds and his survival. This spec sets no flag of its own for the cliff.
+**Brother against brother** (`zin_afrit.61`, hub, private): fires when `zin_afrit_returned` is set, the hub is at war with the country that has `zin_einar`, and the hub's side controls at least one Middle Lands state; or through the focus. It fires the journey's `zin_einar.110` *The Cliff* (stage 10), which sets `zin_einar_cast_down` (N3) and owns the cliff, Einar's wounds and his survival. This spec sets no flag of its own for the cliff.
 
-**Lord of all Aoaz** (`zin_afrit.62`): fires when `zin_eindil_cast_down` is set and `zin_afrit_holds_parim` is true. `zin_afrit_retake_aenor`: if Aenor exists, it makes white peace with the hub, `zin_aurevan` becomes its leader again, and it gives and receives military access with the hub; if Aenor no longer exists, the hub annexes the Middle Lands states its side controls. Sets `zin_afrit_claims_aoaz`. Public news: the proclamation of kingship over all Aoaz, "larger than the lands he holds". Under the historical rule, if the hub's side does not hold Parim by 1 Fallowing 4A 1758 (`zin_afrit_date_parim`), `set_state_controller` gives Parim to the hub's side and the event fires.
+**Lord of all Aoaz** (`zin_afrit.62`): fires when `zin_einar_cast_down` is set and `zin_afrit_holds_parim` is true. `zin_afrit_retake_aenor`: if Aenor exists, it makes white peace with the hub, `zin_aurevan` becomes its leader again, and it gives and receives military access with the hub; if Aenor no longer exists, the hub annexes the Middle Lands states its side controls. Sets `zin_afrit_claims_aoaz`. Public news: the proclamation of kingship over all Aoaz, "larger than the lands he holds". Under the historical rule, if the hub's side does not hold Parim by 1 Fallowing 4A 1758 (`zin_afrit_date_parim`), `set_state_controller` gives Parim to the hub's side and the event fires.
 
 ### The palace and Afrit's death
 
-The journey owns the heir's side of the palace (stage 11: the decisions `zin_eindil_palace` and the story events `zin_eindil.120`–`.127`). This spec owns Afrit's side: the chain `zin_afrit.70`–`.76`, the artifacts, the hub's defences and the rolls.
+The journey owns the heir's side of the palace (stage 11: the decisions `zin_einar_palace` and the story events `zin_einar.120`–`.127`). This spec owns Afrit's side: the chain `zin_afrit.70`–`.76`, the artifacts, the hub's defences and the rolls.
 
-The journey's decision *Enter the Palace* calls `zin_afrit_begin_palace_battle`. It needs `zin_afrit_claims_aoaz` or `zin_afrit_stand_in_parim`, and not `zin_afrit_dead`; it fires the hub's private `zin_afrit.70` (The Palace Wards), which starts stage 1. The four stages run in established order. In each, the hub picks a defence and the event rolls Eindil's side's success. Each success calls `zin_afrit_lose_artifact` and fires the journey's matching event to the Host; the next stage follows.
+The journey's decision *Enter the Palace* calls `zin_afrit_begin_palace_battle`. It needs `zin_afrit_claims_aoaz` or `zin_afrit_stand_in_parim`, and not `zin_afrit_dead`; it fires the hub's private `zin_afrit.70` (The Palace Wards), which starts stage 1. The four stages run in established order. In each, the hub picks a defence and the event rolls Einar's side's success. Each success calls `zin_afrit_lose_artifact` and fires the journey's matching event to the Host; the next stage follows.
 
-| Stage | Event | Artifact | Base | Modifiers for Eindil's side | On success, the journey's |
+| Stage | Event | Artifact | Base | Modifiers for Einar's side | On success, the journey's |
 | --- | --- | --- | ---: | --- | --- |
-| 1 The Eye and the Ring | `zin_afrit.71` | Ring of Doors | 60 | +20 if `zin_alleria` lives; -10 with `zin_worshipdom_palace_wards`; -5 with `zin_worshipdom_palace_wards_2`; -10 if the ring is attuned and Relics is 5 | `zin_eindil.120` An Arrow in the Eye |
+| 1 The Eye and the Ring | `zin_afrit.71` | Ring of Doors | 60 | +20 if `zin_luisa` lives; -10 with `zin_worshipdom_palace_wards`; -5 with `zin_worshipdom_palace_wards_2`; -10 if the ring is attuned and Relics is 5 | `zin_einar.120` An Arrow in the Eye |
 | 2 The Seals of the Crown | `zin_afrit.72` | Crown of Witnesses | 55 | +15 if Aenor council influence is below 50; -10 with `zin_worshipdom_oaths_renewed`; wards as above | — (stage 3 follows) |
-| 3 The Bracelet | `zin_afrit.73` | Bracelet of the First Seal | 55 | +15 with `zin_glo_with_eindil`; wards as above | `zin_eindil.121` The Seals Broken |
-| 4 The Necklace | `zin_afrit.74` | Necklace of the Abyss | 50 | +30 with Golbran; -10 if the Necklace is attuned and Relics is 5; wards as above | `zin_eindil.123` Golbran's Last Working |
+| 3 The Bracelet | `zin_afrit.73` | Bracelet of the First Seal | 55 | +15 with `zin_glo_with_einar`; wards as above | `zin_einar.121` The Seals Broken |
+| 4 The Necklace | `zin_afrit.74` | Necklace of the Abyss | 50 | +30 with Golbran; -10 if the Necklace is attuned and Relics is 5; wards as above | `zin_einar.123` Golbran's Last Working |
 
-Stage 4 cannot succeed unless Golbran is alive and with Eindil (the journey's `zin_eindil_golbran_joined`, not `zin_golbran_dead`). All stages: -2 × Relics. Clamp 5–95. Under the historical rule every stage succeeds.
+Stage 4 cannot succeed unless Golbran is alive and with Einar (the journey's `zin_einar_golbran_joined`, not `zin_golbran_dead`). All stages: -2 × Relics. Clamp 5–95. Under the historical rule every stage succeeds.
 
 Hub defences (one per stage, each once): "Burn the reserves" (150 PP, -10), "Draw on the Necklace" (only before stage 4, Gathering Dark +3, -10), "Through the doors" (stage 1 only, if the ring is attuned: Afrit escapes; the stage fails).
 
-- **Success of stage 4:** `zin_afrit.75` (public news, The False God Falls), whose immediate block calls `zin_afrit_die` and then fires the journey's `zin_eindil.124` The Death of a False God. This is the only call of `zin_afrit_die` (O2); the journey and the war events only narrate it.
-- **Failure of any stage:** the chain stops; `zin_afrit.76` (The Palace Holds) sets `zin_afrit_palace_held` and fires the journey's `zin_eindil.127`; *Enter the Palace* can start the chain again 180 days after the failure (R6; the decision checks `zin_afrit_palace_held` with `days = 180`).
+- **Success of stage 4:** `zin_afrit.75` (public news, The False God Falls), whose immediate block calls `zin_afrit_die` and then fires the journey's `zin_einar.124` The Death of a False God. This is the only call of `zin_afrit_die` (O2); the journey and the war events only narrate it.
+- **Failure of any stage:** the chain stops; `zin_afrit.76` (The Palace Holds) sets `zin_afrit_palace_held` and fires the journey's `zin_einar.127`; *Enter the Palace* can start the chain again 180 days after the failure (R6; the decision checks `zin_afrit_palace_held` with `days = 180`).
 
-`zin_afrit_die`: sets `zin_afrit_dead`; removes `zin_aurevan` (`kill_country_leader` in his realm; `zin_ilvane` leads the Worshipdom); removes `zin_afrit_graces`; clears the cosmetic name; removes Sevrin from the advisor roster with the tooltip "His fate is unknown"; the Worshipdom AI seeks peace with every enemy that does not occupy its core states. `zin_afrit_die` releases no eastern client: once `zin_afrit_dead` is set, the eastern spec's `zin_east_after_the_king` (`zin_east.60`) releases every client still subject to the Worshipdom (`end_puppet`) and decides what follows in the East. From then on footholds decay: each month 3 countries lose 1 (deterministic order by footholds then tag). The journey owns Golbran's death, the Necklace on Eindil's neck and the coronation (which calls Aenor's `zin_aenor_crown_eindil`). After Afrit's death the Worshipdom goes quiet: it keeps its tree's remaining focuses and no new story ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), afrit 6).
+`zin_afrit_die`: sets `zin_afrit_dead`; removes `zin_aurevan` (`kill_country_leader` in his realm; `zin_ilvane` leads the Worshipdom); removes `zin_afrit_graces`; clears the cosmetic name; removes Sevrin from the advisor roster with the tooltip "His fate is unknown"; the Worshipdom AI seeks peace with every enemy that does not occupy its core states. `zin_afrit_die` releases no eastern client: once `zin_afrit_dead` is set, the eastern spec's `zin_east_after_the_king` (`zin_east.60`) releases every client still subject to the Worshipdom (`end_puppet`) and decides what follows in the East. From then on footholds decay: each month 3 countries lose 1 (deterministic order by footholds then tag). The journey owns Golbran's death, the Necklace on Einar's neck and the coronation (which calls Aenor's `zin_aenor_crown_einar`). After Afrit's death the Worshipdom goes quiet: it keeps its tree's remaining focuses and no new story ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), afrit 6).
 
 ### The hunt outside the palace (owner answer Q-66, K59)
 
@@ -446,7 +446,7 @@ When his realm falls with no refuge left, Afrit goes into hiding (`zin_afrit_hid
 
 `zin_afrit_ashen_throne_ready` is true when all of these hold:
 
-- not `zin_afrit_dead`, not `zin_eindil_crowned`, not `zin_afrit_lost_necklace`;
+- not `zin_afrit_dead`, not `zin_einar_crowned`, not `zin_afrit_lost_necklace`;
 - `zin_afrit_holds_parim`;
 - at least 12 countries (Aenor counted) have footholds 4 or more;
 - and one of: (a) `zin_afrit_palace_held` and on or after 1 Deepwinter 4A 1759; (b) `zin_afrit_claims_aoaz` and on or after 1 Deepwinter 4A 1760; (c) `zin_afrit_stand_in_parim`, `zin_war_of_last_crowns` and on or after 1 Deepwinter 4A 1760 (`zin_afrit_date_ashen_a`, `zin_afrit_date_ashen_b`).
@@ -487,7 +487,7 @@ The hub player plays a long game with a budget: the veil.
 | End of 4A 1748 | Verdict given; instrument chosen; veil 75+ |
 | Mistfall 4A 1750 | Plot 100; temples ready; crown committed; veil 60+ |
 | 4A 1752 | Footholds 4+ in at least two East Lands kingdoms; footholds in the Lands of the Sun; the Necklace attuned |
-| 4A 1753 | The voyage to Yeldenne before Eindil arrives |
+| 4A 1753 | The voyage to Yeldenne before Einar arrives |
 | 4A 1754–1755 | Veil kept above 0 until the war; *Denounce the Impostor*; *Roads to the Dawn* |
 | 4A 1756 onward | Choose: go east (historical) or stand in Parim (Ashen gamble) |
 
@@ -500,13 +500,13 @@ The hub player plays a long game with a budget: the veil.
 | System | Reads from this spec | Calls or sets for this spec |
 | --- | --- | --- |
 | Aenor | `zin_afrit_regicide_ready`, `zin_aurevan_crowned`, `zin_afrit_kingdom_behind_throne`, `zin_afrit_lost_cause_watched`, `zin_afrit_abandoned_aenor`, `zin_afrit_king_of_east` | `zin_golden_king_dead`, `zin_golden_king_plot_exposed`; calls `zin_afrit_ready_regicide`, `zin_afrit_crown_aurevan` (through `zin_afrit.20`), `zin_afrit_plot_exposed`, `zin_afrit_add_veil`; owns `zin_council_influence`, `zin_court_corruption`, `zin_concord_loyalty` |
-| Eindil's journey | `zin_afrit_knows_brother`, `zin_aurevan_went_north`, `zin_afrit_at_yeldenne`, `zin_afrit_sent_others`, the ambush terms, `zin_afrit_scholars_bought`, `zin_afrit_impostor_denounced`, `zin_afrit_returned`, `zin_afrit_claims_aoaz`, `zin_afrit_stand_in_parim`, `zin_afrit_palace_held`, `zin_afrit_lost_*` | `zin_eindil_cast_down` (its `zin_eindil.110`, fired by `zin_afrit.61`); calls `zin_afrit_add_veil` on each warning and `zin_afrit_begin_palace_battle`; its *The Impostor* sets `zin_afrit_impostor_denounced`; its landfall fires `zin_afrit.33`; its `zin_eindil_start_hunt` is called by `zin_afrit.40` |
+| Einar's journey | `zin_afrit_knows_brother`, `zin_aurevan_went_north`, `zin_afrit_at_yeldenne`, `zin_afrit_sent_others`, the ambush terms, `zin_afrit_scholars_bought`, `zin_afrit_impostor_denounced`, `zin_afrit_returned`, `zin_afrit_claims_aoaz`, `zin_afrit_stand_in_parim`, `zin_afrit_palace_held`, `zin_afrit_lost_*` | `zin_einar_cast_down` (its `zin_einar.110`, fired by `zin_afrit.61`); calls `zin_afrit_add_veil` on each warning and `zin_afrit_begin_palace_battle`; its *The Impostor* sets `zin_afrit_impostor_denounced`; its landfall fires `zin_afrit.33`; its `zin_einar_start_hunt` is called by `zin_afrit.40` |
 | Events ([06_events/01](../06_events/01_golden_king_and_succession.md)) | `zin_aurevan_crowned`, `zin_afrit_rules_here`, `zin_afrit_secret_kept` | `zin_reign_on_crowning` (called at the end of the crowning); this spec fires `zin_reign.65` (from `.23`), `.81` (from `.32`), `.82` (from `.34`), `.83` (from `.40` *Denounce him*) and `.85` (from the reveal); `zin_reign.44` sets `zin_afrit_scholars_bought` |
-| Yeldenne and Glo | `zin_afrit_at_yeldenne`, `zin_afrit_hall_at_once`, `zin_afrit_sent_others`, `zin_afrit_artifacts`, `zin_afrit_is_hub`, `zin_afrit_rules_here` | sets `zin_horos_dead`, `zin_glo_with_eindil` or `zin_glo_sealed` (never a Glo flag for Afrit, O3); calls `zin_afrit_wound` |
+| Yeldenne and Glo | `zin_afrit_at_yeldenne`, `zin_afrit_hall_at_once`, `zin_afrit_sent_others`, `zin_afrit_artifacts`, `zin_afrit_is_hub`, `zin_afrit_rules_here` | sets `zin_horos_dead`, `zin_glo_with_einar` or `zin_glo_sealed` (never a Glo flag for Afrit, O3); calls `zin_afrit_wound` |
 | World systems | `zin_afrit_ashen_throne_ready`, all story flags | `zin_war_of_last_crowns`, endings; `zin_world_add_gathering_dark`; `zin_world_reach_ending` calls `zin_afrit_reveal` |
 | The East | `zin_afrit_eastern_client`, `zin_afrit_refused_east`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead` | `zin_east_kneel_bias`, `zin_east_pledged`, `zin_east_prepare_kneel`, `zin_east_turns_west`, `zin_east_sent_levies`, `zin_east_after_the_king` (releases the clients after Afrit's death); its hub decisions sit in `zin_afrit_council` |
 | Lerendor | report event `zin_worshipdom.4` | `zin_strait_standing` |
-| Volgan, Zol | none (caps 0) | `zin_volgan_body_destroyed`, `zin_zol_withdrawn` time the return |
+| Velkhar, Zol | none (caps 0) | `zin_velkhar_body_destroyed`, `zin_zol_withdrawn` time the return |
 | Elves and the Lands of the Sun | Friends Among the Elves (non-aggression offer) | `zin_gala_word_kept` delays `zin_afrit.31` |
 | Diplomacy | `zin_diplo_is_dark_power` counts the realm Afrit rules after the reveal | `zin_autonomy_eastern_client` |
 
@@ -575,11 +575,11 @@ Global flags (set once unless noted):
 | `zin_afrit_regicide_ready` | The Council strikes; Aenor's clock gives the day |
 | `zin_afrit_kingdom_behind_throne` | The Council rules through a living King or a pliant heir instead of crowning Aurevan |
 | `zin_afrit_lost_cause_watched` | The Council watches the Lost Cause's court branch |
-| `zin_afrit_knows_brother` | Afrit has learned that Eindil lives and was named |
+| `zin_afrit_knows_brother` | Afrit has learned that Einar lives and was named |
 | `zin_afrit_at_yeldenne` | Afrit's expedition reached Yeldenne |
 | `zin_afrit_wounded` | Afrit was wounded at Yeldenne |
 | `zin_afrit_scholars_bought` | Scholars of the First Men are bought (set by the events spec's `zin_reign.44`, historical option) |
-| `zin_afrit_impostor_denounced` | Eindil has been denounced as an impostor, by the hub's focus *Denounce the Impostor* or by the Aenor realm's "Denounce and hunt" in the journey's *The Impostor*; halves veil loss from his warnings |
+| `zin_afrit_impostor_denounced` | Einar has been denounced as an impostor, by the hub's focus *Denounce the Impostor* or by the Aenor realm's "Denounce and hunt" in the journey's *The Impostor*; halves veil loss from his warnings |
 | `zin_afrit_hall_at_once` | `zin_afrit.31`: the party strikes the hall on arrival |
 | `zin_afrit_sent_others` | `zin_afrit.31`: the Council's agents went instead of Afrit |
 | `zin_afrit_unmasked_early` | Revealed before the crowning |
@@ -652,7 +652,7 @@ Country flags: `zin_afrit_suspicious` (730 days), `zin_afrit_houses_purged` (365
 
 **Arguments (E1).** Each argument is the temporary variable `zin_arg_<name>` (for example `zin_arg_value`, `zin_arg_days`, `zin_arg_divisions`), set by the caller just before the call; the effect reads it and clears it. Keyword arguments use number codes: `seat` seals 1, censers 2, whispers 3, relics 4; `artifact` ring 1, crown 2, bracelet 3, necklace 4; `region` 0 for any, else the economy spec's region keys in this order: middle_lands 1, north_lands 2, cold_lands 3, west_lands 4, tritons_islands 5, dark_lands 6, magical_lands 7, zols_mistake 8, ember_lands 9, east_lands 10, islands_of_the_south 11, lands_of_the_sun 12; `voluntary` 0 or 1. The focus compiler writes `call` blocks in this form.
 
-Each effect shows one mask-safe custom tooltip and hides its work while `zin_afrit_secret_kept`. Effects owned elsewhere and called here: `zin_aenor_expose_plot`, `zin_aenor_hasten_death_clock`, `zin_aenor_add_council_influence`, `zin_aenor_add_concord_loyalty_all` (Aenor); `zin_east_prepare_kneel` (East); `zin_eindil_start_hunt` (journey); the journey's events `zin_eindil.110`, `.120`, `.121`, `.123`, `.124`, `.127` and the events spec's `zin_reign.65`, `.81`, `.82`, `.83`, `.85` (fired, not called); `zin_politics_set_stance` (foundation); `zin_world_add_gathering_dark` (world systems); `zin_reign_on_crowning` (events).
+Each effect shows one mask-safe custom tooltip and hides its work while `zin_afrit_secret_kept`. Effects owned elsewhere and called here: `zin_aenor_expose_plot`, `zin_aenor_hasten_death_clock`, `zin_aenor_add_council_influence`, `zin_aenor_add_concord_loyalty_all` (Aenor); `zin_east_prepare_kneel` (East); `zin_einar_start_hunt` (journey); the journey's events `zin_einar.110`, `.120`, `.121`, `.123`, `.124`, `.127` and the events spec's `zin_reign.65`, `.81`, `.82`, `.83`, `.85` (fired, not called); `zin_politics_set_stance` (foundation); `zin_world_add_gathering_dark` (world systems); `zin_reign_on_crowning` (events).
 
 Engine effects used: `remove_country_leader_role`, `recruit_character`, `add_country_leader_role`, `kill_country_leader`, `promote_character`, `set_character_name`, `set_cosmetic_tag`, `drop_cosmetic_tag`, `change_tag_from`, `puppet`, `set_autonomy`, `give_military_access`, `declare_war_on`, `white_peace`, `set_state_controller`, `annex_country`, `add_intel`, `add_tech_bonus`, `start_civil_war`, `add_dynamic_modifier`, `add_timed_idea`, `add_ai_strategy`, `hidden_effect`, `custom_effect_tooltip`.
 
@@ -701,12 +701,12 @@ The eastern spec adds three hub decisions to `zin_afrit_council` from its own fi
 | .21 | Aurevan, First of His Name | all, public | Crowning | One option |
 | .22 | Dissenters at Court | hub, private | 30 days after .21 | Silence / Spare |
 | .23 | A New King in Parim | all, public | Pliant heir | One option; immediate: crowns Eronel in Aenor, fires `zin_reign.65` in 2 days |
-| .30 | A Man from the Ice | hub, private | `zin_eindil_war_king` and `zin_worshipdom_western_ears` | One option; rumour only |
-| .31 | Word from the Lands of the Sun | hub, private | Delay after `zin_eindil_named` | CP 09: Stay in Parim / Lie in wait / Take Glo at once / Send others |
+| .30 | A Man from the Ice | hub, private | `zin_einar_war_king` and `zin_worshipdom_western_ears` | One option; rumour only |
+| .31 | Word from the Lands of the Sun | hub, private | Delay after `zin_einar_named` | CP 09: Stay in Parim / Lie in wait / Take Glo at once / Send others |
 | .32 | The Northern Voyage | hub, private | The voyage starts | One option; sets `zin_aurevan_went_north`; Merovan left in charge; fires `zin_reign.81` if Aurevan rules Aenor |
 | .33 | The Ambush on the Shore | hub, private | The journey's landfall while the party waits | CP 09: Let them land / Spare none |
 | .34 | Return from Yeldenne | hub, private | `zin_afrit_wound` | One option; fires `zin_reign.82` if Aurevan rules Aenor and the secret holds |
-| .40 | The Impostor's Warnings | hub, private | The journey's first warning | Ignore him / Denounce him (opens the focus; fires `zin_reign.83` once) / Hunt him (calls the journey's `zin_eindil_start_hunt`; veil -5; the discovery roll +10%) |
+| .40 | The Impostor's Warnings | hub, private | The journey's first warning | Ignore him / Denounce him (opens the focus; fires `zin_reign.83` once) / Hunt him (calls the journey's `zin_einar_start_hunt`; veil -5; the discovery roll +10%) |
 | .41 | The Veil Thins | hub, private | Veil below 30 | One option |
 | .42 | The Name Is Spoken | hub, private | Reveal | One option |
 | .43 | The Name Behind the Deliverer | all, public | Reveal | One option; names Afrit |
@@ -718,12 +718,12 @@ The eastern spec adds three hub decisions to `zin_afrit_council` from its own fi
 | .53 | The Chancellor's Choice | hub, private | Flight | Merovan follows / Merovan stays |
 | .54 | The War Council of the East | hub, private | *The Eastern War Council* | One option; field-marshal role |
 | .60 | The Return from the East | hub, private | `zin_afrit_return` | One option |
-| .61 | Brother Against Brother | hub, private | Conditions above | One option; fires `zin_eindil.110` |
+| .61 | Brother Against Brother | hub, private | Conditions above | One option; fires `zin_einar.110` |
 | .62 | Lord of All Aoaz | all, public | Conditions above | One option |
 | .70 | The Palace Wards | hub, private | `zin_afrit_begin_palace_battle` | One option; starts stage 1 |
 | .71–.74 | The four stages | hub, private | Chain | Defences above |
-| .75 | The False God Falls | all, public | Stage 4 succeeds | One option; immediate: `zin_afrit_die`, then fires `zin_eindil.124` |
-| .76 | The Palace Holds | hub, private | A stage fails | One option; fires `zin_eindil.127` |
+| .75 | The False God Falls | all, public | Stage 4 succeeds | One option; immediate: `zin_afrit_die`, then fires `zin_einar.124` |
+| .76 | The Palace Holds | hub, private | A stage fails | One option; fires `zin_einar.127` |
 | .80 | The Ashen Throne | hub, private | `zin_ending_ashen_throne` | One option |
 | .90 | A Healing in [country] | target, public | Random, footholds 2+, while secret (mean time 720 days) | One option: stability +0.01 |
 | .91 | The Pilgrims' Tale | hub, private | Random flavour | One option |
@@ -770,7 +770,7 @@ None.
 6. Under `HISTORICAL`, deleting the Worshipdom by console on day 1 still yields `zin_golden_king_dead` in Mistfall 4A 1750.
 7. A scenario test sets `zin_afrit_claims_aoaz`, holds Parim and 12 countries at footholds 4+, sets `zin_afrit_palace_held` and the date to 1759.1.2: `zin_afrit_ashen_throne_ready` is true and world systems set `zin_ending_ashen_throne`.
 8. A scenario test with a human Worshipdom drives the veil to 0 before the crowning: `zin_afrit_unmasked_early` and `zin_golden_king_plot_exposed` are set, and footholds drop as specified. The same losses from AI actions stop the veil at 1.
-9. Footholds never exceed a country's cap through any effect except the start table; Volgan, Zol and Yeldenne stay at 0 for a whole test run.
+9. Footholds never exceed a country's cap through any effect except the start table; Velkhar, Zol and Yeldenne stay at 0 for a whole test run.
 10. With `zin_rule_story_pace` = `SLOW`, the fallback dates move to start + 1.5 × their standard distance.
 11. A build test fails if a country named in the data file is missing from `countries.json`.
 12. Every modifier named here exists in the 1.19.3 `modifiers_documentation.md`; every effect and trigger in the effect and trigger documentation; the HOI4 Agent Tools script validator reports no errors for the generated files.

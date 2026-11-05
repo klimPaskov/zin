@@ -1,7 +1,7 @@
 # Story wiring completion: every owner clean, the check enforced
 
 **Date:** 25 October 2026. **Agent:** the story wiring completion agent (subagent of the ZIN lead). **Branch:** `zin/integration-r3`.
-**Inputs:** [framework_handoff.md](framework_handoff.md) section 4 (the findings per owner), [war_side_handoff.md](war_side_handoff.md) section 5 (the readers of the retired Zol flags), [afrit_aenor_eindil_handoff.md](afrit_aenor_eindil_handoff.md); design `docs/design/alternate_history.md` and `.json`; canon K1 to K50 of `docs/specs/INTEGRATION_DECISIONS.md`; voice `docs/specs/02_lore/09_voice_and_style.md`.
+**Inputs:** [framework_handoff.md](framework_handoff.md) section 4 (the findings per owner), [war_side_handoff.md](war_side_handoff.md) section 5 (the readers of the retired Zol flags), [afrit_aenor_einar_handoff.md](afrit_aenor_einar_handoff.md); design `docs/design/alternate_history.md` and `.json`; canon K1 to K50 of `docs/specs/INTEGRATION_DECISIONS.md`; voice `docs/specs/02_lore/09_voice_and_style.md`.
 **Disposition:** implemented with evidence; the enforcement switch is on. Open items are listed under "Simplifications, omissions and blockers".
 
 Every line of event text written here is **proposed** wording in the accepted voice: the specs give the gist and the options of each event, and the canon is silent on the words. The AI weights follow the specs' AI rows; where a spec gives a formula over a variable (the coalition weight, the opinion of the league's lord), the weights are bands of it in the event files' own `numbers` blocks.
@@ -14,7 +14,7 @@ Every line of event text written here is **proposed** wording in the accepted vo
 | Flags read and never set | 27 | 0 |
 | Scripted triggers tested as flags | 3 | 0 |
 | Per-power rules tested directly | 4 | 0 |
-| Allowed (reported, never failing) | 1 flag in 2 readers | the same: `zin_aenor_regency_endures` (Afrit, Aenor, Eindil) |
+| Allowed (reported, never failing) | 1 flag in 2 readers | the same: `zin_aenor_regency_endures` (Afrit, Aenor, Einar) |
 | Enforcement | world systems, historical path | `enforceAll: true` in `tools/content/data/story_wiring.json` |
 
 Build line of the final run: `Story wiring: flag_allowed 2; enforced: all; failures 0.`
@@ -42,14 +42,14 @@ The module that already wrote the war-side story events takes five more data fil
 | `zin_east.52` | The King Calls His Host | the King's clients when he returns | levies (60) / gold (30) / delay (10) | generic_war |
 | `zin_east.60` | The King of the East Is Fallen | every East Lands court, `zin_east_after_the_king` | one option, text and option by status (client, refuser, other) | generic_court |
 | `zin_dark.80` | Dead on the Dark Shore | Dark Lands shores of the northern strait and the Kusmeel, on the rising | Watch the shore: Watch on the Shore 365 days (70) / The dead are the North's trouble: +25 authority (30) | zol_rising (gate required) |
-| `zin_dark.82` | The South Falls Silent | Dark Lands countries that were sworn, when Volgan's body breaks | Make our own peace: white peace with Goldoroth and every Accord realm at war with it (70) / Fight on (30) | volgan_broken (gate required) |
+| `zin_dark.82` | The South Falls Silent | Dark Lands countries that were sworn, when Velkhar's body breaks | Make our own peace: white peace with Goldoroth and every Accord realm at war with it (70) / Fight on (30) | velkhar_broken (gate required) |
 | `zin_diplo.23` | A Seat in the Lost Cause | the honorary-crown invitation from the league's lord (FROM; today Parim's answer `zin_dark.30`) | accept: `zin_lost_cause_member`, the existing opinion `zin_aenor_opinion_honorary_crown` toward the lord / decline; AI by the spec's formula (-20, +20 at Gathering Dark 25, +30 beside a dark power, opinion of the lord / 4 in bands), the pair sums to 100 | lost_cause_triumph |
 | `zin_diplo.31` | The Refusal Taken Up Again | a realm to itself after it clears `zin_refusal_lifted` (Gala's Home From the Last War, the Magical Forest's Home to the Woods) | one option: leaves a league that a realm of men leads (the Kindred is kept) | generic_wilds |
-| `zin_world.45` | The Gods' Gift | the Host, from `zin_eindil.98` | one option; never names a god | war_king (gate `zin_eindil_awake` required) |
+| `zin_world.45` | The Gods' Gift | the Host, from `zin_einar.98` | one option; never names a god | war_king (gate `zin_einar_awake` required) |
 
-`zin_world.45` belongs to the magic module's range (30 to 69). That module is not written and nobody is building it, so the report lives in `events/zin_world_war.txt` until it is (the world tension test keeps `events/zin_world.txt` to ids 1 to 29). The gift's own effect `zin_world_grant_new_gods_gift` is still that module's pending stand-in; the report describes only what `zin_eindil.98` does itself (the trait, Glo at full power).
+`zin_world.45` belongs to the magic module's range (30 to 69). That module is not written and nobody is building it, so the report lives in `events/zin_world_war.txt` until it is (the world tension test keeps `events/zin_world.txt` to ids 1 to 29). The gift's own effect `zin_world_grant_new_gods_gift` is still that module's pending stand-in; the report describes only what `zin_einar.98` does itself (the trait, Glo at full power).
 
-Pictures avoid the asset uniqueness gate: each is either under the cap of 8 after these uses (zol_rising 5, volgan_broken 6, war_king 8, news generic_sea 3) or already over it with a baselined key whose first file sorts before the new files. No two events one step apart share a picture.
+Pictures avoid the asset uniqueness gate: each is either under the cap of 8 after these uses (zol_rising 5, velkhar_broken 6, war_king 8, news generic_sea 3) or already over it with a baselined key whose first file sorts before the new files. No two events one step apart share a picture.
 
 `pending_names.json`: the owners `events_war` (16 ids) and `world` (zin_world.45) are removed, and `diplomacy_gameplay` keeps only `zin_diplo_grant_cb` and `zin_lost_cause_add_strength`.
 
@@ -70,7 +70,7 @@ Also found and fixed: the East fired its three major news events (`zin_east.43`,
 | `zin_zol_cost_of_form` | Zol tree | The focus The Price of the Field sets it beside its call. |
 | `zin_aenor_council_recent` | Aenor | Dead reader removed: the spec's AI convenes the council every 365 days, which the decision's cooldown already gives. |
 | `zin_zol_wake_cd` | Zol | Dead reader removed: the spec gives Wake an Island no cooldown; the AI is paced by its cost and target. |
-| `zin_dominion_barrows_wait` | Volgan | Wrong reader: the spec's requirement is "musters open"; `available` is `hidden_trigger = { has_country_flag = zin_volgan_musters_open }` (the category already shows only with it). |
+| `zin_dominion_barrows_wait` | Velkhar | Wrong reader: the spec's requirement is "musters open"; `available` is `hidden_trigger = { has_country_flag = zin_velkhar_musters_open }` (the category already shows only with it). |
 
 ### Triggers tested as flags
 
@@ -79,11 +79,11 @@ Also found and fixed: the East fired its three major news events (`zin_east.43`,
 
 ### Per-power rules
 
-`zin_eindil_historical` reads `zin_rules_ai_branch_eindil_historical` (`modules/mech_eindil_scripts.mjs`) and `zin_west_historical` reads `zin_rules_ai_branch_west_historical` (`modules/mech_crossing.mjs`); both wrappers are the same test (the rule's HISTORICAL option, or DEFAULT under the historical path).
+`zin_einar_historical` reads `zin_rules_ai_branch_einar_historical` (`modules/mech_einar_scripts.mjs`) and `zin_west_historical` reads `zin_rules_ai_branch_west_historical` (`modules/mech_crossing.mjs`); both wrappers are the same test (the rule's HISTORICAL option, or DEFAULT under the historical path).
 
 ## 3. The retired Zol flags
 
-`zin_zol_manifested` and `zin_zol_withdrawn` are no longer set or read anywhere in the builder or the focus designs (63 readers in 36 files, among them the focus designs and registries of the trees the war-side handoff lists, `events_world*.json`, `mech_afrit_script.mjs`, `mech_eindil_scripts.mjs`, `events_crown.mjs`, `mech_elves.mjs`, `mp_volgan_pulse.mjs`, `mech_zol.mjs` and the `vast_shadow` gate of `presentation-cells.json`). `zin_kusven_forth` is the moment Kusven comes forth; `zin_kusven_withdrawn` is the end of the war of the north on every route (`zin_kusven_withdraw` sets it whether Kusven came forth or the Presence receded before him), which is what the old `zin_zol_withdrawn` meant. The old flag's route without Kusven therefore keeps its readers (the Afrit return 120 days later, the idea cancels, the Volgan compact's end). A text names Kusven only behind `zin_kusven_forth` (unchanged). The contract rows say retired; the tests check that the retired names are neither set nor read.
+`zin_zol_manifested` and `zin_zol_withdrawn` are no longer set or read anywhere in the builder or the focus designs (63 readers in 36 files, among them the focus designs and registries of the trees the war-side handoff lists, `events_world*.json`, `mech_afrit_script.mjs`, `mech_einar_scripts.mjs`, `events_crown.mjs`, `mech_elves.mjs`, `mp_velkhar_pulse.mjs`, `mech_zol.mjs` and the `vast_shadow` gate of `presentation-cells.json`). `zin_kusven_forth` is the moment Kusven comes forth; `zin_kusven_withdrawn` is the end of the war of the north on every route (`zin_kusven_withdraw` sets it whether Kusven came forth or the Presence receded before him), which is what the old `zin_zol_withdrawn` meant. The old flag's route without Kusven therefore keeps its readers (the Afrit return 120 days later, the idea cancels, the Velkhar compact's end). A text names Kusven only behind `zin_kusven_forth` (unchanged). The contract rows say retired; the tests check that the retired names are neither set nor read.
 
 The Chronicle cost line said "The Old God was driven back, not slain."; it reads "The dead of the black north were driven back, not destroyed." (C26: Zol never in person in the last war).
 
@@ -92,7 +92,7 @@ The Chronicle cost line said "The Old God was driven back, not slain."; it reads
 Switched: the Grey Ford truce (`modules/mech_crossing.mjs`): the break, the feud's two border-war sides' opinions and causes, the peace and its pact, and the raids act on `event_target:zin_role_grey_ford_a` and `_b` (Gunwyn and Girdon while they qualify, then their West Lands successors); before the registry's first resolution the two tags stand in. With both tags alive the behaviour is unchanged.
 
 Not switched, with the reason:
-- The journey's hosts (`global.zin_eindil_host`, `_gala_host`, `_stage8_host`, `_ice_host`, `_wreck_host`) and `zin_aenor_find_parim_realm`: the registry follows them (its first step reads the owner's pick), and they carry the journey spec's successor orders in full, which the registry's steps only abridge. Switching would invert the source of truth and drop spec detail in the most important story chain without a Linux run to prove it.
+- The journey's hosts (`global.zin_einar_host`, `_gala_host`, `_stage8_host`, `_ice_host`, `_wreck_host`) and `zin_aenor_find_parim_realm`: the registry follows them (its first step reads the owner's pick), and they carry the journey spec's successor orders in full, which the registry's steps only abridge. Switching would invert the source of truth and drop spec detail in the most important story chain without a Linux run to prove it.
 - `LER`, `MIR`, `YEL`, `GAA` in decisions and events: they are the subjects of their own mechanics (Lerendor's strait standing, Mirolon's proof, the watch on Yeldenne, Gala's court); a successor would carry none of those variables.
 
 ## 5. Tests and the build
@@ -119,7 +119,7 @@ Not switched, with the reason:
 ## 8. Simplifications, omissions and blockers
 
 - The realm-life module (another agent) fires nothing the check reports yet (`zin_realm.50` is not fired today), so no allowance row was needed for it. The check's allowance list still covers flags only; an event allowance would need a small extension when realm-life ids are fired before that module lands.
-- `zin_aenor_regency_endures` stays allowed (Afrit, Aenor, Eindil): the contract names it a country flag of the Aenor realm, set when the Regency survives to 4A 1760, while the world tension and path modules read a global flag. Nobody sets it; the owner must write the setter and settle the scope.
+- `zin_aenor_regency_endures` stays allowed (Afrit, Aenor, Einar): the contract names it a country flag of the Aenor realm, set when the Regency survives to 4A 1760, while the world tension and path modules read a global flag. Nobody sets it; the owner must write the setter and settle the scope.
 - Not written: `zin_diplo.30` (a realm breaks the Refusal, news) and the Refusal's expiry 365 days after the last war with a dark power (diplomacy spec); nothing fires `.30` today and the expiry is a monthly rule for the diplomacy gameplay owner. `zin_world_grant_new_gods_gift` stays the magic module's stand-in.
 - The tradition flags other than the Middle Kingdom are not written (no reader; the spec's table still names Gunwaith and Asgard, which the voice guide replaces by Gunwyn and Orohaf).
 - SL-23 is switched only for the Grey Ford pair (section 4).
@@ -130,5 +130,5 @@ Not switched, with the reason:
 1. Minor peoples: the spec's proposal is in force (Puvulan demons and orcs, Goldoroth trolls, Kilinti men, and goblins as a minor people of every realm whose folk include goblins). Accept, and should ogres become a people key for Puvulan and The Darks?
 2. The war of the north's end flag: `zin_kusven_withdrawn` now means the war ended on every route, including the Presence receding before Kusven came forth (the world tension's -12 then applies too). Accept, or should that route have its own flag?
 3. Roles: should the journey's host pickers and the Parim realm move under the role registry (porting their full successor orders into it), or stay the owners' pickers that the registry mirrors?
-4. `zin_world.45` lives outside the magic module's file until that module is written. Who should write the magic module, and should the Gods' Gift's modifiers (the spec's 365 days of organisation, will to war and the bonus against Volgan) be written now?
+4. `zin_world.45` lives outside the magic module's file until that module is written. Who should write the magic module, and should the Gods' Gift's modifiers (the spec's 365 days of organisation, will to war and the bonus against Velkhar) be written now?
 5. The texts of the 19 events are proposed; in particular `zin_east.50` names the King of the East through `[zin_loc_deliverer]` and `zin_elves.9` names only King Aurevan, as their specs ask.

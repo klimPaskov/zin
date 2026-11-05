@@ -1,5 +1,5 @@
-// Tests for the journey-slice mechanic modules: Eindil's journey, Yeldenne and Glo, the Western Crossing
-// (docs/specs/04_mechanics/eindil_journey.md, yeldenne_and_glo.md, western_crossing.md; note docs/design/stage2/mech_journey.md).
+// Tests for the journey-slice mechanic modules: Einar's journey, Yeldenne and Glo, the Western Crossing
+// (docs/specs/04_mechanics/einar_journey.md, yeldenne_and_glo.md, western_crossing.md; note docs/design/stage2/mech_journey.md).
 // They build the three modules from the roster and check the output against the installed game's documentation, the specs' acceptance
 // lines that a build can decide, and negative cases. Run: node --test tools/content/mech_journey.test.mjs
 import test from 'node:test';
@@ -14,33 +14,33 @@ import { ZIN } from './lib/paths.mjs';
 import { parse } from './lib/clausewitz.mjs';
 import { loadRuleSet, compileBanned, findBanned } from './lib/banned.mjs';
 import { loadVocab, lintScript, unknownKeys, dayNumber, shiftedDays, shiftDate, indentLines, Loc, eventLines, paceBranches } from './lib/mech_journey_lib.mjs';
-import { buildEindilJourney } from './modules/mech_eindil.mjs';
+import { buildEinarJourney } from './modules/mech_einar.mjs';
 import { buildYeldenneGlo } from './modules/mech_yeldenne.mjs';
 import { buildWesternCrossing } from './modules/mech_crossing.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const countries = countryTable();
-// Tags come from the roster: Zol's Mistake (ZOL), Puvulan (the Volgan role), Worshipdom, Kradlon and Gunwyn. Yeldenne is no realm (K56).
+// Tags come from the roster: Zol's Mistake (ZOL), Puvulan (the Velkhar role), Worshipdom, Kradlon and Gunwyn. Yeldenne is no realm (K56).
 const tagOf = n => { const c = countries.find(x => x.name === n); assert(c, `${n} is not in the roster`); return c.tag; };
 const ZOL = tagOf("Zol's Mistake"), VOL = tagOf('Puvulan'), WOR = tagOf('Worshipdom'), KRA = tagOf('Kradlon'), GUN = tagOf('Gunwyn');
 const readData = async n => JSON.parse(await readFile(path.join(here, 'data', n), 'utf8'));
 import { siteState } from './lib/map_features.mjs';
-const eindilData = await readData('mech_journey_eindil.json'), gloData = await readData('mech_journey_glo.json'), westData = await readData('mech_journey_west.json');
+const einarData = await readData('mech_journey_einar.json'), gloData = await readData('mech_journey_glo.json'), westData = await readData('mech_journey_west.json');
 const clone = o => structuredClone(o);
 
 async function buildAll(ctx = {}) {
   const staged = new Staged();
   const glo = await buildYeldenneGlo(staged, { countries, ...(ctx.glo ?? {}) });
-  const eindil = await buildEindilJourney(staged, { countries, ...(ctx.eindil ?? {}) });
+  const einar = await buildEinarJourney(staged, { countries, ...(ctx.einar ?? {}) });
   const west = await buildWesternCrossing(staged, { countries, ...(ctx.west ?? {}) });
-  return { staged, glo, eindil, west };
+  return { staged, glo, einar, west };
 }
-const { staged, glo, eindil, west } = await buildAll();
-const results = { glo, eindil, west };
+const { staged, glo, einar, west } = await buildAll();
+const results = { glo, einar, west };
 const text = rel => staged.files.get(rel).toString('utf8');
 const vocab = await loadVocab();
 const allDefs = k => new Set(Object.values(results).flatMap(r => r.definitions[k] ?? []));
-const knownScripts = new Set([...allDefs('effects'), ...allDefs('triggers'), 'zin_eindil', 'zin_varner', 'zin_golbran', 'zin_horos', 'zin_alleria', 'zin_lorien', 'zin_controls_sea_central_for_foe']);
+const knownScripts = new Set([...allDefs('effects'), ...allDefs('triggers'), 'zin_einar', 'zin_varner', 'zin_golbran', 'zin_horos', 'zin_luisa', 'zin_lorien', 'zin_controls_sea_central_for_foe']);
 const rules = compileBanned(await loadRuleSet());
 const retired = [...(await readFile(path.join(ZIN, 'docs/specs/04_mechanics/00_contract_additions.md'), 'utf8')).split('## Retired names')[1].split('## Patterns')[0].matchAll(/^\| `([^`]+)`/gm)].map(m => m[1]);
 
@@ -50,7 +50,7 @@ test('Each module stages its files, none empty, and the result lists them all', 
     assert(r.files.length >= 14, `${name}: ${r.files.length} files`);
     for (const f of r.files) { assert(staged.files.has(f), `${name}: ${f} staged`); assert(staged.files.get(f).length > 40, `${name}: ${f} not empty`); }
   }
-  assert.equal(results.glo.files.length + results.eindil.files.length + results.west.files.length, staged.files.size, 'no file outside the three lists');
+  assert.equal(results.glo.files.length + results.einar.files.length + results.west.files.length, staged.files.size, 'no file outside the three lists');
 });
 test('Every script file parses, balances and uses tabs and LF', () => {
   for (const [rel, bytes] of staged.files) {
@@ -73,7 +73,7 @@ test('No unsupported comparison operators and no deprecated faction effect', () 
   for (const [rel, bytes] of staged.files) { if (!/\.txt$/.test(rel)) continue; const t = bytes.toString('utf8').replace(/#.*$/gm, ''); assert(!/<=|>=/.test(t), `${rel}: <= or >=`); assert(!/\bcreate_faction\s*=/.test(t), `${rel}: create_faction`); }
 });
 test('Localisation files are UTF-8 with a byte order mark and the English header', () => {
-  for (const rel of ['localisation/english/zin_glo_l_english.yml', 'localisation/english/zin_eindil_mech_l_english.yml', 'localisation/english/zin_west_l_english.yml']) {
+  for (const rel of ['localisation/english/zin_glo_l_english.yml', 'localisation/english/zin_einar_mech_l_english.yml', 'localisation/english/zin_west_l_english.yml']) {
     const b = staged.files.get(rel); assert.deepEqual([...b.subarray(0, 3)], [0xef, 0xbb, 0xbf], rel); assert(b.toString('utf8').startsWith('﻿l_english:'), rel);
   }
 });
@@ -93,10 +93,10 @@ test('The lint rejects an unknown trigger, effect and misplaced key (negative)',
   assert.deepEqual(lint('x = { if = { limit = { has_flag_that_is_not_real = yes } } }'), ['has_flag_that_is_not_real']);
   assert.deepEqual(lint('x = { add_stabiliti = 0.1 }'), ['add_stabiliti']);
   assert.deepEqual(lint('x = { if = { limit = { political_power > 3 } } }'), ['political_power']);
-  assert.deepEqual(lint('x = { set_global_flag = ok zin_eindil_add_renown = yes }'), []);
+  assert.deepEqual(lint('x = { set_global_flag = ok zin_einar_add_renown = yes }'), []);
 });
 test('Every modifier of every spirit, trait and dynamic modifier is in the modifier documentation', async () => {
-  for (const d of [eindilData, gloData, westData]) {
+  for (const d of [einarData, gloData, westData]) {
     for (const s of d.spirits ?? []) await assertModifiers(s.id, s.modifier);
     for (const t of [...(d.unitLeaderTraits ?? []), ...(d.countryLeaderTraits ?? [])]) await assertModifiers(t.id, t.modifier);
     for (const m of d.dynamicModifiers ?? []) await assertModifiers(m.id, Object.fromEntries(Object.entries(m.modifier).map(([k]) => [k, 0])));
@@ -107,10 +107,10 @@ test('Every modifier of every spirit, trait and dynamic modifier is in the modif
 
 // ------------------------------------------------------------------------------------------------ ids and references
 const idsIn = t => [...t.matchAll(/\bid = (zin_[a-z]+)\.(\d+)/g)].map(m => `${m[1]}.${m[2]}`);
-test('Event ids are unique and the Eindil namespace holds only its two hidden events here', () => {
+test('Event ids are unique and the Einar namespace holds only its two hidden events here', () => {
   const all = Object.values(results).flatMap(r => r.definitions.events);
   assert.equal(new Set(all).size, all.length);
-  assert.deepEqual(results.eindil.definitions.events, ['zin_eindil.1', 'zin_eindil.2']);
+  assert.deepEqual(results.einar.definitions.events, ['zin_einar.1', 'zin_einar.2']);
   assert(!results.glo.definitions.events.includes('zin_glo.10') && !results.glo.definitions.events.includes('zin_glo.90'), 'ids 10 and 90 are not used');
   assert.equal(results.glo.definitions.events.length, 23);
 });
@@ -119,10 +119,10 @@ test('Every event fired by a script is defined here or belongs to the events tra
   const events = new Set();
   for (const r of Object.values(results)) for (const s of r.scripts) for (const id of idsIn(s.text)) events.add(id);
   const external = [...events].filter(id => !mine.has(id));
-  const ok = id => { const [ns, n] = id.split('.'); return (ns === 'zin_eindil' && ((+n >= 10 && +n <= 199))) || ['zin_afrit', 'zin_dominion', 'zin_aenor'].includes(ns); };
+  const ok = id => { const [ns, n] = id.split('.'); return (ns === 'zin_einar' && ((+n >= 10 && +n <= 199))) || ['zin_afrit', 'zin_dominion', 'zin_aenor'].includes(ns); };
   assert.deepEqual(external.filter(id => !ok(id)), []);
-  assert(external.includes('zin_eindil.10') && external.includes('zin_eindil.96') && external.includes('zin_eindil.130'));
-  assert.deepEqual(results.eindil.firedEvents.filter(id => !ok(id) && !mine.has(id)), []);
+  assert(external.includes('zin_einar.10') && external.includes('zin_einar.96') && external.includes('zin_einar.130'));
+  assert.deepEqual(results.einar.firedEvents.filter(id => !ok(id) && !mine.has(id)), []);
 });
 test('Every scripted effect, trigger, idea, trait and opinion modifier a script uses is defined here or declared as a dependency', () => {
   const defined = new Set([...allDefs('effects'), ...allDefs('triggers'), ...allDefs('ideas'), ...allDefs('traits'), ...allDefs('opinions'), ...allDefs('dynamicModifiers'), ...allDefs('characters'), ...allDefs('decisions')]);
@@ -136,7 +136,7 @@ test('Every scripted effect, trigger, idea, trait and opinion modifier a script 
   }
   assert.deepEqual([...new Set(unresolved)], []);
 });
-const allExternal = new Set(['zin_eindil_regard', 'zin_footholds', 'zin_cb_broken_truce', 'zin_opinion_grey_ford_truce', 'zin_west_old_claims', 'zin_gunwaith_weary_clans', 'zin_gunwaith_war_thanes', 'zin_gunwaith_kings_peace', 'zin_gunwaith_western_garrison', 'zin_regional_yeldenne_glernaens_wards', 'zin_regional_yeldenne_glernaens_wards_2', 'zin_regional_yeldenne_seal_keepers', 'zin_cb_old_grudge', 'zin_aenor_fallback_seat']);
+const allExternal = new Set(['zin_einar_regard', 'zin_footholds', 'zin_cb_broken_truce', 'zin_opinion_grey_ford_truce', 'zin_west_old_claims', 'zin_gunwaith_weary_clans', 'zin_gunwaith_war_thanes', 'zin_gunwaith_kings_peace', 'zin_gunwaith_western_garrison', 'zin_regional_yeldenne_glernaens_wards', 'zin_regional_yeldenne_glernaens_wards_2', 'zin_regional_yeldenne_seal_keepers', 'zin_cb_old_grudge', 'zin_aenor_fallback_seat']);
 test('A planted unresolved reference and a planted duplicate id are caught (negative)', async () => {
   const bad = clone(gloData); bad.events['5'].t = '';
   await assert.rejects(buildYeldenneGlo(new Staged(), { countries, gloData: bad }), /Empty localisation/);
@@ -145,12 +145,12 @@ test('A planted unresolved reference and a planted duplicate id are caught (nega
   const loc = new Loc('t'); loc.add('a', 'x'); assert.throws(() => loc.add('a', 'y'), /Duplicate localisation/);
   const bad3 = clone(westData); bad3.countries.gunwaith = 'Gunwaithia';
   await assert.rejects(buildWesternCrossing(new Staged(), { countries, westData: bad3 }), /not in the roster/);
-  const bad4 = clone(eindilData); delete bad4.decisions.zin_eindil_swear_to_heir;
-  await assert.rejects(buildEindilJourney(new Staged(), { countries, eindilData: bad4 }), /No text for decision/);
+  const bad4 = clone(einarData); delete bad4.decisions.zin_einar_swear_to_heir;
+  await assert.rejects(buildEinarJourney(new Staged(), { countries, einarData: bad4 }), /No text for decision/);
 });
 test('Every definition id starts with zin_ and none is a vanilla name', () => {
   for (const [name, r] of Object.entries(results)) for (const k of ['effects', 'triggers', 'ideas', 'decisions', 'categories', 'traits', 'opinions', 'dynamicModifiers']) for (const id of r.definitions[k] ?? []) assert(id.startsWith('zin_'), `${name}: ${id}`);
-  const t = text('common/ideas/zin_eindil.txt'); assert(!/\binfantry_equipment\b|\bmilitary_police\b/.test(t));
+  const t = text('common/ideas/zin_einar.txt'); assert(!/\binfantry_equipment\b|\bmilitary_police\b/.test(t));
 });
 test('No retired name of the contract register appears in any generated file or text', () => {
   const hits = [];
@@ -162,7 +162,7 @@ test('No retired name of the contract register appears in any generated file or 
 // ------------------------------------------------------------------------------------------------ events: options, timeouts, ai
 const eventBlocks = rel => parse(text(rel)).filter(e => e.k === 'country_event' || e.k === 'news_event');
 test('Every shown event has a title, a description, a picture, timeout_days 30 and options with ai_chance; every option name is localised', () => {
-  for (const [rel, loc] of [['events/zin_glo.txt', results.glo.localisation], ['events/zin_west.txt', results.west.localisation], ['events/zin_eindil_mech.txt', results.eindil.localisation]]) {
+  for (const [rel, loc] of [['events/zin_glo.txt', results.glo.localisation], ['events/zin_west.txt', results.west.localisation], ['events/zin_einar_mech.txt', results.einar.localisation]]) {
     for (const e of eventBlocks(rel)) {
       const f = k => e.v.find(x => x.k === k);
       if (f('hidden')) continue;
@@ -175,7 +175,7 @@ test('Every shown event has a title, a description, a picture, timeout_days 30 a
   }
 });
 test('Every localisation key a script names exists in its text file', () => {
-  for (const [rel, r] of [['common/decisions/zin_glo.txt', results.glo], ['common/decisions/zin_west.txt', results.west], ['common/decisions/zin_eindil.txt', results.eindil]]) {
+  for (const [rel, r] of [['common/decisions/zin_glo.txt', results.glo], ['common/decisions/zin_west.txt', results.west], ['common/decisions/zin_einar.txt', results.einar]]) {
     for (const m of text(rel).matchAll(/custom_(?:trigger|effect)_tooltip = (?:\{ tooltip = )?(zin_[a-z_]+)/g)) assert(r.localisation[m[1]], `${rel}: ${m[1]}`);
   }
   for (const [k, r] of Object.entries(results)) for (const id of r.definitions.decisions) { assert(r.localisation[id] && r.localisation[`${id}_desc`], `${k}: ${id}`); }
@@ -193,7 +193,7 @@ test('A human timeout on The Keys of Parim never hands over the city', () => {
 });
 
 // ------------------------------------------------------------------------------------------------ text: banned words, the secret, the name
-const shown = r => Object.entries(r.localisation).filter(([k]) => !/^zin_[a-z_]+$/.test(k) || /_desc$/.test(k) || /^zin_(glo|eindil|west)_(tt_|stage_)/.test(k));
+const shown = r => Object.entries(r.localisation).filter(([k]) => !/^zin_[a-z_]+$/.test(k) || /_desc$/.test(k) || /^zin_(glo|einar|west)_(tt_|stage_)/.test(k));
 test('No player text holds a banned word', () => {
   const hits = [];
   for (const r of Object.values(results)) for (const [k, v] of Object.entries(r.localisation)) for (const h of findBanned(v.replace(/\[[^\]]*\]/g, ' '), rules, ['error'])) hits.push(`${k}: ${h.word}`);
@@ -204,106 +204,106 @@ test('Afrit is named only in the hub variants and the heir only through the scri
   const glo = results.glo.localisation;
   for (const [k, v] of Object.entries(glo)) if (/Afrit/.test(v)) assert(/_hub/.test(k), `Afrit in ${k}`);
   for (const r of Object.values(results)) for (const [k, v] of Object.entries(r.localisation)) { assert(!/Hidden Council/.test(v), k); assert(!/Einendil|Kusven/.test(v), k); }
-  for (const [k, v] of Object.entries(results.west.localisation)) assert(!/Eindil/.test(v) || /zin_loc_eindil/.test(v) || /Eindil's coalition/.test(v), `Eindil in ${k}`);
-  assert(/\[zin_loc_eindil\]/.test(glo['zin_glo.21.d']));
+  for (const [k, v] of Object.entries(results.west.localisation)) assert(!/Einar/.test(v) || /zin_loc_einar/.test(v) || /Einar's coalition/.test(v), `Einar in ${k}`);
+  assert(/\[zin_loc_einar\]/.test(glo['zin_glo.21.d']));
   assert(!/heart/i.test(JSON.stringify([glo['zin_glo_petition_horos_desc'], glo['zin_glo_guard_the_hall_desc'], glo['zin_glo.5.d'], glo['zin_glo.11.d'], glo['zin_glo.61.d'], glo['zin_glo.60.d']])), 'Glo is not the heart before the death');
 });
-test('The rule texts name neither Afrit nor Eindil', () => {
-  for (const [k, v] of Object.entries({ ...results.eindil.localisation, ...results.west.localisation })) if (/^ZIN_RULE_/.test(k)) assert(!/Afrit|Eindil/.test(v), k);
-  assert(text('common/game_rules/zin_eindil.txt').includes('default = {')); assert(text('common/game_rules/zin_west.txt').includes('group = "RULE_GROUP_ZIN"'));
-  assert(/default = \{\s+name = DEFAULT/.test(text('common/game_rules/zin_west.txt')) && /default = \{\s+name = DEFAULT/.test(text('common/game_rules/zin_eindil.txt')), 'DEFAULT first');
+test('The rule texts name neither Afrit nor Einar', () => {
+  for (const [k, v] of Object.entries({ ...results.einar.localisation, ...results.west.localisation })) if (/^ZIN_RULE_/.test(k)) assert(!/Afrit|Einar/.test(v), k);
+  assert(text('common/game_rules/zin_einar.txt').includes('default = {')); assert(text('common/game_rules/zin_west.txt').includes('group = "RULE_GROUP_ZIN"'));
+  assert(/default = \{\s+name = DEFAULT/.test(text('common/game_rules/zin_west.txt')) && /default = \{\s+name = DEFAULT/.test(text('common/game_rules/zin_einar.txt')), 'DEFAULT first');
 });
 
-// ------------------------------------------------------------------------------------------------ Eindil: stages and floors
+// ------------------------------------------------------------------------------------------------ Einar: stages and floors
 test('The floor trigger holds three story-pace date sets and the standard set equals the stage table', () => {
-  const t = text('common/scripted_triggers/zin_eindil.txt');
-  const body = t.slice(t.indexOf('zin_eindil_floor_reached = {'), t.indexOf('zin_eindil_ready_1 = {'));
-  for (const s of eindilData.stages.filter(x => x.floor && x.n > 1)) {
-    for (const p of [1, 1.5, 0.75]) assert(body.includes(`global.zin_eindil_age > ${shiftedDays(s.floor, p)} }`), `${s.key} at ${p}`);
-    assert.equal(results.eindil.stageFloors.find(f => f.n === s.n).sets.standard, dayNumber(s.floor));
+  const t = text('common/scripted_triggers/zin_einar.txt');
+  const body = t.slice(t.indexOf('zin_einar_floor_reached = {'), t.indexOf('zin_einar_ready_1 = {'));
+  for (const s of einarData.stages.filter(x => x.floor && x.n > 1)) {
+    for (const p of [1, 1.5, 0.75]) assert(body.includes(`global.zin_einar_age > ${shiftedDays(s.floor, p)} }`), `${s.key} at ${p}`);
+    assert.equal(results.einar.stageFloors.find(f => f.n === s.n).sets.standard, dayNumber(s.floor));
   }
   assert.equal(dayNumber('1749.2.1'), 337); assert.equal(shiftDate('1750.4.1', 1), '1750.4.1'); assert(dayNumber(shiftDate('1750.4.1', 1.5)) > dayNumber('1750.4.1'));
   assert(shiftedDays('1750.4.1', 0.75) < dayNumber('1750.4.1'));
 });
 test('Stage 1 floors follow the waking rule and the pace; three pace branches exist everywhere dates are tested', () => {
-  const eff = text('common/scripted_effects/zin_eindil.txt');
-  const setup = eff.slice(eff.indexOf('zin_eindil_setup = {'), eff.indexOf('zin_eindil_update_clock = {'));
-  for (const d of ['1748.6.1', '1749.2.1', '1751.2.1']) for (const p of [1, 1.5, 0.75]) assert(setup.includes(`global.zin_eindil_wake_age = ${shiftedDays(d, p)}`), `${d} ${p}`);
-  assert.match(setup, /zin_rule_eindil_waking option = EARLY/); assert.match(setup, /min = 0 max = 21/);
+  const eff = text('common/scripted_effects/zin_einar.txt');
+  const setup = eff.slice(eff.indexOf('zin_einar_setup = {'), eff.indexOf('zin_einar_update_clock = {'));
+  for (const d of ['1748.6.1', '1749.2.1', '1751.2.1']) for (const p of [1, 1.5, 0.75]) assert(setup.includes(`global.zin_einar_wake_age = ${shiftedDays(d, p)}`), `${d} ${p}`);
+  assert.match(setup, /zin_rule_einar_waking option = EARLY/); assert.match(setup, /min = 0 max = 21/);
   assert.equal(paceBranches(() => 'x = y').length, 3);
 });
 test('The stage table covers 1 to 12 and the names reach the interface', () => {
-  assert.deepEqual(eindilData.stages.map(s => s.n), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
-  for (let n = 0; n <= 12; n++) assert(results.eindil.localisation[`zin_eindil_stage_${n}`], `stage ${n}`);
-  assert.equal(eindilData.stages.find(s => s.n === 10).floor, null);
-  for (let n = 1; n <= 12; n++) assert(results.eindil.definitions.triggers.includes(`zin_eindil_ready_${n}`));
+  assert.deepEqual(einarData.stages.map(s => s.n), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+  for (let n = 0; n <= 12; n++) assert(results.einar.localisation[`zin_einar_stage_${n}`], `stage ${n}`);
+  assert.equal(einarData.stages.find(s => s.n === 10).floor, null);
+  for (let n = 1; n <= 12; n++) assert(results.einar.definitions.triggers.includes(`zin_einar_ready_${n}`));
 });
 test('The journey defines every effect and trigger its spec names', () => {
-  for (const n of ['zin_eindil_advance_stage', 'zin_eindil_set_host', 'zin_eindil_clear_host', 'zin_eindil_add_renown', 'zin_eindil_add_regard', 'zin_eindil_add_delay', 'zin_eindil_start_hunt', 'zin_eindil_wound', 'zin_eindil_raise_host', 'zin_eindil_join_coalition', 'zin_eindil_aid_host', 'zin_eindil_go_to_parim', 'zin_eindil_after_coronation', 'zin_eindil_fire_bearer_leaves', 'zin_eindil_bearer_effects']) assert(results.eindil.definitions.effects.includes(n), n);
-  for (const n of ['zin_eindil_is_host', 'zin_eindil_has_host', 'zin_eindil_floor_reached', 'zin_eindil_friend', 'zin_eindil_resents', 'zin_eindil_historical', 'zin_eindil_can_lead', 'zin_eindil_army_near']) assert(results.eindil.definitions.triggers.includes(n), n);
+  for (const n of ['zin_einar_advance_stage', 'zin_einar_set_host', 'zin_einar_clear_host', 'zin_einar_add_renown', 'zin_einar_add_regard', 'zin_einar_add_delay', 'zin_einar_start_hunt', 'zin_einar_wound', 'zin_einar_raise_host', 'zin_einar_join_coalition', 'zin_einar_aid_host', 'zin_einar_go_to_parim', 'zin_einar_after_coronation', 'zin_einar_fire_bearer_leaves', 'zin_einar_bearer_effects']) assert(results.einar.definitions.effects.includes(n), n);
+  for (const n of ['zin_einar_is_host', 'zin_einar_has_host', 'zin_einar_floor_reached', 'zin_einar_friend', 'zin_einar_resents', 'zin_einar_historical', 'zin_einar_can_lead', 'zin_einar_army_near']) assert(results.einar.definitions.triggers.includes(n), n);
 });
 test('Every trait and spirit of the journey spec exists with the spec\'s modifiers', () => {
-  for (const id of ['zin_eindil_man_from_the_ice', 'zin_eindil_war_king', 'zin_eindil_heir_of_aen', 'zin_eindil_alone_in_the_snow', 'zin_eindil_bearer_of_glo', 'zin_eindil_struck_down', 'zin_eindil_blessed_of_the_new_gods', 'zin_eindil_grievously_wounded', 'zin_eindil_maimed_unbroken', 'zin_eindil_king_without_a_house', 'zin_eindil_rightful_king']) assert(results.eindil.definitions.traits.includes(id), id);
-  assert.equal(results.eindil.definitions.ideas.length, 14);
-  const ideas = text('common/ideas/zin_eindil.txt'); assert.match(ideas, /zin_eindil_host_of_the_heir[\s\S]*war_support_factor = 0\.15/);
-  assert.match(text('common/unit_leader/zin_eindil.txt'), /zin_eindil_struck_down[\s\S]*army_attack_factor = -0\.5/);
+  for (const id of ['zin_einar_man_from_the_ice', 'zin_einar_war_king', 'zin_einar_heir_of_aen', 'zin_einar_alone_in_the_snow', 'zin_einar_bearer_of_glo', 'zin_einar_struck_down', 'zin_einar_blessed_of_the_new_gods', 'zin_einar_grievously_wounded', 'zin_einar_maimed_unbroken', 'zin_einar_king_without_a_house', 'zin_einar_rightful_king']) assert(results.einar.definitions.traits.includes(id), id);
+  assert.equal(results.einar.definitions.ideas.length, 14);
+  const ideas = text('common/ideas/zin_einar.txt'); assert.match(ideas, /zin_einar_host_of_the_heir[\s\S]*war_support_factor = 0\.15/);
+  assert.match(text('common/unit_leader/zin_einar.txt'), /zin_einar_struck_down[\s\S]*army_attack_factor = -0\.5/);
 });
-test('Eindil is defined and recruited by nobody; names follow the naming rule', () => {
-  assert.match(text('common/characters/zin_eindil.txt'), /zin_eindil = \{/);
-  assert.equal(results.eindil.localisation.zin_eindil, 'The Man from the Ice'); assert.equal(results.eindil.localisation.zin_eindil_name_named, 'Eindil');
-  assert(!/recruit_character = zin_eindil/.test(text('common/on_actions/zin_eindil.txt')));
+test('Einar is defined and recruited by nobody; names follow the naming rule', () => {
+  assert.match(text('common/characters/zin_einar.txt'), /zin_einar = \{/);
+  assert.equal(results.einar.localisation.zin_einar, 'The Man from the Ice'); assert.equal(results.einar.localisation.zin_einar_name_named, 'Einar');
+  assert(!/recruit_character = zin_einar/.test(text('common/on_actions/zin_einar.txt')));
   const all = [...staged.files].filter(([k]) => /history\//.test(k)); assert.equal(all.length, 0);
 });
 test('Guest rules: an offensive war loses the guest, a border war does not', () => {
-  const trig = text('common/scripted_triggers/zin_eindil.txt');
-  const off = trig.slice(trig.indexOf('zin_eindil_host_offends = {'), trig.indexOf('zin_eindil_afrit_foes_exist = {'));
+  const trig = text('common/scripted_triggers/zin_einar.txt');
+  const off = trig.slice(trig.indexOf('zin_einar_host_offends = {'), trig.indexOf('zin_einar_afrit_foes_exist = {'));
   assert.match(off, /has_offensive_war = yes/); assert(!/start_border_war|has_border_war/.test(off));
   assert.match(off, new RegExp(`original_tag = ${ZOL}\\b`)); assert.match(off, new RegExp(`original_tag = ${VOL}\\b`));
 });
-test('Annexing the host moves Eindil to a friend of the host, never the annexer', () => {
-  const eff = text('common/scripted_effects/zin_eindil.txt');
-  const lost = eff.slice(eff.indexOf('zin_eindil_host_lost = {'), eff.indexOf('\n}\n', eff.indexOf('zin_eindil_host_lost = {')));
-  assert.match(lost, /NOT = \{ tag = ROOT \}/); assert.match(lost, /NOT = \{ tag = FROM \}/); assert.match(lost, /zin_eindil_add_delay/);
-  assert.match(text('common/on_actions/zin_eindil.txt'), /on_annex[\s\S]*zin_eindil_host_lost/);
+test('Annexing the host moves Einar to a friend of the host, never the annexer', () => {
+  const eff = text('common/scripted_effects/zin_einar.txt');
+  const lost = eff.slice(eff.indexOf('zin_einar_host_lost = {'), eff.indexOf('\n}\n', eff.indexOf('zin_einar_host_lost = {')));
+  assert.match(lost, /NOT = \{ tag = ROOT \}/); assert.match(lost, /NOT = \{ tag = FROM \}/); assert.match(lost, /zin_einar_add_delay/);
+  assert.match(text('common/on_actions/zin_einar.txt'), /on_annex[\s\S]*zin_einar_host_lost/);
 });
 test('Hindrance adds delay and never sets the heir lost before stage 9', () => {
-  const eff = text('common/scripted_effects/zin_eindil.txt');
-  assert(!/set_global_flag = zin_eindil_lost/.test(eff.replace(/zin_eindil_lose_heir[\s\S]*?\n\}\n/, '')), 'the lost flag has one setter');
-  const dec = text('common/decisions/zin_eindil.txt'); assert.match(dec, /zin_eindil_detain_him[\s\S]*zin_arg_value = 90/);
-  assert.match(eff, /zin_eindil_add_delay = \{[\s\S]*min = 0/);
+  const eff = text('common/scripted_effects/zin_einar.txt');
+  assert(!/set_global_flag = zin_einar_lost/.test(eff.replace(/zin_einar_lose_heir[\s\S]*?\n\}\n/, '')), 'the lost flag has one setter');
+  const dec = text('common/decisions/zin_einar.txt'); assert.match(dec, /zin_einar_detain_him[\s\S]*zin_arg_value = 90/);
+  assert.match(eff, /zin_einar_add_delay = \{[\s\S]*min = 0/);
 });
 test('The ambush formula matches N9 and the battles use the dates and conditions of the spec', () => {
-  const eff = text('common/scripted_effects/zin_eindil.txt');
-  const amb = eff.slice(eff.indexOf('zin_eindil_compute_ambush = {'), eff.indexOf('zin_eindil_ambush_resolved = {'));
-  assert.match(amb, /eind_str = constant:zin_eindil\.ambush_base/); for (const f of ['zin_eindil_hunted', 'zin_worshipdom_ships_ready', 'zin_worshipdom_hunters', 'zin_eindil_elven_crew', 'zin_eindil_landing_guides', 'zin_pertolor_beacon', 'zin_pertolor_coast_watch', 'zin_pertolor_guides', 'zin_afrit_sent_others']) assert(amb.includes(f), f);
-  const dates = text('common/scripted_triggers/zin_eindil.txt');
-  for (const d of ['1757_06', '1757_07', '1757_08', '1757_12']) assert(dates.includes(`zin_eindil_date_${d} = {`));
-  for (const id of [96, 98, 99, 100, 102]) assert(eff.includes(`zin_eindil.${id}`), `battle ${id}`);
-  assert(!eff.includes('zin_eindil.101'), 'event 101 is Zol\'s');
+  const eff = text('common/scripted_effects/zin_einar.txt');
+  const amb = eff.slice(eff.indexOf('zin_einar_compute_ambush = {'), eff.indexOf('zin_einar_ambush_resolved = {'));
+  assert.match(amb, /eind_str = constant:zin_einar\.ambush_base/); for (const f of ['zin_einar_hunted', 'zin_worshipdom_ships_ready', 'zin_worshipdom_hunters', 'zin_einar_elven_crew', 'zin_einar_landing_guides', 'zin_pertolor_beacon', 'zin_pertolor_coast_watch', 'zin_pertolor_guides', 'zin_afrit_sent_others']) assert(amb.includes(f), f);
+  const dates = text('common/scripted_triggers/zin_einar.txt');
+  for (const d of ['1757_06', '1757_07', '1757_08', '1757_12']) assert(dates.includes(`zin_einar_date_${d} = {`));
+  for (const id of [96, 98, 99, 100, 102]) assert(eff.includes(`zin_einar.${id}`), `battle ${id}`);
+  assert(!eff.includes('zin_einar.101'), 'event 101 is Zol\'s');
 });
-test('The coronation hands over without moving Eindil before zin_aenor.400', () => {
-  const eff = text('common/scripted_effects/zin_eindil.txt');
-  const go = eff.slice(eff.indexOf('zin_eindil_go_to_parim = {'), eff.indexOf('zin_eindil_after_coronation = {'));
-  assert(!/recruit_character|zin_eindil_set_host|add_country_leader_role/.test(go)); assert.match(go, /zin_eindil_crowning_realm/); assert.match(go, /zin_eindil\.130/);
-  assert.match(eff, /zin_eindil_after_coronation = \{[\s\S]*zin_eindil_rightful_king/);
+test('The coronation hands over without moving Einar before zin_aenor.400', () => {
+  const eff = text('common/scripted_effects/zin_einar.txt');
+  const go = eff.slice(eff.indexOf('zin_einar_go_to_parim = {'), eff.indexOf('zin_einar_after_coronation = {'));
+  assert(!/recruit_character|zin_einar_set_host|add_country_leader_role/.test(go)); assert.match(go, /zin_einar_crowning_realm/); assert.match(go, /zin_einar\.130/);
+  assert.match(eff, /zin_einar_after_coronation = \{[\s\S]*zin_einar_rightful_king/);
 });
 test('The palace decisions need recovery and the Afrit preconditions; the twin of the rebels costs 150', () => {
-  const dec = text('common/decisions/zin_eindil.txt');
-  assert.match(dec, /zin_eindil_find_passages[\s\S]*cost = 50[\s\S]*days_remove = 30/); assert.match(dec, /zin_eindil_rally_rebels = [\s\S]*cost = 75[\s\S]*days_remove = 45/);
-  assert.match(dec, /zin_eindil_rally_rebels_unaided[\s\S]*cost = 150/); assert.match(dec, /zin_afrit_begin_palace_battle/);
-  assert.match(dec, /zin_eindil_enter_palace[\s\S]*days_remove = 7/);
+  const dec = text('common/decisions/zin_einar.txt');
+  assert.match(dec, /zin_einar_find_passages[\s\S]*cost = 50[\s\S]*days_remove = 30/); assert.match(dec, /zin_einar_rally_rebels = [\s\S]*cost = 75[\s\S]*days_remove = 45/);
+  assert.match(dec, /zin_einar_rally_rebels_unaided[\s\S]*cost = 150/); assert.match(dec, /zin_afrit_begin_palace_battle/);
+  assert.match(dec, /zin_einar_enter_palace[\s\S]*days_remove = 7/);
 });
 
 // ------------------------------------------------------------------------------------------------ Yeldenne and Glo
 test('Glo: the hall rules, the score constants and the state machine follow the spec', () => {
   const eff = text('common/scripted_effects/zin_glo.txt');
   const c = text('common/script_constants/zin_glo_constants.txt');
-  for (const [k, v] of Object.entries({ wards_start: 50, hall_base: 30, hall_forewarned: 10, hall_unyielding: 10, afrit_per_artifact: 15, volgan_hunt: 40, repel_at: 50, repel_wards_cost: 20, expel_days: 28, wave_cost: 30, power_max_broken: 50, power_broken: 25 })) assert(new RegExp(`\\b${k} = ${v}\\b`).test(c), k);
+  for (const [k, v] of Object.entries({ wards_start: 50, hall_base: 30, hall_forewarned: 10, hall_unyielding: 10, afrit_per_artifact: 15, velkhar_hunt: 40, repel_at: 50, repel_wards_cost: 20, expel_days: 28, wave_cost: 30, power_max_broken: 50, power_broken: 25 })) assert(new RegExp(`\\b${k} = ${v}\\b`).test(c), k);
   assert.match(eff, /min = -10 max = 11/); assert.match(eff, /glo_score/); assert.match(eff, /global\.zin_afrit_artifacts/);
   assert.match(eff, /zin_glo_on_sword_broken = \{[\s\S]*zin_glo_sword_handled/);
   assert.match(eff, /zin_glo_add_power = \{[\s\S]*zin_glo_power_cap/);
 });
-test('Glo never passes to the Worshipdom, a realm Afrit rules or Volgan (O3), and no script of the Glo module sets potent magic', () => {
+test('Glo never passes to the Worshipdom, a realm Afrit rules or Velkhar (O3), and no script of the Glo module sets potent magic', () => {
   const all = ['common/scripted_effects/zin_glo.txt', 'events/zin_glo.txt', 'common/decisions/zin_glo.txt'].map(text).join('\n');
   assert(!/zin_glo_with_afrit|zin_afrit\.35/.test(all)); assert(!/zin_potent_magic/.test(all));
   const tr = text('common/scripted_effects/zin_glo.txt'); const transfer = tr.slice(tr.indexOf('zin_glo_transfer = {'), tr.indexOf('\n}\n', tr.indexOf('zin_glo_transfer = {')));
@@ -404,7 +404,7 @@ test('Every picture sprite an event uses is in the event and news picture catalo
 });
 test('Every decision and category sprite is defined in the module\'s gfx file and points at a catalogue idea texture', async () => {
   const cat = await readFile(path.join(ZIN, 'interface/zin_catalog_ideas.gfx'), 'utf8');
-  for (const [gfx, dec, cats] of [['interface/zin_glo.gfx', 'common/decisions/zin_glo.txt', 'common/decisions/categories/zin_glo.txt'], ['interface/zin_eindil.gfx', 'common/decisions/zin_eindil.txt', 'common/decisions/categories/zin_eindil.txt'], ['interface/zin_west.gfx', 'common/decisions/zin_west.txt', 'common/decisions/categories/zin_west.txt']]) {
+  for (const [gfx, dec, cats] of [['interface/zin_glo.gfx', 'common/decisions/zin_glo.txt', 'common/decisions/categories/zin_glo.txt'], ['interface/zin_einar.gfx', 'common/decisions/zin_einar.txt', 'common/decisions/categories/zin_einar.txt'], ['interface/zin_west.gfx', 'common/decisions/zin_west.txt', 'common/decisions/categories/zin_west.txt']]) {
     const g = text(gfx);
     for (const m of text(dec).matchAll(/\bicon = zin_(\w+)/g)) assert(g.includes(`GFX_decision_zin_${m[1]}"`), `${dec}: ${m[1]}`);
     for (const m of text(cats).matchAll(/\bicon = zin_(\w+)/g)) assert(g.includes(`GFX_decision_category_zin_${m[1]}"`), `${cats}: ${m[1]}`);
@@ -413,7 +413,7 @@ test('Every decision and category sprite is defined in the module\'s gfx file an
 });
 test('Spirit and decision icons all exist in the catalogue', async () => {
   const cat = await readFile(path.join(ZIN, 'interface/zin_catalog_ideas.gfx'), 'utf8');
-  for (const d of [eindilData, gloData, westData]) for (const s of d.spirits) assert(cat.includes(`ideas/zin/${s.icon}.dds`), s.icon);
+  for (const d of [einarData, gloData, westData]) for (const s of d.spirits) assert(cat.includes(`ideas/zin/${s.icon}.dds`), s.icon);
 });
 test('An event written with a bad option shape is rejected by the builder (negative)', () => {
   assert.throws(() => indentLines(['option = {', 'name = x']), /Unbalanced/);

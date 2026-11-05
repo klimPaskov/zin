@@ -10,7 +10,7 @@ import { parseCond, condTrigger, implies, compileAxioms } from './lib/condlang.m
 const clone = o => JSON.parse(JSON.stringify(o));
 const vault = indexVault(vaultFilesFrom(null));
 const base = loadChronicle();
-const NAMES = { hubTrigger: 'zin_afrit_is_hub', hostTrigger: 'zin_eindil_is_host', panelFlags: ['zin_realm_open'] };
+const NAMES = { hubTrigger: 'zin_afrit_is_hub', hostTrigger: 'zin_einar_is_host', panelFlags: ['zin_realm_open'] };
 const GATES = { low_country: 'has_country_flag = x', two_shores: 'always = no', kalioth: 'always = no', sea_doors: 'always = no', sea_roads: 'always = no', ice: 'always = no' };
 const read = rel => readFileSync(fileURLToPath(new URL(rel, import.meta.url)), 'utf8');
 
@@ -52,11 +52,11 @@ test('Chronicle: every flag an entry reads is a shared-contract flag', () => {
 test('Chronicle: the unlock language parses, compiles and decides implication with the axioms', () => {
   const ax = compileAxioms(base.axioms);
   assert.equal(condTrigger(parseCond('rev')), 'has_global_flag = zin_afrit_revealed');
-  assert.match(condTrigger(parseCond('F:zin_horos_dead, S>=8')), /AND = \{\n\thas_global_flag = zin_horos_dead\n\tcheck_variable = \{ global\.zin_eindil_stage > 7 \}\n\}/);
+  assert.match(condTrigger(parseCond('F:zin_horos_dead, S>=8')), /AND = \{\n\thas_global_flag = zin_horos_dead\n\tcheck_variable = \{ global\.zin_einar_stage > 7 \}\n\}/);
   assert.match(condTrigger(parseCond('rev | hub')), /OR = \{\n\thas_global_flag = zin_afrit_revealed\n\tzin_chr_viewer_is_hub = yes\n\}/);
   assert.ok(implies(parseCond('rev, F:zin_afrit_dead'), parseCond('rev | hub'), ax));
-  assert.ok(!implies(parseCond('F:zin_eindil_awake'), parseCond('heir'), ax));
-  assert.ok(implies(parseCond('F:zin_eindil_returned'), parseCond('heir'), ax), 'stage 9 implies the heir is known');
+  assert.ok(!implies(parseCond('F:zin_einar_awake'), parseCond('heir'), ax));
+  assert.ok(implies(parseCond('F:zin_einar_returned'), parseCond('heir'), ax), 'stage 9 implies the heir is known');
   assert.ok(implies(parseCond('S>=8'), parseCond('S>=5'), ax));
   assert.ok(!implies(parseCond('S>=5'), parseCond('S>=8'), ax));
   assert.throws(() => parseCond('F:zin_x, '));
@@ -66,7 +66,7 @@ test('Chronicle: the unlock language parses, compiles and decides implication wi
 test('Chronicle: each secrecy rule fails a planted entry (spec section 12, negative tests)', async () => {
   const one = async (entry, pattern) => { const { errors } = await planted(entry); assert.ok(errors.some(e => pattern.test(e)), `${pattern}: ${errors.join(' | ')}`); };
   await one({ parts: [{ when: 'start', paragraphs: [para('The temples say Afrit kept the grain rolls.')] }] }, /"Afrit" needs rev \| hub/);
-  await one({ unlock: 'F:zin_eindil_awake', parts: [{ when: 'F:zin_eindil_awake', paragraphs: [para('Eindil walked south from the ice.')] }] }, /"Eindil" needs heir/);
+  await one({ unlock: 'F:zin_einar_awake', parts: [{ when: 'F:zin_einar_awake', paragraphs: [para('Einar walked south from the ice.')] }] }, /"Einar" needs heir/);
   await one({ parts: [{ when: 'start', paragraphs: [para('Glo, the heart of the castle, glows green.')] }] }, /Glo called a heart/);
   await one({ parts: [{ when: 'start', paragraphs: [para('The tale of the War of the Last Crowns is told in every hall.')] }] }, /open at the start/);
   await one({ parts: [{ when: 'start', paragraphs: [para('Muzerar sank beneath the sea.')] }] }, /"Muzerar" needs D:low_country/);
@@ -104,11 +104,11 @@ test('Chronicle: the open text at the start names no secret, and the hub reads i
   const d = clone(base); await chronicleProblems(d, { vault });
   const open = d.entries.filter(e => e.unlock === 'start');
   const text = open.flatMap(e => [e.title, e.short ?? '', e.subtitle, ...e.parts.filter(p => p.when === 'start').flatMap(p => p.paragraphs.map(q => q.text))]).join('\n');
-  for (const re of [/\bAfrit\b/, /Hidden Council/, /Kingdom Behind the Throne/, /\bEindil\b/, /Man from the Ice/, /\bSevrin\b/, /Ring of Doors/]) assert.ok(!re.test(text), `${re} in open text`);
+  for (const re of [/\bAfrit\b/, /Hidden Council/, /Kingdom Behind the Throne/, /\bEinar\b/, /Man from the Ice/, /\bSevrin\b/, /Ring of Doors/]) assert.ok(!re.test(text), `${re} in open text`);
   for (const s of text.split(/(?<=[.!?])\s+/)) assert.ok(!(/\bGlo\b/.test(s) && /\bheart\b/.test(s)), `Glo and heart: ${s}`);
   const hub = d.entries.filter(e => e.unlock === 'rev | hub');
   assert.ok(hub.length >= 10, `${hub.length} hub entries`);
-  for (const e of hub) for (const p of e.parts.filter(p => p.when === 'rev | hub')) for (const q of p.paragraphs) assert.ok(!/\bEindil\b/.test(q.text), `${e.key} names Eindil`);
+  for (const e of hub) for (const p of e.parts.filter(p => p.when === 'rev | hub')) for (const q of p.paragraphs) assert.ok(!/\bEinar\b/.test(q.text), `${e.key} names Einar`);
 });
 
 test('Chronicle: the emitted window wires every control, every text key and every trigger, the AI never uses it, and two emits are identical', async () => {
@@ -145,7 +145,7 @@ test('Chronicle: the emitted window wires every control, every text key and ever
   // the open entries' first pages hold no secret word (the compiled text, not only the data)
   for (const e of d.entries.filter(x => x.unlock === 'start')) {
     const keys = [`zin_chr_${e.id}_title`, `zin_chr_${e.id}_short`, `zin_chr_${e.id}_sub`, ...Object.keys(a.loc).filter(k => k.startsWith(`zin_chr_${e.id}_p`))];
-    for (const k of keys) assert.ok(!/\b(Afrit|Eindil|Hidden Council|Sevrin)\b|Man from the Ice/.test(a.loc[k]), `${k}`);
+    for (const k of keys) assert.ok(!/\b(Afrit|Einar|Hidden Council|Sevrin)\b|Man from the Ice/.test(a.loc[k]), `${k}`);
   }
   // script files are ASCII
   for (const k of ['triggers', 'effects', 'sloc', 'sgui']) assert.ok(!/[^\x00-\x7f]/.test(a[k]), `${k} has a non-ASCII character`);

@@ -9,7 +9,7 @@ Start with [ROADMAP.md](ROADMAP.md) for the order of work and [CONVENTIONS.md](C
 - About 85 specs across ten folders, 3.5 MB.
 - **Focus trees:** 13 major trees and Yeldenne's tree fully enumerated (1,467 focuses), 11 shared regional trees (659 focuses), and regional trees for all 71 tier B countries as key-focus outlines.
 - **Mechanics** for every great power and region, the Gathering Dark and the three endings, and the historical path from 4A 1748 to 4A 1760 as timed checkpoints.
-- **Event chains** for the Golden King, Eindil's journey, the War of the Last Crowns, the endings and peaceful-start flavour.
+- **Event chains** for the Golden King, Einar's journey, the War of the Last Crowns, the endings and peaceful-start flavour.
 - **Shared names:** [04_mechanics/00_shared_contract.md](04_mechanics/00_shared_contract.md) plus 642 additions registered in [04_mechanics/00_contract_additions.md](04_mechanics/00_contract_additions.md).
 
 ## Priority
@@ -24,7 +24,7 @@ The owner set the order on 18 October 2026: what matters most comes first.
 
 ## The starting situation
 
-The campaign starts on **1 Thaw, 4A 1748** (owner-fixed situation, proposed date). The Golden King reigns. Eindil has not appeared. Afrit is unrevealed: the world knows only the Deliverer it worships. Aoaz seems at peace, and nobody who matters is at war. The dangers are hidden or dismissed. Every system must respect this: nothing at game start may reveal Afrit, show Eindil or begin a great war.
+The campaign starts on **1 Thaw, 4A 1748** (owner-fixed situation, proposed date). The Golden King reigns. Einar has not appeared. Afrit is unrevealed: the world knows only the Deliverer it worships. Aoaz seems at peace, and nobody who matters is at war. The dangers are hidden or dismissed. Every system must respect this: nothing at game start may reveal Afrit, show Einar or begin a great war.
 
 ## Folders
 
@@ -34,9 +34,9 @@ The campaign starts on **1 Thaw, 4A 1748** (owner-fixed situation, proposed date
 | [01_map](01_map/) | Map accuracy against the lore, key sites, known map issues | 1 |
 | [02_lore](02_lore/) | Implementation-facing lore: the start situation, characters, names; the lore vault stays canon | 2 |
 | [03_gameplay](03_gameplay/) | Warfare, economy, diplomacy, magic and world systems, world tension and endings, the historical path and AI | 3 |
-| [04_mechanics](04_mechanics/) | The great powers' own mechanics: Aenor, Afrit, Eindil, Volgan, Zol, Lerendor, the West, the East, the elves, Yeldenne | 3 |
+| [04_mechanics](04_mechanics/) | The great powers' own mechanics: Aenor, Afrit, Einar, Velkhar, Zol, Lerendor, the West, the East, the elves, Yeldenne | 3 |
 | [05_focus_trees](05_focus_trees/) | Focus tree data format and compiler, coverage of all 305 countries, one spec per main country | 4 |
-| [06_events](06_events/) | Event chains: the Golden King's death, Eindil's journey, the War of the Last Crowns, endings, flavour | 5 |
+| [06_events](06_events/) | Event chains: the Golden King's death, Einar's journey, the War of the Last Crowns, endings, flavour | 5 |
 | [07_interface](07_interface/) | Top bar, mechanic panels, themed frames | 5 |
 | [08_art_and_assets](08_art_and_assets/) | Image generation, icons and pictures, 3D units, asset inventories | 5 |
 | [09_validation](09_validation/) | Offline checks, the Linux acceptance run, per-stage acceptance | all |

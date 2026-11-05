@@ -10,7 +10,7 @@ updated: 2026-10-25
 
 **Status of this note:** proposed (decision K67, 25 October 2026). Everything below is a **Proposed** creative addition under the [[Canon Policy]] unless it is marked **Established**, and nothing here answers an item of [[Open Questions]]. The play hooks are in `docs/specs/02_lore/realm_roots/magical_lands.md` and the data in `tools/content/data/world/history/magical_lands.json`.
 
-**Established background:** the Magical Lands were never conquered, not by [[Volgan]]'s corrupted kin and not by [[Elzon]]; the elves helped the Grand Alliance at [[Battle of Dardan|Dardan]] and then kept [[The Elven Refusal]]; dragons come chiefly from Dragon Mountain; the mycids live in the Mushroom Forest; the rift-coast elves were neighbours of [[Tarkia, the Bridge Kingdom|the Bridge Kingdom]], never its subjects, and Luv-zhise ferries over its drowned road (K64).
+**Established background:** the Magical Lands were never conquered, not by [[Velkhar]]'s corrupted kin and not by [[Elzon]]; the elves helped the Grand Alliance at [[Battle of Dardan|Dardan]] and then kept [[The Elven Refusal]]; dragons come chiefly from Dragon Mountain; the mycids live in the Mushroom Forest; the rift-coast elves were neighbours of [[Tarkia, the Bridge Kingdom|the Bridge Kingdom]], never its subjects, and Luv-zhise ferries over its drowned road (K64).
 
 The roots of these realms are not stories of empire. Each is the one deed, gift, loss or oath from which a small community's law grew, and each realm's sign is the object or creature at the centre of that deed.
 
@@ -38,7 +38,7 @@ The queenship by acclamation, the summons home of 2A 3, the seat kept empty for 
 
 ## Nolorim: the Cracked Horn
 
-**Proposed.** Before the oath the families of the southern crags were herders of the heights who traded with the men of Mirolon's shore. **Established:** Volgan invaded Mirolon in the First Age. **Proposed:** on that night in 1A 1150 their eldest herder, Nolanwe, blew the great horn of the heights until its bell split, and the warning came too late. At dawn the families swore, each to one post, that nothing of Volgan's would come up through the heights and that the warning would never come late again.
+**Proposed.** Before the oath the families of the southern crags were herders of the heights who traded with the men of Mirolon's shore. **Established:** Velkhar invaded Mirolon in the First Age. **Proposed:** on that night in 1A 1150 their eldest herder, Nolanwe, blew the great horn of the heights until its bell split, and the warning came too late. At dawn the families swore, each to one post, that nothing of Velkhar's would come up through the heights and that the warning would never come late again.
 
 **Sign (proposed): the Cracked Horn**, a war-horn with a split bell, dawn silver on pass grey-green. It hangs at Ennaton and every Pass-Warden swears on it.
 

@@ -44,14 +44,14 @@ The formables are identities a realm earns from its own history, not unions of a
 
 ### Aenor (AEN), tree `aenor`
 
-**Roots.** The kingdoms of the Vale fought the War of Men for centuries; Aen ended it by bargain as much as by victory, and the Mantling, his cloak spread over the kneeling kings so that none knelt to another, is the image of the Peace of the One Crown. The Mantle was carried off with the sacred objects when Volgan took the capital in 1A 1612, and Edran was crowned in a dyed copy. Aen's hundreds of sons made a nobility that argues over which branch is first, never over whether it is royal.
+**Roots.** The kingdoms of the Vale fought the War of Men for centuries; Aen ended it by bargain as much as by victory, and the Mantling, his cloak spread over the kneeling kings so that none knelt to another, is the image of the Peace of the One Crown. The Mantle was carried off with the sacred objects when Velkhar took the capital in 1A 1612, and Edran was crowned in a dyed copy. Aen's hundreds of sons made a nobility that argues over which branch is first, never over whether it is royal.
 **Sign.** The Mantle of Aen: shelter under one law; to the Orran heirs and the West, the cloth over a conquest.
 
 **Focus branches** (extending the 140-focus tree):
 1. *Under the Mantle* (working label), beside the Concord branch: re-swear the Peace of the One Crown with each dominion in turn. Each re-swearing is a decision that costs the crown a concession (a tax remitted, a charter right confirmed) and raises the dominion's loyalty; the branch's payoff is a spirit that lowers the cost of the Concord levies while every dominion is under the Mantle. A dominion that refuses becomes a target for the Lost Cause's frontier companies, which the Golden King can send and the Council can forbid.
-2. *The Mantle Sought*: a hidden branch that opens after Volgan's march north begins. Envoys, scholars of Parim and Herez's scouts look for the lost Mantle; a mission chain in the southern marches ends in a captured Puvulan baggage train or a Mirolonese reliquary that may hold it. Whether the true Mantle survives is decided by a roll weighted by the scouting effort, and a false Mantle can be proclaimed anyway at a legitimacy risk.
+2. *The Mantle Sought*: a hidden branch that opens after Velkhar's march north begins. Envoys, scholars of Parim and Herez's scouts look for the lost Mantle; a mission chain in the southern marches ends in a captured Puvulan baggage train or a Mirolonese reliquary that may hold it. Whether the true Mantle survives is decided by a roll weighted by the scouting effort, and a false Mantle can be proclaimed anyway at a legitimacy risk.
 3. *The Orran Debt*: answer the Orran heirs' grudge over the river names. Three paths: acknowledge the Orran names in the charters (relations with the Cursed Lands and the Bloody Forest rise and the Golden Court's nobles object), buy the debt off with grain and salt for the downs, or crush the grudge with a Grey March that history says fails.
-4. *Which Branch Is First*: during the four-camp succession, every claimant cites a different son of Aen. A decision family lets the player fund genealogists for a camp; each funded proof shifts noble support, and Eindil's arrival as Ein's son overrides every proof at once.
+4. *Which Branch Is First*: during the four-camp succession, every claimant cites a different son of Aen. A decision family lets the player fund genealogists for a camp; each funded proof shifts noble support, and Einar's arrival as Ein's son overrides every proof at once.
 
 **Restorable identity: the Mantled Crown.** Name: *the Kingdom under the Mantle* (cosmetic on AEN). Entitlement: the Mantling and the Peace of the One Crown. Who: Aenor only, after the succession is settled. Requirements: the true or proclaimed Mantle held, every chartered dominion re-sworn or annexed by consent (no conquest), and the Peace unbroken for two years. Changes: name and flag (the Mantle on lake blue without the Golden Court's gilt), a spirit that makes any war between Concord members cost heavy stability for the aggressor, and a new decision to judge disputes between dominions as Aen did. A false Mantle carries a hidden flag that a later event can expose.
 
@@ -138,7 +138,7 @@ The formables are identities a realm earns from its own history, not unions of a
 
 **Focus branches:**
 1. *The Empty Saddle* (beside The Old Freedoms of the Ride): every Gathering leads the riderless mare for the crown. If the king on the throne is unlawful in the downs' eyes, the mare is led away from him, a stability hit for Aenor and a war-support gain in Hunhun.
-2. *The Mare Stops*: a hidden branch for Eindil's road. When Ein's son is proven, the downs offer him the saddle, a large cavalry gift and a legitimacy event; this is the natural seat of the existing Ride with the Heir.
+2. *The Mare Stops*: a hidden branch for Einar's road. When Ein's son is proven, the downs offer him the saddle, a large cavalry gift and a legitimacy event; this is the natural seat of the existing Ride with the Heir.
 3. *Horse-Barrows Facing East*: the barrows become a holy ground the Order never took. A branch that reopens the barrow-roads as fast cavalry routes and gives scouts against the south.
 
 **Restorable identity: the Riders of the First Oath.** Name: *the Gathering of the First Oath* (cosmetic on HNH). Entitlement: the first riders to swear to the One Crown. Who: Hunhun, only after the lawful king of Aenor is crowned. Requirements: the riderless mare given to the lawful king, the remount contract held, Noloreh and Hunhun under one Gathering. Changes: the Horse-Lord becomes the crown's Rider of the First Oath with a seat in the royal council; the Konori riders get an opinion penalty they can turn into a rivalry event.
@@ -155,7 +155,7 @@ The formables are identities a realm earns from its own history, not unions of a
 2. *The Helm on the Wall*: the helm becomes a warning. If a warren-boss tests the truce, the Guard can show the helm (the boss backs down or is made the next helm) instead of lighting the war-beacon.
 3. *The Pilgrims' Guard*: the pilgrim fee becomes either an honest escort or a toll, deciding the Guard's quarrel with Noleksun.
 
-**Restorable identity: the Last Company.** Name: *the Last Company of the Unbinding* (cosmetic on KLU). Entitlement: the oath of 3A 1260. Who: the Klungori Guard, if the oath is finished by clearing the range. Requirements: no goblin warren left in the Cursed Mountains or the Giant Mountains' southern caves, the Lamp Truce ended without the Guard breaking it first. Changes: the company is released from its oath; it can disband into a lordship (normal march politics) or swear a new oath to hold the South Pass against Volgan, with a spirit of veteran infantry and the helm taken down from the wall.
+**Restorable identity: the Last Company.** Name: *the Last Company of the Unbinding* (cosmetic on KLU). Entitlement: the oath of 3A 1260. Who: the Klungori Guard, if the oath is finished by clearing the range. Requirements: no goblin warren left in the Cursed Mountains or the Giant Mountains' southern caves, the Lamp Truce ended without the Guard breaking it first. Changes: the company is released from its oath; it can disband into a lordship (normal march politics) or swear a new oath to hold the South Pass against Velkhar, with a spirit of veteran infantry and the helm taken down from the wall.
 
 **Events and decisions.** The twelve-year-olds sworn on the tower; the night nobody slept in the pass alone and someone did.
 
@@ -166,7 +166,7 @@ The formables are identities a realm earns from its own history, not unions of a
 
 **Focus branches:**
 1. *Lock the Road* (beside The Eastern Forts): the key becomes a decision. Locking the road closes the southern road to all traffic (Noleksun's fairs suffer, Puvulan's scouts are blinded); opening it brings trade and spies. The AI locks it when the south arms.
-2. *The Forts of the Enemy*: the old Kalioth forts are rebuilt as Herez's line. Each fort restored gives a fort level and a small chance of finding Kalioth goods (iron, maps of the South Pass), and the last fort found holds an old Kalioth war-map that warns of the road Volgan's allies used.
+2. *The Forts of the Enemy*: the old Kalioth forts are rebuilt as Herez's line. Each fort restored gives a fort level and a small chance of finding Kalioth goods (iron, maps of the South Pass), and the last fort found holds an old Kalioth war-map that warns of the road Velkhar's allies used.
 3. *The Word for Eastern Riders*: the hill-folk's word becomes a spy network along the old road. A branch of scouting missions that reveals the Puvulan muster earlier than Parim believes.
 4. *Heard at Last*: the existing *herez_heard* divergence gets a path: carry the key to Parim and lay it before the Concord Council, a dramatic event that either makes the Council listen or humiliates the march.
 

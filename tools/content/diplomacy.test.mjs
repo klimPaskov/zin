@@ -165,7 +165,7 @@ test('The start leagues resolve to roster tags: the Concord has 13 chartered dom
   assert.equal(start.get('zin_faction_concord').leaderTag, roster.tag('Aenor'));
   assert.deepEqual(start.get('zin_faction_leren_compact').members, ['Eekedor']);
   assert(!start.get('zin_faction_leren_compact').members.includes('Andos Enda'));
-  // The sworn realms of Puvulan, Volgan's successor as the leader of the Southern Dominion; Khorvrath took the Demon row.
+  // The sworn realms of Puvulan, Velkhar's successor as the leader of the Southern Dominion; Khorvrath took the Demon row.
   assert.equal(start.get('zin_faction_southern_dominion').leaderTag, roster.tag('Puvulan'));
   assert.deepEqual(start.get('zin_faction_southern_dominion').members, ['Khorvrath', 'Dolon', 'Nezer']);
   assert.deepEqual(countries.filter(c => c.overlordKey === 'puvulan').map(c => c.name).sort(), ['Dolon', 'Khorvrath', 'Nezer']);
@@ -185,7 +185,7 @@ test('The joining rules test the capital region, the Refusal and the story flags
   assert(block('zin_faction_rule_join_free_north').includes('zin_leren_lean'));
   assert(block('zin_faction_rule_join_warden_league').includes('zin_mirolon_league_friend'));
   assert(block('zin_faction_rule_join_free_dominions').includes('zin_aenor_free_dominion'));
-  assert(block('zin_faction_rule_join_lost_cause').includes('zin_eindil_regard') && block('zin_faction_rule_join_lost_cause').includes('zin_west_stranded'));
+  assert(block('zin_faction_rule_join_lost_cause').includes('zin_einar_regard') && block('zin_faction_rule_join_lost_cause').includes('zin_west_stranded'));
   assert(block('zin_faction_rule_join_sworn').includes('zin_is_region_ember_lands') && block('zin_faction_rule_join_sworn').includes('zin_is_region_dark_lands'));
 });
 
@@ -222,7 +222,7 @@ test('Peace rules point at defined price modifiers and carry their tooltip text'
 test('Goals: the four ZIN goals and the two engine unlock goals; the oaths read collections and variables that exist', () => {
   const g = text('common/factions/goals/zin_factions.txt');
   for (const id of ['zin_faction_goal_grow_the_league', 'zin_faction_goal_hold_the_line', 'zin_faction_goal_against_the_dark', 'zin_faction_goal_dominion_of_the_south', 'faction_goal_unlock_research', 'faction_goal_unlock_military']) assert(g.includes(`${id} = {`), id);
-  assert(g.includes(`controls_state = ${roster.capitalState('Mirolon')}`), 'Volgan wins by holding Mirolon\'s capital state');
+  assert(g.includes(`controls_state = ${roster.capitalState('Mirolon')}`), 'Velkhar wins by holding Mirolon\'s capital state');
   assert(g.includes('category = short_term') && g.includes('category = medium_term') && g.includes('category = long_term'));
   const oaths = parse(g).filter(e => e.v.some(x => x.k === 'is_manifest'));
   assert.equal(oaths.length, 9);
@@ -373,7 +373,7 @@ test('Peace categories keep the engine keys and the default; prices and desires 
   assert.equal(costs.filter(c => c.v.some(x => x.k === 'faction_modifier')).length, 9, 'the nine faction rule modifiers');
   const desires = text('common/peace_conference/ai_peace/zin_peace.txt');
   assert(desires.includes(`tag = ${roster.tag("Zol's Mistake")}`) && /zin_peace_zol_takes_no_land[\s\S]*ai_desire = -1000/.test(desires), 'Zol takes no land');
-  assert(desires.includes(`tag = ${roster.tag('Puvulan')}`), 'Puvulan, the Southern Dominion of the Volgan row, has its own block');
+  assert(desires.includes(`tag = ${roster.tag('Puvulan')}`), 'Puvulan, the Southern Dominion of the Velkhar row, has its own block');
   for (const m of desires.matchAll(/peace_action_type = \{ ([^}]*) \}/g)) for (const a of m[1].split(' ')) assert(['take_states', 'puppet', 'force_government', 'liberate'].includes(a), a);
 });
 

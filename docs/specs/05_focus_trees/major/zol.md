@@ -10,11 +10,11 @@ Tree id `zol`; tier `major`; countries: Zol. Focus ids compile to `zin_zol_<key>
 
 ## Lore basis
 
-**Established** (see the mechanic spec for sources): Zol is the only Old God in Aoaz; the Fading and Aoaz's magic deny him a body and free use of his power; his power grows very slowly; Great Spirits, Lesser Spirits and New Gods serve and sustain him, identities unknown; without them he could fade out of Aoaz; who administers Furviatlon is unknown; the wandering dead have no settled allegiance; his dead stir in the islands at the start, unseen by courts; late in the age they emerge through islands and straits; ordinary weapons cannot end them, potent magic can; his dead clash with Volgan's and later briefly join them against Eindil; he manifests once at great cost, breaks Horos's sword, is wounded by a shard and is forced back by Lorien and ancient spirits; he is not slain.
+**Established** (see the mechanic spec for sources): Zol is the only Old God in Aoaz; the Fading and Aoaz's magic deny him a body and free use of his power; his power grows very slowly; Great Spirits, Lesser Spirits and New Gods serve and sustain him, identities unknown; without them he could fade out of Aoaz; who administers Furviatlon is unknown; the wandering dead have no settled allegiance; his dead stir in the islands at the start, unseen by courts; late in the age they emerge through islands and straits; ordinary weapons cannot end them, potent magic can; his dead clash with Velkhar's and later briefly join them against Einar; he manifests once at great cost, breaks Horos's sword, is wounded by a shard and is forced back by Lorien and ancient spirits; he is not slain.
 
 **Proposed:** every focus, spirit, event, number and name in this tree; the dates of the historical route (rising 4A 1755, manifestation and withdrawal 4A 1757); the "routes of power" of the Convergence branch (from the proposed chronicle explanation).
 
-**Text rules for this tree.** No focus or event text names or describes a servant, says who keeps Furviatlon, says what feeding is, says Zol's magic differs by place, calls the wandering dead his, says Zol is destroyed, or states what remains of him after he withdraws. No text names Afrit. No text names Eindil unless its focus or event requires `zin_eindil_returned` or a later flag. Descriptions are short and cold: the voice of the north, not of a court.
+**Text rules for this tree.** No focus or event text names or describes a servant, says who keeps Furviatlon, says what feeding is, says Zol's magic differs by place, calls the wandering dead his, says Zol is destroyed, or states what remains of him after he withdraws. No text names Afrit. No text names Einar unless its focus or event requires `zin_einar_returned` or a later flag. Descriptions are short and cold: the voice of the north, not of a court.
 
 **Leader and commanders (decision S4).** Zol is led by an emblem, *The Will of Zol* (character `zin_zol_will`, foundation spec; portrait the `zol_sigil` emblem, no traits that imply a person). The emblem says nothing about who administers the Mistake. Zol's armies have numbered hosts ("The First Host", "The Second Host"), never named commanders. No focus or event of this tree recruits, names or promotes a character.
 
@@ -29,7 +29,7 @@ Tree id `zol`; tier `major`; countries: Zol. Focus ids compile to `zin_zol_<key>
 | C. Furviatlon and Šodolôrō | 14–17 | Start | The faceless seat, the wastes, the wandering dead, muster sites |
 | D. The Black Islands | 18–22 | Start | Waking islands, rumours, black hulls, the crossing |
 | E. The Dead | 23–27 | Start (war focuses need the rising) | Hosts, the deathless spirit line, the returning fallen |
-| F. The Rising | 7–12 | Route "The Appointed Hour" or "The Hastened Hour" | The rising, war targets, Volgan, the deathfield |
+| F. The Rising | 7–12 | Route "The Appointed Hour" or "The Hastened Hour" | The rising, war targets, Velkhar, the deathfield |
 | G. The Long Patience | 13–16 | Route "The Long Patience" | Dormancy, a late rising or none |
 | H. The Convergence | 17–20 | Branch C or D for the routes; rising for the rest | Convergence, manifestation, withdrawal, aftermath |
 
@@ -152,9 +152,9 @@ Notation: prerequisites `a + b` means both; `a | b` means either. `@site` is a b
 | `southward_to_aenor` | Southward to Aenor | the_dead_rise | — | 8,7 | 35 | available rising; if not at_war_with Aenor: wargoal Aenor annex_everything; timed_spirit `against_the_middle_kingdom` 365 | 100 |
 | `the_northern_shores` | The Northern Shores | the_dead_rise | — | 10,7 | 35 | available rising; if not at_war_with Lerendor: wargoal Lerendor annex_everything | HISTORICAL: 0; FREE: 5 |
 | `the_edge_of_the_woods` | The Edge of the Elven Woods | the_dead_rise | — | 12,7 | 35 | available rising; call zin_zol_wargoal_elven_edge | HISTORICAL: 0; FREE: 3 |
-| `two_darknesses_meet` | Two Darknesses Meet | southward_to_aenor | — | 8,8 | 35 | available rising + global_flag `zin_volgan_marches`; call zin_zol_tree_clash (Zol strikes first through the mechanic's `zin_zol_strike_volgan`; decisions F2, O4) | 50 |
+| `two_darknesses_meet` | Two Darknesses Meet | southward_to_aenor | — | 8,8 | 35 | available rising + global_flag `zin_velkhar_marches`; call zin_zol_tree_clash (Zol strikes first through the mechanic's `zin_zol_strike_velkhar`; decisions F2, O4) | 50 |
 | `the_land_made_waste` | The Land Made Waste | southward_to_aenor \| the_northern_shores \| the_edge_of_the_woods | — | 10,8 | 70 | available rising + at_war; call zin_zol_spread_deathfield; power +3 | 20 |
-| `the_brief_accord` | The Brief Accord | two_darknesses_meet | alone_against_all | 7,9 | 35 | available global_flag `zin_eindil_returned` + not global_flag `zin_volgan_body_destroyed` + not global_flag `zin_black_compact`; flag `zin_zol_accord_sought` (Zol is ready to accept Volgan's offer `zin_dominion.14`; the Compact itself is offered only by Volgan, decision O4, and its acceptance sets `zin_black_compact`, N2) | 20; ×5 under `zin_rules_is_historical` |
+| `the_brief_accord` | The Brief Accord | two_darknesses_meet | alone_against_all | 7,9 | 35 | available global_flag `zin_einar_returned` + not global_flag `zin_velkhar_body_destroyed` + not global_flag `zin_black_compact`; flag `zin_zol_accord_sought` (Zol is ready to accept Velkhar's offer `zin_dominion.14`; the Compact itself is offered only by Velkhar, decision O4, and its acceptance sets `zin_black_compact`, N2) | 20; ×5 under `zin_rules_is_historical` |
 | `alone_against_all` | Alone Against All | two_darknesses_meet | the_brief_accord | 9,9 | 35 | available rising; add_spirit `alone_against_all_spirit` | HISTORICAL: 0; FREE: 10 |
 | `the_isles_hold` | The Isles Hold | the_land_made_waste | — | 11,9 | 70 | building bunker 2 @ocean_of_zol_island, three times (three owned island states) | 5 |
 | `the_long_war_of_the_dead` | The Long War of the Dead | the_brief_accord \| alone_against_all | — | 8,10 | 70 | add_spirit `long_war`; call zin_zol_add_return_rate(0.10) | 10 |
@@ -246,7 +246,7 @@ Focus-fired only (no trigger, no mean time). Pictures are existing catalog keys 
 | `wounded_not_slain` | `zin_zol.9` | Wounded, Not Slain | `wounded_not_slain` | `vast_shadow` (gate `zin_zol_manifested`; the focus needs `zin_zol_withdrawn`, which follows it) | He withdrew. He was wounded. He was not slain. | A "The dark is patient." |
 | `another_age` | `zin_zol.10` | Matters for Another Age | `matters_for_another_age` | `black_isles_lights` | The age turns. The north is silent, and it waits. | A "Another age." |
 
-Mechanic events (`zin_mistake.*`: rising, Volgan, manifestation, Lorien, withdrawal) are in the mechanic spec. The tree fires no `zin_mistake` event. It reaches the clash only through its own scripted effect `zin_zol_tree_clash` (below), which calls the mechanic's `zin_zol_strike_volgan`: a player Zol declares war on Volgan itself, and Volgan's pulse then sets `zin_volgan_zol_clash` (decisions F2 and O4; Volgan's `zin_dominion.13` stays the AI path).
+Mechanic events (`zin_mistake.*`: rising, Velkhar, manifestation, Lorien, withdrawal) are in the mechanic spec. The tree fires no `zin_mistake` event. It reaches the clash only through its own scripted effect `zin_zol_tree_clash` (below), which calls the mechanic's `zin_zol_strike_velkhar`: a player Zol declares war on Velkhar itself, and Velkhar's pulse then sets `zin_velkhar_zol_clash` (decisions F2 and O4; Velkhar's `zin_dominion.13` stays the AI path).
 
 ## Historical AI route
 
@@ -258,9 +258,9 @@ Rule `zin_rule_dark_powers` = `HISTORICAL` (or `DEFAULT` following it) with `zin
 | 2. Service | Rainwake 1750 – Thaw 1752 | a_seat_without_a_face, sodoloro, not_as_elzons_dead, the_outer_arc, old_strength_bent, labours_of_the_lesser, reluctance_of_gods (A), the_unanswering_magic, a_presence_deepened, orders_apart | Power ≈ 50; 5 islands; bonds 3/4/3 |
 | 3. Preparation | Thaw 1752 – Sowing 1755 | a_concealed_allegiance, older_than_kings, the_appointed_hour, the_black_wastes, the_wandering_dead (A), the_seats_long_reach, the_island_hosts, black_hulls, hulls_without_living_crews, toward_the_straits, every_black_isle, the_unpeopled_land, the_seat_endures, the_old_roads_of_power, routes_beneath_the_isles, a_road_toward_the_south | Power ≈ 60; all islands stir; convergence 40; 4 hosts in the Mistake (decisions) |
 | 4. The rising | 1 Sowing 1755 | The mechanic's decision `zin_zol_call_the_rising` ("The Dead Rise") on 1755.5.1 (then `the_dead_rise` is bypassed; the decision id differs from the focus id, F3); event "Whither the Dead" option A | `zin_zol_rising`; at war with Aenor and the Concord |
-| 5. The war of the dead | Sowing 1755 – Rainwake 1757 | southward_to_aenor, the_weight_of_the_dead, two_darknesses_meet (A, war with Volgan), the_land_made_waste, when_hosts_are_broken, shapes_broken_not_ended, the_fallen_return, a_fraction_of_a_god, grave_arms, the_first_host, deathless_endurance | Hosts in the Middle Lands; convergence ≈ 85 |
-| 6. The brief accord | after `zin_eindil_returned` (1757) | the_brief_accord, then Volgan's offer `zin_dominion.14`, which Zol accepts | `zin_black_compact` set; it ends (`zin_black_compact_ended`) when Volgan's body falls or Zol withdraws |
-| 7. The form | within 7 days of `zin_volgan_body_destroyed` (1757) | Decision `zin_zol_come_forth`; the_presence_takes_form, the_cost_of_form | `zin_zol_manifested`; "One Finger"; Lorien rides; `zin_zol_withdrawn` in 1757 |
+| 5. The war of the dead | Sowing 1755 – Rainwake 1757 | southward_to_aenor, the_weight_of_the_dead, two_darknesses_meet (A, war with Velkhar), the_land_made_waste, when_hosts_are_broken, shapes_broken_not_ended, the_fallen_return, a_fraction_of_a_god, grave_arms, the_first_host, deathless_endurance | Hosts in the Middle Lands; convergence ≈ 85 |
+| 6. The brief accord | after `zin_einar_returned` (1757) | the_brief_accord, then Velkhar's offer `zin_dominion.14`, which Zol accepts | `zin_black_compact` set; it ends (`zin_black_compact_ended`) when Velkhar's body falls or Zol withdraws |
+| 7. The form | within 7 days of `zin_velkhar_body_destroyed` (1757) | Decision `zin_zol_come_forth`; the_presence_takes_form, the_cost_of_form | `zin_zol_manifested`; "One Finger"; Lorien rides; `zin_zol_withdrawn` in 1757 |
 | 8. After | 1757 – 1760 | into_the_dark_again, wounded_not_slain, the_mistake_endures, the_long_war_of_the_dead (if still open, else skipped), the_gathered_hosts, matters_for_another_age (from 1760.3.1) | At peace; power ≈ 25 and growing; no war until 1770 |
 
 The AI never takes `the_hastened_hour`, `the_long_patience`, `the_northern_shores`, `the_edge_of_the_woods`, `alone_against_all` or `service_without_shame` on this rule (weight 0 or ×0.2 as listed).
@@ -269,11 +269,11 @@ The AI never takes `the_hastened_hour`, `the_long_patience`, `the_northern_shore
 
 | Route | Choices | Result |
 | --- | --- | --- |
-| **The Hastened Hour** (rule `zin_rule_dark_powers` = `AGGRESSIVE`, or a player) | the_hastened_hour, the_dead_rise from 1 Thaw 1753, strike_while_they_sleep | Rising two years early with fewer hosts and more Fading pressure; the world meets the dead before Eindil returns. Not a great war at the start: the earliest date is five years in. |
+| **The Hastened Hour** (rule `zin_rule_dark_powers` = `AGGRESSIVE`, or a player) | the_hastened_hour, the_dead_rise from 1 Thaw 1753, strike_while_they_sleep | Rising two years early with fewer hosts and more Fading pressure; the world meets the dead before Einar returns. Not a great war at the start: the earliest date is five years in. |
 | **The Long Patience → A Greater Hour** | the_long_patience, the_patient_dark, a_greater_hour, the_late_rising | No rising during the historical war; from 4A 1760 a stronger rising into a world worn out by the age. No manifestation unless the convergence is rebuilt. |
 | **The Long Patience → The Unending Patience** (rule `zin_rule_dark_powers` = `RESTRAINED`, or a player) | the_unending_patience, a_presence_vast_and_quiet | Zol stays silent the whole game unless attacked; the War of the Last Crowns runs without his dead (the world systems spec must allow it). |
 | **Northern shores / elven edge** | the_northern_shores or the_edge_of_the_woods, event "Whither the Dead" B or C | The dead strike Lerendor or a Magical Lands realm first. Gameplay only; not history. |
-| **Alone Against All** | alone_against_all | No accord with Volgan; both dark powers fight each other until one is broken. |
+| **Alone Against All** | alone_against_all | No accord with Velkhar; both dark powers fight each other until one is broken. |
 | **Service Without Shame** | service_without_shame, let_them_talk | Faster growth, many rumours: forewarned countries resist the rising better. |
 | **Keep the Isles Dark** | keep_the_isles_dark, a_concealed_allegiance | Slow waking, almost no rumours: the rising surprises everyone. |
 
@@ -302,17 +302,17 @@ The compiled tree replaces the interim "Long Peace" tree (`zin_long_peace_*`, wr
 | `zin_world_add_gathering_dark` | scripted effect | world systems |
 | `zin_mistake_power`, `zin_zol_convergence` | variables (conditions) | contract; Zol's Mistake |
 | `zin_zol_calls_open`, `zin_zol_tending`, `zin_zol_veiled`, `zin_zol_bonds_steadfast`, `zin_zol_expressions_open`, `zin_zol_route_appointed`, `zin_zol_route_hastened`, `zin_zol_route_patience`, `zin_zol_muster_sodoloro`, `zin_zol_isles_loud`, `zin_zol_isles_dark`, `zin_zol_muster_islands`, `zin_zol_hosts_open`, `zin_zol_knows_bane`, `zin_zol_unwatched`, `zin_zol_greater_hour`, `zin_zol_unending`, `zin_zol_breaking_attuned`, `zin_zol_manifest_open`, `zin_zol_second_stirring_open` | country flags set by this tree, read by the mechanic | the mechanic's flag table |
-| `zin_zol_accord_sought` | country flag set by *The Brief Accord*: Zol's AI accepts Volgan's `zin_dominion.14` while it is set, and Volgan's AI raises its focus *The Black Compact* ×5 (proposed; read by the Zol's Mistake and Volgan specs) | this tree |
-| `zin_zol_rising`, `zin_zol_manifested`, `zin_zol_withdrawn`, `zin_volgan_marches`, `zin_volgan_body_destroyed`, `zin_eindil_returned` | global flags (conditions) | shared contract |
-| `zin_black_compact` | global flag set when Zol accepts Volgan's `zin_dominion.14` (decisions N2 and O4) | Volgan; Zol's Mistake |
-| `zin_volgan_zol_clash` | global flag set by the clash (O4) | Volgan |
+| `zin_zol_accord_sought` | country flag set by *The Brief Accord*: Zol's AI accepts Velkhar's `zin_dominion.14` while it is set, and Velkhar's AI raises its focus *The Black Compact* ×5 (proposed; read by the Zol's Mistake and Velkhar specs) | this tree |
+| `zin_zol_rising`, `zin_zol_manifested`, `zin_zol_withdrawn`, `zin_velkhar_marches`, `zin_velkhar_body_destroyed`, `zin_einar_returned` | global flags (conditions) | shared contract |
+| `zin_black_compact` | global flag set when Zol accepts Velkhar's `zin_dominion.14` (decisions N2 and O4) | Velkhar; Zol's Mistake |
+| `zin_velkhar_zol_clash` | global flag set by the clash (O4) | Velkhar |
 | `zin_is_site_ocean_of_zol_island` | state trigger (`@ocean_of_zol_island`) | key sites, Zol's Mistake |
 
 ### Tree-declared scripted effects (`common/scripted_effects/zin_zol.txt`)
 
 | Effect | Does |
 | --- | --- |
-| `zin_zol_tree_clash` | If Volgan exists, is not at war with Zol and `zin_volgan_zol_clash` is not set: `zin_zol_strike_volgan` (Zol's mechanic: war goal on a bordering Volgan state, then `declare_war_on`). Volgan's `zin_dominion.13` stays the one clash event of decision O4 for the AI path |
+| `zin_zol_tree_clash` | If Velkhar exists, is not at war with Zol and `zin_velkhar_zol_clash` is not set: `zin_zol_strike_velkhar` (Zol's mechanic: war goal on a bordering Velkhar state, then `declare_war_on`). Velkhar's `zin_dominion.13` stays the one clash event of decision O4 for the AI path |
 
 ### Compiler notes
 
@@ -355,14 +355,14 @@ Build checks (focus compiler and `npm test` in `tools/`):
 2. Every icon is a catalog key, every event picture a picture key; `vast_shadow` and `zol_rising` are used only by events whose focuses require their gate flags.
 3. Every spirit modifier is in the 1.19.3 modifier documentation; every `call` and `check` resolves to the mechanic's, the warfare spec's, the world-systems spec's or this tree's scripted effects and triggers; no `raw` block.
 4. Offline scan: no focus reachable without `zin_zol_rising` contains a `wargoal` or war effect; the earliest a route can set `zin_zol_rising` is 1 Thaw 4A 1753 (Hastened Hour).
-5. Text scan: no focus, spirit or event text names a servant, a keeper of Furviatlon, Afrit, or (before `zin_eindil_returned`) Eindil; no game text contains ō (Šodolôro only); the compiler's secret check passes.
+5. Text scan: no focus, spirit or event text names a servant, a keeper of Furviatlon, Afrit, or (before `zin_einar_returned`) Einar; no game text contains ō (Šodolôro only); the compiler's secret check passes.
 6. Zol's compiled tree and its events recruit no character; Zol's characters file (mechanic) holds only `zin_zol_will` and numbered hosts.
 7. HOI4 Agent Tools focus inspector reports no errors; the focus renderer's review image shows eight readable branches.
 
 Isolated Linux run:
 
 8. One in-game year from 1 Thaw 4A 1748 (phase 3 rule): Zol uses this tree (not `zin_long_peace_*`), takes `silence_of_the_north` first, declares no war and gains no wargoal; `error.log` has no line from `zin_zol` files.
-9. Historical observer run to 4A 1760 (PROGRAM observer run): Zol takes the Appointed Hour, rises in 4A 1755, takes the Brief Accord after `zin_eindil_returned` (`zin_black_compact` set), manifests and withdraws in 4A 1757, and takes Into the Dark Again.
+9. Historical observer run to 4A 1760 (PROGRAM observer run): Zol takes the Appointed Hour, rises in 4A 1755, takes the Brief Accord after `zin_einar_returned` (`zin_black_compact` set), manifests and withdraws in 4A 1757, and takes Into the Dark Again.
 10. Player route tests (console-driven in the Linux run, `zin_rule_dark_powers` set): Hastened Hour rises in 4A 1753; A Greater Hour rises from 4A 1760; The Unending Patience never sets `zin_zol_rising` without an attack on Zol.
 
 ## Open questions

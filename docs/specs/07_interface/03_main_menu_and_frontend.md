@@ -22,13 +22,13 @@ The chrome of these screens (buttons, frames, tiles) comes from the shared famil
 
 The interim bookmark text ("Aenor … leads its satellites against the Leren Compact") reads as a war and is replaced by section 3.
 
-**Implementation state (UI overhaul lane W6, 1 November 2026; handoff `docs/plans/ui_overhaul/handoffs/W6.md`).** Built: the bookmark of sections 3 and 4 (`tools/content/modules/frontend.mjs` from `tools/content/data/frontend.json`; `countries.mjs` no longer writes it), with eight great realms, 77 realms in the scrollable list under ten land filters, three starting spirits and three focuses per entry, and each realm's description taken from its 4A 1748 situation, founding and K68 banner in `tools/content/data/world/history/<region>.json`; the difficulty names and tooltips of section 5 (`localisation/replace/zin_frontend_replace_l_english.yml`); the main-menu layout of section 2.2 and the country-selection filter and description layout (`tools/content/modules/ui_frontend.mjs`, overrides `interface/frontendmainview.gui` and `interface/frontendgamesetupview.gui`). Deviations from the text below, each decided by the lane: Yeldenne is retired, so Goldoroth takes its place in the great row and the Worshipdom, Mirolon, Volgan's Puvulan and Zol's Mistake keep theirs; the descriptions are the realm histories' own texts rather than the proposed table of section 4.2 (Puvulan's drops one clause that names a gated figure); the eleven regions are ten filters (the Isles join Triton's Islands, the Islands of the South and Zol's Mistake; the South Lands join the Ember Lands); the career profile button is hidden with the tutorial, because its windows are hidden. Not built yet: the credits block (section 6) and the rule icons of section 5 beyond the reskinned vanilla rows.
+**Implementation state (UI overhaul lane W6, 1 November 2026; handoff `docs/plans/ui_overhaul/handoffs/W6.md`).** Built: the bookmark of sections 3 and 4 (`tools/content/modules/frontend.mjs` from `tools/content/data/frontend.json`; `countries.mjs` no longer writes it), with eight great realms, 77 realms in the scrollable list under ten land filters, three starting spirits and three focuses per entry, and each realm's description taken from its 4A 1748 situation, founding and K68 banner in `tools/content/data/world/history/<region>.json`; the difficulty names and tooltips of section 5 (`localisation/replace/zin_frontend_replace_l_english.yml`); the main-menu layout of section 2.2 and the country-selection filter and description layout (`tools/content/modules/ui_frontend.mjs`, overrides `interface/frontendmainview.gui` and `interface/frontendgamesetupview.gui`). Deviations from the text below, each decided by the lane: Yeldenne is retired, so Goldoroth takes its place in the great row and the Worshipdom, Mirolon, Velkhar's Puvulan and Zol's Mistake keep theirs; the descriptions are the realm histories' own texts rather than the proposed table of section 4.2 (Puvulan's drops one clause that names a gated figure); the eleven regions are ten filters (the Isles join Triton's Islands, the Islands of the South and Zol's Mistake; the South Lands join the Ember Lands); the career profile button is hidden with the tutorial, because its windows are hidden. Not built yet: the credits block (section 6) and the rule icons of section 5 beyond the reskinned vanilla rows.
 
 ## Lore basis
 
 | Fact | Status | Source |
 | --- | --- | --- |
-| Start on 1 Thaw 4A 1748: the Golden King reigns, Eindil has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
+| Start on 1 Thaw 4A 1748: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | Before Lorien names him, players read only "the Man from the Ice" | decided | [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) D4 |
 | The Worshipdom is shown as a Light temple-state of the Deliverer; its description never names Afrit or the Hidden Council | decided | D1 |
 | Zol has no body; his realm is led by the emblem "The Will of Zol"; who keeps the Mistake is not known | established; emblem decided | *Zol*, S4 |
@@ -37,7 +37,7 @@ The interim bookmark text ("Aenor … leads its satellites against the Leren Com
 | Three main-menu backgrounds; the bookmark picture is 180 × 104 | decided | A5 |
 | The bookmark name "The Fourth Age", every description text, background subject, layout, icon and credit line below | **proposed** | this spec, [01_start_and_calendar.md](../00_foundation/01_start_and_calendar.md) |
 
-Every frontend screen is reachable before any game starts, so every word and picture on it must be safe for the whole campaign: no Afrit, no Eindil by name or picture, no Zol in any form, no war, no later-state picture.
+Every frontend screen is reachable before any game starts, so every word and picture on it must be safe for the whole campaign: no Afrit, no Einar by name or picture, no Zol in any form, no war, no later-state picture.
 
 ## Design
 
@@ -157,7 +157,7 @@ Eight realms with the deepest content and the clearest starting stories (propose
 | 4 | The Worshipdom | Light (Sanctuary, D1) | Aurevan the Deliverer | `zin_aurevan` in its **public** state only (characters spec: a robed, veiled figure whose face is not shown) |
 | 5 | Mirolon | Light (Warden Host) | its ruler | ruler portrait |
 | 6 | Yeldenne | Light (Warden Host) | Horos | `zin_horos`, drawn from the established text only (A6) |
-| 7 | Volgan | Shadow (Dread Lordship) | Volgan | `zin_volgan` |
+| 7 | Velkhar | Shadow (Dread Lordship) | Velkhar | `zin_velkhar` |
 | 8 | Zol's Mistake | Shadow (Grave Dominion) | The Will of Zol | `zin_zol_will` emblem portrait ([02_ideologies_and_politics.md](../00_foundation/02_ideologies_and_politics.md)): no figure, no body, no servant |
 
 Each entry lists three national spirits and three focuses. The builder takes the spirits from the country's starting ideas in their spec order and the focuses from the three focuses its tree data marks `"bookmark": true`. Until a realm's tree is compiled (phase 4), its entry lists its starting spirits and the interim Long Peace focuses (`zin_long_peace_*`). The build fails if fewer than three exist or if a focus's default name is not its public face (two-face focuses of the Worshipdom show only the public name; the frontend never evaluates scripted localisation).
@@ -170,9 +170,9 @@ Each entry lists three national spirits and three focuses. The builder takes the
 | Lerendor (`lerendor`) | "The united crown of Lerendor and Lerendor's North holds the Narrow Strait from Sonargur and leads the Leren Compact. An old treaty binds the North to defend Aenor in war. Leren kings still remember the toll quarrel of 4A 1716, and wonder what the treaty is worth." |
 | The Magical Forest (`magical_forest`) | "The oldest and most peaceful realm of the elves, never conquered, not even by Elzon. A council of ancient houses governs beneath trees older than Aenor. Behind the Great Wall the forest keeps its own counsel, as it always has." |
 | The Worshipdom (`worshipdom`) | "In the Zilin Hills stands the temple-state of the Deliverer, the god who saved the Fourth Age. It holds three valleys and almost no army. Its pilgrims, couriers and Houses of the First Light serve in every court of Aoaz, and every court is glad of them." |
-| Mirolon (`mirolon`) | "Volgan conquered Mirolon in the First Age, and Mirolon is free again. Its watchtowers face the storms of the Ember Lands. Its scouts send warnings north that no court believes." |
+| Mirolon (`mirolon`) | "Velkhar conquered Mirolon in the First Age, and Mirolon is free again. Its watchtowers face the storms of the Ember Lands. Its scouts send warnings north that no court believes." |
 | Yeldenne (`yeldenne`) | "In Mp'E, the frozen north of the Cold Lands, Horos keeps the Castle of Yeldenne and guards Glo, a crystal of old and holy power. Few travellers reach his hall, and fewer bring back its tales." (That Glo is Horos's heart stays unsaid until `zin_horos_dead`, start-situation spec.) |
-| Volgan (`volgan`) | "The northern courts call the Lord of the Ember Lands a spent legend. From Nafeher, behind the storms and heat of the south, Volgan rules the Southern Dominion with Demon, Dolon and Nezer, and he has had a century to rebuild." |
+| Velkhar (`velkhar`) | "The northern courts call the Lord of the Ember Lands a spent legend. From Nafeher, behind the storms and heat of the south, Velkhar rules the Southern Dominion with Demon, Dolon and Nezer, and he has had a century to rebuild." |
 | Zol's Mistake (`zols_mistake`) | "The black north and every black island of the Kusmeel belong to Zol, the Old God of Death. He has no body and cannot take one. His presence grows slowly, and the dead he sustains are not ended by ordinary weapons. Who keeps Furviatlon in his name, no chronicle says." |
 
 Spelling and secrecy checks of the compiler run on these texts. "Not yet" in the bookmark text is the only hint of war, and it names nobody.
@@ -215,7 +215,7 @@ Sheets follow decision A2: strips and plates one per job on black, frames with t
 | ZIN rules | Every ZIN game rule that ships: every rule of the register in [05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md) (with `zin_rule_golden_king_death`, decisions N4 and N15, and the rules the mechanic specs add), in the one group `RULE_GROUP_ZIN` "Aoaz" (R1). `zin_rule_debug_checks` ships with the others (default `OFF`; the Linux runs set it on the rules screen) and has an icon like every rule |
 | Rule icons | `icon = "GFX_zin_rule_<name>"` on every ZIN rule; 29 × 30 DDS (vanilla rule icon size) in `gfx/game_rules/zin/`, sprites in `interface/zin_rules.gfx` |
 | Vanilla rule icons | The 17 files `gfx/game_rules/*.dds` (29 × 30, `allow_paratroopers` 32 × 32) are R with Aoaz emblems: war goals = war banner, access = open gate, release = broken fetter, licences = sealed charter, lend-lease = laden cart, volunteers = marching boots, guarantees = shield, revoke guarantees = cracked shield, leave faction = cut cord, kick from faction = closed door, take faction lead = baton, fort level = tower, paradrops and paratroopers = great feather (the air layer is beasts, S6), coups = dagger under a cloak, party boosting = raised hands, scorched earth = burning field |
-| Rule text | No rule or option text names Afrit (defines spec) **or Eindil**: `zin_rule_eindil_waking` is titled "The Man from the Ice" with options "Wakes as the chronicle says", "Wakes early", "Wakes late"; `zin_rule_eindil_journey` is titled "The Stranger's Road"; `zin_rule_afrit` is titled "The Deliverer's Path" (proposed; D4 and the secret apply before any game starts) |
+| Rule text | No rule or option text names Afrit (defines spec) **or Einar**: `zin_rule_einar_waking` is titled "The Man from the Ice" with options "Wakes as the chronicle says", "Wakes early", "Wakes late"; `zin_rule_einar_journey` is titled "The Stranger's Road"; `zin_rule_afrit` is titled "The Deliverer's Path" (proposed; D4 and the secret apply before any game starts) |
 | Country-specific vanilla rules | Already replaced: `common/game_rules/00_game_rules.txt` is overridden in stage 1 (`modules/vanilla_removal.mjs`); their icons are among the 17 R files, so no vanilla art shows |
 | Difficulty presets | Sprites `GFX_difficulty_button_civilian`, `_recruit`, `_regular`, `_veteran`, `_elite` (232 × 35, 2 frames), `custom_set_button*.dds`, `custom_difficulty_slider_bg.dds`, `changed_slider_indicator.dds` are R. Labels (proposed) replace the vanilla keys of `frontend_l_english.yml`: `FE_DIFFICULTY_VERY_EASY` "Burgher", `FE_DIFFICULTY_EASY` "Pilgrim", `FE_DIFFICULTY_NORMAL` "Man-at-arms", `FE_DIFFICULTY_HARD` "Veteran", `FE_DIFFICULTY_VERY_HARD` "Champion"; their five `_TOOLTIP` keys (vanilla Second World War quotes) get ZIN lines: "The walls are high and the granaries full.", "Every road has a shrine, and every shrine a welcome.", "Keep your blade oiled and your banner dry.", "The old soldiers say peace is only a long muster.", "Kings fall, and so may you." |
 | Ironman | Vanilla behaviour; no ZIN change |
@@ -227,8 +227,8 @@ ZIN rule icons (proposed; one sheet of 6 × 6 cells on black for the ZIN rules a
 | `zin_rule_historical_path` | An hourglass on an open chronicle |
 | `zin_rule_story_pace` | A marked candle clock |
 | `zin_rule_golden_king_death` | A gilded crown on a cushion |
-| `zin_rule_eindil_waking` | A block of blue ice with a faint inner light, no figure |
-| `zin_rule_eindil_journey` | A trail of footprints in snow |
+| `zin_rule_einar_waking` | A block of blue ice with a faint inner light, no figure |
+| `zin_rule_einar_journey` | A trail of footprints in snow |
 | `zin_rule_gathering_dark` | The storm lantern of the top bar |
 | `zin_rule_dark_powers` | A black iron gate, half open |
 | `zin_rule_afrit` | A closed temple door with a plain sun disc |
@@ -241,7 +241,7 @@ ZIN rule icons (proposed; one sheet of 6 × 6 cells on black for the ZIN rules a
 | `zin_rule_cold_isengard` | A frozen gate |
 | `zin_rule_deathless` | A cracked grey shield |
 | `zin_rule_skies` | A great feather against clouds |
-| `zin_rule_volgan_early_war`, `zin_rule_volgan_spirit` | A storm over red desert; a guttering ember |
+| `zin_rule_velkhar_early_war`, `zin_rule_velkhar_spirit` | A storm over red desert; a guttering ember |
 | `zin_rule_debug_checks` | A wax tablet and stylus |
 | `zin_rule_elections` | Pebbles falling into an urn |
 
@@ -307,7 +307,7 @@ All through `tools/content/imagegen.mjs` (model `gpt-6-astra`, through `GPTIMAGE
 
 1. The bookmark's countries resolve from names to exactly one tag each; the row has at most eight non-minor entries.
 2. Every listed country has `history`, `ideology`, three existing ideas and three existing focuses; every focus's default localisation is its public face.
-3. Every frontend localisation key exists, is Windows-1252, and passes the secrecy scan (no Afrit, no Hidden Council), the Eindil scan (no "Eindil" anywhere on the frontend, rule names included) and the forbidden-claims scan (no keeper of Furviatlon named).
+3. Every frontend localisation key exists, is Windows-1252, and passes the secrecy scan (no Afrit, no Hidden Council), the Einar scan (no "Einar" anywhere on the frontend, rule names included) and the forbidden-claims scan (no keeper of Furviatlon named).
 4. The re-authored `.gui` files keep every element name of the installed vanilla files (version-pinned list); hidden elements are present.
 5. Every background key has its DDS and `_small` sprite; no vanilla background key is listed (`presentation.test.mjs` checks this today).
 6. The bookmark date equals the calendar spec's start constant.
@@ -326,9 +326,9 @@ None.
 1. `hoi4.gui_inspect` with the ZIN workspace reports no missing sprite, font or localisation for `frontend_background`, `mainmenu_panel_upperleft`, `mainmenu_single_player`, `mainmenu_panel_bottom` (`frontendmainview.gui`), `gamesetup_scenario_window`, `gamesetup_interesting_countries_window`, `gamesetup_country_details`, `gamesetup_gameplay_settings_window`, `game_rule_window`, `frontendgamesetupview` (`frontendgamesetupview.gui`) and `frontendcreditsview` (`frontendcreditview.gui`).
 2. `hoi4.gui_render` of those windows at 1280×720, 1600×900, 1920×1080, 2560×1080 and 2560×1440 (UI scale 1) and 1920×1080 at 1.25, states `normal`, `hover`, `selected`, `long-text`: the ZIN title, subtitle and version are inside the window and do not overlap the emblem; no hidden element is visible; descriptions stay inside their box. Renders are labelled "offline render, tool-generated".
 3. The main menu background's safe box is visible at every render resolution (review of the renders at 2560×1080 and 1280×720).
-4. The builder checks 1 to 7 pass, each with a negative test (a planted "Afrit" in a description, an "Eindil" in a rule name, a missing bookmark focus, a vanilla background key, a dropped element name).
+4. The builder checks 1 to 7 pass, each with a negative test (a planted "Afrit" in a description, an "Einar" in a rule name, a missing bookmark focus, a vanilla background key, a dropped element name).
 5. Linux run (G4, cases L3 and L7 of [01_acceptance.md](../09_validation/01_acceptance.md)), three cold launches: the main menu shows a ZIN background, the ZIN emblem and title, no DLC banner, no subscription widget, no achievements or tutorial button; the background switcher offers exactly the three ZIN backgrounds; the bookmark shows "The Fourth Age" with the ZIN picture and the 1748 date; the country row shows the eight great realms with portraits, flags and descriptions; region filters work; the rules screen shows the Aoaz group with icons and no vanilla rule icon art; the difficulty buttons read Burgher to Champion; the credits screen shows the ZIN block; a campaign starts as Aenor. No frontend `error.log` line from ZIN files.
-6. No text on any frontend screen names Afrit or Eindil, and no picture shows Eindil, Zol, a demon or a battle (review of the Linux captures and renders).
+6. No text on any frontend screen names Afrit or Einar, and no picture shows Einar, Zol, a demon or a battle (review of the Linux captures and renders).
 
 ## Open questions
 
@@ -339,5 +339,5 @@ Each proceeds on the proposal; the owner may overrule.
 3. Credit name and wording as in section 6 (proposed).
 4. Music source: see [04_music_and_sound.md](../08_art_and_assets/04_music_and_sound.md); until its stage 4 lands the vanilla menu theme plays.
 5. Three menu backgrounds: settled by decision A5.
-6. The Eindil rules are renamed on the rules screen (proposed), because the rules screen is read before the game starts.
+6. The Einar rules are renamed on the rules screen (proposed), because the rules screen is read before the game starts.
 7. The difficulty names Pilgrim, Burgher, Man-at-arms, Veteran, Champion are used (proposed).
