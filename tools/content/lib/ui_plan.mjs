@@ -58,6 +58,7 @@ export const REASONS = {
   engine_utility: 'A utility texture the engine blends with (transparency fade, dim overlay).',
   keyboard_glyphs: 'Keyboard key glyphs shown in shortcut tooltips; neutral and engine-bound.',
   map_shader_mask: 'A map shader mask or pattern for army group lines; the engine reads its alpha as data.',
+  flag_mask: 'The overlay or mask a masked shield composites a country flag through; the engine reads it as data, so the flag keeps its vanilla rectangle.',
   account_social: 'Account, friends and Paradox social views; links to Paradox services stay as published.',
   link_published: 'A link to a Paradox service or the privacy page; stays as published.',
   online_assets: 'Paradox online service art outside the game folders.',
@@ -191,6 +192,9 @@ const DLC_BACKGROUND_GFX = /_small_background\.gfx$/i;
 const PATH_RULES = [
   [/^pdx_online_assets\//, 'E', 'online_assets'],
   [/^gfx\/maparrows\//, 'E', 'map_shader_mask'],
+  // The overlay (textureFile1) and mask (textureFile2) of every vanilla maskedShieldType: the engine composites each country flag through
+  // them, so they are data. Reskinned, they painted bezel art over the flag edges and cut the small masks (owner review 5 November 2026).
+  [/^gfx\/\/?interface\/\/?(?:flag_(?:small|smallest)_(?:mask|overlay)|flag_overlay(?:_small)?|construction_flag_overlay|shield_(?:small_|medium_|construction_medium_)?mask|small_shield_(?:mask|overlay)|onmap_unit_flag_(?:mask|overlay)|minishield|minimask)\.(?:dds|tga)$/, 'E', 'flag_mask'],
   [/^gfx\/keyicons\//, 'E', 'keyboard_glyphs'],
   [/\/bak\//, 'U', 'backup_copy'],
   [/^gfx\/interface\/officer_corp\/spirit_idea_/, 'U', 'content_officer_spirit'],

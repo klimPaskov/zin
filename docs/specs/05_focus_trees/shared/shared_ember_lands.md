@@ -22,7 +22,7 @@ The tree is the **module library** for the Ember Lands tier B trees ([../regiona
 
 **Established** (vault): the Ember Lands lie south of the Middle Lands; Velkhar's authority does not extend automatically to independent realms; the region is storm-girt at sea and hot farther south; Velkhar retakes Mirolon in the Fourth Age and marches north; his manifested body is destroyed and whether his spirit survives is open; Mirolon is his rival (working table). The start: Aoaz seems at peace; nobody outside Mirolon watches Velkhar.
 
-**Proposed elsewhere and used here:** Velkhar's strength, veil, client crowns and the Steward; Mirolon's proof, passes, the Warden League and `zin_mirolon_league_friend` (Mirolon tree event `zin_mirolon.4` already invites all six of these realms); the storm pulse and heat of the magic spec ([../../03_gameplay/04_magic_and_world_systems.md](../../03_gameplay/04_magic_and_world_systems.md)); the Houses of the First Light and footholds ([../../04_mechanics/afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md): cap 3 for these realms of men; the Afrit start table does not name them yet, and this tree proposes a start of 1); the roster note that Luminor and Gelon stayed independent when Mirolon united with the Mirolon Forests.
+**Proposed elsewhere and used here:** Velkhar's strength, veil, client crowns and the Steward; Mirolon's proof, passes, the Heron Watch and `zin_mirolon_league_friend` (Mirolon tree event `zin_mirolon.4` already invites all six of these realms); the storm pulse and heat of the magic spec ([../../03_gameplay/04_magic_and_world_systems.md](../../03_gameplay/04_magic_and_world_systems.md)); the Houses of the First Light and footholds ([../../04_mechanics/afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md): cap 3 for these realms of men; the Afrit start table does not name them yet, and this tree proposes a start of 1); the roster note that Luminor and Gelon stayed independent when Mirolon united with the Mirolon Forests.
 
 **Proposed here:** every focus, spirit, event and number; the tree's own triggers and effects (Implementation). `zin_dominion_tributary_friend` is the regions spec's proposed flag (contract additions), shared with the Ember Lands tier B trees.
 
@@ -61,7 +61,7 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 | Root | The Freehold of [ROOT.GetName] | 14 | 0 | 1 | start | — |
 | L1 | The Freehold | 0–3 | 1–3 | 5 | start | government spirits |
 | L2 | Furnace Lands | 5–7 | 1–4 | 6 | start | industry |
-| L3 | Nafeher's Shadow | 9–13 | 1–3 | 7 | free of Velkhar | tribute (`zin_dominion_tributary_friend`), the Warden League, walls |
+| L3 | Nafeher's Shadow | 9–13 | 1–3 | 7 | free of Velkhar | tribute (`zin_dominion_tributary_friend`), the Heron Watch, walls |
 | L4 | Storm Coasts | 15–17 | 1–3 | 4 | coastal | navy, coastal forts |
 | L5 | A Client Crown | 19–21 | 1–4 | 6 | Velkhar's subject | autonomy, Velkhar's strength |
 | L6 | Under the Wardens | 23–25 | 1–3 | 4 | Mirolon's subject | Mirolon's passes |
@@ -112,7 +112,7 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 ### L3. Nafeher's Shadow
 
-**Purpose:** the freehold's answer to the storm in the south. **Opens:** `allow_branch` and `available` on `the_southern_storm`: exists Velkhar and not `subject_of: Velkhar`. **Mutual exclusions:** `keep_the_old_quiet` / `the_wardens_friend` / `behind_our_walls`. **Mechanic:** the tribute event sets `zin_dominion_tributary_friend` (Velkhar's AI leaves such realms alone before `zin_velkhar_marches` and offers client terms after); the friendship event sets `zin_mirolon_league_friend` (Mirolon's *The Warden League* invites the realm).
+**Purpose:** the freehold's answer to the storm in the south. **Opens:** `allow_branch` and `available` on `the_southern_storm`: exists Velkhar and not `subject_of: Velkhar`. **Mutual exclusions:** `keep_the_old_quiet` / `the_wardens_friend` / `behind_our_walls`. **Mechanic:** the tribute event sets `zin_dominion_tributary_friend` (Velkhar's AI leaves such realms alone before `zin_velkhar_marches` and offers client terms after); the friendship event sets `zin_mirolon_league_friend` (Mirolon's *The Heron Watch* invites the realm).
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
@@ -121,7 +121,7 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 | `the_wardens_friend` | The Wardens' Friend | the_southern_storm | keep_the_old_quiet, behind_our_walls | 11,2 | 35 | Avail: exists Mirolon. event_for Mirolon `freehold_offers_friendship`; Proof +2 | 15; ×2 with check zin_shared_ember_lands_borders_mirolon; hist ×1.5 | `warden_crown` |
 | `behind_our_walls` | Behind Our Walls | the_southern_storm | keep_the_old_quiet, the_wardens_friend | 13,2 | 35 | building bunker 2 @capital | 15 | `fort_wall` |
 | `the_quiet_kept` | The Quiet Kept | keep_the_old_quiet | – | 9,3 | 35 | Avail: flag zin_dominion_tributary_friend. stability 0.05; political_power 50 | 20 | `olive_branch` |
-| `join_the_warden_league` | Join the Warden League | the_wardens_friend | – | 11,3 | 35 | Avail: check zin_shared_ember_lands_league_open (flag zin_mirolon_league_friend; Mirolon leads a faction; ROOT in no faction). join_faction_of Mirolon | 30; hist ×2 | `banner_league` |
+| `join_the_warden_league` | Join the Heron Watch | the_wardens_friend | – | 11,3 | 35 | Avail: check zin_shared_ember_lands_league_open (flag zin_mirolon_league_friend; Mirolon leads a faction; ROOT in no faction). join_faction_of Mirolon | 30; hist ×2 | `banner_league` |
 | `the_walls_hold` | The Walls Hold | behind_our_walls | – | 13,3 | 35 | add_spirit walls_hold | 15 | `pass_fort` |
 
 ### L4. Storm Coasts
@@ -291,7 +291,7 @@ Every engine effect and trigger named here (`is_coastal`, `any_neighbor_country`
 | --- | --- | --- |
 | `zin_velkhar_add_dominion_strength`, `zin_mirolon_add_proof`, `zin_mirolon_add_passes`, `zin_velkhar_make_client` (how a realm becomes a client crown), event `zin_dominion.1` | mechanic names | Velkhar mechanic |
 | `zin_dominion_tributary_friend` | country flag (contract additions, regions spec) | Velkhar's AI reads it (requested in the Velkhar mechanic) |
-| `zin_mirolon_league_friend`, faction "The Warden League" (template `zin_faction_warden_league`, E3) | country flag, faction | Mirolon tree (its `zin_mirolon.4` already invites these six realms) |
+| `zin_mirolon_league_friend`, faction "The Heron Watch" (template `zin_faction_warden_league`, E3) | country flag, faction | Mirolon tree (its `zin_mirolon.4` already invites these six realms) |
 | `zin_afrit_add_footholds` | effect | Afrit mechanic |
 | `zin_politics_add_drift` | effect | ideologies and politics spec |
 | `zin_velkhar_marches`, `zin_velkhar_body_destroyed` | story flags | Velkhar |
@@ -312,7 +312,7 @@ Every engine effect and trigger named here (`is_coastal`, `any_neighbor_country`
 | Free realm, 4A 1748–1750 | Root, L1 (*The Lord's Writ*, hist ×1.5), L2, L3 head; then *The Wardens' Friend* (hist ×1.5) or *Keep the Old Quiet* for realms bordering Velkhar |
 | Coastal | L4 after L2's first two focuses |
 | From 4A 1749 | L7, *Houses of Healing* (hist ×1.5) |
-| Mirolon forms the Warden League | *Join the Warden League* (hist ×2) |
+| Mirolon forms the Heron Watch | *Join the Heron Watch* (hist ×2) |
 | Velkhar's client | L5 (*Wait for the Storm to Pass*, hist ×2) |
 | War | L9 first |
 | Body destroyed | L10 at weight 300 |

@@ -6,7 +6,7 @@
 
 ## 1. Overview
 
-Between the North Lands and the Middle Lands, across narrow straits, lie two dark arms of forest, ridge and volcano around an inner sea, the Sea of Darkness [V: Aoaz and Its Regions]. The Dark Lands were never one nation: men, orcs, goblins, trolls, ogres, giants and demons live here under separate rulers, and not one of them is Velkhar's by nature [V: Kingdoms Factions and Conflicts]. In 4A 1748 the orc warkingdom of Goldoroth, beneath its smoking Fire-Mountain, wants the whole region; the human kingdom of Dondor and its sea-orc allies of Belonton hold the Dark Sea Accord against it; and between them stand the free orc holds of the iron hills, the troll king Smash in his forest, a goblin realm under a hobgoblin king in the warm caves of the mountains, a forgotten people of giants in the Giant Forest and a demon lordship on the black southern shore (working table and owner decisions; the last three proposed). Velkhar's envoys court them all; most still answer only to themselves [V: The Campaign of 4A 1748]. The two sides keep an armed peace of raids and beacon-fires, and guns are no rarity here [OD].
+Between the North Lands and the Middle Lands, across narrow straits, lie two dark arms of forest, ridge and volcano around an inner sea, the Sea of Darkness [V: Aoaz and Its Regions]. The Dark Lands were never one nation: men, orcs, goblins, trolls, ogres, giants and demons live here under separate rulers, and not one of them is Velkhar's by nature [V: Kingdoms Factions and Conflicts]. In 4A 1748 the orc warkingdom of Goldoroth, beneath its smoking Fire-Mountain, wants the whole region; the human kingdom of Dondor and its sea-orc allies of Belonton hold the Hearth-Iron against it; and between them stand the free orc holds of the iron hills, the troll king Smash in his forest, a goblin realm under a hobgoblin king in the warm caves of the mountains, a forgotten people of giants in the Giant Forest and a demon lordship on the black southern shore (working table and owner decisions; the last three proposed). Velkhar's envoys court them all; most still answer only to themselves [V: The Campaign of 4A 1748]. The two sides keep an armed peace of raids and beacon-fires, and guns are no rarity here [OD].
 
 ## 2. Physical character
 
@@ -93,7 +93,7 @@ Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns
 ## 5. Institutions and political forms
 
 - **The Warking of Goldoroth** (proposed [WB §3.4; FT goldoroth]): acclaimed by the clan chiefs at the moot below the Fire-Mountain; holds the throne until a stronger challenger breaks him in the ring. The **Iron Yoke**: tributary holds that pay Cocanoor in iron (proposed [MS dark_lands §5]).
-- **The Brute-King of Dondor** (proposed [WB §3.1; FT regional_dondor]): chosen by the clan-moot from the strongest line; law is the blood-price; leader of the **Dark Sea Accord** (working [V: Great Powers and Relations]).
+- **The Brute-King of Dondor** (proposed [WB §3.1; FT regional_dondor]): chosen by the clan-moot from the strongest line; law is the blood-price; leader of the **Hearth-Iron** (working [V: Great Powers and Relations]).
 - **Blackton's Town Moot** (proposed [FT regional_blackton]): five walled harbour towns that choose between a moot and a lord's charter.
 - **Belonton's sea-chiefs** (proposed [WB §3.4]): a confederacy of sea-orc holds whose Sea-Chief is chosen by voyages won; Dondor's partner in the Accord.
 - **The Free Moot of the holds** at Dulundur (proposed [WB §3.4]): the iron holds settle tolls and iron prices; Dulundur's **Four Fires**, four valleys under one hall [FT regional_dulundur].
@@ -135,7 +135,7 @@ Other livelihoods: tolls on the Iron Road, the Black Road (Bordon's caravan inns
 | 4A about 1100 to 1450 | proposed | Orc clans move from the hills into the volcano country and the iron hills [WB §1 migrations]. |
 | 4A about 1450 | proposed | **Orc warlords unite the inner Dark Lands as Goldoroth**; its wars with Dondor begin [V: Fourth Age Chronology §III]. |
 | 4A 1594 | proposed | Goldoroth's first bombards (Burnikit has made powder since 4A 1566, a generation after Drak's in the East), bought from Burnikit's powder-makers, break Dondor's southern stockades; Dondor answers with beacon towers. |
-| 4A about 1600 | proposed | **The Dark Sea Accord** of Dondor and Belonton (working name [V: Great Powers and Relations]) is sworn on an iron bar and a skull sunk in the sea. |
+| 4A about 1600 | proposed | **The Hearth-Iron** of Dondor and Belonton (working name [V: Great Powers and Relations]) is sworn on an iron bar and a skull sunk in the sea. |
 | 4A 1748 | established start, proposed date | Armed peace: raids, gifts, tribute, beacons, envoys from the south; no war [SS Dark Lands; MS dark_lands, Phases]. |
 | 4A 1755 to 1757 | proposed | Goldoroth's war for the Dark Lands; the Accord stands or breaks; sworn holds open Velkhar's northern front [MS dark_lands, Phases]. |
 | 4A 1755 to 1757 | established | Zol's forces move through islands and straits toward the settled kingdoms [V: The Fourth Age of Aoaz §IX]; the coasts of the northern strait watch for them (proposed [MS dark_lands, Phases]). |
@@ -221,7 +221,7 @@ The drawn dots east of the black island Goldoroth [NT], proposed as the devil ca
 | **Dark Gate** | orcs, Volcano Clans | tributary gate-hold of the Iron Yoke | Doldes | the Dark Gate pass and Bold's border | The pass that tolls every caravan [WB §6.6]. |
 | **Burnikit** | goblins, with hobgoblins | warren-kingdom under the hobgoblin king | Ellenmoor | the deep caves of the Goldoroth Mountains | Owner decision on the hobgoblin king [OD]; cards [BC 29; BC 36]. |
 | **Veshazel** | demons | demon lordship | Veshazel | the Goldoroth Ember Lands | Vault's independent Dark Lands demons [V: Kingdoms Factions and Conflicts]. |
-| **Dondor** | men, Dondor Brutes | clan-moot kingdom; leads the Dark Sea Accord | Notbuton | the Dondor plain, the Dondor Forest, the lower Giant River, the Dondor Fen | Working power [V: Great Powers and Relations]; grown from one state, as the foundation spec proposes [WB §5 Dondor]. |
+| **Dondor** | men, Dondor Brutes | clan-moot kingdom; leads the Hearth-Iron | Notbuton | the Dondor plain, the Dondor Forest, the lower Giant River, the Dondor Fen | Working power [V: Great Powers and Relations]; grown from one state, as the foundation spec proposes [WB §5 Dondor]. |
 | **Blackton** | men, Dondor Brutes and Leren | league of five walled harbour towns | Dontadur | the eastern coast towns | Free human towns of the coast [V: The Campaign of 4A 1748]. |
 | **Belonton** | orcs, Sea Orcs | sea-orc confederacy | Notle | the Belonton borderlands and isles, the Gull Kingdom's cliffs, the Lestern Isles | Working Accord partner [V: Great Powers and Relations]. |
 | **Bordon** | orcs, Iron Clans | Road-Hold | Zubudor | the Black Road's gorge by Soun Lake | Separate polity [V: Great Powers and Relations]. |
@@ -262,7 +262,7 @@ The drawn dots east of the black island Goldoroth [NT], proposed as the devil ca
 
 ## 12. Gameplay role
 
-**Mechanics already specified** [MS dark_lands]: the armed peace (border tension, raids as decisions and events, beacon-fires); the Dark Sea Accord's resolve; Goldoroth's horde and its four clan blocs; sway, the Iron Yoke and unity; the free holds and the Free Moot; Velkhar's agents and the pact; the Sea of Darkness and sea mastery; the straits; the war for the Dark Lands; the Gathering Dark; the four phases of the age. The spec's rule that no named hold is goblin until the owner decides is answered by the owner's decision on the hobgoblin king [OD].
+**Mechanics already specified** [MS dark_lands]: the armed peace (border tension, raids as decisions and events, beacon-fires); the Hearth-Iron's resolve; Goldoroth's horde and its four clan blocs; sway, the Iron Yoke and unity; the free holds and the Free Moot; Velkhar's agents and the pact; the Sea of Darkness and sea mastery; the straits; the war for the Dark Lands; the Gathering Dark; the four phases of the age. The spec's rule that no named hold is goblin until the owner decides is answered by the owner's decision on the hobgoblin king [OD].
 
 **Additions proposed here:**
 

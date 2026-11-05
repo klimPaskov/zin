@@ -223,7 +223,7 @@ export function aenorScripts(D, T) {
     }
     zin_aenor_refresh_modifiers = yes`);
 
-  // The dynamic modifiers and the Concord average -----------------------------------------------------------
+  // The dynamic modifiers and the Oath average -----------------------------------------------------------
   effects.zin_aenor_refresh_modifiers = dedent(`
     # Recomputes the inputs of the dynamic modifiers and the average loyalty of the current dominions.
     set_variable = { zin_aenor_dm_court_pp = zin_court_corruption }
@@ -269,7 +269,7 @@ export function aenorScripts(D, T) {
 
   // ---------------------------------------------------------------------------------------------------- effects: the monthly pulse
   effects.zin_aenor_dominion_pulse = dedent(`
-    # Monthly loyalty of one Concord dominion (scope: the dominion).
+    # Monthly loyalty of one Oath dominion (scope: the dominion).
     set_temp_variable = { zin_ld = OVERLORD.zin_court_corruption }
     subtract_from_temp_variable = { zin_ld = 50 }
     if = {
@@ -580,7 +580,7 @@ export function aenorScripts(D, T) {
     musterTemplate('Frontier Company', [['zin_men_rangers', 0, 0], ['zin_men_rangers', 0, 1], ['zin_men_archers', 1, 0]]),
     musterUnit('Frontier Company', 'zin_is_site_aenor_marches = yes', 1, 0.5));
   effects.zin_aenor_raise_lost_cause_shield = dedent(`
-    # The Shield of the Concord: Shield Charters open at once. The faction part waits for the succession (S3).
+    # The Shield of the Oath: Shield Charters open at once. The faction part waits for the succession (S3).
     set_global_flag = zin_lost_cause_shield
     if = {
     	limit = { zin_aenor_king_alive = yes }
@@ -590,7 +590,7 @@ export function aenorScripts(D, T) {
     	zin_aenor_apply_shield = yes
     }`);
   effects.zin_aenor_apply_shield = dedent(`
-    # Renames the Concord faction The Lost Cause and opens the invitation decision.
+    # Renames the Oath faction The Lost Cause and opens the invitation decision.
     clr_country_flag = zin_aenor_shield_pending
     if = {
     	limit = { is_faction_leader = yes }
@@ -1146,7 +1146,7 @@ export function aenorScripts(D, T) {
     }`);
 
   effects.zin_aenor_rejoin_dominion = dedent(`
-    # A free dominion takes a Free Charter and returns to the Concord (zin_aenor.110, .402). Scope: the dominion; the realm is event_target:zin_aenor_rejoin_realm.
+    # A free dominion takes a Free Charter and returns to the Oath (zin_aenor.110, .402). Scope: the dominion; the realm is event_target:zin_aenor_rejoin_realm.
     if = {
     	limit = { is_in_faction = yes }
     	remove_from_faction = THIS
@@ -1308,7 +1308,7 @@ export function aenorScripts(D, T) {
     }
     remove_dynamic_modifier = { modifier = zin_aenor_golden_court }
     add_ideas = zin_aenor_rightful_king
-    # A Charter of Equals goes to every Concord dominion, every Free Dominion and Selen.
+    # A Charter of Equals goes to every Oath dominion, every Free Dominion and Selen.
     save_global_event_target_as = zin_aenor_rejoin_realm
     every_country = {
     	limit = {

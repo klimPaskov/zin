@@ -40,7 +40,7 @@ See [[The Campaign of 4A 1748]] for the world at the start and how the age can u
 | Year | Event |
 | --- | --- |
 | 4A 1 | [[Harion the Restorer (proposed)|Harion of Selen]] is crowned at Parim after Elzon's death. Afrit is acclaimed publicly as the Deliverer, under the proposed name [[Aurevan the Deliverer|Aurevan]]. |
-| 4A 3 | The **Charters of Parim** bind the surviving Middle Lands dominions to the crown as self-governing members of a common defence. They are the origin of the satellites of the Middle Kingdom Concord: Selen, Kilinti, Kingson, Konori, Hunhun and the rest keep their own lords and laws. Hirolon, the sovereign giant kingdom (former label Hiloron), stays outside the Charters and treats with the crown (established, owner, 24 October 2026). |
+| 4A 3 | The **Charters of Parim** bind the surviving Middle Lands dominions to the crown as self-governing members of a common defence. They are the origin of the satellites of the Oath of Parim: Selen, Kilinti, Kingson, Konori, Hunhun and the rest keep their own lords and laws. Hirolon, the sovereign giant kingdom (former label Hiloron), stays outside the Charters and treats with the crown (established, owner, 24 October 2026). |
 | 4A 4 to 60 | Varner's Unbinding lifts the curse from the old grave-fields. The [[Lantern Chain]] dissolves into village healers and wardens. |
 | 4A 11 | The [[Houses of the First Light]] receive royal charters to keep the grain stores, hospitals and birth rolls of the kingdom. |
 | 4A 40 to 120 | Roads, canals and the Great Lake ports are rebuilt. The Second Age's medicine and farming return to every province. |
@@ -51,7 +51,7 @@ See [[The Campaign of 4A 1748]] for the world at the start and how the age can u
 
 | Year | Event |
 | --- | --- |
-| 4A 212 | **First Concord Council** in Parim. The dominions and the crown agree on a common army in war and free roads in peace. |
+| 4A 212 | **First Oath Moot** in Parim. The dominions and the crown agree on a common army in war and free roads in peace. |
 | 4A 340 | The universities of Parim and Selen are founded. Physicians of the Houses of the First Light teach in both. |
 | 4A 411 | **The Leren crowns unite.** Lerendor and Lerendor's North marry their royal houses and become one kingdom, the strongest power of the North Lands. |
 | 4A 512 | **The Treaty of the Narrow Strait.** The North Lands and Aenor promise mutual defence across the strait. This is the "old alliance" the North later abandons. |
@@ -82,7 +82,7 @@ See [[The Campaign of 4A 1748]] for the world at the start and how the age can u
 | 4A 1729 | The [[Golden King]] is crowned. He sells offices within the year. |
 | 4A 1733 | The Golden Court is completed in Parim: a palace district of gilded halls where offices, titles and charters are bought. |
 | 4A 1736 | A Mirolonese envoy warns Parim that the Ember Lands are arming. The court laughs: Velkhar has been quiet for longer than Aenor has had kings. |
-| 4A 1741 | **The founding of [[The Lost Cause]].** The Golden King proclaims a league of the Concord and willing foreign crowns against "the powers of the dark", names himself its first lord, and spends its first treasury on a triumph. Most of Aoaz treats it as royal vanity against old legends. Its frontier companies and scholars take it seriously. |
+| 4A 1741 | **The founding of [[The Lost Cause]].** The Golden King proclaims a league of the Oath and willing foreign crowns against "the powers of the dark", names himself its first lord, and spends its first treasury on a triumph. Most of Aoaz treats it as royal vanity against old legends. Its frontier companies and scholars take it seriously. |
 | 4A 1744 | Island fishermen tell of black ships among the islands of the Kusmeel. Nobody in a royal court believes them. |
 | 4A 1745 | Gunwaith and Girdon sign the **Truce of the Grey Ford** after half a century of border war. The West Lands are quiet for the first time in a generation. |
 | 4A 1746 | In secret, Afrit's Council concludes that the Golden King is a liability: the dominions grumble at his taxes and the Lost Cause could become a rival centre of power. Preparations for his death begin, known only to the Council. |

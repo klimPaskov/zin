@@ -7,7 +7,7 @@ Phases run in order. A phase is done when its acceptance criteria pass; later ph
 | Area | State |
 | --- | --- |
 | Map | 5120 × 2560 Aoaz with the widened central sea, 7,108 provinces, 1,332 states, 275 strategic regions. Great Wall border, Aenor Isle in the Middle Lands, Zol owning the whole black north. Several lore seats and sites are missing, and 941 states are still named "District N" ([01_map/01_map_accuracy.md](01_map/01_map_accuracy.md), [01_map/03_known_issues.md](01_map/03_known_issues.md)). |
-| Countries | 305 countries with image-generated flags, rulers, peoples, ideologies and stances from `docs/design/countries.csv`; the Middle Kingdom Concord and six other factions. Only ZIN tags and the 75 dynamic tags exist (380 of a 439 limit). |
+| Countries | 305 countries with image-generated flags, rulers, peoples, ideologies and stances from `docs/design/countries.csv`; the Oath of Parim and six other factions. Only ZIN tags and the 75 dynamic tags exist (380 of a 439 limit). |
 | Stability | The flag-sheet crash is fixed (commit `ca01fa3`); four Linux runs ran 10 to 15 minutes at top speed. Windows confirmation and the every-country start test are open. |
 | Errors | `error.log` 641 lines in the Linux run (1,900 before). All are category B14: generic vanilla files that stage 2 replaces. |
 | Vanilla removal | Stage 1 applied: 34 `replace_path` lines, ZIN laws, interim Long Peace tree, stubs and bridges, 349 single-country vanilla files silenced. |

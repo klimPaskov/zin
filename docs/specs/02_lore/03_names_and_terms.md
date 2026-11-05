@@ -139,9 +139,9 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | Name | St. | Notes |
 | --- | --- | --- |
 | Aenor, the Middle Kingdom | E | Formerly a retired placeholder name (K78) (S). Adjective: Aenoran |
-| Middle Kingdom Concord | W | Aenor and its 26 chartered dominions |
+| Oath of Parim | W | Aenor and its 26 chartered dominions |
 | Charters of Parim | P | 4A 3; the dominions' constitution |
-| Concord Council | P | First held 4A 212 |
+| Oath Moot | P | First held 4A 212 |
 | The Lost Cause | E | The Golden King's league "against the powers of the dark"; an institution inside Aenor's mechanic at the start (S3) |
 | The Golden Court | P | The King's party of office-buyers and courtiers; also the succession camp (E camp name) |
 | Free Dominions | E | Succession camp |
@@ -151,12 +151,12 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | The Faithful of the Deliverer | P | The Worshipdom's party until the reveal (D1) |
 | Houses of the First Light | P | Hospitals, grain stores and birth rolls of the kingdom; the public face of the footholds |
 | The Worshipdom | E | Temple-state in the Zilin Hills |
-| Leren Compact | W | Lerendor and Eekedor. Andos Enda is not a member at the start (S5) |
+| Sounding Whale | W | Lerendor and Eekedor. Andos Enda is not a member at the start (S5) |
 | Treaty of the Narrow Strait | P name, E "old alliance" | 4A 512 (P) |
-| Northern Accord | W | Coldor and Horidor |
-| Noris Treaty | W | Noris and Gondolin |
-| Stabilo Pact | W | Stabilo and Drak |
-| Dark Sea Accord | W | Dondor and Belonton |
+| Kept Fire | W | Coldor and Horidor |
+| Eighth Well | W | Noris and Gondolin |
+| Bronze Ox | W | Stabilo and Drak |
+| Hearth-Iron | W | Dondor and Belonton |
 | Southern Dominion | W | Velkhar, Demon, Dolon, Nezer |
 | Truce of the Grey Ford | P | Gunwaith and Girdon, 4A 1745 |
 | The Wall Accord | P | 4A 96; the elves and the crown agree to keep the Wall |
@@ -166,12 +166,12 @@ Drawn labels that carry a superseded word get new names in game text: **Crown Se
 | Elzon's Order | E; "the Pale Regency" P | The Third Age occupation |
 | The Lantern Chain | P | Varner's Third Age network of healers and wardens |
 | The Black Compact | P | The Velkhar–Zol truce (`zin_black_compact`, N2; Velkhar spec) |
-| The Free Crowns | P | Eastern courts that refuse the King of the East (eastern kings spec) |
+| The Upturned Diadem | P | Eastern courts that refuse the King of the East (eastern kings spec) |
 | The Kindred of the Woods | P | The Magical Lands elves' defensive league (elves spec) |
-| The Noon League | P | The Lands of the Sun's defensive league (Lands of the Sun spec) |
-| The Pupor Charter | P | The chart houses' league of Triton's Islands (shared Triton's Islands tree) |
-| The Free Crowns of the North | P | Tolvael's league of free North Lands crowns (regional North Lands tree) |
-| The Warden League | P | Mirolon's league of the free south (Mirolon tree) |
+| The Shadowless Noon | P | The Lands of the Sun's defensive league (Lands of the Sun spec) |
+| The Sealed Chart | P | The chart houses' league of Triton's Islands (shared Triton's Islands tree) |
+| The Pine Crowns | P | Tolvael's league of free North Lands crowns (regional North Lands tree) |
+| The Heron Watch | P | Mirolon's league of the free south (Mirolon tree) |
 
 ### Artifacts
 

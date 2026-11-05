@@ -37,7 +37,7 @@ export function minorPeoples(c, primary) {
   return out;
 }
 // Regional traditions of men (03_peoples.md section 5, proposed): a country flag zin_tradition_<key>, set beside the people flag. Only the
-// traditions something reads are written: the Middle Kingdom (Aenor, the Concord dominions whose people is men, and Fotan).
+// traditions something reads are written: the Middle Kingdom (Aenor, the Oath dominions whose people is men, and Fotan).
 export function traditions(c, primary) {
   const out = [];
   // The roster's own people decides (Kunhrim's dwarves play as men and are no Middle Kingdom folk).

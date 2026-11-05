@@ -13,7 +13,7 @@
     "heeding_court": {"name":"A Court That Heeds","desc":"Warnings from Gala are read aloud in full council, and [ROOT.GetName] acts on them while the ink is wet.","modifier":{"stability_factor":0.02,"army_core_defence_factor":0.03},"module":"S6"},
     "healing_houses": {"name":"The Healing Houses","desc":"The Houses of the First Light have raised hospitals and grain stores in [ROOT.GetName], and the sick and the hungry speak well of them.","modifier":{"recruitable_population_factor":0.03,"stability_factor":0.02},"module":"S7"},
     "sanctuary_keepers": {"name":"Keepers of the Sanctuary","desc":"Wardens walk the white rings at dusk. The realm sleeps well in the knowledge that someone is awake.","modifier":{"stability_factor":0.05,"political_power_gain":0.05},"module":"S8"},
-    "free_steadings": {"name":"The Free Steadings","desc":"Every family of [ROOT.GetName] builds where it chooses and answers to nobody for the way it does it. Barns and workshops rise accordingly.","modifier":{"production_speed_buildings_factor":0.05,"stability_factor":0.02},"module":"S8"},
+    "free_steadings": {"name":"The Bound Spears","desc":"Every family of [ROOT.GetName] builds where it chooses and answers to nobody for the way it does it. Barns and workshops rise accordingly.","modifier":{"production_speed_buildings_factor":0.05,"stability_factor":0.02},"module":"S8"},
     "protectors_favour": {"name":"The Protector's Favour","desc":"The protecting realm has noticed how faithfully [ROOT.GetName] keeps its oath, and shows it with a lighter hand and an open ear.","modifier":{"stability_factor":0.03,"political_power_gain":0.05},"module":"S9"},
     "old_strength": {"name":"The Old Strength","desc":"The tall folk of [ROOT.GetName] remember what their arms were made for, and the enemies of the realm discover it too.","modifier":{"army_attack_factor":0.05,"army_defence_factor":0.05},"module":"S10"},
     "reclaim_the_fields": {"name":"Reclaim the Sunlit Fields","desc":"The host of [ROOT.GetName] marches with its eyes on the terraces it means to light again.","modifier":{"army_attack_factor":0.1,"war_support_factor":0.05},"module":"S10"}
@@ -27,7 +27,7 @@
     "zin_shared_lands_of_the_sun_dark_gathering": {"conditions":[{"raw":"check_variable = { global.zin_gathering_dark > 49 }"}]}
   },
   "scripted_effects": {
-    "zin_shared_lands_of_the_sun_join_league": {"effects":[{"if":{"limit":[{"check":"zin_shared_lands_of_the_sun_can_join_league"}],"then":[{"if":{"limit":[{"raw":"any_country = { has_country_flag = zin_sun_council_president }"}],"then":[{"raw":"random_country = {\n\tlimit = { has_country_flag = zin_sun_council_president }\n\tadd_to_faction = PREV\n}"}],"else":[{"if":{"limit":[{"exists":"The Lands of Light"}],"then":[{"join_faction_of":"The Lands of Light"}]}}]}}],"else":[{"tooltip":"The Noon League is not open to this realm."}]}}]},
+    "zin_shared_lands_of_the_sun_join_league": {"effects":[{"if":{"limit":[{"check":"zin_shared_lands_of_the_sun_can_join_league"}],"then":[{"if":{"limit":[{"raw":"any_country = { has_country_flag = zin_sun_council_president }"}],"then":[{"raw":"random_country = {\n\tlimit = { has_country_flag = zin_sun_council_president }\n\tadd_to_faction = PREV\n}"}],"else":[{"if":{"limit":[{"exists":"The Lands of Light"}],"then":[{"join_faction_of":"The Lands of Light"}]}}]}}],"else":[{"tooltip":"The Shadowless Noon is not open to this realm."}]}}]},
     "zin_shared_lands_of_the_sun_goodwill_with_root": {"effects":[{"call":"zin_elves_goodwill","args":{"target":"ROOT"}}]},
     "zin_shared_lands_of_the_sun_islands_goodwill": {"effects":[{"raw":"every_country = {\n\tlimit = {\n\t\thas_country_flag = zin_region_islands_of_the_south\n\t\tany_owned_state = { is_coastal = yes }\n\t}\n\tzin_shared_lands_of_the_sun_goodwill_with_root = yes\n}"}]},
     "zin_shared_lands_of_the_sun_loyal_realm": {"effects":[{"tooltip":"A loyal realm is trusted with a lighter hand."},{"raw":"add_autonomy_ratio = {\n\tvalue = -0.10\n\tlocalization = zin_shared_lands_of_the_sun_loyal_realm_tip_1\n}"}]},
@@ -173,7 +173,7 @@
     },
     {
       "key": "ready_for_the_noon_league",
-      "name": "Ready for the Noon League",
+      "name": "Ready for the Shadowless Noon",
       "desc": "When danger passes the borders, the Council can bind its realms into one league with one banner and one watch-fire. [ROOT.GetName] gives its word beforehand, so that nobody need ask it twice.",
       "icon": "alliance_rings",
       "module": "S2",
@@ -502,7 +502,7 @@
     },
     {
       "key": "free_steadings_of_the_sun",
-      "name": "Free Steadings",
+      "name": "Bound Spears",
       "desc": "The steadings of [ROOT.GetName] are held by their own families and answer to no lord but the harvest. Their elders meet under the open sky, and what they agree they keep.",
       "icon": "charter_free",
       "module": "S8",
@@ -532,7 +532,7 @@
     },
     {
       "key": "the_free_steadings",
-      "name": "The Free Steadings",
+      "name": "The Bound Spears",
       "desc": "A steading with its own roof, its own well and its own word is hard to bargain with and harder to hurry. [ROOT.GetName] lets every family build as it sees fit, and the whole realm rises a little faster for it.",
       "icon": "banner_plain",
       "module": "S8",
@@ -635,7 +635,7 @@
     {
       "key": "the_realms_close_ranks",
       "name": "The Realms Close Ranks",
-      "desc": "The Noon League lights its watch-fire, and [ROOT.GetName] answers it before the smoke has cleared the hills. A realm that stands alone against the dark is only a smaller target.",
+      "desc": "The Shadowless Noon lights its watch-fire, and [ROOT.GetName] answers it before the smoke has cleared the hills. A realm that stands alone against the dark is only a smaller target.",
       "icon": "alliance_rings",
       "module": "S10",
       "x": 16,

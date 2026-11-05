@@ -23,7 +23,7 @@ Each tree makes its country play differently inside the [Cold Lands mechanic](..
 **Established** (vault: *Aoaz and Its Regions*, *Peoples of Aoaz*, *Great Powers and Relations*, *The Fourth Age of Aoaz*, *Fourth Age Canon Register*):
 
 - The Cold Lands lie in the north-west, reach off the west and north edges of the map and are the largest landmass. Coldor, Isengard, Horidor, the Yeti Lands and the Windwaith arm are there.
-- Coldor leads the Northern Accord with Horidor; Isengard is Coldor's rival (working table).
+- Coldor leads the Kept Fire with Horidor; Isengard is Coldor's rival (working table).
 - Titanos ice giants and the yeti are peoples of Aoaz. Their rank, mortality and origin are open.
 - Einar wakes in the Cold Lands without memory; local tribes find and nurse him; West Lands travellers take him south.
 - Horos keeps the Castle of Yeldenne in the Cold Lands.
@@ -33,7 +33,7 @@ Each tree makes its country play differently inside the [Cold Lands mechanic](..
 
 **Proposed by the specs this file builds on:** the rulers Warlord Ezhan Isenmar, Chieftain Ollon, Speaker Furla Hozen, Lord Esrom of Fearno, Frost-King Huk and Grumhal the Eldest ([characters](../../02_lore/02_characters.md)); lean, defiance, winters, pacts, the March Forts, the Harbour Compact and the Winter Moot ([cold lands mechanic](../../04_mechanics/cold_lands.md)).
 
-**Proposed by this spec:** every focus, spirit, event and number below; the lieutenants and advisors named in each section; Isengard's oath-brothers; Horidor's Cairn Crown; Windwaith's Free Harbours and Council of Sails; Fearno's Free Steadings; the Giants' Toll roads and Frost-King's court; the Eldest's Fire of the yeti.
+**Proposed by this spec:** every focus, spirit, event and number below; the lieutenants and advisors named in each section; Isengard's oath-brothers; Horidor's Cairn Crown; Windwaith's Free Harbours and Council of Sails; Fearno's Bound Spears; the Giants' Toll roads and Frost-King's court; the Eldest's Fire of the yeti.
 
 **Kept open (text never answers):** the exact place of Einar's ice and of the Castle of Yeldenne; what yeti and giants are in the order of beings (text never calls them Great Folk, Common Folk or beasts); the Cold Lands' part in the final war (the vault is silent, so every war route here is play, never history). Before `zin_einar_awake` no visible focus mentions a stranger or a sleeper in the ice. Before `zin_afrit_revealed` no text names Afrit.
 
@@ -232,7 +232,7 @@ The AI never takes `a_seat_at_fandanar`, `ride_to_the_forts`, `oath_brothers`, `
 
 ### Situation in 4A 1748
 
-Horidor is a highland kingdom of fifteen states east of the frozen interior: high pastures, cairn roads and passes held by clan chiefs who meet at a moot under Chieftain Ollon. It is Coldor's partner in the Northern Accord (working table) and leans strongly to Fandanar (lean 60). Horidor sees the Accord as a league of equals, not a crown, and some chiefs grumble that Fandanar speaks for them abroad. The valleys around Horidor remain independent (roster), and Horidor's herdsmen trade with them freely. The highlands are at peace.
+Horidor is a highland kingdom of fifteen states east of the frozen interior: high pastures, cairn roads and passes held by clan chiefs who meet at a moot under Chieftain Ollon. It is Coldor's partner in the Kept Fire (working table) and leans strongly to Fandanar (lean 60). Horidor sees the Accord as a league of equals, not a crown, and some chiefs grumble that Fandanar speaks for them abroad. The valleys around Horidor remain independent (roster), and Horidor's herdsmen trade with them freely. The highlands are at peace.
 
 ### Role
 
@@ -503,7 +503,7 @@ Fearno is the largest free realm of the Cold Lands: twenty-five states of pine f
 
 - **Historical path (proposed):** Fearno stays a lord among lords: friendly to both crowns, bound to neither. It answers Coldor's *Fandanar Asks for Friendship* (`zin_coldor.2`) by its lean.
 - **War of the Last Crowns:** Fearno keeps to its snows. Alternatives: its hunters ride south for the living (play).
-- **Third pole (alternative):** *The Free Steadings* gathers clan realms that want neither crown into a league led by Fearno.
+- **Third pole (alternative):** *The Bound Spears* gathers clan realms that want neither crown into a league led by Fearno.
 
 ### Court and characters
 
@@ -520,7 +520,7 @@ Start spirit (start-situation data): `proud_fearno`.
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
 | A. Lord Esrom's Hall | 0–3 | 0–3 | start | Court |
-| B. Between Two Crowns | 4–9 | 0–4 | start; three-way exclusive | Lean; the Accord, independence or the Free Steadings |
+| B. Between Two Crowns | 4–9 | 0–4 | start; three-way exclusive | Lean; the Accord, independence or the Bound Spears |
 | C. Furs, Timber and Iron | 10–13 | 0–3 | start | Economy; winter stores |
 | D. Hunters and Wardens | 14–16 | 0–3 | start | Army |
 | E. Tales of the North | 17–19 | 0–3 | start; lower half hidden until `zin_einar_awake` | Legends; Einar regard |
@@ -539,14 +539,14 @@ Start spirit (start-situation data): `proud_fearno`.
 - `between_two_crowns` **Between Two Crowns** (6,0) `two_crowns`: political power 25. AI 30.
 - ★ `friends_of_the_winter_crown` **Friends of the Winter Crown** (4,1) `handshake_oath` ← between_two_crowns; exclusive with a_lord_among_lords, the_free_steadings: see key focuses.
 - ★ `a_lord_among_lords` **A Lord Among Lords** (6,1) `banner_plain` ← between_two_crowns; exclusive with friends_of_the_winter_crown, the_free_steadings: see key focuses.
-- ★ `the_free_steadings` **The Free Steadings** (8,1) `charter_free` ← between_two_crowns; exclusive with friends_of_the_winter_crown, a_lord_among_lords: see key focuses.
+- ★ `the_free_steadings` **The Bound Spears** (8,1) `charter_free` ← between_two_crowns; exclusive with friends_of_the_winter_crown, a_lord_among_lords: see key focuses.
 - `envoys_to_fandanar` **Envoys to Fandanar** (4,2) `envoy` ← friends_of_the_winter_crown: event `fearno_envoys` to Coldor.
 - `the_accords_door` **The Accord's Door** (4,3) `scroll_treaty` ← envoys_to_fandanar: available `variable zin_cold_lean above 49`; lean +10 self; political power 25; tooltip "Fandanar may now invite us into the Accord."
 - `under_the_accord` **Under the Accord** (4,4) `banner_league` ← the_accords_door: available `check zin_regional_fearno_in_accord`; spirit `accord_hunters`.
 - `markets_for_both_crowns` **Markets for Both Crowns** (6,2) `market_stalls` ← a_lord_among_lords: political power 50.
 - `the_open_road` **The Open Road** (6,3) `roads_paved` ← markets_for_both_crowns: building infrastructure 1 random_owned, twice.
 - `neither_crown_nor_iron` **Neither Crown nor Iron** (6,4) `chain_broken` 70d ← the_open_road: swap spirit `lord_among_lords` → `neither_crown`; stability 0.05.
-- ★ `call_the_free_steadings` **Call the Free Steadings** (8,2) `banner_league` 70d ← the_free_steadings.
+- ★ `call_the_free_steadings` **Call the Bound Spears** (8,2) `banner_league` 70d ← the_free_steadings.
 - `the_steadings_moot` **The Steadings' Moot** (8,3) `alliance_rings` ← call_the_free_steadings: available `check zin_regional_fearno_steadings_gathered` (two or more other members); spirit `free_steadings`.
 - `shield_of_the_steadings` **Shield of the Steadings** (8,4) `fort_wall` ← the_steadings_moot: `call zin_regional_fearno_guarantee_members`.
 
@@ -587,8 +587,8 @@ Start spirit (start-situation data): `proud_fearno`.
 | --- | --- | --- | --- |
 | `friends_of_the_winter_crown` | Friends of the Winter Crown | between_two_crowns | Exclusive with a_lord_among_lords, the_free_steadings. Lean +20 self. AI 30; hist ×0 |
 | `a_lord_among_lords` | A Lord Among Lords | between_two_crowns | Exclusive with friends_of_the_winter_crown, the_free_steadings. Spirit `lord_among_lords`. AI 40; hist ×10 |
-| `the_free_steadings` | The Free Steadings | between_two_crowns | Exclusive with friends_of_the_winter_crown, a_lord_among_lords. Flag `zin_regional_fearno_steadings_path`; political power 25. AI 15; hist ×0 |
-| `call_the_free_steadings` | Call the Free Steadings | the_free_steadings | Available: not in a faction; not at war. Faction "The Free Steadings" (proposed name; `create_faction_from_template` with template `zin_faction_free_steadings`, decision E3, template and joining rule requested from the diplomacy spec); `call zin_regional_fearno_invite_steadings` (event `steadings_invited` to every country passing `zin_cold_is_clan_realm` with lean between −30 and 30, not in a faction, not a subject). AI 50 |
+| `the_free_steadings` | The Bound Spears | between_two_crowns | Exclusive with friends_of_the_winter_crown, a_lord_among_lords. Flag `zin_regional_fearno_steadings_path`; political power 25. AI 15; hist ×0 |
+| `call_the_free_steadings` | Call the Bound Spears | the_free_steadings | Available: not in a faction; not at war. Faction "The Bound Spears" (proposed name; `create_faction_from_template` with template `zin_faction_free_steadings`, decision E3, template and joining rule requested from the diplomacy spec); `call zin_regional_fearno_invite_steadings` (event `steadings_invited` to every country passing `zin_cold_is_clan_realm` with lean between −30 and 30, not in a faction, not a subject). AI 50 |
 
 ### Spirits
 
@@ -599,7 +599,7 @@ Start spirit (start-situation data): `proud_fearno`.
 | `lord_among_lords` | A Lord Among Lords | `trade_opinion_factor` 0.10, `drift_defence_factor` 0.10 | *A Lord Among Lords*; swapped by *Neither Crown nor Iron* |
 | `neither_crown` | Neither Crown nor Iron | `trade_opinion_factor` 0.15, `drift_defence_factor` 0.15, `stability_factor` 0.03 | *Neither Crown nor Iron* |
 | `accord_hunters` | Hunters of the Accord | `army_core_defence_factor` 0.05, `winter_attrition_factor` −0.05 | *Under the Accord*; removed if Fearno leaves the Accord |
-| `free_steadings` | The Free Steadings | `stability_factor` 0.05, `army_core_defence_factor` 0.05 | *The Steadings' Moot*; removed if the faction dissolves |
+| `free_steadings` | The Bound Spears | `stability_factor` 0.05, `army_core_defence_factor` 0.05 | *The Steadings' Moot*; removed if the faction dissolves |
 | `snow_trackers_trained` | Snow Trackers | `winter_attrition_factor` −0.10, `army_speed_factor` 0.03 | *Snow Trackers* |
 | `fearno_wardens` | Wardens of Fearno | `army_core_defence_factor` 0.10, `army_org_factor` 0.05 | *Wardens of Fearno* |
 | `keeps_its_snows` | Fearno Keeps Its Snows | `stability_factor` 0.05, `war_support_factor` −0.05 | *Fearno Keeps Its Snows* |
@@ -610,7 +610,7 @@ Start spirit (start-situation data): `proud_fearno`.
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `many_lords` | The Hall of Many Lords | Fearno | *The Hall of Many Lords* | `generic_court` | **Esrom speaks first** (AI 50): political power 50. **Every lord speaks**: stability 0.03 |
 | 2 | `fearno_envoys` | Envoys from Fearno | Coldor | *Envoys to Fandanar* | `generic_court` | **Welcome them** (AI 90): opinion modifier `zin_regional_fearno_friendship` (+20) both ways; Fearno lean +10. **Keep them waiting**: nothing |
-| 3 | `steadings_invited` | The Free Steadings Call | invited clan realm | *Call the Free Steadings* | `generic_court` | **Join the Free Steadings** (AI 40; ×0 at lean above 40 or below −40): the invitee joins Fearno's faction. **Keep our own counsel**: nothing |
+| 3 | `steadings_invited` | The Bound Spears Call | invited clan realm | *Call the Bound Spears* | `generic_court` | **Join the Bound Spears** (AI 40; ×0 at lean above 40 or below −40): the invitee joins Fearno's faction. **Keep our own counsel**: nothing |
 
 ### Historical AI route
 
@@ -964,7 +964,7 @@ All six countries run the interim Long Peace tree today; their rulers carry gene
 ## AI
 
 - Base weights and "hist" factors are in each section. Peace-time branches come first; the war roots (`beyond_the_march`, `when_the_south_burns`, `the_south_burns`, `the_dark_wakes`, `the_dead_and_the_snow`) have weight 200 so the AI takes them as soon as they open, and the coalition focuses 100.
-- Under `zin_rules_is_free` the exclusive choices follow interest: Isengard *Never Kneel* weight = defiance, *A Seat at Fandanar* = 100 − defiance; Horidor *Shield of the Accord* = lean, *The Highland Crown* = 100 − lean (×0 while Coldor is at war); Windwaith *A Harbour Compact* = 50 + lean, *Free Harbours* = 50 − lean; Fearno *Friends* = 50 + lean, *Lord Among Lords* = 50, *Free Steadings* = 50 − |lean| (×0 if fewer than three clan realms have lean between −30 and 30); Titanos and the Yeti Lands keep the pacts at 70 and stand apart at 30.
+- Under `zin_rules_is_free` the exclusive choices follow interest: Isengard *Never Kneel* weight = defiance, *A Seat at Fandanar* = 100 − defiance; Horidor *Shield of the Accord* = lean, *The Highland Crown* = 100 − lean (×0 while Coldor is at war); Windwaith *A Harbour Compact* = 50 + lean, *Free Harbours* = 50 − lean; Fearno *Friends* = 50 + lean, *Lord Among Lords* = 50, *Bound Spears* = 50 − |lean| (×0 if fewer than three clan realms have lean between −30 and 30); Titanos and the Yeti Lands keep the pacts at 70 and stand apart at 30.
 - War-course focuses: the "for the living" option weight = 20 + Einar regard, ×2 in the Lost Cause; the stand-apart option weight 40.
 - No tree here ever has the AI declare a war on the historical path.
 
@@ -975,7 +975,7 @@ All six countries run the interim Long Peace tree today; their rulers carry gene
 3. Text check: no focus, spirit or event text calls giants or yeti Great Folk, Common Folk or beasts, or states their origin.
 4. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation; every engine effect and trigger named exists in the effect and trigger documentation; no localisation key is shared by a focus and an idea of the same tree.
 5. Scenario: Isengard with defiance 85 on 1 Thaw 1751 and `zin_gathering_dark` 20 under the free rule: `ride_to_the_forts` is available and starts the March Forts border war; under the historical rule it is not.
-6. Scenario: Horidor completes `the_highland_crown`: it leaves the Northern Accord, Coldor's reach falls on its next monthly update, and Horidor gets no war.
+6. Scenario: Horidor completes `the_highland_crown`: it leaves the Kept Fire, Coldor's reach falls on its next monthly update, and Horidor gets no war.
 7. Scenario: Fearno completes `call_the_free_steadings` with three clan realms at lean 0: the faction exists and invitations reach exactly the eligible realms.
 8. One in-game year in the isolated Linux run from 1 Thaw 4A 1748 (historical rule): the six trees load without errors in the log, nobody in the Cold Lands is at war, Isengard has taken `the_iron_hall` and Horidor `the_accord_question`, and the six start spirits are present.
 
@@ -985,7 +985,7 @@ All six are owner questions already listed in [OPEN_QUESTIONS.md](../../OPEN_QUE
 
 1. **Isengard's seat.** Works on: the Iron Hall stays a hall without a city name.
 2. **Horidor's crown.** Works on: leaving the Accord and crowning the chieftain is a player alternative (AI ×0 on the historical path).
-3. **Fearno.** Works on: a proud third pole (the Free Steadings) as an alternative; historically a lord among lords.
+3. **Fearno.** Works on: a proud third pole (the Bound Spears) as an alternative; historically a lord among lords.
 4. **Windwaith's fishermen.** Works on: the tale stays vague (black ships in the north), whether or not the arm reaches the Kusmeel.
 5. **Giants and yeti.** Works on: they may send help south only off the historical path (hist ×0), and no text states their nature.
 6. **The silent castle legend.** Works on: Fearno, Titanos and the Yeti Lands repeat the "green light in the north" as rumour (history-for-play spec).

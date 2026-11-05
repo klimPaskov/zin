@@ -250,7 +250,7 @@ test('Aenor: the five charters, the thresholds and the pulse follow the spec', (
   assert(eff.includes('zin_aenor_start_clock') && /min = 0\s+max = 21/.test(eff));
   assert(eff.includes('country_event = { id = zin_reign.19 days = zin_feast_days }') && eff.includes('news_event = { id = zin_aenor.200 days = zin_death_days }'), 'the feast falls one day before the death');
   assert(!/\bcreate_faction\b/.test(eff) && eff.includes('create_faction_from_template = zin_faction_free_dominions'));
-  assert(eff.includes('remove_ideas = {') && eff.includes('zin_shared_concord_dominions_charter_loyalists'), 'a seceding dominion loses the Concord tree spirit');
+  assert(eff.includes('remove_ideas = {') && eff.includes('zin_shared_concord_dominions_charter_loyalists'), 'a seceding dominion loses the Oath tree spirit');
 });
 
 test('Aenor: the death clock is read through the story pace (1.5 times as far when slow)', () => {

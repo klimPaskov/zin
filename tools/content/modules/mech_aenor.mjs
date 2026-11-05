@@ -102,7 +102,7 @@ ${aenorGui.scriptedLoc(D, loc)}
   addIdea('zin_aenor_rightful_king', { name: 'The Rightful King', desc: 'The Crown of Aen sits on a head that the people chose. Whatever it costs, the kingdom has a king it wanted.', picture: 'crown_aen', mods: { stability_factor: 0.15, war_support_factor: 0.1, political_power_gain: 0.5 } });
   for (const c of D.charters) addIdea(`zin_concord_charter_${c.key}`, { name: c.name, desc: c.text, picture: c.picture, mods: c.modifiers });
   for (const i of ideaList) await assertModifiers(i.id, i.mods);
-  staged.text('common/ideas/zin_aenor_court.txt', format(`${hdr(MOD, SPEC, 'Mechanic spirits of Aenor and the five Concord charters. They are added and removed by script only.')}
+  staged.text('common/ideas/zin_aenor_court.txt', format(`${hdr(MOD, SPEC, 'Mechanic spirits of Aenor and the five Oath charters. They are added and removed by script only.')}
 ideas = {
 	country = {
 ${ideaList.map(i => blk(i.id, list(`picture = ${i.picture ? `zin_${i.picture}` : ''}`, 'allowed = { always = no }', 'allowed_civil_war = { always = yes }', 'removal_cost = -1', Object.keys(i.mods).length ? blk('modifier', Object.entries(i.mods).map(([k, v]) => `${k} = ${v}`).join('\n')) : ''))).join('\n')}
@@ -114,7 +114,7 @@ ${ideaList.map(i => blk(i.id, list(`picture = ${i.picture ? `zin_${i.picture}` :
   const dominionTags = T.dominions.map(d => d.tag);
   const cats = {
     zin_aenor_cat_court: { title: 'The Golden Court', desc: 'The palace district of Parim, where offices, titles and charters are bought, and where the kingdom\'s gold goes.', art: 'ledger_coins', picture: 'palace_parim', visible: 'zin_aenor_is_realm = yes' },
-    zin_aenor_cat_concord: { title: 'The Middle Kingdom Concord', desc: 'Twenty-six dominions sworn to Parim by the Charters. Each has its own lords, its own charter and its own patience.', art: 'concord_circle', picture: 'charter_old', visible: 'zin_aenor_is_realm = yes' },
+    zin_aenor_cat_concord: { title: 'The Oath of Parim', desc: 'Twenty-six dominions sworn to Parim by the Charters. Each has its own lords, its own charter and its own patience.', art: 'concord_circle', picture: 'charter_old', visible: 'zin_aenor_is_realm = yes' },
     zin_aenor_cat_lost_cause: { title: 'The Lost Cause', desc: 'The King\'s league against the dark. Its strength is the frontier companies and the scholars, not the parade.', art: 'banner_league', picture: 'lost_cause_triumph' === 'x' ? '' : 'banner_league', visible: 'zin_aenor_is_realm = yes' },
     zin_aenor_cat_kings_health: { title: 'The King\'s Health', desc: 'Questions that a careful court asks about a king who sleeps too well after feasts. They are asked quietly, and answered more quietly still.', art: 'healer_herbs', visible: 'zin_aenor_is_realm = yes\nzin_aenor_king_alive = yes\nhas_completed_focus = zin_aenor_the_kings_tasters\nNOT = { has_game_rule = { rule = zin_rule_golden_king_death option = HISTORICAL } }' },
     zin_aenor_cat_empty_throne: { title: 'The Thirty Days', desc: 'The King is dead and the seals lie on an empty chair. Whoever is chosen to hold them has thirty days to make the choice stick.', art: 'empty_throne', picture: 'throne_gold', visible: 'zin_aenor_is_realm = yes\nhas_country_flag = zin_aenor_thirty_days' },
@@ -134,7 +134,7 @@ ${ideaList.map(i => blk(i.id, list(`picture = ${i.picture ? `zin_${i.picture}` :
     effect: `add_political_power = 60\n${call('zin_aenor_add_court_corruption', { value: 3 })}`, ai: `base = 1\nmodifier = {\n factor = 0\n check_variable = { zin_court_corruption > 79 }\n}\n${aiHist}` });
   add('zin_aenor_cat_court', { id: 'zin_aenor_court_dismiss_favourites', icon: 'seal_royal', title: 'Dismiss the Favourites', desc: 'With the old King gone, the new rule may strip the office-buyers of what they bought. They will not forget it, and neither will their friends.', visible: 'zin_aenor_is_realm = yes\nzin_aenor_king_alive = no', available: 'check_variable = { zin_court_corruption > 25 }', cost: 100, days: 14, cooldown: 365,
     effect: `${call('zin_aenor_add_court_corruption', { value: -10 })}\n${call('zin_aenor_add_camp_support', { camp: 1, value: -8 })}\nadd_stability = 0.02`, ai: 'base = 2\nmodifier = {\n factor = 0\n zin_aenor_ruled_by_court = yes\n}' });
-  // Concord: charters
+  // Oath: charters
   const reissue = [
     { key: 'old', title: 'Restore the Old Charter of [FROM.GetName]', desc: 'The Charters of Parim as they were first sworn: the dominion keeps its liberties, no more and no less.', cost: 25, needs: 'always = yes', fromNeeds: '', effectExtra: '' },
     { key: 'golden', title: 'Sell a Golden Charter to [FROM.GetName]', desc: 'The lords of the dominion pay in coin and trade for privileges the Golden Court is glad to write. Parim draws more from them, and the lords grumble at the price.', cost: 0, needs: 'OR = {\n has_country_flag = zin_aenor_golden_charters_open\n zin_aenor_ruled_by_court = yes\n}\ncheck_variable = { zin_court_corruption > 39 }\nOR = {\n zin_aenor_king_alive = yes\n zin_aenor_ruled_by_court = yes\n}', effectExtra: `${call('zin_aenor_add_court_corruption', { value: 3 })}\nadd_political_power = 50` },
@@ -162,10 +162,10 @@ ${ideaList.map(i => blk(i.id, list(`picture = ${i.picture ? `zin_${i.picture}` :
     else if (key === 'free') d.ai = 'base = 5\nmodifier = {\n factor = 0\n FROM = { zin_aenor_dominion_restless = no }\n FROM = { zin_aenor_dominion_defiant = no }\n}\nmodifier = {\n factor = 0\n zin_aenor_king_alive = yes\n zin_rules_is_historical = yes\n}';
     else d.ai = 'base = 0';
   });
-  add('zin_aenor_cat_concord', { id: 'zin_aenor_concord_council', icon: 'concord_circle', art: 'concord_circle', title: 'Convene the Concord Council', desc: 'Summon the lords of every dominion to Parim. They may be told what the crown needs, or they may be told what they are owed.', visible: 'zin_aenor_is_realm = yes', available: 'zin_aenor_is_realm = yes', cost: 50, cooldown: 365,
+  add('zin_aenor_cat_concord', { id: 'zin_aenor_concord_council', icon: 'concord_circle', art: 'concord_circle', title: 'Convene the Oath Moot', desc: 'Summon the lords of every dominion to Parim. They may be told what the crown needs, or they may be told what they are owed.', visible: 'zin_aenor_is_realm = yes', available: 'zin_aenor_is_realm = yes', cost: 50, cooldown: 365,
     // The AI convenes the council whenever its 365-day cooldown allows (spec, AI table: every 365 days).
     effect: 'zin_aenor_convene_concord_council = yes', ai: 'base = 2' });
-  add('zin_aenor_cat_concord', { id: 'zin_aenor_concord_levy', icon: 'levy_muster', art: 'levy_muster', title: 'Call the Concord Levy', desc: 'Every dominion whose lords are steadfast sends men to Parim\'s banner, and loses a little of its patience doing it. Those who are restless find reasons to send no one.', visible: 'zin_aenor_is_realm = yes', available: 'any_subject_country = {\nzin_aenor_is_concord_dominion = yes\nzin_aenor_dominion_steadfast = yes\n}', cost: 25, cooldown: 180,
+  add('zin_aenor_cat_concord', { id: 'zin_aenor_concord_levy', icon: 'levy_muster', art: 'levy_muster', title: 'Call the Oath Levy', desc: 'Every dominion whose lords are steadfast sends men to Parim\'s banner, and loses a little of its patience doing it. Those who are restless find reasons to send no one.', visible: 'zin_aenor_is_realm = yes', available: 'any_subject_country = {\nzin_aenor_is_concord_dominion = yes\nzin_aenor_dominion_steadfast = yes\n}', cost: 25, cooldown: 180,
     effect: `set_temp_variable = { zin_levy = 0 }
 every_subject_country = {
 	limit = { zin_aenor_is_concord_dominion = yes }
@@ -188,7 +188,7 @@ add_manpower = zin_levy`, ai: `base = 0\nmodifier = {\n add = 4\n has_war = yes\
   // Lost Cause
   add('zin_aenor_cat_lost_cause', { id: 'zin_aenor_frontier_company', icon: 'ranger_cloak', art: 'ranger_cloak', title: 'Raise a Frontier Company', desc: 'The rangers and archers of the Lost Cause are the one part of the league that fights. A frontier company is raised from the marches and posted where the dark presses nearest.', visible: 'zin_aenor_is_realm = yes', available: 'check_variable = { zin_aenor_lost_cause > 29 }\nhas_manpower = 1', cost: 50, cooldown: 60,
     effect: 'add_manpower = -1000\nzin_aenor_raise_frontier_company = yes', ai: 'base = 3\nmodifier = {\n factor = 0\n NOT = {\n OR = {\n has_global_flag = zin_war_of_last_crowns\n any_neighbor_country = {\n OR = {\n has_war_with = ROOT\n zin_is_velkhar = yes\n zin_is_zol = yes\n }\n }\n }\n }\n}' });
-  add('zin_aenor_cat_lost_cause', { id: 'zin_aenor_invite_to_shield', icon: 'handshake_oath', art: 'handshake_oath', title: 'Call [FROM.GetName] to the Shield', desc: 'Offer a foreign crown a seat in the Lost Cause. It would owe no oath and fight no wars it does not choose, but its banner would fly beside the Concord\'s against the dark.', visible: 'zin_aenor_is_realm = yes\nhas_country_flag = zin_aenor_shield_open', rootTrigger: 'has_country_flag = zin_aenor_shield_open',
+  add('zin_aenor_cat_lost_cause', { id: 'zin_aenor_invite_to_shield', icon: 'handshake_oath', art: 'handshake_oath', title: 'Call [FROM.GetName] to the Shield', desc: 'Offer a foreign crown a seat in the Lost Cause. It would owe no oath and fight no wars it does not choose, but its banner would fly beside the Oath\'s against the dark.', visible: 'zin_aenor_is_realm = yes\nhas_country_flag = zin_aenor_shield_open', rootTrigger: 'has_country_flag = zin_aenor_shield_open',
     target: 'FROM = {\nexists = yes\nis_subject = no\nNOT = { zin_aenor_is_realm = yes }\nNOT = { has_country_flag = zin_lost_cause_member }\nNOT = { zin_is_velkhar = yes }\nNOT = { zin_is_zol = yes }\n}', available: 'FROM = { NOT = { has_war_with = ROOT } }\nhas_country_flag = zin_aenor_shield_open', cost: 25,
     effect: 'FROM = {\nset_country_flag = zin_lost_cause_member\nadd_opinion_modifier = { target = ROOT modifier = zin_aenor_opinion_honorary_crown }\n}\nset_temp_variable = { zin_arg_value = 3 }\nzin_aenor_add_lost_cause = yes', ai: 'base = 2\nmodifier = {\n factor = 0\n FROM = { NOT = { has_opinion = { target = ROOT value > 10 } } }\n}' });
   // King's health
@@ -202,7 +202,7 @@ add_manpower = zin_levy`, ai: `base = 0\nmodifier = {\n add = 4\n has_war = yes\
   const camp = (key, code) => `zin_aenor_ruled_by_${key} = yes`;
   [['zin_aenor_open_treasury', 'Open the Treasury', 'court', 1, 'coin_chest', 50, 'The treasury is opened to every hand that will hold a banner for the Golden Court. It will not close again quickly.', `${call('zin_aenor_add_camp_support', { camp: 1, value: 10 })}\n${call('zin_aenor_add_court_corruption', { value: 5 })}`],
     ['zin_aenor_temples_speak', 'The Temples Speak', 'faithful', 2, 'hymn_choir', 25, 'Every temple in the kingdom is asked to name the god\'s choice from its altar, on the same morning.', `${call('zin_aenor_add_camp_support', { camp: 2, value: 10 })}\n${call('zin_aenor_add_council_influence', { value: 5 })}`],
-    ['zin_aenor_charters_for_loyal', 'Charters for the Loyal', 'dominions', 3, 'charter_free', 50, 'Every dominion that stays with the Concord is promised a Free Charter. The ones that leave get nothing.', `${call('zin_aenor_add_camp_support', { camp: 3, value: 10 })}\n${call('zin_aenor_add_concord_loyalty_all', { value: 5 })}`],
+    ['zin_aenor_charters_for_loyal', 'Charters for the Loyal', 'dominions', 3, 'charter_free', 50, 'Every dominion that stays with the Oath is promised a Free Charter. The ones that leave get nothing.', `${call('zin_aenor_add_camp_support', { camp: 3, value: 10 })}\n${call('zin_aenor_add_concord_loyalty_all', { value: 5 })}`],
     ['zin_aenor_strangers_word', 'The Stranger\'s Word', 'host', 4, 'banner_plain', 50, 'The frontier captains and the scholars carry word of the stranger from hall to hall, and the commoners shout it back.', `${call('zin_aenor_add_camp_support', { camp: 4, value: 10 })}`]]
     .forEach(([id, title, k, code, icon, cost, desc, effect]) => add('zin_aenor_cat_empty_throne', { id, icon, art: icon, title, desc, visible: `zin_aenor_is_realm = yes\nzin_aenor_ruled_by_${k} = yes\nhas_country_flag = zin_aenor_thirty_days`, available: `zin_aenor_ruled_by_${k} = yes`, cost, cooldown: 10, effect, ai: `base = 10\nmodifier = {\n factor = 2\n zin_aenor_ruled_by_${k} = yes\n}` }));
   add('zin_aenor_cat_empty_throne', { id: 'zin_aenor_silence_dissenters', icon: 'seal_wax', art: 'seal_wax', title: 'Silence the Dissenters', desc: 'Every voice that names another claimant is told to be quiet, and some are made quiet. It works only once; a kingdom does not forgive it twice.', visible: 'zin_aenor_is_realm = yes\nhas_country_flag = zin_aenor_thirty_days', available: 'NOT = { has_country_flag = zin_aenor_dissenters_silenced }', cost: 75, once: true,
@@ -212,7 +212,7 @@ add_stability = -0.03`, ai: 'base = 8' });
 
   const decisionFileBody = Object.entries(dec).map(([cat, ds]) => blk(cat, ds.map(d => writeDecision({ ...d, ai: d.ai && !/\bbase\b|factor\b/.test(d.ai.split('\n')[0]) ? d.ai : d.ai }, loc, sprites)).join('\n'))).join('\n');
   // The Faithful's Silence the Dissenters costs less at council >= 70 (spec); the cost trigger form keeps one id.
-  staged.text('common/decisions/zin_aenor_court.txt', format(`${hdr(MOD, SPEC, 'Decisions of the Golden Court: the Court, the Concord, the Lost Cause, the King\'s Health and the Thirty Days.')}\n${decisionFileBody}\n`));
+  staged.text('common/decisions/zin_aenor_court.txt', format(`${hdr(MOD, SPEC, 'Decisions of the Golden Court: the Court, the Oath, the Lost Cause, the King\'s Health and the Thirty Days.')}\n${decisionFileBody}\n`));
 
   // ---------------------------------------------------------------------------------------------- events (the ids 06_events does not carry)
   const events = [];
@@ -244,7 +244,7 @@ add_stability = -0.03`, ai: 'base = 8' });
     desc: 'Riders from Parim bring a new Charter under the crown\'s seal. The lords of our land read it aloud in the hall and weigh what it gives against what it costs.',
     options: [{ key: 'a', text: 'We have read it. We will keep it.' }] });
   events.push({ id: 103, kind: 'country', title: 'The Levy Refused', picture: 'generic_court',
-    desc: '[zin_aenor_levy_refuser.GetName] sends no men to the levy. Its lords write that the Concord was sworn to defend the kingdom, not to follow the crown\'s quarrels, and that their harvest will not bring itself in.',
+    desc: '[zin_aenor_levy_refuser.GetName] sends no men to the levy. Its lords write that the Oath was sworn to defend the kingdom, not to follow the crown\'s quarrels, and that their harvest will not bring itself in.',
     options: [{ key: 'a', text: 'Note it in the rolls.', effect: 'event_target:zin_aenor_levy_refuser = {\n' + call('zin_aenor_add_concord_loyalty', { value: -2 }) + '\n}' }] });
   events.push({ id: 110, kind: 'country', title: 'Letters to the Free Dominions', picture: 'concord_council',
     desc: 'Letters under the seal of [zin_aenor_rejoin_realm.GetName] reach our free hall. They offer a Free Charter: rule of our own lands in all but defence, and no tithe but what our lords grant.',
@@ -342,7 +342,7 @@ on_actions = {
 
   // ---------------------------------------------------------------------------------------------- the collective leaders
   const leaders = { zin_aenor_golden_regency: ['The Regency of the Golden Court', 'The Golden Court rules for the crown, in the name of a king it has not yet chosen.', 'zin_dom_court', 'council'],
-    zin_aenor_concord_speaker: ['The Speaker of the Concord', 'The dominions speak with one voice for the first time since the Charters were sworn.', 'zin_wild_freeholds', 'council'],
+    zin_aenor_concord_speaker: ['The Speaker of the Oath', 'The dominions speak with one voice for the first time since the Charters were sworn.', 'zin_wild_freeholds', 'council'],
     zin_aenor_captains_regency: ['The Captains\' Regency', 'The frontier commanders of the Lost Cause hold Parim for a king who is not yet on the throne.', 'zin_light_wardens', 'council'] };
   staged.text('common/characters/zin_aenor_court.txt', format(`${hdr(MOD, SPEC, 'Collective leaders of the succession; they invent no relatives of the Golden King. Portraits are council scenes (art request).')}
 characters = {
@@ -355,7 +355,7 @@ ${Object.entries(leaders).map(([id, [name, , stance]]) => { loc.set(id, name); r
   staged.text('interface/zz_zin_aenor_court.gfx', sprites.text(hdr(MOD, SPEC, 'Sprites of the Golden Court: decision icons, categories, modifiers and the panel. Every texture is an icon of the catalog.')));
 
   // party names and the remaining text
-  const parties = { court: ['The Golden Court', 'The Golden Court of Aenor'], dominions: ['The Free Dominions', 'The Free Dominions of the Concord'], faithful: ['The Deliverer\'s Faithful', 'The Faithful of the Deliverer'], faithful_revealed: ['Afrit\'s Supporters', 'The Supporters of Afrit'], host: ['The Stranger\'s Host', 'The Host of the Stranger'], host_named: ['Einar\'s Host', 'The Host of Einar'] };
+  const parties = { court: ['The Golden Court', 'The Golden Court of Aenor'], dominions: ['The Free Dominions', 'The Free Dominions of the Oath'], faithful: ['The Deliverer\'s Faithful', 'The Faithful of the Deliverer'], faithful_revealed: ['Afrit\'s Supporters', 'The Supporters of Afrit'], host: ['The Stranger\'s Host', 'The Host of the Stranger'], host_named: ['Einar\'s Host', 'The Host of Einar'] };
   for (const [k, [n, l]] of Object.entries(parties)) { loc.set(`zin_aenor_party_${k}`, n); loc.set(`zin_aenor_party_${k}_long`, l); }
   const cosmetic = { zin_cosmetic_aenor_court: 'The Golden Court', zin_cosmetic_aenor_faithful: 'Aenor of the Faithful', zin_cosmetic_aenor_host: 'The Stranger\'s Host' };
   void cosmetic;

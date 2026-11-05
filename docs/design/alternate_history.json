@@ -724,7 +724,7 @@
     "target": "1750.12.10",
     "latest": "1751.2.8"
    },
-   "divergers": "Aenor (player), every Concord dominion (secession `zin_reign.37`), Selen (`zin_reign.25`), the Worshipdom, the rule.",
+   "divergers": "Aenor (player), every Oath dominion (secession `zin_reign.37`), Selen (`zin_reign.25`), the Worshipdom, the rule.",
    "divergences": [
     {
      "id": "B08.D1",
@@ -739,7 +739,7 @@
      "id": "B08.D2",
      "kind": "different",
      "who": "Aenor, rule FREE_DOMINIONS",
-     "what": "The Dominions win: the Concord of Equals (`zin_reign.55` to `.57`).",
+     "what": "The Dominions win: the Oath of Equals (`zin_reign.55` to `.57`).",
      "magnitude": 1,
      "consequence": "Charters freed; the Free Dominions league may form; Afrit's grip loosens.",
      "successor": "CP06 diverged; the god-king's flight becomes the Council's withdrawal (B25 D4)."
@@ -759,7 +759,7 @@
      "who": "dominions",
      "what": "Dominions secede during the Thirty Days (`zin_aenor_secede_dominion`).",
      "magnitude": 0.5,
-     "consequence": "The Concord shrinks; seceded realms join the Free Dominions.",
+     "consequence": "The Oath shrinks; seceded realms join the Free Dominions.",
      "successor": "None."
     },
     {
@@ -3145,14 +3145,14 @@
     "Y0Q",
     "zin_aenor_is_concord_dominion"
    ],
-   "problem": "Hirolon is a sovereign giant kingdom (K13), but the country table makes it Aenor's subject, so every Concord loop (`zin_reign.24`, `.42`, secession) treats it as a chartered dominion.",
-   "fix": "The politics step writes Hirolon without an overlord (spelling Hirolon, former label Hiloron) and the foothold row follows; the Concord tests exclude it.",
+   "problem": "Hirolon is a sovereign giant kingdom (K13), but the country table makes it Aenor's subject, so every Oath loop (`zin_reign.24`, `.42`, secession) treats it as a chartered dominion.",
+   "fix": "The politics step writes Hirolon without an overlord (spelling Hirolon, former label Hiloron) and the foothold row follows; the Oath tests exclude it.",
    "owner": "politics step; Aenor"
   },
   {
    "id": "SL-25",
    "statusWorld": "world side fixed 25 October 2026 (story framework, commit 794e1fd9): the Golden Court Endures (zin_world_golden_court_holds) needs an Aenor realm controlling Parim with the King alive or the Regency of Gold, and never holds after zin_golden_king_exiled; CP05 resolves skipped (B07 D6) when the King is exiled or no Aenor realm is left; the other outcomes and the Age Unfinished stay open.",
-   "status": "fixed 25 October 2026 (Afrit, Aenor and Einar pass): on_capitulation and on_annex of the original Aenor with the King alive call zin_aenor_exile_king (zin_golden_king_exiled, news zin_aenor.470, proposed); the clock sets zin_golden_king_natural when the King dies with no Council left; the Chronicle's line 05 and the Golden Court outcome read both. Open: zin_realm.50 (the realm-life module) and the endings' outcome 4 reader (story framework). Test tools/content/events_mech.test.mjs. Realm life 25 October 2026: zin_golden_king_exiled houses the court of the King in exile (zin_realm_house_golden_king from on_capitulation, on_annex and the weekly batch; zin_realm.50) with Lerendor, Selen or an old Concord dominion, and zin_realm.51 can restore it (zin_golden_king_restored). Test tools/content/realm_life.test.mjs.",
+   "status": "fixed 25 October 2026 (Afrit, Aenor and Einar pass): on_capitulation and on_annex of the original Aenor with the King alive call zin_aenor_exile_king (zin_golden_king_exiled, news zin_aenor.470, proposed); the clock sets zin_golden_king_natural when the King dies with no Council left; the Chronicle's line 05 and the Golden Court outcome read both. Open: zin_realm.50 (the realm-life module) and the endings' outcome 4 reader (story framework). Test tools/content/events_mech.test.mjs. Realm life 25 October 2026: zin_golden_king_exiled houses the court of the King in exile (zin_realm_house_golden_king from on_capitulation, on_annex and the weekly batch; zin_realm.50) with Lerendor, Selen or an old Oath dominion, and zin_realm.51 can restore it (zin_golden_king_restored). Test tools/content/realm_life.test.mjs.",
    "title": "A conquered Golden King never dies and still endures",
    "severity": "high",
    "beats": [
@@ -3742,7 +3742,7 @@
     "id": "V9",
     "level": "FULL",
     "name": "Loose bonds",
-    "what": "At most one of: a Leren marriage courting Andos Enda (opinion +25; S5 still keeps it outside the Compact), a Stabilo guarantee of Alerhia, a Coldor pact with Titanos.",
+    "what": "At most one of: a Leren marriage courting Andos Enda (opinion +25; S5 still keeps it outside the Whale), a Stabilo guarantee of Alerhia, a Coldor pact with Titanos.",
     "beats": [
      "B19",
      "B21"
@@ -3838,11 +3838,11 @@
   {
    "id": "G5",
    "name": "Rebellions and secessions",
-   "what": "A subject with overlord opinion below -25 while the overlord is at war: `zin_realm.30` The Subject Stirs (break free, demand autonomy, stay); occupied cores with resistance above 50: `zin_realm.31` A Rising in Occupied Lands, ended by `.32`. The Concord's own secession (`zin_aenor_secede_dominion`) and the Dominion's `zin_dominion_member_breaks_free` are the model.",
+   "what": "A subject with overlord opinion below -25 while the overlord is at war: `zin_realm.30` The Subject Stirs (break free, demand autonomy, stay); occupied cores with resistance above 50: `zin_realm.31` A Rising in Occupied Lands, ended by `.32`. The Oath's own secession (`zin_aenor_secede_dominion`) and the Dominion's `zin_dominion_member_breaks_free` are the model.",
    "exempt": "Eastern clients of the Dominion of the East before `zin_afrit_dead` (their autonomy rule decides).",
    "historical": "Risings only in occupied cores.",
    "free": "On.",
-   "status": "implemented 25 October 2026 (realm life, tools/content/modules/realm_life.mjs and data/realm_life.json; spec docs/specs/04_mechanics/realm_life.md; tests tools/content/realm_life.test.mjs; handoff docs/plans/story/realm_life_handoff.md): zin_realm.30 for subjects below -25 opinion while the overlord is at war (end_puppet, add_autonomy_ratio, keep faith; zin_realm_bond_owned exempts the Concord, the sworn realms of Velkhar and Zol and the clients of the East before zin_afrit_dead); zin_realm.31 and .32 for risings in controlled non-core states above 50 resistance."
+   "status": "implemented 25 October 2026 (realm life, tools/content/modules/realm_life.mjs and data/realm_life.json; spec docs/specs/04_mechanics/realm_life.md; tests tools/content/realm_life.test.mjs; handoff docs/plans/story/realm_life_handoff.md): zin_realm.30 for subjects below -25 opinion while the overlord is at war (end_puppet, add_autonomy_ratio, keep faith; zin_realm_bond_owned exempts the Oath, the sworn realms of Velkhar and Zol and the clients of the East before zin_afrit_dead); zin_realm.31 and .32 for risings in controlled non-core states above 50 resistance."
   },
   {
    "id": "G6",
@@ -3857,7 +3857,7 @@
    "id": "G7",
    "name": "Marriages and alliances",
    "what": "Decision `zin_realm_seek_match` between monarchies of compatible peoples (men with men, elves with elves; giants, orcs and dwarves among themselves): `zin_realm.60` A Royal Match Proposed, `.61` accepted (opinion +25, a G3 claim, a guarantee option), `.62` refused (opinion -15); `zin_realm.63` The Kinship Called asks the kin to join a defensive war.",
-   "exempt": "Story realms whose alliances are owned by a mechanic (the Leren Compact, the Concord, the Dominion, the Kindred).",
+   "exempt": "Story realms whose alliances are owned by a mechanic (the Sounding Whale, the Oath, the Dominion, the Kindred).",
    "historical": "Only the start bonds and V9.",
    "free": "AI seeks matches by threat and opinion.",
    "status": "implemented 25 October 2026 (realm life, tools/content/modules/realm_life.mjs and data/realm_life.json; spec docs/specs/04_mechanics/realm_life.md; tests tools/content/realm_life.test.mjs; handoff docs/plans/story/realm_life_handoff.md): the decision Seek a Match between royal houses of one kin class (zin_realm.60 to .62, zin_realm_match, opinion +25 or -15, a guarantee option), zin_realm.63 The Kinship Called; zin_realm_alliance_owned exempts the alliances the mechanics own; the AI by mtth zin_realm_match_will, never on the historical path."

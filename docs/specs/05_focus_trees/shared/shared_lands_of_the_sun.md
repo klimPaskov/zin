@@ -4,7 +4,7 @@
 
 ## Purpose
 
-The shared focus tree for the **39 tier C realms of the Lands of the Sun** (tree id `shared_lands_of_the_sun`, focus ids `zin_shared_lands_of_the_sun_<key>`, data file `docs/design/focus/shared_lands_of_the_sun.json`). Most of them are small Sunhot realms of one to four states: very strong, very few and very peaceful (established people). Two are elven realms (Gala and North Gala) and two are realms of men (Goodton and Guuden). The tree plays the Lands of the Sun mechanic ([../../04_mechanics/lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md)) from below: the Noon Council and its concord, Lorien's counsel, the Sea of Gods, the priests from afar, and the Noon League when danger reaches the south-west.
+The shared focus tree for the **39 tier C realms of the Lands of the Sun** (tree id `shared_lands_of_the_sun`, focus ids `zin_shared_lands_of_the_sun_<key>`, data file `docs/design/focus/shared_lands_of_the_sun.json`). Most of them are small Sunhot realms of one to four states: very strong, very few and very peaceful (established people). Two are elven realms (Gala and North Gala) and two are realms of men (Goodton and Guuden). The tree plays the Lands of the Sun mechanic ([../../04_mechanics/lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md)) from below: the Noon Council and its concord, Lorien's counsel, the Sea of Gods, the priests from afar, and the Shadowless Noon when danger reaches the south-west.
 
 The tree is also the **module library** for the seven tier B trees of the region ([../regional/lands_of_the_sun.md](../regional/lands_of_the_sun.md)). Its branches are labelled S1 to S10 (module labels only; unrelated to the integration decisions S1 to S11). The tier B trees copy whole modules with the same keys, names, icons, effects and spirits, and call this tree's scripted effects (`zin_shared_lands_of_the_sun_join_league`, `_islands_goodwill`), so their names are fixed.
 
@@ -28,7 +28,7 @@ The tree is also the **module library** for the seven tier B trees of the region
 
 **Proposed in the vault:** the Lands of Light as the leading Sunhot realm; the Sunhot realms honouring Lorien's memory; the Mirror of First Rain; the islanders' saying "carry it to Gala"; the Houses of the First Light as the public face of the Deliverer's network.
 
-**Proposed in the mechanic spec and used here:** the Noon Council and its concord (`zin_sun_concord`), the Noon League (`zin_sun_form_noon_league`, joining rule `zin_faction_rule_join_sun_realms`), Lorien's counsel (`zin_gala_counsel`), mourning for Lorien; the Refusal binding Sunhot realms (diplomacy spec, proposed); footholds 1 at start, cap 2 for elves and 3 for everyone else ([../../04_mechanics/afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md)).
+**Proposed in the mechanic spec and used here:** the Noon Council and its concord (`zin_sun_concord`), the Shadowless Noon (`zin_sun_form_noon_league`, joining rule `zin_faction_rule_join_sun_realms`), Lorien's counsel (`zin_gala_counsel`), mourning for Lorien; the Refusal binding Sunhot realms (diplomacy spec, proposed); footholds 1 at start, cap 2 for elves and 3 for everyone else ([../../04_mechanics/afrit_hidden_council.md](../../04_mechanics/afrit_hidden_council.md)).
 
 **Proposed here:** every focus, spirit, event and number.
 
@@ -65,7 +65,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 | --- | --- | --- | --- | ---: | --- | --- |
 | Root | [ROOT.GetName] Under the Sun | 14 | 0 | 1 | start | — |
 | S1 | Sun-Blessed Fields | 0–2 | 1–3 | 5 | start | economy |
-| S2 | The Noon Council | 5–7 | 1–4 | 6 | Sunhot | `zin_sun_concord`; the Noon League |
+| S2 | The Noon Council | 5–7 | 1–4 | 6 | Sunhot | `zin_sun_concord`; the Shadowless Noon |
 | S3 | The Quiet Woods | 9–11 | 1–3 | 4 | elves | research, defence |
 | S4 | Men Under the Sun | 12–14 | 1–3 | 4 | men | trade, levies, a guest at the Council |
 | S5 | The Sea of Gods | 15–17 | 1–3 | 4 | coast | navy, pilgrims, the islands |
@@ -77,7 +77,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 ### Notation
 
-`a + b` and `a / b` for prerequisites; `allow_branch:` and `Avail:` list the focus's conditions. **Concord +n** = `call zin_sun_add_concord(value = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Goodwill X** = `call zin_elves_goodwill(target = X)` (elves spec; the opinion modifier `zin_opinion_elven_goodwill` both ways); **Footholds ±n** = `call zin_afrit_add_footholds(value = n)`; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`. **footholds** = `zin_footholds` on ROOT; "≥ n" compiles to `{ "variable": { "name": …, "above": n−1 } }`. **AI** is `ai.base`, then factor modifiers; "N when available" is a base of N. **hist** = `check zin_rules_is_historical`. Research categories are the warfare spec's `zin_cat_*` keys and the vanilla `industry` (a build before warfare stage 2 maps `zin_cat_arms` and `zin_cat_bows` to `infantry_weapons` and `zin_cat_galleys` to `naval_equipment`).
+`a + b` and `a / b` for prerequisites; `allow_branch:` and `Avail:` list the focus's conditions. **Oath +n** = `call zin_sun_add_concord(value = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Goodwill X** = `call zin_elves_goodwill(target = X)` (elves spec; the opinion modifier `zin_opinion_elven_goodwill` both ways); **Footholds ±n** = `call zin_afrit_add_footholds(value = n)`; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`. **footholds** = `zin_footholds` on ROOT; "≥ n" compiles to `{ "variable": { "name": …, "above": n−1 } }`. **AI** is `ai.base`, then factor modifiers; "N when available" is a base of N. **hist** = `check zin_rules_is_historical`. Research categories are the warfare spec's `zin_cat_*` keys and the vanilla `industry` (a build before warfare stage 2 maps `zin_cat_arms` and `zin_cat_bows` to `infantry_weapons` and `zin_cat_galleys` to `naval_equipment`).
 
 ### Root
 
@@ -103,12 +103,12 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `a_seat_at_noon` | A Seat at Noon | under_the_sun | – | 6,1 | 35 | allow_branch: people sun_elves. Avail: global_flag zin_sun_noon_council. Concord +3; political_power 25 | 40 | `council_table` |
-| `honour_the_president` | Honour the President | a_seat_at_noon | – | 5,2 | 35 | Avail: exists The Lands of Light. Goodwill The Lands of Light; Concord +2 | 30 | `envoy` |
-| `peace_among_the_realms` | Peace Among the Realms | a_seat_at_noon | – | 7,2 | 70 | add_spirit peace_of_noon; Concord +3 | 30 | `olive_branch` |
+| `a_seat_at_noon` | A Seat at Noon | under_the_sun | – | 6,1 | 35 | allow_branch: people sun_elves. Avail: global_flag zin_sun_noon_council. Oath +3; political_power 25 | 40 | `council_table` |
+| `honour_the_president` | Honour the President | a_seat_at_noon | – | 5,2 | 35 | Avail: exists The Lands of Light. Goodwill The Lands of Light; Oath +2 | 30 | `envoy` |
+| `peace_among_the_realms` | Peace Among the Realms | a_seat_at_noon | – | 7,2 | 70 | add_spirit peace_of_noon; Oath +3 | 30 | `olive_branch` |
 | `our_share_of_the_sun_guard` | Our Share of the Sun Guard | honour_the_president | – | 5,3 | 70 | army_experience 5; add_spirit sun_guard_share | 20 | `sunhot_spear` |
-| `ready_for_the_noon_league` | Ready for the Noon League | peace_among_the_realms | – | 7,3 | 35 | Avail: global_flag zin_sun_noon_league; check zin_shared_lands_of_the_sun_can_join_league. call zin_shared_lands_of_the_sun_join_league | 100 when available | `alliance_rings` |
-| `the_council_endures` | The Council Endures | our_share_of_the_sun_guard / ready_for_the_noon_league / peace_among_the_realms | – | 6,4 | 70 | Concord +5; stability 0.03 | 20 | `concord_circle` |
+| `ready_for_the_noon_league` | Ready for the Shadowless Noon | peace_among_the_realms | – | 7,3 | 35 | Avail: global_flag zin_sun_noon_league; check zin_shared_lands_of_the_sun_can_join_league. call zin_shared_lands_of_the_sun_join_league | 100 when available | `alliance_rings` |
+| `the_council_endures` | The Council Endures | our_share_of_the_sun_guard / ready_for_the_noon_league / peace_among_the_realms | – | 6,4 | 70 | Oath +5; stability 0.03 | 20 | `concord_circle` |
 
 ### S3. The Quiet Woods
 
@@ -130,7 +130,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 | `men_under_the_sun` | Men Under the Sun | under_the_sun | – | 13,1 | 35 | allow_branch: people men. political_power 25; stability 0.02 | 40 | `banner_plain` |
 | `traders_among_the_tall` | Traders Among the Tall | men_under_the_sun | – | 12,2 | 70 | add_spirit sunfolk_trade | 25 | `caravan` |
 | `hired_spears` | Hired Spears | men_under_the_sun | – | 14,2 | 70 | manpower 500; army_experience 5 | 20 | `spear_levy` |
-| `a_guest_at_noon` | A Guest at Noon | traders_among_the_tall / hired_spears | – | 13,3 | 35 | Avail: global_flag zin_sun_noon_council; exists The Lands of Light. Goodwill The Lands of Light; Concord +2; political_power 25 | 20 | `envoy` |
+| `a_guest_at_noon` | A Guest at Noon | traders_among_the_tall / hired_spears | – | 13,3 | 35 | Avail: global_flag zin_sun_noon_council; exists The Lands of Light. Goodwill The Lands of Light; Oath +2; political_power 25 | 20 | `envoy` |
 
 ### S5. The Sea of Gods
 
@@ -139,7 +139,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `harbours_on_the_sea_of_gods` | Harbours on the Sea of Gods | under_the_sun | – | 16,1 | 70 | allow_branch: check zin_shared_has_coast. building naval_base 1 @random_coastal | 30 | `harbour_lake` |
-| `pilgrims_of_the_sea_of_gods` | Pilgrims of the Sea of Gods | harbours_on_the_sea_of_gods | – | 15,2 | 35 | stability 0.03; event .1; if people sun_elves: Concord +2 | 25 | `courier_pilgrim` |
+| `pilgrims_of_the_sea_of_gods` | Pilgrims of the Sea of Gods | harbours_on_the_sea_of_gods | – | 15,2 | 35 | stability 0.03; event .1; if people sun_elves: Oath +2 | 25 | `courier_pilgrim` |
 | `white_sails` | White Sails | harbours_on_the_sea_of_gods | – | 17,2 | 70 | research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal | 20 | `warship_sail` |
 | `ships_for_the_isles` | Ships for the Isles | pilgrims_of_the_sea_of_gods / white_sails | – | 16,3 | 70 | call zin_shared_lands_of_the_sun_islands_goodwill; navy_experience 5 | 15 | `ship_voyage` |
 
@@ -151,7 +151,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `envoys_to_gala` | Envoys to Gala | under_the_sun | – | 20,1 | 35 | Avail: exists Gala Elves. Counsel +3; Goodwill Gala Elves | 30 | `gala_sun` |
 | `heed_the_old_king` | Heed the Old King | envoys_to_gala | – | 19,2 | 70 | add_spirit heeding_court | 20 | `book_lore` |
-| `mourning_for_lorien` | Mourning for Lorien | under_the_sun | – | 21,2 | 35 | Avail: global_flag zin_lorien_dead. stability 0.03; Concord +2; tooltip "The realms under the sun keep a season of mourning." | 100 when available | `empty_throne` |
+| `mourning_for_lorien` | Mourning for Lorien | under_the_sun | – | 21,2 | 35 | Avail: global_flag zin_lorien_dead. stability 0.03; Oath +2; tooltip "The realms under the sun keep a season of mourning." | 100 when available | `empty_throne` |
 
 The focus is visible from the start but says only that the realms will mourn; it never says how or when he falls. If Lorien never dies it is never available. The mechanic adds its own idea `zin_sun_mourning` (180 days) to every elven and Sunhot realm.
 
@@ -174,9 +174,9 @@ The focus is visible from the start but says only that the realms will mourn; it
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `the_sanctuarys_way` | The Way of [ROOT.GetName] | under_the_sun | – | 26,1 | 35 | political_power 25 | 30 | `charter_old` |
 | `the_sanctuary_endures` | The Sanctuary Endures | the_sanctuarys_way | free_steadings_of_the_sun | 25,2 | 70 | allow_branch: ideology light. Drift light +3; stability 0.03 | 30 | `sun_flowers` |
-| `free_steadings_of_the_sun` | Free Steadings | the_sanctuarys_way | the_sanctuary_endures | 27,2 | 70 | allow_branch: ideology wild. Drift wild +3; stability 0.03 | 30 | `charter_free` |
+| `free_steadings_of_the_sun` | Bound Spears | the_sanctuarys_way | the_sanctuary_endures | 27,2 | 70 | allow_branch: ideology wild. Drift wild +3; stability 0.03 | 30 | `charter_free` |
 | `keepers_of_the_sanctuary` | Keepers of the Sanctuary | the_sanctuary_endures | – | 25,3 | 70 | add_spirit sanctuary_keepers | 20 | `ward_circle` |
-| `the_free_steadings` | The Free Steadings | free_steadings_of_the_sun | – | 27,3 | 70 | add_spirit free_steadings | 20 | `banner_plain` |
+| `the_free_steadings` | The Bound Spears | free_steadings_of_the_sun | – | 27,3 | 70 | add_spirit free_steadings | 20 | `banner_plain` |
 
 ### S9. Under a Protector
 
@@ -190,7 +190,7 @@ The focus is visible from the start but says only that the realms will mourn; it
 
 ### S10. When Shadows Reach the Sun
 
-**Purpose:** defence, when danger has already come to the Lands of the Sun. The realms show their old strength, wall their capitals, close ranks in the Noon League and recover what was taken. **Opens:** `when_shadows_reach_the_sun` needs `check zin_sun_league_needed`, or ROOT at war, or `zin_gathering_dark` 50 or more. **Mechanic:** the Noon League (joining only through `zin_shared_lands_of_the_sun_join_league`, which respects `zin_faction_rule_join_sun_realms`).
+**Purpose:** defence, when danger has already come to the Lands of the Sun. The realms show their old strength, wall their capitals, close ranks in the Shadowless Noon and recover what was taken. **Opens:** `when_shadows_reach_the_sun` needs `check zin_sun_league_needed`, or ROOT at war, or `zin_gathering_dark` 50 or more. **Mechanic:** the Shadowless Noon (joining only through `zin_shared_lands_of_the_sun_join_league`, which respects `zin_faction_rule_join_sun_realms`).
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
@@ -215,7 +215,7 @@ Ids `zin_shared_lands_of_the_sun_<key>`. No spirit key equals a focus key (their
 | `heeding_court` | A Court That Heeds | `book_lore` | stability_factor 0.02, army_core_defence_factor 0.03 | `heed_the_old_king`; permanent |
 | `healing_houses` | The Healing Houses | `house_first_light` | recruitable_population_factor 0.03, stability_factor 0.02 | `welcome_the_healing_houses`; removed by `close_the_houses_under_the_sun` |
 | `sanctuary_keepers` | Keepers of the Sanctuary | `ward_circle` | stability_factor 0.05, political_power_gain 0.05 | `keepers_of_the_sanctuary`; permanent |
-| `free_steadings` | The Free Steadings | `banner_plain` | production_speed_buildings_factor 0.05, stability_factor 0.02 | `the_free_steadings`; permanent |
+| `free_steadings` | The Bound Spears | `banner_plain` | production_speed_buildings_factor 0.05, stability_factor 0.02 | `the_free_steadings`; permanent |
 | `protectors_favour` | The Protector's Favour | `tribute_chest` | stability_factor 0.03, political_power_gain 0.05 | `a_loyal_realm`; timed, 1,095 days |
 | `old_strength` | The Old Strength | `sunhot_spear` | army_attack_factor 0.05, army_defence_factor 0.05 | `the_old_strength`; permanent |
 | `reclaim_the_fields` | Reclaim the Sunlit Fields | `banner_league` | army_attack_factor 0.10, war_support_factor 0.05 | `reclaim_the_sunlit_fields`; timed, 365 days |
@@ -281,7 +281,7 @@ Effects: `add_to_faction`, `add_autonomy_ratio`, `custom_effect_tooltip`, `add_o
 2. The tree compiles with 44 focuses; the compiler, the HOI4 Agent Tools focus inspector and script validator pass; `npm test` in `tools/` passes.
 3. `allow_branch` shows S2 only to Sunhot realms, S3 only to Gala and North Gala, S4 only to Goodton and Guuden, S5 only to coastal realms (scenario test over all 39).
 4. No focus can declare war or create a war goal or claim (scan).
-5. `ready_for_the_noon_league` and `the_realms_close_ranks` add a realm to the Noon League only when the League exists and the joining rule allows it; a men's realm is never added (scripted test).
+5. `ready_for_the_noon_league` and `the_realms_close_ranks` add a realm to the Shadowless Noon only when the League exists and the joining rule allows it; a men's realm is never added (scripted test).
 6. No text names Afrit before `zin_afrit_revealed`; no text states the Gala–Sunhot relationship (compiler secret scan; review).
 7. Every modifier in the spirits table exists in the modifier documentation.
 8. The isolated Linux run (one in-game year) logs no error line from a `zin_shared_lands_of_the_sun` file.
@@ -292,4 +292,4 @@ The three owner questions are in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.
 
 1. *A tie between Gala, North Gala and the Gala Elves* (item 15). Proceeds on: no tie; S3 keeps them apart from Lorien's court.
 2. *Men's realms as guests at the Noon Council* (item 14). Proceeds on: Goodton and Guuden (and Goodin's tier B tree) may win a guest's word through `a_guest_at_noon`; they never vote or join the League.
-3. *The Sunhot elves and the Elven Refusal* (item 14; also the diplomacy spec's question). Proceeds on the diplomacy spec's proposal: they are bound, so only the Noon League is open to them.
+3. *The Sunhot elves and the Elven Refusal* (item 14; also the diplomacy spec's question). Proceeds on the diplomacy spec's proposal: they are bound, so only the Shadowless Noon is open to them.

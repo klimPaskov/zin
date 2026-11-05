@@ -10,7 +10,7 @@ updated: 2026-10-24
 
 ## The shape of the world
 
-Aoaz has known peace for more than seventeen centuries, and almost nobody alive remembers a war that threatened everyone at once. On the first day of play nobody is at war with anybody who matters. Borders are quiet, trade flows, temples are full, and the Golden King's worst crime is his taste in gold leaf. Some 300 crowns, dominions, clans and island lordships divide the continent (established working figure: about 280 polities; the map holds 305). The great powers are Aenor and its Concord in the Middle Lands, Lerendor in the North Lands, Coldor in the Cold Lands, Noris and Stabilo in the East Lands, Goldoroth and Dondor in the Dark Lands, Velkhar in the Ember Lands, and Zol's Mistake in the black north (established, working table).
+Aoaz has known peace for more than seventeen centuries, and almost nobody alive remembers a war that threatened everyone at once. On the first day of play nobody is at war with anybody who matters. Borders are quiet, trade flows, temples are full, and the Golden King's worst crime is his taste in gold leaf. Some 300 crowns, dominions, clans and island lordships divide the continent (established working figure: about 280 polities; the map holds 305). The great powers are Aenor and its Oath in the Middle Lands, Lerendor in the North Lands, Coldor in the Cold Lands, Noris and Stabilo in the East Lands, Goldoroth and Dondor in the Dark Lands, Velkhar in the Ember Lands, and Zol's Mistake in the black north (established, working table).
 
 Beneath the peace, five pressures are building at once. Each is hidden, dismissed or seen by only a few, and none of the powers can see them all:
 
@@ -22,9 +22,9 @@ Beneath the peace, five pressures are building at once. Each is hidden, dismisse
 
 ## The realms at the start
 
-### The Middle Lands: Aenor and the Concord
+### The Middle Lands: Aenor and the Oath
 
-**Aenor, the Middle Kingdom** (seat: Parim) rules the heart of the Middle Lands and leads the **Middle Kingdom Concord** of 26 chartered dominions (established working table). The [[Golden King]] has reigned since 4A 1729. He sells offices, rewards flatterers and spends the treasury on the Golden Court, yet the institutions of seventeen centuries keep the kingdom running (established).
+**Aenor, the Middle Kingdom** (seat: Parim) rules the heart of the Middle Lands and leads the **Oath of Parim** of 26 chartered dominions (established working table). The [[Golden King]] has reigned since 4A 1729. He sells offices, rewards flatterers and spends the treasury on the Golden Court, yet the institutions of seventeen centuries keep the kingdom running (established).
 
 - **The Golden Court** (proposed name for the King's party): office-buyers, courtiers and merchant houses who profit from the King's extravagance.
 - **[[The Lost Cause]]**, founded 4A 1741 (proposed date): the King's league against the dark. Its court branch is ceremonial; its frontier companies, rangers and scholars are real (established direction).
@@ -41,11 +41,11 @@ In the **Zilin Hills** stands the **Worshipdom**, a temple-state of the Delivere
 
 ### The North Lands
 
-**Lerendor**, the united crown of Lerendor and Lerendor's North, leads the **Leren Compact** with Eekedor (established working table). Its kings are proud, its fleets guard the strait, and its court has resented Aenor since the toll quarrel of 4A 1716 (proposed). Under the **Treaty of the Narrow Strait** (proposed name for the established "old alliance") the North Lands must defend Aenor in war. Lerendor's question is whether to honour the treaty, break it, or turn it into Leren supremacy over the strait. The smaller North Lands crowns, among them Tolvael, Molot, R'en and Mina, look to Lerendor or to Parim as it suits them.
+**Lerendor**, the united crown of Lerendor and Lerendor's North, leads the **Sounding Whale** with Eekedor (established working table). Its kings are proud, its fleets guard the strait, and its court has resented Aenor since the toll quarrel of 4A 1716 (proposed). Under the **Treaty of the Narrow Strait** (proposed name for the established "old alliance") the North Lands must defend Aenor in war. Lerendor's question is whether to honour the treaty, break it, or turn it into Leren supremacy over the strait. The smaller North Lands crowns, among them Tolvael, Molot, R'en and Mina, look to Lerendor or to Parim as it suits them.
 
 ### The Cold Lands
 
-**Coldor** rules the frozen interior and the western ports and leads the **Northern Accord** with Horidor; **Isengard** is its rival (established working table). The Cold Lands are the largest landmass of Aoaz and the least known. Their tribes, the **Yeti Lands**, the giants of **Titanos** and the free towns of the coast live by trade, herding and hunting. Somewhere in the far north-west, in ice older than Aenor, Einar still sleeps. He wakes about a year into play (established that he wakes in the Cold Lands; the timing is proposed). In **Mp'E**, the frozen north, Horos sits in the **Castle of Yeldenne** with Glo in his breast (established).
+**Coldor** rules the frozen interior and the western ports and leads the **Kept Fire** with Horidor; **Isengard** is its rival (established working table). The Cold Lands are the largest landmass of Aoaz and the least known. Their tribes, the **Yeti Lands**, the giants of **Titanos** and the free towns of the coast live by trade, herding and hunting. Somewhere in the far north-west, in ice older than Aenor, Einar still sleeps. He wakes about a year into play (established that he wakes in the Cold Lands; the timing is proposed). In **Mp'E**, the frozen north, Horos sits in the **Castle of Yeldenne** with Glo in his breast (established).
 
 ### The West Lands
 
@@ -57,7 +57,7 @@ Triton's Islands arc around the Pupor Ocean: Adel, Pollos, Raerby, Nondondor and
 
 ### The Dark Lands
 
-Between the North Lands and the Middle Lands lie the Dark Lands. **Goldoroth**, an orc kingdom, wants the whole region; **Dondor**, a human kingdom, leads the **Dark Sea Accord** against it (established working table). Bordon, Dreson, Dulundur, the **Troll Forest** and a dozen orc and goblin holds belong to nobody (established). Velkhar's agents court them all; most still answer only to themselves (established that they are not automatically his).
+Between the North Lands and the Middle Lands lie the Dark Lands. **Goldoroth**, an orc kingdom, wants the whole region; **Dondor**, a human kingdom, leads the **Hearth-Iron** against it (established working table). Bordon, Dreson, Dulundur, the **Troll Forest** and a dozen orc and goblin holds belong to nobody (established). Velkhar's agents court them all; most still answer only to themselves (established that they are not automatically his).
 
 ### The Ember Lands
 
@@ -69,7 +69,7 @@ The whole black north and every black island of the Kusmeel belong to **Zol**, t
 
 ### The East Lands and the South Lands
 
-The East Lands are the richest region of Aoaz and the most divided. **Noris**, with Gondolin in the **Noris Treaty**, and **Stabilo**, with Drak in the **Stabilo Pact**, compete for the caravan roads (established working table). Alerhia, Miaed, Erco and Plutondo are great kingdoms in their own right (map). The Hidden Council's eastern branch has courted these courts for four centuries (established direction). When Afrit flees Aenor, enough of them follow him to proclaim him **King of the East**, though many still resist (established). The **South Lands** desert stretches south off the map.
+The East Lands are the richest region of Aoaz and the most divided. **Noris**, with Gondolin in the **Eighth Well**, and **Stabilo**, with Drak in the **Bronze Ox**, compete for the caravan roads (established working table). Alerhia, Miaed, Erco and Plutondo are great kingdoms in their own right (map). The Hidden Council's eastern branch has courted these courts for four centuries (established direction). When Afrit flees Aenor, enough of them follow him to proclaim him **King of the East**, though many still resist (established). The **South Lands** desert stretches south off the map.
 
 ### The Lands of the Sun
 
@@ -87,7 +87,7 @@ Every one of these is a choice for some realm in play. None of them is canon.
 
 - **The Golden King's death.** Afrit's plot can be delayed, exposed or hastened. A Golden King who survives turns the succession war into a war against the Council.
 - **The succession.** After the King's death four camps contend: the **Golden Court**, the **Free Dominions**, **Afrit's supporters** and **Einar's popular host** (established camps; the victor is a possible ending, not settled history).
-- **The Lost Cause.** It can stay the King's ornament, become the shield of the Concord, or become Einar's army.
+- **The Lost Cause.** It can stay the King's ornament, become the shield of the Oath, or become Einar's army.
 - **The Treaty of the Narrow Strait.** Lerendor can honour it, abandon it, or use the war to make the North Lands supreme over the strait.
 - **The Western Crossing.** The West Lands can stay divided, cross the sea for revenge, or join the defence.
 - **The East.** Afrit's eastern clients can follow him or refuse him. Noris and Stabilo can fight each other, fight Aenor, or fight him.

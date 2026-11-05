@@ -9,6 +9,7 @@ import { Staged } from './lib/core.mjs';
 import { ZIN, GAME, stagingDir, provenanceFile } from './lib/paths.mjs';
 import { buildPeoples } from './modules/peoples.mjs';
 import { loadCountryTable, writeCountryTable, buildCountryPackage } from './modules/countries.mjs';
+import { assignMapColours } from './lib/map_colours.mjs';
 import { countryTable, loadRoster } from './lib/roster.mjs';
 import { checkTags } from './lib/tags.mjs';
 import { buildIdeologies } from './modules/ideologies.mjs';
@@ -90,6 +91,8 @@ const staged = new Staged();
 
 // The owner-editable country table drives peoples, ideologies and (via the politics step) ruling parties.
 const table = await loadCountryTable(countries, `${ZIN}/docs/design/countries.csv`);
+// The map colour of each realm: its banner, separated from its land neighbours and from every other realm (lib/map_colours.mjs).
+const mapColours = assignMapColours(countries, { zin: ZIN });
 const assignment = new Map([...table].map(([tag, t]) => [tag, t.people]));
 writeCountryTable(staged, countries, table);
 const lore = await stageLore(staged, ZIN);
@@ -190,7 +193,7 @@ const realmLife = await (await import('./modules/realm_life.mjs')).buildRealmLif
 for (const [t, ids] of realmLife.heirRecruits) recruits.set(t, [...(recruits.get(t) ?? []), ...ids]);
 const startVariety = await (await import('./modules/start_variety.mjs')).buildStartVariety(staged, { countries });
 void startVariety;
-const countryPackage = buildCountryPackage(staged, { countries, table, recruits, variants: forces.variants, factions: diplomacy.factions, starts: JSON.parse(staged.files.get('docs/design/technology/start_packages.json').toString('utf8')), zin: ZIN, cultures: cultures.model.world.cultures });
+const countryPackage = buildCountryPackage(staged, { countries, table, recruits, variants: forces.variants, factions: diplomacy.factions, starts: JSON.parse(staged.files.get('docs/design/technology/start_packages.json').toString('utf8')), cultures: cultures.model.world.cultures, mapColours });
 const flags = await stageRealmFlags(staged, countries);
 // The foundation's game rules and their wrapper triggers (05_defines_and_rules.md section 2): after the slices whose own rule files
 // (Lerendor, the West, Einar) the generated branch triggers read.

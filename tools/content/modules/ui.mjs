@@ -86,7 +86,7 @@ function chromeSprites(staged, chrome) {
   const out = [], written = new Set();
   for (const s of chrome.sprites) {
     if (!written.has(s.texture)) { staged.add(s.texture, dds(fromRaw(s.img.data, s.img.w, s.img.h))); written.add(s.texture); }
-    if (s.kind === 'frame') out.push(`\tcorneredTileSpriteType = {\n\t\tname = "${s.name}"\n\t\tsize = { x = ${s.size[0]} y = ${s.size[1]} }\n\t\ttexturefile = "${s.texture}"\n\t\tborderSize = { x = ${s.border} y = ${s.border} }\n\t\ttilingCenter = no\n\t}`);
+    if (s.kind === 'frame') out.push(`\tcorneredTileSpriteType = {\n\t\tname = "${s.name}"\n\t\tsize = { x = ${s.size[0]} y = ${s.size[1]} }\n\t\ttexturefile = "${s.texture}"\n\t\tborderSize = { x = ${s.border} y = ${s.border} }\n\t\ttilingCenter = no\n\t\teffectFile = "gfx/FX/buttonstate_nodowneffect.lua"\n\t}`);
     else out.push(sprite(s.name, s.texture, `${s.frames > 1 ? `\n\t\tnoOfFrames = ${s.frames}` : ''}${s.button ? '\n\t\teffectFile = "gfx/FX/buttonstate.lua"' : ''}`));
   }
   return out.join('\n');
@@ -166,11 +166,11 @@ export function aoazMeters(n = aoazNumbers()) {
     hidden_hand: { icon: 'm_hidden_hand', label: 'The Hidden Hand', when: 'has_country_flag = zin_aenor_hidden_hand_seen',
       value: coloured(v('ROOT', 'zin_council_influence'), [[ge('zin_council_influence', n.dominant), 'R'], [null, 'O']]),
       tip: `The offices held by one will behind the temples: §Y${v('ROOT', 'zin_council_influence')}§! of 100.\nFrom ${n.dominant} that will holds the offices.` },
-    concord: { icon: 'm_concord', label: 'The Concord', needs: { effects: ['zin_aenor_ui_refresh'] },
+    concord: { icon: 'm_concord', label: 'The Oath', needs: { effects: ['zin_aenor_ui_refresh'] },
       value: [[ge('zin_aenor_concord_avg', L.steadfast), '§YSteadfast§!'], [ge('zin_aenor_concord_avg', L.loyal), '§YLoyal§!'], [ge('zin_aenor_concord_avg', L.restless), '§ORestless§!'], [null, '§RDefiant§!']],
       tip: `The mean loyalty of the dominions: §Y${v('ROOT', 'zin_aenor_concord_avg')}§!.\nSteadfast from ${L.steadfast}, loyal from ${L.loyal}, restless from ${L.restless}, defiant below.` },
     ruling_camp: { icon: 'm_ruling_camp', label: 'The Seals', needs: { triggers: ['zin_aenor_ruled_by_court', 'zin_aenor_ruled_by_faithful', 'zin_aenor_ruled_by_dominions', 'zin_aenor_ruled_by_host'] },
-      value: [['zin_aenor_ruled_by_court = yes', '§YThe Regency§!'], ['zin_aenor_ruled_by_faithful = yes', '§YThe Temples§!'], ['zin_aenor_ruled_by_dominions = yes', '§YThe Concord§!'], ['zin_aenor_ruled_by_host = yes', '§YThe Host§!'], [null, '§OContested§!']],
+      value: [['zin_aenor_ruled_by_court = yes', '§YThe Regency§!'], ['zin_aenor_ruled_by_faithful = yes', '§YThe Temples§!'], ['zin_aenor_ruled_by_dominions = yes', '§YThe Oath§!'], ['zin_aenor_ruled_by_host = yes', '§YThe Host§!'], [null, '§OContested§!']],
       tip: 'The camp that holds the seals of the realm since the Golden King died. A camp that reaches 30 rises in arms if it does not hold them.' },
     veil: { icon: 'm_veil', label: 'The Veil', hub: true, when: nogflag('zin_afrit_revealed'),
       value: coloured(v('global', 'zin_afrit_veil'), [['check_variable = { global.zin_afrit_veil < 30 }', 'O'], [null, 'Y']]),
@@ -233,17 +233,17 @@ export function aoazMeters(n = aoazNumbers()) {
       value: [['zin_dark_tension_band_quiet = yes', '§YQuiet§!'], ['zin_dark_tension_band_uneasy = yes', '§YUneasy§!'], ['zin_dark_tension_band_bloody = yes', '§OBloody§!'], [null, '§RBrink§!']],
       tip: `The tension on the border of the Dark Lands: §Y${v('global', 'zin_dark_border_tension')}§! of 100.\nQuiet, uneasy, bloody, then the brink of war.` },
     resolve: { icon: 'm_resolve', label: 'Resolve', value: coloured(v('global', 'zin_dark_accord_resolve'), [[null, 'Y']]),
-      tip: `The resolve of the Dark Sea Accord: §Y${v('global', 'zin_dark_accord_resolve')}§! of 100.` },
+      tip: `The resolve of the Hearth-Iron: §Y${v('global', 'zin_dark_accord_resolve')}§! of 100.` },
     members: { icon: 'm_members', label: 'Members', value: [[null, `§Y${v('ROOT', 'zin_aoaz_members')}§!`]],
-      tip: `Realms of the Dark Sea Accord: §Y${v('ROOT', 'zin_aoaz_members')}§!.` },
+      tip: `Realms of the Hearth-Iron: §Y${v('ROOT', 'zin_aoaz_members')}§!.` },
     sway: { icon: 'm_sway', label: 'Sway', needs: { triggers: ['zin_dark_is_tributary'] },
       value: [['zin_dark_is_tributary = yes', '§RYoked§!'], [ge('zin_goldoroth_sway', n.pressed), '§OPressed§!'], [ge('zin_goldoroth_sway', n.courted), '§YCourted§!'], [null, '§YFree§!']],
       tip: `How hard the Horde of Goldoroth leans on this hold. Free below ${n.courted}, courted below ${n.pressed}, then pressed; a tributary is under the yoke.` },
     loyalty: { icon: 'm_loyalty', label: 'Loyalty', needs: { triggers: ['zin_aenor_dominion_steadfast', 'zin_aenor_dominion_loyal', 'zin_aenor_dominion_restless'] },
       value: [['zin_aenor_dominion_steadfast = yes', '§YSteadfast§!'], ['zin_aenor_dominion_loyal = yes', '§YLoyal§!'], ['zin_aenor_dominion_restless = yes', '§ORestless§!'], [null, '§RDefiant§!']],
-      tip: `This dominion's loyalty to the Concord: §Y${v('ROOT', 'zin_concord_loyalty')}§! of 100.\nSteadfast from ${L.steadfast}, loyal from ${L.loyal}, restless from ${L.restless}, defiant below.` },
+      tip: `This dominion's loyalty to the Oath: §Y${v('ROOT', 'zin_concord_loyalty')}§! of 100.\nSteadfast from ${L.steadfast}, loyal from ${L.loyal}, restless from ${L.restless}, defiant below.` },
     charter: { icon: 'm_charter', label: 'The Charter', needs: { texts: ['zin_court_charter_word'] }, value: [[null, '§Y[ROOT.zin_court_charter_word]§!']],
-      tip: 'The charter under which this dominion keeps the Concord: [ROOT.zin_court_charter_word].' },
+      tip: 'The charter under which this dominion keeps the Oath: [ROOT.zin_court_charter_word].' },
     leaning: { icon: 'm_leaning', label: 'Leaning',
       value: [[ge('zin_leren_lean', 15), '§YSonargur§!'], ['check_variable = { zin_leren_lean > -15 }', '§YNeither§!'], [null, '§YParim§!']],
       tip: `Whether this crown leans to Sonargur or to Parim: §Y${v('ROOT', 'zin_leren_lean')}§!, from -100 (Parim) to 100 (Sonargur).` },
@@ -259,7 +259,7 @@ export const AOAZ_PANELS = {
   mistake: { flag: 'zin_ui_mistake_open', refresh: 'zin_zol_ui_refresh', label: 'The Presence' },
   strait: { flag: 'zin_ui_strait_open', refresh: 'zin_leren_ui_refresh', label: 'The Narrow Strait' },
   horde: { flag: 'zin_ui_horde_open', refresh: 'zin_dark_refresh_panel_rows', label: 'The Horde' },
-  accord: { flag: 'zin_ui_accord_open', refresh: 'zin_dark_refresh_panel_rows', label: 'The Dark Sea Accord' },
+  accord: { flag: 'zin_ui_accord_open', refresh: 'zin_dark_refresh_panel_rows', label: 'The Hearth-Iron' },
 };
 
 /** The rows, first match wins: id, trigger, three meter slots (each a list of meter ids whose own `when` picks one), panel. */
@@ -373,7 +373,7 @@ export async function buildAoazBar(staged, { provenance, rawPath = rawFile, log 
   gfx.push(sprite('GFX_zin_aoaz_button', tex('aoaz/button.dds', btn.img), '\n\t\tnoOfFrames = 3\n\t\teffectFile = "gfx/FX/buttonstate.lua"'));
   const sec = cell('section'), frameBorder = 8;
   const frame = await runFit('nine_slice', [sec], { width: 160, height: AOAZ_LAYOUT.h, borderSize: [frameBorder, frameBorder] }, { cellBorder: Math.round(sec.h * banner.cellBorder) });
-  gfx.push(`\tcorneredTileSpriteType = {\n\t\tname = "GFX_zin_bar_frame"\n\t\tsize = { x = 160 y = ${AOAZ_LAYOUT.h} }\n\t\ttexturefile = "${tex('aoaz/bar_frame.dds', frame.img)}"\n\t\tborderSize = { x = ${frameBorder} y = ${frameBorder} }\n\t\ttilingCenter = no\n\t}`);
+  gfx.push(`\tcorneredTileSpriteType = {\n\t\tname = "GFX_zin_bar_frame"\n\t\tsize = { x = 160 y = ${AOAZ_LAYOUT.h} }\n\t\ttexturefile = "${tex('aoaz/bar_frame.dds', frame.img)}"\n\t\tborderSize = { x = ${frameBorder} y = ${frameBorder} }\n\t\ttilingCenter = no\n\t\teffectFile = "gfx/FX/buttonstate_nodowneffect.lua"\n\t}`);
   staged.text('interface/zin_aoaz_bar.gfx', `# Generated by the ZIN content builder (tools/content/modules/ui.mjs, the Aoaz bar). Do not edit by hand.\nspriteTypes = {\n${gfx.join('\n')}\n}\n`);
   // The footholds map mode's own buttons (spec 01 section 11), 20 x 18 like the engine's small map-mode buttons.
   const mm = [];

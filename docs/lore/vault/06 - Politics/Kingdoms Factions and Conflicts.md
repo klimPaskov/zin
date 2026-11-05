@@ -41,6 +41,6 @@ Not all Dark Lands monsters serve Velkhar. The Dark Lands have independent men, 
 
 ## Named political agreements (working)
 
-**Middle Kingdom Concord**, **Southern Dominion**, **Leren Compact**, **Northern Accord**, **Noris Treaty**, **Stabilo Pact**, and **Dark Sea Accord** appear in the working map arrangements. Their constitutions and origins are not detailed.
+**Oath of Parim**, **Southern Dominion**, **Sounding Whale**, **Kept Fire**, **Eighth Well**, **Bronze Ox**, and **Hearth-Iron** appear in the working map arrangements. Their constitutions and origins are not detailed. The first six were called the Middle Kingdom Concord, Leren Compact, Northern Accord, Noris Treaty, Stabilo Pact and Dark Sea Accord in the original compendium; they were renamed after the owner's review of 5 November 2026 ([[Names and Retcons]]).
 
 [[Possible Endings]] · [[Great Powers and Relations]] · [[Ages of Aoaz]]

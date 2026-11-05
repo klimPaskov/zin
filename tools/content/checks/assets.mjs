@@ -23,6 +23,7 @@ import { loadProvenance, loadModuleManifests, compileRules, classify, createSour
 import { validateManifest } from '../lib/asset_schema.mjs';
 import { countryTable, supersededWorldFile } from '../lib/roster.mjs';
 import { loadPortraitPools } from '../modules/portraits.mjs';
+import { portraitDrawingFindingsFromDisk } from './portrait_drawings.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const DATA_DIR = path.join(here, '../data');
@@ -481,6 +482,10 @@ function uniqueness(ctx, A, F) {
   // A reuse past a cap that needs new art is an error that the baseline may accept only with a reason naming
   // docs/plans/zin-art/pending_from_integration.md (integration round 3).
   const stubWords = (ctx.uniq.stub_files ?? []).map(w => w.toLowerCase()), isStub = file => stubWords.some(w => file.toLowerCase().includes(w)), sev = file => (isStub(file) ? 'warning' : 'error');
+  // Owner drawings and non-human anatomy in the portrait pools (checks/portrait_drawings.mjs): the reach of each drawing is an error the
+  // baseline accepts only with the regeneration plan as its reason; the anatomy clause is a warning.
+  // The pool plan belongs to the ZIN tree; a fixture tree (tests, other roots) has no portrait plan of its own, so the check runs only on ZIN.
+  if (path.resolve(ctx.root) === path.resolve(ZIN)) for (const f of portraitDrawingFindingsFromDisk(loadPortraitPools())) F.add(f.code, f.severity, f.path, f.message, f.subject);
   // Focus icons: per tree, per game, and never on a focus and its direct prerequisite.
   const fg = groups.focus_icon ?? {};
   const perGame = new Map(), byId = new Map(g.focuses.map(f => [`${f.tree}/${f.id}`, f]));

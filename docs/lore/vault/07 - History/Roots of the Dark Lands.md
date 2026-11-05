@@ -56,7 +56,7 @@ The roots of these realms are the stories of peoples who were used by masters, l
 
 ## Belonton: the rowers
 
-**Proposed.** The sea orcs were rowers chained to the benches of the galleys of Velkhar's eastern and southern clients. Stranded after Dardan, they broke their shackles and took the isles and the coast with the masters' ships. They kept the Salt Tithe, the Sea-Chief chosen by voyages won and the oath never to row for a master again. The Dark Sea Accord holds because both its peoples were left behind by masters.
+**Proposed.** The sea orcs were rowers chained to the benches of the galleys of Velkhar's eastern and southern clients. Stranded after Dardan, they broke their shackles and took the isles and the coast with the masters' ships. They kept the Salt Tithe, the Sea-Chief chosen by voyages won and the oath never to row for a master again. The Hearth-Iron holds because both its peoples were left behind by masters.
 
 **Sign (proposed): the Broken Shackle**, salt-white on sea-green.
 

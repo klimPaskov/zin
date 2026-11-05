@@ -22,11 +22,11 @@ The tree is also the **module library** for the nine tier B eastern trees ([../r
 
 ## Lore basis
 
-**Established** (vault): the East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; the South Lands are the great desert of the East Lands and run off the southern map; Noris (with Gondolin, the Noris Treaty) and Stabilo (with Drak, the Stabilo Pact) are rivals (working table); the Hidden Council builds ties in East Lands and South Lands courts as a reserve seat of power; in the final war an eastern coalition invades the Magical Lands and threatens the Middle Kingdom, its commanders seeking wealth, territory, revenge or deliverance from their own rulers' crises, some secretly tied to the Deliverer's networks; Afrit takes command of an eastern host and is proclaimed King of the East, though states of the East still resist him; abandoned eastern troops join Einar's temporary coalition; claims and grievances remain after the war. In the First Age, allied men from eastern and southern lands served in Velkhar's army (*Peoples of Aoaz*); this does not mean every eastern people served him.
+**Established** (vault): the East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; the South Lands are the great desert of the East Lands and run off the southern map; Noris (with Gondolin, the Eighth Well) and Stabilo (with Drak, the Bronze Ox) are rivals (working table); the Hidden Council builds ties in East Lands and South Lands courts as a reserve seat of power; in the final war an eastern coalition invades the Magical Lands and threatens the Middle Kingdom, its commanders seeking wealth, territory, revenge or deliverance from their own rulers' crises, some secretly tied to the Deliverer's networks; Afrit takes command of an eastern host and is proclaimed King of the East, though states of the East still resist him; abandoned eastern troops join Einar's temporary coalition; claims and grievances remain after the war. In the First Age, allied men from eastern and southern lands served in Velkhar's army (*Peoples of Aoaz*); this does not mean every eastern people served him.
 
 **Proposed in the vault:** the caravan roads (4A 600 to 780) and the rivalry they began; the eastern branch's courtship from about 4A 1300; the Houses of the First Light as the public face of the Deliverer's network.
 
-**Proposed in the mechanic spec and used here:** the five roads, charters, influence, lean, rivalry, kneel bias, coalition weight, the Free Crowns, wells and dry land.
+**Proposed in the mechanic spec and used here:** the five roads, charters, influence, lean, rivalry, kneel bias, coalition weight, the Upturned Diadem, wells and dry land.
 
 **Proposed here:** every focus, spirit, event and number; the route flag `zin_east_route_resist`; the audit flag `zin_east_court_audit`.
 
@@ -73,7 +73,7 @@ Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for
 | E6 | Coasts (a: the Northern Sea, b: the Rift Shore) | 21, 23 | 1–4 | 7 | coast | navy, coastal forts, Zol's rumours, the rift trade |
 | E7 | The Old Customs | 25–29 | 1–3 | 7 | start; heads by ideology | drift through `zin_politics_add_drift`, government spirits |
 | E8 | Under a Protector | 0–2 | 6–8 | 4 | subject | autonomy, overlord's road |
-| E9 | The Question of the East | 9–18 | 6–9 | 11 | `zin_east_question_open` | `zin_east_pledged`, `zin_east_route_resist`, Free Crowns |
+| E9 | The Question of the East | 9–18 | 6–9 | 11 | `zin_east_question_open` | `zin_east_pledged`, `zin_east_route_resist`, Upturned Diadem |
 | E10 | Beyond the Rift | 23–25 | 6–8 | 5 | `zin_east_coalition_member` | coalition war, `zin_east_claim_rift`, `zin_east_companies_with_einar` |
 
 ### Notation used in the tables
@@ -120,7 +120,7 @@ Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for
 
 ### E3. Between Furvior and Postondoroth
 
-**Purpose:** a small court between the two great caravan powers. It may lean to Furvior, lean to Postondoroth, or serve no road. Leaning courts may ask to join the Noris Treaty or the Stabilo Pact; Postondoroth's bankers lend to friends. **Opens:** at start. **Mutual exclusions:** `lean_to_furvior` / `servant_of_no_road` / `lean_to_postondoroth`. **Mechanic:** `zin_east_add_lean`, `zin_stabilo_add_debt`, events `zin_shared_east_lands.1` and `.2` to the great powers. The mechanic's own invitations (`zin_east_invite_to_league`, `zin_east.70`) work alongside; asking is the small court's side of the same courtship (proposed; owner question in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md), "regions: east, south isles, sun" 2).
+**Purpose:** a small court between the two great caravan powers. It may lean to Furvior, lean to Postondoroth, or serve no road. Leaning courts may ask to join the Eighth Well or the Bronze Ox; Postondoroth's bankers lend to friends. **Opens:** at start. **Mutual exclusions:** `lean_to_furvior` / `servant_of_no_road` / `lean_to_postondoroth`. **Mechanic:** `zin_east_add_lean`, `zin_stabilo_add_debt`, events `zin_shared_east_lands.1` and `.2` to the great powers. The mechanic's own invitations (`zin_east_invite_to_league`, `zin_east.70`) work alongside; asking is the small court's side of the same courtship (proposed; owner question in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md), "regions: east, south isles, sun" 2).
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
@@ -207,7 +207,7 @@ Text before `zin_afrit_revealed` speaks only of temples, Houses of the First Lig
 
 ### E9. The Question of the East
 
-**Purpose:** what a small court answers when the Deliverer's friends ask more than prayers. It may pledge itself to them (and so become a candidate to kneel when the King of the East comes), refuse any god-king and stand with the Free Crowns, or wait upon events. **Opens:** `question_of_the_east` is available only with `check zin_east_question_open` (`zin_afrit_king_of_east`, or `zin_eastern_invasion`, or `zin_golden_king_dead` after 1 Thaw 4A 1753). **Mutual exclusions:** the three route focuses. **Mechanic:** `zin_east_pledged` (kneel bias +100; the Afrit spec treats a pledged court with footholds 3 or more as an eastern candidate, proposed dependency named in the eastern kings spec); `zin_east_route_resist` (kneel bias −100, coalition weight −50, proposed dependency on the eastern kings mechanic); `zin_east_free_crown`, `zin_east_grant_free_cb`. Tier C courts may pledge (proposed; owner question in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md), "regions: east, south isles, sun" 2).
+**Purpose:** what a small court answers when the Deliverer's friends ask more than prayers. It may pledge itself to them (and so become a candidate to kneel when the King of the East comes), refuse any god-king and stand with the Upturned Diadem, or wait upon events. **Opens:** `question_of_the_east` is available only with `check zin_east_question_open` (`zin_afrit_king_of_east`, or `zin_eastern_invasion`, or `zin_golden_king_dead` after 1 Thaw 4A 1753). **Mutual exclusions:** the three route focuses. **Mechanic:** `zin_east_pledged` (kneel bias +100; the Afrit spec treats a pledged court with footholds 3 or more as an eastern candidate, proposed dependency named in the eastern kings spec); `zin_east_route_resist` (kneel bias −100, coalition weight −50, proposed dependency on the eastern kings mechanic); `zin_east_free_crown`, `zin_east_grant_free_cb`. Tier C courts may pledge (proposed; owner question in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md), "regions: east, south isles, sun" 2).
 
 **Kneeling** is not a focus. The Afrit spec's `zin_afrit.51` asks each eastern candidate; a court that kneels gets `zin_afrit_eastern_client` and, under decision S1, becomes the Worshipdom's subject with `zin_autonomy_eastern_client`. This tree only shifts the odds (`zin_east_pledged`, `zin_east_route_resist`); which courts kneel is decided in each game.
 
@@ -222,7 +222,7 @@ Text is two-faced through scripted localisation. `faith_in_the_deliverers_friend
 | `gifts_for_the_king` | Gifts for the King in the East | faith_in_the_deliverers_friends | – | 9,8 | 35 | Avail: global_flag zin_afrit_king_of_east; client. add_spirit eastern_oath; political_power 25 | 100 when available | `tribute_chest` |
 | `levies_for_the_host` | Levies for the Host | faith_in_the_deliverers_friends | – | 11,8 | 70 | Avail: global_flag zin_afrit_returned; client. manpower −2000; army_experience 15 | 80 when available | `levy_muster` |
 | `when_the_king_falls` | When the King Falls | gifts_for_the_king / levies_for_the_host | – | 10,9 | 35 | Avail: global_flag zin_afrit_dead. remove_spirit eastern_oath; stability 0.05; political_power 50 | 500 when available | `crown_broken` |
-| `stand_with_the_free_crowns` | Stand With the Free Crowns | our_court_kneels_to_no_god | – | 13,8 | 70 | Avail: check zin_east_free_crown. call zin_east_grant_free_cb; add_spirit free_crown_court | 100 when available | `banner_league` |
+| `stand_with_the_free_crowns` | Stand With the Upturned Diadem | our_court_kneels_to_no_god | – | 13,8 | 70 | Avail: check zin_east_free_crown. call zin_east_grant_free_cb; add_spirit free_crown_court | 100 when available | `banner_league` |
 | `close_the_gates_to_the_host` | Close the Gates to the Host | our_court_kneels_to_no_god | – | 15,8 | 70 | Avail: global_flag zin_afrit_king_of_east. building bunker 2 @capital; war_support 0.05 | 60 when available | `fort_wall` |
 | `the_crowns_vindicated` | The Crowns Vindicated | stand_with_the_free_crowns / close_the_gates_to_the_host | – | 14,9 | 35 | Avail: global_flag zin_afrit_dead. remove_spirit free_crown_court; political_power 75; stability 0.05 | 500 when available | `olive_branch` |
 | `keep_our_own_counsel` | Keep Our Own Counsel | wait_upon_events | – | 18,8 | 70 | Avail: global_flag zin_afrit_king_of_east. add_spirit own_counsel | 60 when available | `eye_watchful` |
@@ -406,7 +406,7 @@ Effects: `add_building_construction`, `add_autonomy_ratio`, `add_opinion_modifie
 
 Resolved here on labelled proposals; the two owner questions are in [../../OPEN_QUESTIONS.md](../../OPEN_QUESTIONS.md).
 
-1. *Small courts asking to join the Noris Treaty or the Stabilo Pact.* Owner question ("regions: east, south isles, sun" 2). Proceeds on the proposal: they may ask (E3); the great power decides.
+1. *Small courts asking to join the Eighth Well or the Bronze Ox.* Owner question ("regions: east, south isles, sun" 2). Proceeds on the proposal: they may ask (E3); the great power decides.
 2. *Tier C courts pledging to the Deliverer's friends.* Owner question (same item). Proceeds on the proposal: they may pledge (E9), which makes them candidates only at footholds 3 or more.
 3. *An autonomy effect in the compiler.* Resolved: E8 calls two tree-declared scripted effects that wrap `add_autonomy_ratio`; the tree has no `raw` block and needs no compiler change.
 4. *The lore spec's "Black Ships" event for the north coast.* Resolved: this tree's event `.3` is the north-coast courts' tale; `zin_lore.180` keeps its own list (proposed).

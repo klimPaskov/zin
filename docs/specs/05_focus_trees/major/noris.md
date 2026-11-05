@@ -4,7 +4,7 @@
 
 ## Purpose
 
-The major focus tree for **Noris**, the desert crown of the East Lands (tree id `noris`, focus ids `zin_noris_<key>`, data file `docs/design/focus/noris.json`). It plays the eastern kings mechanic ([../../04_mechanics/eastern_kings.md](../../04_mechanics/eastern_kings.md)) from Furvior: the camel-rider clans under one throne, the Salt Road and the race for the caravan charters, the wells of the South Lands, the Noris Treaty's courtship of the eastern crowns, the riders of the sand, the temples' generous friends, and the one great question of the end of the age: **ride for the King of the East, shield the East against him, or make the East one realm under Furvior**.
+The major focus tree for **Noris**, the desert crown of the East Lands (tree id `noris`, focus ids `zin_noris_<key>`, data file `docs/design/focus/noris.json`). It plays the eastern kings mechanic ([../../04_mechanics/eastern_kings.md](../../04_mechanics/eastern_kings.md)) from Furvior: the camel-rider clans under one throne, the Salt Road and the race for the caravan charters, the wells of the South Lands, the Eighth Well's courtship of the eastern crowns, the riders of the sand, the temples' generous friends, and the one great question of the end of the age: **ride for the King of the East, shield the East against him, or make the East one realm under Furvior**.
 
 Noris is a **rider kingdom**: clans, wells, horses and camels, long roads and hard marches. Its rival Stabilo ([stabilo.md](stabilo.md)) is a **merchant principality** of houses, banks and hired companies. The two trees share the road mechanic but never the same answers.
 
@@ -12,7 +12,7 @@ The tree has 112 focuses in ten branches, 30 columns wide (x 0 to 29).
 
 ## Lore basis
 
-**Established** (vault): Noris is an eastern great power whose realm includes the Noris desert (working table); its seat is Furvior (working table); it leads the Noris Treaty with Gondolin and its rival is Stabilo (working table); Noris camel warriors are a tradition of men; the East Lands lie across the rift sea from the Magical Lands; the South Lands are the great desert of the East Lands and run off the southern map; the Hidden Council builds ties in eastern courts as a reserve seat; an eastern coalition invades the Magical Lands in the final war; Afrit takes command of an eastern host and is proclaimed King of the East, while states of the East still resist him; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
+**Established** (vault): Noris is an eastern great power whose realm includes the Noris desert (working table); its seat is Furvior (working table); it leads the Eighth Well with Gondolin and its rival is Stabilo (working table); Noris camel warriors are a tradition of men; the East Lands lie across the rift sea from the Magical Lands; the South Lands are the great desert of the East Lands and run off the southern map; the Hidden Council builds ties in eastern courts as a reserve seat; an eastern coalition invades the Magical Lands in the final war; Afrit takes command of an eastern host and is proclaimed King of the East, while states of the East still resist him; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
 
 **Proposed** (vault proposals this tree builds on): the caravan roads opening in 4A 600 to 780 and the rivalry with Stabilo they began; the eastern branch's courtship from about 4A 1300; the start on 1 Thaw 4A 1748; the play choices "Noris and Stabilo can fight each other, fight Aenor, or fight him"; the outcome "the East unites under one king who is not Afrit".
 
@@ -42,11 +42,11 @@ Noris is one crown over many tents. `zin_noris_clan_accord` (Noris, 0–100, sta
 | 1 | The Desert Throne | 0–5 | 0–6 | 15 | start | Clan accord; Throne or Moot; the junction |
 | 2 | The Salt Road | 6–10 | 0–6 | 14 | start | Road influence, charters, caravan wealth |
 | 3 | Wells of the South Lands | 11–14 | 0–5 | 10 | start | Wells, dry land, South Lands courts, the deep sand |
-| 4 | The Noris Treaty | 15–20 | 0–6 | 14 | start | Lean, invitations, protection, the great kingdoms |
+| 4 | The Eighth Well | 15–20 | 0–6 | 14 | start | Lean, invitations, protection, the great kingdoms |
 | 5 | Riders of the Sand | 21–25 | 0–6 | 14 | start; last two need story flags | Army, camel corps, the march with Stabilo |
 | 6 | Temples and Gold | 26–29 | 0–4 | 8 | start | Footholds (`zin_afrit_add_footholds`), temple loans |
 | 7 | The Deliverer's Sword | 1–5 | 8–13 | 10 | The Question of the East | Kneeling, the eastern host, spoils |
-| 8 | The Shield of the East | 7–12 | 8–12 | 10 | The Question of the East | Refusal, the Free Crowns, aid to the elves |
+| 8 | The Shield of the East | 7–12 | 8–12 | 10 | The Question of the East | Refusal, the Upturned Diadem, aid to the elves |
 | 9 | High King of the Sands | 16–20 | 8–12 | 9 | The Question of the East | Unification (`zin_east_united`) |
 | 10 | Wars of the Roads | 22–28 | 7–10 | 7 | Riders of the Sand + story flags | The Caravan War; the rift coalition |
 
@@ -125,13 +125,13 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 | `salt_pans` | The Salt Pans | desert_wardens / into_the_deep_sand | – | 13,4 | 70 | building industrial_complex 1 @south_lands | 10 |
 | `garden_in_the_sands` | A Garden in the Sands | water_rights_of_the_south / salt_pans | – | 12,5 | 70 | add_spirit garden_in_the_sands_spirit; call zin_east_wells_random; call zin_east_wells_random | 10 |
 
-### Branch 4: The Noris Treaty
+### Branch 4: The Eighth Well
 
 **Purpose:** diplomacy among the eastern crowns. The Treaty with Gondolin is old and warm; the branch opens envoys and gifts (the mechanic's Courts of the East decisions), courts Alerhia and Miaed, writes to Erco and Plutondo in Stabilo's backyard, and then asks how Furvior leads: **First Among the Eastern Crowns** (friendship, lean, stability) or **One Banner Over the Sands** (protection offers that turn friends into subjects). **Opens:** at start. **Mutual exclusions:** First Among the Eastern Crowns / One Banner Over the Sands. **Mechanic:** `zin_east_lean`, `zin_east_courts_noris`, `zin_noris_envoys`, `zin_noris_open_treaty`, `zin_noris_banner`, `zin_east_dominance`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `noris_treaty` | The Noris Treaty | – | – | 17,0 | 70 | flag zin_east_courts_noris (decision category); Lean +10 on Gondolin; political_power 25 | 40 |
+| `noris_treaty` | The Eighth Well | – | – | 17,0 | 70 | flag zin_east_courts_noris (decision category); Lean +10 on Gondolin; political_power 25 | 40 |
 | `friendship_with_gondolin` | Friendship with Gondolin | noris_treaty | – | 16,1 | 70 | event_for Gondolin zin_noris.8 | 20 |
 | `envoys_to_the_eastern_courts` | Envoys to the Eastern Courts | noris_treaty | – | 18,1 | 35 | flag zin_noris_envoys (Court Gifts); political_power 25 | 20 |
 | `treaty_council_at_furvior` | The Treaty Council at Furvior | friendship_with_gondolin | – | 15,2 | 70 | add_spirit treaty_council | 12 |
@@ -190,7 +190,7 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 ### Branch 7: The Deliverer's Sword
 
-**Purpose:** Noris rides for the King of the East. Before the proclamation, the route pledges Furvior to the generous friends (`zin_east_pledged`, footholds +1). After it, Noris kneels, sends riders to the eastern host, takes spoils across the rift and tribute from the Free Crowns, and marches west with the King. When the King falls, Noris must live with the debt. **Opens:** from The Question of the East, with footholds 3 or more. **Mutual exclusions:** the route focus excludes the Shield of the East and High King of the Sands. **Mechanic:** `zin_east_pledged`, `zin_afrit.51` and `zin_east_prepare_kneel`, `zin_east.52`, `zin_east_claim_rift`.
+**Purpose:** Noris rides for the King of the East. Before the proclamation, the route pledges Furvior to the generous friends (`zin_east_pledged`, footholds +1). After it, Noris kneels, sends riders to the eastern host, takes spoils across the rift and tribute from the Upturned Diadem, and marches west with the King. When the King falls, Noris must live with the debt. **Opens:** from The Question of the East, with footholds 3 or more. **Mutual exclusions:** the route focus excludes the Shield of the East and High King of the Sands. **Mechanic:** `zin_east_pledged`, `zin_afrit.51` and `zin_east_prepare_kneel`, `zin_east.52`, `zin_east_claim_rift`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -200,14 +200,14 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 | `kneel_to_the_king` | Kneel to the King of the East | captains_of_the_temple / envoys_to_zilin | – | 3,10 | 35 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; not refuser; if not client: call zin_noris_tree_kneel_offer (fires the Afrit spec's offer `zin_afrit.51`; its kneel option calls `zin_east_prepare_kneel` and makes Noris a subject with `zin_autonomy_eastern_client`); add_spirit sword_of_the_east | 500 when available |
 | `riders_for_the_host` | Riders for the Eastern Host | kneel_to_the_king | – | 1,11 | 70 | Avail: client; flag zin_noris_riders_for_host (counts as levies in `zin_east.52`); army_experience 20 | 60 |
 | `promised_spoils` | Promised Spoils Beyond the Rift | kneel_to_the_king | – | 3,11 | 70 | Avail: client; `zin_eastern_invasion`; call zin_east_claim_rift; war_support 0.05 | 40 |
-| `tribute_of_the_free_crowns` | Tribute of the Free Crowns | kneel_to_the_king | – | 5,11 | 70 | Avail: client; at war with a country with `zin_east_free_crown`; call zin_noris_claim_free_crown | 60 when available |
+| `tribute_of_the_free_crowns` | Tribute of the Upturned Diadem | kneel_to_the_king | – | 5,11 | 70 | Avail: client; at war with a country with `zin_east_free_crown`; call zin_noris_claim_free_crown | 60 when available |
 | `march_west_with_the_king` | March West with the King | riders_for_the_host / promised_spoils | – | 2,12 | 70 | Avail: `zin_afrit_returned`; add_spirit marching_west | 200 when available |
 | `satrap_of_the_sands` | Satrap of the Sands | promised_spoils / tribute_of_the_free_crowns | – | 4,12 | 70 | Avail: `zin_afrit_claims_aoaz`; political_power 100; stability 0.05 | 100 when available |
 | `when_the_king_falls` | When the King Falls | march_west_with_the_king / satrap_of_the_sands | – | 3,13 | 35 | Avail: `zin_afrit_dead`; remove_spirit sword_of_the_east; remove_spirit marching_west; political_power 50; accord +10; tooltip "Furvior must answer for its oaths." | 500 when available |
 
 ### Branch 8: The Shield of the East
 
-**Purpose:** Noris refuses the King of the East and leads the eastern crowns against him. Before the proclamation it closes its ears to the generous friends and guards the rift ports. After it, Noris becomes First of the Free Crowns, aids the elven realms across the rift, breaks the coalition with gold and threats, fights the King of the East, and lets free riders serve the stranger's coalition. **Opens:** from The Question of the East. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_noris_route_shield` (bias −100, coalition weight −100), `zin_east_free_crowns_leader`, `zin_east_grant_free_cb`, `zin_east_offer_coalition_peace`, `zin_east_companies_with_einar`.
+**Purpose:** Noris refuses the King of the East and leads the eastern crowns against him. Before the proclamation it closes its ears to the generous friends and guards the rift ports. After it, Noris becomes First of the Upturned Diadem, aids the elven realms across the rift, breaks the coalition with gold and threats, fights the King of the East, and lets free riders serve the stranger's coalition. **Opens:** from The Question of the East. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_noris_route_shield` (bias −100, coalition weight −100), `zin_east_free_crowns_leader`, `zin_east_grant_free_cb`, `zin_east_offer_coalition_peace`, `zin_east_companies_with_einar`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -215,7 +215,7 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 | `close_the_temple_houses` | Close the Temple Houses | shield_of_the_east | – | 8,9 | 35 | Avail: `zin_afrit_revealed` or has `zin_afrit_suspicious`; call zin_afrit_purge_houses | 100 when available |
 | `letters_to_the_eastern_kings` | Letters to the Eastern Kings | shield_of_the_east | – | 10,9 | 35 | call zin_noris_treaty_lean(10); political_power 25 | 50 |
 | `guard_the_rift_ports` | Guard the Rift Ports | shield_of_the_east | – | 12,9 | 70 | building bunker 1 @road_rift; building bunker 1 @road_rift | 30 |
-| `first_of_the_free_crowns` | First of the Free Crowns | letters_to_the_eastern_kings | – | 9,10 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_noris_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Noris and fires `zin_east.51`); add_spirit free_crowns_banner | 500 when available |
+| `first_of_the_free_crowns` | First of the Upturned Diadem | letters_to_the_eastern_kings | – | 9,10 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_noris_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Noris and fires `zin_east.51`); add_spirit free_crowns_banner | 500 when available |
 | `aid_to_the_elder_groves` | Aid to the Elder Groves | letters_to_the_eastern_kings / guard_the_rift_ports | – | 11,10 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_noris_guarantee_rift; political_power −25 | 60 when available |
 | `against_the_eastern_throne` | Against the King of the East | first_of_the_free_crowns | – | 8,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
 | `break_the_coalition` | Break the Coalition | first_of_the_free_crowns / aid_to_the_elder_groves | – | 10,11 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_east_offer_coalition_peace; political_power −50 | 60 when available |
@@ -329,7 +329,7 @@ Ids are `zin_noris_<key>`. Every modifier key exists in the game's modifier docu
 | `watchful_court` | A Watchful Court | enemy_operative_detection_chance_factor 0.15, stability_factor 0.02 | Eyes on the Priests |
 | `sword_of_the_east` | Sword of the East | war_support_factor 0.10, army_attack_factor 0.05, political_power_gain 0.05 | Kneel to the King of the East; removed by When the King Falls or `zin_afrit_dead` |
 | `marching_west` | Marching West | army_attack_factor 0.05, supply_consumption_factor -0.05 | March West with the King; removed by When the King Falls |
-| `free_crowns_banner` | Banner of the Free Crowns | army_defence_factor 0.05, opinion_gain_monthly_factor 0.10 | First of the Free Crowns; replaced by The Free East |
+| `free_crowns_banner` | Banner of the Upturned Diadem | army_defence_factor 0.05, opinion_gain_monthly_factor 0.10 | First of the Upturned Diadem; replaced by The Free East |
 | `free_east` | The Free East | stability_factor 0.08, drift_defence_factor 0.15 | The Free East (removes free_crowns_banner) |
 | `high_kings_ambition` | The High King's Ambition | political_power_gain 0.10, justify_war_goal_time -0.25 | High King of the Sands; removed by One East Under Furvior |
 
@@ -403,7 +403,7 @@ Under the historical path the AI follows the weights marked "hist". Which answer
 
 | Window | Focuses (in order) | Story beats |
 | --- | --- | --- |
-| Thaw 1748 – Harvest 1748 | The Desert Throne, The Salt Road, The Noris Treaty | Peace; envoys and caravans |
+| Thaw 1748 – Harvest 1748 | The Desert Throne, The Salt Road, The Eighth Well | Peace; envoys and caravans |
 | Fallowing 1748 – Ironfrost 1749 | The House of Esiur, The Master of Caravans, Riders of the Sand, The Wells of Mylunur | Rift Road contested |
 | Rainwake 1749 – Deepwinter 1750 | Envoys to the Eastern Courts, Claim the Rift Road, The Gathering of the Clans, Friendship with Gondolin, Temples and Gold, then Welcome or Count (equal weights, ×2 for the pressure that applies) | Noris usually wins the Rift Road charter |
 | Ironfrost 1750 – Mistfall 1750 | An Embassy to Alerhia, The Indigo Court, A Bride from the Tents, The Throne of Furvior | Mistfall: the Golden King dies |
@@ -411,7 +411,7 @@ Under the historical path the AI follows the weights marked "hist". Which answer
 | Goldfield 1752 – Longnight 1753 | Council of the Sands, The Treaty Council, The Passes of Miaed, Caravanserais, Salt Markets, Down the Lake Road, Survey the Noris Desert, The Oasis-Keepers | Rivalry 50–60; Trouble at the Wells |
 | 1754 | First Among the Eastern Crowns, Treaty Levies, The Desert-Fox Doctrine, The Long Ride, The Muster of the Tents, The War Council (after Thaw 1754), Desert Wardens | Envoys speak of the rift |
 | 1755 | The Indigo Guard, Masters of the Desert War, The Host of Noris (on `zin_war_of_last_crowns`); Answer the Eastern Coalition if Noris joined | The coalition crosses the rift |
-| 1756 | The Question of the East (after `zin_afrit_king_of_east`); The Deliverer's Sword → Kneel (client) **or** The Shield of the East → First of the Free Crowns, Letters to the Eastern Kings (refuser) | The King of the East is proclaimed |
+| 1756 | The Question of the East (after `zin_afrit_king_of_east`); The Deliverer's Sword → Kneel (client) **or** The Shield of the East → First of the Upturned Diadem, Letters to the Eastern Kings (refuser) | The King of the East is proclaimed |
 | 1757 | Client: Riders for the Eastern Host, Promised Spoils. Refuser: Against the King of the East, Break the Coalition, Free Riders for the Stranger (on `zin_einar_returned`). Either: Bring the Riders Home once the dead and Velkhar's hosts strike | Einar returns |
 | 1758 | Client: March West with the King. Refuser: Close the Temple Houses (after the reveal), Guard the Rift Ports | The King's host marches west |
 | 1759–1760 | Client: When the King Falls. Refuser: The Free East. Remaining economy and wells focuses | Afrit dies; the East is divided |
@@ -422,7 +422,7 @@ The Caravan War line is taken under the historical path only if Noris and Stabil
 
 | Route | How the AI gets there | Key choices |
 | --- | --- | --- |
-| **Shield** (`zin_rule_ai_east` REFUSE_AFRIT, or FREE with low footholds) | Count the Temple Gold; First Among the Eastern Crowns; The Shield of the East as soon as the Question opens | Aid to the Elder Groves during the invasion; First of the Free Crowns |
+| **Shield** (`zin_rule_ai_east` REFUSE_AFRIT, or FREE with low footholds) | Count the Temple Gold; First Among the Eastern Crowns; The Shield of the East as soon as the Question opens | Aid to the Elder Groves during the invasion; First of the Upturned Diadem |
 | **High King** (`zin_rule_ai_east` UNITE_WITHOUT_AFRIT when Noris has the higher dominance; FREE with high dominance) | The Throne of Furvior; One Banner Over the Sands; protection offers to high-lean courts | High King of the Sands; The High King's Due in the war; One East Under Furvior when dominance ≥ 50 |
 | **Deliverer** (FREE with footholds ≥ 4 and bias ≥ 30) | Welcome the Generous Friends; The Temples' Loans | The Deliverer's Sword before the proclamation; kneels at once |
 | **Player** | Any order; the Question opens with the King of the East, the invasion, or after 1753 once the King is dead | War focuses still wait for story flags and the peace gates |
@@ -448,7 +448,7 @@ Build checks (focus compiler, `npm test` in `tools/`, including `tools/content/m
 
 Isolated Linux run:
 
-9. One in-game year from 1 Thaw 4A 1748: Noris uses this tree (not `zin_long_peace_*`), takes The Desert Throne, The Salt Road and The Noris Treaty first, declares no war; `zin_noris_clan_accord` starts at 45 and moves only by the listed drifts and effects; `error.log` has no line from `zin_noris` files.
+9. One in-game year from 1 Thaw 4A 1748: Noris uses this tree (not `zin_long_peace_*`), takes The Desert Throne, The Salt Road and The Eighth Well first, declares no war; `zin_noris_clan_accord` starts at 45 and moves only by the listed drifts and effects; `error.log` has no line from `zin_noris` files.
 10. Historical observer run to 4A 1760 (PROGRAM observer run): Noris takes exactly one route focus in 4A 1756; it is The Deliverer's Sword if and only if Noris is a client (a subject with `zin_autonomy_eastern_client`), else The Shield of the East; Noris does not fight Stabilo before `zin_war_of_last_crowns`.
 11. A `zin_rule_ai_east` = UNITE_WITHOUT_AFRIT run where Noris has the higher dominance: Noris takes High King of the Sands and reaches The High King's Due.
 12. Console tests: accord set to 20 fires `zin_noris.20` within its mean time; accord 80 fires `zin_noris.21` once.

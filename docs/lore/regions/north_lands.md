@@ -6,7 +6,7 @@
 
 ## 1. Overview
 
-North of the Middle Lands across the Narrow Strait lies a single great island of fjords, snowy highlands, an inland lake ringed by hills and a rich eastern vale [V: Aoaz and Its Regions; GM land_isle_of_the_north_lands]. Its people, the Leren, sailed with Aen's Aenor in the First Age as allies, never as subjects, and their fleets have ruled the strait ever since [V: The First Age of Aoaz §2]. In 4A 1748 the united crown of **Lerendor and Lerendor's North** (former labels Lerenwaith and Veskel) leads the Leren Compact with the counting houses of Eekedor, tolls every ship that passes Sonargur, and nurses an old insult from Parim (working table [V: Great Powers and Relations]; proposed toll quarrel [V: Fourth Age Chronology §III]). Around it a dozen smaller crowns, a lake league and a hill council look to Sonargur or to Parim as it suits them, while the dwarves of the High Mountains keep their own halls and the travelling dwarf goblins of the southern hills trade, steal and vanish [OD]. When the last war comes, the North will withdraw from its old alliance and hold its own coasts against the dead from the black sea (established outcome [V: The Fourth Age of Aoaz §IX]).
+North of the Middle Lands across the Narrow Strait lies a single great island of fjords, snowy highlands, an inland lake ringed by hills and a rich eastern vale [V: Aoaz and Its Regions; GM land_isle_of_the_north_lands]. Its people, the Leren, sailed with Aen's Aenor in the First Age as allies, never as subjects, and their fleets have ruled the strait ever since [V: The First Age of Aoaz §2]. In 4A 1748 the united crown of **Lerendor and Lerendor's North** (former labels Lerenwaith and Veskel) leads the Sounding Whale with the counting houses of Eekedor, tolls every ship that passes Sonargur, and nurses an old insult from Parim (working table [V: Great Powers and Relations]; proposed toll quarrel [V: Fourth Age Chronology §III]). Around it a dozen smaller crowns, a lake league and a hill council look to Sonargur or to Parim as it suits them, while the dwarves of the High Mountains keep their own halls and the travelling dwarf goblins of the southern hills trade, steal and vanish [OD]. When the last war comes, the North will withdraw from its old alliance and hold its own coasts against the dead from the black sea (established outcome [V: The Fourth Age of Aoaz §IX]).
 
 ## 2. Physical character
 
@@ -45,7 +45,7 @@ Winter storms in the strait; fog on the Rim; avalanches in the Loron highland; s
 | People | Culture | Language | Where | Status |
 | --- | --- | --- | --- | --- |
 | Men | Leren of the Strait | Leren, court dialect | Lerendor, Lerendor's North, Eekedor, R'en, Keredor-Hellekton, the coasts | proposed culture [WB §3.1]; "North Earth" ally of Aenor established [V: The First Age of Aoaz §2] |
-| Men | Free Crowns of the North | Leren, inland dialect (Orran loan-words in river names) | Tolvael, Molot, Tolhon, Heodwa, Mina, the lake towns | proposed [WB §3.1] |
+| Men | Pine Crowns | Leren, inland dialect (Orran loan-words in river names) | Tolvael, Molot, Tolhon, Heodwa, Mina, the lake towns | proposed [WB §3.1] |
 | Dwarves | the High Mountain hold (own name unwritten) | Dwarvish (reserved, unwritten [LG §2]); Leren with men | the High Mountains and the Loso heights | owner decision [OD]; card [BC 44] names a "High Mountain" among dwarf homes |
 | Dwarf goblins | a people of their own (own name unwritten) | unwritten; a traders' Leren | the southern hills near Lerendor (the drawn Mustnom) and on the roads | owner decision [OD]; card [BC 42] |
 | Men | Dondor folk | Dondric | a few Blackton traders in Sonargur | proposed minority [DM minorities] |
@@ -82,9 +82,9 @@ Other livelihoods: the **strait dues** at Sonargur, the crown's great wealth [MS
 ## 5. Institutions and political forms
 
 - **The High Crown of Lerendor and Lerendor's North** (proposed constitution [WB §3.1]): one crown over two realms since the marriage of the royal houses (proposed 4A 411 [V: Fourth Age Chronology §II]); it passes to the eldest child of either sex; a king takes a number and both crowns' titles [LG §3.3]. The **Speakers' Hall** of shipowners and landholders approves the taxes. The union's cohesion is a mechanic [MS lerendor_narrow_strait §3]; no route splits Lerendor's North off, because the owner merged them [MS lerendor_narrow_strait §3].
-- **The Leren Compact** (working name [V: Great Powers and Relations]): Lerendor's league with Eekedor, joinable by the smaller crowns and, if it is free of the Elven Refusal, by Andos Enda of the Magical Lands [MS lerendor_narrow_strait §4].
+- **The Sounding Whale** (working name [V: Great Powers and Relations]): Lerendor's league with Eekedor, joinable by the smaller crowns and, if it is free of the Elven Refusal, by Andos Enda of the Magical Lands [MS lerendor_narrow_strait §4].
 - **The Treaty of the Narrow Strait** (proposed name for the established "old alliance" [V: Fourth Age Chronology §II]): the North must defend Aenor in war.
-- **Eekedor's merchant council** (proposed [FT regional_eekedor]): counting houses, an exchange and the **Arbitration Court**, where northern crowns settle feuds [WB §3.1 Free Crowns].
+- **Eekedor's merchant council** (proposed [FT regional_eekedor]): counting houses, an exchange and the **Arbitration Court**, where northern crowns settle feuds [WB §3.1 Pine Crowns].
 - **Molot's margravate** (proposed [FT regional_molot]): a marcher lord who keeps a fortress line and balances Sonargur against Parim.
 - **R'en's court** (proposed [FT regional_r_en]): the prince of the gateway, who lives on Aenoran trade and has two masters.
 - **The free crowns** (proposed [WB §3.1]): small kings with councils of landowners, elected or hereditary by custom; crown-sharing marriages join neighbours, as in **Keredor-Hellekton**, two coast crowns joined by a marriage settled at Eekedor [WB §6.2].
@@ -200,14 +200,14 @@ The Sea of Monsters belongs to the Middle Lands' coast [GM sea_monsters_sea] and
 | **Lerendor and Lerendor's North** (former labels Lerendor and Lerenwaith, then Veskel) | men, Leren of the Strait | High Crown of two realms with a Speakers' Hall | Sonargur | the Leren shore, the Leren River valley, Veskel, the Low-ness Islands, Ferlinon's pine hills | Working great power [V: Great Powers and Relations]; one crown [V: Aoaz and Its Regions]. |
 | **Eekedor** | men, Leren of the Strait | merchant council with the Arbitration Court | Viktara | the Eekedor Vale with Oirt, Pertawn and Filit | Compact member [V: Great Powers and Relations]; the island's grain and money. |
 | **R'en** | men, Leren of the Strait | gateway principality | Farnardur | the strait cape, the Sea of R'en | The southern gateway [GM site_ren]. |
-| **Molot** | men, Free Crowns | margravate | Altovian | the northern march, with the harbour of Knorvik (former label Allegro, an Italian word; Leren "ship-bay") | Marcher state balancing Lerendor [SS North Lands]. |
+| **Molot** | men, Pine Crowns | margravate | Altovian | the northern march, with the harbour of Knorvik (former label Allegro, an Italian word; Leren "ship-bay") | Marcher state balancing Lerendor [SS North Lands]. |
 | **Keredor-Hellekton** | men, Leren of the Strait | double crown by marriage | Nuadoso | the two coast crowns and Belg's pass | A personal union, the North's custom of crown-sharing marriages. |
-| **Sensai** | men, Free Crowns | free crown, first of the small crowns | Agtosai | the long vale with Goran's fjord and the iron hill **Kerhil** (former label Gil'dul, an echo of Tolkien's Dol Guldur; Leren "iron hill") | The most populous small crown [MS lerendor_narrow_strait §4]. |
-| **Tolhon** | men, Free Crowns | island principality | Migur | the west coast with Ashorn, the toll-bridge town **Sirtum** (former label Gul'dur, the same echo; Leren "river-bridge"), Gaci Island and **Ishor** (former label Philippenia, a real-world name; Leren "fish isle") | The Onp coast and its isles. |
-| **Heodwa Lands** | men, Free Crowns | hill council of three crowns | Pand | the central hills with Nuatax, Agniy and the Mulchy Lands | The North's confederation. |
+| **Sensai** | men, Pine Crowns | free crown, first of the small crowns | Agtosai | the long vale with Goran's fjord and the iron hill **Kerhil** (former label Gil'dul, an echo of Tolkien's Dol Guldur; Leren "iron hill") | The most populous small crown [MS lerendor_narrow_strait §4]. |
+| **Tolhon** | men, Pine Crowns | island principality | Migur | the west coast with Ashorn, the toll-bridge town **Sirtum** (former label Gul'dur, the same echo; Leren "river-bridge"), Gaci Island and **Ishor** (former label Philippenia, a real-world name; Leren "fish isle") | The Onp coast and its isles. |
+| **Heodwa Lands** | men, Pine Crowns | hill council of three crowns | Pand | the central hills with Nuatax, Agniy and the Mulchy Lands | The North's confederation. |
 | **Karundun** | dwarves | dwarf hold | the deep hall; men trade at the High Gate | the High Mountains and the Loso heights | Dwarves hold the North's great ranges [OD]. |
-| **Mina** | men, Free Crowns | mining crown | Gilvian | the Etonia ore hills with Mine Din, Fargur and Thowson | The Delvings [FT regional_mina]. |
-| **The Hold** | men, Free Crowns | lake league under a lake-court | Parur | the towns of Dolpar: the Hold, Stork, Cinargo, Solenkovi | The towns of one lake. |
+| **Mina** | men, Pine Crowns | mining crown | Gilvian | the Etonia ore hills with Mine Din, Fargur and Thowson | The Delvings [FT regional_mina]. |
+| **The Hold** | men, Pine Crowns | lake league under a lake-court | Parur | the towns of Dolpar: the Hold, Stork, Cinargo, Solenkovi | The towns of one lake. |
 | **Mustnom** | dwarf goblins | boss-warrens, no king | Krakur | the southern hills below the Solondor ridge | Owner decision on dwarf goblins near Lerendor [OD]. |
 
 **Comparison with the current roster (28 rows, tags Y0G to Y38 [RO]).**
@@ -238,7 +238,7 @@ The Sea of Monsters belongs to the Middle Lands' coast [GM sea_monsters_sea] and
 
 ## 12. Gameplay role
 
-**Mechanics already specified** [MS lerendor_narrow_strait]: strait standing; the toll quarrel and the strait dues (toll levels 0 to 4); the union of the two crowns (cohesion); the Leren Compact, lean and hegemony; the three routes (honour the treaty, the North stands apart, mastery of the strait); the call to war and the withdrawal; closing the strait; the Dark Lands across the straits; Zol's dead from the north; the Deliverer, Aurevan and Einar. The specs use the former label Lerenwaith; renaming follows the owner's decision.
+**Mechanics already specified** [MS lerendor_narrow_strait]: strait standing; the toll quarrel and the strait dues (toll levels 0 to 4); the union of the two crowns (cohesion); the Sounding Whale, lean and hegemony; the three routes (honour the treaty, the North stands apart, mastery of the strait); the call to war and the withdrawal; closing the strait; the Dark Lands across the straits; Zol's dead from the north; the Deliverer, Aurevan and Einar. The specs use the former label Lerenwaith; renaming follows the owner's decision.
 
 **Additions proposed here:**
 
@@ -291,7 +291,7 @@ The roots keep the vault's mysteries: they do not say how Aen was born, where th
 - **[NT]** `docs/name_table.md`, `tools/content/data/labels.json` (sheet East-Earth).
 - **[RO]** `tools/content/data/countries.json` (scan East-Earth).
 - **[DM]** `docs/specs/02_lore/07_demography_and_settlement.md` §1, §4 and `tools/content/data/world/demography.json`.
-- **[WB §n]** `docs/specs/02_lore/05_world_bible.md` (§1, §3.1 Leren of the Strait and Free Crowns, §4, §5 Lerendor, §6.2).
+- **[WB §n]** `docs/specs/02_lore/05_world_bible.md` (§1, §3.1 Leren of the Strait and Pine Crowns, §4, §5 Lerendor, §6.2).
 - **[LG §n]** `docs/specs/02_lore/06_languages.md` (§1, §2, §3.3 Leren, §5).
 - **[SS]** `docs/specs/02_lore/01_start_situation.md` (North Lands; Relations at the start).
 - **[EC]** `docs/specs/03_gameplay/02_economy.md`.

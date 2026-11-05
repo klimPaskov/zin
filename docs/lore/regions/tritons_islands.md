@@ -67,7 +67,7 @@ Other livelihoods: fishing and salting (cod-like white fish of the Windy Seas, h
 ## 5. Institutions and political forms
 
 - **The chart-houses** (proposed [WB §3.1]): guild-houses of pilots and chart-makers; each harbour's Speaker is elected from its chart-houses; the harbour-court judges. To chart a reef is a gift to every sailor to come.
-- **Adel's Chart Hall** (proposed [FT regional_adel]): the house where all charts are copied and sold; whoever sits in it decides which crown gets the newest chart. **The Pupor Charter** (proposed [FT regional_pollos; FT shared_tritons_islands]): the compact by which the chart-houses agree on dues, wreck-shares and the protection of pilots.
+- **Adel's Chart Hall** (proposed [FT regional_adel]): the house where all charts are copied and sold; whoever sits in it decides which crown gets the newest chart. **The Sealed Chart** (proposed [FT regional_pollos; FT shared_tritons_islands]): the compact by which the chart-houses agree on dues, wreck-shares and the protection of pilots.
 - **Pollos, the market isle** (proposed [FT regional_pollos]): ruled by its guild-masters; the treasury of the chart-houses.
 - **Raerby's broker-captains** (proposed [FT regional_raerby]): an isle of shipowners who mediate disputes over the fishing banks and hire out ships; a Captain-Speaker chosen by the owners.
 - **The sea-king of Nondondor** (proposed [FT regional_nondondor]): the one hereditary king of the arcs, who claims the **Southern Banks** fishing grounds and licenses or hangs corsairs.
@@ -104,13 +104,13 @@ Other livelihoods: fishing and salting (cod-like white fish of the Windy Seas, h
 | 2A 2133 to 3A 1260 | proposed | Aenor falls to Elzon; the islands, beyond his reach across the wide sea, trade with the West Lands and the Cold Lands; Raerby's brokers grow rich on freight. |
 | 4A 1 to 700 | proposed | The chart-houses quarrel over who owns a reef-name; Adel's Chart Hall becomes the copy-house of record. |
 | 4A 702 | proposed | **The Charts of the Pupor.** The islanders chart the Pupor Ocean and sell the charts to every crown [V: Fourth Age Chronology §II]. |
-| 4A about 900 | proposed | **The Pupor Charter** is sworn by the chart-houses of Adel, Pollos and Raerby; the corsair isles stay outside it. |
+| 4A about 900 | proposed | **The Sealed Chart** is sworn by the chart-houses of Adel, Pollos and Raerby; the corsair isles stay outside it. |
 | 4A about 1400 | proposed | Nondondor's kings claim the **Southern Banks**; the banks quarrel with Seite and Raerby begins [FT regional_nondondor; FT regional_raerby]. |
 | 4A 1748 | established start, proposed date | Adel, Pollos, Raerby, Nondondor and many island lordships live by fishing, piracy and charting [V: The Campaign of 4A 1748]. |
 | 4A 1753 | established event, proposed detail | Lorien's ship carries "island navigators" among Einar's crew; all the crew are killed in the ambush near Yeldenne [V: The Fourth Age of Aoaz; V: Fourth Age Canon Register]. Proposed: the navigators are pilots of Adel's chart-houses, and their names are read among the Drowned Names. |
 | 4A 1755 to 1757 | proposed | The Western Crossing hires island pilots and charts; corsairs prey on the evacuation; the regional trees end in "the war at sea" [FT shared_tritons_islands]. |
 
-**Where the region can diverge** (play): the charts can go to the West, to Aenor or to nobody; Nondondor can press or share the Southern Banks and hang or license the corsairs; Halenor can choose wreckers or wayfinders; the Pupor Charter can bind the corsair isles or break [FT regional_adel; FT regional_nondondor; FT regional_halenor].
+**Where the region can diverge** (play): the charts can go to the West, to Aenor or to nobody; Nondondor can press or share the Southern Banks and hang or license the corsairs; Halenor can choose wreckers or wayfinders; the Sealed Chart can bind the corsair isles or break [FT regional_adel; FT regional_nondondor; FT regional_halenor].
 
 ## 8. Neighbours and relations
 
@@ -191,7 +191,7 @@ Thirty-four rows become eleven. Every merged row survives as a named state or ha
 
 ## 12. Gameplay role
 
-**Already specified:** the Pupor Ocean system of the shared tree (piracy, chart-houses and corsair havens, the Pupor Charter, the Southern Banks) [FT shared_tritons_islands]; the six regional trees (Adel's Chart Hall and charts for the West or kept close; Pollos's market; Raerby's banks mediation; Nondondor's claim and corsair policy; Halenor's wreck-right; Seite's moot) [FT regional_*]; the economy spirit "Charts of the Pupor Ocean" (naval detection, convoy escort) [EC]; the start spirits of the six tree realms [SS Start national spirits].
+**Already specified:** the Pupor Ocean system of the shared tree (piracy, chart-houses and corsair havens, the Sealed Chart, the Southern Banks) [FT shared_tritons_islands]; the six regional trees (Adel's Chart Hall and charts for the West or kept close; Pollos's market; Raerby's banks mediation; Nondondor's claim and corsair policy; Halenor's wreck-right; Seite's moot) [FT regional_*]; the economy spirit "Charts of the Pupor Ocean" (naval detection, convoy escort) [EC]; the start spirits of the six tree realms [SS Start national spirits].
 
 **Additions proposed here:**
 

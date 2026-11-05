@@ -75,7 +75,7 @@ Spirits are small and permanent, in the style of the regional economic spirits o
 | --- | --- | --- | --- |
 | Culture spirit | `zin_culture_<id>` | Every country of a tier 1 or tier 2 culture | One idea of the culture's way of war or livelihood: Peace of the One Crown for Lake Aenorans (internal wars cost more), the Quiet Law for Selen (bow bonus in woods), the Horse-Oath for riders (cavalry), the Stone Vigil for Wall-Folk (forts), the Well-Oath for Noris (desert supply), the Honest Scale for Stabilo (trade), the Slow Rite for ents, the Hum for yeti, the Skull and the Fire for the Volcano Clans |
 | Faith spirit | `zin_faith_<id>` | Every country of a faith not already covered by a culture spirit | Stability or opinion themes: the Deliverer's houses (stability, clinic and school; **hidden effects**), the Lamp and the Furrow (grain and morale), the Kindred Song (research) |
-| Region-culture spirit | `zin_regional_culture_<region>_<kind>` | Tier 3 cultures | One shared spirit for the whole group (March-Folk, Free Crowns of the North, Corsair Lords) |
+| Region-culture spirit | `zin_regional_culture_<region>_<kind>` | Tier 3 cultures | One shared spirit for the whole group (March-Folk, Pine Crowns, Corsair Lords) |
 
 Laws: no new law categories. The existing trade, economy and mobilisation laws are renamed by the economy spec; the culture decides which law its AI prefers (Leren: free trade; Stabilo: scale-taxed trade; Noris: caravan tolls; Gala: closed trade).
 
@@ -99,7 +99,7 @@ AI strategy files choose a stance by culture where the vault allows. They never 
 
 ## 9. Focus-tree flavour
 
-- Tier 1 cultures have a **flavour branch** in their major tree (Lake Aenorans: the Concord and the Houses; Leren: the strait; Noris: the wells; Stabilo: the bench of houses; Volcano Clans: the Fire-Mountain; Gala: the Mirror; the Magical Forest: the Kindred).
+- Tier 1 cultures have a **flavour branch** in their major tree (Lake Aenorans: the Oath and the Houses; Leren: the strait; Noris: the wells; Stabilo: the bench of houses; Volcano Clans: the Fire-Mountain; Gala: the Mirror; the Magical Forest: the Kindred).
 - Tier 2 cultures carry a **flavour set** (three to five focuses) in their regional trees.
 - Tier 3 cultures use the shared regional tree with names drawn from the culture's verbs and festivals.
 - Focus names and descriptions follow the writing standard of the planning skill (no pasteable sample lines here); this spec gives only the direction.
@@ -137,7 +137,7 @@ U = unique to the culture; V = variant of a shared kit; S = shared. "Names" is a
 | The Veiled | 3 | Men | U | V 4 | V grammar | V region + faith | V forest_tribes | S turf_halls | S region | S shared tree | group entry | 1 | V woodland |
 | Redbark Tribes | 3 | Men | U | V 4 | V grammar | V region + faith | V forest_tribes | S tree_halls | S region | S shared tree | group entry | 1 | V woodland |
 | Leren of the Strait | 1 | Men | U | U 12 | U grammar | U culture + faith | U north_sea | U quay_timber | U | U branch | 2 entries | 3 | U sea_horns |
-| Free Crowns of the North | 3 | Men | U | V 4 | V grammar | V region + faith | V north_sea | S hill_fort | S region | S shared tree | group entry | 1 | V sea_horns |
+| Pine Crowns | 3 | Men | U | V 4 | V grammar | V region + faith | V north_sea | S hill_fort | S region | S shared tree | group entry | 1 | V sea_horns |
 | Dondor Brutes | 2 | Men | U | U 8 | U grammar | U culture | V iron_brute | V iron_hall | V region | V flavour | 1 entry | 2 | U iron_drums |
 | Wardens of Mirolon | 2 | Men | U | U 8 | U grammar | U culture | V warden_blue | V stilt_beacon | V region | V flavour | 1 entry | 2 | U warden_horns |
 | Ember Lands Freeholders | 3 | Men | U | V 4 | V grammar | V region + faith | V warden_blue | S mud_brick_sea | S region | S shared tree | group entry | 1 | V warden_horns |

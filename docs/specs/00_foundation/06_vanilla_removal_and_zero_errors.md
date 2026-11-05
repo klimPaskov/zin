@@ -166,7 +166,7 @@ All replacements in this group belong to [01_warfare.md](../03_gameplay/01_warfa
 | `common/intelligence_agencies` | 1 | 136 | replace | `zin_agencies.txt`: the agency names and emblems of Aoaz courts (art pipeline) |
 | `common/intelligence_agency_upgrades` | 1 | 1 | override | Same file name, with the one vanilla tag condition removed (rule 5) |
 | `common/scorers/country` | 4 | 34 | override | Same four file names, ZIN targets with no vanilla tag weights |
-| `common/factions/goals`, `/rules`, `/rules/groups`, `/templates`, `/upgrades`, `/upgrades/groups`, `/member_upgrades`, `/member_upgrades/member_groups`, `/icons` | 4, 9, 1, 10, 1, 1, 1, 1, 1 | 605 | replace | The ZIN leagues (Middle Kingdom Concord and the others), goals and the `zin_faction_rule_*` rules, keeping the vanilla rule keys the diplomacy spec reuses |
+| `common/factions/goals`, `/rules`, `/rules/groups`, `/templates`, `/upgrades`, `/upgrades/groups`, `/member_upgrades`, `/member_upgrades/member_groups`, `/icons` | 4, 9, 1, 10, 1, 1, 1, 1, 1 | 605 | replace | The ZIN leagues (Oath of Parim and the others), goals and the `zin_faction_rule_*` rules, keeping the vanilla rule keys the diplomacy spec reuses |
 | `common/peace_conference/ai_peace`, `/categories`, `/cost_modifiers` | 15, 1, 18 | 794 | replace | `zin_peace.txt` in each folder (keeps the vanilla category keys, re-themed) |
 
 #### 3.4 Common: countries and engine data

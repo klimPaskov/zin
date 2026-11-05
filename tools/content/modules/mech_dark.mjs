@@ -1,10 +1,10 @@
-// The Dark Lands mechanic (docs/specs/04_mechanics/dark_lands.md): the armed peace between Goldoroth and the Dark Sea Accord,
+// The Dark Lands mechanic (docs/specs/04_mechanics/dark_lands.md): the armed peace between Goldoroth and the Hearth-Iron,
 // Goldoroth's horde and its four clan blocs, sway and the Iron Yoke, the free holds and their Moot, Velkhar's envoys as the holds
 // see them, the Sea of Darkness, the straits, and the region in the War of the Last Crowns.
 //   buildMechDark(staged, { countries, assignment?, data?, panels? }) -> { files, counts, definitions, dependencies, ... }
 // Data: tools/content/data/mech_regions_dark.json (roster, numbers, text). This file writes the scripted triggers and effects;
 // mech_dark_content.mjs the startup, the pulse, decisions, ideas, events, characters, on_actions and AI; mech_dark_panels.mjs the
-// Horde and Accord windows. Site triggers are the key-sites table's, the autonomy states and the general causes of war the
+// Horde and Hearth-Iron windows. Site triggers are the key-sites table's, the autonomy states and the general causes of war the
 // diplomacy module's, the game rule zin_rule_ai_goldoroth and its wrappers the rules module's (docs/design/stage2/mech_dark.md).
 // The events zin_dark.80 and zin_dark.82 belong to the events engineers (docs/specs/06_events/03_war_of_the_last_crowns.md):
 // fired here through hooks, never defined here (modules/events_mech_war.mjs writes them from data/events_mech_dark.json).
@@ -683,7 +683,7 @@ ${ind(2, call('zin_world_add_gathering_dark', { value: N.clash_dark }))}
     ${DON} = { country_event = { id = zin_dark.18 } }
   }
 }`);
-  // Scope: the payer. The blood-price without its Authority: the victim's option and the Accord's decision both use it.
+  // Scope: the payer. The blood-price without its Authority: the victim's option and the Hearth-Iron's decision both use it.
   E_('zin_dark_blood_price_paid', `${call('zin_dark_add_border_tension', { value: -N.answer_blood_tension })}
 ${GOL} = {
   if = {

@@ -142,7 +142,7 @@ export function varietyScripts(D, countries) {
   const [cA, cB] = pair(D.V9.courtship), [gA, gB] = pair(D.V9.guarantee), [pA, pB] = pair(D.V9.pact);
   // Q-92: under FULL the bonds reach player realms too (both realms need only exist).
   const bothAi = (a, b) => `limit = {\n${a} = {\nexists = yes\n}\n${b} = {\nexists = yes\n}\n}`;
-  fullApply.push('# V9: at most one loose bond: a Leren courtship of Andos Enda (it stays outside the Compact, S5), a Stabilo guarantee of Alerhia, a Coldor pact with Nivaros.',
+  fullApply.push('# V9: at most one loose bond: a Leren courtship of Andos Enda (it stays outside the Whale, S5), a Stabilo guarantee of Alerhia, a Coldor pact with Nivaros.',
     'random_list = {', `${D.V9.weights.none} = { }`,
     `${D.V9.weights.courtship} = {\nif = {\n${bothAi(cA, cB)}\n${cA} = { add_opinion_modifier = { target = ${cB} modifier = zin_realm_courtship } }\n${cB} = { add_opinion_modifier = { target = ${cA} modifier = zin_realm_courtship } }\n}\n}`,
     `${D.V9.weights.guarantee} = {\nif = {\n${bothAi(gA, gB)}\n${gA} = { give_guarantee = ${gB} }\n}\n}`,

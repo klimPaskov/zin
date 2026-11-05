@@ -14,7 +14,7 @@ Tree id `mirolon`; country Mirolon (tier A, [01_tiers_and_coverage.md](../01_tie
 
 **Proposed (vault, *Fourth Age Chronology*):** Mirolon fortified its passes about 4A 1650; its envoy was laughed out of Parim in 4A 1736; at the start only Mirolon's scouts take the signs seriously; "if Mirolon holds the passes, Velkhar's march north is delayed or broken" is one of the places where history can turn.
 
-**Proposed (this spec):** every focus, spirit, event and number; Mirolon as an elective warden-realm whose High Warden is chosen for life by the pass-lords and the lake towns (it fits the map's Light ideology and `zin_light_wardens` stance and the vault's "human kingdom"); High Warden Maeric, Captain Selda Varrow and Scout-Master Hadric Thorne; the Warden League; the exile court; Mirolon's return after the body breaks.
+**Proposed (this spec):** every focus, spirit, event and number; Mirolon as an elective warden-realm whose High Warden is chosen for life by the pass-lords and the lake towns (it fits the map's Light ideology and `zin_light_wardens` stance and the vault's "human kingdom"); High Warden Maeric, Captain Selda Varrow and Scout-Master Hadric Thorne; the Heron Watch; the exile court; Mirolon's return after the body breaks.
 
 **Kept open:** the place of Dardan, the King of Demons, what remains of Velkhar. Mirolon's texts speak of "the fields where the First Age died" and never place Dardan. "Mirolon Rises Again" says the master of Nafeher has fallen, not that he is dead. No Mirolon text names Afrit, and none names Einar: "Hope from the North" speaks only of "news from the north".
 
@@ -29,7 +29,7 @@ Tree id `mirolon`; country Mirolon (tier A, [01_tiers_and_coverage.md](../01_tie
 | 9–10 | The Memory of the First Conquest | Start | War support, resistance |
 | 11–15 | The Wardens' Hall (government) | Start | Stability, PP, the elective choice |
 | 16–18 | Stone on the Passes | Start | `zin_mirolon_passes`, forts |
-| 21–25 | Voices to the North (diplomacy) | Start | Allies: Herez, the Lost Cause, the Warden League, Gala |
+| 21–25 | Voices to the North (diplomacy) | Start | Allies: Herez, the Lost Cause, the Heron Watch, Gala |
 | 5–9, rows 6–10 | The Army of the Passes | Hall or Memory | Army |
 | 11–15, rows 7–12 | The Storm Comes (war) | At war with Velkhar | Last stand or exile |
 | 12–14, rows 13–16 | Mirolon Rises Again | `zin_velkhar_body_destroyed` | Return |
@@ -72,8 +72,8 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 | `watch_on_the_passes` | The Watch on the Passes | — | — | 6,0 | 35 | flag zin_mirolon_watch_open; proof +3 | 60 |
 | `scouts_beyond_the_heat` | Scouts Beyond the Heat | watch_on_the_passes | — | 5,1 | 35 | proof +5; for_country Velkhar: veil −3 | 20 |
 | `counting_the_fires` | Counting the Fires | watch_on_the_passes | — | 7,1 | 35 | proof +5; army_experience 5 | 15 |
-| `scout_masters_school` | The Scout-Master's School | scouts_beyond_the_heat | — | 5,2 | 35 | raw: `recruit_character = zin_mirolon_hadric` (advisor, mechanic's character); proof +3 | 15 |
-| `signs_at_the_grave_fields` | Signs at the Grave-Fields | counting_the_fires | — | 7,2 | 35 | event grave_signs (zin_mirolon.2) | 15 |
+| `scout_masters_school` | The Scout-Master's School | scouts_beyond_the_heat | — | 6,2 | 35 | raw: `recruit_character = zin_mirolon_hadric` (advisor, mechanic's character); proof +3 | 15 |
+| `signs_at_the_grave_fields` | Signs at the Grave-Fields | counting_the_fires | — | 8,2 | 35 | event grave_signs (zin_mirolon.2) | 15 |
 | `ledger_of_warnings` | The Ledger of Warnings | scout_masters_school and signs_at_the_grave_fields | — | 6,3 | 70 | proof +10; call zin_mirolon_tree_warn_parim | 20 |
 | `deep_patrols` | Deep Patrols | ledger_of_warnings | — | 5,4 | 35 | add_spirit deep_patrols_spirit; proof +5; for_country Velkhar: veil −5 | 15 |
 | `proof_no_court_can_laugh_at` | Proof No Court Can Laugh At | ledger_of_warnings | — | 7,4 | 70 | available: variable zin_mirolon_proof above 59; proof +15; remove_spirit unheeded_warnings; call zin_mirolon_tree_warn_parim | 50 (hist ×0) |
@@ -100,9 +100,9 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 | `wardens_hall` | The Wardens' Hall | — | — | 13,0 | 70 | political_power 75; stability 0.05 | 100 |
 | `high_wardens_council` | The High Warden's Council | wardens_hall | — | 12,1 | 35 | event wardens_council (zin_mirolon.1); political_power 50 | 20 |
 | `charter_of_the_lake_towns` | Charter of the Lake Towns | wardens_hall | — | 14,1 | 35 | add_spirit lake_charter | 15 |
-| `seats_for_pass_lords` | Seats for the Pass-Lords | high_wardens_council | — | 11,2 | 35 | war_support 0.05; passes +5 | 15 |
-| `the_wardens_law` | The Wardens' Law | high_wardens_council and charter_of_the_lake_towns | — | 13,2 | 35 | popularity light 0.05; stability 0.05 | 12 |
-| `open_the_muster_rolls` | Open the Muster Rolls | charter_of_the_lake_towns | — | 15,2 | 35 | manpower 3000 | 12 |
+| `seats_for_pass_lords` | Seats for the Pass-Lords | high_wardens_council | — | 12,2 | 35 | war_support 0.05; passes +5 | 15 |
+| `the_wardens_law` | The Wardens' Law | high_wardens_council and charter_of_the_lake_towns | — | 14,2 | 35 | popularity light 0.05; stability 0.05 | 12 |
+| `open_the_muster_rolls` | Open the Muster Rolls | charter_of_the_lake_towns | — | 16,2 | 35 | manpower 3000 | 12 |
 | `elective_crown` | The Elective Crown | seats_for_pass_lords and the_wardens_law | warden_assembly | 12,3 | 70 | add_spirit warden_kingship | 60 |
 | `warden_assembly` | The Assembly of Wardens | the_wardens_law and open_the_muster_rolls | elective_crown | 14,3 | 70 | add_spirit warden_assembly_spirit | 40 |
 | `one_realm_one_watch` | One Realm, One Watch | elective_crown or warden_assembly | — | 13,4 | 35 | political_power 100; proof +5 | 20 |
@@ -118,8 +118,8 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 | `stone_on_the_passes` | Stone on the Passes | — | — | 17,0 | 70 | passes +10 | 60 |
 | `quarry_roads` | Quarry Roads | stone_on_the_passes | — | 16,1 | 35 | building infrastructure 1 @mirolon_passes | 15 |
 | `masons_guild` | The Masons' Guild | stone_on_the_passes | — | 18,1 | 35 | add_spirit masons_guild_spirit | 15 |
-| `the_first_gate` | The First Gate | quarry_roads | — | 16,2 | 35 | passes +10 | 20 |
-| `signal_towers` | Signal Towers | masons_guild | — | 18,2 | 35 | passes +5; proof +3 | 15 |
+| `the_first_gate` | The First Gate | quarry_roads | — | 18,2 | 35 | passes +10 | 20 |
+| `signal_towers` | Signal Towers | masons_guild | — | 20,2 | 35 | passes +5; proof +3 | 15 |
 | `the_second_gate` | The Second Gate | the_first_gate and signal_towers | — | 17,3 | 70 | passes +15 | 20 |
 | `fallback_lines` | Sunken Roads and Fallback Lines | the_second_gate | — | 16,4 | 35 | building bunker 1 capital; add_spirit fallback_lines_spirit | 12 |
 | `the_iron_gate` | The Iron Gate | the_second_gate | — | 18,4 | 70 | available: variable zin_mirolon_passes above 49; passes +15 | 20 |
@@ -127,7 +127,7 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 
 ### Branch 6: Voices to the North
 
-**Purpose:** find friends before the storm. **Opens:** at the start. **Mechanic:** events to Aenor, Herez, the free Ember Lands realms and the Gala Elves. "Ask the Lost Cause" and "The Warden League" are mutually exclusive: shelter under Aenor's league (if Parim will have Mirolon) or lead a league of the free south. A Wall of Realms needs either road.
+**Purpose:** find friends before the storm. **Opens:** at the start. **Mechanic:** events to Aenor, Herez, the free Ember Lands realms and the Gala Elves. "Ask the Lost Cause" and "The Heron Watch" are mutually exclusive: shelter under Aenor's league (if Parim will have Mirolon) or lead a league of the free south. A Wall of Realms needs either road.
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -135,10 +135,10 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 | `envoy_to_parim` | An Envoy to Parim | voices_to_the_north | — | 21,1 | 35 | call zin_mirolon_tree_warn_parim | 30 |
 | `friendship_with_herez` | Friendship with Herez | voices_to_the_north | — | 23,1 | 35 | event_for Herez herez_friendship (zin_mirolon.3) | 20 |
 | `free_realms_of_the_ember_lands` | Free Realms of the Ember Lands | voices_to_the_north | — | 25,1 | 35 | event_for each of Olen, Luminor, Gelon, Mencnon, Bennen, Dra, Mirodor and Nan that exists: league_invite (zin_mirolon.4) | 20 |
-| `ask_the_lost_cause` | Ask the Lost Cause | envoy_to_parim | warden_league | 21,2 | 35 | event_for Aenor lost_cause_request (zin_mirolon.6) | 50, ×0.1 with flag zin_mirolon_parim_laughed |
-| `southern_marches_pact` | The Southern Marches Pact | friendship_with_herez | — | 23,2 | 35 | available: flag zin_mirolon_herez_friend; event_for Herez marches_pact (zin_mirolon.5) | 15 |
-| `warden_league` | The Warden League | free_realms_of_the_ember_lands | ask_the_lost_cause | 25,2 | 35 | faction `warden_league` (template `zin_faction_warden_league`, E3); call zin_mirolon_tree_invite_league (invites every country with flag zin_mirolon_league_friend) | 50 |
-| `through_the_concord_doors` | Through the Concord's Doors | ask_the_lost_cause | — | 21,3 | 35 | available: flag zin_mirolon_lost_cause_friend; add_spirit concord_backing; equipment zin_arms_equipment 1000 | 20 |
+| `ask_the_lost_cause` | Ask the Lost Cause | envoy_to_parim | warden_league | 22,2 | 35 | event_for Aenor lost_cause_request (zin_mirolon.6) | 50, ×0.1 with flag zin_mirolon_parim_laughed |
+| `southern_marches_pact` | The Southern Marches Pact | friendship_with_herez | — | 24,2 | 35 | available: flag zin_mirolon_herez_friend; event_for Herez marches_pact (zin_mirolon.5) | 15 |
+| `warden_league` | The Heron Watch | free_realms_of_the_ember_lands | ask_the_lost_cause | 26,2 | 35 | faction `warden_league` (template `zin_faction_warden_league`, E3); call zin_mirolon_tree_invite_league (invites every country with flag zin_mirolon_league_friend) | 50 |
+| `through_the_concord_doors` | Through the Oath's Doors | ask_the_lost_cause | — | 21,3 | 35 | available: flag zin_mirolon_lost_cause_friend; add_spirit concord_backing; equipment zin_arms_equipment 1000 | 20 |
 | `appeal_to_gala` | An Appeal to Gala | southern_marches_pact | — | 23,3 | 35 | event_for Gala Elves appeal_to_gala (zin_mirolon.7) | 10 |
 | `league_musters` | The League Musters | warden_league | — | 25,3 | 35 | add_spirit league_musters_spirit | 15 |
 | `a_wall_of_realms` | A Wall of Realms | through_the_concord_doors or league_musters | — | 23,4 | 35 | war_support 0.1; proof +5 | 15 |
@@ -227,7 +227,7 @@ Keys compile to `zin_mirolon_<key>`. Mechanic spirits that reach Mirolon (`zin_d
 | `masons_guild_spirit` | The Masons' Guild | `production_speed_bunker_factor` 0.25, `production_speed_buildings_factor` 0.05 | "The Masons' Guild" |
 | `fallback_lines_spirit` | Fallback Lines | `army_core_defence_factor` 0.05 | "Sunken Roads and Fallback Lines" |
 | `passes_shut` | The Passes Are Shut | `army_defence_factor` 0.1, `max_dig_in` 5 | "The Passes Are Shut" |
-| `concord_backing` | The Concord's Backing | `war_support_factor` 0.05, `army_defence_factor` 0.05 | "Through the Concord's Doors" |
+| `concord_backing` | The Oath's Backing | `war_support_factor` 0.05, `army_defence_factor` 0.05 | "Through the Oath's Doors" |
 | `league_musters_spirit` | The League Musters | `army_defence_factor` 0.05, `recruitable_population_factor` 0.05 | "The League Musters" |
 | `lake_levies` | Levies of the Lake Towns | `recruitable_population_factor` 0.05, `training_time_army_factor` −0.05 | "Levies of the Lake Towns" |
 | `narrows_doctrine` | Doctrine of the Narrows | `army_defence_factor` 0.05, `max_dig_in` 3 | "Doctrine of the Narrows" |
@@ -287,7 +287,7 @@ On the historical path Mirolon never takes `proof_no_court_can_laugh_at`, `ask_t
 | --- | --- | --- |
 | The passes hold | Passes ≥ 80, proof ≥ 50 at war, Last Stand, Burn the Bridges, Hold Every Stone | `zin_mirolon_holds` after a year: Velkhar loses strength and stalls; the march north is delayed or broken (vault's "where history can turn") |
 | Shelter in the Lost Cause | Ask the Lost Cause when Parim did not laugh (lower court corruption) | Aenor's league protects Mirolon; the war draws Aenor in early |
-| The Warden League | The Warden League with willing free realms | A small southern faction; better defence |
+| The Heron Watch | The Heron Watch with willing free realms | A small southern faction; better defence |
 | Elven rangers | What the Elves Remember, then An Appeal to Gala | A chance of Gala help, despite the Refusal |
 | The war carried south | Carry the War South after the body breaks | A non-canon invasion of the Ember Lands, with Edran's warning |
 | The Golden Court's debt | Loans from Parim's Bankers | Faster industry, lasting consumer goods burden |
@@ -314,7 +314,7 @@ The compiled tree replaces the interim "Long Peace" tree (`zin_long_peace_*`, wr
 | Effect | Does |
 | --- | --- |
 | `zin_mirolon_tree_warn_parim` | Calls the Aenor mechanic's `zin_aenor_event_for_parim` with `zin_dominion.5` (Mirolon's Warning): the Aenor realm that holds Parim, else Aenor (decision F7) |
-| `zin_mirolon_tree_invite_league` | `every_country` with flag `zin_mirolon_league_friend` that is in no faction: `add_to_faction` into Mirolon's Warden League |
+| `zin_mirolon_tree_invite_league` | `every_country` with flag `zin_mirolon_league_friend` that is in no faction: `add_to_faction` into Mirolon's Heron Watch |
 
 ### Flags and names
 
@@ -330,7 +330,7 @@ The compiled tree replaces the interim "Long Peace" tree (`zin_long_peace_*`, wr
 | `zin_mirolon_occupied`, `zin_is_site_mirolon_passes` | scripted triggers | the mechanic; key sites | — |
 | `zin_mirolon_proof`, `zin_mirolon_passes`, `zin_court_corruption` | variables (conditions) | the mechanic; Aenor | — |
 
-The faction "The Warden League" (proposed) is created by `warden_league` with Mirolon as leader through `create_faction_from_template` (decision E3). Its template `zin_faction_warden_league` and joining rule `zin_faction_rule_join_warden_league` (members: countries with `zin_mirolon_league_friend`; rules `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`) are requested from the diplomacy spec's list of factions formed in play. The road is exclusive with the Lost Cause road.
+The faction "The Heron Watch" (proposed) is created by `warden_league` with Mirolon as leader through `create_faction_from_template` (decision E3). Its template `zin_faction_warden_league` and joining rule `zin_faction_rule_join_warden_league` (members: countries with `zin_mirolon_league_friend`; rules `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`) are requested from the diplomacy spec's list of factions formed in play. The road is exclusive with the Lost Cause road.
 
 ### Compiler notes
 
@@ -363,7 +363,7 @@ Every key is from the icon catalog ([02_icon_catalog.md](../02_icon_catalog.md))
 
 Build checks (focus compiler and `npm test` in `tools/`):
 
-1. `mirolon.json` compiles: 83 focuses, unique keys and positions in columns 0–25 and rows 0–16, every prerequisite and exclusive exists, every focus sits below its prerequisites, the five exclusive pairs (Parim's Bankers / Own Coin, Elective Crown / Assembly, Ask the Lost Cause / Warden League, Last Stand / Exile Court, Carry the War South / A Watch for the Ages) are symmetric, every `days` is a multiple of 7, exactly three `raw` blocks.
+1. `mirolon.json` compiles: 83 focuses, unique keys and positions in columns 0–25 and rows 0–16, every prerequisite and exclusive exists, every focus sits below its prerequisites, the five exclusive pairs (Parim's Bankers / Own Coin, Elective Crown / Assembly, Ask the Lost Cause / Heron Watch, Last Stand / Exile Court, Carry the War South / A Watch for the Ages) are symmetric, every `days` is a multiple of 7, exactly three `raw` blocks.
 2. Every icon is a catalog key and every event picture a picture key; event 9 uses a news key.
 3. Every spirit modifier is in the 1.19.3 modifier documentation; every `call` and `check` resolves to the mechanic's, world systems' or this tree's effects and triggers; every research category is a warfare `zin_cat_*` key or its stated vanilla fallback.
 4. Offline scan: no focus reachable on 1 Thaw 4A 1748 has a war goal or war effect; "The Storm Comes" needs war with Velkhar; "Carry the War South" can only follow `zin_velkhar_body_destroyed`.

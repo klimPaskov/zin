@@ -72,7 +72,7 @@ Beneath the peace, five pressures build. Each is hidden, dismissed or seen by on
 
 | Element | Visible to every player | Hidden from whom | Revealed by |
 | --- | --- | --- | --- |
-| Aenor, its Golden King, the Middle Kingdom Concord | Yes | — | — |
+| Aenor, its Golden King, the Oath of Parim | Yes | — | — |
 | The Golden Court and sold offices | Yes: a byword for vanity | — | — |
 | The Lost Cause | Yes: a royal league "against the powers of the dark", an institution inside Aenor's mechanic, not a game faction (S3) | Its weakness is visible only to Aenor | — |
 | Chancellor Merovan (P name) as royal chancellor | Yes | His Council seat (the Seat of Seals): everyone but the Worshipdom | `zin_afrit_revealed` |
@@ -105,13 +105,13 @@ Thirteen tier A powers, plus Dondor and Yeldenne for their story weight. "Believ
 | **Zol** | Furviatlon (W) | A black, almost empty wasteland | (No court; no beliefs are written for it.) | To grow, very slowly; to extend his dead beyond the Mistake when conditions allow | Who administers the Mistake for Zol is unknown (O). Never invent it. |
 | **Magical Forest** | not named (W) | The oldest and most peaceful elven realm, an elected council of houses (P) | Men break alliances; the Elven Refusal still stands; the Great Wall keeps the peace | To stay apart, keep the dragons safe, and keep the Wall a customs line, not a border of war | It does not know the Deliverer's nature. Varner lives somewhere in the Magical Lands (E that he is of the Magical Lands; P that he is present in 1748). |
 | **Gala Elves** | not named (W) | An ancient court under King Lorien, far in the south-west | Human kings turn common victories into dominion; still, Aoaz's fate matters | To keep its memory and its distance | Lorien remembers Dardan and the First Men (E). |
-| **Coldor** | Fandanar (W) | The great crown of the frozen interior and the western ports | Isengard is the enemy; the Cold Lands are their own world | To bring Isengard to heel and keep the Northern Accord with Horidor | Einar sleeps in the ice of the far north-west, beyond any court's knowledge (E that he wakes in the Cold Lands). |
-| **Noris** | Furvior (W) | Eastern great power of camel riders, deserts and caravan roads | Stabilo is the rival that matters; Aenor is a distant market | To own the caravan roads and keep the Noris Treaty with Gondolin | Some eastern courts are the Council's clients (E direction). Which kings follow Afrit willingly is open (O). |
-| **Stabilo** | Postondoroth (W) | Central eastern trade power | Noris is the rival that matters | To win the southern trade routes and keep the Stabilo Pact with Drak | As Noris. |
+| **Coldor** | Fandanar (W) | The great crown of the frozen interior and the western ports | Isengard is the enemy; the Cold Lands are their own world | To bring Isengard to heel and keep the Kept Fire with Horidor | Einar sleeps in the ice of the far north-west, beyond any court's knowledge (E that he wakes in the Cold Lands). |
+| **Noris** | Furvior (W) | Eastern great power of camel riders, deserts and caravan roads | Stabilo is the rival that matters; Aenor is a distant market | To own the caravan roads and keep the Eighth Well with Gondolin | Some eastern courts are the Council's clients (E direction). Which kings follow Afrit willingly is open (O). |
+| **Stabilo** | Postondoroth (W) | Central eastern trade power | Noris is the rival that matters | To win the southern trade routes and keep the Bronze Ox with Drak | As Noris. |
 | **Gunwaith** | not named (W) | Northern crown of the West Lands, tired after fifty years of war with Girdon | The Truce of the Grey Ford (P) is fragile; Aenor once tried to rule the West and still taxes it through tariffs | Peace at home, lower tariffs, and the old claims of Parim buried for good | The West will cross the sea together within seven years (E outcome, P timing). |
 | **Goldoroth** | Cocanoor (W) | Orc kingdom of the inner Dark Lands | The Dark Lands should be one kingdom: its kingdom | To subdue Dondor and the free holds | Velkhar's agents court the Dark Lands holds (E that they court; not automatically his). |
 | **Mirolon** | not named (W) | Human realm on the lakes and coasts of the northern Ember Lands, free again after Velkhar's First Age conquest | Velkhar is arming; nobody in the north will listen | To hold the northern passes and win allies | Its warnings are true (E that Velkhar retakes Mirolon on the historical path). |
-| **Dondor** | Notbuton (W) | Human kingdom of the northern Dark Lands, leader of the Dark Sea Accord | Goldoroth is the danger | To survive Goldoroth with Belonton's help | — |
+| **Dondor** | Notbuton (W) | Human kingdom of the northern Dark Lands, leader of the Hearth-Iron | Goldoroth is the danger | To survive Goldoroth with Belonton's help | — |
 | **Yeldenne** | Castle of Yeldenne, Mp'E (E) | A remote castle and its silent lord | (Horos guards Glo against every claimant.) | To keep Glo from the unworthy | Horos knows who Afrit is and why Ein denied him (E). |
 
 ### Region by region
@@ -120,7 +120,7 @@ Each entry gives the situation, the countries that matter, the live tensions and
 
 #### Middle Lands and Aenor Isle
 
-- **Aenor, the Middle Kingdom** (Parim) rules the heart of the Middle Lands and leads the **Middle Kingdom Concord** (W name) of its 26 chartered dominions (W). The map has the Middle Lands dominions and Asgard on Aenor Isle as subjects.
+- **Aenor, the Middle Kingdom** (Parim) rules the heart of the Middle Lands and leads the **Oath of Parim** (W name) of its 26 chartered dominions (W). The map has the Middle Lands dominions and Asgard on Aenor Isle as subjects.
 - The Golden King has reigned since 4A 1729 (P). He sold offices within a year of his crowning and completed the **Golden Court**, a palace district of gilded halls, in 4A 1733 (P names and dates). Seventeen centuries of institutions keep the kingdom running (E that strong institutions keep it running; P the count).
 - **The Lost Cause**, founded 4A 1741 (P date), is the King's league against "the powers of the dark". Its court branch is ceremonial; its frontier companies, rangers and scholars are real (E direction). It is an institution inside Aenor's mechanic, not a game faction (S3), and it has no honorary foreign crown at the start: Parim laughed at Mirolon's envoy (O8).
 - **The dominions** keep their own lords and laws under the **Charters of Parim** (P, 4A 3): Selen's rangers, Kilinti's ents, Hiloron's giants, the riders of Hunhun, Kingson behind the Great Wall, Herez on the southern marches, Konori on the eastern steppe, Noleksun on the south-east frontier, Asgard on Aenor Isle, and the rest (E names; P constitution).
@@ -134,7 +134,7 @@ Each entry gives the situation, the countries that matter, the live tensions and
 
 - The elves of the Magical Lands were never conquered, not even by Elzon (E).
 - **Magical Forest:** the oldest and most peaceful realm, democratic and very old (E roster role); ruled by an elected council of houses (P constitution).
-- Around it lie smaller elven realms. **Herrodon** and **Andos Enda** are old rivals (W). **Nolorim** guards the high passes (E name; roster). **Lccimio** and **The End** are large elven realms (roster). Andos Enda is bound by the Elven Refusal and is not in the Leren Compact at the start (S5).
+- Around it lie smaller elven realms. **Herrodon** and **Andos Enda** are old rivals (W). **Nolorim** guards the high passes (E name; roster). **Lccimio** and **The End** are large elven realms (roster). Andos Enda is bound by the Elven Refusal and is not in the Sounding Whale at the start (S5).
 - Only the elven powers can command the dragons of **Dragon Mountain** (E). The dragons are not a country (E).
 - **The Worshipdom** sits in the **Zilin Hills**: three valleys around a hermitage of the Deliverer, founded about 4A 1520 (P). It holds almost no army. Pilgrims, couriers and confessors pass through it to every court (P that it is the visible hub).
 - **Tensions:** Herrodon against Andos Enda; customs disputes at the Wall; pilgrims crossing elven lands.
@@ -142,7 +142,7 @@ Each entry gives the situation, the countries that matter, the live tensions and
 
 #### North Lands
 
-- **Lerendor**, the united crown of Lerendor and Lerendor's North since 4A 411 (P date), leads the **Leren Compact** (W) with Eekedor. Andos Enda is not a member at the start (S5); Lerendor can court it.
+- **Lerendor**, the united crown of Lerendor and Lerendor's North since 4A 411 (P date), leads the **Sounding Whale** (W) with Eekedor. Andos Enda is not a member at the start (S5); Lerendor can court it.
 - The **Treaty of the Narrow Strait** (P name for the established "old alliance", P date 4A 512) binds the North Lands to defend Aenor in war.
 - Lerendor's envoys were humiliated in Parim over a disputed toll in 4A 1716 (P). The Leren court has doubted the treaty since.
 - **Molot** is a marcher state balancing Lerendor; **R'en** is the gateway between the Leren and Aenor seas; **Tolvael**, **Mina** and twenty smaller crowns look to Lerendor or Parim as it suits them (roster).
@@ -151,7 +151,7 @@ Each entry gives the situation, the countries that matter, the live tensions and
 
 #### Cold Lands
 
-- **Coldor** rules the frozen interior and the western ports from Fandanar and leads the **Northern Accord** (W) with **Horidor**. **Isengard** is its fortified rival (W). Coldor's kings united the interior in 4A 850 and Isengard refused (P).
+- **Coldor** rules the frozen interior and the western ports from Fandanar and leads the **Kept Fire** (W) with **Horidor**. **Isengard** is its fortified rival (W). Coldor's kings united the interior in 4A 850 and Isengard refused (P).
 - The Cold Lands are the largest landmass and the least known (E). The **Yeti Lands**, the ice giants of **Titanos**, the maritime republic of **Windwaith**, **Fearno** and the free towns of the coast live by trade, herding and hunting.
 - In **Mp'E**, the frozen north, Horos sits in the **Castle of Yeldenne** with Glo (E).
 - Somewhere in the far north-west, in ice older than Aenor, Einar still sleeps (E that he wakes in the Cold Lands). This is **not shown** at the start in any way; no legend or omen foreshadows a sleeper (F2 of the flavour spec).
@@ -174,7 +174,7 @@ Each entry gives the situation, the countries that matter, the live tensions and
 
 #### Dark Lands
 
-- **Goldoroth**, an orc kingdom united about 4A 1450 (P), wants the whole region (W). **Dondor**, a human kingdom, leads the **Dark Sea Accord** (W) with Belonton against it.
+- **Goldoroth**, an orc kingdom united about 4A 1450 (P), wants the whole region (W). **Dondor**, a human kingdom, leads the **Hearth-Iron** (W) with Belonton against it.
 - **Bordon**, **Dreson**, **Dulundur**, the **Troll Forest**, **Blackton** and a dozen orc and goblin holds belong to nobody (E that they are independent).
 - Velkhar's agents court them all; most answer only to themselves (E).
 - Goldoroth and Dondor are in an **armed peace**, not a war: border raids are flavour events, never a declared war at the start.
@@ -200,7 +200,7 @@ Each entry gives the situation, the countries that matter, the live tensions and
 
 #### East Lands and South Lands
 
-- The East Lands are the richest and most divided region (P). **Noris** with **Gondolin** (Noris Treaty, W) and **Stabilo** with **Drak** (Stabilo Pact, W) compete for the caravan roads, which opened in 4A 600 to 780 (P).
+- The East Lands are the richest and most divided region (P). **Noris** with **Gondolin** (Eighth Well, W) and **Stabilo** with **Drak** (Bronze Ox, W) compete for the caravan roads, which opened in 4A 600 to 780 (P).
 - **Alerhia**, **Miaed**, **Erco**, **Plutondo** and **Ostoroth** are great kingdoms in their own right (map). **Mora** is a lake republic; **Avalon** a republic of the Red Lands (roster).
 - The Council's eastern branch has courted these courts for four centuries (E direction; P "four centuries"). Its clients know only the Deliverer's generous friends: temples, relief houses, loans and gifts.
 - Which eastern kings will follow Afrit willingly is **open** (O). Foothold values differ by country (the Afrit spec's start table); no text may say who will follow him.
@@ -237,12 +237,12 @@ All relations below are peaceful. Opinion values are design targets. Each modifi
 | `old_rivalry` | Herrodon | Andos Enda, and back | Old Rivalry | −20 | W |
 | `watchers_of_the_passes` | Mirolon | Velkhar | Watchers of the Passes | −50 | E rivalry, P value |
 | `old_estrangement` | Magical Forest, Gala Elves, every elven realm | Aenor | Old Estrangement (the memory of Edran's folly and the Refusal) | −10 | E history, P value (N6) |
-| `concord_charters` | Every Concord dominion | Aenor | Concord Charters | +20 | P |
+| `concord_charters` | Every Oath dominion | Aenor | Oath Charters | +20 | P |
 | `pilgrim_road` | Every country except Velkhar, Demon, Dolon, Nezer and Zol | Worshipdom | Pilgrim Road | +10 | P |
 
 The Truce of the Grey Ford is also an engine truce between Gunwaith and Girdon for 730 days, to 1 Thaw 4A 1750. The diplomacy spec adds the Wall Accord at the start (non-aggression pacts and `zin_opinion_wall_accord` +15 between Aenor and the elven realms on the Wall; [03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)).
 
-Factions at the start, as the politics step already writes them: Middle Kingdom Concord, Southern Dominion, Leren Compact, Northern Accord, Noris Treaty, Stabilo Pact, Dark Sea Accord (W). Overlord links follow the roster.
+Factions at the start, as the politics step already writes them: Oath of Parim, Southern Dominion, Sounding Whale, Kept Fire, Eighth Well, Bronze Ox, Hearth-Iron (W). Overlord links follow the roster.
 
 ### The first year
 
@@ -283,7 +283,7 @@ Each owning mechanic sets its own variable on startup. This table is the lore ta
 | `zin_court_corruption` | Aenor | 70 | Aenor (V1) | Nineteen years of sold offices |
 | `zin_concord_loyalty` | each dominion | As the Aenor spec's dominion table (for example Selen 45, Noleksun 40, Herez 50, Hunhun 55, Kilinti 60, Kingson 65) | Aenor | Taxes grumbled at; Selen acts on its own |
 | `zin_aenor_lost_cause` | Aenor | 20 | Aenor | Mostly ornament; real frontier companies |
-| `zin_footholds` | every country | As the Afrit spec's start table (R4; first matching row wins): Aenor 5; Middle Kingdom Concord dominions of men 2 (Selen 1; dominions of other peoples 1); Fotan 1; Cursed Lands and Bloody Forest 0; the six Ember Lands freeholds 1; every Cold Lands country except Yeldenne 1; Alerhia, Erco, Plutondo, Miaed, Noris, Stabilo 3; other East Lands courts 2; Lerendor and Dondor 2; other countries of men 1; elven realms 1; orc, goblin and troll holds 0; Velkhar, his sworn realms, Zol and Yeldenne 0 | [Afrit](../04_mechanics/afrit_hidden_council.md) | Networks everywhere; strongest in Aenor (E); agents even in the Lands of the Sun (E). The values never say which kings will follow him. |
+| `zin_footholds` | every country | As the Afrit spec's start table (R4; first matching row wins): Aenor 5; Oath of Parim dominions of men 2 (Selen 1; dominions of other peoples 1); Fotan 1; Cursed Lands and Bloody Forest 0; the six Ember Lands freeholds 1; every Cold Lands country except Yeldenne 1; Alerhia, Erco, Plutondo, Miaed, Noris, Stabilo 3; other East Lands courts 2; Lerendor and Dondor 2; other countries of men 1; elven realms 1; orc, goblin and troll holds 0; Velkhar, his sworn realms, Zol and Yeldenne 0 | [Afrit](../04_mechanics/afrit_hidden_council.md) | Networks everywhere; strongest in Aenor (E); agents even in the Lands of the Sun (E). The values never say which kings will follow him. |
 | `zin_afrit_artifacts` | global | 4 | Afrit | The Necklace and three lesser artifacts gathered 4A 1611 to 1700 (P) |
 | `zin_einar_stage` | global | 0 | [Einar's journey](../04_mechanics/einar_journey.md) | He has not woken |
 | `zin_dominion_strength` | Velkhar | 45 | [Velkhar](../04_mechanics/velkhar_southern_dominion.md) (V1) | A century of rebuilding; not yet ready (march historically 4A 1755) |
@@ -398,4 +398,4 @@ All proceed on the labelled proposal; the owner's answers go to [OPEN_QUESTIONS.
 2. Does the Golden King have a living heir or close kin? **Proposal, in use:** no name shown, childless (owner short list 2; [02_characters.md](02_characters.md)).
 3. Is "seventeen centuries" of peace the intended public phrase? **Proposal, in use:** yes, as in *The Campaign of 4A 1748* (lore digest question 8).
 
-Settled by decisions and no longer open here: Andos Enda stays out of the Leren Compact (S5); the Worshipdom shows Light Sanctuary until the reveal (D1); the Lost Cause is an institution, not a faction (S3), with no honorary crown at the start (O8); start footholds follow the Afrit spec (R4); a mechanic's own realm keeps its own start values and forces (R3).
+Settled by decisions and no longer open here: Andos Enda stays out of the Sounding Whale (S5); the Worshipdom shows Light Sanctuary until the reveal (D1); the Lost Cause is an institution, not a faction (S3), with no honorary crown at the start (O8); start footholds follow the Afrit spec (R4); a mechanic's own realm keeps its own start values and forces (R3).

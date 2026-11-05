@@ -1,5 +1,5 @@
 // Lerendor and the Treaty of the Narrow Strait (docs/specs/04_mechanics/lerendor_narrow_strait.md): strait standing, the toll
-// quarrel and the strait dues, the union of the two crowns, the Leren Compact and the smaller crowns (lean and hegemony), the three
+// quarrel and the strait dues, the union of the two crowns, the Sounding Whale and the smaller crowns (lean and hegemony), the three
 // routes, the call to honour the treaty, the withdrawal at the war, closing the strait, the Dark Lands across the straits and
 // Zol's dead from the north.
 //
@@ -54,7 +54,7 @@ export async function buildLerendor(staged, ctx) {
   for (const k of ['compact_open', 'envoys', 'tariff', 'marriages', 'open_compact', 'one_banner', 'dark_shore', 'dark_protection', 'full_dues', 'iron_toll', 'seas_closed']) {
     T_(`zin_leren_tree_${k}`, `country_exists = ${LER}\n${LER} = {\n${flag(`zin_leren_${k}`, `zin_lerendor_${k}`)}\n}`, `The Lerendor tree's flag for ${k.replace(/_/g, ' ')}: the mechanic's name zin_leren_${k} or the tree's zin_lerendor_${k}.`);
   }
-  T_('zin_leren_is_compact_target', `OR = {\nzin_leren_is_north_crown = yes\nAND = {\nzin_leren_is_dark_shore = yes\nzin_leren_tree_dark_shore = yes\n}\noriginal_tag = ${AND_}\n}\nNOT = { has_war_with = ${LER} }`, 'A crown Lerendor may court into the Leren Compact (Andos Enda only with zin_refusal_lifted, S5).');
+  T_('zin_leren_is_compact_target', `OR = {\nzin_leren_is_north_crown = yes\nAND = {\nzin_leren_is_dark_shore = yes\nzin_leren_tree_dark_shore = yes\n}\noriginal_tag = ${AND_}\n}\nNOT = { has_war_with = ${LER} }`, 'A crown Lerendor may court into the Sounding Whale (Andos Enda only with zin_refusal_lifted, S5).');
   trig.push(`zin_leren_date_question = {\n\tdate > ${N('gates').question_from}\n}`); K.def('trigger', 'zin_leren_date_question');
   trig.push(`zin_leren_date_tales = {\n\tdate > ${N('gates').tales_from}\n\tdate < ${N('gates').tales_until}\n}`); K.def('trigger', 'zin_leren_date_tales');
   T_('zin_leren_question_open', `OR = {\nhas_global_flag = zin_golden_king_dead\nzin_leren_date_question = yes\n${ge(SD, N('standing.question_gate'))}\n${le(SD, -N('standing.question_gate'))}\n}`, 'Scope: Lerendor. The Question of the Strait may be asked.');
@@ -140,7 +140,7 @@ set_variable = { zin_leren_heg_pp = zin_leren_hegemony }
 divide_variable = { zin_leren_heg_pp = ${N('hegemony.pp_div')} }
 set_variable = { zin_leren_heg_trade = zin_leren_hegemony }
 divide_variable = { zin_leren_heg_trade = ${N('hegemony.trade_div')} }
-force_update_dynamic_modifier = yes`, 'Scope: Lerendor. Weight 1 for a North Lands state a Compact member holds, 1.5 for one Lerendor or its subjects hold, over the 54 states Lerendor did not start with (section 4).');
+force_update_dynamic_modifier = yes`, 'Scope: Lerendor. Weight 1 for a North Lands state a Whale member holds, 1.5 for one Lerendor or its subjects hold, over the 54 states Lerendor did not start with (section 4).');
 
   // ---- withdrawal, honour, supremacy
   E_('zin_leren_clear_grievances', `if = { limit = { has_idea = zin_leren_grievance_1716 } remove_ideas = zin_leren_grievance_1716 }
@@ -262,7 +262,7 @@ is_in_faction_with = ${LER}
 }
 ${LER} = { add_to_variable = { zin_ui_compact_members = 1 } }
 }
-add_to_variable = { global.zin_ui_tick = 1 }`, 'Scope: Lerendor. Meter fills of the Narrow Strait panel and the count of Compact crowns.');
+add_to_variable = { global.zin_ui_tick = 1 }`, 'Scope: Lerendor. Meter fills of the Narrow Strait panel and the count of Whale crowns.');
   E_('zin_leren_startup', `# Lerendor
 ${LER} = {
 save_global_event_target_as = zin_leren_country

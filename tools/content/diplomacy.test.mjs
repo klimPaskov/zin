@@ -151,14 +151,14 @@ test('The seven working leagues follow the spec table', () => {
   assert.deepEqual(rulesOf('zin_faction_pupor_charter'), ['zin_faction_rule_join_pupor_charter', 'war_declaration_rule_faction_leader_only', 'call_to_war_rule_faction_leader_only', 'change_leader_rule_never', 'faction_peace_rule_no_puppeting']);
   assert.deepEqual(rulesOf('zin_faction_lost_cause'), ['zin_faction_rule_join_lost_cause', 'war_declaration_rule_faction_leader_only', 'change_leader_rule_never']);
   assert.deepEqual(rulesOf('zin_faction_western_crossing').slice(0, 1), ['zin_faction_rule_join_crossing']);
-  assert(rulesOf('zin_faction_free_crowns').includes('zin_faction_rule_join_east_lands'), 'the Free Crowns use the East Lands rule');
+  assert(rulesOf('zin_faction_free_crowns').includes('zin_faction_rule_join_east_lands'), 'the Upturned Diadem use the East Lands rule');
   assert(!byId.get('zin_faction_lost_cause').some(x => x.k === 'manifest'), 'the Lost Cause has no oath');
 });
 
-test('The start leagues resolve to roster tags: the Concord has 13 chartered dominions, Andos Enda is not in the Leren Compact', () => {
+test('The start leagues resolve to roster tags: the Oath has 13 chartered dominions, Andos Enda is not in the Sounding Whale', () => {
   const start = new Map(result.factions.map(f => [f.id, f]));
   assert.equal(start.size, 7);
-  // K36: the Concord of Aen holds the thirteen chartered dominions of the roster (26 seats), all of them in the league at the start.
+  // K36: the Oath of Aen holds the thirteen chartered dominions of the roster (26 seats), all of them in the league at the start.
   const dominions = countries.filter(c => c.overlordKey === 'aenor' && c.subjectType === 'chartered dominion').map(c => c.name);
   assert.equal(dominions.length, 13);
   assert.deepEqual([...start.get('zin_faction_concord').members].sort(), [...dominions].sort());
@@ -180,8 +180,8 @@ test('The joining rules test the capital region, the Refusal and the story flags
   assert(block('zin_faction_rule_join_leren').includes(`tag = ${roster.tag('Andos Enda')}`) && block('zin_faction_rule_join_leren').includes('zin_refusal_lifted'));
   assert(block('zin_faction_rule_join_no_refusal').includes('NOT = { zin_diplo_refusal_binds = yes }'));
   assert(block('zin_faction_rule_join_not_shadow').includes('NOT = { has_government = communism }'));
-  assert(block('zin_faction_rule_join_pupor_charter').includes('zin_tritons_corsair_haven'), 'a corsair haven cannot join the Pupor Charter');
-  assert(block('zin_faction_rule_join_free_north').includes(`NOT = { tag = ${roster.tag('Lerendor')} }`), 'Lerendor cannot join the Free Crowns of the North');
+  assert(block('zin_faction_rule_join_pupor_charter').includes('zin_tritons_corsair_haven'), 'a corsair haven cannot join the Sealed Chart');
+  assert(block('zin_faction_rule_join_free_north').includes(`NOT = { tag = ${roster.tag('Lerendor')} }`), 'Lerendor cannot join the Pine Crowns');
   assert(block('zin_faction_rule_join_free_north').includes('zin_leren_lean'));
   assert(block('zin_faction_rule_join_warden_league').includes('zin_mirolon_league_friend'));
   assert(block('zin_faction_rule_join_free_dominions').includes('zin_aenor_free_dominion'));
@@ -607,4 +607,23 @@ test('Collections: twelve regions, the held collections the oaths read, and the 
   for (const k of ['middle_lands', 'north_lands', 'cold_lands', 'west_lands', 'tritons_islands', 'dark_lands', 'magical_lands', 'zols_mistake', 'ember_lands', 'east_lands', 'islands_of_the_south', 'lands_of_the_sun']) assert(colls.includes(`zin_region_${k}`), k);
   for (const k of ['zin_region_north_lands_held', 'zin_region_cold_lands_held', 'zin_region_east_lands_held', 'zin_region_ember_lands_held', 'zin_region_magical_lands_held', 'zin_region_middle_lands_coast', 'zin_region_middle_lands_coast_held', 'zin_region_dark_lands_free', 'zin_faction_cores_lost']) assert(colls.includes(k), k);
   assert(text('common/collections/zin_regions.txt').includes(`controller = { tag = ${roster.tag('Goldoroth')} }`));
+});
+
+// ------------------------------------------------------------------------------------- faction names (owner review of 5 November 2026)
+test('Faction names come from the members\' own oaths, banners and hearths: no legal-institution word, none of the retired names', () => {
+  const INSTITUTION = /\b(concord|compact|accord|treaty|treaties|pact|charter|league|union|alliance|council|convention|protocol|coalition|federation|bloc)s?\b/i;
+  const RETIRED = ['Middle Kingdom Concord', 'Leren Compact', 'Northern Accord', 'Noris Treaty', 'Stabilo Pact', 'Dark Sea Accord', 'Noon League', 'Pupor Charter', 'Warden League', 'Free Steadings', 'Free Crowns', 'The League'];
+  const names = [...data.base.factions.map(f => f.name), data.base.fallbackTemplate.name];
+  assert.equal(names.length, 18);
+  assert.equal(new Set(names).size, names.length, 'every faction has its own name');
+  for (const n of names) {
+    assert(!INSTITUTION.test(n), `${n} carries an institution word`);
+    assert(!RETIRED.some(r => n.includes(r)), `${n} is a retired name`);
+    assert(n.split(/\s+/).length <= 5, `${n} is too long to remember`);
+  }
+  // the names that stay are canon or event names of the vault, and the rest are the new ones
+  for (const kept of ['The Lost Cause', 'The Free Dominions', 'Southern Dominion', 'The Western Crossing', 'The Kindred of the Woods']) assert(names.includes(kept), kept);
+  for (const born of ['The Oath of Parim', 'The Sounding Whale', 'The Kept Fire', 'The Eighth Well', 'The Bronze Ox', 'The Hearth-Iron', 'The Shadowless Noon', 'The Sealed Chart', 'The Heron Watch', 'The Bound Spears', 'The Pine Crowns', 'The Upturned Diadem', 'The Sworn Host']) assert(names.includes(born), born);
+  // the player reads them as written: each is the title of its template in the staged localisation
+  for (const f of [...data.base.factions, data.base.fallbackTemplate]) assert([...readYml('localisation/english/zin_leagues_l_english.yml').values()].includes(f.name), f.name);
 });

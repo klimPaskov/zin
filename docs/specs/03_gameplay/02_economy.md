@@ -193,7 +193,7 @@ The engine's trade stays: realms trade workshops for resources, and trade opinio
 
 - **Convoys** are renamed **Merchant Fleets**. The central sea is wide, so West–Middle Lands trade needs many of them.
 - **Embargo** is renamed **Close the Roads**.
-- **Concord preference.** Chartered dominions trade with Aenor first (their autonomy state `zin_autonomy_chartered_dominion`, [03_diplomacy_and_factions.md](03_diplomacy_and_factions.md)).
+- **Oath preference.** Chartered dominions trade with Aenor first (their autonomy state `zin_autonomy_chartered_dominion`, [03_diplomacy_and_factions.md](03_diplomacy_and_factions.md)).
 - **The caravan roads.** Noris and Stabilo start with the start situation's "Caravan Rivalry" opinion (`zin_opinion_caravan_rivalry`, −25, N5) and get the caravan events below.
 - **The strait dues** are Lerendor's. This spec adds nothing to them.
 - **Aenoran gold in the West** (proposed). Aenor can subsidise West Lands courts from its treasury, buying opinion and weakening the West's wish to cross the sea.
@@ -232,7 +232,7 @@ Aenor alone keeps a scripted treasury, `zin_aenor_gold` (0–2,000, proposed). I
 | --- | --- |
 | Crown revenue | +20 |
 | Gold mines | +5 if Aenor extracts at least 5 Gold, +10 at 10, +20 at 20 (`has_resources_in_country = { resource = chromium amount > 4 extracted = yes }` and so on) |
-| Concord tribute | +1 per chartered dominion with `zin_concord_loyalty` ≥ 40 |
+| Oath tribute | +1 per chartered dominion with `zin_concord_loyalty` ≥ 40 |
 | Great Lake markets | +5 while Aenor has at least 30 Guild Workshops and is not at war with another major |
 | Wall customs | +3 while the Wall Accord holds (`zin_wall_accord`); +1 instead while the elves spec's `zin_elves_cold_roads` is set (Wall grievance 50 or more); 0 while `zin_elves_wall_roads_closed` is set ([elves](../04_mechanics/elves_wall_and_dragons.md)) |
 

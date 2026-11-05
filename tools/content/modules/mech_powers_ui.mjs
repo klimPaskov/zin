@@ -125,12 +125,12 @@ export async function buildPowersUi(staged, ctx) {
   strait.text('treaty', 1, 'ZIN_STRAIT_T1_TREATY', '[ROOT.zin_strait_treaty_word]', { lines: 2, tip: 'Whether the Treaty of the Narrow Strait is in force.', gap: LAYOUT.gap });
   strait.text('route', 1, 'ZIN_STRAIT_T1_ROUTE', '[ROOT.zin_strait_route_word]', { tip: 'The road Lerendor has chosen on the question of the strait.', gap: LAYOUT.gap });
   strait.text('torn', 1, 'ZIN_STRAIT_T1_QUESTION', 'The Question of the Strait may be asked after the Golden King dies, or from 4A 1751, or when the standing is at either extreme.', { font: 'small', lines: 3 });
-  strait.primary('dues_head', 2, 'ZIN_STRAIT_T2_HEAD', 'The dues at Sonargur', 'The current level is marked. Higher dues fill the treasury and cost the treaty and the Compact.');
+  strait.primary('dues_head', 2, 'ZIN_STRAIT_T2_HEAD', 'The dues at Sonargur', 'The current level is marked. Higher dues fill the treasury and cost the treaty and the Whale.');
   dues.forEach((_, i) => strait.text(`due_${i}`, 2, `ZIN_STRAIT_T2_DUE${i}`, `[ROOT.zin_strait_due_${i}]`, { tip: 'One level of the dues and the monthly change to the standing it brings.', gap: 8 }));
   strait.space(2, 4);
-  strait.text('dues_note', 2, 'ZIN_STRAIT_T2_NOTE', 'Level 3 needs Full Strait Dues, level 4 the Iron Toll. The higher dues fill the treasury and cost the treaty and the Compact.', { font: 'small', lines: 2 });
+  strait.text('dues_note', 2, 'ZIN_STRAIT_T2_NOTE', 'Level 3 needs Full Strait Dues, level 4 the Iron Toll. The higher dues fill the treasury and cost the treaty and the Whale.', { font: 'small', lines: 2 });
   strait.primary('cohesion', 3, 'ZIN_STRAIT_T3_COHESION', 'Union of the two crowns: §Y[?ROOT.zin_leren_union_cohesion|0]§! of 100', 'Lerendor\'s North Question may rise at 25.', { fill: 'zin_ui_cohesion_fill', marks: MARKS.cohesion });
-  strait.gauge('hegemony', 3, 'ZIN_STRAIT_T3_HEGEMONY', 'Lead over the North: §Y[?ROOT.zin_leren_hegemony|0]§! of 100. Compact crowns: §Y[?ROOT.zin_ui_compact_members|0]§!', 'At 20 the Compact levies are full; at 40 mastery may be chosen; at 60 protection may be offered; at 80 the Leren Hegemony.', { fill: 'zin_ui_hegemony_fill', marks: MARKS.hegemony });
+  strait.gauge('hegemony', 3, 'ZIN_STRAIT_T3_HEGEMONY', 'Lead over the North: §Y[?ROOT.zin_leren_hegemony|0]§! of 100. Whale crowns: §Y[?ROOT.zin_ui_compact_members|0]§!', 'At 20 the Whale levies are full; at 40 mastery may be chosen; at 60 protection may be offered; at 80 the Leren Hegemony.', { fill: 'zin_ui_hegemony_fill', marks: MARKS.hegemony });
   strait.space(3, 4);
   strait.text('lean_head', 3, 'ZIN_STRAIT_T3_LEANS', 'Where the northern crowns lean', { font: 'small', gap: 4 });
   for (let r = 0; r < leans.length; r += 2) {

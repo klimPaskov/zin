@@ -8,8 +8,8 @@ Aenor is the centre of the story. At the start it is rich, strong and at peace, 
 
 1. **The Golden Court:** the King's extravagance, measured by `zin_court_corruption`.
 2. **Temple Favour:** the Hidden Council's grip on the government, `zin_council_influence`, as Aenor sees it.
-3. **The Concord charters:** the 26 dominions of the Middle Kingdom Concord, their charters and `zin_concord_loyalty`.
-4. **The Lost Cause:** the King's league against the dark, which can stay an ornament, become the Concord's shield or become Einar's army.
+3. **The Oath charters:** the 26 dominions of the Oath of Parim, their charters and `zin_concord_loyalty`.
+4. **The Lost Cause:** the King's league against the dark, which can stay an ornament, become the Oath's shield or become Einar's army.
 5. **The death clock:** the hidden countdown to the Golden King's murder.
 6. **The Empty Throne:** the four-camp succession war after his death.
 7. **Civil wars and dynamic countries:** how the camps become countries.
@@ -30,7 +30,7 @@ The focus tree that drives these systems is [../05_focus_trees/major/aenor.md](.
 | The Lost Cause survives in altered form; court branches suppress Einar, frontier and scholarly branches help him | established direction; branch detail proposed | *The Lost Cause* |
 | Westerners take the capital; Afrit abandons Aenor for an eastern host | established | *Fourth Age Canon Register* |
 | Survivors hail Einar; he is crowned King of Aenor after Afrit's death, ending the Fourth Age | established | *The Fourth Age of Aoaz* |
-| Aenor leads the Middle Kingdom Concord of 26 satellites; Cursed Lands and Bloody Forest resist | established working table | *Great Powers and Relations* |
+| Aenor leads the Oath of Parim of 26 satellites; Cursed Lands and Bloody Forest resist | established working table | *Great Powers and Relations* |
 | The Charters of Parim (4A 3), the Lost Cause founded 4A 1741, the Golden Court completed 4A 1733, the King's death in Mistfall 4A 1750 | proposed dates | *Fourth Age Chronology* |
 | Start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace | owner-fixed | *The Campaign of 4A 1748* |
 | Prince Eronel of Arcedor, a collateral cousin, is the Golden Court's candidate | proposed | [02_lore/02_characters.md](../02_lore/02_characters.md); owner's short list 2 |
@@ -68,7 +68,7 @@ Open in the vault and kept open here: the Golden King's personal name, relatives
 
 | Period (proposed) | Aenor's government | What the player does |
 | --- | --- | --- |
-| 1 Thaw 1748 – Mistfall 1750 | The Golden King; Chancellor Merovan holds the seals | Court, treasury, Concord charters, the Lost Cause, temples, army. Peaceful. The death clock runs unseen. |
+| 1 Thaw 1748 – Mistfall 1750 | The Golden King; Chancellor Merovan holds the seals | Court, treasury, Oath charters, the Lost Cause, temples, army. Peaceful. The death clock runs unseen. |
 | Mistfall 1750, 30 days | Interregnum ("the Thirty Days") | Choose and back one of the four camps; the others may rise |
 | 1750 – 1756 (historical) | The Deliverer's Faithful under Aurevan | The Deliverer's Crown branch; the Free Dominions drift; Einar's warnings (1754) |
 | 1755 – | Any | The War of the Last Crowns: Aenor Beset |
@@ -129,15 +129,15 @@ Dynamic modifier `zin_aenor_temple_favour` (influence *i*): `stability_factor` +
 | ≤ 35 | Council faltering (`zin_aenor_council_faltering`) | Death clock pace ×0.6; the plot can be exposed; zin_aenor.22 |
 | ≤ 15 | Council broken | The Faithful camp's support at the succession is halved |
 
-### 3. The Concord: charters and `zin_concord_loyalty`
+### 3. The Oath: charters and `zin_concord_loyalty`
 
-The Charters of Parim (4A 3, proposed) bind the dominions to the crown as self-governing members of a common defence. In game the 26 dominions are Aenor's subjects under the diplomacy spec's autonomy state `zin_autonomy_chartered_dominion` ([03_gameplay/03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)) and members of the faction **Middle Kingdom Concord**. Each has `zin_concord_loyalty` (0–100, dominion scope) and exactly one charter.
+The Charters of Parim (4A 3, proposed) bind the dominions to the crown as self-governing members of a common defence. In game the 26 dominions are Aenor's subjects under the diplomacy spec's autonomy state `zin_autonomy_chartered_dominion` ([03_gameplay/03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)) and members of the faction **Oath of Parim**. Each has `zin_concord_loyalty` (0–100, dominion scope) and exactly one charter.
 
 #### The 26 dominions (starting values proposed)
 
 | Dominion | States | People | Ideology | Loyalty | Charter | Note |
 | --- | ---: | --- | --- | ---: | --- | --- |
-| Selen | 7 | men | Light | 45 | Old | Rangers; Luisa; the Lost Cause's frontier hub; the Concord's counterweight |
+| Selen | 7 | men | Light | 45 | Old | Rangers; Luisa; the Lost Cause's frontier hub; the Oath's counterweight |
 | Noleksun | 8 | men | Wild | 40 | Old | South-eastern frontier confederacy |
 | Konori | 5 | men | Wild | 55 | Old | Eastern steppe |
 | Herez | 5 | men | Wild | 50 | Old | Southern marches |
@@ -164,7 +164,7 @@ The Charters of Parim (4A 3, proposed) bind the dominions to the crown as self-g
 | Dariap | 1 | men | Wild | 60 | Old | |
 | Novez | 1 | men | Wild | 55 | Old | |
 
-All 26 exist today as subjects of Aenor in `tools/content/data/countries.json`, with the state counts above. Hiloron's ideology there is still Shadow (`communism`); the foundation rule that only dark realms are Shadow at the start makes it Light, and the politics data must change it (known issue, [01_map/03_known_issues.md](../01_map/03_known_issues.md)). Cursed Lands, Bloody Forest and Fotan are outside the Concord and have no loyalty.
+All 26 exist today as subjects of Aenor in `tools/content/data/countries.json`, with the state counts above. Hiloron's ideology there is still Shadow (`communism`); the foundation rule that only dark realms are Shadow at the start makes it Light, and the politics data must change it (known issue, [01_map/03_known_issues.md](../01_map/03_known_issues.md)). Cursed Lands, Bloody Forest and Fotan are outside the Oath and have no loyalty.
 
 The special charters at the start (Freshon and Pazoma Golden, Kingson Wall) are a proposal; the owner may name other dominions ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), aenor 2). The data file lists them, so a change touches one row.
 
@@ -172,7 +172,7 @@ The special charters at the start (Freshon and Pazoma Golden, Kingson Wall) are 
 
 | Band | Range | Trigger | Effect |
 | --- | --- | --- | --- |
-| Steadfast | ≥ 75 | `zin_aenor_dominion_steadfast` | Sends a Concord Levy when Aenor asks (decision); never secedes |
+| Steadfast | ≥ 75 | `zin_aenor_dominion_steadfast` | Sends an Oath Levy when Aenor asks (decision); never secedes |
 | Loyal | 50–74 | `zin_aenor_dominion_loyal` | none |
 | Restless | 25–49 | `zin_aenor_dominion_restless` | Refuses levies (zin_aenor.103); may join the Free Dominions at the succession if the Dominions camp rises |
 | Defiant | < 25 | `zin_aenor_dominion_defiant` | Petitions (zin_aenor.101) while the King lives; **secedes** when the succession opens. Never secedes before the King's death: the start stays peaceful. |
@@ -199,12 +199,12 @@ A charter is a dominion-scoped national spirit. Aenor changes one with the targe
 | Free Charter | `zin_concord_charter_free` | `stability_factor` +0.10, `political_power_gain` +0.25, `cic_to_overlord_factor` −0.05 | +0.4 | Focus *The Charters of Parim Renewed*, or the Dominions or Host camp rules | 50 PP |
 | Wall Charter | `zin_concord_charter_wall` | `army_defence_factor` +0.05, `max_dig_in` +2 | +0.1 | Dominion owns a Great Wall state (`zin_is_site_great_wall`; Kingson at start) | 25 PP |
 
-Other Concord decisions (category `zin_aenor_cat_concord`):
+Other Oath decisions (category `zin_aenor_cat_concord`):
 
 | Decision | Id | Effect | Cost | Cooldown |
 | --- | --- | --- | --- | --- |
-| Convene the Concord Council | `zin_aenor_concord_council` | Event zin_aenor.100: choose "the King's tribute" (Aenor +100 PP, all loyalty −5) or "the old liberties" (all loyalty +5, corruption −2) | 50 PP | 365 days |
-| Call the Concord Levy | `zin_aenor_concord_levy` | Each Steadfast dominion gives Aenor 2,000 manpower and loses 2 loyalty | 25 PP | 180 days |
+| Convene the Oath Moot | `zin_aenor_concord_council` | Event zin_aenor.100: choose "the King's tribute" (Aenor +100 PP, all loyalty −5) or "the old liberties" (all loyalty +5, corruption −2) | 50 PP | 365 days |
+| Call the Oath Levy | `zin_aenor_concord_levy` | Each Steadfast dominion gives Aenor 2,000 manpower and loses 2 loyalty | 25 PP | 180 days |
 | Restore the Charter of [Dominion] | `zin_aenor_restore_charter` | Only for a seceded dominion; only with the tree flag `zin_aenor_restore_by_force`; creates a `puppet` war goal | 75 PP | — |
 
 ### 4. The Lost Cause
@@ -215,7 +215,7 @@ The Lost Cause (founded 4A 1741, proposed date) is the Golden King's league agai
 | --- | --- |
 | Variable | `zin_aenor_lost_cause` (Aenor realm, 0–100): the real strength of its frontier companies and scholars. Start 20. Other specs change it only through the diplomacy spec's `zin_lost_cause_add_strength`, which calls `zin_aenor_add_lost_cause` here. |
 | Start spirit | `zin_aenor_lost_cause_court` *The Lost Cause*: `political_power_gain` +0.15, `war_support_factor` +0.03, `consumer_goods_factor` +0.02 |
-| Members | Aenor and every Concord dominion (ceremonial). Foreign "honorary crowns" carry the country flag `zin_lost_cause_member`; at the start there are none: Parim laughed at Mirolon's envoy (decision O8; the Mirolon tree). The diplomacy spec owns the decision that names new honorary crowns and the cross-faction musters. Honorary membership carries no faction or war obligations. |
+| Members | Aenor and every Oath dominion (ceremonial). Foreign "honorary crowns" carry the country flag `zin_lost_cause_member`; at the start there are none: Parim laughed at Mirolon's envoy (decision O8; the Mirolon tree). The diplomacy spec owns the decision that names new honorary crowns and the cross-faction musters. Honorary membership carries no faction or war obligations. |
 
 What the strength unlocks (category `zin_aenor_cat_lost_cause`):
 
@@ -223,7 +223,7 @@ What the strength unlocks (category `zin_aenor_cat_lost_cause`):
 | --- | --- |
 | ≥ 30 | Decision **Raise a Frontier Company** (`zin_aenor_frontier_company`; 50 PP, 1,000 manpower): one ranger brigade in a frontier state through `zin_aenor_raise_frontier_company` |
 | ≥ 40 | The King's Health decisions (after the focus *The King's Tasters*) |
-| ≥ 60 | Focus *The Shield of the Concord* may be taken |
+| ≥ 60 | Focus *The Shield of the Oath* may be taken |
 | any | At the succession, Host support = 0.5 × strength (if the Host is available) |
 
 Three paths, recorded as **global** flags because other specs read them:
@@ -231,7 +231,7 @@ Three paths, recorded as **global** flags because other specs read them:
 | Path | Flag | How | Meaning |
 | --- | --- | --- | --- |
 | Ornament | none | default | The King's vanity. Its spirit gives prestige only. |
-| Shield of the Concord | `zin_lost_cause_shield` | Focus *The Shield of the Concord* (`zin_aenor_raise_lost_cause_shield`) | Shield Charters open at once. The faction part waits for the succession (S3): while the Golden King lives the effect sets the country flag `zin_aenor_shield_pending`; zin_aenor.200 then renames the Concord faction **The Lost Cause** (`set_faction_name`) and opens the targeted decision **Call [Crown] to the Shield** (`zin_aenor_invite_to_shield`: an honorary crown joins the faction; AI accepts by opinion and threat). If the King is already dead, both happen at once. |
+| Shield of the Oath | `zin_lost_cause_shield` | Focus *The Shield of the Oath* (`zin_aenor_raise_lost_cause_shield`) | Shield Charters open at once. The faction part waits for the succession (S3): while the Golden King lives the effect sets the country flag `zin_aenor_shield_pending`; zin_aenor.200 then renames the Oath faction **The Lost Cause** (`set_faction_name`) and opens the targeted decision **Call [Crown] to the Shield** (`zin_aenor_invite_to_shield`: an honorary crown joins the faction; AI accepts by opinion and threat). If the King is already dead, both happen at once. |
 | Einar's army | `zin_lost_cause_with_einar` | Focus *The Lost Cause Reborn*, the Host branch *Son of Ein, Son of Aen*, or the journey's *Give the Lost Cause to the Heir* | The frontier companies and scholars follow Einar; Host support +20; the league's lord becomes Einar's host (diplomacy spec); feeds the Lost Cause ending (world systems) |
 
 Scripted trigger `zin_lost_cause_exists`: the faction named The Lost Cause exists, that is `zin_lost_cause_shield` is set and an Aenor realm leads a faction, or `zin_lost_cause_with_einar` is set and the country in `global.zin_einar_host` leads a faction.
@@ -329,7 +329,7 @@ Party popularities are set in proportion to the camps (`set_popularities`, Faith
 | --- | --- | --- |
 | Faithful | The Worshipdom decides in the Afrit spec's `zin_afrit.20`: Aurevan through `zin_afrit_crown_aurevan` (sets `zin_aurevan_crowned`), or Prince Eronel (`zin_eronel`) as a pliant heir through `zin_afrit_raise_pliant_heir` (sets `zin_afrit_kingdom_behind_throne`). If the Worshipdom does not exist, Merovan rules as Lord Protector. | Spirit `zin_aenor_interregnum` removed; council +10 |
 | Court | `zin_aenor_golden_regency` (collective leader: *The Regency of the Golden Court*, ruling "for the crown" with Prince Eronel as its candidate) | No king is named; the events spec may crown Eronel later (`zin_reign_eronel_crowned`) |
-| Dominions | `zin_aenor_concord_speaker` (collective leader: *The Speaker of the Concord*) | Every dominion gets a Free Charter and +15 loyalty |
+| Dominions | `zin_aenor_concord_speaker` (collective leader: *The Speaker of the Oath*) | Every dominion gets a Free Charter and +15 loyalty |
 | Host | `zin_einar` as the **Hailed King** (not crowned), through `zin_aenor_receive_einar` | Country flag `zin_aenor_hailed_king` |
 
 5. **Risings.** Every other camp whose support is **≥ 30** rises at the same moment (section 7). Support below 30 is silenced: event *The Dissenters Silenced* (zin_aenor.215), no war.
@@ -399,7 +399,7 @@ zin_aenor.400 uses the picture `coronation` (gate `zin_golden_king_dead`); it ca
 - calls `zin_aenor_receive_einar` first, so Einar moves to this realm at the coronation and not before (O1);
 - global `zin_einar_crowned`; then zin_aenor.401 *Einar Is Crowned* is news to every country;
 - Einar's title becomes King of Aenor and his portrait the coronation portrait (E7, journey); government Light, stance `zin_light_wardens` (foundation, through `zin_politics_set_stance`); every camp spirit, `zin_aenor_interregnum`, `zin_aenor_hailed_king` and regency spirits removed; spirit `zin_aenor_rightful_king`;
-- zin_aenor.402 *A Charter of Equals* to every Concord dominion, every Free Dominion and Selen: rejoin with a Free Charter, or stay free; neither is forced (the Lost Cause refuses imperial rule);
+- zin_aenor.402 *A Charter of Equals* to every Oath dominion, every Free Dominion and Selen: rejoin with a Free Charter, or stay free; neither is forced (the Lost Cause refuses imperial rule);
 - calls the world systems' `zin_world_check_endings`, which sets `zin_ending_lost_cause` ([03_gameplay/05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md)).
 
 The journey's `zin_einar_after_coronation` then brings a dynamic Host home and gives the friends' rewards. The coronation text says Einar wears the Necklace of the Abyss and that "its price is not yet known". No modifier represents the Necklace.
@@ -410,7 +410,7 @@ The journey's `zin_einar_after_coronation` then brings a dynamic Host home and g
 | --- | --- | --- |
 | The Golden King survives | The plot exposed and the Council's War won | global `zin_golden_king_survives`; zin_aenor.460 *The King and the Stranger* later lets the King name Einar his heir or refuse him ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), aenor 5; work proceeds on offering it) |
 | The Regency of Gold endures | The Court rules and survives to 4A 1760 | country flag `zin_aenor_regency_endures` |
-| The Concord of Equals | The Dominions rule, or the Concord is rebuilt by consent | country flag `zin_aenor_concord_of_equals` |
+| The Oath of Equals | The Dominions rule, or the Oath is rebuilt by consent | country flag `zin_aenor_concord_of_equals` |
 | The Ashen Throne | The Faithful still rule Aenor at the end | owned by the Afrit spec and world systems |
 
 None of these is written as history; event text describes them as what happened "in this telling".
@@ -470,7 +470,7 @@ Every write goes through an effect below that clamps the range.
 | `zin_golden_king_dead` | global | Contract |
 | `zin_golden_king_plot_exposed` | global | The plot against the King is exposed (the only exposure flag) |
 | `zin_golden_king_survives` | global | The King survived the Council's War |
-| `zin_lost_cause_shield` | global | The Lost Cause became the Concord's shield |
+| `zin_lost_cause_shield` | global | The Lost Cause became the Oath's shield |
 | `zin_lost_cause_with_einar` | global | The Lost Cause follows Einar |
 | `zin_lost_cause_member` | country | Honorary or full Lost Cause member |
 | `zin_aenor_shield_pending` | country | The Shield waits for the succession |
@@ -513,10 +513,10 @@ Tree-local flags (`zin_aenor_charters_open`, `zin_aenor_restore_by_force`, `zin_
 | `zin_aenor_add_court_corruption` | Aenor realm | `value` | Adds, clamps (floor 25 while the King lives), refreshes modifiers |
 | `zin_aenor_add_council_influence` | any (targets the ruling Aenor realm) | `value` | Adds, clamps, refreshes modifiers |
 | `zin_aenor_add_concord_loyalty` | dominion | `value` | Adds and clamps |
-| `zin_aenor_add_concord_loyalty_all` | Aenor realm | `value` | Every Concord dominion |
+| `zin_aenor_add_concord_loyalty_all` | Aenor realm | `value` | Every Oath dominion |
 | `zin_aenor_add_lost_cause` | Aenor realm | `value` | Adds and clamps |
-| `zin_aenor_set_charter` | dominion | `charter` | Swaps the charter idea; sets the dominion's timed flag `zin_concord_charter_recent` (180 days), the cooldown the Concord tree's petitions share |
-| `zin_aenor_set_charter_all` | Aenor realm | `charter` | Every Concord dominion |
+| `zin_aenor_set_charter` | dominion | `charter` | Swaps the charter idea; sets the dominion's timed flag `zin_concord_charter_recent` (180 days), the cooldown the Oath tree's petitions share |
+| `zin_aenor_set_charter_all` | Aenor realm | `charter` | Every Oath dominion |
 | `zin_aenor_refresh_modifiers` | Aenor realm | — | Recomputes `zin_aenor_dm_*` and `zin_aenor_concord_avg` |
 | `zin_aenor_tick_death_clock` | Aenor | — | Monthly tick and death scheduling (section 5) |
 | `zin_aenor_hasten_death_clock` | any | `days` | Capped at 180 in total |
@@ -525,7 +525,7 @@ Tree-local flags (`zin_aenor_charters_open`, `zin_aenor_restore_by_force`, `zin_
 | `zin_aenor_open_succession` | Aenor | — | zin_aenor.200's body; ends with `zin_reign_on_king_dead` |
 | `zin_aenor_add_camp_support` | Aenor realm | `camp`, `value` | Adds and resets popularities |
 | `zin_aenor_raise_camp` | Aenor realm | `camp` | One rising (section 7) |
-| `zin_aenor_secede_dominion` | dominion | — | Secession (section 7): `end_puppet`, `remove_from_faction`, spirit `zin_aenor_free_dominion`, removes the Concord tree's spirit `zin_shared_concord_dominions_charter_loyalists`, fires zin_aenor.220 and the events spec's `zin_reign.37` to the dominion; joins The Free Dominions or founds it |
+| `zin_aenor_secede_dominion` | dominion | — | Secession (section 7): `end_puppet`, `remove_from_faction`, spirit `zin_aenor_free_dominion`, removes the Oath tree's spirit `zin_shared_concord_dominions_charter_loyalists`, fires zin_aenor.220 and the events spec's `zin_reign.37` to the dominion; joins The Free Dominions or founds it |
 | `zin_aenor_raise_frontier_company` | Aenor realm | — | One ranger brigade |
 | `zin_aenor_raise_lost_cause_shield` | Aenor realm | — | Section 4 |
 | `zin_aenor_invite_free_dominions` | Aenor realm | — | Fires zin_aenor.110 *Letters to the Free Dominions* for every Free Dominion: rejoin with a Free Charter (AI: loyalty term ≥ 40 or threatened) or stay free |
@@ -546,7 +546,7 @@ Engine effects used: `start_civil_war` (`ideology`, `ruling_party`, `size`, `sta
 
 ### The monthly pulse
 
-Hidden event zin_aenor.2, fired by `on_monthly` for every Aenor realm: corruption drift, council drift, the clock tick (original Aenor only, while the King lives), loyalty drift for every Concord dominion, `zin_aenor_concord_avg`, Council-dominant events, refresh of the dynamic modifiers, and `zin_ui_refresh` for a human player.
+Hidden event zin_aenor.2, fired by `on_monthly` for every Aenor realm: corruption drift, council drift, the clock tick (original Aenor only, while the King lives), loyalty drift for every Oath dominion, `zin_aenor_concord_avg`, Council-dominant events, refresh of the dynamic modifiers, and `zin_ui_refresh` for a human player.
 
 ### Events (namespace `zin_aenor`)
 
@@ -560,7 +560,7 @@ Hidden event zin_aenor.2, fired by `on_monthly` for every Aenor realm: corruptio
 | 20 | The Chancellor's Counsel | Council dominant, mean time 90 days | Accept (council +3, the Council's pick) / Overrule (−50 PP, council −2) |
 | 21 | Gifts from the Houses | council ≥ 50, mean time 180 days | Accept (stability +0.02, council +2) / Decline (−0.02 stability) |
 | 22 | The Temples Lose Favour | council crosses ≤ 35 | OK |
-| 100 | The Concord Council Meets | decision | The King's tribute / The old liberties |
+| 100 | The Oath Moot Meets | decision | The King's tribute / The old liberties |
 | 101 | A Charter Grievance | Defiant dominion, mean time 120 days while the King lives | Grant (loyalty +10, −50 PP) / Refuse (loyalty −5) |
 | 102 | A New Charter (to the dominion) | charter decision | OK |
 | 103 | The Levy Refused | Restless dominion asked for a levy | OK |
@@ -621,7 +621,7 @@ Mean-time events (10–22, 101, 151, 152) declare `trigger` and `mean_time_to_ha
 | `zin_einar` | Einar | contract |
 | `zin_eronel` | Prince Eronel of Arcedor, the Court's candidate and the pliant heir | proposed ([02_characters.md](../02_lore/02_characters.md)) |
 | `zin_aenor_golden_regency` | The Regency of the Golden Court (collective leader, council portrait) | proposed |
-| `zin_aenor_concord_speaker` | The Speaker of the Concord (collective leader) | proposed |
+| `zin_aenor_concord_speaker` | The Speaker of the Oath (collective leader) | proposed |
 | `zin_aenor_captains_regency` | The Captains' Regency (collective leader) | proposed |
 
 Collective leaders avoid inventing relatives or heirs of the Golden King; they stay collective unless the owner names them ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md), aenor 11). Their portraits are image-generated council scenes.
@@ -635,7 +635,7 @@ None.
 | Situation | AI behaviour |
 | --- | --- |
 | Charters | Golden Charters while the Golden King lives and corruption ≥ 40 (historical); Free Charters for Restless dominions otherwise. Never more than one charter decision per 60 days. |
-| Concord Council | Every 365 days; picks "the old liberties" when average loyalty < 50 |
+| Oath Moot | Every 365 days; picks "the old liberties" when average loyalty < 50 |
 | Lost Cause | Raises frontier companies only after `zin_war_of_last_crowns` or when Velkhar or Zol borders an Aenor ally |
 | King's Health | Never under `zin_rule_historical_path` = `HISTORICAL`; otherwise weight 10 when council ≤ 50 |
 | Camp choice | `zin_rule_ai_aenor_succession` (section 6) |

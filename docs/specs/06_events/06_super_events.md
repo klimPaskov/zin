@@ -162,7 +162,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 > The bells of Parim rang through the night, and by morning the whole city knew that the Golden King was dead, and the cooks who had been making ready for the next feast were sent home with the meat still on the spits.
 >
-> He leaves a treasury full of promissory notes, a court full of men who bought their offices from him, and no heir that every camp of the Concord will accept, so the dominions have called their riders home and locked their seals in their strong-rooms.
+> He leaves a treasury full of promissory notes, a court full of men who bought their offices from him, and no heir that every camp of the Oath will accept, so the dominions have called their riders home and locked their seals in their strong-rooms.
 >
 > The heralds will cry the mourning for thirty days, and the realm will spend every one of them deciding who wears the crown next.
 
@@ -194,7 +194,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Description:**
 
-> In the great temple of Parim, before the seat-holders of the Concord and more pilgrims than the squares could hold, the crown of Aenor has been set on the head of [zin_loc_deliverer], and the crowd that came to the city to mourn a king stayed to cheer the god they believe him to be.
+> In the great temple of Parim, before the seat-holders of the Oath and more pilgrims than the squares could hold, the crown of Aenor has been set on the head of [zin_loc_deliverer], and the crowd that came to the city to mourn a king stayed to cheer the god they believe him to be.
 >
 > The faithful say that the Deliverer healed the sick on the temple steps that same afternoon, and the Houses of the First Light opened their granaries to every poor family in the city, so that Parim went to bed with full bellies for the first time in a long while.
 >
@@ -300,7 +300,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 >
 > The western clans have come for an old debt, the one they say the kings in Parim have owed them since the truce of the Grey Ford, and their captains say openly that they mean to collect it in the capital itself.
 >
-> On the shores of the Concord the beacons are burning, and the fishermen who saw the sails at dawn say there were too many of them to count before the light failed.
+> On the shores of the Oath the beacons are burning, and the fishermen who saw the sails at dawn say there were too many of them to count before the light failed.
 
 **Button:** So the West remembers.
 
@@ -308,7 +308,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Attribution:** A clansman of Gunwyn, at the embarkation
 
-**Picture brief:** Dawn over the central sea: a great fleet of western longships and broad-sailed cogs with clan banners runs onto a pebbled beach, warriors in mail and fur jumping into the surf with shields and axes, more sails crowding the horizon behind them; on the headland above, a beacon has just been lit by a startled watchman of the Concord. Painted, energetic, cold sea light.
+**Picture brief:** Dawn over the central sea: a great fleet of western longships and broad-sailed cogs with clan banners runs onto a pebbled beach, warriors in mail and fur jumping into the surf with shields and axes, more sails crowding the horizon behind them; on the headland above, a beacon has just been lit by a startled watchman of the Oath. Painted, energetic, cold sea light.
 
 **Sound brief:** a sea-crossing war host, rhythmic and determined; 60 to 120 seconds; rowing rhythm on drums with low male voices singing a work song or march, or a drum-and-horn piece in a folk or early-music recording. A licensed recording with its licence and source documented (Q-08).
 
@@ -466,7 +466,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 **Description:**
 
-> Parim has fallen to the hosts of the Western Crossing, which fought their way up the vale from the shores of the Concord to the oldest city of men and now hang their clan banners from the walls where the gold of Aenor flew for an age.
+> Parim has fallen to the hosts of the Western Crossing, which fought their way up the vale from the shores of the Oath to the oldest city of men and now hang their clan banners from the walls where the gold of Aenor flew for an age.
 >
 > The court of Aenor has gone to another seat with what it could carry, the temples are shut, and the western captains, who do not understand the language of the city's prayers, are learning to govern it from its own clerks.
 >
@@ -834,7 +834,7 @@ The button text is the reader's own reaction, short and in the player's voice.
 
 > In this telling of the age western banners still fly over Parim, and the old quarrel of the West and Aenor has ended the other way round. The clans that crossed the central sea for an old debt have stayed to collect it for good, and their captains govern the oldest city of men with the help of its own clerks, whose prayers they still cannot follow.
 >
-> The Concord meets in exile, in whatever hall it can find, and talks of the day it will take the city back.
+> The Oath meets in exile, in whatever hall it can find, and talks of the day it will take the city back.
 
 **Button:** The debt is paid in full.
 

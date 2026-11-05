@@ -57,7 +57,7 @@ zin_goldoroth_refresh_unity = yes
 zin_dark_refresh_shield = yes
 zin_dark_refresh_panel_rows = yes`);
 
-  E_('zin_dark_refresh_panel_rows', `# The rows of the Horde and Accord windows: every sway-bearing Dark Lands country, and the Accord's members.
+  E_('zin_dark_refresh_panel_rows', `# The rows of the Horde and Hearth-Iron windows: every sway-bearing Dark Lands country, and the Hearth-Iron's members.
 clear_array = global.zin_dark_sway_rows
 clear_array = global.zin_dark_accord_rows
 every_country = {
@@ -72,7 +72,7 @@ every_country = {
   limit = { zin_dark_is_accord_member = yes }
   add_to_array = { array = global.zin_dark_accord_rows value = THIS }
 }
-# the meters and the page of rows of an open Horde or Accord window (modules/mech_dark_panels.mjs)
+# the meters and the page of rows of an open Horde or Hearth-Iron window (modules/mech_dark_panels.mjs)
 every_country = {
   limit = {
     OR = {
@@ -212,7 +212,7 @@ every_country = {
   }
 }
 zin_goldoroth_refresh_unity = yes
-# tension and the Accord's resolve
+# tension and the Hearth-Iron's resolve
 if = {
   limit = {
     check_variable = { global.zin_dark_border_tension > ${N.tension_calm_above} }
@@ -666,7 +666,7 @@ zin_goldoroth_tribute_on_capitulation = yes`);
   // Accept 20 + tension/2 + (unity - 25)/2 - sway; x1.5 raided, x0.75 in the Moot, x0 at pact 2+ or Shadow. Decline is the rest.
   const inviteAccept = { base: 20, mods: [...steps(gtTension, 10, 10, 9, 5), ...steps(golUnity, 35, 10, 7, 5), ...steps(sway, 10, 10, 9, -10), { factor: 1.5, when: 'has_country_flag = zin_dark_raided_recently' }, { factor: 0.75, when: 'has_country_flag = zin_dark_moot_member' }, { factor: 0, when: 'check_variable = { zin_velkhar_pact > 1.99 }' }, { factor: 0, when: 'has_government = communism' }] };
   const inviteDecline = { base: 80, mods: [...steps(gtTension, 10, 10, 9, -5), ...steps(golUnity, 35, 10, 7, -5), ...steps(sway, 10, 10, 9, 10), { add: 100, when: 'OR = {\n  check_variable = { zin_velkhar_pact > 1.99 }\n  has_government = communism\n}' }] };
-  // Bend sway - 20 + unity x 0.3; +10 light yoke, -20 in the Moot, x0.5 at pact 2, x0 at pact 3 or in the Accord. Refusal is the rest.
+  // Bend sway - 20 + unity x 0.3; +10 light yoke, -20 in the Moot, x0.5 at pact 2, x0 at pact 3 or in the Hearth-Iron. Refusal is the rest.
   const yokeBend = { base: -20, mods: [...steps(sway, 10, 10, 10, 10), ...steps(golUnity, 10, 10, 10, 3), { add: N.yoke_light_bonus, when: `${GOL} = { has_country_flag = zin_goldoroth_light_yoke }` }, { add: -N.yoke_moot_malus, when: 'has_country_flag = zin_dark_moot_member' }, { factor: 0.5, when: 'check_variable = { zin_velkhar_pact = 2 }' }, { factor: 0, when: 'check_variable = { zin_velkhar_pact > 2.99 }' }, { factor: 0, when: 'zin_dark_is_accord_member = yes' }] };
   const yokeRefuse = { base: 120, mods: [...steps(sway, 10, 10, 10, -10), ...steps(golUnity, 10, 10, 10, -3), { add: -N.yoke_light_bonus, when: `${GOL} = { has_country_flag = zin_goldoroth_light_yoke }` }, { add: N.yoke_moot_malus, when: 'has_country_flag = zin_dark_moot_member' }, { add: 100, when: 'OR = {\n  check_variable = { zin_velkhar_pact > 2.99 }\n  zin_dark_is_accord_member = yes\n}' }] };
   // Join the Moot 30 + (unity - 30) + 20 if raided - sway/2; x0 for a tributary. Decline is the rest.
@@ -706,7 +706,7 @@ set_temp_variable_to_random = { var = zin_dark_roll min = 0 max = 100 }`;
       { key: 'b', ai: { base: 10, mods: [...steps(gtTension, 10, 10, 10, 5), { factor: 0, when: 'zin_rules_is_historical = yes' }] }, effect: `give_guarantee = ${DON}\n${call('zin_dark_add_accord_resolve', { value: N.guarantee_resolve })}` },
       { key: 'c', ai: { base: 20, mods: [...steps(n => ge('zin_aenor_lost_cause', n), 10, 10, 10, 5), { factor: 0, when: 'zin_rules_is_historical = yes' }] }, effect: `${DON} = { country_event = { id = zin_diplo.23 } }` },
     ] },
-    // Ships 30 + Dondor's lean/2, x2 with Friends of the Dark Sea Accord, x0 with Bargain with Goldoroth; words 50.
+    // Ships 30 + Dondor's lean/2, x2 with Friends of the Hearth-Iron, x0 with Bargain with Goldoroth; words 50.
     { id: 'zin_dark.31', picture: 'GFX_zin_evt_leren_envoys', options: [
       { key: 'a', ai: { base: 30, mods: [...steps(n => `${DON} = { ${ge('zin_leren_lean', n)} }`, 10, 10, 10, 5), ...steps(n => `${DON} = { check_variable = { zin_leren_lean < ${-n + 0.01} } }`, 10, 10, 6, -5), { factor: 2, when: 'has_completed_focus = zin_lerendor_friends_of_the_dark_sea_accord' }, { factor: 0, when: 'has_completed_focus = zin_lerendor_bargain_with_goldoroth' }] },
         effect: `give_guarantee = ${DON}\n${DON} = {\n${indent(call('zin_leren_add_lean', { value: N.north_lean }))}\n}\n${call('zin_dark_add_accord_resolve', { value: N.guarantee_resolve })}` },

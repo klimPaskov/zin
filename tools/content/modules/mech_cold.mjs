@@ -1,4 +1,4 @@
-// The Cold Lands mechanic (docs/specs/04_mechanics/cold_lands.md): the Northern Accord and Isengard's defiance, the tribes'
+// The Cold Lands mechanic (docs/specs/04_mechanics/cold_lands.md): the Kept Fire and Isengard's defiance, the tribes'
 // lean and the winter moot, the Long Winters, the old pacts with the yeti and the giants, the far north-west, the silent
 // castle, the Neck Road and Windwaith, and the Cold Lands in the War of the Last Crowns.
 //   buildMechCold(staged, { countries, data? }) -> { files, counts, definitions, dependencies, tags, ... }
@@ -248,7 +248,7 @@ ${COL} = {
   set_variable = { zin_cold_reach_winter = zin_cold_accord_reach }
   divide_variable = { zin_cold_reach_winter = -${N.reach_winter_divisor} }
   force_update_dynamic_modifier = yes
-}`, "The Accord's reach (section 1): 100 x weight / 150 over the Cold Lands states Coldor does not own, Mp'E excluded.");
+}`, "The Kept Fire's reach (section 1): 100 x weight / 150 over the Cold Lands states Coldor does not own, Mp'E excluded.");
 
   E_('zin_cold_start_march_war', `if = {
   limit = { zin_cold_march_war_allowed = yes }
@@ -339,7 +339,7 @@ ${ind(2, call('zin_cold_add_defiance', { value: N.march_defiance_isengard_win })
       add_to_faction = ${ISE}
     }
   }
-}`, 'Isengard swears to the Northern Accord (section 1): a league, not a crown; it keeps its warlord and its forts.');
+}`, 'Isengard swears to the Kept Fire (section 1): a league, not a crown; it keeps its warlord and its forts.');
   for (const p of PACTS) {
     E_(`zin_cold_add_${p.key}_pact`, `set_temp_variable = { zin_cold_prev = ${p.pact} }
 add_to_variable = { ${p.pact} = zin_arg_value }

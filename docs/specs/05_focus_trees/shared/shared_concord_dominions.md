@@ -1,10 +1,10 @@
-# Shared tree: the Concord dominions
+# Shared tree: the Oath dominions
 
 **Status:** Ready. Reviewed 19 October 2026 against CONVENTIONS "Status"; integrated 19 October 2026. **Priority:** 6. **Phase:** 6 (tier C).
 
 ## Purpose
 
-One focus tree for the eighteen tier C countries of the Middle Lands: seventeen chartered dominions of Aenor and one free land. It makes a small dominion feel like a member of the Middle Kingdom Concord: it petitions for its charter, answers the crown's levies, builds its fields and harbours, chooses a side when the Golden King dies, and stands or falls when the dark comes. Branches open by overlord, ideology, coast, region and people, so the same tree reads differently for a lake republic, a coastal lordship, a frontier march and a free land outside the Concord.
+One focus tree for the eighteen tier C countries of the Middle Lands: seventeen chartered dominions of Aenor and one free land. It makes a small dominion feel like a member of the Oath of Parim: it petitions for its charter, answers the crown's levies, builds its fields and harbours, chooses a side when the Golden King dies, and stands or falls when the dark comes. Branches open by overlord, ideology, coast, region and people, so the same tree reads differently for a lake republic, a coastal lordship, a frontier march and a free land outside the Oath.
 
 The tree also defines the helper effects the Middle Lands tier B trees ([../regional/middle_lands.md](../regional/middle_lands.md)) call, so every dominion talks to the Aenor mechanic ([../../04_mechanics/aenor_court_and_succession.md](../../04_mechanics/aenor_court_and_succession.md)) the same way.
 
@@ -37,30 +37,30 @@ Values come from their owners: loyalty and charter from the Aenor spec (section 
 | Tieri | 2 | Wild, Freeholds | Aenor | 60, Old | 2 | |
 | Vothrim | 2 | Wild, Freeholds | Aenor | 55, Old | 2 | |
 | Dariap | 1 | Wild, Freeholds | Aenor | 60, Old | 2 | |
-| Fotan | 1 | Wild, Freeholds | none | — | 1 | Outside the Concord (Aenor spec). Afrit start table: 1 (decision R4) |
+| Fotan | 1 | Wild, Freeholds | none | — | 1 | Outside the Oath (Aenor spec). Afrit start table: 1 (decision R4) |
 | Hilofrim | 1 | Wild, Freeholds | Aenor | 65, Old | 2 | |
 | Novez | 1 | Wild, Freeholds | Aenor | 55, Old | 2 | Neighbour of Hiloron |
 | Stendorler | 1 | Wild, Freeholds | Aenor | 60, Old | 2 | |
 | Ulgus | 1 | Wild, Freeholds | Aenor | 60, Old | 2 | |
 
-All are men of the Middle Kingdom tradition (country flag `zin_tradition_middle_kingdom`, set by `modules/peoples.mjs` from the `tradition` column of `countries.csv`; Fotan too, proposed). The seventeen dominions are Aenor's subjects with the autonomy state `zin_autonomy_chartered_dominion` and members of the faction Middle Kingdom Concord (diplomacy spec). They are ceremonial members of the Lost Cause, which is an institution inside Aenor's mechanic, not a faction (decision S3).
+All are men of the Middle Kingdom tradition (country flag `zin_tradition_middle_kingdom`, set by `modules/peoples.mjs` from the `tradition` column of `countries.csv`; Fotan too, proposed). The seventeen dominions are Aenor's subjects with the autonomy state `zin_autonomy_chartered_dominion` and members of the faction Oath of Parim (diplomacy spec). They are ceremonial members of the Lost Cause, which is an institution inside Aenor's mechanic, not a faction (decision S3).
 
 Today every one of these countries runs the interim "Long Peace" tree (`zin_long_peace_*`, written by `modules/vanilla_removal.mjs`). The compiled tree replaces it for these eighteen.
 
 ## Lore basis
 
-- **Established:** Aenor leads 26 satellites in the Middle Kingdom Concord (working table); the Golden King founded the Lost Cause; after his death four camps contend (the Golden Court, the Free Dominions, Afrit's supporters, Einar's popular host) and the victor is a possible ending, not history; the War of the Last Crowns besets Aenor from every side; Zol's dead cannot be ended by ordinary weapons; Einar's coalition takes men of many realms without making them subjects.
-- **Proposed in the vault:** the Charters of Parim (4A 3) as the dominions' constitution; the Concord Council (4A 212: a common army in war, free roads in peace); the Houses of the First Light.
+- **Established:** Aenor leads 26 satellites in the Oath of Parim (working table); the Golden King founded the Lost Cause; after his death four camps contend (the Golden Court, the Free Dominions, Afrit's supporters, Einar's popular host) and the victor is a possible ending, not history; the War of the Last Crowns besets Aenor from every side; Zol's dead cannot be ended by ordinary weapons; Einar's coalition takes men of many realms without making them subjects.
+- **Proposed in the vault:** the Charters of Parim (4A 3) as the dominions' constitution; the Oath Moot (4A 212: a common army in war, free roads in peace); the Houses of the First Light.
 - **Proposed in the specs:** loyalty, charters, camps and the Lost Cause's strength (Aenor spec); footholds (Afrit spec); the chartered-dominion autonomy (diplomacy spec).
 - **Proposed here:** every focus, spirit, event and number; the petition, camp-backing and free-land helpers.
-- **Kept open:** whether a dominion is "constitutionally a satellite or an internal division" (vault); which dominions back which camp in history; whether the Concord survives the war. Text states none of these.
+- **Kept open:** whether a dominion is "constitutionally a satellite or an internal division" (vault); which dominions back which camp in history; whether the Oath survives the war. Text states none of these.
 
 ## Design
 
 ### How the tree reads
 
 - **Every country** gets the root, *Fields and Markets*, *Arms of the Dominion*, *The Houses* and *The Dark Comes*.
-- **Concord dominions** (`check zin_aenor_is_concord_dominion`) get *Under the Charter* and *The Thirty Days*.
+- **Oath dominions** (`check zin_aenor_is_concord_dominion`) get *Under the Charter* and *The Thirty Days*.
 - **Free lands** (not a subject: Fotan, or a dominion that seceded) get *The Free March*.
 - **Coastal countries** (`check zin_shared_has_coast`) get *Harbours*.
 - **By ideology:** Light realms get *The Free Council*; Wild realms *The Lords' Moot*; Dominion realms *A Governor's Hand*.
@@ -74,7 +74,7 @@ Today every one of these countries runs the interim "Long Peace" tree (`zin_long
 - **Peace.** Dominions cannot declare war (`zin_autonomy_chartered_dominion` sets `can_not_declare_war`). No focus makes a war goal, a claim or a core. *The Dark Comes* and *The Thirty Days* open only from story flags.
 - **The secret.** No text names Afrit, the Hidden Council or Ilvane. The Houses branch speaks of "the Deliverer's almoners" and "the Houses of the First Light". After the King's death text says "the new king in Parim", never who he is (D3).
 - **Einar.** Focus, spirit and tooltip text is visible to everyone from the first day, so it never refers to Einar: not by name, not as the Heir, the Stranger or the Man from the Ice (D4; nothing before `zin_einar_awake`). It speaks only of "the Popular Host" (the Aenor camp's public name) and "the coalition". Event text that can fire only after `zin_einar_awake` may say "the Man from the Ice", never his name.
-- **The Lost Cause** (S3). `lost_cause(v)` adds to the strength of Aenor's institution. No focus creates, joins or leaves a Lost Cause faction. The faction exists only if Aenor's Shield path renames the Concord (`zin_lost_cause_shield`).
+- **The Lost Cause** (S3). `lost_cause(v)` adds to the strength of Aenor's institution. No focus creates, joins or leaves a Lost Cause faction. The faction exists only if Aenor's Shield path renames the Oath (`zin_lost_cause_shield`).
 - **Text.** Names are title-cased; each description is one to three plain sentences, Windows-1252 only.
 
 ### Notation
@@ -111,7 +111,7 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | Br. | Branch | Columns | Rows | Opens | Focuses |
 | --- | --- | --- | --- | --- | ---: |
 | — | Root | 14 | 0 | start | 1 |
-| A | Under the Charter | 0–4 | 1–4 | allow: Concord dominion | 9 |
+| A | Under the Charter | 0–4 | 1–4 | allow: Oath dominion | 9 |
 | B | Fields and Markets | 6–8 | 1–5 | all | 7 |
 | C | Arms of the Dominion | 10–12 | 1–5 | all | 7 |
 | D | Harbours | 14–16 | 1–4 | allow: coast | 5 |
@@ -128,15 +128,15 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | Br. | Key | Name | Prerequisites | Excl. | x,y | Days | Icon | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | — | `charter_of_the_dominion` | **The Charter of [ROOT.GetName]** | — | — | 14,0 | 35 | `charter_old` | pp 50; stab 0.02 | 100 |
-| A | `seat_at_the_concord_council` | **A Seat at the Concord Council** | charter_of_the_dominion | — | 2,1 | 35 | `concord_circle` | allow: `check zin_aenor_is_concord_dominion`. loyalty(3); pp 25 | 40 |
+| A | `seat_at_the_concord_council` | **A Seat at the Oath Moot** | charter_of_the_dominion | — | 2,1 | 35 | `concord_circle` | allow: `check zin_aenor_is_concord_dominion`. loyalty(3); pp 25 | 40 |
 | A | `the_charter_read_aloud` | The Charter Read Aloud | seat_at_the_concord_council | — | 0,2 | 35 | `scroll_treaty` | stab 0.03; loyalty(2) | 30 |
 | A | `petition_for_a_free_charter` | Petition for a Free Charter | seat_at_the_concord_council | privileges_bought_in_parim | 2,2 | 35 | `charter_free` | Avail: not flag `zin_concord_charter_recent`. petition(free) | 10; ×3 if `zin_concord_loyalty` below 40; hist 0 |
 | A | `privileges_bought_in_parim` | Privileges Bought in Parim | seat_at_the_concord_council | petition_for_a_free_charter | 4,2 | 35 | `charter_golden` | Avail: `check zin_aenor_king_alive`; not `check zin_concord_has_golden_charter`; not flag `zin_concord_charter_recent`. petition(golden) | 10; hist: ×2 if `check zin_concord_overlord_corrupt`, else 0 |
-| A | `concord_levy_answered` | The Concord Levy Answered | the_charter_read_aloud | — | 1,3 | 70 | `levy_muster` | army_xp 10; mp −1000; loyalty(5); lost_cause(2) | 30 |
+| A | `concord_levy_answered` | The Oath Levy Answered | the_charter_read_aloud | — | 1,3 | 70 | `levy_muster` | army_xp 10; mp −1000; loyalty(5); lost_cause(2) | 30 |
 | A | `the_kings_highway` | The King's Highway | petition_for_a_free_charter / privileges_bought_in_parim | — | 3,3 | 70 | `roads_paved` | bld infrastructure 1 @random_owned ×2; loyalty(2) | 30 |
 | A | `banners_of_the_lost_cause` | Banners of the Lost Cause | concord_levy_answered | — | 0,4 | 70 | `banner_league` | lost_cause(5); spirit `league_banners` | 20 |
 | A | `charter_loyalists` | **Charter Loyalists** | concord_levy_answered / the_kings_highway | — | 2,4 | 70 | `seal_royal` | loyalty(5); spirit `charter_loyalists` | 30; hist 50 |
-| A | `a_shield_for_the_concord` | A Shield for the Concord | the_kings_highway | — | 4,4 | 70 | `charter_shield` | Avail: global flag `zin_lost_cause_shield`; not flag `zin_concord_charter_recent`. petition(shield); spirit `concord_shield_drill` | 60 |
+| A | `a_shield_for_the_concord` | A Shield for the Oath | the_kings_highway | — | 4,4 | 70 | `charter_shield` | Avail: global flag `zin_lost_cause_shield`; not flag `zin_concord_charter_recent`. petition(shield); spirit `concord_shield_drill` | 60 |
 | B | `home_fields` | **The Fields of [ROOT.GetName]** | charter_of_the_dominion | — | 7,1 | 70 | `farm_sowing` | bld infrastructure 1 @capital; stab 0.02 | 40 |
 | B | `market_charter` | Market Charter | home_fields | — | 6,2 | 70 | `market_stalls` | bld industrial_complex 1 @capital | 30 |
 | B | `granaries` | The Granaries | home_fields | — | 8,2 | 35 | `granary` | spirit `full_granaries` | 30 |
@@ -154,7 +154,7 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | D | `harbour_works` | **Harbour Works** | charter_of_the_dominion | — | 15,1 | 70 | `harbour_lake` | allow: `check zin_shared_has_coast`. bld naval_base 1 @random_coastal; bld dockyard 1 @random_coastal | 30 |
 | D | `fishing_fleets` | Fishing Fleets | harbour_works | — | 14,2 | 35 | `fishing_boats` | spirit `fishing_fleets` | 20 |
 | D | `coastal_watch` | Coastal Watch | harbour_works | — | 16,2 | 70 | `lighthouse` | bld coastal_bunker 1 @random_coastal | 15 |
-| D | `ships_for_the_concord` | Ships for the Concord | fishing_fleets / coastal_watch | — | 15,3 | 70 | `galley_oars` | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 | 15 |
+| D | `ships_for_the_concord` | Ships for the Oath | fishing_fleets / coastal_watch | — | 15,3 | 70 | `galley_oars` | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 | 15 |
 | D | `the_ocean_route` | The Ocean Route | ships_for_the_concord | — | 15,4 | 70 | `sea_charts` | spirit `ocean_route` | 20 |
 | E | `the_free_council` | **The Free Council** | charter_of_the_dominion | — | 17,1 | 35 | `council_table` | allow: ideology `light`. spirit `free_council` | 40 |
 | E | `elected_magistrates` | Elected Magistrates | the_free_council | — | 17,2 | 70 | `seal_wax` | pp 50; stab 0.03 | 30 |
@@ -204,7 +204,7 @@ Every modifier below is in the 1.19.3 `modifiers_documentation.md`.
 | --- | --- | --- | --- | --- |
 | `league_banners` | Banners of the Lost Cause | `banner_league` | `war_support_factor` 0.03, `political_power_gain` 0.05 | permanent |
 | `charter_loyalists` | Charter Loyalists | `seal_royal` | `stability_factor` 0.05, `drift_defence_factor` 0.10 | removed by `zin_aenor_secede_dominion` (request to the Aenor spec) |
-| `concord_shield_drill` | A Shield for the Concord | `charter_shield` | `training_time_factor` −0.05, `army_org_factor` 0.03 | permanent |
+| `concord_shield_drill` | A Shield for the Oath | `charter_shield` | `training_time_factor` −0.05, `army_org_factor` 0.03 | permanent |
 | `full_granaries` | The Granaries | `granary` | `stability_factor` 0.03, `monthly_population` 0.05 | permanent |
 | `prosperous_land` | A Prosperous Land | `coin_chest` | `production_factory_max_efficiency_factor` 0.05, `production_speed_buildings_factor` 0.05 | permanent |
 | `road_wardens` | Wardens of the Roads | `scout_lantern` | `army_core_defence_factor` 0.05 | permanent |
@@ -249,7 +249,7 @@ Tree-declared scripts go to `common/scripted_effects/zin_shared_concord_dominion
 | Name | Kind | Arguments | Does |
 | --- | --- | --- | --- |
 | `zin_concord_add_own_loyalty` | scripted effect | `value` | If ROOT satisfies `zin_aenor_is_concord_dominion`: `zin_aenor_add_concord_loyalty` on ROOT with the same value; otherwise nothing |
-| `zin_concord_petition_charter` | scripted effect | `charter` (`old`, `golden`, `shield`, `free`) | If ROOT is a Concord dominion: sets ROOT variable `zin_concord_petition_code` to the charter code; then `OVERLORD` gets event 1 if ROOT satisfies `zin_concord_charter_grantable`, else event 6. Otherwise nothing |
+| `zin_concord_petition_charter` | scripted effect | `charter` (`old`, `golden`, `shield`, `free`) | If ROOT is an Oath dominion: sets ROOT variable `zin_concord_petition_code` to the charter code; then `OVERLORD` gets event 1 if ROOT satisfies `zin_concord_charter_grantable`, else event 6. Otherwise nothing |
 | `zin_concord_back_camp` | scripted effect | `camp` (`court`, `faithful`, `dominions`, `host`), `value` | If `zin_golden_king_dead` and not `zin_einar_crowned`: in ROOT's overlord if it satisfies `zin_aenor_is_realm`, else in the Aenor realm holding Parim, `zin_aenor_add_camp_support` with the same camp and value. Before the King's death it does nothing (the mechanic computes support afresh at his death) |
 | `zin_concord_ask_for_charter` | scripted effect | — | Fires event 3 to the Aenor realm that holds Parim, or to the original Aenor if none does, through the Aenor mechanic's `zin_aenor_event_for_parim` (decision F7) |
 | `zin_concord_join_free_dominions` | scripted effect | — | The faction leader with flag `zin_aenor_free_dominion` (the Aenor spec's Free Dominions) runs `add_to_faction = ROOT` |

@@ -280,7 +280,7 @@ Non-figurative where they touch Zol: sigils, islands, hulls, ranks of the dead s
 | `beacon` | A beacon fire on a hill |
 | `two_crowns` | Two crowns joined by one band: the Leren union |
 | `tribute_chest` | A sealed tribute chest |
-| `concord_circle` | Twenty-six small shields in a ring: the Concord |
+| `concord_circle` | Twenty-six small shields in a ring: the Oath |
 | `chain_broken` | A broken chain: free dominions |
 | `grey_ford` | Truce stones by a grey ford |
 | `bridge_oaths` | A stone bridge with three carved hands (proposed site) |

@@ -8,13 +8,13 @@ This spec defines the nine tier B focus trees of the East Lands: **Alerhia, Miae
 
 ## Lore basis
 
-**Established** (vault): the East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; Noris, Stabilo, Avalon, Ostoroth, Gondolin, Drak and Mora are named there; the South Lands are the great desert of the East Lands; Noris leads the Noris Treaty with Gondolin and Stabilo the Stabilo Pact with Drak (working table); the Hidden Council builds ties in East Lands and South Lands courts as a reserve seat; an eastern coalition invades the Magical Lands and threatens the Middle Kingdom, its commanders seeking wealth, territory, revenge or deliverance from their rulers' crises, some secretly tied to the Deliverer's networks, and not all eastern states united; Afrit takes command of an eastern host and is proclaimed King of the East, though states of the East still resist him; some eastern formations fight Zol's dead and Velkhar's troops, suffer terribly and retreat east; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
+**Established** (vault): the East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; Noris, Stabilo, Avalon, Ostoroth, Gondolin, Drak and Mora are named there; the South Lands are the great desert of the East Lands; Noris leads the Eighth Well with Gondolin and Stabilo the Bronze Ox with Drak (working table); the Hidden Council builds ties in East Lands and South Lands courts as a reserve seat; an eastern coalition invades the Magical Lands and threatens the Middle Kingdom, its commanders seeking wealth, territory, revenge or deliverance from their rulers' crises, some secretly tied to the Deliverer's networks, and not all eastern states united; Afrit takes command of an eastern host and is proclaimed King of the East, though states of the East still resist him; some eastern formations fight Zol's dead and Velkhar's troops, suffer terribly and retreat east; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
 
 **Map and roster facts:** Alerhia, Miaed, Erco and Plutondo are great kingdoms in their own right; Mora is a lake republic; Avalon is a revolutionary republic of the Red Lands; Gondolin is a northern maritime crown allied with Noris; Drak is a martial kingdom aligned with Stabilo; Ostoroth is a highland kingdom.
 
 **Proposed in the vault:** the caravan roads (4A 600 to 780); the eastern branch's courtship from about 4A 1300.
 
-**Proposed in other specs and used here:** the rulers' names (characters spec); the five roads, lean, footholds, the coalition and the Free Crowns (eastern kings spec); the start footholds (Afrit spec).
+**Proposed in other specs and used here:** the rulers' names (characters spec); the five roads, lean, footholds, the coalition and the Upturned Diadem (eastern kings spec); the start footholds (Afrit spec).
 
 **Proposed here:** every focus, spirit, event and number; the situations below (histories, offices, customs); Avalon's revolution of 4A 1719; the flag `zin_east_rift_ambition`.
 
@@ -64,7 +64,7 @@ Alerhia is the largest crown of the East after Noris: twenty-six states of deser
 ### Role
 
 - **Historical path.** Alerhia lets the two roads bid for it and stays free of both blocs. Its footholds are deep (3 at start; the ferries and the temples can raise them). When the War of the Last Crowns begins, Alerhia is the heaviest court in the mechanic's coalition weight (about 65 at start) and most often leads the eastern coalition across the rift in 4A 1755, then turns west against Aenor by 1 Deepwinter 4A 1756. Whether it kneels to the King of the East or refuses him is decided in each game; the tree offers both.
-- **Alternatives.** Alerhia can refuse the coalition and guard the elven shore instead (Warden of the Rift), join Noris or Stabilo, or become First of the Free Crowns.
+- **Alternatives.** Alerhia can refuse the coalition and guard the elven shore instead (Warden of the Rift), join Noris or Stabilo, or become First of the Upturned Diadem.
 
 ### Ruler
 
@@ -500,7 +500,7 @@ Prince Blozan (`<Plutondo>_zin_ruler`), Wild stance `zin_wild_freeholds`, trait 
 
 ### Situation in 4A 1748
 
-Drak is the martial kingdom of the south and the Stabilo Pact's oldest partner: eleven states of forts, horse-farms and war-halls whose kings have held their crown by the sword since before the roads opened (proposed). Its levies guard the Pact's caravans; its king, Morod, owes Postondoroth's houses a heavy debt (Stabilo tree: 20) and resents it. On today's map the old seat of Postondoroth lies inside Drak's land, not Stabilo's (map spec, row S5). If the map is fixed, the branch about it stays hidden.
+Drak is the martial kingdom of the south and the Bronze Ox's oldest partner: eleven states of forts, horse-farms and war-halls whose kings have held their crown by the sword since before the roads opened (proposed). Its levies guard the Pact's caravans; its king, Morod, owes Postondoroth's houses a heavy debt (Stabilo tree: 20) and resents it. On today's map the old seat of Postondoroth lies inside Drak's land, not Stabilo's (map spec, row S5). If the map is fixed, the branch about it stays hidden.
 
 ### Role
 
@@ -692,11 +692,11 @@ King Ocellio of Ostoroth (`<Ostoroth>_zin_ruler`), Wild stance `zin_wild_freehol
 
 ### Situation in 4A 1748
 
-Gondolin is the northern maritime crown of the East: six states where the Salt Road ends at the sea that faces the Kusmeel (mechanic, roster). It has been Furvior's partner in the Noris Treaty for generations (working table), and its quays ship Noris's salt along the northern coast. Queen Lorvena is proud of the Treaty and prouder of her captains. Her fishermen have lately told stories of dark sails among far islands that answer no hail; her court smiles at them (start situation pressure 3, proposed for Gondolin).
+Gondolin is the northern maritime crown of the East: six states where the Salt Road ends at the sea that faces the Kusmeel (mechanic, roster). It has been Furvior's partner in the Eighth Well for generations (working table), and its quays ship Noris's salt along the northern coast. Queen Lorvena is proud of the Treaty and prouder of her captains. Her fishermen have lately told stories of dark sails among far islands that answer no hail; her court smiles at them (start situation pressure 3, proposed for Gondolin).
 
 ### Role
 
-- **Historical path.** Gondolin stays in the Noris Treaty and keeps Furvior's northern watch (Noris's "Gondolin's Watch on the North"). Its coalition weight is low; whether it kneels is open. After `zin_zol_rising` its coast faces the dead.
+- **Historical path.** Gondolin stays in the Eighth Well and keeps Furvior's northern watch (Noris's "Gondolin's Watch on the North"). Its coalition weight is low; whether it kneels is open. After `zin_zol_rising` its coast faces the dead.
 - **Alternatives.** It can ask more of Furvior, build a real fleet, or turn its watch into the East's first line against the dead.
 
 ### Ruler

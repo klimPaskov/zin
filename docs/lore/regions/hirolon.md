@@ -94,7 +94,7 @@ The giants live in clan halls on the upper slopes near their cairn-fields; the s
 
 **The herders (P).** Village headmen; they hold their grazing as tenants of the giants and their law is Aenoran custom.
 
-**Status: sovereign (owner decision, [OD]).** Hirolon is a kingdom outside the Concord, bound to Aenor by a treaty of friendship and passage (P name: **the Cairn Treaty**, 4A 3, sworn on the same day as the Charters of Parim but separate from them). The treaty gives Parim the right to buy stone and hire giants, gives Aenoran carts passage over the Grano Saddle, and promises that no Aenoran army enters the ring uninvited (P). The ring is why the giants never needed a crown's protection. In play Hirolon is an independent country with friendly opinion of Aenor, Selen and Kilinti; it can be guaranteed, courted or threatened, but it has no Concord loyalty, levies or charter.
+**Status: sovereign (owner decision, [OD]).** Hirolon is a kingdom outside the Oath, bound to Aenor by a treaty of friendship and passage (P name: **the Cairn Treaty**, 4A 3, sworn on the same day as the Charters of Parim but separate from them). The treaty gives Parim the right to buy stone and hire giants, gives Aenoran carts passage over the Grano Saddle, and promises that no Aenoran army enters the ring uninvited (P). The ring is why the giants never needed a crown's protection. In play Hirolon is an independent country with friendly opinion of Aenor, Selen and Kilinti; it can be guaranteed, courted or threatened, but it has no Oath loyalty, levies or charter.
 
 **Sources to correct.** The vault's original story lists "Hiloron's giants" among Aenor's dominions ([ML] "The older original story recognizes dominions including … Hiloron's giants"), the working table makes Hiloron a satellite ([GP]), the campaign page lists it among the dominions under the Charters ([C48]), and the Aenor court spec puts it among the 26 chartered dominions ([ACS] §3). Under the owner's decision those entries must be rewritten; the vault itself already leaves open "whether each original dominion is constitutionally a satellite or an internal division" ([ML]), and "dominion" in the original story can be read as "a land of the Middle Kingdom's world".
 
@@ -225,7 +225,7 @@ Note for the record: "Hiloron" reads in the languages as Aenoran *hil* "hill" wi
 | [A3] | `docs/lore/vault/07 - History/The Third Age of Aoaz.md` (opening; Why the long rule holds together) |
 | [EO] | `docs/lore/vault/06 - Politics/Elzons Order.md` |
 | [FC] | `docs/lore/vault/07 - History/Fourth Age Chronology.md` (I. The Restoration) |
-| [C48] | `docs/lore/vault/07 - History/The Campaign of 4A 1748.md` (The Middle Lands: Aenor and the Concord) |
+| [C48] | `docs/lore/vault/07 - History/The Campaign of 4A 1748.md` (The Middle Lands: Aenor and the Oath) |
 | [WLC] | `docs/lore/vault/07 - History/War of the Last Crowns.md` |
 | [AF] | `docs/lore/vault/03 - Figures/Afrit.md` |
 | [OC] | `docs/zin-handoff/01-CONTEXT-AND-CANON.md` §2.3 |

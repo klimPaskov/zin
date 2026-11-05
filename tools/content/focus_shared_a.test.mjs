@@ -307,7 +307,7 @@ test('Text rules: no Afrit, Hidden Council, Ilvane or Einar anywhere; the strang
     assert.doesNotMatch(v, /stranger|man from the ice|king without a house|\bheir\b/i, key);
     assert(!(/\bman\b/i.test(v) && /\bice\b/i.test(v)), `${key}: man and ice`);
   }
-  // Islands of the South and the Concord: no stranger in a focus name or description, and no Einar epithet.
+  // Islands of the South and the Oath: no stranger in a focus name or description, and no Einar epithet.
   for (const id of ['shared_islands_of_the_south', 'shared_concord_dominions', 'shared_east_lands']) {
     for (const f of BASE[id].focuses) assert.doesNotMatch(`${f.name} ${f.desc}`, /stranger|man from the ice|\bheir\b|king without a house/i, `${id}.${f.key}`);
     for (const ev of Object.values(BASE[id].events)) assert.doesNotMatch(`${ev.title} ${ev.desc}`, /stranger|man from the ice|\bheir\b/i, id);
@@ -412,7 +412,7 @@ test('Timed and swapped spirits follow the specs', () => {
   assert.deepEqual(focus(BASE, 'shared_concord_dominions', 'after_the_last_crowns').effects.find(e => e.remove_spirit).remove_spirit, 'the_dark_comes_spirit');
 });
 
-test('Concord helper calls: keyword arguments become the Aenor codes; the petition and camp effects are declared with their codes', () => {
+test('Oath helper calls: keyword arguments become the Aenor codes; the petition and camp effects are declared with their codes', () => {
   const script = compiled.get('shared_concord_dominions').files.get('common/national_focus/zin_shared_concord_dominions.txt');
   assert.match(script, /set_temp_variable = \{ zin_arg_charter = 3 \}\n\t+zin_concord_petition_charter = yes/);
   assert.match(script, /set_temp_variable = \{ zin_arg_camp = 3 \}\n\t+set_temp_variable = \{ zin_arg_value = 5 \}\n\t+zin_concord_back_camp = yes/);

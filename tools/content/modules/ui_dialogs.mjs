@@ -87,7 +87,7 @@ export async function buildDialogSprites({ spec = loadDialogs(), sheets = loadSh
 
 export function dialogsGfx(sprites) {
   const blocks = sprites.map(s => {
-    if (s.kind === 'cornered') { const [bx, by] = pair(s.border); return `\tcorneredTileSpriteType = {\n\t\tname = "${s.name}"\n\t\tsize = { x = ${s.size[0]} y = ${s.size[1]} }\n\t\ttexturefile = "${s.texture}"\n\t\tborderSize = { x = ${bx} y = ${by} }\n\t\ttilingCenter = yes\n\t}`; }
+    if (s.kind === 'cornered') { const [bx, by] = pair(s.border); return `\tcorneredTileSpriteType = {\n\t\tname = "${s.name}"\n\t\tsize = { x = ${s.size[0]} y = ${s.size[1]} }\n\t\ttexturefile = "${s.texture}"\n\t\tborderSize = { x = ${bx} y = ${by} }\n\t\ttilingCenter = yes\n\t\teffectFile = "gfx/FX/buttonstate_nodowneffect.lua"\n\t}`; }
     const extra = s.kind === 'button' ? `\n\t\tnoOfFrames = ${s.frames}\n\t\teffectFile = "gfx/FX/buttonstate.lua"` : '';
     return `\tspriteType = {\n\t\tname = "${s.name}"\n\t\ttexturefile = "${s.texture}"${extra}\n\t}`;
   });

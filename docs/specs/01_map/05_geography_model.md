@@ -234,7 +234,7 @@ The centre of the world. A rounded land facing the Crown Ocean on the west. The 
 | Elevation profile | Plains 1, Konori plateau 2, Wall belt 4 to 5 on the east. |
 | Terrain targets | plains 50%, forest 20%, hills 12%, mountain 12%, marsh 2%, urban 4% |
 | Provinces per state | 3 / 4 / 6 (min / typical / max), province area about 650 pixels |
-| Peoples | Aenor and the Concord: Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Herez; Cursed Lands and Bloody Forest apart. |
+| Peoples | Aenor and the Oath: Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Herez; Cursed Lands and Bloody Forest apart. |
 | Fertile areas | Aoaz's richest land: the Vale of Aenor, the Great Lake shore, Novez Fields, Safeton, Hunhun Downs. |
 | Major ranges | Great Wall of Aenor, Organ Mountains, Lunhrim, Gigantic Mountains, Crown Mountains, Hiloff Rim |
 | Natural borders | Aenor and the Magical Lands: the Great Wall. Aenor and Selen: the River Selenar. Aenor and Hiloron: the Grano hills and River Hilorn. Aenor and Kingson: the Gigantic Mountains and the Great River gorge. Aenor and Bloody Forest: the Crown Mountains (north). Aenor and Herez and the Cursed Lands: the Grey Hills. |

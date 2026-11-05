@@ -4,7 +4,7 @@
 
 ## Purpose
 
-This spec defines the seven tier B focus trees of the Lands of the Sun: **The Lands of Light, Poyang, Godland, Hengyang, Elvana, Goodin and Heaven**. Six are Sunhot realms; Goodin is a realm of men, the Goodin Sunfolk. Each tree has a unique core and copies whole modules of the shared tree [../shared/shared_lands_of_the_sun.md](../shared/shared_lands_of_the_sun.md) (modules S1 to S10). They play the Lands of the Sun mechanic ([../../04_mechanics/lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md)) beside the Gala Elves' major tree ([../major/gala.md](../major/gala.md)): the Noon Council and its concord, the Noon League, Lorien's counsel and the Mirror's clarity, the Deliverer's healers, and the long border the Lands of Light share with the East.
+This spec defines the seven tier B focus trees of the Lands of the Sun: **The Lands of Light, Poyang, Godland, Hengyang, Elvana, Goodin and Heaven**. Six are Sunhot realms; Goodin is a realm of men, the Goodin Sunfolk. Each tree has a unique core and copies whole modules of the shared tree [../shared/shared_lands_of_the_sun.md](../shared/shared_lands_of_the_sun.md) (modules S1 to S10). They play the Lands of the Sun mechanic ([../../04_mechanics/lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md)) beside the Gala Elves' major tree ([../major/gala.md](../major/gala.md)): the Noon Council and its concord, the Shadowless Noon, Lorien's counsel and the Mirror's clarity, the Deliverer's healers, and the long border the Lands of Light share with the East.
 
 ## Lore basis
 
@@ -14,7 +14,7 @@ This spec defines the seven tier B focus trees of the Lands of the Sun: **The La
 
 **Proposed in the vault:** the Lands of Light as the leading Sunhot realm; the Sunhot realms honouring Lorien's memory; the Mirror of First Rain and its warning that prophecy can frighten people into the deeds it foretells; the saying "carry it to Gala".
 
-**Proposed in other specs and used here:** the Noon Council under the presidency of the Lands of Light, `zin_sun_concord`, the Noon League, the Sun Guard ask, the Mirror's clarity (Lands of the Sun mechanic); Radiant Speaker Soyan (characters spec); the Refusal binding Sunhot realms (diplomacy spec).
+**Proposed in other specs and used here:** the Noon Council under the presidency of the Lands of Light, `zin_sun_concord`, the Shadowless Noon, the Sun Guard ask, the Mirror's clarity (Lands of the Sun mechanic); Radiant Speaker Soyan (characters spec); the Refusal binding Sunhot realms (diplomacy spec).
 
 **Proposed here:** every focus, spirit, event and number; the rulers of Poyang, Godland, Hengyang, Elvana, Goodin and Heaven; the customs and offices below.
 
@@ -26,7 +26,7 @@ This spec defines the seven tier B focus trees of the Lands of the Sun: **The La
 
 - **Peace.** No focus declares war, creates a war goal or claims land, at any date. War content answers danger that has come (S10, the Lands of Light's Sun Guard and eastern border).
 - **Text.** Before `zin_afrit_revealed`, the Deliverer's people are "priests from afar" or "healers of the Deliverer". Before `zin_einar_named`, nothing names the stranger; these trees never show him.
-- **Shorthands** as in the shared tree: **Concord +n** = `call zin_sun_add_concord(value = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Goodwill X** = `call zin_elves_goodwill(target = X)` (opinion modifier `zin_opinion_elven_goodwill` both ways); **Footholds ±n** = `call zin_afrit_add_footholds(value = n)`; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Clarity +n** = `call zin_sun_add_clarity(value = n)`. `research [cat] 50% ×1` is the compiler's `research` effect (bonus 0.5, one use) on a warfare category (`zin_cat_*`) or the economy's `industry`. Days are 70 unless marked 35d. **hist ×f** is an AI modifier while `check zin_rules_is_historical` holds. AI weights are `ai.base`; "100 when available" means base 100 with the focus's `available` as its gate.
+- **Shorthands** as in the shared tree: **Oath +n** = `call zin_sun_add_concord(value = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Goodwill X** = `call zin_elves_goodwill(target = X)` (opinion modifier `zin_opinion_elven_goodwill` both ways); **Footholds ±n** = `call zin_afrit_add_footholds(value = n)`; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Clarity +n** = `call zin_sun_add_clarity(value = n)`. `research [cat] 50% ×1` is the compiler's `research` effect (bonus 0.5, one use) on a warfare category (`zin_cat_*`) or the economy's `industry`. Days are 70 unless marked 35d. **hist ×f** is an AI modifier while `check zin_rules_is_historical` holds. AI weights are `ai.base`; "100 when available" means base 100 with the focus's `available` as its gate.
 - **Prerequisites.** `a / b` is or, `a + b` is and; every prerequisite names a focus key of the same tree.
 - **Copied modules.** A tree that "copies S7" takes that module of [`shared_lands_of_the_sun`](../shared/shared_lands_of_the_sun.md) whole: same keys (ids `zin_regional_<name>_<key>`), same names, icons, effects, AI and inner prerequisites, `allow_branch` dropped unless stated, the root placed where this spec says and the other focuses at their shared offsets. A prerequisite on the shared root `under_the_sun` becomes the tree's root. Each tree's "Copied modules" table gives every copied focus's absolute position. Spirits are re-declared under the tree's prefix (`zin_regional_<name>_<key>`). The one shared event a copied module fires (`zin_shared_lands_of_the_sun.1`, from S5's `pilgrims_of_the_sea_of_gods`) is re-declared in the tree's own namespace with the shared text, as event `.2` of Poyang and `.4` of Elvana, so every effect fires an event of its own tree.
 - **Root.** Each tree's root sits at (10,0), except The Lands of Light's (12,0). The copied S10 sits with its root at (12,6) and uses rows 6 to 8 of columns 10 to 14 alone.
@@ -58,8 +58,8 @@ The Lands of Light is the largest Sunhot realm: fifteen states of bright valleys
 
 ### Role
 
-- **Historical path.** The Lands of Light presides in peace. It honours the King of Gala at the Council (Gala's event `zin_gala.5`), keeps its eastern border quiet while the East goes to war, and in 4A 1757 mourns Lorien with every Sunhot realm. On the historical path the south-west is not attacked, and the Noon League is never raised.
-- **Alternatives.** If danger reaches the region (an eastern court or anyone else attacks a Sunhot realm or the Gala Elves, or the Gathering Dark passes 60), the Lands of Light raises the Noon League, guards Gala's borders, and fortifies the eastern border.
+- **Historical path.** The Lands of Light presides in peace. It honours the King of Gala at the Council (Gala's event `zin_gala.5`), keeps its eastern border quiet while the East goes to war, and in 4A 1757 mourns Lorien with every Sunhot realm. On the historical path the south-west is not attacked, and the Shadowless Noon is never raised.
+- **Alternatives.** If danger reaches the region (an eastern court or anyone else attacks a Sunhot realm or the Gala Elves, or the Gathering Dark passes 60), the Lands of Light raises the Shadowless Noon, guards Gala's borders, and fortifies the eastern border.
 
 ### Ruler
 
@@ -90,13 +90,13 @@ Radiant Speaker Soyan (`<The Lands of Light>_zin_ruler`), Light `zin_light_sanct
 
 **B. Presidency of the Noon Council.**
 
-- `presidency_of_noon` **The Presidency of Noon** (6,1; ← the_radiant_seat; 35d): Avail: `global_flag` zin_sun_noon_council. Concord +5; political_power 50. AI 60.
+- `presidency_of_noon` **The Presidency of Noon** (6,1; ← the_radiant_seat; 35d): Avail: `global_flag` zin_sun_noon_council. Oath +5; political_power 50. AI 60.
 - `the_council_meets` **The Council Meets** (5,2; ← presidency_of_noon): event regional_the_lands_of_light.1. AI 40.
 - `a_guest_from_gala` **A Guest From Gala** (7,2; ← presidency_of_noon): Avail: exists Gala Elves. Goodwill Gala Elves; Counsel +5. AI 40; hist ×1.5.
-- `judges_of_quarrels` **Judges of Quarrels** (4,3; ← the_council_meets): call zin_regional_the_lands_of_light_settle_quarrels; Concord +3. AI 25.
+- `judges_of_quarrels` **Judges of Quarrels** (4,3; ← the_council_meets): call zin_regional_the_lands_of_light_settle_quarrels; Oath +3. AI 25.
 - `one_voice_at_noon` **One Voice at Noon** (6,3; ← the_council_meets / a_guest_from_gala): key focus.
 - `the_noon_charter` **The Noon Charter** (8,3; ← a_guest_from_gala): political_power 50; stability 0.03. AI 20.
-- `raise_the_noon_league` **Raise the Noon League** (5,4; ← judges_of_quarrels / one_voice_at_noon): key focus.
+- `raise_the_noon_league` **Raise the Shadowless Noon** (5,4; ← judges_of_quarrels / one_voice_at_noon): key focus.
 - `first_among_the_sun_realms` **First Among the Sun Realms** (7,4; ← one_voice_at_noon / the_noon_charter): add_spirit first_among_sun_realms. AI 20.
 
 **C. The Sun Guard.**
@@ -115,7 +115,7 @@ Radiant Speaker Soyan (`<The Lands of Light>_zin_ruler`), Light `zin_light_sanct
 - `the_passes_of_miaed` **The Passes of Miaed** (18,2; ← the_eastern_border): Avail: exists Miaed; not at war with Miaed. non_aggression Miaed. AI 20.
 - `border_forts_of_light` **Border Forts of Light** (16,3; ← traders_from_alerhia / the_passes_of_miaed): call zin_regional_the_lands_of_light_fortify_east. AI 10; ×5 after `zin_eastern_invasion`.
 - `watch_the_rift_war` **Watch the Rift War** (18,3; ← the_passes_of_miaed): Avail: `global_flag` zin_eastern_invasion. add_spirit eastern_watch; war_support 0.05. AI 100 when available.
-- `no_eastern_banner_here` **No Eastern Banner Here** (17,4; ← border_forts_of_light / watch_the_rift_war): Avail: `zin_eastern_invasion` or `zin_afrit_king_of_east`. building bunker 1 @capital; Concord +5. AI 100 when available.
+- `no_eastern_banner_here` **No Eastern Banner Here** (17,4; ← border_forts_of_light / watch_the_rift_war): Avail: `zin_eastern_invasion` or `zin_afrit_king_of_east`. building bunker 1 @capital; Oath +5. AI 100 when available.
 
 **E. Copy of S1:** root `sun_terraces` at (21,1). **F. Copy of S7:** root `priests_from_afar` at (25,1). **G. Copy of S10:** root `when_shadows_reach_the_sun` at (12,6). Outside prerequisites become the root.
 
@@ -145,11 +145,11 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
-| `presidency_of_noon` | The Presidency of Noon | the_radiant_seat | Avail: `zin_sun_noon_council`. Concord +5; political_power 50 |
-| `one_voice_at_noon` | One Voice at Noon | the_council_meets / a_guest_from_gala | Concord +10; add_spirit one_voice. AI 30 |
-| `raise_the_noon_league` | Raise the Noon League | judges_of_quarrels / one_voice_at_noon | Avail: check zin_sun_league_needed. If `zin_sun_concord` ≥ 60: call zin_sun_form_noon_league; else Concord +10 and tooltip "The realms are not yet of one mind." AI 0; 100 when available. The same action as the mechanic's decision and Gala's event `zin_gala.7`; the mechanic's effect is guarded so it forms the League once |
+| `presidency_of_noon` | The Presidency of Noon | the_radiant_seat | Avail: `zin_sun_noon_council`. Oath +5; political_power 50 |
+| `one_voice_at_noon` | One Voice at Noon | the_council_meets / a_guest_from_gala | Oath +10; add_spirit one_voice. AI 30 |
+| `raise_the_noon_league` | Raise the Shadowless Noon | judges_of_quarrels / one_voice_at_noon | Avail: check zin_sun_league_needed. If `zin_sun_concord` ≥ 60: call zin_sun_form_noon_league; else Oath +10 and tooltip "The realms are not yet of one mind." AI 0; 100 when available. The same action as the mechanic's decision and Gala's event `zin_gala.7`; the mechanic's effect is guarded so it forms the League once |
 | `watch_over_gala` | Watch Over Gala | the_tall_spears | Avail: exists Gala Elves; Gala Elves at war, or `zin_gathering_dark` ≥ 25. guarantee Gala Elves; Counsel +3. AI 20; ×3 if the Gala Elves are at war |
-| `no_eastern_banner_here` | No Eastern Banner Here | border_forts_of_light / watch_the_rift_war | bunker; Concord +5 |
+| `no_eastern_banner_here` | No Eastern Banner Here | border_forts_of_light / watch_the_rift_war | bunker; Oath +5 |
 | `when_shadows_reach_the_sun` (S10) | When Shadows Reach the Sun | the_radiant_seat | As S10; the Lands of Light, as the League's leader, does not take S10's `the_realms_close_ranks` (it already leads) |
 
 ### Spirits
@@ -169,7 +169,7 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 
 | Id | Title | Picture | For | Fired by | Options (AI) |
 | --- | --- | --- | --- | --- | --- |
-| .1 | The Council Meets | `generic_court` | The Lands of Light | the_council_meets | Speakers of the Sunhot realms gather at noon in the white hall. "Speak of peace among us" (Concord +5) / "Speak of the markets" (political_power 50) / "Ask the King of Gala's counsel" (Counsel +5; Concord +2; only if the Gala Elves exist). AI 40/30/30 |
+| .1 | The Council Meets | `generic_court` | The Lands of Light | the_council_meets | Speakers of the Sunhot realms gather at noon in the white hall. "Speak of peace among us" (Oath +5) / "Speak of the markets" (political_power 50) / "Ask the King of Gala's counsel" (Counsel +5; Oath +2; only if the Gala Elves exist). AI 40/30/30 |
 
 ### Tree-declared scripts
 
@@ -229,10 +229,10 @@ High Gardener Yanthe (`<Poyang>_zin_ruler`, proposed), Light `zin_light_sanctuar
 
 **C. Poyang's Voice at Noon.**
 
-- `poyangs_voice_at_noon` **Poyang's Voice at Noon** (10,1; ← the_garden_court; 35d): Avail: `zin_sun_noon_council`. Concord +3. AI 30.
-- `support_the_president` **Support the President** (9,2; ← poyangs_voice_at_noon): Avail: exists The Lands of Light. Goodwill The Lands of Light; Concord +2. AI 25.
+- `poyangs_voice_at_noon` **Poyang's Voice at Noon** (10,1; ← the_garden_court; 35d): Avail: `zin_sun_noon_council`. Oath +3. AI 30.
+- `support_the_president` **Support the President** (9,2; ← poyangs_voice_at_noon): Avail: exists The Lands of Light. Goodwill The Lands of Light; Oath +2. AI 25.
 - `a_garden_for_the_council` **A Garden for the Council** (11,2; ← poyangs_voice_at_noon; 35d): event regional_poyang.1. AI 20.
-- `the_quiet_mediators` **The Quiet Mediators** (10,3; ← support_the_president / a_garden_for_the_council): Concord +5; add_spirit quiet_mediators. AI 20.
+- `the_quiet_mediators` **The Quiet Mediators** (10,3; ← support_the_president / a_garden_for_the_council): Oath +5; add_spirit quiet_mediators. AI 20.
 
 **D. Copy of S6:** root `envoys_to_gala` at (14,1); `mourning_for_lorien` (15,2) hangs from the root. **E. Copy of S7:** root at (18,1). **F. Copy of S5:** root at (22,1). **G. Copy of S10:** root at (12,6).
 
@@ -262,10 +262,10 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
-| `seeds_for_every_realm` | Seeds for Every Realm | the_gardeners_council / the_five_valleys | call zin_regional_poyang_seed_gifts (Goodwill with every Sunhot realm bordering Poyang); Concord +3. AI 25 |
-| `the_quiet_mediators` | The Quiet Mediators | support_the_president / a_garden_for_the_council | Concord +5; add_spirit quiet_mediators |
+| `seeds_for_every_realm` | Seeds for Every Realm | the_gardeners_council / the_five_valleys | call zin_regional_poyang_seed_gifts (Goodwill with every Sunhot realm bordering Poyang); Oath +3. AI 25 |
+| `the_quiet_mediators` | The Quiet Mediators | support_the_president / a_garden_for_the_council | Oath +5; add_spirit quiet_mediators |
 | `the_richest_gardens` | The Richest Gardens | granaries_of_poyang / healers_herbs | political_power 75; a factory |
-| `mourning_for_lorien` (S6) | Mourning for Lorien | root | After `zin_lorien_dead`: stability 0.03; Concord +2 |
+| `mourning_for_lorien` (S6) | Mourning for Lorien | root | After `zin_lorien_dead`: stability 0.03; Oath +2 |
 
 ### Spirits
 
@@ -282,7 +282,7 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 
 | Id | Title | Picture | For | Fired by | Options (AI) |
 | --- | --- | --- | --- | --- | --- |
-| .1 | A Garden for the Council | `generic_peace` | Poyang | a_garden_for_the_council | The gardeners offer to plant a garden at the Noon Council's hall. "Plant it in our colours" (Concord +3) / "Let every realm bring a seed" (Concord +5; political_power −25). AI 50/50 |
+| .1 | A Garden for the Council | `generic_peace` | Poyang | a_garden_for_the_council | The gardeners offer to plant a garden at the Noon Council's hall. "Plant it in our colours" (Oath +3) / "Let every realm bring a seed" (Oath +5; political_power −25). AI 50/50 |
 | .2 | Pilgrims on the Sea of Gods | `generic_sea` | Poyang | `pilgrims_of_the_sea_of_gods` (copied S5) | The shared tree's event `zin_shared_lands_of_the_sun.1`, re-declared here with the same text, options and AI (70/30) |
 
 ### Tree-declared scripts
@@ -335,7 +335,7 @@ Keeper Aldoreth of the High Places (`<Godland>_zin_ruler`, proposed), Light `zin
 - `the_old_stones` **The Old Stones** (6,1; ← the_high_places; 35d): event regional_godland.1. AI 35.
 - `stone_readers` **The Stone-Readers** (5,2; ← the_old_stones): research [industry] 50% ×1. AI 20.
 - `the_sanctuary_paths` **The Sanctuary Paths** (7,2; ← the_old_stones): building infrastructure 1 @capital. AI 20.
-- `pilgrims_to_the_high_places` **Pilgrims to the High Places** (5,3; ← stone_readers / the_sanctuary_paths): stability 0.03; Concord +2. AI 25.
+- `pilgrims_to_the_high_places` **Pilgrims to the High Places** (5,3; ← stone_readers / the_sanctuary_paths): stability 0.03; Oath +2. AI 25.
 - `the_hidden_terraces` **The Hidden Terraces** (7,3; ← the_sanctuary_paths): building industrial_complex 1 @random_owned. AI 20.
 - `songs_of_the_old_stones` **Songs of the Old Stones** (6,4; ← pilgrims_to_the_high_places / the_hidden_terraces): add_spirit songs_of_stones. AI 20.
 - `carry_the_stones_tale_to_gala` **Carry the Stones' Tale to Gala** (8,4; ← the_hidden_terraces; 35d): Avail: exists Gala Elves. Counsel +3; research [industry] 30% ×1; tooltip "A tale too old for anyone here to explain." AI 15.
@@ -377,7 +377,7 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 | `the_old_stones` | The Old Stones | the_high_places | event .1 (the stones' origin stays unknown) |
 | `songs_of_the_old_stones` | Songs of the Old Stones | pilgrims_to_the_high_places / the_hidden_terraces | add_spirit songs_of_stones |
 | `walls_of_the_high_places` | Walls of the High Places | masons_of_godland / the_stone_roads | bunker; walls research |
-| `ready_for_the_noon_league` (S2) | Ready for the Noon League | S2 | Joins the League when it exists |
+| `ready_for_the_noon_league` (S2) | Ready for the Shadowless Noon | S2 | Joins the League when it exists |
 
 ### Spirits
 
@@ -544,8 +544,8 @@ Speaker Vinael of the Two Shores (`<Elvana>_zin_ruler`, proposed), Light `zin_li
 - `markets_of_elvana` **The Markets of Elvana** (6,1; ← elvana_and_elvini): building industrial_complex 1 @capital. AI 35.
 - `the_rival_at_igara` **The Rival at Igara** (5,2; ← markets_of_elvana; 35d): Avail: exists Igara. event regional_elvana.2. AI 30.
 - `the_sun_fairs` **The Sun Fairs** (7,2; ← markets_of_elvana): add_spirit sun_fairs. AI 25.
-- `undercut_igara` **Undercut Igara** (4,3; ← the_rival_at_igara; ✕ a_fair_market_with_igara): political_power 75; Concord −2. AI 15.
-- `a_fair_market_with_igara` **A Fair Market With Igara** (6,3; ← the_rival_at_igara; ✕ undercut_igara): Goodwill Igara; Concord +3; political_power 25. AI 25; hist ×1.5.
+- `undercut_igara` **Undercut Igara** (4,3; ← the_rival_at_igara; ✕ a_fair_market_with_igara): political_power 75; Oath −2. AI 15.
+- `a_fair_market_with_igara` **A Fair Market With Igara** (6,3; ← the_rival_at_igara; ✕ undercut_igara): Goodwill Igara; Oath +3; political_power 25. AI 25; hist ×1.5.
 - `ask_gala_to_judge` **Ask Gala to Judge** (8,3; ← the_sun_fairs; 35d): Avail: exists Gala Elves; exists Igara. event_for Gala Elves regional_elvana.3. AI 15.
 - `merchant_houses_of_elvana` **Merchant Houses of Elvana** (5,4; ← undercut_igara / a_fair_market_with_igara): add_spirit merchant_houses. AI 20.
 - `the_first_market_of_the_sun` **The First Market of the Sun** (7,4; ← a_fair_market_with_igara / ask_gala_to_judge / the_sun_fairs): political_power 50; stability 0.03. AI 20.
@@ -578,8 +578,8 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
 | `the_rival_at_igara` | The Rival at Igara | markets_of_elvana | event .2 |
-| `undercut_igara` | Undercut Igara | the_rival_at_igara | political_power 75; Concord −2 |
-| `a_fair_market_with_igara` | A Fair Market With Igara | the_rival_at_igara | Goodwill Igara; Concord +3 |
+| `undercut_igara` | Undercut Igara | the_rival_at_igara | political_power 75; Oath −2 |
+| `a_fair_market_with_igara` | A Fair Market With Igara | the_rival_at_igara | Goodwill Igara; Oath +3 |
 | `ask_gala_to_judge` | Ask Gala to Judge | the_sun_fairs | event_for Gala Elves .3 |
 | `the_union_endures` | The Union Endures | one_council_two_shores | add_spirit union_endures |
 
@@ -598,8 +598,8 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 | Id | Title | Picture | For | Fired by | Options (AI) |
 | --- | --- | --- | --- | --- | --- |
 | .1 | The Union Feast | `generic_peace` | Elvana | the_union_feast | The two shores keep the day they became one council. "Feast on the Elvana shore" (political_power 25) / "Feast on the Elvini shore" (stability 0.03). AI 50/50 |
-| .2 | The Rival at Igara | `generic_peace` | Elvana | the_rival_at_igara | Igara's merchants sell sun-silk below our price again. "Lower our prices" (political_power −25; stability 0.02) / "Complain to the Council" (Concord −2; political_power 25). AI 50/50 |
-| .3 | Elvana Asks the King to Judge | `gala_court` | Gala Elves | ask_gala_to_judge | "The King will speak for peace between them" (Elvana and Igara: Goodwill both ways; Concord +5; Counsel +3) / "Gala does not judge markets" (nothing). AI 80/20 |
+| .2 | The Rival at Igara | `generic_peace` | Elvana | the_rival_at_igara | Igara's merchants sell sun-silk below our price again. "Lower our prices" (political_power −25; stability 0.02) / "Complain to the Council" (Oath −2; political_power 25). AI 50/50 |
+| .3 | Elvana Asks the King to Judge | `gala_court` | Gala Elves | ask_gala_to_judge | "The King will speak for peace between them" (Elvana and Igara: Goodwill both ways; Oath +5; Counsel +3) / "Gala does not judge markets" (nothing). AI 80/20 |
 | .4 | Pilgrims on the Sea of Gods | `generic_sea` | Elvana | `pilgrims_of_the_sea_of_gods` (copied S5) | The shared tree's event `zin_shared_lands_of_the_sun.1`, re-declared here with the same text, options and AI (70/30) |
 
 ---
@@ -613,7 +613,7 @@ Goodin is a realm of men among the Sunhot realms: the steadings of the Goodin Su
 ### Role
 
 - **Historical path.** Goodin trades and farms; it asks for a guest's seat at Noon and may get it.
-- **Alternatives.** It can hire out its spears, bind itself to Goodton and Guuden, and stand with the Sunhot realms if danger comes (though the Noon League's joining rule admits only Sunhot and elven realms).
+- **Alternatives.** It can hire out its spears, bind itself to Goodton and Guuden, and stand with the Sunhot realms if danger comes (though the Shadowless Noon's joining rule admits only Sunhot and elven realms).
 
 ### Ruler
 
@@ -647,7 +647,7 @@ Steward Odun of Goodin (`<Goodin>_zin_ruler`, proposed), Wild `zin_wild_freehold
 - `gifts_to_the_lands_of_light` **Gifts to the Lands of Light** (5,2; ← men_among_the_tall): Avail: exists The Lands of Light. Goodwill The Lands of Light; political_power −10. AI 25.
 - `a_guest_seat_at_noon` **A Guest's Seat at Noon** (7,2; ← men_among_the_tall; 35d): Avail: `zin_sun_noon_council`; exists The Lands of Light. event_for The Lands of Light regional_goodin.1. AI 25.
 - `neighbours_of_goodton_and_guuden` **Neighbours of Goodton and Guuden** (5,3; ← gifts_to_the_lands_of_light): non_aggression Goodton (if it exists); non_aggression Guuden (if it exists); stability 0.02. AI 25.
-- `sunfolk_and_sunhot` **Sunfolk and Sunhot** (7,3; ← a_guest_seat_at_noon): stability 0.03; if flag zin_regional_goodin_guest_seat: Concord +2 and political_power 25. AI 20.
+- `sunfolk_and_sunhot` **Sunfolk and Sunhot** (7,3; ← a_guest_seat_at_noon): stability 0.03; if flag zin_regional_goodin_guest_seat: Oath +2 and political_power 25. AI 20.
 - `the_tall_folks_trust` **The Tall Folk's Trust** (6,4; ← neighbours_of_goodton_and_guuden / sunfolk_and_sunhot): add_spirit tall_folks_trust. AI 20.
 
 **C. Caravans and Spears.**
@@ -706,7 +706,7 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 
 | Id | Title | Picture | For | Fired by | Options (AI) |
 | --- | --- | --- | --- | --- | --- |
-| .1 | The Sunfolk Ask for a Guest's Seat | `generic_court` | The Lands of Light | a_guest_seat_at_noon | "Let the Sunfolk sit as guests" (Goodin: flag zin_regional_goodin_guest_seat; Concord +2; Goodin opinion of the Lands of Light +15) / "The Council is for the Sunhot realms" (Goodin opinion −10). AI 70/30 |
+| .1 | The Sunfolk Ask for a Guest's Seat | `generic_court` | The Lands of Light | a_guest_seat_at_noon | "Let the Sunfolk sit as guests" (Goodin: flag zin_regional_goodin_guest_seat; Oath +2; Goodin opinion of the Lands of Light +15) / "The Council is for the Sunhot realms" (Goodin opinion −10). AI 70/30 |
 
 ---
 
@@ -762,7 +762,7 @@ Cloud-Warden Ithrael (`<Heaven>_zin_ruler`, proposed), Light `zin_light_sanctuar
 - `pilgrims_to_heaven` **Pilgrims to Heaven** (11,1; ← the_high_terraces): stability 0.03. AI 30.
 - `the_pilgrim_stairs` **The Pilgrim Stairs** (10,2; ← pilgrims_to_heaven): building infrastructure 1 @capital. AI 20.
 - `houses_for_pilgrims` **Houses for Pilgrims** (12,2; ← pilgrims_to_heaven): political_power 50. AI 20.
-- `heaven_welcomes_all` **Heaven Welcomes All** (11,3; ← the_pilgrim_stairs / houses_for_pilgrims): Concord +3; add_spirit heaven_welcomes. AI 20.
+- `heaven_welcomes_all` **Heaven Welcomes All** (11,3; ← the_pilgrim_stairs / houses_for_pilgrims): Oath +3; add_spirit heaven_welcomes. AI 20.
 
 **D. Copy of S2:** root at (15,1). **E. Copy of S7:** root at (19,1). **F. Copy of S10:** root at (12,6).
 
@@ -794,7 +794,7 @@ Own focuses (catalog keys, sprites `GFX_focus_zin_<key>`); copied focuses keep t
 | `letters_to_the_mirror_keepers` | Letters to the Mirror's Keepers | storm_readers | Avail: exists Gala Elves; not `zin_mirror_stilled`. Clarity +5; Goodwill Gala Elves. AI 25 |
 | `what_the_sky_cannot_show` | What the Sky Cannot Show | letters_to_the_mirror_keepers | stability 0.03; tooltip "A sign read as a certainty can frighten people into the deeds it foretells." AI 20 |
 | `omens_in_the_sky` | Omens in the Sky | the_star_tables | event .1 |
-| `heaven_welcomes_all` | Heaven Welcomes All | the_pilgrim_stairs / houses_for_pilgrims | Concord +3; add_spirit heaven_welcomes |
+| `heaven_welcomes_all` | Heaven Welcomes All | the_pilgrim_stairs / houses_for_pilgrims | Oath +3; add_spirit heaven_welcomes |
 
 ### Spirits
 
@@ -886,7 +886,7 @@ No new shared names.
 
 | Realm | Peace (4A 1748–1754) | When danger comes | 4A 1757 |
 | --- | --- | --- | --- |
-| The Lands of Light | Radiant Speaker, Presidency, A Guest From Gala (hist ×1.5), Council Meets, Sun Guard, Eastern Border | Raise the Noon League, Watch Over Gala, Border Forts, No Eastern Banner Here, S10 | Mourning through the mechanic |
+| The Lands of Light | Radiant Speaker, Presidency, A Guest From Gala (hist ×1.5), Council Meets, Sun Guard, Eastern Border | Raise the Shadowless Noon, Watch Over Gala, Border Forts, No Eastern Banner Here, S10 | Mourning through the mechanic |
 | Poyang | Gardener, Terraces, Voice at Noon, Seeds | S10; League | Mourning for Lorien (S6) |
 | Godland | Keepers, Old Stones, Quarries, S2 | Walls of the High Places; S10 | — |
 | Hengyang | Fleets, Sea Roads; A Harbour for Strangers while Lorien's ship sails | Ships With the League; S10 | — |
@@ -894,7 +894,7 @@ No new shared names.
 | Goodin | Steward, Men Among the Tall, Caravans | Hired spears; S10 except the League | — |
 | Heaven | Cloud-Warden, Watchers, Letters to the Mirror's Keepers, Pilgrims | S10 | — |
 
-No AI realm in this spec declares war. On the historical path the Noon League never forms, because nothing attacks the Lands of the Sun. The Lands of Light leads the League when it forms, so its copied `the_realms_close_ranks` stays unavailable (it is already in a faction); Goodin's stays unavailable because the joining rule admits only Sunhot and elven realms.
+No AI realm in this spec declares war. On the historical path the Shadowless Noon never forms, because nothing attacks the Lands of the Sun. The Lands of Light leads the League when it forms, so its copied `the_realms_close_ranks` stays unavailable (it is already in a faction); Goodin's stays unavailable because the joining rule admits only Sunhot and elven realms.
 
 ## Acceptance
 

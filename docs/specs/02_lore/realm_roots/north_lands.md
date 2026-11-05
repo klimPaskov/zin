@@ -40,7 +40,7 @@ The North's crowns are Leren almost all, and the old risk was a region of ships 
 3. *The Whale Turns Its Back*: since the Toll of Parim the strait-folk say the whale has turned its back; a mood value of the strait's sailors that falls with every slight from Parim and rises with every honour, feeding the existing honour, supremacy and withdrawal divergences.
 4. *Two Flukes, One Tail*: the two crowns of the union; Lerendor's North's estates can drift apart if the strait kingdom ignores them, and the branch keeps the tail whole through marriages and the Speakers' Hall.
 
-**Restorable identity: the Crown of the Channel.** Name: *the High Crown of the Channel* (cosmetic on LER). Entitlement: the Ship-Bond pilot and the Sonarvik's harbour. Who: Lerendor. Requirements: both shores of the Narrow Strait held or bound by treaty (R'en, Fotan and the Aenoran shore), the strait dues taken from every hull for a year, the whale's peace never broken. Changes: Lerendor's king becomes Lord of the Channel; a spirit makes enemy fleets in the strait suffer heavy attrition from the shoals; the Leren Compact gains a strait fleet duty. No cores on the southern shore.
+**Restorable identity: the Crown of the Channel.** Name: *the High Crown of the Channel* (cosmetic on LER). Entitlement: the Ship-Bond pilot and the Sonarvik's harbour. Who: Lerendor. Requirements: both shores of the Narrow Strait held or bound by treaty (R'en, Fotan and the Aenoran shore), the strait dues taken from every hull for a year, the whale's peace never broken. Changes: Lerendor's king becomes Lord of the Channel; a spirit makes enemy fleets in the strait suffer heavy attrition from the shoals; the Sounding Whale gains a strait fleet duty. No cores on the southern shore.
 
 **Events and decisions.** A whale stranded inside the strait (save it at a cost, or the Litany is shamed); a foreign pilot claiming to know the channel; the Ship-Blessing.
 
@@ -105,12 +105,12 @@ The North's crowns are Leren almost all, and the old risk was a region of ships 
 **Roots.** Timber-folk of the long vale whose Kerhil pine heartwood breaks common axes. When the coast crowns proposed to share the vale out in 1A 1360, every envoy's axe broke on a Kerhil log, and the landholders crowned Brann of the Agtos seated on it.
 **Sign.** The unsplit log and the broken axe-head: the vale will not be split.
 
-**Focus branches** (beside Tolvael Answers to No Crown and The Free Crowns of the North):
+**Focus branches** (beside Tolvael Answers to No Crown and The Pine Crowns):
 1. *The Kerhil Heartwood*: the hard pine as a craft secret; ship timbers and siege engines of Kerhil wood that strengthen the strait fleets, sold or withheld.
 2. *Asked, Not Told*: every request from the High Crown is a decision of its own; asked politely, Tolvael gives more than was asked; told, it gives nothing.
 3. *The Axe-Heads above the Door*: a new king strikes the log; the vale's younger sons get timber rights, and a branch keeps them from becoming rivals.
 
-**Restorable identity: the First of the Free Crowns.** Name: *the Free Crowns of the North* (a league led from Agtosai, each crown keeping its tag; the existing focus of that name is its gate). Entitlement: the first crown that refused to be shared. Who: Tolvael. Requirements: the Call the Small Crowns focus, at least four free crowns sworn (Tolhon, Heodwa Lands, Dolpar, Mina or others), and none of them a subject of Sonargur. Changes: a league of free crowns that answers the High Crown together; the league's war-horn is not Heodwa's, and a war on one free crown is a war on the league.
+**Restorable identity: the First of the Pine Crowns.** Name: *the Pine Crowns* (a league led from Agtosai, each crown keeping its tag; the existing focus of that name is its gate). Entitlement: the first crown that refused to be shared. Who: Tolvael. Requirements: the Call the Small Crowns focus, at least four free crowns sworn (Tolhon, Heodwa Lands, Dolpar, Mina or others), and none of them a subject of Sonargur. Changes: a league of free crowns that answers the High Crown together; the league's war-horn is not Heodwa's, and a war on one free crown is a war on the league.
 
 **Events and decisions.** An envoy's axe striking the log; a younger son demanding land.
 

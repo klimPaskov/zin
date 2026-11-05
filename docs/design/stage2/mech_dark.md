@@ -1,7 +1,7 @@
 # Mechanics: the Dark Lands
 
 Spec: `docs/specs/04_mechanics/dark_lands.md` (with `00_shared_contract.md`, `00_contract_additions.md`, the interface spec `docs/specs/07_interface/01_interface.md` section 7a, and `docs/specs/INTEGRATION_DECISIONS.md`, which wins where they differ).
-Modules: `tools/content/modules/mech_dark.mjs` (export `buildMechDark(staged, { countries, assignment?, data?, panels? })`, the scripted triggers and the core effects; also exports `BLOCS`, `HOLD_PEOPLES`, `FORBIDDEN_TEXT`, `DARK_DEPENDENCIES`, `stanceCode`, `loadDarkData`), `mech_dark_content.mjs` (startup, pulse, ideas, modifiers, opinions, characters, traits, decisions, events, on_actions, AI), `mech_dark_panels.mjs` (the Horde and Accord windows and the scripted localisation).
+Modules: `tools/content/modules/mech_dark.mjs` (export `buildMechDark(staged, { countries, assignment?, data?, panels? })`, the scripted triggers and the core effects; also exports `BLOCS`, `HOLD_PEOPLES`, `FORBIDDEN_TEXT`, `DARK_DEPENDENCIES`, `stanceCode`, `loadDarkData`), `mech_dark_content.mjs` (startup, pulse, ideas, modifiers, opinions, characters, traits, decisions, events, on_actions, AI), `mech_dark_panels.mjs` (the Horde and Hearth-Iron windows and the scripted localisation).
 Libraries: `lib/mech_kit.mjs` (renderers, story-pace dates, text guard), `modules/peoples.mjs` (default peoples), `modules/ideologies.mjs` (stance order for `zin_politics_set_stance`).
 Data: `tools/content/data/mech_regions_dark.json` (roster names, the region's sway table, every number, AI weight and opinion value, all player text).
 Test: `tools/content/mech_dark.test.mjs` (32 tests, all passing; run `cd tools && node --test content/mech_dark.test.mjs`).
@@ -93,8 +93,8 @@ The pulse calls both when it sees `zin_zol_rising` or `zin_velkhar_body_destroye
 - `.42` "Then let them raid": the raid's own +8 plus +2, so +10 in all.
 - `.10` and `.85` carry no effect: the raid results and the hunt's opinions are applied where they happen. The hunt no longer adds `zin_dark_refused_nafeher`.
 - The blood-price decision pays its 40 Authority as its cost and does not pay again; the victim's option pays 40.
-- The beacons give resolve +3 to an Accord member; a hold outside the Accord gets the opinion of Dondor +5 instead.
-- Only a raid on an Accord member adds to the Gathering Dark and resets the 90-day calm of the border.
+- The beacons give resolve +3 to an Hearth-Iron member; a hold outside the Hearth-Iron gets the opinion of Dondor +5 instead.
+- Only a raid on an Hearth-Iron member adds to the Gathering Dark and resets the 90-day calm of the border.
 - AI chances follow the spec's formulas in ten-point steps of the variable they read (an `ai_chance` reads no variables). The refusal or decline options mirror the accept steps so the two come to about 100.
 - The challenge has a 365-day guard (`zin_goldoroth_challenged`) so a bloc left low by the succession does not challenge every month.
 - `zin_goldoroth_warking_takes_field` acts on the reigning Warking (the country leader), not on Britag.
@@ -102,18 +102,18 @@ The pulse calls both when it sees `zin_zol_rising` or `zin_velkhar_body_destroye
 - `zin_goldoroth_wargoal_strait_south` pastes the chosen state into a `take_state` war goal through `meta_effect` (a generator takes state ids only).
 - The levy on a strait's far shore is read as Lerendor's (north) or Aenor's (south), not "the far shore's largest owner".
 - Sea mastery counts every country that owns a Sea of Darkness coast state, not only Dark Lands countries; the spirit moves only when the master changes.
-- The holds are the orc and troll realms of the people assignment. Blackton takes gifts, Show the Host, the Accord's invitation and the envoy hunt; the Iron Yoke and the marriage go only to holds, so Blackton is never yoked.
+- The holds are the orc and troll realms of the people assignment. Blackton takes gifts, Show the Host, the Hearth-Iron's invitation and the envoy hunt; the Iron Yoke and the marriage go only to holds, so Blackton is never yoked.
 - `allowed` blocks name tags: they are read when the game starts, before any startup flag.
 - Goldoroth befriends Dulundur, Bordon and Dreson (the tier B holds with the highest start sway) rather than a monthly choice of the three highest; it conquers defiant holds first at war and sworn holds after Velkhar marches on the Black Iron route.
 - `zin_goldoroth_rally_free_dark`'s "+10 opinion" uses `zin_dark_gifts` (+10).
-- The on_declare_war "Accord membership checks" refresh the shield when a Dark Lands country is a party.
+- The on_declare_war "Hearth-Iron membership checks" refresh the shield when a Dark Lands country is a party.
 - The windows use the interface spec's names (`zin_horde_window`, `zin_accord_window`, `zin_ui_horde_open`, `zin_ui_accord_open`) with their own visibility triggers until `zin_ui_has_horde_panel` and `zin_ui_has_accord_panel` exist. They show text rows and dynamic lists, not gauges; each opens from a launcher beside the Realm button.
 - A hold sees only its own sway band, as the line `[ROOT.zin_dark_sway_line]` of the Free Holds category.
 
 ## Findings
 
 - Every-country periodic actions: the half-written `common/on_actions/zin_dark.txt` had an every-country `on_monthly` block. It is replaced by `on_monthly_<Goldoroth>` and `on_monthly_<Dondor>`; the slice has no `on_daily`, `on_weekly` or `on_monthly` left.
-- Rule breaks fixed in the module: an unscoped `has_dynamic_modifier` on targeted causes; a raw `has_game_rule` read; a pact effect that lowered a sworn country to 2; the sway caps applied out of order (Blackton in the Accord would have kept 40); the Accord's blood-price paid twice; the Moot's call sent to the attacked member itself; a joiner given opinion of itself; raw flags in `available` blocks (now tooltipped); Show the Host using the -15 raid opinion; the border clash reading stale global state variables; the Warking's field role given to Britag.
+- Rule breaks fixed in the module: an unscoped `has_dynamic_modifier` on targeted causes; a raw `has_game_rule` read; a pact effect that lowered a sworn country to 2; the sway caps applied out of order (Blackton in the Hearth-Iron would have kept 40); the Hearth-Iron's blood-price paid twice; the Moot's call sent to the attacked member itself; a joiner given opinion of itself; raw flags in `available` blocks (now tooltipped); Show the Host using the -15 raid opinion; the border clash reading stale global state variables; the Warking's field role given to Britag.
 
 ## Zol correction footprint
 
@@ -122,8 +122,8 @@ Its Zol names are `zin_zol_rising` (read by the pulse), the Zol tag in `zin_dark
 
 ## Art
 
-Every event uses an existing catalog picture: `generic_war` (raids, clashes, the horde, the Moot's ride, news), `generic_sea` (Black Sails), `generic_court` (moots, the yoke, the Accord, Parim), `generic_peace` (the clash ends), `generic_wilds` (Troll Silver), `leren_envoys` (Notbuton calls on the North), `southern_warning` (Envoys Hunted).
-Wanted, not in the catalog: a fire-lit moot hall at Cocanoor under the Fire-Mountain (moots, challenges, the new Warking), an orc raid on a border steading (raids), a black-sailed galley raid (corsairs), a hold's chief bending the knee (the Iron Yoke), the moot stone of the free holds (the Free Moot), the beacon chain on the dark coast (the Accord), the Troll Forest (Troll Silver), Cocanoor's banners over the inner Dark (the unity and one-kingdom news).
+Every event uses an existing catalog picture: `generic_war` (raids, clashes, the horde, the Moot's ride, news), `generic_sea` (Black Sails), `generic_court` (moots, the yoke, the Hearth-Iron, Parim), `generic_peace` (the clash ends), `generic_wilds` (Troll Silver), `leren_envoys` (Notbuton calls on the North), `southern_warning` (Envoys Hunted).
+Wanted, not in the catalog: a fire-lit moot hall at Cocanoor under the Fire-Mountain (moots, challenges, the new Warking), an orc raid on a border steading (raids), a black-sailed galley raid (corsairs), a hold's chief bending the knee (the Iron Yoke), the moot stone of the free holds (the Free Moot), the beacon chain on the dark coast (the Hearth-Iron), the Troll Forest (Troll Silver), Cocanoor's banners over the inner Dark (the unity and one-kingdom news).
 Every spirit, category and decision icon is a catalog icon; the spec's dedicated icons are not drawn.
 The windows use `GFX_zin_frame`, `GFX_zin_button`, `GFX_zin_rule` and `GFX_closebutton`; the interface spec's headers `GFX_zin_header_horde` and `GFX_zin_header_accord`, the gauge sprites and a launcher icon do not exist yet.
 Portraits use the existing orc sprites `GFX_zin_portrait_orcs_male_1`, `_male_2`, `_female_1`; the six characters have no portraits of their own.

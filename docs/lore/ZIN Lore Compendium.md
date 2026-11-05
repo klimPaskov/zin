@@ -81,15 +81,15 @@ Aoaz is divided among about 280 regional polities. A few great powers stand abov
 
 | Power | Seat | Role now | Satellites and allies | Rivals |
 | --- | --- | --- | --- | --- |
-| Aenor, the Middle Kingdom | Parim, Middle Lands | Rules its central homeland and governs the other Middle Lands regions as satellites; the central power of Aoaz. Cursed Lands and Bloody Forest resist its control. | 26 satellites, among them Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Asgard (Aenor Isle) and Herez. Middle Kingdom Concord. | Lerendor, Zol |
+| Aenor, the Middle Kingdom | Parim, Middle Lands | Rules its central homeland and governs the other Middle Lands regions as satellites; the central power of Aoaz. Cursed Lands and Bloody Forest resist its control. | 26 satellites, among them Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Asgard (Aenor Isle) and Herez. Oath of Parim. | Lerendor, Zol |
 | Zol | Furviatlon, Zol's Mistake | Rules Šodolôrō, the black northern wasteland and the Kusmeel islands. The land is barely peopled and roamed by the dead. | None yet | Aenor |
 | Velkhar | Nafeher, Ember Lands | The main dark lord. Dominates the southern Ember Lands. | Demon, Dolon, Nezer. Southern Dominion. | Mirolon |
-| Lerendor | Sonargur, North Lands | United crown of Lerendor and Lerendor's North; counterweight to Aenor. | Eekedor, Andos Enda. Leren Compact. | Aenor |
-| Coldor | Fandanar, Cold Lands | Northern great power of the frozen interior and western ports. | Horidor. Northern Accord. | Isengard |
-| Noris | Furvior, East Lands | Eastern great power; Noris and its desert. | Gondolin. Noris Treaty. | Stabilo |
-| Stabilo | Postondoroth, East Lands | Central East Lands power competing for the southern trade routes. | Drak. Stabilo Pact. | Noris |
+| Lerendor | Sonargur, North Lands | United crown of Lerendor and Lerendor's North; counterweight to Aenor. | Eekedor, Andos Enda. Sounding Whale. | Aenor |
+| Coldor | Fandanar, Cold Lands | Northern great power of the frozen interior and western ports. | Horidor. Kept Fire. | Isengard |
+| Noris | Furvior, East Lands | Eastern great power; Noris and its desert. | Gondolin. Eighth Well. | Stabilo |
+| Stabilo | Postondoroth, East Lands | Central East Lands power competing for the southern trade routes. | Drak. Bronze Ox. | Noris |
 | Goldoroth | Cocanoor, Dark Lands | Expansionist power of the Dark Lands. | None | Dondor |
-| Dondor | Notbuton, Dark Lands | Northern Dark Lands kingdom. | Belonton. Dark Sea Accord. | Goldoroth |
+| Dondor | Notbuton, Dark Lands | Northern Dark Lands kingdom. | Belonton. Hearth-Iron. | Goldoroth |
 
 Seats are the capitals the map mod uses. No capital carries an antagonist's or a region's name; names not drawn on the sheets were generated in each region's naming style and can be replaced.
 

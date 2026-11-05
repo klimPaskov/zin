@@ -24,7 +24,7 @@ The trees play [Velkhar and the Southern Dominion](../../04_mechanics/velkhar_so
 
 **Established** (vault): the Ember Lands lie south of the Middle Lands and are Velkhar's principal dominion; they include Mirolon, Nan, Demon, Dolon, Nezer and the Nether (*Velkhars Ember Lands*). They were hard to reach because of fierce storms at sea and oppressive heat farther south. Velkhar's realm includes grave hosts, Netherborn demons, orcs, ogres, monster clans and necromantic orders; his authority does not extend automatically to independent factions. The Nether, in the south of the Ember Lands, is the seat of the King of Demons, whose name, powers and relation to Velkhar are open; demons need not all serve Velkhar. The Abyss lies in the Ember Lands and is tied to Roka and the Necklace of the Abyss; Roka's fate and his people's name are open; the Void, the Nether and the Abyss are distinct. Velkhar retakes Mirolon and marches north in the Fourth Age; his manifested body is destroyed; whether his spirit survives is open. Seat Nafeher; the Southern Dominion of Demon, Dolon and Nezer; rival Mirolon (working table). The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
 
-**Proposed elsewhere and used here:** Velkhar's strength returns and Demon, Dolon and Nezer swear to him about 4A 1650 (vault chronology); the Burning Gate of Nezer, a portal fought over in the Second Age (vault, *The Second Age of Aoaz*, proposed episode); the rulers Hazarel the Horned, Morvath of the Dead Sea, Queen Nazara of Nezerun, Warlord Dumar of Nimlol and Olena of the Holy Breeze ([../../02_lore/02_characters.md](../../02_lore/02_characters.md)); every mechanic of the Velkhar spec (strength, the veil, oaths, the Nether pact, the Black Compact, the Steward, client crowns, Mirolon's proof and passes, the Warden League); the Abyss-folk as a descriptive name.
+**Proposed elsewhere and used here:** Velkhar's strength returns and Demon, Dolon and Nezer swear to him about 4A 1650 (vault chronology); the Burning Gate of Nezer, a portal fought over in the Second Age (vault, *The Second Age of Aoaz*, proposed episode); the rulers Hazarel the Horned, Morvath of the Dead Sea, Queen Nazara of Nezerun, Warlord Dumar of Nimlol and Olena of the Holy Breeze ([../../02_lore/02_characters.md](../../02_lore/02_characters.md)); every mechanic of the Velkhar spec (strength, the veil, oaths, the Nether pact, the Black Compact, the Steward, client crowns, Mirolon's proof and passes, the Heron Watch); the Abyss-folk as a descriptive name.
 
 **Proposed here:** every focus, spirit, event, advisor and number; the Ember Coast of Nezer; Dolon's salt "Dead Sea"; Olen's Holy Breeze; Nan's storm pilots and the Stair; all character names below.
 
@@ -385,7 +385,7 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 
 ### Role
 
-- **Historical path (proposed):** Olen stands with Mirolon's wardens when Mirolon invites the free realms, joins the Warden League if Mirolon forms it, and fights in 4A 1755 when Velkhar's war comes; how it fares is left to play. Its shrines shelter refugees from the march north. Olen welcomes the Houses' healers (footholds 2) without knowing whose they are.
+- **Historical path (proposed):** Olen stands with Mirolon's wardens when Mirolon invites the free realms, joins the Heron Watch if Mirolon forms it, and fights in 4A 1755 when Velkhar's war comes; how it fares is left to play. Its shrines shelter refugees from the march north. Olen welcomes the Houses' healers (footholds 2) without knowing whose they are.
 - **Alternatives:** keep the old quiet with tribute to Nafeher (Velkhar's AI leaves tribute-payers alone before the march); wall in behind the cliffs; keep the shrines free of the Houses.
 
 ### Ruler and court (proposed)
@@ -422,7 +422,7 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 - `stand_with_the_wardens` Stand with the Wardens (10,1; ← the_southern_storm; excl keep_the_old_quiet, behind_our_cliffs) `warden_crown`: Avail: exists Mirolon. event_for Mirolon `olen_offers_friendship`; proof +2. AI 20; hist ×2.
 - `behind_our_cliffs` Behind Our Cliffs (12,1; ← the_southern_storm; excl keep_the_old_quiet, stand_with_the_wardens) `fort_wall`: building bunker 2 @capital; building coastal_bunker 1 @random_coastal. AI 15.
 - `the_quiet_kept` The Quiet Kept (8,2; ← keep_the_old_quiet) `olive_branch`: Avail: flag `zin_dominion_tributary_friend`. stability 0.05; political_power 50. AI 20.
-- `the_warden_league` The Warden League (10,2; ← stand_with_the_wardens) `banner_league`: Avail: flag `zin_mirolon_league_friend`; check `zin_regional_olen_mirolon_leads_faction`. `join_faction_of` Mirolon. AI 30; hist ×2.
+- `the_warden_league` The Heron Watch (10,2; ← stand_with_the_wardens) `banner_league`: Avail: flag `zin_mirolon_league_friend`; check `zin_regional_olen_mirolon_leads_faction`. `join_faction_of` Mirolon. AI 30; hist ×2.
 - `the_cliffs_hold` The Cliffs Hold (12,2; ← behind_our_cliffs) `pass_fort`: add_spirit `cliffs_hold`. AI 15.
 
 **D. The Breeze Healers** (x 14–16, rows 0–2).
@@ -449,7 +449,7 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 | --- | --- | --- | --- |
 | `keep_the_old_quiet` | Keep the Old Quiet | the_southern_storm | Event to Velkhar: accept Olen's tribute (non-aggression; Olen gets `zin_dominion_tributary_friend`, so Velkhar's AI does not target it before the march) |
 | `stand_with_the_wardens` | Stand with the Wardens | the_southern_storm | Event to Mirolon: friendship (`zin_mirolon_league_friend`; opinion); Mirolon's proof +2 |
-| `the_warden_league` | The Warden League | stand_with_the_wardens; Mirolon leads a faction | Joins Mirolon's faction |
+| `the_warden_league` | The Heron Watch | stand_with_the_wardens; Mirolon leads a faction | Joins Mirolon's faction |
 | `the_breeze_and_the_lamp` | The Breeze and the Lamp | the_breeze_keepers | Footholds +1 (cap 3): the Houses' healers come to Olen |
 | `the_breeze_alone` | The Breeze Alone | the_breeze_keepers | Footholds −1; drift defence |
 | `the_shrines_shelter` | The Shrines Shelter | the_breeze_turns; `zin_velkhar_marches` | Manpower and stability from refugees |
@@ -837,7 +837,7 @@ The content builder's focus compiler, `tools/content/modules/focus_compiler.mjs`
 | `zin_velkhar_marches`, `zin_velkhar_body_destroyed`, `zin_mirolon_fallen`, `zin_einar_named`, `zin_einar_stage` | global flags and variable | contract, Velkhar spec | Gates |
 | `zin_dominion_own_road` | country flag (contract additions) | set by the Velkhar spec's `zin_dominion.22` option "seek its own road" | Opens the sworn realms' branch D before oath falls below 40 |
 | `zin_dominion_tributary_friend` | country flag (contract additions) | set by Olen's and Nan's events to Velkhar, and by the shared Ember Lands tree | Velkhar's AI does not plan war on this realm before `zin_velkhar_marches`; after the march it offers client-crown terms rather than conquest (dependency on the Velkhar spec's AI) |
-| `zin_mirolon_league_friend` | country flag (Mirolon tree, contract additions) | set here by Mirolon's answers | Mirolon's *The Warden League* invites the realm |
+| `zin_mirolon_league_friend` | country flag (Mirolon tree, contract additions) | set here by Mirolon's answers | Mirolon's *The Heron Watch* invites the realm |
 | `zin_afrit_add_footholds` | scripted effect | [Afrit](../../04_mechanics/afrit_hidden_council.md) | Olen's footholds (the demon realms' cap is 0 and they never call it) |
 | `zin_einar_add_regard`, `zin_einar_add_renown` | scripted effects | [Einar's journey](../../04_mechanics/einar_journey.md) | Olen's *The Breeze Carries Word* |
 | `zin_shadow_dread`, `zin_wild_freeholds`, `zin_dom_warlord`, `zin_adv_*` | stances and advisor traits | [ideologies and politics](../../00_foundation/02_ideologies_and_politics.md) | Rulers and courts |
@@ -859,7 +859,7 @@ Today Nezer, Demon and Dolon are Velkhar's subjects (roster) but carry the roste
 
 - Historical routes above apply under `check zin_rules_is_historical`; PLAUSIBLE uses the "hist" factors moved halfway toward 1; FREE uses base weights.
 - **Sworn realms** keep their oath: each takes its oath focuses in 4A 1748–1750, and the "own road" head stays unavailable until oath falls below 40 or the realm seeks its own road. They take the war head the month Velkhar's war begins. After the body breaks the aftermath choice follows the oath (×3 toward the side the oath favours), which agrees with the Velkhar spec's `zin_dominion.18`.
-- **Olen** takes *Stand with the Wardens* (hist ×2) and joins the Warden League if Mirolon forms it; **Nan** takes *Pilots for No One* (hist ×3).
+- **Olen** takes *Stand with the Wardens* (hist ×2) and joins the Heron Watch if Mirolon forms it; **Nan** takes *Pilots for No One* (hist ×3).
 - **AI strategies** (tree data `ai_strategies`): sworn realms `befriend` Velkhar 50; Olen `befriend` Mirolon 30; Nan none.
 
 ## Acceptance

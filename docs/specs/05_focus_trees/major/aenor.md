@@ -12,7 +12,7 @@ Aenor's tree is the deepest in ZIN: 140 focuses that carry the Middle Kingdom fr
 | --- | --- |
 | The Golden King sells offices, rewards flatterers, keeps a strong army, founds the Lost Cause | established |
 | The temples of the Deliverer and the King's councillors govern behind the throne | established; Houses of the First Light, Chancellor Merovan proposed |
-| Aenor leads the Middle Kingdom Concord of 26 dominions; Selen's rangers, Kilinti's ents, Hiloron's giants, Hunhun's riders, Kingson behind the Great Wall, Asgard on Aenor Isle | established names; charters and Concord constitution proposed |
+| Aenor leads the Oath of Parim of 26 dominions; Selen's rangers, Kilinti's ents, Hiloron's giants, Hunhun's riders, Kingson behind the Great Wall, Asgard on Aenor Isle | established names; charters and Oath constitution proposed |
 | Mirolon warned of the Ember Lands (4A 1736), fishermen saw black ships (4A 1744) | proposed dates for established dangers |
 | The Golden King's murder, Aurevan's crowning, Einar denounced, Afrit's flight east, westerners in Parim, Einar hailed and crowned | established outline; dates proposed |
 | The four succession camps | established; their mechanics proposed |
@@ -24,7 +24,7 @@ Open questions the tree never closes: the Golden King's name and heirs, Merovan'
 
 ### Rules for the whole tree
 
-- **Peaceful start.** The first-era branches (rows 0–6) are court, economy, Concord, Lost Cause, temples and army preparation. No first-era focus declares war except *Pacify the Bloody Forest*, a deliberate choice against a hostile enclave (AI weight 0 before the King's death).
+- **Peaceful start.** The first-era branches (rows 0–6) are court, economy, Oath, Lost Cause, temples and army preparation. No first-era focus declares war except *Pacify the Bloody Forest*, a deliberate choice against a hostile enclave (AI weight 0 before the King's death).
 - **War branches** unlock only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_western_crossing`, `zin_leren_withdrawal`, `zin_velkhar_marches`, `zin_zol_rising`, `zin_einar_returned`) or a deliberate focus (*Mobilise the Realm*, *Restore the Charters by Force*).
 - **The secret.** No focus or event text visible before `zin_afrit_revealed` names Afrit or calls the Deliverer a demon. The Faithful branch reads as a benevolent god-king's reign. Texts that change after the reveal use scripted localisation keyed on that flag.
 - **The stranger's name.** Focus names are visible to every player at every date, so no focus name says "Einar" or "son of Ein" before `zin_einar_named` (decision D4). *Son of Ein, Son of Aen* is two-faced (decision D7): before `zin_einar_named` it reads *The Hailed King's Claim*; its description uses scripted localisation on the same global flag.
@@ -53,14 +53,14 @@ AI notes give `base` and multipliers. "hist" means `zin_rule_historical_path = H
 | --- | --- | --- | ---: |
 | 0–5 | 0–4 | A. The Golden Court | 14 |
 | 0–6 | 5–9 | B. The Wealth of the Realm | 14 |
-| 0–6 | 10–14 | C. The Middle Kingdom Concord | 14 |
+| 0–6 | 10–14 | C. The Oath of Parim | 14 |
 | 0–6 | 15–19 | D. The Lost Cause | 16 |
 | 0–4 | 20–23 | E. The Temples | 10 |
 | 0–5 | 24–28 | F. The Royal Army and the Great Wall | 13 |
 | 8–12 | 0–2 | G. The King Endures | 6 |
 | 8–12 | 4–8 | H. The Regency of Gold | 8 |
 | 8–13 | 9–13 | I. The Deliverer's Crown | 10 |
-| 8–12 | 15–19 | J. The Concord of Equals | 8 |
+| 8–12 | 15–19 | J. The Oath of Equals | 8 |
 | 8–13 | 20–24 | K. The King Without a House | 10 |
 | 8–10 | 26–28 | L. The Abandoned Throne | 4 |
 | 15–18 | 10–18 | M. Aenor Beset | 10 |
@@ -79,13 +79,13 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 | sale_of_offices | The Sale of Offices | the_golden_court | audit_treasury | 1,1 | 70 | timed_spirit offices_for_sale 365; corruption(8) | hist 100; alt 30 |
 | audit_treasury | Audit the Royal Treasury | the_golden_court | sale_of_offices | 3,1 | 70 | available: not check zin_aenor_council_dominant; political_power −25; corruption(−10); event auditors_ledger | hist 0; alt 40, ×2 if corruption ≥ 75 |
 | gilded_halls | Gild the Halls of Parim | sale_of_offices | — | 0,2 | 70 | add_spirit gilded_parim; corruption(5) | hist 80 |
-| merchant_princes | The Merchant Princes | sale_of_offices | — | 1,2 | 70 | add_spirit merchant_houses; building industrial_complex 1 random_owned; corruption(3) | hist 60 |
-| honest_ledgers | Honest Ledgers | audit_treasury | — | 3,2 | 70 | add_spirit honest_accounts; corruption(−5) | alt 50 |
-| dismiss_flatterers | Dismiss the Flatterers | audit_treasury | — | 4,2 | 35 | political_power −50; stability 0.03; corruption(−5); council(−3) | alt 40 |
+| merchant_princes | The Merchant Princes | sale_of_offices | — | 2,2 | 70 | add_spirit merchant_houses; building industrial_complex 1 random_owned; corruption(3) | hist 60 |
+| honest_ledgers | Honest Ledgers | audit_treasury | — | 4,2 | 70 | add_spirit honest_accounts; corruption(−5) | alt 50 |
+| dismiss_flatterers | Dismiss the Flatterers | audit_treasury | — | 6,2 | 35 | political_power −50; stability 0.03; corruption(−5); council(−3) | alt 40 |
 | royal_triumph | A Royal Triumph | gilded_halls | — | 0,3 | 35 | war_support 0.05; stability 0.03; corruption(3); lost_cause(−3) | hist 50 |
-| golden_tribute | The Golden Tribute | merchant_princes | — | 1,3 | 70 | political_power 100; loyalty_all(−3); corruption(3) | hist 40 |
-| royal_mint | The Royal Mint | honest_ledgers | — | 3,3 | 70 | building industrial_complex 2 capital; political_power 50 | alt 50 |
-| court_of_accounts | The Court of Accounts | dismiss_flatterers | — | 4,3 | 70 | add_spirit royal_auditors; corruption(−8); council(−3) | alt 40 |
+| golden_tribute | The Golden Tribute | merchant_princes | — | 2,3 | 70 | political_power 100; loyalty_all(−3); corruption(3) | hist 40 |
+| royal_mint | The Royal Mint | honest_ledgers | — | 4,3 | 70 | building industrial_complex 2 capital; political_power 50 | alt 50 |
+| court_of_accounts | The Court of Accounts | dismiss_flatterers | — | 6,3 | 70 | add_spirit royal_auditors; corruption(−8); council(−3) | alt 40 |
 | crown_purse | The Crown's Purse | golden_tribute \| royal_mint \| court_of_accounts | — | 2,4 | 70 | political_power 75; stability 0.03 | 40 |
 | golden_jubilee | The Golden Jubilee | crown_purse | reform_the_court | 1,5 | 35 | timed_spirit jubilee_celebrations 180; corruption(5) | hist 40; alt 10 |
 | reform_the_court | Reform the Court | crown_purse | golden_jubilee | 3,5 | 70 | available: variable zin_court_corruption below 51; remove_spirit gilded_parim; corruption(−15); stability 0.05 | hist 0; alt 50 |
@@ -100,37 +100,37 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 | roads_of_parim | The Roads of Parim | great_lake_ports | — | 5,1 | 70 | building infrastructure 1 capital; building infrastructure 1 random_owned (×2) | 60 |
 | lake_shipwrights | Lake Shipwrights | great_lake_ports | — | 7,1 | 70 | building dockyard 2 great_lake_ports; navy_experience 10 | 30 |
 | market_charters | Market Charters | great_lake_ports | — | 9,1 | 35 | building industrial_complex 1 random_owned; corruption(2) | 50 |
-| canal_works | The Canal Works | roads_of_parim | — | 5,2 | 70 | research construction_tech 0.5 ×1; building infrastructure 1 random_owned (×2) | 50 |
-| lake_fleet | The Lake Fleet | lake_shipwrights | — | 7,2 | 70 | add_spirit fleet_of_the_lake; research zin_cat_galleys 0.5 ×1 | 30 |
-| sea_trade | Trade Across the Sea | market_charters | — | 9,2 | 70 | add_spirit sea_routes | 40 |
-| royal_foundries | The Royal Foundries | canal_works | — | 5,3 | 70 | building industrial_complex 2 random_owned | 60 |
-| guild_halls | The Guild Halls | lake_fleet \| sea_trade | — | 8,3 | 70 | building arms_factory 1 capital; building industrial_complex 1 random_coastal | 50 |
-| eastern_caravans | The Eastern Caravans | sea_trade | — | 9,3 | 35 | political_power 25; event_for Noris caravan_envoys; event_for Stabilo caravan_envoys | 40 |
+| canal_works | The Canal Works | roads_of_parim | — | 8,2 | 70 | research construction_tech 0.5 ×1; building infrastructure 1 random_owned (×2) | 50 |
+| lake_fleet | The Lake Fleet | lake_shipwrights | — | 10,2 | 70 | add_spirit fleet_of_the_lake; research zin_cat_galleys 0.5 ×1 | 30 |
+| sea_trade | Trade Across the Sea | market_charters | — | 12,2 | 70 | add_spirit sea_routes | 40 |
+| royal_foundries | The Royal Foundries | canal_works | — | 8,3 | 70 | building industrial_complex 2 random_owned | 60 |
+| guild_halls | The Guild Halls | lake_fleet \| sea_trade | — | 10,3 | 70 | building arms_factory 1 capital; building industrial_complex 1 random_coastal | 50 |
+| eastern_caravans | The Eastern Caravans | sea_trade | — | 12,3 | 35 | political_power 25; event_for Noris caravan_envoys; event_for Stabilo caravan_envoys | 40 |
 | arsenals_of_parim | The Arsenals of Parim | royal_foundries | — | 5,4 | 70 | building arms_factory 2 capital; equipment arms 1000 | 50 |
 | universities | The Universities of Parim and Selen | guild_halls | — | 8,4 | 70 | add_spirit learned_halls; for Selen [ call zin_aenor_add_concord_loyalty(5) ] | 50 |
 | kingdom_of_plenty | A Kingdom of Plenty | arsenals_of_parim, universities | — | 7,5 | 70 | add_spirit realm_of_plenty | 60 |
 | kingdoms_armouries | The Kingdom's Armouries | kingdom_of_plenty | — | 7,6 | 70 | available: global_flag zin_golden_king_dead \| global_flag zin_war_of_last_crowns \| focus_done mobilise_the_realm; building arms_factory 3 random_owned | 80 once available |
 
-### C. The Middle Kingdom Concord (columns 10–14)
+### C. The Oath of Parim (columns 10–14)
 
-**Purpose.** The 26 dominions and their charters. **Opens:** at start. **Exclusions:** *The Golden Charters* or *The Charters of Parim Renewed*. **Drives:** `zin_concord_loyalty`, the charter decisions, Concord Council, levies.
+**Purpose.** The 26 dominions and their charters. **Opens:** at start. **Exclusions:** *The Golden Charters* or *The Charters of Parim Renewed*. **Drives:** `zin_concord_loyalty`, the charter decisions, Oath Moot, levies.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| middle_kingdom_concord | The Middle Kingdom Concord | — | — | 12,0 | 70 | political_power 25; loyalty_all(3); flag zin_aenor_charters_open (charter decisions visible) | hist 70 |
-| convene_the_concord | Convene the Concord Council | middle_kingdom_concord | — | 11,1 | 35 | call zin_aenor_convene_concord_council | 50 |
+| middle_kingdom_concord | The Oath of Parim | — | — | 12,0 | 70 | political_power 25; loyalty_all(3); flag zin_aenor_charters_open (charter decisions visible) | hist 70 |
+| convene_the_concord | Convene the Oath Moot | middle_kingdom_concord | — | 11,1 | 35 | call zin_aenor_convene_concord_council | 50 |
 | royal_envoys | Royal Envoys to the Dominions | middle_kingdom_concord | — | 13,1 | 35 | loyalty_all(3); flag zin_aenor_envoys (Realm panel shows exact loyalty) | 40 |
-| golden_charters | The Golden Charters | convene_the_concord | charters_renewed | 10,2 | 70 | flag zin_aenor_golden_charters_open; political_power 50; corruption(5) | hist 70; alt 20 |
-| charters_renewed | The Charters of Parim Renewed | convene_the_concord | golden_charters | 12,2 | 70 | flag zin_aenor_free_charters_open; loyalty_all(8); corruption(−3) | hist 0; alt 40, ×2 if average loyalty < 50 |
-| wall_charter | The Wall Charter | royal_envoys | — | 14,2 | 35 | for Kingson [ call zin_aenor_add_concord_loyalty(10) ]; building bunker 1 great_wall | 30 |
-| concord_levies | The Concord Levies | golden_charters | — | 10,3 | 70 | add_spirit levies_of_the_concord; loyalty_all(−3) | hist 40 |
-| selen_accord | An Accord with Selen | charters_renewed \| royal_envoys | — | 12,3 | 70 | event_for Selen selen_accord; for Selen [ call zin_aenor_add_concord_loyalty(15) ] | 40; hist 20 |
-| asgard_isle | The Isle of Asgard | royal_envoys | — | 13,3 | 35 | for Asgard [ call zin_aenor_add_concord_loyalty(10); building naval_base 1 capital ] | 20 |
-| kingson_gate | The Gate of Kingson | wall_charter | — | 14,3 | 70 | for Kingson [ building bunker 2 capital ]; army_experience 5 | 20 |
+| golden_charters | The Golden Charters | convene_the_concord | charters_renewed | 14,2 | 70 | flag zin_aenor_golden_charters_open; political_power 50; corruption(5) | hist 70; alt 20 |
+| charters_renewed | The Charters of Parim Renewed | convene_the_concord | golden_charters | 16,2 | 70 | flag zin_aenor_free_charters_open; loyalty_all(8); corruption(−3) | hist 0; alt 40, ×2 if average loyalty < 50 |
+| wall_charter | The Wall Charter | royal_envoys | — | 18,2 | 35 | for Kingson [ call zin_aenor_add_concord_loyalty(10) ]; building bunker 1 great_wall | 30 |
+| concord_levies | The Oath Levies | golden_charters | — | 14,3 | 70 | add_spirit levies_of_the_concord; loyalty_all(−3) | hist 40 |
+| selen_accord | An Accord with Selen | charters_renewed \| royal_envoys | — | 16,3 | 70 | event_for Selen selen_accord; for Selen [ call zin_aenor_add_concord_loyalty(15) ] | 40; hist 20 |
+| asgard_isle | The Isle of Asgard | royal_envoys | — | 18,3 | 35 | for Asgard [ call zin_aenor_add_concord_loyalty(10); building naval_base 1 capital ] | 20 |
+| kingson_gate | The Gate of Kingson | wall_charter | — | 20,3 | 70 | for Kingson [ building bunker 2 capital ]; army_experience 5 | 20 |
 | tribute_roads | The Tribute Roads | concord_levies | — | 10,4 | 70 | political_power 75; building infrastructure 1 random_owned; loyalty_all(−2) | hist 30 |
-| peoples_of_the_concord | The Peoples of the Concord | selen_accord \| concord_levies | — | 12,4 | 70 | for Kilinti, Hiloron, Hunhun [ call zin_aenor_add_concord_loyalty(10) ]; army_experience 15 | 40 |
-| common_army | The Common Army of the Concord | peoples_of_the_concord | — | 11,5 | 70 | add_spirit common_army_drill | 40 |
-| concord_reborn | The Concord Reborn | common_army | — | 12,6 | 70 | add_spirit concord_renewed; loyalty_all(10) | 50 |
+| peoples_of_the_concord | The Peoples of the Oath | selen_accord \| concord_levies | — | 12,4 | 70 | for Kilinti, Hiloron, Hunhun [ call zin_aenor_add_concord_loyalty(10) ]; army_experience 15 | 40 |
+| common_army | The Common Army of the Oath | peoples_of_the_concord | — | 11,5 | 70 | add_spirit common_army_drill | 40 |
+| concord_reborn | The Oath Reborn | common_army | — | 12,6 | 70 | add_spirit concord_renewed; loyalty_all(10) | 50 |
 
 ### D. The Lost Cause (columns 15–19)
 
@@ -142,15 +142,15 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 | kings_league | The King's League | oaths_of_the_lost_cause | — | 15,1 | 70 | swap_spirit zin_aenor_lost_cause_court→league_of_the_king; corruption(3) | hist 90 |
 | frontier_companies | The Frontier Companies | oaths_of_the_lost_cause | — | 17,1 | 70 | lost_cause(10); call zin_aenor_raise_frontier_company | hist 20; alt 50 |
 | scholars_of_the_cause | The Scholars of the Cause | oaths_of_the_lost_cause | — | 19,1 | 70 | political_power 25; lost_cause(5) | hist 10 before 1751, 30 after |
-| triumph_of_the_league | A Triumph for the League | kings_league | — | 15,2 | 35 | political_power 50; stability 0.03; lost_cause(−5); corruption(3); event league_triumph | hist 90 |
-| honorary_crowns | Honorary Crowns | kings_league | — | 16,2 | 70 | event_for Lerendor, Gunwaith, Girdon, Coldor, Dondor honorary_crowns | hist 60 |
-| rangers_of_selen | The Rangers of Selen | frontier_companies | — | 17,2 | 70 | event_for Selen rangers_of_selen; for Selen [ call zin_aenor_add_concord_loyalty(10) ]; lost_cause(5) | 40 |
-| watchers_on_the_wall | Watchers on the Wall | frontier_companies | — | 18,2 | 70 | add_spirit wall_watch; lost_cause(5) | 30 |
-| old_genealogies | The Old Genealogies | scholars_of_the_cause | — | 19,2 | 70 | flag zin_aenor_genealogies; lost_cause(5) | hist 30 after 1751 |
-| black_ships | The Black Ships | rangers_of_selen | — | 17,3 | 35 | event black_ships; building coastal_bunker 1 random_coastal; lost_cause(3) | 30 |
-| southern_warnings | Heed the Southern Warnings | rangers_of_selen \| watchers_on_the_wall | — | 18,3 | 35 | event southern_warnings; war_support 0.02; lost_cause(5) | 30 |
-| the_kings_tasters | The King's Tasters | rangers_of_selen \| old_genealogies | — | 19,3 | 35 | available: check zin_aenor_king_alive; timed_spirit zin_aenor_kings_tasters 365; call zin_aenor_delay_death_clock{days: 120}; council(−5); the mechanic's King's Health decisions become visible (they test this focus) | hist 0; alt 30 |
-| shield_of_the_concord | The Shield of the Concord | triumph_of_the_league \| honorary_crowns, black_ships \| southern_warnings | — | 16,4 | 70 | available: variable zin_aenor_lost_cause above 59; call zin_aenor_raise_lost_cause_shield; loyalty_all(5) | hist 0 before `zin_war_of_last_crowns`, 60 after; alt 50 |
+| triumph_of_the_league | A Triumph for the League | kings_league | — | 20,2 | 35 | political_power 50; stability 0.03; lost_cause(−5); corruption(3); event league_triumph | hist 90 |
+| honorary_crowns | Honorary Crowns | kings_league | — | 22,2 | 70 | event_for Lerendor, Gunwaith, Girdon, Coldor, Dondor honorary_crowns | hist 60 |
+| rangers_of_selen | The Rangers of Selen | frontier_companies | — | 24,2 | 70 | event_for Selen rangers_of_selen; for Selen [ call zin_aenor_add_concord_loyalty(10) ]; lost_cause(5) | 40 |
+| watchers_on_the_wall | Watchers on the Wall | frontier_companies | — | 26,2 | 70 | add_spirit wall_watch; lost_cause(5) | 30 |
+| old_genealogies | The Old Genealogies | scholars_of_the_cause | — | 28,2 | 70 | flag zin_aenor_genealogies; lost_cause(5) | hist 30 after 1751 |
+| black_ships | The Black Ships | rangers_of_selen | — | 22,3 | 35 | event black_ships; building coastal_bunker 1 random_coastal; lost_cause(3) | 30 |
+| southern_warnings | Heed the Southern Warnings | rangers_of_selen \| watchers_on_the_wall | — | 24,3 | 35 | event southern_warnings; war_support 0.02; lost_cause(5) | 30 |
+| the_kings_tasters | The King's Tasters | rangers_of_selen \| old_genealogies | — | 26,3 | 35 | available: check zin_aenor_king_alive; timed_spirit zin_aenor_kings_tasters 365; call zin_aenor_delay_death_clock{days: 120}; council(−5); the mechanic's King's Health decisions become visible (they test this focus) | hist 0; alt 30 |
+| shield_of_the_concord | The Shield of the Oath | triumph_of_the_league \| honorary_crowns, black_ships \| southern_warnings | — | 16,4 | 70 | available: variable zin_aenor_lost_cause above 59; call zin_aenor_raise_lost_cause_shield; loyalty_all(5) | hist 0 before `zin_war_of_last_crowns`, 60 after; alt 50 |
 | the_hidden_hand | The Hidden Hand | the_kings_tasters | — | 19,4 | 70 | flag zin_aenor_hidden_hand_seen; council(−5); if flag zin_aenor_audit_done then lost_cause(5); event hidden_hand | hist 0; alt 40 |
 | proof_of_blood | Proof of Blood | old_genealogies | — | 18,5 | 70 | available: global_flag zin_einar_named; flag zin_aenor_proof_of_blood; camp(host, 15) | 60 unless ruled by the Faithful (0) |
 | lost_cause_reborn | The Lost Cause Reborn | shield_of_the_concord \| proof_of_blood | — | 17,6 | 70 | available: global_flag zin_einar_named, not check zin_aenor_ruled_by_faithful; global_flag zin_lost_cause_with_einar; lost_cause(15); camp(host, 20) | 100 once available |
@@ -162,14 +162,14 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | temples_of_the_deliverer | The Temples of the Deliverer | — | — | 21,0 | 35 | stability 0.03; council(5) | hist 100 |
-| houses_of_the_first_light | The Houses of the First Light | temples_of_the_deliverer | — | 20,1 | 70 | add_spirit first_light_houses; council(5) | hist 100 |
-| temple_schools | The Temple Schools | temples_of_the_deliverer | — | 22,1 | 70 | add_spirit temple_scholars; council(5) | hist 60 |
-| merovans_seals | The Chancellor's Seals | temples_of_the_deliverer | — | 23,1 | 35 | political_power 75; council(5); tooltip "Chancellor Merovan's authority grows." | hist 80 |
-| royal_almoners | The Royal Almoners | houses_of_the_first_light | — | 20,2 | 70 | add_spirit almoners; council(3) | 40 |
-| birth_rolls | The Birth Rolls | houses_of_the_first_light \| temple_schools | — | 21,2 | 70 | manpower 10000; timed_spirit counted_realm 730; council(5) | hist 60 |
-| blessed_crown | The Blessed Crown | temple_schools | — | 22,2 | 70 | add_spirit crown_blessed; council(5) | hist 50 |
-| kings_own_counsel | The King's Own Counsel | royal_almoners | one_faith_one_realm | 20,3 | 70 | available: not check zin_aenor_council_dominant \| flag zin_aenor_hidden_hand_seen; add_spirit own_counsel; council(−10) | hist 0; alt 30, ×3 with `zin_aenor_hidden_hand_seen` |
-| feast_of_the_deliverer | The Feast of the Deliverer | birth_rolls \| blessed_crown | — | 21,3 | 35 | stability 0.05; council(5); event deliverer_feast | hist 70 |
+| houses_of_the_first_light | The Houses of the First Light | temples_of_the_deliverer | — | 21,1 | 70 | add_spirit first_light_houses; council(5) | hist 100 |
+| temple_schools | The Temple Schools | temples_of_the_deliverer | — | 23,1 | 70 | add_spirit temple_scholars; council(5) | hist 60 |
+| merovans_seals | The Chancellor's Seals | temples_of_the_deliverer | — | 25,1 | 35 | political_power 75; council(5); tooltip "Chancellor Merovan's authority grows." | hist 80 |
+| royal_almoners | The Royal Almoners | houses_of_the_first_light | — | 30,2 | 70 | add_spirit almoners; council(3) | 40 |
+| birth_rolls | The Birth Rolls | houses_of_the_first_light \| temple_schools | — | 32,2 | 70 | manpower 10000; timed_spirit counted_realm 730; council(5) | hist 60 |
+| blessed_crown | The Blessed Crown | temple_schools | — | 34,2 | 70 | add_spirit crown_blessed; council(5) | hist 50 |
+| kings_own_counsel | The King's Own Counsel | royal_almoners | one_faith_one_realm | 28,3 | 70 | available: not check zin_aenor_council_dominant \| flag zin_aenor_hidden_hand_seen; add_spirit own_counsel; council(−10) | hist 0; alt 30, ×3 with `zin_aenor_hidden_hand_seen` |
+| feast_of_the_deliverer | The Feast of the Deliverer | birth_rolls \| blessed_crown | — | 30,3 | 35 | stability 0.05; council(5); event deliverer_feast | hist 70 |
 | one_faith_one_realm | One Faith, One Realm | feast_of_the_deliverer, merovans_seals | kings_own_counsel | 22,4 | 70 | add_spirit blessed_realm; council(10) | hist 80 |
 
 ### F. The Royal Army and the Great Wall (columns 24–28)
@@ -179,16 +179,16 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | royal_army | The Royal Army of Aenor | — | — | 26,0 | 70 | army_experience 10; research land_doctrine 0.5 ×1 | hist 60 |
-| commissions_for_sale | Commissions for Sale | royal_army | commissions_by_merit | 24,1 | 35 | political_power 40; add_spirit bought_commissions; corruption(5) | hist 80; alt 30 |
-| commissions_by_merit | Commissions by Merit | royal_army | commissions_for_sale | 25,1 | 70 | add_spirit merit_commissions; corruption(−3) | hist 0; alt 50 |
-| great_wall | The Great Wall of Aenor | royal_army | — | 27,1 | 70 | building bunker 1 great_wall; army_experience 5 | 40 |
-| golden_guard | The Golden Guard | commissions_for_sale \| commissions_by_merit | — | 24,2 | 70 | add_spirit guard_of_gold; call zin_aenor_raise_golden_guard | hist 50 |
-| drill_fields | The Drill Fields | commissions_for_sale \| commissions_by_merit | — | 25,2 | 70 | add_spirit drilled_regiments | 40 |
-| wall_garrisons | Garrisons of the Wall | great_wall | — | 27,2 | 70 | building bunker 1 great_wall; for Kingson [ call zin_aenor_add_concord_loyalty(5) ] | 30 |
-| coastal_watch | Watch on the Coasts | great_wall | — | 28,2 | 70 | building coastal_bunker 1 random_coastal (×2) | 30 |
-| pacify_bloody_forest | Pacify the Bloody Forest | golden_guard | — | 24,3 | 70 | available: not at_war, exists Bloody Forest; wargoal { target Bloody Forest, type annex_everything }; claims_on Cursed Lands | 0 before `zin_golden_king_dead`; 10 after |
-| new_doctrine | A New Doctrine of War | golden_guard \| drill_fields | — | 26,3 | 70 | research land_doctrine 0.5 ×2; army_experience 10 | 50 |
-| strait_fortresses | Fortresses on the Strait | coastal_watch | — | 28,3 | 70 | building naval_base 1 random_coastal; building coastal_bunker 2 random_coastal | 30; ×3 with `zin_leren_withdrawal` |
+| commissions_for_sale | Commissions for Sale | royal_army | commissions_by_merit | 27,1 | 35 | political_power 40; add_spirit bought_commissions; corruption(5) | hist 80; alt 30 |
+| commissions_by_merit | Commissions by Merit | royal_army | commissions_for_sale | 29,1 | 70 | add_spirit merit_commissions; corruption(−3) | hist 0; alt 50 |
+| great_wall | The Great Wall of Aenor | royal_army | — | 31,1 | 70 | building bunker 1 great_wall; army_experience 5 | 40 |
+| golden_guard | The Golden Guard | commissions_for_sale \| commissions_by_merit | — | 36,2 | 70 | add_spirit guard_of_gold; call zin_aenor_raise_golden_guard | hist 50 |
+| drill_fields | The Drill Fields | commissions_for_sale \| commissions_by_merit | — | 38,2 | 70 | add_spirit drilled_regiments | 40 |
+| wall_garrisons | Garrisons of the Wall | great_wall | — | 40,2 | 70 | building bunker 1 great_wall; for Kingson [ call zin_aenor_add_concord_loyalty(5) ] | 30 |
+| coastal_watch | Watch on the Coasts | great_wall | — | 42,2 | 70 | building coastal_bunker 1 random_coastal (×2) | 30 |
+| pacify_bloody_forest | Pacify the Bloody Forest | golden_guard | — | 32,3 | 70 | available: not at_war, exists Bloody Forest; wargoal { target Bloody Forest, type annex_everything }; claims_on Cursed Lands | 0 before `zin_golden_king_dead`; 10 after |
+| new_doctrine | A New Doctrine of War | golden_guard \| drill_fields | — | 34,3 | 70 | research land_doctrine 0.5 ×2; army_experience 10 | 50 |
+| strait_fortresses | Fortresses on the Strait | coastal_watch | — | 36,3 | 70 | building naval_base 1 random_coastal; building coastal_bunker 2 random_coastal | 30; ×3 with `zin_leren_withdrawal` |
 | kings_host | The King's Host | new_doctrine | — | 26,4 | 70 | add_spirit host_of_the_king; equipment arms 2000 | 50 |
 | mobilise_the_realm | Mobilise the Realm | kings_host, strait_fortresses \| wall_garrisons | — | 27,5 | 70 | available: global_flag zin_golden_king_dead \| global_flag zin_war_of_last_crowns \| at_war; add_spirit realm_mobilised; war_support 0.05 | 100 once available |
 
@@ -198,7 +198,7 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| poison_in_the_cup | Poison in the Cup | — | — | 1,8 | 35 | available: global_flag zin_golden_king_plot_exposed, check zin_aenor_king_alive; add_spirit kings_awakening; corruption(−10) | 100 once available |
+| poison_in_the_cup | Poison in the Cup | crown_purse | — | 1,8 | 35 | available: global_flag zin_golden_king_plot_exposed, check zin_aenor_king_alive; add_spirit kings_awakening; corruption(−10) | 100 once available |
 | arrest_the_chancellor | Arrest the Chancellor | poison_in_the_cup | — | 0,9 | 35 | council(−10); tooltip "Chancellor Merovan is removed from the King's council." | 100 |
 | seize_the_ledgers | Seize the Houses' Ledgers | poison_in_the_cup | — | 2,9 | 70 | remove_spirit first_light_houses; council(−10); stability −0.03 | 60 |
 | the_loyal_clergy | The Loyal Clergy | arrest_the_chancellor \| seize_the_ledgers | — | 1,10 | 70 | stability 0.05; council(−5) | 60 |
@@ -211,7 +211,7 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| regency_of_gold | The Regency of Gold | — | — | 6,8 | 35 | available: check zin_aenor_ruled_by_court; add_spirit gold_regency; remove_spirit zin_aenor_interregnum | 100 |
+| regency_of_gold | The Regency of Gold | crown_purse | — | 6,8 | 35 | available: check zin_aenor_ruled_by_court; add_spirit gold_regency; remove_spirit zin_aenor_interregnum | 100 |
 | buy_the_captains | Buy the Captains | regency_of_gold | — | 5,9 | 35 | army_experience 15; corruption(5); camp(court, 10) | 80 |
 | ledger_of_heirs | The Ledger of Heirs | regency_of_gold | — | 7,9 | 70 | event ledger_of_heirs | 60 |
 | a_golden_peace | A Golden Peace | buy_the_captains | — | 4,10 | 70 | non_aggression Lerendor; non_aggression Gunwaith; political_power 50 | 60 |
@@ -226,31 +226,31 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| first_of_his_name | First of His Name | — | — | 11,8 | 35 | available: check zin_aenor_ruled_by_faithful; add_spirit deliverer_crowned; remove_spirit zin_aenor_interregnum; council(10) | 100 |
+| first_of_his_name | First of His Name | tribute_roads \| peoples_of_the_concord | — | 11,8 | 35 | available: check zin_aenor_ruled_by_faithful; add_spirit deliverer_crowned; remove_spirit zin_aenor_interregnum; council(10) | 100 |
 | seals_of_government | The Seals of Government | first_of_his_name | — | 10,9 | 70 | add_spirit chancery; council(5) | 100 |
 | silence_the_dissenters | Silence the Dissenters | first_of_his_name | — | 12,9 | 35 | camp(court, −15); camp(dominions, −15); camp(host, −15); stability −0.02 | 100 |
-| temple_and_crown | Temple and Crown | seals_of_government | — | 9,10 | 70 | add_spirit altar_and_throne | 80 |
-| deliverers_relief | The Deliverer's Relief | seals_of_government \| silence_the_dissenters | — | 11,10 | 70 | loyalty_all(8); council(5); stability 0.03 | 90 |
-| friends_in_the_east | Friends in the East | silence_the_dissenters | — | 13,10 | 70 | political_power 25; event_for Noris eastern_friends; event_for Stabilo eastern_friends; event_for Alerhia eastern_friends | 70 |
+| temple_and_crown | Temple and Crown | seals_of_government | — | 10,10 | 70 | add_spirit altar_and_throne | 80 |
+| deliverers_relief | The Deliverer's Relief | seals_of_government \| silence_the_dissenters | — | 12,10 | 70 | loyalty_all(8); council(5); stability 0.03 | 90 |
+| friends_in_the_east | Friends in the East | silence_the_dissenters | — | 14,10 | 70 | political_power 25; event_for Noris eastern_friends; event_for Stabilo eastern_friends; event_for Alerhia eastern_friends | 70 |
 | denounce_the_impostor | Denounce the Impostor | temple_and_crown | — | 10,11 | 35 | available: global_flag zin_einar_named; camp(host, −20); flag zin_aenor_einar_denounced; stability 0.03 | 100 once available |
 | shield_of_deliverance | The Shield of Deliverance | deliverers_relief \| friends_in_the_east | — | 12,11 | 70 | add_spirit deliverance_shield; building bunker 2 capital | 60 |
 | oaths_of_the_realm | The Oaths of the Realm | denounce_the_impostor \| shield_of_deliverance | — | 11,12 | 70 | add_spirit sworn_realm; loyalty_all(5); council(10) | 70 |
 | hold_parim | Hold Parim for the Crown | oaths_of_the_realm | — | 11,13 | 70 | available: global_flag zin_war_of_last_crowns; building bunker 3 capital; manpower 20000 | 80 |
 
-### J. The Concord of Equals (columns 15–19)
+### J. The Oath of Equals (columns 15–19)
 
-**Purpose.** The Free Dominions' camp rules Aenor, or a later government rebuilds the Concord by consent. **Opens:** `check zin_aenor_ruled_by_dominions`, or `check zin_aenor_free_dominions_exist` under any ruler except the Faithful. **Exclusions:** *Equal Tolls* or *Restore the Charters by Force*. **Drives:** Free Charters, re-entry of seceded dominions, the deliberate war option.
+**Purpose.** The Free Dominions' camp rules Aenor, or a later government rebuilds the Oath by consent. **Opens:** `check zin_aenor_ruled_by_dominions`, or `check zin_aenor_free_dominions_exist` under any ruler except the Faithful. **Exclusions:** *Equal Tolls* or *Restore the Charters by Force*. **Drives:** Free Charters, re-entry of seceded dominions, the deliberate war option.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| concord_of_equals | The Concord of Equals | — | — | 17,8 | 35 | available: check zin_aenor_ruled_by_dominions \| (check zin_aenor_free_dominions_exist, not check zin_aenor_ruled_by_faithful); loyalty_all(10); flag zin_aenor_free_charters_open | 80 |
+| concord_of_equals | The Oath of Equals | rangers_of_selen \| watchers_on_the_wall | — | 17,8 | 35 | available: check zin_aenor_ruled_by_dominions \| (check zin_aenor_free_dominions_exist, not check zin_aenor_ruled_by_faithful); loyalty_all(10); flag zin_aenor_free_charters_open | 80 |
 | speakers_council | The Speakers' Council | concord_of_equals | — | 16,9 | 70 | add_spirit speakers_concord; political_power 50 | 60 |
 | letters_to_the_free | Letters to the Free Dominions | concord_of_equals | — | 18,9 | 35 | call zin_aenor_invite_free_dominions | 90 |
-| common_defence | A Common Defence | speakers_council | — | 15,10 | 70 | add_spirit defence_pact | 60 |
-| equal_tolls | Equal Tolls | speakers_council \| letters_to_the_free | restore_by_force | 17,10 | 70 | building industrial_complex 2 random_owned; loyalty_all(5) | 70 |
-| restore_by_force | Restore the Charters by Force | letters_to_the_free | equal_tolls | 19,10 | 70 | flag zin_aenor_restore_by_force (unlocks *Restore the Charter of [Dominion]*); war_support 0.05; loyalty_all(−10) | 5; 0 with `zin_aenor_no_crown_by_force` |
-| league_of_free_crowns | The League of Free Crowns | common_defence | — | 16,11 | 70 | event_for Mirolon league_invite; event_for Lerendor league_invite; event_for Gunwaith league_invite | 50 |
-| the_concord_stands | The Concord Stands | league_of_free_crowns \| equal_tolls \| restore_by_force | — | 17,12 | 70 | add_spirit concord_stands; flag zin_aenor_concord_of_equals | 70 |
+| common_defence | A Common Defence | speakers_council | — | 16,10 | 70 | add_spirit defence_pact | 60 |
+| equal_tolls | Equal Tolls | speakers_council \| letters_to_the_free | restore_by_force | 18,10 | 70 | building industrial_complex 2 random_owned; loyalty_all(5) | 70 |
+| restore_by_force | Restore the Charters by Force | letters_to_the_free | equal_tolls | 20,10 | 70 | flag zin_aenor_restore_by_force (unlocks *Restore the Charter of [Dominion]*); war_support 0.05; loyalty_all(−10) | 5; 0 with `zin_aenor_no_crown_by_force` |
+| league_of_free_crowns | The Open Oath | common_defence | — | 16,11 | 70 | event_for Mirolon league_invite; event_for Lerendor league_invite; event_for Gunwaith league_invite | 50 |
+| the_concord_stands | The Oath Stands | league_of_free_crowns \| equal_tolls \| restore_by_force | — | 17,12 | 70 | add_spirit concord_stands; flag zin_aenor_concord_of_equals | 70 |
 
 ### K. The King Without a House (columns 20–24)
 
@@ -258,12 +258,12 @@ Width: columns 0–28 (29). Every position is unique; every focus sits below all
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| king_without_a_house | The King Without a House | — | — | 22,8 | 35 | available: check zin_aenor_ruled_by_host \| flag zin_aenor_hailed_king; add_spirit popular_host; remove_spirit captains_command | 100 |
+| king_without_a_house | The King Without a House | one_faith_one_realm \| feast_of_the_deliverer | — | 22,8 | 35 | available: check zin_aenor_ruled_by_host \| flag zin_aenor_hailed_king; add_spirit popular_host; remove_spirit captains_command | 100 |
 | son_of_ein | Son of Ein, Son of Aen | king_without_a_house | — | 21,9 | 70 | available: global_flag zin_einar_named; global_flag zin_lost_cause_with_einar; loyalty_all(10); stability 0.05 | 100 |
 | men_of_selen | The Men of Selen | king_without_a_house | — | 23,9 | 35 | event_for Selen men_of_selen; for Selen [ call zin_aenor_add_concord_loyalty(15) ] | 90 |
-| call_the_free_peoples | Call the Free Peoples | son_of_ein | — | 20,10 | 70 | manpower 10000; flag zin_aenor_free_peoples; call zin_aenor_call_free_peoples (event free_peoples to every country at war with Velkhar or Zol) | 80 |
-| light_of_glo | The Light of Glo | son_of_ein \| men_of_selen | — | 22,10 | 70 | available: global_flag zin_glo_with_einar; add_spirit glo_light | 100 |
-| no_crown_by_force | No Crown Taken by Force | men_of_selen | — | 24,10 | 35 | call zin_aenor_set_charter_all{charter: free}; loyalty_all(10); flag zin_aenor_no_crown_by_force | 90 |
+| call_the_free_peoples | Call the Free Peoples | son_of_ein | — | 22,10 | 70 | manpower 10000; flag zin_aenor_free_peoples; call zin_aenor_call_free_peoples (event free_peoples to every country at war with Velkhar or Zol) | 80 |
+| light_of_glo | The Light of Glo | son_of_ein \| men_of_selen | — | 24,10 | 70 | available: global_flag zin_glo_with_einar; add_spirit glo_light | 100 |
+| no_crown_by_force | No Crown Taken by Force | men_of_selen | — | 26,10 | 35 | call zin_aenor_set_charter_all{charter: free}; loyalty_all(10); flag zin_aenor_no_crown_by_force | 90 |
 | the_last_alliance | The Last Alliance of Men | call_the_free_peoples | — | 21,11 | 70 | add_spirit last_alliance; if not global_flag zin_lost_cause_shield then call zin_aenor_raise_lost_cause_shield | 80 |
 | dragon_banner | The Dragon Banner | light_of_glo | — | 23,11 | 35 | available: global_flag zin_einar_returned; add_spirit banner_of_the_dragon | 100 |
 | retake_parim | Retake Parim | the_last_alliance \| dragon_banner | — | 22,12 | 70 | available: check zin_aenor_parim_lost; bypass: not check zin_aenor_parim_lost; call zin_aenor_wargoal_on_parim_holder; war_support 0.10 | 100 |
@@ -277,10 +277,10 @@ The coronation itself is the mechanic event zin_aenor.400; *The People Choose Th
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| abandoned_throne | The Abandoned Throne | — | — | 27,8 | 35 | available: check zin_aenor_ruled_by_captains; stability 0.08; remove_spirit deliverer_crowned; remove_spirit chancery; remove_spirit altar_and_throne; remove_spirit sworn_realm; remove_spirit blessed_realm | 100 |
+| abandoned_throne | The Abandoned Throne | kings_host \| mobilise_the_realm | — | 27,8 | 35 | available: check zin_aenor_ruled_by_captains; stability 0.08; remove_spirit deliverer_crowned; remove_spirit chancery; remove_spirit altar_and_throne; remove_spirit sworn_realm; remove_spirit blessed_realm | 100 |
 | the_captains_rule | The Captains' Rule | abandoned_throne | — | 26,9 | 35 | add_spirit captains_command; army_experience 20 | 90 |
 | open_temple_vaults | Open the Temple Vaults | abandoned_throne | — | 28,9 | 35 | political_power 100; equipment arms 3000; council(−30); remove_spirit first_light_houses | 80 |
-| send_for_the_stranger | Send for the Stranger | the_captains_rule \| open_temple_vaults | — | 27,10 | 35 | available: global_flag zin_einar_named; camp(host, 25); lost_cause(10) | 100 |
+| send_for_the_stranger | Send for the Stranger | the_captains_rule \| open_temple_vaults | — | 28,10 | 35 | available: global_flag zin_einar_named; camp(host, 25); lost_cause(10) | 100 |
 
 ### M. Aenor Beset (columns 10–18, rows 15–18)
 
@@ -307,8 +307,8 @@ The southern front builds in `random_owned` states by design: the key sites spec
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| a_kingdom_of_ruins | A Kingdom of Ruins | — | — | 13,20 | 70 | available: global_flag zin_einar_crowned, check zin_aenor_einar_rules; add_spirit kingdom_of_ruins; remove_spirit realm_beset; building infrastructure 2 capital | 100 |
-| treaties_not_conquest | Treaties, Not Conquest | — | — | 15,20 | 70 | available: as above; add_spirit peace_of_treaties; call zin_aenor_set_charter_all{charter: free}; call zin_aenor_offer_treaties (event treaties to every country at war with Aenor except Velkhar, Zol, the Worshipdom and its subjects) | 100 |
+| a_kingdom_of_ruins | A Kingdom of Ruins | last_stand | — | 13,20 | 70 | available: global_flag zin_einar_crowned, check zin_aenor_einar_rules; add_spirit kingdom_of_ruins; remove_spirit realm_beset; building infrastructure 2 capital | 100 |
+| treaties_not_conquest | Treaties, Not Conquest | a_common_cause | — | 15,20 | 70 | available: as above; add_spirit peace_of_treaties; call zin_aenor_set_charter_all{charter: free}; call zin_aenor_offer_treaties (event treaties to every country at war with Aenor except Velkhar, Zol, the Worshipdom and its subjects) | 100 |
 | the_fourth_age_ends | The Fourth Age Ends | a_kingdom_of_ruins, treaties_not_conquest | — | 14,21 | 70 | available: global_flag zin_einar_crowned; swap_spirit kingdom_of_ruins→age_of_the_king; call zin_aenor_announce_fourth_age (event fourth_age_ends to every country) | 100 |
 
 ## Implementation
@@ -357,9 +357,9 @@ All are country flags on the Aenor realm unless marked global. Tree-owned flags 
 
 | Flag | Set by | Read by |
 | --- | --- | --- |
-| `zin_aenor_charters_open` | *The Middle Kingdom Concord* | The mechanic's charter decisions (visible with it) |
+| `zin_aenor_charters_open` | *The Oath of Parim* | The mechanic's charter decisions (visible with it) |
 | `zin_aenor_golden_charters_open` | *The Golden Charters* | Golden Charter decision (the mechanic names the focus; the flag is the same fact) |
-| `zin_aenor_free_charters_open` | *The Charters of Parim Renewed*, *The Concord of Equals* | Free Charter decision; zin_aenor.503 |
+| `zin_aenor_free_charters_open` | *The Charters of Parim Renewed*, *The Oath of Equals* | Free Charter decision; zin_aenor.503 |
 | `zin_aenor_envoys` | *Royal Envoys to the Dominions* | The Realm panel shows exact loyalty ([07_interface/01_interface.md](../../07_interface/01_interface.md)) |
 | `zin_aenor_genealogies` | *The Old Genealogies* | Record only |
 | `zin_aenor_proof_of_blood` | *Proof of Blood* | Record only |
@@ -369,7 +369,7 @@ All are country flags on the Aenor realm unless marked global. Tree-owned flags 
 | `zin_aenor_einar_denounced` (mechanic) | *Denounce the Impostor* | The mechanic and Einar's journey |
 | `zin_aenor_regency_secure` | *A Crown Kept for No King* | Record only; the mechanic's `zin_aenor_regency_endures` is set by the mechanic |
 | `zin_aenor_restore_by_force` | *Restore the Charters by Force* | The mechanic's *Restore the Charter of [Dominion]* |
-| `zin_aenor_concord_of_equals` (mechanic outcome) | *The Concord Stands* | World systems' endings |
+| `zin_aenor_concord_of_equals` (mechanic outcome) | *The Oath Stands* | World systems' endings |
 | `zin_aenor_free_peoples`, `zin_aenor_common_cause` | *Call the Free Peoples*, *A Common Cause* | Record only (the effects fire the offers) |
 | `zin_aenor_no_crown_by_force` | *No Crown Taken by Force* | AI of *Restore the Charters by Force* |
 | `zin_lost_cause_with_einar` (global, mechanic) | *The Lost Cause Reborn* | Contract readers |
@@ -377,7 +377,7 @@ All are country flags on the Aenor realm unless marked global. Tree-owned flags 
 
 ### Spirits
 
-Compiled ids are `zin_aenor_<key>`. Keys are chosen not to collide with focus ids (their localisation keys would clash). The focus *Convene the Concord Council* is keyed `convene_the_concord` (`zin_aenor_convene_the_concord`) so that it does not equal the mechanic's decision `zin_aenor_concord_council` (F3).
+Compiled ids are `zin_aenor_<key>`. Keys are chosen not to collide with focus ids (their localisation keys would clash). The focus *Convene the Oath Moot* is keyed `convene_the_concord` (`zin_aenor_convene_the_concord`) so that it does not equal the mechanic's decision `zin_aenor_concord_council` (F3).
 
 | Key | Name | Modifiers | Added / removed |
 | --- | --- | --- | --- |
@@ -391,9 +391,9 @@ Compiled ids are `zin_aenor_<key>`. Keys are chosen not to collide with focus id
 | sea_routes | Trade Across the Sea | `trade_opinion_factor` +0.25 | *Trade Across the Sea* |
 | learned_halls | The Universities | `research_speed_factor` +0.05 | *The Universities of Parim and Selen* |
 | realm_of_plenty | A Kingdom of Plenty | `production_factory_max_efficiency_factor` +0.05, `global_building_slots_factor` +0.10 | *A Kingdom of Plenty* |
-| levies_of_the_concord | The Concord Levies | `weekly_manpower` +300 | *The Concord Levies*; permanent |
-| common_army_drill | The Common Army | `experience_gain_army_factor` +0.10, `army_org_factor` +0.03 | *The Common Army of the Concord* |
-| concord_renewed | The Concord Reborn | `stability_factor` +0.05, `political_power_gain` +0.25 | *The Concord Reborn* |
+| levies_of_the_concord | The Oath Levies | `weekly_manpower` +300 | *The Oath Levies*; permanent |
+| common_army_drill | The Common Army | `experience_gain_army_factor` +0.10, `army_org_factor` +0.03 | *The Common Army of the Oath* |
+| concord_renewed | The Oath Reborn | `stability_factor` +0.05, `political_power_gain` +0.25 | *The Oath Reborn* |
 | league_of_the_king | The King's League | `political_power_gain` +0.25, `war_support_factor` +0.05 | *The King's League* (replaces `zin_aenor_lost_cause_court`) |
 | wall_watch | Watchers on the Wall | `civilian_intel_factor` +0.10, `army_defence_factor` +0.03 | *Watchers on the Wall* |
 | first_light_houses | The Houses of the First Light | `monthly_population` +0.10, `recruitable_population_factor` +0.05, `stability_factor` +0.03 | *The Houses of the First Light*; removed by *Seize the Houses' Ledgers* or *Open the Temple Vaults* |
@@ -421,7 +421,7 @@ Compiled ids are `zin_aenor_<key>`. Keys are chosen not to collide with focus id
 | sworn_realm | The Oaths of the Realm | `war_support_factor` +0.05, `stability_factor` +0.05 | *The Oaths of the Realm*; removed by *The Abandoned Throne* |
 | speakers_concord | The Speakers' Council | `stability_factor` +0.05, `political_power_gain` +0.25 | *The Speakers' Council* |
 | defence_pact | A Common Defence | `army_defence_factor` +0.05, `experience_gain_army_factor` +0.05 | *A Common Defence* |
-| concord_stands | The Concord Stands | `stability_factor` +0.10, `production_factory_max_efficiency_factor` +0.05 | *The Concord Stands* |
+| concord_stands | The Oath Stands | `stability_factor` +0.10, `production_factory_max_efficiency_factor` +0.05 | *The Oath Stands* |
 | popular_host | The Popular Host | `recruitable_population_factor` +0.10, `army_morale_factor` +0.10, `war_support_factor` +0.10 | *The King Without a House* |
 | glo_light | The Light of Glo | `army_attack_factor` +0.05 (Glo's real power is in the magic systems spec) | *The Light of Glo* |
 | banner_of_the_dragon | The Dragon Banner | `army_morale_factor` +0.05, `war_support_factor` +0.05 | *The Dragon Banner* |
@@ -456,7 +456,7 @@ All fired by focus effects or tree-declared effects; none declares a mean time t
 | eastern_friends (512) | Gifts from Parim | *Friends in the East* | Noris, Stabilo, Alerhia | `generic_court` | Accept (`zin_aenor_opinion_gifts_accepted`) / Refuse (`zin_aenor_opinion_gifts_refused`) |
 | men_of_selen (513) | The Men of Selen | *The Men of Selen* | Selen | `generic_war` | March with the Hailed King (Selen gives Aenor military access; loyalty +5) / Guard Selen first (loyalty −5) |
 | southern_aid (514) | Aid from Aenor | *Heed the Southern Warnings* (option Listen) or *The Southern Front* | Mirolon | `mirolon_passes` | Accept (Aenor sends 2,000 arms with `send_equipment`; `zin_aenor_opinion_southern_aid`) / Decline |
-| league_invite (515) | The League of Free Crowns | *The League of Free Crowns* | Mirolon, Lerendor, Gunwaith | `concord_council` | Join Aenor's faction (`add_to_faction` from Aenor) / Decline; AI joins when at war with Velkhar or Zol |
+| league_invite (515) | The Open Oath | *The Open Oath* | Mirolon, Lerendor, Gunwaith | `concord_council` | Join Aenor's faction (`add_to_faction` from Aenor) / Decline; AI joins when at war with Velkhar or Zol |
 | treaties (516) | Treaties, Not Conquest | `zin_aenor_offer_treaties` | each country it names | `generic_peace` | Accept peace (`white_peace` with Aenor) / Fight on |
 | fourth_age_ends (517) | The Fourth Age Ends | `zin_aenor_announce_fourth_age` | every country | `crown_of_aen` (gate `zin_einar_crowned`: the focus requires it) | OK. Says the King wears the Necklace of the Abyss and that its price is not known. |
 | free_peoples (518) | The Free Peoples Are Called | `zin_aenor_call_free_peoples` | each country it names | `generic_war` | Fight beside Aenor (`add_to_faction` from Aenor if Aenor leads a faction, else military access both ways) / Stand alone; AI accepts unless at war with an ally of Aenor |
@@ -513,9 +513,9 @@ The historical AI never takes: audit_treasury, charters_renewed, commissions_by_
 | Route | Choices | Leads to |
 | --- | --- | --- |
 | **The reformer** | audit_treasury → court_of_accounts; commissions_by_merit; the_kings_tasters → the_hidden_hand; kings_own_counsel; the King's Health decisions | Plot exposed, the Council's War, branch G, `zin_golden_king_survives` |
-| **The shield of the Concord** | charters_renewed → selen_accord → concord_reborn; frontier_companies → southern_warnings → shield_of_the_concord | A strong Concord and a real Lost Cause before the war; Host support high when Einar appears |
+| **The shield of the Oath** | charters_renewed → selen_accord → concord_reborn; frontier_companies → southern_warnings → shield_of_the_concord | A strong Oath and a real Lost Cause before the war; Host support high when Einar appears |
 | **The Regency of Gold** | Gild everything, choose the Court at zin_aenor.201, branch H | `zin_aenor_regency_endures` if it survives to 1760 |
-| **The Concord of Equals** | Choose the Dominions at zin_aenor.201, branch J | `zin_aenor_concord_of_equals` |
+| **The Oath of Equals** | Choose the Dominions at zin_aenor.201, branch J | `zin_aenor_concord_of_equals` |
 | **The Deliverer's kingdom** | Choose the Faithful and keep them in power past 1756 (Afrit spec permitting) | The Ashen Throne (Afrit spec, world systems) |
 | **The early host** | Lost Cause scholars and frontier, shelter Einar through the journey's warning event `zin_einar.82` ("Shelter him", flag `zin_einar_crown_shelters`; the journey owns this one warning, decision O4), back the Host when it rises | Aenor hails Einar and fights beside his Host before 1757; he becomes its leader only at the coronation (O1), which still waits for `zin_afrit_dead` |
 

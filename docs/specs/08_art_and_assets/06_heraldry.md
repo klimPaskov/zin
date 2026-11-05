@@ -62,7 +62,7 @@ Every flag answers five questions, each on its own layer, so that a viewer can r
 | People | The line of partition (each people or family draws its own: Ainic straight with a label, Boreal indented, Eastern stepped, Sylvan engrailed, Sunhot rayonny, orcish raguly, dwarven dovetailed, and so on) | Every Cold Lands clan and every Triton chart-house draws the indented line of the Boreal stock |
 | Culture | The palette and the stock of charges | Lake blue, lamp gold and Parim white with bells, barges and loaves for the Lake Aenorans |
 | Faith or tradition | One charge taken from the faith's own customs, never a real-world religious sign, never a named god and never a god's device | The clan fire of the Winter Hearth; the hearth-iron of Dondor; the well of the Well-Oath; the knot of the Old Knots; the pass fire of the Pass Fires |
-| Political form | Marks of rank: crowns of the culture, council borders, the tripled charge of a league, the overlord's mark | The Concord charter border of lamp gold on every dominion of Aenor; the grave black base on every realm sworn to the Dominion |
+| Political form | Marks of rank: crowns of the culture, council borders, the tripled charge of a league, the overlord's mark | The Oath charter border of lamp gold on every dominion of Aenor; the grave black base on every realm sworn to the Dominion |
 | History | The primary and secondary charges, canting arms, borrowed kin tinctures | Kunhrim's rock-cut gate; Dobbum's Famine Bread; Tirlan's grain ship; The Darks' haunch of meat |
 
 A design record states the meaning in one sentence.
@@ -209,7 +209,7 @@ The saltire, every cross and the canton are not in the vocabulary.
 | Form | How it shows |
 | --- | --- |
 | High kingdom | Aenor alone: the lamp-crown alone on lake blue and no label, because Aen's own realm needs no difference |
-| Kingdom | The culture's crown: a lamp-crown (Lake Aenorans), a white felt (Steppe Riders), an oar-crown (Isle Houses), a ship-crown (Leren), a crown worn at the beast's neck (Free Crowns), an iron band (Dondor), an icicle crown (Coldor), a tine crown (Holdon), a torc (Gunwyn), a well-crown (Noris), a sea-crown (Naamis), a river-diadem (the river-kings), a lantern-crown (Ostoroth), a leaf circlet (Herrodon), an endless circlet (Gala), a tusk crown (Goldoroth), a crown of bone charms (Dun), the grown crown (the hobgoblin king of Burrikkrit), the hall-crown (the King of Demons), a captain's ring (Nondondor). Kingdoms of peoples without crowns show rank by their charge: Hirolon and Nivaros by the cairn and the throne, the Troll Forest by the boulder, Mirolon by the heron of its High Warden |
+| Kingdom | The culture's crown: a lamp-crown (Lake Aenorans), a white felt (Steppe Riders), an oar-crown (Isle Houses), a ship-crown (Leren), a crown worn at the beast's neck (Pine Crowns), an iron band (Dondor), an icicle crown (Coldor), a tine crown (Holdon), a torc (Gunwyn), a well-crown (Noris), a sea-crown (Naamis), a river-diadem (the river-kings), a lantern-crown (Ostoroth), a leaf circlet (Herrodon), an endless circlet (Gala), a tusk crown (Goldoroth), a crown of bone charms (Dun), the grown crown (the hobgoblin king of Burrikkrit), the hall-crown (the King of Demons), a captain's ring (Nondondor). Kingdoms of peoples without crowns show rank by their charge: Hirolon and Nivaros by the cairn and the throne, the Troll Forest by the boulder, Mirolon by the heron of its High Warden |
 | City-state | No crown; a divided field, the trade or craft charge over all (guild cities are quartered in two guild colours) |
 | Council (elected realms, moots, leagues of speakers) | No crown; sylvan councils add a narrow engrailed silver border (the Magical Forest, Lccimio) |
 | Clan | No crown; the clan beast or token |
@@ -235,7 +235,7 @@ Kinship between cultures shows in three ways, which match the three ways peoples
 
 - **By ancestry**, through the family mark: the line of partition (and, for Ainic realms, Aen's label).
 - **By migration**, through a borrowed tincture: a people that settled among another takes one tincture from its new neighbours (the Leren of Blackton bring the strait's blue to Dondor's black; Hirolon's field is the Grano green of its Hilofrim tenants; Gala's shore is the green of its Sunfolk villages; Luv-zhise's far shore is the silver of the elves who chartered it).
-- **By conquest, oath or patronage**, through a borrowed charge or the overlord's mark: the charter border of the Concord, the grave base of the Dominion, the Iron Yoke of Goldoroth, the wards of Hirolon and Herrodon, the Sunhot patrons' rayonny chief over Goodin, the dwarves' hammer of the Hill Pact under Heodwa's rowans, Coldor's clan fire under Horidor's cairn, the ogres' haunch on the orc colours of The Darks.
+- **By conquest, oath or patronage**, through a borrowed charge or the overlord's mark: the charter border of the Oath, the grave base of the Dominion, the Iron Yoke of Goldoroth, the wards of Hirolon and Herrodon, the Sunhot patrons' rayonny chief over Goodin, the dwarves' hammer of the Hill Pact under Heodwa's rowans, Coldor's clan fire under Horidor's cairn, the ogres' haunch on the orc colours of The Darks.
 
 A realm borrows at most one tincture of another culture (the build counts them).
 
@@ -278,7 +278,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 | Charge | Drawn as | Meaning in this culture |
 | --- | --- | --- |
 | `bowl_lamp` | a bowl-lamp with one flame | the lamp lit in a window for the traveller; the realm keeps the light for the stranger |
-| `change_bell` | a great bell | the change-bells of the chartered towns and the bell-signalled formations of the Concord of Aen's joined kingdoms |
+| `change_bell` | a great bell | the change-bells of the chartered towns and the bell-signalled formations of the Oath of Aen's joined kingdoms |
 | `lake_wave` | a single lake wave | the Great Lake that feeds the basin |
 | `lake_barge` | a lake barge with a square sail | the barge-trade between Parim, the lake ports and the passes |
 | `guest_loaf` | a round loaf | bread on the board: a guest is fed for a night |
@@ -292,13 +292,13 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 | `reed_swan` | a swan swimming | the reed-shore estates of the lake |
 | `honey_skep` | a straw skep | the honey of the lake meadows |
 | `golden_seal` | a hanging gold seal on a cord | the Golden Charter a town buys from the court |
-| `clasped_hands` | two hands clasped at the wrist | the Concord of Aen's joined kingdoms, sworn hand to hand |
+| `clasped_hands` | two hands clasped at the wrist | the Oath of Aen's joined kingdoms, sworn hand to hand |
 | `rod_of_office` | a long tapering sceptre with a flared head | the staff the Harbour-Master of Safeton holds over the ships of the charter |
 | `gold_disc` | a plain gold disc ringed by a thin band | the hanging seal of the Golden Charter, drawn as a disc of the court |
-| `glass_goblet` | a broad glass goblet on a tall foot | the glassmakers of Pazoma and their clear work for the Concord |
-| `glass_drops` | a ring of six glass drops round a bare centre | the glassmakers of Pazoma and their clear work for the Concord |
+| `glass_goblet` | a broad glass goblet on a tall foot | the glassmakers of Pazoma and their clear work for the Oath |
+| `glass_drops` | a ring of six glass drops round a bare centre | the glassmakers of Pazoma and their clear work for the Oath |
 
-*Ornament:* Clean straight partitions, charges drawn like guild seals: centred, upright, generous margins. The label sits in chief; a Concord dominion adds the charter border of lamp gold.
+*Ornament:* Clean straight partitions, charges drawn like guild seals: centred, upright, generous margins. The label sits in chief; an Oath dominion adds the charter border of lamp gold.
 
 *Rank and form:* high kingdom: Plain lake blue, the charge under the lamp-crown, no label; kingdom: The lamp-crown over the charge; city state: A free lake town shows its charge on a divided field and no crown; subject: The charter border: a plain border of lamp gold (the seal-cord of the Charters of Parim). *Crown:* the lamp-crown: a gold circlet of five flame-shaped points.
 
@@ -323,7 +323,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Ornament:* Woodland charges drawn whole, roots and fletching visible; nothing gilded except hazel gold.
 
-*Rank and form:* council: A moot realm: no crown; the First Warden is shown by the hollow oak of the Moot Tree; subject: The Concord charter border of lamp gold (borrowed from the lake Aenorans).
+*Rank and form:* council: A moot realm: no crown; the First Warden is shown by the hollow oak of the Moot Tree; subject: The Oath charter border of lamp gold (borrowed from the lake Aenorans).
 
 *Breakaway difference:* a border of deep green engrailed with oak leaves (dissent tincture deep green).
 
@@ -346,7 +346,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Ornament:* Horse charges are heads or standards, never a whole running horse; no green fields (another fiction's white horse on green).
 
-*Rank and form:* kingdom: The charge set on the white felt; horde: A Horse-Lord chosen at the Gathering: the horse-tail standard, and a row of three small hoof-marks in base; subject: The Concord charter border; moot: A riders' moot under a Horse-Lord: the horse-tail standard and the hoof-marks of the host. *Crown:* the white felt: the charge set upon a spread white felt, as kings are acclaimed.
+*Rank and form:* kingdom: The charge set on the white felt; horde: A Horse-Lord chosen at the Gathering: the horse-tail standard, and a row of three small hoof-marks in base; subject: The Oath charter border; moot: A riders' moot under a Horse-Lord: the horse-tail standard and the hoof-marks of the host. *Crown:* the white felt: the charge set upon a spread white felt, as kings are acclaimed.
 
 *Breakaway difference:* a border of black felt (dissent tincture black felt).
 
@@ -369,7 +369,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Ornament:* Farm tools drawn plainly; the beacon is the culture's honour charge.
 
-*Rank and form:* confederation: A league of free farmers: the charge tripled (two and one); march lordship: A Marcher-Lord: the beacon alone, large; subject: The Concord charter border; march: A march lordship: the beacon, no crown.
+*Rank and form:* confederation: A league of free farmers: the charge tripled (two and one); march lordship: A Marcher-Lord: the beacon alone, large; subject: The Oath charter border; march: A march lordship: the beacon, no crown.
 
 *Breakaway difference:* a border of palisade brown (dissent tincture palisade brown).
 
@@ -390,7 +390,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Ornament:* Sea charges stand on a calm base; the sash red appears once, as the lighthouse fire or a sash.
 
-*Rank and form:* kingdom: A queen chosen from the great houses: the oar-crown; subject: The Concord charter border. *Crown:* the oar-crown: a circlet of five oar-blades.
+*Rank and form:* kingdom: A queen chosen from the great houses: the oar-crown; subject: The Oath charter border. *Crown:* the oar-crown: a circlet of five oar-blades.
 
 *Breakaway difference:* a border of deep sea (dissent tincture deep sea).
 
@@ -425,7 +425,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Breakaway difference:* a border of deep strait (dissent tincture deep strait).
 
-### Free Crowns of the North (`free_crowns_north`)
+### Pine Crowns (`free_crowns_north`)
 
 *People:* men. *Family:* Ainic men. *Language:* leren. *Faith:* strait_litany. *Line:* straight. *Realms:* 6 (Molot, Tolvael, Tolhon, Heodwa Lands, Mina, Dolpar).
 
@@ -1439,7 +1439,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Ornament:* Trees always with roots.
 
-*Rank and form:* forest domain: The Eldest speaks last: a rooted tree, no crown; subject: The Concord charter border of lamp gold.
+*Rank and form:* forest domain: The Eldest speaks last: a rooted tree, no crown; subject: The Oath charter border of lamp gold.
 
 *Breakaway difference:* a border rooted of bark umber (dissent tincture bark umber).
 
@@ -1527,7 +1527,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Ornament:* Peaks, passes, snowlines and the ringed vale: the Great Wall of Aenor is a natural range, so the arms never show masonry, gate-towers, battlements or brick courses.
 
-*Rank and form:* pass lordship: The per chevron field (the range) with the charge beneath the peak; no crown, because the Pass-Lord holds by charter; garrison company: The charge of the watch on a reversed pile, the pass rising; subject: The Concord charter border of lamp gold.
+*Rank and form:* pass lordship: The per chevron field (the range) with the charge beneath the peak; no crown, because the Pass-Lord holds by charter; garrison company: The charge of the watch on a reversed pile, the pass rising; subject: The Oath charter border of lamp gold.
 
 *Breakaway difference:* a border of granite (dissent tincture granite).
 
@@ -1655,7 +1655,7 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 | --- | --- | --- |
 | `twin_harbour` | two harbour moles curving round one basin | Hacsen and Vigodor, the two harbours one marriage made a crown |
 | `coast_hall` | a long hall with a stepped roof | the coast hall of Duum-Saah built between the two harbours |
-| `sea_well` (restoration) | a well-head on a shore | the Noris Treaty: the sea crown keeps the Well-Oath of the riders |
+| `sea_well` (restoration) | a well-head on a shore | the Eighth Well: the sea crown keeps the Well-Oath of the riders |
 | `deep_hull` | a deep-hulled ship | the ships that carry the Salt Road's goods to the rift |
 
 *Ornament:* White harbour charges on the blue of the north coast.
@@ -1839,11 +1839,11 @@ Where a culture card of `cultures_new.json` asks for a motif the register forbid
 
 *Ornament:* Rock-cut gates and squared charges: the Great Wall of Aenor is a natural range, so no masonry, battlements or brick courses. No flaming anvil (the arms of a named god).
 
-*Rank and form:* subject: The Iron Charter is a Concord charter: the border of lamp gold; hold: The Lord of the Deep Hall and the clan-elders: no crown.
+*Rank and form:* subject: The Iron Charter is an Oath charter: the border of lamp gold; hold: The Lord of the Deep Hall and the clan-elders: no crown.
 
 *Breakaway difference:* a border dovetailed of black powder (dissent tincture black powder).
 
-*Not drawn from the culture card:* The source card's anvil is not drawn (a gold anvil on a dark field is the arms of Irumas of the twelve) and its stone arch is cut from rock, not built; the Iron Charter is shown by the Concord's lamp-gold border like every other charter.
+*Not drawn from the culture card:* The source card's anvil is not drawn (a gold anvil on a dark field is the arms of Irumas of the twelve) and its stone arch is cut from rock, not built; the Iron Charter is shown by the Oath's lamp-gold border like every other charter.
 
 ### Western Hold-Folk (`west_delvers`)
 
@@ -2642,7 +2642,7 @@ Every design was written from the realm's history entry (founding, dynasties, ev
 
 | Tag | Realm | Culture | Design | Meaning |
 | --- | --- | --- | --- | --- |
-| AEN | Aenor | lake_aenoran | plain, lake blue; five-point lamp-crown in lamp gold | Aen joined the kingdoms under one crown, and the Concord keeps their union. |
+| AEN | Aenor | lake_aenoran | plain, lake blue; five-point lamp-crown in lamp gold | Aen joined the kingdoms under one crown, and the Oath keeps their union. |
 | SFT | Safeton | lake_aenoran | plain, deep lake; sturgeon in pale gold [charter border] | The sturgeon of the Safen mouth, the harbour beast of the charter ships. |
 | FRE | Freshon | lake_aenoran | plain, slate; kneeling ox in Parim white [charter border] | The drovers' ox that struck the spring: the beast and identity of the realm. |
 | PAZ | Pazoma | lake_aenoran | plain, Parim white; sword upright in deep lake [charter border] | The sword of the Peace: the swords sworn on the Peace were beaten into the guild bell, and the sword is the oath the guild keeps. |
@@ -2878,7 +2878,7 @@ They are a shared pool, so a file named D07.tga cannot know whose breakaway it w
 1. Start from the parent's record.
 2. Counterchange the field: swap the order of the two field tinctures; a plain field takes the primary charge's tincture and the charge takes the field's.
 3. Keep the primary charge: the breakaway claims the same realm. Drop the secondary charge.
-4. Add the culture's breakaway mark (difference.breakaway_mark): a border in the culture's line, tinctured with difference.dissent_tincture. A Concord dominion instead shows the charter border broken open at the top; a Free Crown shows its crown torn from the beast; a realm sworn to the Dominion keeps the grave base, which it cannot break.
+4. Add the culture's breakaway mark (difference.breakaway_mark): a border in the culture's line, tinctured with difference.dissent_tincture. An Oath dominion instead shows the charter border broken open at the top; a Free Crown shows its crown torn from the beast; a realm sworn to the Dominion keeps the grave base, which it cannot break.
 5. Keep the family mark (Aen's label, the family line). Never add or remove a people mark.
 6. Apply the ideology overlay of the breakaway's ruling ideology.
 7. Re-run contrast, palette and near-duplicate checks; the derived flag must be at least 10 of 64 from its parent.
@@ -2929,10 +2929,10 @@ A story flag of the same realm as its parent (the restored Aenor, Great Goldorot
 | --- | --- | --- | --- | --- | --- |
 | `zin_cosmetic_aenor_golden_court` | The Golden Court | AEN | Aenor succession war, court camp (aenor_court_and_succession section 7) | A field divided across, lamp gold above and lake blue below, by a straight line. A great bell in deep lake, outlined in Parim white, large in the centre, under a circlet of five flame-shaped points in deep lake. A plain narrow border of bell bronze. | The court's gold laid over the realm's blue, with Aenor's bell darkened and a bronze border of difference: the party of the gilded halls that sells offices and still claims the crown. |
 | `zin_cosmetic_aenor_faithful` | Aenor of the Faithful | AEN | Aenor succession war, Faithful camp, before zin_afrit_revealed | A field of Parim white with a base of lake blue edged by a straight line. A round loaf in lamp gold, outlined in deep lake, large in the centre; a great bell in bell bronze, small, beneath it. A plain narrow border of slate. | The loaf of the Houses of the First Light's public charity above Aenor's bell: the camp that puts the faith before the crown. Nothing on it shows who leads the faith. |
-| `zin_cosmetic_aenor_ashen` | The Ashen Throne | AEN | zin_afrit_revealed | A field divided diagonally from the upper hoist corner, slate above and deep lake below, by a straight line. A great bell in Parim white with a crack running down its side, large in the centre, under a circlet of five flame-shaped points in lamp gold. | After the reveal Aenor's bell is cracked: the Concord of Aen's kingdoms broken under a throne it did not choose. The arms say nothing of the power behind the throne. |
+| `zin_cosmetic_aenor_ashen` | The Ashen Throne | AEN | zin_afrit_revealed | A field divided diagonally from the upper hoist corner, slate above and deep lake below, by a straight line. A great bell in Parim white with a crack running down its side, large in the centre, under a circlet of five flame-shaped points in lamp gold. | After the reveal Aenor's bell is cracked: the Oath of Aen's kingdoms broken under a throne it did not choose. The arms say nothing of the power behind the throne. |
 | `zin_cosmetic_aenor_strangers_host` | The Stranger's Host | AEN | Aenor succession war, host camp, before zin_einar_named | A field divided diagonally from the upper hoist corner, Parim white above and lake blue below, by a straight line. A wayfarer's staff bendwise in bell bronze with a small shuttered lantern in lamp gold hung from its head. | A traveller's staff carrying a lantern: the host gathered by a stranger from the north whose name is not yet known; nothing shows his blood. |
 | `zin_host_of_einar` | The Host of Einar | host realm (SEL, Selen, in the historical path) | zin_einar_named | A plain field of lake blue. Across the upper half a broad label of three square points in Parim white, large. Beneath it a wayfarer's staff in bell bronze with a small shuttered lantern in lamp gold, upright. | The label, every Ainic realm's small mark of descent, becomes the whole charge: the host of the son of Ein, son of Aen, whose claim is the line itself; uncrowned until the realm crowns him. |
-| `zin_cosmetic_aenor_free_dominions` | The Free Dominions | the dominions of the Concord (formed) | Aenor succession war, Free Dominions | A plain field of lake blue. In chief a narrow label of three short square points in lamp gold. A closed book with clasps in Parim white, large in the centre. A plain narrow border of lamp gold, broken open at the top. | The Charters of Parim held by the dominions themselves: the charter border broken open at the top where the crown once sealed it, and no crown. |
+| `zin_cosmetic_aenor_free_dominions` | The Free Dominions | the dominions of the Oath (formed) | Aenor succession war, Free Dominions | A plain field of lake blue. In chief a narrow label of three short square points in lamp gold. A closed book with clasps in Parim white, large in the centre. A plain narrow border of lamp gold, broken open at the top. | The Charters of Parim held by the dominions themselves: the charter border broken open at the top where the crown once sealed it, and no crown. |
 | `zin_cosmetic_aenor_restored` | Aenor (the crowned heir of Aen) | AEN | zin_einar_crowned | A plain field of lake blue. A great bell in lamp gold, large in the centre, under an ancient plain circlet of pale gold set with one white stone. | Aenor's own arms under the ancient crown of Aen instead of the lamp-crown: the realm restored to the line it was founded by. Glo and the blue sword are not shown (reserved charges). |
 | `zin_cosmetic_worshipdom_east` | The Dominion of the East | WOR | zin_afrit_king_of_east | A field of hostel white with a chief of pilgrim gold edged by a straight line. A hand from the base offering a round loaf in bread brown, large, under a tall plain crown of bread brown; beside it a pilgrim's staff in sky blue, small. | The pilgrims' charity crowned: the realm proclaimed a kingdom of the East. The arms still show only the public faith and nothing of what leads it. |
 | `zin_cosmetic_goldoroth_great` | Great Goldoroth | GOL | zin_goldoroth_one_kingdom | A plain field of ash black. A fire-mountain with a plume of flame in ember orange within a ring of upright stakes in ash grey, large in the centre, under a circlet of upturned tusks in bone. | The Fire-Mountain inside one challenge ring: every hold that bent to the Warking now stands in his ring. |
@@ -3054,10 +3054,10 @@ None of these can be produced by the new records, and the checks of 8.5 reject t
 
 These are proposals made while writing the designs for the new roster; each is reversible by a table edit in the generator.
 
-1. **Aenor's charge.** The old bowl-lamp reproduces the arms of Lumae of the twelve ("a lit lamp with one flame"), and the owner rule forbids a named god on a national flag, so Aenor bears the great bell of the Concord (the change-bells of the chartered towns and the bell-signalled formations of Aen's joined kingdoms) under the lamp-crown. The story flags of Aenor follow the bell, and Pazoma, which casts the bells, bears its glass and its quill instead.
+1. **Aenor's charge.** The old bowl-lamp reproduces the arms of Lumae of the twelve ("a lit lamp with one flame"), and the owner rule forbids a named god on a national flag, so Aenor bears the great bell of the Oath (the change-bells of the chartered towns and the bell-signalled formations of Aen's joined kingdoms) under the lamp-crown. The story flags of Aenor follow the bell, and Pazoma, which casts the bells, bears its glass and its quill instead.
 2. **Lamps and anvils.** Every lamp with an open flame is off the national arms (the Worshipdom's hostel lamp became the pilgrim's staff, Mirolon's southern lamp was dropped, Glimkit's lamp became a snare); enclosed lanterns remain. No anvil appears (Irumas), so Kunhrim shows its rock-cut Western Gate.
 3. **Culture cards overruled by the register.** The round door of Dobbum, the palms of Wahatud, the trident of the Nether, the red cap of Olodor, the crowned tree of Dunelaeth, the sun of the God Forest, the gate-tower of Kingson, the gold anvil of Kunhrim and the black sail of Orato are not drawn; each grammar records what replaces it.
-4. **The Iron Charter.** Kunhrim's card asks for a narrow blue border for the Iron Charter; the arms carry the Concord's lamp-gold charter border like every other dominion, so the thirteen dominions read as one Concord.
+4. **The Iron Charter.** Kunhrim's card asks for a narrow blue border for the Iron Charter; the arms carry the Oath's lamp-gold charter border like every other dominion, so the thirteen dominions read as one Oath.
 5. **The pentagram.** The owner allows it in a demon sigil; it is used once, for the King of Demons' seal on the Nether, and the build forbids a second one and any outside the demons.
 6. **The Ashen Throne.** The story flag after `zin_afrit_revealed` keeps its cosmetic tag but shows Aenor's bell cracked, with no ash or flame, because Afrit's true nature never appears on public arms; the record's name is "The Ashen Throne".
 7. **Mark tinctures of protectors.** Hirolon's ward over Tirlan is a narrow border of cairn brown, Herrodon's over Teste a narrow border engrailed of night slate, Goldoroth's Iron Yoke over the Dark Gate a narrow border raguly of ash grey.
@@ -3066,7 +3066,7 @@ These are proposals made while writing the designs for the new roster; each is r
 
 ## 11. Open questions for the owner
 
-1. **Aen's label.** The label marks every Ainic realm of men as a younger branch of the kingdoms Aen joined. Is it right for the Leren, the Free Crowns, Dondor, Mirolon, Fotan, Teste and the Ember Lands freeholds, or only for the Aenoran-speaking realms of the Middle Lands? *Proceeds on:* all Ainic realms of men.
+1. **Aen's label.** The label marks every Ainic realm of men as a younger branch of the kingdoms Aen joined. Is it right for the Leren, the Pine Crowns, Dondor, Mirolon, Fotan, Teste and the Ember Lands freeholds, or only for the Aenoran-speaking realms of the Middle Lands? *Proceeds on:* all Ainic realms of men.
 2. **Glo and Horos's blue sword as charges.** They are reserved: no flag uses them. May a story flag (Einar's crowned Aenor, the Host after `zin_einar_bearer_of_glo`) show them, and in what form? *Proceeds on:* never; the crowned Aenor uses the ancient crown of Aen instead.
 3. **Zol's Mistake.** Its flag repeats the sigil of its emblem leader, The Will of Zol. Accept, or should the realm's arms differ from the leader's emblem? *Proceeds on:* the same sigil.
 4. **The gods' devices.** The twelve gods' arms in `pantheon.json` keep their devices off national flags (Aenor's bell instead of the lamp). Should a temple-state or a story flag ever show a god's device, for example a faith's own banner? *Proceeds on:* never on a realm's flag.

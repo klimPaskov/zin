@@ -8,7 +8,7 @@ Lerendor is the united crown of Lerendor and Lerendor's North, the strongest pow
 
 - **Strait standing** (`zin_strait_standing`): how Lerendor stands under the Treaty of the Narrow Strait, from bitter (-100) to trusted (+100).
 - **The toll quarrel**: the strait dues and the old grievance of 4A 1716, the main peacetime lever on standing.
-- **The Leren Compact and the smaller crowns**: who in the North Lands looks to Sonargur and who to Parim, and how far Lerendor can lead them (`zin_leren_hegemony`).
+- **The Sounding Whale and the smaller crowns**: who in the North Lands looks to Sonargur and who to Parim, and how far Lerendor can lead them (`zin_leren_hegemony`).
 - **Three routes**: honour the treaty, break it, or turn it into Leren supremacy over the strait.
 - **The withdrawal at the war**: the established break with Aenor, timed to the War of the Last Crowns.
 - **The Dark Lands across the straits** and **Zol's dead from the north**: the two dangers on Lerendor's other shores.
@@ -23,7 +23,7 @@ The treaty meets the Western Crossing ([western_crossing.md](western_crossing.md
 | --- | --- | --- |
 | Lerendor and Lerendor's North are one crown and one country | established (owner merge) | *Great Powers and Relations*, *Aoaz and Its Regions* |
 | Seat at Sonargur | established working seat (constructed name, replaceable) | *Great Powers and Relations* |
-| Lerendor leads the **Leren Compact**; its rival is Aenor | established working table | *Great Powers and Relations*, *Kingdoms Factions and Conflicts* |
+| Lerendor leads the **Sounding Whale**; its rival is Aenor | established working table | *Great Powers and Relations*, *Kingdoms Factions and Conflicts* |
 | The working table lists Eekedor and Andos Enda in the Compact; the map starts it with Eekedor only. Decided (S5): Andos Enda, an elven realm bound by the Elven Refusal, is **not** in the Compact at the start; Lerendor can court it | working table vs map; decision S5 | *Great Powers and Relations*; [INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md) |
 | The North Lands lie north of the Middle Lands across a narrow strait; the Dark Lands lie between Lerendor and the Middle Lands across narrow straits | established geography | *Aoaz and Its Regions* |
 | The Narrow Strait of the treaty is the strait between the North Lands and the Middle Lands; the straits between the Dark Lands and its neighbours are the Dark Lands spec's northern and southern Dark Straits | proposed (owner short list 3, working proposal) | [OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md); [dark_lands.md](dark_lands.md) |
@@ -45,7 +45,7 @@ This spec never states as history who wins the War of the Last Crowns, what trea
 
 ### The situation on 1 Thaw 4A 1748
 
-The treaty is in force. Aenor and Lerendor are at peace and trade freely. Aenoran ships pay the old fixed due at the strait. The Leren court remembers 1716 and resents Parim, but nobody plans a war. Lerendor leads the Leren Compact with Eekedor. Tolvael, Molot, R'en, Mina and the other small crowns are independent and courted by both Sonargur and Parim. Andos Enda, an elven realm of the Magical Lands, exchanges friendly letters with Sonargur (proposed, Magical Lands trees) but stays outside the Compact (decision S5).
+The treaty is in force. Aenor and Lerendor are at peace and trade freely. Aenoran ships pay the old fixed due at the strait. The Leren court remembers 1716 and resents Parim, but nobody plans a war. Lerendor leads the Sounding Whale with Eekedor. Tolvael, Molot, R'en, Mina and the other small crowns are independent and courted by both Sonargur and Parim. Andos Enda, an elven realm of the Magical Lands, exchanges friendly letters with Sonargur (proposed, Magical Lands trees) but stays outside the Compact (decision S5).
 
 **Start state from the [start situation](../02_lore/01_start_situation.md)**, read or removed here, never redefined (decision N5 naming): opinion `zin_opinion_toll_of_1716` ("The Toll of 1716", −20, Lerendor toward Aenor) and `zin_opinion_northern_pride` ("Northern Pride", −10, Aenor toward Lerendor). This spec adds `zin_leren_treaty_partner` (+20, both ways) at the start. Standing starts at this spec's −15, which the start situation also uses (decision V1: the owning mechanic's value).
 
@@ -137,9 +137,9 @@ Lerendor and Lerendor's North are one country, but they were two crowns until 4A
 
 Cohesion moves through focuses, events and these monthly sources: -0.2 while toll level is 3 or 4 (the inland lords of Lerendor's North pay for the strait captains' quarrel); +0.2 while the estates' spirit is active. At 25 or below, `zin_leren.80` (The Lerendor's North Question) can fire. No route ever splits Lerendor's North into a separate country: the owner merged them.
 
-### 4. The Leren Compact and the smaller crowns
+### 4. The Sounding Whale and the smaller crowns
 
-The Compact is the in-game faction Lerendor leads at start (localised "Leren Compact"; Eekedor is its member). The diplomacy spec owns its template `zin_faction_leren_compact` and joining rule `zin_faction_rule_join_leren` (`zin_leren_is_north_crown` or `zin_leren_is_dark_shore`, or a Lerendor subject, and not bound by the Elven Refusal). The North Lands' other 26 crowns are independent (today's map: 28 North Lands countries, 60 states).
+The Compact is the in-game faction Lerendor leads at start (localised "Sounding Whale"; Eekedor is its member). The diplomacy spec owns its template `zin_faction_leren_compact` and joining rule `zin_faction_rule_join_leren` (`zin_leren_is_north_crown` or `zin_leren_is_dark_shore`, or a Lerendor subject, and not bound by the Elven Refusal). The North Lands' other 26 crowns are independent (today's map: 28 North Lands countries, 60 states).
 
 **Lean** `zin_leren_lean` (each North Lands country except Lerendor, each Dark Lands coastal country (section 9) and Andos Enda; -100 Parim to +100 Sonargur):
 
@@ -250,7 +250,7 @@ Closing the strait slows and shortens the target's own fleets (the spirit's modi
 
 ### 9. The Dark Lands across the straits
 
-South-west of Sonargur, across narrow straits, lie the Dark Lands: Goldoroth the orc kingdom that wants the whole region, Dondor and its Dark Sea Accord with Belonton, the free human towns of Blackton, and a dozen orc and goblin holds. Velkhar's agents court them; most answer only to themselves (established).
+South-west of Sonargur, across narrow straits, lie the Dark Lands: Goldoroth the orc kingdom that wants the whole region, Dondor and its Hearth-Iron with Belonton, the free human towns of Blackton, and a dozen orc and goblin holds. Velkhar's agents court them; most answer only to themselves (established).
 
 The mechanic gives Lerendor three tools, all opened by the tree's Dark Shore branch:
 
@@ -451,7 +451,7 @@ Category pictures are `GFX_decision_cat_picture_zin_leren_strait` and `GFX_decis
 | `zin_leren_appeal_to_the_treaty` | treaty in force; 180-day cooldown | 50 PP | standing +5; Aenor opinion +5 | honour route only |
 | `zin_leren_close_the_strait` (targeted) | section 8 | 50 PP | `zin_leren_close_strait` | AI section |
 
-**Category `zin_leren_compact` (The Leren Compact)**, visible to Lerendor once the tree flag `zin_leren_compact_open` (*The Leren Compact*) is set. Targets: `zin_leren_is_compact_target`.
+**Category `zin_leren_compact` (The Sounding Whale)**, visible to Lerendor once the tree flag `zin_leren_compact_open` (*The Sounding Whale*) is set. Targets: `zin_leren_is_compact_target`.
 
 | Key | Requires (tree flag) | Cost | Effect | Cooldown |
 | --- | --- | --- | --- | --- |
@@ -539,7 +539,7 @@ Each line says how it is decided: **[build]** an assertion in `tools/content/mec
 3. **[build]** No `create_wargoal`, `declare_war_on` or `add_state_claim` in a `zin_leren` file is reachable without its peace-gate trigger (static scan of the staged scripts).
 4. **[build]** The secret check: no `zin_leren` text reachable by a country other than the Worshipdom before `zin_afrit_revealed` contains "Afrit" or "Hidden Council"; Einar's name appears only through `[zin_loc_einar]`.
 5. **[build]** No `zin_leren` opinion modifier shares its name with a `zin_leren` flag, no retired name of the contract register appears in a `zin_leren` file, and `zin_opinion_toll_of_1716` is defined once (start situation), not here.
-6. **[scenario]** A new game on 1 Thaw 4A 1748: Lerendor has standing -15, toll 1, cohesion 55, hegemony 1 to 3; Eekedor is in the Leren Compact and Andos Enda is not; Lerendor is at peace; no Leren war goal or claim exists.
+6. **[scenario]** A new game on 1 Thaw 4A 1748: Lerendor has standing -15, toll 1, cohesion 55, hegemony 1 to 3; Eekedor is in the Sounding Whale and Andos Enda is not; Lerendor is at peace; no Leren war goal or claim exists.
 7. **[scenario]** Changing standing by script crosses bands correctly: spirits swap at 40 and -40; after `zin_leren_withdraw` the standing no longer changes.
 8. **[scenario]** Every toll level changes the dynamic modifier values; level 3 needs `zin_leren_full_dues`; level 4 needs `zin_leren_iron_toll`.
 9. **[scenario]** With the treaty in force, a declaration of war on Aenor by a West Lands leader joined by three pledged members fires `zin_leren.20` once; a second month of the same war does not fire it again; with Lerendor on the break route at standing -60, refusing sets `zin_leren_withdrawal` the same day.

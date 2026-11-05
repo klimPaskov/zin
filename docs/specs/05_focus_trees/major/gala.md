@@ -31,7 +31,7 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 | 1 | What Lorien Remembers | 0–2 | 0–6 | 10 | start | Court, memory, Lorien's audiences |
 | 2 | The Mirror of First Rain | 4–7 | 0–5 | 10 | start | `zin_mirror_clarity`, visions, warnings |
 | 3 | The King's Ships | 8–10 | 0–5 | 9 | start | Navy; the ship Lorien gives |
-| 4 | Among the Sun Realms | 12–15 | 0–6 | 11 | start | `zin_sun_concord`, `zin_gala_counsel`, the Noon League |
+| 4 | Among the Sun Realms | 12–15 | 0–6 | 11 | start | `zin_sun_concord`, `zin_gala_counsel`, the Shadowless Noon |
 | 5 | Watch on the Harbours | 17–19 | 0–4 | 7 | start | Footholds in Gala; the hub's report |
 | 6 | The Sunward Guard | 20–22 | 0–4 | 8 | start | Army, walls, wards |
 | 7 | The Long Estrangement | 23–25 | 0–3 | 6 | start | Relations with Aenor; the Refusal; Wanderers |
@@ -106,7 +106,7 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 ### Branch 4: Among the Sun Realms
 
-**Purpose:** Gala among its neighbours: envoys to the Lands of Light, the sun festivals, a guest's seat at the Noon Council, mediation of Sunhot quarrels, and the Noon League when danger comes. The text speaks of neighbours and honour, never of kinship. **Opens:** at start; *A Guest at the Noon Council* needs `zin_sun_noon_council`. **Mutual exclusions:** none. **Mechanic:** `zin_sun_concord`, `zin_gala_counsel`, `zin_sun_form_noon_league`.
+**Purpose:** Gala among its neighbours: envoys to the Lands of Light, the sun festivals, a guest's seat at the Noon Council, mediation of Sunhot quarrels, and the Shadowless Noon when danger comes. The text speaks of neighbours and honour, never of kinship. **Opens:** at start; *A Guest at the Noon Council* needs `zin_sun_noon_council`. **Mutual exclusions:** none. **Mechanic:** `zin_sun_concord`, `zin_gala_counsel`, `zin_sun_form_noon_league`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -285,7 +285,7 @@ All are fired by focus or option effects. Text never names Afrit before `zin_afr
 | .4 | Uncertain Futures | Gala Elves | Uncertain Futures | Lorien teaches that a prophecy can frighten people into the deeds it foretells. "We will speak with care" |
 | .5 | A Guest at the Noon Council | The Lands of Light | A Guest at the Noon Council | "Honour the King of Gala" (concord +5; counsel +10) / "Hear him politely" (nothing); AI 80/20 |
 | .6 | Carry It to Gala | Gala Elves | Carry It to Gala | Scholars from many shores arrive with what they cannot explain. "Hear them all" (counsel +5) |
-| .7 | The Noon Council Arms | The Lands of Light | The Noon Council Arms | "Raise the Noon League" (concord +10; then `zin_sun_form_noon_league` if concord ≥ 60) / "Not yet" (nothing); AI 70/30 if concord ≥ 50, else 30/70 |
+| .7 | The Noon Council Arms | The Lands of Light | The Noon Council Arms | "Raise the Shadowless Noon" (concord +10; then `zin_sun_form_noon_league` if concord ≥ 60) / "Not yet" (nothing); AI 70/30 if concord ≥ 50, else 30/70 |
 | .8 | Strangers at the Quays | Gala Elves | Strangers at the Quays | Foreign priests and traders ask many questions. "Watch them" (flag `zin_gala_watching_quays`: Courteous Distance AI ×2) / "Gala is open to all" (stability 0.02); AI 40/60 hist |
 | .9 | The Pilgrim Priests | Gala Elves | The Pilgrim Priests | Priests of the Deliverer ask to open a house of healing by the harbour. "We will consider it" (the next focus decides) |
 | .10 | The Long Estrangement | Gala Elves | The Long Estrangement | Lorien recalls Edran's folly. "The estrangement stands" (stability 0.02) / "Aoaz's fate still matters to us" (counsel +5); AI 60/40 |
@@ -344,7 +344,7 @@ With `zin_rule_historical_path = HISTORICAL`, factors marked "hist" apply. Dates
 | --- | --- | --- |
 | **The guarded harbour** (`FREE`) | Strangers at the Quays "Watch them", A Courteous Distance, No Word Leaves Gala | The hub learns of the stranger 60 to 90 days later; Afrit's ambush may weaken (Afrit and journey specs) |
 | **The warning king** (`FREE`) | The King's Warning, Share the Sight, Letters to Parim | More warnings, more fear of prophecy; Aenor may heed the centre sight |
-| **The Noon League** | The Noon Council Arms when the region is attacked | A defensive league of the Sunhot realms with Gala as an ally |
+| **The Shadowless Noon** | The Noon Council Arms when the region is attacked | A defensive league of the Sunhot realms with Gala as an ally |
 | **Player** | Any order | Story branches still wait for their flags |
 
 ### General AI notes

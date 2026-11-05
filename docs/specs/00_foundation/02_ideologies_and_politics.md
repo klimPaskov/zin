@@ -84,7 +84,7 @@ Stances are the engine's sub-ideologies (leader ideologies). Vanilla stances sta
 | `zin_shadow_horde` | Devouring Horde | Shadow | 0 | Monster hosts Velkhar raises in war |
 | `zin_wild_clans` | Clan Moot | Wild | 57 | Cold Lands and island clans, giants, yeti |
 | `zin_wild_seclusion` | Seclusion | Wild | 1 | Cursed Lands |
-| `zin_wild_freeholds` | Freeholds | Wild | 127 | Independent lords and towns; most Concord dominions |
+| `zin_wild_freeholds` | Freeholds | Wild | 127 | Independent lords and towns; most Oath dominions |
 | `zin_wild_tribes` | Tribal Chieftaincy | Wild | 22 | Orc holds, trolls, Bloody Forest |
 
 **Stance spirits (proposed).** Each country carries one permanent spirit `zin_stance_<stance>` matching its ruler's stance, so stances matter in play. The id keeps the stance key whole (for example `zin_stance_zin_light_council`). A major mechanic spec may replace a spirit and must say so. All modifiers exist in the 1.19.3 modifier documentation.
@@ -120,7 +120,7 @@ Every country has four parties (one per engine ideology). Today no party names e
 | Temple-state (Worshipdom) | **The Faithful of the Deliverer** (D1) | Temple Wardens | Night Cults | Pilgrims' Road |
 | Zol | none shown (0 popularity) | none | The Silent Dominion | none |
 | Dark realms (Velkhar, Demon, Dolon, Nezer) | Captives' Hope | Iron Captains | The Dread Court | Monster Clans |
-| Concord dominions (Aenor's subjects) | Charter Loyalists | The Governor's Men | Night Cults | Free Dominion Party |
+| Oath dominions (Aenor's subjects) | Charter Loyalists | The Governor's Men | Night Cults | Free Dominion Party |
 | Elven realms (people `elves`) | Council of Houses | Lords of the High Seat | The Fallen | The Secluded |
 | Sunhot realms (people `sun_elves`) | Keepers of Peace | Sun Lords | The Fallen | The Wandering Kin |
 | Clans and tribes (orcs, trolls, giants, yeti, ents; stances `zin_wild_clans`, `zin_wild_tribes`) | Hearth Speakers | The Warchief's Host | Velkhar's Heralds | The Clan Moot |
@@ -256,7 +256,7 @@ Party boosting through operatives and diplomacy stays the engine's; `drift_defen
 | `events/zin_politics.txt` | Namespace `zin_politics` | `politics.mjs` |
 | `history/countries/*` | `set_politics` (ruling party, `last_election`, frequency, `elections_allowed`), `set_popularities`, `recruit_character` | politics step, reading `docs/design/countries.csv` |
 
-**Data.** `politics.mjs` reads `docs/design/countries.csv` (stance per country), the roster `tools/content/data/countries.json` (names, regions, adjectives) and the subject list of the politics output (for the Concord dominion row). The stance and ideology come from `countries.csv` only. The roster's own `ideology` field is stale for 76 countries (19 October 2026), among them Demon, Dolon and Nezer (Wild in the roster; Shadow, `zin_shadow_dread`, in `countries.csv` and in game), Coldor (Wild; Dominion, `zin_dom_crown`), Hiloron (Shadow; Light, `zin_light_wardens`), Velkhar (Dominion; Shadow) and the Worshipdom (Shadow; Light). Phase 1 data fix ([04_countries_and_states.md](04_countries_and_states.md) section 8): `modules/countries.mjs` writes the roster field from `countries.csv`, and a data check fails when the two disagree.
+**Data.** `politics.mjs` reads `docs/design/countries.csv` (stance per country), the roster `tools/content/data/countries.json` (names, regions, adjectives) and the subject list of the politics output (for the Oath dominion row). The stance and ideology come from `countries.csv` only. The roster's own `ideology` field is stale for 76 countries (19 October 2026), among them Demon, Dolon and Nezer (Wild in the roster; Shadow, `zin_shadow_dread`, in `countries.csv` and in game), Coldor (Wild; Dominion, `zin_dom_crown`), Hiloron (Shadow; Light, `zin_light_wardens`), Velkhar (Dominion; Shadow) and the Worshipdom (Shadow; Light). Phase 1 data fix ([04_countries_and_states.md](04_countries_and_states.md) section 8): `modules/countries.mjs` writes the roster field from `countries.csv`, and a data check fails when the two disagree.
 
 **Events** (namespace `zin_politics`):
 

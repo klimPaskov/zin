@@ -4,13 +4,13 @@
 
 ## Purpose
 
-Coldor is the great crown of the frozen interior and the western ports of the Cold Lands. Its tree plays the Cold Lands as their own world: a queen's court pulled between the harbours and the steadings, iron and furs, the Northern Accord and its pull on two dozen clans, the old rivalry with Isengard, the yeti and the giants who answer to no crown, the silent castle in the frozen north, and the far north-west beyond the last steading. When the War of the Last Crowns breaks out far to the south, Coldor chooses whether the Cold Lands stand apart, sell their timber to the West, or send their White Companies to the living.
+Coldor is the great crown of the frozen interior and the western ports of the Cold Lands. Its tree plays the Cold Lands as their own world: a queen's court pulled between the harbours and the steadings, iron and furs, the Kept Fire and its pull on two dozen clans, the old rivalry with Isengard, the yeti and the giants who answer to no crown, the silent castle in the frozen north, and the far north-west beyond the last steading. When the War of the Last Crowns breaks out far to the south, Coldor chooses whether the Cold Lands stand apart, sell their timber to the West, or send their White Companies to the living.
 
 Tree id `coldor`; country Coldor (tier A, [01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). 102 focuses. Mechanic: [The Cold Lands](../../04_mechanics/cold_lands.md); it touches [Einar's journey](../../04_mechanics/einar_journey.md), [Yeldenne and Glo](../../04_mechanics/yeldenne_and_glo.md) and [the Western Crossing](../../04_mechanics/western_crossing.md) only through their flags and effects. Data format: [00_format_and_compiler.md](../00_format_and_compiler.md).
 
 ## Lore basis
 
-**Established:** the Cold Lands are the largest landmass, in the north-west, reaching off the map; Coldor is their great power, seat Fandanar, leader of the Northern Accord with Horidor, rival of Isengard (working table); the Yeti Lands and the Titanos ice giants live there, and their place in the order of beings is open; Einar wakes in the Cold Lands without memory, is nursed by tribes and taken south by western travellers; Horos keeps the Castle of Yeldenne in the Cold Lands, where Afrit and Einar come in the late Fourth Age.
+**Established:** the Cold Lands are the largest landmass, in the north-west, reaching off the map; Coldor is their great power, seat Fandanar, leader of the Kept Fire with Horidor, rival of Isengard (working table); the Yeti Lands and the Titanos ice giants live there, and their place in the order of beings is open; Einar wakes in the Cold Lands without memory, is nursed by tribes and taken south by western travellers; Horos keeps the Castle of Yeldenne in the Cold Lands, where Afrit and Einar come in the late Fourth Age.
 
 **Proposed:** the uniting of the interior in 4A 850 and Isengard's refusal (vault proposal); Queen Vaestia, Chancellor Essen Hendair, Harbour-Master Alorio Siul and Marshal Grindok Azlen ([characters](../../02_lore/02_characters.md)); in this spec, every focus, spirit, event and number, the Winter Moot, the March Forts, the Neck Road, the White Companies, and Warden Ysolde of the Far Ice.
 
@@ -25,7 +25,7 @@ Tree id `coldor`; country Coldor (tier A, [01_tiers_and_coverage.md](../01_tiers
 | 0–4 | 0–6 | A. The Winter Crown (court) | start | Political power; ports or steadings; lean |
 | 5–7 | 0–6 | B. Iron and Furs (economy) | start | Industry; winter stores |
 | 9–11 | 0–6 | C. The Western Ports (trade and navy) | start | Timber for the West; Windwaith; navy |
-| 13–17 | 0–6 | D. The Northern Accord | start | Lean, reach, Accord decisions |
+| 13–17 | 0–6 | D. The Kept Fire | start | Lean, reach, Accord decisions |
 | 18–20 | 0–8 | E. The Isengard Question | start; war half gated | Defiance; the March Forts; Isengard sworn or subdued |
 | 22–24 | 0–5 | F. The Old Peoples | start | Yeti and giant pacts |
 | 26–28 | 0–5 | G. The Silent Castle | start; one part hidden until `zin_horos_dead` | Mp'E hooks |
@@ -103,13 +103,13 @@ More notation:
 | `northern_squadrons` | The Northern Squadrons | long_sea_road or coastal_watch | — | 10,5 | 70 | research zin_cat_galleys 0.5 ×1; navy_experience 15; call zin_coldor_recruit (zin_coldor_harl) | 8 |
 | `masters_of_the_cold_seas` | Masters of the Cold Seas | northern_squadrons | — | 10,6 | 70 | add_spirit cold_seas | 8 |
 
-### Branch D: The Northern Accord
+### Branch D: The Kept Fire
 
 **Purpose:** the league with Horidor and its pull on the clans, the free towns and Fearno, up to a banner over the whole Cold Lands. **Opens:** at the start. *The Frozen Crown* needs reach ≥ 25 and *One Banner of the Ice* reach ≥ 60. **Mechanic:** `zin_cold_lean`, `zin_cold_accord_reach`; *Envoys to the Steadings* opens the Accord decisions; *Steading Charters* sets `zin_coldor_cheap_envoys` (the mechanic's *Send Envoys* then costs 15 PP instead of 25); *Open the Accord* opens the invitations.
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `northern_accord` | The Northern Accord | — | — | 15,0 | 35 | political_power 50; lean +5 (Horidor) | 40 |
+| `northern_accord` | The Kept Fire | — | — | 15,0 | 35 | political_power 50; lean +5 (Horidor) | 40 |
 | `kinship_with_horidor` | Kinship with Horidor | northern_accord | — | 14,1 | 35 | lean +15 (Horidor); for_country Horidor: stability 0.03 | 15 |
 | `envoys_to_the_steadings` | Envoys to the Steadings | northern_accord | — | 16,1 | 35 | flag zin_coldor_accord_decisions; political_power 25 | 30 |
 | `highland_roads` | Highland Roads | kinship_with_horidor | — | 13,2 | 70 | for_country Horidor: building infrastructure 1 capital; lean +5 (Horidor) | 8 |
@@ -229,7 +229,7 @@ More notation:
 | A. The Winter Crown | 12 |
 | B. Iron and Furs | 10 |
 | C. The Western Ports | 10 |
-| D. The Northern Accord | 11 |
+| D. The Kept Fire | 11 |
 | E. The Isengard Question | 14 |
 | F. The Old Peoples | 9 |
 | G. The Silent Castle | 8 |
@@ -399,7 +399,7 @@ Both use the game's own unit-leader traits, as the characters spec does. The sta
 2. Every focus icon is a catalog key and every event picture a picture key with the standard crop; every modifier in the spirits table exists in the game's `modifiers_documentation.md`; every `zin_cold_*` call, check and event exists in the mechanic's files.
 3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` draws the tree within 30 columns (x 0 to 29) and 13 rows (y 0 to 12).
 4. On 1 Thaw 4A 1748: no war focus is available; no visible focus mentions the stranger, the ice or the war-king (branch I's lower half is hidden); no text names Afrit.
-5. Isolated Linux run, one in-game year under the historical rule: AI Coldor takes *The Winter Crown of Fandanar*, *The Northern Accord*, *The Queen's Council*, *Iron and Furs*, *The Isengard Question* and *The Western Ports* by Longnight 4A 1748 (±120 days) and declares no war.
+5. Isolated Linux run, one in-game year under the historical rule: AI Coldor takes *The Winter Crown of Fandanar*, *The Kept Fire*, *The Queen's Council*, *Iron and Furs*, *The Isengard Question* and *The Western Ports* by Longnight 4A 1748 (±120 days) and declares no war.
 6. Long historical observer run: `the_iron_hand` by 4A 1751; `the_march_forts` in 4A 1752; `timber_for_the_west` before 4A 1753; `stand_apart` within 120 days of `zin_war_of_last_crowns`; Coldor never declares a full war.
 7. With `zin_rule_cold_isengard = open_hand`: `the_open_hand`, `charter_for_isengard` and, in at least one of three seeds, `isengard_swears` by 4A 1760.
 

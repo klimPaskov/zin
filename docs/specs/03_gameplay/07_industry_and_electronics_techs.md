@@ -145,7 +145,7 @@ The politics step writes `set_technology` from the package export. The caps belo
 
 | Package (warfare §13.3) | Craft and scholarship technologies known at start |
 | --- | --- |
-| Concord, Great crowns | All with year ≤ 1745 (Crop Rotation, Dressed Stone, Scriptoria and Watch Fires of the old rows included), except exclusive rows, lost knowledge and rows restricted to other peoples |
+| Oath, Great crowns | All with year ≤ 1745 (Crop Rotation, Dressed Stone, Scriptoria and Watch Fires of the old rows included), except exclusive rows, lost knowledge and rows restricted to other peoples |
 | Island and sea | Year ≤ 1700; the Shipwrights line to 1745; Beacon Craft to 1720 |
 | Common men | Year ≤ 1700 |
 | Tribal | Year ≤ 1650; no scholarship above Libraries; no seals or codes |
@@ -204,7 +204,7 @@ The elves, the Sunhot, the orc holds, the kin, the dead and the demons already h
 
 The owner's words: "they can also develop advanced techs like any other country if they really really put effort into technology, and that should be hard for less civilized countries." No development measure existed, so this spec defines one from what the start packages already encode.
 
-- **Tiers.** Every realm takes a tier at the start from its start package (`development.packageTier`): **learned** (Concord, Great crowns, Elves, Sunhot), **settled** (Island and sea, Common men, Dominion) or **of custom** (Tribal, Orcs, the four kin packages, Nether). Zol's Mistake has none. At the start: 84 learned, 32 settled, 39 of custom realms. `on_startup` calls `zin_development_init` for every country (`docs/zin_dynamic_effects.md`).
+- **Tiers.** Every realm takes a tier at the start from its start package (`development.packageTier`): **learned** (Oath, Great crowns, Elves, Sunhot), **settled** (Island and sea, Common men, Dominion) or **of custom** (Tribal, Orcs, the four kin packages, Nether). Zol's Mistake has none. At the start: 84 learned, 32 settled, 39 of custom realms. `on_startup` calls `zin_development_init` for every country (`docs/zin_dynamic_effects.md`).
 - **Advanced learning.** Every common technology of the campaign era and later (year 1746 on; no way of life; seen by everyone or by men) carries the category `cat_zin_advanced` (102 technologies). The dynamic modifier `zin_development` sets `cat_zin_advanced_cost_factor` (the engine's category cost factor, vanilla precedent `cat_battlefield_support_cost_factor` in `common/ideas/GER.txt`; the modifier reads the variable `zin_dev_advanced_cost`, vanilla precedent `common/dynamic_modifiers/aat_dynamic_modifiers.txt`) to the tier's cost: learned +0, settled +30 per cent, of custom +75 per cent research cost (script constants `zin_development.learned_cost`, `settled_cost`, `customary_cost`). A people's own craft (an elven, orcish, kin, dead or nether line) and every way line keep their normal cost.
 - **Closing the gap by effort.** Each step of learning adds one point (`zin_development.learn_points`), and every `zin_development.step` points (3) lift the realm one tier: researching Libraries, Universities, Scholars' Conclaves or Royal Academies (`on_research_complete`, research that itself costs the realm), the decision **Send Students to Learned Lands** (50 political power, once a year, only with a learned neighbour or league partner: contact with advanced realms), and the decision **Endow a House of Learning** (100 political power, every two years, once the realm has Libraries and at least three workshops). No event grants learning for free.
 - **AI.** The AI weight of an advanced technology is multiplied by 0.5 for a settled realm and 0.25 for a realm of custom, so less developed AI realms do not rush the advanced crafts and research their own lines first (way lines weigh 60). The decisions' AI weights are 3 and 2, and 0 at war.
@@ -503,7 +503,7 @@ The file is `{ "schema": 1, "bands": [...], "costRule": {...}, "folders": [...],
 - **Peace first.** Seals, Codes and Beacon Craft stay at weight 2 and 1 until `zin_gathering_dark` reaches 25 or the realm is at war, so a peaceful AI builds libraries and mills before it builds watch fires.
 - **Slots.** The AI researches the Great Library when it is the cheapest unlocked Scholarship tile (base 50); it is never forced.
 - **Zol and Yeldenne** do not research here.
-- **Probability audit.** The hoi4 probability tool compares the weights above before and after implementation for four named scenarios: a Concord dominion at peace, Aenor at peace, Lerendor with a navy, Velkhar at start. Expected: libraries and masonry outrank Beacon Craft in all four; Shipwrights outrank Mining for Lerendor; Essence-Craft outranks Mining for Velkhar.
+- **Probability audit.** The hoi4 probability tool compares the weights above before and after implementation for four named scenarios: an Oath dominion at peace, Aenor at peace, Lerendor with a navy, Velkhar at start. Expected: libraries and masonry outrank Beacon Craft in all four; Shipwrights outrank Mining for Lerendor; Essence-Craft outranks Mining for Velkhar.
 
 ## Acceptance
 

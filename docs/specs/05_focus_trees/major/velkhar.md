@@ -208,7 +208,7 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 | `terror_before_the_host` | Terror Before the Host | velkhar_takes_the_field | — | 9,15 | 35 | add_spirit terror_host | 30 |
 | `road_to_parim` | The Road to Parim | velkhar_takes_the_field and southern_marches | — | 11,15 | 21 | call zin_velkhar_wargoal_parim; war_support 0.05 | 60 |
 | `green_crystal` | The Green Crystal | southern_marches | — | 13,15 | 35 | event green_crystal (zin_velkhar.14) | 20 |
-| `break_concord_south` | Break the Concord's South | terror_before_the_host and road_to_parim | — | 10,16 | 35 | claims_on Herez; army_experience 20 | 30 |
+| `break_concord_south` | Break the Oath's South | terror_before_the_host and road_to_parim | — | 10,16 | 35 | claims_on Herez; army_experience 20 | 30 |
 | `client_crowns` | Client Crowns | road_to_parim | — | 12,16 | 35 | flag zin_velkhar_client_crowns | 30 |
 | `old_battlefields` | Wake the Old Battlefields | break_concord_south or client_crowns | — | 11,17 | 35 | flag zin_velkhar_battlefields_open; strength +5 | 30 |
 | `siege_of_parim` | The Siege of Parim | old_battlefields | — | 11,18 | 35 | available: check zin_velkhar_tree_at_war_for_parim; timed_spirit siege_of_parim_spirit 180 | 50 |

@@ -126,7 +126,7 @@ test('Files: the Files table is staged, LF only, the text is UTF-8 with BOM; oth
   assert(staged.files.get(LOC).subarray(0, 3).equals(Buffer.from([0xef, 0xbb, 0xbf])), 'no byte order mark');
   assert(!/[\u0080-￿]/.test(text(LOC).slice(1).replace(/[ -ÿ‘’“”–—…§]/g, '')), 'only Windows-1252 characters');
   for (const [k, v] of staged.files) assert(!v.includes(0x0d), `${k} has CR line ends`);
-  assert(![...staged.files.keys()].some(k => /zin_sites|factions\//.test(k)), 'the site rows (sites.mjs) and the Free Crowns template (diplomacy) belong to other owners');
+  assert(![...staged.files.keys()].some(k => /zin_sites|factions\//.test(k)), 'the site rows (sites.mjs) and the Upturned Diadem template (diplomacy) belong to other owners');
   assert(!/zin_lore\.191/.test(allScript), 'O4: the lore spec\'s temple loan is retired');
 });
 
@@ -360,7 +360,7 @@ test('Events: choice events put the non-committal option first (E2), and the AI 
   assert(loan.includes('check_variable = { zin_footholds > 1.99 }') && loan.includes('has_stability < 0.4') && loan.includes('days = 730') && loan.includes('NOT = { has_global_flag = zin_afrit_dead }'));
   assert(loan.includes('zin_afrit_add_footholds = yes') && loan.includes('days = 1095') && loan.includes('zin_stabilo_add_debt = yes') && loan.includes('id = zin_east.32'));
   const invite = eventBlock('zin_east.70');
-  // AI acceptance = |lean| - 20: eight 10-point bands above 20 for each power, +20 bordering the inviter, -30 bordering the rival, 70 for the Free Crowns
+  // AI acceptance = |lean| - 20: eight 10-point bands above 20 for each power, +20 bordering the inviter, -30 bordering the rival, 70 for the Upturned Diadem
   assert.equal([...invite.matchAll(/check_variable = \{ zin_east_lean > (\d+\.\d+) \}/g)].length, 2 * 8);
   assert(invite.includes('zin_east_lean > 29.99') && invite.includes('zin_east_lean < -99.99') && invite.includes('add = 70') && invite.includes('add = -70') && invite.includes('add = 20') && invite.includes('add = -30'));
   const protect = eventBlock('zin_east.71');
@@ -423,7 +423,7 @@ test('Roads: the start charters and influences of section 1, the road counts and
   for (const [k, [n, s]] of Object.entries(inf)) { assert(nor.includes(`zin_east_inf_${k} = ${n} }`), `Noris ${k}`); assert(sta.includes(`zin_east_inf_${k} = ${s} }`), `Stabilo ${k}`); }
   for (const r of ROADS) assert(st.includes(`limit = { zin_is_site_road_${r.key} = yes }\n\t\t\tadd_to_variable = { global.zin_east_roadn_${r.key} = 1 }`), `${r.key} count`);
   const w = body(EFF, 'zin_east_refresh_wealth');
-  assert(w.includes('multiply_variable = { zin_east_cw_pp = 0.05 }') && w.includes('multiply_variable = { zin_east_cw_trade = 0.05 }') && w.includes('multiply_variable = { zin_east_cw_cg = -0.01 }') && w.includes('set_variable = { zin_east_charters = 2.5 }'), 'wealth per charter; a Concord road counts half');
+  assert(w.includes('multiply_variable = { zin_east_cw_pp = 0.05 }') && w.includes('multiply_variable = { zin_east_cw_trade = 0.05 }') && w.includes('multiply_variable = { zin_east_cw_cg = -0.01 }') && w.includes('set_variable = { zin_east_charters = 2.5 }'), 'wealth per charter; an Oath road counts half');
   assert(text('common/dynamic_modifiers/zin_east.txt').includes('political_power_gain = zin_east_cw_pp'));
 });
 
@@ -435,7 +435,7 @@ test('Roads: the monthly rules of the charters, the drift, conquest, the gone po
   assert(salt.includes('multiply_temp_variable = { zin_e_total3 = 2 }') && salt.includes('multiply_temp_variable = { zin_e_n3 = 3 }') && salt.includes('set_variable = { zin_east_inf_salt = 100 }'), 'two thirds by conquest');
   assert(salt.includes('add_to_variable = { zin_east_inf_salt = 0.5 }') && salt.includes('add_to_variable = { zin_east_inf_salt = 0.3 }') && salt.includes('add_to_variable = { zin_east_inf_salt = zin_east_caravan_bonus }') && salt.includes('add_to_variable = { zin_east_inf_salt = -0.2 }'), 'the drift table');
   assert(new RegExp(`NOT = \\{ country_exists = ${NOR} \\}\\n\\t\\t\\tcheck_variable = \\{ global\\.zin_east_road_salt = 1 \\}\\n\\t\\t\\}\\n\\t\\tset_variable = \\{ global\\.zin_east_road_salt = 0 \\}`).test(salt), 'a gone power frees only its own charters');
-  assert(salt.indexOf('NOT = { has_global_flag = zin_east_roads_concord }') < salt.indexOf('zin_e_total3') && salt.indexOf('add_to_variable = { zin_east_inf_salt = 0.5 }') < salt.indexOf('NOT = { has_global_flag = zin_east_roads_concord }'), 'the Concord freezes the charters, not the drift');
+  assert(salt.indexOf('NOT = { has_global_flag = zin_east_roads_concord }') < salt.indexOf('zin_e_total3') && salt.indexOf('add_to_variable = { zin_east_inf_salt = 0.5 }') < salt.indexOf('NOT = { has_global_flag = zin_east_roads_concord }'), 'the Oath freezes the charters, not the drift');
   assert(salt.includes('check_variable = { zin_e_moved = 0 }') && salt.includes('zin_east_charter_changed = yes') && salt.includes('set_temp_variable = { zin_arg_value = 5 }'), 'one change a month, +5 rivalry');
   assert(salt.includes('set_temp_variable = { zin_arg_value = 0.1 }') && salt.includes('set_temp_variable = { zin_arg_value = -0.1 }'), 'courts drift 0.1 toward the holder');
   assert(m.includes('set_global_flag = zin_east_noris_gone') && m.includes('set_temp_variable = { zin_arg_value = 20 }'), 'the survivor gains 20 once');
@@ -482,7 +482,7 @@ test('Negative: the module refuses a start charter, influence or lean off the sp
 });
 
 // ------------------------------------------------------------------------------------------------ the rivalry
-test('Rivalry: start 40, the sources and the drift of section 2, the Concord and its cap, the Caravan War gate', () => {
+test('Rivalry: start 40, the sources and the drift of section 2, the Oath and its cap, the Caravan War gate', () => {
   assert(body(EFF, 'zin_east_startup').includes('set_variable = { global.zin_east_rivalry = 40 }'));
   const add = body(EFF, 'zin_east_add_rivalry');
   assert(add.includes('clamp_variable = { var = global.zin_east_rivalry min = 0 max = 100 }') && add.includes('has_global_flag = zin_east_roads_concord_cap') && add.includes('global.zin_east_rivalry = 30 }'));
@@ -500,7 +500,7 @@ test('Rivalry: start 40, the sources and the drift of section 2, the Concord and
   assert(body(EFF, 'zin_east_on_peace').includes('clr_global_flag = zin_east_caravan_war'));
   const gate = body(TRG, 'zin_east_caravan_war_open');
   assert(gate.includes('global.zin_east_rivalry > 74.99') && gate.includes('global.zin_gathering_dark > 24.99') && gate.includes('zin_east_after_caravan_war = yes') && gate.includes('has_global_flag = zin_war_of_last_crowns'));
-  assert(decisionBlock('zin_east_concord_of_the_roads').includes('global.zin_east_rivalry < 15.01'), 'the Concord at 15 or less');
+  assert(decisionBlock('zin_east_concord_of_the_roads').includes('global.zin_east_rivalry < 15.01'), 'the Oath at 15 or less');
 });
 
 // ------------------------------------------------------------------------------------------------ the courts
@@ -640,7 +640,7 @@ test('King of the East: the kneel keeps the ideology and the elections, leaves t
   assert(body(EFF, 'zin_east_serve_stranger').includes('army_experience = 10') && body(EFF, 'zin_east_order_home').includes('add_manpower = 5000'));
 });
 
-test('After the King: clients released and indebted, refusers vindicated, the Free Crowns end, the rivalry back to 50', () => {
+test('After the King: clients released and indebted, refusers vindicated, the Upturned Diadem end, the rivalry back to 50', () => {
   const a = body(EFF, 'zin_east_after_the_king');
   assert(a.includes(`${WOR} = { end_puppet = PREV }`) && a.includes('idea = zin_east_kings_debt days = 730') && a.includes('idea = zin_east_vindicated days = 730') && a.includes('zin_east_restore_ideology = yes'));
   assert(a.includes('remove_ideas = zin_east_free_crowns') && a.includes(`remove_dynamic_modifier = { modifier = zin_cb_free_east scope = ${WOR} }`) && a.includes('remove_dynamic_modifier = { modifier = zin_cb_free_east scope = PREV }'));

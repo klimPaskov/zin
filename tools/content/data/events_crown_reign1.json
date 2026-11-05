@@ -412,7 +412,7 @@
    "requires": [],
    "source": "owner",
    "external": "The Aenor mechanic (zin_aenor_tick_death_clock) fires it with days = clock - 1, one day before zin_aenor.200",
-   "to": "the Aenor realm and every Concord dominion",
+   "to": "the Aenor realm and every Oath dominion",
    "guard": [
     {
      "or": [
@@ -671,11 +671,11 @@
    "picture": "concord_council",
    "requires": [],
    "source": "hook",
-   "to": "every Concord dominion",
+   "to": "every Oath dominion",
    "guard": [
     "zin_aenor_is_concord_dominion"
    ],
-   "desc": "Riders from Parim: the King is dead. Our lord must choose words for the Concord Council and words for our own hall.",
+   "desc": "Riders from Parim: the King is dead. Our lord must choose words for the Oath Moot and words for our own hall.",
    "options": [
     {
      "text": "Grief for the crown.",
@@ -731,7 +731,7 @@
    "picture": "concord_council",
    "requires": [],
    "source": "hook",
-   "to": "the Aenor realm and every Concord dominion",
+   "to": "the Aenor realm and every Oath dominion",
    "guard": [
     {
      "or": [
@@ -775,7 +775,7 @@
      ]
     },
     {
-     "text": "The Concord shall be heard.",
+     "text": "The Oath shall be heard.",
      "free": 30,
      "show": [
       "zin_aenor_is_realm"
@@ -916,7 +916,7 @@
    "picture": "hermitage",
    "requires": [],
    "source": "hook",
-   "to": "the Aenor realm, every Concord dominion and the Worshipdom",
+   "to": "the Aenor realm, every Oath dominion and the Worshipdom",
    "guard": [
     {
      "or": [
@@ -998,7 +998,7 @@
    "picture": "concord_council",
    "requires": [],
    "source": "hook",
-   "to": "the Aenor realm and every Concord dominion with loyalty below 50",
+   "to": "the Aenor realm and every Oath dominion with loyalty below 50",
    "guard": [
     {
      "or": [
@@ -1305,7 +1305,7 @@
    "external": "zin_aenor_secede_dominion fires it to the seceding dominion together with zin_aenor.220",
    "to": "each dominion that secedes",
    "guard": [],
-   "desc": "Our lord has torn up the charter. The Concord's banner comes down in our hall, and the hall is quieter than anyone expected.",
+   "desc": "Our lord has torn up the charter. The Oath's banner comes down in our hall, and the hall is quieter than anyone expected.",
    "options": [
     {
      "text": "Free, and afraid.",
@@ -1455,7 +1455,7 @@
    "picture": "concord_council",
    "requires": [],
    "source": "hook",
-   "to": "every Concord dominion",
+   "to": "every Oath dominion",
    "guard": [
     "zin_aenor_is_concord_dominion"
    ],
@@ -1733,7 +1733,7 @@
       },
       {
        "flag": "zin_reign_league_to_frontier",
-       "tip": "The Shield of the Concord grows likelier to be raised."
+       "tip": "The Shield of the Oath grows likelier to be raised."
       }
      ]
     }

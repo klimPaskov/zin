@@ -298,7 +298,7 @@ ${drift(powers[0])}
 ${drift(powers[1])}
 # a power that is gone gives up the charters it held
 ${powers.map(p => `if = {\n  limit = {\n    NOT = { country_exists = ${p.tag} }\n    check_variable = { global.zin_east_road_${k} = ${p.code} }\n  }\n  set_variable = { global.zin_east_road_${k} = 0 }\n}`).join('\n')}
-# charters freeze while the Concord holds
+# charters freeze while the Oath holds
 if = {
   limit = { NOT = { has_global_flag = zin_east_roads_concord } }
   # conquest: two thirds of the road in one alliance's hands
@@ -902,7 +902,7 @@ ${ind(1, best(refusePool, outranks('zin_east_kneel_bias', { low: true }), 'zin_e
   add_to_temp_variable = { zin_e_refusers = 1 }
 }`)).join('\n')}
 }`);
-  E_('zin_east_name_first_crown', `# the First of the Free Crowns, when no tree's resist focus has named one: the refuser with most states that leads a faction, else the refuser with most states
+  E_('zin_east_name_first_crown', `# the First of the Upturned Diadem, when no tree's resist focus has named one: the refuser with most states that leads a faction, else the refuser with most states
 if = {
   limit = { NOT = { any_country = { has_country_flag = zin_east_free_crowns_leader } } }
   if = {
@@ -937,7 +937,7 @@ ${WOR} = { add_political_power = ${N.gold_pp} }`);
   E_('zin_east_delay_host', `# the delay option of zin_east.52: the bias falls for a year, and the Dominion remembers
 set_country_flag = { flag = zin_east_delayed_host days = ${N.delay_days} }
 ${WOR} = { add_opinion_modifier = { target = PREV modifier = zin_east_host_delayed } }`);
-  E_('zin_east_after_the_king', `# the East after the King (spec section 6), once: clients released and indebted, refusers vindicated, the Free Crowns' cause ends, the old quarrels return
+  E_('zin_east_after_the_king', `# the East after the King (spec section 6), once: clients released and indebted, refusers vindicated, the Upturned Diadem' cause ends, the old quarrels return
 if = {
   limit = { NOT = { has_global_flag = zin_east_after_king_done } }
   set_global_flag = zin_east_after_king_done
@@ -1051,7 +1051,7 @@ if = {
   limit = { has_stability < ${N.crisis_stability} }
   set_country_flag = { flag = zin_east_in_crisis days = ${N.crisis_days} }
 }`);
-  E_('zin_east_free_crowns_month', `# the Free Crowns while the King of the East reigns: the spirit, the cause, kinship among refusers, scorn for clients
+  E_('zin_east_free_crowns_month', `# the Upturned Diadem while the King of the East reigns: the spirit, the cause, kinship among refusers, scorn for clients
 if = {
   limit = {
     has_global_flag = zin_afrit_king_of_east
@@ -1168,7 +1168,7 @@ if = {
     zin_east_turn_west = yes
   }
 }
-# the King of the East: the courts not asked hear of him in ${N.king_notice_days} days; the refusers' floor and the First of the Free Crowns in ${N.king_first_days}
+# the King of the East: the courts not asked hear of him in ${N.king_notice_days} days; the refusers' floor and the First of the Upturned Diadem in ${N.king_first_days}
 if = {
   limit = {
     has_global_flag = zin_afrit_king_of_east
@@ -1281,7 +1281,7 @@ if = {
   limit = { has_event_target = zin_east_runner }
   event_target:zin_east_runner = { country_event = { id = zin_east.2 days = ${N.month_days} } }
 }`);
-  E_('zin_east_on_declare_war', `# ROOT declares on FROM: a war between Noris and Stabilo ends the Concord and opens the Caravan War
+  E_('zin_east_on_declare_war', `# ROOT declares on FROM: a war between Noris and Stabilo ends the Oath and opens the Caravan War
 if = {
   limit = {
     OR = {
@@ -1341,7 +1341,7 @@ if = {
   limit = { zin_east_in_region = yes }
   set_country_flag = { flag = zin_east_in_crisis days = ${N.crisis_days} }
 }`);
-  E_('zin_east_sign_concord', `# the Concord of the Roads (spec section 2): charters freeze, every road half held, the rivalry capped for ${N.concord_cap_days} days
+  E_('zin_east_sign_concord', `# the Road-Oath (spec section 2): charters freeze, every road half held, the rivalry capped for ${N.concord_cap_days} days
 set_global_flag = zin_east_roads_concord
 set_global_flag = { flag = zin_east_roads_concord_cap days = ${N.concord_cap_days} }
 ${NOR} = {

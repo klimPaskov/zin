@@ -169,10 +169,10 @@ The zero caps follow the vault: Afrit stays independent of Velkhar and Zol, and 
 | Countries | Start |
 | --- | ---: |
 | Aenor | 5 |
-| Concord dominions whose people is `men`, except Selen | 2 |
-| Concord dominions of other peoples (Kilinti, Hiloron and the like) | 1 |
+| Oath dominions whose people is `men`, except Selen | 2 |
+| Oath dominions of other peoples (Kilinti, Hiloron and the like) | 1 |
 | Selen | 1 |
-| Fotan (Middle Lands, outside the Concord) | 1 |
+| Fotan (Middle Lands, outside the Oath) | 1 |
 | Cursed Lands, Bloody Forest | 0 |
 | The six Ember Lands freeholds (the Ember Lands countries outside Velkhar's Southern Dominion; their cap stays as below, the start sits above it) | 1 |
 | Every Cold Lands country except Yeldenne | 1 |
@@ -337,9 +337,9 @@ When Aenor's `zin_aenor.210` gives the seals to the Faithful (or a Faithful brea
 | Decision | Requires | Cost | Effect on Aenor |
 | --- | --- | ---: | --- |
 | `zin_afrit_edict_of_arms` | `zin_worshipdom_edicts_of_arms` | 75 PP | Idea `zin_afrit_edict_of_arms` 180 days: `army_org_factor` 0.05, `training_time_army_factor` -0.10 |
-| `zin_afrit_edict_of_the_faithful` | — | 50 PP | Stability +0.05; footholds +1 in two Concord dominions |
+| `zin_afrit_edict_of_the_faithful` | — | 50 PP | Stability +0.05; footholds +1 in two Oath dominions |
 | `zin_afrit_edict_of_the_temple_treasury` | — | 0 PP | Aenor -100 PP, hub +100 PP; veil -3 while secret; cooldown 180 days |
-| `zin_afrit_edict_of_summons` | — | 75 PP | Concord loyalty +5 in every dominion (`zin_aenor_add_concord_loyalty_all`) |
+| `zin_afrit_edict_of_summons` | — | 75 PP | Oath loyalty +5 in every dominion (`zin_aenor_add_concord_loyalty_all`) |
 
 With `zin_worshipdom_edicts_unc` (the Kingdom Behind the Throne) the same edicts are usable without the crown at double cost. Edict costs fall 5% per Seals level.
 
@@ -751,7 +751,7 @@ None.
 
 - **Peace first.** The Worshipdom AI has `ai_focus_peaceful_factor` from its stance spirit and never declares war before `zin_war_of_last_crowns`. After the flight it gets `add_ai_strategy` `conquer` against refusers only under `FREE` and `ASHEN`.
 - **Veil discipline.** The AI does not take risky decisions while the veil is below 40. It takes *The Radiant Face* when the veil is below 50 (weight ×3). It never takes *Cast Off the Mask* except under `ASHEN`.
-- **Footholds.** The AI opens houses at most once per 60 days, preferring targets in this order: East Lands countries at 3+, the Lands of the Sun until the Gala Elves reach 1, Concord dominions, others. It never targets watch 5+ while the veil is below 60.
+- **Footholds.** The AI opens houses at most once per 60 days, preferring targets in this order: East Lands countries at 3+, the Lands of the Sun until the Gala Elves reach 1, Oath dominions, others. It never targets watch 5+ while the veil is below 60.
 - **The plot.** Under `HISTORICAL` the AI follows the route in the tree spec, picks the physician, and chooses "At Mistfall". Under `FREE` it chooses "At Mistfall" 60%, "Not this year" 30%, "At the First Chance" 10%. Under `NO_AI_PLOT` (Aenor's rule) or `DORMANT` it stays the hand.
 - **Yeldenne.** Under `HISTORICAL` the AI lies in wait, spares none, and waits for the ambush (the Glo spec's AI for `zin_glo_enter_the_hall`). Otherwise it uses the option weights above (Afrit goes himself 80%).
 - **Flight.** `HISTORICAL`: go east. `FREE`: go east if 2+ candidates (70%), else stand. `ASHEN`: stand.

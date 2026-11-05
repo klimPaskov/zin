@@ -822,8 +822,8 @@ Every package also knows the Third Age rows of its people (their year values fal
 
 | Package | Who | Knows |
 | --- | --- | --- |
-| Concord | Aenor, Middle Lands men, Asgard | every tech up to 1745 in arms, mounts (men), engines and walls, camp, naval; lantern wards and field healers |
-| Great crowns | Lerendor, Coldor, Isengard, Noris, Stabilo, Gunwaith, Girdon, Dondor, Mirolon, tier B men | as Concord, without lantern wards |
+| Oath | Aenor, Middle Lands men, Asgard | every tech up to 1745 in arms, mounts (men), engines and walls, camp, naval; lantern wards and field healers |
+| Great crowns | Lerendor, Coldor, Isengard, Noris, Stabilo, Gunwaith, Girdon, Dondor, Mirolon, tier B men | as Oath, without lantern wards |
 | Island and sea | Triton's Islands, Windwaith | Great crowns naval set; arms up to 1700 |
 | Common men | tier C men | up to 1700 |
 | Tribal | Cold Lands tribes, Islands of the South, small island lordships | up to 1650; oared galleys |
@@ -835,7 +835,7 @@ Every package also knows the Third Age rows of its people (their year values fal
 | Nether | Demon, Dolon, Nezer | nether pacts, catapults, scouts, sappers |
 | Mistake | Zol | deathless tide 1, oared galleys, corsair craft |
 
-Starting grand doctrines (`set_grand_doctrine` in country history, written by the politics step from this spec's package export, §15.7): Shield Wall for Aenor, the Concord, Lerendor, Dondor, Mirolon and Isengard; Horse and Lance for Hunhun, Noris, Stabilo and Coldor; Great Muster for other men and orcs that are not Goldoroth; Blood and Warband for Goldoroth and Troll Forest; Old Ways, Sun Guard, Strength of the Wild, Nether Fury, Grave Muster and Deathless Tide by people. Naval: Command of the Sea for Lerendor and Aenor; Corsair Fleets for Triton's Islands and Zol; Oar and Ram for everyone else with a navy.
+Starting grand doctrines (`set_grand_doctrine` in country history, written by the politics step from this spec's package export, §15.7): Shield Wall for Aenor, the Oath, Lerendor, Dondor, Mirolon and Isengard; Horse and Lance for Hunhun, Noris, Stabilo and Coldor; Great Muster for other men and orcs that are not Goldoroth; Blood and Warband for Goldoroth and Troll Forest; Old Ways, Sun Guard, Strength of the Wild, Nether Fury, Grave Muster and Deathless Tide by people. Naval: Command of the Sea for Lerendor and Aenor; Corsair Fleets for Triton's Islands and Zol; Oar and Ram for everyone else with a navy.
 
 ### 14. 3D unit pipeline
 

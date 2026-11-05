@@ -10,7 +10,7 @@ Tree id `goldoroth`; country Goldoroth (tier A, [01_tiers_and_coverage.md](../01
 
 ## Lore basis
 
-**Established:** Goldoroth is the expansionist power of the Dark Lands, seat Cocanoor (working), with no listed alliance and Dondor as its rival. Dondor leads the Dark Sea Accord with Belonton. Bordon, Dreson, Dulundur and the Troll Forest are separate polities. The Dark Lands lie between Lerendor and the Middle Lands across narrow straits and hold the Sea of Darkness. Not all Dark Lands monsters serve Velkhar; independent orcs, goblins, trolls, ogres and men live under separate rulers, and orcs and goblins do not serve one master by nature. Velkhar's agents court the Dark Lands. The great invasions of orcs and goblins had ceased in the Fourth Age. At the start the Golden King reigns, Einar has not appeared, Afrit is unrevealed and Aoaz seems at peace.
+**Established:** Goldoroth is the expansionist power of the Dark Lands, seat Cocanoor (working), with no listed alliance and Dondor as its rival. Dondor leads the Hearth-Iron with Belonton. Bordon, Dreson, Dulundur and the Troll Forest are separate polities. The Dark Lands lie between Lerendor and the Middle Lands across narrow straits and hold the Sea of Darkness. Not all Dark Lands monsters serve Velkhar; independent orcs, goblins, trolls, ogres and men live under separate rulers, and orcs and goblins do not serve one master by nature. Velkhar's agents court the Dark Lands. The great invasions of orcs and goblins had ceased in the Fourth Age. At the start the Golden King reigns, Einar has not appeared, Afrit is unrevealed and Aoaz seems at peace.
 
 **Proposed:** Goldoroth's uniting about 4A 1450 (vault chronology); Warking Gorduth, Bredo the Fire-Speaker, Sungor of the Volcano Clans and Warchief Britag (characters spec); every focus, spirit, event, number and date below; the four clan blocs, the Fire-Mountain, the Iron Yoke, the Black Iron Crown, the Southern Bargain, Forge-Mistress Ulgra, Snikkit Many-Knives, Rask Black-Sail and Great Goldoroth.
 
@@ -86,10 +86,10 @@ Spirit keys compile to `zin_goldoroth_<key>`; event keys to `zin_goldoroth.<n>`.
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `forge_pits` | The Forge-Pits of Cocanoor | — | — | 6,0 | 70 | building arms_factory 1 capital; political_power 25 | 15 |
-| `black_iron_seams` | Black Iron Seams | forge_pits | — | 5,1 | 35 | raw: `random_owned_state = { limit = { is_core_of = ROOT } add_resource = { type = steel amount = 6 } }` (Iron) | 10 |
-| `roads_of_slag` | Roads of Slag and Ash | forge_pits | — | 7,1 | 35 | building infrastructure 1 random_owned (twice) | 8 |
-| `warband_armouries` | The Warband Armouries | black_iron_seams | — | 5,2 | 70 | building arms_factory 1 random_owned; equipment zin_arms_equipment 500 | 10 |
-| `markets_of_the_holds` | Markets of the Holds | roads_of_slag | — | 7,2 | 70 | building industrial_complex 1 capital; sway bordering +5 | 10 |
+| `black_iron_seams` | Black Iron Seams | forge_pits | — | 6,1 | 35 | raw: `random_owned_state = { limit = { is_core_of = ROOT } add_resource = { type = steel amount = 6 } }` (Iron) | 10 |
+| `roads_of_slag` | Roads of Slag and Ash | forge_pits | — | 8,1 | 35 | building infrastructure 1 random_owned (twice) | 8 |
+| `warband_armouries` | The Warband Armouries | black_iron_seams | — | 6,2 | 70 | building arms_factory 1 random_owned; equipment zin_arms_equipment 500 | 10 |
+| `markets_of_the_holds` | Markets of the Holds | roads_of_slag | — | 8,2 | 70 | building industrial_complex 1 capital; sway bordering +5 | 10 |
 | `fire_tempered_iron` | Fire-Tempered Iron | warband_armouries and markets_of_the_holds | — | 6,3 | 35 | research zin_cat_arms bonus 0.5 uses 2 | 8 |
 | `black_iron_for_sale` | Black Iron for Sale | fire_tempered_iron | — | 5,4 | 35 | add_spirit black_iron_trade; favour iron +5 | 8 |
 | `war_pits` | The War-Pits | fire_tempered_iron | — | 7,4 | 70 | building arms_factory 1 capital; building arms_factory 1 random_owned | 10 |
@@ -103,9 +103,9 @@ Spirit keys compile to `zin_goldoroth_<key>`; event keys to `zin_goldoroth.<n>`.
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `fire_mountain_speaks` | The Fire-Mountain Speaks | — | — | 8,0 | 35 | event fire_mountain (zin_goldoroth.3); favour volcano +10 | 10 |
-| `ash_rites` | The Ash Rites | fire_mountain_speaks | — | 8,1 | 35 | flag zin_goldoroth_ash_rites (temper gains −0.2 a month); temper −8; stability 0.03 | 10 |
-| `fire_speakers` | The Fire-Speakers | fire_mountain_speaks | — | 9,1 | 35 | add_spirit fire_speakers_spirit; favour volcano +5 | 10 |
-| `smoke_over_the_south` | Smoke over the South | fire_speakers | — | 9,2 | 35 | event smoke_over_the_south (zin_goldoroth.4); flag zin_goldoroth_omens_south | 8 |
+| `ash_rites` | The Ash Rites | fire_mountain_speaks | — | 10,1 | 35 | flag zin_goldoroth_ash_rites (temper gains −0.2 a month); temper −8; stability 0.03 | 10 |
+| `fire_speakers` | The Fire-Speakers | fire_mountain_speaks | — | 12,1 | 35 | add_spirit fire_speakers_spirit; favour volcano +5 | 10 |
+| `smoke_over_the_south` | Smoke over the South | fire_speakers | — | 10,2 | 35 | event smoke_over_the_south (zin_goldoroth.4); flag zin_goldoroth_omens_south | 8 |
 | `fire_in_the_blood` | Fire in the Blood | ash_rites and smoke_over_the_south | — | 8,3 | 35 | add_spirit fire_in_the_blood_spirit; favour volcano +5 | 8 |
 | `when_the_mountain_wakes` | When the Mountain Wakes | fire_in_the_blood | — | 9,4 | 70 | event mountain_wakes (zin_goldoroth.5) | 8 |
 
@@ -116,34 +116,34 @@ Spirit keys compile to `zin_goldoroth_<key>`; event keys to `zin_goldoroth.<n>`.
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `holds_of_the_inner_dark` | The Holds of the Inner Dark | — | — | 11,0 | 70 | flag zin_goldoroth_sway_open (decisions Send Gifts of Black Iron, Bind by Marriage of Chiefs, Show the Host, Offer the Iron Yoke); political_power 25 | 20; hist ×2 |
-| `gifts_of_black_iron` | Gifts of Black Iron | holds_of_the_inner_dark | — | 10,1 | 35 | sway bordering +10 | 15 |
-| `chiefs_at_cocanoor` | Chiefs at Cocanoor | holds_of_the_inner_dark | — | 12,1 | 35 | event chiefs_at_cocanoor (zin_goldoroth.6) | 12 |
-| `bordon_question` | The Bordon Question | gifts_of_black_iron | — | 10,2 | 35 | sway Bordon +15; yoke check Bordon | 10 |
-| `dreson_question` | The Dreson Question | gifts_of_black_iron or chiefs_at_cocanoor | — | 11,2 | 35 | sway Dreson +15; yoke check Dreson | 10 |
-| `dulundur_question` | The Dulundur Question | chiefs_at_cocanoor | — | 12,2 | 35 | sway Dulundur +10; Dulundur opinion +15 (`zin_dark_gifts`); yoke check Dulundur | 10 |
-| `troll_kin` | The Troll-Kin of the Forest | chiefs_at_cocanoor | — | 13,2 | 35 | event_for Troll Forest troll_kin (zin_goldoroth.7) | 8 |
+| `gifts_of_black_iron` | Gifts of Black Iron | holds_of_the_inner_dark | — | 14,1 | 35 | sway bordering +10 | 15 |
+| `chiefs_at_cocanoor` | Chiefs at Cocanoor | holds_of_the_inner_dark | — | 16,1 | 35 | event chiefs_at_cocanoor (zin_goldoroth.6) | 12 |
+| `bordon_question` | The Bordon Question | gifts_of_black_iron | — | 12,2 | 35 | sway Bordon +15; yoke check Bordon | 10 |
+| `dreson_question` | The Dreson Question | gifts_of_black_iron or chiefs_at_cocanoor | — | 14,2 | 35 | sway Dreson +15; yoke check Dreson | 10 |
+| `dulundur_question` | The Dulundur Question | chiefs_at_cocanoor | — | 16,2 | 35 | sway Dulundur +10; Dulundur opinion +15 (`zin_dark_gifts`); yoke check Dulundur | 10 |
+| `troll_kin` | The Troll-Kin of the Forest | chiefs_at_cocanoor | — | 18,2 | 35 | event_for Troll Forest troll_kin (zin_goldoroth.7) | 8 |
 | `iron_yoke` | The Iron Yoke | bordon_question or dreson_question or dulundur_question | — | 11,3 | 70 | flag zin_goldoroth_yoke_cheap (Offer the Iron Yoke from sway 40, not 50); political_power 50 | 12 |
-| `tribute_of_the_holds` | The Tribute of the Holds | iron_yoke | — | 10,4 | 35 | add_spirit hold_tribute | 10 |
-| `chiefs_keep_their_halls` | Chiefs Keep Their Halls | iron_yoke | one_fire_under_cocanoor | 12,4 | 70 | flag zin_goldoroth_light_yoke; add_spirit light_yoke; call zin_goldoroth_honour_tributaries | 10; hist ×2 |
-| `one_fire_under_cocanoor` | One Fire Under Cocanoor | iron_yoke | chiefs_keep_their_halls | 13,4 | 70 | flag zin_goldoroth_hard_yoke (One Fire Under Cocanoor after 180 days as tributary at sway 70); add_spirit hard_yoke; sway holds −5 | 6 |
+| `tribute_of_the_holds` | The Tribute of the Holds | iron_yoke | — | 11,4 | 35 | add_spirit hold_tribute | 10 |
+| `chiefs_keep_their_halls` | Chiefs Keep Their Halls | iron_yoke | one_fire_under_cocanoor | 13,4 | 70 | flag zin_goldoroth_light_yoke; add_spirit light_yoke; call zin_goldoroth_honour_tributaries | 10; hist ×2 |
+| `one_fire_under_cocanoor` | One Fire Under Cocanoor | iron_yoke | chiefs_keep_their_halls | 15,4 | 70 | flag zin_goldoroth_hard_yoke (One Fire Under Cocanoor after 180 days as tributary at sway 70); add_spirit hard_yoke; sway holds −5 | 6 |
 | `lord_of_the_inner_dark` | Lord of the Inner Dark | tribute_of_the_holds and (chiefs_keep_their_halls or one_fire_under_cocanoor) | — | 11,5 | 70 | available: zin_goldoroth_unity ≥ 25; add_spirit lord_of_the_inner_dark_spirit; gd +1 | 20 |
 | `men_of_blackton` | The Men of Blackton | chiefs_keep_their_halls or one_fire_under_cocanoor | — | 13,5 | 35 | sway Blackton +15 (capped at 40); Blackton opinion +15; political_power 25 | 8 |
 | `overlord_of_the_holds` | Overlord of the Holds | lord_of_the_inner_dark | — | 11,6 | 70 | available: zin_goldoroth_unity ≥ 50; swap_spirit lord_of_the_inner_dark_spirit → overlord_of_the_holds_spirit; gd +2 | 30 |
 
 ### Branch 5: The Armed Peace
 
-**Purpose:** Goldoroth against Dondor and the Dark Sea Accord, short of war: raids, the custom of the blood-price, eyes in Notbuton, gold for Belonton, forts on the march. Then a choice: keep the armed peace, or nurse the Long Grudge toward war. **Opens:** at the start. **Mutual exclusions:** Keep the Armed Peace / The Long Grudge. **Mechanic:** raids, border tension, Accord resolve, border clashes (mechanic sections 2 and 3).
+**Purpose:** Goldoroth against Dondor and the Hearth-Iron, short of war: raids, the custom of the blood-price, eyes in Notbuton, gold for Belonton, forts on the march. Then a choice: keep the armed peace, or nurse the Long Grudge toward war. **Opens:** at the start. **Mutual exclusions:** Keep the Armed Peace / The Long Grudge. **Mechanic:** raids, border tension, Accord resolve, border clashes (mechanic sections 2 and 3).
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `the_armed_peace` | The Armed Peace | — | — | 15,0 | 70 | flag zin_goldoroth_raids_open (decisions Raid the Dondor Marches, Raid a Free Hold); political_power 25; temper −5 | 15 |
-| `raiders_of_the_marches` | Raiders of the Marches | the_armed_peace | — | 14,1 | 35 | flag zin_goldoroth_swift_raids (raid cooldown 60 days, not 90); favour war +5 | 10 |
-| `custom_of_the_blood_price` | The Custom of the Blood-Price | the_armed_peace | — | 16,1 | 35 | tension −10; flag zin_goldoroth_blood_price (a blood-price paid to Goldoroth gives 50 PP, not 25, and temper −5) | 10; hist ×2 |
-| `eyes_in_notbuton` | Eyes in Notbuton | raiders_of_the_marches | — | 14,2 | 35 | add_spirit eyes_in_notbuton_spirit; tension +3 | 8 |
-| `sow_doubt_in_the_accord` | Sow Doubt in the Accord | custom_of_the_blood_price | — | 16,2 | 35 | resolve −8; event_for Belonton gold_from_cocanoor (zin_goldoroth.8) | 8 |
+| `raiders_of_the_marches` | Raiders of the Marches | the_armed_peace | — | 18,1 | 35 | flag zin_goldoroth_swift_raids (raid cooldown 60 days, not 90); favour war +5 | 10 |
+| `custom_of_the_blood_price` | The Custom of the Blood-Price | the_armed_peace | — | 20,1 | 35 | tension −10; flag zin_goldoroth_blood_price (a blood-price paid to Goldoroth gives 50 PP, not 25, and temper −5) | 10; hist ×2 |
+| `eyes_in_notbuton` | Eyes in Notbuton | raiders_of_the_marches | — | 20,2 | 35 | add_spirit eyes_in_notbuton_spirit; tension +3 | 8 |
+| `sow_doubt_in_the_accord` | Sow Doubt in the Accord | custom_of_the_blood_price | — | 22,2 | 35 | resolve −8; event_for Belonton gold_from_cocanoor (zin_goldoroth.8) | 8 |
 | `forts_on_the_march` | Forts on the Dondor March | eyes_in_notbuton or sow_doubt_in_the_accord | — | 15,3 | 70 | building bunker 2 @goldoroth_march | 8 |
-| `keep_the_armed_peace` | Keep the Armed Peace | forts_on_the_march | the_long_grudge | 14,4 | 35 | tension −20; add_spirit quiet_march; temper +5 | 10; hist ×0.2 |
-| `the_long_grudge` | The Long Grudge | forts_on_the_march | keep_the_armed_peace | 16,4 | 35 | available: date ≥ 1750.1.1; claims_on Dondor; tension +15; war_support 0.05; gd +1 | 10; hist ×0 before 1754.1.1, ×3 after |
+| `keep_the_armed_peace` | Keep the Armed Peace | forts_on_the_march | the_long_grudge | 17,4 | 35 | tension −20; add_spirit quiet_march; temper +5 | 10; hist ×0.2 |
+| `the_long_grudge` | The Long Grudge | forts_on_the_march | keep_the_armed_peace | 19,4 | 35 | available: date ≥ 1750.1.1; claims_on Dondor; tension +15; war_support 0.05; gd +1 | 10; hist ×0 before 1754.1.1, ×3 after |
 | `clashes_on_the_march` | Clashes on the March | the_long_grudge | — | 16,5 | 35 | available: tension ≥ 60; not at_war_with Dondor; flag zin_goldoroth_clash_open (decision Clash on the March) | 8; hist ×0 before 1754.1.1 |
 
 ### Branch 6: The Southern Question
@@ -155,22 +155,22 @@ The Black Iron Crown half (columns 17–18) is the historical route. The Souther
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `strangers_from_the_south` | Strangers from the South | — | — | 19,0 | 35 | event strangers_from_the_south (zin_goldoroth.9); flag zin_goldoroth_southern_question; political_power 25 | 10 |
-| `weigh_the_south` | Weigh the South | strangers_from_the_south | — | 19,1 | 35 | available: flag zin_goldoroth_envoy_heard or date ≥ 1751.1.1; event warkings_council (zin_goldoroth.10) | 10 |
-| `black_iron_crown` | The Black Iron Crown | weigh_the_south | southern_bargain | 17,2 | 70 | flag zin_goldoroth_no_masters; Velkhar gets opinion modifier zin_dark_refused_nafeher toward Goldoroth (−25); stability 0.05; political_power 50; favour volcano +5; favour war +5 | 10; ×1.5 with zin_goldoroth_omens_south; hist ×5; rule INDEPENDENT ×10, SWORN ×0 |
+| `weigh_the_south` | Weigh the South | strangers_from_the_south | — | 22,1 | 35 | available: flag zin_goldoroth_envoy_heard or date ≥ 1751.1.1; event warkings_council (zin_goldoroth.10) | 10 |
+| `black_iron_crown` | The Black Iron Crown | weigh_the_south | southern_bargain | 24,2 | 70 | flag zin_goldoroth_no_masters; Velkhar gets opinion modifier zin_dark_refused_nafeher toward Goldoroth (−25); stability 0.05; political_power 50; favour volcano +5; favour war +5 | 10; ×1.5 with zin_goldoroth_omens_south; hist ×5; rule INDEPENDENT ×10, SWORN ×0 |
 | `hunt_the_envoys` | Hunt the Southern Envoys | black_iron_crown | — | 17,3 | 35 | flag zin_goldoroth_hunt_open (decision Hunt the Southern Envoys); pact −1 on every Goldoroth subject | 10 |
-| `no_spirit_rules_the_dark` | No Spirit Rules the Dark | black_iron_crown | — | 18,3 | 35 | add_spirit no_masters; flag zin_goldoroth_no_shadow_drift (the "Velkhar's agents" drift source skips Goldoroth and its tributaries) | 10 |
-| `shield_of_the_free_dark` | The Shield of the Free Dark | hunt_the_envoys | — | 17,4 | 70 | call zin_goldoroth_call_free_dark (event against_the_south, zin_goldoroth.11) | 8 |
-| `eyes_on_the_south` | Eyes on the South | no_spirit_rules_the_dark | — | 18,4 | 35 | add_spirit eyes_on_the_south_spirit; flag zin_goldoroth_watching_south | 8 |
-| `dark_lands_stand_alone` | The Dark Lands Stand Alone | shield_of_the_free_dark | — | 17,5 | 35 | available: global_flag zin_velkhar_marches; call zin_goldoroth_rally_free_dark (every Dark Lands country with sway ≥ 40 and pact ≤ 1 grants Goldoroth military access; opinion +10); war_support 0.1 | 100 |
+| `no_spirit_rules_the_dark` | No Spirit Rules the Dark | black_iron_crown | — | 19,3 | 35 | add_spirit no_masters; flag zin_goldoroth_no_shadow_drift (the "Velkhar's agents" drift source skips Goldoroth and its tributaries) | 10 |
+| `shield_of_the_free_dark` | The Shield of the Free Dark | hunt_the_envoys | — | 21,4 | 70 | call zin_goldoroth_call_free_dark (event against_the_south, zin_goldoroth.11) | 8 |
+| `eyes_on_the_south` | Eyes on the South | no_spirit_rules_the_dark | — | 23,4 | 35 | add_spirit eyes_on_the_south_spirit; flag zin_goldoroth_watching_south | 8 |
+| `dark_lands_stand_alone` | The Dark Lands Stand Alone | shield_of_the_free_dark | — | 18,5 | 35 | available: global_flag zin_velkhar_marches; call zin_goldoroth_rally_free_dark (every Dark Lands country with sway ≥ 40 and pact ≤ 1 grants Goldoroth military access; opinion +10); war_support 0.1 | 100 |
 | `against_the_southern_host` | Against the Southern Host | eyes_on_the_south or dark_lands_stand_alone | — | 18,6 | 35 | available: global_flag zin_velkhar_marches and check zin_goldoroth_sworn_hold_at_war; call zin_goldoroth_wargoal_sworn | 100 |
 | `black_iron_endures` | The Black Iron Endures | dark_lands_stand_alone or against_the_southern_host | — | 17,7 | 35 | available: global_flag zin_velkhar_body_destroyed or date ≥ 1758.1.1; add_spirit black_iron_endures_spirit; stability 0.05 | 50 |
-| `southern_bargain` | The Southern Bargain | weigh_the_south | black_iron_crown | 21,2 | 70 | flag zin_goldoroth_southern_bargain; Velkhar gets opinion modifier zin_dark_bargain_struck toward Goldoroth (+20); political_power 50; favour warrens +5; favour volcano −10 | 4; hist ×0; rule SWORN ×10, INDEPENDENT ×0 |
-| `ogres_from_the_south` | Ogres from the South | southern_bargain | — | 20,3 | 35 | add_spirit southern_ogres; equipment zin_ogre_gear_equipment 100 | 10 |
-| `envoys_to_nafeher` | Envoys to Nafeher | southern_bargain | — | 21,3 | 35 | event_for Velkhar cocanoor_envoys (zin_goldoroth.13) | 10 |
-| `spoils_of_dondor` | The Spoils of Dondor | ogres_from_the_south or envoys_to_nafeher | — | 20,4 | 35 | claims_on Dondor; tension +10; flag zin_goldoroth_spoils_promised | 8 |
-| `a_price_in_iron` | A Price in Iron | envoys_to_nafeher | — | 21,4 | 35 | equipment zin_arms_equipment −1000; for_country Velkhar: equipment zin_arms_equipment 1000, call zin_velkhar_add_dominion_strength (1); Velkhar opinion +10 | 8 |
+| `southern_bargain` | The Southern Bargain | weigh_the_south | black_iron_crown | 26,2 | 70 | flag zin_goldoroth_southern_bargain; Velkhar gets opinion modifier zin_dark_bargain_struck toward Goldoroth (+20); political_power 50; favour warrens +5; favour volcano −10 | 4; hist ×0; rule SWORN ×10, INDEPENDENT ×0 |
+| `ogres_from_the_south` | Ogres from the South | southern_bargain | — | 21,3 | 35 | add_spirit southern_ogres; equipment zin_ogre_gear_equipment 100 | 10 |
+| `envoys_to_nafeher` | Envoys to Nafeher | southern_bargain | — | 23,3 | 35 | event_for Velkhar cocanoor_envoys (zin_goldoroth.13) | 10 |
+| `spoils_of_dondor` | The Spoils of Dondor | ogres_from_the_south or envoys_to_nafeher | — | 25,4 | 35 | claims_on Dondor; tension +10; flag zin_goldoroth_spoils_promised | 8 |
+| `a_price_in_iron` | A Price in Iron | envoys_to_nafeher | — | 27,4 | 35 | equipment zin_arms_equipment −1000; for_country Velkhar: equipment zin_arms_equipment 1000, call zin_velkhar_add_dominion_strength (1); Velkhar opinion +10 | 8 |
 | `ally_of_the_south` | Ally of the South | spoils_of_dondor or a_price_in_iron | kneel_to_nafeher | 20,5 | 70 | available: Goldoroth's zin_velkhar_pact ≥ 2; flag zin_goldoroth_ally_south (accepts Sworn to Nafeher at once); add_spirit southern_gold | 10 |
-| `kneel_to_nafeher` | Kneel to Nafeher | spoils_of_dondor or a_price_in_iron | ally_of_the_south | 21,5 | 70 | available: pact ≥ 2 and check zin_goldoroth_kneel_possible; event_for Velkhar cocanoor_kneels (zin_goldoroth.14) | 2; hist ×0 |
+| `kneel_to_nafeher` | Kneel to Nafeher | spoils_of_dondor or a_price_in_iron | ally_of_the_south | 22,5 | 70 | available: pact ≥ 2 and check zin_goldoroth_kneel_possible; event_for Velkhar cocanoor_kneels (zin_goldoroth.14) | 2; hist ×0 |
 | `the_northern_front` | The Northern Front | ally_of_the_south or kneel_to_nafeher | — | 20,6 | 21 | available: global_flag zin_velkhar_marches and (pact 3 or subject_of Velkhar); wargoal Dondor annex_everything; call zin_goldoroth_wargoal_strait_south; gd +2 | 300 |
 | `across_the_southern_strait` | Across the Southern Strait | the_northern_front | — | 21,7 | 35 | available: check zin_goldoroth_at_war_middle_lands; add_spirit strait_crossing; army_experience 20 | 100 |
 | `when_the_south_falls_silent` | When the South Falls Silent | the_northern_front | — | 20,8 | 14 | available: global_flag zin_velkhar_body_destroyed; event south_falls_silent (zin_goldoroth.15) | 500 |
@@ -182,14 +182,14 @@ The Black Iron Crown half (columns 17–18) is the historical route. The Souther
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `the_sea_of_darkness` | The Sea of Darkness | — | — | 23,0 | 70 | building naval_base 1 random_coastal; navy_experience 10 | 10 |
-| `black_sail_shipwrights` | Black-Sail Shipwrights | the_sea_of_darkness | — | 22,1 | 70 | building dockyard 1 random_coastal; research zin_cat_galleys bonus 0.5 uses 1 | 8 |
-| `charts_of_the_dark_sea` | Charts of the Dark Sea | the_sea_of_darkness | — | 24,1 | 35 | add_spirit dark_sea_charts | 8 |
-| `black_sail_corsairs` | The Black-Sail Corsairs | black_sail_shipwrights | — | 22,2 | 35 | flag zin_goldoroth_corsairs (decision Corsair Raid); recruit navy leader zin_goldoroth_rask; favour war +5; navy_experience 10 | 8 |
-| `tolls_on_the_dark_straits` | Tolls on the Dark Straits | charts_of_the_dark_sea | — | 24,2 | 35 | flag zin_goldoroth_tolls_open (decision Levy Shore Tolls); political_power 25 | 8 |
-| `masters_of_the_dark_sea` | Masters of the Dark Sea | black_sail_corsairs | — | 22,3 | 35 | available: check zin_dark_is_sea_master; add_spirit masters_of_the_dark_sea_spirit; navy_experience 20 | 10 |
-| `word_to_sonargur` | Word to Sonargur | tolls_on_the_dark_straits | — | 24,3 | 35 | event_for Lerendor cocanoor_offers_trade (zin_goldoroth.16) | 6 |
-| `wardens_of_the_dark_shore` | Wardens of the Dark Shore | masters_of_the_dark_sea or word_to_sonargur | — | 23,4 | 70 | building coastal_bunker 1 @dark_strait_shore (twice); flag zin_goldoroth_strait_wardens (decision Close a Dark Strait) | 8 |
-| `landing_galleys` | Landing Galleys | wardens_of_the_dark_shore | — | 23,5 | 35 | add_spirit landing_galleys_spirit | 8 |
+| `black_sail_shipwrights` | Black-Sail Shipwrights | the_sea_of_darkness | — | 24,1 | 70 | building dockyard 1 random_coastal; research zin_cat_galleys bonus 0.5 uses 1 | 8 |
+| `charts_of_the_dark_sea` | Charts of the Dark Sea | the_sea_of_darkness | — | 26,1 | 35 | add_spirit dark_sea_charts | 8 |
+| `black_sail_corsairs` | The Black-Sail Corsairs | black_sail_shipwrights | — | 28,2 | 35 | flag zin_goldoroth_corsairs (decision Corsair Raid); recruit navy leader zin_goldoroth_rask; favour war +5; navy_experience 10 | 8 |
+| `tolls_on_the_dark_straits` | Tolls on the Dark Straits | charts_of_the_dark_sea | — | 30,2 | 35 | flag zin_goldoroth_tolls_open (decision Levy Shore Tolls); political_power 25 | 8 |
+| `masters_of_the_dark_sea` | Masters of the Dark Sea | black_sail_corsairs | — | 25,3 | 35 | available: check zin_dark_is_sea_master; add_spirit masters_of_the_dark_sea_spirit; navy_experience 20 | 10 |
+| `word_to_sonargur` | Word to Sonargur | tolls_on_the_dark_straits | — | 27,3 | 35 | event_for Lerendor cocanoor_offers_trade (zin_goldoroth.16) | 6 |
+| `wardens_of_the_dark_shore` | Wardens of the Dark Shore | masters_of_the_dark_sea or word_to_sonargur | — | 29,4 | 70 | building coastal_bunker 1 @dark_strait_shore (twice); flag zin_goldoroth_strait_wardens (decision Close a Dark Strait) | 8 |
+| `landing_galleys` | Landing Galleys | wardens_of_the_dark_shore | — | 24,5 | 35 | add_spirit landing_galleys_spirit | 8 |
 
 ### Branch 8: The Warbands
 
@@ -200,14 +200,14 @@ Research categories are the warfare spec's (see Notation); `land_doctrine` is th
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `the_warbands` | The Warbands of Goldoroth | — | — | 27,0 | 70 | army_experience 15; research land_doctrine bonus 0.5 uses 1 | 15 |
-| `britags_drill` | Warchief Britag's Drill | the_warbands | — | 25,1 | 35 | add_spirit britags_drill_spirit | 10 |
-| `goblin_skirmishers` | Goblin Skirmishers | the_warbands | — | 27,1 | 35 | add_spirit goblin_skirmishers_spirit; favour warrens +5 | 10 |
-| `raider_mounts` | Raider Mounts | the_warbands | — | 29,1 | 35 | research land_doctrine bonus 0.3 uses 1; equipment zin_mounts_equipment 200 | 8 |
-| `night_marches` | Night Marches | britags_drill | — | 25,2 | 35 | add_spirit night_marches_spirit | 8 |
-| `levies_of_the_warrens` | Levies of the Warrens | goblin_skirmishers | — | 27,2 | 35 | manpower 10000; favour warrens +5; temper +3 | 10 |
-| `ogre_pacts` | Ogre Pacts of the Dark Lands | raider_mounts | — | 29,2 | 35 | research zin_cat_kin bonus 0.5 uses 1; equipment zin_ogre_gear_equipment 100 | 8 |
-| `blood_and_warband` | Blood and Warband | night_marches and levies_of_the_warrens | — | 26,3 | 70 | research land_doctrine bonus 1.0 uses 1; army_experience 20 | 10 |
-| `the_great_warband` | The Great Warband | blood_and_warband or ogre_pacts | — | 27,4 | 70 | add_spirit great_warband | 12 |
+| `britags_drill` | Warchief Britag's Drill | the_warbands | — | 28,1 | 35 | add_spirit britags_drill_spirit | 10 |
+| `goblin_skirmishers` | Goblin Skirmishers | the_warbands | — | 30,1 | 35 | add_spirit goblin_skirmishers_spirit; favour warrens +5 | 10 |
+| `raider_mounts` | Raider Mounts | the_warbands | — | 32,1 | 35 | research land_doctrine bonus 0.3 uses 1; equipment zin_mounts_equipment 200 | 8 |
+| `night_marches` | Night Marches | britags_drill | — | 32,2 | 35 | add_spirit night_marches_spirit | 8 |
+| `levies_of_the_warrens` | Levies of the Warrens | goblin_skirmishers | — | 34,2 | 35 | manpower 10000; favour warrens +5; temper +3 | 10 |
+| `ogre_pacts` | Ogre Pacts of the Dark Lands | raider_mounts | — | 36,2 | 35 | research zin_cat_kin bonus 0.5 uses 1; equipment zin_ogre_gear_equipment 100 | 8 |
+| `blood_and_warband` | Blood and Warband | night_marches and levies_of_the_warrens | — | 29,3 | 70 | research land_doctrine bonus 1.0 uses 1; army_experience 20 | 10 |
+| `the_great_warband` | The Great Warband | blood_and_warband or ogre_pacts | — | 31,4 | 70 | add_spirit great_warband | 12 |
 | `horde_unbound` | The Horde Unbound | the_great_warband | iron_discipline | 26,5 | 35 | add_spirit horde_unbound_spirit; temper −10 | 10; hist ×2 |
 | `iron_discipline` | Iron Discipline | the_great_warband | horde_unbound | 28,5 | 35 | add_spirit iron_discipline_spirit; favour iron +5; favour war −5 | 10 |
 | `warking_takes_the_field` | The Warking Takes the Field | horde_unbound or iron_discipline | — | 27,6 | 35 | available: at_war; call zin_goldoroth_warking_takes_field (field marshal role, skill 4, trait zin_trait_black_iron_warlord); war_support 0.05 | 100 |

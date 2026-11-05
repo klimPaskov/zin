@@ -77,7 +77,7 @@ Each region lists what its people remember of the three eras, how they say it, a
 | Long Peace | The Houses of the First Light chartered to keep grain, hospitals and birth rolls (4A 11) | P |
 | Long Peace | Roads, canals and the Great Lake ports rebuilt (4A 40 to 120) | P |
 | Long Peace | The Wall Accord keeps Elzon's Pale March as the Great Wall (4A 96) | P |
-| Long Peace | First Concord Council (4A 212); universities of Parim and Selen (4A 340) | P |
+| Long Peace | First Oath Moot (4A 212); universities of Parim and Selen (4A 340) | P |
 | Long Peace | The Thousand-Year Jubilee, the temples blessing the crown before every envoy (4A 1000) | P |
 | Blessed Centuries | Princes taught by priests; ministers chosen "with the god's blessing"; good harvests, full granaries | E (that it happened), P (how it is remembered) |
 | Golden King | His crowning (4A 1729); offices sold within a year; the Golden Court completed (4A 1733) | P dates |

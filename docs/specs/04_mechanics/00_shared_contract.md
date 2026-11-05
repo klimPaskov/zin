@@ -44,7 +44,7 @@ Set once, never cleared. "Historical" is the year on the established path (propo
 | `zin_gathering_dark` | global | 0–100 | How near Aoaz is to catastrophe; replaces world tension as the story meter | world systems |
 | `zin_council_influence` | Aenor | 0–100 | How much of Aenor's government the Hidden Council controls | Aenor |
 | `zin_court_corruption` | Aenor | 0–100 | Rot of the Golden Court | Aenor |
-| `zin_concord_loyalty` | each Concord dominion | 0–100 | Loyalty to the crown | Aenor |
+| `zin_concord_loyalty` | each Oath dominion | 0–100 | Loyalty to the crown | Aenor |
 | `zin_footholds` | every country | 0–5 | Depth of the Deliverer's network inside that country | Afrit |
 | `zin_afrit_artifacts` | global | 0–4 | Artifacts Afrit holds: the Necklace and three lesser ones | Afrit |
 | `zin_einar_stage` | global | 0–12 | Step of Einar's journey | Einar's journey |

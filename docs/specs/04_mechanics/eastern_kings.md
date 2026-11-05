@@ -9,11 +9,11 @@
 The East Lands are the richest and most divided region of Aoaz. This spec defines the mechanic that plays them from the peaceful start to the end of the age:
 
 - **The caravan roads** and the **charters** that Noris and Stabilo compete for, peacefully at first (`zin_east_road_<key>`, `zin_east_inf_<key>`).
-- **The caravan rivalry** (`zin_east_rivalry`): how close the two powers are to open war, and how they can make peace instead (the Concord of the Roads).
-- **The Noris Treaty and the Stabilo Pact**: how the two blocs court the other eastern crowns (`zin_east_lean`), with the great kingdoms Alerhia, Miaed, Erco and Plutondo at the centre.
+- **The caravan rivalry** (`zin_east_rivalry`): how close the two powers are to open war, and how they can make peace instead (the Road-Oath).
+- **The Eighth Well and the Bronze Ox**: how the two blocs court the other eastern crowns (`zin_east_lean`), with the great kingdoms Alerhia, Miaed, Erco and Plutondo at the centre.
 - **The Deliverer's generous friends in the east**: how the Hidden Council's eastern branch (owned by the Afrit spec) shows itself in eastern courts, and how eastern pressures push a court toward kneeling or refusing later (`zin_east_kneel_bias`).
 - **The eastern coalition** and its **invasion of the Magical Lands** (`zin_eastern_invasion`), independent of Afrit.
-- **The King of the East** as the eastern courts live it: who kneels (and becomes a subject of the Dominion of the East, decision S1), who refuses, the Free Crowns, the eastern host, and the East after the King falls.
+- **The King of the East** as the eastern courts live it: who kneels (and becomes a subject of the Dominion of the East, decision S1), who refuses, the Upturned Diadem, the eastern host, and the East after the King falls.
 - **The South Lands desert**: dry roads, wells, and the deep sand that runs off the map.
 
 The focus trees [../05_focus_trees/major/noris.md](../05_focus_trees/major/noris.md) and [../05_focus_trees/major/stabilo.md](../05_focus_trees/major/stabilo.md) drive this mechanic. The tier B trees of Alerhia, Miaed, Erco, Plutondo, Drak, Ostoroth, Gondolin, Mora and Avalon, and the shared tree `shared_east_lands`, call it through the effects and triggers listed here.
@@ -27,7 +27,7 @@ The flight east, the proclamation, Afrit's person and the host's divisions belon
 | The East Lands lie across a long rift sea east of the Magical Lands and run off the eastern map; Noris, Stabilo, Avalon, Ostoroth, Gondolin, Drak and Mora are named there | established | *Aoaz and Its Regions* |
 | The South Lands are the great desert of the East Lands and run off the southern map; they include the Noris Desert and the former Sunhot Desert | established | *Aoaz and Its Regions* |
 | What lies beyond the eastern and southern edges is not fixed | established | *Aoaz and Its Regions* |
-| Noris (seat Furvior; includes the Noris desert) leads the **Noris Treaty** with Gondolin; Stabilo (seat Postondoroth) competes for the southern trade routes and leads the **Stabilo Pact** with Drak; they are rivals and compete for the caravan roads | established working table | *Great Powers and Relations*, *Kingdoms Factions and Conflicts* (constitutions and origins of the blocs are not detailed), *The Campaign of 4A 1748* |
+| Noris (seat Furvior; includes the Noris desert) leads the **Eighth Well** with Gondolin; Stabilo (seat Postondoroth) competes for the southern trade routes and leads the **Bronze Ox** with Drak; they are rivals and compete for the caravan roads | established working table | *Great Powers and Relations*, *Kingdoms Factions and Conflicts* (constitutions and origins of the blocs are not detailed), *The Campaign of 4A 1748* |
 | Noris camel warriors are a tradition of men | established | *Peoples of Aoaz* |
 | The Hidden Council builds ties in the East Lands and South Lands as a precaution against losing Aenor; the East's rulers know its people only as the Deliverer's generous friends | established (direction) | *Afrit's Hidden Council*, *The Fourth Age of Aoaz*, *The Campaign of 4A 1748* |
 | In the final war an eastern coalition crosses seas and mountain approaches to threaten the Magical Lands and the Middle Kingdom; its commanders want wealth, territory, revenge, or deliverance from their own rulers' crises; some are secretly tied to Aurevan's networks; the invasion was neither wholly spontaneous nor wholly his | established | *The Fourth Age of Aoaz*, *War of the Last Crowns*, Canon Register |
@@ -45,13 +45,13 @@ The flight east, the proclamation, Afrit's person and the host's divisions belon
 
 **Open in the vault and never closed here:** which eastern kings join Afrit willingly (*Open Questions*; owner short list 11, proceeding on "each game decides"); what becomes of the eastern invaders after Einar's coronation; what lies beyond the eastern and southern map edges. No text in this spec, the trees or their events states any of them as history. Who kneels and who refuses is decided in each game by footholds, crises and choices.
 
-Everything else is **proposed**: the five roads and their names, charters, influence, rivalry, lean, the Concord of the Roads, the kneel bias, the coalition's selection rule, the Free Crowns, the wells and dry lands, every number and every event text.
+Everything else is **proposed**: the five roads and their names, charters, influence, rivalry, lean, the Road-Oath, the kneel bias, the coalition's selection rule, the Upturned Diadem, the wells and dry lands, every number and every event text.
 
 ## Design
 
 ### The situation on 1 Thaw 4A 1748
 
-The roads are open and busy. Noris holds the charter of the Salt Road; Stabilo holds the Gold Road; three roads are contested. The two courts despise each other politely: envoys, price wars, a quarrel at a well. Gondolin is in the Noris Treaty and Drak in the Stabilo Pact; every other eastern crown is free and courted by both. The temples of the Deliverer are rich and generous in every eastern city, and nobody thinks that strange.
+The roads are open and busy. Noris holds the charter of the Salt Road; Stabilo holds the Gold Road; three roads are contested. The two courts despise each other politely: envoys, price wars, a quarrel at a well. Gondolin is in the Eighth Well and Drak in the Bronze Ox; every other eastern crown is free and courted by both. The temples of the Deliverer are rich and generous in every eastern city, and nobody thinks that strange.
 
 Nothing is hostile. No eastern country is at war, justifies a war goal or holds a claim on another. No coalition exists. Nothing at start names Afrit or the Hidden Council. The start rivalry opinion between Noris and Stabilo is the start situation's `zin_opinion_caravan_rivalry` (−25, decision N5; [../02_lore/01_start_situation.md](../02_lore/01_start_situation.md)); this spec adds no second one.
 
@@ -94,7 +94,7 @@ Five roads (all names proposed). Each road is a fixed list of states the builder
 | Held road; the holder's influence < 40 and the other side's ≥ 60 | The charter passes |
 | One side's alliance (itself, its subjects and its faction) controls two thirds or more of the road's states | That side gets influence 100 and the other 0 (conquest) |
 | Noris or Stabilo no longer exists | Its charters become free; the survivor gets +20 influence on each |
-| `zin_east_roads_concord` is set | Charters freeze; both sides count every road as half held (see the Concord) |
+| `zin_east_roads_concord` is set | Charters freeze; both sides count every road as half held (see the Oath) |
 
 A charter change fires `zin_east.10` (news to both powers and to every court on that road), adds rivalry +5, gives the loser the flag `zin_east_in_crisis` for 365 days and the opinion modifier `zin_east_charter_lost` toward the winner.
 
@@ -107,7 +107,7 @@ A charter change fires `zin_east.10` (news to both powers and to every court on 
 | Country variable `zin_east_caravan_bonus` (sum of tree spirits; applies to every road) | +bonus |
 | Influence above 80 | -0.2 |
 
-**Caravan wealth.** Dynamic modifier `zin_east_caravan_wealth` on Noris and on Stabilo, from the number of charters held (`zin_east_charters`, 0–5; a Concord road counts 0.5):
+**Caravan wealth.** Dynamic modifier `zin_east_caravan_wealth` on Noris and on Stabilo, from the number of charters held (`zin_east_charters`, 0–5; an Oath road counts 0.5):
 
 - `political_power_gain` = 0.05 × charters;
 - `trade_opinion_factor` = 0.05 × charters;
@@ -142,7 +142,7 @@ A charter change fires `zin_east.10` (news to both powers and to every court on 
 | 90+ | AI weight for the Caravan War focus ×3 |
 | 15 or less | `zin_east_concord_of_the_roads` becomes available |
 
-**The Concord of the Roads** (proposed). When rivalry is 15 or less, either power may propose a Concord (`zin_east.23`). If both sign: global flag `zin_east_roads_concord`; both get `zin_east_shared_roads`; charters freeze; every road counts as half held for both; opinion modifier `zin_east_concord` (+30) both ways; rivalry cannot rise above 30 for 1,825 days. The Concord ends if either declares war on the other (`on_declare_war` clears the flag, removes the idea and the opinion modifiers). It is an outcome of play, never history; the cap lapses after five years, so the rivalry the vault says "never fully ends" can always return (east lands owner question 9; proceeding on the Concord as a play outcome).
+**The Road-Oath** (proposed). When rivalry is 15 or less, either power may propose an Oath (`zin_east.23`). If both sign: global flag `zin_east_roads_concord`; both get `zin_east_shared_roads`; charters freeze; every road counts as half held for both; opinion modifier `zin_east_concord` (+30) both ways; rivalry cannot rise above 30 for 1,825 days. The Oath ends if either declares war on the other (`on_declare_war` clears the flag, removes the idea and the opinion modifiers). It is an outcome of play, never history; the cap lapses after five years, so the rivalry the vault says "never fully ends" can always return (east lands owner question 9; proceeding on the Oath as a play outcome).
 
 **The Caravan War.** When Noris and Stabilo are at war with each other, global flag `zin_east_caravan_war` is set (cleared at peace), both get `zin_east_caravan_war_strain`, and `zin_east.25` announces it. Road conquest (above) does most of the economic damage. The trees' Caravan Peace focus fires `zin_east.26` to the losing side: give up the winner's claimed road states, or fight on.
 
@@ -152,7 +152,7 @@ A charter change fires `zin_east.10` (news to both powers and to every court on 
 
 | Court | Start lean | Note |
 | --- | ---: | --- |
-| Gondolin | 70 | Noris Treaty member |
+| Gondolin | 70 | Eighth Well member |
 | Mylunur | 30 | The Salt Road's wells |
 | Delbiz Grasslands | 20 | The Rift Road |
 | Ostoroth | 15 | Highland kingdom of the Lake Road |
@@ -165,7 +165,7 @@ A charter change fires `zin_east.10` (news to both powers and to every court on 
 | Erco | -20 | Mountain kingdom of the south |
 | Obmi, Oreton | -20 | Neighbours of Stabilo |
 | Plutondo | -30 | Neighbour of Drak |
-| Drak | -70 | Stabilo Pact member |
+| Drak | -70 | Bronze Ox member |
 | Every other East Lands country | 0 | |
 
 Lean moves through the court decisions, focuses, road drift and events. `zin_east_add_lean` (scoped to the court, argument `value`) is the only way to change it.
@@ -177,9 +177,9 @@ Lean moves through the court decisions, focuses, road drift and events. `zin_eas
 | **Alerhia** | King Alerhan III | 26 | Westernmost; desert and mountains on the rift coast facing the southern Magical Lands and the Zilin Hills; borders the Lands of Light | Gold (west end), Rift (port) | 0 | 3 | Largest eastern court and the one that faces the rift: highest coalition weight at start. Both rivals want its roads. |
 | **Miaed** | Lord Furanow of the Passes | 19 | South-west; the desert passes of the South Lands; borders the Lands of Light; near the Ember Lands' eastern edge | Sand (pass branch) | -10 | 3 | A South Lands court; its passes make it a gate, not a road-builder. |
 | **Erco** | Queen Obmia of Erco | 16 | The southern mountains | Sand (east end) | -20 | 3 | Mines and mountain forts; far from the rift. |
-| **Plutondo** | Prince Blozan | 16 | South-east, between Drak and Erco; desert, hills and a coast | Gold (east end) | -30 | 3 | Populous; the Stabilo Pact's natural next member. |
+| **Plutondo** | Prince Blozan | 16 | South-east, between Drak and Erco; desert, hills and a coast | Gold (east end) | -30 | 3 | Populous; the Bronze Ox's natural next member. |
 
-**Joining the blocs.** The factions exist at start (diplomacy spec): the Noris Treaty (Noris, Gondolin) and the Stabilo Pact (Stabilo, Drak). With the trees' opening focuses, Noris may invite a court at lean 50 or more and Stabilo at lean -50 or less (`zin_east_invite_to_league`, event `zin_east.70`). AI acceptance = |lean| − 20, +20 if the court borders the inviter, −30 if it borders the rival.
+**Joining the blocs.** The factions exist at start (diplomacy spec): the Eighth Well (Noris, Gondolin) and the Bronze Ox (Stabilo, Drak). With the trees' opening focuses, Noris may invite a court at lean 50 or more and Stabilo at lean -50 or less (`zin_east_invite_to_league`, event `zin_east.70`). AI acceptance = |lean| − 20, +20 if the court borders the inviter, −30 if it borders the rival.
 
 **Protection.** On the trees' banner and unification branches, a court at |lean| 80 or more (60 on the unification routes) may be offered protection (`zin_east_offer_protection`, event `zin_east.71`): accept → the court becomes a subject (`puppet`); AI chance = |lean| − 40, ×2 if the court is at war with a stronger neighbour.
 
@@ -271,18 +271,18 @@ This spec adds what the East does around those beats.
 **Before kneeling.** `zin_east_prepare_kneel` (scoped to the kneeling court) runs first:
 
 - stores the ruling ideology in `zin_east_old_ideology` (0 Light, 1 Dominion, 2 Shadow, 3 Wild);
-- if the court is in a faction (the Noris Treaty, the Stabilo Pact or the Free Crowns), `leave_faction`, and its former faction leader gets the opinion modifier `zin_east_knelt` toward it;
+- if the court is in a faction (the Eighth Well, the Bronze Ox or the Upturned Diadem), `leave_faction`, and its former faction leader gets the opinion modifier `zin_east_knelt` toward it;
 - if the court is already a subject of another country (for example Noris's or Stabilo's), it stays that country's subject: it takes the flag and gives the Dominion military access (`give_military_access`), but is not made the Dominion's subject. Kneeling never frees a subject.
 
 Then, for a court that is not anyone's subject, the Dominion makes it a subject: `set_autonomy = { target = <court> autonomy_state = zin_autonomy_eastern_client end_wars = no end_civil_wars = no }`. **Dependency (met by the Afrit spec):** the kneel option of `zin_afrit.51` calls `zin_east_prepare_kneel` and then this `set_autonomy`, instead of joining a faction (decision S1).
 
 **Courts that are not candidates.** Every East Lands court that got no `zin_afrit.51` gets `zin_east.50` (A King in the East) 30 days after the proclamation: send gifts (opinion of the Dominion +20; no subject relation), refuse (flag `zin_afrit_refused_east`, so it counts as a refuser), or keep silent (nothing). AI: refuse when it borders a refuser that leads a faction; gifts when bias ≥ 30; otherwise silent. Under the historical path, if fewer than two East Lands countries carry `zin_afrit_refused_east` once every `zin_east.50` has been answered, the AI courts with the lowest `zin_east_kneel_bias` (ties: most states, then tag) refuse until two do: the vault fixes that states of the East resisted him, never which ones.
 
-**The Free Crowns** (proposed). Refusing courts may stand together.
+**The Upturned Diadem** (proposed). Refusing courts may stand together.
 
 - Every refuser gets the idea `zin_east_free_crowns` while `zin_afrit_king_of_east` holds and `zin_afrit_dead` does not.
-- The **First of the Free Crowns** (flag `zin_east_free_crowns_leader`, `zin_east.51`) is the first refuser to take a tree's resist focus; otherwise, 60 days after the proclamation, the refuser with the most states that leads a faction, else the refuser with the most states.
-- The First may invite refusers into its faction (`zin_east_rally_free_crowns`, targeted; event `zin_east.70` with Free Crowns text; AI accepts at 70%). If the First leads no faction, the first acceptance makes it found one: `create_faction_from_template = zin_faction_free_crowns` (proposed template "The Free Crowns", joining rule `zin_faction_rule_join_east_lands` from the diplomacy spec), then `add_to_faction`.
+- The **First of the Upturned Diadem** (flag `zin_east_free_crowns_leader`, `zin_east.51`) is the first refuser to take a tree's resist focus; otherwise, 60 days after the proclamation, the refuser with the most states that leads a faction, else the refuser with the most states.
+- The First may invite refusers into its faction (`zin_east_rally_free_crowns`, targeted; event `zin_east.70` with Upturned Diadem text; AI accepts at 70%). If the First leads no faction, the first acceptance makes it found one: `create_faction_from_template = zin_faction_free_crowns` (proposed template "The Upturned Diadem", joining rule `zin_faction_rule_join_east_lands` from the diplomacy spec), then `add_to_faction`.
 - Refusers gain `zin_cb_free_east` (new) on the Dominion and on every country with `zin_afrit_eastern_client`, while `zin_afrit_king_of_east` holds and `zin_afrit_dead` does not.
 - Opinion `zin_east_free_crown_kin` (+20) among refusers; `zin_east_knelt` (-25) from each refuser toward each client.
 
@@ -321,7 +321,7 @@ One of the proposed outcomes is that the East unites under a king who is not Afr
 | System | Reads from this spec | Calls or sets for this spec |
 | --- | --- | --- |
 | Afrit ([afrit_hidden_council.md](afrit_hidden_council.md)) | `zin_east_kneel_bias` (proposed input to `zin_afrit.51` and the historical tie-break), `zin_east_pledged`, `zin_east_prepare_kneel`, `zin_east_sent_levies`, `zin_eastern_invasion`, `zin_east_turns_west` | `zin_footholds` (via `zin_afrit_add_footholds`), `zin_afrit_is_hub`, `zin_afrit_eastern_client`, `zin_afrit_refused_east`, `zin_afrit_king_of_east`, `zin_afrit_returned`, `zin_afrit_dead`, `zin_afrit_revealed`, `zin_afrit_purge_houses`, `zin_afrit_add_veil`, the names spec's `zin_loc_deliverer` (N16); the kneel makes the court a subject (decisions S1, O5) |
-| Diplomacy ([../03_gameplay/03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)) | `zin_eastern_invasion` (its flag; set here) | the Noris Treaty and Stabilo Pact (`zin_faction_noris_treaty`, `zin_faction_stabilo_pact`), `zin_faction_rule_join_east_lands`, the autonomy state `zin_autonomy_eastern_client`, `zin_diplo_grant_cb`, `zin_cb_caravan_roads`, `zin_cb_eastern_ambition`, `zin_story_war`, the collection `zin_region_east_lands` |
+| Diplomacy ([../03_gameplay/03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)) | `zin_eastern_invasion` (its flag; set here) | the Eighth Well and Bronze Ox (`zin_faction_noris_treaty`, `zin_faction_stabilo_pact`), `zin_faction_rule_join_east_lands`, the autonomy state `zin_autonomy_eastern_client`, `zin_diplo_grant_cb`, `zin_cb_caravan_roads`, `zin_cb_eastern_ambition`, `zin_story_war`, the collection `zin_region_east_lands` |
 | Economy ([../03_gameplay/02_economy.md](../03_gameplay/02_economy.md)) | `zin_east_add_rivalry` in its Caravan Quarrel event | `zin_econ_east_lands`; the start opinion `zin_opinion_caravan_rivalry` (start situation spec, decision N5) |
 | World systems ([../03_gameplay/05_world_tension_and_endings.md](../03_gameplay/05_world_tension_and_endings.md)) | `zin_eastern_invasion` (one of the war's fronts; +2 to the meter, applied by the world tick), `zin_east_united` (ending One King in the East) | `zin_war_of_last_crowns`, `zin_gathering_dark` (this spec adds nothing to the meter itself) |
 | Rules and historical path ([../00_foundation/05_defines_and_rules.md](../00_foundation/05_defines_and_rules.md), [../03_gameplay/06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md)) | checkpoint 14 (`zin_eastern_invasion`), part of checkpoint 17 | `zin_rule_ai_east`, `zin_rules_is_historical`, `zin_rules_ai_branch_east_<option>`, `zin_story_pace` |
@@ -346,9 +346,9 @@ Every event carries `timeout_days = 30`, and a timed-out event takes its first o
 | 4A 1751–1754 | The Treaty and the Pact court the great kingdoms; each gains one or two members. Trouble at the Wells. Envoys speak of the rift (`zin_east.40`, from Mistfall 4A 1751). No war between Noris and Stabilo. |
 | 1 Rainwake 4A 1755 | `zin_war_of_last_crowns` (world systems): the coalition gathers 30 days later (leader most often Alerhia) and crosses the rift 30 days after that: `zin_eastern_invasion` (checkpoint 14, target 60 days after checkpoint 11). |
 | By 1 Deepwinter 4A 1756 | The host turns west: war with Aenor (`zin_east_turns_west`). |
-| From 1 Thaw 4A 1756 | Afrit goes east (Afrit spec; checkpoint 17). At least two eastern courts kneel and become the Dominion's subjects; at least two refuse; the Free Crowns gather. Refusers in the coalition mostly make peace. |
+| From 1 Thaw 4A 1756 | Afrit goes east (Afrit spec; checkpoint 17). At least two eastern courts kneel and become the Dominion's subjects; at least two refuse; the Upturned Diadem gather. Refusers in the coalition mostly make peace. |
 | 4A 1757 | `zin_einar_returned`: abandoned eastern companies join the stranger's coalition. |
-| 4A 1758 | `zin_afrit_returned`: clients send the host. Free Crowns fight the Dominion of the East where they border it. |
+| 4A 1758 | `zin_afrit_returned`: clients send the host. Upturned Diadem fight the Dominion of the East where they border it. |
 | 4A 1759 | `zin_afrit_dead`: clients carry the King's Debt; refusers are vindicated; rivalry back to 50 or more. |
 | 4A 1760 | The East is divided and armed; claims and grievances remain. |
 
@@ -358,7 +358,7 @@ Which courts kneel is not listed: it is decided in each run by footholds, the bi
 
 | Action | Earliest |
 | --- | --- |
-| Any eastern wargoal or claim on another eastern court | `zin_war_of_last_crowns`, or the Caravan War gate (rivalry ≥ 75 and `zin_gathering_dark` ≥ 25 and after 1 Thaw 4A 1751), or `zin_afrit_king_of_east` (Free Crowns and unification causes) |
+| Any eastern wargoal or claim on another eastern court | `zin_war_of_last_crowns`, or the Caravan War gate (rivalry ≥ 75 and `zin_gathering_dark` ≥ 25 and after 1 Thaw 4A 1751), or `zin_afrit_king_of_east` (Upturned Diadem and unification causes) |
 | The coalition | 30 days after `zin_war_of_last_crowns`; or `zin_gathering_dark` ≥ 70 after 1 Thaw 4A 1754 outside the historical path |
 | War on Aenor | `zin_eastern_invasion` |
 | Caravan War under the historical path (AI) | `zin_war_of_last_crowns`, and only between a client and a refuser |
@@ -389,10 +389,10 @@ This mechanic writes nothing until its dependencies are built: the calendar, the
 | `common/ideas/zin_east.txt` | same | Mechanic ideas |
 | `common/dynamic_modifiers/zin_east.txt` | same | `zin_east_caravan_wealth`, `zin_east_dry_land`, `zin_east_wells`, the causes `zin_cb_free_east` and `zin_cb_high_king` (in the diplomacy spec's form: a targeted `generate_wargoal_tension_against`) |
 | `common/opinion_modifiers/zin_east.txt` | same | Opinion modifiers below |
-| `common/factions/templates/zin_east.txt` | same | `zin_faction_free_crowns` (The Free Crowns, created with `create_faction_from_template`, decision E3; script-only: `visible = { always = no }`, `can_leader_join_other_factions = no`; `default_rules = { zin_faction_rule_join_east_lands war_declaration_rule_faction_leader_only call_to_war_rule_faction_leader_only change_leader_rule_never faction_peace_rule_liberation_focus }`; icon from the diplomacy spec's pool; no manifest). The diplomacy spec lists it among the factions formed in play |
+| `common/factions/templates/zin_east.txt` | same | `zin_faction_free_crowns` (The Upturned Diadem, created with `create_faction_from_template`, decision E3; script-only: `visible = { always = no }`, `can_leader_join_other_factions = no`; `default_rules = { zin_faction_rule_join_east_lands war_declaration_rule_faction_leader_only call_to_war_rule_faction_leader_only change_leader_rule_never faction_peace_rule_liberation_focus }`; icon from the diplomacy spec's pool; no manifest). The diplomacy spec lists it among the factions formed in play |
 | `common/decisions/categories/zin_east.txt`, `common/decisions/zin_east.txt` | same | Categories `zin_east_roads`, `zin_east_courts`, `zin_east_ledger`; the three hub decisions in `zin_afrit_council`; Stabilo's four Ledger decisions |
 | `events/zin_east.txt` | same | Namespace `zin_east` (mechanic-owned; may use `trigger` and `mean_time_to_happen`) |
-| `common/on_actions/zin_east.txt` | same | `on_startup` → `zin_east.1`; `on_declare_war` (Caravan War flag, Concord end); `on_peace` (clear the Caravan War flag; remove `zin_east_coalition_ambition`); `on_capitulation` (`zin_east_in_crisis`) |
+| `common/on_actions/zin_east.txt` | same | `on_startup` → `zin_east.1`; `on_declare_war` (Caravan War flag, Oath end); `on_peace` (clear the Caravan War flag; remove `zin_east_coalition_ambition`); `on_capitulation` (`zin_east_in_crisis`) |
 | `common/scripted_localisation/zin_east.txt` | same | Road names, charter holder names, lean words, client/refuser text switches |
 | `localisation/english/zin_east_l_english.yml` | same | All text (UTF-8 with BOM, Windows-1252 characters only) |
 
@@ -400,7 +400,7 @@ The content builder resolves country names to tags. Scripts refer to the two pow
 
 **The monthly update.** `zin_east.2` is a hidden country event that runs `zin_east_monthly`, then picks the event target `zin_east_runner` anew (Noris; Stabilo if Noris is gone; else the East Lands country with the most states) and schedules itself there in 30 days (`country_event = { id = zin_east.2 days = 30 }`), so the chain survives the runner's end.
 
-**Pictures and icons.** Events use only pictures already in the game, and a gated picture only where its gate flag is already set (catalog rule 4, decision E5): `GFX_zin_evt_generic_peace` (.10, .20, .21, .23, .32), `GFX_zin_evt_generic_court` (.15, .16, .26, .40, .42, .70–.73), `GFX_zin_evt_houses` (.30), `GFX_zin_evt_council_chamber` (.31), `GFX_zin_evt_generic_wilds` (.35, .36), `GFX_zin_evt_eastern_court` (.50, .51, .52, .60; all fire after the flight, so its gate `zin_afrit_abandoned_aenor` is set), `GFX_zin_evt_generic_war` (.45, .46); news events use `GFX_zin_news_generic_peace` (.24, .27), `GFX_zin_news_generic_war` (.25, .43, .44) and `GFX_zin_news_generic_court` (.80, which can fire without the flight). The caravan picture `traders_road_south` is not used: its gate `zin_einar_awake` is not set when these events fire. Ideas and decisions use catalog icons by full sprite name: `GFX_idea_zin_house_first_light` (temple loan), `_ship_voyage` (coalition ambition), `_banner_league` (Free Crowns), `_handshake_oath` (shared roads), `_caravan` (caravan war strain; road decisions), `_tribute_chest` (King's debt), `_banner_plain` (vindicated), `_crown_hailed` (united crown), `_envoy` (court decisions), `_ledger_coins` (Ledger), `_eye_watchful` (hub decisions), `_granary` (wells). Categories have no picture until the art pipeline adds one.
+**Pictures and icons.** Events use only pictures already in the game, and a gated picture only where its gate flag is already set (catalog rule 4, decision E5): `GFX_zin_evt_generic_peace` (.10, .20, .21, .23, .32), `GFX_zin_evt_generic_court` (.15, .16, .26, .40, .42, .70–.73), `GFX_zin_evt_houses` (.30), `GFX_zin_evt_council_chamber` (.31), `GFX_zin_evt_generic_wilds` (.35, .36), `GFX_zin_evt_eastern_court` (.50, .51, .52, .60; all fire after the flight, so its gate `zin_afrit_abandoned_aenor` is set), `GFX_zin_evt_generic_war` (.45, .46); news events use `GFX_zin_news_generic_peace` (.24, .27), `GFX_zin_news_generic_war` (.25, .43, .44) and `GFX_zin_news_generic_court` (.80, which can fire without the flight). The caravan picture `traders_road_south` is not used: its gate `zin_einar_awake` is not set when these events fire. Ideas and decisions use catalog icons by full sprite name: `GFX_idea_zin_house_first_light` (temple loan), `_ship_voyage` (coalition ambition), `_banner_league` (Upturned Diadem), `_handshake_oath` (shared roads), `_caravan` (caravan war strain; road decisions), `_tribute_chest` (King's debt), `_banner_plain` (vindicated), `_crown_hailed` (united crown), `_envoy` (court decisions), `_ledger_coins` (Ledger), `_eye_watchful` (hub decisions), `_granary` (wells). Categories have no picture until the art pipeline adds one.
 
 **Requested pictures** (proposed subjects; not catalog keys yet, so each event uses the fallback until the key is added through the icon catalog's "Adding a key"; [../05_focus_trees/02_icon_catalog.md](../05_focus_trees/02_icon_catalog.md)):
 
@@ -419,7 +419,7 @@ The content builder resolves country names to tags. Scripts refer to the two pow
 | `zin_east_rivalry` | global | 0–100 | 40 | Caravan rivalry |
 | `zin_east_road_salt`, `_gold`, `_rift`, `_lake`, `_sand` | global | 0–2 | 1, 2, 0, 0, 0 | Charter holder |
 | `zin_east_inf_salt`, `_gold`, `_rift`, `_lake`, `_sand` | Noris, Stabilo | 0–100 | table in section 1 | Road influence |
-| `zin_east_charters` | Noris, Stabilo | 0–5 | 1 | Charters held (half for Concord roads) |
+| `zin_east_charters` | Noris, Stabilo | 0–5 | 1 | Charters held (half for Oath roads) |
 | `zin_east_caravan_bonus` | Noris, Stabilo | 0–3 | 0 | Monthly influence bonus from spirits |
 | `zin_east_lean` | each East Lands court | -100–100 | table in section 3 | Lean to Furvior (+) or Postondoroth (−) |
 | `zin_east_dominance` | Noris, Stabilo | 0–100 | computed | Share of the East |
@@ -438,7 +438,7 @@ Every write goes through a scripted effect that clamps the range.
 | `zin_eastern_invasion` | global (diplomacy spec name) | `zin_east.43` |
 | `zin_east_coalition_formed` | global | `zin_east.41` |
 | `zin_east_turns_west` | global | `zin_east.44` |
-| `zin_east_roads_concord` | global | the Concord |
+| `zin_east_roads_concord` | global | the Oath |
 | `zin_east_caravan_war` | global, cleared at peace | `on_declare_war` / `on_peace` |
 | `zin_east_united` | global | `zin_east_declare_united` |
 | `zin_east_coalition_leader`, `zin_east_coalition_member` | country | coalition steps |
@@ -482,7 +482,7 @@ Read here, set by the trees: `zin_east_route_resist`, `zin_east_court_audit`, `z
 | `zin_east_monthly` | runner | — | Influence drift, charters, wealth values, rivalry drift, lean drift, dominance, bias, crisis flags, dry-land modifiers on newly dry states; the `.15`, `.40`, `.41` checks; then calls the tree-declared `zin_noris_monthly` on Noris and `zin_stabilo_monthly` on Stabilo if they exist |
 | `zin_east_add_road_influence` | Noris or Stabilo | `road`, `value` | Adds, clamps 0–100 |
 | `zin_east_add_all_roads` | Noris or Stabilo | `value` | The above on all five roads |
-| `zin_east_add_rivalry` | any | `value` | Adds, clamps 0–100; respects the Concord cap |
+| `zin_east_add_rivalry` | any | `value` | Adds, clamps 0–100; respects the Oath cap |
 | `zin_east_add_lean` | court | `value` | Adds, clamps -100–100 |
 | `zin_east_refresh_wealth` | Noris or Stabilo | — | Counts charters; sets `zin_east_cw_*` |
 | `zin_east_update_bias` | East Lands country | — | Section 4 |
@@ -494,7 +494,7 @@ Read here, set by the trees: `zin_east_route_resist`, `zin_east_court_audit`, `z
 | `zin_east_grant_free_cb` | free crown | — | `zin_diplo_grant_cb` with `zin_cb_free_east` on the Worshipdom (the Dominion of the East) and on every country with `zin_afrit_eastern_client`, 1,825 days; removed early by `zin_east_after_the_king` |
 | `zin_east_grant_high_king_cb` | Noris or Stabilo | — | `zin_diplo_grant_cb` with `zin_cb_high_king` on every valid target, 730 days |
 | `zin_east_declare_united` | Noris or Stabilo | — | Section 7 |
-| `zin_east_after_the_king` | any | — | Section 6: releases clients still subject to the Worshipdom, ideas, ideology restore, ends the Free Crowns causes, rivalry floor 50 |
+| `zin_east_after_the_king` | any | — | Section 6: releases clients still subject to the Worshipdom, ideas, ideology restore, ends the Upturned Diadem causes, rivalry floor 50 |
 | `zin_east_dig_wells_in` | state | — | State flag, swap modifiers, infrastructure +1 |
 | `zin_east_wells_random` | country | — | `zin_east_dig_wells_in` on a random owned dry South Lands state |
 
@@ -508,8 +508,8 @@ Read here, set by the trees: `zin_east_route_resist`, `zin_east_court_audit`, `z
 | --- | --- | --- | --- |
 | `zin_east_temple_loan` | Generous Friends | political_power_gain 0.15, stability_factor 0.03 | Temple loan, 365 days |
 | `zin_east_coalition_ambition` | Beyond the Rift | war_support_factor 0.05, army_attack_factor 0.05 | Joining the coalition; removed at peace with every Magical Lands realm |
-| `zin_east_free_crowns` | The Free Crowns | army_defence_factor 0.05, stability_factor 0.03, war_support_factor 0.05 | Refusers, while the King of the East reigns |
-| `zin_east_shared_roads` | The Concord of the Roads | consumer_goods_factor -0.03, trade_opinion_factor 0.10, political_power_gain 0.05 | Both powers, while the Concord holds |
+| `zin_east_free_crowns` | The Upturned Diadem | army_defence_factor 0.05, stability_factor 0.03, war_support_factor 0.05 | Refusers, while the King of the East reigns |
+| `zin_east_shared_roads` | The Road-Oath | consumer_goods_factor -0.03, trade_opinion_factor 0.10, political_power_gain 0.05 | Both powers, while the Oath holds |
 | `zin_east_caravan_war_strain` | The Roads at War | consumer_goods_factor 0.03, war_support_factor 0.05 | Both powers, while at war with each other |
 | `zin_east_kings_debt` | The King's Debt | stability_factor -0.05, political_power_gain -0.10 | Former clients, 730 days after `zin_afrit_dead` |
 | `zin_east_vindicated` | Vindicated | stability_factor 0.05, war_support_factor 0.03 | Refusers, 730 days after `zin_afrit_dead` |
@@ -530,7 +530,7 @@ Read here, set by the trees: `zin_east_route_resist`, `zin_east_court_audit`, `z
 | `zin_east_charter_lost` | -15 | loser → winner; decays 1 a month |
 | `zin_east_court_gifts` | +15 | court → giver; decays 0.5 a month |
 | `zin_east_wells_quarrel` | -10 | both ways after `zin_east.15`; decays 1 a month |
-| `zin_east_concord` | +30 | Noris ↔ Stabilo while the Concord holds |
+| `zin_east_concord` | +30 | Noris ↔ Stabilo while the Oath holds |
 | `zin_east_free_crown_kin` | +20 | among refusers |
 | `zin_east_knelt` | -25 | refuser → client; former faction leader → client |
 
@@ -546,7 +546,7 @@ Opinion modifiers decay through the engine's `decay` field. The start rivalry op
 | `zin_east_buy_road_lords` (targeted: a court owning a road state) | 120-day cooldown per target | 50 PP | lean +10 toward self; own influence +4 on each road through the target | courts on contested roads |
 | `zin_east_undercut_rival` | rivalry < 90; 120-day cooldown | 50 PP | the rival -5 influence on every road where both are 20+; rivalry +3 | only when rivalry < 60 or under FREE |
 | `zin_east_talks_at_the_wells` | rivalry ≥ 20; not at war with the rival; 365-day cooldown | 75 PP | `zin_east.20` to the rival | when rivalry ≥ 70, except under `zin_rules_is_historical` after `zin_east_after_rift_talk` (the last two years before the war) |
-| `zin_east_concord_of_the_roads` | rivalry ≤ 15; no Concord; at peace with the rival | 100 PP | `zin_east.23` to the rival | always when available |
+| `zin_east_concord_of_the_roads` | rivalry ≤ 15; no Oath; at peace with the rival | 100 PP | `zin_east.23` to the rival | always when available |
 | `zin_east_dig_wells` (state-targeted) | `zin_east_wells_unlocked`; owned South Lands state without wells; 30-day cooldown | 40 PP | `zin_east_dig_wells_in` | states on own roads first |
 
 **Category `zin_east_courts` (Courts of the East)**, visible to Noris with `zin_east_courts_noris` and Stabilo with `zin_east_courts_stabilo` (tree flags). Targets: `zin_east_is_court`, not at war with the actor.
@@ -557,9 +557,9 @@ Opinion modifiers decay through the engine's `decay` field. The start rivalry op
 | `zin_east_court_gifts` | `zin_noris_envoys` / `zin_stabilo_envoys` | 50 PP | lean ±15; `zin_east_court_gifts` | 365 days per target |
 | `zin_east_invite_to_league` | `zin_noris_open_treaty` and lean ≥ 50 / `zin_stabilo_open_pact` and lean ≤ -50; target in no faction | 25 PP | `zin_east.70` | 180 days per target |
 | `zin_east_offer_protection` | Noris `zin_noris_banner` or `zin_noris_route_high_king` / Stabilo `zin_stabilo_pact_under_prince` or `zin_stabilo_route_empire`; |lean| ≥ 80 (≥ 60 on a unification route) | 100 PP | `zin_east.71` | 365 days per target |
-| `zin_east_rally_free_crowns` | `zin_east_free_crowns_leader`; target `zin_east_free_crown`, in no faction | 25 PP | `zin_east.70` (Free Crowns text) | 90 days per target |
+| `zin_east_rally_free_crowns` | `zin_east_free_crowns_leader`; target `zin_east_free_crown`, in no faction | 25 PP | `zin_east.70` (Upturned Diadem text) | 90 days per target |
 
-`zin_east_rally_free_crowns` is visible to any First of the Free Crowns, not only Noris and Stabilo.
+`zin_east_rally_free_crowns` is visible to any First of the Upturned Diadem, not only Noris and Stabilo.
 
 **Category `zin_east_ledger` (The Ledger of the East)**, visible to Stabilo with `zin_stabilo_ledger_open`. Its four decisions (Lend, Great Loan, Call In a Debt, Forgive a Debt) are specified in [../05_focus_trees/major/stabilo.md](../05_focus_trees/major/stabilo.md) and implemented in this spec's decision file, because the focus compiler writes no decision files.
 
@@ -574,8 +574,8 @@ Opinion modifiers decay through the engine's `decay` field. The start rivalry op
 | .16 | A Joint Inquiry | the rival | `.15` | Agree: rivalry -3 (AI 50, ×0.5 at rivalry ≥ 80) / Refuse: rivalry +2, `zin_east_wells_quarrel` |
 | .20 | Talks at the Wells | the rival | `zin_east_talks_at_the_wells` | Talk: rivalry -10, opinion +10 both (AI 60, ×0.3 if its charters < the proposer's) / Refuse: rivalry +3 |
 | .21 | The Answer from the Wells | proposer | after `.20` | Result text |
-| .23 | A Concord of the Roads | the rival | `zin_east_concord_of_the_roads` | Sign (AI 80) / Not yet (rivalry +3) |
-| .24 | The Concord of the Roads | all East Lands (news) | Concord signed | Acknowledge |
+| .23 | A Road-Oath | the rival | `zin_east_concord_of_the_roads` | Sign (AI 80) / Not yet (rivalry +3) |
+| .24 | The Road-Oath | all East Lands (news) | Oath signed | Acknowledge |
 | .25 | The Caravan War | all East Lands (news) | Noris and Stabilo at war | Acknowledge |
 | .26 | Terms at the Wells | the losing power | tree Caravan Peace focus | Yield the claimed road states (`transfer_state`; white peace) (AI 70 if it controls under half its core states) / Fight on |
 | .27 | The Caravan Peace | all East Lands (news) | `.26` yield | Acknowledge |
@@ -592,10 +592,10 @@ Opinion modifiers decay through the engine's `decay` field. The start rivalry op
 | .45 | The Coalition Breaks | coalition members that refused the King; any member when a tree calls `zin_east_offer_coalition_peace` | `zin_afrit_king_of_east`, or that effect | Make peace (AI 70 for refusers, 30 for others; +20 with `zin_stabilo_bought_off`) / Fight on |
 | .46 | Abandoned Companies | eastern countries at war in the Middle or Magical Lands | `zin_einar_returned` | Let them serve the stranger / Order them home |
 | .50 | A King in the East | East Lands courts that were not candidates | 30 days after the proclamation | Send gifts / Refuse him / Keep silent |
-| .51 | First of the Free Crowns | the chosen refuser | section 6 | "We stand together" |
+| .51 | First of the Upturned Diadem | the chosen refuser | section 6 | "We stand together" |
 | .52 | The King Calls His Host | clients | `zin_afrit_returned` | Send levies / Send gold / Delay |
 | .60 | The King of the East Is Fallen | every East Lands court | `zin_afrit_dead` | Text by status (client, refuser, neither) |
-| .70 | An Invitation from Furvior / Postondoroth / the Free Crowns | target | invite decisions | Join (AI = |lean| − 20, borders +20, borders the rival −30; Free Crowns 70) / Decline (lean −10 toward the inviter) |
+| .70 | An Invitation from Furvior / Postondoroth / the Upturned Diadem | target | invite decisions | Join (AI = |lean| − 20, borders +20, borders the rival −30; Upturned Diadem 70) / Decline (lean −10 toward the inviter) |
 | .71 | An Offer of Protection | target | `zin_east_offer_protection` | Accept (inviter `puppet`s the target) / Refuse (lean −20 toward the inviter) |
 | .72 | The Answer of the Courts | inviter | after `.70` / `.71` | Result text |
 | .73 | The High King Asks Homage | a great kingdom | unification focuses | Pay homage (`.71` accept) (AI = |lean| − 20) / Refuse (the asker gains claims on its road states) |
@@ -627,10 +627,10 @@ This spec's sites are computed by this module (above) from the map and handed to
 - **Startup** (`add_ai_strategy`): Noris and Stabilo `antagonize` each other (20); Noris `befriend` Gondolin, Mylunur, Mora; Stabilo `befriend` Drak, Plutondo, Obmi; both `befriend` Alerhia (10).
 - **Roads.** Each power sends a caravan whenever a road it does not hold has its influence between 45 and 75, and buys road lords on contested roads once a year.
 - **Courts.** Envoys to the three highest-lean courts first; invites at the threshold; never invites a court the rival guarantees.
-- **Rivalry.** Before the war the AI undercuts only when rivalry is below 60; it proposes talks at rivalry 70 or more; it proposes the Concord whenever available.
+- **Rivalry.** Before the war the AI undercuts only when rivalry is below 60; it proposes talks at rivalry 70 or more; it proposes the Oath whenever available.
 - **Caravan War.** Under the historical path the AI never takes the Caravan War focus before `zin_war_of_last_crowns`, and then only if one power is a client and the other a refuser. Under FREE it weighs relative strength (factories and divisions) ×2 when stronger.
 - **Coalition.** The AI joins by weight. On the crossing every member gets `add_ai_strategy` `conquer` 80 toward each target (historical path checkpoint 14). A coalition leader keeps at least 60% of its divisions on the rift front until `zin_east_turns_west` (`front_unit_request` toward the targets); after it, `conquer` 100 toward Aenor.
-- **Free Crowns.** Refusers bordering the Dominion of the East or a client get `prepare_for_war` toward it; the First of the Free Crowns invites every refuser.
+- **Upturned Diadem.** Refusers bordering the Dominion of the East or a client get `prepare_for_war` toward it; the First of the Upturned Diadem invites every refuser.
 - **After the King.** Former clients and refusers lose all war strategies against each other after `zin_afrit_dead` + 180 days, unless they are already at war.
 
 ## Acceptance
@@ -662,7 +662,7 @@ Every question below is in [OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md) (section "e
 2. The five roads (Salt, Gold, Rift, Lake, Sand), their names and routes (east lands 8). Proceeding on the five roads as written.
 3. Postondoroth sits in Drak's land on today's map (east lands 2). Proceeding on moving Stabilo's capital there (map spec S5); until then the site trigger follows the victory point.
 4. The South Lands: on-map desert band or beyond the map (short list 6; east lands 3). Proceeding on the on-map desert of the East Lands, running on off the map.
-5. Is the Concord of the Roads an acceptable play outcome, given that the rivalry "never fully ends" (east lands 9)? Proceeding on yes, capped at five years.
+5. Is the Road-Oath an acceptable play outcome, given that the rivalry "never fully ends" (east lands 9)? Proceeding on yes, capped at five years.
 6. Is Kessarion Corvel's man in the East (east lands 7)? Proceeding on yes.
 
 Settled since the draft: where the King of the East sits and what eastern clients are (decisions S1 and O5: the Worshipdom as the Dominion of the East; kneeling courts become `zin_autonomy_eastern_client` subjects, never members of a faction); which start opinion stays (decision N5: `zin_opinion_caravan_rivalry`); the temple loan's single owner (O4: `zin_east.30`).

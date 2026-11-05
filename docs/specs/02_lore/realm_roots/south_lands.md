@@ -39,7 +39,7 @@
 **Sign.** A single long white feather standing upright, the feather of the white dune.
 
 **Focus branches:**
-1. *Water Before the Name.* Refugee policy: the oases take every refugee of the eastern wars (existing divergence `wahatud_shelters_east`), gaining manpower and the Free Crowns' opinion, at a supply cost.
+1. *Water Before the Name.* Refugee policy: the oases take every refugee of the eastern wars (existing divergence `wahatud_shelters_east`), gaining manpower and the Upturned Diadem' opinion, at a supply cost.
 2. *Gold for the Golems.* The compact with the sand golems: returning gold to a buried well reopens it (state resource and supply), while robbing one wakes the golems (attrition on the dune roads).
 3. *The Guides Who Do Not Fear.* Desert guides: any army crossing the dune sea needs Wahatud's guides or suffers heavy attrition; the existing divergence `wahatud_guides_withheld`.
 4. *Water on the White Dune.* Faith and stability: the monthly offering, and a sky-watch chain that never shows an angel but can find a new spring.

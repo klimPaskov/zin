@@ -412,7 +412,7 @@ The entries below are new unless marked; most come from the dossiers' section 9,
 
 | Breed | Where | Character | In play (P) |
 | --- | --- | --- | --- |
-| Hunhun horse | Hunhun and the Konori Downs (Middle Lands) | Big-boned, quiet, bred for the Concord's cavalry and its knights | "Hunhun Remounts": cavalry and knights attack +5% for Aenor and its dominions |
+| Hunhun horse | Hunhun and the Konori Downs (Middle Lands) | Big-boned, quiet, bred for the Oath's cavalry and its knights | "Hunhun Remounts": cavalry and knights attack +5% for Aenor and its dominions |
 | Ronbo horse | the Ronbo Grasslands and Lothoro (West Lands) | Light, quick and tireless; the western light cavalry | Horse archers speed +5%; the West's Horses weight is the highest of any region |
 | *Snevhest*, the snow-horse | the Fandan meadows (Cold Lands) | Short, shaggy, hardy and few | Mounted hosts of Coldor: winter attrition -10% |
 | Hill pony | Heodwa (North Lands) | Small and sure-footed; the inland crowns' mounts | Cavalry in hills and mountains: speed +10% |

@@ -4,7 +4,7 @@
 
 ## Purpose
 
-The shared focus tree for the **17 tier C holds of the Dark Lands** (tree id `shared_dark_lands`, focus ids `zin_shared_dark_lands_<key>`, data file `docs/design/focus/shared_dark_lands.json`). One tree serves every small orc hold, island chiefdom and border clan that is neither Goldoroth ([../major/goldoroth.md](../major/goldoroth.md)) nor one of the six tier B realms ([../regional/dark_lands.md](../regional/dark_lands.md)). It plays the Dark Lands mechanic ([../../04_mechanics/dark_lands.md](../../04_mechanics/dark_lands.md)) from below: a hold that keeps its own fire, bends to Cocanoor or refuses it, stands in the Dark Sea Accord or the Free Moot, answers the strangers from the south, and watches the Sea of Darkness and the northern shore.
+The shared focus tree for the **17 tier C holds of the Dark Lands** (tree id `shared_dark_lands`, focus ids `zin_shared_dark_lands_<key>`, data file `docs/design/focus/shared_dark_lands.json`). One tree serves every small orc hold, island chiefdom and border clan that is neither Goldoroth ([../major/goldoroth.md](../major/goldoroth.md)) nor one of the six tier B realms ([../regional/dark_lands.md](../regional/dark_lands.md)). It plays the Dark Lands mechanic ([../../04_mechanics/dark_lands.md](../../04_mechanics/dark_lands.md)) from below: a hold that keeps its own fire, bends to Cocanoor or refuses it, stands in the Hearth-Iron or the Free Moot, answers the strangers from the south, and watches the Sea of Darkness and the northern shore.
 
 The tree is also the **module library** for the Dark Lands tier B trees. Its modules are labelled D1 to D12; a tier B tree may copy a module into its own file under its own keys ([../01_tiers_and_coverage.md](../01_tiers_and_coverage.md)).
 
@@ -20,7 +20,7 @@ The tree is also the **module library** for the Dark Lands tier B trees. Its mod
 
 ## Lore basis
 
-**Established** (vault): the Dark Lands lie between Lerendor and the Middle Lands across narrow straits and hold the Sea of Darkness; the independent Dark Lands are not Velkhar's by right, and independent men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers; orcs and goblins do not serve one master by nature; the Dark Lands were never one nation; some Dark Lands peoples fought in the Grand Alliance and others for Velkhar; the great invasions of orcs and goblins had ceased in the Fourth Age; Zol's dead move through islands and straits and only potent magic ends them; Dondor leads the Dark Sea Accord with Belonton; Goldoroth is the expansionist power (working table).
+**Established** (vault): the Dark Lands lie between Lerendor and the Middle Lands across narrow straits and hold the Sea of Darkness; the independent Dark Lands are not Velkhar's by right, and independent men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers; orcs and goblins do not serve one master by nature; the Dark Lands were never one nation; some Dark Lands peoples fought in the Grand Alliance and others for Velkhar; the great invasions of orcs and goblins had ceased in the Fourth Age; Zol's dead move through islands and straits and only potent magic ends them; Dondor leads the Hearth-Iron with Belonton; Goldoroth is the expansionist power (working table).
 
 **Proposed elsewhere and used here:** every mechanic of the Dark Lands spec (sway, the Iron Yoke, tributary holds, the Free Moot, border tension, Accord resolve, the Dark Straits, sea mastery); Velkhar's pact levels ([../../04_mechanics/velkhar_southern_dominion.md](../../04_mechanics/velkhar_southern_dominion.md)); the minor-people triggers `zin_people_includes_<key>` ([../../00_foundation/03_peoples.md](../../00_foundation/03_peoples.md)); the region flag `zin_region_dark_lands` ([../../03_gameplay/02_economy.md](../../03_gameplay/02_economy.md)); the key site `zin_is_site_ocean_of_zol_coast` ([../../04_mechanics/00_contract_additions.md](../../04_mechanics/00_contract_additions.md)).
 
@@ -45,13 +45,13 @@ Branches open with `allow_branch` on the first focus of each module. Each module
 | Region | every country of the tree | Root, D1, D2, D7, D12 |
 | Overlord: free | check `zin_dark_is_free_hold` | D3 No Master but Our Own, D6 The Free Moot |
 | Overlord: Goldoroth | check `zin_dark_is_tributary` | D4 Under the Iron Yoke |
-| Faction | check `zin_dark_is_accord_member` | D5 The Dark Sea Accord (Belonton at start) |
+| Faction | check `zin_dark_is_accord_member` | D5 The Hearth-Iron (Belonton at start) |
 | Coast (Sea of Darkness) | check `zin_shared_dark_lands_on_dark_sea` | D8 The Sea of Darkness |
 | Coast (the north) | check `zin_shared_dark_lands_faces_the_north` | D9 The Dead on the Shore |
 | People | troll head: check `zin_people_includes_trolls`; goblin and ogre heads: check `zin_people_includes_goblins` / `zin_people_includes_ogres` (no country has them until owner question 12 is answered) | D10 Kin of the Hold (one focus head each) |
 | Ideology | ruling ideology Light / Dominion / Shadow | D11 The Hold's Customs (one head each) |
 
-All 17 holds are orcs today, Wild (`zin_wild_tribes`, Tribal Chieftaincy), with no minor people (`docs/design/countries.csv`). Belonton is in the Dark Sea Accord at start. Which holds pass the Sea of Darkness and northern-shore tests is computed by the builder from the map (proposed: no hand override; Dun, the Gull Kingdom and the Lestern Isles are expected to pass the Sea of Darkness test).
+All 17 holds are orcs today, Wild (`zin_wild_tribes`, Tribal Chieftaincy), with no minor people (`docs/design/countries.csv`). Belonton is in the Hearth-Iron at start. Which holds pass the Sea of Darkness and northern-shore tests is computed by the builder from the map (proposed: no hand override; Dun, the Gull Kingdom and the Lestern Isles are expected to pass the Sea of Darkness test).
 
 ### Text
 
@@ -66,7 +66,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 | D2 | Forge-Pits and Herds | 5–7 | 1–4 | 6 | start | industry, trade |
 | D3 | No Master but Our Own | 9–11 | 1–4 | 5 | free hold | sway down, `zin_dark_gifts_returned` |
 | D4 | Under the Iron Yoke | 13–15 | 1–4 | 6 | tributary | sway, autonomy |
-| D5 | The Dark Sea Accord | 16–18 | 1–3 | 4 | Accord member | resolve, `zin_dark_oath_sworn` |
+| D5 | The Hearth-Iron | 16–18 | 1–3 | 4 | Accord member | resolve, `zin_dark_oath_sworn` |
 | D6 | The Free Moot | 20–22 | 1–3 | 4 | free hold | `zin_dark_found_free_moot`, `zin_dark_join_free_moot` |
 | D7 | Strangers from the South | 23–25 | 1–4 | 6 | start | `zin_velkhar_pact` either way |
 | D8 | The Sea of Darkness | 27–29 | 1–4 | 5 | Sea of Darkness coast | naval bases (sea mastery), trade |
@@ -143,7 +143,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 | `slip_the_yoke` | Slip the Yoke | warbands_for_cocanoor / a_chief_at_cocanoor | bear_the_yoke | 15,3 | 70 | Avail: check zin_shared_dark_lands_goldoroth_busy, or global_flag zin_velkhar_body_destroyed. call zin_shared_dark_lands_gain_autonomy; Sway −15 | 10; hist ×0; free ×2 | `chain_broken` |
 | `the_yoke_lies_lighter` | The Yoke Lies Lighter | bear_the_yoke / slip_the_yoke | – | 14,4 | 35 | stability 0.05; political_power 25 | 15 | `scroll_treaty` |
 
-### D5. The Dark Sea Accord
+### D5. The Hearth-Iron
 
 **Purpose:** a hold of the Accord beside Dondor's Brutes (Belonton at start). **Opens:** `allow_branch` and `available` on `oath_of_the_accord`: check `zin_dark_is_accord_member`. **Mechanic:** resolve; `zin_dark_oath_sworn`, which halves the AI chance of "Take the gold" (`zin_goldoroth.8`) and "Leave the Accord" (`zin_goldoroth.19`).
 

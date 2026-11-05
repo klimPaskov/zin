@@ -24,7 +24,7 @@ No new builder module. The focus compiler (`modules/focus_compiler.mjs`) reads t
 
 1. `checks/focus_checks.mjs`, `loadRegistry` and `loadArgCodes` also read every `focus_registry_<slice>.json` and `focus_arg_codes_<slice>.json` next to the base file. Slices no longer edit one shared JSON at the same time. This slice's files: `data/focus_registry_shared_a.json`, `data/focus_arg_codes_shared_a.json`.
 2. `Registry` takes `{ pending: true }` for the hand-kept lists (set by `loadRegistry`). A tree that declares a name which is only on a pending list is that module, so it is no F3 collision; a name found in a staged file still collides. Needed because other slices list `zin_shared_has_coast` and the `zin_concord_*` helpers as pending while the shared trees declare them.
-3. `checkReferences`: a tree may call the scripted effects and triggers and fire the events that any tree of the build declares (the tier B trees call the Concord, East and Cold helpers and fire module events by full id).
+3. `checkReferences`: a tree may call the scripted effects and triggers and fire the events that any tree of the build declares (the tier B trees call the Oath, East and Cold helpers and fire module events by full id).
 4. `focus_schema.mjs`: a variable in a condition may be `global.<name>` (another slice made the same change for the `RE.variable` regex; one definition remains).
 
 All 65 tests of `focus.test.mjs` pass unchanged; the new behaviour is tested in `focus_shared_a.test.mjs`.
@@ -50,11 +50,11 @@ Dependencies on mechanic slices (they must write these, with the arguments liste
 ## Choices where the specs conflict or are silent
 
 1. Spec "No raw blocks": the specs also require scripted triggers and effects (`any_owned_state`, `every_other_country`, scoped tag tests, `add_autonomy_ratio`) that the compiler vocabulary cannot express. Every `raw` sits inside a tree-declared effect or trigger; no focus, event or spirit uses one (tested). Country tags in those bodies come from the roster (tested against `countries.json`).
-2. Spirit keys that equal a focus key (F3) were renamed: Concord `fishing_fleets_spirit`, `charter_loyalists_spirit`, `the_dark_comes_spirit`.
+2. Spirit keys that equal a focus key (F3) were renamed: Oath `fishing_fleets_spirit`, `charter_loyalists_spirit`, `the_dark_comes_spirit`.
 3. Texts that the specs' own text rules forbid were reworded: Cold `a_harbour_for_strangers` is named "A Harbour for Wayfarers", `beside_the_heir` "Beside the Gathering Host" (no "stranger" or "Heir" before the journey); Islands `songs_for_strangers` is named "Songs for Visitors". Keys are unchanged.
 4. Ember Lands `zin_shared_ember_lands_gain_autonomy (value)` is three effects `_10`, `_30`, `_50` (effects take no parameters; a variable in `add_autonomy_ratio` is not guaranteed). Dark Lands `..._opinion_of_root` is inlined with the compiler's `opinion` effect inside `for_country`, wrapped in `if exists`.
 5. Autonomy tooltips use the focus name keys as `localization`; Cold `zin_shared_cold_lands_offer_coast_league` picks the partner with the most states, ties go to a random one of them (`random_other_country`), not to the first tag.
-6. Concord events 1, 3 and 6: the non-committal option is listed first (E2), so the order differs from the spec tables.
+6. Oath events 1, 3 and 6: the non-committal option is listed first (E2), so the order differs from the spec tables.
 7. Ember Lands `the_southern_storm` puts only "not subject of Velkhar" into `allow_branch`; "Velkhar exists" is in `available` (`exists` is not an allowed branch condition).
 8. D1, D10 and D11 have several roots, so a tier B tree cannot copy them whole; no spec asks for it. East E1 to E10 and Islands I1 to I9 each have one root and copy cleanly (tested with a synthetic tree). Module focuses fire events by full id for this reason.
 

@@ -59,7 +59,7 @@ export function deepScripts(D, P) {
   T.zin_deep_is_ice_walker = `# The Cold Lands realms that may send an ice-walk (6.4).\n${tagIs(walkers)}`;
   T.zin_deep_is_cold_crown = `# The crowns that may claim the hearth-stone and the Sun Crown.\n${tagIs(t.CLD, t.MLK)}`;
   T.zin_deep_is_isle_realm = `# The Tritonic chart-islanders, Margorodai's heirs.\n${tagIs(isles)}`;
-  T.zin_deep_charter_member = L('# A member of the Pupor Charter: its three isles, or a realm in Adel\'s league.', OR(tagIs(charter), `is_in_faction_with = ${t.ADE}`));
+  T.zin_deep_charter_member = L('# A member of the Sealed Chart: its three isles, or a realm in Adel\'s league.', OR(tagIs(charter), `is_in_faction_with = ${t.ADE}`));
   T.zin_deep_low_country_seeker = L('# The realms that may seek the Low Country: its keepers, the Bloody Forest and Aenor.', tagIs(t.CUR, t.HIR, t.ORH, t.BLO, t.AEN));
   T.zin_deep_has_cord = OR(flag('zin_deep_keeps_cord'), flag('zin_deep_shared_cord'));
   T.zin_deep_has_stone = OR(flag('zin_deep_keeps_stone'), flag('zin_deep_shared_stone'));

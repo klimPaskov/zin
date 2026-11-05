@@ -4,7 +4,7 @@
 
 ## Purpose
 
-This spec gives the six tier B countries of Triton's Islands their own focus trees: Adel, Pollos, Raerby, Nondondor, Halenor and the Seite Islands. The other 28 island lordships use the shared tree [../shared/shared_tritons_islands.md](../shared/shared_tritons_islands.md). Triton's Islands have no great power and no mechanics spec; the shared tree spec defines the small regional system these trees use, **the Pupor Ocean**: piracy (`zin_tritons_piracy`), chart houses and corsair havens, the Pupor Charter and the Southern Banks.
+This spec gives the six tier B countries of Triton's Islands their own focus trees: Adel, Pollos, Raerby, Nondondor, Halenor and the Seite Islands. The other 28 island lordships use the shared tree [../shared/shared_tritons_islands.md](../shared/shared_tritons_islands.md). Triton's Islands have no great power and no mechanics spec; the shared tree spec defines the small regional system these trees use, **the Pupor Ocean**: piracy (`zin_tritons_piracy`), chart houses and corsair havens, the Sealed Chart and the Southern Banks.
 
 Each tree gives its island a part in that system and in the wider story: Adel's chart hall and the charter the West asks for, Pollos's market and the Charter it founds, Raerby's brokers and arbiters, Nondondor's contested banks, Halenor's storm isles and wreck-right, and the Seite Isles' fishing moot. Each also meets the West's Crossing, Lorien's ship on its voyage north, and the great war at sea.
 
@@ -60,7 +60,7 @@ Adel is the federation of the northern isles (roster), two states of harbours an
 
 ### Role
 
-- **Historical path (proposed):** Adel answers Gunwaith's request for a charter (`zin_gunwaith.5`) by selling charts and ships to the western fleet (+5), joins the Pupor Charter when Pollos founds it, and keeps the Charter neutral in the great war.
+- **Historical path (proposed):** Adel answers Gunwaith's request for a charter (`zin_gunwaith.5`) by selling charts and ships to the western fleet (+5), joins the Sealed Chart when Pollos founds it, and keeps the Charter neutral in the great war.
 - **War of the Last Crowns:** neutral. Alternatives: sail its charts with the Crossing (play), or send pilots to the heir.
 
 ### Court and characters
@@ -79,7 +79,7 @@ Start spirit (country history): `chart_hall_pride`.
 | --- | --- | --- | --- | --- |
 | A. The Speaker's Hall | 0–2 | 0–2 | start | Court; elections |
 | B. The Chart Hall | 4–7 | 0–3 | start; exclusive at the end | Chart house; charts for the West or kept close |
-| C. The Pupor Charter | 8–11 | 0–3 | start | Envoys; the Charter; patrols |
+| C. The Sealed Chart | 8–11 | 0–3 | start | Envoys; the Charter; patrols |
 | D. Ships of the North Isles | 12–14 | 0–3 | start | Navy |
 | E. Harbour of the Isles | 15–17 | 0–2 | start | Economy |
 | F. Strangers | 18 | 0–1 | start; second focus hidden | Safe harbour; the southern ship |
@@ -102,9 +102,9 @@ Start spirit (country history): `chart_hall_pride`.
 - ★ `charts_for_the_west` **Charts for the West** (4,3) ← the_great_chart; exclusive with charts_kept_close.
 - ★ `charts_kept_close` **Charts Kept Close** (6,3) ← the_great_chart; exclusive with charts_for_the_west.
 
-**C. The Pupor Charter.**
+**C. The Sealed Chart.**
 
-- `the_pupor_charter` **The Pupor Charter** (9,0): piracy −3. AI 30.
+- `the_pupor_charter` **The Sealed Chart** (9,0): piracy −3. AI 30.
 - `envoys_to_pollos` **Envoys to Pollos** (8,1) ← the_pupor_charter: available Pollos exists; event `adel_envoys` to Pollos.
 - `envoys_to_raerby` **Envoys to Raerby** (10,1) ← the_pupor_charter: available Raerby exists; event `adel_envoys` to Raerby.
 - ★ `a_charter_of_the_isles` **A Charter of the Isles** (9,2) 70d ← envoys_to_pollos, envoys_to_raerby.
@@ -157,7 +157,7 @@ Every key is from the [icon catalog](../02_icon_catalog.md) (sprites `GFX_focus_
 | --- | --- | --- | --- |
 | `charts_for_the_west` | Charts for the West | the_great_chart | Exclusive with charts_kept_close. Available `zin_west_council`. Fleet +3; political power 50. AI 30; hist ×3 |
 | `charts_kept_close` | Charts Kept Close | the_great_chart | Exclusive. Navy experience 10; stability 0.03. AI 20; hist ×0 |
-| `a_charter_of_the_isles` | A Charter of the Isles | envoys_to_pollos, envoys_to_raerby | Available: not in a faction. `call zin_tritons_found_charter` (founds the Pupor Charter with Adel as leader, or asks to join if it exists). AI 15; hist ×0.5 (Pollos founds it on the historical path) |
+| `a_charter_of_the_isles` | A Charter of the Isles | envoys_to_pollos, envoys_to_raerby | Available: not in a faction. `call zin_tritons_found_charter` (founds the Sealed Chart with Adel as leader, or asks to join if it exists). AI 15; hist ×0.5 (Pollos founds it on the historical path) |
 
 ### Spirits
 
@@ -216,7 +216,7 @@ Pollos is the central trading league of the islands (roster): one state, one har
 
 ### Role
 
-- **Historical path (proposed):** Pollos calls the chart houses together and founds the Pupor Charter (about 4A 1751), sets the Charter's fleet and courts against the corsairs, and sells ships to the West's Ford Council.
+- **Historical path (proposed):** Pollos calls the chart houses together and founds the Sealed Chart (about 4A 1751), sets the Charter's fleet and courts against the corsairs, and sells ships to the West's Ford Council.
 - **War of the Last Crowns:** the market stays open and profits from the Crossing; Pollos sells boats for the evacuation.
 
 ### Court and characters
@@ -235,7 +235,7 @@ Start spirit (country history): `the_market_isle`.
 | --- | --- | --- | --- | --- |
 | A. The Guild-Masters | 0–2 | 0–2 | start | Court |
 | B. The Market of the Isles | 3–6 | 0–3 | start | Trade |
-| C. The Charter Houses | 7–11 | 0–4 | start | Founding the Pupor Charter; piracy |
+| C. The Charter Houses | 7–11 | 0–4 | start | Founding the Sealed Chart; piracy |
 | D. Factors on the Mainland | 12–14 | 0–2 | start | Trade with Corogon; ships for the West |
 | E. Guard of the Quays | 15–17 | 0–2 | start | Navy |
 | F. Strangers | 18 | 0–1 | start; second focus hidden | Safe harbour; the southern ship |
@@ -262,7 +262,7 @@ Start spirit (country history): `the_market_isle`.
 - `call_the_charter_houses` **Call the Charter Houses** (9,0): side chart; piracy −3. AI 40.
 - `invite_adel` **Invite Adel** (8,1) ← call_the_charter_houses: available Adel exists; event `charter_invite` to Adel.
 - `invite_raerby` **Invite Raerby** (10,1) ← call_the_charter_houses: available Raerby exists; event `charter_invite` to Raerby.
-- ★ `found_the_pupor_charter` **Found the Pupor Charter** (9,2) 70d ← invite_adel, invite_raerby.
+- ★ `found_the_pupor_charter` **Found the Sealed Chart** (9,2) 70d ← invite_adel, invite_raerby.
 - `the_charter_fleet` **The Charter Fleet** (9,3) ← found_the_pupor_charter: piracy −10; spirit `charter_fleet`. AI 30.
 - `courts_of_the_charter` **Courts of the Charter** (9,4) ← the_charter_fleet: piracy −5; stability 0.03; event `charter_court`.
 
@@ -311,7 +311,7 @@ Every key is from the [icon catalog](../02_icon_catalog.md) (sprites `GFX_focus_
 
 | Key | Name | Prerequisites | Effects summary |
 | --- | --- | --- | --- |
-| `found_the_pupor_charter` | Found the Pupor Charter | invite_adel, invite_raerby | Available: not in a faction; no global flag `zin_tritons_charter_founded`. `call zin_tritons_found_charter` (Pollos leads; every island with `zin_tritons_charter_invited` joins). AI 40; hist ×3 |
+| `found_the_pupor_charter` | Found the Sealed Chart | invite_adel, invite_raerby | Available: not in a faction; no global flag `zin_tritons_charter_founded`. `call zin_tritons_found_charter` (Pollos leads; every island with `zin_tritons_charter_invited` joins). AI 40; hist ×3 |
 
 ### Spirits
 
@@ -328,7 +328,7 @@ Every key is from the [icon catalog](../02_icon_catalog.md) (sprites `GFX_focus_
 
 | Id | Key | Title | Picture | To | Trigger | Options |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `charter_invite` | An Invitation to the Pupor Charter | `generic_sea` | Adel or Raerby | *Invite Adel*, *Invite Raerby* | **Accept** (AI 70; ×0 for a corsair haven): flag `zin_tritons_charter_invited`; if the Charter exists: `zin_tritons_join_charter`. **Decline**: nothing |
+| 1 | `charter_invite` | An Invitation to the Sealed Chart | `generic_sea` | Adel or Raerby | *Invite Adel*, *Invite Raerby* | **Accept** (AI 70; ×0 for a corsair haven): flag `zin_tritons_charter_invited`; if the Charter exists: `zin_tritons_join_charter`. **Decline**: nothing |
 | 2 | `charter_court` | The Charter Court Sits | `generic_court` | Pollos | *Courts of the Charter* | **Hang the corsairs** (AI 60): piracy −2. **Fine them**: political power 50 |
 
 Corogon's `zin_regional_corogon.4` (*The Island Routes*) also reaches Pollos.
@@ -356,7 +356,7 @@ Raerby is the eastern seafaring isle and the broker between the islands (roster)
 
 ### Role
 
-- **Historical path (proposed):** Raerby offers to judge the Southern Banks; the Seite Isles ask for its judgment and Nondondor accepts it, and the banks accord follows (about 4A 1751–1752). Raerby joins the Pupor Charter and keeps the peace of the Pupor.
+- **Historical path (proposed):** Raerby offers to judge the Southern Banks; the Seite Isles ask for its judgment and Nondondor accepts it, and the banks accord follows (about 4A 1751–1752). Raerby joins the Sealed Chart and keeps the peace of the Pupor.
 - **War of the Last Crowns:** brokers of peace; envoys to the heir when he returns.
 
 ### Court and characters
@@ -403,7 +403,7 @@ Start spirit (country history): `broker_captains`.
 - `envoys_to_the_mainland` **Envoys to the Mainland** (8,0): political power 25.
 - `the_western_courts` **The Western Courts** (7,1) ← envoys_to_the_mainland: political power 25; tooltip "Raerby's captains carry letters for every court of the western shore."
 - `a_word_for_parim` **A Word for Parim** (9,1) ← envoys_to_the_mainland: `call zin_aenor_event_for_parim {event: isles_envoy}` (the Aenor mechanic's `zin_aenor_event_for_parim` (decision F7): to the Aenor realm that holds Parim).
-- `brokers_of_charters` **Brokers of Charters** (8,2) ← the_western_courts, a_word_for_parim: spirit `brokers_of_charters_spirit`; if the Pupor Charter exists: `call zin_tritons_join_charter`.
+- `brokers_of_charters` **Brokers of Charters** (8,2) ← the_western_courts, a_word_for_parim: spirit `brokers_of_charters_spirit`; if the Sealed Chart exists: `call zin_tritons_join_charter`.
 - `the_brokers_seal` **The Brokers' Seal** (8,3) 70d ← brokers_of_charters: political power 50; stability 0.03.
 
 **D. The Raerby Fleet.**
@@ -509,7 +509,7 @@ Nondondor is the southern island kingdom with a contested naval frontier (roster
 
 ### Role
 
-- **Historical path (proposed):** Nondondor presses its claim to the banks in 4A 1749; the Seite Isles refuse; Raerby's mediation is accepted and the banks accord follows (about 4A 1751–1752). The king hangs the corsairs and joins the Pupor Charter.
+- **Historical path (proposed):** Nondondor presses its claim to the banks in 4A 1749; the Seite Isles refuse; Raerby's mediation is accepted and the banks accord follows (about 4A 1751–1752). The king hangs the corsairs and joins the Sealed Chart.
 - **War of the Last Crowns:** the banks stay quiet; the royal galleys are for hire to the Crossing only in play.
 - **Alternatives:** share the banks from the start; license corsairs (piracy up); or, late and gated, take the banks by right and by force.
 
@@ -560,7 +560,7 @@ Start spirit (country history): `the_contested_banks`.
 - ★ `corsair_letters` **Letters for the Corsairs** (7,1) ← the_corsair_coves; exclusive with hang_the_corsairs.
 - ★ `hang_the_corsairs` **Hang the Corsairs** (9,1) ← the_corsair_coves; exclusive with corsair_letters.
 - `corsair_kings` **Corsair Kings** (7,2) 70d ← corsair_letters: piracy +10; spirit `corsair_kings_spirit`.
-- `the_royal_peace_at_sea` **The King's Peace at Sea** (9,2) ← hang_the_corsairs: side chart; if the Pupor Charter exists: `call zin_tritons_join_charter`, else flag `zin_tritons_charter_invited`; political power 25.
+- `the_royal_peace_at_sea` **The King's Peace at Sea** (9,2) ← hang_the_corsairs: side chart; if the Sealed Chart exists: `call zin_tritons_join_charter`, else flag `zin_tritons_charter_invited`; political power 25.
 
 **D. The Royal Galleys.**
 
@@ -792,7 +792,7 @@ Every key is from the [icon catalog](../02_icon_catalog.md) (sprites `GFX_focus_
 
 | Id | Key | Title | Picture | To | Trigger | Options |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `protection_offer` | Halenor Offers Its Protection | `generic_sea` | a small isle | *Envoys to the Lesser Isles* | **Accept the Storm Lords' shield** (AI 20; ×2 at piracy ≥ 60; ×0 for a member of the Pupor Charter): Halenor `puppet`s the isle. **We keep our own freedom**: nothing |
+| 1 | `protection_offer` | Halenor Offers Its Protection | `generic_sea` | a small isle | *Envoys to the Lesser Isles* | **Accept the Storm Lords' shield** (AI 20; ×2 at piracy ≥ 60; ×0 for a member of the Sealed Chart): Halenor `puppet`s the isle. **We keep our own freedom**: nothing |
 
 ### Historical AI route
 
@@ -819,7 +819,7 @@ The Seite Islands are four small isles of fishing clans who meet at a moot stone
 
 ### Role
 
-- **Historical path (proposed):** the Seite Isles refuse Nondondor's claim to the banks (the quarrel), then ask Raerby to judge; the banks accord follows. They join the Pupor Charter and keep apart from the great war.
+- **Historical path (proposed):** the Seite Isles refuse Nondondor's claim to the banks (the quarrel), then ask Raerby to judge; the banks accord follows. They join the Sealed Chart and keep apart from the great war.
 - **War of the Last Crowns:** apart. Alternatives: boats for the Crossing (trade), fishers for the living.
 - **Alternatives:** defy the king and seek a stronger friend; or shelter corsairs in the free coves.
 
@@ -880,7 +880,7 @@ Start spirit (country history): `isle_moot_custom`.
 **E. Charter or Coves.**
 
 - `the_pupor_question` **The Pupor Question** (15,0): political power 25. AI 30.
-- ★ `join_the_charter` **Join the Pupor Charter** (14,1) ← the_pupor_question; exclusive with the_free_coves.
+- ★ `join_the_charter` **Join the Sealed Chart** (14,1) ← the_pupor_question; exclusive with the_free_coves.
 - ★ `the_free_coves` **The Free Coves** (16,1) ← the_pupor_question; exclusive with join_the_charter.
 - `charter_watch` **The Charter Watch** (14,2) ← join_the_charter: piracy −2; navy experience 5.
 - `cove_raiders` **Cove Raiders** (16,2) ← the_free_coves: piracy +3; political power 50.
@@ -916,7 +916,7 @@ Every key is from the [icon catalog](../02_icon_catalog.md) (sprites `GFX_focus_
 | --- | --- | --- | --- |
 | `defy_the_king` | Defy the King | boats_on_the_banks, watch_the_kings_galleys | Exclusive with seek_the_brokers. War support 0.05; if Nondondor exists: opinion modifier `zin_tritons_banks_quarrel` both ways. AI 30; hist ×1 |
 | `seek_the_brokers` | Seek the Brokers' Judgment | boats_on_the_banks, watch_the_kings_galleys | Exclusive. Available: Raerby exists; no `zin_tritons_banks_accord`. Flag `zin_tritons_mediation_accepted`; event `seite_petition` to Raerby. AI 30; hist ×3 |
-| `join_the_charter` | Join the Pupor Charter | the_pupor_question | Exclusive with the_free_coves. Side chart; piracy −3; if the Charter exists: `call zin_tritons_join_charter`, else flag `zin_tritons_charter_invited`. AI 30; hist ×3 |
+| `join_the_charter` | Join the Sealed Chart | the_pupor_question | Exclusive with the_free_coves. Side chart; piracy −3; if the Charter exists: `call zin_tritons_join_charter`, else flag `zin_tritons_charter_invited`. AI 30; hist ×3 |
 | `the_free_coves` | The Free Coves | the_pupor_question | Exclusive. Side haven; piracy +5. AI 10; hist ×0 |
 
 ### Spirits
@@ -935,7 +935,7 @@ Every key is from the [icon catalog](../02_icon_catalog.md) (sprites `GFX_focus_
 | Id | Key | Title | Picture | To | Trigger | Options |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `seite_petition` | The Seite Isles Ask Raerby to Judge the Banks | `generic_peace` | Raerby | *Seek the Brokers' Judgment* | **Judge the banks** (AI 80): Raerby `call zin_tritons_offer_banks_mediation` (asks Nondondor; the Seite side has already accepted). **Not our quarrel**: nothing |
-| 2 | `shield_request` | The Seite Isles Ask for a Shield | `generic_sea` | the strongest other Triton's navy | *Call on Friends* | **Stand behind them** (AI 40; ×2 for a member of the Pupor Charter): `give_guarantee` the Seite Islands. **Not our quarrel**: nothing |
+| 2 | `shield_request` | The Seite Isles Ask for a Shield | `generic_sea` | the strongest other Triton's navy | *Call on Friends* | **Stand behind them** (AI 40; ×2 for a member of the Sealed Chart): `give_guarantee` the Seite Islands. **Not our quarrel**: nothing |
 
 ### Tree-declared effect
 
@@ -1047,7 +1047,7 @@ Every focus names its icon in its tree's `### Icons` table; all are catalog keys
 
 1. The compiler builds the six trees with these counts: Adel 31, Pollos 31, Raerby 31, Nondondor 32, Halenor 33, Seite Islands 31. Keys and positions are unique, prerequisites sit above their focuses, exclusives are symmetric, days are multiples of 7, no tree has a `raw` block, and the HOI4 Agent Tools focus inspector and script validator pass; each tree renders cleanly.
 2. On 1 Thaw 4A 1748: no focus in these trees can create a war goal or claim; no island is a chart house or a haven; no visible focus mentions the southern ship; no text names Afrit or Einar (compiler secret scan); each island carries its start spirit.
-3. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Pollos founds the Pupor Charter by the end of 1752 with at least Adel and Raerby as members; the banks accord is set by the end of 1753; piracy is below 25 by 1755; no island declares a war; every island takes its stand-apart focus within 180 days of the war root opening.
+3. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Pollos founds the Sealed Chart by the end of 1752 with at least Adel and Raerby as members; the banks accord is set by the end of 1753; piracy is below 25 by 1755; no island declares a war; every island takes its stand-apart focus within 180 days of the war root opening.
 4. Scenario test: Nondondor presses the banks and the Seite Islands refuse: the quarrel modifier exists both ways; after both accept Raerby's mediation it is removed, `zin_regional_nondondor_the_contested_banks` is gone and the accord flag is set.
 5. Scenario test: Halenor at `zin_gathering_dark` 45 under the free rule completes *The Isles by the Sword*: it gains a war goal on one small isle and no other.
 6. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation; every icon and picture is a catalog key.

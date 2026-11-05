@@ -150,7 +150,7 @@ The new realms with mechanics of their own are proposed in the dossiers and list
 ## 7. Questions for the owner
 
 1. **The small folk's homeland.** This roster puts it in the West, in the Ronbo basin (**Dobbum**, men's Dolw-Grewn), guarded by the Ronbo Watch and the dwarves of the passes. The other dossier proposes the three Hilorn valleys inside Hirolon's ring, guarded by the giants (Tirlan, a protectorate of Hirolon). Which do you want?
-2. **The Concord's 26 charters.** May 26 charter-seats be held by 13 dominions (Selen, Konori, Hunhun, Kingson, Klungori Guard, Herez, Noleksun, Kilinti, Safeton, Freshon, Pazoma, Orohaf, Kunhrim), or must 26 separate dominions exist on the map?
+2. **The Oath's 26 charters.** May 26 charter-seats be held by 13 dominions (Selen, Konori, Hunhun, Kingson, Klungori Guard, Herez, Noleksun, Kilinti, Safeton, Freshon, Pazoma, Orohaf, Kunhrim), or must 26 separate dominions exist on the map?
 3. **The dwarf hold names.** Do you accept Kunhrim, Brundahrim, Gromkerm and Hrakbrund, built from one Dwarvish dictionary, with the men's names Chalwe-Brenn, Garth-Stenn and Karundun kept as exonyms?
 4. **Hirolon and Mirolon.** They are one letter apart and both important. Keep both, or respell one? (The roster keeps both and gives Hirolon a Giants' Speech reading.)
 5. **Burnikit.** May the Dark Lands keep a free goblin warren under its own boss beside the hobgoblin king's Burrikkrit in the Middle Lands, or should the Dark Lands goblins live only inside the orc holds?

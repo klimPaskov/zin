@@ -47,7 +47,7 @@ The Gala Elves' focus tree is [../05_focus_trees/major/gala.md](../05_focus_tree
 
 **Open, and kept open:** the relationship between the Gala elves and the Sunhot elves. The vault carries a proposal; this spec neither uses nor states it. No text calls the Sunhot elves Gala's kin, subjects or lords, or the reverse. The roster's separate countries **Gala** and **North Gala** have no stated link to the Gala Elves. Who succeeds Lorien and what Gala becomes after him is open (*The Fourth Age of Aoaz*, follow-up 6; *Fifth Age Seeds*, seed 5); play may offer choices, text never states one as history. Who the "ancient lords and spirits" are is not named.
 
-**Proposed in this spec:** Lorien's counsel, the Noon Council and the Noon League, the Mirror's clarity and visions, the warnings and their fear, the old lords as a count, the Old Powers Stand, the steward choice, every name of a decision, spirit and event, every date and every number.
+**Proposed in this spec:** Lorien's counsel, the Noon Council and the Shadowless Noon, the Mirror's clarity and visions, the warnings and their fear, the old lords as a count, the Old Powers Stand, the steward choice, every name of a decision, spirit and event, every date and every number.
 
 ## Design
 
@@ -111,7 +111,7 @@ The Sunhot realms meet as **the Noon Council** under the presidency of the Lands
 
 **The Gala Elves at the Council.** Gala attends as an honoured guest: it is not a member and does not vote. This leaves the open question of the two peoples' relationship open.
 
-**The Noon League** (proposed). When concord ≥ 60 and `zin_sun_league_needed` (a country from outside the Lands of the Sun, at war with a Sunhot realm or the Gala Elves, controls a Lands of the Sun state; or `zin_gathering_dark` ≥ 60), the president may take **Raise the Noon League** (decision; 50 political power), answer the Gala tree's *The Noon Council Arms* (`zin_gala.7`), or take the regional tree's focus *Raise the Noon League*. Each calls `zin_sun_form_noon_league`, which does nothing if `zin_sun_noon_league` is already set; otherwise it runs, in the president's scope, `create_faction_from_template = zin_faction_noon_league` (template and joining rule written by this module, see Implementation), sets `zin_sun_noon_league`, sends news `zin_sun.30`, and invites every Sunhot realm and the Gala Elves with `zin_sun.31` ("Join the League" `add_to_faction` / "Keep apart"; AI join 40 + concord ÷ 2). Joining rule `zin_faction_rule_join_sun_realms`: a Lands of the Sun country (`zin_sun_is_lands_of_the_sun_country`) whose people is `sun_elves` or `elves`. This module writes the template and the rule; the diplomacy spec lists the League among the factions formed in play and names the rule in its one joining-rule group `zin_rule_group_joining`. The League is defensive: AI members never declare war outside the Lands of the Sun except to recover their own states. The runner counts `zin_sun_league_peace_days` (+30 a month while the president is at peace, reset to 0 at war); at 730 the president runs `dismantle_faction` and `zin_sun_noon_league` is cleared, so it can be raised again.
+**The Shadowless Noon** (proposed). When concord ≥ 60 and `zin_sun_league_needed` (a country from outside the Lands of the Sun, at war with a Sunhot realm or the Gala Elves, controls a Lands of the Sun state; or `zin_gathering_dark` ≥ 60), the president may take **Raise the Shadowless Noon** (decision; 50 political power), answer the Gala tree's *The Noon Council Arms* (`zin_gala.7`), or take the regional tree's focus *Raise the Shadowless Noon*. Each calls `zin_sun_form_noon_league`, which does nothing if `zin_sun_noon_league` is already set; otherwise it runs, in the president's scope, `create_faction_from_template = zin_faction_noon_league` (template and joining rule written by this module, see Implementation), sets `zin_sun_noon_league`, sends news `zin_sun.30`, and invites every Sunhot realm and the Gala Elves with `zin_sun.31` ("Join the League" `add_to_faction` / "Keep apart"; AI join 40 + concord ÷ 2). Joining rule `zin_faction_rule_join_sun_realms`: a Lands of the Sun country (`zin_sun_is_lands_of_the_sun_country`) whose people is `sun_elves` or `elves`. This module writes the template and the rule; the diplomacy spec lists the League among the factions formed in play and names the rule in its one joining-rule group `zin_rule_group_joining`. The League is defensive: AI members never declare war outside the Lands of the Sun except to recover their own states. The runner counts `zin_sun_league_peace_days` (+30 a month while the president is at peace, reset to 0 at war); at 730 the president runs `dismantle_faction` and `zin_sun_noon_league` is cleared, so it can be raised again.
 
 The League binds only elves and Sunhot elves defending their own region, so it is not the human alliance the Refusal forbids (proposed reading of *The Elven Refusal*; the diplomacy spec's joining rules keep bound realms out of human factions).
 
@@ -241,7 +241,7 @@ The site trigger `zin_is_site_gala` (the Gala Elves' `capitalState`) is the key-
 | `common/decisions/zin_sun.txt`, `common/decisions/categories/zin_sun.txt` | Categories `zin_sun_counsel`, `zin_sun_mirror`, `zin_sun_council` and their decisions |
 | `common/ideas/zin_sun.txt` | Ideas below |
 | `common/opinion_modifiers/zin_sun.txt` | `zin_opinion_warning_dismissed` (−5, decay 0.25 a month) |
-| `common/factions/templates/zin_sun.txt` | Template `zin_faction_noon_league` ("The Noon League"; script-only: `visible = { always = no }` and `can_leader_join_other_factions = no`, as the diplomacy spec's templates, so no player picks it by hand); rules `zin_faction_rule_join_sun_realms`, `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only` |
+| `common/factions/templates/zin_sun.txt` | Template `zin_faction_noon_league` ("The Shadowless Noon"; script-only: `visible = { always = no }` and `can_leader_join_other_factions = no`, as the diplomacy spec's templates, so no player picks it by hand); rules `zin_faction_rule_join_sun_realms`, `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only` |
 | `common/factions/rules/zin_sun.txt` | Joining rule `zin_faction_rule_join_sun_realms` (`type = joining_rules`; the joiner passes `zin_sun_is_lands_of_the_sun_country` and has `zin_people_sun_elves` or `zin_people_elves`) |
 | `common/on_actions/zin_sun.txt` | `on_startup` (`zin_sun_startup`: variables, Council flag); `on_monthly` (`zin_sun_monthly` in the runner's scope: the Gala Elves, or the Council president if the Gala Elves are gone); `on_declare_war` (a war between Sunhot realms, concord −10); `on_capitulation_immediate` (Gala's exile); `on_state_control_changed` (concord rally; Mirror stilled or restored) |
 | `common/ai_strategy/zin_sun.txt` | Sunhot strategies (AI section) |
@@ -261,7 +261,7 @@ The Gala tree's files and its namespace `zin_gala` come from the focus compiler;
 | `zin_sun_league_peace_days` | global variable | 0+ / 0 | Days the League's president has been at peace |
 | `zin_sun_noon_council` | global flag | set at start | The Noon Council sits |
 | `zin_sun_council_president` | country flag | — | Presides when the Lands of Light is gone |
-| `zin_sun_noon_league` | global flag | — | The Noon League exists |
+| `zin_sun_noon_league` | global flag | — | The Shadowless Noon exists |
 | `zin_sun_concord_rallied` | global flag | — | The concord rally of a foreign war has been paid |
 | `zin_mirror_stilled` | global flag | — | The Mirror gives no visions |
 | `zin_sun_sight_<sight>` | Gala country flag, 730 days | — | Gala has seen that sight |
@@ -321,7 +321,7 @@ Pictures are idea icons in game (`GFX_idea_zin_<key>`). Every modifier key is a 
 | Look Into the Mirror | `zin_sun_mirror` | Gala Elves (flag `zin_gala_mirror_open`) | 50 | 5 |
 | Send Word of the Vision | `zin_sun_mirror` | Gala Elves | 50 (less with flags) | 5 |
 | Send Word to the Old Lords | `zin_sun_mirror` | Gala Elves | 75 | 7 |
-| Raise the Noon League | `zin_sun_council` | Council president | 50 | 4 |
+| Raise the Shadowless Noon | `zin_sun_council` | Council president | 50 | 4 |
 
 Counsel costs are a `custom_cost_trigger` on `zin_gala_counsel`, with the spend in the effect.
 
@@ -335,7 +335,7 @@ Counsel costs are a `custom_cost_trigger` on `zin_gala_counsel`, with the spend 
 | `.10` | The Water Stills | Gala Elves | vision | One option; shows the image | `mirror_courtyard` (requested) |
 | `.20` | A Warning From Gala | target | Send Word of the Vision | Old elves see ghosts in water / Heed it | `mirror_courtyard` (requested) |
 | `.21` | Fear Does the Prophecy's Work | Gala Elves | 20% of heeded warnings | One option | `gala_court` |
-| `.30` | The Noon League | Sunhot realms, Gala Elves (news) | League raised | Acknowledge | news `generic_war` |
+| `.30` | The Shadowless Noon | Sunhot realms, Gala Elves (news) | League raised | Acknowledge | news `generic_war` |
 | `.31` | A Call From the Noon Council | Sunhot realms, Gala Elves | League raised | Keep apart / Join | `generic_war` |
 | `.35` | The Mirror Is Stilled | Gala Elves, the occupier | `zin_mirror_stilled` set | One option | `generic_court` |
 | `.36` | (hidden) | Gala Elves | 30 days after Gala's site is lost with `zin_gala_courtyard_guarded` | Sets `zin_mirror_stilled` if a non-elven, non-Sunhot country still holds the site | — |
@@ -356,7 +356,7 @@ Decision AI is each decision's `ai_will_do`. Event weights follow [../03_gamepla
 - **Gala, in peace:** Lorien's Audience every 120–240 days (the Lands of Light first, then Islands of the South realms on Einar's route); Look Into the Mirror whenever clarity ≥ 50; Send Word of the Vision to the heeding realms (Selen, Mirolon, Kingson, the Magical Forest) and once to the ruling Aenor realm; never to the Worshipdom.
 - **The stranger (stage 5):** Gala's AI takes every "hist" option of the journey events and the *Stranger at Gala* branch at weights 150–200.
 - **The ride:** `zin_mistake.22` option A at 100 under `HISTORICAL`, 80 otherwise (Zol spec). Send Word to the Old Lords at once after `zin_zol_rising`.
-- **Sunhot realms:** `common/ai_strategy/zin_sun.txt` gives every Sunhot realm `befriend` (value 20) toward the Gala Elves and the Lands of Light, and `conquer` (value −100) toward every other Lands of the Sun country (tag lists from the roster). They join the Noon League when asked at the table chance, recover lost states, and never attack beyond the region.
+- **Sunhot realms:** `common/ai_strategy/zin_sun.txt` gives every Sunhot realm `befriend` (value 20) toward the Gala Elves and the Lands of Light, and `conquer` (value −100) toward every other Lands of the Sun country (tag lists from the roster). They join the Shadowless Noon when asked at the table chance, recover lost states, and never attack beyond the region.
 - **After the King:** pick by the table weights under every rule (the vault does not say who followed him).
 - **Rule settings.** `FREE` lets Gala keep a courteous distance from foreign priests and warn more often (Gala tree weights). No rule lets the Sunhot AI start a war.
 
@@ -370,7 +370,7 @@ Each check names how it is decided: **build** (`npm test` in `tools/`, `tools/co
 4. **Build.** Secret and canon scan over `zin_sun_l_english.yml`: no text reachable before `zin_einar_named` contains "Einar" or "son of Ein"; no text names Afrit; no text calls the Sunhot elves Gala's kin, subjects or lords (or the reverse), or ties the Gala Elves to the countries Gala and North Gala; no `zin_sun` event is fired by `zin_sun_lorien_falls` except `.42`, and `zin_sun.43` is not defined (O4).
 5. **Linux.** A new game (on the 1936 start until the calendar is built): counsel 50, concord 40, clarity 60, old lords 1; `zin_sun_noon_council` set; no Lands of the Sun realm at war, in a faction or holding a claim; no new error lines.
 6. **Scenario.** A vision with no true sight costs half and sets no flag; a vision with a true sight sets exactly one `zin_sun_sight_*` flag (forced variables).
-7. **Scenario.** Historical observer run 4A 1748–1760: `zin_einar_named` is set in 4A 1752 and clarity falls by 30; on `zin_zol_manifested` the Gala Elves ride (option A) and join the war against Zol; `zin_lorien_dead` is set in 4A 1757 before `zin_zol_withdrawn`; `zin_sun.42` fires once; the Noon League is never raised.
+7. **Scenario.** Historical observer run 4A 1748–1760: `zin_einar_named` is set in 4A 1752 and clarity falls by 30; on `zin_zol_manifested` the Gala Elves ride (option A) and join the war against Zol; `zin_lorien_dead` is set in 4A 1757 before `zin_zol_withdrawn`; `zin_sun.42` fires once; the Shadowless Noon is never raised.
 8. **Scenario.** Forcing Gala's capitulation before the ride makes it a government in exile with Lorien as its leader; the court survives the peace conference and still receives the journey's stage 5 events.
 9. **Scenario.** `zin_sun_lorien_falls` run twice changes nothing the second time; `zin_sun_form_noon_league` run twice creates one faction.
 10. **Scenario.** The Old Powers Stand never makes `zin_has_potent_magic` true.

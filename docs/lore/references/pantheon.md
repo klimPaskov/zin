@@ -126,8 +126,8 @@ Every field tincture is a colour and every charge a metal under the heraldry rul
 | Bonds | Aurlan (the Lamp and the Furrow, the best-loved pair of the folk faith), Vaelei (sisters of the house), Irumas (the old quarrel over who owns fire). |
 | Place in the hierarchy | One of the twelve. In the chronicle's proposed gathering of 4A 1757 the god who bears "a lamp that had never gone out" and speaks of the common people is Lumae (P). |
 | History | The hearth cult is older than any temple (P). In the Second Age, the age of raids and plagues, a lamp in the window became the sign of a house that would take in the fleeing (P). When temples closed in the Third Age the Lamp-Lighting survived as a household rite (P). In the Fourth Age the Houses of the First Light took up the lamp as their own emblem (E that believers keep a lamp for the stranger; P that it was hers first), and by 4A 1748 the confusion is general in Aenor. |
-| Strongest where, and why | Everywhere the Lamp and the Furrow is kept, most of all where winters are long: the Middle Lands, the Wall marches, the Free Crowns of the North and the Cold Lands. |
-| Favoured and shunned | Favoured by the Lake Aenorans, the March-Folk, the Wall-Folk, the Free Crowns and the Winter-Crown folk. The goblin warrens keep a lamp and no god. The grave hosts shun her. |
+| Strongest where, and why | Everywhere the Lamp and the Furrow is kept, most of all where winters are long: the Middle Lands, the Wall marches, the Pine Crowns and the Cold Lands. |
+| Favoured and shunned | Favoured by the Lake Aenorans, the March-Folk, the Wall-Folk, the Pine Crowns and the Winter-Crown folk. The goblin warrens keep a lamp and no god. The grave hosts shun her. |
 | Belief and truth | *Belief:* village tales say she walks the roads on the longest night and knocks at houses that keep no lamp lit. *Truth (gated, A3):* the Houses of the First Light, whose lamp the faithful take for hers, answer to Afrit. |
 
 ### 3.4 Maelwen, month 4
@@ -158,8 +158,8 @@ Every field tincture is a colour and every charge a metal under the heraldry rul
 | Bonds | Gaelor (the cradle and the grave; a folk tale says they were wed and parted), Lumae (sisters of the house), Kerun (the levy takes the sons she gave), Naisa (a child's lot is cast in her name). |
 | Place in the hierarchy | One of the twelve. |
 | History | The cord-mothers of the Orran tied births into their cords before her cult reached them (P, world bible). In the First Age her Cradle-Wives wrote the first birth rolls of Aen's houses (P). In the Fourth Age the confessors of the Houses of the First Light write the birth rolls (world bible faith data), and the Cradle-Wives have lost their oldest office (P): whoever holds the rolls knows every house (A3, gated). |
-| Strongest where, and why | The marches, the Free Crowns, whose crowns pass by marriage, the Red Lands, the Southern Islands and the Lake: peoples who count wealth in kin. |
-| Favoured and shunned | Favoured by the March-Folk, the Free Crowns of the North, the Red Lands Tribunes, the Southern Islanders and the Lake Aenorans. Shunned by the grave hosts and the Netherborn. |
+| Strongest where, and why | The marches, the Pine Crowns, whose crowns pass by marriage, the Red Lands, the Southern Islands and the Lake: peoples who count wealth in kin. |
+| Favoured and shunned | Favoured by the March-Folk, the Pine Crowns, the Red Lands Tribunes, the Southern Islanders and the Lake Aenorans. Shunned by the grave hosts and the Netherborn. |
 | Belief and truth | *Belief:* Cradle-Wives say she knows every child's name before it is born. *Belief:* the Veiled and the Redbark say the cords were tied before any god was named. *Open:* which is older. |
 
 ### 3.6 Rasthel, month 6
@@ -173,7 +173,7 @@ Every field tincture is a colour and every charge a metal under the heraldry rul
 | Festival | **The Stranger's Table**, 21 Rasthel, at midsummer when the roads are driest. Every household sets one place for a stranger, tolls are waived for the day in Aenor and Stabilo, and caravans are blessed. |
 | Bonds | Kerun (they share the gate: Rasthel opens it, Kerun shuts it), Ailtal (fair measure), Irumas (merchant against guild), Lumae (the guest who comes to the fire). |
 | Place in the hierarchy | One of the twelve. |
-| History | His road-shrines mark the routes of Aen's first charts (P). In the Second Age many were walled into refuges against raiders (P). In the Fourth Age the Concord's trade and the Lake Road prosper under him, and the Zilin pilgrims walk his roads to the Deliverer's hostels (P). |
+| History | His road-shrines mark the routes of Aen's first charts (P). In the Second Age many were walled into refuges against raiders (P). In the Fourth Age the Oath's trade and the Lake Road prosper under him, and the Zilin pilgrims walk his roads to the Deliverer's hostels (P). |
 | Strongest where, and why | Stabilo's caravan cities, the Lake Road, the steppe and the pilgrim roads: peoples who live by moving. |
 | Favoured and shunned | Favoured by the Caravan Princes, the Lake Road Cities, the Steppe Riders and the Zilin Pilgrim-Folk. |
 | Belief and truth | *Belief:* Guest-Masters say he walks the roads as a stranger, and whoever turns a guest away turns him away. *Open:* everything about his acts. |

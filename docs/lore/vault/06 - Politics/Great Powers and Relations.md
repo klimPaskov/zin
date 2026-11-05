@@ -10,15 +10,15 @@ updated: 2026-10-24
 
 | Power | Map-design seat | Role | Satellites / alliance | Rival |
 | --- | --- | --- | --- | --- |
-| **Aenor (Middle Kingdom)** | Parim, Middle Lands | Central mainland power, surrounding regions as satellites, Cursed Lands and Bloody Forest resisting. | 26 satellites including Selen, Kilinti, Kingson, Konori, Hunhun, Asgard, Herez; **Middle Kingdom Concord**. | Lerendor, Zol |
+| **Aenor (Middle Kingdom)** | Parim, Middle Lands | Central mainland power, surrounding regions as satellites, Cursed Lands and Bloody Forest resisting. | 26 satellites including Selen, Kilinti, Kingson, Konori, Hunhun, Asgard, Herez; **Oath of Parim**. | Lerendor, Zol |
 | **Zol** | Furviatlon, Zol's Mistake | Black northern wastes, Šodolôrō, Kusmeel islands. **No active physical form** (newer lore). | None listed in older table, but newly established to have **Great Spirit, Lesser Spirit and New God servants** whose identities and political status remain unspecified. | Aenor |
 | **Velkhar** | Nafeher, Ember Lands | Ancient Great Spirit, principal dark lord. | Demon, Dolon, Nezer; **Southern Dominion**. | Mirolon |
-| **Lerendor** | Sonargur, North Lands | United crown of Lerendor and Lerendor's North, northern counterweight to Aenor. | Eekedor, Andos Enda; **Leren Compact**. | Aenor |
-| **Coldor** | Fandanar, Cold Lands | Northern great power of the frozen interior and western ports. | Horidor; **Northern Accord**. | Isengard |
-| **Noris** | Furvior, East Lands | Eastern great power, includes Noris desert. | Gondolin; **Noris Treaty**. | Stabilo |
-| **Stabilo** | Postondoroth, East Lands | Competitor in southern trade routes. | Drak; **Stabilo Pact**. | Noris |
+| **Lerendor** | Sonargur, North Lands | United crown of Lerendor and Lerendor's North, northern counterweight to Aenor. | Eekedor, Andos Enda; **Sounding Whale**. | Aenor |
+| **Coldor** | Fandanar, Cold Lands | Northern great power of the frozen interior and western ports. | Horidor; **Kept Fire**. | Isengard |
+| **Noris** | Furvior, East Lands | Eastern great power, includes Noris desert. | Gondolin; **Eighth Well**. | Stabilo |
+| **Stabilo** | Postondoroth, East Lands | Competitor in southern trade routes. | Drak; **Bronze Ox**. | Noris |
 | **Goldoroth** | Cocanoor, Dark Lands | Expansionist Dark Lands power. | None listed. | Dondor |
-| **Dondor** | Notbuton, Dark Lands | Northern Dark Lands kingdom. | Belonton; **Dark Sea Accord**. | Goldoroth |
+| **Dondor** | Notbuton, Dark Lands | Northern Dark Lands kingdom. | Belonton; **Hearth-Iron**. | Goldoroth |
 
 **Political note:** Zol's newly established bodyless nature and servant network qualify the older `Satellites: None yet` notation. That older entry means no *named political satellites* in the working country table, **not** that Zol lacks supernatural servants. The most loyal of them is the Great Spirit [[Kusven]].
 

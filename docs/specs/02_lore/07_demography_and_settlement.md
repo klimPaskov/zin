@@ -24,7 +24,7 @@ All numbers are **proposed (P)** design targets. They count the living. The dead
 
 | Region | Living people | Share | States | People per state | Urban share | Largest city | Character |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Middle Lands | 24.50 M | 28.3% | 96 | 255 k | 24% | 380 k | The most fertile and populous land by density; Aenor and the Concord dominions; many cities around the lake. |
+| Middle Lands | 24.50 M | 28.3% | 96 | 255 k | 24% | 380 k | The most fertile and populous land by density; Aenor and the Oath dominions; many cities around the lake. |
 | East Lands | 21.50 M | 24.8% | 337 | 64 k | 20% | 240 k | The richest and most divided land: river kingdoms, caravan cities, desert tribes. |
 | Cold Lands | 10.50 M | 12.1% | 285 | 37 k | 8% | 85 k | Sparse but hardy; clans, herds, western ports; the far north holds the silent castle. |
 | West Lands | 8.20 M | 9.5% | 86 | 95 k | 17% | 70 k | Clan hills, river towns, guild ports. |
@@ -133,7 +133,7 @@ Only cities and above are named in this spec (the 100 settlements of section 8).
 
 | City | Country | People | Why it is big |
 | --- | --- | ---: | --- |
-| Parim | Aenor | 380 k | Crown city; seat of the Golden King, the Concord Council and the University |
+| Parim | Aenor | 380 k | Crown city; seat of the Golden King, the Oath Moot and the University |
 | Postondoroth | Stabilo | 240 k | Seat of the caravan princes; the Hall of Scales |
 | Furvior | Noris | 210 k | Seat of the camel kings; city of the Seven Wells |
 | Porrenva | Alerhia | 160 k | Stair-city of the river kings |
@@ -184,8 +184,8 @@ Only cities and above are named in this spec (the 100 settlements of section 8).
 
 - **People:** 6.80 M (7.8% of the world) in 28 countries and 60 states; 113 thousand per state. Urban share 16%; largest city 120 thousand.
 - **Density:** Coastal belts and fjord valleys: 15 to 30 per square kilometre.
-- **Dominant cultures:** Free Crowns of the North 62%, Leren of the Strait 38%.
-- **Minorities and mixed lands:** The strait coast is Leren; the inland crowns are Free Crowns; Blackton on the Dark Lands coast is mixed Dondor and Leren; Leren sailors settle R'en.
+- **Dominant cultures:** Pine Crowns 62%, Leren of the Strait 38%.
+- **Minorities and mixed lands:** The strait coast is Leren; the inland crowns are Pine Crowns; Blackton on the Dark Lands coast is mixed Dondor and Leren; Leren sailors settle R'en.
 
 ### Lands of the Sun
 
@@ -272,7 +272,7 @@ Category follows the settlement and the people (keys and slots are the engine's;
 | Great power of men (Lerendor, Coldor, Noris, Stabilo, Gunwaith) | 1.2 to 3.5 million | 10 to 16 | 6 to 8 | 2 to 6 | 8 to 12 |
 | Orc and dark great powers (Goldoroth, Velkhar) | 0.5 to 0.9 million living | 5 to 6 | 7 to 14 | 0 to 1 | Goldoroth 8 to 10, Velkhar 16 |
 | Regional power (tier B) | 0.2 to 1.5 million | 2 to 8 | 1 to 4 | 0 to 3 | 2 to 6 |
-| Concord dominion | 0.1 to 0.6 million | 1 to 5 | 0 to 2 | 0 to 2 | 1 to 3 |
+| Oath dominion | 0.1 to 0.6 million | 1 to 5 | 0 to 2 | 0 to 2 | 1 to 3 |
 | Minor realm (tier C) | 0.01 to 0.2 million | 0 to 2 | 0 to 1 | 0 to 1 | 1 to 3 |
 
 A country's strength follows its land, its rivers and its trade. The class table gives the usual outcome of the formulas. It is never a target to be forced.
@@ -312,7 +312,7 @@ Region development (share of building slots filled): Middle Lands 0.60, East Lan
 | Safeton | Middle Lands | Lake Aenorans | 2 | 0.76 M | 0.18 M |
 | Isengard | Cold Lands | Isengard Warlords | 12 | 0.74 M | 0.06 M |
 | Windwaith | Cold Lands | Windwaith Seafarers | 12 | 0.74 M | 0.06 M |
-| Tolvael | North Lands | Free Crowns of the North | 7 | 0.72 M | 0.12 M |
+| Tolvael | North Lands | Pine Crowns | 7 | 0.72 M | 0.12 M |
 | Tieri | Middle Lands | Lake Aenorans | 2 | 0.71 M | 0.17 M |
 | Mondon | Middle Lands | Lake Aenorans | 2 | 0.71 M | 0.17 M |
 
@@ -321,7 +321,7 @@ Region development (share of building slots filled): Middle Lands 0.60, East Lan
 ### Cultural minorities and mixed lands
 
 - **Middle Lands.** Aenor holds many dominions of its own culture; the Selen, Kilinti and Hiloron border has men, ents and giants living side by side; the south marches mix march-folk with refugees from the Ember Lands coast; the Veiled and Redbark are enclaves inside Aenor's roads.
-- **North Lands.** The strait coast is Leren; the inland crowns are Free Crowns; Blackton on the Dark Lands coast is mixed Dondor and Leren; Leren sailors settle R'en.
+- **North Lands.** The strait coast is Leren; the inland crowns are Pine Crowns; Blackton on the Dark Lands coast is mixed Dondor and Leren; Leren sailors settle R'en.
 - **West Lands.** Gunwaith clans and Girdon wardens mix along the Grey Ford; guild towns have Aenoran merchants; Buldor companies recruit from every clan.
 - **Cold Lands.** Ice clans mix with yeti and giants at the high valleys; Windwaith and the western ports have Gunwaithic traders.
 - **Dark Lands.** Goblins live in orc holds, trolls in the Troll Forest; Dondor and Blackton hold human towns beside orc hills; Belonton and the sea orcs share islands with Leren fishers.
@@ -344,7 +344,7 @@ The Second Age scattered the Aenorans into Selen, the steppe and Asgard; the Thi
 
 | Ruler | State of | Resistance | Why |
 | --- | --- | --- | --- |
-| Aenor | A Concord dominion of men | low | Chartered; keeps its own lord |
+| Aenor | An Oath dominion of men | low | Chartered; keeps its own lord |
 | Aenor | The West Lands | strong | Old settler wars; tariffs |
 | Aenor | The Cursed Lands, the Bloody Forest | total | Old defeat; they refuse every charter |
 | Aenor | A Magical Lands elven realm | strong | The Elven Refusal; elves will not be ruled by men |
@@ -377,7 +377,7 @@ Placement uses countries, capital states and named features of the geography mod
 
 | # | Settlement | Country | People | Culture | Role | People (thousand) | Placement rule |
 | ---: | --- | --- | --- | --- | --- | ---: | --- |
-| 1 | Parim | Aenor | Men | Lake Aenorans | Crown city; seat of the Golden King, the Concord Council and the University | 380 | In Aenor's capital state, on the Great Lake's north shore at the mouth of the largest river that enters it; palace on the headland, Golden Court north of the bridges. |
+| 1 | Parim | Aenor | Men | Lake Aenorans | Crown city; seat of the Golden King, the Oath Moot and the University | 380 | In Aenor's capital state, on the Great Lake's north shore at the mouth of the largest river that enters it; palace on the headland, Golden Court north of the bridges. |
 | 2 | Dolepar | Aenor | Men | Lake Aenorans | Great Lake port and shipyard | 62 | On the Great Lake's south shore at the best deep-water bay, in an Aenor state with a naval base. |
 | 3 | Silesire | Aenor | Men | Lake Aenorans | River-mouth grain port | 55 | On the Great Lake's east shore where the largest eastern river enters it. |
 | 4 | Kerepael | Aenor | Men | Lake Aenorans | Fortress town on the road to the Wall | 34 | In the Aenor state nearest Kingson, where the main east road leaves the plain for the foothills. |
@@ -401,9 +401,9 @@ Placement uses countries, capital states and named features of the geography mod
 | 22 | Sonargur | Lerendor | Men | Leren of the Strait | Seat of the united Leren crown; the Singing Quay | 120 | In Lerendor's capital state, on the strait shore at the best natural harbour; naval base level 3 or more. |
 | 23 | Perhy | Eekedor | Men | Leren of the Strait | Arbitration town of the North | 14 | In Eekedor's capital state, on the inlet that is its harbour. |
 | 24 | Farnardur | R'en | Men | Leren of the Strait | Gateway of the strait | 18 | In R'en's capital state, at the narrowest point of the strait. |
-| 25 | Altovian | Molot | Men | Free Crowns of the North | Marcher fortress | 12 | In Molot's capital state, behind the marsh line. |
-| 26 | Agtosai | Tolvael | Men | Free Crowns of the North | Seat of the largest free crown | 16 | In Tolvael's capital state, in the long vale. |
-| 27 | Gilvian | Mina | Men | Free Crowns of the North | Mining crown's town | 9 | In Mina's capital state, below the ore hills. |
+| 25 | Altovian | Molot | Men | Pine Crowns | Marcher fortress | 12 | In Molot's capital state, behind the marsh line. |
+| 26 | Agtosai | Tolvael | Men | Pine Crowns | Seat of the largest free crown | 16 | In Tolvael's capital state, in the long vale. |
+| 27 | Gilvian | Mina | Men | Pine Crowns | Mining crown's town | 9 | In Mina's capital state, below the ore hills. |
 | 28 | Fandanar | Coldor | Men | Winter-Crown Folk | Seat of the Winter Crown; the Frost-Hall | 85 | In Coldor's capital state, in the interior valley between the Frozen Mountains and the Cold Mountains. |
 | 29 | Minnolomak | Isengard | Men | Isengard Warlords | Warlord's fort-city | 30 | In Isengard's capital state, at the mouth of the main pass of the Ormolak Mountains. |
 | 30 | Ollondo | Horidor | Men | Ice Clans | Clan-realm seat allied to Coldor | 14 | In Horidor's capital state, on the valley road to Fandanar. |

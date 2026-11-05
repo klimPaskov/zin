@@ -422,7 +422,7 @@ test('Raids and clashes: no raid declares war; tension, Gathering Dark cap, the 
   assert.deepEqual(missing(raid, RAID_NEEDS), []);
   const mut = await buildWith(d => { d.numbers.cb_dark = 30; d.numbers.raid_dark_cap = 4; });
   assert.deepEqual(missing(bodyOf(text('common/scripted_effects/zin_dark.txt', mut.s), 'zin_dark_resolve_raid'), RAID_NEEDS), ['global.zin_dark_raid_dark_added < 2.99', 'global.zin_gathering_dark > 24.99'], 'negative');
-  assert(raid.indexOf('zin_dark_is_accord_member = yes') < raid.indexOf('zin_world_add_gathering_dark'), 'only a raid on an Accord member stirs the Dark');
+  assert(raid.indexOf('zin_dark_is_accord_member = yes') < raid.indexOf('zin_world_add_gathering_dark'), 'only a raid on an Hearth-Iron member stirs the Dark');
   const cb = bodyOf(EF, 'zin_dark_grant_raid_cb');
   assert.equal((cb.match(/modifier = zin_cb_orc_raids/g) ?? []).length, 2); assert(cb.includes('days = 365'));
   const clash = bodyOf(EF, 'zin_dark_start_border_clash');
@@ -434,7 +434,7 @@ test('Raids and clashes: no raid declares war; tension, Gathering Dark cap, the 
   assert(bodyOf(dec, 'zin_dark_clash_on_the_march').includes('add_command_power = -10') && bodyOf(dec, 'zin_dark_clash_on_the_march').includes('global.zin_dark_border_tension > 59.99'));
 });
 
-test('The Accord: resolve sources, the shield, the fray, the invitation and the guarantors', async () => {
+test('The Hearth-Iron: resolve sources, the shield, the fray, the invitation and the guarantors', async () => {
   const ans = bodyOf(EF, 'zin_dark_answer_raid'), paid = bodyOf(EF, 'zin_dark_blood_price_paid');
   const ANSWER = ['zin_arg_value = 3', 'modifier = zin_dark_beacons_lit', 'add_political_power = -40', 'add_war_support = 0.03', 'zin_arg_value = 5'];
   assert.deepEqual(missing(ans, ANSWER), []);
@@ -568,7 +568,7 @@ test('On actions: the pulse runs on Goldoroth\'s or Dondor\'s month, never on an
   assert(pulse.lastIndexOf('mark_focus_tree_layout_dirty = yes') > pulse.indexOf('zin_dark_refresh_panel_rows = yes'), 'the layouts are refreshed last (E4)');
 });
 
-test('Windows: the Horde and Accord panels under the interface spec\'s names; every element, list and sprite resolves', () => {
+test('Windows: the Horde and Hearth-Iron panels under the interface spec\'s names; every element, list and sprite resolves', () => {
   const gui = text('interface/zin_dark_panels.gui'), sg = text('common/scripted_guis/zin_dark_panels.txt');
   assert.deepEqual(windowProblems(gui, sg), []);
   for (const [w, g, flag, vis] of [['zin_horde_window', 'zin_horde', 'zin_ui_horde_open', `original_tag = ${GOL}`], ['zin_accord_window', 'zin_accord', 'zin_ui_accord_open', 'is_faction_leader = yes']]) {
@@ -579,7 +579,7 @@ test('Windows: the Horde and Accord panels under the interface spec\'s names; ev
   assert(onGrid(gui), 'every position and size on the 4 px grid');
   for (const b of BLOCS) assert(gui.includes(`zin_horde_bloc_${b.key}_mark`) && sg.includes(`has_country_flag = zin_goldoroth_heir_${b.key}`), `the heir's mark on ${b.key}`);
   assert.equal((sg.match(/ai_enabled = \{\s*always = no/g) ?? []).length, 2, 'the AI never opens a panel');
-  assert(!gui.includes('zin_accord_button_window') && !sg.includes('zin_accord_launcher = {'), 'the Aoaz bar opens the Accord panel: no launcher of its own');
+  assert(!gui.includes('zin_accord_button_window') && !sg.includes('zin_accord_launcher = {'), 'the Aoaz bar opens the Hearth-Iron panel: no launcher of its own');
   assert(!gui.includes('zin_horde_button_window') && !sg.includes('zin_horde_launcher = {'), 'the Aoaz bar opens the Horde panel: no launcher of its own');
   assert(!/(zin_velkhar_pact|Nafeher)/.test(gui + Object.entries(loc).filter(([k]) => /^zin_(horde|accord)_/.test(k)).map(([, v]) => v).join(' ')), 'neither panel shows Velkhar\'s pacts');
   const sway = text('common/scripted_localisation/zin_dark.txt');

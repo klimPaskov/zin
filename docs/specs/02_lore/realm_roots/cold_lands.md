@@ -111,7 +111,7 @@ No charge class appears more than twice (beasts twice, the ram and the reindeer)
 1. **The Spear-Binding** (after "The Hall of Many Lords"): the moot as a mechanic; each steading lord's consent counted, and a focus can be blocked by a lord's withheld spear (a small event chain).
 2. **No Steading Hungry** (extends "Stores Against the Winter"): steading stores pooled; Fearno can feed its own and its neighbours in a bitter winter without Coldor (counter to Coldor's lean).
 3. **Refuse the Sun Crown** (new, available when Coldor or Melkgard begins the Sunfields loop's last step): claims against the free steadings are answered by a war-support and defence spirit and a call to every free realm.
-4. **The Bound North** (new terminal after "Call the Free Steadings"): the free clans' league (formable below).
+4. **The Bound North** (new terminal after "Call the Bound Spears"): the free clans' league (formable below).
 5. **The Raiders' Banners** (extends "Wardens of Fearno"): the banners of 4A 1112 as a war trophy; a winter-warfare doctrine bonus against Melkgard.
 
 **Formable: The Bound North.** *Entitlement:* the refusal on the river was the act of free clans together, not of one steading, and the bundle has room for more spears. *Who:* Fearno. *Requirements:* the focus; at least three of Omar, Xison, Kvittumm, Austklev or Pertolor lay a spear in the bundle (decision "Lay a Spear in the Bundle", their consent event); neither the Sun Crown nor the Kindled North formed; at peace with both crowns. *What changes:* cosmetic name "The Bound North"; a defensive league (faction) whose members keep their own governments, a first lord chosen among all members every seven years by an election event, and a rule that the league breaks if any member accepts a crown.

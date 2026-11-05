@@ -211,7 +211,7 @@ The warning focus never says what the warning is; per decision D3, any text that
 | `letters_of_the_relief` | Letters of the Relief | `scroll_sealed` | — | — | 20,6 | 35 | available: global_flag zin_west_route_relief; political_power 25 | 100 |
 | `answer_the_lost_cause` | Answer the Lost Cause | `banner_league` | letters_of_the_relief | — | 19,7 | 35 | LC +2; regard +5 | 50 |
 | `sail_as_friends` | Sail as Friends | `ship_voyage` | letters_of_the_relief | — | 21,7 | 35 | available: global_flag zin_war_of_last_crowns; fleet +2; army_experience 5 | 50 |
-| `shields_beside_the_concord` | Shields Beside the Concord | `sword_shield` | answer_the_lost_cause or sail_as_friends | — | 20,8 | 35 | add_spirit shields_beside_the_concord_spirit | 50 |
+| `shields_beside_the_concord` | Shields Beside the Oath | `sword_shield` | answer_the_lost_cause or sail_as_friends | — | 20,8 | 35 | add_spirit shields_beside_the_concord_spirit | 50 |
 
 ### O. Under a Greater Banner (subjects)
 
@@ -275,7 +275,7 @@ Keys compile to `zin_shared_west_lands_<key>`. Icons are idea crops of the named
 | `neither_bank_spirit` | Neither Bank | `river_ford` | `drift_defence_factor` 0.10 | *Neither Bank* |
 | `fishing_villages_spirit` | [ROOT.GetAdjective] Fishing Villages | `fishing_boats` | `consumer_goods_factor` −0.02 | *Fishing Villages* |
 | `ashore` | Ashore Beyond the Sea | `sword_shield` | `army_org_factor` 0.05, `supply_consumption_factor` −0.05 | *Ashore Beyond the Sea*, 180 days |
-| `shields_beside_the_concord_spirit` | Shields Beside the Concord | `sword_shield` | `army_defence_factor` 0.05, `army_morale_factor` 0.05 | *Shields Beside the Concord* |
+| `shields_beside_the_concord_spirit` | Shields Beside the Oath | `sword_shield` | `army_defence_factor` 0.05, `army_morale_factor` 0.05 | *Shields Beside the Oath* |
 | `freedom_charter` | The Charter of Freedom | `charter_old` | `stability_factor` 0.03, `political_power_gain` 0.05 | *The Charter of Freedom* |
 | `council_charters_spirit` | Council Charters | `charter_free` | `political_power_gain` 0.05, `trade_opinion_factor` 0.10 | *Council Charters* |
 

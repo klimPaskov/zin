@@ -269,9 +269,9 @@ const D_CHARTERS = [['golden', 'Golden Charter'], ['shield', 'Shield Charter'], 
 function courtPanel(D) {
   const R = D?.rates ?? {};
   const p = new Panel({ prefix: 'zin_court', gui: 'zin_court', window: 'zin_court_window', flag: 'zin_ui_court_open', bar: 'court',title: 'The Golden Court', titleKey: 'ZIN_COURT_TITLE', accent: 'GFX_zin_accent_court', header: 'GFX_zin_header_court',
-    launcher: 'Golden Court', launcherKey: 'ZIN_COURT_BUTTON', launcherTip: 'Open the account of the court, the Concord and the succession.',
+    launcher: 'Golden Court', launcherKey: 'ZIN_COURT_BUTTON', launcherTip: 'Open the account of the court, the Oath and the succession.',
     visible: 'zin_aenor_is_realm = yes', launcherVisible: 'zin_aenor_is_realm = yes', refresh: 'zin_aenor_ui_refresh',
-    tabs: [{ key: 'ZIN_COURT_TAB1', label: 'The Court', tip: 'The court, the temples and the Lost Cause.' }, { key: 'ZIN_COURT_TAB2', label: 'The Concord', tip: 'The dominions of the Concord, their charters and their loyalty.' },
+    tabs: [{ key: 'ZIN_COURT_TAB1', label: 'The Court', tip: 'The court, the temples and the Lost Cause.' }, { key: 'ZIN_COURT_TAB2', label: 'The Oath', tip: 'The dominions of the Oath, their charters and their loyalty.' },
       { key: 'ZIN_COURT_TAB3', label: 'The Empty Throne', visible: 'has_global_flag = zin_golden_king_dead', tip: 'The camps that contend for the seals.' }, { key: 'ZIN_COURT_TAB4', label: 'The Crown', visible: 'has_global_flag = zin_einar_returned', tip: 'What the crowning of a chosen king still waits for.' }] });
   // 1: the court
   p.primary('corr', 1, 'ZIN_COURT_T1_CORR', 'The Golden Court: §Y[?ROOT.zin_court_corruption|0]§! of 100. [ROOT.zin_court_corr_word]',
@@ -282,10 +282,10 @@ function courtPanel(D) {
   p.space(1, 8);
   p.text('health', 1, 'ZIN_COURT_T1_HEALTH', 'The King\'s health: §Y[ROOT.zin_court_health_word]§!', { when: 'has_country_flag = zin_aenor_royal_physicians\nzin_aenor_king_alive = yes', tip: 'The royal physicians report on the Golden King.', gap: LAYOUT.gap });
   p.text('note', 1, 'ZIN_COURT_T1_NOTE', 'Offices, titles and charters are bought in the palace district of Parim. The temples help, and the court takes what it can. The kingdom runs on the habits of seventeen centuries.', { font: 'small', lines: 3 });
-  // 2: the Concord
-  p.primary('avg', 2, 'ZIN_COURT_T2_AVG', 'The Concord: §Y[?ROOT.zin_aenor_concord_avg|0]§! mean loyalty',
+  // 2: the Oath
+  p.primary('avg', 2, 'ZIN_COURT_T2_AVG', 'The Oath: §Y[?ROOT.zin_aenor_concord_avg|0]§! mean loyalty',
     'Dominions by loyalty: steadfast §Y[?ROOT.zin_ui_n_steadfast|0]§!, loyal §Y[?ROOT.zin_ui_n_loyal|0]§!, restless §Y[?ROOT.zin_ui_n_restless|0]§!, defiant §Y[?ROOT.zin_ui_n_defiant|0]§!.');
-  p.rows('dominions', 2, { key: 'ZIN_COURT_ROW', tip: 'A dominion of the Concord: its charter and its loyalty to the crown.', cols: [
+  p.rows('dominions', 2, { key: 'ZIN_COURT_ROW', tip: 'A dominion of the Oath: its charter and its loyalty to the crown.', cols: [
     { head: 'Dominion', w: 248, text: n => `§Y[ROOT.zin_ui_row_${n}.GetNameDef]§!` },
     { head: 'Charter', w: 148, text: n => `[ROOT.zin_ui_row_${n}.zin_court_charter_word]` },
     { head: 'Loyalty', w: 156, text: n => `[ROOT.zin_ui_row_${n}.zin_court_loyalty_word]` }] });
@@ -309,9 +309,9 @@ function courtLoc(loc) {
     definedText('zin_court_corr_word', [['zin_aenor_court_gilded = yes', 'ZIN_COURT_CORR_GILDED', 'Gilded Rot'], ['zin_aenor_court_honest = yes', 'ZIN_COURT_CORR_HONEST', 'An honest court'], [null, 'ZIN_COURT_CORR_MID', 'The ordinary rot']], loc),
     // One line, two wordings: the temples' favour until the hand behind them is known (never two texts in one place).
     definedText('zin_court_temple_line', [['zin_aenor_hand_known = yes', 'ZIN_COURT_T1_HAND', 'The Hidden Hand: §Y[?ROOT.zin_council_influence|0]§! of 100. The offices held by one will behind the temples.'], [null, 'ZIN_COURT_T1_TEMPLE_FAVOUR', 'Temple Favour: §Y[?ROOT.zin_council_influence|0]§! of 100. How many offices are held by friends of the temples.']], loc),
-    definedText('zin_court_cause_path', [['has_global_flag = zin_lost_cause_with_einar', 'ZIN_COURT_PATH_EINAR', 'It follows the stranger.'], ['has_global_flag = zin_lost_cause_shield', 'ZIN_COURT_PATH_SHIELD', 'It is the shield of the Concord.'], [null, 'ZIN_COURT_PATH_ORNAMENT', 'It is the King\'s ornament.']], loc),
+    definedText('zin_court_cause_path', [['has_global_flag = zin_lost_cause_with_einar', 'ZIN_COURT_PATH_EINAR', 'It follows the stranger.'], ['has_global_flag = zin_lost_cause_shield', 'ZIN_COURT_PATH_SHIELD', 'It is the shield of the Oath.'], [null, 'ZIN_COURT_PATH_ORNAMENT', 'It is the King\'s ornament.']], loc),
     definedText('zin_court_health_word', [['check_variable = { zin_aenor_king_health = 2 }', 'ZIN_COURT_HEALTH_2', 'failing'], ['check_variable = { zin_aenor_king_health = 1 }', 'ZIN_COURT_HEALTH_1', 'tired'], [null, 'ZIN_COURT_HEALTH_0', 'sound']], loc),
-    definedText('zin_court_ruling_word', [['zin_aenor_ruled_by_court = yes', 'ZIN_COURT_RULE_1', 'the Regency of the Golden Court'], ['zin_aenor_ruled_by_faithful = yes', 'ZIN_COURT_RULE_2', 'the temples and the throne they chose'], ['zin_aenor_ruled_by_dominions = yes', 'ZIN_COURT_RULE_3', 'the Speaker of the Concord'], ['zin_aenor_ruled_by_host = yes', 'ZIN_COURT_RULE_4', 'the king the host hailed'], ['zin_aenor_ruled_by_captains = yes', 'ZIN_COURT_RULE_5', 'the Captains\' Regency'], [null, 'ZIN_COURT_RULE_0', 'the Golden King']], loc),
+    definedText('zin_court_ruling_word', [['zin_aenor_ruled_by_court = yes', 'ZIN_COURT_RULE_1', 'the Regency of the Golden Court'], ['zin_aenor_ruled_by_faithful = yes', 'ZIN_COURT_RULE_2', 'the temples and the throne they chose'], ['zin_aenor_ruled_by_dominions = yes', 'ZIN_COURT_RULE_3', 'the Speaker of the Oath'], ['zin_aenor_ruled_by_host = yes', 'ZIN_COURT_RULE_4', 'the king the host hailed'], ['zin_aenor_ruled_by_captains = yes', 'ZIN_COURT_RULE_5', 'the Captains\' Regency'], [null, 'ZIN_COURT_RULE_0', 'the Golden King']], loc),
     definedText('zin_court_faithful_name', [['has_global_flag = zin_afrit_revealed', 'ZIN_COURT_FAITHFUL_REVEALED_hub', 'Afrit\'s Supporters'], [null, 'ZIN_COURT_FAITHFUL', 'The Deliverer\'s Faithful']], loc),
     definedText('zin_court_host_name', [['has_global_flag = zin_einar_named', 'ZIN_COURT_HOST_NAMED', 'Einar\'s Host'], [null, 'ZIN_COURT_HOST', 'The Stranger\'s Host']], loc),
     definedText('zin_court_charter_word', D_CHARTERS.map(([k, n], i) => [i < D_CHARTERS.length - 1 ? `has_idea = zin_concord_charter_${k}` : null, `ZIN_COURT_CHARTER_${k.toUpperCase()}`, n]), loc),

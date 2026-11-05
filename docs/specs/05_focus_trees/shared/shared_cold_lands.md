@@ -37,7 +37,7 @@ The tree implements the clan side of [the Cold Lands mechanic](../../04_mechanic
 | R. The Steading Hall | 0–2 | 0–3 | every country | Court |
 | E. Furs and Iron | 3–5 | 0–4 | every country | Economy; winter stores |
 | W. The Clan Host | 6–8 | 0–3 | people `men` (`zin_people_is_common_folk`) | Army |
-| L. Between the Two Halls | 9–15 | 0–4 | `zin_cold_is_clan_realm` (every country with a lean, Holdon included) | Lean; the Accord, the Iron Hall or the Free Steadings |
+| L. Between the Two Halls | 9–15 | 0–4 | `zin_cold_is_clan_realm` (every country with a lean, Holdon included) | Lean; the Accord, the Iron Hall or the Bound Spears |
 | H. The Houses of the First Light | 16 | 0 | every country | Afrit's footholds (public face) |
 | C. The Cold Coast | 17–20 | 0–4 | owns a coastal state | Navy, trade, ships for the West, the black water |
 | O. Under a Greater Crown | 21–23 | 0–3 | `is_subject` | Life as a subject |
@@ -125,7 +125,7 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 
 ### L. Between the Two Halls (clan realms)
 
-**Purpose:** each realm with a lean chooses between the Winter Crown of Fandanar, the Iron Hall of Isengard and its own snow. The choice moves `zin_cold_lean` and opens the matching approach: a seat in the Northern Accord, Isengard's shield, or Fearno's Free Steadings. **Mutual exclusions:** *Friends of Fandanar* / *Guests of the Iron Hall* / *Our Own Snow*.
+**Purpose:** each realm with a lean chooses between the Winter Crown of Fandanar, the Iron Hall of Isengard and its own snow. The choice moves `zin_cold_lean` and opens the matching approach: a seat in the Kept Fire, Isengard's shield, or Fearno's Bound Spears. **Mutual exclusions:** *Friends of Fandanar* / *Guests of the Iron Hall* / *Our Own Snow*.
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
@@ -139,7 +139,7 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 | `the_iron_halls_shield` | The Iron Hall's Shield | `crown_iron` | envoys_to_the_iron_hall | — | 12,3 | 35 | available: lean ≤ −50; exists Isengard; event_for Isengard shield_request (`zin_shared_cold_lands.3`) | 20 |
 | `markets_for_all_comers` | Markets for All Comers | `market_stalls` | our_own_snow | — | 14,2 | 35 | political_power 50; add_spirit open_markets | 15 |
 | `the_steading_endures` | The Steading Endures | `charter_free` | markets_for_all_comers | — | 14,3 | 35 | stability 0.05; call zin_shared_cold_lands_lean_toward_zero (`value` 10) | 15 |
-| `answer_the_free_steadings` | Answer the Free Steadings | `handshake_oath` | the_steading_endures | — | 14,4 | 35 | available: check zin_shared_cold_lands_free_steadings_exist; unaligned; event_for Fearno steadings_join_request (`zin_shared_cold_lands.4`) | 20 |
+| `answer_the_free_steadings` | Answer the Bound Spears | `handshake_oath` | the_steading_endures | — | 14,4 | 35 | available: check zin_shared_cold_lands_free_steadings_exist; unaligned; event_for Fearno steadings_join_request (`zin_shared_cold_lands.4`) | 20 |
 
 On the historical path the AI picks by lean (the factors above): most clan realms start at lean 5 and take *Our Own Snow* or *Friends of Fandanar*; realms bordering Isengard (lean −20) take *Guests of the Iron Hall*; Holdon (lean 10) usually takes *Our Own Snow*. The joining focuses need leans that the historical path rarely reaches, so the factions stay small, as the mechanic intends.
 
@@ -313,7 +313,7 @@ Every event is effect-triggered (no `trigger` or `mean_time_to_happen`). Picture
 | 1 | `clan_moot` | The Clan Moot of [ROOT.GetName] | ROOT | `generic_court` | *The Clan Moot Sits* | The chiefs gather at the steading hall; the old and the young want different things. | **The elders' way** (AI 60): stability 0.03. **The young chiefs' way** (AI 40): army_experience 5; war_support 0.02 |
 | 2 | `accord_request` | A Steading Asks for a Place in the Accord | Coldor | `generic_court` | *A Place in the Accord* | Envoys of [FROM.GetName] ask for a seat at Fandanar's table. | **Welcome them** (AI 70; ×0 if check zin_shared_cold_lands_at_war_with_from): call zin_shared_cold_lands_welcome_to_accord. **Not yet** (AI 30): lean −10 FROM |
 | 3 | `shield_request` | A Steading Seeks the Iron Hall's Shield | Isengard | `generic_court` | *The Iron Hall's Shield* | [FROM.GetName] asks the Iron Hall to stand behind it. | **Stand behind them** (AI 70): call zin_shared_cold_lands_shield_steading. **Not our quarrel** (AI 30): lean +5 FROM |
-| 4 | `steadings_join_request` | A Steading Asks to Join the Free Steadings | Fearno | `generic_wilds` | *Answer the Free Steadings* | [FROM.GetName] wants neither crown and asks to join the Free Steadings. | **Welcome them** (AI 80): invite FROM. **Not now** (AI 20): nothing |
+| 4 | `steadings_join_request` | A Steading Asks to Join the Bound Spears | Fearno | `generic_wilds` | *Answer the Bound Spears* | [FROM.GetName] wants neither crown and asks to join the Bound Spears. | **Welcome them** (AI 80): invite FROM. **Not now** (AI 20): nothing |
 | 5 | `coast_league_offer` | A League of Free Towns | the partner (see effects) | `generic_peace` | *A League of Free Towns* | The council of [FROM.GetName] offers a league of free towns: no war between us, open markets. | **Sign the league** (AI 60): call zin_shared_cold_lands_sign_town_league. **Decline** (AI 40): nothing |
 
 Requested picture (art phase; the events use the existing key until it is generated): `cold_steading_moot` (ungated; a clan moot in a timber hall in the snow) for events 1 to 4.
@@ -385,7 +385,7 @@ Requested picture (art phase; the events use the existing key until it is genera
 | [Western Crossing](../../04_mechanics/western_crossing.md) | effect `zin_west_add_fleet`; flags `zin_west_council`, `zin_western_crossing` |
 | [Einar's journey](../../04_mechanics/einar_journey.md) | effects `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_aid_host`, `zin_einar_join_coalition`; trigger `zin_einar_friend`; flags `zin_einar_awake`, `zin_einar_war_king`, `zin_einar_named`, `zin_einar_returned` |
 | [Afrit](../../04_mechanics/afrit_hidden_council.md) | effect `zin_afrit_add_footholds`; flags `zin_afrit_houses_purged`, `zin_afrit_suspicious`, `zin_afrit_revealed` |
-| [Diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) | effect `zin_lost_cause_add_strength`; the Northern Accord faction and its joining rule |
+| [Diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) | effect `zin_lost_cause_add_strength`; the Kept Fire faction and its joining rule |
 | [Peoples](../../00_foundation/03_peoples.md) | triggers `zin_people_is_common_folk`, `zin_people_includes_yeti`, `zin_people_includes_giants` |
 | [Economy](../../03_gameplay/02_economy.md) | region flag `zin_region_cold_lands` |
 | Contract | `zin_gathering_dark`, `zin_horos_dead`, `zin_zol_rising`, `zin_war_of_last_crowns` |
@@ -419,7 +419,7 @@ None new. The tree reads `zin_cold_historical` (which reads `zin_rule_cold_iseng
 3. On 1 Thaw 4A 1748: no focus can create a war goal or join a war; *The Man from the Ice* and *Songs of the King Without a House* are hidden; no text names Afrit or mentions a sleeper in the ice (compiler check 6, plus a localisation scan for "stranger", "sleeper" and "man" with "ice" outside the two hidden focuses).
 4. Holdon sees branches L and T; a non-coastal clan realm does not see branch C; only owners of far north-west states see branch F; no country sees branch K.
 5. Historical observer run (Linux; one in-game year from 1 Thaw 1748 at the end of phase 6, then the full historical run): by 1752 at least 15 of the 23 have taken their lean choice, matching the sign of their lean; none declares a war before `zin_war_of_last_crowns`; every surviving realm takes *Keep to the Snows* within 180 days of *Word from the South* opening.
-6. Scenario: a clan realm at lean 55, not in a faction, completes *A Place in the Accord*; Coldor's AI accepts; the realm joins the Northern Accord with `zin_cold_accord_kin` both ways; Coldor's reach rises on its next monthly update.
+6. Scenario: a clan realm at lean 55, not in a faction, completes *A Place in the Accord*; Coldor's AI accepts; the realm joins the Kept Fire with `zin_cold_accord_kin` both ways; Coldor's reach rises on its next monthly update.
 7. Scenario: a subject completes *A Voice at Court*; its autonomy score rises by 10.
 8. Scenario: set `zin_einar_awake` by console effect; within one day the far-edge country sees *The Man from the Ice* (layout refreshed).
 

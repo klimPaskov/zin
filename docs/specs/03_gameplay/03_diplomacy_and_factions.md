@@ -8,22 +8,22 @@ Aoaz opens in a long peace. Diplomacy must keep that peace believable at the sta
 
 **This spec owns:** faction templates, rules, goals and manifests; the ZIN autonomy states; the Elven Refusal; the Wall Accord; casus belli and the peace-breaker rule; the Lost Cause's cross-faction musters; and the stage-2 replacements of the vanilla diplomatic and intelligence folders ([06_vanilla_removal_and_zero_errors.md](../00_foundation/06_vanilla_removal_and_zero_errors.md) §3.2, §3.3; table under Implementation).
 
-**Others own:** the treaty's standing, tolls, calls and withdrawal ([Lerendor](../04_mechanics/lerendor_narrow_strait.md)); the Lost Cause's strength, paths and Concord charters ([Aenor](../04_mechanics/aenor_court_and_succession.md)); the Southern Dominion's oaths ([Velkhar](../04_mechanics/velkhar_southern_dominion.md)); Afrit's eastern dominion ([Afrit](../04_mechanics/afrit_hidden_council.md), [eastern kings](../04_mechanics/eastern_kings.md)); start opinions and truces ([02_lore/01_start_situation.md](../02_lore/01_start_situation.md)); ideology tension values and game rules ([00_foundation](../00_foundation/)); `common/bop` (the mechanic specs).
+**Others own:** the treaty's standing, tolls, calls and withdrawal ([Lerendor](../04_mechanics/lerendor_narrow_strait.md)); the Lost Cause's strength, paths and Oath charters ([Aenor](../04_mechanics/aenor_court_and_succession.md)); the Southern Dominion's oaths ([Velkhar](../04_mechanics/velkhar_southern_dominion.md)); Afrit's eastern dominion ([Afrit](../04_mechanics/afrit_hidden_council.md), [eastern kings](../04_mechanics/eastern_kings.md)); start opinions and truces ([02_lore/01_start_situation.md](../02_lore/01_start_situation.md)); ideology tension values and game rules ([00_foundation](../00_foundation/)); `common/bop` (the mechanic specs).
 
 ## Lore basis
 
 **Established:**
 
-- About 280 regional polities. Leading powers and their working blocs: Aenor with the **Middle Kingdom Concord** (26 satellites), Lerendor with the **Leren Compact**, Coldor with the **Northern Accord**, Noris with the **Noris Treaty**, Stabilo with the **Stabilo Pact**, Dondor with the **Dark Sea Accord**, Velkhar with the **Southern Dominion** (Demon, Dolon, Nezer). Goldoroth has no bloc; Zol has no named political satellites (*Great Powers and Relations*). The blocs are "working map arrangements"; their constitutions and origins are not detailed (*Kingdoms Factions and Conflicts*).
+- About 280 regional polities. Leading powers and their working blocs: Aenor with the **Oath of Parim** (26 satellites), Lerendor with the **Sounding Whale**, Coldor with the **Kept Fire**, Noris with the **Eighth Well**, Stabilo with the **Bronze Ox**, Dondor with the **Hearth-Iron**, Velkhar with the **Southern Dominion** (Demon, Dolon, Nezer). Goldoroth has no bloc; Zol has no named political satellites (*Great Powers and Relations*). The blocs are "working map arrangements"; their constitutions and origins are not detailed (*Kingdoms Factions and Conflicts*).
 - Cursed Lands and Bloody Forest resist Aenor (*Middle Lands and Aenor*).
 - The Golden King founds the **Lost Cause** against powers such as Velkhar and Afrit, partly for prestige; its real strength is mixed; fragments may support Einar (*The Lost Cause*).
 - In the War of the Last Crowns the North Lands **withdraw from the old alliance**; the West crosses the sea; an eastern coalition threatens the Magical Lands; Velkhar retakes Mirolon (*War of the Last Crowns*).
 - **The Elven Refusal:** after Edran's failed Ember Lands campaign the elven kingdoms sent no armies to help men against Elzon. It must not be rewritten as a new alliance in the final invasion. Elves defend their own lands; individuals may help (*The Elven Refusal*). Lorien and the Gala elves fight Zol at the end because an Old God's victory threatens all the living (*The Fourth Age of Aoaz*, XIII).
 - The Great Wall of Aenor separates the Middle Lands from the Magical Lands (owner, 17 October).
 
-**Proposed in the vault** (*Fourth Age Chronology*, *The Campaign of 4A 1748*): the Charters of Parim (4A 3); the First Concord Council (4A 212: a common army in war, free roads in peace); the name Treaty of the Narrow Strait (4A 512); the **Wall Accord** (4A 96); the Truce of the Grey Ford (4A 1745).
+**Proposed in the vault** (*Fourth Age Chronology*, *The Campaign of 4A 1748*): the Charters of Parim (4A 3); the First Oath Moot (4A 212: a common army in war, free roads in peace); the name Treaty of the Narrow Strait (4A 512); the **Wall Accord** (4A 96); the Truce of the Grey Ford (4A 1745).
 
-**Decisions:** S1 and O5 (eastern courts that kneel become subjects with `zin_autonomy_eastern_client`, not faction members; no faction is made for them), S3 (the Lost Cause is an institution), S5 (Andos Enda is not in the Leren Compact at the start), O8 (Mirolon is not a Lost Cause member at the start), E3 (factions are made with `create_faction_from_template`), D6 (Dominion and Shadow `generate_wargoal_tension = 0.25`), N6 (`zin_opinion_old_estrangement`) ([INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md)).
+**Decisions:** S1 and O5 (eastern courts that kneel become subjects with `zin_autonomy_eastern_client`, not faction members; no faction is made for them), S3 (the Lost Cause is an institution), S5 (Andos Enda is not in the Sounding Whale at the start), O8 (Mirolon is not a Lost Cause member at the start), E3 (factions are made with `create_faction_from_template`), D6 (Dominion and Shadow `generate_wargoal_tension = 0.25`), N6 (`zin_opinion_old_estrangement`) ([INTEGRATION_DECISIONS.md](../INTEGRATION_DECISIONS.md)).
 
 **Proposed in this spec:** faction constitutions, templates, rules, goals and manifests; autonomy states; the Refusal's game rules; the Wall Accord's mechanics; casus belli; intrigue operations and occupation laws; all numbers.
 
@@ -41,12 +41,12 @@ Created in history by the politics step with ZIN faction templates (replacing `f
 
 | Faction | Leader | Members at start | Purpose (proposed) | Template |
 | --- | --- | --- | --- | --- |
-| **Middle Kingdom Concord** | Aenor | The 26 chartered dominions | A common army in war, free roads in peace | `zin_faction_concord` |
-| **Leren Compact** | Lerendor | Eekedor (not Andos Enda, S5) | The North's fleets and its command of the strait | `zin_faction_leren_compact` |
-| **Northern Accord** | Coldor | Horidor | One crown over the frozen interior; a check on Isengard | `zin_faction_northern_accord` |
-| **Noris Treaty** | Noris | Gondolin | The northern caravan roads and the desert | `zin_faction_noris_treaty` |
-| **Stabilo Pact** | Stabilo | Drak | The southern caravan roads | `zin_faction_stabilo_pact` |
-| **Dark Sea Accord** | Dondor | Belonton | Defence against Goldoroth around the Sea of Darkness | `zin_faction_dark_sea_accord` |
+| **Oath of Parim** | Aenor | The 26 chartered dominions | A common army in war, free roads in peace | `zin_faction_concord` |
+| **Sounding Whale** | Lerendor | Eekedor (not Andos Enda, S5) | The North's fleets and its command of the strait | `zin_faction_leren_compact` |
+| **Kept Fire** | Coldor | Horidor | One crown over the frozen interior; a check on Isengard | `zin_faction_northern_accord` |
+| **Eighth Well** | Noris | Gondolin | The northern caravan roads and the desert | `zin_faction_noris_treaty` |
+| **Bronze Ox** | Stabilo | Drak | The southern caravan roads | `zin_faction_stabilo_pact` |
+| **Hearth-Iron** | Dondor | Belonton | Defence against Goldoroth around the Sea of Darkness | `zin_faction_dark_sea_accord` |
 | **Southern Dominion** | Velkhar | Demon, Dolon, Nezer (sworn realms) | Velkhar's dominion of the Ember Lands | `zin_faction_southern_dominion` |
 
 **Factions formed in play.** Ten more templates exist for factions that scripts found during play (all proposed; every one is made with `create_faction_from_template`, decision E3, and is script-only like the start templates):
@@ -54,15 +54,15 @@ Created in history by the politics step with ZIN faction templates (replacing `f
 | Faction | Template | Founded by | Joining rule | Other rules | Template and rule written by |
 | --- | --- | --- | --- | --- | --- |
 | **The Western Crossing** | `zin_faction_western_crossing` | The [Western Crossing](../04_mechanics/western_crossing.md) mechanic when the West's coalition sails | `zin_faction_rule_join_crossing` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_conquest_focus`; manifest `zin_faction_manifest_cross_the_sea` | this module |
-| **The Free Crowns** | `zin_faction_free_crowns` | The First of the Free Crowns ([eastern kings](../04_mechanics/eastern_kings.md)) | `zin_faction_rule_join_east_lands` (this spec) | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_liberation_focus`; no manifest | the eastern kings module (`common/factions/templates/zin_east.txt`) |
+| **The Upturned Diadem** | `zin_faction_free_crowns` | The First of the Upturned Diadem ([eastern kings](../04_mechanics/eastern_kings.md)) | `zin_faction_rule_join_east_lands` (this spec) | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_liberation_focus`; no manifest | the eastern kings module (`common/factions/templates/zin_east.txt`) |
 | **The Kindred of the Woods** | `zin_faction_kindred` | `zin_elves_raise_kindred` ([elves](../04_mechanics/elves_wall_and_dragons.md)) | `zin_faction_rule_join_elven_kin` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`; manifest `zin_faction_manifest_kindred` | the elves module (`zin_elves.txt`, `zin_elves_rules.txt`, `zin_elves_manifest.txt`) |
-| **The Noon League** | `zin_faction_noon_league` | `zin_sun_form_noon_league` ([Lands of the Sun](../04_mechanics/lands_of_the_sun.md)) | `zin_faction_rule_join_sun_realms` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only` | the Lands of the Sun module (`common/factions/templates/zin_sun.txt`, `rules/zin_sun.txt`) |
-| **The Pupor Charter** | `zin_faction_pupor_charter` | `zin_tritons_found_charter` ([shared Triton's Islands tree](../05_focus_trees/shared/shared_tritons_islands.md)) | `zin_faction_rule_join_pupor_charter` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never` (the leader never changes), `faction_peace_rule_no_puppeting`; no manifest; the Charter never declares wars | this module |
-| **The Free Crowns of the North** | `zin_faction_free_north` | Tolvael's focus *The Free Crowns of the North* ([regional North Lands tree](../05_focus_trees/regional/north_lands.md)) | `zin_faction_rule_join_free_north` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_no_puppeting`; no manifest | this module |
-| **The Warden League** | `zin_faction_warden_league` | Mirolon's focus *The Warden League* ([Mirolon tree](../05_focus_trees/major/mirolon.md)) | `zin_faction_rule_join_warden_league` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`; no manifest | this module |
-| **The Free Steadings** | `zin_faction_free_steadings` | Fearno's focus *Call the Free Steadings* ([regional Cold Lands tree](../05_focus_trees/regional/cold_lands.md)) | `zin_faction_rule_join_free_steadings` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_no_puppeting`; no manifest | this module |
+| **The Shadowless Noon** | `zin_faction_noon_league` | `zin_sun_form_noon_league` ([Lands of the Sun](../04_mechanics/lands_of_the_sun.md)) | `zin_faction_rule_join_sun_realms` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only` | the Lands of the Sun module (`common/factions/templates/zin_sun.txt`, `rules/zin_sun.txt`) |
+| **The Sealed Chart** | `zin_faction_pupor_charter` | `zin_tritons_found_charter` ([shared Triton's Islands tree](../05_focus_trees/shared/shared_tritons_islands.md)) | `zin_faction_rule_join_pupor_charter` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never` (the leader never changes), `faction_peace_rule_no_puppeting`; no manifest; the Charter never declares wars | this module |
+| **The Pine Crowns** | `zin_faction_free_north` | Tolvael's focus *The Pine Crowns* ([regional North Lands tree](../05_focus_trees/regional/north_lands.md)) | `zin_faction_rule_join_free_north` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_no_puppeting`; no manifest | this module |
+| **The Heron Watch** | `zin_faction_warden_league` | Mirolon's focus *The Heron Watch* ([Mirolon tree](../05_focus_trees/major/mirolon.md)) | `zin_faction_rule_join_warden_league` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`; no manifest | this module |
+| **The Bound Spears** | `zin_faction_free_steadings` | Fearno's focus *Call the Bound Spears* ([regional Cold Lands tree](../05_focus_trees/regional/cold_lands.md)) | `zin_faction_rule_join_free_steadings` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_no_puppeting`; no manifest | this module |
 | **The Free Dominions** | `zin_faction_free_dominions` | The largest seceding dominion when the Dominions camp wins Aenor's succession ([Aenor](../04_mechanics/aenor_court_and_succession.md)); the Middle Lands trees' *The League of Free Dominions* if no country leads them | `zin_faction_rule_join_free_dominions` | `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`; no manifest | this module |
-| **The Lost Cause** | `zin_faction_lost_cause` | The Host of Einar when it leads no faction after *Give the Lost Cause to the Heir* ([journey](../04_mechanics/einar_journey.md)). On the Shield path the succession renames the Concord "The Lost Cause" instead (`set_faction_name`, Aenor spec; S3), and no template is used | `zin_faction_rule_join_lost_cause` | `war_declaration_rule_faction_leader_only`, `change_leader_rule_never`; no manifest | this module |
+| **The Lost Cause** | `zin_faction_lost_cause` | The Host of Einar when it leads no faction after *Give the Lost Cause to the Heir* ([journey](../04_mechanics/einar_journey.md)). On the Shield path the succession renames the Oath "The Lost Cause" instead (`set_faction_name`, Aenor spec; S3), and no template is used | `zin_faction_rule_join_lost_cause` | `war_declaration_rule_faction_leader_only`, `change_leader_rule_never`; no manifest | this module |
 
 The names `zin_faction_<key>` and `zin_faction_rule_join_<key>` follow this spec's pattern; where another module writes a template or rule (the "written by" column), that spec defines it and this spec only lists it, so every joining rule sits in one rule group (below).
 
@@ -72,12 +72,12 @@ Rules per faction (ids beginning `zin_faction_rule_` are new; the rest are the e
 
 | Faction | Joining | War declaration | Call to war | Leader change | Peace |
 | --- | --- | --- | --- | --- | --- |
-| Concord | `zin_faction_rule_join_concord`, `zin_faction_rule_join_no_refusal`, `zin_faction_rule_join_not_shadow` | `war_declaration_rule_faction_leader_only` | `call_to_war_rule_faction_leader_only` | `change_leader_rule_never` | `faction_peace_rule_puppeting_focus` |
-| Leren Compact | `zin_faction_rule_join_leren`, `zin_faction_rule_join_no_refusal` | `war_declaration_rule_any_country` | `call_to_war_rule_faction_leader_only` | `change_leader_rule_never` | `faction_peace_rule_no_puppeting` |
-| Northern Accord | `zin_faction_rule_join_cold_lands`, `zin_faction_rule_join_no_refusal` | `war_declaration_rule_any_country` | `call_to_war_rule_major_only` | `change_leader_rule_manpower` | `faction_peace_rule_conquest_focus` |
-| Noris Treaty | `zin_faction_rule_join_east_lands`, `zin_faction_rule_join_no_refusal` | `war_declaration_rule_any_country` | `call_to_war_rule_major_only` | `change_leader_rule_industry` | `faction_peace_rule_conquest_focus` |
-| Stabilo Pact | `zin_faction_rule_join_east_lands`, `zin_faction_rule_join_no_refusal` | `war_declaration_rule_any_country` | `call_to_war_rule_major_only` | `change_leader_rule_industry` | `faction_peace_rule_conquest_focus` |
-| Dark Sea Accord | `zin_faction_rule_join_dark_lands`, `zin_faction_rule_join_no_refusal`, `zin_faction_rule_join_not_shadow` | `war_declaration_rule_any_country` | `call_to_war_rule_major_only` | `change_leader_rule_manpower` | `faction_peace_rule_liberation_focus` |
+| Oath | `zin_faction_rule_join_concord`, `zin_faction_rule_join_no_refusal`, `zin_faction_rule_join_not_shadow` | `war_declaration_rule_faction_leader_only` | `call_to_war_rule_faction_leader_only` | `change_leader_rule_never` | `faction_peace_rule_puppeting_focus` |
+| Sounding Whale | `zin_faction_rule_join_leren`, `zin_faction_rule_join_no_refusal` | `war_declaration_rule_any_country` | `call_to_war_rule_faction_leader_only` | `change_leader_rule_never` | `faction_peace_rule_no_puppeting` |
+| Kept Fire | `zin_faction_rule_join_cold_lands`, `zin_faction_rule_join_no_refusal` | `war_declaration_rule_any_country` | `call_to_war_rule_major_only` | `change_leader_rule_manpower` | `faction_peace_rule_conquest_focus` |
+| Eighth Well | `zin_faction_rule_join_east_lands`, `zin_faction_rule_join_no_refusal` | `war_declaration_rule_any_country` | `call_to_war_rule_major_only` | `change_leader_rule_industry` | `faction_peace_rule_conquest_focus` |
+| Bronze Ox | `zin_faction_rule_join_east_lands`, `zin_faction_rule_join_no_refusal` | `war_declaration_rule_any_country` | `call_to_war_rule_major_only` | `change_leader_rule_industry` | `faction_peace_rule_conquest_focus` |
+| Hearth-Iron | `zin_faction_rule_join_dark_lands`, `zin_faction_rule_join_no_refusal`, `zin_faction_rule_join_not_shadow` | `war_declaration_rule_any_country` | `call_to_war_rule_major_only` | `change_leader_rule_manpower` | `faction_peace_rule_liberation_focus` |
 | Southern Dominion | `zin_faction_rule_join_sworn` | `war_declaration_rule_faction_leader_only` | `call_to_war_rule_faction_leader_only` | `change_leader_rule_never` | `faction_peace_rule_conquest_focus` |
 
 New joining rules (`type = joining_rules`; scope = joining country, FROM = leader). Region tests use the generated state triggers `zin_is_region_<key>` on the joiner's capital, as the warfare and Lerendor specs do.
@@ -98,7 +98,7 @@ New joining rules (`type = joining_rules`; scope = joining country, FROM = leade
 | `zin_faction_rule_join_free_dominions` | `has_country_flag = zin_aenor_free_dominion` (Aenor spec) |
 | `zin_faction_rule_join_lost_cause` | `zin_einar_regard` ≥ 25, or `has_country_flag = zin_west_stranded`, or `has_country_flag = zin_east_companies_with_einar` (journey spec's invitations) |
 
-The ZIN rules file also defines the engine rule keys the vanilla templates and rule groups name: the war declaration, call to war, leader change, peace, dismissal, goal-setting, government-in-exile and manpower contribution rules listed in the installed `common/factions/rules` files, each with ZIN text and its trigger written for ZIN (no vanilla tag or DLC country condition). Rule groups (`common/factions/rules/groups`) are the engine's groups with ZIN names, plus **one** group, `zin_rule_group_joining`, that lists every ZIN joining rule, whoever writes it: `zin_faction_rule_join_concord`, `_leren`, `_cold_lands`, `_east_lands`, `_dark_lands`, `_no_refusal`, `_not_shadow`, `_sworn`, `_crossing`, `_pupor_charter`, `_free_north`, `_warden_league`, `_free_steadings`, `_free_dominions`, `_lost_cause` (this module), `zin_faction_rule_join_elven_kin` (elves module) and `zin_faction_rule_join_sun_realms` (Lands of the Sun module). The Free Crowns use `zin_faction_rule_join_east_lands`. A rule listed in the group must be defined by the build (check C3); a ZIN joining rule missing from the group fails the builder test.
+The ZIN rules file also defines the engine rule keys the vanilla templates and rule groups name: the war declaration, call to war, leader change, peace, dismissal, goal-setting, government-in-exile and manpower contribution rules listed in the installed `common/factions/rules` files, each with ZIN text and its trigger written for ZIN (no vanilla tag or DLC country condition). Rule groups (`common/factions/rules/groups`) are the engine's groups with ZIN names, plus **one** group, `zin_rule_group_joining`, that lists every ZIN joining rule, whoever writes it: `zin_faction_rule_join_concord`, `_leren`, `_cold_lands`, `_east_lands`, `_dark_lands`, `_no_refusal`, `_not_shadow`, `_sworn`, `_crossing`, `_pupor_charter`, `_free_north`, `_warden_league`, `_free_steadings`, `_free_dominions`, `_lost_cause` (this module), `zin_faction_rule_join_elven_kin` (elves module) and `zin_faction_rule_join_sun_realms` (Lands of the Sun module). The Upturned Diadem use `zin_faction_rule_join_east_lands`. A rule listed in the group must be defined by the build (check C3); a ZIN joining rule missing from the group fails the builder test.
 
 **Goals.** Each faction has two ZIN goals (`common/factions/goals/zin_faction_goals.txt`) instead of the vanilla ones:
 
@@ -106,19 +106,19 @@ The ZIN rules file also defines the engine rule keys the vanilla templates and r
 | --- | --- | --- |
 | `zin_faction_goal_grow_the_league` | short | The faction has two more members than at its founding |
 | `zin_faction_goal_hold_the_line` | medium | No member has lost a core state for 365 days while the faction is at war |
-| `zin_faction_goal_against_the_dark` | long (Concord, Leren Compact, Northern Accord, Dark Sea Accord) | The faction is at war with a dark power and controls all its members' cores |
+| `zin_faction_goal_against_the_dark` | long (Oath, Sounding Whale, Kept Fire, Hearth-Iron) | The faction is at war with a dark power and controls all its members' cores |
 | `zin_faction_goal_dominion_of_the_south` | long (Southern Dominion) | Velkhar controls Mirolon's capital |
 
 **Manifests** (proposed). They need the faction DLC; without it the factions still work, and no ZIN logic reads manifest progress.
 
 | Faction | Manifest | Progress | Fulfilled bonus |
 | --- | --- | --- | --- |
-| Concord | `zin_faction_manifest_common_defence` | Members with `zin_concord_loyalty` ≥ 50 ÷ members (global variables `zin_diplo_concord_loyal`, `zin_diplo_concord_members`, set monthly) | `production_factory_max_efficiency_factor = 0.05` |
-| Leren Compact | `zin_faction_manifest_lords_of_the_strait` | North Lands states controlled ÷ all North Lands states | `naval_damage_factor = 0.05` |
-| Northern Accord | `zin_faction_manifest_frozen_crown` | Cold Lands states controlled ÷ all | `winter_attrition_factor = -0.10` |
-| Noris Treaty | `zin_faction_manifest_northern_roads` | East Lands states controlled ÷ all | `trade_opinion_factor = 0.10` |
-| Stabilo Pact | `zin_faction_manifest_southern_roads` | as above | `trade_opinion_factor = 0.10` |
-| Dark Sea Accord | `zin_faction_manifest_hold_the_dark_sea` | Dark Lands states not controlled by Goldoroth ÷ all | `army_defence_factor = 0.05` |
+| Oath | `zin_faction_manifest_common_defence` | Members with `zin_concord_loyalty` ≥ 50 ÷ members (global variables `zin_diplo_concord_loyal`, `zin_diplo_concord_members`, set monthly) | `production_factory_max_efficiency_factor = 0.05` |
+| Sounding Whale | `zin_faction_manifest_lords_of_the_strait` | North Lands states controlled ÷ all North Lands states | `naval_damage_factor = 0.05` |
+| Kept Fire | `zin_faction_manifest_frozen_crown` | Cold Lands states controlled ÷ all | `winter_attrition_factor = -0.10` |
+| Eighth Well | `zin_faction_manifest_northern_roads` | East Lands states controlled ÷ all | `trade_opinion_factor = 0.10` |
+| Bronze Ox | `zin_faction_manifest_southern_roads` | as above | `trade_opinion_factor = 0.10` |
+| Hearth-Iron | `zin_faction_manifest_hold_the_dark_sea` | Dark Lands states not controlled by Goldoroth ÷ all | `army_defence_factor = 0.05` |
 | Southern Dominion | `zin_faction_manifest_dominion_of_the_south` | Ember Lands states controlled ÷ all | `army_attack_factor = 0.05` |
 | Western Crossing | `zin_faction_manifest_cross_the_sea` | Middle Lands coastal states controlled ÷ Middle Lands coastal states | `naval_invasion_prep_speed = 0.10` |
 
@@ -139,7 +139,7 @@ The treaty is not a faction or an engine guarantee. The Lerendor spec owns it: `
 
 ### The Lost Cause as a league
 
-The Aenor spec owns the league (an institution, not a faction, S3): its strength `zin_aenor_lost_cause` (Aenor, 0–100, start 20), its three paths (ornament; Shield of the Concord, `zin_lost_cause_shield`; Einar's army, `zin_lost_cause_with_einar`), its honorary crowns (country flag `zin_lost_cause_member`; none at the start: Parim laughed at Mirolon's envoy, decision O8) and the division of the league when Einar comes (`zin_aenor.160`). Honorary membership carries no faction or war obligation. This spec adds only what crosses faction lines:
+The Aenor spec owns the league (an institution, not a faction, S3): its strength `zin_aenor_lost_cause` (Aenor, 0–100, start 20), its three paths (ornament; Shield of the Oath, `zin_lost_cause_shield`; Einar's army, `zin_lost_cause_with_einar`), its honorary crowns (country flag `zin_lost_cause_member`; none at the start: Parim laughed at Mirolon's envoy, decision O8) and the division of the league when Einar comes (`zin_aenor.160`). Honorary membership carries no faction or war obligation. This spec adds only what crosses faction lines:
 
 **The league's lord** is the Aenor realm, until `zin_lost_cause_with_einar` is set; then it is Einar's host (`global.zin_einar_host`, Einar's journey spec).
 
@@ -147,7 +147,7 @@ The Aenor spec owns the league (an institution, not a faction, S3): its strength
 
 **Name an Honorary Crown** (decision of the lord, targeted, 50 political power, 180-day cooldown per target). Target: any country that is not Shadow, not bound by the Elven Refusal, not a dark power. The target gets `zin_diplo.23`: accept (country flag `zin_lost_cause_member`, +15 opinion of the lord) or decline. AI acceptance: base −20; +20 if `zin_gathering_dark` ≥ 25; +30 if it borders a dark power; + the target's opinion of the lord ÷ 4.
 
-**The muster.** When a dark power (`zin_diplo_is_dark_power`) declares war on Aenor, a Concord dominion or an honorary crown, and `zin_aenor_lost_cause` ≥ 30, every other honorary crown and every Concord dominion not already in the war gets `zin_diplo.20` "The Lost Cause Musters": join the defender (`add_to_war`, `zin_aenor_add_lost_cause` +2) or stand aside (`zin_aenor_add_lost_cause` −1). An honorary crown that stands aside twice loses `zin_lost_cause_member`. Dominions are already bound by their charters; for them the event only offers the league's thanks or reproach.
+**The muster.** When a dark power (`zin_diplo_is_dark_power`) declares war on Aenor, an Oath dominion or an honorary crown, and `zin_aenor_lost_cause` ≥ 30, every other honorary crown and every Oath dominion not already in the war gets `zin_diplo.20` "The Lost Cause Musters": join the defender (`add_to_war`, `zin_aenor_add_lost_cause` +2) or stand aside (`zin_aenor_add_lost_cause` −1). An honorary crown that stands aside twice loses `zin_lost_cause_member`. Dominions are already bound by their charters; for them the event only offers the league's thanks or reproach.
 
 ### Subjects
 
@@ -155,7 +155,7 @@ Three ZIN autonomy states (proposed) in `common/autonomous_states/zin_autonomy.t
 
 | Autonomy state | Used for | Key settings |
 | --- | --- | --- |
-| `zin_autonomy_chartered_dominion`: Chartered Dominion | The Concord's 26 dominions | `min_freedom_level = 0.5`; rule `can_not_declare_war = yes`, `can_decline_call_to_war = no` (a common army in war); modifier `extra_trade_to_overlord_factor = 0.25`, `overlord_trade_cost_factor = -0.25`, `autonomy_manpower_share = 0.10` |
+| `zin_autonomy_chartered_dominion`: Chartered Dominion | The Oath's 26 dominions | `min_freedom_level = 0.5`; rule `can_not_declare_war = yes`, `can_decline_call_to_war = no` (a common army in war); modifier `extra_trade_to_overlord_factor = 0.25`, `overlord_trade_cost_factor = -0.25`, `autonomy_manpower_share = 0.10` |
 | `zin_autonomy_sworn_realm`: Sworn Realm | Demon, Dolon and Nezer under Velkhar | `min_freedom_level = 0`; `can_not_declare_war = yes`, `can_decline_call_to_war = no`; `autonomy_manpower_share = 0.30` |
 | `zin_autonomy_eastern_client`: Eastern Client | Eastern courts that kneel to the King of the East (S1, O5; the Afrit and eastern kings specs choose who and when) | `min_freedom_level = 0.4`; `can_not_declare_war = no`; `extra_trade_to_overlord_factor = 0.15` |
 | `zin_autonomy_tributary_hold`: Tributary Hold | Orc holds that bend the knee to Goldoroth ([Dark Lands](../04_mechanics/dark_lands.md) owns it and writes it in `common/autonomous_states/zin_tributary_hold.txt`) | `min_freedom_level = 0.4`; `can_not_declare_war = yes`, `can_decline_call_to_war = no`; `autonomy_manpower_share = 0.2`, `extra_trade_to_overlord_factor = 0.2` |
@@ -205,12 +205,12 @@ Proposed (vault, 4A 96): Aenor and the elven realms keep the Great Wall as a cus
 | `zin_cb_broken_truce` | Gunwaith ↔ Girdon | The Truce of the Grey Ford breaks (the Western Crossing spec's `zin_west_break_truce`; historically 1 Rainwake 4A 1750) | 730 days |
 | `zin_cb_old_grudge` | Any West Lands country → Aenor | `zin_gathering_dark` ≥ 40, or the Western Crossing event | 1,825 days |
 | `zin_cb_caravan_roads` | Noris ↔ Stabilo | A Caravan Quarrel is pressed while `zin_gathering_dark` ≥ 25 ([02_economy.md](02_economy.md)) | 365 days |
-| `zin_cb_orc_raids` | Goldoroth ↔ Dondor and Dark Sea Accord members | A raid event while `zin_gathering_dark` ≥ 25 | 365 days |
+| `zin_cb_orc_raids` | Goldoroth ↔ Dondor and Hearth-Iron members | A raid event while `zin_gathering_dark` ≥ 25 | 365 days |
 | `zin_cb_crown_defied` | Aenor → Cursed Lands, Bloody Forest | `zin_gathering_dark` ≥ 25 | 365 days |
 | `zin_cb_against_the_dark` | Any country → each dark power | `zin_gathering_dark` ≥ 50 | while the condition holds |
 | `zin_cb_eastern_ambition` | East Lands countries with `zin_footholds` ≥ 3 → Magical Lands realms and Aenor | `zin_eastern_invasion` (unless the eastern kings mechanic grants its own war goals) | 730 days |
 
-Velkhar's war on Mirolon, Lerendor's claims and the Concord's restoration wars are created by their own mechanics, not by causes here. Mechanic specs may define further causes in their own files in the same form and grant them through `zin_diplo_grant_cb` (the eastern kings spec adds `zin_cb_free_east` and `zin_cb_high_king`).
+Velkhar's war on Mirolon, Lerendor's claims and the Oath's restoration wars are created by their own mechanics, not by causes here. Mechanic specs may define further causes in their own files in the same form and grant them through `zin_diplo_grant_cb` (the eastern kings spec adds `zin_cb_free_east` and `zin_cb_high_king`).
 
 **Breaking the long peace.** A country that declares war while `zin_world_peace_holds` (meter below 25 and no great war) gets `zin_diplo_peace_breaker` for 180 days (`stability_factor = -0.10`, `war_support_factor = -0.05`) and adds +2 to the meter. Wars declared by story events are exempt (their events set the temporary country flag `zin_story_war` before declaring).
 
@@ -310,7 +310,7 @@ Every text obeys the secret: until `zin_afrit_revealed` nothing names Afrit, and
 
 ## AI
 
-- **Factions.** Leaders invite only countries their joining rule allows, and only when `zin_gathering_dark` ≥ 25 (the Concord: ≥ 50 for non-dominions, and only on the Shield path). The Southern Dominion invites only after `zin_velkhar_marches`. The Leren Compact invites through the Lerendor spec's decision.
+- **Factions.** Leaders invite only countries their joining rule allows, and only when `zin_gathering_dark` ≥ 25 (the Oath: ≥ 50 for non-dominions, and only on the Shield path). The Southern Dominion invites only after `zin_velkhar_marches`. The Sounding Whale invites through the Lerendor spec's decision.
 - **Aenor and the treaty.** As in the event table.
 - **Musters.** Honorary crowns join when they border the aggressor or `zin_aenor_lost_cause` ≥ 60; otherwise they stand aside.
 - **Honorary crowns.** The lord names one when `zin_gathering_dark` ≥ 25, preferring neighbours of dark powers; the Golden King names one a year regardless (prestige).
@@ -320,22 +320,22 @@ Every text obeys the secret: until `zin_afrit_revealed` nothing names Afrit, and
 
 ## Acceptance
 
-1. On 1 Thaw 4A 1748 the seven factions exist with the members above (Andos Enda not in the Leren Compact), no country is at war, and the Wall Accord pacts are in force (Linux run, console).
+1. On 1 Thaw 4A 1748 the seven factions exist with the members above (Andos Enda not in the Sounding Whale), no country is at war, and the Wall Accord pacts are in force (Linux run, console).
 2. For 365 days of AI play with the meter below 25, no great war begins (Linux run, 3 seeds).
 3. A Dominion country cannot justify against a non-threatening neighbour at start; it can after receiving a cause against that neighbour (Linux run, console test).
 4. Aenor declaring war on the Magical Forest sets `zin_wall_accord_broken`, ends the pacts and adds 3 to the meter (scenario test).
-5. A bound elven realm cannot join the Concord or send volunteers; after `zin_mistake.22` the Gala Elves can (scenario test).
+5. A bound elven realm cannot join the Oath or send volunteers; after `zin_mistake.22` the Gala Elves can (scenario test).
 6. With Lerendor in a defensive war and the treaty in force, Aenor receives `zin_diplo.11` once per war; under the Golden King the AI sends words (scenario test).
 7. With one honorary crown named (`zin_lost_cause_member`), a dark power declaring war on it with `zin_aenor_lost_cause` ≥ 30 fires `zin_diplo.20` to the other honorary crowns and the dominions (scenario test). On 1 Thaw 4A 1748 no country has `zin_lost_cause_member` (O8).
 8. No text reachable before `zin_afrit_revealed` contains "Afrit" (names spec check T2).
 9. After stage 2, no vanilla faction, autonomy, agency, operation, peace, sharing, code-name, scorer or occupation definition loads (vanilla removal checks C1–C3), and category B14 has no line from those folders (check C6 on the Linux run's `error.log`).
 10. Every modifier, trigger, effect and AI strategy named here exists in 1.19.3 (builder check; faction rule types match the installed `common/factions/_documentation.md`).
-11. `common/factions/rules/groups/zin_factions.txt` has exactly one group with ZIN joining rules, `zin_rule_group_joining`, and it lists all seventeen rules named under "Rules per faction" and "Factions formed in play"; each is defined once in the build (builder test). In a scenario test, a corsair haven cannot join the Pupor Charter, Lerendor cannot join the Free Crowns of the North, and Andos Enda can join the Leren Compact only after `zin_refusal_lifted`.
+11. `common/factions/rules/groups/zin_factions.txt` has exactly one group with ZIN joining rules, `zin_rule_group_joining`, and it lists all seventeen rules named under "Rules per faction" and "Factions formed in play"; each is defined once in the build (builder test). In a scenario test, a corsair haven cannot join the Sealed Chart, Lerendor cannot join the Pine Crowns, and Andos Enda can join the Sounding Whale only after `zin_refusal_lifted`.
 
 ## Open questions
 
 All proceed on the labelled proposal; the owner's answers go to [OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md).
 
 1. Do the Sunhot elves share the Elven Refusal, or only the Magical Lands elves and Gala? **Proposal, in use:** they share it (world systems question 7).
-2. Should the Concord's constitution (a common army in war, free roads in peace) become canon? **Proposal, in use:** proposed only.
-Settled: Dominion and Shadow at 0.25 (D6); Andos Enda outside the Leren Compact (S5); eastern clients are subjects (S1, O5); no honorary crown at the start, Mirolon included (O8).
+2. Should the Oath's constitution (a common army in war, free roads in peace) become canon? **Proposal, in use:** proposed only.
+Settled: Dominion and Shadow at 0.25 (D6); Andos Enda outside the Sounding Whale (S5); eastern clients are subjects (S1, O5); no honorary crown at the start, Mirolon included (O8).

@@ -4,9 +4,9 @@
 
 ## Purpose
 
-This spec gives each of the eleven tier B countries of the Middle Lands and Aenor Isle its own focus tree: Selen, Noleksun, Herez, Konori, Kilinti, Kingson, Hunhun, Hiloron, Bloody Forest, Cursed Lands and Asgard. Eight of them are chartered dominions of Aenor; two (Bloody Forest, Cursed Lands) reject the crown. Their trees make the Concord feel like many peoples under one charter, and connect each of them to the mechanics that carry the story:
+This spec gives each of the eleven tier B countries of the Middle Lands and Aenor Isle its own focus tree: Selen, Noleksun, Herez, Konori, Kilinti, Kingson, Hunhun, Hiloron, Bloody Forest, Cursed Lands and Asgard. Eight of them are chartered dominions of Aenor; two (Bloody Forest, Cursed Lands) reject the crown. Their trees make the Oath feel like many peoples under one charter, and connect each of them to the mechanics that carry the story:
 
-- the Concord charters and `zin_concord_loyalty` ([Aenor's court and succession](../../04_mechanics/aenor_court_and_succession.md));
+- the Oath charters and `zin_concord_loyalty` ([Aenor's court and succession](../../04_mechanics/aenor_court_and_succession.md));
 - the Lost Cause's frontier companies and the four-camp succession (same spec);
 - the Deliverer's Houses and `zin_footholds` ([Afrit's Hidden Council](../../04_mechanics/afrit_hidden_council.md));
 - Einar's stage 8 in Selen and his coalition ([Einar's journey](../../04_mechanics/einar_journey.md));
@@ -21,7 +21,7 @@ Section 12 adds the tree of **Burrikkrit**, the hobgoblin king's warren-kingdom 
 
 ## Lore basis
 
-**Established** (vault): Aenor leads 26 satellites in the Middle Kingdom Concord, among them Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Asgard and Herez; the Cursed Lands and Bloody Forest resist the crown (working table). Selen is the land of rangers; Luisa of Selen is a ranger and archer who helps Einar at the palace. Kilinti's people are ents (and forest peoples); Hiloron's are giants; the riders of Hunhun are a regional tradition of men; the Aenor Isle houses are a people of men; Asgard lies on Aenor Isle. The Great Wall of Aenor runs from the Organ Mountains past Lunhrim and around Kingson. Some men believe Einar's warnings, "especially frontier troops, scholars of the First Men and branches of the Lost Cause"; Luisa investigates and protects him. "Men of Selen" join his temporary coalition. Velkhar retakes Mirolon and moves north; Zol's dead come through islands and straits; western rulers seize the capital. The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
+**Established** (vault): Aenor leads 26 satellites in the Oath of Parim, among them Selen, Kilinti, Kingson, Hiloron, Konori, Hunhun, Asgard and Herez; the Cursed Lands and Bloody Forest resist the crown (working table). Selen is the land of rangers; Luisa of Selen is a ranger and archer who helps Einar at the palace. Kilinti's people are ents (and forest peoples); Hiloron's are giants; the riders of Hunhun are a regional tradition of men; the Aenor Isle houses are a people of men; Asgard lies on Aenor Isle. The Great Wall of Aenor runs from the Organ Mountains past Lunhrim and around Kingson. Some men believe Einar's warnings, "especially frontier troops, scholars of the First Men and branches of the Lost Cause"; Luisa investigates and protects him. "Men of Selen" join his temporary coalition. Velkhar retakes Mirolon and moves north; Zol's dead come through islands and straits; western rulers seize the capital. The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
 
 **Proposed in the vault, used here:** the Charters of Parim (4A 3); Harion of Selen, the first restored king; the Wall Accord (4A 96); the universities of Parim and Selen (4A 340); Hiloron's memory of Dardan's crossings; Asgard as the first port Aenoran ships reached; Mirolon's warning of 4A 1736; Luisa's earlier role (she investigates, shelters and recovers him).
 
@@ -33,7 +33,7 @@ Section 12 adds the tree of **Burrikkrit**, the hobgoblin king's warren-kingdom 
 
 ### Rules for every tree in this file
 
-1. **Peace at the start.** On 1 Thaw 4A 1748 every available focus is about courts, charters, fields, roads, forts, herds, envoys or watching. Concord dominions cannot declare war (autonomy `zin_autonomy_chartered_dominion`). The two free enclaves get no war goal before a story flag. War branches open only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_velkhar_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, `zin_einar_returned`) or from being at war.
+1. **Peace at the start.** On 1 Thaw 4A 1748 every available focus is about courts, charters, fields, roads, forts, herds, envoys or watching. Oath dominions cannot declare war (autonomy `zin_autonomy_chartered_dominion`). The two free enclaves get no war goal before a story flag. War branches open only from story flags (`zin_golden_king_dead`, `zin_war_of_last_crowns`, `zin_velkhar_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, `zin_einar_returned`) or from being at war.
 2. **The secret.** No focus, spirit or event text names Afrit, calls the Deliverer a demon or names the Hidden Council. Text that differs after the reveal uses `zin_afrit_secret_kept`. The Houses of the First Light, the temples and "the Deliverer's almoners" are safe words.
 3. **Einar.** Focus names and descriptions are visible to everyone from the first day, so they never contain "Einar". They say "the Stranger" or "the Heir"; descriptions that must name him use `[zin_loc_einar]`. Event text may name him only in events that cannot fire before `zin_einar_named`.
 4. **Open questions stay open.** No text gives the Golden King's name or kin, Merovan's fate, Velkhar's spiritual fate, who administers Zol's Mistake, or what the Cursed Lands hide.
@@ -50,7 +50,7 @@ The compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compi
 | `bld type n @where` | `building`; `where` is `capital`, `random_owned`, `random_coastal` or a site key (`great_wall`); "×2" repeats it |
 | `res [cat] 0.5 ×n` | `research` bonus on the warfare spec's categories (`zin_cat_*`) or vanilla `industry`, `construction_tech` |
 | `eq n` | `equipment` `zin_arms_equipment` n (the warfare spec's arms) |
-| `loyalty(v)` | `call zin_concord_add_own_loyalty {value: v}`: adds to ROOT's `zin_concord_loyalty` only while ROOT is a Concord dominion |
+| `loyalty(v)` | `call zin_concord_add_own_loyalty {value: v}`: adds to ROOT's `zin_concord_loyalty` only while ROOT is an Oath dominion |
 | `petition(c)` | `call zin_concord_petition_charter {charter: c}`: fires the charter petition to the overlord (shared spec) |
 | `camp(c, v)` | `call zin_concord_back_camp {camp: c, value: v}`: adds to a succession camp in the ruling Aenor realm; does nothing before `zin_golden_king_dead` |
 | `lost_cause(v)` | `call zin_lost_cause_add_strength {value: v}` |
@@ -63,7 +63,7 @@ The compiler vocabulary of [../00_format_and_compiler.md](../00_format_and_compi
 | `Story` | `available`: any of `zin_war_of_last_crowns`, `zin_velkhar_marches`, `zin_zol_rising`, `zin_western_crossing`, `zin_eastern_invasion`, or `at_war` |
 | `End` | `available`: any of `zin_einar_crowned`, `zin_afrit_dead`, or (not `at_war` and after `1758.3.1`) |
 
-Prerequisites: `a + b` means a and b; `a / b` means a or b; brackets group; every name is a focus key of the same tree. "Excl." lists mutually exclusive focuses, on both sides. **Bold** names mark the key focuses of each tree. Days are 35 or 70. Positions are `x,y`; branches occupy the columns given. The Icon column names a key of the [icon catalog](../02_icon_catalog.md) (sprite `GFX_focus_zin_<key>`); a spirit uses the icon of the first focus that adds it; the Picture column names an event picture key (`GFX_zin_evt_<key>`, standard crop). "Concord dominion" in `available` is `check zin_aenor_is_concord_dominion`; "hist 0" and "hist ×f" are AI modifiers while `check zin_rules_is_historical` holds; `FREE` and `PLAUSIBLE` are values of the game rule `zin_rule_historical_path`.
+Prerequisites: `a + b` means a and b; `a / b` means a or b; brackets group; every name is a focus key of the same tree. "Excl." lists mutually exclusive focuses, on both sides. **Bold** names mark the key focuses of each tree. Days are 35 or 70. Positions are `x,y`; branches occupy the columns given. The Icon column names a key of the [icon catalog](../02_icon_catalog.md) (sprite `GFX_focus_zin_<key>`); a spirit uses the icon of the first focus that adds it; the Picture column names an event picture key (`GFX_zin_evt_<key>`, standard crop). "Oath dominion" in `available` is `check zin_aenor_is_concord_dominion`; "hist 0" and "hist ×f" are AI modifiers while `check zin_rules_is_historical` holds; `FREE` and `PLAUSIBLE` are values of the game rule `zin_rule_historical_path`.
 
 ### AI defaults for every tree
 
@@ -89,7 +89,7 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 
 - **Historical path (proposed timing):** quiet petitions and taxes in 1748–1750; at the Golden King's death Selen keeps order and stays a dominion; in 1754 the Stranger comes ashore on Selen's coast and Luisa shelters him; Selen heeds the warning and swears to the Heir in 1755; in 1757 Selen raises the Host of Einar (the journey's stage 9); in 1758 its rangers search the ravine; in 1759 Luisa is at the palace; after the coronation Selen drops the Host's name and stays a free realm bound by treaty, not crown.
 - **War of the Last Crowns:** the frontier and scholarly heart of the resistance; the core of the Host; the first realm to refuse the court's denunciation.
-- **Alternatives:** Selen leads the Free Dominions out of the Concord; or it hands the Stranger to the court; or it keeps the charter and fights for Parim's order.
+- **Alternatives:** Selen leads the Free Dominions out of the Oath; or it hands the Stranger to the court; or it keeps the charter and fights for Parim's order.
 
 ### Ruler and court
 
@@ -129,8 +129,8 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | B | `harions_country` | **Harion's Country** | `seal_royal` | — | — | 7,0 | 35 | pp 50; stab 0.03; spirit `the_restorers_land` |
 | B | `the_wardens_moot` | The Wardens' Moot | `council_table` | harions_country | — | 6,1 | 70 | spirit `wardens_moot` |
 | B | `university_of_selen` | The University of Selen | `university_hall` | harions_country | — | 8,1 | 70 | pp 25; spirit `university_of_selen` |
-| B | `petition_for_the_old_liberties` | Petition for the Old Liberties | `charter_free` | the_wardens_moot | — | 5,2 | 35 | Avail: Concord dominion. petition(free) |
-| B | `the_kings_taxes` | The King's Taxes | `ledger_coins` | the_wardens_moot | — | 7,2 | 70 | Avail: Concord dominion. event `the_kings_taxes` |
+| B | `petition_for_the_old_liberties` | Petition for the Old Liberties | `charter_free` | the_wardens_moot | — | 5,2 | 35 | Avail: Oath dominion. petition(free) |
+| B | `the_kings_taxes` | The King's Taxes | `ledger_coins` | the_wardens_moot | — | 7,2 | 70 | Avail: Oath dominion. event `the_kings_taxes` |
 | B | `scholars_of_the_first_men` | **Scholars of the First Men** | `heir_rolls` | university_of_selen | — | 9,2 | 70 | pp 25; flag `zin_selen_genealogies`; lost_cause(3) |
 | B | `voice_of_the_dominions` | A Voice for the Dominions | `banner_league` | the_wardens_moot + petition_for_the_old_liberties | — | 6,3 | 70 | spirit `first_among_dominions`; flag `zin_selen_voice_of_dominions` (proposed hook: +5 to the Dominions camp when the Aenor mechanic computes support) |
 | B | `harions_heirs` | Harion's Heirs | `sceptre` | the_kings_taxes / scholars_of_the_first_men | — | 8,3 | 70 | stab 0.05; swap the_restorers_land→restorers_land_2 |
@@ -142,7 +142,7 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | C | `trade_with_the_lake` | Trade with the Great Lake | `harbour_lake` | the_ploughmens_roads / smithies_of_selen | — | 11,3 | 70 | spirit `lake_trade` |
 | C | `armouries_of_selen` | The Armouries of Selen | `foundry_fire` | smithies_of_selen | — | 12,4 | 70 | bld arms_factory 2 @random_owned |
 | D | `the_frontier_watch` | The Frontier Watch | `eye_watchful` | — | — | 15,0 | 35 | army_xp 5; lost_cause(3) |
-| D | `companies_for_the_league` | Companies for the League | `banner_league` | the_frontier_watch | — | 14,1 | 70 | Avail: Concord dominion or flag `zin_lost_cause_member`. lost_cause(5); mp −1000; ws 0.02 |
+| D | `companies_for_the_league` | Companies for the League | `banner_league` | the_frontier_watch | — | 14,1 | 70 | Avail: Oath dominion or flag `zin_lost_cause_member`. lost_cause(5); mp −1000; ws 0.02 |
 | D | `eyes_on_the_south` | Eyes on the South | `scout_lantern` | the_frontier_watch | — | 16,1 | 35 | event `southern_rumours` |
 | D | `count_the_almoners` | Count the Almoners | `house_first_light` | companies_for_the_league | — | 14,2 | 35 | Avail: flag `zin_selen_genealogies`, after 1749.3.1, `zin_footholds` ≥ 1. `call zin_regional_selen_suspect_houses` (country flag `zin_afrit_suspicious` for 730 days, which opens the world systems' *Close the Houses*; `zin_afrit_add_veil` −2). hist 0 |
 | D | `the_coast_watch` | The Coast Watch | `beacon` | eyes_on_the_south | — | 16,2 | 70 | bld coastal_bunker 1 @random_coastal; bld naval_base 1 @random_coastal |
@@ -155,10 +155,10 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | E | `keep_him_hidden` | Keep Him Hidden | `scout_lantern` | the_rangers_shelter | — | 21,3 | 35 | Avail: `check zin_einar_is_host`. flag `zin_selen_hidden_paths` (proposed hook: the journey's discovery roll −10 %) |
 | E | `oath_to_the_heir` | **An Oath to the Heir** | `lone_sword` | proof_in_the_rolls / heed_the_warning | — | 19,4 | 70 | Avail: after 1755.3.1; `check zin_einar_friend`; global `zin_einar_renown` ≥ 40. flag `zin_einar_sworn`; regard(15) |
 | F | `mourning_in_selen` | Mourning in Selen | `empty_throne` | — | — | 7,5 | 35 | Avail: `zin_golden_king_dead`. pp 50; stab 0.03 |
-| F | `for_the_free_dominions` | For the Free Dominions | `chain_broken` | mourning_in_selen | for_order_in_parim, for_the_strangers_host | 5,6 | 35 | Avail: Concord dominion. camp(dominions, 10); loyalty(−5). hist 0 |
+| F | `for_the_free_dominions` | For the Free Dominions | `chain_broken` | mourning_in_selen | for_order_in_parim, for_the_strangers_host | 5,6 | 35 | Avail: Oath dominion. camp(dominions, 10); loyalty(−5). hist 0 |
 | F | `for_order_in_parim` | For Order in Parim | `palace_parim` | mourning_in_selen | for_the_free_dominions, for_the_strangers_host | 7,6 | 35 | loyalty(8); stab 0.03 |
 | F | `for_the_strangers_host` | For the Stranger's Host | `lone_sword` | mourning_in_selen | for_the_free_dominions, for_order_in_parim | 9,6 | 35 | Avail: `check zin_aenor_host_available`. camp(host, 10); regard(10) |
-| F | `break_the_charter` | Break the Charter | `chain_broken` | for_the_free_dominions | — | 5,7 | 35 | Avail: Concord dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. `call zin_aenor_secede_dominion` (Selen joins the Free Dominions). hist 0 |
+| F | `break_the_charter` | Break the Charter | `chain_broken` | for_the_free_dominions | — | 5,7 | 35 | Avail: Oath dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. `call zin_aenor_secede_dominion` (Selen joins the Free Dominions). hist 0 |
 | G | `selen_under_arms` | Selen Under Arms | `war_drums` | — | — | 17,6 | 35 | Avail: Story or `zin_einar_returned`. ws 0.10; spirit `selen_under_arms` |
 | G | `men_of_selen` | **The Men of Selen** | `banner_league` | selen_under_arms | — | 15,7 | 70 | Avail: `zin_einar_returned`. If not `check zin_einar_is_host`: coalition; `call zin_einar_aid_host {manpower: 3000, equipment: 300}`. regard(10); remove `shelter_of_the_stranger` |
 | G | `the_ravine_road` | The Ravine Road | `cliff_edge` | selen_under_arms | — | 17,7 | 35 | Avail: `zin_einar_cast_down`, not `zin_afrit_dead`. army_xp 10; regard(10) |
@@ -232,13 +232,13 @@ Never on the historical route: petition_for_the_old_liberties, voice_of_the_domi
 
 ### Situation in 4A 1748
 
-Noleksun is the Concord's south-eastern frontier: eight valley towns that share one name and one moot, the Eight Towns of Noleksun (proposed reading of the map's repeated labels). Each town keeps its own walls and its own grudges, and together they elect a Chief Speaker. They are the largest dominion and the least loyal. The Golden King's tax-farmers ride in every autumn; the moot pays, slowly, and writes every coin into its Book of Grievances. The frontier is quiet. The valley forts are old, the riders few, and nobody south of the Great Lake expects a war.
+Noleksun is the Oath's south-eastern frontier: eight valley towns that share one name and one moot, the Eight Towns of Noleksun (proposed reading of the map's repeated labels). Each town keeps its own walls and its own grudges, and together they elect a Chief Speaker. They are the largest dominion and the least loyal. The Golden King's tax-farmers ride in every autumn; the moot pays, slowly, and writes every coin into its Book of Grievances. The frontier is quiet. The valley forts are old, the riders few, and nobody south of the Great Lake expects a war.
 
 ### Role in the story
 
 - **Historical path:** grumbling loyalty that drifts toward Defiant under the Golden Court; at the King's death Noleksun is the dominion most likely to break its charter (the Aenor mechanic decides; the tree's AI does not force it). As a Free Dominion it would found and lead the Free Dominions, who are at war with nobody. In the war it holds its valleys against whatever crosses the frontier and, in 1757, rides with the Heir's coalition.
 - **War of the Last Crowns:** the south-eastern flank of the Middle Lands; a refuge and a road for fleeing armies.
-- **Alternatives:** a loyal Noleksun bought with a Free Charter; or the head of a Concord of Equals.
+- **Alternatives:** a loyal Noleksun bought with a Free Charter; or the head of an Oath of Equals.
 
 ### Ruler and court
 
@@ -284,12 +284,12 @@ Noleksun is the Concord's south-eastern frontier: eight valley towns that share 
 | C | `the_frontier_road` | The Frontier Road | `roads_paved` | herds_and_hides | — | 10,2 | 70 | bld infrastructure 1 @random_owned ×2 |
 | C | `smiths_of_the_eight` | Smiths of the Eight | `forge_anvil` | salt_and_iron | — | 12,2 | 70 | bld arms_factory 1 @random_owned |
 | C | `prosperous_valleys` | Prosperous Valleys | `coin_chest` | the_frontier_road / smiths_of_the_eight | — | 11,3 | 70 | spirit `prosperous_valleys` |
-| D | `the_charter_quarrel` | **The Charter Quarrel** | `charter_old` | — | — | 15,0 | 35 | Avail: Concord dominion. event `tax_farmers_at_the_moot` |
+| D | `the_charter_quarrel` | **The Charter Quarrel** | `charter_old` | — | — | 15,0 | 35 | Avail: Oath dominion. event `tax_farmers_at_the_moot` |
 | D | `petition_parim` | Petition Parim | `charter_free` | the_charter_quarrel | — | 14,1 | 35 | petition(free) |
 | D | `book_of_grievances` | The Book of Grievances | `ledger_coins` | the_charter_quarrel | — | 16,1 | 70 | pp 50; loyalty(−3); flag `zin_noleksun_grievances` |
 | D | `speak_with_selen` | Speak with Selen | `envoy` | petition_parim | — | 14,2 | 35 | Avail: exists Selen. event_for Selen `noleksun_envoys` |
 | D | `the_old_liberties` | The Old Liberties | `charter_free` | book_of_grievances | — | 16,2 | 70 | spirit `old_liberties` |
-| D | `the_free_dominion` | **The Free Dominion** | `chain_broken` | speak_with_selen / the_old_liberties | — | 15,3 | 35 | Avail: `zin_golden_king_dead`; Concord dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. Bypass: flag `zin_aenor_free_dominion`. `call zin_aenor_secede_dominion`. hist 0 |
+| D | `the_free_dominion` | **The Free Dominion** | `chain_broken` | speak_with_selen / the_old_liberties | — | 15,3 | 35 | Avail: `zin_golden_king_dead`; Oath dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. Bypass: flag `zin_aenor_free_dominion`. `call zin_aenor_secede_dominion`. hist 0 |
 | D | `league_of_free_dominions` | **The League of Free Dominions** | `banner_league` | the_free_dominion | — | 15,4 | 70 | Avail: flag `zin_aenor_free_dominion`. If no country leads the Free Dominions: `faction` `free_dominions` (the Aenor mechanic's template `zin_faction_free_dominions`, `create_faction_from_template`, decision E3); `call zin_regional_noleksun_call_the_free`; pp 50 |
 | E | `the_frontier_burns` | The Frontier Burns | `war_drums` | — | — | 9,6 | 35 | Avail: Story. ws 0.10; spirit `frontier_burns` |
 | E | `hold_the_valleys` | Hold the Valleys | `fort_wall` | the_frontier_burns | — | 8,7 | 70 | bld bunker 2 @capital; mp 3000 |
@@ -352,13 +352,13 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 
 ### Situation in 4A 1748
 
-Herez holds the southern marches of the Concord, where the Middle Lands fall away toward the heat of the Ember Lands. Its marcher lords keep old towers that have watched an empty road for centuries. Mirolon's envoys pass through Herez on their way to Parim and back, laughed at; the marcher lords alone listen politely. Herez is loyal enough, poor in gold, rich in horses and stone, and proud of being the Concord's shield toward a danger everyone else calls a legend.
+Herez holds the southern marches of the Oath, where the Middle Lands fall away toward the heat of the Ember Lands. Its marcher lords keep old towers that have watched an empty road for centuries. Mirolon's envoys pass through Herez on their way to Parim and back, laughed at; the marcher lords alone listen politely. Herez is loyal enough, poor in gold, rich in horses and stone, and proud of being the Oath's shield toward a danger everyone else calls a legend.
 
 ### Role in the story
 
 - **Historical path:** Herez hears Mirolon's warnings and may answer them (the Mirolon tree's events); when Velkhar retakes Mirolon and marches (4A 1755), his war goal names Herez; the marches burn first. Herez may shelter Mirolon's exiled court. It is occupied or broken by 1756, resists, and is restored after Velkhar's body is broken in 1757.
 - **War of the Last Crowns:** the southern front of the Middle Lands.
-- **Alternatives:** a fortified Herez that holds the marches with Mirolon; or a seceded Herez in Mirolon's Warden League.
+- **Alternatives:** a fortified Herez that holds the marches with Mirolon; or a seceded Herez in Mirolon's Heron Watch.
 
 ### Ruler and court
 
@@ -393,10 +393,10 @@ Herez holds the southern marches of the Concord, where the Middle Lands fall awa
 | A | `the_marcher_levy` | The Marcher Levy | `levy_muster` | the_storm_wall_watch / forts_of_the_marches | — | 1,3 | 70 | mp 3000; spirit `marcher_levy` |
 | A | `shield_of_the_south` | Shield of the South | `sword_shield` | forts_of_the_marches + hill_companies | — | 3,3 | 70 | bld bunker 1 @capital; ws 0.03 |
 | B | `friends_across_the_border` | Friends Across the Border | `envoy` | — | — | 7,0 | 35 | Avail: exists Mirolon. event_for Mirolon `herez_greetings` |
-| B | `hear_the_mirolonese` | Hear the Mirolonese | `warden_crown` | friends_across_the_border | — | 6,1 | 35 | lost_cause(3); flag `zin_herez_heard_mirolon`; Concord dominion: event_for overlord `herez_warns_parim` |
+| B | `hear_the_mirolonese` | Hear the Mirolonese | `warden_crown` | friends_across_the_border | — | 6,1 | 35 | lost_cause(3); flag `zin_herez_heard_mirolon`; Oath dominion: event_for overlord `herez_warns_parim` |
 | B | `the_marches_pact` | The Southern Marches Pact | `handshake_oath` | friends_across_the_border | — | 8,1 | 35 | Avail: `check zin_regional_herez_mirolon_friend`. flag `zin_herez_marches_pact` (Mirolon spec: Herez AI sends volunteers to Mirolon at war); pp 25 |
-| B | `stand_with_the_lost_cause` | Stand with the Lost Cause | `banner_league` | hear_the_mirolonese / the_marches_pact | a_league_of_the_south | 6,2 | 70 | Avail: Concord dominion. loyalty(5); lost_cause(5) |
-| B | `a_league_of_the_south` | A League of the South | `alliance_rings` | hear_the_mirolonese / the_marches_pact | stand_with_the_lost_cause | 8,2 | 70 | Avail: not Concord dominion; `check zin_regional_herez_league_exists`. join_faction_of Mirolon; flag `zin_mirolon_league_friend` |
+| B | `stand_with_the_lost_cause` | Stand with the Lost Cause | `banner_league` | hear_the_mirolonese / the_marches_pact | a_league_of_the_south | 6,2 | 70 | Avail: Oath dominion. loyalty(5); lost_cause(5) |
+| B | `a_league_of_the_south` | A League of the South | `alliance_rings` | hear_the_mirolonese / the_marches_pact | stand_with_the_lost_cause | 8,2 | 70 | Avail: not Oath dominion; `check zin_regional_herez_league_exists`. join_faction_of Mirolon; flag `zin_mirolon_league_friend` |
 | B | `shelter_for_mirolon` | **Shelter for Mirolon** | `exile_court` | stand_with_the_lost_cause / a_league_of_the_south | — | 7,3 | 70 | Avail: exists Mirolon. flag `zin_herez_shelters_mirolon`; `for_country Mirolon: call zin_mirolon_add_passes {value: 3}`; stab 0.02 |
 | C | `the_marcher_lords` | The Marcher Lords | `crown_iron` | — | — | 11,0 | 35 | pp 50; spirit `marcher_lords` |
 | C | `southern_pastures` | Southern Pastures | `herds` | the_marcher_lords | — | 10,1 | 70 | bld infrastructure 1 @random_owned; stab 0.02 |
@@ -406,12 +406,12 @@ Herez holds the southern marches of the Concord, where the Middle Lands fall awa
 | C | `the_lords_council` | The Lords' Council | `council_table` | houses_on_the_march / marcher_smiths | — | 11,3 | 70 | stab 0.05; swap marcher_lords→marcher_lords_2 |
 | C | `a_march_of_plenty` | A March of Plenty | `granary` | the_lords_council | — | 11,4 | 70 | bld industrial_complex 1 @random_owned; bld infrastructure 1 @capital |
 | D | `the_march_charter` | The March Charter | `charter_old` | — | — | 15,0 | 35 | loyalty(3); pp 25 |
-| D | `petition_for_shields` | Petition for Shields | `charter_shield` | the_march_charter | — | 14,1 | 35 | Avail: Concord dominion. petition(shield) |
-| D | `the_kings_garrison` | Ask for the King's Garrison | `levy_muster` | the_march_charter | — | 16,1 | 70 | Avail: Concord dominion. event_for overlord `herez_asks_for_garrison` |
-| D | `southern_shield_of_the_concord` | The Southern Shield of the Concord | `concord_circle` | petition_for_shields / the_kings_garrison | — | 15,2 | 70 | loyalty(5); spirit `concord_shield_south` |
+| D | `petition_for_shields` | Petition for Shields | `charter_shield` | the_march_charter | — | 14,1 | 35 | Avail: Oath dominion. petition(shield) |
+| D | `the_kings_garrison` | Ask for the King's Garrison | `levy_muster` | the_march_charter | — | 16,1 | 70 | Avail: Oath dominion. event_for overlord `herez_asks_for_garrison` |
+| D | `southern_shield_of_the_concord` | The Southern Shield of the Oath | `concord_circle` | petition_for_shields / the_kings_garrison | — | 15,2 | 70 | loyalty(5); spirit `concord_shield_south` |
 | E | `the_storm_breaks` | **The Storm Breaks** | `war_drums` | — | — | 9,6 | 35 | Avail: `zin_velkhar_marches`, or at war with Velkhar. ws 0.10; spirit `storm_from_the_south` |
 | E | `hold_every_ford` | Hold Every Ford | `river_ford` | the_storm_breaks | — | 7,7 | 70 | bld bunker 1 @random_owned ×2 |
-| E | `call_the_concord` | Call the Concord | `concord_circle` | the_storm_breaks | — | 9,7 | 35 | ws 0.05; army_xp 10; lost_cause(3) |
+| E | `call_the_concord` | Call the Oath | `concord_circle` | the_storm_breaks | — | 9,7 | 35 | ws 0.05; army_xp 10; lost_cause(3) |
 | E | `marches_in_the_dark` | The Marches in the Dark | `scout_lantern` | the_storm_breaks | — | 11,7 | 70 | Avail: `check zin_regional_herez_cores_occupied`. spirit `marcher_resistance` |
 | E | `the_southern_front` | The Southern Front | `war_council_map` | hold_every_ford / call_the_concord | — | 8,8 | 70 | mp 5000; eq 1000 |
 | E | `march_with_the_heir` | March with the Heir | `lone_sword` | call_the_concord / marches_in_the_dark | — | 10,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(15) |
@@ -479,7 +479,7 @@ Konori is the steppe kingdom of the eastern Middle Lands: five states of grass, 
 ### Role in the story
 
 - **Historical path:** a loyal dominion that follows whoever holds Parim's seals; it obeys the new king in 1750, serves the Captains' Regency in 1756 and the Hailed King in 1757 as part of Aenor's realm.
-- **War of the Last Crowns:** the eastern cavalry reserve of the Concord; its grass lies on the road of any eastern army that turns west.
+- **War of the Last Crowns:** the eastern cavalry reserve of the Oath; its grass lies on the road of any eastern army that turns west.
 - **Alternatives:** a steppe crown that sides with the Free Dominions, or rides to the Heir early.
 
 ### Ruler and court
@@ -514,7 +514,7 @@ Konori is the steppe kingdom of the eastern Middle Lands: five states of grass, 
 | A | `temples_at_the_fairs` | Temples at the Fairs | `house_first_light` | law_of_the_fords | — | 3,3 | 35 | event `the_deliverers_tent` |
 | A | `a_crown_of_grass_and_iron` | A Crown of Grass and Iron | `crown_hailed` | oaths_of_the_hundreds + law_of_the_fords | — | 1,3 | 70 | pp 75; stab 0.05 |
 | B | `the_great_horse_fair` | **The Great Horse Fair** | `market_stalls` | — | — | 6,0 | 70 | bld infrastructure 1 @capital; spirit `horse_fairs` |
-| B | `remounts_for_parim` | Remounts for Parim | `herds` | the_great_horse_fair | — | 5,1 | 35 | Avail: Concord dominion. loyalty(5); pp 25 |
+| B | `remounts_for_parim` | Remounts for Parim | `herds` | the_great_horse_fair | — | 5,1 | 35 | Avail: Oath dominion. loyalty(5); pp 25 |
 | B | `river_markets` | River Markets | `caravan` | the_great_horse_fair | — | 7,1 | 70 | bld industrial_complex 1 @capital |
 | B | `stud_farms_of_konori` | The Stud Farms of Konori | `horse_cavalry` | remounts_for_parim | — | 5,2 | 70 | res [zin_cat_mounts] 0.5 ×2 |
 | B | `the_steppe_roads` | The Steppe Roads | `roads_paved` | river_markets | — | 7,2 | 70 | bld infrastructure 1 @random_owned ×2 |
@@ -526,7 +526,7 @@ Konori is the steppe kingdom of the eastern Middle Lands: five states of grass, 
 | C | `outriders` | Outriders | `scout_lantern` | horse_archers | — | 9,2 | 35 | spirit `outriders` |
 | C | `cavalry_drill` | Cavalry Drill | `war_drums` | the_royal_lances | — | 11,2 | 70 | swap steppe_archers→steppe_archers_2 |
 | C | `the_steppe_host` | The Steppe Host | `levy_muster` | outriders / cavalry_drill | — | 10,3 | 70 | mp 3000; army_xp 10 |
-| C | `riders_for_the_concord` | Riders for the Concord | `concord_circle` | the_steppe_host | — | 10,4 | 70 | Avail: Concord dominion. loyalty(5); lost_cause(3); army_xp 5 |
+| C | `riders_for_the_concord` | Riders for the Oath | `concord_circle` | the_steppe_host | — | 10,4 | 70 | Avail: Oath dominion. loyalty(5); lost_cause(3); army_xp 5 |
 | D | `the_eastern_road` | The Eastern Road | `roads_paved` | — | — | 14,0 | 35 | pp 25; bld infrastructure 1 @random_owned |
 | D | `friends_at_the_gate` | Friends at the Gate | `envoy` | the_eastern_road | — | 13,1 | 35 | Avail: exists Kingson. event_for Kingson `konori_greetings` |
 | D | `customs_of_the_road` | Customs of the Road | `toll_house` | the_eastern_road | — | 15,1 | 70 | spirit `eastern_road_trade` |
@@ -586,7 +586,7 @@ Kilinti and the Kilinti Forests are one realm under the Charters of Parim: the e
 
 - **Historical path:** steady and slow; Kilinti answers the crown's calls through its forest peoples and keeps its groves home. In the war its woods are a refuge, and its groves defend them; with Aenor's realm it fights in the coalition.
 - **War of the Last Crowns:** the forest bastion of the Middle Lands; ent groves are unbreakable in forest and slow everywhere else.
-- **Alternatives:** an awakened Kilinti that sends its groves to the front; or a Kilinti that refuses the crown's axes and leaves the Concord after the King's death.
+- **Alternatives:** an awakened Kilinti that sends its groves to the front; or a Kilinti that refuses the crown's axes and leaves the Oath after the King's death.
 
 ### Ruler and court
 
@@ -626,7 +626,7 @@ No text states the ents' rank, age or mortality.
 | B | `clearings_and_villages` | Clearings and Villages | `farm_sowing` | the_forest_peoples | — | 7,1 | 70 | bld infrastructure 1 @random_owned; spirit `forest_villages` |
 | B | `bows_of_the_clearings` | Bows of the Clearings | `bow_archers` | woodsmen_and_charcoal | — | 5,2 | 70 | army_xp 5; res [zin_cat_bows] 0.5 ×1 |
 | B | `rangers_of_the_deep_woods` | Rangers of the Deep Woods | `ranger_cloak` | clearings_and_villages | — | 7,2 | 70 | res [zin_cat_bows] 0.5 ×1; spirit `forest_rangers` |
-| B | `the_timber_buyers` | The Timber-Buyers | `ledger_coins` | bows_of_the_clearings / rangers_of_the_deep_woods | — | 6,3 | 70 | Avail: Concord dominion. event `the_timber_buyers` |
+| B | `the_timber_buyers` | The Timber-Buyers | `ledger_coins` | bows_of_the_clearings / rangers_of_the_deep_woods | — | 6,3 | 70 | Avail: Oath dominion. event `the_timber_buyers` |
 | B | `people_of_the_eaves` | The People of the Eaves | `granary` | the_timber_buyers | — | 6,4 | 70 | swap forest_villages→forest_villages_2 |
 | C | `wake_the_groves` | **Wake the Groves** | `ent_branch` | — | — | 10,0 | 70 | army_xp 10; res [zin_cat_kin] 0.5 ×1 |
 | C | `grove_wardings` | Grove Wardings | `ward_circle` | wake_the_groves | — | 9,1 | 70 | res [zin_cat_kin] 0.5 ×1 |
@@ -636,10 +636,10 @@ No text states the ents' rank, age or mortality.
 | C | `grove_hosts` | Grove Hosts | `kilinti_grove` | the_slow_march / rooted_defence | — | 10,3 | 70 | mp 1000; army_xp 10 |
 | C | `the_forest_stands` | The Forest Stands | `forest_ancient` | grove_hosts | — | 10,4 | 70 | swap slow_march→slow_march_2 |
 | D | `the_old_charter` | The Old Charter | `charter_old` | — | — | 14,0 | 35 | loyalty(3); pp 25 |
-| D | `timber_for_the_crown` | Timber for the Crown | `timber_mill` | the_old_charter | no_axe_in_the_old_wood | 13,1 | 70 | Avail: Concord dominion. loyalty(5); bld industrial_complex 1 @random_owned |
+| D | `timber_for_the_crown` | Timber for the Crown | `timber_mill` | the_old_charter | no_axe_in_the_old_wood | 13,1 | 70 | Avail: Oath dominion. loyalty(5); bld industrial_complex 1 @random_owned |
 | D | `no_axe_in_the_old_wood` | No Axe in the Old Wood | `charter_free` | the_old_charter | timber_for_the_crown | 15,1 | 35 | petition(free); stab 0.03 |
 | D | `scholars_among_the_trees` | Scholars Among the Trees | `university_hall` | timber_for_the_crown / no_axe_in_the_old_wood | — | 14,2 | 35 | timed `scholars_in_the_woods` 365 |
-| D | `wardens_of_the_concord` | Wardens of the Concord | `concord_circle` | scholars_among_the_trees | — | 14,3 | 70 | lost_cause(3); army_xp 5; loyalty(3) |
+| D | `wardens_of_the_concord` | Wardens of the Oath | `concord_circle` | scholars_among_the_trees | — | 14,3 | 70 | lost_cause(3); army_xp 5; loyalty(3) |
 | E | `the_woods_awake` | **The Woods Awake** | `ent_branch` | — | — | 8,6 | 35 | Avail: Story. ws 0.10; spirit `woods_awake` |
 | E | `refuge_in_the_trees` | Refuge in the Trees | `forest_ancient` | the_woods_awake | — | 6,7 | 35 | event `refugees_under_the_eaves` |
 | E | `the_groves_march` | The Groves March | `kilinti_grove` | the_woods_awake | — | 8,7 | 70 | Avail: at war. mp 1000; spirit `groves_march` |
@@ -691,7 +691,7 @@ Historical: A, B and D first (timber_for_the_crown, hist), C from 1751; E when a
 
 ### Situation in 4A 1748
 
-Kingson keeps the gate in the Great Wall of Aenor, east of the Giant Mountains, where the Wall turns around its lands. Its lords have held the gate since the Wall Accord of 4A 96 (proposed) and collect the crown's customs from elven traders and eastern caravans. Pilgrims of the Deliverer pass through the gate on the road to the Zilin Hills (proposed). Kingson is loyal under its Wall Charter, its forts are the strongest in the Concord, and its quarrel is small and daily: the Golden Court wants higher tolls, and the elves want lower ones.
+Kingson keeps the gate in the Great Wall of Aenor, east of the Giant Mountains, where the Wall turns around its lands. Its lords have held the gate since the Wall Accord of 4A 96 (proposed) and collect the crown's customs from elven traders and eastern caravans. Pilgrims of the Deliverer pass through the gate on the road to the Zilin Hills (proposed). Kingson is loyal under its Wall Charter, its forts are the strongest in the Oath, and its quarrel is small and daily: the Golden Court wants higher tolls, and the elves want lower ones.
 
 ### Role in the story
 
@@ -745,7 +745,7 @@ Kingson keeps the gate in the Great Wall of Aenor, east of the Giant Mountains, 
 | C | `mountain_passes` | Mountain Passes | `mountain_pass` | hill_folk | — | 12,2 | 35 | spirit `mountain_paths` |
 | C | `iron_of_the_mountains` | Iron of the Mountains | `mine_cart` | stone_for_the_wall / mountain_passes | — | 11,3 | 70 | bld arms_factory 1 @random_owned |
 | D | `the_kings_gate` | The King's Gate | `crown_iron` | — | — | 15,0 | 35 | loyalty(5); pp 25 |
-| D | `customs_for_parim` | Customs for Parim | `ledger_coins` | the_kings_gate | a_gate_not_a_toll | 14,1 | 35 | Avail: Concord dominion. pp −25; loyalty(3); overlord: `call zin_economy_add_gold {value: 20}` |
+| D | `customs_for_parim` | Customs for Parim | `ledger_coins` | the_kings_gate | a_gate_not_a_toll | 14,1 | 35 | Avail: Oath dominion. pp −25; loyalty(3); overlord: `call zin_economy_add_gold {value: 20}` |
 | D | `a_gate_not_a_toll` | A Gate, Not a Toll | `charter_free` | the_kings_gate | customs_for_parim | 16,1 | 35 | petition(free); grievance(−5) |
 | D | `the_wall_moot` | Call the Wall Moot | `envoy` | customs_for_parim / a_gate_not_a_toll | — | 15,2 | 35 | Avail: exists Magical Forest. grievance(−5); stab 0.03; event_for Magical Forest `kingson_envoys` |
 | D | `keepers_of_the_accord` | Keepers of the Accord | `scroll_treaty` | the_wall_moot | — | 15,3 | 70 | Avail: global `zin_wall_accord`. spirit `keepers_of_the_accord` |
@@ -802,7 +802,7 @@ Historical: A and B first; the_full_toll (hist; the Golden Court sets the tolls)
 
 ### Situation in 4A 1748
 
-The riders of Hunhun are the Concord's horsemen: three states of open grass where brotherhoods of riders elect a Horse-Lord from among their ride-captains (proposed). They sell remounts to the Royal Army, escort merchants on the lake roads and scout for the crown's marches. The Golden Court buys their horses and pays late. The riders laugh at that over beer and remember every debt. Text uses only "Hunhun"; whether the old name Huhun means the same place stays open.
+The riders of Hunhun are the Oath's horsemen: three states of open grass where brotherhoods of riders elect a Horse-Lord from among their ride-captains (proposed). They sell remounts to the Royal Army, escort merchants on the lake roads and scout for the crown's marches. The Golden Court buys their horses and pays late. The riders laugh at that over beer and remember every debt. Text uses only "Hunhun"; whether the old name Huhun means the same place stays open.
 
 ### Role in the story
 
@@ -841,7 +841,7 @@ The riders of Hunhun are the Concord's horsemen: three states of open grass wher
 | A | `the_temple_tents` | The Temple Tents | `house_first_light` | the_open_grass | — | 2,2 | 35 | event `deliverers_tents` |
 | A | `one_ride_one_lord` | One Ride, One Lord | `crown_iron` | horse_lords_law / the_temple_tents | — | 1,3 | 70 | pp 75; stab 0.05 |
 | B | `herds_of_hunhun` | Herds of Hunhun | `herds` | — | — | 5,0 | 70 | spirit `great_herds` |
-| B | `remount_contracts` | **Remount Contracts** | `scroll_treaty` | herds_of_hunhun | — | 4,1 | 35 | Avail: Concord dominion. event_for overlord `remount_contracts` |
+| B | `remount_contracts` | **Remount Contracts** | `scroll_treaty` | herds_of_hunhun | — | 4,1 | 35 | Avail: Oath dominion. event_for overlord `remount_contracts` |
 | B | `saddleries` | Saddleries | `workshop_tools` | herds_of_hunhun | — | 6,1 | 70 | bld industrial_complex 1 @capital |
 | B | `horse_roads` | Horse Roads | `roads_paved` | remount_contracts | — | 4,2 | 70 | bld infrastructure 1 @random_owned ×2 |
 | B | `escort_companies` | Escort Companies | `caravan` | saddleries | — | 6,2 | 70 | mp −500; spirit `escort_companies` |
@@ -855,7 +855,7 @@ The riders of Hunhun are the Concord's horsemen: three states of open grass wher
 | C | `ride_captains` | The Ride-Captains | `banner_league` | riding_drills | — | 8,3 | 70 | spirit `ride_captains` |
 | C | `the_great_ride` | The Great Ride | `horse_cavalry` | riding_drills + swift_as_wind | — | 10,3 | 70 | mp 2000; army_xp 10 |
 | D | `the_saddle_charter` | The Saddle Charter | `charter_old` | — | — | 14,0 | 35 | loyalty(3); pp 25 |
-| D | `riders_for_the_royal_army` | Riders for the Royal Army | `sword_shield` | the_saddle_charter | — | 13,1 | 70 | Avail: Concord dominion. loyalty(5); army_xp 10; mp −1000 |
+| D | `riders_for_the_royal_army` | Riders for the Royal Army | `sword_shield` | the_saddle_charter | — | 13,1 | 70 | Avail: Oath dominion. loyalty(5); army_xp 10; mp −1000 |
 | D | `old_freedoms_of_the_ride` | The Old Freedoms of the Ride | `charter_free` | the_saddle_charter | — | 15,1 | 35 | pp 50; petition(free). hist 0 |
 | D | `scouts_for_the_lost_cause` | Scouts for the Lost Cause | `eye_watchful` | riders_for_the_royal_army | — | 13,2 | 70 | lost_cause(5); army_xp 5 |
 | D | `riders_of_the_free_dominions` | Riders of the Free Dominions | `chain_broken` | old_freedoms_of_the_ride | — | 15,2 | 35 | Avail: `zin_golden_king_dead`. camp(dominions, 5); flag `zin_hunhun_free_riders`. hist 0 |
@@ -967,11 +967,11 @@ Hirolon's giants keep a ring of grey hills between the Crown Sea and the Great L
 | D | `trade_with_novez` | Trade with Novez | `caravan` | lake_boats | — | 14,2 | 35 | Avail: exists Novez. event_for Novez `hiloron_trade` |
 | D | `a_rich_shore` | A Rich Ring | `coin_chest` | stone_roads / trade_with_novez | — | 13,3 | 70 | bld arms_factory 1 @random_owned; stab 0.03 |
 | D | `the_old_charter_of_hiloron` | The Cairn Treaty | `charter_old` | — | — | 16,0 | 35 | loyalty(3); pp 25 |
-| D | `levies_of_giants` | Giants for Hire | `spear_levy` | the_old_charter_of_hiloron | — | 16,1 | 70 | Avail: Concord dominion. loyalty(5); army_xp 5; mp −300 |
+| D | `levies_of_giants` | Giants for Hire | `spear_levy` | the_old_charter_of_hiloron | — | 16,1 | 70 | Avail: Oath dominion. loyalty(5); army_xp 5; mp −300 |
 | E | `the_giants_wake` | **The Giants Wake** | `giant_hammer` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `giants_wake` |
 | E | `stones_against_the_dead` | Stones Against the Dead | `bones_risen` | the_giants_wake | — | 5,7 | 70 | Avail: `zin_zol_rising` or `zin_velkhar_marches`. army_xp 10; res [zin_cat_siege] 0.5 ×1 |
 | E | `the_lake_holds` | The Ring Holds | `fort_wall` | the_giants_wake | — | 7,7 | 70 | bld bunker 2 @capital |
-| E | `charter_and_shield` | Treaty and Shield | `charter_shield` | the_giants_wake | — | 9,7 | 70 | Avail: Concord dominion. loyalty(5); lost_cause(3) |
+| E | `charter_and_shield` | Treaty and Shield | `charter_shield` | the_giants_wake | — | 9,7 | 70 | Avail: Oath dominion. loyalty(5); lost_cause(3) |
 | E | `hiloron_endures` | Hirolon Endures | `olive_branch` | stones_against_the_dead / the_lake_holds / charter_and_shield | — | 7,8 | 70 | Avail: End. stab 0.10; remove `giants_wake` |
 
 ### Spirits
@@ -1024,7 +1024,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | Country | Bloody Forest (Middle Lands; 3 states; men; Wild, Tribal Chieftaincy; independent) |
 | Focuses | 32; columns 0–14 |
 | Events | `zin_regional_bloody_forest` |
-| Start values | no loyalty (outside the Concord); footholds 0 |
+| Start values | no loyalty (outside the Oath); footholds 0 |
 
 ### Situation in 4A 1748
 
@@ -1155,7 +1155,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 
 ### Situation in 4A 1748
 
-The Cursed Lands reject the crown (established), and very little else is known of them. Parim calls the land cursed; its people do not say why. They live on hidden grey downs behind closed roads, govern themselves under a council of cord-mothers with descent through the mother's line, speak Orran among themselves, and keep barrows older than the Concord (regional dossier `docs/lore/regions/middle_lands.md`, proposed). They trade little, roots and mushrooms for salt and iron at the edge of the downs, and ask for nothing. The character spec fixes the rule for this tree: they want to be left alone, and nothing more is invented about who they are.
+The Cursed Lands reject the crown (established), and very little else is known of them. Parim calls the land cursed; its people do not say why. They live on hidden grey downs behind closed roads, govern themselves under a council of cord-mothers with descent through the mother's line, speak Orran among themselves, and keep barrows older than the Oath (regional dossier `docs/lore/regions/middle_lands.md`, proposed). They trade little, roots and mushrooms for salt and iron at the edge of the downs, and ask for nothing. The character spec fixes the rule for this tree: they want to be left alone, and nothing more is invented about who they are.
 
 **Adopted reading (owner, 25 October 2026, K64):** the downs soured under the Black Roots in the Third Age, and the eldest barrow keeps the Last Cord, whose count runs back to a drowned land older than Aen ([10_fallen_realms.md](../../02_lore/10_fallen_realms.md)). Game text speaks of "the barrows", "what the mounds keep" and "the cords", and names the drowned land only behind the deep past module's gate.
 
@@ -1283,7 +1283,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 
 ### Situation in 4A 1748
 
-Asgard is the kingdom of Aenor Isle, off the Middle Lands' west coast, and the Concord's most loyal dominion. Its houses remember being the first port Aenoran ships reached (proposed) and still pilot the crown's ships across the wide central sea toward the West Lands. Queen Faberra sits in the house-moot with the lords of four old houses whose names the isle's drawn map keeps: Rish, Tinta, Holod and Faber (proposed reading). Fishing, shipwrights and western trade make the isle rich. The western courts trade here and resent Aenor's tariffs; that grudge is spoken over wine.
+Asgard is the kingdom of Aenor Isle, off the Middle Lands' west coast, and the Oath's most loyal dominion. Its houses remember being the first port Aenoran ships reached (proposed) and still pilot the crown's ships across the wide central sea toward the West Lands. Queen Faberra sits in the house-moot with the lords of four old houses whose names the isle's drawn map keeps: Rish, Tinta, Holod and Faber (proposed reading). Fishing, shipwrights and western trade make the isle rich. The western courts trade here and resent Aenor's tariffs; that grudge is spoken over wine.
 
 ### Role in the story
 
@@ -1338,9 +1338,9 @@ Asgard is the kingdom of Aenor Isle, off the Middle Lands' west coast, and the C
 | C | `the_isle_garrison` | The Isle Garrison | `levy_muster` | sea_soldiers / harbour_chains | — | 10,3 | 70 | mp 1000; army_xp 10 |
 | C | `the_isle_stands` | The Isle Stands | `fort_wall` | the_isle_garrison | — | 10,4 | 70 | bld bunker 1 @capital; swap sea_watch→sea_watch_2 |
 | D | `crown_and_isle` | Crown and Isle | `crown_gold` | — | — | 14,0 | 35 | loyalty(3); pp 25 |
-| D | `ships_for_the_kings_fleet` | Ships for the King's Fleet | `great_warship` | crown_and_isle | — | 13,1 | 70 | Avail: Concord dominion. loyalty(5); navy_xp 10 |
+| D | `ships_for_the_kings_fleet` | Ships for the King's Fleet | `great_warship` | crown_and_isle | — | 13,1 | 70 | Avail: Oath dominion. loyalty(5); navy_xp 10 |
 | D | `the_isle_charter_confirmed` | The Isle Charter Confirmed | `charter_old` | crown_and_isle | — | 15,1 | 35 | loyalty(5); stab 0.03 |
-| D | `isle_lords_at_parim` | Isle Lords at Parim | `palace_parim` | ships_for_the_kings_fleet / the_isle_charter_confirmed | — | 14,2 | 35 | Avail: Concord dominion. pp −25; loyalty(5) |
+| D | `isle_lords_at_parim` | Isle Lords at Parim | `palace_parim` | ships_for_the_kings_fleet / the_isle_charter_confirmed | — | 14,2 | 35 | Avail: Oath dominion. pp −25; loyalty(5) |
 | D | `the_loyal_isle` | The Loyal Isle | `concord_circle` | isle_lords_at_parim | — | 14,3 | 70 | spirit `loyal_isle` |
 | E | `the_western_sails` | **The Western Sails** | `storm_sea` | — | — | 6,6 | 35 | Avail: `zin_western_crossing` or `zin_war_of_last_crowns`. ws 0.10; spirit `western_sails` |
 | E | `bar_the_harbours` | Bar the Harbours | `strait_chain` | the_western_sails | spare_the_isle | 4,7 | 70 | Avail: not `zin_western_crossing`. bld coastal_bunker 2 @capital; flag `zin_asgard_harbours_barred` (proposed hook: the West's leader sails straight to the mainland shore when set) |
@@ -1401,7 +1401,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | Item | Value |
 | --- | --- |
 | Tree id | `regional_burrikkrit` |
-| Country | Burrikkrit (tag BRR; Middle Lands, the Cursed and Giant Mountains; 2 states; goblins 0.88 and hobgoblins 0.12; culture `king_warrens`; faith the Warren Luck; Wild, `zin_wild_tribes`; independent, outside the Concord) |
+| Country | Burrikkrit (tag BRR; Middle Lands, the Cursed and Giant Mountains; 2 states; goblins 0.88 and hobgoblins 0.12; culture `king_warrens`; faith the Warren Luck; Wild, `zin_wild_tribes`; independent, outside the Oath) |
 | Focuses | 50; columns 0–24, rows 0–9 |
 | Events | `zin_regional_burrikkrit` (9) |
 | Spirits | 20 |

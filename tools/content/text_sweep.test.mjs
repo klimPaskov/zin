@@ -145,10 +145,10 @@ test('loc_parse: displayed text, structural values, nesting and Windows-1252', (
 });
 
 // ------------------------------------------------------------------------------------------------ banned words
-test('banned list: 142 rules compile, matching is whole word, possessive and hyphen aware', async () => {
+test('banned list: 143 rules compile, matching is whole word, possessive and hyphen aware', async () => {
   const data = await loadBanned();
-  assert.equal(data.rules.length, 142);
-  assert(compiled.rules.length >= 142 + 8, 'the extra rules and the glossary forbid rules load too');
+  assert.equal(data.rules.length, 143);
+  assert(compiled.rules.length >= 143 + 8, 'the extra rules and the glossary forbid rules load too');
   const hit = t => findBanned(t, compiled).map(h => h.id);
   // the retired names of K76 to K78
   for (const [text, id] of [["Eindil's host", 'bw_superseded_names_005'], ['Alleria rides', 'bw_superseded_names_006'], ["Vez'nan rises", 'bw_superseded_names_007'], ["Volgan's host", 'bw_superseded_names_008'], ['Rush Forest', 'bw_superseded_names_003']]) assert(hit(text).includes(id), text);
@@ -166,6 +166,9 @@ test('banned list: 142 rules compile, matching is whole word, possessive and hyp
   assert.equal(findBanned('colour of the banner', compiled).length, 0, 'British colour is not a US spelling');
   assert(findBanned('color of the banner', compiled).some(h => h.id === 'bw_us_spelling_003'));
   assert(hit('Aenorian lords').includes('bw_superseded_names_011'));
+  // the retired faction names of the owner review of 5 November 2026
+  for (const text of ['the Middle Kingdom Concord', 'the Leren Compact', 'the Northern Accord', 'the Noris Treaty', 'the Stabilo Pact', 'the Dark Sea Accord', 'the Noon League', 'the Pupor Charter', 'the Warden League', 'the Free Steadings', 'the Free Crowns of the North', 'the Concord dominions']) assert(hit(text).includes('bw_superseded_names_013'), text);
+  for (const text of ['the Oath of Parim', 'the Sounding Whale', 'the Bound Spears', 'the Pine Crowns', 'free steadings of the moor', 'a chord of sounds']) assert(!hit(text).includes('bw_superseded_names_013'), text);
 });
 
 test('banned list: every class has a planted-word negative', () => {

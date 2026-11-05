@@ -6,7 +6,7 @@
 
 Twenty-eight island lordships of Triton's Islands share one tree, `shared_tritons_islands`. It makes a one-state island play like one: an island hall, fish, salt and sail, boats and pilots, the old charts of the Pupor Ocean, and the question every island answers sooner or later: join the chart houses that keep the sea lanes, shelter corsairs in its coves, or keep to its own waters. Branches open by people, ideology, overlord and the West's course (`allow_branch`). Text names the country with `[ROOT.GetName]` and `[ROOT.GetAdjective]`.
 
-Triton's Islands have no great power and no mechanics spec. This spec therefore also defines a small regional system, **the Pupor Ocean** (piracy, chart houses and corsair havens, the Pupor Charter and the Southern Banks), which this tree and the six tier B island trees ([../regional/tritons_islands.md](../regional/tritons_islands.md)) share. It lives in this tree's scripted effects, triggers and ideas, so it needs no on-action of its own.
+Triton's Islands have no great power and no mechanics spec. This spec therefore also defines a small regional system, **the Pupor Ocean** (piracy, chart houses and corsair havens, the Sealed Chart and the Southern Banks), which this tree and the six tier B island trees ([../regional/tritons_islands.md](../regional/tritons_islands.md)) share. It lives in this tree's scripted effects, triggers and ideas, so it needs no on-action of its own.
 
 | Item | Value |
 | --- | --- |
@@ -27,7 +27,7 @@ All 28 are clan realms of men (`zin_wild_clans`), almost all with one state and 
 - **Established:** Triton's Islands lie west of the West Lands and arc around the Pupor Ocean (drawn sheet "Tornado Islands"); Adel, Pollos, Raerby and Nondondor are there. In the First Age island peoples carried the Grand Alliance's supplies across Aoaz's stormy seas. Lorien's crew for Einar's voyage north included island navigators (which islands is not stated).
 - **Proposed (vault):** the islanders charted the Pupor Ocean in 4A 702 and sold the charts to every crown; Senra of Triton's Islands, fleet captain of the Grand Alliance.
 - **Proposed (start situation):** the islands live by fishing, piracy and charting; their tensions are piracy, fishing rights and naval frontiers (Nondondor).
-- **Proposed (this spec):** the Pupor Ocean system (piracy, chart houses, corsair havens), the Pupor Charter, the Southern Banks, every focus, spirit, event and number.
+- **Proposed (this spec):** the Pupor Ocean system (piracy, chart houses, corsair havens), the Sealed Chart, the Southern Banks, every focus, spirit, event and number.
 - **Kept open:** which islands sent navigators with Lorien's ship; the islands' part in the War of the Last Crowns (the vault is silent; every war focus here is play). Before `zin_afrit_revealed` no text names Afrit. No focus names Einar; the hidden *Southern Ship* focus speaks only of a fast ship with elves among its crew.
 
 ## The Pupor Ocean (regional system, proposed)
@@ -48,9 +48,9 @@ The band is stored in `zin_tritons_sea_band` (global; 0 quiet, 1 wary, 2 corsair
 
 Every Triton's country is a **chart house** (country flag `zin_tritons_chart_house`), a **corsair haven** (country flag `zin_tritons_corsair_haven`) or neither. `zin_tritons_set_side` (`side` = chart, haven, none) sets one flag, clears the other and refreshes the band ideas. Only focuses set the side; nobody is either at the start.
 
-### The Pupor Charter
+### The Sealed Chart
 
-**The Pupor Charter** (proposed name; faction template `zin_faction_pupor_charter`, name key `zin_faction_pupor_charter`) is a defensive league of chart houses. `zin_tritons_found_charter` creates it with ROOT as leader (`create_faction_from_template = zin_faction_pupor_charter`; the deprecated `create_faction` is not used), sets global flag `zin_tritons_charter_founded` and country flag `zin_tritons_charter_leader`, adds every Triton's country that has flag `zin_tritons_charter_invited` and is not in another faction (`add_to_faction`), makes ROOT a chart house and adds piracy −5. If the Charter already exists, the effect calls `zin_tritons_join_charter` instead. `zin_tritons_join_charter` fires `zin_shared_tritons_islands.2` to the Charter's leader. Corsair havens may not join (joining rule). The Charter never declares wars; its focuses lower piracy.
+**The Sealed Chart** (proposed name; faction template `zin_faction_pupor_charter`, name key `zin_faction_pupor_charter`) is a defensive league of chart houses. `zin_tritons_found_charter` creates it with ROOT as leader (`create_faction_from_template = zin_faction_pupor_charter`; the deprecated `create_faction` is not used), sets global flag `zin_tritons_charter_founded` and country flag `zin_tritons_charter_leader`, adds every Triton's country that has flag `zin_tritons_charter_invited` and is not in another faction (`add_to_faction`), makes ROOT a chart house and adds piracy −5. If the Charter already exists, the effect calls `zin_tritons_join_charter` instead. `zin_tritons_join_charter` fires `zin_shared_tritons_islands.2` to the Charter's leader. Corsair havens may not join (joining rule). The Charter never declares wars; its focuses lower piracy.
 
 The template and its joining rule belong in the diplomacy spec's faction files (`common/factions/templates/zin_factions.txt`, `common/factions/rules/zin_joining_rules.txt`); proposed rules: joining `zin_faction_rule_join_pupor_charter` (`has_country_flag = zin_region_tritons_islands` and not `zin_tritons_corsair_haven`), `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, vanilla peace rule, no manifest.
 
@@ -147,12 +147,12 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 
 ### P. Charter or Coves (every country)
 
-**Purpose:** the island's answer to the Pupor Ocean's piracy. **Mutual exclusions:** *Join the Pupor Charter* / *The Free Coves* / *Keep to Our Own Waters*.
+**Purpose:** the island's answer to the Pupor Ocean's piracy. **Mutual exclusions:** *Join the Sealed Chart* / *The Free Coves* / *Keep to Our Own Waters*.
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `the_pupor_question` | The Pupor Question | `sea_charts` | — | — | 14,0 | 35 | political_power 25; tooltip "Some islands keep the sea lanes. Some shelter those who prey on them." | 30 |
-| `join_the_pupor_charter` | Join the Pupor Charter | `sea_charts` | the_pupor_question | the_free_coves, keep_to_our_own_waters | 12,1 | 35 | side chart; piracy −2; `if` check zin_tritons_charter_exists: call zin_tritons_join_charter, `else` flag zin_tritons_charter_invited | 30; ×2 at piracy ≥ 40; hist ×3 |
+| `join_the_pupor_charter` | Join the Sealed Chart | `sea_charts` | the_pupor_question | the_free_coves, keep_to_our_own_waters | 12,1 | 35 | side chart; piracy −2; `if` check zin_tritons_charter_exists: call zin_tritons_join_charter, `else` flag zin_tritons_charter_invited | 30; ×2 at piracy ≥ 40; hist ×3 |
 | `the_free_coves` | The Free Coves | `corsair_raider` | the_pupor_question | join_the_pupor_charter, keep_to_our_own_waters | 14,1 | 35 | side haven; piracy +3 | 15; ×2 at piracy ≥ 60; hist ×0 |
 | `keep_to_our_own_waters` | Keep to Our Own Waters | `fishing_boats` | the_pupor_question | join_the_pupor_charter, the_free_coves | 16,1 | 35 | add_spirit own_waters | 30 |
 | `charter_patrols` | Charter Patrols | `galley_oars` | join_the_pupor_charter | — | 12,2 | 35 | piracy −3; navy_experience 5 | 15 |
@@ -285,7 +285,7 @@ Every event is effect-triggered (no `trigger` or `mean_time_to_happen`). Picture
 | Id | Key | Title | To | Picture | Fired by | Text (gist) | Options |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `pirate_trial` | A Pirate Trial in [ROOT.GetName] | ROOT | `generic_sea` | *A Pirate Trial* and the tier B charter courts | Charter galleys bring in a corsair crew; the island must judge them. | **Hang them** (AI 60): piracy −2; stability 0.02. **Ransom them** (AI 40): political_power 50; piracy +1 |
-| 2 | `charter_join_request` | An Island Asks to Join the Pupor Charter | Charter leader | `generic_sea` | `zin_tritons_join_charter` | [FROM.GetName] asks for a place among the chart houses. | **Welcome them** (AI 80; ×0 if check zin_tritons_from_is_haven): invite FROM. **Not now** (AI 20): nothing |
+| 2 | `charter_join_request` | An Island Asks to Join the Sealed Chart | Charter leader | `generic_sea` | `zin_tritons_join_charter` | [FROM.GetName] asks for a place among the chart houses. | **Welcome them** (AI 80; ×0 if check zin_tritons_from_is_haven): invite FROM. **Not now** (AI 20): nothing |
 | 3 | `banks_mediation` | [FROM.GetName] Offers to Judge the Banks | Nondondor or the Seite Islands | `generic_sea` | `zin_tritons_offer_banks_mediation` | The brokers of [FROM.GetName] offer to judge the Southern Banks. | **Accept the judgment** (AI 60; Nondondor ×2 after `1751.3.1`; ×0.3 if check zin_tritons_banks_pressed): call zin_tritons_accept_mediation. **Refuse** (AI 40): call zin_tritons_refuse_mediation |
 
 Requested picture (art phase; the events use the existing key until it is generated): `tritons_pirate_trial` (ungated; a corsair crew in chains on an island quay before chart-house galleys) for events 1 and 2.
@@ -314,7 +314,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 - Today these countries run the interim Long Peace tree (`zin_long_peace_*`, written by `tools/content/modules/vanilla_removal.mjs`); the compiled tree replaces it for the 28, and the coverage check fails if a country keeps both.
 - Research categories (`zin_cat_galleys`, `zin_cat_bows`) come from the warfare spec ([01_warfare.md](../../03_gameplay/01_warfare.md), phase 3, before this tree's phase 6). Building keys are the engine keys the economy spec re-themes. The country flag `zin_region_tritons_islands` is set on startup by the economy spec ([02_economy.md](../../03_gameplay/02_economy.md)). The tier B island trees call the Pupor effects; they are compiled after this tree in the same build, and the compiler resolves their `call` and `check` names against this tree's files.
 - Compiled to `common/national_focus/zin_shared_tritons_islands.txt`, `common/ideas/zin_focus_shared_tritons_islands.txt`, `events/zin_shared_tritons_islands.txt`, `common/scripted_effects/zin_shared_tritons_islands.txt`, `common/scripted_triggers/zin_shared_tritons_islands.txt`, `common/opinion_modifiers/zin_shared_tritons_islands.txt` (from the data's `opinion_modifiers` block, the mechanism the other tree specs use), `localisation/english/zin_focus_shared_tritons_islands_l_english.yml` (UTF-8 with BOM; includes the faction name `zin_faction_pupor_charter`).
-- The faction template `zin_faction_pupor_charter` and joining rule `zin_faction_rule_join_pupor_charter` are written with the diplomacy spec's faction files (see "The Pupor Charter").
+- The faction template `zin_faction_pupor_charter` and joining rule `zin_faction_rule_join_pupor_charter` are written with the diplomacy spec's faction files (see "The Sealed Chart").
 - No `raw` blocks.
 
 ### Scripted effects (the Pupor Ocean and the tree)
@@ -323,8 +323,8 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | --- | --- | --- |
 | `zin_tritons_add_piracy` (`value`) | any | Initialises `global.zin_tritons_piracy` to 35 once (global flag `zin_tritons_seas_init`); `add_to_variable`; `clamp_variable` 0–100; calls `zin_tritons_refresh_seas` |
 | `zin_tritons_refresh_seas` | any | Sets `zin_tritons_sea_band`; on every country with `zin_region_tritons_islands`: `remove_ideas` the four band ideas, then `add_ideas` the one matching its side and the band |
-| `zin_tritons_set_side` (`side`) | country | Dispatches to `zin_tritons_set_side_$side$` (three helper effects: `_chart`, `_haven`, `_none`), which set `zin_tritons_chart_house` or `zin_tritons_corsair_haven` (or clear both); a new corsair haven in the Pupor Charter `leave_faction`s; then refreshes |
-| `zin_tritons_found_charter` | country | As in "The Pupor Charter" above |
+| `zin_tritons_set_side` (`side`) | country | Dispatches to `zin_tritons_set_side_$side$` (three helper effects: `_chart`, `_haven`, `_none`), which set `zin_tritons_chart_house` or `zin_tritons_corsair_haven` (or clear both); a new corsair haven in the Sealed Chart `leave_faction`s; then refreshes |
+| `zin_tritons_found_charter` | country | As in "The Sealed Chart" above |
 | `zin_tritons_join_charter` | country | Fires `zin_shared_tritons_islands.2` to the Charter's leader (the country with `zin_tritons_charter_leader`) |
 | `zin_tritons_offer_banks_mediation` | country (mediator) | Fires `zin_shared_tritons_islands.3` to Nondondor and to the Seite Islands, skipping a side with `zin_tritons_mediation_accepted` |
 | `zin_tritons_accept_mediation` | country (a side; FROM = mediator) | Country flag `zin_tritons_mediation_accepted`; if the other side has it too, `zin_tritons_make_banks_accord` |
@@ -359,7 +359,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | `zin_tritons_piracy`, `zin_tritons_sea_band` | global variables | Piracy and its band |
 | `zin_tritons_seas_init` | global flag | Piracy initialised |
 | `zin_tritons_chart_house`, `zin_tritons_corsair_haven` | country flags | The island's side |
-| `zin_tritons_charter_founded` | global flag | The Pupor Charter exists |
+| `zin_tritons_charter_founded` | global flag | The Sealed Chart exists |
 | `zin_tritons_charter_leader`, `zin_tritons_charter_invited` | country flags | The Charter's leader; invited to join when it is founded |
 | `zin_tritons_mediation_accepted` | country flag | Accepted the banks mediation |
 | `zin_tritons_banks_accord`, `zin_tritons_banks_yielded` | global flags | The banks dispute ended by accord / by the Seite Islands yielding (the latter set by Nondondor's tree) |
@@ -371,7 +371,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | Owner | Names |
 | --- | --- |
 | [Western Crossing](../../04_mechanics/western_crossing.md) | effect `zin_west_add_fleet`; flags `zin_western_crossing`, `zin_west_evacuation`, `zin_west_evacuated`; variable `zin_west_convener`; the Crossing faction |
-| [Diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) | joining rule `zin_faction_rule_join_crossing`; the Pupor Charter template and joining rule (requested) |
+| [Diplomacy](../../03_gameplay/03_diplomacy_and_factions.md) | joining rule `zin_faction_rule_join_crossing`; the Sealed Chart template and joining rule (requested) |
 | [Einar's journey](../../04_mechanics/einar_journey.md) | effects `zin_einar_add_regard`, `zin_einar_add_renown`, `zin_einar_join_coalition`; trigger `zin_einar_friend`; variable `zin_einar_stage`; flag `zin_einar_returned` |
 | [Afrit](../../04_mechanics/afrit_hidden_council.md) | effect `zin_afrit_add_footholds`; flags `zin_afrit_houses_purged`, `zin_afrit_suspicious`, `zin_afrit_revealed` |
 | [Defines and rules](../../00_foundation/05_defines_and_rules.md) | trigger `zin_rules_is_historical` |
@@ -403,7 +403,7 @@ None new.
 1. The compiler accepts `shared_tritons_islands.json`: 52 focuses; unique keys and positions; every prerequisite above its focus; exclusives symmetric; days multiples of 7 between 7 and 140; every icon and event picture a catalog key present in the game; every modifier in the 1.19.3 modifier documentation; every `call` and `check` resolves; no `raw` blocks. The coverage check maps each of the 28 countries to this tree only.
 2. The focus inspector and script validator report no errors; the renderer produces a full review image and one per sample in the "What one island sees" table with `allow_branch` applied; the visible counts match that table.
 3. On 1 Thaw 4A 1748: no island is a chart house or a haven; no band idea is present; `zin_tritons_piracy` is unset and reads 35 after the first change; no focus can create a war goal; *The Southern Ship* is hidden.
-4. Scenario: three islands take *Join the Pupor Charter* before it exists, then Pollos founds it: the faction exists with Pollos as leader and the three invited islands as members; a corsair haven cannot join.
+4. Scenario: three islands take *Join the Sealed Chart* before it exists, then Pollos founds it: the faction exists with Pollos as leader and the three invited islands as members; a corsair haven cannot join.
 5. Scenario: piracy driven to 70: chart houses carry `harried_lanes`, havens `corsair_season`; driven to 10: `open_lanes` and `lean_season`; islands that are neither carry no band idea.
 6. Scenario: both Nondondor and the Seite Islands accept mediation: `zin_tritons_banks_accord` is set, the quarrel modifier is gone and the two have a non-aggression pact.
 7. Historical observer run (Linux; one in-game year at the end of phase 6, then the full historical run): no island declares a war; by 1755 piracy is below 25; every island takes *The Isle Keeps Apart* within 180 days of the war root opening.
@@ -418,4 +418,4 @@ None remains open inside this spec. The owner's questions proceed on the proposa
 3. **Island navigators.** Proposal: the vault does not say which islands sent navigators; no Triton's island is named, and *The Southern Ship* stays a memory any island may have.
 4. **The islands in the war.** Proposal: islands sell ships on the historical path; *Sail with the Crossing* stays a free-rule choice (AI weight 0 under the historical rule).
 
-Settled here (proposed design): the Pupor Charter is a defensive league of chart houses; Pollos founds it on the historical path (tier B tree).
+Settled here (proposed design): the Sealed Chart is a defensive league of chart houses; Pollos founds it on the historical path (tier B tree).

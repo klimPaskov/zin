@@ -180,10 +180,10 @@ export function realmScripts(D, plan, heirs) {
   T.zin_realm_has_named_heir = list('# G2: a named heir of data/world/characters is recruited and does not rule yet.', heirRows.length ? 'OR = {' : 'always = no',
     heirRows.map(r => `AND = {\noriginal_tag = ${r.tag}\nhas_character = ${r.heir.id}\nNOT = { has_country_leader = { character = ${r.heir.id} ruling_only = no } }\n}`), heirRows.length ? '}' : '');
   T.zin_realm_has_heir = '# G2: an heir waits (a named heir, or a kinsman named by the decision Name an Heir).\nOR = {\nzin_realm_has_named_heir = yes\nhas_country_flag = zin_realm_heir_named\n}';
-  T.zin_realm_alliance_owned = list('# G6, G7: realms whose bonds a story mechanic owns: the Aenor court and its Concord, Velkhar and his sworn realms, the clients of the',
+  T.zin_realm_alliance_owned = list('# G6, G7: realms whose bonds a story mechanic owns: the Aenor court and its Oath, Velkhar and his sworn realms, the clients of the',
     '# King of the East, the Kindred of the elves, the Worshipdom and Zol.', 'OR = {', 'zin_aenor_is_realm = yes', 'zin_aenor_is_concord_dominion = yes',
     `original_tag = ${PUV}`, `is_subject_of = ${PUV}`, `original_tag = ${ZOL}`, `is_subject_of = ${ZOL}`, `original_tag = ${WOR}`, 'has_country_flag = zin_afrit_eastern_client', 'zin_elves_in_kindred = yes', '}');
-  T.zin_realm_bond_owned = list('# G5: subjects whose bond a story mechanic owns (the Concord, the Dominion of Velkhar, Zol, and the clients of the East before the false',
+  T.zin_realm_bond_owned = list('# G5: subjects whose bond a story mechanic owns (the Oath, the Dominion of Velkhar, Zol, and the clients of the East before the false',
     '# god is dead, whose autonomy rule decides).', 'OR = {', 'zin_aenor_is_concord_dominion = yes', `is_subject_of = ${PUV}`, `is_subject_of = ${ZOL}`,
     'OVERLORD = { zin_aenor_is_realm = yes }', 'AND = {', 'has_country_flag = zin_afrit_eastern_client', 'NOT = { has_global_flag = zin_afrit_dead }', '}', '}');
   T.zin_realm_story_war_side = list('# G6: a party whose wars a story owner ends (the court of Aenor, the Deliverer\'s seat, the dark powers and their sworn realms, Mirolon,',
@@ -423,7 +423,7 @@ export function realmScripts(D, plan, heirs) {
   E.zin_realm_fail_kin = '# G7 (zin_realm.63): we do not answer; the kin take it ill and the bond ends.\nevent_target:zin_realm_kin = { add_opinion_modifier = { target = PREV modifier = zin_realm_kin_failed } }\nzin_realm_break_match = yes';
 
   // ---- G8 raids
-  // A chartered dominion of the Concord (the steppe riders of Konori and Hunhun) never raids the crown or a fellow dominion (Q-89).
+  // A chartered dominion of the Oath (the steppe riders of Konori and Hunhun) never raids the crown or a fellow dominion (Q-89).
   const raidTarget = list('NOT = { tag = PREV }', 'exists = yes', 'has_capitulated = no', 'NOT = { is_in_faction_with = PREV }', 'NOT = { is_subject_of = PREV }', 'NOT = { PREV = { is_subject_of = PREV } }',
     'NOT = { has_country_flag = zin_realm_raided_recently }', `NOT = { original_tag = ${PUV} }`, `NOT = { original_tag = ${ZOL} }`,
     'OR = {', 'has_global_flag = zin_war_of_last_crowns', 'NOT = { zin_realm_tier_a = yes }', '}',

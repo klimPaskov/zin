@@ -81,7 +81,7 @@ Rulers also carry the ideology spec's leader trait where it names one ([02_ideol
 
 The Aenor spec's collective leaders (`zin_aenor_golden_regency`, `zin_aenor_concord_speaker`, `zin_aenor_captains_regency`) are defined by that spec and recruited only by its succession events. They avoid inventing relatives of the Golden King. Aenor has no high priest of its own: the Council's seat of worship is Ilvane in the Worshipdom (N10). Where an event needs Parim's public high priest (for example at a crowning), the text names "the High Confessor" (`zin_ilvane`), in public terms only.
 
-#### Concord dominions (tier B, story weight)
+#### Oath dominions (tier B, story weight)
 
 | Id | Name | St. | Appears | Role | Traits / skill | Portrait |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -228,7 +228,7 @@ All proposed (P). Country leaders only; their councils are written in the region
 
 | Country | Region | Name | Note |
 | --- | --- | --- | --- |
-| Dondor | Dark Lands | King Dunmar of Dondor | Leads the Dark Sea Accord |
+| Dondor | Dark Lands | King Dunmar of Dondor | Leads the Hearth-Iron |
 | Belonton | Dark Lands | Chief Belon | Dondor's ally (tier C, but in the Accord) |
 | Troll Forest | Dark Lands | Troy the Old | A troll |
 | Bordon | Dark Lands | Chief Bordag | Orc hold |
@@ -242,7 +242,7 @@ All proposed (P). Country leaders only; their councils are written in the region
 | Yeti Lands | Cold Lands | Grumhal the Eldest | Yeti |
 | Fearno | Cold Lands | Lord Esrom of Fearno | — |
 | Yeldenne | Cold Lands | Horos | E; see story figures |
-| Eekedor | North Lands | Speaker Pertav Oirt | Leren Compact |
+| Eekedor | North Lands | Speaker Pertav Oirt | Sounding Whale |
 | Molot | North Lands | Margrave Wokla | Marcher state |
 | R'en | North Lands | Prince Renan | Strait gateway |
 | Tolvael | North Lands | Lady Agniya | — |
@@ -259,8 +259,8 @@ All proposed (P). Country leaders only; their councils are written in the region
 | Nondondor | Triton's Islands | King Benan of Nondondor | — |
 | Nan | Ember Lands | Warlord Dumar of Nimlol | — |
 | Olen | Ember Lands | Olena of the Holy Breeze | — |
-| Gondolin | East Lands | Queen Lorvena of Gondolin | Noris Treaty |
-| Drak | East Lands | King Morod of Drak | Stabilo Pact |
+| Gondolin | East Lands | Queen Lorvena of Gondolin | Eighth Well |
+| Drak | East Lands | King Morod of Drak | Bronze Ox |
 | Alerhia | East Lands | King Alerhan III | — |
 | Miaed | East Lands | Lord Furanow of the Passes | — |
 | Erco | East Lands | Queen Obmia of Erco | — |
@@ -442,7 +442,7 @@ Country-leader and advisor traits in `common/country_leader/00_zin_leader_traits
 | Tier A rulers (12 figures + the Zol emblem) | 13 | Aurevan 4, others 1 | Highest quality; Horos to the established description |
 | Tier A councillors and generals, the Worshipdom's seat holders and their staff (Kessarion, Ossar), Velkhar's three lieutenants, Mirolon's court, Ithrandel, and the three Southern Dominion rulers | 50 | 1 each | Small advisor and unit-leader portraits are cut by code from the large one |
 | Zol's host emblems | 1 | 12 numerals | One emblem; numerals added by code from generated numeral art |
-| Concord dominion rulers and Luisa | 12 | Luisa 2 | — |
+| Oath dominion rulers and Luisa | 12 | Luisa 2 | — |
 | Other key tier B rulers (Horos and the Warden of Mp'E included) | 51 | 1 | — |
 | Story figures (Einar, Varner, Golbran) | 3 | Einar 7 | No Einar art may be referenced by any start file |
 | **Total images** | about 140 | | Every generation recorded in `art/source/provenance.jsonl` |

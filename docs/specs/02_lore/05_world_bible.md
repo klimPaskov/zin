@@ -44,13 +44,13 @@ Dates inside an age are proposals unless the vault fixes them. The four age leng
 | **Before 1A**, the Age of Kingdoms [E undated] | Men have lived for thousands of years, stronger, longer-lived and more magical than later men [E]. Rival human kingdoms speak many tongues. Elves, giants, ents and the dragons of Dragon Mountain already hold their lands [E that they exist; origins O]. Zol has been in the black north since before Aen [E]. | Orran, the speech of the beaten kingdoms, survives in the Bloody Forest and the Cursed Lands. The elven realms and the giants' halls are older than any border. |
 | **The War of Men**, hundreds of years [E] | Aen, fatherless and magical [E], joins the kingdoms by war, oath and submission. The defeated keep their language in the deep woods. | The Peace of the One Crown, Aen's hundreds of sons, and the endless claims of Aenor's noble houses. |
 | **1A 1 to about 800**, the Roads of Aen | Peace in the core [E]. Aenoran ships and settlers reach the Leren coast, the West Lands, the Cold Lands, the East Lands and the southern islands [E]. Settlers meet people already there, and fight in the West [E]. | The Naming of the Charts: *-dor* and *-waith* names on foreign shores; the western grievance; Leren and Aenoran kinship; Windwaith, Coldor and the Cold Lands ports. |
-| **About 800 to 1150** | Bad kings, revolts, a rising West [E]. Colonies fray. The North Lands stay allied; the West goes its own way. | Gunwaith and Girdon become kingdoms in their own right; the Free Crowns of the North settle in. |
+| **About 800 to 1150** | Bad kings, revolts, a rising West [E]. Colonies fray. The North Lands stay allied; the West goes its own way. | Gunwaith and Girdon become kingdoms in their own right; the Pine Crowns settle in. |
 | **About 1150 to 1500** | Velkhar invades Mirolon and conquers outward [E]. Refugees move north and east. Orc and goblin hosts rise in the Dark Lands. | Mirolon's lake-country becomes a refuge; Dondor holds its forest; the Dark Lands fragment into holds. |
 | **About 1500 to 1675** | The king dies and the capital falls [E]. Edran gathers the Grand Alliance [E]. Men, elves, giants, islanders and independent Dark Lands men fight under their own banners. Dardan kills millions [E]. Edran's Ember Lands campaign fails [E]. | The Elven Refusal; the Gala elves' long grief; the western commanders' memory of Edran's promises; the wasteland at Dardan (place open [O]). |
 | **2A 1 to 2133**, the Age of Long Grief | Rebuilding and plague [E]. The Registers of the Lost are made. Elzon stirs the Dark Lands, returns Velkhar's presence, raises the dead [E]. Refugees flee to the forests of Selen, the steppe of Hunhun and the isle of Asgard. Farming, medicine and fortification advance [E]. | The three refuge cultures of the Middle Lands; the marchers who resettle the south; the Houses of Refuge that become the Houses of the First Light. |
 | **3A 1 to 1260**, Elzon's Order [E] | Elzon holds Aenor, never the Magical Lands [E]. The Pale March goes up against the elves. The Black Roots sour the land. Varner and Golbran keep the Lantern Chain [P]. | The Cursed Lands and the Veiled; the Redbark tribes; the Great Wall's line; elven unity. |
-| **4A 1 to 212**, the Restoration | Harion crowns at Parim [P]. The Charters of Parim bind the dominions (4A 3 [P]). The Houses of the First Light get royal charters (4A 11 [P]). The Wall Accord keeps the Pale March as the Great Wall (4A 96 [P]). | The Concord and its 26 dominions; the Wall and Kingson's gate; the roads and Great Lake ports. |
-| **4A 212 to 1000**, the Long Peace | The Concord Council meets (212). Universities open (340). Lerendor and Lerendor's North unite (411). The Treaty of the Narrow Strait is signed (512). The caravan roads open (600 to 780). The Pupor charts are made (702). Coldor unites the interior (850). [P, vault] | The Leren crown; the North's old alliance; Noris and Stabilo; the chart-islanders' wealth; Isengard's refusal. |
+| **4A 1 to 212**, the Restoration | Harion crowns at Parim [P]. The Charters of Parim bind the dominions (4A 3 [P]). The Houses of the First Light get royal charters (4A 11 [P]). The Wall Accord keeps the Pale March as the Great Wall (4A 96 [P]). | The Oath and its 26 dominions; the Wall and Kingson's gate; the roads and Great Lake ports. |
+| **4A 212 to 1000**, the Long Peace | The Oath Moot meets (212). Universities open (340). Lerendor and Lerendor's North unite (411). The Treaty of the Narrow Strait is signed (512). The caravan roads open (600 to 780). The Pupor charts are made (702). Coldor unites the interior (850). [P, vault] | The Leren crown; the North's old alliance; Noris and Stabilo; the chart-islanders' wealth; Isengard's refusal. |
 | **4A 1000 to 1729** | The Thousand-Year Jubilee (1000). The Hidden Council takes its shape (about 1100) [secret]. Goldoroth unites (about 1450). The Worshipdom grows in the Zilin Hills (about 1520). The Necklace is taken (1611). Velkhar's strength returns (about 1650); Mirolon fortifies. Gunwaith and Girdon fight (1702). [P, vault] | The Dark Lands order; the Zilin valleys; Mirolon's passes; the western wars. |
 | **4A 1729 to 1748**, the Golden King | He is crowned (1729). The Golden Court is built (1733). A Mirolonese envoy is laughed at (1736). The Lost Cause is founded (1741). The Truce of the Grey Ford is signed (1745). [P, vault] | The start of the game. |
 
@@ -110,7 +110,7 @@ The troll tribes of the Troll Forest are slow, hardy and hungry [E]. They live i
 
 ### Giants
 
-The hill giants of Hiloron, a Concord dominion [E], and the ice giants of Titanos in the Cold Lands [E] are a few and enormous. The Forgotten Giants are named but unplaced [O].
+The hill giants of Hiloron, an Oath dominion [E], and the ice giants of Titanos in the Cold Lands [E] are a few and enormous. The Forgotten Giants are named but unplaced [O].
 
 ### Yeti
 
@@ -143,7 +143,7 @@ Fifty-three cultures, grouped by people. Each card answers the same questions: h
 | The Veiled | Men | Orran (cursed) | Old Knots | 3 | 1 |
 | Redbark Tribes | Men | Orran (forest) | Old Knots | 3 | 1 |
 | Leren of the Strait | Men | Leren (court) | Strait Litany | 1 | 7 |
-| Free Crowns of the North | Men | Leren (inland) | Strait Litany | 3 | 21 |
+| Pine Crowns | Men | Leren (inland) | Strait Litany | 3 | 21 |
 | Dondor Brutes | Men | Dondric (hold) | Hearth-Iron | 2 | 2 |
 | Wardens of Mirolon | Men | Mirolic (warden) | Warden's Vigil | 2 | 1 |
 | Ember Lands Freeholders | Men | Mirolic (coast) | Mourning Customs | 3 | 8 |
@@ -201,13 +201,13 @@ The heirs of Aen's kingdom: farmers, bargemen, scribes and guildsmen of the Grea
 | Homeland, origin and settlement | They descend from the kingdoms Aen's War of Men joined in 1A 1 [E that Aen founded Aenor]. They spread from the lake shore along the roads of Aen into the dominions, and sent settlers to the North, the West and the East in the first millennium. The Second Age scattered them: the Registers of the Lost recorded names for every province, and Elzon's conquest in 2A 2133 [E] drove survivors into the forests of Selen, the steppe of Hunhun and the isle of Asgard. After 3A 1260 [P] they returned and rebuilt the Great Lake ports (4A 40 to 120 [P]). The old capital's name before Parim is open [O]. |
 | Language | Aenoran, the Common Speech: mellow, with endings in -an -on -im. Written in a running hand on paper; every child of a Faith house learns to read. |
 | Faith, holy sites, clergy, festivals | Most keep the Faith of the Deliverer in public and the Lamp and the Furrow at the hearth. [E public worship; P practice] The House of the First Light in each town is clinic, grain store and school. Its confessors also keep the birth rolls. [secret: the rolls hold every hearth-name] **Holy sites:** The House of the First Light at Parim; the pilgrim hostels of the Zilin Hills; a house in every town of Aenor. **Clergy:** Confessors who hear, teach and write the birth rolls; healers of the Houses; the High Confessor at the head, seated in the Zilin Hills. **Festivals:** The Lamp-Lighting (1 Thaw), the Day of Deliverance (the Third Age's end, in Mistfall), the Thousand-Year Jubilee every hundred years (last in 4A 1000). |
-| Rule, inheritance, law | Hereditary crown with a Seven-Day Acclaim: the Concord Council cheers the heir seven days or names another. Aen's hundreds of sons make rival claims common, so inheritance is counted by the Reckoning of Lines kept in Parim. Land passes to all sons in equal parts; the crown takes "Aen's share" of any estate that is divided. The Peace of the One Crown [P, from the vault] forbids private war: breaking it is the oldest meaning of rebellion. Law is by written statute and sworn witnesses; the Concord courts judge disputes between dominions. |
+| Rule, inheritance, law | Hereditary crown with a Seven-Day Acclaim: the Oath Moot cheers the heir seven days or names another. Aen's hundreds of sons make rival claims common, so inheritance is counted by the Reckoning of Lines kept in Parim. Land passes to all sons in equal parts; the crown takes "Aen's share" of any estate that is divided. The Peace of the One Crown [P, from the vault] forbids private war: breaking it is the oldest meaning of rebellion. Law is by written statute and sworn witnesses; the Oath courts judge disputes between dominions. |
 | Hospitality, marriage, burial | A lit lamp in the window for the traveller, and bread on the board for a night. Marriage is the tying of hands before the hearth, with the exchange of use-names in public and hearth-names in a whisper. The dead are named in the grave-name, never the hearth-name, and buried deep; since the Third Age no Aenoran lets his true name be written on a stone. [P, from the Registers of the Lost] |
 | Calendar, food, crafts, trade | The year follows the Aenoran months (Deepwinter to Longnight [P, vault]). Barley bread, pike and whitefish, hard cheese, honey ale, wine from the Selen slopes. Crafts: lake glass, paper, bells, barges, bound books. Trade goods: grain, glass, paper, bells and the Parim cloth. A bargeman's year is spent between Parim, Safeton and the Wall. |
 | Architecture, city shape, dress, colours, heraldry | Cities of pale lake stone with blue slate roofs, canals and bridges; the Golden Court is a district of gilded halls in Parim. Dress is layered tunic and long coat, with a guild sash for each trade. Colours are lake blue, white and gold; arms bear a lamp, a bell or a lake wave, and crowns for royal houses. |
-| War traditions, arms, music | Heavy crossbows and pikes behind plate, with the royal cavalry of the Concord and bell-signalled formations. The Parim Guard wears blue. Music is choral hymns, change-ringing of bells and the lake-viol. Soldiers swear on the Peace of the One Crown. |
+| War traditions, arms, music | Heavy crossbows and pikes behind plate, with the royal cavalry of the Oath and bell-signalled formations. The Parim Guard wears blue. Music is choral hymns, change-ringing of bells and the lake-viol. Soldiers swear on the Peace of the One Crown. |
 | Magic, dragons, the Wall | Respected and regulated: licensed wardens work under the Houses of the First Light. Dragons are a wonder of the elven east and a fear of the Wall. The Great Wall is a customs line and a pride. |
-| Neighbours: friendships, grudges, trade, kinship | The dominions are bought friends (Concord Charters). Lerendor is a proud rival, the West a guilty creditor, the elves a courteous stranger since Edran's folly, the East a market. Mirolon is a joke the court has stopped laughing at. The Cursed Lands and Bloody Forest are old defeats. |
+| Neighbours: friendships, grudges, trade, kinship | The dominions are bought friends (Oath Charters). Lerendor is a proud rival, the West a guilty creditor, the elves a courteous stranger since Edran's folly, the East a market. Mirolon is a joke the court has stopped laughing at. The Cursed Lands and Bloody Forest are old defeats. |
 | In the game | **Flags:** Blue field, gold lamp or bell; Aenor adds a crown. Dominions add a charter-seal border. **Portraits:** Fair to olive; rounded faces; guild collars; scribes with ink-stained hands. **Buildings:** Pale stone, blue slate, bridges, bell towers, gilded roofs in Parim. **Units:** Blue-tabarded pikes and crossbows; plate on the royal cavalry. **Music:** Choral and bells, bright and stately. **Palette:** #2f5d8a, #e8d9a0, #f2f0e6 |
 
 #### Selen Rangers (`selen_ranger`)
@@ -221,7 +221,7 @@ Woodland men of Selen and its neighbours, archers and wardens who held the fores
 | Homeland, origin and settlement | Selen's forests sheltered the survivors of the Fall of Aenor in 2A 2133 [E] and bred the resistance that outlasted Elzon [E, Third Age]. Harion the Restorer is proposed as a Selen man. [P] The universities of Selen were founded in 4A 340 [P, vault]. |
 | Language | The ranger dialect of Aenoran: short words, woodland terms, many Orran river-names kept from the substrate. |
 | Faith, holy sites, clergy, festivals | The Green Lords: each old wood has its spirit, asked before a bow is drawn. They also keep the Lamp and the Furrow and accept the Deliverer's houses. [P] **Holy sites:** Hollow oaks; the Moot Tree of Selen; the shrine glades along the Wall's western edge. **Clergy:** Tree-wardens, one for each wood, chosen by the woodland moot. **Festivals:** Hallow Month (Fallowing), Green-Waking (Thaw, when the first leaves are counted), the Three Arrows (midsummer shooting). |
-| Rule, inheritance, law | A council of woodland moots chooses a First Warden. Selen is a Concord dominion, but its charter lets the moots refuse a royal levy. Inheritance is by the moot when the heir is under thirty. Law is the Quiet Law: no hunting in the Hallow Month; a poacher pays in arrows. |
+| Rule, inheritance, law | A council of woodland moots chooses a First Warden. Selen is an Oath dominion, but its charter lets the moots refuse a royal levy. Inheritance is by the moot when the heir is under thirty. Law is the Quiet Law: no hunting in the Hallow Month; a poacher pays in arrows. |
 | Hospitality, marriage, burial | Any ranger shares a fire with another. A guest leaves a cut of firewood. Marriage is sealed under a bough with three arrows given to the bride. The dead are buried standing in a hollow oak, and the oak is marked with a green ribbon. |
 | Calendar, food, crafts, trade | Calendar follows the leaf: Green-Waking in Thaw, Hallow Month in Fallowing. Venison, mushrooms, dark bread, honey, hazel wine. Crafts: bows, bowstring, books of the University, green cloth. Trade: bows, timber, vellum. |
 | Architecture, city shape, dress, colours, heraldry | Timber halls under living trees; stone only at the University of Selen. Dress is green wool cloaks, leather, hooded. Colours are green, brown, silver; arms bear three arrows, a bough or an oak. |
@@ -261,12 +261,12 @@ The families of Kingson and the dominions along the Great Wall of Aenor. They ho
 | Homeland, origin and settlement | After Elzon's Pale March was kept at the Wall Accord of 4A 96 [P], the dominions along it were settled by families who took watch-posts in exchange for tax-free farms. Kingson, the Wall's gate, has 4 states. The Wall runs from the Organ Mountains past Lunhrim and around Kingson [E]. |
 | Language | The march dialect of Aenoran: watch-terms, tower-names, a clipped tongue. |
 | Faith, holy sites, clergy, festivals | The Stone Vigil: the Wall is a promise to those who died holding the Pale March. A watch-family is born to its post. **Holy sites:** The watch-shrines in every tower of the Wall; the Gate at Kingson; the Names Wall of those who fell holding the Pale March. **Clergy:** Watch-chaplains, soldiers who also keep the rolls of the fallen. **Festivals:** The Accord-Day (the Wall Accord, 4A 96), the Night Watch of Longnight, the Reading of Names. |
-| Rule, inheritance, law | The Gate-Lord of Kingson holds the gate in the king's name and the Concord Charter. Posts pass to a watch-family's eldest, not by lord's grant. Law is military: breach of a watch is a hanging matter. |
+| Rule, inheritance, law | The Gate-Lord of Kingson holds the gate in the king's name and the Oath Charter. Posts pass to a watch-family's eldest, not by lord's grant. Law is military: breach of a watch is a hanging matter. |
 | Hospitality, marriage, burial | A traveller is questioned at the gate and fed at the fire. Marriage between watch-families is sealed by exchanging a stone from each tower. The dead are named in the Reading of Names and buried in the Wall's foot. |
 | Calendar, food, crafts, trade | The Accord-Day, the Night Watch of Longnight. Salted mutton, barley, hard cheese. Crafts: mortar, stonecutting, signal lamps. Trade: customs, wool, tallow. |
 | Architecture, city shape, dress, colours, heraldry | Towers, gates, barracks, stone towns hugging the Wall. Dress is grey wool, leather, a stone-coloured cloak. Colours are grey and bronze; arms bear a tower, a gate or a key. |
 | War traditions, arms, music | Crossbows and pole-arms behind stone; slow, steady, well drilled. Music is horn signals and watch-songs. |
-| Magic, dragons, the Wall | Neutral; elven gate-wardens are cordial. Dragons over the Wall are a known risk. They guard the Wall for the Concord. |
+| Magic, dragons, the Wall | Neutral; elven gate-wardens are cordial. Dragons over the Wall are a known risk. They guard the Wall for the Oath. |
 | Neighbours: friendships, grudges, trade, kinship | The elven realms across the Wall; Hunhun; Aenor's court, which sends gold when it remembers. |
 | In the game | **Flags:** Grey with a tower or key. **Portraits:** Stern, weathered, iron-grey. **Buildings:** Grey towers, gates, barracks. **Units:** Crossbows and pole-arms. **Music:** Horns and slow marches. **Palette:** #6b6f76, #a98d54, #d8d4c4 |
 
@@ -298,7 +298,7 @@ The tide-houses of Aenor Isle, off the west coast of the Middle Lands. They buil
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | Aenor Isle is part of the Middle Lands [E]. Its houses took in refugees from the mainland in the Second Age and became skilled shipbuilders. Asgard is a Concord dominion [E]. It is the likely first landing place of the Western Crossing. [P, Western spec] |
+| Homeland, origin and settlement | Aenor Isle is part of the Middle Lands [E]. Its houses took in refugees from the mainland in the Second Age and became skilled shipbuilders. Asgard is an Oath dominion [E]. It is the likely first landing place of the Western Crossing. [P, Western spec] |
 | Language | The isle dialect of Aenoran: sea-words, names for winds and currents. |
 | Faith, holy sites, clergy, festivals | The Tide-Houses: the dead go out with the tide and come back with it. Each house has a tide-chamber for its ancestors. **Holy sites:** Tide-chambers cut in the island rock; the lighthouse-shrines of Asgard. **Clergy:** Tide-mothers, eldest women of each house. **Festivals:** Spring Tide (Thaw), the Boat-Burning (Emberleaf), Drowned Night. |
 | Rule, inheritance, law | Houses are ruled by their eldest woman, the Tide-Mother, and the isle by a queen chosen from the great houses. Inheritance is through daughters. Law is the tide-court. |
@@ -367,10 +367,10 @@ The seafaring kings and merchants of Lerendor, Lerendor's North and the strait c
 | Architecture, city shape, dress, colours, heraldry | Quay cities with steep wooden roofs and stone harbours; Sonargur has the Singing Quay. Dress is sealskin, wool and silver clasps. Colours are sea blue, white and silver; arms bear a ship, a gull or a crown over waves. |
 | War traditions, arms, music | Longships and galleys with marines; heavy infantry with axes and shields; a king's guard in mail. Music is horns, low songs and the sea shanty of the Litany. |
 | Magic, dragons, the Wall | Wary and practical: sea-wives and weather-readers are respected. Dragons are wonders seen only from afar. The strait is the great border of their world. |
-| Neighbours: friendships, grudges, trade, kinship | Aenor is partner and irritant. The Dark Lands lie across the straits; the Free Crowns look to Lerendor. Andos Enda can be courted (S5). |
+| Neighbours: friendships, grudges, trade, kinship | Aenor is partner and irritant. The Dark Lands lie across the straits; the Pine Crowns look to Lerendor. Andos Enda can be courted (S5). |
 | In the game | **Flags:** Sea blue or white, ship or crown over waves. **Portraits:** Tall, fair or sea-weathered, braided. **Buildings:** Wooden quays, tall roofs. **Units:** Axe infantry, longships. **Music:** Horns and shanties. **Palette:** #2a5a82, #e8e6dc, #9fb4c4 |
 
-#### Free Crowns of the North (`free_crowns_north`)
+#### Pine Crowns (`free_crowns_north`)
 
 *People:* Men. *Language:* Leren (inland). *Faith:* The Strait Litany and The Lamp and the Furrow. *Tier:* 3. *Countries (21):* Molot, Belg, Goran, Tolvael, Gil'dul, Ashorn, Gul'dur, Heodwa Lands, Nuatax, Solenkovi, Stork, Cinargo, The Hold, Mustnom, Ferlinon, Thowson, Mina, Mine Din, Oirt, Pertawn, Filit.
 
@@ -398,10 +398,10 @@ The big, hard men of Dondor and Blackton, who hold the northern Dark Lands again
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | They are said to descend from Aen's northern garrisons left in the Dark Lands, and from the independent men of Dondor who joined the Grand Alliance in the First Age (Rovek of Dondor is proposed [P]). They did not all join; many held their forests alone. Dondor became a kingdom by the Dark Sea Accord. [W] |
+| Homeland, origin and settlement | They are said to descend from Aen's northern garrisons left in the Dark Lands, and from the independent men of Dondor who joined the Grand Alliance in the First Age (Rovek of Dondor is proposed [P]). They did not all join; many held their forests alone. Dondor became a kingdom by the Hearth-Iron. [W] |
 | Language | Dondric: flat, blunt, Old Ainic worn down by living beside orcs, with many Orcish loans. |
 | Faith, holy sites, clergy, festivals | Hearth-Iron: a bar of iron kept at every fire, and the New Gods honoured as the forges. Old feuds borrow the skull-fire of the orcs. **Holy sites:** The iron-halls of Dondor; the beacon forges. **Clergy:** Iron-keepers (smiths). **Festivals:** The Forging (Thaw), the Iron Night. |
-| Rule, inheritance, law | A clan-moot chooses a king from the strongest line. Land is held by clan. Law is the blood-price: a death is paid for in iron or in blood. The king leads the Dark Sea Accord. |
+| Rule, inheritance, law | A clan-moot chooses a king from the strongest line. Land is held by clan. Law is the blood-price: a death is paid for in iron or in blood. The king leads the Hearth-Iron. |
 | Hospitality, marriage, burial | Hospitality is offered with suspicion, then given wholly. Marriage is sealed by the exchange of iron rings. The dead are buried with a weapon. |
 | Calendar, food, crafts, trade | Salt pork, black bread, turnips, beer. Crafts: iron, axes, chains. Trade: iron, hides, tolls on the iron road. |
 | Architecture, city shape, dress, colours, heraldry | Iron-bound timber halls, stone gates, high stockades. Dress is leather and iron-studded coats. Colours are black, grey and rust; arms bear an axe, a chain or a gate. |
@@ -860,7 +860,7 @@ The lake and river elves of Andos Enda, Perloia and Ossa.
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | The lake realms (Andos Enda, Perloia, Ossa) lie around the lakes and rivers fed by the Andos Water and the Elwen River. They tell that the lakes were the first mirrors and that the elves learned to see by looking into them. In the Third Age they gave shelter to men fleeing Elzon and then sent them away at dawn, because the Elven Refusal bound them [E]. The working table once listed Andos Enda in Lerendor's Leren Compact; decision S5 keeps it out at the start. |
+| Homeland, origin and settlement | The lake realms (Andos Enda, Perloia, Ossa) lie around the lakes and rivers fed by the Andos Water and the Elwen River. They tell that the lakes were the first mirrors and that the elves learned to see by looking into them. In the Third Age they gave shelter to men fleeing Elzon and then sent them away at dawn, because the Elven Refusal bound them [E]. The working table once listed Andos Enda in Lerendor's Sounding Whale; decision S5 keeps it out at the start. |
 | Language | Sylvan, lake dialect: water-words, soft vowels. |
 | Faith, holy sites, clergy, festivals | The Kindred Song as sung over water. **Holy sites:** The Singing Groves; the Living Forest; the Great Wall's elven gates. **Clergy:** Loremasters and song-wardens. **Festivals:** The First Leaf (Thaw), the Long Listening (Longnight), the Dragon-Watch. |
 | Rule, inheritance, law | A Speaker of the water-houses, elected for a long term; a Water-Court judges disputes about weirs and boats. The houses are named for their lake, and a house moves its name when it moves its water. Law is the Court's record of precedents. |
@@ -1064,7 +1064,7 @@ The orc islanders of the Lestern Isles, the Gull Kingdom and Belonton, who sail 
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | The sea orcs (Belonton, the Gull Kingdom, the Lestern Isles) sail the Sea of Darkness and the Dun Sea. Belonton is Dondor's ally in the Dark Sea Accord [W]. They were fishers before they were raiders. |
+| Homeland, origin and settlement | The sea orcs (Belonton, the Gull Kingdom, the Lestern Isles) sail the Sea of Darkness and the Dun Sea. Belonton is Dondor's ally in the Hearth-Iron [W]. They were fishers before they were raiders. |
 | Language | Orcish, the sea dialect: salt words. |
 | Faith, holy sites, clergy, festivals | The Salt Tithe: a skull sunk with each first catch. **Holy sites:** The skerry-cairns of the Lestern Isles. **Clergy:** Salt-priests. **Festivals:** The First Catch, the Black Tide. |
 | Rule, inheritance, law | A Sea-Chief by voyages won; the Lestern Isles have a council of captains. Law is the tide-ring. |
@@ -1124,7 +1124,7 @@ The troll tribes of the Troll Forest, led by Troy the Old [P]: hardy, hungry, sl
 
 *People:* Giants. *Language:* Giants' Speech (hiloron). *Faith:* The Cairn-Faith. *Tier:* 2. *Countries (1):* Hiloron.
 
-The hill giants of Hiloron, a Concord dominion in the Middle Lands. [E] They held crossings beside dwarves at Dardan. [P, vault]
+The hill giants of Hiloron, an Oath dominion in the Middle Lands. [E] They held crossings beside dwarves at Dardan. [P, vault]
 
 | Topic | Description |
 | --- | --- |
@@ -1192,7 +1192,7 @@ The tree-folk of Kilinti Forest [E], with a few men living at the edge.
 
 | Topic | Description |
 | --- | --- |
-| Homeland, origin and settlement | Kilinti is a Concord dominion of the Middle Lands, with the Kilinti Forests [E]. The ents are the people of the forest. Their rank, mortality and origin are open [O]. A few men live at the forest edge as woodcutters' kin. |
+| Homeland, origin and settlement | Kilinti is an Oath dominion of the Middle Lands, with the Kilinti Forests [E]. The ents are the people of the forest. Their rank, mortality and origin are open [O]. A few men live at the forest edge as woodcutters' kin. |
 | Language | The Long Speech: doubled consonants, slow. |
 | Faith, holy sites, clergy, festivals | The Slow Rite. **Holy sites:** The Moot-Grove of Kilinti. **Clergy:** None; the Eldest speaks last. **Festivals:** The Ent-Moot (every seventh Thaw). |
 | Rule, inheritance, law | The Eldest speaks last. A moot of ents may take three years to say one sentence; the men at the edge keep the forest's accounts. |
@@ -1275,13 +1275,13 @@ The Faith of the Deliverer is real and widely held [E public worship]. Every oth
 | Faith | Kind | What believers hold | Holy sites | Clergy | Festivals | Kept by |
 | --- | --- | --- | --- | --- | --- | --- |
 | The Faith of the Deliverer [secret hub] | devotion | The Deliverer, a New God of deliverance, protection and renewal, saved Aoaz when the Great Necromancer fell and still keeps the peace. [E public worship; P doctrine] Believers keep a lamp and a loaf for the stranger and give a tenth of the first harvest to the Houses of the First Light. | The House of the First Light at Parim; the pilgrim hostels of the Zilin Hills; a house in every town of Aenor. | Confessors who hear, teach and write the birth rolls; healers of the Houses; the High Confessor at the head, seated in the Zilin Hills. | The Lamp-Lighting (1 Thaw), the Day of Deliverance (the Third Age's end, in Mistfall), the Thousand-Year Jubilee every hundred years (last in 4A 1000). | Lake Aenorans, Zilin Pilgrim-Folk |
-| The Lamp and the Furrow | devotion | Households honour the New Gods in two folk images: a lamp that never goes out, and rain over a ploughed field. These are the pictures people carry; the gods are more than the pictures. [Images taken from Einar's vision in the chronicle; P as folk images] | Hearth shrines; lamp-posts at crossroads; rain-stones in the fields. | None. Mothers and eldest sons keep the lamp; the village keeps the rain-stone. | Thaw Lamp (1 Thaw), Rain-Feast (Rainwake), Harvest Home (Harvest), the Vigil of Longnight. | Lake Aenorans, Selen Rangers, Steppe Riders, Wall-Folk, March-Folk, Isle Houses of Asgard, Leren of the Strait, Free Crowns of the North, Wardens of Mirolon, Ember Lands Freeholders, Western Guildmen, Chart-Islanders, Goodin Sunfolk |
+| The Lamp and the Furrow | devotion | Households honour the New Gods in two folk images: a lamp that never goes out, and rain over a ploughed field. These are the pictures people carry; the gods are more than the pictures. [Images taken from Einar's vision in the chronicle; P as folk images] | Hearth shrines; lamp-posts at crossroads; rain-stones in the fields. | None. Mothers and eldest sons keep the lamp; the village keeps the rain-stone. | Thaw Lamp (1 Thaw), Rain-Feast (Rainwake), Harvest Home (Harvest), the Vigil of Longnight. | Lake Aenorans, Selen Rangers, Steppe Riders, Wall-Folk, March-Folk, Isle Houses of Asgard, Leren of the Strait, Pine Crowns, Wardens of Mirolon, Ember Lands Freeholders, Western Guildmen, Chart-Islanders, Goodin Sunfolk |
 | The Green Lords | spirit | Every old wood has a Wild Spirit, a Lord of the Green, who must be asked before an arrow is loosed. Rangers keep the Quiet Law: no bow is drawn in the forest during the Hallow Month. [Wild Spirits are a proposed nature in the vault] | Hollow oaks; the Moot Tree of Selen; the shrine glades along the Wall's western edge. | Tree-wardens, one for each wood, chosen by the woodland moot. | Hallow Month (Fallowing), Green-Waking (Thaw, when the first leaves are counted), the Three Arrows (midsummer shooting). | Selen Rangers |
 | The Horse-Oath | spirit | The herd and the sky are one thing. A rider swears on a horse, and the horse carries the oath to the sky, where the spirits of the wind listen. An oath broken is a horse lost. | Felt-tents of the oath at the great summer gatherings; horse-barrows facing east. | Oath-riders, old riders who witness oaths and judge their breaking. | The Gathering (Highsun), the Foaling (Thaw), the Last Ride (Mistfall). | Steppe Riders |
 | The Stone Vigil | duty | The Wall is a promise. Those who keep it keep faith with the dead of the Third Age. A watch-family is born to its post, and the post is holy. | The watch-shrines in every tower of the Wall; the Gate at Kingson; the Names Wall of those who fell holding the Pale March. | Watch-chaplains, soldiers who also keep the rolls of the fallen. | The Accord-Day (the Wall Accord, 4A 96), the Night Watch of Longnight, the Reading of Names. | Wall-Folk, March-Folk, Pass-Warden Elves |
 | The Tide-Houses | ancestor | The dead go out with the tide and return with it. Each island house keeps a tide-chamber where its ancestors are named at the flood. | Tide-chambers cut in the island rock; the lighthouse-shrines of Asgard. | Tide-mothers, eldest women of each house. | Spring Tide (Thaw), the Boat-Burning (Emberleaf), Drowned Night. | Isle Houses of Asgard |
 | The Old Knots | ancestor | Names are knots in a cord: a child is tied into the cord of her mother's line, and the dead are never untied. A name stolen is a knot cut. [Orran customs are older than Aenor and survive the Registers of the Lost] | Knot-trees hung with cords in the Bloody Forest; the cord-halls of the Cursed Lands. | Cord-mothers, who tie and read the cords. | The Tying (Rainwake), the Untying of the Year (Longnight). | The Veiled, Redbark Tribes |
-| The Strait Litany | devotion | The sea-lords sing a litany to the New Gods at each tide, naming the ships lost that year, and to the storm that took them, which they do not call a god. | The Singing Quay at Sonargur; sea-chapels on the Leren skerries. | Litany-singers, one to each fleet. | The Ship-Blessing (Thaw), the Reading of the Lost (Longnight). | Leren of the Strait, Free Crowns of the North |
+| The Strait Litany | devotion | The sea-lords sing a litany to the New Gods at each tide, naming the ships lost that year, and to the storm that took them, which they do not call a god. | The Singing Quay at Sonargur; sea-chapels on the Leren skerries. | Litany-singers, one to each fleet. | The Ship-Blessing (Thaw), the Reading of the Lost (Longnight). | Leren of the Strait, Pine Crowns |
 | The Winter Hearth | ancestor | The hearth-fire is the first law. During the Long Dark each house lets its fire go out and relights it from the clan fire, so that no family is alone with its cold. | The Clan Fire of each hold; the Frost-Hall at Fandanar. | Fire-keepers, one to each clan and many to the Winter Crown. | The Relighting (the end of the Long Dark, early Thaw), the Frost Moot, the Dead Night. | Winter-Crown Folk, Ice Clans, Isengard Warlords, Windwaith Seafarers, Ice Giants of Titanos |
 | The Storm Court | spirit | Storms are the court of the sea. Captains and warlords bargain with the Elemental Spirits of wind and water and keep tokens of each. [Elemental Spirits are a proposed nature] | Wind-towers on the Windwaith headlands; the Black Gallery in Isengard's forts. | Wind-readers and storm-speakers. | The Calm (Highsun), the First Gale (Fallowing). | Ice Clans, Isengard Warlords, Windwaith Seafarers |
 | The Standing Stones | law | An oath sworn at a standing stone binds the stone, the swearer and the clan. The Lawspeaker remembers every oath. The hills have their Wild Spirits, but the stones have the law. | The Stone of the Grey Ford; the Oath-Ring of Gunwaith. | Lawspeakers, who are judges and priests together. | The Ring-Moot (Highsun), the Truce-Day (the Grey Ford's anniversary, Thaw). | Gunwaith Clans, Girdon Wardens, Buldor Companies |
@@ -1320,9 +1320,9 @@ Fifteen realms carry the story: the nine of the working table [W] and six more w
 
 ### Aenor, the Middle Kingdom
 
-The kingdom lies where the Great Lake meets the Vale of Aenor, the best-fed ground in Aoaz. Aen's victory in 1A 1 joined the plain kingdoms here [E]. The roads of Aen ran out from the lake in every direction, and the lake has fed the capital ever since. The kingdom has fallen once, in 2A 2133 [E], and was rebuilt from the forests of Selen and the isle of Asgard after Elzon died. Harion's Charters of Parim made the surviving dominions into a Concord of twenty-six, each with its own lord and law. Parim, on the lake bluff where the River Aenar enters, is the Fourth Age seat; the older capital's name is open [O].
+The kingdom lies where the Great Lake meets the Vale of Aenor, the best-fed ground in Aoaz. Aen's victory in 1A 1 joined the plain kingdoms here [E]. The roads of Aen ran out from the lake in every direction, and the lake has fed the capital ever since. The kingdom has fallen once, in 2A 2133 [E], and was rebuilt from the forests of Selen and the isle of Asgard after Elzon died. Harion's Charters of Parim made the surviving dominions into an Oath of twenty-six, each with its own lord and law. Parim, on the lake bluff where the River Aenar enters, is the Fourth Age seat; the older capital's name is open [O].
 
-Now it is the richest and fattest realm of the world, under a king who sells offices. Its strengths are institutions older than any king: the Concord courts, the universities, the Houses of the First Light that keep the grain, the hospitals and the birth rolls. [secret: the rolls hold every hearth-name, and the Houses answer to a master that no king has ever seen] It trusts its dominions, which it has bought with charters, and the Deliverer, who has never failed it. It fears Lerendor's pride, the West's old claims and, in legend, a Velkhar that no one has seen in a hundred years. Its borders follow water and the Wall: the Great Lake and the Aenar make the core, the Wall Accord of 4A 96 fixes the east, the Narrow Strait the north, the Crown Sea the west.
+Now it is the richest and fattest realm of the world, under a king who sells offices. Its strengths are institutions older than any king: the Oath courts, the universities, the Houses of the First Light that keep the grain, the hospitals and the birth rolls. [secret: the rolls hold every hearth-name, and the Houses answer to a master that no king has ever seen] It trusts its dominions, which it has bought with charters, and the Deliverer, who has never failed it. It fears Lerendor's pride, the West's old claims and, in legend, a Velkhar that no one has seen in a hundred years. Its borders follow water and the Wall: the Great Lake and the Aenar make the core, the Wall Accord of 4A 96 fixes the east, the Narrow Strait the north, the Crown Sea the west.
 
 ### The Worshipdom [secret hub]
 
@@ -1334,7 +1334,7 @@ Its rulers know what the world does not: that the Deliverer is Afrit, that the H
 
 Two northern crowns, one Leren speech, one sea. The Leren sailed with Aenor's first ships and stayed independent. In 4A 411 [P] their royal houses married, and the united crown made Sonargur its seat on the strait [W]. The Treaty of the Narrow Strait of 4A 512 [P name; E "old alliance"] binds the North to defend Aenor. A toll quarrel in 4A 1716 [P] has made the Leren court doubt the treaty.
 
-The crown is proud, quick to insult and strong at sea. Its Speakers' Hall of shipowners decides what the king may spend, and its fleet decides what the strait costs everyone else. It trusts the little Leren Compact and Eekedor [W]. It fears Aenor's disdain, the orc holds across the Dark Straits and, from the black north, whatever the fishermen report. Its border is water: the Narrow Strait on the south, the Northern Dark Strait on the east, and the Loron highland between its two halves.
+The crown is proud, quick to insult and strong at sea. Its Speakers' Hall of shipowners decides what the king may spend, and its fleet decides what the strait costs everyone else. It trusts the little Sounding Whale and Eekedor [W]. It fears Aenor's disdain, the orc holds across the Dark Straits and, from the black north, whatever the fishermen report. Its border is water: the Narrow Strait on the south, the Northern Dark Strait on the east, and the Loron highland between its two halves.
 
 ### Velkhar
 
@@ -1364,17 +1364,17 @@ The Gala court is small, old and proud. It does not trust human kings who turn a
 
 The oldest people of the north-west, the Winter-Crown folk, were there when Aen's charts arrived, and Aenoran ships gave their land a name. In 4A 850 [P] Coldor's kings united the frozen interior under one crown, and Isengard refused. The western ports of the Cold Lands trade with the West Lands across the neck.
 
-Coldor rules by grain and fire: it feeds the clans in hard winters and keeps the Frost-Hall's fire lit. It leads the Northern Accord with Horidor [W]. It trusts Horidor and the grain its fields send. It fears Isengard and the Long Dark. Its borders are mountains: the Frozen Mountains and the Cold Mountains hem it in, and the Fandan River marks the line with Isengard.
+Coldor rules by grain and fire: it feeds the clans in hard winters and keeps the Frost-Hall's fire lit. It leads the Kept Fire with Horidor [W]. It trusts Horidor and the grain its fields send. It fears Isengard and the Long Dark. Its borders are mountains: the Frozen Mountains and the Cold Mountains hem it in, and the Fandan River marks the line with Isengard.
 
 ### Noris
 
-The camel kings of the Noris desert hold the wells. Their tribes crossed the dry plain beside the rift sea in the first millennium and learned where water sleeps. When the caravan roads opened between 4A 600 and 780 [P], the wells became toll-houses and Noris became rich. Its seat is Furvior [W]. Noris leads the Noris Treaty with Gondolin [W].
+The camel kings of the Noris desert hold the wells. Their tribes crossed the dry plain beside the rift sea in the first millennium and learned where water sleeps. When the caravan roads opened between 4A 600 and 780 [P], the wells became toll-houses and Noris became rich. Its seat is Furvior [W]. Noris leads the Eighth Well with Gondolin [W].
 
 The king is war-leader of the tribes, chosen by the well-lords from one line. The desert is its border: the Salt Road runs from its wells to the Hot Lake pans, and the Sand Road southwest across the Sun Desert. It trusts Gondolin and its wells. It fears Stabilo, whose Gold Road undercuts it, and the temples in every city that no one thinks to question. [secret]
 
 ### Stabilo
 
-The merchant houses of the southern cities grew on the Gold Road. They hold their power by a bench of houses, and the Prince of Stabilo is only first among them. Their seat is Postondoroth [W]. They lead the Stabilo Pact with Drak [W]. Their law is the ledger, and their crime is the false weight.
+The merchant houses of the southern cities grew on the Gold Road. They hold their power by a bench of houses, and the Prince of Stabilo is only first among them. Their seat is Postondoroth [W]. They lead the Bronze Ox with Drak [W]. Their law is the ledger, and their crime is the false weight.
 
 Stabilo trusts Drak and every contract it has a copy of. It fears Noris, whose camel riders can cut the roads in a week. Its borders are the roads themselves: the Gold Road to the north and the Sand Road to the west, with the Smoking Teeth at its back.
 
@@ -1398,7 +1398,7 @@ The wardens know what Parim does not. They trust their scouts and their cords. T
 
 ### Dondor
 
-A kingdom of men in the northern Dark Lands, its Brutes hold the forest and the iron road against the orcs [W]. Its seat is Notbuton [W]. Dondor leads the Dark Sea Accord with Belonton [W]. Rovek of Dondor, a proposed commander [P], fought for the Grand Alliance in the First Age, and the kingdom remembers that not all of the Dark Lands served Velkhar.
+A kingdom of men in the northern Dark Lands, its Brutes hold the forest and the iron road against the orcs [W]. Its seat is Notbuton [W]. Dondor leads the Hearth-Iron with Belonton [W]. Rovek of Dondor, a proposed commander [P], fought for the Grand Alliance in the First Age, and the kingdom remembers that not all of the Dark Lands served Velkhar.
 
 It trusts Belonton and its iron. It fears Goldoroth. The map gives it one state today and the working table calls it a great power; the foundation spec proposes growing it [owner short list 8]. Its borders are the Dondor Forest and the Dondor Pass on the south, the straits on its other sides.
 
@@ -1417,11 +1417,11 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 | Country | People | Culture | Language | Religion | Founding story | Trusts | Fears | Why the borders lie there |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aenor | Men | Lake Aenorans | Aenoran (lake) | Faith of the Deliverer | Aen's victory in the War of Men joined the plain kingdoms in 1A 1 [E]; Parim is the Fourth Age seat and the older capital's name is open [O]. | Its chartered dominions; the Houses of the First Light | Lerendor's pride, the West's old claims, a Velkhar it calls a legend | The Great Lake and the roads of Aen set the core; the Wall Accord of 4A 96 sets the east; the Cursed Lands and Bloody Forest were never taken. |
-| Selen | Men | Selen Rangers | Aenoran (ranger) | Green Lords | Forest rangers who hid the survivors of 2A 2133 and outlasted Elzon [E]; a Concord dominion since the Charters of Parim. | Kilinti, Hiloron, the Free Dominions | Parim's office-sellers | The edge of the old forest, where the plough stopped. |
+| Selen | Men | Selen Rangers | Aenoran (ranger) | Green Lords | Forest rangers who hid the survivors of 2A 2133 and outlasted Elzon [E]; an Oath dominion since the Charters of Parim. | Kilinti, Hiloron, the Free Dominions | Parim's office-sellers | The edge of the old forest, where the plough stopped. |
 | Konori | Men | Steppe Riders | Aenoran (rider) | Horse-Oath | Horse-kings of the eastern steppe who took the Charters in 4A 3 to keep their grass. | Hunhun, Kunhrim | Dragons over the Wall, a hard winter | The steppe ends at the foothills; the Wall closes the east. |
-| Kilinti | Ents | Ents of Kilinti (also Selen Rangers) | the Long Speech (eldest) | Slow Rite | The forest of the ents, joined with the Kilinti Forests as one country [E]; a Concord dominion. | Selen, Hiloron | Axes | The tree-line, which has not moved in a thousand years. |
-| Kingson | Men | Wall-Folk | Aenoran (march) | Stone Vigil | The gate of the Great Wall, held by watch-families since the Wall Accord [P]. | The elven gate-wardens, the Concord | Dragons, a king who forgets his garrison | The Wall runs around it from the Organ Mountains past Lunhrim [E]. |
-| Hiloron | Giants | Hill Giants of Hiloron | Giants' Speech (hiloron) | Cairn-Faith | The hill giants, who held crossings at Dardan beside the dwarves [P]; a Concord dominion. | Kilinti, Selen | Little | The hill-country their stones have marked since before Aen. |
+| Kilinti | Ents | Ents of Kilinti (also Selen Rangers) | the Long Speech (eldest) | Slow Rite | The forest of the ents, joined with the Kilinti Forests as one country [E]; an Oath dominion. | Selen, Hiloron | Axes | The tree-line, which has not moved in a thousand years. |
+| Kingson | Men | Wall-Folk | Aenoran (march) | Stone Vigil | The gate of the Great Wall, held by watch-families since the Wall Accord [P]. | The elven gate-wardens, the Oath | Dragons, a king who forgets his garrison | The Wall runs around it from the Organ Mountains past Lunhrim [E]. |
+| Hiloron | Giants | Hill Giants of Hiloron | Giants' Speech (hiloron) | Cairn-Faith | The hill giants, who held crossings at Dardan beside the dwarves [P]; an Oath dominion. | Kilinti, Selen | Little | The hill-country their stones have marked since before Aen. |
 | Safeton | Men | Lake Aenorans | Aenoran (lake) | Faith of the Deliverer | A lake haven where Second Age refugees landed and stayed; chartered in 4A 3. | Parim | The Golden Court's taxes | The lake shore and the first road inland. |
 | Noleksun | Men | March-Folk | Aenoran (march) | Lamp and Furrow | A confederacy of free farmers on the south-eastern frontier who resettled empty land after the Second Age famine. | Herez, the Chief Speaker's moot | Raiders from the south | The line the beacon towers can see. |
 | Asgard | Men | Isle Houses of Asgard | Aenoran (isle) | Tide-Houses | The tide-houses of Aenor Isle, part of the Middle Lands [E]; shipwrights of the west coast. | Parim, its own ships | The wide central sea and what crosses it | The island shore; the sea sets the border. |
@@ -1435,7 +1435,7 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 | Hilofrim | Men | Wall-Folk (also Hill Giants of Hiloron) | Aenoran (march) | Stone Vigil | Hill herders on Hiloron's border who trade with the giants. | Hiloron, Kingson | A giants' quarrel | The hill-line where the giants' cairns begin. |
 | Klungori Guard | Men | Wall-Folk | Aenoran (march) | Stone Vigil | The Guard of the Wall's southern flank, a dominion of watch-families. | Kingson | A breach | A strip of Wall country. |
 | Kunhrim | Men | Steppe Riders | Aenoran (rider) | Horse-Oath | Riders' kin of Hunhun on the northern steppe. | Hunhun | Winter wolves | The steppe edge. |
-| Hunhun | Men | Steppe Riders | Aenoran (rider) | Horse-Oath | The riders of Hunhun, "many horses" [E; Huhun in the vault]; a Concord dominion. | Konori, Kunhrim | Dragons | The open plain east of the lake. |
+| Hunhun | Men | Steppe Riders | Aenoran (rider) | Horse-Oath | The riders of Hunhun, "many horses" [E; Huhun in the vault]; an Oath dominion. | Konori, Kunhrim | Dragons | The open plain east of the lake. |
 | Dariap | Men | Lake Aenorans | Aenoran (lake) | Faith of the Deliverer | A small lake dominion that weaves the Parim cloth. | Parim | Debt to Parim | The lake shore. |
 | Novez | Men | Lake Aenorans | Aenoran (lake) | Faith of the Deliverer | A river town on Novez Bay with the fields named for it [E geography]. | Parim | Floods | The bay and the river line. |
 | Noloreh | Men | Steppe Riders (also March-Folk) | Aenoran (rider) | Horse-Oath | A steppe-march dominion on the south-east edge. | Hunhun | Raiders | The steppe's southern edge. |
@@ -1451,42 +1451,42 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 
 | Country | People | Culture | Language | Religion | Founding story | Trusts | Fears | Why the borders lie there |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lerendor | Men | Leren of the Strait | Leren (court) | Strait Litany | Lerendor and Lerendor's North united by marriage in 4A 411 [P] under one crown, seat Sonargur [W]. | Eekedor, the Leren Compact | Aenor's disdain, the toll of 1716, the dead from the north | The straits on its two sides are its border. |
-| Molot | Men | Free Crowns of the North (also Leren of the Strait) | Leren (inland) | Strait Litany | A marcher state balancing Lerendor on the strait's western shore. | Itself | Lerendor's reach | The marsh line that keeps Lerendor out. |
-| Eekedor | Men | Leren of the Strait | Leren (court) | Strait Litany | A coastal crown that joined the Leren Compact [W]. | Lerendor | The Dark Lands across the water | The inlet that is its harbour. |
+| Lerendor | Men | Leren of the Strait | Leren (court) | Strait Litany | Lerendor and Lerendor's North united by marriage in 4A 411 [P] under one crown, seat Sonargur [W]. | Eekedor, the Sounding Whale | Aenor's disdain, the toll of 1716, the dead from the north | The straits on its two sides are its border. |
+| Molot | Men | Pine Crowns (also Leren of the Strait) | Leren (inland) | Strait Litany | A marcher state balancing Lerendor on the strait's western shore. | Itself | Lerendor's reach | The marsh line that keeps Lerendor out. |
+| Eekedor | Men | Leren of the Strait | Leren (court) | Strait Litany | A coastal crown that joined the Sounding Whale [W]. | Lerendor | The Dark Lands across the water | The inlet that is its harbour. |
 | R'en | Men | Leren of the Strait | Leren (court) | Strait Litany | The gateway state on the strait between the Leren and Aenor seas [W]. | Lerendor, Aenor | Being squeezed | The strait's narrowest point. |
 | Tolhon | Men | Leren of the Strait | Leren (court) | Strait Litany | A coastal town-state on the Leren sea. | Lerendor | Pirates | The cove and the road. |
-| Allegro | Men | Leren of the Strait (also Free Crowns of the North) | Leren (court) | Strait Litany | A coast crown that sells its harbour to whoever pays. | Itself | Everyone's navy | The bay. |
+| Allegro | Men | Leren of the Strait (also Pine Crowns) | Leren (court) | Strait Litany | A coast crown that sells its harbour to whoever pays. | Itself | Everyone's navy | The bay. |
 | Keredor-Hellekton | Men | Leren of the Strait | Leren (court) | Strait Litany | Two coast crowns joined by a marriage settled at Eekedor. | Eekedor | A rival claim | The shared inlet. |
-| Belg | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A hill crown of sheep-farmers on a high pass. | Goran | Hard winters | The pass. |
-| Goran | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A fjord crown with a long deep harbour. | Belg | Raiders from the sea | The fjord head. |
-| Tolvael | Men | Free Crowns of the North | Leren (inland) | Strait Litany | The largest of the small crowns; its lord may lead a league of free crowns [P]. | The Free Crowns | Lerendor's fleet | The long vale that holds seven states. |
-| Gil'dul | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A hill hold with a famous smithy on Gil'dul Water [E geography]. | Ashorn | A bad harvest | The water and its valley. |
-| Ashorn | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A mountain crown that sells timber and charcoal. | Gil'dul | Avalanches | The tree-line. |
-| Gul'dur | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A river crown with a toll-bridge. | Ashorn | Floods | The bridge. |
+| Belg | Men | Pine Crowns | Leren (inland) | Strait Litany | A hill crown of sheep-farmers on a high pass. | Goran | Hard winters | The pass. |
+| Goran | Men | Pine Crowns | Leren (inland) | Strait Litany | A fjord crown with a long deep harbour. | Belg | Raiders from the sea | The fjord head. |
+| Tolvael | Men | Pine Crowns | Leren (inland) | Strait Litany | The largest of the small crowns; its lord may lead a league of free crowns [P]. | The Pine Crowns | Lerendor's fleet | The long vale that holds seven states. |
+| Gil'dul | Men | Pine Crowns | Leren (inland) | Strait Litany | A hill hold with a famous smithy on Gil'dul Water [E geography]. | Ashorn | A bad harvest | The water and its valley. |
+| Ashorn | Men | Pine Crowns | Leren (inland) | Strait Litany | A mountain crown that sells timber and charcoal. | Gil'dul | Avalanches | The tree-line. |
+| Gul'dur | Men | Pine Crowns | Leren (inland) | Strait Litany | A river crown with a toll-bridge. | Ashorn | Floods | The bridge. |
 | Low-ness Islands | Men | Leren of the Strait | Leren (court) | Strait Litany | A low skerry kingdom of fishers. | Lerendor | Storm surges | The reefs. |
-| Heodwa Lands | Men | Free Crowns of the North | Leren (inland) | Strait Litany | Three hill crowns under one council. | Nuatax | Raiders | The ridges. |
-| Nuatax | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A crown between two rivers. | Heodwa Lands | Spring floods | The rivers. |
-| Solenkovi | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A noble house made into a crown by marriage. | Lerendor | Marcher raids | The estate lines. |
-| Stork | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A marsh crown named for its birds. | The Hold | Fever | The reed-line of the Eekedor Reeds [E geography]. |
-| Cinargo | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A small port crown with a tin harbour. | Eekedor | Corsairs | The cove. |
-| The Hold | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A walled hold-crown of three states. | Stork | A siege | The wall. |
-| Mustnom | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A hill crown of herders. | Ferlinon | Wolves | The hills. |
-| Ferlinon | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A crown of pine forests. | Mustnom | Fires | The forest. |
-| Thowson | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A crown whose lord counts descent from Leren kings. | Lerendor | Disinheritance | The home farm. |
-| Mina | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A mining crown, ruled by Lord Etonar [P]. | Mine Din | Cave-ins, Lerendor's tax | The ore hills. |
-| Mine Din | Men | Free Crowns of the North | Leren (inland) | Strait Litany | Mina's sister crown with older shafts. | Mina | A flooded shaft | The shaft-line. |
-| Oirt | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A coastal crown of salt-pans. | Pertawn | Storms | The pans. |
-| Pertawn | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A three-state crown on the river road. | Oirt | Bandits | The river road. |
-| Filit | Men | Free Crowns of the North | Leren (inland) | Strait Litany | A small coastal crown at the north-east end of the strait. | Pertawn | Sea-raiders | The bay. |
+| Heodwa Lands | Men | Pine Crowns | Leren (inland) | Strait Litany | Three hill crowns under one council. | Nuatax | Raiders | The ridges. |
+| Nuatax | Men | Pine Crowns | Leren (inland) | Strait Litany | A crown between two rivers. | Heodwa Lands | Spring floods | The rivers. |
+| Solenkovi | Men | Pine Crowns | Leren (inland) | Strait Litany | A noble house made into a crown by marriage. | Lerendor | Marcher raids | The estate lines. |
+| Stork | Men | Pine Crowns | Leren (inland) | Strait Litany | A marsh crown named for its birds. | The Hold | Fever | The reed-line of the Eekedor Reeds [E geography]. |
+| Cinargo | Men | Pine Crowns | Leren (inland) | Strait Litany | A small port crown with a tin harbour. | Eekedor | Corsairs | The cove. |
+| The Hold | Men | Pine Crowns | Leren (inland) | Strait Litany | A walled hold-crown of three states. | Stork | A siege | The wall. |
+| Mustnom | Men | Pine Crowns | Leren (inland) | Strait Litany | A hill crown of herders. | Ferlinon | Wolves | The hills. |
+| Ferlinon | Men | Pine Crowns | Leren (inland) | Strait Litany | A crown of pine forests. | Mustnom | Fires | The forest. |
+| Thowson | Men | Pine Crowns | Leren (inland) | Strait Litany | A crown whose lord counts descent from Leren kings. | Lerendor | Disinheritance | The home farm. |
+| Mina | Men | Pine Crowns | Leren (inland) | Strait Litany | A mining crown, ruled by Lord Etonar [P]. | Mine Din | Cave-ins, Lerendor's tax | The ore hills. |
+| Mine Din | Men | Pine Crowns | Leren (inland) | Strait Litany | Mina's sister crown with older shafts. | Mina | A flooded shaft | The shaft-line. |
+| Oirt | Men | Pine Crowns | Leren (inland) | Strait Litany | A coastal crown of salt-pans. | Pertawn | Storms | The pans. |
+| Pertawn | Men | Pine Crowns | Leren (inland) | Strait Litany | A three-state crown on the river road. | Oirt | Bandits | The river road. |
+| Filit | Men | Pine Crowns | Leren (inland) | Strait Litany | A small coastal crown at the north-east end of the strait. | Pertawn | Sea-raiders | The bay. |
 
 ### 6.3 Cold Lands (31)
 
 | Country | People | Culture | Language | Religion | Founding story | Trusts | Fears | Why the borders lie there |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Coldor | Men | Winter-Crown Folk | Coldic (crown) | Winter Hearth | Coldor's kings united the frozen interior in 4A 850 [P]; Isengard refused. Seat Fandanar [W]. | Horidor, the Northern Accord | Isengard, the Long Dark | The Frozen and Cold Mountains hem it; the western ports give it the sea. |
+| Coldor | Men | Winter-Crown Folk | Coldic (crown) | Winter Hearth | Coldor's kings united the frozen interior in 4A 850 [P]; Isengard refused. Seat Fandanar [W]. | Horidor, the Kept Fire | Isengard, the Long Dark | The Frozen and Cold Mountains hem it; the western ports give it the sea. |
 | Isengard | Men | Isengard Warlords | Coldic (march) | Storm Court | Warlords who refused the Winter Crown in 4A 850 [P] and built forts in the Ormolak Mountains [E label]. | Its oath-companies | Coldor's grain-power | The mountain passes it forted. |
-| Horidor | Men | Ice Clans (also Winter-Crown Folk) | Coldic (clan) | Winter Hearth | A clan realm allied to Coldor in the Northern Accord [W]. | Coldor | Isengard | The valley that links it to Fandanar. |
+| Horidor | Men | Ice Clans (also Winter-Crown Folk) | Coldic (clan) | Winter Hearth | A clan realm allied to Coldor in the Kept Fire [W]. | Coldor | Isengard | The valley that links it to Fandanar. |
 | Windwaith | Men | Windwaith Seafarers | Coldic (coast) | Storm Court | A maritime council on the Windwaith arm [E]. | Its own ships | A western fleet | The headland. |
 | Holdon | Men | Ice Clans | Coldic (clan) | Winter Hearth | A small clan realm of herders. | Coldor | Isengard raiders | The lake valley. |
 | Wonderland | Men | Ice Clans (also Windwaith Seafarers) | Coldic (clan) | Winter Hearth | A coast and forest realm around Vaestia. | Windwaith | Wolves | The coast road. |
@@ -1585,9 +1585,9 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 
 | Country | People | Culture | Language | Religion | Founding story | Trusts | Fears | Why the borders lie there |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dondor | Men | Dondor Brutes | Dondric (hold) | Hearth-Iron | The human kingdom of the northern Dark Lands; its Brutes hold the iron road [W]; seat Notbuton [W]. | Belonton, the Dark Sea Accord | Goldoroth | Forest and iron hills; the straits on two sides. |
+| Dondor | Men | Dondor Brutes | Dondric (hold) | Hearth-Iron | The human kingdom of the northern Dark Lands; its Brutes hold the iron road [W]; seat Notbuton [W]. | Belonton, the Hearth-Iron | Goldoroth | Forest and iron hills; the straits on two sides. |
 | Goldoroth | Orcs and goblins | Volcano Clans | Orcish (volcano) | Skull and Fire | Orc warlords united the inner Dark Lands about 4A 1450 [P]; seat Cocanoor beneath the Fire-Mountain [W]. | Its clan chiefs | Dondor, the free holds | The volcano's ring of mountains [E: Goldoroth Mountains]. |
-| Belonton | Orcs and goblins | Sea Orcs | Orcish (sea) | Salt Tithe | A southern confederacy of orc islanders, Dondor's ally in the Dark Sea Accord [W]. | Dondor | Goldoroth | The borderlands and islands. |
+| Belonton | Orcs and goblins | Sea Orcs | Orcish (sea) | Salt Tithe | A southern confederacy of orc islanders, Dondor's ally in the Hearth-Iron [W]. | Dondor | Goldoroth | The borderlands and islands. |
 | Dun | Orcs and goblins | Wild Holds | Orcish (wild) | Hold-Luck | An eastern crown of mixed holds on the dark seas; a swing power. | Itself | Goldoroth | The Dun Sea shore. |
 | Bordon | Orcs and goblins | Iron Clans | Orcish (iron) | Skull and Fire | A free orc hold of ironworkers that must stay separate [E]. | Dreson | Goldoroth | The hold's gorge. |
 | Dreson | Orcs and goblins | Iron Clans | Orcish (iron) | Skull and Fire | A free orc hold of chain-smiths that must stay separate [E]. | Bordon | Goldoroth | The hold's gorge. |
@@ -1639,7 +1639,7 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 | Country | People | Culture | Language | Religion | Founding story | Trusts | Fears | Why the borders lie there |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Herrodon | Elves | Hill-Kingdom Elves | Sylvan (hill) | Kindred Song | An old hill kingdom, rival of Andos Enda [W]. | The Magical Forest | Andos Enda | The Herrodon Mountains [E label]. |
-| Andos Enda | Elves | Lake Elves | Sylvan (lake) | Kindred Song | A lake realm, rival of Herrodon [W]; not in the Leren Compact at the start [S5]. | The Magical Forest | Herrodon | The lakes. |
+| Andos Enda | Elves | Lake Elves | Sylvan (lake) | Kindred Song | A lake realm, rival of Herrodon [W]; not in the Sounding Whale at the start [S5]. | The Magical Forest | Herrodon | The lakes. |
 | Nolorim | Elves | Pass-Warden Elves | Sylvan (pass) | Kindred Song | The pass-wardens of the southern frontier [E name]. | The Magical Forest | The southern roads | The high passes. |
 | Sacomananos | Elves | Hill-Kingdom Elves | Sylvan (hill) | Kindred Song | A two-state hill realm. | Herrodon | Dragon fire | The hills. |
 | Velakton | Elves | Hill-Kingdom Elves | Sylvan (hill) | Kindred Song | A two-state hill realm; the House Velakorin takes its name here [P]. | The Magical Forest | Dragon fire | The hills. |
@@ -1666,11 +1666,11 @@ Every country has exactly one dominant culture and, where it truly is mixed, a s
 | Country | People | Culture | Language | Religion | Founding story | Trusts | Fears | Why the borders lie there |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ostoroth | Men | Lake Road Cities (also River-Kings of the East) | Alerhic (lake) | Lake Litany | A great northern-eastern kingdom on the Lake Road, nine states; King Ocellio [P]. | Mora | Noris, Stabilo | The Lake Road lakes. |
-| Gondolin | Men | Noris Camel Warriors | Noric (desert) | Well-Oath | Noris's ally in the Noris Treaty [W]; Queen Lorvena [P]. | Noris | Stabilo | The desert's northern edge. |
+| Gondolin | Men | Noris Camel Warriors | Noric (desert) | Well-Oath | Noris's ally in the Eighth Well [W]; Queen Lorvena [P]. | Noris | Stabilo | The desert's northern edge. |
 | Mora | Men | Lake Road Cities | Alerhic (lake) | Lake Litany | A lake city council; Speaker Moira Eraver [P]. | Ostoroth | Noris, Stabilo | The Hot Lake [E label]. |
-| Noris | Men | Noris Camel Warriors | Noric (desert) | Well-Oath | The camel kings of the Noris desert; King Esiurth II [P]; seat Furvior [W]. | Gondolin, the Noris Treaty | Stabilo | The Noris Desert and the Seven Wells [E label]. |
-| Drak | Men | Caravan Princes | Stabilic (trade) | Honest Scale | Stabilo's ally in the Stabilo Pact [W]; King Morod [P]. Postondoroth is a victory point here today [map]. | Stabilo | Noris | The southern desert road. |
-| Stabilo | Men | Caravan Princes | Stabilic (trade) | Honest Scale | The merchant-princes of the southern roads, seat Postondoroth [W]; their capital is moved to match. | Drak, the Stabilo Pact | Noris | The Gold Road and the Sand Road. |
+| Noris | Men | Noris Camel Warriors | Noric (desert) | Well-Oath | The camel kings of the Noris desert; King Esiurth II [P]; seat Furvior [W]. | Gondolin, the Eighth Well | Stabilo | The Noris Desert and the Seven Wells [E label]. |
+| Drak | Men | Caravan Princes | Stabilic (trade) | Honest Scale | Stabilo's ally in the Bronze Ox [W]; King Morod [P]. Postondoroth is a victory point here today [map]. | Stabilo | Noris | The southern desert road. |
+| Stabilo | Men | Caravan Princes | Stabilic (trade) | Honest Scale | The merchant-princes of the southern roads, seat Postondoroth [W]; their capital is moved to match. | Drak, the Bronze Ox | Noris | The Gold Road and the Sand Road. |
 | Avalon | Men | Red Lands Tribunes | Alerhic (clay) | Red Hearth | The Red Lands, a tribunate of village heads [E label Avalon / The Red Lands]. | Stabilo | Noris | The red clay. |
 | Miaed | Men | River-Kings of the East | Alerhic (court) | River Temples | A great desert-pass kingdom of 19 states; Lord Furanow [P]. | Alerhia | Noris, the Lands of Light | The desert passes. |
 | Woqood | Men | Noris Camel Warriors | Noric (desert) | Well-Oath | A north-coast desert kingdom whose wells face the Kusmeel. | Noris | Rumours from the sea | The coast road. |
@@ -1840,16 +1840,16 @@ All of these are peaceful. They match the start situation's opinion table and ad
 | Aenor and the West Lands | Grudge | Old settler wars [E]; present tariffs [P] |
 | Gunwaith and Girdon | Truce | The Grey Ford (4A 1745) [P] |
 | Coldor and Isengard | Rivalry | The refusal of 4A 850 [P] |
-| Coldor and Horidor | Accord | The Northern Accord [W] |
+| Coldor and Horidor | Accord | The Kept Fire [W] |
 | Noris and Stabilo | Rivalry | The caravan roads [W] |
-| Noris and Gondolin | Treaty | The Noris Treaty [W] |
-| Stabilo and Drak | Pact | The Stabilo Pact [W] |
+| Noris and Gondolin | Treaty | The Eighth Well [W] |
+| Stabilo and Drak | Pact | The Bronze Ox [W] |
 | Goldoroth and Dondor | Armed peace | Border raids [W] |
-| Dondor and Belonton | Accord | The Dark Sea Accord [W] |
+| Dondor and Belonton | Accord | The Hearth-Iron [W] |
 | Herrodon and Andos Enda | Old rivalry | [W] |
 | Mirolon and Velkhar | Silent hostility | [E] |
 | Velkhar and Demon, Dolon, Nezer | Sworn realms | The Southern Dominion [W] |
-| Lerendor and Eekedor | Compact | The Leren Compact [W] |
+| Lerendor and Eekedor | Compact | The Sounding Whale [W] |
 | Magical Forest and the Worshipdom | Neighbours | Pilgrims in the Zilin Hills [P] |
 | Windwaith and Gunwaith | Trade | The neck and the western ports [P] |
 | Chart-islanders and the corsair isles | Tribute and hunting | Reef charts versus raids [P] |

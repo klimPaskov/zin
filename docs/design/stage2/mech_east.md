@@ -34,7 +34,7 @@ The row format is provisional until `modules/sites.mjs` fixes the one of `sites.
 | `events/zin_east.txt` | namespace `zin_east`: 21 visible events and the hidden `.1`, `.2`, `.3`, `.5`, `.6` |
 | `common/on_actions/zin_east.txt` | `on_startup` (`zin_east.1` one day later), `on_declare_war`, `on_peace`, `on_capitulation` |
 | `common/scripted_localisation/zin_east.txt` | the five road lines of the roads category and the name of the last road to change hands |
-| `common/ai_strategy/zin_east.txt` | 44 blocks: the Free Crowns against the Dominion, the coalition against Aenor, and per Magical Lands realm a conquest and the leader's front request |
+| `common/ai_strategy/zin_east.txt` | 44 blocks: the Upturned Diadem against the Dominion, the coalition against Aenor, and per Magical Lands realm a conquest and the leader's front request |
 | `localisation/english/zin_east_l_english.yml` | 191 keys, UTF-8 with BOM |
 
 ## Names defined
@@ -91,7 +91,7 @@ The refuse option of the Afrit spec's `zin_afrit.51` should call `zin_east_refus
 - Module, entry and data names follow the slice (`mech_east.mjs`, `buildMechEast(staged, { countries })`, `data/mech_regions_east.json`), not the spec's `mech_eastern_kings.mjs`, `buildEasternKings` and `data/mechanics/eastern_kings.json`.
 - The site lists are resolved by the key-sites module from `SITE_ROWS` (E7); this module computes no state list from the map.
 - The monthly update is the spec's self-scheduling hidden `zin_east.2` on the runner (Noris; Stabilo if Noris is gone; else the East Lands country with most states). The first draft ran it from an every-country `on_monthly` block, which CLAUDE.md rule 8 forbids; that block is removed.
-- Three hidden helpers not in the spec's table give the beats their exact delays: `zin_east.3` (the crossing, 30 days after the gathering), `zin_east.5` (the notice to the courts not asked, 30 days after) and `zin_east.6` (the refusers' floor and the First of the Free Crowns, 60 days after). Their start is the first monthly run that sees the story flag, so a beat can come up to 30 days later than the spec's count.
+- Three hidden helpers not in the spec's table give the beats their exact delays: `zin_east.3` (the crossing, 30 days after the gathering), `zin_east.5` (the notice to the courts not asked, 30 days after) and `zin_east.6` (the refusers' floor and the First of the Upturned Diadem, 60 days after). Their start is the first monthly run that sees the story flag, so a beat can come up to 30 days later than the spec's count.
 - The crossing claims the realm's rift-coast states for the leader and declares `take_claimed_state` (the spec's `take_state_focus` needs a state-id generator the script cannot name; the precedent is `mech_powers.md`). The turn west declares `annex_everything` on Aenor (the spec names no war goal).
 - Targets of the crossing are the Magical Lands realms of `zin_elves_is_magical_realm`: the Worshipdom, a Magical Lands country of the roster, is never one. `zin_cb_eastern_ambition` goes to members with three footholds or more against every realm and Aenor.
 - `zin_diplo_grant_cb` is defined by no module, so the causes are added directly with `add_dynamic_modifier = { modifier scope days }`, the form the diplomacy module documents for its causes.
@@ -99,10 +99,10 @@ The refuse option of the Afrit spec's `zin_afrit.51` should call `zin_east_refus
 - The dig-wells decision sits in its own category `zin_east_desert`: the spec puts it in `zin_east_roads`, which only Noris and Stabilo see, while the spec also gives it to the tier B and C courts. The first draft named the category `zin_east_wells`, the key of the wells modifier, and the data file held that key twice, so the modifier showed the category's text.
 - The spec names both the court-gifts decision and its opinion modifier `zin_east_court_gifts`; one key would give both one text. The opinion keeps the name (the shared tree adds it too); the decision is `zin_east_send_court_gifts`. The spec's decision table should follow.
 - An East Lands country is one whose capital lies in the East Lands (the spec's `zin_east_is_court`); the Afrit candidate trigger reads the economy flag `zin_region_east_lands`, which agrees at start.
-- One charter changes hands in a month, so that `zin_east.10` names the right road; a second waits for the next month. Under the Concord the influence drift goes on while charters and conquest freeze.
+- One charter changes hands in a month, so that `zin_east.10` names the right road; a second waits for the next month. Under the Oath the influence drift goes on while charters and conquest freeze.
 - "Rich lands, weak kings" of `zin_east.40` sets `zin_east_rift_ambition` (the spec says only "flag").
 - The delay of `zin_east.52` (bias −20) is a 365-day flag read by the monthly bias, because a one-off change would be lost at the next recompute. The restored government keeps the elections it had, stored as `zin_east_had_elections` at the kneel.
-- AI weights: the spec's "AI = |lean| − offset" is written as 10-point bands, with the refusal at 100 minus the same bands; the yield of `zin_east.26` weighs 70 when the loser holds fewer than half its core states and 0 otherwise; envoys go first to courts already leaning 30 or more (not literally the three highest); the Free Crowns' war strategy ends at once with `zin_afrit_dead`, not 180 days later; the UNITE_WITHOUT_AFRIT route weights (1000 for the stronger power) are the trees' to write.
+- AI weights: the spec's "AI = |lean| − offset" is written as 10-point bands, with the refusal at 100 minus the same bands; the yield of `zin_east.26` weighs 70 when the loser holds fewer than half its core states and 0 otherwise; envoys go first to courts already leaning 30 or more (not literally the three highest); the Upturned Diadem' war strategy ends at once with `zin_afrit_dead`, not 180 days later; the UNITE_WITHOUT_AFRIT route weights (1000 for the stronger power) are the trees' to write.
 - The hub's report `zin_east.31` lists every East Lands country of the roster by tag: footholds, kneel bias and coalition weight.
 - The dry-land modifier is applied once at startup to every South Lands state without wells; the list is fixed and wells never vanish, so the spec's "newly dry states" needs no monthly pass.
 
@@ -125,7 +125,7 @@ Pictures the spec requests that are not catalog keys yet (each event uses the ca
 | `rift_sails` | `.43` (the war events spec's event) | `generic_war` (news) |
 | `caravan_roads_category` | category `zin_east_roads` | no picture |
 
-Ideas and decisions use catalog icons by full sprite name: road decisions `GFX_idea_zin_caravan`, the desert `_granary`, courts `_envoy`, the Free Crowns `_banner_league`, the Ledger `_ledger_coins`, the hub `_eye_watchful`. No category has a picture.
+Ideas and decisions use catalog icons by full sprite name: road decisions `GFX_idea_zin_caravan`, the desert `_granary`, courts `_envoy`, the Upturned Diadem `_banner_league`, the Ledger `_ledger_coins`, the hub `_eye_watchful`. No category has a picture.
 
 ## Zol correction footprint
 

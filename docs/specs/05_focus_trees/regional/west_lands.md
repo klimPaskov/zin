@@ -417,7 +417,7 @@ Start spirit (country history): `company_books`.
 - `contracts_in_every_court` **Contracts in Every Court** (6,2) ← whoever_pays: variable `zin_regional_buldor_contract_cap` +1; political power 25.
 - `the_highest_bidder` **The Highest Bidder** (6,3) 70d ← contracts_in_every_court: spirit `highest_bidder`.
 - `the_crowns_companies` **The Crown's Companies** (8,2) ← swords_for_parim: available `variable zin_gathering_dark above 24`; LC +2.
-- `shields_for_the_concord` **Shields for the Concord** (8,3) ← the_crowns_companies: available `zin_war_of_last_crowns`; manpower 2,000; `call zin_lost_cause_add_strength (3)`. AI 50.
+- `shields_for_the_concord` **Shields for the Oath** (8,3) ← the_crowns_companies: available `zin_war_of_last_crowns`; manpower 2,000; `call zin_lost_cause_add_strength (3)`. AI 50.
 
 **C. The Company Drill.**
 

@@ -122,7 +122,7 @@ Song ids are `zin_song_<key>`. The song named `maintheme` is ZIN's main theme (3
 
 Gathering Dark conditions read the global variable with `check_variable = { global.zin_gathering_dark > 39 }` (and `< 40`, `> 69`).
 
-**Titles** (proposed, spoiler-free): "The Long Peace", "Roads of the Concord", "Market Bells of Parim", "Quiet Harbours" (peace); "Smoke on the Horizon", "Watchfires" (unease); "The Muster", "Shield Wall", "Iron and Oath", "The Last Field" (war); "Hymn of the Morning", "Vigil" (Light); "The Crowned Road", "Banners of Command" (Dominion); "Low Ground", "Without Stars" (Shadow); "The Free Hills", "Old Blood" (Wild); region tracks are named for their region ("The Middle Lands", …, "Zol's Mistake"); "Crowns Falling", "The Long War" (War of the Last Crowns); "The Stranger's Road"; "The Eastern Wind"; "The Gathering Dark"; "The Lost Cause", "Children of Velkhar", "The Ashen Throne" (endings). "The Stranger's Road" fits D4. "The Eastern Wind" names no one.
+**Titles** (proposed, spoiler-free): "The Long Peace", "Roads of the Oath", "Market Bells of Parim", "Quiet Harbours" (peace); "Smoke on the Horizon", "Watchfires" (unease); "The Muster", "Shield Wall", "Iron and Oath", "The Last Field" (war); "Hymn of the Morning", "Vigil" (Light); "The Crowned Road", "Banners of Command" (Dominion); "Low Ground", "Without Stars" (Shadow); "The Free Hills", "Old Blood" (Wild); region tracks are named for their region ("The Middle Lands", …, "Zol's Mistake"); "Crowns Falling", "The Long War" (War of the Last Crowns); "The Stranger's Road"; "The Eastern Wind"; "The Gathering Dark"; "The Lost Cause", "Children of Velkhar", "The Ashen Throne" (endings). "The Stranger's Road" fits D4. "The Eastern Wind" names no one.
 
 #### 3.3 Main menu theme
 

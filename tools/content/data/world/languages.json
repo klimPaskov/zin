@@ -1081,7 +1081,7 @@
    "family": "ainic",
    "parent": "ainic",
    "status": "living",
-   "summary": "The Common Speech of Aoaz: the language of Parim, of the Concord, of the charts and of trade from the North Lands to the East. Every other tongue of men borrows its titles and its road-words.",
+   "summary": "The Common Speech of Aoaz: the language of Parim, of the Oath, of the charts and of trade from the North Lands to the East. Every other tongue of men borrows its titles and its road-words.",
    "speakers": [
     "Lake Aenorans",
     "Selen rangers",
@@ -1296,12 +1296,12 @@
      "origin": "regular"
     },
     "white": {
-     "form": "ail",
-     "bound": "ail",
+     "form": "alb",
+     "bound": "alb",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "dark": {
      "form": "dum",
@@ -1496,13 +1496,13 @@
      "origin": "irregular"
     },
     "moon": {
-     "form": "nael",
-     "bound": "nael",
+     "form": "nolk",
+     "bound": "nolk",
      "tags": [
       "s",
       "f"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "star": {
      "form": "ize",
@@ -1579,12 +1579,12 @@
      "origin": "regular"
     },
     "green": {
-     "form": "vael",
-     "bound": "vael",
+     "form": "verd",
+     "bound": "verd",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "grey": {
      "form": "gael",
@@ -1877,7 +1877,7 @@
     ],
     "sea": [
      {
-      "form": "ael",
+      "form": "olt",
       "weight": 2,
       "gloss": "water"
      }
@@ -1894,87 +1894,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -1987,6 +1995,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -2004,7 +2016,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -2018,7 +2030,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -2030,7 +2042,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -2044,7 +2056,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -2052,25 +2064,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -2110,14 +2122,14 @@
       "vel"
      ],
      "endings": [
-      "wen",
+      "wend",
       "ec",
       "mor",
       "an",
       "nel",
       "ric",
       "ovan",
-      "ian",
+      "ard",
       "ren",
       "ald",
       "in"
@@ -2134,7 +2146,7 @@
       "ser",
       "mir",
       "tal",
-      "ael",
+      "olt",
       "bel",
       "ren",
       "ed",
@@ -2144,10 +2156,10 @@
       "ra",
       "a",
       "ia",
-      "ael",
+      "olt",
       "ine",
-      "wen",
-      "ene",
+      "wend",
+      "enn",
       "ette"
      ]
     },
@@ -2244,7 +2256,7 @@
       "gloss": "high fort"
      },
      {
-      "name": "Ailetume",
+      "name": "Albetume",
       "recipe": "white bridge",
       "gloss": "white bridge"
      },
@@ -2269,7 +2281,7 @@
       "gloss": "gold harbour"
      },
      {
-      "name": "Vaeledaelon",
+      "name": "Verdedaelon",
       "recipe": "green valley +on",
       "gloss": "green valley -town"
      },
@@ -2374,7 +2386,7 @@
       "gloss": "stone bridge -hold"
      },
      {
-      "name": "Naelesire",
+      "name": "Nolkesire",
       "recipe": "moon river",
       "gloss": "moon river"
      },
@@ -2386,8 +2398,8 @@
     ],
     "persons": [
      {
-      "name": "Corwen Hornan",
-      "recipe": "G cor+wen | H horn+an",
+      "name": "Corwend Hornan",
+      "recipe": "G cor+wend | H horn+an",
       "sex": "m"
      },
      {
@@ -2421,8 +2433,8 @@
       "sex": "m"
      },
      {
-      "name": "Merian Taron",
-      "recipe": "G mer+ian | H tar+on",
+      "name": "Merard Taron",
+      "recipe": "G mer+ard | H tar+on",
       "sex": "m"
      },
      {
@@ -2441,8 +2453,8 @@
       "sex": "m"
      },
      {
-      "name": "Garwen Lotar",
-      "recipe": "G gar+wen | H lot+ar",
+      "name": "Garwend Lotar",
+      "recipe": "G gar+wend | H lot+ar",
       "sex": "m"
      },
      {
@@ -2486,8 +2498,8 @@
       "sex": "f"
      },
      {
-      "name": "Lysael Tarel",
-      "recipe": "F lys+ael | H tar+el",
+      "name": "Lysolt Tarel",
+      "recipe": "F lys+olt | H tar+el",
       "sex": "f"
      },
      {
@@ -2496,18 +2508,18 @@
       "sex": "f"
      },
      {
-      "name": "Mirwen Belan",
-      "recipe": "F mir+wen | H bel+an",
+      "name": "Mirwend Belan",
+      "recipe": "F mir+wend | H bel+an",
       "sex": "f"
      },
      {
-      "name": "Talene Voton",
-      "recipe": "F tal+ene | H vot+on",
+      "name": "Talenn Voton",
+      "recipe": "F tal+enn | H vot+on",
       "sex": "f"
      },
      {
-      "name": "Aelra Arener",
-      "recipe": "F ael+ra | H aren+er",
+      "name": "Oltera Arener",
+      "recipe": "F olt+ra | H aren+er",
       "sex": "f"
      },
      {
@@ -2996,8 +3008,8 @@
      "origin": "native"
     },
     "high": {
-     "form": "oth",
-     "bound": "oth",
+     "form": "ot",
+     "bound": "ot",
      "tags": [
       "q"
      ],
@@ -3036,8 +3048,8 @@
      "origin": "native"
     },
     "white": {
-     "form": "ail",
-     "bound": "ail",
+     "form": "alb",
+     "bound": "alb",
      "tags": [
       "q"
      ],
@@ -3219,8 +3231,8 @@
      "origin": "native"
     },
     "wind": {
-     "form": "wen",
-     "bound": "wen",
+     "form": "wend",
+     "bound": "wend",
      "tags": [
       "f"
      ],
@@ -3236,8 +3248,8 @@
      "origin": "native"
     },
     "moon": {
-     "form": "nael",
-     "bound": "nael",
+     "form": "nolk",
+     "bound": "nolk",
      "tags": [
       "s",
       "f"
@@ -3279,8 +3291,8 @@
      "origin": "native"
     },
     "east": {
-     "form": "eth",
-     "bound": "eth",
+     "form": "est",
+     "bound": "est",
      "tags": [
       "n"
      ],
@@ -3319,8 +3331,8 @@
      "origin": "native"
     },
     "green": {
-     "form": "vael",
-     "bound": "vael",
+     "form": "verd",
+     "bound": "verd",
      "tags": [
       "q"
      ],
@@ -3529,7 +3541,7 @@
       "gloss": "dweller of"
      },
      {
-      "form": "oth",
+      "form": "ot",
       "weight": 2,
       "gloss": "high place"
      }
@@ -3565,7 +3577,7 @@
     ],
     "sea": [
      {
-      "form": "ael",
+      "form": "olt",
       "weight": 3,
       "gloss": "great water"
      }
@@ -3582,87 +3594,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -3675,6 +3695,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -3692,7 +3716,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -3706,7 +3730,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -3718,7 +3742,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -3732,7 +3756,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -3740,25 +3764,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -3778,7 +3802,7 @@
    "person": {
     "male": {
      "stems": [
-      "ael",
+      "olt",
       "ein",
       "dran",
       "kor",
@@ -3802,7 +3826,7 @@
       "un",
       "ar",
       "ath",
-      "ael",
+      "olt",
       "in"
      ]
     },
@@ -3812,18 +3836,18 @@
       "sael",
       "nai",
       "lyr",
-      "wen",
+      "wend",
       "sele",
       "isa",
-      "vael",
+      "verd",
       "mael",
-      "ail"
+      "alb"
      ],
      "endings": [
       "a",
       "ia",
       "ei",
-      "ae",
+      "ek",
       "ethe",
       "in"
      ]
@@ -3877,7 +3901,7 @@
    "samples": {
     "places": [
      {
-      "name": "Othadun",
+      "name": "Otdun",
       "recipe": "high fort",
       "gloss": "high fort"
      },
@@ -3892,7 +3916,7 @@
       "gloss": "holy hill"
      },
      {
-      "name": "Ailmur",
+      "name": "Albamur",
       "recipe": "white wall",
       "gloss": "white wall"
      },
@@ -3952,12 +3976,12 @@
       "gloss": "black tower"
      },
      {
-      "name": "Vaelsel",
+      "name": "Verdasel",
       "recipe": "green forest",
       "gloss": "green forest"
      },
      {
-      "name": "Ethathol",
+      "name": "Estathol",
       "recipe": "east pass",
       "gloss": "east pass"
      },
@@ -3982,7 +4006,7 @@
       "gloss": "star hearth"
      },
      {
-      "name": "Naelpar",
+      "name": "Nolkapar",
       "recipe": "moon lake",
       "gloss": "moon lake"
      },
@@ -4029,8 +4053,8 @@
     ],
     "persons": [
      {
-      "name": "Aeldil",
-      "recipe": "G ael+dil",
+      "name": "Oltadil",
+      "recipe": "G olt+dil",
       "sex": "m"
      },
      {
@@ -4049,8 +4073,8 @@
       "sex": "m"
      },
      {
-      "name": "Silael",
-      "recipe": "G sil+ael",
+      "name": "Silolt",
+      "recipe": "G sil+olt",
       "sex": "m"
      },
      {
@@ -4104,8 +4128,8 @@
       "sex": "m"
      },
      {
-      "name": "Aelin",
-      "recipe": "G ael+in",
+      "name": "Oltin",
+      "recipe": "G olt+in",
       "sex": "m"
      },
      {
@@ -4129,8 +4153,8 @@
       "sex": "f"
      },
      {
-      "name": "Wenei",
-      "recipe": "F wen+ei",
+      "name": "Wendei",
+      "recipe": "F wend+ei",
       "sex": "f"
      },
      {
@@ -4139,13 +4163,13 @@
       "sex": "f"
      },
      {
-      "name": "Isae",
-      "recipe": "F isa+ae",
+      "name": "Isek",
+      "recipe": "F isa+ek",
       "sex": "f"
      },
      {
-      "name": "Vaela",
-      "recipe": "F vael+a",
+      "name": "Verda",
+      "recipe": "F verd+a",
       "sex": "f"
      },
      {
@@ -4154,8 +4178,8 @@
       "sex": "f"
      },
      {
-      "name": "Ailethe",
-      "recipe": "F ail+ethe",
+      "name": "Albethe",
+      "recipe": "F alb+ethe",
       "sex": "f"
      },
      {
@@ -4174,8 +4198,8 @@
       "sex": "f"
      },
      {
-      "name": "Wena",
-      "recipe": "F wen+a",
+      "name": "Wenda",
+      "recipe": "F wend+a",
       "sex": "f"
      }
     ]
@@ -4587,12 +4611,12 @@
      "origin": "irregular"
     },
     "wind": {
-     "form": "wen",
-     "bound": "wen",
+     "form": "wend",
+     "bound": "wend",
      "tags": [
       "f"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "sun": {
      "form": "ulan",
@@ -4966,87 +4990,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -5059,6 +5091,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -5076,7 +5112,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -5090,7 +5126,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -5102,7 +5138,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -5116,7 +5152,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -5124,25 +5160,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -5193,7 +5229,7 @@
       "bro",
       "dura",
       "gwen",
-      "mara",
+      "marn",
       "zil",
       "bera",
       "dagna",
@@ -5505,8 +5541,8 @@
       "sex": "f"
      },
      {
-      "name": "Marana Urdung",
-      "recipe": "F mara+na | H urd+ung",
+      "name": "Marnna Urdung",
+      "recipe": "F marn+na | H urd+ung",
       "sex": "f"
      },
      {
@@ -5550,8 +5586,8 @@
       "sex": "f"
      },
      {
-      "name": "Maraga Dunung",
-      "recipe": "F mara+ga | H dun+ung",
+      "name": "Marnga Dunung",
+      "recipe": "F marn+ga | H dun+ung",
       "sex": "f"
      },
      {
@@ -5604,7 +5640,7 @@
    "summary": "The sea-speech of the North Lands: clipped, with long vowels and hard endings. It dropped the soft final vowels of Old Ainic and borrowed its sailing words from the Seaspeech of the northern coasts.",
    "speakers": [
     "Leren of the Strait",
-    "Free Crowns of the North",
+    "Pine Crowns",
     "Marchers of Molot"
    ],
    "script": {
@@ -6413,87 +6449,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -6506,6 +6550,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -6523,7 +6571,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -6537,7 +6585,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -6549,7 +6597,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -6563,7 +6611,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -6571,25 +6619,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -6616,7 +6664,7 @@
       "bran",
       "ulv",
       "sten",
-      "tor",
+      "tork",
       "rag",
       "ing",
       "sig",
@@ -6652,7 +6700,7 @@
      "endings": [
       "a",
       "rid",
-      "ya",
+      "yan",
       "vi",
       "is",
       "ild",
@@ -6911,8 +6959,8 @@
       "sex": "m"
      },
      {
-      "name": "Torolf Perhur",
-      "recipe": "G tor+olf | H perh+ur",
+      "name": "Torkolf Perhur",
+      "recipe": "G tork+olf | H perh+ur",
       "sex": "m"
      },
      {
@@ -7006,8 +7054,8 @@
       "sex": "f"
      },
      {
-      "name": "Elya Relendvik",
-      "recipe": "F el+ya | H relend+vik",
+      "name": "Elyan Relendvik",
+      "recipe": "F el+yan | H relend+vik",
       "sex": "f"
      },
      {
@@ -7538,12 +7586,12 @@
      "origin": "regular"
     },
     "white": {
-     "form": "ail",
-     "bound": "ail",
+     "form": "alb",
+     "bound": "alb",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "dark": {
      "form": "dum",
@@ -8113,87 +8161,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -8206,6 +8262,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -8223,7 +8283,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -8237,7 +8297,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -8249,7 +8309,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -8263,7 +8323,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -8271,25 +8331,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -8337,10 +8397,10 @@
       "hel",
       "mir",
       "ven",
-      "lia",
-      "nael",
-      "dola",
-      "mara",
+      "lion",
+      "nolk",
+      "dolm",
+      "marn",
       "iren",
       "fael"
      ],
@@ -8431,7 +8491,7 @@
       "gloss": "moon lake"
      },
      {
-      "name": "Ailia",
+      "name": "Albia",
       "recipe": "white +ia",
       "gloss": "white -country"
      },
@@ -8653,23 +8713,23 @@
       "sex": "f"
      },
      {
-      "name": "Liena of Luminoron",
-      "recipe": "F lia+ena | H luminor+on",
+      "name": "Lionena of Luminoron",
+      "recipe": "F lion+ena | H luminor+on",
       "sex": "f"
      },
      {
-      "name": "Naeline of Gelonol",
-      "recipe": "F nael+ine | H gelon+ol",
+      "name": "Nolkine of Gelonol",
+      "recipe": "F nolk+ine | H gelon+ol",
       "sex": "f"
      },
      {
-      "name": "Dolela of Bennalon",
-      "recipe": "F dola+ela | H bennal+on",
+      "name": "Dolmela of Bennalon",
+      "recipe": "F dolm+ela | H bennal+on",
       "sex": "f"
      },
      {
-      "name": "Mara of Varren",
-      "recipe": "F mara+a | H varro+en",
+      "name": "Marna of Varren",
+      "recipe": "F marn+a | H varro+en",
       "sex": "f"
      },
      {
@@ -8698,18 +8758,18 @@
       "sex": "f"
      },
      {
-      "name": "Lia of Galol",
-      "recipe": "F lia+a | H gal+ol",
+      "name": "Liona of Galol",
+      "recipe": "F lion+a | H gal+ol",
       "sex": "f"
      },
      {
-      "name": "Naelia of Luminoren",
-      "recipe": "F nael+ia | H luminor+en",
+      "name": "Nolkia of Luminoren",
+      "recipe": "F nolk+ia | H luminor+en",
       "sex": "f"
      },
      {
-      "name": "Dolara of Gelonon",
-      "recipe": "F dola+ra | H gelon+on",
+      "name": "Dolmera of Gelonon",
+      "recipe": "F dolm+ra | H gelon+on",
       "sex": "f"
      }
     ]
@@ -9029,12 +9089,12 @@
      "origin": "regular"
     },
     "white": {
-     "form": "ail",
-     "bound": "ail",
+     "form": "alb",
+     "bound": "alb",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "dark": {
      "form": "dum",
@@ -9229,13 +9289,13 @@
      "origin": "regular"
     },
     "moon": {
-     "form": "nael",
-     "bound": "nael",
+     "form": "nolk",
+     "bound": "nolk",
      "tags": [
       "s",
       "f"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "star": {
      "form": "ixum",
@@ -9312,12 +9372,12 @@
      "origin": "regular"
     },
     "green": {
-     "form": "vael",
-     "bound": "vael",
+     "form": "verd",
+     "bound": "verd",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "grey": {
      "form": "gael",
@@ -9632,87 +9692,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -9725,6 +9793,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -9742,7 +9814,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -9756,7 +9828,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -9768,7 +9840,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -9782,7 +9854,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -9790,25 +9862,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -9988,7 +10060,7 @@
       "gloss": "ice hearth"
      },
      {
-      "name": "Naelpael",
+      "name": "Nolkupael",
       "recipe": "moon gate",
       "gloss": "moon gate"
      },
@@ -10744,87 +10816,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -10837,6 +10917,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -10854,7 +10938,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -10868,7 +10952,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -10880,7 +10964,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -10894,7 +10978,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -10902,25 +10986,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -11955,13 +12039,13 @@
      "origin": "regular"
     },
     "dune": {
-     "form": "dunia",
+     "form": "dunar",
      "bound": "dun",
      "tags": [
       "f",
       "l"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "caravan": {
      "form": "kerev",
@@ -12096,7 +12180,7 @@
       "gloss": "city"
      },
      {
-      "form": "oth",
+      "form": "ot",
       "weight": 3,
       "gloss": "high place"
      },
@@ -12111,7 +12195,7 @@
       "gloss": "seat"
      },
      {
-      "form": "ae",
+      "form": "ek",
       "weight": 1,
       "gloss": "little"
      }
@@ -12123,7 +12207,7 @@
       "gloss": "kingdom"
      },
      {
-      "form": "oth",
+      "form": "ot",
       "weight": 2,
       "gloss": "high land"
      },
@@ -12154,7 +12238,7 @@
     ],
     "mountain": [
      {
-      "form": "oth",
+      "form": "ot",
       "weight": 3,
       "gloss": "mount"
      }
@@ -12164,87 +12248,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -12257,6 +12349,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -12274,7 +12370,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -12288,7 +12384,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -12300,7 +12396,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -12314,7 +12410,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -12322,25 +12418,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -12377,10 +12473,10 @@
       "an",
       "is",
       "ios",
-      "oth",
+      "ot",
       "on",
       "eus",
-      "ian"
+      "ard"
      ]
     },
     "female": {
@@ -12399,7 +12495,7 @@
       "a",
       "ena",
       "is",
-      "ae"
+      "ek"
      ]
     },
     "house": {
@@ -12472,8 +12568,8 @@
       "gloss": "lake -town"
      },
      {
-      "name": "Chartuloth",
-      "recipe": "high hill +oth",
+      "name": "Chartulot",
+      "recipe": "high hill +ot",
       "gloss": "high hill -high place"
      },
      {
@@ -12487,8 +12583,8 @@
       "gloss": "stone -city"
      },
      {
-      "name": "Kadoth",
-      "recipe": "holy +oth",
+      "name": "Kadot",
+      "recipe": "holy +ot",
       "gloss": "holy -high place"
      },
      {
@@ -12507,13 +12603,13 @@
       "gloss": "bridge -city"
      },
      {
-      "name": "Dwarae",
-      "recipe": "gate +ae",
+      "name": "Dwarek",
+      "recipe": "gate +ek",
       "gloss": "gate -little"
      },
      {
-      "name": "Sakaroth",
-      "recipe": "tower +oth",
+      "name": "Sakarot",
+      "recipe": "tower +ot",
       "gloss": "tower -high place"
      },
      {
@@ -12547,13 +12643,13 @@
       "gloss": "sea -city"
      },
      {
-      "name": "Themoth",
-      "recipe": "sun +oth",
+      "name": "Themot",
+      "recipe": "sun +ot",
       "gloss": "sun -high place"
      },
      {
-      "name": "Lenae",
-      "recipe": "moon +ae",
+      "name": "Lenek",
+      "recipe": "moon +ek",
       "gloss": "moon -little"
      },
      {
@@ -12567,13 +12663,13 @@
       "gloss": "red -town"
      },
      {
-      "name": "Kaloth",
-      "recipe": "dark +oth",
+      "name": "Kalot",
+      "recipe": "dark +ot",
       "gloss": "dark -high place"
      },
      {
-      "name": "Argoth",
-      "recipe": "silver +oth",
+      "name": "Argot",
+      "recipe": "silver +ot",
       "gloss": "silver -high place"
      },
      {
@@ -12582,8 +12678,8 @@
       "gloss": "horse -city"
      },
      {
-      "name": "Nunae",
-      "recipe": "fish +ae",
+      "name": "Nunek",
+      "recipe": "fish +ek",
       "gloss": "fish -little"
      },
      {
@@ -12597,8 +12693,8 @@
       "gloss": "hall -town"
      },
      {
-      "name": "Meloth",
-      "recipe": "salt +oth",
+      "name": "Melot",
+      "recipe": "salt +ot",
       "gloss": "salt -high place"
      },
      {
@@ -12629,8 +12725,8 @@
       "sex": "m"
      },
      {
-      "name": "Furanoth Creamides",
-      "recipe": "G furan+oth | H cream+ides",
+      "name": "Furanot Creamides",
+      "recipe": "G furan+ot | H cream+ides",
       "sex": "m"
      },
      {
@@ -12644,8 +12740,8 @@
       "sex": "m"
      },
      {
-      "name": "Tharian Plutides",
-      "recipe": "G thar+ian | H plut+ides",
+      "name": "Tharard Plutides",
+      "recipe": "G thar+ard | H plut+ides",
       "sex": "m"
      },
      {
@@ -12664,8 +12760,8 @@
       "sex": "m"
      },
      {
-      "name": "Kersoth Ernoisos",
-      "recipe": "G kers+oth | H ernois+os",
+      "name": "Kersot Ernoisos",
+      "recipe": "G kers+ot | H ernois+os",
       "sex": "m"
      },
      {
@@ -12679,8 +12775,8 @@
       "sex": "m"
      },
      {
-      "name": "Ocellian Kersos",
-      "recipe": "G ocell+ian | H kers+os",
+      "name": "Ocellard Kersos",
+      "recipe": "G ocell+ard | H kers+os",
       "sex": "m"
      },
      {
@@ -12709,8 +12805,8 @@
       "sex": "f"
      },
      {
-      "name": "Moirae Ostoros",
-      "recipe": "F moir+ae | H ostor+os",
+      "name": "Moirek Ostoros",
+      "recipe": "F moir+ek | H ostor+os",
       "sex": "f"
      },
      {
@@ -12734,8 +12830,8 @@
       "sex": "f"
      },
      {
-      "name": "Lorvae Furanides",
-      "recipe": "F lorv+ae | H furan+ides",
+      "name": "Lorvek Furanides",
+      "recipe": "F lorv+ek | H furan+ides",
       "sex": "f"
      },
      {
@@ -12759,8 +12855,8 @@
       "sex": "f"
      },
      {
-      "name": "Alerhoth Creamides",
-      "recipe": "G alerh+oth | H cream+ides",
+      "name": "Alerhot Creamides",
+      "recipe": "G alerh+ot | H cream+ides",
       "sex": "m"
      }
     ]
@@ -13073,8 +13169,8 @@
      "origin": "irregular"
     },
     "island": {
-     "form": "ael",
-     "bound": "ael",
+     "form": "olt",
+     "bound": "olt",
      "tags": [
       "f",
       "l"
@@ -13741,87 +13837,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -13834,6 +13938,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -13851,7 +13959,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -13865,7 +13973,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -13877,7 +13985,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -13891,7 +13999,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -13899,25 +14007,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -13947,7 +14055,7 @@
       "ulv",
       "bran",
       "ker",
-      "tor",
+      "torg",
       "sten",
       "zor",
       "yor",
@@ -14242,8 +14350,8 @@
       "sex": "m"
      },
      {
-      "name": "Toran Azlson",
-      "recipe": "G tor+an | H azl+son",
+      "name": "Torgan Azlson",
+      "recipe": "G torg+an | H azl+son",
       "sex": "m"
      },
      {
@@ -15465,87 +15573,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -15558,6 +15674,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -15575,7 +15695,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -15589,7 +15709,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -15601,7 +15721,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -15615,7 +15735,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -15623,25 +15743,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -15702,8 +15822,8 @@
      "endings": [
       "da",
       "ia",
-      "wen",
-      "eth",
+      "wend",
+      "ech",
       "ith",
       "a"
      ]
@@ -16009,8 +16129,8 @@
       "sex": "f"
      },
      {
-      "name": "Sarwen Rookwyn",
-      "recipe": "F sar+wen | H rook+wyn",
+      "name": "Sarwend Rookwyn",
+      "recipe": "F sar+wend | H rook+wyn",
       "sex": "f"
      },
      {
@@ -16019,8 +16139,8 @@
       "sex": "f"
      },
      {
-      "name": "Breaeth Canakwyn",
-      "recipe": "F brea+eth | H canak+wyn",
+      "name": "Breaech Canakwyn",
+      "recipe": "F brea+ech | H canak+wyn",
       "sex": "f"
      },
      {
@@ -16044,13 +16164,13 @@
       "sex": "f"
      },
      {
-      "name": "Ilurwen Bolpwyn",
-      "recipe": "F ilur+wen | H bolp+wyn",
+      "name": "Ilurwend Bolpwyn",
+      "recipe": "F ilur+wend | H bolp+wyn",
       "sex": "f"
      },
      {
-      "name": "Perneth Rookith",
-      "recipe": "F pern+eth | H rook+ith",
+      "name": "Pernech Rookith",
+      "recipe": "F pern+ech | H rook+ith",
       "sex": "f"
      },
      {
@@ -17081,87 +17201,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -17174,6 +17302,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -17191,7 +17323,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -17205,7 +17337,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -17217,7 +17349,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -17231,7 +17363,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -17239,25 +17371,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -18574,87 +18706,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -18667,6 +18807,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -18684,7 +18828,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -18698,7 +18842,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -18710,7 +18854,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -18724,7 +18868,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -18732,25 +18876,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -19422,13 +19566,13 @@
      "origin": "irregular"
     },
     "island": {
-     "form": "ailai",
-     "bound": "ail",
+     "form": "albai",
+     "bound": "alb",
      "tags": [
       "f",
       "l"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "bridge": {
      "form": "tolwai",
@@ -20120,87 +20264,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -20213,6 +20365,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -20230,7 +20386,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -20244,7 +20400,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -20256,7 +20412,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -20270,7 +20426,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -20278,25 +20434,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -21627,7 +21783,7 @@
     ],
     "region": [
      {
-      "form": "ang",
+      "form": "ung",
       "weight": 4,
       "gloss": "islands"
      },
@@ -21663,87 +21819,95 @@
     "settlement": [
      {
       "pattern": "Q H",
-      "weight": 20
+      "weight": 26
      },
      {
       "pattern": "F H",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "A H",
-      "weight": 6
+      "weight": 8
      },
      {
       "pattern": "M H",
-      "weight": 5
+      "weight": 7
      },
      {
       "pattern": "N H",
-      "weight": 3
+      "weight": 4
      },
      {
       "pattern": "R H",
-      "weight": 3
+      "weight": 4
+     },
+     {
+      "pattern": "Q F H",
+      "weight": 4
      },
      {
       "pattern": "E S",
-      "weight": 14
+      "weight": 8
      },
      {
       "pattern": "F S",
-      "weight": 22
+      "weight": 12
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 3
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 2
      }
     ],
     "region": [
      {
-      "pattern": "F S",
-      "weight": 30
+      "pattern": "Q L",
+      "weight": 22
      },
      {
-      "pattern": "Q L",
-      "weight": 14
+      "pattern": "F L",
+      "weight": 18
      },
      {
       "pattern": "L S",
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
+      "pattern": "F S",
+      "weight": 14
      },
      {
       "pattern": "N L",
+      "weight": 10
+     },
+     {
+      "pattern": "E S",
       "weight": 8
      },
      {
       "pattern": "Q F S",
-      "weight": 8
+      "weight": 6
      },
      {
-      "pattern": "F L",
-      "weight": 12
+      "pattern": "A L",
+      "weight": 8
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 18
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 26
      },
      {
       "pattern": "N W",
@@ -21756,6 +21920,10 @@
      {
       "pattern": "M W",
       "weight": 8
+     },
+     {
+      "pattern": "R W",
+      "weight": 6
      }
     ],
     "lake": [
@@ -21773,7 +21941,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "A W",
@@ -21787,7 +21955,7 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 32
      },
      {
       "pattern": "N W",
@@ -21799,7 +21967,7 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 18
      }
     ],
     "mountain": [
@@ -21813,7 +21981,7 @@
      },
      {
       "pattern": "R L",
-      "weight": 10
+      "weight": 12
      },
      {
       "pattern": "F L",
@@ -21821,25 +21989,25 @@
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 16
      },
      {
       "pattern": "M L",
-      "weight": 10
+      "weight": 12
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
-     },
-     {
       "pattern": "Q H",
-      "weight": 30
+      "weight": 36
      },
      {
       "pattern": "F H",
-      "weight": 20
+      "weight": 26
+     },
+     {
+      "pattern": "S H",
+      "weight": 28
      },
      {
       "pattern": "E S",
@@ -21875,7 +22043,7 @@
      "endings": [
       "a",
       "an",
-      "ang",
+      "ung",
       "o",
       "i",
       "ui",
@@ -22102,13 +22270,13 @@
       "sex": "m"
      },
      {
-      "name": "Howang",
-      "recipe": "G how+ang",
+      "name": "Howung",
+      "recipe": "G how+ung",
       "sex": "m"
      },
      {
-      "name": "Anang",
-      "recipe": "G an+ang",
+      "name": "Anung",
+      "recipe": "G an+ung",
       "sex": "m"
      },
      {
@@ -22142,8 +22310,8 @@
       "sex": "m"
      },
      {
-      "name": "Keayang",
-      "recipe": "G kea+ang",
+      "name": "Keayung",
+      "recipe": "G kea+ung",
       "sex": "m"
      },
      {
@@ -22528,14 +22696,14 @@
      "origin": "regular"
     },
     "lake": {
-     "form": "ilo",
-     "bound": "il",
+     "form": "ilio",
+     "bound": "ilio",
      "tags": [
       "f",
       "w",
       "l"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "valley": {
      "form": "wene",
@@ -22593,7 +22761,7 @@
     },
     "bridge": {
      "form": "rano",
-     "bound": "ran",
+     "bound": "rano",
      "tags": [
       "f",
       "h"
@@ -22626,12 +22794,12 @@
      "origin": "irregular"
     },
     "high": {
-     "form": "aran",
-     "bound": "aran",
+     "form": "arano",
+     "bound": "arano",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "low": {
      "form": "nere",
@@ -22659,7 +22827,7 @@
     },
     "red": {
      "form": "saro",
-     "bound": "sar",
+     "bound": "saro",
      "tags": [
       "q"
      ],
@@ -22667,19 +22835,19 @@
     },
     "white": {
      "form": "lunien",
-     "bound": "lun",
+     "bound": "luni",
      "tags": [
       "q"
      ],
      "origin": "regular"
     },
     "dark": {
-     "form": "nuro",
-     "bound": "nur",
+     "form": "nurio",
+     "bound": "nurio",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "bright": {
      "form": "aila",
@@ -22741,7 +22909,7 @@
     },
     "sea": {
      "form": "talo",
-     "bound": "tal",
+     "bound": "talo",
      "tags": [
       "f",
       "w"
@@ -22783,7 +22951,7 @@
     },
     "road": {
      "form": "fero",
-     "bound": "fer",
+     "bound": "fero",
      "tags": [
       "f"
      ],
@@ -22817,7 +22985,7 @@
     },
     "marsh": {
      "form": "moro",
-     "bound": "mor",
+     "bound": "moro",
      "tags": [
       "f",
       "l"
@@ -22842,7 +23010,7 @@
     },
     "tree": {
      "form": "galo",
-     "bound": "gal",
+     "bound": "galo",
      "tags": [
       "f"
      ],
@@ -22902,7 +23070,7 @@
     },
     "south": {
      "form": "neso",
-     "bound": "nes",
+     "bound": "neso",
      "tags": [
       "n"
      ],
@@ -22918,7 +23086,7 @@
     },
     "west": {
      "form": "weso",
-     "bound": "wes",
+     "bound": "weso",
      "tags": [
       "n"
      ],
@@ -22934,7 +23102,7 @@
     },
     "small": {
      "form": "tirien",
-     "bound": "tir",
+     "bound": "tiri",
      "tags": [
       "q"
      ],
@@ -22966,7 +23134,7 @@
     },
     "deep": {
      "form": "dolo",
-     "bound": "dol",
+     "bound": "dolo",
      "tags": [
       "q"
      ],
@@ -22974,7 +23142,7 @@
     },
     "wolf": {
      "form": "wulo",
-     "bound": "wul",
+     "bound": "wulo",
      "tags": [
       "a"
      ],
@@ -22982,7 +23150,7 @@
     },
     "bear": {
      "form": "baro",
-     "bound": "bar",
+     "bound": "baro",
      "tags": [
       "a"
      ],
@@ -22990,7 +23158,7 @@
     },
     "eagle": {
      "form": "torien",
-     "bound": "tor",
+     "bound": "tori",
      "tags": [
       "a"
      ],
@@ -23006,7 +23174,7 @@
     },
     "fish": {
      "form": "isho",
-     "bound": "ish",
+     "bound": "isho",
      "tags": [
       "a"
      ],
@@ -23014,7 +23182,7 @@
     },
     "raven": {
      "form": "coro",
-     "bound": "cor",
+     "bound": "coro",
      "tags": [
       "a"
      ],
@@ -23039,7 +23207,7 @@
     },
     "pass": {
      "form": "tolo",
-     "bound": "tol",
+     "bound": "tolo",
      "tags": [
       "f",
       "l"
@@ -23080,7 +23248,7 @@
     },
     "salt": {
      "form": "salo",
-     "bound": "sal",
+     "bound": "salo",
      "tags": [
       "m",
       "f"
@@ -23089,7 +23257,7 @@
     },
     "ash": {
      "form": "esho",
-     "bound": "esh",
+     "bound": "esho",
      "tags": [
       "m",
       "f"
@@ -23105,16 +23273,16 @@
      "origin": "regular"
     },
     "bone": {
-     "form": "ost",
-     "bound": "ost",
+     "form": "osto",
+     "bound": "osto",
      "tags": [
       "m"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "bell": {
      "form": "belo",
-     "bound": "bel",
+     "bound": "belo",
      "tags": [
       "s"
      ],
@@ -23122,7 +23290,7 @@
     },
     "lamp": {
      "form": "lumien",
-     "bound": "lum",
+     "bound": "lumi",
      "tags": [
       "s"
      ],
@@ -23137,12 +23305,12 @@
      "origin": "regular"
     },
     "leaf": {
-     "form": "rut",
-     "bound": "rut",
+     "form": "ruto",
+     "bound": "ruto",
      "tags": [
       "f"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "song": {
      "form": "lira",
@@ -23202,12 +23370,12 @@
       "gloss": "country"
      },
      {
-      "form": "and",
+      "form": "anda",
       "weight": 3,
       "gloss": "land"
      },
      {
-      "form": "dor",
+      "form": "dorien",
       "weight": 1,
       "gloss": "land (chart)"
      }
@@ -23237,53 +23405,53 @@
    "place_patterns": {
     "settlement": [
      {
-      "pattern": "Q H",
-      "weight": 20
-     },
-     {
-      "pattern": "F H",
-      "weight": 16
-     },
-     {
-      "pattern": "A H",
-      "weight": 6
-     },
-     {
-      "pattern": "M H",
-      "weight": 5
-     },
-     {
-      "pattern": "N H",
-      "weight": 3
-     },
-     {
-      "pattern": "R H",
-      "weight": 3
-     },
-     {
-      "pattern": "E S",
-      "weight": 14
-     },
-     {
       "pattern": "F S",
-      "weight": 22
+      "weight": 30
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 16
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 14
+     },
+     {
+      "pattern": "E S",
+      "weight": 16
+     },
+     {
+      "pattern": "A S",
+      "weight": 6
+     },
+     {
+      "pattern": "M S",
+      "weight": 4
+     },
+     {
+      "pattern": "N S",
+      "weight": 4
+     },
+     {
+      "pattern": "Q H",
+      "weight": 4
+     },
+     {
+      "pattern": "F H",
+      "weight": 4
+     },
+     {
+      "pattern": "R S",
+      "weight": 2
      }
     ],
     "region": [
      {
       "pattern": "F S",
-      "weight": 30
+      "weight": 36
      },
      {
-      "pattern": "Q L",
+      "pattern": "Q F S",
       "weight": 14
      },
      {
@@ -23291,34 +23459,30 @@
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
-     },
-     {
-      "pattern": "N L",
-      "weight": 8
-     },
-     {
-      "pattern": "Q F S",
-      "weight": 8
-     },
-     {
       "pattern": "F L",
+      "weight": 12
+     },
+     {
+      "pattern": "Q L",
+      "weight": 12
+     },
+     {
+      "pattern": "E S",
       "weight": 12
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
@@ -23330,25 +23494,25 @@
      },
      {
       "pattern": "M W",
-      "weight": 8
+      "weight": 10
      }
     ],
     "lake": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
-      "weight": 16
+      "weight": 14
      },
      {
       "pattern": "F W",
-      "weight": 18
+      "weight": 20
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 22
      },
      {
       "pattern": "A W",
@@ -23362,29 +23526,29 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "F W",
-      "weight": 20
+      "weight": 22
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 22
      }
     ],
     "mountain": [
      {
       "pattern": "Q L",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "A L",
-      "weight": 12
+      "weight": 10
      },
      {
       "pattern": "R L",
@@ -23392,32 +23556,36 @@
      },
      {
       "pattern": "F L",
-      "weight": 18
-     },
-     {
-      "pattern": "E S",
       "weight": 20
      },
      {
+      "pattern": "E S",
+      "weight": 24
+     },
+     {
       "pattern": "M L",
-      "weight": 10
+      "weight": 8
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
+      "pattern": "F S",
+      "weight": 36
      },
      {
-      "pattern": "Q H",
-      "weight": 30
-     },
-     {
-      "pattern": "F H",
-      "weight": 20
+      "pattern": "Q F S",
+      "weight": 24
      },
      {
       "pattern": "E S",
+      "weight": 20
+     },
+     {
+      "pattern": "S H",
+      "weight": 10
+     },
+     {
+      "pattern": "Q H",
       "weight": 10
      }
     ]
@@ -23434,16 +23602,16 @@
    "person": {
     "male": {
      "stems": [
-      "lor",
-      "sul",
+      "lora",
+      "sulo",
       "tang",
       "hev",
       "ael",
       "cal",
-      "mir",
+      "miri",
       "ond",
       "thal",
-      "ven"
+      "veno"
      ],
      "endings": [
       "ien",
@@ -23457,16 +23625,16 @@
     "female": {
      "stems": [
       "hev",
-      "gal",
+      "gali",
       "ael",
-      "lis",
+      "lisi",
       "ond",
-      "mir",
-      "ela"
+      "miri",
+      "elo"
      ],
      "endings": [
       "eya",
-      "ia",
+      "iano",
       "iel",
       "ene",
       "ien"
@@ -23499,7 +23667,7 @@
       "the white"
      ],
      [
-      "nuro",
+      "nurio",
       "the dark"
      ],
      [
@@ -23547,12 +23715,12 @@
       "gloss": "old ford"
      },
      {
-      "name": "Tam Aran",
+      "name": "Tam Arano",
       "recipe": "high hill",
       "gloss": "high hill"
      },
      {
-      "name": "Il Dolo",
+      "name": "Ilio Dolo",
       "recipe": "deep lake",
       "gloss": "deep lake"
      },
@@ -23572,7 +23740,7 @@
       "gloss": "sun hall"
      },
      {
-      "name": "Il Niel",
+      "name": "Ilio Niel",
       "recipe": "moon lake",
       "gloss": "moon lake"
      },
@@ -23622,12 +23790,12 @@
       "gloss": "eagle -place"
      },
      {
-      "name": "Vean Aran",
+      "name": "Vean Arano",
       "recipe": "high gate",
       "gloss": "high gate"
      },
      {
-      "name": "Ran Lunien",
+      "name": "Rano Lunien",
       "recipe": "white bridge",
       "gloss": "white bridge"
      },
@@ -23680,7 +23848,7 @@
     "persons": [
      {
       "name": "Lorien of Sodolion",
-      "recipe": "G lor+ien | H sodol+ion",
+      "recipe": "G lora+ien | H sodol+ion",
       "sex": "m"
      },
      {
@@ -23690,12 +23858,12 @@
      },
      {
       "name": "Miroth of Calion",
-      "recipe": "G mir+oth | H cal+ion",
+      "recipe": "G miri+oth | H cal+ion",
       "sex": "m"
      },
      {
       "name": "Venien of Sodolien",
-      "recipe": "G ven+ien | H sodol+ien",
+      "recipe": "G veno+ien | H sodol+ien",
       "sex": "m"
      },
      {
@@ -23705,7 +23873,7 @@
      },
      {
       "name": "Loriel of Calien",
-      "recipe": "G lor+iel | H cal+ien",
+      "recipe": "G lora+iel | H cal+ien",
       "sex": "m"
      },
      {
@@ -23715,17 +23883,17 @@
      },
      {
       "name": "Mirael of Tangien",
-      "recipe": "G mir+ael | H tang+ien",
+      "recipe": "G miri+ael | H tang+ien",
       "sex": "m"
      },
      {
       "name": "Sulien of Calion",
-      "recipe": "G sul+ien | H cal+ion",
+      "recipe": "G sulo+ien | H cal+ion",
       "sex": "m"
      },
      {
       "name": "Veniel of Sodolien",
-      "recipe": "G ven+iel | H sodol+ien",
+      "recipe": "G veno+iel | H sodol+ien",
       "sex": "m"
      },
      {
@@ -23735,7 +23903,7 @@
      },
      {
       "name": "Suliel of Calien",
-      "recipe": "G sul+iel | H cal+ien",
+      "recipe": "G sulo+iel | H cal+ien",
       "sex": "m"
      },
      {
@@ -23754,8 +23922,8 @@
       "sex": "m"
      },
      {
-      "name": "Ondia of Tangien",
-      "recipe": "F ond+ia | H tang+ien",
+      "name": "Ondiano of Tangien",
+      "recipe": "F ond+iano | H tang+ien",
       "sex": "f"
      },
      {
@@ -23765,7 +23933,7 @@
      },
      {
       "name": "Mireya of Sodolien",
-      "recipe": "F mir+eya | H sodol+ien",
+      "recipe": "F miri+eya | H sodol+ien",
       "sex": "f"
      },
      {
@@ -23775,7 +23943,7 @@
      },
      {
       "name": "Lisene of Calien",
-      "recipe": "F lis+ene | H cal+ien",
+      "recipe": "F lisi+ene | H cal+ien",
       "sex": "f"
      },
      {
@@ -23784,28 +23952,28 @@
       "sex": "f"
      },
      {
-      "name": "Miria of Tangien",
-      "recipe": "F mir+ia | H tang+ien",
+      "name": "Miriano of Tangien",
+      "recipe": "F miri+iano | H tang+ien",
       "sex": "f"
      },
      {
-      "name": "Hevia of Calion",
-      "recipe": "F hev+ia | H cal+ion",
+      "name": "Heviano of Calion",
+      "recipe": "F hev+iano | H cal+ion",
       "sex": "f"
      },
      {
       "name": "Lisien of Sodolien",
-      "recipe": "F lis+ien | H sodol+ien",
+      "recipe": "F lisi+ien | H sodol+ien",
       "sex": "f"
      },
      {
       "name": "Eleya of Tangion",
-      "recipe": "F ela+eya | H tang+ion",
+      "recipe": "F elo+eya | H tang+ion",
       "sex": "f"
      },
      {
       "name": "Galeya of Calien",
-      "recipe": "F gal+eya | H cal+ien",
+      "recipe": "F gali+eya | H cal+ien",
       "sex": "f"
      },
      {
@@ -23815,7 +23983,7 @@
      },
      {
       "name": "Miriel of Tangien",
-      "recipe": "F mir+iel | H tang+ien",
+      "recipe": "F miri+iel | H tang+ien",
       "sex": "f"
      },
      {
@@ -23824,8 +23992,8 @@
       "sex": "f"
      },
      {
-      "name": "Elia of Sodolien",
-      "recipe": "F ela+ia | H sodol+ien",
+      "name": "Eliano of Sodolien",
+      "recipe": "F elo+iano | H sodol+ien",
       "sex": "f"
      }
     ]
@@ -23943,7 +24111,7 @@
     },
     "mountain": {
      "form": "orni",
-     "bound": "orn",
+     "bound": "orni",
      "tags": [
       "f",
       "l"
@@ -23952,7 +24120,7 @@
     },
     "lake": {
      "form": "ila",
-     "bound": "il",
+     "bound": "ila",
      "tags": [
       "f",
       "w",
@@ -24016,7 +24184,7 @@
     },
     "bridge": {
      "form": "rana",
-     "bound": "ran",
+     "bound": "rana",
      "tags": [
       "f",
       "h"
@@ -24058,7 +24226,7 @@
     },
     "low": {
      "form": "neli",
-     "bound": "nel",
+     "bound": "neli",
      "tags": [
       "q"
      ],
@@ -24073,16 +24241,16 @@
      "origin": "regular"
     },
     "new": {
-     "form": "nes",
-     "bound": "nes",
+     "form": "nesa",
+     "bound": "nesa",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "red": {
      "form": "sula",
-     "bound": "sul",
+     "bound": "sula",
      "tags": [
       "q"
      ],
@@ -24090,7 +24258,7 @@
     },
     "white": {
      "form": "luni",
-     "bound": "lun",
+     "bound": "luni",
      "tags": [
       "q"
      ],
@@ -24106,7 +24274,7 @@
     },
     "bright": {
      "form": "aila",
-     "bound": "ail",
+     "bound": "aila",
      "tags": [
       "q"
      ],
@@ -24148,7 +24316,7 @@
     },
     "iron": {
      "form": "angi",
-     "bound": "ang",
+     "bound": "angi",
      "tags": [
       "m"
      ],
@@ -24164,7 +24332,7 @@
     },
     "sea": {
      "form": "sala",
-     "bound": "sal",
+     "bound": "sala",
      "tags": [
       "f",
       "w"
@@ -24197,7 +24365,7 @@
     },
     "field": {
      "form": "yala",
-     "bound": "yal",
+     "bound": "yala",
      "tags": [
       "f",
       "l"
@@ -24230,7 +24398,7 @@
     },
     "spring": {
      "form": "lisi",
-     "bound": "lis",
+     "bound": "lisi",
      "tags": [
       "f",
       "w",
@@ -24240,7 +24408,7 @@
     },
     "marsh": {
      "form": "mola",
-     "bound": "mol",
+     "bound": "mola",
      "tags": [
       "f",
       "l"
@@ -24265,7 +24433,7 @@
     },
     "tree": {
      "form": "gala",
-     "bound": "gal",
+     "bound": "gala",
      "tags": [
       "f"
      ],
@@ -24325,7 +24493,7 @@
     },
     "south": {
      "form": "nesa",
-     "bound": "nes",
+     "bound": "nesa",
      "tags": [
       "n"
      ],
@@ -24333,7 +24501,7 @@
     },
     "east": {
      "form": "esa",
-     "bound": "es",
+     "bound": "esa",
      "tags": [
       "n"
      ],
@@ -24349,7 +24517,7 @@
     },
     "great": {
      "form": "mala",
-     "bound": "mal",
+     "bound": "mala",
      "tags": [
       "q"
      ],
@@ -24389,7 +24557,7 @@
     },
     "deep": {
      "form": "dola",
-     "bound": "dol",
+     "bound": "dola",
      "tags": [
       "q"
      ],
@@ -24413,7 +24581,7 @@
     },
     "eagle": {
      "form": "soli",
-     "bound": "sol",
+     "bound": "soli",
      "tags": [
       "a"
      ],
@@ -24429,7 +24597,7 @@
     },
     "fish": {
      "form": "isha",
-     "bound": "ish",
+     "bound": "isha",
      "tags": [
       "a"
      ],
@@ -24437,7 +24605,7 @@
     },
     "raven": {
      "form": "hola",
-     "bound": "hol",
+     "bound": "hola",
      "tags": [
       "a"
      ],
@@ -24462,7 +24630,7 @@
     },
     "pass": {
      "form": "sola",
-     "bound": "sol",
+     "bound": "sola",
      "tags": [
       "f",
       "l"
@@ -24471,7 +24639,7 @@
     },
     "house": {
      "form": "hami",
-     "bound": "ham",
+     "bound": "hami",
      "tags": [
       "h"
      ],
@@ -24512,7 +24680,7 @@
     },
     "ash": {
      "form": "esha",
-     "bound": "esh",
+     "bound": "esha",
      "tags": [
       "m",
       "f"
@@ -24521,7 +24689,7 @@
     },
     "blood": {
      "form": "rudi",
-     "bound": "rud",
+     "bound": "rudi",
      "tags": [
       "m"
      ],
@@ -24537,7 +24705,7 @@
     },
     "bell": {
      "form": "bela",
-     "bound": "bel",
+     "bound": "bela",
      "tags": [
       "s"
      ],
@@ -24545,7 +24713,7 @@
     },
     "lamp": {
      "form": "lumi",
-     "bound": "lum",
+     "bound": "lumi",
      "tags": [
       "s"
      ],
@@ -24553,23 +24721,23 @@
     },
     "oak": {
      "form": "dala",
-     "bound": "dal",
+     "bound": "dala",
      "tags": [
       "f"
      ],
      "origin": "regular"
     },
     "leaf": {
-     "form": "rus",
-     "bound": "rus",
+     "form": "rusi",
+     "bound": "rusi",
      "tags": [
       "f"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "song": {
      "form": "lyra",
-     "bound": "lyr",
+     "bound": "lyra",
      "tags": [
       "s"
      ],
@@ -24577,7 +24745,7 @@
     },
     "dawn": {
      "form": "aula",
-     "bound": "aul",
+     "bound": "aula",
      "tags": [
       "s"
      ],
@@ -24618,7 +24786,7 @@
       "gloss": "sanctuary"
      },
      {
-      "form": "in",
+      "form": "ini",
       "weight": 2,
       "gloss": "house of"
      }
@@ -24630,12 +24798,12 @@
       "gloss": "lands"
      },
      {
-      "form": "ia",
+      "form": "iya",
       "weight": 3,
       "gloss": "country"
      },
      {
-      "form": "dor",
+      "form": "dorang",
       "weight": 1,
       "gloss": "land (chart)"
      }
@@ -24665,53 +24833,53 @@
    "place_patterns": {
     "settlement": [
      {
-      "pattern": "Q H",
-      "weight": 20
-     },
-     {
-      "pattern": "F H",
-      "weight": 16
-     },
-     {
-      "pattern": "A H",
-      "weight": 6
-     },
-     {
-      "pattern": "M H",
-      "weight": 5
-     },
-     {
-      "pattern": "N H",
-      "weight": 3
-     },
-     {
-      "pattern": "R H",
-      "weight": 3
-     },
-     {
-      "pattern": "E S",
-      "weight": 14
-     },
-     {
       "pattern": "F S",
-      "weight": 22
+      "weight": 30
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 16
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 14
+     },
+     {
+      "pattern": "E S",
+      "weight": 16
+     },
+     {
+      "pattern": "A S",
+      "weight": 6
+     },
+     {
+      "pattern": "M S",
+      "weight": 4
+     },
+     {
+      "pattern": "N S",
+      "weight": 4
+     },
+     {
+      "pattern": "Q H",
+      "weight": 4
+     },
+     {
+      "pattern": "F H",
+      "weight": 4
+     },
+     {
+      "pattern": "R S",
+      "weight": 2
      }
     ],
     "region": [
      {
       "pattern": "F S",
-      "weight": 30
+      "weight": 36
      },
      {
-      "pattern": "Q L",
+      "pattern": "Q F S",
       "weight": 14
      },
      {
@@ -24719,34 +24887,30 @@
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
-     },
-     {
-      "pattern": "N L",
-      "weight": 8
-     },
-     {
-      "pattern": "Q F S",
-      "weight": 8
-     },
-     {
       "pattern": "F L",
+      "weight": 12
+     },
+     {
+      "pattern": "Q L",
+      "weight": 12
+     },
+     {
+      "pattern": "E S",
       "weight": 12
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
@@ -24758,25 +24922,25 @@
      },
      {
       "pattern": "M W",
-      "weight": 8
+      "weight": 10
      }
     ],
     "lake": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
-      "weight": 16
+      "weight": 14
      },
      {
       "pattern": "F W",
-      "weight": 18
+      "weight": 20
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 22
      },
      {
       "pattern": "A W",
@@ -24790,29 +24954,29 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "F W",
-      "weight": 20
+      "weight": 22
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 22
      }
     ],
     "mountain": [
      {
       "pattern": "Q L",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "A L",
-      "weight": 12
+      "weight": 10
      },
      {
       "pattern": "R L",
@@ -24820,32 +24984,36 @@
      },
      {
       "pattern": "F L",
-      "weight": 18
-     },
-     {
-      "pattern": "E S",
       "weight": 20
      },
      {
+      "pattern": "E S",
+      "weight": 24
+     },
+     {
       "pattern": "M L",
-      "weight": 10
+      "weight": 8
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
+      "pattern": "F S",
+      "weight": 36
      },
      {
-      "pattern": "Q H",
-      "weight": 30
-     },
-     {
-      "pattern": "F H",
-      "weight": 20
+      "pattern": "Q F S",
+      "weight": 24
      },
      {
       "pattern": "E S",
+      "weight": 20
+     },
+     {
+      "pattern": "S H",
+      "weight": 10
+     },
+     {
+      "pattern": "Q H",
       "weight": 10
      }
     ]
@@ -24868,22 +25036,22 @@
       "yung",
       "wen",
       "tang",
-      "hel",
-      "el",
+      "heli",
+      "eli",
       "ig",
       "lov",
-      "sal",
-      "ran",
-      "sen"
+      "sali",
+      "rani",
+      "seni"
      ],
      "endings": [
-      "an",
+      "ean",
       "ang",
-      "in",
+      "ini",
       "ya",
-      "a",
-      "i",
-      "e"
+      "aya",
+      "ili",
+      "ya"
      ]
     },
     "female": {
@@ -24898,11 +25066,11 @@
       "tala"
      ],
      "endings": [
-      "a",
-      "e",
-      "ia",
+      "aya",
+      "ya",
+      "iya",
       "yi",
-      "ai"
+      "aila"
      ]
     },
     "house": {
@@ -24919,7 +25087,7 @@
      ],
      "suffixes": [
       "ang",
-      "in"
+      "ini"
      ],
      "notes": "A person is \"of\" a sanctuary. There are no surnames."
     },
@@ -24986,7 +25154,7 @@
       "gloss": "old ford"
      },
      {
-      "name": "Il Dola",
+      "name": "Ila Dola",
       "recipe": "deep lake",
       "gloss": "deep lake"
      },
@@ -25006,22 +25174,22 @@
       "gloss": "star -sanctuary"
      },
      {
-      "name": "Aulang",
+      "name": "Aulayang",
       "recipe": "dawn +ang",
       "gloss": "dawn -place"
      },
      {
-      "name": "Lyrin",
-      "recipe": "song +in",
+      "name": "Lyrayini",
+      "recipe": "song +ini",
       "gloss": "song -house of"
      },
      {
-      "name": "Rusya",
+      "name": "Rusiyya",
       "recipe": "leaf +ya",
       "gloss": "leaf -little place"
      },
      {
-      "name": "Salang",
+      "name": "Salayang",
       "recipe": "sea +ang",
       "gloss": "sea -place"
      },
@@ -25036,7 +25204,7 @@
       "gloss": "gold harbour"
      },
      {
-      "name": "Lis Syl",
+      "name": "Lisi Syl",
       "recipe": "silver spring",
       "gloss": "silver spring"
      },
@@ -25056,8 +25224,8 @@
       "gloss": "stone -place"
      },
      {
-      "name": "Solin",
-      "recipe": "eagle +in",
+      "name": "Soliyini",
+      "recipe": "eagle +ini",
       "gloss": "eagle -house of"
      },
      {
@@ -25066,13 +25234,13 @@
       "gloss": "fort -sanctuary"
      },
      {
-      "name": "Ranya",
+      "name": "Ranayya",
       "recipe": "bridge +ya",
       "gloss": "bridge -little place"
      },
      {
-      "name": "Dalin",
-      "recipe": "oak +in",
+      "name": "Dalayini",
+      "recipe": "oak +ini",
       "gloss": "oak -house of"
      },
      {
@@ -25113,28 +25281,28 @@
     ],
     "persons": [
      {
-      "name": "Soan of Hengyin",
-      "recipe": "G soy+an | H hengya+in",
+      "name": "Soean of Hengyini",
+      "recipe": "G soy+ean | H hengya+ini",
       "sex": "m"
      },
      {
       "name": "Ranya of Yungang",
-      "recipe": "G ran+ya | H yungi+ang",
+      "recipe": "G rani+ya | H yungi+ang",
       "sex": "m"
      },
      {
-      "name": "Love of Igin",
-      "recipe": "G lov+e | H iga+in",
+      "name": "Lovya of Igini",
+      "recipe": "G lov+ya | H iga+ini",
       "sex": "m"
      },
      {
-      "name": "Senin of Eldogang",
-      "recipe": "G sen+in | H eldoga+ang",
+      "name": "Senini of Eldogang",
+      "recipe": "G seni+ini | H eldoga+ang",
       "sex": "m"
      },
      {
-      "name": "Sali of Poyin",
-      "recipe": "G sal+i | H poya+in",
+      "name": "Salili of Poyini",
+      "recipe": "G sali+ili | H poya+ini",
       "sex": "m"
      },
      {
@@ -25143,123 +25311,123 @@
       "sex": "m"
      },
      {
-      "name": "Rana of Soyin",
-      "recipe": "G ran+a | H soya+in",
+      "name": "Ranaya of Soyini",
+      "recipe": "G rani+aya | H soya+ini",
       "sex": "m"
      },
      {
-      "name": "Hengan of Hengyang",
-      "recipe": "G heng+an | H hengya+ang",
+      "name": "Hengean of Hengyang",
+      "recipe": "G heng+ean | H hengya+ang",
       "sex": "m"
      },
      {
-      "name": "Senya of Yungin",
-      "recipe": "G sen+ya | H yungi+in",
+      "name": "Senya of Yungini",
+      "recipe": "G seni+ya | H yungi+ini",
       "sex": "m"
      },
      {
-      "name": "Sale of Igang",
-      "recipe": "G sal+e | H iga+ang",
+      "name": "Salya of Igang",
+      "recipe": "G sali+ya | H iga+ang",
       "sex": "m"
      },
      {
-      "name": "Hengang of Eldogin",
-      "recipe": "G heng+ang | H eldoga+in",
+      "name": "Hengang of Eldogini",
+      "recipe": "G heng+ang | H eldoga+ini",
       "sex": "m"
      },
      {
-      "name": "Poan of Poyang",
-      "recipe": "G poy+an | H poya+ang",
+      "name": "Poean of Poyang",
+      "recipe": "G poy+ean | H poya+ang",
       "sex": "m"
      },
      {
-      "name": "Poang of Elvin",
-      "recipe": "G poy+ang | H elva+in",
+      "name": "Poang of Elvini",
+      "recipe": "G poy+ang | H elva+ini",
       "sex": "m"
      },
      {
-      "name": "Yungan of Soyang",
-      "recipe": "G yung+an | H soya+ang",
+      "name": "Yungean of Soyang",
+      "recipe": "G yung+ean | H soya+ang",
       "sex": "m"
      },
      {
-      "name": "Yungang of Hengyin",
-      "recipe": "G yung+ang | H hengya+in",
+      "name": "Yungang of Hengyini",
+      "recipe": "G yung+ang | H hengya+ini",
       "sex": "m"
      },
      {
-      "name": "Salia of Yungang",
-      "recipe": "F sali+ia | H yungi+ang",
+      "name": "Saliya of Yungang",
+      "recipe": "F sali+iya | H yungi+ang",
       "sex": "f"
      },
      {
-      "name": "Hele of Igin",
-      "recipe": "F hela+e | H iga+in",
+      "name": "Helya of Igini",
+      "recipe": "F hela+ya | H iga+ini",
       "sex": "f"
      },
      {
-      "name": "Elva of Eldogang",
-      "recipe": "F elva+a | H eldoga+ang",
+      "name": "Elvaya of Eldogang",
+      "recipe": "F elva+aya | H eldoga+ang",
       "sex": "f"
      },
      {
-      "name": "Lovai of Poyin",
-      "recipe": "F lovi+ai | H poya+in",
+      "name": "Lovaila of Poyini",
+      "recipe": "F lovi+aila | H poya+ini",
       "sex": "f"
      },
      {
-      "name": "Wena of Elvang",
-      "recipe": "F wena+a | H elva+ang",
+      "name": "Wenaya of Elvang",
+      "recipe": "F wena+aya | H elva+ang",
       "sex": "f"
      },
      {
-      "name": "Salyi of Soyin",
-      "recipe": "F sali+yi | H soya+in",
+      "name": "Salyi of Soyini",
+      "recipe": "F sali+yi | H soya+ini",
       "sex": "f"
      },
      {
-      "name": "Helia of Hengyang",
-      "recipe": "F hela+ia | H hengya+ang",
+      "name": "Heliya of Hengyang",
+      "recipe": "F hela+iya | H hengya+ang",
       "sex": "f"
      },
      {
-      "name": "Elve of Yungin",
-      "recipe": "F elva+e | H yungi+in",
+      "name": "Elvya of Yungini",
+      "recipe": "F elva+ya | H yungi+ini",
       "sex": "f"
      },
      {
-      "name": "Wene of Igang",
-      "recipe": "F wena+e | H iga+ang",
+      "name": "Wenya of Igang",
+      "recipe": "F wena+ya | H iga+ang",
       "sex": "f"
      },
      {
-      "name": "Iga of Eldogin",
-      "recipe": "F iga+a | H eldoga+in",
+      "name": "Igaya of Eldogini",
+      "recipe": "F iga+aya | H eldoga+ini",
       "sex": "f"
      },
      {
-      "name": "Tala of Poyang",
-      "recipe": "F tala+a | H poya+ang",
+      "name": "Talaya of Poyang",
+      "recipe": "F tala+aya | H poya+ang",
       "sex": "f"
      },
      {
-      "name": "Ige of Elvin",
-      "recipe": "F iga+e | H elva+in",
+      "name": "Igya of Elvini",
+      "recipe": "F iga+ya | H elva+ini",
       "sex": "f"
      },
      {
-      "name": "Tale of Soyang",
-      "recipe": "F tala+e | H soya+ang",
+      "name": "Talya of Soyang",
+      "recipe": "F tala+ya | H soya+ang",
       "sex": "f"
      },
      {
-      "name": "Soya of Hengyin",
-      "recipe": "F soya+a | H hengya+in",
+      "name": "Soyaya of Hengyini",
+      "recipe": "F soya+aya | H hengya+ini",
       "sex": "f"
      },
      {
-      "name": "Soye of Yungang",
-      "recipe": "F soya+e | H yungi+ang",
+      "name": "Soyya of Yungang",
+      "recipe": "F soya+ya | H yungi+ang",
       "sex": "f"
      }
     ]
@@ -25787,7 +25955,7 @@
     },
     "mountain": {
      "form": "orniel",
-     "bound": "orn",
+     "bound": "orni",
      "tags": [
       "f",
       "l"
@@ -25796,7 +25964,7 @@
     },
     "lake": {
      "form": "ila",
-     "bound": "il",
+     "bound": "ila",
      "tags": [
       "f",
       "w",
@@ -25806,7 +25974,7 @@
     },
     "valley": {
      "form": "veniel",
-     "bound": "ven",
+     "bound": "veni",
      "tags": [
       "f",
       "l"
@@ -25860,7 +26028,7 @@
     },
     "bridge": {
      "form": "rana",
-     "bound": "ran",
+     "bound": "rana",
      "tags": [
       "f",
       "h"
@@ -25893,16 +26061,16 @@
      "origin": "regular"
     },
     "high": {
-     "form": "aran",
-     "bound": "aran",
+     "form": "arana",
+     "bound": "arana",
      "tags": [
       "q"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "low": {
      "form": "neriel",
-     "bound": "ner",
+     "bound": "neri",
      "tags": [
       "q"
      ],
@@ -25942,7 +26110,7 @@
     },
     "dark": {
      "form": "nura",
-     "bound": "nur",
+     "bound": "nura",
      "tags": [
       "q"
      ],
@@ -25950,7 +26118,7 @@
     },
     "bright": {
      "form": "aila",
-     "bound": "ail",
+     "bound": "aila",
      "tags": [
       "q"
      ],
@@ -25992,7 +26160,7 @@
     },
     "iron": {
      "form": "angiel",
-     "bound": "ang",
+     "bound": "angi",
      "tags": [
       "m"
      ],
@@ -26041,7 +26209,7 @@
     },
     "field": {
      "form": "yara",
-     "bound": "yar",
+     "bound": "yara",
      "tags": [
       "f",
       "l"
@@ -26050,7 +26218,7 @@
     },
     "road": {
      "form": "fera",
-     "bound": "fer",
+     "bound": "fera",
      "tags": [
       "f"
      ],
@@ -26074,7 +26242,7 @@
     },
     "spring": {
      "form": "lisiel",
-     "bound": "lis",
+     "bound": "lisi",
      "tags": [
       "f",
       "w",
@@ -26084,7 +26252,7 @@
     },
     "marsh": {
      "form": "mora",
-     "bound": "mor",
+     "bound": "mora",
      "tags": [
       "f",
       "l"
@@ -26101,7 +26269,7 @@
     },
     "fire": {
      "form": "kaera",
-     "bound": "kaer",
+     "bound": "kaera",
      "tags": [
       "f"
      ],
@@ -26109,7 +26277,7 @@
     },
     "tree": {
      "form": "gala",
-     "bound": "gal",
+     "bound": "gala",
      "tags": [
       "f"
      ],
@@ -26169,7 +26337,7 @@
     },
     "south": {
      "form": "nesa",
-     "bound": "nes",
+     "bound": "nesa",
      "tags": [
       "n"
      ],
@@ -26177,7 +26345,7 @@
     },
     "east": {
      "form": "etha",
-     "bound": "eth",
+     "bound": "etha",
      "tags": [
       "n"
      ],
@@ -26185,7 +26353,7 @@
     },
     "west": {
      "form": "vesa",
-     "bound": "ves",
+     "bound": "vesa",
      "tags": [
       "n"
      ],
@@ -26193,7 +26361,7 @@
     },
     "great": {
      "form": "mara",
-     "bound": "mar",
+     "bound": "mara",
      "tags": [
       "q"
      ],
@@ -26225,7 +26393,7 @@
     },
     "grey": {
      "form": "gaeliel",
-     "bound": "gael",
+     "bound": "gaeli",
      "tags": [
       "q"
      ],
@@ -26233,7 +26401,7 @@
     },
     "deep": {
      "form": "dola",
-     "bound": "dol",
+     "bound": "dola",
      "tags": [
       "q"
      ],
@@ -26241,7 +26409,7 @@
     },
     "wolf": {
      "form": "vula",
-     "bound": "vul",
+     "bound": "vula",
      "tags": [
       "a"
      ],
@@ -26249,7 +26417,7 @@
     },
     "bear": {
      "form": "bara",
-     "bound": "bar",
+     "bound": "bara",
      "tags": [
       "a"
      ],
@@ -26273,19 +26441,19 @@
     },
     "fish": {
      "form": "isha",
-     "bound": "ish",
+     "bound": "isha",
      "tags": [
       "a"
      ],
      "origin": "regular"
     },
     "raven": {
-     "form": "kora",
-     "bound": "kor",
+     "form": "koria",
+     "bound": "koria",
      "tags": [
       "a"
      ],
-     "origin": "regular"
+     "origin": "irregular"
     },
     "water": {
      "form": "uis",
@@ -26306,7 +26474,7 @@
     },
     "pass": {
      "form": "thola",
-     "bound": "thol",
+     "bound": "thola",
      "tags": [
       "f",
       "l"
@@ -26315,7 +26483,7 @@
     },
     "house": {
      "form": "hamiel",
-     "bound": "ham",
+     "bound": "hami",
      "tags": [
       "h"
      ],
@@ -26347,7 +26515,7 @@
     },
     "salt": {
      "form": "sala",
-     "bound": "sal",
+     "bound": "sala",
      "tags": [
       "m",
       "f"
@@ -26356,7 +26524,7 @@
     },
     "ash": {
      "form": "esha",
-     "bound": "esh",
+     "bound": "esha",
      "tags": [
       "m",
       "f"
@@ -26365,7 +26533,7 @@
     },
     "blood": {
      "form": "rudiel",
-     "bound": "rud",
+     "bound": "rudi",
      "tags": [
       "m"
      ],
@@ -26381,7 +26549,7 @@
     },
     "bell": {
      "form": "bela",
-     "bound": "bel",
+     "bound": "bela",
      "tags": [
       "s"
      ],
@@ -26397,7 +26565,7 @@
     },
     "oak": {
      "form": "dara",
-     "bound": "dar",
+     "bound": "dara",
      "tags": [
       "f"
      ],
@@ -26413,7 +26581,7 @@
     },
     "song": {
      "form": "lyra",
-     "bound": "lyr",
+     "bound": "lyra",
      "tags": [
       "s"
      ],
@@ -26421,7 +26589,7 @@
     },
     "dawn": {
      "form": "aura",
-     "bound": "aur",
+     "bound": "aura",
      "tags": [
       "s"
      ],
@@ -26469,24 +26637,24 @@
     ],
     "region": [
      {
-      "form": "ia",
+      "form": "iana",
       "weight": 4,
       "gloss": "country"
      },
      {
-      "form": "lor",
+      "form": "lora",
       "weight": 3,
       "gloss": "land"
      },
      {
-      "form": "dor",
+      "form": "dorn",
       "weight": 1,
       "gloss": "land (chart)"
      }
     ],
     "river": [
      {
-      "form": "ar",
+      "form": "aer",
       "weight": 3,
       "gloss": "river"
      },
@@ -26505,7 +26673,7 @@
     ],
     "mountain": [
      {
-      "form": "orn",
+      "form": "orne",
       "weight": 2,
       "gloss": "peak"
      }
@@ -26514,53 +26682,53 @@
    "place_patterns": {
     "settlement": [
      {
-      "pattern": "Q H",
-      "weight": 20
-     },
-     {
-      "pattern": "F H",
-      "weight": 16
-     },
-     {
-      "pattern": "A H",
-      "weight": 6
-     },
-     {
-      "pattern": "M H",
-      "weight": 5
-     },
-     {
-      "pattern": "N H",
-      "weight": 3
-     },
-     {
-      "pattern": "R H",
-      "weight": 3
-     },
-     {
-      "pattern": "E S",
-      "weight": 14
-     },
-     {
       "pattern": "F S",
-      "weight": 22
+      "weight": 30
      },
      {
       "pattern": "Q F S",
-      "weight": 6
+      "weight": 16
      },
      {
       "pattern": "F F S",
-      "weight": 5
+      "weight": 14
+     },
+     {
+      "pattern": "E S",
+      "weight": 16
+     },
+     {
+      "pattern": "A S",
+      "weight": 6
+     },
+     {
+      "pattern": "M S",
+      "weight": 4
+     },
+     {
+      "pattern": "N S",
+      "weight": 4
+     },
+     {
+      "pattern": "Q H",
+      "weight": 4
+     },
+     {
+      "pattern": "F H",
+      "weight": 4
+     },
+     {
+      "pattern": "R S",
+      "weight": 2
      }
     ],
     "region": [
      {
       "pattern": "F S",
-      "weight": 30
+      "weight": 36
      },
      {
-      "pattern": "Q L",
+      "pattern": "Q F S",
       "weight": 14
      },
      {
@@ -26568,34 +26736,30 @@
       "weight": 14
      },
      {
-      "pattern": "E S",
-      "weight": 10
-     },
-     {
-      "pattern": "N L",
-      "weight": 8
-     },
-     {
-      "pattern": "Q F S",
-      "weight": 8
-     },
-     {
       "pattern": "F L",
+      "weight": 12
+     },
+     {
+      "pattern": "Q L",
+      "weight": 12
+     },
+     {
+      "pattern": "E S",
       "weight": 12
      }
     ],
     "river": [
      {
       "pattern": "Q W",
-      "weight": 24
+      "weight": 26
      },
      {
       "pattern": "F W",
-      "weight": 16
+      "weight": 20
      },
      {
       "pattern": "E S",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
@@ -26607,25 +26771,25 @@
      },
      {
       "pattern": "M W",
-      "weight": 8
+      "weight": 10
      }
     ],
     "lake": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
-      "weight": 16
+      "weight": 14
      },
      {
       "pattern": "F W",
-      "weight": 18
+      "weight": 20
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 22
      },
      {
       "pattern": "A W",
@@ -26639,29 +26803,29 @@
     "sea": [
      {
       "pattern": "Q W",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "N W",
-      "weight": 20
+      "weight": 18
      },
      {
       "pattern": "F W",
-      "weight": 20
+      "weight": 22
      },
      {
       "pattern": "E S",
-      "weight": 20
+      "weight": 22
      }
     ],
     "mountain": [
      {
       "pattern": "Q L",
-      "weight": 30
+      "weight": 28
      },
      {
       "pattern": "A L",
-      "weight": 12
+      "weight": 10
      },
      {
       "pattern": "R L",
@@ -26669,32 +26833,36 @@
      },
      {
       "pattern": "F L",
-      "weight": 18
-     },
-     {
-      "pattern": "E S",
       "weight": 20
      },
      {
+      "pattern": "E S",
+      "weight": 24
+     },
+     {
       "pattern": "M L",
-      "weight": 10
+      "weight": 8
      }
     ],
     "site": [
      {
-      "pattern": "S H",
-      "weight": 40
+      "pattern": "F S",
+      "weight": 36
      },
      {
-      "pattern": "Q H",
-      "weight": 30
-     },
-     {
-      "pattern": "F H",
-      "weight": 20
+      "pattern": "Q F S",
+      "weight": 24
      },
      {
       "pattern": "E S",
+      "weight": 20
+     },
+     {
+      "pattern": "S H",
+      "weight": 10
+     },
+     {
+      "pattern": "Q H",
       "weight": 10
      }
     ]
@@ -26711,47 +26879,47 @@
    "person": {
     "male": {
      "stems": [
-      "lus",
+      "lusa",
       "per",
-      "her",
-      "vel",
-      "sir",
+      "hera",
+      "vela",
+      "siria",
       "tav",
       "var",
       "ael",
-      "ith",
-      "dor",
+      "ithil",
+      "dorn",
       "fen",
       "lorn",
       "aen"
      ],
      "endings": [
       "iel",
-      "an",
+      "ean",
       "ian",
       "eth",
       "wen",
       "ion",
-      "ar",
-      "ith"
+      "aer",
+      "ithil"
      ]
     },
     "female": {
      "stems": [
       "aenw",
-      "sir",
+      "siria",
       "tav",
-      "lus",
+      "lusa",
       "nym",
       "ilw",
-      "orn",
-      "lyr"
+      "orne",
+      "lyra"
      ],
      "endings": [
       "iel",
-      "a",
+      "ae",
       "wen",
-      "ia",
+      "iana",
       "eth",
       "ane"
      ]
@@ -26765,7 +26933,7 @@
       "taur",
       "silv",
       "ael",
-      "orn",
+      "orne",
       "dren"
      ],
      "suffixes": [
@@ -26778,7 +26946,7 @@
     },
     "patronymic": {
      "forms": [
-      "in"
+      "inia"
      ],
      "rule": "Rare; elves count by house."
     },
@@ -26821,7 +26989,7 @@
    "samples": {
     "places": [
      {
-      "name": "Ailnael",
+      "name": "Ailanael",
       "recipe": "bright river",
       "gloss": "bright river"
      },
@@ -26881,7 +27049,7 @@
       "gloss": "song -fair place"
      },
      {
-      "name": "Aurwen",
+      "name": "Aurawen",
       "recipe": "dawn +wen",
       "gloss": "dawn -maiden / little place"
      },
@@ -26901,7 +27069,7 @@
       "gloss": "gold hill"
      },
      {
-      "name": "Dolveniel",
+      "name": "Dolaveniel",
       "recipe": "deep valley",
       "gloss": "deep valley"
      },
@@ -26946,7 +27114,7 @@
       "gloss": "wolf hill"
      },
      {
-      "name": "Aranvaen",
+      "name": "Aranavaen",
       "recipe": "high gate",
       "gloss": "high gate"
      },
@@ -26956,7 +27124,7 @@
       "gloss": "sun -great place"
      },
      {
-      "name": "Gaelsarn",
+      "name": "Gaelisarn",
       "recipe": "grey ford",
       "gloss": "grey ford"
      },
@@ -26966,15 +27134,15 @@
       "gloss": "north coast"
      },
      {
-      "name": "Laethia",
-      "recipe": "forest +ia",
+      "name": "Laethiana",
+      "recipe": "forest +iana",
       "gloss": "forest -country"
      }
     ],
     "persons": [
      {
       "name": "Lusiel Lozarael",
-      "recipe": "G lus+iel | H lozar+ael",
+      "recipe": "G lusa+iel | H lozar+ael",
       "sex": "m"
      },
      {
@@ -26983,18 +27151,18 @@
       "sex": "m"
      },
      {
-      "name": "Lornith Aeliel",
-      "recipe": "G lorn+ith | H ael+iel",
+      "name": "Lornithil Aeliel",
+      "recipe": "G lorn+ithil | H ael+iel",
       "sex": "m"
      },
      {
-      "name": "Aenar Drenorin",
-      "recipe": "G aen+ar | H dren+orin",
+      "name": "Aenaer Drenorin",
+      "recipe": "G aen+aer | H dren+orin",
       "sex": "m"
      },
      {
-      "name": "Lusan Lozarael",
-      "recipe": "G lus+an | H lozar+ael",
+      "name": "Lusean Lozarael",
+      "recipe": "G lusa+ean | H lozar+ael",
       "sex": "m"
      },
      {
@@ -27008,53 +27176,53 @@
       "sex": "m"
      },
      {
-      "name": "Aenith Drenorin",
-      "recipe": "G aen+ith | H dren+orin",
+      "name": "Aenithil Drenorin",
+      "recipe": "G aen+ithil | H dren+orin",
       "sex": "m"
      },
      {
-      "name": "Peran Lozarael",
-      "recipe": "G per+an | H lozar+ael",
+      "name": "Perean Lozarael",
+      "recipe": "G per+ean | H lozar+ael",
       "sex": "m"
      },
      {
       "name": "Heriel Taurion",
-      "recipe": "G her+iel | H taur+ion",
+      "recipe": "G hera+iel | H taur+ion",
       "sex": "m"
      },
      {
-      "name": "Heran Aeliel",
-      "recipe": "G her+an | H ael+iel",
+      "name": "Herean Aeliel",
+      "recipe": "G hera+ean | H ael+iel",
       "sex": "m"
      },
      {
       "name": "Veliel Drenorin",
-      "recipe": "G vel+iel | H dren+orin",
+      "recipe": "G vela+iel | H dren+orin",
       "sex": "m"
      },
      {
-      "name": "Velan Lozarael",
-      "recipe": "G vel+an | H lozar+ael",
+      "name": "Velean Lozarael",
+      "recipe": "G vela+ean | H lozar+ael",
       "sex": "m"
      },
      {
-      "name": "Siriel Taurion",
-      "recipe": "G sir+iel | H taur+ion",
+      "name": "Siriiel Taurion",
+      "recipe": "G siria+iel | H taur+ion",
       "sex": "m"
      },
      {
-      "name": "Siran Aeliel",
-      "recipe": "G sir+an | H ael+iel",
+      "name": "Siriean Aeliel",
+      "recipe": "G siria+ean | H ael+iel",
       "sex": "m"
      },
      {
       "name": "Lusane Taurion",
-      "recipe": "F lus+ane | H taur+ion",
+      "recipe": "F lusa+ane | H taur+ion",
       "sex": "f"
      },
      {
-      "name": "Orna Aeliel",
-      "recipe": "F orn+a | H ael+iel",
+      "name": "Ornae Aeliel",
+      "recipe": "F orne+ae | H ael+iel",
       "sex": "f"
      },
      {
@@ -27069,17 +27237,17 @@
      },
      {
       "name": "Lyriel Taurion",
-      "recipe": "F lyr+iel | H taur+ion",
+      "recipe": "F lyra+iel | H taur+ion",
       "sex": "f"
      },
      {
-      "name": "Ilwia Aeliel",
-      "recipe": "F ilw+ia | H ael+iel",
+      "name": "Ilwiana Aeliel",
+      "recipe": "F ilw+iana | H ael+iel",
       "sex": "f"
      },
      {
-      "name": "Ornawen Drenorin",
-      "recipe": "F orn+wen | H dren+orin",
+      "name": "Ornewen Drenorin",
+      "recipe": "F orne+wen | H dren+orin",
       "sex": "f"
      },
      {
@@ -27088,13 +27256,13 @@
       "sex": "f"
      },
      {
-      "name": "Aenwa Taurion",
-      "recipe": "F aenw+a | H taur+ion",
+      "name": "Aenwae Taurion",
+      "recipe": "F aenw+ae | H taur+ion",
       "sex": "f"
      },
      {
-      "name": "Lyra Aeliel",
-      "recipe": "F lyr+a | H ael+iel",
+      "name": "Lyrae Aeliel",
+      "recipe": "F lyra+ae | H ael+iel",
       "sex": "f"
      },
      {
@@ -27103,13 +27271,13 @@
       "sex": "f"
      },
      {
-      "name": "Siriel Lozarael",
-      "recipe": "F sir+iel | H lozar+ael",
+      "name": "Siriiel Lozarael",
+      "recipe": "F siria+iel | H lozar+ael",
       "sex": "f"
      },
      {
-      "name": "Sira Taurion",
-      "recipe": "F sir+a | H taur+ion",
+      "name": "Siriae Taurion",
+      "recipe": "F siria+ae | H taur+ion",
       "sex": "f"
      },
      {
@@ -27118,8 +27286,8 @@
       "sex": "f"
      },
      {
-      "name": "Tava Drenorin",
-      "recipe": "F tav+a | H dren+orin",
+      "name": "Tavae Drenorin",
+      "recipe": "F tav+ae | H dren+orin",
       "sex": "f"
      }
     ]

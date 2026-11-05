@@ -115,7 +115,7 @@ If Einar lives (`zin_afrit_palace_held`), no text says where he is or what he do
 | --- | --- | --- | --- | --- | --- |
 | `zin_world.104` | A Western Crown in Parim | news, every country | judgement | "In this telling of the age, western banners still fly over Parim. The old quarrel of the West and Aenor has ended the other way round." | **"So ends the Fourth Age."** holder: spirit `zin_world_outcome_western_crown` |
 | `zin_ending.50` | Governors of the Old Kingdom | the holder | `.104` + 7 days | "Our captains govern the oldest city of men. They do not know the language of its prayers." | **"Rule it as conquerors."** war support +0.05; Parim's state `add_resistance` +10 (FREE 40). **"Rule it as guests."** Parim's state `add_compliance` +10 (FREE 60) |
-| `zin_ending.51` | Aenor Beyond Parim | every Aenor realm | `.104` + 7 days | "The kingdom has lost its capital to the West. The Concord meets in exile." | **"We will take it back."** war support +0.10 |
+| `zin_ending.51` | Aenor Beyond Parim | every Aenor realm | `.104` + 7 days | "The kingdom has lost its capital to the West. The Oath meets in exile." | **"We will take it back."** war support +0.10 |
 
 ### Proposed outcome 6: Master of the Strait
 

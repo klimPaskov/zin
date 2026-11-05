@@ -121,7 +121,7 @@ function specProblems(v) {
   need(has(startup, 'add_ideas = zin_coldor_ports_against_interior') && has(startup, 'add_dynamic_modifier = { modifier = zin_cold_reach_mod }'), 'Coldor start spirit and reach modifier');
   need(has(startup, 'add_dynamic_modifier = { modifier = zin_cold_far_ice }') && has(startup, 'zin_is_region_far_northwest = yes'), 'far ice on the far north-west');
   need(has(startup, 'zin_cold_schedule_seasons = yes') && has(block(ef, 'zin_cold_schedule_seasons'), `= ${SPEC.seasons.mistfall} }`) && has(block(ef, 'zin_cold_schedule_seasons'), `= ${SPEC.seasons.moot} }`), 'first Mistfall and Deepwinter');
-  // The Accord's reach and Isengard's defiance (section 1)
+  // The Kept Fire's reach and Isengard's defiance (section 1)
   need(has(reach, `zin_cold_weight = ${SPEC.reach.crown} }`) && has(reach, `zin_cold_weight = ${SPEC.reach.member} }`) && has(reach, `divide_temp_variable = { zin_cold_weight = ${SPEC.reach.divisor} }`), 'reach weights');
   need(has(reach, `divide_variable = { zin_cold_reach_pp = ${SPEC.reach.pp} }`) && has(reach, `divide_variable = { zin_cold_reach_winter = -${SPEC.reach.winter} }`), 'reach modifier divisors');
   need(has(reach, 'NOT = { zin_is_site_yeldenne = yes }') && has(reach, `NOT = { is_owned_by = ${COL} }`), "reach leaves out Mp'E and Coldor's own states");
@@ -162,7 +162,7 @@ function specProblems(v) {
     if (d.idea_days !== undefined) need(has(b, `days = ${d.idea_days}`), `${id} lasts ${d.idea_days} days`);
   }
   need(has(block(dec, 'zin_cold_send_envoys_cheap'), 'has_country_flag = zin_coldor_cheap_envoys') && has(block(dec, 'zin_cold_feed_the_steadings_cheap'), 'has_country_flag = zin_cold_winter_stores'), 'the cheap variants follow the tree flags');
-  need(has(block(dec, 'zin_cold_invite_to_accord'), 'is_in_faction = no') && has(block(dec, 'zin_cold_invite_to_accord'), 'zin_coldor_accord_open'), 'invite needs Open the Accord and no faction');
+  need(has(block(dec, 'zin_cold_invite_to_accord'), 'is_in_faction = no') && has(block(dec, 'zin_cold_invite_to_accord'), 'zin_coldor_accord_open'), 'invite needs Open the Kept Fire and no faction');
   need(has(block(dec, 'zin_cold_bread_for_isengard'), 'has_country_flag = zin_cold_open_hand') && has(block(dec, 'zin_cold_bread_for_isengard'), 'zin_cold_winter_is_hard = yes'), 'bread on the Open Hand in a hard winter');
   const feedAi = block(block(dec, 'zin_cold_feed_the_steadings'), 'ai_will_do');
   need(has(feedAi, `has_political_power > ${SPEC.ai.feedMinPp - 1}`) && has(feedAi, `zin_cold_lean > ${SPEC.ai.feedLean[0] - 0.01}`) && has(feedAi, `zin_cold_lean < ${SPEC.ai.feedLean[1] + 0.01}`) && has(feedAi, `is_guaranteed_by = ${ISE}`), 'feeding AI');
@@ -639,7 +639,7 @@ test('Negative: an every-country on_monthly is refused', () => {
   assert.equal(pulseProblems(`on_actions = {\n\ton_weekly = { effect = { } }\n}\n`).length, 1);
 });
 
-test('Accord and Isengard: swearing, the Iron Hand charter, the counter-decisions', () => {
+test('Kept Fire and Isengard: swearing, the Iron Hand charter, the counter-decisions', () => {
   const swear = block(EF, 'zin_cold_isengard_swears');
   for (const s of ['set_global_flag = zin_cold_isengard_sworn', 'remove_opinion_modifier = { target = ' + COL + ' modifier = zin_opinion_cold_rivalry }', 'add_ideas = zin_cold_sworn_to_the_accord', `add_to_faction = ${ISE}`, 'modifier = zin_cold_accord_kin']) assert(swear.includes(s), s);
   const monthly = block(EF, 'zin_cold_monthly');

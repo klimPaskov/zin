@@ -1,0 +1,28 @@
+{
+  "schema": "zin-portrait-anatomy/1",
+  "status": "rejection list for future generations (lead, 5 November 2026); applied by checks/portrait_drawings.mjs to every non-human pool prompt",
+  "note": "Per people: the features a portrait must show and the human or other reads it must not have. A prompt for a non-human people must state the inhuman features first and carry the clause. The rule is the owner's (docs/specs/08_art_and_assets/07_peoples_appearance.md section 1; hoi4-character-art-direction section 2).",
+  "clause": "not a human face with recoloured skin",
+  "peoples": {
+    "orcs": { "features": "heavy brow ridge, lower canine tusks, flat broad nose, asymmetric face, green to olive or grey-green hide", "reject": ["a handsome human with green paint", "a symmetric model face", "an older human man with green skin"] },
+    "goblins": { "features": "round head, short spiky hair, two short pointed ears, olive mottled skin", "reject": ["an orc", "an elf with green skin", "a human child"] },
+    "hobgoblins": { "features": "larger goblinoid head, spiked helm or mallet, heavier jaw", "reject": ["a human soldier with a helmet", "a large goblin"] },
+    "dwarf_goblins": { "features": "very long pointed ears sweeping outward, bright green skin, grimacing mouth, long nose", "reject": ["a small human", "a dwarf"] },
+    "dwarves": { "features": "very long thick beard, broad nose, deep-set eyes, heavy brow, stocky body", "reject": ["a scaled-down human face", "a human with a fake beard"] },
+    "gnomes": { "features": "small old face, long grey-white beard, ruddy wrinkled skin, small blue eyes, pointed ears, pointed cap", "reject": ["a bearded dwarf", "a human elder"] },
+    "small_folk": { "features": "large pointed ears, broad short face of its own proportions, wide cheeks, broad nose", "reject": ["a human child", "a dwarf", "a film hobbit", "a human face with a fringe"] },
+    "trolls": { "features": "grey-violet rock-textured skin, small head sunk between massive shoulders, small yellow eyes, heavy brow, short yellow tusks", "reject": ["a human-size muscular man", "a bodybuilder", "a human head with grey skin"] },
+    "ogres": { "features": "heavy sloping brow, large lower tusks, coarse skin, sloping shoulders", "reject": ["an orc", "a troll with a human face"] },
+    "giants": { "features": "stone-like hide, cracked grey rock plates, moss and lichen on brow and shoulders, massive lower jaw, small deep-set eyes", "reject": ["a rhino head", "a tall human", "a human with a bigger head"] },
+    "yeti": { "features": "shaggy fur covering the face except red eyes and a fanged mouth", "reject": ["a bearded man", "a human with a fur hood"] },
+    "tree_people": { "features": "green crown, bark body, branch arms, yellow eyes and mouth", "reject": ["a man with bark makeup", "a man with leaves in the hair"] },
+    "ents": { "features": "tree body and crown filling the frame, yellow eyes", "reject": ["a man with bark makeup", "a man with leaves in the hair"] },
+    "demons": { "features": "withered, cracked skin stretched over bone, sunken eyes, broken ugly teeth, horns, spines, bat wings where shown", "reject": ["a red-skinned muscular human with a handsome face", "a human with makeup"] },
+    "the_dead": { "features": "skeletal, bare skull with empty eye sockets, armour and grave cloth on bone", "reject": ["a rotting corpse", "a spectral figure", "a pale living person"] },
+    "spirits": { "features": "a hood with a void or one eye, bark or leaf-like wisps, glowing eyes", "reject": ["a human face", "a man in costume"] },
+    "sun_elves": { "features": "long pointed ears, long narrow face, fine bones, pale to tan skin, large eyes", "reject": ["a dark-skinned face", "an orcish face", "a human with a point on the ear"] },
+    "elves": { "features": "long pointed ears, long narrow face, fine bones, pale to tan skin, large eyes", "reject": ["a dark-skinned face", "an orcish face", "a human with a point on the ear"] },
+    "mycids": { "features": "gill-lined grey-brown skin, cap-like fungal growths on the head, mycelium threads in place of hair, pale eyes", "reject": ["a human face", "a human with a fungal hat"] },
+    "unknown": { "features": "no human face", "reject": ["a human face"] }
+  }
+}

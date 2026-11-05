@@ -435,7 +435,7 @@ test('Peaceful start (Middle Lands): the war branches open only from story flags
   for (const id of MIDDLE) assert.doesNotMatch(JSON.stringify(BASE[id].focuses.flatMap(f => f.effects ?? [])), /"wargoal"|"claims_on"|"cores_on"|declare_war|create_wargoal/, id);
 });
 
-test('The Concord charter helpers are called with keyword codes, and only by dominions that can use them', () => {
+test('The Oath charter helpers are called with keyword codes, and only by dominions that can use them', () => {
   const calls = [];
   for (const id of MIDDLE) for (const f of BASE[id].focuses) JSON.stringify(f.effects ?? []).replace(/"call":"(zin_concord_[a-z_]+)","args":(\{[^}]*\})/g, (_, name, args) => { calls.push([id, f.key, name, JSON.parse(args)]); return ''; });
   assert(calls.length >= 25, `calls ${calls.length}`);

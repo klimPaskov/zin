@@ -55,7 +55,7 @@ These are deliberately unresolved. Proposals elsewhere in the vault should not b
 
 - [ ] Does "immortal" in the [[Hierarchy of Being]] mean "does not age" for every order? The owner reads Golbran's "immortal" that way, and devils, corrupted Lesser Spirits, can be killed, while the order table calls all spirits immortal.
 - [ ] How does [[Kusven|Edvoid]]'s feeding on souls relate to Zol's claim on the souls of the dead?
-- [ ] Hirolon is sovereign, but the older working table counted it among Aenor's 26 satellites. Does the Concord keep 26 members without Hirolon?
+- [ ] Hirolon is sovereign, but the older working table counted it among Aenor's 26 satellites. Does the Oath keep 26 members without Hirolon?
 - [ ] Where in the Middle Lands does Aenor Forest lie, and what are the new names of the walking tree people, the flower creature and the small folk and their homeland?
 
 ## Deep history left open on 25 October 2026

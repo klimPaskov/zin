@@ -444,7 +444,7 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 | 503 | charters_of_parim | The Charters of Parim | start | — | cat | P | *Fourth Age Chronology* I |
 | 504 | varners_unbinding | Varner's Unbinding | start | — | ploughmen in old grave-fields under a wizard's lantern | M | *Fourth Age Chronology* I, *Varner* |
 | 505 | wall_accord | The Wall Accord | start | F:zin_wall_accord_broken: the accord broken by war | cat | P | *Fourth Age Chronology* I |
-| 506 | concord_council | The First Concord Council | start | — | a hall of dominion banners; university cloisters | P | *Fourth Age Chronology* II |
+| 506 | concord_council | The First Oath Moot | start | — | a hall of dominion banners; university cloisters | P | *Fourth Age Chronology* II |
 | 507 | leren_union | The Union of the Leren Crowns (The Leren Union) | start | — | cat | P | *Fourth Age Chronology* II |
 | 508 | far_crowns | The Far Crowns Grow Rich | start | — | a caravan crossing eastern dunes | P | *Fourth Age Chronology* II (caravan roads, Triton charts, Coldor) |
 | 509 | jubilee | The Thousand-Year Jubilee | start | — | a feast in Parim under sun-marked temple banners | P | *Fourth Age Chronology* II |
@@ -581,10 +581,10 @@ Each check has a negative test with a planted bad entry: an "Afrit" in a `start`
 
 | Id | Key | Title | Unlock | Later parts | Plate | St. | Sources |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1001 | great_powers | The Crowns of Aoaz | start | — | cat | W | *Great Powers and Relations*, *Kingdoms Factions and Conflicts* (Leren Compact, Northern Accord, Noris Treaty, Stabilo Pact, Dark Sea Accord), *The Campaign of 4A 1748* |
-| 1002 | aenor_concord | Aenor and the Concord | start | — | dominion banners around a throne hall | M | *Middle Lands and Aenor*, *Great Powers and Relations*, *Fourth Age Chronology* |
+| 1001 | great_powers | The Crowns of Aoaz | start | — | cat | W | *Great Powers and Relations*, *Kingdoms Factions and Conflicts* (Sounding Whale, Kept Fire, Eighth Well, Bronze Ox, Hearth-Iron), *The Campaign of 4A 1748* |
+| 1002 | aenor_concord | Aenor and the Oath | start | — | dominion banners around a throne hall | M | *Middle Lands and Aenor*, *Great Powers and Relations*, *Fourth Age Chronology* |
 | 1003 | golden_court | The Golden Court | start | — | cat | P | *The Campaign of 4A 1748*, *Fourth Age Chronology* IV |
-| 1004 | lost_cause | The Lost Cause | start | F:zin_lost_cause_shield: shield of the Concord; F:zin_lost_cause_with_einar: the heir's army | companies of the Lost Cause under a plain banner | M | *The Lost Cause*, *Kingdoms Factions and Conflicts*, *Golden King*, *Fourth Age Chronology* IV |
+| 1004 | lost_cause | The Lost Cause | start | F:zin_lost_cause_shield: shield of the Oath; F:zin_lost_cause_with_einar: the heir's army | companies of the Lost Cause under a plain banner | M | *The Lost Cause*, *Kingdoms Factions and Conflicts*, *Golden King*, *Fourth Age Chronology* IV |
 | 1005 | houses_first_light | The Houses of the First Light (Houses of the First Light) | start | rev \| hub: what the Houses became | reuse `houses` | P | *Houses of the First Light*, *The Second Age of Aoaz* §VIII (the Houses of Refuge, proposed) |
 | 1006 | worshipdom | The Worshipdom | start | rev \| hub: the hub of the Deliverer's network | reuse `hermitage` | P | *Fourth Age Chronology* III, *The Campaign of 4A 1748* |
 | 1007 | hidden_council | The Hidden Council | rev \| hub | F:zin_afrit_dead: what became of it is not told | cat | M | *Afrits Hidden Council* |

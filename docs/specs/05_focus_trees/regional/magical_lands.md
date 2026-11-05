@@ -20,13 +20,13 @@ Every tree plays the mechanic [The Elves of the Magical Lands, the Wall and the 
 
 **Established** (vault): the elves of the Magical Lands were never conquered, not even by Elzon, and through the Third Age resisted him to defend their own lands; after Edran's failed attack on the Ember Lands the elven kingdoms sent no armies to help men, and this must not be rewritten as a new alliance in the final invasion; individual travellers, healers or independent figures may cooperate across peoples (*The Elven Refusal*). The Magical Lands lie east of the Middle Lands on the same landmass, with the Magical Forest, the Mushroom Forest, the Magic Mountains, Herrodon, Andos Enda and Nolorim; a long rift sea separates them from the East Lands (*Aoaz and Its Regions*). Nolorim must stay a separate country (*Great Powers and Relations*). Dragons come chiefly from Dragon Mountain and form no country; elven powers can command them (*Peoples of Aoaz*). Varner is a Lesser Spirit of the Magical Lands (*Varner*). In the final war an eastern coalition crosses seas and mountain approaches to threaten the Magical Lands (*The Fourth Age of Aoaz*). The Great Wall of Aenor separates the Middle Lands from the Magical Lands (owner, 17 October 2026). The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace (owner, 18 October 2026).
 
-**Working table (not fixed canon):** Herrodon and Andos Enda are rivals; the table also lists Andos Enda in Lerendor's Leren Compact (left open here).
+**Working table (not fixed canon):** Herrodon and Andos Enda are rivals; the table also lists Andos Enda in Lerendor's Sounding Whale (left open here).
 
 **Proposed elsewhere and used here:** the Wall Accord of 4A 96; the pilgrim roads and the Worshipdom as a hermitage of about 4A 1520 (vault chronology); "Nolorim guards the high passes" (role proposed); the rulers Elder Lusmio, Warden Endaril, Queen Herrowyn, Speaker Andosiel and Pass-Warden Nolwe ([../../02_lore/02_characters.md](../../02_lore/02_characters.md)); every mechanic name of the elves spec (kinship, the Kindred, rivalry, the Feud of the Groves, the Wall grievance, the pass watch, the roost bond, the Wanderers, pilgrim-road policy).
 
 **Proposed here:** every focus, spirit, event, advisor and number; Lccimio as "the Long Shore"; the Archive of the End; Herrodon as a crowned realm among councils and its "lost kin" in Sacomananos and Velakton; Andos Enda's federation of groves; all character names below.
 
-**Kept open (no text closes them):** whether Andos Enda belongs to the Leren Compact; whether the black areas of the Magical Lands sheet belong to Zol's Mistake (the "black north" branch opens only where the map makes a realm face it); where Varner is; who keeps Dragon Mountain; whether the Mushroom Forest's mycids form a polity; how the elves fare against the eastern invasion. No text says the elves will march, links the Deliverer to Afrit before `zin_afrit_revealed`, or names Einar before `zin_einar_named`.
+**Kept open (no text closes them):** whether Andos Enda belongs to the Sounding Whale; whether the black areas of the Magical Lands sheet belong to Zol's Mistake (the "black north" branch opens only where the map makes a realm face it); where Varner is; who keeps Dragon Mountain; whether the Mushroom Forest's mycids form a polity; how the elves fare against the eastern invasion. No text says the elves will march, links the Deliverer to Afrit before `zin_afrit_revealed`, or names Einar before `zin_einar_named`.
 
 ## Design
 
@@ -434,7 +434,7 @@ Herrodon is a woodland crown: an elven realm whose houses long ago chose a queen
 
 ### Situation in 4A 1748
 
-Andos Enda is a federation of eastern groves (proposed): five provinces whose grove-speakers meet in a moot and choose a Speaker, today Andosiel. It holds no crown and thinks crowns vain, which is half of its quarrel with Herrodon; the other half is the boundary groves. Its woods face east, toward the rift. Ships from the north call at its rivers for timber, and Sonargur's merchants know its speakers by name. Whether that ever made Andos Enda part of Lerendor's Leren Compact is a question the elves do not answer for men.
+Andos Enda is a federation of eastern groves (proposed): five provinces whose grove-speakers meet in a moot and choose a Speaker, today Andosiel. It holds no crown and thinks crowns vain, which is half of its quarrel with Herrodon; the other half is the boundary groves. Its woods face east, toward the rift. Ships from the north call at its rivers for timber, and Sonargur's merchants know its speakers by name. Whether that ever made Andos Enda part of Lerendor's Sounding Whale is a question the elves do not answer for men.
 
 ### Role
 
@@ -748,12 +748,12 @@ Every focus names its icon in its entry; all are catalog keys and in the game to
 5. Scenario test: The End's event 3 "Send a boat" sets `zin_zol_forewarned`; when `zin_zol_rising` is set The End receives the Zol spec's forewarned idea.
 6. *A Guest in the Passes* is unavailable unless `zin_einar_is_host` is true for Nolorim.
 7. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation; every icon and picture is a catalog key; every called effect and trigger exists in the staged files.
-8. The compiler's secret scan finds no "Afrit" in text reachable before `zin_afrit_revealed` and no "Einar" in focus names or before `zin_einar_named`; review finds no statement that the elves will march, no place for Varner and no settled Leren Compact membership for Andos Enda.
+8. The compiler's secret scan finds no "Afrit" in text reachable before `zin_afrit_revealed` and no "Einar" in focus names or before `zin_einar_named`; review finds no statement that the elves will march, no place for Varner and no settled Sounding Whale membership for Andos Enda.
 9. None of the five countries loads the interim Long Peace tree.
 
 ## Open questions
 
-1. **Andos Enda and the Leren Compact.** OPEN_QUESTIONS, "elves" 1 and "regions: dark, magical, dead" 5. Proceeds on the proposal: friendly letters with Sonargur and no membership; no text settles the question.
+1. **Andos Enda and the Sounding Whale.** OPEN_QUESTIONS, "elves" 1 and "regions: dark, magical, dead" 5. Proceeds on the proposal: friendly letters with Sonargur and no membership; no text settles the question.
 2. **Herrodon's crown and its lost kin.** OPEN_QUESTIONS, "regions: dark, magical, dead" 6. Proceeds on the proposal: a crowned realm (a queen chosen once by its houses, then her line); Sacomananos and Velakton as lost kin; *One Crown of the Woods* kept, never on the historical path.
 3. **The black north.** OPEN_QUESTIONS, owner's short list 4 and "regions: dark, magical, dead" 7. Proceeds on the proposal (the map today): the black areas belong to Zol's Mistake, and The End's branch E opens only where `zin_regional_the_end_faces_the_mistake` holds.
 4. **Nolorim's passes and the guest branch.** OPEN_QUESTIONS, "elves" 8 and "regions: dark, magical, dead" 8. Proceeds on the proposal: the passes face the eastern mountain approach, and Nolorim keeps its small guest branch for the case the journey sends Einar there.

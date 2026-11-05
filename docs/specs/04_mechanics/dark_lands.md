@@ -4,7 +4,7 @@
 
 ## Purpose
 
-The Dark Lands lie between the North Lands and the Middle Lands, across narrow straits on either side. They hold Goldoroth, the orc kingdom that wants the whole region; Dondor, the human kingdom that leads the Dark Sea Accord against it; and a crowd of orc, goblin and troll holds and human freeholds that answer to nobody. Velkhar's agents court them all. Most still answer only to themselves.
+The Dark Lands lie between the North Lands and the Middle Lands, across narrow straits on either side. They hold Goldoroth, the orc kingdom that wants the whole region; Dondor, the human kingdom that leads the Hearth-Iron against it; and a crowd of orc, goblin and troll holds and human freeholds that answer to nobody. Velkhar's agents court them all. Most still answer only to themselves.
 
 This mechanic makes the region play as an **armed peace that can break**. At the start nobody is at war. Goldoroth must feed its restless war-clans without starting a war it cannot win. It bends the free holds with gifts, fear and the Iron Yoke. Dondor keeps the Accord alive with beacons, blood-prices and friends across the straits. The holds choose between Cocanoor, the Accord, the South and their own Free Moot. When the War of the Last Crowns begins, or a hold defies Goldoroth, the region's own wars open: the war for the holds, the war for the Sea of Darkness, and Goldoroth's choice between independence and Velkhar.
 
@@ -18,7 +18,7 @@ The mechanic serves the major tree of [Goldoroth](../05_focus_trees/major/goldor
 | --- | --- |
 | The Dark Lands lie between Lerendor and the Middle Lands across narrow straits. They contain Bordon, Dreson, Dulundur, the Troll Forest, Dondor, Goldoroth and the Sea of Darkness. | *Aoaz and Its Regions* |
 | Goldoroth is an expansionist Dark Lands power, seat Cocanoor (working), no listed alliance, rival Dondor. | *Great Powers and Relations* (working table) |
-| Dondor is the northern Dark Lands kingdom, seat Notbuton (working); with Belonton it forms the **Dark Sea Accord**; rival Goldoroth. | *Great Powers and Relations* (working table) |
+| Dondor is the northern Dark Lands kingdom, seat Notbuton (working); with Belonton it forms the **Hearth-Iron**; rival Goldoroth. | *Great Powers and Relations* (working table) |
 | Bordon, Dreson, Dulundur and the Troll Forest must stay separate polities on the map. | *Great Powers and Relations* |
 | Not all Dark Lands monsters serve Velkhar. The Dark Lands have independent men, orcs, goblins, trolls, ogres, giants and demons under separate rulers. | *Kingdoms Factions and Conflicts*, *Peoples of Aoaz* |
 | The independent Dark Lands are not automatically Velkhar's subjects. His authority does not extend to independent Dark Lands factions. | *Velkhar*, *Velkhars Ember Lands* |
@@ -32,7 +32,7 @@ The mechanic serves the major tree of [Goldoroth](../05_focus_trees/major/goldor
 ### Proposed
 
 - **Vault proposals** (*Fourth Age Chronology*): orc warlords unite the inner Dark Lands as Goldoroth about 4A 1450, and its wars with Dondor begin then. *The First Age of Aoaz* proposes Rovek of Dondor, a Dark Lands leader of the Grand Alliance.
-- **Earlier specs** (proposed): Goldoroth and Dondor in an armed peace with border raids ([02_lore/01_start_situation.md](../02_lore/01_start_situation.md)); the rulers Warking Gorduth of Cocanoor, Bredo the Fire-Speaker, Sungor of the Volcano Clans, Warchief Britag, King Dunmar of Dondor, Chief Belon, Troy the Old, Chiefs Bordag, Dresk and Dulgash, Lord Haclton of Blackton ([02_lore/02_characters.md](../02_lore/02_characters.md)); the Dark Sea Accord's faction rules and `zin_cb_orc_raids` ([03_gameplay/03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)); `zin_velkhar_pact` and the envoys ([velkhar_southern_dominion.md](velkhar_southern_dominion.md)); Lerendor's lean on the Dark Shore ([lerendor_narrow_strait.md](lerendor_narrow_strait.md)).
+- **Earlier specs** (proposed): Goldoroth and Dondor in an armed peace with border raids ([02_lore/01_start_situation.md](../02_lore/01_start_situation.md)); the rulers Warking Gorduth of Cocanoor, Bredo the Fire-Speaker, Sungor of the Volcano Clans, Warchief Britag, King Dunmar of Dondor, Chief Belon, Troy the Old, Chiefs Bordag, Dresk and Dulgash, Lord Haclton of Blackton ([02_lore/02_characters.md](../02_lore/02_characters.md)); the Hearth-Iron's faction rules and `zin_cb_orc_raids` ([03_gameplay/03_diplomacy_and_factions.md](../03_gameplay/03_diplomacy_and_factions.md)); `zin_velkhar_pact` and the envoys ([velkhar_southern_dominion.md](velkhar_southern_dominion.md)); Lerendor's lean on the Dark Shore ([lerendor_narrow_strait.md](lerendor_narrow_strait.md)).
 - **This spec** (all proposed): border tension, the Accord's resolve, the horde's temper and the four clan blocs (the Volcano Clans, the Iron Clans, the War-Clans and the Goblin Warrens), sway and the Iron Yoke, tributary holds, Goldoroth's unity, the Free Moot of the holds, the Fire-Mountain above Cocanoor, sea mastery, shore tolls, the Dark Straits as named sites, the new characters Forge-Mistress Ulgra, Snikkit Many-Knives and Rask Black-Sail, and every number and date.
 
 ### Kept open
@@ -73,7 +73,7 @@ The mechanic serves the major tree of [Goldoroth](../05_focus_trees/major/goldor
 | Country | States | People | Stance | Role at the start | Sway | Velkhar pact | Leren lean |
 | --- | ---: | --- | --- | --- | ---: | ---: | ---: |
 | Goldoroth | 6 | orcs (minor: trolls) | Conquering Host | Orc kingdom of the inner Dark Lands | — | 0 | −20 |
-| Dondor | 1 | men (Dondor Brutes) | Warlordship | Human kingdom; leads the Dark Sea Accord | 0 (never) | 0 | 10 |
+| Dondor | 1 | men (Dondor Brutes) | Warlordship | Human kingdom; leads the Hearth-Iron | 0 (never) | 0 | 10 |
 | Belonton | 1 | orcs | Tribal Chieftaincy | Southern confederacy; Dondor's ally in the Accord | 5 | 0 | 0 |
 | Blackton | 5 | men | Freeholds | Free human towns of the coast | 0 (cap 40) | 0 | 10 |
 | Dulundur | 4 | orcs | Tribal Chieftaincy | The largest free hold; proud | 15 | 0 | 0 |
@@ -123,7 +123,7 @@ If the map defines a land crossing (adjacency) over a strait, armies may walk it
 
 ### 2. The armed peace
 
-**Border tension.** `zin_dark_border_tension` (global, 0 to 100, start 35) measures how near Goldoroth and the Dark Sea Accord are to open war. It is the regional thermometer every Dark Lands tree reads.
+**Border tension.** `zin_dark_border_tension` (global, 0 to 100, start 35) measures how near Goldoroth and the Hearth-Iron are to open war. It is the regional thermometer every Dark Lands tree reads.
 
 | Band | Range | Meaning |
 | --- | --- | --- |
@@ -177,7 +177,7 @@ Each clash adds +1 to the Gathering Dark and fires the regional news `zin_dark.1
 
 A Dark Lands war declared while `zin_gathering_dark` < 25 still brings the diplomacy spec's peace-breaker penalty.
 
-### 3. The Dark Sea Accord
+### 3. The Hearth-Iron
 
 The Accord is one of the seven working factions (Dondor leads, Belonton is a member; template `zin_faction_dark_sea_accord`; joining rules: Dark Lands, not bound by the Elven Refusal, not Shadow). Belonton is an orc confederacy in a human-led Accord (roster): the Dark Lands do not split by people.
 
@@ -231,7 +231,7 @@ The Accord is one of the seven working factions (Dondor leads, Belonton is a mem
 
 On the historical path the Golden Court sends its blessing.
 
-**Sonargur's answer** (`zin_dark.31`, Lerendor): "Ships for Notbuton." (`give_guarantee` Dondor; Leren lean on Dondor +10; resolve +10; AI 30 + Dondor's lean ÷ 2, ×2 if Lerendor completed Friends of the Dark Sea Accord, ×0 if it completed Bargain with Goldoroth) / "Words, not ships." (lean −5; AI 50). Lerendor's own tree also has The Shield of Dondor; a second guarantee does nothing more.
+**Sonargur's answer** (`zin_dark.31`, Lerendor): "Ships for Notbuton." (`give_guarantee` Dondor; Leren lean on Dondor +10; resolve +10; AI 30 + Dondor's lean ÷ 2, ×2 if Lerendor completed Friends of the Hearth-Iron, ×0 if it completed Bargain with Goldoroth) / "Words, not ships." (lean −5; AI 50). Lerendor's own tree also has The Shield of Dondor; a second guarantee does nothing more.
 
 ### 4. Goldoroth's horde
 
@@ -373,7 +373,7 @@ The Velkhar spec owns the envoys, `zin_velkhar_pact` and the Dark Lands acceptan
 
 **Corsairs.** Goldoroth's Corsair Raid (section 2). Other coastal Dark Lands countries meet corsairs only as victims.
 
-**The Accord's sea.** The Dark Sea Accord's faction manifest (`zin_faction_manifest_hold_the_dark_sea`, diplomacy spec) measures Dark Lands states not controlled by Goldoroth. This spec does not change it.
+**The Accord's sea.** The Hearth-Iron's faction manifest (`zin_faction_manifest_hold_the_dark_sea`, diplomacy spec) measures Dark Lands states not controlled by Goldoroth. This spec does not change it.
 
 **Zol's black ships.** The flavour event `zin_lore.180` "Black Ships" already reaches Dark Lands countries with a coast on the Kusmeel. Whether the Sea of Darkness opens to that ocean is an open question.
 
@@ -387,7 +387,7 @@ The Dark Lands lie between the North Lands and the Middle Lands across narrow st
 
 **Closing a strait** (decision "Close a Dark Strait", flag `zin_goldoroth_strait_wardens`): at war, holds the shore; target is at war with Goldoroth; 50 PP; the target gets `zin_dark_strait_closed` for 180 days. Cooldown 180 days.
 
-**The southern strait and Velkhar's march.** When Velkhar marches, Dark Lands countries sworn to him (pact 3) attack Dondor or a bordering Concord dominion (Velkhar spec, northern front). Goldoroth on the Southern Bargain route crosses the southern strait (`zin_goldoroth_wargoal_strait_south`: a `take_state` war goal on one `zin_is_site_dark_strait_south_far` state owned by Aenor or a Concord dominion).
+**The southern strait and Velkhar's march.** When Velkhar marches, Dark Lands countries sworn to him (pact 3) attack Dondor or a bordering Oath dominion (Velkhar spec, northern front). Goldoroth on the Southern Bargain route crosses the southern strait (`zin_goldoroth_wargoal_strait_south`: a `take_state` war goal on one `zin_is_site_dark_strait_south_far` state owned by Aenor or an Oath dominion).
 
 **The northern strait and Zol's dead.** On `zin_zol_rising` every Dark Lands country with a `zin_is_site_dark_strait_north_shore` state or an Kusmeel coast (`zin_is_site_ocean_of_zol_coast`) gets `zin_dark.80` "Dead on the Dark Shore": "Watch the shore." (timed idea `zin_dark_watch_the_shore`, 365 days; AI 70) / "The dead are the North's trouble." (+25 PP; AI 30).
 
@@ -490,7 +490,7 @@ Standard-pace engine dates; the module writes each as a scripted trigger with th
 | Variable | Scope | Range | Start | Meaning |
 | --- | --- | --- | --- | --- |
 | `zin_dark_border_tension` | global | 0–100 | 35 | Goldoroth against the Accord |
-| `zin_dark_accord_resolve` | global | 0–100 | 40 | Cohesion of the Dark Sea Accord |
+| `zin_dark_accord_resolve` | global | 0–100 | 40 | Cohesion of the Hearth-Iron |
 | `zin_goldoroth_temper` | Goldoroth | 0–100 | 55 | Restlessness of the war-clans |
 | `zin_goldoroth_favour_volcano`, `_iron`, `_war`, `_warrens` | Goldoroth | 0–100 | 55 / 50 / 60 / 35 | Clan bloc favour |
 | `zin_goldoroth_sway` | each Dark Lands country except Goldoroth | 0–100 | region table | Bend toward Cocanoor |
@@ -522,7 +522,7 @@ Country, other Dark Lands countries: `zin_dark_refused_yoke`, `zin_dark_raided_r
 | `zin_dark_is_hold` | Dark Lands country, not Goldoroth, not Dondor, primary people orcs or trolls (`zin_people_orcs`, `zin_people_trolls`), or goblins once the owner assigns them (`zin_people_minor_goblins`, foundation; owner's short list 12) |
 | `zin_dark_is_free_hold` | `zin_dark_is_hold`, not a subject |
 | `zin_dark_is_tributary` | Subject of Goldoroth with `zin_autonomy_tributary_hold` |
-| `zin_dark_is_accord_member` | In the faction led by the Dark Sea Accord's leader |
+| `zin_dark_is_accord_member` | In the faction led by the Hearth-Iron's leader |
 | `zin_dark_is_sea_master` | Scope has `zin_dark_sea_master` |
 | `zin_dark_holds_strait_shore` | Section 9 (arg `strait`) |
 | `zin_dark_shore_barred` | Section 9 |
@@ -710,7 +710,7 @@ None.
 
 ## Acceptance
 
-1. A new game on 1 Thaw 1748: no Dark Lands country is at war or in a border war; tension 35, resolve 40, temper 55, favours 55/50/60/35, unity 12 to 14; sway values as the region table (with the bordering bonus); Dondor and Belonton in the Dark Sea Accord.
+1. A new game on 1 Thaw 1748: no Dark Lands country is at war or in a border war; tension 35, resolve 40, temper 55, favours 55/50/60/35, unity 12 to 14; sway values as the region table (with the bordering bonus); Dondor and Belonton in the Hearth-Iron.
 2. No Dark Lands war or border clash can begin before 1 Deepwinter 1749 at the standard pace (scenario test: the decisions and war focuses are unavailable before `zin_dark_date_war_floor`).
 3. A raid resolves without `has_war` becoming true; tension rises by 8; the raid Gathering Dark total never exceeds 3.
 4. With `zin_gathering_dark` ≥ 25 and tension ≥ 60, a raid on Dondor gives `zin_cb_orc_raids` both ways for 365 days.

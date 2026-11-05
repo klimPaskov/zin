@@ -98,7 +98,7 @@ The East is deliberately not one kind of state (P):
 | Woqood | League of sealers' clans |
 | Orato | Island fishing lordship |
 
-**Leagues (E working table, [GP]):** the Noris Treaty (Noris with the realm formerly called Gondolin, now Naamis) and the Stabilo Pact (Stabilo with Drak). **Hidden:** the Hidden Council's eastern branch has courted these courts for four centuries; its public face is the temples and the generous friends ([AH], [EK] §4).
+**Leagues (E working table, [GP]):** the Eighth Well (Noris with the realm formerly called Gondolin, now Naamis) and the Bronze Ox (Stabilo with Drak). **Hidden:** the Hidden Council's eastern branch has courted these courts for four centuries; its public face is the temples and the generous friends ([AH], [EK] §4).
 
 ## 6. Beliefs and faiths
 
@@ -152,7 +152,7 @@ The East is deliberately not one kind of state (P):
 
 **Local legends (P).** The camel-kings say the Seven Wells were dug by seven brothers who quarrelled over an eighth. The salt-boilers of the Hot Lake say the lake is warm because something under it breathes. The people of Pornivior say a devil once took a whole caravan and left only the scales.
 
-**Where history can diverge (L3).** The coalition can fail to form or stop at the Rift Narrows; Noris or Stabilo can unite the East without Afrit, or refuse him and lead the Free Crowns of the East; the courts can kneel or not ([EK] §6, §7).
+**Where history can diverge (L3).** The coalition can fail to form or stop at the Rift Narrows; Noris or Stabilo can unite the East without Afrit, or refuse him and lead the Upturned Diadem of the East; the courts can kneel or not ([EK] §6, §7).
 
 ## 8. Neighbours and relations
 
@@ -243,7 +243,7 @@ The East is deliberately not one kind of state (P):
 
 ## 12. Gameplay role
 
-**Mechanics.** *Eastern kings* ([EK]) stays: the five caravan roads, the Noris and Stabilo rivalry, lean and the leagues, temple loans (hidden branch), the coalition and the invasion of the Magical Lands, the King of the East and the Free Crowns. With 18 courts the lean table and the road waypoints must be redrawn: the Salt Road runs Furvior to Duum-Saah; the Gold Road runs Vobibiz, Postondoroth, Mostok, Kersian, Azano and Porrenva (P). New (P): **the fire-tithe** (Pornivior and Erco pay political power to keep the devils quiet; unpaid, a devil raid event hits a random Hellfire state); **black powder** (Drak and Stabilo start with a research bonus for forts and siege engines; the Noris tree can choose to adopt it or scorn it).
+**Mechanics.** *Eastern kings* ([EK]) stays: the five caravan roads, the Noris and Stabilo rivalry, lean and the leagues, temple loans (hidden branch), the coalition and the invasion of the Magical Lands, the King of the East and the Upturned Diadem. With 18 courts the lean table and the road waypoints must be redrawn: the Salt Road runs Furvior to Duum-Saah; the Gold Road runs Vobibiz, Postondoroth, Mostok, Kersian, Azano and Porrenva (P). New (P): **the fire-tithe** (Pornivior and Erco pay political power to keep the devils quiet; unpaid, a devil raid event hits a random Hellfire state); **black powder** (Drak and Stabilo start with a research bonus for forts and siege engines; the Noris tree can choose to adopt it or scorn it).
 
 **Focus trees ([FT]).** `noris` (112), `stabilo` (111), `regional_alerhia`, `regional_gondolin` (renamed Naamis), `regional_avalon` (renamed Rhachia), `regional_drak`, `regional_erco`, `regional_plutondo`, `regional_ostoroth`, `regional_mora`; `shared_east_lands` shrinks from 24 courts to the eight small ones (Delbiz, Kersian, Mostok, Azano, Obmi, Pornivior, Woqood, Orato), with module branches for the sealers, the island watchers and the devils' tithe.
 

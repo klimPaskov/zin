@@ -55,7 +55,7 @@ Notation: prerequisites `a + b` means both; `a | b` means either. `@site` is a b
 | `labours_of_the_lesser` | Labours of the Lesser | the_lesser_multitude | — | 3,2 | 70 | bond lesser +1; political_power 50 | 8 |
 | `reluctance_of_gods` | The Reluctance of Gods | gods_who_serve | — | 5,2 | 70 | event `reluctance_of_gods` | 8 |
 | `the_tending` | The Tending | old_strength_bent | — | 1,3 | 70 | flag `zin_zol_tending` (Tend the Presence 25 PP, cooldown 90) | 6 |
-| `orders_apart` | Orders Apart | old_strength_bent + labours_of_the_lesser | — | 2,3 | 70 | call zin_zol_add_fading_pressure(−0.02) | 8 |
+| `orders_apart` | Orders Apart | old_strength_bent + labours_of_the_lesser | — | 3,3 | 70 | call zin_zol_add_fading_pressure(−0.02) | 8 |
 | `the_divine_keep_silence` | The Divine Keep Their Silence | reluctance_of_gods | — | 6,3 | 70 | bond divine +1 | 6 |
 | `a_concealed_allegiance` | A Concealed Allegiance | orders_apart \| reluctance_of_gods | service_without_shame | 3,4 | 70 | add_spirit `veiled_service`; flag `zin_zol_veiled` (rumour chance halved) | 10; historical ×5 |
 | `service_without_shame` | Service Without Shame | orders_apart \| reluctance_of_gods | a_concealed_allegiance | 5,4 | 70 | add_spirit `open_service`; bond great +1; bond divine +1; call zin_zol_add_growth_bonus(0.03); rumour chance doubled | 10; historical ×0.2 |
@@ -184,8 +184,8 @@ Notation: prerequisites `a + b` means both; `a | b` means either. `@site` is a b
 | `the_old_roads_of_power` | The Old Roads of Power | the_seat_endures | — | 17,7 | 70 | conv +10; event `old_roads` | 12 |
 | `routes_beneath_the_isles` | Routes Beneath the Isles | every_black_isle | — | 20,8 | 70 | conv +10 | 12 |
 | `a_road_toward_the_south` | A Road Toward the South | the_old_roads_of_power + routes_beneath_the_isles | — | 18,9 | 70 | conv +10 | 12 |
-| `the_weight_of_the_dead` | The Weight of the Dead | a_road_toward_the_south | — | 17,10 | 70 | available rising; call zin_zol_add_convergence_rate(1) | 30 |
-| `when_hosts_are_broken` | When Hosts Are Broken | a_road_toward_the_south | — | 19,10 | 70 | available rising; flag `zin_zol_breaking_attuned` | 25 |
+| `the_weight_of_the_dead` | The Weight of the Dead | a_road_toward_the_south | — | 18,10 | 70 | available rising; call zin_zol_add_convergence_rate(1) | 30 |
+| `when_hosts_are_broken` | When Hosts Are Broken | a_road_toward_the_south | — | 20,10 | 70 | available rising; flag `zin_zol_breaking_attuned` | 25 |
 | `a_fraction_of_a_god` | A Fraction of a God | the_weight_of_the_dead \| when_hosts_are_broken | — | 18,11 | 70 | available rising + `zin_zol_convergence` ≥ 60; flag `zin_zol_manifest_open` (decision Come Forth); power +3 | 40 |
 | `the_cost_of_form` | The Cost of Form | a_fraction_of_a_god | — | 17,12 | 14 | available global_flag `zin_zol_manifested`; bypass global_flag `zin_zol_withdrawn`; call zin_zol_set_manifest_cost(2) | 200 when available |
 | `the_presence_takes_form` | The Presence Takes Form | a_fraction_of_a_god | — | 19,12 | 14 | available global_flag `zin_zol_manifested`; bypass global_flag `zin_zol_withdrawn`; timed_spirit `presence_takes_form` 42 | 150 when available |
@@ -257,7 +257,7 @@ Rule `zin_rule_dark_powers` = `HISTORICAL` (or `DEFAULT` following it) with `zin
 | 1. Silence | 1 Thaw 1748 – Rainwake 1750 | silence_of_the_north, the_seat_at_furviatlon, servants_unseen, the_black_islands, it_grows_each_day, the_great_who_serve, gods_who_serve, the_lesser_multitude, stirring_among_the_isles, let_them_talk, the_dead_of_zol, against_the_fading, held_and_spent | Power ≈ 42; 3 islands stir; bonds 2/3/2 |
 | 2. Service | Rainwake 1750 – Thaw 1752 | a_seat_without_a_face, sodoloro, not_as_elzons_dead, the_outer_arc, old_strength_bent, labours_of_the_lesser, reluctance_of_gods (A), the_unanswering_magic, a_presence_deepened, orders_apart | Power ≈ 50; 5 islands; bonds 3/4/3 |
 | 3. Preparation | Thaw 1752 – Sowing 1755 | a_concealed_allegiance, older_than_kings, the_appointed_hour, the_black_wastes, the_wandering_dead (A), the_seats_long_reach, the_island_hosts, black_hulls, hulls_without_living_crews, toward_the_straits, every_black_isle, the_unpeopled_land, the_seat_endures, the_old_roads_of_power, routes_beneath_the_isles, a_road_toward_the_south | Power ≈ 60; all islands stir; convergence 40; 4 hosts in the Mistake (decisions) |
-| 4. The rising | 1 Sowing 1755 | The mechanic's decision `zin_zol_call_the_rising` ("The Dead Rise") on 1755.5.1 (then `the_dead_rise` is bypassed; the decision id differs from the focus id, F3); event "Whither the Dead" option A | `zin_zol_rising`; at war with Aenor and the Concord |
+| 4. The rising | 1 Sowing 1755 | The mechanic's decision `zin_zol_call_the_rising` ("The Dead Rise") on 1755.5.1 (then `the_dead_rise` is bypassed; the decision id differs from the focus id, F3); event "Whither the Dead" option A | `zin_zol_rising`; at war with Aenor and the Oath |
 | 5. The war of the dead | Sowing 1755 – Rainwake 1757 | southward_to_aenor, the_weight_of_the_dead, two_darknesses_meet (A, war with Velkhar), the_land_made_waste, when_hosts_are_broken, shapes_broken_not_ended, the_fallen_return, a_fraction_of_a_god, grave_arms, the_first_host, deathless_endurance | Hosts in the Middle Lands; convergence ≈ 85 |
 | 6. The brief accord | after `zin_einar_returned` (1757) | the_brief_accord, then Velkhar's offer `zin_dominion.14`, which Zol accepts | `zin_black_compact` set; it ends (`zin_black_compact_ended`) when Velkhar's body falls or Zol withdraws |
 | 7. The form | within 7 days of `zin_velkhar_body_destroyed` (1757) | Decision `zin_zol_come_forth`; the_presence_takes_form, the_cost_of_form | `zin_zol_manifested`; "One Finger"; Lorien rides; `zin_zol_withdrawn` in 1757 |

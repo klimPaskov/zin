@@ -20,7 +20,7 @@ It implements the small-crown side of the [Treaty of the Narrow Strait mechanic]
 
 ### The countries at the start
 
-All twenty-two are men, Wild (Freeholds), independent and at peace, with `zin_footholds` 1 (Afrit spec: "other countries of men in the North"). None is in a faction: the Leren Compact starts with Lerendor and Eekedor only, and Andos Enda stays outside it (decision S5).
+All twenty-two are men, Wild (Freeholds), independent and at peace, with `zin_footholds` 1 (Afrit spec: "other countries of men in the North"). None is in a faction: the Sounding Whale starts with Lerendor and Eekedor only, and Andos Enda stays outside it (decision S5).
 
 | Country | States | Start lean (Lerendor spec) | Notes |
 | --- | ---: | ---: | --- |
@@ -37,9 +37,9 @@ Today every one of these countries runs the interim "Long Peace" tree (`zin_long
 
 ## Lore basis
 
-- **Established:** the North Lands lie north of the Middle Lands across a narrow strait; Lerendor leads the Leren Compact; in the final war rulers in the North Lands withdraw from Aenoran alliances, and the North Lands are not one unanimous enemy; Zol's dead come through islands and straits, and ordinary weapons cannot end them; northern companies join Einar's coalition without surrendering their independence; competing northern interests remain after the war.
+- **Established:** the North Lands lie north of the Middle Lands across a narrow strait; Lerendor leads the Sounding Whale; in the final war rulers in the North Lands withdraw from Aenoran alliances, and the North Lands are not one unanimous enemy; Zol's dead come through islands and straits, and ordinary weapons cannot end them; northern companies join Einar's coalition without surrendering their independence; competing northern interests remain after the war.
 - **Proposed in the vault:** the Treaty of the Narrow Strait (4A 512); island fishermen's tales of black ships (4A 1744).
-- **Proposed in the specs:** each crown's lean toward Sonargur or Parim, the Compact decisions and the withdrawal in 4A 1755 (Lerendor spec); footholds (Afrit spec); Tolvael's Free Crowns of the North (North Lands regional file).
+- **Proposed in the specs:** each crown's lean toward Sonargur or Parim, the Compact decisions and the withdrawal in 4A 1755 (Lerendor spec); footholds (Afrit spec); Tolvael's Pine Crowns (North Lands regional file).
 - **Proposed here:** every focus, spirit, event and number; the request for a Compact seat and for Parim's shield.
 - **Kept open:** whether a small crown withdraws from Aenoran alliances on its own (here it is the crown's choice, never history); anything about Zol's servants or who governs the Mistake; the post-war order of the North. Text states none of these.
 
@@ -67,7 +67,7 @@ Today every one of these countries runs the interim "Long Peace" tree (`zin_long
 
 ### Notation
 
-The Concord tree's notation ([shared_concord_dominions.md](shared_concord_dominions.md#notation)): `pp`, `stab`, `ws`, `army_xp`, `navy_xp`, `mp`, `spirit`, `swap`, `remove`, `bld`, `res`, `footholds(v)`, `regard(v)`, `coalition`, `aid`, `event k`, `allow:`, `Avail:`, `hist n`, and its argument convention. Plus, as in the North Lands regional file:
+The Oath tree's notation ([shared_concord_dominions.md](shared_concord_dominions.md#notation)): `pp`, `stab`, `ws`, `army_xp`, `navy_xp`, `mp`, `spirit`, `swap`, `remove`, `bld`, `res`, `footholds(v)`, `regard(v)`, `coalition`, `aid`, `event k`, `allow:`, `Avail:`, `hist n`, and its argument convention. Plus, as in the North Lands regional file:
 
 | Shorthand | Means |
 | --- | --- |
@@ -106,7 +106,7 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | A | `our_own_counsel` | **Our Own Counsel** | crown_of_the_north | look_to_sonargur, look_to_parim | 4,1 | 35 | `banner_plain` | spirit `own_counsel` | 20; hist: ×5 if lean < 10, else 0 |
 | A | `ask_for_a_compact_seat` | Ask for a Seat in the Compact | look_to_sonargur | — | 0,2 | 35 | `banner_league` | Avail: lean ≥ 50; `check zin_north_can_ask_compact`. ask_compact | 60; hist 0 before 1752.1.1 |
 | A | `envoys_to_parim` | Envoys to Parim | look_to_parim | — | 2,2 | 35 | `envoy` | Avail: not `check zin_aenor_parim_lost`. ask_parim | 40 |
-| A | `join_the_free_crowns` | Join the Free Crowns | our_own_counsel | — | 4,2 | 35 | `alliance_rings` | Avail: `check zin_north_free_crowns_open`. join_faction_of Tolvael | 40; ×0 if lean < −20 or lean ≥ 21; hist 0 |
+| A | `join_the_free_crowns` | Join the Pine Crowns | our_own_counsel | — | 4,2 | 35 | `alliance_rings` | Avail: `check zin_north_free_crowns_open`. join_faction_of Tolvael | 40; ×0 if lean < −20 or lean ≥ 21; hist 0 |
 | A | `trade_with_both_shores` | Trade with Both Shores | look_to_sonargur / look_to_parim / our_own_counsel | — | 2,3 | 70 | `handshake_oath` | spirit `two_shore_trade` | 20 |
 | A | `a_crown_among_crowns` | A Crown Among Crowns | trade_with_both_shores | — | 2,4 | 70 | `seal_royal` | pp 50; stab 0.05 | 20 |
 | B | `hearth_and_harbour` | **Hearth and Harbour** | crown_of_the_north | — | 7,1 | 70 | `workshop_tools` | bld industrial_complex 1 @capital | 40 |
@@ -220,7 +220,7 @@ Tree-declared scripts go to `common/scripted_effects/zin_shared_north_lands.txt`
 | `zin_north_ask_compact_seat` | scripted effect | If ROOT satisfies `zin_north_can_ask_compact`: fires event 1 to Lerendor |
 | `zin_north_ask_parim_shield` | scripted effect | Fires event 2 to the Aenor realm that holds Parim through the Aenor mechanic's `zin_aenor_event_for_parim` (decision F7) |
 | `zin_shared_north_in_compact` | scripted trigger | ROOT `is_in_faction_with` the country satisfying `zin_is_lerendor` and is not its subject |
-| `zin_shared_has_coast`, `zin_shared_is_island_realm`, `zin_shared_borders_dark_lands`, `zin_shared_bound_away_from_host` | scripted triggers | Defined once for all shared trees (Concord spec) |
+| `zin_shared_has_coast`, `zin_shared_is_island_realm`, `zin_shared_borders_dark_lands`, `zin_shared_bound_away_from_host` | scripted triggers | Defined once for all shared trees (Oath spec) |
 
 **Local to this tree** (proposed):
 
@@ -263,7 +263,7 @@ Everything is applied in the builder's one transaction through `tools/content/ap
 ## AI
 
 - **Historical:** root; B; A by start lean: crowns with lean ≥ 10 (The Hold, Belg, Tolhon) *Look to Sonargur*, the rest *Our Own Counsel*; *Ask for a Seat in the Compact* when lean reaches 50 after 4A 1752 (the Hold historically); C or D; *Watch the Waters* (the AI disbelieves); J when available: *Stand Apart with Sonargur* for every crown with lean ≥ 0, *Keep Faith with Parim* for the rest; *Against the Deathless* and *Beacons on the Capes* after `zin_zol_rising`; *Northern Companies* from 4A 1757, except crowns with lean ≥ 20, which keep their companies home.
-- **Free:** lean decides A and J; *Join the Free Crowns* when Tolvael has founded it and lean is between −20 and 20.
+- **Free:** lean decides A and J; *Join the Pine Crowns* when Tolvael has founded it and lean is between −20 and 20.
 - Before `zin_golden_king_dead` no AI strategy toward war is added.
 
 ## Acceptance
@@ -280,7 +280,7 @@ Isolated Linux run (one in-game year from 1 Thaw 4A 1748, decision S8) and scena
 5. On 1 Thaw 4A 1748 no available focus declares war or creates a claim or war goal; *The North at War* is unavailable.
 6. A crown that takes *Watch the Waters* and sends a boat has `zin_zol_forewarned`; at `zin_zol_rising` the Zol mechanic gives it the forewarned idea.
 7. *Ask for a Seat in the Compact* with Lerendor AI at lean 60 adds the crown to Lerendor's faction in about 80 % of 20 seeded tries; Lerendor's hegemony rises on the next monthly update.
-8. Long historical observer run (validation spec): by 1 Deepwinter 4A 1754 The Hold is in the Leren Compact; no crown of this tree is at war before `zin_war_of_last_crowns` or `zin_zol_rising`.
+8. Long historical observer run (validation spec): by 1 Deepwinter 4A 1754 The Hold is in the Sounding Whale; no crown of this tree is at war before `zin_war_of_last_crowns` or `zin_zol_rising`.
 
 ## Open questions
 

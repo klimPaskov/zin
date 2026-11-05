@@ -1,4 +1,4 @@
-// The Horde panel (Goldoroth) and the Accord panel (the Dark Sea Accord's leader) of docs/specs/04_mechanics/dark_lands.md,
+// The Horde panel (Goldoroth) and the Hearth-Iron panel (the Hearth-Iron's leader) of docs/specs/04_mechanics/dark_lands.md,
 // "Interface", under the names of docs/specs/07_interface/01_interface.md section 7a: windows zin_horde_window and zin_accord_window,
 // scripted GUIs zin_horde and zin_accord, open flags zin_ui_horde_open and zin_ui_accord_open. Both are read-only: they show the
 // mechanic's values and change nothing but their own open flag and page. They are Chancery panels of the shared layout
@@ -56,7 +56,7 @@ export async function buildDarkPanels(c) {
     { head: 'Sway', w: 80, text: n => `§Y[?ROOT.zin_ui_row_${n}.zin_goldoroth_sway|0]§!` },
     { head: 'Band', w: 192, text: n => `[ROOT.zin_ui_row_${n}.zin_dark_sway_band_name]` }] });
 
-  // ============================================================================================ the Dark Sea Accord
+  // ============================================================================================ the Hearth-Iron
   const accord = new Panel({ prefix: 'zin_accord', gui: 'zin_accord', window: 'zin_accord_window', flag: 'zin_ui_accord_open', bar: 'accord',title: t('zin_accord_title'), titleKey: 'zin_accord_title', accent: 'GFX_zin_accent_accord', header: 'GFX_zin_header_accord',
     launcher: t('zin_accord_button'), launcherKey: 'zin_accord_button', launcherTip: tip('zin_accord_button'), launcherPos: [8, 152], toggle: true,
     visible: 'zin_dark_is_accord_member = yes\nis_faction_leader = yes', launcherVisible: 'zin_dark_is_accord_member = yes\nis_faction_leader = yes', refresh: REFRESH,
@@ -75,13 +75,13 @@ export async function buildDarkPanels(c) {
 
 /**
  * The scripted effect zin_dark_ui_meters (common/scripted_effects/zin_dark_panels.txt), written with or without the windows because
- * zin_dark_refresh_panel_rows calls it: the meter fills and the page of rows of an open Horde or Accord window.
+ * zin_dark_refresh_panel_rows calls it: the meter fills and the page of rows of an open Horde or Hearth-Iron window.
  */
 export function darkPanelEffects(c) {
   const { BLOCS } = c;
   const meters = [
     'zin_dark_ui_meters = {',
-    `# Scope: a country with the Horde or the Accord window open. Pure formatting: it never changes a mechanic variable.`,
+    `# Scope: a country with the Horde or the Hearth-Iron window open. Pure formatting: it never changes a mechanic variable.`,
     'add_to_variable = { global.zin_ui_tick = 1 }',
     'if = {', 'limit = { has_country_flag = zin_ui_horde_open }',
     meterFill('zin_goldoroth_temper', 'zin_ui_temper_fill'), ...BLOCS.map(b => meterFill(`zin_goldoroth_favour_${b.key}`, `zin_ui_favour_${b.key}_fill`)), meterFill('zin_goldoroth_unity', 'zin_ui_unity_fill'),

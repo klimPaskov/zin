@@ -78,12 +78,12 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `zilin_hermitage` | The Hermitage of Zilin | - | - | 13, 0 | 35 | political_power 50; stability 0.03; event zin_worshipdom.1 | base 50; first focus in every route |
 | `pilgrim_roads` | Mend the Pilgrim Roads | zilin_hermitage | - | 12, 1 | 35 | building infrastructure 1 capital; add_spirit pilgrim_roads_spirit | base 15 |
 | `alms_of_the_faithful` | The Alms of the Faithful | zilin_hermitage | - | 14, 1 | 35 | political_power 75; call zin_afrit_add_veil {value: 3} | base 20; historical: by Highsun 1749 |
-| `valley_granaries` | Granaries of the Three Valleys | pilgrim_roads | - | 11, 2 | 70 | building industrial_complex 1 random_owned; stability 0.02 | base 10 |
-| `hermitage_scriptorium` | The Hermitage Scriptorium | (pilgrim_roads OR alms_of_the_faithful) | - | 13, 2 | 35 | add_spirit scriptorium | base 10 |
-| `healers_of_zilin` | Healers of Zilin | alms_of_the_faithful | - | 15, 2 | 35 | add_spirit healers_of_zilin_spirit | base 10 |
-| `temple_masons` | Temple Masons | valley_granaries | - | 11, 3 | 70 | building arms_factory 1 capital; building infrastructure 1 random_owned | base 8 |
-| `letters_to_every_court` | Letters to Every Court | hermitage_scriptorium | - | 13, 3 | 35 | political_power 50; timed_spirit open_letters 365 days | base 10 |
-| `the_open_door` | The Open Door | healers_of_zilin | - | 15, 3 | 35 | political_power 25; event zin_worshipdom.2 | base 10 |
+| `valley_granaries` | Granaries of the Three Valleys | pilgrim_roads | - | 12,2 | 70 | building industrial_complex 1 random_owned; stability 0.02 | base 10 |
+| `hermitage_scriptorium` | The Hermitage Scriptorium | (pilgrim_roads OR alms_of_the_faithful) | - | 14,2 | 35 | add_spirit scriptorium | base 10 |
+| `healers_of_zilin` | Healers of Zilin | alms_of_the_faithful | - | 16,2 | 35 | add_spirit healers_of_zilin_spirit | base 10 |
+| `temple_masons` | Temple Masons | valley_granaries | - | 12,3 | 70 | building arms_factory 1 capital; building infrastructure 1 random_owned | base 8 |
+| `letters_to_every_court` | Letters to Every Court | hermitage_scriptorium | - | 14,3 | 35 | political_power 50; timed_spirit open_letters 365 days | base 10 |
+| `the_open_door` | The Open Door | healers_of_zilin | - | 16,3 | 35 | political_power 25; event zin_worshipdom.2 | base 10 |
 | `guardians_of_the_hills` | Guardians of the Hills | temple_masons | - | 12, 4 | 70 | manpower 3000; equipment zin_arms_equipment 1000 (fallback `infantry_equipment` until warfare stage 2); army_experience 10; add_spirit guardians_of_the_hills_spirit | base 5; x3 after zin_war_of_last_crowns |
 | `friends_among_the_elves` | Friends Among the Elves | the_open_door | - | 15, 4 | 35 | event_for Magical Forest zin_worshipdom.3 | base 10 |
 | `hill_wardens` | Hill Wardens | guardians_of_the_hills | - | 12, 5 | 35 | building bunker 2 capital; building bunker 1 random_owned | base 5; x3 at war |
@@ -146,14 +146,14 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `seat_of_seals` | Friends at the Golden Court / *The Seat of Seals* | - | - | 19, 0 | 35 | call zin_afrit_raise_seat {seat: seals, value: 1}; for_country Aenor: call zin_aenor_add_council_influence {value: 3} | base 40; historical: second focus |
 | `counsel_for_the_chancellor` | Counsel for the Chancellor / *Merovan's Seals* | seat_of_seals | - | 18, 1 | 35 | call zin_afrit_raise_seat {seat: seals, value: 1}; flag zin_worshipdom_merovan (unlocks Steer the Court); private event zin_worshipdom.6 | base 30 |
 | `buy_the_offices` | Purchase of Offices / *Buy the Offices He Sells* | seat_of_seals | - | 20, 1 | 35 | political_power -50; for_country Aenor: call zin_aenor_add_council_influence {value: 5}, call zin_aenor_add_court_corruption {value: 5} | base 25 |
-| `ministers_from_the_houses` | Ministers from the Houses | counsel_for_the_chancellor | - | 17, 2 | 35 | for_country Aenor: call zin_aenor_add_council_influence {value: 5} | base 20 |
-| `the_councils_verdict` | Prayers for the King / *The Council's Verdict* | counsel_for_the_chancellor AND buy_the_offices | - | 19, 2 | 35 | available: after 1748.6.1; private event zin_afrit.10; call zin_afrit_add_plot {value: 10} | base 30; historical: Mistfall 1748 |
-| `feed_the_kings_appetite` | Gifts for the Golden Court / *Feed the King's Appetite* | buy_the_offices | - | 21, 2 | 35 | political_power -25; for_country Aenor: call zin_aenor_add_court_corruption {value: 5} | base 10 |
-| `patrons_of_the_lost_cause` | Patrons of the Lost Cause / *Watch the Lost Cause* | ministers_from_the_houses | - | 17, 3 | 35 | call zin_afrit_add_veil {value: 5}; global_flag zin_afrit_lost_cause_watched | base 25; historical: 1749 |
-| `a_vigil_for_the_king` | A Vigil for the King / *Choose the Instrument* | the_councils_verdict | pray_for_patience | 19, 3 | 35 | private event zin_afrit.11 | base 30; 0 under rule DORMANT |
-| `pray_for_patience` | Pray for Patience / *Stay the Hand* | the_councils_verdict | a_vigil_for_the_king | 20, 3 | 35 | flag zin_worshipdom_stay_hand; call zin_afrit_add_plot {value: -20}; call zin_afrit_add_veil {value: 10} | base 0; 50 under rule DORMANT |
-| `hear_the_dominions` | Hear the Dominions / *Blame the King's Taxes* | feed_the_kings_appetite | - | 21, 3 | 35 | call zin_afrit_add_veil {value: 2}; call zin_worshipdom_blame_taxes (each Concord dominion: zin_aenor_add_concord_loyalty {value: -3}) | base 8 |
-| `long_live_the_golden_king` | Long Live the Golden King / *Keep the Golden King* | pray_for_patience | - | 21, 4 | 35 | available: not zin_golden_king_dead; global_flag zin_afrit_kingdom_behind_throne; for_country Aenor: call zin_aenor_add_council_influence {value: 10}; call zin_afrit_add_veil {value: 10} | base 0; 50 under rule DORMANT |
+| `ministers_from_the_houses` | Ministers from the Houses | counsel_for_the_chancellor | - | 18,2 | 35 | for_country Aenor: call zin_aenor_add_council_influence {value: 5} | base 20 |
+| `the_councils_verdict` | Prayers for the King / *The Council's Verdict* | counsel_for_the_chancellor AND buy_the_offices | - | 20,2 | 35 | available: after 1748.6.1; private event zin_afrit.10; call zin_afrit_add_plot {value: 10} | base 30; historical: Mistfall 1748 |
+| `feed_the_kings_appetite` | Gifts for the Golden Court / *Feed the King's Appetite* | buy_the_offices | - | 22,2 | 35 | political_power -25; for_country Aenor: call zin_aenor_add_court_corruption {value: 5} | base 10 |
+| `patrons_of_the_lost_cause` | Patrons of the Lost Cause / *Watch the Lost Cause* | ministers_from_the_houses | - | 18,3 | 35 | call zin_afrit_add_veil {value: 5}; global_flag zin_afrit_lost_cause_watched | base 25; historical: 1749 |
+| `a_vigil_for_the_king` | A Vigil for the King / *Choose the Instrument* | the_councils_verdict | pray_for_patience | 20,3 | 35 | private event zin_afrit.11 | base 30; 0 under rule DORMANT |
+| `pray_for_patience` | Pray for Patience / *Stay the Hand* | the_councils_verdict | a_vigil_for_the_king | 22,3 | 35 | flag zin_worshipdom_stay_hand; call zin_afrit_add_plot {value: -20}; call zin_afrit_add_veil {value: 10} | base 0; 50 under rule DORMANT |
+| `hear_the_dominions` | Hear the Dominions / *Blame the King's Taxes* | feed_the_kings_appetite | - | 24,3 | 35 | call zin_afrit_add_veil {value: 2}; call zin_worshipdom_blame_taxes (each Oath dominion: zin_aenor_add_concord_loyalty {value: -3}) | base 8 |
+| `long_live_the_golden_king` | Long Live the Golden King / *Keep the Golden King* | pray_for_patience | - | 22,4 | 35 | available: not zin_golden_king_dead; global_flag zin_afrit_kingdom_behind_throne; for_country Aenor: call zin_aenor_add_council_influence {value: 10}; call zin_afrit_add_veil {value: 10} | base 0; 50 under rule DORMANT |
 | `remedies_of_the_royal_physicians` | Remedies of the Royal Physicians / *The Physician's Hand* | a_vigil_for_the_king | - | 18, 4 | 35 | call zin_afrit_add_plot {value: 15}; if flag zin_worshipdom_instrument_physician: call zin_afrit_add_plot {value: 10} | base 30 |
 | `a_steady_hand_on_the_seals` | A Steady Hand on the Seals / *Secure the Seals* | a_vigil_for_the_king | - | 20, 4 | 35 | available: check zin_aenor_council_dominant; call zin_afrit_add_plot {value: 15} | base 30 |
 | `blessing_of_the_kings_table` | Blessing of the King's Table / *Silence the Tasters* | remedies_of_the_royal_physicians AND patrons_of_the_lost_cause | - | 17, 5 | 35 | call zin_afrit_add_plot {value: 15}; call zin_afrit_add_veil {value: -3} | base 30 |
@@ -173,11 +173,11 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `seat_of_censers` | The Censer Chapter / *The Seat of Censers* | - | - | 23, 0 | 35 | call zin_afrit_raise_seat {seat: censers, value: 1}; tooltip: Ilvane may be hired as an advisor | base 25 |
 | `hymns_of_deliverance` | Hymns of Deliverance | seat_of_censers | - | 22, 1 | 35 | add_spirit hymns; call zin_afrit_add_veil {value: 3} | base 15 |
 | `miracles_at_the_wells` | Miracles at the Wells | seat_of_censers | - | 24, 1 | 35 | political_power 50; call zin_afrit_add_veil {value: 5} | base 15 |
-| `tutors_for_princes` | Tutors for Princes | hymns_of_deliverance | - | 22, 2 | 70 | call zin_afrit_raise_seat {seat: censers, value: 1}; call zin_afrit_spread_footholds {region: any, value: 1, count: 4, min: 2, below: 4} | base 15 |
-| `remember_the_jubilee` | Remember the Jubilee | miracles_at_the_wells | - | 24, 2 | 35 | for_country Aenor: stability 0.03, call zin_aenor_add_council_influence {value: 3} | base 10 |
-| `renew_the_thousand_oaths` | Renew the Thousand Oaths | tutors_for_princes AND remember_the_jubilee | - | 23, 3 | 70 | political_power 50; call zin_afrit_add_veil {value: 10}; flag zin_worshipdom_oaths_renewed (Crown of Witnesses graces doubled in the realm Aurevan rules) | base 15 |
-| `endow_the_genealogists` | Endow the Genealogists / *Quiet the Scholars* | renew_the_thousand_oaths | - | 22, 4 | 35 | call zin_afrit_add_veil {value: 5}; global_flag zin_afrit_scholars_bought | base 10; x3 after zin_einar_named |
-| `doctrine_of_deliverance` | The Doctrine of Deliverance | renew_the_thousand_oaths | - | 24, 4 | 35 | add_spirit doctrine_of_deliverance_spirit | base 10 |
+| `tutors_for_princes` | Tutors for Princes | hymns_of_deliverance | - | 24,2 | 70 | call zin_afrit_raise_seat {seat: censers, value: 1}; call zin_afrit_spread_footholds {region: any, value: 1, count: 4, min: 2, below: 4} | base 15 |
+| `remember_the_jubilee` | Remember the Jubilee | miracles_at_the_wells | - | 26,2 | 35 | for_country Aenor: stability 0.03, call zin_aenor_add_council_influence {value: 3} | base 10 |
+| `renew_the_thousand_oaths` | Renew the Thousand Oaths | tutors_for_princes AND remember_the_jubilee | - | 26,3 | 70 | political_power 50; call zin_afrit_add_veil {value: 10}; flag zin_worshipdom_oaths_renewed (Crown of Witnesses graces doubled in the realm Aurevan rules) | base 15 |
+| `endow_the_genealogists` | Endow the Genealogists / *Quiet the Scholars* | renew_the_thousand_oaths | - | 24,4 | 35 | call zin_afrit_add_veil {value: 5}; global_flag zin_afrit_scholars_bought | base 10; x3 after zin_einar_named |
+| `doctrine_of_deliverance` | The Doctrine of Deliverance | renew_the_thousand_oaths | - | 26,4 | 35 | add_spirit doctrine_of_deliverance_spirit | base 10 |
 | `the_radiant_face` | The Radiant Face / *The Veil of Aurevan* | endow_the_genealogists AND doctrine_of_deliverance | - | 23, 5 | 70 | add_spirit radiant_face (veil losses halved); call zin_afrit_add_veil {value: 15} | base 15; x3 when zin_afrit_veil < 50 |
 | `a_god_for_an_empty_throne` | The Deliverer Guards the Crown / *A God for an Empty Throne* | the_radiant_face | - | 23, 6 | 35 | flag zin_worshipdom_proclamation_ready (crowning adds +10 council influence and Aenor stability 0.10); call zin_afrit_add_plot {value: 10} | base 15 |
 
@@ -192,12 +192,12 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `seat_of_relics` | The Reliquary Chapter / *The Seat of Relics* | - | - | 27, 0 | 35 | call zin_afrit_raise_seat {seat: relics, value: 1} | base 15 |
 | `the_reliquary_vaults` | The Reliquary Vaults | seat_of_relics | - | 26, 1 | 35 | call zin_afrit_raise_seat {seat: relics, value: 1}; private event zin_worshipdom.7 | base 10 |
 | `a_guest_who_does_not_age` | A Guest of the Reliquary / *The Unending Thief* | seat_of_relics | - | 28, 1 | 35 | private event zin_worshipdom.8 (Sevrin may join as an advisor) | base 10 |
-| `doors_in_the_hermitage_walls` | Doors in the Hermitage Walls / *Attune the Ring of Doors* | the_reliquary_vaults | - | 26, 2 | 35 | call zin_afrit_attune_artifact {artifact: ring} | base 10 |
-| `oaths_in_gold` | Oaths in Gold / *Attune the Crown of Witnesses* | the_reliquary_vaults | - | 27, 2 | 35 | call zin_afrit_attune_artifact {artifact: crown} | base 10 |
-| `the_first_seal` | The First Seal / *Attune the Bracelet of the First Seal* | a_guest_who_does_not_age | - | 28, 2 | 35 | call zin_afrit_attune_artifact {artifact: bracelet} | base 10 |
-| `the_thiefs_errands` | The Thief's Errands | a_guest_who_does_not_age | - | 29, 2 | 35 | flag zin_worshipdom_thief (unlocks Send the Thief) | base 5 |
-| `lamps_in_the_deep_vault` | Lamps in the Deep Vault / *The Necklace Wakes* | doors_in_the_hermitage_walls AND oaths_in_gold AND the_first_seal | - | 27, 3 | 70 | call zin_afrit_attune_artifact {artifact: necklace}; call zin_afrit_raise_seat {seat: relics, value: 1}; call zin_world_add_gathering_dark {value: 2} | base 15; historical: by 1752 |
-| `rumours_of_a_green_light` | Rumours of a Green Light / *Seek Glo* | lamps_in_the_deep_vault | - | 27, 4 | 35 | flag zin_worshipdom_seeks_glo; private event zin_worshipdom.9 | base 10; x5 after zin_einar_named |
+| `doors_in_the_hermitage_walls` | Doors in the Hermitage Walls / *Attune the Ring of Doors* | the_reliquary_vaults | - | 28,2 | 35 | call zin_afrit_attune_artifact {artifact: ring} | base 10 |
+| `oaths_in_gold` | Oaths in Gold / *Attune the Crown of Witnesses* | the_reliquary_vaults | - | 30,2 | 35 | call zin_afrit_attune_artifact {artifact: crown} | base 10 |
+| `the_first_seal` | The First Seal / *Attune the Bracelet of the First Seal* | a_guest_who_does_not_age | - | 32,2 | 35 | call zin_afrit_attune_artifact {artifact: bracelet} | base 10 |
+| `the_thiefs_errands` | The Thief's Errands | a_guest_who_does_not_age | - | 34,2 | 35 | flag zin_worshipdom_thief (unlocks Send the Thief) | base 5 |
+| `lamps_in_the_deep_vault` | Lamps in the Deep Vault / *The Necklace Wakes* | doors_in_the_hermitage_walls AND oaths_in_gold AND the_first_seal | - | 28,3 | 70 | call zin_afrit_attune_artifact {artifact: necklace}; call zin_afrit_raise_seat {seat: relics, value: 1}; call zin_world_add_gathering_dark {value: 2} | base 15; historical: by 1752 |
+| `rumours_of_a_green_light` | Rumours of a Green Light / *Seek Glo* | lamps_in_the_deep_vault | - | 28,4 | 35 | flag zin_worshipdom_seeks_glo; private event zin_worshipdom.9 | base 10; x5 after zin_einar_named |
 | `ships_for_the_northern_pilgrims` | Ships for the Northern Pilgrims / *Ships for the North* | rumours_of_a_green_light | - | 26, 5 | 35 | flag zin_worshipdom_ships_ready (ambush strength +1) | base 10; x5 after zin_afrit_knows_brother |
 | `maps_of_the_cold_coast` | Maps of the Cold Coast | rumours_of_a_green_light | - | 28, 5 | 35 | flag zin_worshipdom_cold_maps (the voyage north takes 30 days, not 60) | base 10; x5 after zin_afrit_knows_brother |
 | `hunters_on_the_ice` | Guides for the Ice / *The Ambush Prepared* | (ships_for_the_northern_pilgrims OR maps_of_the_cold_coast) | - | 27, 6 | 35 | flag zin_worshipdom_hunters (ambush strength +1) | base 10; x5 after zin_afrit_knows_brother |
@@ -214,11 +214,11 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `first_of_his_name` | Blessings on the Throne / *First of His Name* | the_seals_will_pass | - | 18, 8 | 35 | available: zin_aurevan_crowned; add_spirit crowned_deliverer; political_power 100 | base 50 |
 | `a_keeper_for_the_hermitage` | A Keeper for the Hermitage | first_of_his_name | - | 17, 9 | 35 | stability 0.05; event zin_worshipdom.11 | base 20 |
-| `oaths_of_the_royal_army` | Blessing the Royal Army / *Oaths of the Royal Army* | first_of_his_name | - | 18, 9 | 35 | for_country Aenor: army_experience 15, war_support 0.05; flag zin_worshipdom_edicts_of_arms (unlocks Edict of Arms) | base 20 |
-| `peace_for_the_realm` | Peace for the Realm / *Silence the Claimants* | first_of_his_name | - | 19, 9 | 35 | for_country Aenor: call zin_aenor_add_council_influence {value: 10}; call zin_afrit_add_veil {value: -5}; call zin_world_add_gathering_dark {value: 3} | base 20 |
+| `oaths_of_the_royal_army` | Blessing the Royal Army / *Oaths of the Royal Army* | first_of_his_name | - | 19,9 | 35 | for_country Aenor: army_experience 15, war_support 0.05; flag zin_worshipdom_edicts_of_arms (unlocks Edict of Arms) | base 20 |
+| `peace_for_the_realm` | Peace for the Realm / *Silence the Claimants* | first_of_his_name | - | 21,9 | 35 | for_country Aenor: call zin_aenor_add_council_influence {value: 10}; call zin_afrit_add_veil {value: -5}; call zin_world_add_gathering_dark {value: 3} | base 20 |
 | `the_chancellors_charge` | The Chancellor's Charge | a_keeper_for_the_hermitage | - | 17, 10 | 35 | flag zin_worshipdom_merovan_charge (Aenor loses no stability while the Deliverer is away at Yeldenne) | base 15; x5 after zin_afrit_knows_brother |
-| `the_coronation_oaths` | Oaths of the Faithful / *The Coronation Oaths* | oaths_of_the_royal_army | - | 18, 10 | 35 | call zin_afrit_attune_artifact {artifact: crown}; for_country Aenor: stability 0.05 | base 15 |
-| `denounce_the_impostor` | Denounce the Impostor | peace_for_the_realm | - | 19, 10 | 35 | available: zin_glo_with_einar; call zin_afrit_add_veil {value: 10}; global_flag zin_afrit_impostor_denounced | base 40; historical: 1754 |
+| `the_coronation_oaths` | Oaths of the Faithful / *The Coronation Oaths* | oaths_of_the_royal_army | - | 19,10 | 35 | call zin_afrit_attune_artifact {artifact: crown}; for_country Aenor: stability 0.05 | base 15 |
+| `denounce_the_impostor` | Denounce the Impostor | peace_for_the_realm | - | 21,10 | 35 | available: zin_glo_with_einar; call zin_afrit_add_veil {value: 10}; global_flag zin_afrit_impostor_denounced | base 40; historical: 1754 |
 | `new_god_of_men` | New God of Men | the_chancellors_charge AND the_coronation_oaths | - | 17, 11 | 70 | swap_spirit crowned_deliverer -> new_god_of_men_spirit; for_country Aenor: stability 0.05 | base 15 |
 | `parim_shall_not_fall` | Parim Shall Not Fall / *Stand in Parim* | (the_coronation_oaths OR denounce_the_impostor) | roads_to_the_dawn | 19, 11 | 35 | available: zin_war_of_last_crowns; global_flag zin_afrit_stand_in_parim; for_country Aenor: add_spirit parim_shall_not_fall_spirit, building bunker 2 site parim | base 0 HISTORICAL; 60 ASHEN; 20 FREE |
 
@@ -233,8 +233,8 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | key | name (public / *after reveal*) | prerequisites | exclusive with | x, y | days | effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `the_quiet_court` | The Quiet Court | (a_pliant_heir OR long_live_the_golden_king) | - | 21, 8 | 35 | for_country Aenor: call zin_aenor_add_council_influence {value: 15}; political_power 50; private event zin_worshipdom.12 | base 50 when available |
-| `keepers_of_the_crown` | Keepers of the Crown | the_quiet_court | - | 21, 9 | 35 | call zin_afrit_add_veil {value: 10}; flag zin_worshipdom_edicts_unc (Royal Edicts usable without the crown at double cost) | base 30 |
-| `the_endless_regency` | A Wise Regency / *The Endless Regency* | keepers_of_the_crown | - | 21, 10 | 70 | for_country Aenor: call zin_aenor_add_council_influence {value: 15}; add_spirit endless_regency | base 30 |
+| `keepers_of_the_crown` | Keepers of the Crown | the_quiet_court | - | 23,9 | 35 | call zin_afrit_add_veil {value: 10}; flag zin_worshipdom_edicts_unc (Royal Edicts usable without the crown at double cost) | base 30 |
+| `the_endless_regency` | A Wise Regency / *The Endless Regency* | keepers_of_the_crown | - | 23,10 | 70 | for_country Aenor: call zin_aenor_add_council_influence {value: 15}; add_spirit endless_regency | base 30 |
 | `a_kingdom_without_war` | A Kingdom Without War | the_endless_regency | - | 21, 11 | 70 | available: after 1755.1.1, not zin_afrit_revealed; call zin_afrit_add_veil {value: 20}; tooltip: counts toward the proposed outcome of a surviving Golden Court (world systems) | base 30 |
 
 ### H. The Dominion of the East
@@ -249,9 +249,9 @@ Every focus in branches G, H, I, K and U also requires not `zin_afrit_dead` (add
 | `a_court_in_the_east` | Embassies to the Dawn / *A Court in the East* | roads_to_the_dawn | - | 10, 8 | 35 | available: zin_afrit_abandoned_aenor; call zin_worshipdom_second_embassy (every country with zin_afrit_refused_east gets zin_afrit.51 again at +25%) | base 50 |
 | `king_of_the_east` | A Crown of Dawn / *King of the East* | a_court_in_the_east | - | 10, 9 | 35 | available: zin_afrit_king_of_east; add_spirit eastern_throne; political_power 100 | base 60 |
 | `those_who_refused` | Letters to the Doubtful / *Those Who Refused* | king_of_the_east | - | 8, 10 | 35 | call zin_afrit_wargoal_refuser (wargoal on the East Lands refuser with the most states) | base 10 |
-| `levies_of_the_caravan_kings` | Pilgrims from the Caravan Roads / *Levies of the Caravan Kings* | king_of_the_east | - | 9, 10 | 35 | call zin_afrit_raise_eastern_host {divisions: 6} | base 40 |
-| `the_eastern_war_council` | Council of the Dawn / *The Eastern War Council* | king_of_the_east | - | 11, 10 | 35 | army_experience 25; private event zin_afrit.54 (Aurevan takes the field-marshal role) | base 30 |
-| `ships_of_the_eastern_seas` | Ships of the Eastern Seas | king_of_the_east | - | 12, 10 | 35 | navy_experience 20; timed_spirit eastern_fleets 365 days | base 15 |
+| `levies_of_the_caravan_kings` | Pilgrims from the Caravan Roads / *Levies of the Caravan Kings* | king_of_the_east | - | 10,10 | 35 | call zin_afrit_raise_eastern_host {divisions: 6} | base 40 |
+| `the_eastern_war_council` | Council of the Dawn / *The Eastern War Council* | king_of_the_east | - | 12,10 | 35 | army_experience 25; private event zin_afrit.54 (Aurevan takes the field-marshal role) | base 30 |
+| `ships_of_the_eastern_seas` | Ships of the Eastern Seas | king_of_the_east | - | 14,10 | 35 | navy_experience 20; timed_spirit eastern_fleets 365 days | base 15 |
 | `the_host_of_the_east` | Gathering of the Faithful / *The Host of the East* | levies_of_the_caravan_kings AND the_eastern_war_council | - | 10, 11 | 70 | add_spirit host_of_the_east; call zin_afrit_raise_eastern_host {divisions: 6}; call zin_world_add_gathering_dark {value: 5} | base 40; historical: 1757 |
 | `through_the_elven_woods` | Pilgrim Paths Through the Woods / *Strike the Magical Lands* | the_host_of_the_east | - | 9, 12 | 35 | available: zin_war_of_last_crowns; claims_on Magical Forest; wargoal {target: Magical Forest, type: take_state} | base 0 HISTORICAL; 15 FREE and ASHEN |
 | `the_return` | The Pilgrims Return / *The Return from the East* | the_host_of_the_east | - | 11, 12 | 35 | available: zin_afrit_king_of_east and (zin_velkhar_body_destroyed or zin_zol_withdrawn or after 1758.1.1); call zin_afrit_return | base 60; historical: early 1758 |
@@ -433,7 +433,7 @@ Every effect that fires a private event wraps it in `hidden_effect` and shows on
 | --- | --- |
 | `zin_worshipdom_private_afrit_10`, `_afrit_11`, `_afrit_15`, `_afrit_54` | `country_event` `zin_afrit.10`, `.11`, `.15`, `.54` for ROOT (tooltips: "The faithful pray for the King.", "The physicians attend the King.", "A vigil is kept for the King.", "The Dawn holds council.") |
 | `zin_worshipdom_private_4` … `_10`, `zin_worshipdom_private_12` | `country_event` `zin_worshipdom.4` … `.10` and `.12` for ROOT |
-| `zin_worshipdom_blame_taxes` | Each Concord dominion: `zin_aenor_add_concord_loyalty` {value: -3} (Aenor mechanic) |
+| `zin_worshipdom_blame_taxes` | Each Oath dominion: `zin_aenor_add_concord_loyalty` {value: -3} (Aenor mechanic) |
 | `zin_worshipdom_hide_wound` | Removes the idea `zin_afrit_deliverer_rests` from the realm Aurevan rules |
 | `zin_worshipdom_second_embassy` | Every country with `zin_afrit_refused_east`: `country_event` `zin_afrit.51` again, its acceptance chance +25% (the Afrit spec's acceptance table reads `zin_worshipdom_roads_east`) |
 

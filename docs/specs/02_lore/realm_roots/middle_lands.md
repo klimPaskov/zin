@@ -48,12 +48,12 @@ The formables are identities a realm earns from its own history, not unions of a
 **Sign.** The Mantle of Aen: shelter under one law; to the Orran heirs and the West, the cloth over a conquest.
 
 **Focus branches** (extending the 140-focus tree):
-1. *Under the Mantle* (working label), beside the Concord branch: re-swear the Peace of the One Crown with each dominion in turn. Each re-swearing is a decision that costs the crown a concession (a tax remitted, a charter right confirmed) and raises the dominion's loyalty; the branch's payoff is a spirit that lowers the cost of the Concord levies while every dominion is under the Mantle. A dominion that refuses becomes a target for the Lost Cause's frontier companies, which the Golden King can send and the Council can forbid.
+1. *Under the Mantle* (working label), beside the Oath branch: re-swear the Peace of the One Crown with each dominion in turn. Each re-swearing is a decision that costs the crown a concession (a tax remitted, a charter right confirmed) and raises the dominion's loyalty; the branch's payoff is a spirit that lowers the cost of the Oath levies while every dominion is under the Mantle. A dominion that refuses becomes a target for the Lost Cause's frontier companies, which the Golden King can send and the Council can forbid.
 2. *The Mantle Sought*: a hidden branch that opens after Velkhar's march north begins. Envoys, scholars of Parim and Herez's scouts look for the lost Mantle; a mission chain in the southern marches ends in a captured Puvulan baggage train or a Mirolonese reliquary that may hold it. Whether the true Mantle survives is decided by a roll weighted by the scouting effort, and a false Mantle can be proclaimed anyway at a legitimacy risk.
 3. *The Orran Debt*: answer the Orran heirs' grudge over the river names. Three paths: acknowledge the Orran names in the charters (relations with the Cursed Lands and the Bloody Forest rise and the Golden Court's nobles object), buy the debt off with grain and salt for the downs, or crush the grudge with a Grey March that history says fails.
 4. *Which Branch Is First*: during the four-camp succession, every claimant cites a different son of Aen. A decision family lets the player fund genealogists for a camp; each funded proof shifts noble support, and Einar's arrival as Ein's son overrides every proof at once.
 
-**Restorable identity: the Mantled Crown.** Name: *the Kingdom under the Mantle* (cosmetic on AEN). Entitlement: the Mantling and the Peace of the One Crown. Who: Aenor only, after the succession is settled. Requirements: the true or proclaimed Mantle held, every chartered dominion re-sworn or annexed by consent (no conquest), and the Peace unbroken for two years. Changes: name and flag (the Mantle on lake blue without the Golden Court's gilt), a spirit that makes any war between Concord members cost heavy stability for the aggressor, and a new decision to judge disputes between dominions as Aen did. A false Mantle carries a hidden flag that a later event can expose.
+**Restorable identity: the Mantled Crown.** Name: *the Kingdom under the Mantle* (cosmetic on AEN). Entitlement: the Mantling and the Peace of the One Crown. Who: Aenor only, after the succession is settled. Requirements: the true or proclaimed Mantle held, every chartered dominion re-sworn or annexed by consent (no conquest), and the Peace unbroken for two years. Changes: name and flag (the Mantle on lake blue without the Golden Court's gilt), a spirit that makes any war between Oath members cost heavy stability for the aggressor, and a new decision to judge disputes between dominions as Aen did. A false Mantle carries a hidden flag that a later event can expose.
 
 **Events and decisions.** The Mantle Carried Off as a history entry the scholars can read; the yearly Mantling Day where the king either spreads the cloak in person (stability, cost in gold for the feast) or sends the Golden Court's gilt copy (the dominions notice); a Hunhun rider's riderless mare refusing the Golden King at a Gathering, which ties to Hunhun's sign.
 
@@ -68,7 +68,7 @@ The formables are identities a realm earns from its own history, not unions of a
 3. *The Fourth Arrow*: the moots debate whether the Stranger and his host can be sheltered under the Quiet Law. Sheltering him binds a fourth arrow to the sign for the rest of the campaign (a flag variant) and makes Selen the Stranger's first refuge, at the cost of the Golden King's anger.
 4. *The Red Winter Answered*: settle the feud with the Bloody Forest either by hostages at the cord-trees or by burning the forest rim again; the first opens a trade of hides and arrows, the second a raid-and-reprisal mission chain.
 
-**Restorable identity: the Three Glades Sworn.** Name: *the Weald of the Quiet Law* (cosmetic on SEL). Entitlement: the oath of the three bands. Who: Selen after the Wardens' Moot focus. Requirements: Vothrim, Svenlor and Ulgus states held, the Roll Quarrel won (Selen keeps its birth rolls), and the withy bound at peace. Changes: the moots elect the First Warden instead of the House of Svenlor holding it; a spirit grants refugees from any war a stability and manpower trickle; the Concord cannot levy Selen's rangers without the moot's vote.
+**Restorable identity: the Three Glades Sworn.** Name: *the Weald of the Quiet Law* (cosmetic on SEL). Entitlement: the oath of the three bands. Who: Selen after the Wardens' Moot focus. Requirements: Vothrim, Svenlor and Ulgus states held, the Roll Quarrel won (Selen keeps its birth rolls), and the withy bound at peace. Changes: the moots elect the First Warden instead of the House of Svenlor holding it; a spirit grants refugees from any war a stability and manpower trickle; the Oath cannot levy Selen's rangers without the moot's vote.
 
 **Events and decisions.** The Three Arrows shooting at midsummer as a yearly event with a ranger-skill outcome; a stranger arriving at a glade asking for one night's shelter (shelter, question, hand over), which feeds the existing *the_stranger_handed_over* divergence; the withy-cutting decision itself.
 
@@ -79,7 +79,7 @@ The formables are identities a realm earns from its own history, not unions of a
 
 **Focus branches:**
 1. *The Ember in the Tongs* (beside the Gate of Kingson): the Pass Vigil becomes a value, the vigil's strength, raised by lighting forts and lowered by tolls taken unfairly or forts left dark. At high vigil the pass forts get defence and the Reading of Names gives a war-support event; at low vigil the families grumble.
-2. *The King's Son's Fire*: genealogists of the vale argue the vale descends from a son of Aen. The branch lets Kingson claim a seat in the succession councils of Aenor as a branch of the line (a weak claim the Concord laughs at), or renounce it and win the elves' trust.
+2. *The King's Son's Fire*: genealogists of the vale argue the vale descends from a son of Aen. The branch lets Kingson claim a seat in the succession councils of Aenor as a branch of the line (a weak claim the Oath laughs at), or renounce it and win the elves' trust.
 3. *The Tolls Forgiven*: undo the Toll of Silver's shame with the Magical Forest; paths of halving the silver toll, opening the eastern fort in winter, or keeping the toll and losing elven goods.
 4. *Carry the Ember Back*: if the pass falls, the ember goes back into the hearths. A resistance branch that keeps the vale alive under occupation, with a mission to carry the ember up again and retake the forts from the inside, as in 3A 1244.
 
@@ -100,7 +100,7 @@ The formables are identities a realm earns from its own history, not unions of a
 
 **Restorable identity: the Ring of the Cairn-Keepers.** Name: *the Cairn Kingdom* (cosmetic on HIR). Entitlement: the Old Promise and the Cairn Treaty, made sovereign to sovereign. Who: Hirolon. Requirements: the Two Counts completed, the Old Promise unbroken in the war, and the ring never entered by an enemy. Changes: the High Chief becomes Keeper of the Eldest Cairn; a spirit makes the ring's states nearly impossible to hold for an invader; the tenancy of the Hilofrim herders can be turned into a charter of the ring's own.
 
-**Events and decisions.** The yearly stone of the Eldest Cairn; a herder asking how many stones are in a giant's cairn (a breach of custom with a comic and a grave outcome); the dike-stone shown to a Concord envoy.
+**Events and decisions.** The yearly stone of the Eldest Cairn; a herder asking how many stones are in a giant's cairn (a breach of custom with a comic and a grave outcome); the dike-stone shown to an Oath envoy.
 
 ### Tirlan (TIR), tree `shared_small_folk`
 
@@ -150,7 +150,7 @@ The formables are identities a realm earns from its own history, not unions of a
 **Roots.** The South Pass was the old Eastern road, the Kalioth's for a century and the Order's goblins' after. Klungor's two hundred were the heirs of the Unbinding's last company, sworn not to disband until the last of the Order's creatures left the range; the inverted helm of the warren-boss hangs on their tower.
 **Sign.** The inverted helm: the truce holds because the last breaker hangs on our wall.
 
-**Focus branches** (as a branch of the shared Concord tree, gated to KLU):
+**Focus branches** (as a branch of the shared Oath tree, gated to KLU):
 1. *The Unfinished Oath*: the last company's oath becomes a goal. A decision family offers three ways to finish it: clear the warrens with Kunhrim (a hard war underground), buy the goblins out of the range with the under-roads' secret sold to them by Burrikkrit, or declare the truce a keeping of the oath. Each ends the Guard's founding purpose differently.
 2. *The Helm on the Wall*: the helm becomes a warning. If a warren-boss tests the truce, the Guard can show the helm (the boss backs down or is made the next helm) instead of lighting the war-beacon.
 3. *The Pilgrims' Guard*: the pilgrim fee becomes either an honest escort or a toll, deciding the Guard's quarrel with Noleksun.
@@ -168,9 +168,9 @@ The formables are identities a realm earns from its own history, not unions of a
 1. *Lock the Road* (beside The Eastern Forts): the key becomes a decision. Locking the road closes the southern road to all traffic (Noleksun's fairs suffer, Puvulan's scouts are blinded); opening it brings trade and spies. The AI locks it when the south arms.
 2. *The Forts of the Enemy*: the old Kalioth forts are rebuilt as Herez's line. Each fort restored gives a fort level and a small chance of finding Kalioth goods (iron, maps of the South Pass), and the last fort found holds an old Kalioth war-map that warns of the road Velkhar's allies used.
 3. *The Word for Eastern Riders*: the hill-folk's word becomes a spy network along the old road. A branch of scouting missions that reveals the Puvulan muster earlier than Parim believes.
-4. *Heard at Last*: the existing *herez_heard* divergence gets a path: carry the key to Parim and lay it before the Concord Council, a dramatic event that either makes the Council listen or humiliates the march.
+4. *Heard at Last*: the existing *herez_heard* divergence gets a path: carry the key to Parim and lay it before the Oath Moot, a dramatic event that either makes the Council listen or humiliates the march.
 
-**Restorable identity: the March of the Key.** Name: *the March of the Key* (cosmetic on HER). Entitlement: Edran's gift. Who: Herez. Requirements: every old fort of the downs restored and held, the southern road locked in the face of the first Puvulan host and held for a year. Changes: the Marcher-Lord becomes Keeper of the Key with a right to call the Concord levies to the south once per war; a spirit of defence on the hills.
+**Restorable identity: the March of the Key.** Name: *the March of the Key* (cosmetic on HER). Entitlement: Edran's gift. Who: Herez. Requirements: every old fort of the downs restored and held, the southern road locked in the face of the first Puvulan host and held for a year. Changes: the Marcher-Lord becomes Keeper of the Key with a right to call the Oath levies to the south once per war; a spirit of defence on the hills.
 
 **Events and decisions.** A stranger from the south held at the gate until his business is known; the key turned in the old gate at a succession.
 
@@ -213,7 +213,7 @@ The formables are identities a realm earns from its own history, not unions of a
 2. *By Hull, Not by House*: the council votes by hull; building ships raises a house's vote, and a house that builds too many can try to make itself lord.
 3. *Lake Water to the Sea*: the spring sailing becomes the harbour's trade year; a good sailing season grants trade and the Isle Houses' timber.
 
-**Formable identity.** None of its own; the harbour's ambition goes into the shared Concord tree's free-council path.
+**Formable identity.** None of its own; the harbour's ambition goes into the shared Oath tree's free-council path.
 
 **Events and decisions.** The spring pouring of lake water; a ship-house child shown where the hulls once lay.
 
@@ -223,13 +223,13 @@ The formables are identities a realm earns from its own history, not unions of a
 **Sign.** The kneeling ox: water before questions, healing for any who come.
 
 **Focus branches** (gated to FRE):
-1. *Carts of the Kneeling Ox*: the spring-houses send carts to the wounded of any army; a hospital network that reduces attrition and casualties for the Concord, and gives Freshon a neutrality claim in war.
+1. *Carts of the Kneeling Ox*: the spring-houses send carts to the wounded of any army; a hospital network that reduces attrition and casualties for the Oath, and gives Freshon a neutrality claim in war.
 2. *The Debt to the Golden Court*: buy the debts back (gold and trade), let the charter be revoked, or keep kneeling.
 3. *The Ox's Horns*: a search for the horns lost in the Demon Gates raids, which a scholar thinks went into the Nezer trade; a long mission with a stability prize.
 
 **Formable identity.** None of its own.
 
-**Events and decisions.** A king and a drover arriving at the spring on the same day (who drinks first); Pazoma's guild-masters mocking the kneeling ox in the Concord Council.
+**Events and decisions.** A king and a drover arriving at the spring on the same day (who drinks first); Pazoma's guild-masters mocking the kneeling ox in the Oath Moot.
 
 ### Pazoma (PAZ), tree `shared_concord_dominions`
 
@@ -294,7 +294,7 @@ The formables are identities a realm earns from its own history, not unions of a
 
 **Focus branches** (beside The Lamp in the Throne-Cave and the Lamp Truce):
 1. *Shutters Open*: the warren-bosses' shields show how many shutters they dare; a mechanic of boss boasts the king must answer, by fighting, feeding or ignoring them.
-2. *The Promise Kept*: the warrens' claim to the range by stubbornness becomes a decision to demand recognition from the Concord (refused, laughed at, or granted for the under-roads' secret).
+2. *The Promise Kept*: the warrens' claim to the range by stubbornness becomes a decision to demand recognition from the Oath (refused, laughed at, or granted for the under-roads' secret).
 3. *Relit from Its Own Flame*: the lantern passes at a king's death; a succession event in which the biggest goblin who can hold the lantern wins.
 
 **Formable identity.** None; the warrens' ambition is to be left in the range.
@@ -322,7 +322,7 @@ The formables are identities a realm earns from its own history, not unions of a
 
 **Focus branches** (the Dunelaeth branch, beside The Graves of Thamiel):
 1. *The Leaf Returned*: answer Herrodon at last; return home and leave the graves (Herrodon's welcome, the graves untended), bring Herrodon's envoys to stand at the graves (a reconciliation that keeps both), or refuse again.
-2. *Guides Who Will Not Leave*: the pass-road guides become a scouting service to the Concord or to the Stranger's host, at the risk of the household being drawn into war.
+2. *Guides Who Will Not Leave*: the pass-road guides become a scouting service to the Oath or to the Stranger's host, at the risk of the household being drawn into war.
 3. *The Beeches Speak*: the wind through the grave-beeches; a mood event series that reveals nothing more than the household believes.
 
 **Formable identity: the Kin Rejoined.** Name: *the Western Hall of Herrodon* (cosmetic on DNL as a subject or union with Herrodon; owner question). Entitlement: the shared descent. Who: Dunelaeth with Herrodon's agreement. Requirements: Herrodon's envoys stand at the graves, the household keeps the Kingdom Forests. Changes: elven unit access and the Kindred Song's western form recognised in Herrodon.
@@ -364,7 +364,7 @@ The formables are identities a realm earns from its own history, not unions of a
 
 **Focus branches** (beside The Red Cords, One Tongue in Two Woods and River Names Spoken):
 1. *The War-Chief's Year*: the moot chooses a war-chief for a raid or a war and takes the office back at the peace; a mechanic of a temporary leader with strong war bonuses who must be stood down, or who refuses.
-2. *River Names Spoken*: the existing focus becomes a campaign; Redbark singers in the Vale speak the rivers' Orran names, a propaganda war with Aenor that the Concord can ignore, ban or answer.
+2. *River Names Spoken*: the existing focus becomes a campaign; Redbark singers in the Vale speak the rivers' Orran names, a propaganda war with Aenor that the Oath can ignore, ban or answer.
 3. *The Dead in the Red Oaks*: the forest's belief that counted names cannot be raised becomes a defence against Zol's dead in the forest, which the narration keeps as belief.
 
 **Restorable identity.** Shares the Moot of Mothers with the Cursed Lands.

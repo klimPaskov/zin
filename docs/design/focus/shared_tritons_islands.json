@@ -2,7 +2,7 @@
   "id": "shared_tritons_islands",
   "tier": "shared",
   "countries": ["Fineger","Windy Lands","Santon","Benan","The Lens"],
-  "summary": "Triton's Islands: the tier C tree of 28 island lordships, with the Pupor Ocean system (piracy, chart houses and corsair havens, the Pupor Charter, the Southern Banks).",
+  "summary": "Triton's Islands: the tier C tree of 28 island lordships, with the Pupor Ocean system (piracy, chart houses and corsair havens, the Sealed Chart, the Southern Banks).",
   "name_prefixes": ["zin_tritons_"],
   "spirits": {
     "islanders_oath": {"name":"The Islanders' Oath","desc":"Every household of [ROOT.GetName] has sworn on the hall's oar to share in a bad season and to hold the shore in a bad year.","modifier":{"drift_defence_factor":0.1,"stability_factor":0.02}},
@@ -17,14 +17,14 @@
     "isle_apart": {"name":"The Isle Keeps Apart","desc":"The boats are drawn up the beach and the harbour is chained. [ROOT.GetName] is a rock in the middle of the sea.","modifier":{"stability_factor":0.05,"war_support_factor":-0.05}},
     "old_freedoms": {"name":"The Old Freedoms","desc":"The island's ancient rights have been recorded and sent to its overlord, and the overlord has not dared dispute them.","modifier":{"stability_factor":0.03,"political_power_gain":0.05}},
     "harbour_charters": {"name":"Council of Harbours","desc":"The speaker of [ROOT.GetName] sits in the gathering of harbours, and its merchants profit from what he hears there.","modifier":{"political_power_gain":0.05,"trade_opinion_factor":0.1}},
-    "open_lanes": {"name":"Open Sea Lanes","icon":"sea_charts","desc":"The Charter keeps the lanes clear and the corsairs are few. Merchants sail where they like and pay less for the privilege.","modifier":{"trade_opinion_factor":0.1,"consumer_goods_factor":-0.02}},
+    "open_lanes": {"name":"Open Sea Lanes","icon":"sea_charts","desc":"The Sealed Chart keeps the lanes clear and the corsairs are few. Merchants sail where they like and pay less for the privilege.","modifier":{"trade_opinion_factor":0.1,"consumer_goods_factor":-0.02}},
     "harried_lanes": {"name":"Harried Sea Lanes","icon":"storm_sea","desc":"Corsairs ravage the lanes, and the chart houses pay for it in lost cargoes, lost ships and a tired temper.","modifier":{"trade_opinion_factor":-0.1,"stability_factor":-0.02}},
     "corsair_season": {"name":"Corsair Season","icon":"corsair_raider","desc":"The coves are full of lean ships and fat purses, and the island has never had so many friends in so many ports.","modifier":{"convoy_raiding_efficiency_factor":0.1,"navy_submarine_attack_factor":0.1,"political_power_gain":0.05}},
     "lean_season": {"name":"A Lean Season in the Coves","icon":"shipwreck","desc":"The sea is quiet and the merchants are careful. The coves sit idle, and the island's purse grows thin.","modifier":{"political_power_gain":-0.05,"stability_factor":-0.02}}
   },
   "events": {
-    "pirate_trial": {"n":1,"title":"A Pirate Trial in [ROOT.GetName]","picture":"generic_sea","desc":"Charter galleys have brought in a corsair crew, chained at the wrist and still arguing over whose fault it was. The island must judge them, and everybody on the quay has an opinion.","options":[{"name":"Hang them.","effects":[{"call":"zin_tritons_add_piracy","args":{"value":-2}},{"stability":0.02}],"ai_chance":{"base":60}},{"name":"Ransom them.","effects":[{"political_power":50},{"call":"zin_tritons_add_piracy","args":{"value":1}}],"ai_chance":{"base":40}}]},
-    "charter_join_request": {"n":2,"title":"An Island Asks to Join the Pupor Charter","picture":"generic_sea","desc":"[FROM.GetName] asks for a place among the chart houses that keep the sea lanes. Its envoys wait on the quay with a chart in one hand and an oath in the other.","options":[{"name":"Welcome them.","effects":[{"invite":"FROM"}],"ai_chance":{"base":80,"modifiers":[{"factor":0,"if":[{"check":"zin_tritons_from_is_haven"}]}]}},{"name":"Not now.","ai_chance":{"base":20}}]},
+    "pirate_trial": {"n":1,"title":"A Pirate Trial in [ROOT.GetName]","picture":"generic_sea","desc":"Chart galleys have brought in a corsair crew, chained at the wrist and still arguing over whose fault it was. The island must judge them, and everybody on the quay has an opinion.","options":[{"name":"Hang them.","effects":[{"call":"zin_tritons_add_piracy","args":{"value":-2}},{"stability":0.02}],"ai_chance":{"base":60}},{"name":"Ransom them.","effects":[{"political_power":50},{"call":"zin_tritons_add_piracy","args":{"value":1}}],"ai_chance":{"base":40}}]},
+    "charter_join_request": {"n":2,"title":"An Island Asks to Join the Sealed Chart","picture":"generic_sea","desc":"[FROM.GetName] asks for a place among the chart houses that keep the sea lanes. Its envoys wait on the quay with a chart in one hand and an oath in the other.","options":[{"name":"Welcome them.","effects":[{"invite":"FROM"}],"ai_chance":{"base":80,"modifiers":[{"factor":0,"if":[{"check":"zin_tritons_from_is_haven"}]}]}},{"name":"Not now.","ai_chance":{"base":20}}]},
     "banks_mediation": {"n":3,"title":"[FROM.GetName] Offers to Judge the Banks","picture":"generic_sea","desc":"The brokers of [FROM.GetName] offer to judge the Southern Banks, where the fishing boats of two islands have quarrelled over the same water for longer than anyone can say. They ask nothing for it but an answer.","options":[{"name":"Accept the judgment.","effects":[{"call":"zin_tritons_accept_mediation"}],"ai_chance":{"base":60,"modifiers":[{"factor":2,"if":[{"country":"Nondondor"},{"after":"1751.3.1"}]},{"factor":0.3,"if":[{"check":"zin_tritons_banks_pressed"}]}]}},{"name":"Refuse.","effects":[{"call":"zin_tritons_refuse_mediation"}],"ai_chance":{"base":40}}]}
   },
   "scripted_triggers": {
@@ -302,8 +302,8 @@
     },
     {
       "key": "join_the_pupor_charter",
-      "name": "Join the Pupor Charter",
-      "desc": "The chart houses keep the lanes, mark the shoals and hang the corsairs. [ROOT.GetName] adds its name to the Pupor Charter and its lamp to the lane-marks, and asks only that its own boats be safe in every harbour that signs.",
+      "name": "Join the Sealed Chart",
+      "desc": "The chart houses keep the lanes, mark the shoals and hang the corsairs. [ROOT.GetName] adds its name to the Sealed Chart and its lamp to the lane-marks, and asks only that its own boats be safe in every harbour that signs.",
       "icon": "sea_charts",
       "x": 12,
       "y": 1,
@@ -329,7 +329,7 @@
     {
       "key": "keep_to_our_own_waters",
       "name": "Keep to Our Own Waters",
-      "desc": "The island's waters are its own, and so are its quarrels. [ROOT.GetName] will not hang a corsair for the Charter nor feed one for the coves; it fishes, it salts and it sleeps with the door barred.",
+      "desc": "The island's waters are its own, and so are its quarrels. [ROOT.GetName] will not hang a corsair for the Sealed Chart nor feed one for the coves; it fishes, it salts and it sleeps with the door barred.",
       "icon": "fishing_boats",
       "x": 16,
       "y": 1,
@@ -341,8 +341,8 @@
     },
     {
       "key": "charter_patrols",
-      "name": "Charter Patrols",
-      "desc": "Charter galleys patrol the lanes in pairs, one bright and one dull, and the dull one is usually the dangerous one. [ROOT.GetName] lends a hull and a crew each summer and learns a great deal about what corsairs do not want seen.",
+      "name": "Chart Patrols",
+      "desc": "Chart galleys patrol the lanes in pairs, one bright and one dull, and the dull one is usually the dangerous one. [ROOT.GetName] lends a hull and a crew each summer and learns a great deal about what corsairs do not want seen.",
       "icon": "galley_oars",
       "x": 12,
       "y": 2,
@@ -355,7 +355,7 @@
     {
       "key": "courts_of_the_charter",
       "name": "A Pirate Trial",
-      "desc": "A corsair crew taken by the Charter's galleys must be tried somewhere, and [ROOT.GetName] has the nearest rope. The hall is cleared, the elders are summoned and the island waits to see what the sea's justice looks like on dry land.",
+      "desc": "A corsair crew taken by the Sealed Chart's galleys must be tried somewhere, and [ROOT.GetName] has the nearest rope. The hall is cleared, the elders are summoned and the island waits to see what the sea's justice looks like on dry land.",
       "icon": "scroll_sealed",
       "x": 12,
       "y": 3,
@@ -729,7 +729,7 @@
     {
       "key": "the_square_belongs_to_nobody",
       "name": "The Square Belongs to Nobody",
-      "desc": "Benan has held the Cursed Square in name since anyone can remember, and no captain of Benan has ever sailed into it, whatever the prize. The captains say it can stay that way, and no Charter gold will change their minds.",
+      "desc": "Benan has held the Cursed Square in name since anyone can remember, and no captain of Benan has ever sailed into it, whatever the prize. The captains say it can stay that way, and no Chart gold will change their minds.",
       "icon": "black_hulls",
       "x": 18,
       "y": 3,
@@ -744,7 +744,7 @@
     {
       "key": "sell_the_square",
       "name": "Sell the Square",
-      "desc": "A harbour nobody uses is worth exactly what someone will pay for it, and the Charter has begun to ask. The captains of Benan open their ledgers and name a price with a straight face.",
+      "desc": "A harbour nobody uses is worth exactly what someone will pay for it, and the Sealed Chart has begun to ask. The captains of Benan open their ledgers and name a price with a straight face.",
       "icon": "bracelet_seal",
       "x": 20,
       "y": 3,

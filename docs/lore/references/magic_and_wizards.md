@@ -194,7 +194,7 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 | Aspect | Description |
 | --- | --- |
 | Who | Human wardens who carry what the Lantern Chain taught: licensed wardens in Aenor (P, world bible: "licensed wardens work under the Houses of the First Light"), the unlicensed wardens of Selen, the hedge-wardens Mirolon trains (P), the watch-chaplains of the Wall-folk (P). Warden companies serve with armies (P, unit `zin_support_wardens`). |
-| Where | Aenor and the Concord, Selen, Mirolon, the passes of the Great Wall. |
+| Where | Aenor and the Oath, Selen, Mirolon, the passes of the Great Wall. |
 | Can | Set lantern wards whose lanterns burn without flame, so that a host behind them cannot be surprised (P, special project *The Lantern Ward*). Sing a ring of hallowed ground (P). Quiet a disturbed grave and lift a small curse (P). Shield the living from death-magic for a time (P, the human share of Varner's craft). |
 | Cannot | End Zol's dead (E rule): wardens hold them back and shield the living, nothing more (P). Lift a great curse alone; that needs many wardens over years (P). Raise or command the dead: the warden's oath forbids it, and the craft does not teach it (P). |
 | Cost | Lantern-glass and hallowed tokens made by the Wardsmiths (P, ward equipment). The warden's sleep and strength. A licence fee in Aenor (P). A working that goes wrong marks the warden (P, the Marked). |
@@ -223,7 +223,7 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 
 | Aspect | Description |
 | --- | --- |
-| Who | The hedge-wise of Aenor, Selen, the West and the Free Crowns; the cord-mothers of the Orran peoples; the tide-mothers of Asgard; the kiln-wise of the Red Lands; the well-wives of Noris; the charm-wives of the Wild Holds; the fire-keepers of the Winter Hearth; the grave-wives of the Ember Lands freeholds (all P, world bible). The Lawspeakers of Gunwaith keep the oath-stones (P). |
+| Who | The hedge-wise of Aenor, Selen, the West and the Pine Crowns; the cord-mothers of the Orran peoples; the tide-mothers of Asgard; the kiln-wise of the Red Lands; the well-wives of Noris; the charm-wives of the Wild Holds; the fire-keepers of the Winter Hearth; the grave-wives of the Ember Lands freeholds (all P, world bible). The Lawspeakers of Gunwaith keep the oath-stones (P). |
 | Where | Every village of men, and many holds. |
 | Can | Small healing, finding lost things, reading the weather of one valley, luck, binding a small oath to a stone, and burying the dead safely (P). The Old Knots keep a name in a cord where no register can reach it (P). |
 | Cannot | Anything at the scale of an army or a kingdom; anything far from home ground (P). |
@@ -295,7 +295,7 @@ Fifteen traditions follow. Each has the same rows: who practises, where, what it
 
 | Aspect | Description |
 | --- | --- |
-| Who | Elzon, the Great Necromancer, dead permanently since the end of the Third Age (E). The necromantic orders of Velkhar's Dominion (E that they exist) and their necromantic officers (P). The Grave-Warden who heads the orders (P, characters spec). Hidden remnants among men, outlawed in the Concord (P). |
+| Who | Elzon, the Great Necromancer, dead permanently since the end of the Third Age (E). The necromantic orders of Velkhar's Dominion (E that they exist) and their necromantic officers (P). The Grave-Warden who heads the orders (P, characters spec). Hidden remnants among men, outlawed in the Oath (P). |
 | Where | The Ember Lands, above all the Gate of Nafeher and the grave-fields behind the storms (P); hidden cells in old Third Age garrison towns (P). |
 | Can | Raise and bind the dead where there are recoverable remains, a link (a name, a mark or a preserved fragment of will) and enough sustained power (P limits, `The Second Age of Aoaz.md`). Keep a grave host standing in war (P, unit *Necromantic Order*). |
 | Cannot | Hold the dead for ever: they fade (E). Work well outside a sustaining land (E). Claim authority over Death itself: Zol is the Old God of Death, and necromancy does not give his rank (E). Command Zol's dead: the relation between Velkhar's grave hosts and Zol's dead is open (O), and in the last war they first fight each other (E). |
@@ -411,7 +411,7 @@ All fourteen are **proposed (P)**. Names follow the person-name stems, endings a
 | --- | --- |
 | Background | Born to a warden family of the Quiet Fields; trained at the University of Parim; keeper of the Lantern Roll since 4A 1731, one of the few offices of the Golden King's reign that was not sold. |
 | Discipline | Lantern wards, grave-quieting, the examination and licensing of wardens. |
-| Limits | Mortal and without much of the old gift; her wards hold the dead and do not end them; her licence runs only inside the Concord. |
+| Limits | Mortal and without much of the old gift; her wards hold the dead and do not end them; her licence runs only inside the Oath. |
 | Relationships | Answers to the Houses' physicians; half-believes Venaelia of the Beacons; quarrels with Tanovan Selonis over Selen's unlicensed wardens; courted by the Lost Cause. |
 | Influence | Signs every warden's licence in Aenor and decides who goes to the frontier. |
 | At 4A 1748 | In Parim, grey-haired, pressing a laughing court for frontier wardens since Mirolon's warning of 4A 1736. |

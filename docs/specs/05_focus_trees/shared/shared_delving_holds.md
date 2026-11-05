@@ -33,7 +33,7 @@ One focus tree for the four dwarf holds of Aoaz: Kunhrim in the Great Wall range
 
 ## Lore basis
 
-- **Established (owner decisions):** dwarves hold the great ranges of the West and North Lands and the Great Wall range (K22); the Great Wall of Aenor is a natural mountain range (K2); gunpowder weapons are common in some realms (K19); the Concord keeps 26 charter-seats held by 13 dominions, Kunhrim among them (K36); the dwarf card: dwarves dig gold and gems, fight with axes and hammers and never with bows, are proud and quarrelsome and do not like elves (bestiary card 44, as transcribed in `docs/lore/references/bestiary.md`).
+- **Established (owner decisions):** dwarves hold the great ranges of the West and North Lands and the Great Wall range (K22); the Great Wall of Aenor is a natural mountain range (K2); gunpowder weapons are common in some realms (K19); the Oath keeps 26 charter-seats held by 13 dominions, Kunhrim among them (K36); the dwarf card: dwarves dig gold and gems, fight with axes and hammers and never with bows, are proud and quarrelsome and do not like elves (bestiary card 44, as transcribed in `docs/lore/references/bestiary.md`).
 - **Proposed in the roster and dossiers (used here, not invented here):** the four hold names, capitals and rulers; the Iron Charter, the Lamp Truce, the Powder Compact, the Western Gate and the Lunhrim Notch ([middle_lands.md](../../../lore/regions/middle_lands.md) 2.9, 3.7, 7; `history/middle_lands.json`); the High Gate, the Hill Pact and the bombards of Sonargur ([north_lands.md](../../../lore/regions/north_lands.md) 7, 11); the Outer Gates, the first powder at Hrennost, the Ronbo Oath, the looting of 2A 1712, the bowshot rule and the Kulolo contract ([west_lands.md](../../../lore/regions/west_lands.md) 7, 11; `history/west_lands.json`); each hold's divergences (`iron_withheld`, `hra_arm_sonargur`, `bru_arm_crossing`, `gro_bombards` and the rest).
 - **Proposed here:** every focus, spirit, event, opinion modifier and number; the three councils of the hold (clan council, forge-masters, gate wardens); the powder choice (keep or sell); the hold's grudge choice and the elven envoy; the charter petition; Kunhrim's free-charter petition and its iron embargo as a focus; the Loso watch-forts; the weregild demanded of Saopon; the Kulolo gate-forts.
 - **Kept open:** dwarf lifespans (no age is given, K18); the dwarves' own names for their faith's rites; whether any hold ever joins an elven league (the tree never makes it do so).
@@ -83,7 +83,7 @@ All three converge on *One Voice at the Gate* (75 authority). Tradeoff: each cou
 
 **F. The old grudge.** *The Old Grudge* opens a binding choice: *No Elf on Our Roads* (historical: elven Wall grievance +5 through `zin_elves_add_wall_grievance`, 50 authority, opinion −20 both ways with the Magical Forest) or *Bury the Grudge* (grievance −5, −5% calm, opinion +15 with the Magical Forest). *The Grudge Answered* fires event 3, *An Elf at the Gate*, whose AI follows the choice; its outcome sets `zin_delving_kept_grudge` or `zin_delving_grudge_eased`, which the middle-free tree's Dunelaeth event also sets.
 
-**K. Kunhrim: the Iron Charter.** *The Iron Charter* adds the spirit `iron_charter` and Concord loyalty +5 (`zin_aenor_add_concord_loyalty`). Then a binding choice:
+**K. Kunhrim: the Iron Charter.** *The Iron Charter* adds the spirit `iron_charter` and Oath loyalty +5 (`zin_aenor_add_concord_loyalty`). Then a binding choice:
 
 - *Iron for the Crown* (historical): swap to `crown_iron`, loyalty +10, 500 arms for Aenor, opinion +20 both ways with Aenor. It opens *Powder for the Pass Forts* (after *Sell the Powder*; event 2 for Kingson, loyalty +5) and *Packmen of the Notch*.
 - *The Charter Reopened* (only while Kunhrim is a subject): fires event 1, *Kunhrim Asks to Reopen Its Charter*, to the Aenor realm holding Parim through `zin_aenor_event_for_parim`; Parim either refuses (Kunhrim loyalty −10 and the flag `zin_delving_charter_refused`) or grants the Free Charter (`zin_aenor_set_charter{charter: free}`, loyalty +10, Parim −50 authority). It opens *Iron Withheld*, available only after the Golden King's death: the hold closes its gate to the crown (spirit `iron_withheld_spirit`, loyalty −15, opinion −25 both ways with Aenor), the roster's `iron_withheld` divergence.
@@ -106,7 +106,7 @@ A hold holds at most three tree spirits at once, plus the temporary war spirits 
 | Powder | `powder_kept` → `powder_kept_2`, or `powder_trade` → `powder_trade_2` | same | same | same |
 | Hold | `iron_charter` → `crown_iron` or `iron_withheld_spirit` → `lords_of_the_range` | `hill_pact_spirit` or `own_mountains` → `white_hall_lords` | `fire_hold` → `fire_hold_2` | `bowshot_rule` → `old_hold_unbroken_spirit` |
 
-The hold spirit is the hold's identity and the only one with a failure form (Kunhrim's `iron_withheld_spirit`, which costs Concord loyalty and Aenor's friendship).
+The hold spirit is the hold's identity and the only one with a failure form (Kunhrim's `iron_withheld_spirit`, which costs Oath loyalty and Aenor's friendship).
 
 ### Rules
 
@@ -293,7 +293,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 - **Bombards.** The ruleset has no powder equipment yet (K19 says the ruleset carries black-powder equipment for these realms; `docs/specs/03_gameplay/01_warfare.md` still says no gunpowder). Until the warfare owner adds it, the tree grants `zin_catapult_equipment` and `zin_trebuchet_equipment` and the siege research category `zin_cat_siege`, and the powder spirits use `army_artillery_attack_factor`. When powder equipment exists, the lead swaps the equipment types in four places (*The Bombard Foundries* and event 2's purchase); the text needs no change.
 - **Dig-in.** `max_dig_in` (bowshot spirits, 2 and 4) is on the engine's small integer scale (vanilla uses 1 to 5), a documented exception to the multiples-of-five rule.
 - **Cross-tree hooks.** Event 2 is fired for Kingson, Lerendor, Kradlon, Buldor and Gunwyn; each call is wrapped in `exists`. The middle-free tree's Dunelaeth fires its own event 3 to Kunhrim, which also sets `zin_delving_grudge_eased`; the small-folk tree's Dobbum fires its event 1 to Brundahrim.
-- **Mechanic effects called:** `zin_aenor_add_concord_loyalty`, `zin_aenor_set_charter`, `zin_aenor_event_for_parim` (Aenor court), `zin_elves_add_wall_grievance` (elves), `zin_leren_add_lean` (Narrow Strait), `zin_west_add_unity` (Western Crossing). Kunhrim's charter and loyalty effects assume Kunhrim stays a Concord dominion in the migrated Aenor tables (K36 gives it one charter-seat).
+- **Mechanic effects called:** `zin_aenor_add_concord_loyalty`, `zin_aenor_set_charter`, `zin_aenor_event_for_parim` (Aenor court), `zin_elves_add_wall_grievance` (elves), `zin_leren_add_lean` (Narrow Strait), `zin_west_add_unity` (Western Crossing). Kunhrim's charter and loyalty effects assume Kunhrim stays an Oath dominion in the migrated Aenor tables (K36 gives it one charter-seat).
 - **Raw blocks:** none.
 
 ## Route coverage

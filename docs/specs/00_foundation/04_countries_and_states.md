@@ -11,13 +11,13 @@ Set the data standard for all 305 countries and 1,332 states: what every record 
 **Established (vault):**
 
 - Aoaz holds about 280 polities (working figure); the map holds 305 (*Great Powers and Relations*, *The Campaign of 4A 1748*).
-- The working table of great powers, seats, alliances and rivals: Aenor (Parim, Middle Kingdom Concord, 26 satellites), Zol (Furviatlon), Velkhar (Nafeher, Southern Dominion: Demon, Dolon, Nezer), Lerendor (Sonargur, Leren Compact), Coldor (Fandanar, Northern Accord), Noris (Furvior, Noris Treaty), Stabilo (Postondoroth, Stabilo Pact), Goldoroth (Cocanoor), Dondor (Notbuton, Dark Sea Accord). It is working map design, not fixed narrative canon.
+- The working table of great powers, seats, alliances and rivals: Aenor (Parim, Oath of Parim, 26 satellites), Zol (Furviatlon), Velkhar (Nafeher, Southern Dominion: Demon, Dolon, Nezer), Lerendor (Sonargur, Sounding Whale), Coldor (Fandanar, Kept Fire), Noris (Furvior, Eighth Well), Stabilo (Postondoroth, Bronze Ox), Goldoroth (Cocanoor), Dondor (Notbuton, Hearth-Iron). It is working map design, not fixed narrative canon.
 - Bordon, Dreson, Dulundur, Troll Forest, Nolorim and Herez stay separate. Kilinti with the Kilinti Forests is one country; Lerendor with Lerendor's North is one country.
 - Cursed Lands and Bloody Forest resist Aenor. Seat names not drawn on the maps are constructed and replaceable; no capital carries an antagonist's or a region's name.
 - Zol's Mistake is a barren wasteland, barely peopled, roamed by the dead. The Ember Lands are hot, storm-girt and hard to reach by sea. Aenor is rich and strong.
 - Start situation (owner, 18 October 2026): the Golden King reigns, Einar has not appeared, Afrit is unrevealed, nobody who matters is at war.
 
-**Decided (INTEGRATION_DECISIONS):** D1 and D2 (the Worshipdom's public face), D5 (Aenor 0% Shadow), S4 (Zol's emblem leader), S5 (Andos Enda is not in the Leren Compact at the start), V2 (the seven resources), S6 (dragons use the air layer), S12 (the tag total stays below 439), R3 (a start force of a mechanic's own realm follows that mechanic: Zol and Yeldenne start with no divisions), E3 (factions are made from templates).
+**Decided (INTEGRATION_DECISIONS):** D1 and D2 (the Worshipdom's public face), D5 (Aenor 0% Shadow), S4 (Zol's emblem leader), S5 (Andos Enda is not in the Sounding Whale at the start), V2 (the seven resources), S6 (dragons use the air layer), S12 (the tag total stays below 439), R3 (a start force of a mechanic's own realm follows that mechanic: Zol and Yeldenne start with no divisions), E3 (factions are made from templates).
 
 **Proposed (this spec):** every number, manpower formula, start value, file format and data check below.
 
@@ -107,7 +107,7 @@ Design targets; history files set them, defines only give fallbacks.
 | Worshipdom | Worshipdom | 0.9 | 0.05 | 2 | 1 (temple guard) |
 | Yeldenne | Yeldenne | 1.0 | 0.5 | 1 | 0 (R3; the Yeldenne and Glo spec) |
 | Regional powers | Tier B | 0.6 | 0.15 | 3 | 2 to 6 |
-| Concord dominions | Aenor's subjects | 0.6 | 0.1 | 2 | 1 to 3 |
+| Oath dominions | Aenor's subjects | 0.6 | 0.1 | 2 | 1 to 3 |
 | Minor realms | Tier C | 0.6 | 0.1 | 2 | 1 to 3 |
 
 Major status: the nine working-table powers (Aenor, Zol, Velkhar, Lerendor, Coldor, Noris, Stabilo, Goldoroth, Dondor) get `set_major = yes` in history, and `NCountry.MIN_MAJOR_COUNTRIES` is 9 ([05_defines_and_rules.md](05_defines_and_rules.md)). Dondor stays a great power and grows on the map (owner short list 8 proposal).
@@ -121,7 +121,7 @@ The build fails if any of these is false at the start date:
 3. `zin_einar` is not recruited by any country and appears in no starting text.
 4. No starting text names Afrit or calls the Deliverer a demon (see [00_shared_contract.md](../04_mechanics/00_shared_contract.md), "The secret").
 5. Shadow rulers are only Velkhar, Zol, Demon, Dolon and Nezer.
-6. Factions are exactly the seven working alliances: Middle Kingdom Concord, Southern Dominion, Leren Compact, Northern Accord, Noris Treaty, Stabilo Pact, Dark Sea Accord. Members: the Concord holds Aenor's 26 subjects; the Southern Dominion Demon, Dolon and Nezer; the Leren Compact Eekedor (Andos Enda stays out, S5); the Northern Accord Horidor; the Noris Treaty Gondolin; the Stabilo Pact Drak; the Dark Sea Accord Belonton. The game matches this today. The Lost Cause is an institution of Aenor's mechanic, not a faction (S3).
+6. Factions are exactly the seven working alliances: Oath of Parim, Southern Dominion, Sounding Whale, Kept Fire, Eighth Well, Bronze Ox, Hearth-Iron. Members: the Oath holds Aenor's 26 subjects; the Southern Dominion Demon, Dolon and Nezer; the Sounding Whale Eekedor (Andos Enda stays out, S5); the Kept Fire Horidor; the Eighth Well Gondolin; the Bronze Ox Drak; the Hearth-Iron Belonton. The game matches this today. The Lost Cause is an institution of Aenor's mechanic, not a faction (S3).
 7. No claims at start. Cores: every country cores its own states.
 8. The tag total is below 439 (section 2).
 
@@ -231,13 +231,13 @@ The data check reports: a tag total of 439 or more; a roster `ideology` that dif
 ## AI
 
 - **Peaceful start.** Engine tension is 0 at the start and D6 keeps Dominion and Shadow from justifying war goals below 25% tension ([02_ideologies_and_politics.md](02_ideologies_and_politics.md)). On top of that, `common/ai_strategy/zin_peace.txt` gives every country one strategy `zin_peace_<tag>` (*proposed*): `allowed = { original_tag = <TAG> }`, `enable` while `zin_golden_king_dead` is not set, `abort` when it is, and `ai_strategy = { type = declare_war id = <TAG> value = -1000 }` toward every other country of its own roster region and toward every great power. After the King's death the historical-path spec's strategies take over ([06_historical_path_and_ai.md](../03_gameplay/06_historical_path_and_ai.md)). The file sits in that spec's folder, `common/ai_strategy`, and replaces the interim stub `zin_interim_ai_strategy.txt` there.
-- Subjects keep the engine's subject AI; Concord dominions get `ai_strategy = { type = befriend id = <Aenor tag> value = 50 }` in the same file.
+- Subjects keep the engine's subject AI; Oath dominions get `ai_strategy = { type = befriend id = <Aenor tag> value = 50 }` in the same file.
 - AI build priorities per region profile follow the economy spec.
 
 ## Acceptance
 
 1. **Build:** the data check passes on the mod and the staged tree, and each rule's negative test fails as planted.
-2. **Linux run (start as Aenor, clock unpaused per [01_acceptance.md](../09_validation/01_acceptance.md)):** the diplomacy view shows no war, the seven factions, Aenor's 26 subjects and Velkhar's three, and Andos Enda outside the Leren Compact. No war starts while the clock runs.
+2. **Linux run (start as Aenor, clock unpaused per [01_acceptance.md](../09_validation/01_acceptance.md)):** the diplomacy view shows no war, the seven factions, Aenor's 26 subjects and Velkhar's three, and Andos Enda outside the Sounding Whale. No war starts while the clock runs.
 3. **Build:** no state name contains "District"; every role text and every `ZIN_FOURTH_AGE_DESC_<key>` passes the banned-word list and names no Afrit.
 4. **Build:** Aenor ranks first in factories and in the top three in manpower; Zol has under 1 million manpower, no factories and no resources at the start.
 5. **Build:** Parim is the only megalopolis; no air base exists.
@@ -253,4 +253,4 @@ All proceed on their proposals; the owner's copies are in [OPEN_QUESTIONS.md](..
 3. The category and resource names belong to the economy spec (foundation 13).
 4. Should the Cold Lands and East Lands keep their manpower? Proceeds on: scale them down by the formula (foundation 13).
 5. Name states directly or accept generated names first? Proceeds on: generated first, owner overrides in `state_names.csv` (foundation 14).
-6. Andos Enda and the Leren Compact: decided by S5 (not a member at the start).
+6. Andos Enda and the Sounding Whale: decided by S5 (not a member at the start).

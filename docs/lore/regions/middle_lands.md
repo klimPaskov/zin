@@ -173,7 +173,7 @@ Selen's people are rangers, woodsmen and scholars: the moots of the Weald, the U
 
 ### 3.5 Kilinti
 
-The ents are the people of the Kilinti Forest (E, [PA]); their rank, mortality and origin are open (O). Perhaps two or three thousand of them stand in the groves (P). Seventy thousand men live at the edges: woodcutters' kin who keep the forest's accounts and speak for the ents in the Concord (P, [WB]). The Baelim of the Aenor Forest (former card name Coniferons) are "tree-like beings", strong and very slow, ten to thirty metres tall, with skin softer than wood and yellow blood ([BC] card 40); they are a people separate from the ents, and the two never share a forest ([OD]).
+The ents are the people of the Kilinti Forest (E, [PA]); their rank, mortality and origin are open (O). Perhaps two or three thousand of them stand in the groves (P). Seventy thousand men live at the edges: woodcutters' kin who keep the forest's accounts and speak for the ents in the Oath (P, [WB]). The Baelim of the Aenor Forest (former card name Coniferons) are "tree-like beings", strong and very slow, ten to thirty metres tall, with skin softer than wood and yellow blood ([BC] card 40); they are a people separate from the ents, and the two never share a forest ([OD]).
 
 ### 3.6 Kingson inside its ring
 
@@ -199,7 +199,7 @@ The isle houses are shipwrights and fishers ruled by their eldest women; the isl
 | Resource | Where | Notes |
 | --- | --- | --- |
 | Grain (barley, wheat), orchards, wine | The Vale, Novez Fields, the Safeton Coast, the Selen slopes | The granary of Aoaz ([GMS] §2 resource table: food and manpower) |
-| Horses | Hunhun Downs, Konori Downs | The Hunhun breed carries the Concord's lancers (P, [WB] Steppe Riders) |
+| Horses | Hunhun Downs, Konori Downs | The Hunhun breed carries the Oath's lancers (P, [WB] Steppe Riders) |
 | Timber | Selen Weald, Kilinti edges (by the ents' leave only), Kingdom Forests | Kilinti's charter "asks only for timber" ([FT] `regional_kilinti`) |
 | Fish | The Great Lake (pike, whitefish), the coasts, Aenor Isle | |
 | Stone | Stendorler's grey ridge; the Grano hills | The bridges of Parim (P) |
@@ -215,9 +215,9 @@ Livelihood by people (P): Lake Aenorans farm, trade and copy; rangers hunt, cut 
 
 ## 5. Institutions and political forms
 
-**Aenor (E kingdom).** A hereditary crown of Aen's descendants ([ML], [A1]), now under the Golden King, crowned 4A 1729 (P date), who sells offices and spends the treasury on the Golden Court (E character, [GK]). Institutions older than any king keep the kingdom running: the Concord courts, the universities, and the Houses of the First Light that keep grain, hospitals and birth rolls (P, [HF], [C48]). **Hidden:** the real government is the Hidden Council of the Deliverer, who is Afrit ([AH]); nobody outside it knows. Proposed law (P, [A1] §1): the Peace of the One Crown forbids private war between lords.
+**Aenor (E kingdom).** A hereditary crown of Aen's descendants ([ML], [A1]), now under the Golden King, crowned 4A 1729 (P date), who sells offices and spends the treasury on the Golden Court (E character, [GK]). Institutions older than any king keep the kingdom running: the Oath courts, the universities, and the Houses of the First Light that keep grain, hospitals and birth rolls (P, [HF], [C48]). **Hidden:** the real government is the Hidden Council of the Deliverer, who is Afrit ([AH]); nobody outside it knows. Proposed law (P, [A1] §1): the Peace of the One Crown forbids private war between lords.
 
-**The Middle Kingdom Concord (E working table, [GP]).** Aenor leads the Concord of its chartered dominions. The working table says 26 satellites; the proposal below (section 11) reduces the number of governments while keeping **26 charter-seats** in the Concord Council: a dominion that absorbs a neighbour keeps that neighbour's charter-seat and vote (P). The Charters of Parim of 4A 3 make the dominions self-governing members of a common defence (P, [FC] I).
+**The Oath of Parim (E working table, [GP]).** Aenor leads the Oath of its chartered dominions. The working table says 26 satellites; the proposal below (section 11) reduces the number of governments while keeping **26 charter-seats** in the Oath Moot: a dominion that absorbs a neighbour keeps that neighbour's charter-seat and vote (P). The Charters of Parim of 4A 3 make the dominions self-governing members of a common defence (P, [FC] I).
 
 **The Lost Cause (E).** The Golden King's league against "the powers of the dark", founded 4A 1741 (P date); its court branch is ornament, its frontier companies, rangers and scholars are real (E direction, [LC]).
 
@@ -225,7 +225,7 @@ Livelihood by people (P): Lake Aenorans farm, trade and copy; rangers hunt, cut 
 
 | Realm | Form | Succession and law |
 | --- | --- | --- |
-| Aenor | Crown with a council that governs | Hereditary; the Concord Council's acclaim (P, [WB]) |
+| Aenor | Crown with a council that governs | Hereditary; the Oath Moot's acclaim (P, [WB]) |
 | Selen | Council of woodland moots under a First Warden | Elected by the moots; the Quiet Law |
 | Konori | Steppe kingdom of the Hundreds | King acclaimed on a white felt |
 | Hunhun | Riders' moot under a Horse-Lord | Chosen at the summer Gathering |
@@ -236,7 +236,7 @@ Livelihood by people (P): Lake Aenorans farm, trade and copy; rangers hunt, cut 
 | Safeton | Harbour republic | A council of ship-houses |
 | Freshon, Pazoma | Chartered towns that bought Golden Charters | Merchant councils |
 | Orohaf | Island queenship | A queen chosen from the great houses; inheritance through daughters |
-| Fotan | Free lordship outside the Concord | Hereditary lords with a strait toll |
+| Fotan | Free lordship outside the Oath | Hereditary lords with a strait toll |
 | Kilinti | Ent moot with a council of edge-villages | "The Eldest speaks last"; the men keep the accounts |
 | Kunhrim | Council of delving-clans | Clan elders; outsiders deal with the Hold-Speaker (P) |
 | Olodor | Hidden village-kings | Each village has one king, who crowns the rich ([BC] card 38) |
@@ -315,7 +315,7 @@ Ages: First Age 1,675 years (E), Second 2,133 (E), Third at least 1,200 with 1,2
 | 4A 11 | The Houses of the First Light receive royal charters. | P [FC] I |
 | 4A 40 to 120 | Roads, canals and the Great Lake ports are rebuilt. | P [FC] I |
 | 4A 96 | The Accord of the Passes: men keep the western forts of the Kingson and South Passes, elves the eastern; tolls at Kingson. The goblins of the southern caves are left in place under the "Lamp Truce" because no army can dig them out. | P; replaces the vault's proposed Wall Accord ([OC] §2.2, §6 item 3) |
-| 4A 212 | The first Concord Council at Parim. | P [FC] II |
+| 4A 212 | The first Oath Moot at Parim. | P [FC] II |
 | 4A 340 | The universities of Parim and Selen are founded. | P [FC] II |
 | 4A 512 | The Treaty of the Narrow Strait with the North Lands. | P name of the E "old alliance" [FC] II |
 | 4A 1000 | The Thousand-Year Jubilee at Parim. | P [FC] II |
@@ -338,7 +338,7 @@ Ages: First Age 1,675 years (E), Second 2,133 (E), Third at least 1,200 with 1,2
 
 **Local legends (P).** The Stone Forest: the trees "that heard Aen's last horn and stood still" north of the lake; the bargemen say they creak in fog. The Kunhrim dwarves say Lunhrim was named "Kunhrim" before men had words, and men only lost a letter. The goblins of Glimik tell that Elzon promised them the whole range and that a promise outlives the promiser. Selen's rangers say no bow is drawn in the Hallow Month because the woods once hid a king.
 
-**Where history can diverge (L3).** The Golden King survives or dies early; the four succession camps (Golden Court, Free Dominions, Afrit's supporters, Einar's popular host) are E as camps and open as victors ([KF]). The Concord can fracture into Free Dominions or hold. The goblins of Glimik can sell the under-roads to Velkhar, to the West, or to Aenor. Kunhrim can close its iron to a false king. The Kingdom Forest elves can guide or refuse an army over the Lunhrim Notch.
+**Where history can diverge (L3).** The Golden King survives or dies early; the four succession camps (Golden Court, Free Dominions, Afrit's supporters, Einar's popular host) are E as camps and open as victors ([KF]). The Oath can fracture into Free Dominions or hold. The goblins of Glimik can sell the under-roads to Velkhar, to the West, or to Aenor. Kunhrim can close its iron to a false king. The Kingdom Forest elves can guide or refuse an army over the Lunhrim Notch.
 
 ## 8. Neighbours and relations
 
@@ -366,7 +366,7 @@ Ages: First Age 1,675 years (E), Second 2,133 (E), Third at least 1,200 with 1,2
 | Chiromaw | Caves of the range and of the Hiloff Rim; the gnome hills | Common underground | Raids on galleries and holts at night; dries up in sun | [BC] card 53 |
 | Wurgh (former card name warg) | With the goblins of Glimik; the Forests of Darkhere | Uncommon on the surface | Goblin riders on the southern roads; herders lose stock | [BC] card 15 |
 | Dragons | Over the range from Dragon Mountain | Rare | Take herds in the Kingson Vale and the eastern downs; never under any man's command | E [PA]; P effects |
-| Hunhun horses | Hunhun and Konori Downs | Domestic | The Concord's cavalry | P |
+| Hunhun horses | Hunhun and Konori Downs | Domestic | The Oath's cavalry | P |
 | Lake pike and whitefish | Great Lake | Common | The lake towns' food | P [WB] |
 | Red deer, boar, wolves | Selen Weald, Bloody Forest | Common | Hunting economy of the rangers and the Redbark | P |
 | Sea serpents | Sea of Monsters | Rare | Ships keep to the coast; scales no ordinary sword pierces | [BC] card 12 (its seas are unplaced) |
@@ -420,8 +420,8 @@ The great-lake ports required by the model (`site_great_lake_port_1` to `_4`) ar
 | **Freshon** | Men, Lake Aenorans | Chartered spring-town (Golden Charter) | Hordorton | 4 states | Kept for the Golden Charter mechanic ([ACS] §3) |
 | **Pazoma** | Men, Lake Aenorans | Chartered lake guild-city (Golden Charter) | Horlomon | 4 states | Kept for the Golden Charter mechanic |
 | **Orohaf** (former label Asgard) | Men, Isle Houses | Island queenship | Borrak | Aenor Isle; 2 states | E Asgard on Aenor Isle ([AR]); renamed because the label is from Norse myth ([OD]) |
-| **Fotan** | Men, Leren-Aenoran strait folk | Free lordship outside the Concord | Deoreh | The Narrow Strait shore; 1 to 2 states | Drawn; given a reason: it refused the Charters to keep its strait toll and leans to Lerendor |
-| **Kunhrim** | Dwarves, delving-clans | Council of clans; a chartered member of the Concord (the Iron Charter: iron for the crown, no elf on its roads) | Kerdun | Lunhrim massif and northern Gigantic Mountains; 2 states | R-21 dwarves; card "Gigantic Mountain"; replaces the riders "Kunhrim" (Y4V); Q-19 |
+| **Fotan** | Men, Leren-Aenoran strait folk | Free lordship outside the Oath | Deoreh | The Narrow Strait shore; 1 to 2 states | Drawn; given a reason: it refused the Charters to keep its strait toll and leans to Lerendor |
+| **Kunhrim** | Dwarves, delving-clans | Council of clans; a chartered member of the Oath (the Iron Charter: iron for the crown, no elf on its roads) | Kerdun | Lunhrim massif and northern Gigantic Mountains; 2 states | R-21 dwarves; card "Gigantic Mountain"; replaces the riders "Kunhrim" (Y4V); Q-19 |
 | **Glimik** | Goblins and hobgoblins | Warren-kingdom under a hobgoblin king | Glimzig | Cursed and Giant Mountains, the Forests of Darkhere's edge; 2 states | R-25 goblin kingdom in the mountains; cards 29 and 36 |
 | **Olodor** | Gnomes | Hidden village-kings; an enclave | the holt of the eldest village-king | Deodolor Hills; 1 state | Card 38; Q-23 |
 | **Dunelaeth** | Elves, the Kingdom Forest company | Elven household | Thamiel | Kingdom Forests; 1 state | Reconciles the forest's place with the roster's elven "Kingdom"; R-24 scattered elves |
@@ -441,7 +441,7 @@ The great-lake ports required by the model (`site_great_lake_port_1` to `_4`) ar
 | Konori | Y0N | Kept | |
 | Kilinti | Y0O | Kept; people revised | Ents few, men many |
 | Kingson | Y0P | Kept; grows | Absorbs Olvinc-un |
-| Hiloron | Y0Q | Renamed Hirolon (former label Hiloron); sovereign, outside the Concord | Owner decision ([OD]); see [hirolon.md](hirolon.md) |
+| Hiloron | Y0Q | Renamed Hirolon (former label Hiloron); sovereign, outside the Oath | Owner decision ([OD]); see [hirolon.md](hirolon.md) |
 | Safeton | Y0R | Kept; grows | Absorbs Novez |
 | Noleksun | Y0S | Kept | |
 | Fotan | Y4M | Kept; people changed to strait folk | Given a reason to be free |
@@ -469,13 +469,13 @@ The great-lake ports required by the model (`site_great_lake_port_1` to `_4`) ar
 | Kingdom (Magical Lands sheet) | Y80 | Moved here as Dunelaeth, reduced from 7 states to 1 | Its forest is on the Middle Lands side |
 | *(new)* | | Glimik, Olodor, Aenor Forest (Baelim) | R-25; owner decision on the Aenor Forest |
 
-**Counts.** Middle Lands and Aenor Isle: 30 before, 23 after (21 here plus Hirolon and Tirlan). Elven realms in this dossier: 0 before, 1 after (Dunelaeth, moved from the Magical Lands' 21). Concord charter-seats: 26 kept (P), held by 13 dominions (Selen, Konori, Hunhun, Kingson, Klungori Guard, Herez, Noleksun, Kilinti, Safeton, Freshon, Pazoma, Asgard, Kunhrim) ; outside the Concord stand sovereign Hirolon and its protectorate Tirlan, Fotan, Glimik, Olodor, Dunelaeth, the Aenor Forest, the Cursed Lands and the Bloody Forest.
+**Counts.** Middle Lands and Aenor Isle: 30 before, 23 after (21 here plus Hirolon and Tirlan). Elven realms in this dossier: 0 before, 1 after (Dunelaeth, moved from the Magical Lands' 21). Oath charter-seats: 26 kept (P), held by 13 dominions (Selen, Konori, Hunhun, Kingson, Klungori Guard, Herez, Noleksun, Kilinti, Safeton, Freshon, Pazoma, Asgard, Kunhrim) ; outside the Oath stand sovereign Hirolon and its protectorate Tirlan, Fotan, Glimik, Olodor, Dunelaeth, the Aenor Forest, the Cursed Lands and the Bloody Forest.
 
 ## 12. Gameplay role
 
 **Mechanics (existing specs, with the changes this dossier needs).**
 
-- *Aenor court and succession* ([ACS]): the Golden Court corruption, temple favour (hidden), the Concord loyalty bands, the charters, the Lost Cause, the death clock and the four-camp succession stay. The dominion table must change to the merged roster; each absorbing dominion carries the extra charter-seats as a Council weight (P). The Wall Charter becomes the **Pass Charter** for the dominion that owns a pass state (Kingson at start; Klungori Guard).
+- *Aenor court and succession* ([ACS]): the Golden Court corruption, temple favour (hidden), the Oath loyalty bands, the charters, the Lost Cause, the death clock and the four-camp succession stay. The dominion table must change to the merged roster; each absorbing dominion carries the extra charter-seats as a Council weight (P). The Wall Charter becomes the **Pass Charter** for the dominion that owns a pass state (Kingson at start; Klungori Guard).
 - *Elves, the range and dragons* ([EWD]): "the Wall Accord" becomes the Accord of the Passes; the Wall grievance becomes the **pass-tolls grievance** at Kingson; "gates in wartime" become the forts of the Kingson and South Passes; "Dragons over the Wall" stay as dragons over the range.
 - *Map:* the range is impassable terrain except the Kingson Pass and the South Pass (wheel roads, forts on both sides), the Lunhrim Notch and the Organ shelf (infantry only, heavy attrition, closed in winter), and the goblin under-roads (a hidden adjacency between Glimik's states and the Zilin side, usable only by Glimik and its allies or after a decision buys the guides) (P).
 
@@ -487,7 +487,7 @@ The great-lake ports required by the model (`site_great_lake_port_1` to `_4`) ar
 
 **AI behaviour (P).** Glimik never declares war first, sells the under-roads to the highest bidder in a war, and joins whoever controls Kingson if threatened; Kunhrim refuses alliances with elven realms and sides with whoever holds Parim lawfully; Olodor never acts unless found; Dunelaeth follows the Kindred if it forms.
 
-**Divergences (L3).** A surviving Golden King, a Free Dominions Concord, a goblin-guided invasion through the range, a dwarf embargo that starves a usurper of iron, a Kingson that closes the pass to everyone.
+**Divergences (L3).** A surviving Golden King, a Free Dominions Oath, a goblin-guided invasion through the range, a dwarf embargo that starves a usurper of iron, a Kingson that closes the pass to everyone.
 
 ## Roots and signs
 
@@ -531,7 +531,7 @@ The roots keep the vault's mysteries: they do not say how Aen was born, where th
 2. **Goblins inside the dwarves' range (R-25, Q-21).** The dwarves hold the Great Wall range by your decision; may the hobgoblin king's realm of Glimik remain an enclave inside it, in the Cursed Mountains and under the Giant Mountains' southern end, as Elzon's left-behind garrisons?
 3. **Gnomes (Q-23).** Is the gnome card's "Olodor" the drawn Deodolor Hills and its "Steadtler" the drawn Stendorler?
 4. **The Great River and the Kingson River.** Is the corallus card's "Kingson River" the drawn Great River of the Kingson Vale, and where is its "Dorap Swamp" ([BC] card 65)?
-5. **The 26 charters.** Hirolon is sovereign, so the working table's 26 Aenoran satellites ([GP]) cannot all be separate realms on a varied map. May the Concord keep 26 charter-seats held by 13 dominions, or must 26 separate dominions exist?
+5. **The 26 charters.** Hirolon is sovereign, so the working table's 26 Aenoran satellites ([GP]) cannot all be separate realms on a varied map. May the Oath keep 26 charter-seats held by 13 dominions, or must 26 separate dominions exist?
 6. **The capital's history.** Is Parim also the First and Second Age capital, or a Fourth Age choice? (The vault leaves it open: [ML], [A2] §X.)
 7. **Daldar.** The drawn Middle Lands sheet names a region "Daldar" inside Aenor ([LBL]). Is it related to Dardan, whose place is open?
 8. **Ulgus.** The model puts the Ulgus Glades on Selen's north coast; the world bible puts Ulgus's orchards on the lake's east shore. Which is right?

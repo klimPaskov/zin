@@ -9,7 +9,7 @@ This spec gives each of the five tier B countries of the North Lands its own foc
 The North Lands' one question is what the North owes Aenor. These trees play the smaller crowns' side of it through the [Treaty of the Narrow Strait mechanic](../../04_mechanics/lerendor_narrow_strait.md):
 
 - each crown's `zin_leren_lean` (−100 Parim to +100 Sonargur) and Lerendor's hegemony;
-- the Leren Compact, Parim's friendship, or a third way;
+- the Sounding Whale, Parim's friendship, or a third way;
 - R'en's gateway and the strait, the supremacy route's first target;
 - the toll quarrel and its arbitration at Eekedor;
 - the black ships and Zol's dead on the northern shore ([Zol's Mistake](../../04_mechanics/zols_mistake.md));
@@ -17,13 +17,13 @@ The North Lands' one question is what the North owes Aenor. These trees play the
 
 ## Lore basis
 
-**Established** (vault): the North Lands lie north of the Middle Lands across a narrow strait; Lerendor and Lerendor's North are one crown and lead the Leren Compact with Eekedor (working table); Eekedor, Molot and R'en are named North Lands polities; in the final war rulers in the North Lands withdraw from Aenoran alliances, and the North Lands are not one unanimous enemy; Zol's dead come from the black north through islands and straits and ordinary weapons cannot end them; northern companies join Einar's temporary coalition without surrendering their independence; competing northern interests remain after the war. The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
+**Established** (vault): the North Lands lie north of the Middle Lands across a narrow strait; Lerendor and Lerendor's North are one crown and lead the Sounding Whale with Eekedor (working table); Eekedor, Molot and R'en are named North Lands polities; in the final war rulers in the North Lands withdraw from Aenoran alliances, and the North Lands are not one unanimous enemy; Zol's dead come from the black north through islands and straits and ordinary weapons cannot end them; northern companies join Einar's temporary coalition without surrendering their independence; competing northern interests remain after the war. The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace.
 
 **Proposed in the vault, used here:** the Treaty of the Narrow Strait (4A 512); the union of the Leren crowns (4A 411); the toll quarrel of 4A 1716; island fishermen's tales of black ships (4A 1744); the withdrawal in 4A 1755.
 
 **Proposed in the specs, used here:** the roster roles (Tolvael the most populous crown, R'en the southern gateway between the Leren and Aenor seas, Molot the marcher state balancing Lerendor, Eekedor the eastern commercial republic); the start leans; the arbitration of Eekedor; rulers' names from [02_characters.md](../../02_lore/02_characters.md).
 
-**Proposed here:** every focus, spirit, event, advisor and number; the Delvings of Mina; Tolvael's timber halls and its Free Crowns of the North; the pilots of R'en; the margraves of Molot; Eekedor's counting houses.
+**Proposed here:** every focus, spirit, event, advisor and number; the Delvings of Mina; Tolvael's timber halls and its Pine Crowns; the pilots of R'en; the margraves of Molot; Eekedor's counting houses.
 
 **Kept open:** who wins the War of the Last Crowns and what treaty the North signs after it; whether the smaller crowns withdraw on their own or only through Lerendor (Lerendor spec's open question; here it is each crown's choice); anything about Zol's servants or who administers the Mistake.
 
@@ -85,7 +85,7 @@ Tolvael is the most populous crown of the North Lands: seven states of forest, t
 
 - **Historical path:** Lerendor's *The Tolvael Question* (event `zin_lerendor.7`, 4A 1752–1753) may win friendship or meet refusal (AI chance 50 + lean). The historical AI takes the third way and keeps Tolvael its own; when Zol's dead reach the northern shore (4A 1755) Tolvael holds its coast; some of its companies join the Heir's coalition in 4A 1757.
 - **War of the Last Crowns:** the North's largest reserve of men; the decisive vote between Sonargur and Parim.
-- **Alternatives:** Tolvael in the Leren Compact (Lerendor's hegemony leaps); Tolvael as Parim's friend under an Aenoran guarantee; Tolvael at the head of the Free Crowns of the North.
+- **Alternatives:** Tolvael in the Sounding Whale (Lerendor's hegemony leaps); Tolvael as Parim's friend under an Aenoran guarantee; Tolvael at the head of the Pine Crowns.
 
 ### Ruler and court
 
@@ -139,7 +139,7 @@ Tolvael is the most populous crown of the North Lands: seven states of forest, t
 | D | `a_third_way` | **A Third Way** | `compass_rose` | between_two_masters | friendship_with_sonargur, parims_old_friend | 17,1 | 70 | `call zin_regional_tolvael_centre_lean` (lean moves halfway toward 0); spirit `third_way` |
 | D | `a_seat_in_the_compact` | A Seat in the Compact | `alliance_rings` | friendship_with_sonargur | — | 13,2 | 35 | Avail: lean ≥ 50; ROOT in no faction. ask_compact |
 | D | `parims_guarantee` | Parim's Guarantee | `charter_shield` | parims_old_friend | — | 15,2 | 35 | ask_parim |
-| D | `the_free_crowns_of_the_north` | **The Free Crowns of the North** | `banner_league` | a_third_way | — | 17,2 | 70 | Avail: (`zin_golden_king_dead` or after 1751.3.1); ROOT in no faction; lean between −40 and 40. `faction` "The Free Crowns of the North" (template `zin_faction_free_north`); flag `zin_tolvael_free_crowns` |
+| D | `the_free_crowns_of_the_north` | **The Pine Crowns** | `banner_league` | a_third_way | — | 17,2 | 70 | Avail: (`zin_golden_king_dead` or after 1751.3.1); ROOT in no faction; lean between −40 and 40. `faction` "The Pine Crowns" (template `zin_faction_free_north`); flag `zin_tolvael_free_crowns` |
 | D | `call_the_small_crowns` | Call the Small Crowns | `envoy` | the_free_crowns_of_the_north | — | 17,3 | 70 | `call zin_regional_tolvael_call_crowns`; pp 25 |
 | E | `the_shore_burns` | **The Shore Burns** | `storm_sea` | — | — | 8,6 | 35 | Avail: Shore. ws 0.10; spirit `shore_burns` |
 | E | `fire_on_the_beaches` | Fire on the Beaches | `beacon` | the_shore_burns | — | 6,7 | 70 | Avail: `zin_zol_rising`. bld coastal_bunker 1 @random_coastal ×2; army_xp 10 |
@@ -172,7 +172,7 @@ Tolvael is the most populous crown of the North Lands: seven states of forest, t
 | `temples_in_the_halls` (2) | Temples in the Halls | `houses` | Tolvael | **Endow the almoners** (footholds(1); stab 0.02) / **The halls have their own priests** (nothing; AI hist 60) |
 | `tolvael_friendship` (3) | Tolvael Offers Friendship | `leren_envoys` | Lerendor | **Welcome it** (opinion +15 both ways; Tolvael lean(5); AI 80) / **Tolvael should ask for the Compact** (nothing) |
 | `tolvael_friendship_parim` (4) | Tolvael Remembers Parim | `generic_court` | Aenor realm | **Send gifts** (pp −25; opinion +15 both ways; AI 60) / **The North is far** |
-| `free_crowns_invite` (5) | The Free Crowns of the North | `leren_envoys` | each crown called | **Join the Free Crowns** (join Tolvael's faction; AI 30 + 50 if lean between −20 and 20) / **We stand alone** |
+| `free_crowns_invite` (5) | The Pine Crowns | `leren_envoys` | each crown called | **Join the Pine Crowns** (join Tolvael's faction; AI 30 + 50 if lean between −20 and 20) / **We stand alone** |
 | `tolvael_keeps_faith` (6) | Tolvael Keeps Faith | `generic_war` | Aenor realm | **Accept the companies** (guarantee Tolvael; military access both ways; opinion +25; AI 70) / **Parim needs no northern swords** |
 
 ### Tree scripts
@@ -192,7 +192,7 @@ Tolvael is the most populous crown of the North Lands: seven states of forest, t
 | 1755–1756 | the_shore_burns, fire_on_the_beaches, stand_with_sonargur (hist), the_wealth_of_tolvael |
 | 1757– | northern_companies; the_shore_holds at the end |
 
-Never hist: the_free_crowns_of_the_north, keep_faith_with_parim. Under `FREE`: friendship_with_sonargur if lean ≥ 10 after Lerendor's event; parims_old_friend if lean ≤ −10; the Free Crowns when Lerendor is on the supremacy route.
+Never hist: the_free_crowns_of_the_north, keep_faith_with_parim. Under `FREE`: friendship_with_sonargur if lean ≥ 10 after Lerendor's event; parims_old_friend if lean ≤ −10; the Pine Crowns when Lerendor is on the supremacy route.
 
 ---
 
@@ -212,7 +212,7 @@ Mina is a crown of hills and mines: four states where the Delvings of Mina (prop
 
 ### Role in the story
 
-- **Historical path:** Lerendor's envoys win Mina early; it joins the Leren Compact in 4A 1752–1753 (Lerendor's historical route) and its iron arms the Long Watch. Its hill wardens hold the passes when the dead come, and some of its companies go to the Heir in 4A 1757.
+- **Historical path:** Lerendor's envoys win Mina early; it joins the Sounding Whale in 4A 1752–1753 (Lerendor's historical route) and its iron arms the Long Watch. Its hill wardens hold the passes when the dead come, and some of its companies go to the Heir in 4A 1757.
 - **War of the Last Crowns:** the iron of the North's defence.
 - **Alternatives:** Mina sells to Parim and stays out of the Compact.
 
@@ -531,14 +531,14 @@ Historical: B, A, C with play_one_against_the_other (hist), D; E: the_march_hold
 | Item | Value |
 | --- | --- |
 | Tree id | `regional_eekedor` |
-| Country | Eekedor (North Lands; 1 state; men; Light, Free Council with elections; Leren Compact) |
+| Country | Eekedor (North Lands; 1 state; men; Light, Free Council with elections; Sounding Whale) |
 | Focuses | 33; columns 0–15 |
 | Events | `zin_regional_eekedor` |
-| Start values | lean 60; footholds 1; in Lerendor's faction (the Leren Compact) |
+| Start values | lean 60; footholds 1; in Lerendor's faction (the Sounding Whale) |
 
 ### Situation in 4A 1748
 
-Eekedor is the commercial republic of the North Lands' east shore: one rich state of counting houses and harbour exchanges, governed by a council of merchant houses that elects a Speaker every four years (last election 4A 1745). It is Lerendor's partner in the Leren Compact and lends to Sonargur; it also, quietly, lends to Parim's merchants (proposed). Its judges have a name for fairness, and the Lerendor spec proposes Eekedor as the seat where the toll quarrel could be arbitrated. Speaker Pertav Oirt wants the treaty to last, the toll to stay low and the ledgers to balance.
+Eekedor is the commercial republic of the North Lands' east shore: one rich state of counting houses and harbour exchanges, governed by a council of merchant houses that elects a Speaker every four years (last election 4A 1745). It is Lerendor's partner in the Sounding Whale and lends to Sonargur; it also, quietly, lends to Parim's merchants (proposed). Its judges have a name for fairness, and the Lerendor spec proposes Eekedor as the seat where the toll quarrel could be arbitrated. Speaker Pertav Oirt wants the treaty to last, the toll to stay low and the ledgers to balance.
 
 ### Role in the story
 
@@ -695,7 +695,7 @@ All proposed; all are already in the [contract additions register](../../04_mech
 
 | Name | Kind | Meaning |
 | --- | --- | --- |
-| `zin_faction_free_north` | faction template (diplomacy spec) | "The Free Crowns of the North": a defensive league Tolvael may found; rules `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_no_puppeting`; no manifest. Created with `create_faction_from_template` |
+| `zin_faction_free_north` | faction template (diplomacy spec) | "The Pine Crowns": a defensive league Tolvael may found; rules `war_declaration_rule_faction_leader_only`, `call_to_war_rule_faction_leader_only`, `change_leader_rule_never`, `faction_peace_rule_no_puppeting`; no manifest. Created with `create_faction_from_template` |
 | `zin_faction_rule_join_free_north` | faction joining rule (diplomacy spec) | Capital in the North Lands; not Lerendor; not in Lerendor's faction; not Shadow; `zin_leren_lean` between −40 and 40 |
 | `zin_tolvael_no_crown`, `zin_tolvael_free_crowns` | country flags | Tolvael's choices; Lerendor's AI may read `zin_tolvael_free_crowns` as a rival league |
 | `zin_r_en_neutral` | country flag | R'en declared its waters neutral |
@@ -704,7 +704,7 @@ All proposed; all are already in the [contract additions register](../../04_mech
 
 ### Hegemony
 
-The Free Crowns of the North is not the Leren Compact, so its members do not count toward `zin_leren_hegemony`. A crown that joins it is out of reach of `zin_leren_invite_to_compact` (the decision requires "target not in a faction").
+The Pine Crowns is not the Sounding Whale, so its members do not count toward `zin_leren_hegemony`. A crown that joins it is out of reach of `zin_leren_invite_to_compact` (the decision requires "target not in a faction").
 
 ### Text and art
 
@@ -716,7 +716,7 @@ The Free Crowns of the North is not the Leren Compact, so its members do not cou
 ## Acceptance
 
 1. The compiler builds the five trees with these counts: Tolvael 36, Mina 32, R'en 36, Molot 33, Eekedor 33. Positions are unique, every focus sits below its prerequisites, exclusions are symmetric, days are multiples of 7, no tree has a `raw` block, and the HOI4 Agent Tools focus inspector and script validator pass.
-2. On 1 Thaw 4A 1748 no available focus in these trees declares war, makes a claim or a war goal; *The Free Crowns of the North* is unavailable before `zin_golden_king_dead` or 1 Thaw 4A 1751 (scenario check).
+2. On 1 Thaw 4A 1748 no available focus in these trees declares war, makes a claim or a war goal; *The Pine Crowns* is unavailable before `zin_golden_king_dead` or 1 Thaw 4A 1751 (scenario check).
 3. Every lean change in these trees goes through `zin_leren_add_lean` (text scan of the compiled effects for direct `zin_leren_lean` writes finds none).
 4. Every modifier in the spirit tables exists in the 1.19.3 modifier documentation (with the templated `production_speed_dockyard_factor`); every icon and picture is a catalog key; the secret scan finds no "Afrit" and no "Einar" in these trees' text.
 5. Historical observer run, 4A 1748 to 1760 (one in-game year per phase from phase 3; the dates assume the 4A 1748 calendar): Mina is in Lerendor's faction by 1 Deepwinter 4A 1754; Tolvael and R'en are not; Molot takes *Play One Against the Other*; after `zin_zol_rising` every coastal tree's shore root becomes available within 1 day; after `zin_einar_returned` at least two of the five crowns join the Heir's coalition.
@@ -725,7 +725,7 @@ The Free Crowns of the North is not the Leren Compact, so its members do not cou
 
 ## Open questions
 
-1. **The Free Crowns of the North.** OPEN_QUESTIONS, "regions: middle and north" 8. Proceeds on the proposal: Tolvael may found the optional third league; the historical AI never does.
+1. **The Pine Crowns.** OPEN_QUESTIONS, "regions: middle and north" 8. Proceeds on the proposal: Tolvael may found the optional third league; the historical AI never does.
 2. **R'en's history.** OPEN_QUESTIONS, "regions: middle and north" 9. Proceeds on the proposal: R'en's historical pick is Parim's friend; the other small crowns choose by lean.
 3. **Molot's coast.** OPEN_QUESTIONS, "regions: middle and north" 10. Proceeds on the proposal: Molot faces the northern sea; if the final map gives it no coast, its `random_coastal` buildings find no state and do nothing, and the rest of its shore branch still works.
 

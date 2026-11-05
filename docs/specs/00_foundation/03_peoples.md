@@ -101,7 +101,7 @@ Men are one key, but the vault names regional traditions. Each becomes a country
 
 | Flag | Tradition | Countries |
 | --- | --- | --- |
-| `zin_tradition_middle_kingdom` | Middle Kingdom peoples | Aenor, the Concord dominions whose people is `men`, and Fotan (*proposed*: a free Middle Lands realm of men that the shared Concord tree treats as Middle Kingdom kin; `countries.csv` row `tradition = middle_kingdom`, a phase 1 data fix) |
+| `zin_tradition_middle_kingdom` | Middle Kingdom peoples | Aenor, the Oath dominions whose people is `men`, and Fotan (*proposed*: a free Middle Lands realm of men that the shared Oath tree treats as Middle Kingdom kin; `countries.csv` row `tradition = middle_kingdom`, a phase 1 data fix) |
 | `zin_tradition_dondor_brutes` | Dondor Brutes | Dondor |
 | `zin_tradition_camel_riders` | Noris camel warriors | Noris |
 | `zin_tradition_gunwaith_clans` | Gunwaith clans | Gunwaith |

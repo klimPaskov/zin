@@ -83,8 +83,8 @@ The bar shows at most three meters. A country matching no row shows only the Rea
 
 | Who (scripted trigger) | Meter 1 | Meter 2 | Meter 3 | Panel |
 | --- | --- | --- | --- | --- |
-| Aenor realm (`zin_aenor_is_realm`) before `zin_golden_king_dead` | **The Golden Court** (`zin_court_corruption`, value) | **Temple Favour** / **The Hidden Hand** (`zin_council_influence`, value; label switches on country flag `zin_aenor_hidden_hand_seen`) | **The Concord** (`zin_aenor_concord_avg`, band word) | Court |
-| Aenor realm after `zin_golden_king_dead` | Ruling camp (word, from `zin_aenor_camp_*`) | Temple Favour / The Hidden Hand | The Concord | Court |
+| Aenor realm (`zin_aenor_is_realm`) before `zin_golden_king_dead` | **The Golden Court** (`zin_court_corruption`, value) | **Temple Favour** / **The Hidden Hand** (`zin_council_influence`, value; label switches on country flag `zin_aenor_hidden_hand_seen`) | **The Oath** (`zin_aenor_concord_avg`, band word) | Court |
+| Aenor realm after `zin_golden_king_dead` | Ruling camp (word, from `zin_aenor_camp_*`) | Temple Favour / The Hidden Hand | The Oath | Court |
 | Worshipdom (`zin_afrit_is_hub`) | **The Veil** (`zin_afrit_veil`) until `zin_afrit_revealed`, then **The Faithful** (count of countries at footholds 5) | **The Plot** (`zin_afrit_regicide_plot`) until `zin_golden_king_dead`, then **Artifacts** (`zin_afrit_artifacts` of 4) | **Houses** (countries with footholds ≥ 2) | Hidden Council |
 | Velkhar (`zin_is_velkhar`) | **Hosts** (`zin_dominion_strength`) | **Veil of Storms** (`zin_velkhar_veil`) | **Nether Pact** (`zin_nether_pact`) | Southern Dominion |
 | Mirolon (`zin_is_mirolon`) | **Proof** (`zin_mirolon_proof`) | **Passes** (`zin_mirolon_passes`) | **The South** (band word from `global.zin_velkhar_veil_band`) | Watch |
@@ -92,10 +92,10 @@ The bar shows at most three meters. A country matching no row shows only the Rea
 | Lerendor (`zin_is_lerendor`) | **The Strait** (`zin_strait_standing`, signed) | **Dues** (`zin_leren_toll_level` name) | **Hegemony** (`zin_leren_hegemony`) | Strait |
 | Current host of Einar (`zin_einar_is_host`) | **The Stranger** / **Einar** (stage name; label switches on `zin_einar_named`, because the host knows the name) | **Renown** (`zin_einar_renown`) | **Glo** (`zin_glo_power`) once `zin_glo_with_einar` | Journey |
 | Goldoroth (`zin_ui_has_horde_panel`) | **Temper** (`zin_goldoroth_temper`) | **Unity** (`zin_goldoroth_unity`) | **The Border** (band word from `zin_dark_tension_band_*`; `global.zin_dark_border_tension` in the tooltip) | Horde |
-| Leader of the Dark Sea Accord (`zin_ui_has_accord_panel`) | **Resolve** (`global.zin_dark_accord_resolve`) | **The Border** (band word, as above) | **Members** (count of `zin_dark_is_accord_member` countries) | Accord |
+| Leader of the Hearth-Iron (`zin_ui_has_accord_panel`) | **Resolve** (`global.zin_dark_accord_resolve`) | **The Border** (band word, as above) | **Members** (count of `zin_dark_is_accord_member` countries) | Accord |
 | Dark Lands hold (`zin_dark_is_hold`) | **Sway** (band word of its own `zin_goldoroth_sway`; never the number) | — | — | Realm |
 | Gala Elves (`zin_sun_is_gala`; *proposed*, an optional row emitted once the Lands of the Sun mechanic is built) | **Counsel** (`zin_gala_counsel`) | **Clarity** (`global.zin_mirror_clarity`) | **Old Lords** (`zin_gala_old_lords` of 5) | Realm |
-| Concord dominion (subject of the Aenor realm with `zin_concord_loyalty`) | **Loyalty** (band word; exact only for the dominion itself) | **Charter** (charter name) | — | Realm |
+| Oath dominion (subject of the Aenor realm with `zin_concord_loyalty`) | **Loyalty** (band word; exact only for the dominion itself) | **Charter** (charter name) | — | Realm |
 | North Lands crown (`zin_leren_is_north_crown`) | **Leaning** (`zin_leren_lean` as "Sonargur"/"Parim"/"Neither") | — | — | Realm |
 
 Bands use the mechanics specs' names: corruption (Gilded Rot ≥ 80, Honest Court ≤ 30), council (Council dominant ≥ 70; shown to Aenor only as "The temples hold the offices"), loyalty (Steadfast, Loyal, Restless, Defiant), veil (Hidden, Rumoured, Suspected, Seen), Presence (Faint, Stirring, Waking, Gathered), standing (Trusted, Strained, Broken Faith), Dark Lands border tension (Quiet, Uneasy, Bloody, Brink), sway (Free 0–24, Courted 25–49, Pressed 50–79, Under the Yoke for a tributary).
@@ -113,8 +113,8 @@ Target (same window, grown to 620 × 540; positions are targets):
 | Title | 22 | "The Realm of [ROOT.GetName]" (existing key `ZIN_REALM_TITLE`) |
 | People | 70 | Unchanged: emblem strip, people name, description |
 | Alignment and stance | 190 | Unchanged |
-| Standing | 300 | Up to three context lines, first matches of: Concord charter and loyalty band (dominions); "Leaning toward Sonargur/Parim" (North Lands crowns); "Rumours of [the stranger's name]: [stage name], renown [value]" once `zin_einar_awake` (everyone; the tooltip shows Einar's regard toward this country); "A House of the First Light serves here" when the country's `zin_footholds` ≥ 1 (public face only, never the level) |
-| Mechanic | 420 | A button `zin_realm_panel_button` with the country's panel name, shown only when a mechanic panel exists for it ("The Golden Court", "The Hermitage", "The Southern Dominion", "The Watch on the Passes", "The Horde of Cocanoor", "The Dark Sea Accord", "The Presence", "The Narrow Strait", "The Road of the Stranger") |
+| Standing | 300 | Up to three context lines, first matches of: Oath charter and loyalty band (dominions); "Leaning toward Sonargur/Parim" (North Lands crowns); "Rumours of [the stranger's name]: [stage name], renown [value]" once `zin_einar_awake` (everyone; the tooltip shows Einar's regard toward this country); "A House of the First Light serves here" when the country's `zin_footholds` ≥ 1 (public face only, never the level) |
+| Mechanic | 420 | A button `zin_realm_panel_button` with the country's panel name, shown only when a mechanic panel exists for it ("The Golden Court", "The Hermitage", "The Southern Dominion", "The Watch on the Passes", "The Horde of Cocanoor", "The Hearth-Iron", "The Presence", "The Narrow Strait", "The Road of the Stranger") |
 | Chronicle | 420 | Button `zin_realm_chronicle_button` "The Chronicle of Aoaz" (calls `zin_chr_open`), right of the mechanic button |
 | Footer | 480 | The age and the Gathering Dark tier in one line |
 
@@ -153,8 +153,8 @@ Each panel's scripted GUI uses `dirty = zin_ui_tick` (global, documented in the 
 
 Tabs:
 
-1. **The Court.** Gauge *The Golden Court* (`zin_court_corruption`) with marks at 30 and 80 and the band name (Honest Court / — / Gilded Rot). Gauge *Temple Favour* or *The Hidden Hand* (`zin_council_influence`) with marks at 15, 35 and 70; the caption reads "how many offices are held by friends of the temples". No label names the Council or Afrit before `zin_afrit_revealed`. Line *The Lost Cause*: strength `zin_aenor_lost_cause` and its path (Ornament; The Shield of the Concord with `zin_lost_cause_shield`; Einar's army with `zin_lost_cause_with_einar`). The death clock never appears. With the country flag `zin_aenor_royal_physicians` a line "The King's health: [sound/tired/failing]" appears, read from `zin_aenor_king_health` (0–2, set by zin_aenor.240).
-2. **The Concord.** One row per dominion (26 at the start, two pages): flag, name, charter icon (`charter_old`, `charter_golden`, `charter_shield`, `charter_free`, `charter_wall`), loyalty band word. With the Aenor focus flag `zin_aenor_envoys` the exact loyalty replaces the band. Seceded dominions show "Free Dominion" in grey. Selecting a row (`zin_ui_selected`) shows the charter's effects and the "Reissue the Charter" decision's state as text ("Available in [days] days"). The tab footer shows the Concord average and the count per band.
+1. **The Court.** Gauge *The Golden Court* (`zin_court_corruption`) with marks at 30 and 80 and the band name (Honest Court / — / Gilded Rot). Gauge *Temple Favour* or *The Hidden Hand* (`zin_council_influence`) with marks at 15, 35 and 70; the caption reads "how many offices are held by friends of the temples". No label names the Council or Afrit before `zin_afrit_revealed`. Line *The Lost Cause*: strength `zin_aenor_lost_cause` and its path (Ornament; The Shield of the Oath with `zin_lost_cause_shield`; Einar's army with `zin_lost_cause_with_einar`). The death clock never appears. With the country flag `zin_aenor_royal_physicians` a line "The King's health: [sound/tired/failing]" appears, read from `zin_aenor_king_health` (0–2, set by zin_aenor.240).
+2. **The Oath.** One row per dominion (26 at the start, two pages): flag, name, charter icon (`charter_old`, `charter_golden`, `charter_shield`, `charter_free`, `charter_wall`), loyalty band word. With the Aenor focus flag `zin_aenor_envoys` the exact loyalty replaces the band. Seceded dominions show "Free Dominion" in grey. Selecting a row (`zin_ui_selected`) shows the charter's effects and the "Reissue the Charter" decision's state as text ("Available in [days] days"). The tab footer shows the Oath average and the count per band.
 3. **The Empty Throne.** Hidden until `zin_golden_king_dead`. Four bars for `zin_aenor_camp_court`, `_faithful`, `_dominions`, `_host` (the Host bar only when `zin_aenor_host_available`), with the rising threshold mark at 30 and the rival mark at 50. Ruling camp highlighted. During the Thirty Days a countdown line. Camp names use the pre- and post-reveal party names (Aenor spec): "The Deliverer's Faithful" until `zin_afrit_revealed`.
 4. **The Crown.** Hidden until `zin_einar_returned`. The three conditions of `zin_aenor_einar_can_be_crowned` as a checklist with ticks, and the 30-day hold counter.
 
@@ -195,7 +195,7 @@ After `zin_velkhar_body_destroyed` the header art switches to the broken-host va
 
 **The Watch on the Passes** (`zin_watch_window`, `zin_watch`; visible for `zin_ui_has_watch_panel` with `zin_ui_watch_open`; theme `stone`): gauge `zin_mirolon_proof` (marks 25, 50, 75), gauge `zin_mirolon_passes` (marks every 20, with the current fort level), the band "The South: Hidden / Rumoured / Suspected / Seen" from the global mirror `zin_velkhar_veil_band`, and the cooldowns of the three scouting decisions as text. Mirolon never sees Velkhar's numbers.
 
-### 7a. The Horde panel (Goldoroth) and the Accord panel (Dark Sea Accord)
+### 7a. The Horde panel (Goldoroth) and the Accord panel (Hearth-Iron)
 
 Both show the Dark Lands mechanic ([dark_lands.md](../04_mechanics/dark_lands.md), "Interface"). Every value comes from that spec's variables; the panels change nothing.
 
@@ -209,7 +209,7 @@ Both show the Dark Lands mechanic ([dark_lands.md](../04_mechanics/dark_lands.md
 | Sway | Fixed rows (`zin_ui_row_1` … `_13`, pages) of every Dark Lands hold: flag, name, `zin_goldoroth_sway` as value and band, "tributary" for `zin_dark_is_tributary` |
 | The Border | `global.zin_dark_border_tension` as value and band |
 
-**The Dark Sea Accord** (`zin_accord_window`, `zin_accord`; visible for `zin_ui_has_accord_panel` with `zin_ui_accord_open`; theme `sea`):
+**The Hearth-Iron** (`zin_accord_window`, `zin_accord`; visible for `zin_ui_has_accord_panel` with `zin_ui_accord_open`; theme `sea`):
 
 | Block | Content |
 | --- | --- |
@@ -293,7 +293,7 @@ Eight themes (earlier proposal). Each is one generated theme sheet on a flat bla
 | `storm` | Southern Dominion, the Horde of Cocanoor | basalt and bronze under a storm-grey wash |
 | `stone` | Watch on the Passes | weathered sandstone and iron rivets |
 | `black` | The Presence | black stone, cold grey line, no ornament |
-| `sea` | Narrow Strait, the Dark Sea Accord | sea-green bronze, rope and wave border |
+| `sea` | Narrow Strait, the Hearth-Iron | sea-green bronze, rope and wave border |
 | `ice` | The Road of the Stranger | frost-white stone, pale blue line |
 
 One themed frame per mechanic is the working proposal (OPEN_QUESTIONS, interface 6). The two Dark Lands panels reuse `storm` and `sea` with their own headers (`GFX_zin_header_horde`, `GFX_zin_header_accord`: a fire-lit moot hall and dark ships under a cliff fort, no faces), so the eight sheets stay eight.

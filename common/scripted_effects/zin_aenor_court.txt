@@ -124,7 +124,7 @@ zin_aenor_add_lost_cause = {
 	clamp_variable = { var = zin_aenor_lost_cause min = 0 max = 100 }
 }
 zin_aenor_apply_shield = {
-	# Renames the Concord faction The Lost Cause and opens the invitation decision.
+	# Renames the Oath faction The Lost Cause and opens the invitation decision.
 	clr_country_flag = zin_aenor_shield_pending
 	if = {
 		limit = { is_faction_leader = yes }
@@ -413,7 +413,7 @@ zin_aenor_crown_einar = {
 	}
 	remove_dynamic_modifier = { modifier = zin_aenor_golden_court }
 	add_ideas = zin_aenor_rightful_king
-	# A Charter of Equals goes to every Concord dominion, every Free Dominion and Selen.
+	# A Charter of Equals goes to every Oath dominion, every Free Dominion and Selen.
 	save_global_event_target_as = zin_aenor_rejoin_realm
 	every_country = {
 		limit = {
@@ -441,7 +441,7 @@ zin_aenor_delay_death_clock = {
 	}
 }
 zin_aenor_dominion_pulse = {
-	# Monthly loyalty of one Concord dominion (scope: the dominion).
+	# Monthly loyalty of one Oath dominion (scope: the dominion).
 	set_temp_variable = { zin_ld = OVERLORD.zin_court_corruption }
 	subtract_from_temp_variable = { zin_ld = 50 }
 	if = {
@@ -1067,7 +1067,7 @@ zin_aenor_raise_golden_guard = {
 	clear_global_event_target = zin_aenor_muster_state
 }
 zin_aenor_raise_lost_cause_shield = {
-	# The Shield of the Concord: Shield Charters open at once. The faction part waits for the succession (S3).
+	# The Shield of the Oath: Shield Charters open at once. The faction part waits for the succession (S3).
 	set_global_flag = zin_lost_cause_shield
 	if = {
 		limit = { zin_aenor_king_alive = yes }
@@ -1146,7 +1146,7 @@ zin_aenor_regency_while_king_lost = {
 	country_event = { id = zin_aenor.330 }
 }
 zin_aenor_rejoin_dominion = {
-	# A free dominion takes a Free Charter and returns to the Concord (zin_aenor.110, .402). Scope: the dominion; the realm is event_target:zin_aenor_rejoin_realm.
+	# A free dominion takes a Free Charter and returns to the Oath (zin_aenor.110, .402). Scope: the dominion; the realm is event_target:zin_aenor_rejoin_realm.
 	if = {
 		limit = { is_in_faction = yes }
 		remove_from_faction = THIS

@@ -1,5 +1,5 @@
 // The Lands of the Sun mechanic (docs/specs/04_mechanics/lands_of_the_sun.md): Lorien's counsel, the Noon Council and the
-// Noon League, the Mirror of First Rain, and Lorien's last march and death. Writes the scripted effects and triggers, the
+// Shadowless Noon, the Mirror of First Rain, and Lorien's last march and death. Writes the scripted effects and triggers, the
 // decisions, ideas, opinion modifier, on_actions, AI strategies, events and text of the namespace zin_sun.
 //   buildMechSun(staged, { countries, assignment?, data? }) -> { files, counts, definitions, externalEvents, dependencies, ... }
 // Data: tools/content/data/mech_regions_sun.json (roster names, every number, every player-visible text).
@@ -173,7 +173,7 @@ else = {
   }
 }`);
 
-  // The Noon League.
+  // The Shadowless Noon.
   E_('zin_sun_form_noon_league', `if = {
   limit = {
     NOT = { has_global_flag = zin_sun_noon_league }
@@ -578,7 +578,7 @@ ${ind(3, call('zin_sun_add_concord', { value: N.concord_rally }))}
       available: `OR = {\n  has_global_flag = zin_zol_rising\n  check_variable = { global.zin_gathering_dark > ${num(N.old_lords_dark - 0.01)} }\n}\ncheck_variable = { zin_gala_old_lords < ${N.old_lords_max} }\nNOT = { has_global_flag = zin_lorien_dead }`, cost: N.old_lords_cost, days_re_enable: N.old_lords_cooldown,
       complete_effect: call('zin_sun_add_old_lords', { value: 1 }),
       ai: { base: 1, mods: [{ add: 100, when: 'has_global_flag = zin_zol_rising' }] } },
-    // On the historical path the Noon League is never raised (acceptance 7): the AI weight is 0 there.
+    // On the historical path the Shadowless Noon is never raised (acceptance 7): the AI weight is 0 there.
     { id: 'zin_sun_raise_league', cat: 'zin_sun_council', icon: 'GFX_idea_zin_banner_league', allowed: 'always = yes',
       available: `has_country_flag = zin_sun_council_president\nzin_sun_league_needed = yes\ncheck_variable = { global.zin_sun_concord > ${num(N.league_concord - 0.01)} }\nNOT = { has_global_flag = zin_sun_noon_league }\nis_in_faction = no`, cost: N.league_cost,
       complete_effect: 'zin_sun_form_noon_league = yes',

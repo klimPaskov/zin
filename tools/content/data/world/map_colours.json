@@ -1,0 +1,24 @@
+{
+  "schema": "zin-map-colours/1",
+  "status": "Accepted rule for the map colours of the realms (owner review, 5 November 2026).",
+  "generator": "tools/content/lib/map_colours.mjs (assignMapColours), called by tools/content/build.mjs",
+  "rule": "Each realm starts from the dominant field tincture of its banner (heraldry.json countries[].field.tinctures[0].hex). Its lightness is clamped to the band below. Realms are then placed in a fixed order (most land neighbours first, then tag) and each takes the nearest colour to its banner that is at least neighbour_delta_e from every realm it shares a land border with and at least distinct_delta_e from every other realm. Overrides fix a realm's colour before the others are placed.",
+  "thresholds": {
+    "neighbour_delta_e": 25,
+    "distinct_delta_e": 8,
+    "lightness": { "min": 25, "max": 88 },
+    "grid_step": 12,
+    "ui_min_lightness": 45
+  },
+  "overrides": {
+    "ZOL": {
+      "rgb": [10, 10, 12],
+      "reason": "Zol's Mistake is near-black by lore and by owner decision (review of 5 November 2026); its banner void black is the same colour."
+    }
+  },
+  "notes": {
+    "delta_e": "CIE 1976 Delta E (Euclidean distance in CIELAB, D65, sRGB).",
+    "ui": "color_ui is the map colour with lightness raised to ui_min_lightness, so a dark realm stays readable in the interface.",
+    "neighbours": "Two realms are neighbours when a land province of one shares an edge with a land province of the other (provinces.bmp, definition.csv, history/states owners). Sea and lake borders do not count."
+  }
+}

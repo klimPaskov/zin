@@ -215,12 +215,12 @@ The guards of the heraldry spec (sections 1.4 and 1.5) hold: no god's device, no
 
 | Neighbour | Relation | Why |
 | --- | --- | --- |
-| Aenor and the Concord | Courteous estrangement; the Accord of the Passes; quarrels over tolls at Kingson | E Refusal ([ER]); P Accord |
+| Aenor and the Oath | Courteous estrangement; the Accord of the Passes; quarrels over tolls at Kingson | E Refusal ([ER]); P Accord |
 | Kunhrim's dwarves | Cold | Dwarves do not like elves ([BC] card 44) |
 | Glimik's goblins | Hostile, watched | The goblins are Elzon's left-behind garrisons (P, [middle_lands.md](middle_lands.md)) |
 | Dunelaeth | The lost kin of the west | P |
 | The East Lands across the rift | Old trade, new fear | E the eastern coalition threatens the Magical Lands ([WLC]) |
-| Lerendor | Andos Enda's letters with Sonargur | E working table (Andos Enda in the Leren Compact, [GP]); P that it is not in the Compact at the start ([EWD] §6) |
+| Lerendor | Andos Enda's letters with Sonargur | E working table (Andos Enda in the Sounding Whale, [GP]); P that it is not in the Compact at the start ([EWD] §6) |
 | Mirolon | Neighbour across the Lake of Mirolon and the Mirolon Neck | P |
 | Zol's Mistake | Feared across the Kusmeel | P |
 | The Gala elves | Memory of Dardan; distant kin in speech | E Lorien at Dardan ([LO]); O kinship |

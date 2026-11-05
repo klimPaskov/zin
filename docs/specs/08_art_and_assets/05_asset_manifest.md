@@ -208,7 +208,7 @@ A2 of [PROGRAM.md](../PROGRAM.md) says nothing generic or reused may stand where
 
 | Family | Group | May be shared | Maximum reuse | Perceptual threshold |
 | --- | --- | --- | --- | ---: |
-| Flags (I1, base 305 + 13 cosmetic + 75 dynamic) | `flag` | Never. One flag per tag. Declared **sibling sets** (a Concord charter family; the Free Dominions) may share a charge, not a field | sets of at most 3 | 10 of 64 |
+| Flags (I1, base 305 + 13 cosmetic + 75 dynamic) | `flag` | Never. One flag per tag. Declared **sibling sets** (an Oath charter family; the Free Dominions) may share a charge, not a field | sets of at most 3 | 10 of 64 |
 | Portraits, named (D1 to D6) | `portrait.named` | Never. One image per character per state | 1 | 14 |
 | Portraits, generic pools (D7, 270) | `portrait.<culture>.<sex>.<role>` | Between countries of the same culture and sex, never across cultures and never with a named character | a portrait may serve at most `ceil(start slots ÷ pool size) + 1` characters at the start; **never twice in one country's start roster** | 12 |
 | Focus icons, catalog (A1) | `focus_icon` | Across trees | one key on at most 2 focuses of a tree (3 in a shared tree); at most 40 focuses in the game; **never on a focus and its direct prerequisite**; a two-face focus uses two different keys | 12 |

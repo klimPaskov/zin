@@ -50,7 +50,7 @@ All values are design targets. Every define below exists in the installed 1.19.3
 | Define | Vanilla | ZIN | Why |
 | --- | --- | --- | --- |
 | `NDiplomacy.BASE_TRUCE_PERIOD` | 180 | 360 | Slower, older diplomacy |
-| `NDiplomacy.IDEOLOGY_JOIN_FACTION_MIN_LEVEL` | 0.3 | 0.1 | Aoaz's leagues mix Light, Dominion and Wild members (the Concord does today) |
+| `NDiplomacy.IDEOLOGY_JOIN_FACTION_MIN_LEVEL` | 0.3 | 0.1 | Aoaz's leagues mix Light, Dominion and Wild members (the Oath does today) |
 | `NDiplomacy.BASE_PEACE_FORCE_GOVERNMENT_COST` | 100 | 150 | Overturning a realm's rule costs more than taking land |
 | `NDiplomacy.PEACE_SCORE_SCALE_FACTOR` | 1.35 | unchanged | The diplomacy spec re-themes peace actions in text only |
 | `NDiplomacy.PEACE_SCORE_DISTRIBUTION` | `{ 0.2, 0.2, 0.2, 0.2, 0.2 }` | unchanged | |

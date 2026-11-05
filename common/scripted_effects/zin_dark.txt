@@ -1161,7 +1161,7 @@ zin_dark_startup = {
 }
 
 zin_dark_refresh_panel_rows = {
-	# The rows of the Horde and Accord windows: every sway-bearing Dark Lands country, and the Accord's members.
+	# The rows of the Horde and Hearth-Iron windows: every sway-bearing Dark Lands country, and the Hearth-Iron's members.
 	clear_array = global.zin_dark_sway_rows
 	clear_array = global.zin_dark_accord_rows
 	every_country = {
@@ -1176,7 +1176,7 @@ zin_dark_refresh_panel_rows = {
 		limit = { zin_dark_is_accord_member = yes }
 		add_to_array = { array = global.zin_dark_accord_rows value = THIS }
 	}
-	# the meters and the page of rows of an open Horde or Accord window (modules/mech_dark_panels.mjs)
+	# the meters and the page of rows of an open Horde or Hearth-Iron window (modules/mech_dark_panels.mjs)
 	every_country = {
 		limit = {
 			OR = {
@@ -1340,7 +1340,7 @@ zin_dark_pulse = {
 		}
 	}
 	zin_goldoroth_refresh_unity = yes
-	# tension and the Accord's resolve
+	# tension and the Hearth-Iron's resolve
 	if = {
 		limit = {
 			check_variable = { global.zin_dark_border_tension > 30 }

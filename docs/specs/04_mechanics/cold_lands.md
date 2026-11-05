@@ -1,14 +1,14 @@
-# The Cold Lands: the Northern Accord, the tribes and the far north
+# The Cold Lands: the Kept Fire, the tribes and the far north
 
 **Status:** Ready. Reviewed 19 October 2026 against CONVENTIONS "Status"; integrated 19 October 2026. **Priority:** 3. **Phase:** 3.
 
 ## Purpose
 
-The Cold Lands are the largest landmass of Aoaz and the least known. Coldor rules the frozen interior and the western ports from Fandanar and leads the Northern Accord with Horidor; Isengard refuses it. Around them live two dozen clan realms, the yeti of the Yeti Lands, the ice giants of Titanos, the maritime republic of Windwaith and the free towns of the coast. In the far north-west, beyond any court's knowledge, Einar sleeps in the ice. In Mp'E, the frozen north, Horos keeps the Castle of Yeldenne.
+The Cold Lands are the largest landmass of Aoaz and the least known. Coldor rules the frozen interior and the western ports from Fandanar and leads the Kept Fire with Horidor; Isengard refuses it. Around them live two dozen clan realms, the yeti of the Yeti Lands, the ice giants of Titanos, the maritime republic of Windwaith and the free towns of the coast. In the far north-west, beyond any court's knowledge, Einar sleeps in the ice. In Mp'E, the frozen north, Horos keeps the Castle of Yeldenne.
 
 This spec defines the mechanic that makes the Cold Lands their own world:
 
-- **The Northern Accord and Isengard**: Isengard's defiance (`zin_cold_isengard_defiance`), the Accord's reach (`zin_cold_accord_reach`), and the three ways to settle the rivalry.
+- **The Kept Fire and Isengard**: Isengard's defiance (`zin_cold_isengard_defiance`), the Accord's reach (`zin_cold_accord_reach`), and the three ways to settle the rivalry.
 - **The tribes and the winter moots**: each clan realm's lean between Fandanar and Isengard (`zin_cold_lean`).
 - **The Long Winters**: a yearly winter that hurts everyone and lets a crown buy loyalty with grain.
 - **The Yeti Lands and Titanos**: the old pacts with peoples who answer to no crown.
@@ -25,7 +25,7 @@ The focus tree [../05_focus_trees/major/coldor.md](../05_focus_trees/major/coldo
 | --- | --- | --- |
 | The Cold Lands lie in the north-west, reach off the west and north edges of the map, and are the largest landmass | established | *Aoaz and Its Regions* |
 | Coldor, Isengard, Horidor, the Yeti Lands and the Windwaith arm are in the Cold Lands | established | *Aoaz and Its Regions* |
-| Coldor is the northern great power of the frozen interior and the western ports; seat Fandanar; Northern Accord with Horidor; rival Isengard | established working table (constructed seat name) | *Great Powers and Relations* |
+| Coldor is the northern great power of the frozen interior and the western ports; seat Fandanar; Kept Fire with Horidor; rival Isengard | established working table (constructed seat name) | *Great Powers and Relations* |
 | Titanos ice giants and yeti are peoples of Aoaz; their rank, mortality and origin are not settled | established (taxonomy open) | *Peoples of Aoaz* |
 | Einar wakes in the Cold Lands without memory; local tribes find and nurse him; West Lands travellers take him south | established | *Einar*, *Fourth Age Canon Register* |
 | The far north-west, ancient ice, beyond most of Aenor's knowledge | established wording | *The Fourth Age of Aoaz* §IV |
@@ -56,9 +56,9 @@ The focus tree [../05_focus_trees/major/coldor.md](../05_focus_trees/major/coldo
 
 ### The situation on 1 Thaw 4A 1748
 
-Coldor and Horidor hold the Northern Accord. Isengard keeps its border forts manned and its warlord's pride. The clans herd, hunt and trade; the ports trade with the West Lands and Aenor. Opinion `zin_opinion_cold_rivalry` (−30) stands between Coldor and Isengard both ways (the start spec's "Cold Rivalry"). Nobody is at war. No war goal, claim or border war is possible in 4A 1748.
+Coldor and Horidor hold the Kept Fire. Isengard keeps its border forts manned and its warlord's pride. The clans herd, hunt and trade; the ports trade with the West Lands and Aenor. Opinion `zin_opinion_cold_rivalry` (−30) stands between Coldor and Isengard both ways (the start spec's "Cold Rivalry"). Nobody is at war. No war goal, claim or border war is possible in 4A 1748.
 
-### 1. The Northern Accord and Isengard
+### 1. The Kept Fire and Isengard
 
 **Isengard's defiance** `zin_cold_isengard_defiance` (Isengard, 0–100, start 70): how far Isengard refuses the Winter Crown.
 
@@ -80,7 +80,7 @@ Coldor and Horidor hold the Northern Accord. Isengard keeps its border forts man
 
 **The Accord's reach** `zin_cold_accord_reach` (Coldor, 0–100), recomputed monthly by `zin_cold_update_reach`:
 
-- For each Cold Lands state (`zin_is_region_cold_lands`) not owned by Coldor and not Mp'E: weight 1 if controlled by a Northern Accord member, 1.5 if controlled by Coldor or a Coldor subject.
+- For each Cold Lands state (`zin_is_region_cold_lands`) not owned by Coldor and not Mp'E: weight 1 if controlled by a Kept Fire member, 1.5 if controlled by Coldor or a Coldor subject.
 - Reach = min(100, 100 × total weight ÷ 150). At start Horidor's 15 states give about 10.
 
 Dynamic modifier `zin_cold_reach_mod` on Coldor: `political_power_gain` = reach ÷ 400 (up to +0.25), `winter_attrition_factor` = −reach ÷ 500 (to −0.20).
@@ -101,7 +101,7 @@ Dynamic modifier `zin_cold_reach_mod` on Coldor: `political_power_gain` = reach 
 
 **The March Forts** (`zin_cold_start_march_war`): a border war (`start_border_war`) between the Coldor and Isengard states with `zin_is_site_isengard_march`; `change_state_after_war = no`; minimum 45 days; combat width 80; 4 provinces a side. Needs `zin_cold_march_war_allowed`: after 1 Thaw 1751 (`zin_cold_date_march_open`) and (`zin_gathering_dark` ≥ 15 or Isengard's defiance ≥ 80), or, under the historical rule, after 1 Thaw 1752 (`zin_cold_date_march_historical`). Win and loss go through `zin_cold_end_march_war`: defiance −25 or +15; winner war support +5 %; the loser stability −5 %; news `zin_cold.32`.
 
-**Isengard swears** (`zin_cold_isengard_swears`): Isengard joins the Northern Accord faction (`add_to_faction`); flag `zin_cold_isengard_sworn`; `zin_opinion_cold_rivalry` removed both ways and `zin_cold_accord_kin` (+15) added; Isengard gets `zin_cold_sworn_to_the_accord` (proposed: Isengard keeps its warlord and its forts; the Accord is a league, not a crown). If Isengard is a player, it is asked (`zin_cold.30`); the AI accepts at defiance ≤ 30. On the Open Hand, `zin_cold.30` comes from Coldor's focus *A Charter for Isengard*. On the Iron Hand, `zin_cold_monthly` fires it once when the March Forts have been fought and defiance first falls to 30 or below (the charter offered at the sword's point).
+**Isengard swears** (`zin_cold_isengard_swears`): Isengard joins the Kept Fire faction (`add_to_faction`); flag `zin_cold_isengard_sworn`; `zin_opinion_cold_rivalry` removed both ways and `zin_cold_accord_kin` (+15) added; Isengard gets `zin_cold_sworn_to_the_accord` (proposed: Isengard keeps its warlord and its forts; the Accord is a league, not a crown). If Isengard is a player, it is asked (`zin_cold.30`); the AI accepts at defiance ≤ 30. On the Open Hand, `zin_cold.30` comes from Coldor's focus *A Charter for Isengard*. On the Iron Hand, `zin_cold_monthly` fires it once when the March Forts have been fought and defiance first falls to 30 or below (the charter offered at the sword's point).
 
 **Isengard Must Kneel**: Coldor's war focus creates a `puppet_wargoal_focus` war goal on Isengard and declares war. Needs `zin_cold_iron_hand`, the March Forts fought, defiance > 30, and (`zin_gathering_dark` ≥ 30 or `zin_war_of_last_crowns`). Never on the historical path. Declaring that war gives Coldor the Glo spec's `zin_glo_conqueror` (its `on_declare_war` rule), so a conquering Coldor can never be a worthy claimant of Glo. The March Forts border war is not a declared war and does not.
 
@@ -439,7 +439,7 @@ New rows for the key sites table ([../01_map/02_key_sites.md](../01_map/02_key_s
 
 ## Acceptance
 
-1. A new game on 1 Thaw 4A 1748: defiance 70; reach about 10; leans as tabled; Horidor in the Northern Accord; `zin_opinion_cold_rivalry` both ways; nobody in the Cold Lands at war; no claim or war goal exists.
+1. A new game on 1 Thaw 4A 1748: defiance 70; reach about 10; leans as tabled; Horidor in the Kept Fire; `zin_opinion_cold_rivalry` both ways; nobody in the Cold Lands at war; no claim or war goal exists.
 2. No effect here starts a war or border war before its peace gate (scan of `start_border_war`, `create_wargoal`, `declare_war_on`).
 3. No text, modifier or state name visible before `zin_einar_awake` hints at a sleeper in the ice (compiler text check over `zin_cold` and the far north-west state names).
 4. Under the historical rule the winter list is as given, and Coldor feeds at least three clans in the 1751 winter.
@@ -460,7 +460,7 @@ New rows for the key sites table ([../01_map/02_key_sites.md](../01_map/02_key_s
 - [Einar's journey](einar_journey.md): event 11 gains Coldor's wardens' option (section 5); the ambush formula counts `zin_cold_guides_north` (section 6); *The Traders' Road South* reads `zin_cold_neck_road`; `zin_einar_join_coalition`, `zin_einar_add_regard`, `zin_einar_add_renown`.
 - [Yeldenne and Glo](yeldenne_and_glo.md): `zin_cold.60` may set `zin_yeldenne_forewarned`; `zin_cold_hall_respected` turns a Dominion petition into a friendly refusal (proposed); `zin_afrit_at_yeldenne` and `zin_horos_dead` are read.
 - [Western crossing](western_crossing.md): `zin_west_add_fleet`; the joining rule for `zin_cold_joins_crossing`; the Ford Council state.
-- [Diplomacy](../03_gameplay/03_diplomacy_and_factions.md): Northern Accord faction (`zin_faction_northern_accord`); add `zin_opinion_cold_rivalry` to its start opinions.
+- [Diplomacy](../03_gameplay/03_diplomacy_and_factions.md): Kept Fire faction (`zin_faction_northern_accord`); add `zin_opinion_cold_rivalry` to its start opinions.
 - [Economy](../03_gameplay/02_economy.md): `zin_econ_cold_lands`; region flags `zin_region_<key>`.
 - [Warfare](../03_gameplay/01_warfare.md): the units of `zin_cold_white_company` and the men's infantry equipment.
 - [Key sites](../01_map/02_key_sites.md): the site rows in "Map and site dependencies".

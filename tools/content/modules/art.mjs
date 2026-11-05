@@ -11,6 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ART, ART_SOURCE, rawFile, provenanceFile } from '../lib/paths.mjs';
 import { findRegionsAdaptive as findRegions, cropRegion } from '../lib/sheets.mjs';
+import { framePortrait, gridCell } from '../lib/portrait_frame.mjs';
 import { fromRaw, tga, dds } from '../lib/raster.mjs';
 import { readEmblemSheet, emblemCell, fitEmblem } from '../lib/emblem.mjs';
 import { loadZinChrome } from '../lib/zin_chrome.mjs';
@@ -42,7 +43,7 @@ export async function loadArt(countries) {
   for (const k of keys) {
     const sheet = source(`portraits/portraits-${k}.png`), pr = await regions(sheet, 4, { cols: 2, rows: 2, aspect: [0.45, 1.0], minAreaFraction: 0.3 });
     const order = [['male', 1], ['female', 1], ['male', 2], ['female', 2]];
-    for (const [i, [sex, n]] of order.entries()) art.portraits.set(`${k}_${sex}_${n}`, fromRaw(await cropRegion(sheet, pr[i], 156, 210, { fit: 'cover' }), 156, 210));
+    for (const [i, [sex, n]] of order.entries()) art.portraits.set(`${k}_${sex}_${n}`, fromRaw((await framePortrait(sheet, await gridCell(sheet, pr[i]))).rgba, 156, 210));
   }
   // Culture pools and named portraits (data/world/portrait_pools.json, modules/portraits.mjs): sliced from their accepted sheets.
   await slicePoolPortraits(art, source, loadPortraitPools());
@@ -70,11 +71,11 @@ async function slicePoolPortraits(art, source, plan) {
       // A named portrait is the whole picture unless the table declares a crop (portrait_pools.json, crop: the box and the fit).
       const box = t.crop ? { x0: t.crop.x0, y0: t.crop.y0, x1: t.crop.x1, y1: t.crop.y1 } : { x0: 0, y0: 0, x1: meta.width, y1: meta.height };
       const fit = t.crop?.fit ?? 'cover', background = t.crop?.fit === 'contain' ? { r: 14, g: 11, b: 10, alpha: 1 } : undefined;
-      art.portraits.set(sprite, fromRaw(await cropRegion(file, box, 156, 210, { inset: 0, fit, ...(background ? { background } : {}) }), 156, 210));
+      art.portraits.set(sprite, fromRaw((await framePortrait(file, t.crop ? box : null)).rgba, 156, 210));
     } else {
       const s = await sheetOf(rel);
       if (!s.cells[t.cell]) throw new Error(`${sprite}: ${rel} has no cell ${t.cell}`);
-      art.portraits.set(sprite, fromRaw(await cropRegion(s.file, s.cells[t.cell], 156, 210, { fit: 'cover' }), 156, 210));
+      art.portraits.set(sprite, fromRaw((await framePortrait(s.file, await gridCell(s.file, s.cells[t.cell]))).rgba, 156, 210));
     }
   }
 }

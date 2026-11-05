@@ -400,10 +400,14 @@ export function composeRecipe(info, recipe, kind) {
 
 // ------------------------------------------------------------------------------------------------ toponym layers
 // Spec section 5: an old place is named in an older layer. The weights are for settlements; rivers, mountains, forests
-// and the other natural features lean on the substrate. `people` limits the chart and holy layers to the peoples Aenor's
-// charts and the First Light reached (men and elves); the others keep their own tongue and a regional substrate.
-const LAYER_WEIGHTS = { settlement: { current: 70, substrate: 5, chart: 15, holy: 10 }, natural: { current: 40, substrate: 40, chart: 10, holy: 10 } };
-const CHART_PEOPLES = new Set(['men', 'elves', 'sun_elves']);
+// and the other natural features lean on the substrate. The chart and holy layers reach only the peoples Aenor's charts and the
+// First Light reached, and each in its own way: Aenor's chart endings (-dor, -waith) and Old Ainic holy forms go to men, and
+// the sanctuaries of the elves are named in Galic, the elder tongue. Neither layer crosses between the two peoples, so a place
+// of men never carries an elven stem and a place of elves never carries a chart ending (owner review of 5 November 2026). The
+// other peoples keep their own tongue and a regional substrate.
+const LAYER_WEIGHTS = { settlement: { current: 77, substrate: 5, chart: 8, holy: 10 }, natural: { current: 42, substrate: 40, chart: 8, holy: 10 } };
+export const ELVISH_LANGUAGES = Object.freeze(['sylvan', 'galic', 'sunhot']);
+const ELVEN_PEOPLES = new Set(['elves', 'sun_elves']);
 // region -> list of { kinds, language } substrate rules. 'archaic' regions (the language's own older forms) are not
 // recorded in the data and fall back to the current language.
 const SUBSTRATE = {
@@ -415,24 +419,29 @@ const SUBSTRATE = {
   'East Lands': [{ kinds: ['river'], language: 'alerhic' }, { kinds: ['lake', 'settlement', 'site'], language: 'noric' }],
   'Ember Lands': [{ kinds: ['river', 'sea', 'strait', 'lake'], language: 'mirolic' }, { kinds: ['mountain'], language: 'infernal' }, { kinds: ['site'], language: 'grave_rite' }],
 };
-const HOLY = { 'Lands of the Sun': 'galic' };
+const HOLY_MEN = 'ainic', HOLY_ELVES = 'galic';
 
 // The weighted layers for one place: [{ layer, language, weight, pattern?, suffix? }]. 'Zol's Mistake' has no language.
 export function layerPlan({ region, language, kind, people = 'men', r }) {
   if (typeof r !== 'function') throw new Error('layerPlan needs the seeded rng of the place');
   const spec = PLACE_SPEC[kind];
   const w = LAYER_WEIGHTS[spec.layers];
+  const elvish = ELVISH_LANGUAGES.includes(language) || ELVEN_PEOPLES.has(people);
+  const human = people === 'men' && !elvish;
   const plan = [{ layer: 'current', language, weight: w.current }];
   const sub = (SUBSTRATE[region] ?? []).find(x => x.kinds === '*' || x.kinds.includes(kind) || (spec.layers === 'settlement' && x.kinds.includes('settlement')));
   const subLanguage = sub ? (Array.isArray(sub.language) ? sub.language[Math.floor(r() * sub.language.length)] : sub.language) : null;
-  if (subLanguage && subLanguage !== language) plan.push({ layer: 'substrate', language: subLanguage, weight: w.substrate }); else plan[0].weight += w.substrate;
-  if (CHART_PEOPLES.has(people) && language !== 'aenoran' && region !== "Zol's Mistake") {
+  // The Elder forms of the Magical Lands belong to the elvish tongues alone, and an elven place takes no other substrate.
+  const substrateFits = !subLanguage || (elvish ? ELVISH_LANGUAGES.includes(subLanguage) : human ? !ELVISH_LANGUAGES.includes(subLanguage) : true);
+  if (subLanguage && subLanguage !== language && substrateFits) plan.push({ layer: 'substrate', language: subLanguage, weight: w.substrate }); else plan[0].weight += w.substrate;
+  // The chart ending is Aenor's: men take it, elves never do.
+  if (human && language !== 'aenoran' && region !== "Zol's Mistake") {
     const coastal = ['river', 'lake', 'sea', 'strait'].includes(kind);
     plan.push({ layer: 'chart', language: 'aenoran', weight: w.chart, pattern: 'F S', suffix: coastal ? 'waith' : 'dor' });
   } else plan[0].weight += w.chart;
-  const holy = HOLY[region] ?? 'ainic';
+  const holy = elvish ? HOLY_ELVES : HOLY_MEN;
   // Gala and the Sunhot realms never share a name stem (spec section 8): Sunhot places take no Galic holy form.
-  if (CHART_PEOPLES.has(people) && holy !== language && !(language === 'sunhot' && holy === 'galic') && region !== "Zol's Mistake") plan.push({ layer: 'holy', language: holy, weight: w.holy }); else plan[0].weight += w.holy;
+  if ((human || elvish) && holy !== language && !(language === 'sunhot' && holy === 'galic') && region !== "Zol's Mistake") plan.push({ layer: 'holy', language: holy, weight: w.holy }); else plan[0].weight += w.holy;
   return plan;
 }
 

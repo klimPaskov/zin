@@ -162,7 +162,7 @@ ${box('zin_se_page', L.page, 'GFX_zin_event_reading', text('zin_se_desc', L.desc
 function gfxText(data, chrome) {
   const bd = data.window.backdrop;
   const blocks = [
-    `\tcorneredTileSpriteType = {\n\t\tname = "${bd.sprite}"\n\t\tsize = { x = ${bd.width} y = ${bd.height} }\n\t\ttexturefile = "${bd.texture}"\n\t\tborderSize = { x = 0 y = 0 }\n\t\ttilingCenter = no\n\t}\n`,
+    `\tcorneredTileSpriteType = {\n\t\tname = "${bd.sprite}"\n\t\tsize = { x = ${bd.width} y = ${bd.height} }\n\t\ttexturefile = "${bd.texture}"\n\t\tborderSize = { x = 0 y = 0 }\n\t\ttilingCenter = no\n\t\teffectFile = "gfx/FX/buttonstate_nodowneffect.lua"\n\t}\n`,
     ...chrome.map(c => `\tspriteType = {\n\t\tname = "${c.name}"\n\t\ttexturefile = "${c.texture}"\n${c.kind === 'button' ? `\t\tnoOfFrames = ${c.frames}\n\t\teffectFile = "gfx/FX/buttonstate.lua"\n` : ''}\t}\n`),
     ...data.events.map(e => `\tspriteType = {\n\t\tname = "${sprite(e)}"\n\t\ttexturefile = "${pictureFile(data, e)}"\n\t}\n`),
   ];

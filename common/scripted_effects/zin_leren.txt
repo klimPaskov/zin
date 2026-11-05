@@ -107,7 +107,7 @@ zin_leren_add_lean = {
 	clamp_variable = { var = zin_leren_lean min = -100 max = 100 }
 }
 
-# Scope: Lerendor. Weight 1 for a North Lands state a Compact member holds, 1.5 for one Lerendor or its subjects hold, over the 54 states Lerendor did not start with (section 4).
+# Scope: Lerendor. Weight 1 for a North Lands state a Whale member holds, 1.5 for one Lerendor or its subjects hold, over the 54 states Lerendor did not start with (section 4).
 zin_leren_update_hegemony = {
 	set_temp_variable = { zin_leren_t_heg = 0 }
 	every_state = {
@@ -273,7 +273,7 @@ zin_leren_declare_supremacy = {
 	}
 }
 
-# Scope: Lerendor. Meter fills of the Narrow Strait panel and the count of Compact crowns.
+# Scope: Lerendor. Meter fills of the Narrow Strait panel and the count of Whale crowns.
 zin_leren_ui_refresh = {
 	set_variable = { zin_ui_standing_fill = zin_strait_standing }
 	add_to_variable = { zin_ui_standing_fill = 100 }

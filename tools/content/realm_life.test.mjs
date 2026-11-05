@@ -150,7 +150,7 @@ test('G4 to G9: each system has its check, its exemptions and its story owners l
   assert(block(triggers, 'zin_realm_bond_owned').includes('has_country_flag = zin_afrit_eastern_client'), 'the clients of the East keep their autonomy rule');
   assert(block(effects, 'zin_realm_check_war').includes('NOT = { zin_realm_story_war_side = yes }'), 'G6 leaves story wars to their owners');
   assert.match(block(triggers, 'zin_realm_pointless_war'), /has_global_flag = zin_afrit_dead\s*has_country_flag = zin_afrit_eastern_client/, 'peace with the East after the false god');
-  assert(block(triggers, 'zin_realm_alliance_owned').includes('zin_aenor_is_concord_dominion = yes'), 'G7 leaves the Concord alone');
+  assert(block(triggers, 'zin_realm_alliance_owned').includes('zin_aenor_is_concord_dominion = yes'), 'G7 leaves the Oath alone');
   assert.match(D.mtth.zin_realm_match_will.modifiers.at(-1).if, /zin_rules_is_historical = yes/);
   const raid = block(effects, 'zin_realm_check_raid');
   assert.match(raid, /has_global_flag = zin_war_of_last_crowns\s*NOT = \{ zin_realm_tier_a = yes \}/, 'never a great power before CP11');
@@ -300,7 +300,7 @@ test('Q-89 (K59): the corsair and steppe-rider realms join the raiders, the cors
   const raid = block(effects, 'zin_realm_check_raid');
   assert.match(raid, /zin_realm_is_corsair = yes[\s\S]*any_owned_state = \{ is_coastal = yes \}/, 'corsairs strike the coast');
   assert.match(raid, /zin_realm_is_steppe_rider = yes\s*\}\s*if = \{\s*limit = \{ any_neighbor_country/, 'riders raid a neighbour only');
-  assert(raid.includes('PREV = { zin_aenor_is_concord_dominion = yes }'), 'a chartered dominion never raids the crown or the Concord');
+  assert(raid.includes('PREV = { zin_aenor_is_concord_dominion = yes }'), 'a chartered dominion never raids the crown or the Oath');
   assert.match(block(effects, 'zin_realm_raid'), /zin_realm_is_corsair = yes \} navy_experience[\s\S]*zin_realm_is_steppe_rider = yes \} army_experience/);
   assert(D.mtth.zin_realm_raid_chance.modifiers.some(m => m.if === 'zin_realm_is_steppe_rider = yes' && m.factor > 1), 'the riders ride more often');
 });

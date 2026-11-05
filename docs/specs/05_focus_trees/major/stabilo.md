@@ -4,7 +4,7 @@
 
 ## Purpose
 
-The major focus tree for **Stabilo**, the merchant principality of the East Lands (tree id `stabilo`, focus ids `zin_stabilo_<key>`, data file `docs/design/focus/stabilo.json`). It plays the eastern kings mechanic ([../../04_mechanics/eastern_kings.md](../../04_mechanics/eastern_kings.md)) from Postondoroth: a prince and the great merchant houses, the **Ledger of the East** that makes half the eastern crowns Stabilo's debtors, the Gold and Sand Roads of the south, the Stabilo Pact with Drak and the southern kingdoms, the hired shield-companies, the temple accounts, and the great question of the end of the age: **finance the King of the East, pay for the crowns that refuse him, or buy the whole East**.
+The major focus tree for **Stabilo**, the merchant principality of the East Lands (tree id `stabilo`, focus ids `zin_stabilo_<key>`, data file `docs/design/focus/stabilo.json`). It plays the eastern kings mechanic ([../../04_mechanics/eastern_kings.md](../../04_mechanics/eastern_kings.md)) from Postondoroth: a prince and the great merchant houses, the **Ledger of the East** that makes half the eastern crowns Stabilo's debtors, the Gold and Sand Roads of the south, the Bronze Ox with Drak and the southern kingdoms, the hired shield-companies, the temple accounts, and the great question of the end of the age: **finance the King of the East, pay for the crowns that refuse him, or buy the whole East**.
 
 Stabilo is a **merchant principality**: contracts, credit and hired swords. Its rival Noris ([noris.md](noris.md)) is a **rider kingdom** of clans and wells. Noris wins the East by riding; Stabilo wins it by lending. Stabilo's own tree mechanic is the Ledger, a creditor's hold on other courts, which also competes with the temples' generous friends.
 
@@ -12,7 +12,7 @@ The tree has 111 focuses in ten branches, 30 columns wide (x 0 to 29).
 
 ## Lore basis
 
-**Established** (vault): Stabilo is an eastern great power that competes with Noris for the southern trade routes (working table); its seat is Postondoroth (working table); it leads the Stabilo Pact with Drak and its rival is Noris (working table); the East Lands lie across the rift sea from the Magical Lands; the South Lands are the great desert of the East Lands and run off the southern map; the Hidden Council builds ties in eastern courts as a reserve seat, using commercial connections among other means; an eastern coalition invades the Magical Lands; Afrit takes command of an eastern host and is proclaimed King of the East, while states of the East still resist him; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
+**Established** (vault): Stabilo is an eastern great power that competes with Noris for the southern trade routes (working table); its seat is Postondoroth (working table); it leads the Bronze Ox with Drak and its rival is Noris (working table); the East Lands lie across the rift sea from the Magical Lands; the South Lands are the great desert of the East Lands and run off the southern map; the Hidden Council builds ties in eastern courts as a reserve seat, using commercial connections among other means; an eastern coalition invades the Magical Lands; Afrit takes command of an eastern host and is proclaimed King of the East, while states of the East still resist him; abandoned eastern troops join Einar's coalition; eastern claims and grievances remain after the war.
 
 **Proposed** (vault proposals this tree builds on): the caravan roads of 4A 600 to 780 and the rivalry they began; the eastern branch's courtship from about 4A 1300; the start on 1 Thaw 4A 1748; the choices "Noris and Stabilo can fight each other, fight Aenor, or fight him"; the outcome "the East unites under one king who is not Afrit".
 
@@ -60,11 +60,11 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 | 1 | The Merchant Houses | 0–5 | 0–6 | 15 | start | Court: the Prince or the Council of Houses; the junction |
 | 2 | The Ledger of the East | 6–10 | 0–6 | 13 | start | Debts, ledger income, rivalry with the temple banks |
 | 3 | The Southern Roads | 11–15 | 0–5 | 12 | start | Gold and Sand Roads, wells, South Lands lean |
-| 4 | The Stabilo Pact | 16–21 | 0–6 | 15 | start | Lean, invitations, protection, the southern kingdoms |
+| 4 | The Bronze Ox | 16–21 | 0–6 | 15 | start | Lean, invitations, protection, the southern kingdoms |
 | 5 | The Shield-Companies | 22–26 | 0–6 | 14 | start; last two need story flags | Hired army, forts on the Noris march |
 | 6 | The Temple Accounts | 27–29 | 0–4 | 8 | start | Footholds, temple loans, auditors |
 | 7 | Treasurer of the East | 1–4 | 8–13 | 8 | The Reckoning of the East | Financing the King of the East |
-| 8 | Paymaster of the Free Crowns | 7–11 | 8–12 | 9 | The Reckoning of the East | Refusal; paying the Free Crowns |
+| 8 | Paymaster of the Upturned Diadem | 7–11 | 8–12 | 9 | The Reckoning of the East | Refusal; paying the Upturned Diadem |
 | 9 | The Prince of All Roads | 15–19 | 8–12 | 9 | The Reckoning of the East | Unification by purchase (`zin_east_united`) |
 | 10 | Wars of the Roads | 22–28 | 7–10 | 7 | The Shield-Companies + story flags | The Caravan War; the rift coalition |
 
@@ -143,13 +143,13 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 | `beyond_the_dunes` | Beyond the Dunes | trade_of_the_south_lands | – | 15,4 | 70 | call zin_stabilo_tree_deep_sand (fires `zin_east.35`) | 5 |
 | `prince_of_the_caravans` | Prince of the Caravans | a_bid_for_the_rift_road / fortified_caravanserais / beyond_the_dunes | – | 13,5 | 70 | add_spirit prince_of_caravans; Bonus +0.5; building industrial_complex 2 @random_owned | 12 |
 
-### Branch 4: The Stabilo Pact
+### Branch 4: The Bronze Ox
 
 **Purpose:** Stabilo's bloc in the south. Drak is the old partner; Plutondo, Erco, Oreton, Avalon and Miaed are the targets; Alerhia is contested with Noris (west of the Gold Road). The Pact can stay a **Pact of Equals** (friendship, stability) or become a **Pact Under the Prince** (protection contracts that make members subjects). **Opens:** at start. **Mutual exclusions:** The Pact of Equals / The Pact Under the Prince. **Mechanic:** `zin_east_lean`, `zin_east_courts_stabilo`, `zin_stabilo_envoys`, `zin_stabilo_open_pact`, `zin_stabilo_pact_under_prince`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `stabilo_pact` | The Stabilo Pact | – | – | 18,0 | 70 | flag zin_east_courts_stabilo (decision category); Lean +10 on Drak; political_power 25 | 40 |
+| `stabilo_pact` | The Bronze Ox | – | – | 18,0 | 70 | flag zin_east_courts_stabilo (decision category); Lean +10 on Drak; political_power 25 | 40 |
 | `friendship_of_drak` | The Friendship of Drak | stabilo_pact | – | 17,1 | 70 | event_for Drak zin_stabilo.6 | 20 |
 | `envoys_of_the_pact` | Envoys of the Pact | stabilo_pact | – | 19,1 | 35 | flag zin_stabilo_envoys (Court Gifts); political_power 25 | 20 |
 | `pact_council` | The Pact Council | friendship_of_drak | – | 16,2 | 70 | add_spirit pact_council_spirit | 12 |
@@ -222,19 +222,19 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 | `the_kings_mint` | The King's Mint | paymaster_of_the_host / debts_of_the_refusers | – | 3,12 | 70 | Avail: `zin_afrit_returned` or `zin_afrit_claims_aoaz`; political_power 100; add_spirit kings_mint | 100 when available |
 | `close_the_kings_books` | Close the King's Books | the_kings_mint | – | 3,13 | 35 | Avail: `zin_afrit_dead`; remove_spirit treasury_of_the_east; remove_spirit kings_mint; political_power 50; tooltip "Postondoroth must answer for its loans." | 500 when available |
 
-### Branch 8: Paymaster of the Free Crowns
+### Branch 8: Paymaster of the Upturned Diadem
 
-**Purpose:** Stabilo refuses the King of the East and pays for those who refuse with it. It closes the temple accounts, subsidises its debtors, arms the elven realms across the rift, buys off the coalition, leads or funds the Free Crowns, and lets its companies serve the stranger's coalition. **Opens:** from the Reckoning. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_stabilo_route_free` (bias −100, coalition weight −100), `zin_east_free_crowns_leader`, `zin_east_grant_free_cb`, `zin_east_offer_coalition_peace`, `zin_east_companies_with_einar`.
+**Purpose:** Stabilo refuses the King of the East and pays for those who refuse with it. It closes the temple accounts, subsidises its debtors, arms the elven realms across the rift, buys off the coalition, leads or funds the Upturned Diadem, and lets its companies serve the stranger's coalition. **Opens:** from the Reckoning. **Mutual exclusions:** the route focus excludes the other two routes. **Mechanic:** `zin_stabilo_route_free` (bias −100, coalition weight −100), `zin_east_free_crowns_leader`, `zin_east_grant_free_cb`, `zin_east_offer_coalition_peace`, `zin_east_companies_with_einar`.
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `paymaster_of_the_free_crowns` | Paymaster of the Free Crowns | reckoning_of_the_east | treasurer_of_the_east, prince_of_all_roads | 9,8 | 70 | flag zin_stabilo_route_free; Footholds −1; political_power 50 | hist: 1000 if refuser or neither client nor refuser, else 0; free: 60 − 10 × footholds − bias ÷ 2 |
+| `paymaster_of_the_free_crowns` | Paymaster of the Upturned Diadem | reckoning_of_the_east | treasurer_of_the_east, prince_of_all_roads | 9,8 | 70 | flag zin_stabilo_route_free; Footholds −1; political_power 50 | hist: 1000 if refuser or neither client nor refuser, else 0; free: 60 − 10 × footholds − bias ÷ 2 |
 | `close_the_temple_accounts` | Close the Temple Accounts | paymaster_of_the_free_crowns | – | 7,9 | 35 | Avail: `zin_afrit_revealed` or has `zin_afrit_suspicious`; call zin_afrit_purge_houses | 100 when available |
 | `subsidies_for_the_courts` | Subsidies for the Courts | paymaster_of_the_free_crowns | – | 9,9 | 70 | call zin_stabilo_subsidise; political_power −50 | 50 |
 | `arms_for_the_elder_groves` | Arms for the Elder Groves | paymaster_of_the_free_crowns | – | 11,9 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_stabilo_arm_the_groves | 60 when available |
-| `the_free_crowns_purse` | The Free Crowns' Purse | subsidies_for_the_courts | – | 8,10 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_stabilo_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Stabilo and fires `zin_east.51`); add_spirit free_crowns_purse | 500 when available |
+| `the_free_crowns_purse` | The Upturned Diadem' Purse | subsidies_for_the_courts | – | 8,10 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_stabilo_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Stabilo and fires `zin_east.51`); add_spirit free_crowns_purse | 500 when available |
 | `buy_off_the_coalition` | Buy Off the Coalition | subsidies_for_the_courts / arms_for_the_elder_groves | – | 10,10 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_east_offer_coalition_peace; call zin_stabilo_buy_off; political_power −75 | 60 when available |
-| `war_for_the_free_crowns` | War for the Free Crowns | the_free_crowns_purse | – | 8,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
+| `war_for_the_free_crowns` | War for the Upturned Diadem | the_free_crowns_purse | – | 8,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
 | `companies_for_the_stranger` | Companies for the Stranger | buy_off_the_coalition | – | 10,11 | 70 | Avail: `zin_einar_returned`; flag zin_east_companies_with_einar; army_experience 15 | 200 when available |
 | `the_free_roads` | The Free Roads | war_for_the_free_crowns / companies_for_the_stranger | – | 9,12 | 70 | Avail: `zin_afrit_dead`, or no East Lands country has `zin_afrit_eastern_client` (no court is the Worshipdom's eastern client); add_spirit free_roads; tooltip "An outcome of this game, not history." | 100 when available |
 
@@ -353,7 +353,7 @@ Ids are `zin_stabilo_<key>`. Every modifier key exists in the game's modifier do
 | `princes_auditors` | The Prince's Auditors | enemy_operative_detection_chance_factor 0.10, political_power_gain 0.05 | The Prince's Auditors |
 | `treasury_of_the_east` | Treasury of the East | political_power_gain 0.10, war_support_factor 0.05, consumer_goods_factor -0.02 | Kneel with Open Ledgers; removed by Close the King's Books or `zin_afrit_dead` |
 | `kings_mint` | The King's Mint | political_power_gain 0.15, stability_factor 0.03 | The King's Mint; removed by Close the King's Books |
-| `free_crowns_purse` | The Free Crowns' Purse | opinion_gain_monthly_factor 0.15, political_power_gain 0.05 | The Free Crowns' Purse; replaced by The Free Roads |
+| `free_crowns_purse` | The Upturned Diadem' Purse | opinion_gain_monthly_factor 0.15, political_power_gain 0.05 | The Upturned Diadem' Purse; replaced by The Free Roads |
 | `free_roads` | The Free Roads | stability_factor 0.08, trade_opinion_factor 0.10 | The Free Roads (removes free_crowns_purse) |
 | `princes_ambition` | The Prince's Ambition | political_power_gain 0.10, justify_war_goal_time -0.20 | The Prince of All Roads; removed by One East Under Postondoroth |
 | `credit` | Credit from Postondoroth | political_power_gain 0.10, consumer_goods_factor -0.02 | On a debtor court, 365 days, from `zin_stabilo.30` (compiled id `zin_stabilo_credit`) |
@@ -424,20 +424,20 @@ Every key is from the icon catalog ([../02_icon_catalog.md](../02_icon_catalog.m
 
 ### Historical route (4A 1748 to 4A 1760)
 
-Under the historical path the AI follows the weights marked "hist". Which answer Stabilo gives the King of the East is not fixed: it treasures him only if the Afrit spec's offer made Stabilo a client; otherwise it pays for the Free Crowns. The windows are targets for the test run.
+Under the historical path the AI follows the weights marked "hist". Which answer Stabilo gives the King of the East is not fixed: it treasures him only if the Afrit spec's offer made Stabilo a client; otherwise it pays for the Upturned Diadem. The windows are targets for the test run.
 
 | Window | Focuses (in order) | Story beats |
 | --- | --- | --- |
 | Thaw 1748 – Harvest 1748 | The Merchant Houses, The Ledger of the East, The Southern Roads | Peace; first loans (Drak, Mostok) |
-| Fallowing 1748 – Ironfrost 1749 | The Stabilo Pact, The Bankers of Fudol, The Sand Road Charter, The Prince of Postondoroth | The Sand Road contested |
+| Fallowing 1748 – Ironfrost 1749 | The Bronze Ox, The Bankers of Fudol, The Sand Road Charter, The Prince of Postondoroth | The Sand Road contested |
 | Rainwake 1749 – Deepwinter 1750 | Letters of Credit, The Friendship of Drak, Envoys of the Pact, The Shield-Companies, The Temple Accounts, then Partners or Audit (Audit ×2 once the Ledger is open) | Stabilo usually wins the Sand Road charter |
 | Ironfrost 1750 – Mistfall 1750 | A Letter to Prince Blozan, Loans to the Kings, The Counting Houses, The Prince's Purse | Mistfall: the Golden King dies; great loans to Alerhia or Plutondo |
 | Longnight 1750 – Highsun 1752 | Minted Crowns, The Law of the Scales, Open the Pact, Caravanserais of the Gold Road, Hire the Sellswords, The Arsenal of Fudol, Desert Patrols | Plutondo or Oreton joins the Pact |
 | Goldfield 1752 – Longnight 1753 | Collect the Debts, The Interest of Peace, The Mines of Erco, Oreton and the Red Lands, West to Alerhia, The Wells of Obmi, The Prince and the Houses | Rivalry 50–60; Trouble at the Wells |
 | 1754 | The Pact of Equals, Pact Garrisons, Rivals of the Temple Banks, The Great Ledger, Contracts of Service, Paid in Full, The War Chest of the Pact (after Thaw 1754) | Envoys speak of the rift |
 | 1755 | Creditor of Kings, Foreign Captains, The Standing Companies, The Army of the Pact (on `zin_war_of_last_crowns`); Answer the Eastern Coalition if Stabilo joined | The coalition crosses the rift |
-| 1756 | The Reckoning of the East (after `zin_afrit_king_of_east`); Treasurer of the East → Kneel with Open Ledgers (client) **or** Paymaster of the Free Crowns → Subsidies for the Courts, The Free Crowns' Purse (refuser) | The King of the East is proclaimed |
-| 1757 | Client: Paymaster of the Eastern Host, The Debts of the Refusers. Refuser: War for the Free Crowns, Buy Off the Coalition, Companies for the Stranger (on `zin_einar_returned`). Either: Call Back the Companies once the dead and Velkhar's hosts strike | Einar returns |
+| 1756 | The Reckoning of the East (after `zin_afrit_king_of_east`); Treasurer of the East → Kneel with Open Ledgers (client) **or** Paymaster of the Upturned Diadem → Subsidies for the Courts, The Upturned Diadem' Purse (refuser) | The King of the East is proclaimed |
+| 1757 | Client: Paymaster of the Eastern Host, The Debts of the Refusers. Refuser: War for the Upturned Diadem, Buy Off the Coalition, Companies for the Stranger (on `zin_einar_returned`). Either: Call Back the Companies once the dead and Velkhar's hosts strike | Einar returns |
 | 1758 | Client: The King's Mint. Refuser: Close the Temple Accounts (after the reveal), Arms for the Elder Groves | The King's host marches west |
 | 1759–1760 | Client: Close the King's Books. Refuser: The Free Roads. Remaining roads and ledger focuses | Afrit dies; the East is divided |
 
@@ -475,7 +475,7 @@ Isolated Linux run:
 
 9. One in-game year from 1 Thaw 4A 1748: Stabilo uses this tree (not `zin_long_peace_*`), takes The Merchant Houses, The Ledger of the East and The Southern Roads first, declares no war; start debts are Drak 20, Plutondo 10, Mostok 10; interest adds 0.2 a month; ledger income follows the total; `error.log` has no line from `zin_stabilo` files.
 10. Console test: a court set to debt 90 fires `zin_stabilo.32` once and not again for that court within 730 days.
-11. Historical observer run to 4A 1760 (PROGRAM observer run): Stabilo takes exactly one route focus in 4A 1756; it is Treasurer of the East if and only if Stabilo is a client (a subject with `zin_autonomy_eastern_client`), else Paymaster of the Free Crowns; Stabilo does not fight Noris before `zin_war_of_last_crowns`.
+11. Historical observer run to 4A 1760 (PROGRAM observer run): Stabilo takes exactly one route focus in 4A 1756; it is Treasurer of the East if and only if Stabilo is a client (a subject with `zin_autonomy_eastern_client`), else Paymaster of the Upturned Diadem; Stabilo does not fight Noris before `zin_war_of_last_crowns`.
 12. A `zin_rule_ai_east` = UNITE_WITHOUT_AFRIT run where Stabilo has the higher dominance: Stabilo takes The Prince of All Roads and reaches The Prince's Due.
 
 ## Open questions

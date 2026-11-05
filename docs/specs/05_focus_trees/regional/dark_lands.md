@@ -6,7 +6,7 @@
 
 This spec gives the six tier B countries of the Dark Lands their own focus trees: **Dondor**, **Blackton**, **Dulundur**, **Bordon**, **Dreson** and the **Troll Forest** ([../01_tiers_and_coverage.md](../01_tiers_and_coverage.md)). Goldoroth has its major tree ([../major/goldoroth.md](../major/goldoroth.md)); the seventeen other holds share [../shared/shared_dark_lands.md](../shared/shared_dark_lands.md).
 
-Every tree here plays the region's mechanic, [The Dark Lands](../../04_mechanics/dark_lands.md), from below: the armed peace, Goldoroth's sway and the Iron Yoke, the Dark Sea Accord, the Free Moot, Velkhar's envoys, the Sea of Darkness, the straits and Zol's dead on the shore. Each tree also meets the mechanic spec's minimum hooks ("Hooks for the regional and shared trees"):
+Every tree here plays the region's mechanic, [The Dark Lands](../../04_mechanics/dark_lands.md), from below: the armed peace, Goldoroth's sway and the Iron Yoke, the Hearth-Iron, the Free Moot, Velkhar's envoys, the Sea of Darkness, the straits and Zol's dead on the shore. Each tree also meets the mechanic spec's minimum hooks ("Hooks for the regional and shared trees"):
 
 | Tree | Required hook | Where |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Every tree here plays the region's mechanic, [The Dark Lands](../../04_mechanics
 
 ## Lore basis
 
-**Established** (vault): the Dark Lands lie between Lerendor and the Middle Lands across narrow straits; they hold Bordon, Dreson, Dulundur, the Troll Forest, Dondor, Goldoroth and the Sea of Darkness (*Aoaz and Its Regions*). Bordon, Dreson, Dulundur and the Troll Forest stay separate polities (*Great Powers and Relations*). Goldoroth is the expansionist power, seat Cocanoor, rival Dondor; Dondor, seat Notbuton, leads the Dark Sea Accord with Belonton (working table). Not all Dark Lands monsters serve Velkhar; independent men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers; orcs and goblins do not serve one master by nature (*Kingdoms Factions and Conflicts*, *The Second Age of Aoaz*). Dondor Brutes are a people of men (*Peoples of Aoaz*). Parts of the Dark Lands joined the Grand Alliance against Velkhar; others served him (*The First Age of Aoaz*). The great invasions of orcs and goblins had ceased in the Fourth Age (*The Fourth Age of Aoaz*). Zol's dead move "through islands and straits"; ordinary weapons may break their shapes but cannot end them (*The Fourth Age of Aoaz*). The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace (owner, 18 October 2026).
+**Established** (vault): the Dark Lands lie between Lerendor and the Middle Lands across narrow straits; they hold Bordon, Dreson, Dulundur, the Troll Forest, Dondor, Goldoroth and the Sea of Darkness (*Aoaz and Its Regions*). Bordon, Dreson, Dulundur and the Troll Forest stay separate polities (*Great Powers and Relations*). Goldoroth is the expansionist power, seat Cocanoor, rival Dondor; Dondor, seat Notbuton, leads the Hearth-Iron with Belonton (working table). Not all Dark Lands monsters serve Velkhar; independent men, orcs, goblins, trolls, ogres, giants and demons live under separate rulers; orcs and goblins do not serve one master by nature (*Kingdoms Factions and Conflicts*, *The Second Age of Aoaz*). Dondor Brutes are a people of men (*Peoples of Aoaz*). Parts of the Dark Lands joined the Grand Alliance against Velkhar; others served him (*The First Age of Aoaz*). The great invasions of orcs and goblins had ceased in the Fourth Age (*The Fourth Age of Aoaz*). Zol's dead move "through islands and straits"; ordinary weapons may break their shapes but cannot end them (*The Fourth Age of Aoaz*). The start: the Golden King reigns, Einar has not appeared, Afrit is unrevealed, Aoaz seems at peace (owner, 18 October 2026).
 
 **Proposed elsewhere and used here:** Goldoroth's uniting about 4A 1450 and its wars with Dondor (vault chronology); Rovek of Dondor in the Grand Alliance (vault, *The First Age of Aoaz*, proposed); the War of the Black Roads (vault, *The Second Age of Aoaz*, proposed episode); the rulers King Dunmar, Lord Haclton, Troy the Old and Chiefs Bordag, Dresk and Dulgash ([../../02_lore/02_characters.md](../../02_lore/02_characters.md)); every mechanic name of the Dark Lands spec (sway, the Iron Yoke, tributary holds, the Free Moot, border tension, Accord resolve, the Dark Straits).
 
@@ -72,7 +72,7 @@ Prerequisites name exact focus keys of the same tree: `a + b` means both, `a / b
 
 ### Situation in 4A 1748
 
-Dondor is a kingdom of men in the northern Dark Lands, a hard country of salt marsh, beacon hills and one great walled town, Notbuton, on the Sea of Darkness (seat: working table; the rest proposed). Its people are the Dondor Brutes, broad, stubborn soldiers who have held the march against the orc kingdom of Goldoroth since Goldoroth's uniting three centuries ago. King Dunmar keeps the Dark Sea Accord with Belonton, an orc confederacy of the south: in the Dark Lands, neighbours choose sides by need, not by people. In 4A 1748 the march is in an armed peace. Raiders cross it in summer, blood-prices are paid in winter, and nobody calls it a war. Dondor holds one state and cannot stand alone; its strength is its walls, its Brutes and the friends it can call across the straits.
+Dondor is a kingdom of men in the northern Dark Lands, a hard country of salt marsh, beacon hills and one great walled town, Notbuton, on the Sea of Darkness (seat: working table; the rest proposed). Its people are the Dondor Brutes, broad, stubborn soldiers who have held the march against the orc kingdom of Goldoroth since Goldoroth's uniting three centuries ago. King Dunmar keeps the Hearth-Iron with Belonton, an orc confederacy of the south: in the Dark Lands, neighbours choose sides by need, not by people. In 4A 1748 the march is in an armed peace. Raiders cross it in summer, blood-prices are paid in winter, and nobody calls it a war. Dondor holds one state and cannot stand alone; its strength is its walls, its Brutes and the friends it can call across the straits.
 
 ### Role
 
@@ -113,8 +113,8 @@ Country flag `zin_tradition_dondor_brutes` (peoples spec) is set at start.
 - `notbuton_stands` Notbuton Stands (6,3; ← walls_on_the_march + the_beacon_hills; 70) `pass_fort`: building bunker 2 @capital; add_spirit `notbuton_stands_spirit`. AI 20.
 - `iron_from_the_holds` Iron Bought from the Holds (6,4; ← notbuton_stands) `caravan`: equipment zin_arms_equipment 500; call `zin_regional_dondor_iron_trade`. AI 10.
 
-**C. The Dark Sea Accord** (x 9–13, rows 0–4). Diplomacy. Opens at start. Mechanic: resolve, the beacons, invitations, the Free Moot.
-- `the_dark_sea_accord` The Dark Sea Accord (11,0) `banner_league`: resolve +5; political_power 25. AI 40.
+**C. The Hearth-Iron** (x 9–13, rows 0–4). Diplomacy. Opens at start. Mechanic: resolve, the beacons, invitations, the Free Moot.
+- `the_dark_sea_accord` The Hearth-Iron (11,0) `banner_league`: resolve +5; political_power 25. AI 40.
 - `light_the_sea_beacons` Light the Sea Beacons (10,1; ← the_dark_sea_accord) `beacon`: resolve +5; event_for Belonton `beacons_answered`. AI 25.
 - `belontons_oath` Belonton's Oath (12,1; ← the_dark_sea_accord) `handshake_oath`: Avail: exists Belonton; check `zin_regional_dondor_belonton_in_accord`. event_for Belonton `oath_renewed`. AI 25.
 - `custom_of_the_blood_price` The Custom of the Blood-Price (10,2; ← light_the_sea_beacons) `tribute_chest`: tension −10; political_power 25. AI 15; ×2 if tension ≥ 50.
@@ -230,7 +230,7 @@ Blackton is five walled towns of men on the coast of the Sea of Darkness: the Fi
 ### Role
 
 - **Historical path (proposed):** Blackton stays a free harbour. It trades with everyone, leans toward Sonargur, sends the southern envoys away and keeps out of the Accord. In the War of the Last Crowns it closes its gates and arms its merchantmen; when Zol's dead rise it lights shore lanterns.
-- **Alternatives:** Blackton can join the Dark Sea Accord, accept Leren protection (becoming Lerendor's subject through `zin_leren.71`), become a town council (Light), or deal with Cocanoor.
+- **Alternatives:** Blackton can join the Hearth-Iron, accept Leren protection (becoming Lerendor's subject through `zin_leren.71`), become a town council (Light), or deal with Cocanoor.
 
 ### Ruler and court (proposed)
 
@@ -307,7 +307,7 @@ Blackton is five walled towns of men on the coast of the Sea of Darkness: the Fi
 | `the_free_towns_charter` | The Free Towns' Charter | haclton / moot | Light government and the `zin_light_council` stance (elections every 48 months) |
 | `our_walls_our_own` | Our Walls, Our Own | between_two_shores | Sway −10 (the mechanic's hold defence; Blackton's cap stays 40) |
 | `the_corsair_question` | The Corsair Question | between_two_shores | Pay the Black-Sails (`zin_regional_blackton_paid_corsairs`: Goldoroth's AI weight for Corsair Raid on Blackton ×0.25 for 730 days) or arm the merchantmen |
-| `with_the_accord` | With the Accord | our_walls_our_own | Event to Dondor; on acceptance Blackton joins the Dark Sea Accord |
+| `with_the_accord` | With the Accord | our_walls_our_own | Event to Dondor; on acceptance Blackton joins the Hearth-Iron |
 | `hang_the_envoys` / `southern_silver` | — | strangers_in_the_harbour | Answer Velkhar's envoys: pact −1 and Velkhar's anger, or pact +1 and silver |
 
 ### Spirits
@@ -545,7 +545,7 @@ Bordon is a single hold astride the Black Road (proposed name), the old track th
 | --- | --- | --- | --- |
 | `markets_of_cocanoor` | The Markets of Cocanoor | the_bordon_question | Sway +10, Goldoroth's opinion +15, 300 arms; the historical road toward the yoke |
 | `a_hold_of_our_own` | A Hold of Our Own | the_bordon_question | Sway −15 and a defensive spirit: the hold's defence against sway |
-| `ask_notbuton` | Ask Notbuton | the_bordon_question | Event to Dondor; on acceptance Bordon joins the Dark Sea Accord |
+| `ask_notbuton` | Ask Notbuton | the_bordon_question | Event to Dondor; on acceptance Bordon joins the Hearth-Iron |
 | `the_iron_tithe_paid` | The Iron Tithe Paid | — (tributary only) | Opens the tributary branch when Bordon is under the Iron Yoke |
 | `slip_the_yoke` | Slip the Yoke | road_wardens / voice | +20% autonomy toward leaving the yoke while Cocanoor is at war elsewhere or after Velkhar's body breaks |
 | `turn_them_back` / `let_them_pass` | — | envoys_on_the_road | Answers Velkhar's envoys either way |

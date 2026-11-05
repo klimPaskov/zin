@@ -97,7 +97,7 @@ The module had been stopped mid-work; this pass found and completed the followin
 - AI joining (section 4): join is 40 + concord / 2 and *Keep apart* the rest of 100 (it summed to more than 100).
 - *Gala Asks the Sun Guard* (`.6`): AI 80, 10 when the president is at war or its opinion of the Gala Elves is below 0, with the refusal the rest of 100; the guarantee names the Gala Elves' tag.
 - Counsel (section 3): the monthly gain resumes after Lorien's death once *Gala Endures* has been taken (`zin_sun_counsel_grows`); *Lorien leads* now means the ruling leader.
-- The League (section 4): *Raise the Noon League* requires the presidency; the AI never raises it on the historical path (Acceptance 7, `zin_rules_is_historical`).
+- The League (section 4): *Raise the Shadowless Noon* requires the presidency; the AI never raises it on the historical path (Acceptance 7, `zin_rules_is_historical`).
 - The concord rally (section 4) now also fires when the Gala site itself is taken, and a foreign hold sets `zin_sun_foreign_hold` at once instead of waiting for the monthly refresh.
 - Exile (section 6): the host is never the conqueror itself or a capitulated realm, and the Magical Forest is used only if it exists.
 - The runner: when the Lands of Light fell between two runs, nobody held the presidency and the monthly runner stopped for good; the first Sunhot realm now runs once and hands the presidency on.

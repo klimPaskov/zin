@@ -40,7 +40,7 @@ const pair = v => (Array.isArray(v) ? v : [v, v]);
 // ==================================================================================================== sprites
 export function chanceryGfx(sprites) {
   const blocks = sprites.map(s => {
-    if (s.kind === 'cornered') { const [bx, by] = pair(s.border); return `\tcorneredTileSpriteType = {\n\t\tname = "${s.name}"\n\t\tsize = { x = ${s.size[0]} y = ${s.size[1]} }\n\t\ttexturefile = "${s.texture}"\n\t\tborderSize = { x = ${bx} y = ${by} }\n\t\ttilingCenter = yes\n\t}`; }
+    if (s.kind === 'cornered') { const [bx, by] = pair(s.border); return `\tcorneredTileSpriteType = {\n\t\tname = "${s.name}"\n\t\tsize = { x = ${s.size[0]} y = ${s.size[1]} }\n\t\ttexturefile = "${s.texture}"\n\t\tborderSize = { x = ${bx} y = ${by} }\n\t\ttilingCenter = yes\n\t\teffectFile = "gfx/FX/buttonstate_nodowneffect.lua"\n\t}`; }
     const n = s.cells.length;
     const extra = s.kind === 'button' ? `\n\t\tnoOfFrames = ${n}\n\t\teffectFile = "gfx/FX/buttonstate.lua"` : s.kind === 'strip' ? `\n\t\tnoOfFrames = ${n}` : '';
     return `\tspriteType = {\n\t\tname = "${s.name}"\n\t\ttexturefile = "${s.texture}"${extra}\n\t}`;

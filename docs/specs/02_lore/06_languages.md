@@ -56,7 +56,7 @@ A sample correspondence set, the Ainic family (Old Ainic / Aenoran / Leren / Don
 | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | --- |
 | Old Ainic (`ainic`) | Ainic | ainic | liturgical | court of Aenor; Houses of the First Light; the Registers of the Lost; every dynasty that claims descent from Aen | Aenic hand | mod-head, closed | 76 | 60 | 3625 / 1388 |
 | Aenoran (`aenoran`) | Aenoran | ainic | living | Lake Aenorans; Selen rangers; Steppe riders; Wall-folk; March-folk; Isle houses; Zilin pilgrims | Common hand | mod-head, closed | 80 | 60 | 6000 / 6000 |
-| Leren (`leren`) | Leren | ainic | living | Leren of the Strait; Free Crowns of the North; Marchers of Molot | Leren strokes | mod-head, closed | 81 | 60 | 6000 / 6000 |
+| Leren (`leren`) | Leren | ainic | living | Leren of the Strait; Pine Crowns; Marchers of Molot | Leren strokes | mod-head, closed | 81 | 60 | 6000 / 6000 |
 | Dondric (`dondric`) | Dondric | ainic | living | Dondor Brutes; Blackton freeholders | Notched marks | mod-head, closed | 78 | 60 | 4010 / 4141 |
 | Mirolic (`mirolic`) | Mirolic | ainic | living | Mirolonese wardens; Ember Lands freeholds | Common hand with warden marks | mod-head, closed | 79 | 60 | 4664 / 6000 |
 | Rite-Tongue (`grave_rite`) | Rite-Tongue | ainic | liturgical | necromantic orders of Velkhar; officers of the grave hosts (titles only) | Ash script | mod-head, closed | 85 | 60 | 3572 / 491 |
@@ -137,7 +137,7 @@ The speech of the First Men. Nobody speaks it now. It is kept for royal names, l
 
 *Family:* ainic, daughter of ainic. *Status:* living. *Spoken by:* Lake Aenorans; Selen rangers; Steppe riders; Wall-folk; March-folk; Isle houses; Zilin pilgrims. *Script:* Common hand, a running script of joined letters, written with a reed pen on paper; the Houses of the First Light teach it to every child.
 
-The Common Speech of Aoaz: the language of Parim, of the Concord, of the charts and of trade from the North Lands to the East. Every other tongue of men borrows its titles and its road-words.
+The Common Speech of Aoaz: the language of Parim, of the Oath, of the charts and of trade from the North Lands to the East. Every other tongue of men borrows its titles and its road-words.
 
 | Sound | |
 | --- | --- |
@@ -183,7 +183,7 @@ The Common Speech of Aoaz: the language of Parim, of the Concord, of the charts 
 
 ### 3.3 Leren (`leren`)
 
-*Family:* ainic, daughter of ainic. *Status:* living. *Spoken by:* Leren of the Strait; Free Crowns of the North; Marchers of Molot. *Script:* Leren strokes, angular letters cut into driftwood and slate; a cursive form for ledgers.
+*Family:* ainic, daughter of ainic. *Status:* living. *Spoken by:* Leren of the Strait; Pine Crowns; Marchers of Molot. *Script:* Leren strokes, angular letters cut into driftwood and slate; a cursive form for ledgers.
 
 The sea-speech of the North Lands: clipped, with long vowels and hard endings. It dropped the soft final vowels of Old Ainic and borrowed its sailing words from the Seaspeech of the northern coasts.
 
@@ -1311,10 +1311,10 @@ Real maps carry layers of speech. The generator applies one when it names a plac
 
 | Layer | Meaning | Weight for settlements | Weight for rivers, mountains and forests |
 | --- | --- | ---: | ---: |
-| Current language | The culture's own speech | 70% | 40% |
+| Current language | The culture's own speech | 77% | 42% |
 | Substrate | An older tongue the land was named in | 5% | 40% |
-| Chart form | Aenoran chart endings (*-dor*, *-waith*) given in the First Age | 15% | 10% |
-| Holy form | Old Ainic or Galic, for sanctuaries and ruins | 10% | 10% |
+| Chart form | Aenoran chart endings (*-dor*, *-waith*) given in the First Age, to men only | 8% | 8% |
+| Holy form | Old Ainic for men, Galic for elves, for sanctuaries and ruins | 10% | 10% |
 
 | Region | Substrate language | Why |
 | --- | --- | --- |
@@ -1330,6 +1330,16 @@ Real maps carry layers of speech. The generator applies one when it names a plac
 | Ember Lands | Mirolic (coast), Infernal (the Nether), Rite-Tongue (gates) | The north coast, the south, the dead |
 | Islands of the South | Yonic archaic forms | Reef names |
 | Zol's Mistake | none | No people is recorded |
+
+### People texture (owner review of 5 November 2026)
+
+Men and elves must not sound alike. Three rules keep the two peoples apart, and `tools/content/people_names.test.mjs` fails when any of them breaks.
+
+- **No shared words.** No element form, bound stem, place suffix, personal stem or ending, house word or epithet is spelled the same in a human tongue and in Sylvan, Galic or Sunhot. The elvish bound stems keep the first vowel of the word's tail (Sylvan *bara*, not *bar*), so elven compounds run in open syllables. The words with an elvish shape (a vowel pair, *th*, *wen*, *iel*) stay with the elves and the human tongues spell them harder (Aenoran *alb* for white, *nolk* for moon). `tools/migrations/people_phonology.mjs` made the change and can be run again without effect.
+- **Own pattern tables.** The human tongues build mostly compounds that end in a head noun (Grey Ford, Stonehold), and the elvish tongues build mostly flowing stem-and-ending words. The other peoples keep the default table.
+- **Layers stay inside a people.** Aenor's chart endings (*-dor*, *-waith*) and the Old Ainic holy forms go to men, the sanctuaries of the elves are named in Galic, and no elvish substrate enters a place of men. The chart layer weighs 8% for settlements and natural features alike.
+
+The test reads each generated place name as a trigram profile and requires it to be closer to the inventory of its own tongue than to the pooled inventories of the other people: at least 85% of the names of men, 90% of the names of elves and 70% of every tongue.
 
 ## 6. Language signatures and the name-leak check
 

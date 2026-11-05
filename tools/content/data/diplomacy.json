@@ -20,7 +20,7 @@
   "factions": [
     {
       "key": "concord",
-      "name": "Middle Kingdom Concord",
+      "name": "The Oath of Parim",
       "leader": "Aenor",
       "members": "subjects",
       "start": true,
@@ -45,7 +45,7 @@
     },
     {
       "key": "leren_compact",
-      "name": "Leren Compact",
+      "name": "The Sounding Whale",
       "leader": "Lerendor",
       "members": [
         "Eekedor"
@@ -71,7 +71,7 @@
     },
     {
       "key": "northern_accord",
-      "name": "Northern Accord",
+      "name": "The Kept Fire",
       "leader": "Coldor",
       "members": [
         "Horidor"
@@ -97,7 +97,7 @@
     },
     {
       "key": "noris_treaty",
-      "name": "Noris Treaty",
+      "name": "The Eighth Well",
       "leader": "Noris",
       "members": [
         "Naamis"
@@ -122,7 +122,7 @@
     },
     {
       "key": "stabilo_pact",
-      "name": "Stabilo Pact",
+      "name": "The Bronze Ox",
       "leader": "Stabilo",
       "members": [
         "Drak"
@@ -147,7 +147,7 @@
     },
     {
       "key": "dark_sea_accord",
-      "name": "Dark Sea Accord",
+      "name": "The Hearth-Iron",
       "leader": "Dondor",
       "members": [
         "Belonton"
@@ -223,7 +223,7 @@
     },
     {
       "key": "free_crowns",
-      "name": "The Free Crowns",
+      "name": "The Upturned Diadem",
       "leader": null,
       "members": [],
       "start": false,
@@ -267,7 +267,7 @@
     },
     {
       "key": "noon_league",
-      "name": "The Noon League",
+      "name": "The Shadowless Noon",
       "leader": null,
       "members": [],
       "start": false,
@@ -289,11 +289,11 @@
     },
     {
       "key": "pupor_charter",
-      "name": "The Pupor Charter",
+      "name": "The Sealed Chart",
       "leader": null,
       "members": [],
       "start": false,
-      "purpose": "The chart houses of the Triton's Islands keep the sea-roads free. The Charter never declares war.",
+      "purpose": "The chart houses of the Triton's Islands keep the sea-roads free. The Sealed Chart never declares war.",
       "manifest": null,
       "goals": [
         "grow_the_league",
@@ -311,7 +311,7 @@
     },
     {
       "key": "free_north",
-      "name": "The Free Crowns of the North",
+      "name": "The Pine Crowns",
       "leader": null,
       "members": [],
       "start": false,
@@ -333,7 +333,7 @@
     },
     {
       "key": "warden_league",
-      "name": "The Warden League",
+      "name": "The Heron Watch",
       "leader": null,
       "members": [],
       "start": false,
@@ -355,7 +355,7 @@
     },
     {
       "key": "free_steadings",
-      "name": "The Free Steadings",
+      "name": "The Bound Spears",
       "leader": null,
       "members": [],
       "start": false,
@@ -422,8 +422,8 @@
   ],
   "fallbackTemplate": {
     "id": "faction_template_generic",
-    "name": "The League",
-    "purpose": "A league of free realms, raised by a script that named no template.",
+    "name": "The Sworn Host",
+    "purpose": "A host of free realms sworn to stand together.",
     "rules": {
       "join": [
         "no_refusal"
@@ -547,7 +547,7 @@
     },
     {
       "key": "free_north",
-      "name": "Free Crowns of the North Lands",
+      "name": "Lands of the Pine Crowns",
       "trigger": [
         "capital_scope = { zin_is_region_north_lands = yes }",
         "NOT = { tag = TAG[Lerendor] }",
@@ -559,7 +559,7 @@
     },
     {
       "key": "warden_league",
-      "name": "Friends of the Warden League",
+      "name": "Friends of the Heron Watch",
       "trigger": [
         "has_country_flag = zin_mirolon_league_friend"
       ]

@@ -1,5 +1,5 @@
 // Tests of the Lands of the Sun mechanic (docs/design/stage2/mech_sun.md, spec docs/specs/04_mechanics/lands_of_the_sun.md): Lorien's
-// counsel, the Noon Council and its concord, the Noon League, the Mirror of First Rain, and Lorien's last march and death. The module is
+// counsel, the Noon Council and its concord, the Shadowless Noon, the Mirror of First Rain, and Lorien's last march and death. The module is
 // built into a fresh Staged with the roster (lib/roster.mjs) and the people assignment of docs/design/countries.csv; nothing
 // needs a prior build. The installed game is read for engine vocabulary (effects, triggers, modifiers). Every rule has a positive
 // check on the real output and at least one negative test that mutates the data or the output and shows the check or the module
@@ -382,7 +382,7 @@ test('Negative: a concord drift without its peace gate or a rally without its on
   assert(councilProblems(EF, ON.replace('\ton_declare_war = {', '\ton_declare_peace = {')).some(p => p.includes('on_declare_war')));
 });
 
-test('The Noon League: raised once by the president from the template, news and invitations, AI join 40 + concord / 2, dismantled after 730 days of peace', () => {
+test('The Shadowless Noon: raised once by the president from the template, news and invitations, AI join 40 + concord / 2, dismantled after 730 days of peace', () => {
   assert.deepEqual(leagueProblems(EF), []);
   const raise = decisionBlock('zin_sun_raise_league');
   assert(raise.includes('cost = 50') && raise.includes('has_country_flag = zin_sun_council_president') && raise.includes('zin_sun_league_needed = yes') && raise.includes('global.zin_sun_concord > 59.99') && raise.includes('zin_sun_form_noon_league = yes'));

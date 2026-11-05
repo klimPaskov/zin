@@ -651,7 +651,7 @@ export async function buildChronicle(staged, { provenance = null, log = s => pro
   for (const s of chrome.sprites) {
     tex(s.texture, s.img);
     const [bx, by] = Array.isArray(s.border) ? s.border : [s.border, s.border];
-    if (s.kind === 'cornered') gfx.push(`\tcorneredTileSpriteType = {\n\t\tname = "${s.name}"\n\t\tsize = { x = ${s.size[0]} y = ${s.size[1]} }\n\t\ttexturefile = "${s.texture}"\n\t\tborderSize = { x = ${bx} y = ${by} }\n\t\ttilingCenter = no\n\t}`);
+    if (s.kind === 'cornered') gfx.push(`\tcorneredTileSpriteType = {\n\t\tname = "${s.name}"\n\t\tsize = { x = ${s.size[0]} y = ${s.size[1]} }\n\t\ttexturefile = "${s.texture}"\n\t\tborderSize = { x = ${bx} y = ${by} }\n\t\ttilingCenter = no\n\t\teffectFile = "gfx/FX/buttonstate_nodowneffect.lua"\n\t}`);
     else gfx.push(`\tspriteType = {\n\t\tname = "${s.name}"\n\t\ttexturefile = "${s.texture}"${s.frames > 1 ? `\n\t\tnoOfFrames = ${s.frames}` : ''}${s.button ? '\n\t\teffectFile = "gfx/FX/buttonstate.lua"' : ''}\n\t}`);
   }
   const plateSprite = p => `GFX_zin_chr_plate_${p}`;

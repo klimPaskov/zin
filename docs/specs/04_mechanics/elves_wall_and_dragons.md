@@ -47,7 +47,7 @@ This spec calls these and never redefines them.
 - **The Elven Refusal.** After Edran's failed attack on the Ember Lands, the elven kingdoms sent no armies to help men against Elzon. It must not be rewritten as a new alliance in the final invasion. Individual travellers, healers or independent figures may cooperate across peoples, but there is no official elven campaign to free the human crown (*The Elven Refusal*).
 - The Magical Forest is the realm of the peaceful, democratic and very old elves (working table, roster role "friendly, democratic and very old").
 - The Magical Lands lie east of the Middle Lands on the same landmass. Named features: the Magical Forest, the Mushroom Forest, the Magic Mountains, Herrodon, Andos Enda, Nolorim. A long rift sea separates them from the East Lands (*Aoaz and Its Regions*). The mycids live in the Mushroom Forest (*Peoples of Aoaz*); their rank and polity are not settled.
-- Nolorim must stay a separate country (*Great Powers and Relations*, working). Herrodon and Andos Enda are old rivals (*The Campaign of 4A 1748*: "established working rivalry"; roster roles "rival of Andos Enda" / "rival of Herrodon"). The working table also lists Andos Enda in Lerendor's Leren Compact (*Great Powers and Relations*); decision S5 settles play: Andos Enda is bound by the Refusal and is not in the Compact at the start, and Lerendor can court it.
+- Nolorim must stay a separate country (*Great Powers and Relations*, working). Herrodon and Andos Enda are old rivals (*The Campaign of 4A 1748*: "established working rivalry"; roster roles "rival of Andos Enda" / "rival of Herrodon"). The working table also lists Andos Enda in Lerendor's Sounding Whale (*Great Powers and Relations*); decision S5 settles play: Andos Enda is bound by the Refusal and is not in the Compact at the start, and Lerendor can court it.
 - The Great Wall of Aenor separates the Middle Lands from the Magical Lands and runs from the Organ Mountains past Lunhrim and around Kingson (owner, 17 October 2026).
 - Dragons come chiefly from Dragon Mountain and do not form a country. Elven powers can command them; Afrit can through corruption (*Peoples of Aoaz*).
 - Velkhar's First Age army contained corrupted elves; this does not mean all elves served him (*Peoples of Aoaz*).
@@ -59,7 +59,7 @@ This spec calls these and never redefines them.
 
 **Proposed in this spec:** the Kinship, the Kindred of the Woods, the Wanderers, the Wall grievance, the Wall Moot, Dragons over the Wall, the rivalry meter and the Feud of the Groves, the pass watch, the roost bond, Seek the Wizard, the pilgrim-road policies, the elven defence of the rift, every name of a decision, spirit and event, and every number.
 
-**Kept open** (no text may close these): whether Andos Enda belonged to the Leren Compact in history (play follows S5; no text says it never did); whether the black areas of the Magical Lands sheet belong to Zol's Mistake; where Varner lives, how his ritual works, whether his writings survive and what his death means for the Magical Lands (vault follow-up 6); Golbran's origin; whether the Mushroom Forest's mycids form their own polity (peoples spec); who owns Dragon Mountain at the start (map question). Text never says the elves will march, never says where Varner is, and never links the Deliverer to Afrit before `zin_afrit_revealed`.
+**Kept open** (no text may close these): whether Andos Enda belonged to the Sounding Whale in history (play follows S5; no text says it never did); whether the black areas of the Magical Lands sheet belong to Zol's Mistake; where Varner lives, how his ritual works, whether his writings survive and what his death means for the Magical Lands (vault follow-up 6); Golbran's origin; whether the Mushroom Forest's mycids form their own polity (peoples spec); who owns Dragon Mountain at the start (map question). Text never says the elves will march, never says where Varner is, and never links the Deliverer to Afrit before `zin_afrit_revealed`.
 
 ## Design
 
@@ -253,7 +253,7 @@ With the flag `zin_magical_forest_wall_gates` (focus *Gates in Time of War*), th
 
 **The Feud of the Groves** (proposed). Decision **Settle the Feud of the Groves** for Herrodon or Andos Enda: rivalry ≥ 90; after 1 Thaw 4A 1750; neither at war; not both in the Kindred. Effect: `create_wargoal` type `take_state` on the boundary groves (Andos Enda) or on the Andos Enda state nearest it (Herrodon); sets `zin_elves_feud`; `zin_opinion_feud_of_groves` (−30) both ways; kinship −20; `zin_world_add_gathering_dark` +2; news `zin_elves.24`. The feud stays local: if it is still running after 365 days, `zin_elves.25` offers both a white peace (AI 80). Under `HISTORICAL` the AI never takes the decision, and the Magical Forest AI mediates whenever rivalry ≥ 70.
 
-**Andos Enda and the Leren Compact** (S5). Andos Enda is bound by the Refusal and is not in the Compact at the start; Lerendor can court it through the Lerendor mechanic. While the Refusal binds it, the diplomacy spec's joining rule `zin_faction_rule_join_no_refusal` keeps it out of the Compact itself. This spec adds no Leren link; no text says it was never a member.
+**Andos Enda and the Sounding Whale** (S5). Andos Enda is bound by the Refusal and is not in the Compact at the start; Lerendor can court it through the Lerendor mechanic. While the Refusal binds it, the diplomacy spec's joining rule `zin_faction_rule_join_no_refusal` keeps it out of the Compact itself. This spec adds no Leren link; no text says it was never a member.
 
 ### 7. Nolorim's passes
 
@@ -591,7 +591,7 @@ Each line says how it is decided: **(a)** a build test in `tools/content/mech_el
 
 ## Open questions
 
-Decided, no longer open here: Andos Enda is not in the Leren Compact at the start and Lerendor can court it (S5); the elves' start opinion of Aenor is `zin_opinion_old_estrangement` (N6); dragons use the air layer (S6); the Worshipdom shows Light until the reveal (D1).
+Decided, no longer open here: Andos Enda is not in the Sounding Whale at the start and Lerendor can court it (S5); the elves' start opinion of Aenor is `zin_opinion_old_estrangement` (N6); dragons use the air layer (S6); the Worshipdom shows Light until the reveal (D1).
 
 Owner questions, listed in [../OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md) (section "elves"); the work proceeds on each proposal:
 

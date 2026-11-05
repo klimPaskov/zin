@@ -125,7 +125,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 6. There are two start opinion modifiers for the Noris-Stabilo rivalry: economy's zin_opinion_caravan_rivals (-30) and the start situation's zin_opinion_caravan_rivalry (-25). Which one stays?
 7. The characters spec makes Kessarion head of the eastern branch, while the Afrit spec gives the Seat of Whispers to Corvel. The specs assume Kessarion is Corvel's man in the East. Is that right?
 8. Accept the five proposed roads (Salt, Gold, Rift, Lake, Sand), Noris's three clans (Esiur, Furan, Kersi) and the Oasis-Keepers, and Stabilo's houses (the Prince's, Azano, Shindor) and Guild of Scales?
-9. The vault says the rivalry 'never fully ends'. Is a lasting Concord of the Roads between Noris and Stabilo acceptable as a play outcome?
+9. The vault says the rivalry 'never fully ends'. Is a lasting Road-Oath between Noris and Stabilo acceptable as a play outcome?
 10. Should Stabilo's Ledger compete openly with the temples' generous friends (Rivals of the Temple Banks), or should the Deliverer's network stay unopposed in the East?
 11. The map's province data gives Noris, Stabilo and Gondolin no coastal state, yet the roster calls Gondolin a 'northern maritime crown'. Should Gondolin get a coast and Noris a navy?
 12. The East Lands' western edge (Alerhia, Miaed) borders The Lands of Light on today's map, although the vault puts the Lands of the Sun in the far south-west. Is that intended?
@@ -146,7 +146,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 
 ## elves
 
-1. Is Andos Enda a member of the Leren Compact? The working table says yes; the roster, the 4A 1748 campaign note and the diplomacy spec leave it out. These specs add no Leren link.
+1. Is Andos Enda a member of the Sounding Whale? The working table says yes; the roster, the 4A 1748 campaign note and the diplomacy spec leave it out. These specs add no Leren link.
 2. Who owns Dragon Mountain at the start? The specs propose the Magical Forest, because its court already has Perlan, Warden of the Dragon Roosts.
 3. May the Magical Lands elves march at all in a far-diverged game (the Kindred Marches route, which the elves spec also opens once zin_zol_manifested is set)? The vault says the Refusal must not become a new alliance in the final invasion.
 4. Is an elves-only defensive league (the Kindred of the Woods) acceptable under the Refusal?
@@ -208,7 +208,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 12. Are the nine working-table powers the engine majors (MIN_MAJOR_COUNTRIES 9), or should the Magical Forest and Mirolon count?
 13. Approve the re-themed state category and resource labels; should Cold Lands and East Lands manpower be scaled down by the proposed formula?
 14. Name states directly in state_names.csv, or accept generated names first?
-15. Add Andos Enda to the Leren Compact at the start (working table), or leave it out given the Elven Refusal?
+15. Add Andos Enda to the Sounding Whale at the start (working table), or leave it out given the Elven Refusal?
 16. Do dragons and flying beasts use the air layer or the land layer?
 17. Keep the per-power AI game rules, or offer only zin_rule_historical_path?
 18. Should the sandbox run to 4A 1800?
@@ -234,7 +234,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 
 ## lerendor
 
-1. The working table puts Andos Enda (an elven federation in the Magical Lands) in the Leren Compact, but the map starts the Compact with Eekedor only. Should Andos Enda join at start, be courtable, or be dropped?
+1. The working table puts Andos Enda (an elven federation in the Magical Lands) in the Sounding Whale, but the map starts the Compact with Eekedor only. Should Andos Enda join at start, be courtable, or be dropped?
 2. Is the 4A 1716 toll quarrel about Aenoran ships paying at Sonargur (as proposed), or about Leren ships paying in Aenoran ports?
 3. Where exactly is the Narrow Strait: between the North Lands and the Middle Lands, between the North Lands and the Dark Lands, or both? The new site lists (zin_is_site_strait_north/south) depend on it.
 4. Should the Leren king and his heir have lore names? The generated ruler name stands until then.
@@ -249,7 +249,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 1. Is Aurevan approved as the Deliverer's public name? The vault's other candidates are Aelorin, Arvedan, Vaelorian and Elarion.
 2. Should the Worshipdom show a public Light stance until zin_afrit_revealed? Today its Shadow 'Worship-Cult' stance, its ruler named 'Afrit' and its country description all give away the secret on day one.
 3. Does the Golden King have a personal name (candidates: Arcedan VII, Leimar II, Hornan IV) and a living heir? The spec proposes he is childless, with a collateral cousin as the Golden Court's candidate.
-4. Is Andos Enda a member of the Leren Compact at the start? The working table says yes; The Campaign of 4A 1748 and the roster suggest not.
+4. Is Andos Enda a member of the Sounding Whale at the start? The working table says yes; The Campaign of 4A 1748 and the roster suggest not.
 5. May the start foreshadow a sleeper in the north-west ice? The specs keep it out.
 6. Before Lorien names him, may players read the name 'Einar' anywhere, or only 'the Man from the Ice'? The specs say only the epithet.
 7. Should the Lost Cause be a game faction at the start, or an institution inside Aenor's mechanic?
@@ -266,13 +266,13 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 
 ## regions: cold, west, tritons
 
-1. Cold Lands: Should Isengard's hall have a named seat? Is Horidor leaving the Accord and crowning its chieftain welcome? Is Fearno as a proud third pole (the Free Steadings) right?
+1. Cold Lands: Should Isengard's hall have a named seat? Is Horidor leaving the Accord and crowning its chieftain welcome? Is Fearno as a proud third pole (the Bound Spears) right?
 2. Cold Lands: Does the Windwaith arm reach the Kusmeel? Should Titanos and the Yeti Lands ever send help south? Is the 'green light in the north' rumour of Yeldenne acceptable?
 3. Cold Lands shared tree: Which of the 23 tier C clan realms owns Einar's ice? Should it get a tier B tree? Should Cold Lands clans be able to welcome a House of the First Light?
 4. West Lands: Should Lambin be the likeliest leader of the Grey Ford Confederation, or should the confederation stay unnamed? Is a ruined First Age Aenoran trading station on Lambin's coast welcome?
 5. West Lands: May the Buldor companies serve dark powers for pay (the spec says no)? Is Kradlon as a league of guild towns right? Is Varnondor's peninsula the right staging port (where the fleets crossed is open)? Should Girdon cross with Gunwaith historically?
 6. West Lands shared tree: Should any of the 14 freeholds be a council town, company hall or horse clan instead? Should small courts be able to ask Aenor for a subsidy themselves?
-7. Triton's Islands: Is a piracy system with chart houses, corsair havens and the Pupor Charter the right shape for the islands' piracy? Should the historical path drive piracy down?
+7. Triton's Islands: Is a piracy system with chart houses, corsair havens and the Sealed Chart the right shape for the islands' piracy? Should the historical path drive piracy down?
 8. Triton's Islands: Are the Seite Islands Nondondor's neighbour and rival on the final map? Are Sea-Lord Orvak Halen (Halenor) and Elder Tamsa of the Seite welcome names? Should Adel be home to the island navigators in Lorien's crew?
 9. Triton's Islands: Should any island ever sail with the Western Crossing, or only sell ships?
 
@@ -282,7 +282,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 2. Which Dark Lands holds are goblin or ogre holds (or have them as minor peoples)? The shared tree's people module waits for this.
 3. Is Bordon the Road-Hold of a 'Black Road' from Cocanoor, and Dreson a fen hold? Is the historical split (Bordon bends to the yoke; Dulundur and Dreson refuse) right?
 4. May Blackton become a Light council realm through The Free Towns' Charter, and may Dondor's chronicles name Rovek of Dondor as legend?
-5. Andos Enda and the Leren Compact: the spec gives friendly letters with Sonargur and no membership. Should Andos Enda start in the Compact, which the Refusal's faction rule currently forbids?
+5. Andos Enda and the Sounding Whale: the spec gives friendly letters with Sonargur and no membership. Should Andos Enda start in the Compact, which the Refusal's faction rule currently forbids?
 6. May Herrodon be a crowned elven realm, with Sacomananos and Velakton as its 'lost kin', and should One Crown of the Woods exist?
 7. Which Magical Lands realms face Zol's Mistake (the black areas Dlomntod, Medek and Lost Lands)? The black-north branches wait for the map.
 8. Do Nolorim's passes face the eastern mountain approach (assumed) or the southern road from the Ember Lands? Is a guest branch for Einar in Nolorim welcome?
@@ -295,7 +295,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 ## regions: east, south isles, sun
 
 1. Who kneels to the King of the East stays open. Every eastern tree offers kneeling, refusing or waiting, and the Afrit spec's candidate rule decides. Should any eastern court be fixed for the historical path?
-2. May tier C eastern courts pledge themselves to the Deliverer's friends, and so become candidates to kneel, or only the great kingdoms and the two powers? May they ask to join the Noris Treaty or the Stabilo Pact on their own?
+2. May tier C eastern courts pledge themselves to the Deliverer's friends, and so become candidates to kneel, or only the great kingdoms and the two powers? May they ask to join the Eighth Well or the Bronze Ox on their own?
 3. Alerhia is the likeliest leader of the eastern coalition. Do you accept its proposed title, the Rift Crown, and its pilgrim ferries to the Zilin Hills?
 4. The Noris spec found no coastal state for Gondolin, yet the roster calls it a maritime crown. Should the map give Gondolin a coast on the northern sea?
 5. Postondoroth sits in Drak's land on today's map (map spec S5). Drak has a conditional 'Old Seat' branch. Keep it as a fallback, or drop it once the map moves the seat?
@@ -314,17 +314,17 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 ## regions: middle and north
 
 1. Cursed Lands: who are their people and what is the curse? The spec proposes barrows the valley keeps quiet and keeps game text vague. Should they be Third Age grave-fields, something else, or nothing?
-2. Selen after the war: should it rejoin the Concord under a Free Charter after the coronation, or stay a free ally bound by treaty?
+2. Selen after the war: should it rejoin the Oath under a Free Charter after the coronation, or stay a free ally bound by treaty?
 3. Who founds the Free Dominions? Noleksun is the largest dominion, but Selen's ruler is 'the voice of the Free Dominions' in the character spec.
 4. Aenor Isle: the roster says Rish, Tinta, Holod and Faber 'remain independent', but they are not countries. Are they Asgard's houses (as proposed), Aenor-owned isles, or future countries?
 5. Hiloron: did the giants carry the allied hosts over the crossings in the First Age war, or only witness them?
 6. Kingson: is the pilgrim road to the Zilin Hills through Kingson's gate acceptable as proposed geography?
 7. Is the split between Konori (steppe kingdom of horse fairs and Hundreds) and Hunhun (brotherhood of riders) right?
-8. North Lands: does the owner want Tolvael's optional third league, the Free Crowns of the North?
+8. North Lands: does the owner want Tolvael's optional third league, the Pine Crowns?
 9. Should every small North Lands crown stand apart with Sonargur on the historical path, or choose by lean as proposed? R'en's historical pick here is Parim's friend.
 10. Which North Lands crowns face the Kusmeel? Should the shore branches open only for the Zol rumour list? Does Molot face that sea? Are Tolhon and Low-ness Islands islands?
 11. Compiler: may allow_branch take ideology, flag, check and 'not is_subject'? May for_country, event_for and invite take ROOT, FROM and OVERLORD? Timed country flags are also needed. The shared trees rely on all of these.
-12. Fotan is outside the Concord with no overlord. Is it a free land by choice, or does it need its own story?
+12. Fotan is outside the Oath with no overlord. Is it a free land by choice, or does it need its own story?
 
 ## velkhar and mirolon
 
@@ -333,7 +333,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 3. Where are the passes? The vault speaks of Mirolon's 'northern passes', but on the map Mirolon lies north of Velkhar. The specs assume the passes sit on Mirolon's border with Velkhar.
 4. After Velkhar's body breaks, should the Steward let Mirolon go on the historical path? The vault says nothing about Mirolon after the war.
 5. On the historical path Velkhar holds Mirolon with a garrison of the dead while Mirolon's court is in exile. Is that right, or did he raise a client crown there?
-6. Approve or replace the proposed names: the Ember Herald, the Grave-Warden, Ghorvak of the Hundred Clubs, Selda Varrow, Hadric Thorne, the Veil of Storms, the Black Compact, the Silent Throne and the Warden League.
+6. Approve or replace the proposed names: the Ember Herald, the Grave-Warden, Ghorvak of the Hundred Clubs, Selda Varrow, Hadric Thorne, the Veil of Storms, the Black Compact, the Silent Throne and the Heron Watch.
 7. Should the default-off 'A stirring' sandbox rule exist at all, or should gameplay never touch Velkhar's fate after his body breaks?
 8. Should the King of Demons appear in the Nether events as a titled character with no name, and should his demands be able to turn the Nether against Velkhar?
 9. Should Rule Through the Orders and Rule Through the Warlords also switch Velkhar's stance (zin_shadow_dread versus zin_shadow_horde)?
@@ -380,7 +380,7 @@ Settled by decisions on 19 October 2026 (no longer open): aenor 3 (Mirolon is no
 3. Foundation ideology table: may Dominion and Shadow get generate_wargoal_tension = 0.25? Without it they can justify war from day one, and the no-great-war start rests on AI behaviour alone.
 4. Warfare uses only Iron, Stone and Gold today and sets fuel use to 0. Should Timber feed hulls, Horses feed mounted equipment and Essence feed magical equipment, as the economy spec asks?
 5. Are the resource names (Iron, Timber, Horses, Stone, Gold, Essence, Grain) right? Gold replaces the foundation draft's Silver; Grain adopts coal as food.
-6. The vault lists Andos Enda in the Leren Compact, but the map makes it an elven realm bound by the Elven Refusal. Keep it out?
+6. The vault lists Andos Enda in the Sounding Whale, but the map makes it an elven realm bound by the Elven Refusal. Keep it out?
 7. Do the Sunhot elves share the Elven Refusal?
 8. How many dragons live on Dragon Mountain (6 grants proposed), who owns the mountain at start, and may Velkhar ever bind dragons?
 9. Should there be a Zol ending? None is designed because the vault leaves Zol's intentions open.

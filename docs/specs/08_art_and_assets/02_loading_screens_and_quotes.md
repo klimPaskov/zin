@@ -198,7 +198,7 @@ The "Basis" column gives the vault fact each line rests on and its status (E, W,
 | `LOADING_TIP_0` | A crown is gold on the outside and work on the inside. Most kings only look at the outside. | Saying of the Middle Lands | The Golden King's love of gold (E) |
 | `LOADING_TIP_1` | Parim was built on the Great Lake so that no king could forget where the grain comes from. | Proverb of the lake-country | Parim and the Great Lake heartland (W, E) |
 | `LOADING_TIP_2` | Plough the old fields deep. The wizard pulled up what the Necromancer sowed there, but the earth remembers. | Ploughmen's saying, Middle Lands | Varner lifted the curse of the grave-fields (E deed, P dates) |
-| `LOADING_TIP_3` | The Charters call the dominions partners of the crown. Partners are asked. Subjects are told. | Saying of the Concord dominions | Charters of Parim (P) |
+| `LOADING_TIP_3` | The Charters call the dominions partners of the crown. Partners are asked. Subjects are told. | Saying of the Oath dominions | Charters of Parim (P) |
 | `LOADING_TIP_4` | Buy a judgeship in Highsun, sell it again at Harvest. At the Golden Court even justice has a season. | Jest of the Parim markets | Sale of offices (E); month names (P) |
 | `LOADING_TIP_5` | More than a thousand years without a war worth the name. Every veteran in Parim is made of bronze. | Tavern saying of Parim | The long peace (E) |
 | `LOADING_TIP_6` | Aen had hundreds of sons. That is why every lord in the Middle Lands can prove he is royal, and none can prove he is king. | Saying of the heralds of Parim | Aen's hundreds of sons (E); competing branches (P) |
@@ -413,7 +413,7 @@ Public faith only. These lines are sincere, and they stay true to what believers
 | --- | --- | --- | --- |
 | `LOADING_TIP_144` | Noris and Stabilo fight over every road east. The camels have not noticed. | Saying of the salt road | Noris and Stabilo rivalry (W) |
 | `LOADING_TIP_145` | A Noris camel rider can cross the desert on one skin of water and one insult to Stabilo. | Saying of Furvior | Noris camel warriors (E) |
-| `LOADING_TIP_146` | In Postondoroth they weigh gold, salt and promises on the same scale. Only the gold never comes up short. | Saying of the Stabilo Pact | Stabilo's trade (P) |
+| `LOADING_TIP_146` | In Postondoroth they weigh gold, salt and promises on the same scale. Only the gold never comes up short. | Saying of the Bronze Ox | Stabilo's trade (P) |
 | `LOADING_TIP_147` | The East is the richest land in Aoaz and the most divided. Every merchant says the two are related. Every king blames the other king. | Saying of the caravan masters | East Lands rich and divided (E) |
 | `LOADING_TIP_148` | Gondolin, Drak, Alerhia, Miaed: four courts, forty quarrels and one road for all of them. | Caravan saying of the East Lands | East Lands courts (W, map) |
 | `LOADING_TIP_149` | Easterlings, the old charts call us. We were here before the charts. | Saying of the East Lands | Easterlings in First Age usage (E) |
@@ -433,7 +433,7 @@ Each tip names only systems that the specs define and stays true if their number
 | `LOADING_TIP_156` | Politics | Four alignments divide Aoaz: Light, Dominion, Shadow and the Wild. Each has its own stances, and each treats war and alliances differently. | ideologies |
 | `LOADING_TIP_157` | Diplomacy | At the start nobody can simply justify a war. A cause, such as a broken truce or an old grudge, lets one realm press a claim on one rival. | diplomacy, war justification |
 | `LOADING_TIP_158` | Diplomacy | Declare war while the long peace holds and you are branded a breaker of the peace: stability and war support fall, and the Gathering Dark rises. | diplomacy, `zin_diplo_peace_breaker` |
-| `LOADING_TIP_159` | Diplomacy | Seven leagues stand at the start: the Middle Kingdom Concord, the Leren Compact, the Northern Accord, the Noris Treaty, the Stabilo Pact, the Dark Sea Accord and the Southern Dominion. | diplomacy, factions |
+| `LOADING_TIP_159` | Diplomacy | Seven leagues stand at the start: the Oath of Parim, the Sounding Whale, the Kept Fire, the Eighth Well, the Bronze Ox, the Hearth-Iron and the Southern Dominion. | diplomacy, factions |
 | `LOADING_TIP_160` | Diplomacy | The elves keep the Elven Refusal. They defend their own lands, but they will not send armies to fight for Aenor. | diplomacy, Elven Refusal |
 | `LOADING_TIP_161` | Economy | Aoaz runs on Iron, Timber, Horses, Stone, Gold, Essence and Grain. Timber builds hulls, Horses mount riders, Essence feeds magical arms. | integration V2 |
 | `LOADING_TIP_162` | Economy | Guild Workshops build for the realm, Armouries forge arms for the hosts, and Shipwrights lay down hulls. Balance them to your needs. | economy, buildings |
@@ -453,7 +453,7 @@ Each tip names only systems that the specs define and stays true if their number
 | `LOADING_TIP_176` | Rules | The Story Pace rule stretches or shortens the time between the great moments of the age. It never changes what can happen. | `zin_rule_story_pace` |
 | `LOADING_TIP_177` | Rules | Griffin riders take to the air only when the skies rule allows beasts. With the skies closed, dragons fight beside armies instead of as wings. | `zin_rule_skies` (default `dragons_only`, R1), warfare §6.3; replaces the in-game text, which read as if griffins flew by default |
 | `LOADING_TIP_178` | Aenor | Playing Aenor? The Golden Court meter shows how rotten your court is. A gilded court is rich, but rot weakens everything it touches. | interface §2, Aenor |
-| `LOADING_TIP_179` | Aenor | Concord dominions show their loyalty as Steadfast, Loyal, Restless or Defiant. Keep them content, or they will ask for freer charters. | interface §2, shared Concord tree |
+| `LOADING_TIP_179` | Aenor | Oath dominions show their loyalty as Steadfast, Loyal, Restless or Defiant. Keep them content, or they will ask for freer charters. | interface §2, shared Oath tree |
 | `LOADING_TIP_180` | Aenor | The Lost Cause begins as the King's ornament inside Aenor. Its frontier companies are real soldiers, and what it becomes is up to you. | integration S3, Aenor |
 | `LOADING_TIP_181` | Lerendor | Playing Lerendor? Your standing under the Treaty of the Narrow Strait decides how far the crowns of the strait trust you. | Lerendor |
 | `LOADING_TIP_182` | Mirolon | Playing Mirolon? Parim will not listen to rumours. Send scouts south and gather proof that no court can laugh away. | Velkhar spec, Mirolon's proof |

@@ -33,7 +33,7 @@ test('The tag check passes on the roster and counts the dynamic tags below the c
   assert.ok(r.stats.total < r.stats.limit);
 });
 
-test('Overlords: Hirolon is sovereign and Tirlan its protectorate; the Concord has thirteen chartered dominions (K35, K36)', () => {
+test('Overlords: Hirolon is sovereign and Tirlan its protectorate; the Oath has thirteen chartered dominions (K35, K36)', () => {
   const by = k => countries.find(c => c.key === k);
   assert.equal(by('hirolon').overlord, null);
   assert.equal(by('tirlan').overlordKey, 'hirolon');

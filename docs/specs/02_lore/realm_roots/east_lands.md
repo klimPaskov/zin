@@ -56,9 +56,9 @@
 **Sign.** A white stair of five steps with a river-king's crown on the top step.
 
 **Focus branches** (the tree's existing "Read the First Stair" leads into these):
-1. *The Empty Line.* The scribes reveal the title they never write; a gated chain that unlocks the Tarkia ambition of the K62 addendum earlier but costs opinion with the Free Crowns if pursued while the coalition forms.
+1. *The Empty Line.* The scribes reveal the title they never write; a gated chain that unlocks the Tarkia ambition of the K62 addendum earlier but costs opinion with the Upturned Diadem if pursued while the coalition forms.
 2. *The Stair Below the Gods.* Internal law: the king who keeps the valley in a flood (a flood-season event) gains legitimacy; a king who flees loses the crown to the scribe-council (a regency).
-3. *The Burned Hulls.* Refusal politics: a branch that lets Alerhia refuse a foreign claimant (the King of the East or the diadem) with a bonus to defence and to the Free Crowns' opinion, rooted in 1A 1214.
+3. *The Burned Hulls.* Refusal politics: a branch that lets Alerhia refuse a foreign claimant (the King of the East or the diadem) with a bonus to defence and to the Upturned Diadem' opinion, rooted in 1A 1214.
 4. *Five Steps Above the Flood.* Building and flood control along the river (infrastructure and agriculture in valley states); the sixth step is a late-game monument focus that requires surviving a great flood event.
 
 **Identity.** None of its own beyond the adopted *Tarkia, the Bridge Kingdom* (K62 6.6); the branch above is its door.
@@ -93,7 +93,7 @@
 
 **Focus branches:**
 1. *The Ring Struck Off.* A guild branch that turns the master's rite into research and production speed for artillery and powder; each tier "strikes a ring" and adds a master-smith advisor.
-2. *No Master but the Forge.* A sovereignty branch against the Furnace Oath's clause that binds Drak to Stabilo's weigh-houses; breaking it frees trade but costs the Stabilo Pact (existing divergence `drak_sells_powder_widely`).
+2. *No Master but the Forge.* A sovereignty branch against the Furnace Oath's clause that binds Drak to Stabilo's weigh-houses; breaking it frees trade but costs the Bronze Ox (existing divergence `drak_sells_powder_widely`).
 3. *The Kalioth Forges.* When Erco's miners open the wall, Drak learns where its forefathers' forges were; a claim-free route to buy or seize the old forge state's output, with a strong refusal of the diadem.
 4. *The Furnace Wakes.* A disaster-preparedness branch for the Drak Furnace (existing divergence `drak_furnace_wakes`): walls facing the mountain, evacuation and ash-harvested sulphur.
 
@@ -223,7 +223,7 @@
 3. *Free Under Two Masters.* The Peace of Cereosa: balance Noris and Stabilo, or fall to one (existing divergence `kersian_bought`).
 4. *Carry the Water Home.* A late branch: if Aenor stands after the war, the city may carry a jar to the Vale, a ceremony event that ends the oath and changes the city's spirit.
 
-**Identity.** *Osrale of the Vale Water.* Entitled by the exiles' oath. Kersian. Requires the Cistern Oath, Water for Parim and a guarantee from Aenor or the Free Crowns. Changes: name and the jar banner; refugees from the west give manpower and research instead of a stability cost.
+**Identity.** *Osrale of the Vale Water.* Entitled by the exiles' oath. Kersian. Requires the Cistern Oath, Water for Parim and a guarantee from Aenor or the Upturned Diadem. Changes: name and the jar banner; refugees from the west give manpower and research instead of a stability cost.
 
 **Events and decisions.**
 - Event "A Stranger at the Cistern": a western refugee of rank asks to drink.
@@ -256,7 +256,7 @@
 **Focus branches** (an Azano module):
 1. *The House's Ledgers.* Debt-diplomacy: call in or forgive debts of named courts, with opinion and gold swings.
 2. *The King's Half.* A relic chain: the lost half of the last king's tally is in the walled hall in Erco; if Erco opens the wall, Azano may claim the half and the debt, a lever on the Kalioth restoration.
-3. *The Free Crowns' Purse.* The existing divergence `azano_backs_free_crowns`.
+3. *The Upturned Diadem' Purse.* The existing divergence `azano_backs_free_crowns`.
 4. *The Heir the House Accepts.* Succession under the house (existing divergence `azano_house_fails`), with marriage into Prudo or a stranger adopted.
 
 **Identity.** None; the house is the realm. The King's Half chain gives it a lever instead.

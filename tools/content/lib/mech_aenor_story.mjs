@@ -65,8 +65,8 @@ export function aenorStory(D, T, tt) {
 			{ key: 'b', text: 'Fill the empty seats with the temples\' friends.', ai: 40, effect: list(pp(-25), temple(6)) },
 		] });
 
-	// ---------------------------------------------------------------------------------------------- the Concord, the Lost Cause and the warnings
-	E.push({ id: 100, kind: 'country', title: 'The Concord Council', picture: 'concord_council',
+	// ---------------------------------------------------------------------------------------------- the Oath, the Lost Cause and the warnings
+	E.push({ id: 100, kind: 'country', title: 'The Oath Moot', picture: 'concord_council',
 		desc: 'The lords of every dominion sit in the old hall at Parim, beneath the banners of the Charters, and wait to hear what the crown asks of them this year.',
 		options: [
 			{ key: 'a', text: 'The King\'s tribute is due.', ai: 40, effect: list(pp(100), loyAll(-5)) },
@@ -180,7 +180,7 @@ export function aenorStory(D, T, tt) {
 		desc: [
 			given('faithful', 'The seals of Parim are given. The temples and the councillors carry them from the empty cushion to the hands that will keep them, and the bells ring again.'),
 			given('court', 'The seals of Parim are given to the Golden Court. No king is named; the Regency will keep the crown warm for one.'),
-			given('dominions', 'The seals of Parim are given to the Concord. The lords of the dominions will choose a Speaker, and the Charters will be written again.'),
+			given('dominions', 'The seals of Parim are given to the Oath. The lords of the dominions will choose a Speaker, and the Charters will be written again.'),
 			given('host', 'The seals of Parim are given to the friends of the stranger. A man of the First Men is hailed by the frontier and the scholars, though no crown has been set on his head.'),
 			{ text: 'The seals of Parim are given.' },
 		],
@@ -193,7 +193,7 @@ export function aenorStory(D, T, tt) {
 	rising(211, 'The Golden Court Rises', 'Parim\'s Golden Court will not accept the seals. Its lords have bought too much to see it given away, and they raise their own banners in the hinterland estates of the capital.', 'The banners are raised.');
 	rising(212, 'The Faithful Rise', 'The temples of Parim will not accept the seals. [zin_loc_camp_faithful] raise their own banners in the cities of the Great Lake, and call the lords of the faith to them.', 'So it begins.');
 	rising(213, 'The Host Rises', 'The frontier will not accept the seals. [zin_loc_camp_host] raise their banners along the marches and call every captain of the Lost Cause to them.', 'So it begins.');
-	rising(214, 'The Dominions Declare Themselves Free', 'The lords of the dominions have torn up their charters. They name themselves free, and gather beneath one banner that is not the crown\'s.', 'The Concord is broken.');
+	rising(214, 'The Dominions Declare Themselves Free', 'The lords of the dominions have torn up their charters. They name themselves free, and gather beneath one banner that is not the crown\'s.', 'The Oath is broken.');
 	E.push({ id: 215, kind: 'country', title: 'The Dissenters Silenced', picture: 'generic_court',
 		desc: 'Those who would not accept the new order have been sent from Parim, or are quiet. The halls are emptier than they were a month ago, and the people who remain speak to each other more slowly.',
 		options: [{ key: 'a', text: 'Let the halls be quiet.' }] });
@@ -202,8 +202,8 @@ export function aenorStory(D, T, tt) {
 		options: [{ key: 'a', text: 'Then it will be settled by the sword.' }] });
 	E.push({ id: 220, kind: 'country', title: 'A Dominion Breaks Its Charter', picture: 'concord_council',
 		desc: [
-			{ text: 'The charter lies in pieces on the council table. Our lords swear to one another instead of to the crown, and the Concord\'s banner comes down from the hall.', trigger: 'has_country_flag = zin_aenor_free_dominion' },
-			{ text: 'Another dominion has torn up its charter and sent back the seals of the Concord. The council hall is a smaller room than it was.' },
+			{ text: 'The charter lies in pieces on the council table. Our lords swear to one another instead of to the crown, and the Oath\'s banner comes down from the hall.', trigger: 'has_country_flag = zin_aenor_free_dominion' },
+			{ text: 'Another dominion has torn up its charter and sent back the seals of the Oath. The council hall is a smaller room than it was.' },
 		],
 		options: [
 			{ key: 'a', text: 'We are free.', trigger: 'has_country_flag = zin_aenor_free_dominion' },
@@ -243,7 +243,7 @@ export function aenorStory(D, T, tt) {
 			{ key: 'b', text: 'A king sits in Parim.', trigger: 'NOT = { zin_aenor_is_realm = yes }' },
 		] });
 	E.push({ id: 402, kind: 'country', title: 'A Charter of Equals', picture: 'concord_council',
-		desc: 'The new king offers every dominion a Free Charter, or freedom. He forces neither. The offer is written in his own hand, and the Concord is asked to read it aloud.',
+		desc: 'The new king offers every dominion a Free Charter, or freedom. He forces neither. The offer is written in his own hand, and the Oath is asked to read it aloud.',
 		options: [
 			{ key: 'a', text: 'We take the Free Charter.',
 				ai: weighAi402(), effect: list('if = {', 'limit = { is_subject = no }', 'zin_aenor_rejoin_dominion = yes', '}', 'else = {', 'set_temp_variable = { zin_arg_charter = 3 }', 'zin_aenor_set_charter = yes', 'set_temp_variable = { zin_arg_value = 10 }', 'zin_aenor_add_concord_loyalty = yes', '}') },

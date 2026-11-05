@@ -36,7 +36,7 @@ The mechanic is shared by two major trees: [Velkhar](../05_focus_trees/major/vel
 
 - Dates: Velkhar's strength returns about 4A 1650, when Demon, Dolon and Nezer swear to him; Mirolon fortifies its passes; a Mirolonese envoy is laughed out of Parim in 4A 1736 (vault *Fourth Age Chronology*, proposed). The 1755 reconquest and 1757 destruction dates are proposed.
 - Every mechanism below: dominion strength numbers, the Veil of Storms, grave musters, member oaths, the Nether pact, Abyss envoys, Dark Lands pacts, Mirolon's proof and passes, the Black Compact, the Silent Throne and the Steward.
-- Names: the Veil of Storms, the Black Compact, the Silent Throne, the Ember Herald, the Grave-Warden, Ghorvak of the Hundred Clubs, the Warden League, High Warden Maeric, Captain Selda Varrow, Scout-Master Hadric Thorne. All proposed.
+- Names: the Veil of Storms, the Black Compact, the Silent Throne, the Ember Herald, the Grave-Warden, Ghorvak of the Hundred Clubs, the Heron Watch, High Warden Maeric, Captain Selda Varrow, Scout-Master Hadric Thorne. All proposed.
 - Mirolon's government: a free human realm whose High Warden is chosen for life by the pass-lords and lake towns. This reconciles the vault's "human kingdom" with the map's Light ideology and `zin_light_wardens` stance. Proposed; owner's short list question 7 ([OPEN_QUESTIONS.md](../OPEN_QUESTIONS.md)), the work proceeds on it.
 - The passes lie on Mirolon's border with Velkhar's realm (the vault's "northern passes" read as Mirolon's passes toward the Ember Lands). Proposed; owner's short list question 7.
 - The Nether is part of Velkhar's realm on the map; the King of Demons' court is a pact Velkhar deals with, not a country. Proposed; owner's short list question 5.
@@ -302,7 +302,7 @@ and strength ≥ 50.
 5. If country flag `zin_velkhar_abyss_march` is set (focus "Lords of the Deep"), spawn two "Abyss Host" divisions at Nafeher (template "Abyss Host": 6 battalions of vanilla `infantry` until warfare stage 2, then 6 of the warfare spec's Abyss-folk sub-unit `zin_abyss_folk` ([../03_gameplay/01_warfare.md](../03_gameplay/01_warfare.md) §4.3 and §4.9a; ogre-brute stats until drawn); the division name and text say "Abyss Host" and never "ogres"). If the march has already begun when the flag is set, the next monthly pulse spawns them.
 6. Every realm with `zin_dominion_tributary_friend` gets `zin_dominion.28`.
 
-**The northern front** (`zin_velkhar_raise_northern_front`, focus "A Second Front in the North"): every sworn Dark Lands country (pact 3) gets a war goal (`create_wargoal`, type `take_state`, generator: one bordering state of Dondor or of a Concord dominion) and grants Velkhar military access. Countries with no such neighbour get 20 army experience instead.
+**The northern front** (`zin_velkhar_raise_northern_front`, focus "A Second Front in the North"): every sworn Dark Lands country (pact 3) gets a war goal (`create_wargoal`, type `take_state`, generator: one bordering state of Dondor or of an Oath dominion) and grants Velkhar military access. Countries with no such neighbour get 20 army experience instead.
 
 **Velkhar takes the field** (`zin_velkhar_take_field`, focus): `add_field_marshal_role` for `zin_velkhar` (skill 6, attack 6, defence 4, planning 4, logistics 3; trait `zin_trait_great_spirit_in_arms`: `army_attack_factor` +0.1, `army_org_factor` +0.1 for his army). The engine never kills generals in battle; only `zin_velkhar_destroy_body` removes his roles.
 
@@ -607,7 +607,7 @@ Decision AI is each decision's `ai_will_do`; strategies are `add_ai_strategy` en
 
 **Members.** Velkhar calls each into his wars while oath ≥ 50. After the body breaks, the AI follows the option weights by oath.
 
-**Dark Lands.** Acceptance weights in section 7. Sworn countries attack Dondor or the bordering Concord dominions when the march begins (northern front).
+**Dark Lands.** Acceptance weights in section 7. Sworn countries attack Dondor or the bordering Oath dominions when the march begins (northern front).
 
 ## Acceptance
 
