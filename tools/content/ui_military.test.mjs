@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { GAME } from './lib/paths.mjs';
 import { OVERRIDE_FILES } from './lib/ui_plan.mjs';
-import { militaryOverrides, setElementKey, loadMilitaryUi } from './modules/ui_military.mjs';
+import { militaryOverrides, setElementKey, copyElement, loadMilitaryUi } from './modules/ui_military.mjs';
 import { loadChancery } from './modules/ui_chancery.mjs';
 
 const W4_ICONS = JSON.parse(readFileSync(new URL('./data/ui/w4_icons.json', import.meta.url), 'utf8'));
@@ -25,11 +25,56 @@ test('the intelligence overrides are on the closed list, keep every vanilla elem
   const targets = new Set([...Object.values(chancery.swaps), ...Object.values(spec.swaps)]);
   for (const [rel, text] of files) {
     assert.ok(OVERRIDE_FILES.includes(rel), `${rel} is on the closed list`);
-    assert.deepEqual(names(text), names(readFileSync(`${GAME}/${rel}`, 'latin1')), `${rel} keeps every element name in order`);
+    const added = new Set((spec.overrides[rel].copy ?? []).map(c => c.name));
+    assert.deepEqual(names(text).filter(n => !added.has(n)), names(readFileSync(`${GAME}/${rel}`, 'latin1')), `${rel} keeps every element name in order`);
     for (const s of targets) if (text.includes(`"${s}"`)) assert.ok(defined.has(s), `${s} is defined`);
+    if (spec.overrides[rel].windows?.length === 0) continue;
     for (const k of [...Object.keys(chancery.swaps), ...Object.keys(spec.swaps)]) if (k !== 'GFX_faction_logo_generic_democratic') assert.ok(!new RegExp(`"${k}"`).test(text), `${rel} still draws ${k}`);
   }
   assert.match(files.get('interface/countryintelligenceagencyview.gui'), /name = "agency_agents_title"\n\t*text_color_code = "H"/);
+});
+
+test('copyElement copies a sibling under a new name after the named child of a container, and refuses a duplicate or a missing child', () => {
+  const t = `w = {
+	c = {
+		name = "a"
+		b = {
+			name = "button"
+		}
+		g = {
+			name = "a_glow"
+			x = 1
+		}
+	}
+	d = {
+		name = "d"
+		b = {
+			name = "button"
+		}
+	}
+}
+`;
+  const out = copyElement(t, 'd', 'button', 'a_glow', 'd_glow');
+  assert.ok(out.includes(`name = "d"
+		b = {
+			name = "button"
+		}
+		g = {
+			name = "d_glow"
+			x = 1
+		}
+	}`));
+  assert.equal(names(out).filter(n => n === 'a_glow').length, 1);
+  assert.throws(() => copyElement(out, 'd', 'button', 'a_glow', 'd_glow'), /already has/);
+  assert.throws(() => copyElement(t, 'd', 'nothing', 'a_glow', 'd_glow'), /no child/);
+});
+
+test('the officer corps view gives every spirit slot the glow the engine binds', { skip: !existsSync(`${GAME}/interface/countryofficercorpview.gui`) }, () => {
+  const text = militaryOverrides().files.get('interface/countryofficercorpview.gui');
+  for (const slot of ['division_command', 'army', 'academy', 'naval_command', 'navy', 'naval_academy', 'air_force_command', 'air_force', 'air_force_academy']) {
+    const at = text.indexOf(`name = "${slot}_spirit_entry"`), next = text.indexOf('containerWindowType', at);
+    assert.ok(text.slice(at, next).includes(`name = "${slot}_spirit_glow"`), `${slot} has its glow`);
+  }
 });
 
 test('the W4 icon map gives every texture one cell per vanilla frame, from a sheet that holds the cell', () => {

@@ -170,6 +170,8 @@ export const OVERRIDE_FILES = [
   // UI overhaul lane W4 (K70 lead mapping: intelligence is Chancery; modules/ui_military.mjs): the intelligence windows draw the Chancery
   // sprites of lane W2 (sprite names swapped, two section titles in the heading colour; every element name and position is vanilla).
   'interface/countryintelligenceagencyview.gui', 'interface/countryintelledger.gui',
+  // modules/ui_military.mjs: the officer corps view stays vanilla except the glow its air force academy slot lacks (data/ui/military_ui.json).
+  'interface/countryofficercorpview.gui',
 ];
 export const WRITERS = ['reskin', 'presentation', 'cursors', 'minimap'];
 export const MINIMAP_TEXTURES = new Set(['gfx/minimap/minimap.dds', 'gfx/interface/minimap.dds']);

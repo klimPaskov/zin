@@ -9,7 +9,8 @@
 // the Banner Hall views, so each draws the Chancery sprites of lane W2 (interface/zin_chancery.gfx, built by modules/ui_chancery.mjs before
 // this module) instead: the override is the installed vanilla file with sprite names swapped (whole words, every element name and position
 // kept) and the two section titles that sit on a dark Chancery band set in the label face with the gold heading colour (vanilla drew them in the
-// typewriter face, which the C2 colours make dark reading ink, on paper).
+// typewriter face, which the C2 colours make dark reading ink, on paper). The officer corps view is the vanilla file with one element added: the
+// glow of the air force academy slot, which the engine binds by name and vanilla's layout lacks (`copy` in data/ui/military_ui.json).
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { GAME } from '../lib/paths.mjs';
@@ -48,6 +49,28 @@ export function replaceElementKey(text, name, key, value) {
   return text.slice(0, at) + k[1] + `"${value}"` + text.slice(at + k[0].length);
 }
 
+// The whole block of the first element named `name` (from the line that opens it to its closing brace), with its indent; null when missing.
+function elementBlock(text, name, from = 0) {
+  const m = new RegExp(`\\n[\\t ]*name\\s*=\\s*"${name}"`, 'g');
+  m.lastIndex = from;
+  const hit = m.exec(text);
+  if (!hit) return null;
+  const open = text.lastIndexOf('{', hit.index), lineStart = text.lastIndexOf('\n', open) + 1;
+  return { start: lineStart, end: ownEnd(text, hit.index) + 1, indent: /^[\t ]*/.exec(text.slice(lineStart))[0] };
+}
+
+// Copies the element `copy` under the name `name` into the container `container`, right after its child `after`; throws when any of them
+// is missing or the container already has `name`. Mends vanilla windows whose code binds a child the layout lacks.
+export function copyElement(text, container, after, copy, name) {
+  const box = elementBlock(text, container), src = elementBlock(text, copy);
+  if (!box || !src) throw new Error(`military ui: no element ${box ? copy : container}`);
+  if (new RegExp(`name\\s*=\\s*"${name}"`).test(text.slice(box.start, box.end))) throw new Error(`military ui: ${container} already has ${name}`);
+  const prev = elementBlock(text, after, box.start);
+  if (!prev || prev.end > box.end) throw new Error(`military ui: ${container} has no child ${after}`);
+  const block = text.slice(src.start, src.end).replace(new RegExp(`(name\\s*=\\s*")${copy}"`), `$1${name}"`);
+  return text.slice(0, prev.end) + '\n' + block + text.slice(prev.end);
+}
+
 export function militaryOverrides(spec = loadMilitaryUi(), chancery = loadChancery(), read = f => readFileSync(`${GAME}/${f}`, 'latin1')) {
   const swaps = { ...chancery.swaps, ...spec.swaps };
   for (const k of Object.keys(chancery.emblemSwaps ?? {})) delete swaps[k];
@@ -59,6 +82,19 @@ export function militaryOverrides(spec = loadMilitaryUi(), chancery = loadChance
     let text = r.text;
     for (const [name, values] of Object.entries(o.set ?? {})) for (const [k, v] of Object.entries(values)) text = setElementKey(text, name, k, v);
     for (const [name, values] of Object.entries(o.replace ?? {})) for (const [k, v] of Object.entries(values)) text = replaceElementKey(text, name, k, v);
+    for (const c of o.copy ?? []) text = copyElement(text, c.container, c.after, c.from, c.name);
+    // Placeholder texts the engine overwrites at run time are not localisation keys, and template sprites the engine replaces take the mod's
+    // blank, never the engine fallback (asset check FALLBACK_HIT), as in modules/ui_research.mjs.
+    for (const t of o.placeholderTexts ?? []) {
+      const re = new RegExp(`(\\b(?:text|buttonText)\\s*=\\s*)"${t}"`, 'g');
+      if (!re.test(text)) throw new Error(`military ui: ${rel} has no placeholder text ${t}`);
+      text = text.replace(re, '$1""');
+    }
+    for (const [from, to] of Object.entries(o.templateSprites ?? {})) {
+      const re = new RegExp(`"${from}"`, 'g');
+      if (!re.test(text)) throw new Error(`military ui: ${rel} names no ${from}`);
+      text = text.replace(re, `"${to}"`);
+    }
     files.set(rel, HEAD(rel) + text);
     counts[rel] = r.counts;
   }

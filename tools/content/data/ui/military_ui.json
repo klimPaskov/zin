@@ -1,6 +1,6 @@
 {
  "format": 1,
- "about": "The intelligence agency and intelligence ledger windows (UI overhaul lane W4; K70 lead mapping: intelligence is Chancery). modules/ui_military.mjs writes each override as the installed vanilla file with sprite names swapped: the swap table of data/ui/chancery.json (lane W2) plus the paper and insignia bodies below, which the agency view alone draws. The vellum column is the Chancery reading page. `set` adds keys to named elements: the two section titles sit on the dark Chancery title band, so they take the gold heading colour; `replace` sets them in the label face (hoi_16mbs) instead of the typewriter reading face, which is dark ink for vellum.",
+ "about": "The intelligence agency and intelligence ledger windows (UI overhaul lane W4; K70 lead mapping: intelligence is Chancery). modules/ui_military.mjs writes each override as the installed vanilla file with sprite names swapped: the swap table of data/ui/chancery.json (lane W2) plus the paper and insignia bodies below, which the agency view alone draws. The vellum column is the Chancery reading page. `set` adds keys to named elements: the two section titles sit on the dark Chancery title band, so they take the gold heading colour; `replace` sets them in the label face (hoi_16mbs) instead of the typewriter reading face, which is dark ink for vellum. The officer corps view keeps vanilla's sprites (`windows` empty: nothing is swapped); `copy` mends vanilla's air force academy slot, whose code binds a glow child (air_force_academy_spirit_glow) that the 1.19.4.1 layout lacks, so the engine logs it each time the slot draws: the copy is the air force slot's own glow, placed after the slot's button like the glow of every other slot. `placeholderTexts` empties button texts the engine overwrites (they are not localisation keys) and `templateSprites` gives the division counter template the mod's blank instead of the engine fallback, as data/ui/research_ui.json does.",
  "swaps": {
   "GFX_tiled_paper_bg": "GFX_zin_cha_reading",
   "GFX_tiled_paper_flat_bg": "GFX_zin_cha_reading",
@@ -29,6 +29,25 @@
   },
   "interface/countryintelledger.gui": {
    "min": 4
+  },
+  "interface/countryofficercorpview.gui": {
+   "min": 0,
+   "windows": [],
+   "copy": [
+    {
+     "container": "air_force_academy_spirit_entry",
+     "after": "button",
+     "from": "air_force_spirit_glow",
+     "name": "air_force_academy_spirit_glow"
+    }
+   ],
+   "placeholderTexts": [
+    "PlaceHolder",
+    "Placeholder"
+   ],
+   "templateSprites": {
+    "GFX_technology_medium": "GFX_zin_technology_blank"
+   }
   }
  }
 }
