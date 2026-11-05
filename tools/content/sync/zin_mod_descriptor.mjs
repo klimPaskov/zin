@@ -12,7 +12,8 @@ import os from 'node:os';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { pathToFileURL, fileURLToPath } from 'node:url';
-import { ZIN, AGENT_TOOLS, GAME } from '../lib/paths.mjs';
+import { existsSync } from 'node:fs';
+import { ZIN, AGENT_TOOLS, GAME, RELEASED_TOOL } from '../lib/paths.mjs';
 import { replacePathsOf } from '../checks/vanilla_refs.mjs';
 
 // Replace the launcher's replace_path lines with the descriptor's, at the place of the first one; keep the rest.
@@ -37,7 +38,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const after = Buffer.from(syncLauncherText(before.toString('utf8'), descriptor));
   const summary = { mode, launcher: path.join(modRoot, launcherRel), replacePaths: replacePathsOf(after.toString('utf8')).length, previous: replacePathsOf(before.toString('utf8')).length, changed: !before.equals(after) };
   if (!summary.changed) { console.log(JSON.stringify({ ...summary, applied: false })); process.exit(0); }
-  const core = name => import(pathToFileURL(`${AGENT_TOOLS}/src/hoi4_agent_tools/core/${name}.js`).href);
+  // The engine comes from the tool checkout when its packages are installed, else from the installed release, as in apply.mts.
+  const engine = existsSync(`${AGENT_TOOLS}/node_modules/zod`) ? `${AGENT_TOOLS}/src` : `${RELEASED_TOOL}/dist`;
+  const core = name => import(pathToFileURL(`${engine}/hoi4_agent_tools/core/${name}.js`).href);
   const { serverConfigurationSchema } = await core('configuration');
   const { WorkspaceResolver } = await core('workspace');
   const { TransactionManager } = await core('transactions');
