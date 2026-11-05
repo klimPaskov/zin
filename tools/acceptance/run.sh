@@ -9,6 +9,8 @@ lease() { [[ "$(cat /tmp/hoi4_wsl.lock 2>/dev/null)" == zin_acceptance_20261015 
 click() { lease || exit 9; DISPLAY=:96 xdotool mousemove "$1" "$2"; sleep .3; DISPLAY=:96 xdotool mousedown 1; sleep .4; DISPLAY=:96 xdotool mouseup 1; }
 key() { lease || exit 9; DISPLAY=:96 xdotool key "$1"; sleep .5; }
 alive() { bash "$Z" status | head -1 | grep -qv stopped; }
+# Every run tests the mod as it is now: the private copy is synced from the manifests first.
+bash "$Z" sync || exit 1
 bash "$Z" start || exit 1
 sleep 110; alive || { echo DIED-AT-MENU; bash "$Z" stop; exit 2; }
 # ZIN's frontend (lane W6), mapped on 1.19.4.1 at 1600 x 900 on 2 November 2026: Single Player, then New Game in its menu,
