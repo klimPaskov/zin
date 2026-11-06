@@ -113,7 +113,7 @@ const LOOK_OVERRIDE = {
   hill_giants: 'hill giants: rough-hewn rock, never a beard',
   ice_giants: 'ice giants: pale frost-grey stone, rime in the cracks, never a beard',
   gala_court: 'the court of King Lorien: golden or white-gold hair, ageless faces, white and gold robes, never armour or war coats',
-  hearth_folk: 'farm life: aprons, straw hats, sheaves and baskets; no pipes, no tankards, no waistcoats, no curly hair set',
+  hearth_folk: 'farm life: aprons, straw hats with the whole brim inside the frame, sheaves and baskets; no pipes, no tankards, no waistcoats, no curly hair set',
   southern_islanders: 'batik-like cloth, a songkok or headcloth, island jewellery of wood and shell; no tattoos on the face or body',
   chart_islanders: 'sea-weathered faces, cord and shell jewellery; no tattoos',
   zilin_pilgrims: 'pilgrims in plain undyed travelling robes with grey sashes and wooden prayer beads; never long hair with a full beard in white robes, no halo, no cross, not resembling any real religious figure',
@@ -129,6 +129,8 @@ const PLAIN_PEOPLE = {
   orcs: 'a flat, wide nose and a heavy lower brow; not a handsome face',
   goblins: 'a domed, knobbly skull, a long pointed nose and a receding chin; not an old man with pointed ears',
   hobgoblins: 'a long, heavy goblinoid skull, a jutting underbite with lower tusks, a flat snout-like nose and small deep-set eyes; not a man with tusks, not a soldier with a human face',
+  yeti: 'the fur on the chin is short and shaggy, never a long beard shape',
+  small_folk: 'a broad, short, flat face wider than it is long, a wide upturned nose, wide-set small eyes and huge ears; not a small human, not a human face with pointed ears',
   giants: 'a head like a cracked weathered boulder, a craggy shelf of brow, no human nose, lips or beard; moss and lichen grow in patches on the rock, never as a beard; not a stone-skinned man',
   ogres: 'a sloping forehead, a broad lumpy nose and a slack, heavy jaw; not a fat human',
 };
