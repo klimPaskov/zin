@@ -19,14 +19,16 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, copyFi
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import sharp from 'sharp';
-import { ZIN } from './lib/paths.mjs';
+import { ZIN, ART_SOURCE, provenanceFile } from './lib/paths.mjs';
 import { PICTOGRAMS_FILE, PICTOGRAM_DIR, loadPictograms, pictogramProblems } from './lib/ui_pictograms.mjs';
 import { loadInventory } from './modules/ui_inventory.mjs';
 import { alphaBox } from './lib/fit.mjs';
 
 export const SHEETS_DIR = path.join(ZIN, 'tools/content/data/ui/pictogram_sheets');
 export const SHEET_ART_DIR = `${PICTOGRAM_DIR}sheets/`;
-const PROVENANCE = path.join(ZIN, 'art/source/provenance.jsonl');
+// The build reads the art working log ($ZIN_ART/jobs/provenance.jsonl, lib/paths.mjs provenanceFile) and stages it as the repository's copy;
+// both logs get every line, once each.
+const PROVENANCE_FILES = [...new Set([`${ART_SOURCE}/provenance.jsonl`, provenanceFile()])];
 export const MIN_ALPHA = 16;        // the alpha a pixel needs to count as subject (the imagegen margin checks use 16)
 const SEARCH = 0.3;                 // a gutter is looked for within this share of a cell around its even position
 const sha256 = b => createHash('sha256').update(b).digest('hex');
@@ -127,9 +129,8 @@ export async function ingest(ids = sheetIds(), { log = console.log } = {}) {
   const inventory = loadInventory(), pictograms = loadPictograms();
   const byTexture = new Map();
   for (const s of inventory.sprites) if (s.texture) { const t = s.texture.toLowerCase(); if (!byTexture.has(t)) byTexture.set(t, s); }
-  const lines = existsSync(PROVENANCE) ? readFileSync(PROVENANCE, 'utf8').split('\n').filter(Boolean).map(l => { try { return JSON.parse(l); } catch { return {}; } }) : [];
-  const seen = new Set(lines.map(l => `${l.id}|${l.sha256}`)), append = [];
-  const addLine = line => { const k = `${line.id}|${line.sha256}`; if (!seen.has(k)) { seen.add(k); append.push(line); } };
+  const append = [];
+  const addLine = line => append.push(line);
   mkdirSync(path.join(ZIN, SHEET_ART_DIR), { recursive: true });
   for (const id of ids) {
     const spec = loadSheet(id);
@@ -139,6 +140,7 @@ export async function ingest(ids = sheetIds(), { log = console.log } = {}) {
     const sheetBytes = readFileSync(sheetFile);
     if (sha256(sheetBytes) !== spec.sha256) throw new Error(`${id}: ${sheetRel} is ${sha256(sheetBytes).slice(0, 12)}, the spec records ${String(spec.sha256).slice(0, 12)}`);
     const at = spec.reviewedAt;
+    addLine({ id: `pictogram-sheet-gen-${id}`, out: `../raw/ui/pictograms/sheets/${id}.png`, sha256: spec.sha256, model: spec.model, provider: spec.provider, providerRequestId: spec.providerRequest, candidate: spec.candidate, artifact: spec.artifact, references: spec.anchors, kind: 'pictogram_sheet', grid: spec.grid, prompt: `K82 pictogram sheet ${id}, ${spec.grid[0]} by ${spec.grid[1]} cells in reading order: ${spec.cells.map((c, n) => (c ? `${n + 1} ${c.subject}` : `${n + 1} empty`)).join('; ')}`, derivation: `hoi4-imagegen ${spec.artifact} (family gui_texture: defringe, trim, fit), copied byte-identical`, at });
     addLine({ id: `pictogram-sheet-${id}`, out: `../raw/ui/pictograms/sheets/${id}.png`, sha256: spec.sha256, model: spec.model, provider: spec.provider, providerRequestId: spec.providerRequest, candidate: spec.candidate, artifact: spec.artifact, references: spec.anchors, accepted: true, reviewer: spec.reviewer, approval: spec.approval, kind: 'pictogram_sheet', grid: spec.grid, note: `K82 pictogram sheet ${id}: ${spec.cells.filter(Boolean).length} cells, reviewed through hoi4.image_review at native size; rejected cells: ${(spec.reject ?? []).join(', ') || 'none'}.`, at });
     const { out, crossing } = await sliceSheet(spec, sheetFile);
     const crossed = [...crossing.x.flat(), ...crossing.y].filter(n => n > 0).length;
@@ -147,6 +149,7 @@ export async function ingest(ids = sheetIds(), { log = console.log } = {}) {
       const rel = keyFile(key), file = path.join(ZIN, rel), sha = sha256(png);
       if (existsSync(file) && sha256(readFileSync(file)) !== sha) throw new Error(`${id}: ${rel} exists with other pixels; a key is cut from one sheet only`);
       writeFileSync(file, png);
+      addLine({ id: `pictogram-gen-${key}`, out: `../raw/ui/pictograms/${key}.png`, sha256: sha, model: spec.model, provider: spec.provider, providerRequestId: spec.providerRequest, references: spec.anchors, kind: 'pictogram', sheet: id, cell: [cell.row + 1, cell.col + 1], prompt: `Cell ${cell.index + 1} of K82 pictogram sheet ${id}: ${meta.subject}`, derivation: `cut from art/source/ui/pictograms/sheets/${id}.png (${spec.artifact}): cell by gutters, alpha below ${HAZE_ALPHA} and islands under ${SPECK_SHARE * 100}% of the cell cleared, cropped to the subject`, at });
       addLine({ id: `pictogram-${key}`, out: `../raw/ui/pictograms/${key}.png`, sha256: sha, accepted: true, reviewer: spec.reviewer, approval: spec.approval, kind: 'pictogram', sheet: id, cell: [cell.row + 1, cell.col + 1], note: `Cell ${cell.index + 1} of K82 pictogram sheet ${id} (${spec.artifact}), cropped to its subject: ${meta.subject}`, at });
     }
     for (const [texture, t] of Object.entries(spec.textures ?? {})) {
@@ -174,8 +177,12 @@ export async function ingest(ids = sheetIds(), { log = console.log } = {}) {
   pictograms.textures = Object.fromEntries(Object.entries(pictograms.textures).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
   delete pictograms._lower;
   writeFileSync(PICTOGRAMS_FILE, `${JSON.stringify(pictograms, null, 1)}\n`);
-  if (append.length) appendFileSync(PROVENANCE, append.map(l => JSON.stringify(l)).join('\n') + '\n');
-  log(`provenance: ${append.length} lines appended`);
+  for (const file of PROVENANCE_FILES) {
+    const seen = new Set((existsSync(file) ? readFileSync(file, 'utf8').split('\n') : []).filter(Boolean).map(l => { try { const j = JSON.parse(l); return `${j.id}|${j.sha256}`; } catch { return ''; } }));
+    const lines = append.filter(l => { const k = `${l.id}|${l.sha256}`; if (seen.has(k)) return false; seen.add(k); return true; });
+    if (lines.length) appendFileSync(file, lines.map(l => JSON.stringify(l)).join('\n') + '\n');
+    log(`provenance ${file.includes('/jobs/') ? 'jobs' : 'repository'}: ${lines.length} lines appended`);
+  }
 }
 
 if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, '/').replace(/^\//, '')}` || process.argv[1]?.endsWith('pictogram_sheets.mjs')) {

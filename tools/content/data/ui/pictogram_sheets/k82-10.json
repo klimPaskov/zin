@@ -1,0 +1,200 @@
+{
+ "id": "k82-10",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k82_10-v1",
+ "artifact": "interface_pictograms.sheet_k82_10-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k82_10-v1-p1.png",
+ "sha256": "ba7764bbc614a73e4de28eed1268f041a67f15269b386155b07844ca5bb14866",
+ "providerRequest": "resp_0f8c7a30a3f280f4016aeda7ca46d887d28a88814bc277ae9a",
+ "idempotencyKey": "k82-sheet-10",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-host.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/sheets/k82-02.png",
+  "art/source/ui/pictograms/sheets/k82-04.png"
+ ],
+ "approval": "apr-359292a9c6553c78",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T10:30:16.000Z",
+ "cells": [
+  {
+   "key": "crit_bench",
+   "subject": "a broken rowers' bench"
+  },
+  {
+   "key": "crit_bench_fire",
+   "subject": "a burning rowers' bench"
+  },
+  {
+   "key": "crit_arm",
+   "subject": "a cracked ballista throwing arm"
+  },
+  {
+   "key": "crit_ballista_water",
+   "subject": "a ship's ballista half sunk in water"
+  },
+  {
+   "key": "crit_bench_water",
+   "subject": "a waterlogged rowers' bench dripping"
+  },
+  {
+   "key": "crit_trebuchet_water",
+   "subject": "a ship's trebuchet half sunk in water"
+  },
+  {
+   "key": "crit_flood",
+   "subject": "heavy blue water drops pouring down"
+  },
+  {
+   "key": "crit_capstan",
+   "subject": "a broken ship's capstan"
+  },
+  {
+   "key": "engage_never",
+   "subject": "a war galley struck through by a broad red bar"
+  },
+  {
+   "key": "engage_low",
+   "subject": "a war galley flying a green pennant"
+  },
+  {
+   "key": "engage_mid",
+   "subject": "a war galley flying an amber pennant"
+  },
+  {
+   "key": "engage_high",
+   "subject": "a war galley flying a red pennant"
+  },
+  {
+   "key": "white_flag",
+   "subject": "a white flag on a staff"
+  },
+  {
+   "key": "fleet_pride",
+   "subject": "a gilt crown above a galley prow"
+  },
+  {
+   "key": "stance_shield",
+   "subject": "a tall kite shield"
+  },
+  {
+   "key": "stance_balance",
+   "subject": "a bronze balance scale"
+  },
+  {
+   "key": "stance_sword",
+   "subject": "a single upright sword"
+  },
+  {
+   "key": "stance_crossed",
+   "subject": "two crossed swords"
+  },
+  {
+   "key": "stance_shield_red",
+   "subject": "a tall kite shield with a red stripe"
+  },
+  {
+   "key": "dominance",
+   "subject": "a blue war galley seen side-on"
+  },
+  {
+   "key": "dominance_plus",
+   "subject": "a blue war galley with a green plus mark"
+  },
+  {
+   "key": "access_open",
+   "subject": "an open sea gate between two stone towers with a green arrow"
+  },
+  {
+   "key": "access_closed",
+   "subject": "a heavy iron chain stretched across water between two posts"
+  },
+  {
+   "key": "replenish",
+   "subject": "a small supply boat beside a war galley"
+  },
+  {
+   "key": "fleet_new",
+   "subject": "a war galley with a green plus mark"
+  }
+ ],
+ "reject": [],
+ "textures": {
+  "gfx/interface/navalcombat/critical_damage_icons.dds": [
+   "crit_log",
+   "crit_ballista_fire",
+   "crit_trebuchet_fire",
+   "crit_ram_broken",
+   "crit_pitch",
+   "crit_fire",
+   "crit_oars",
+   "crit_mast",
+   "crit_bench",
+   "crit_bench_fire",
+   "crit_arm",
+   "crit_ballista_water",
+   "crit_bench_water",
+   "crit_trebuchet_water",
+   "crit_flood",
+   "crit_capstan"
+  ],
+  "gfx/interface/naviesview/btn_aggressiveness_small.dds": [
+   "engage_never",
+   "engage_low",
+   "engage_mid",
+   "engage_high",
+   "aggr_fist",
+   "white_flag"
+  ],
+  "gfx/interface/naviesview/btn_pride.dds": [
+   "fleet_pride",
+   [
+    "plate_hover",
+    "fleet_pride"
+   ],
+   [
+    "plate_select",
+    "fleet_pride"
+   ]
+  ],
+  "gfx/interface/naviesview/btn_repair_priority.dds": [
+   "repair_off",
+   "repair_low",
+   "repair_mid",
+   "repair_high"
+  ],
+  "gfx/interface/naviesview/defensive_stance_strip.dds": [
+   "stance_shield",
+   "warning_icon",
+   "stance_balance",
+   "stance_sword",
+   "stance_crossed",
+   "stance_shield_red"
+  ],
+  "gfx/interface/naviesview/naval_dominance_support_strip.dds": [
+   "dominance",
+   "dominance_plus"
+  ],
+  "gfx/interface/strategicnavy/naval_access_rule.dds": [
+   "access_open",
+   "warning_icon",
+   "access_closed"
+  ],
+  "gfx/interface/naviesview/NV_btn_underway_replenishment.dds": [
+   "replenish",
+   [
+    "plate_hover",
+    "replenish"
+   ]
+  ],
+  "gfx/interface/naviesview/btn_create_new_fleet_small.dds": [
+   "fleet_new"
+  ]
+ }
+}

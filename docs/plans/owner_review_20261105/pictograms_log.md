@@ -1,6 +1,6 @@
 # Pictograms log and manifest (5 November 2026)
 
-Status: batch 1 (lead-approved), its redraws, and batch 2 (20 pictograms) are generated, processed, validated and previewed through hoi4-imagegen 0.3.3 (provider `chatgpt_login`, model `gpt-6-luna`, backend default effort). No `hoi4.image_review` approval, no `hoi4.image_install`, no DDS, no `.gfx` or gameplay change was made. The lead reviews before wiring. Processed PNGs are under `docs/assets/interface_pictograms/processed_png/` as `<asset>-<version>-p1.png`; preview sheets are under `contact_sheets/`.
+Status: batches 1 to 4 and their redraws are wired through `data/ui/pictograms.json` (single generations, lead-approved); the remaining sockets are drawn 25 to a sheet, reviewed with `hoi4.image_review` and wired the same way (section "Sheet route for the remaining sockets"; 298 textures wired after sheets k82-01 to k82-12, sheets k82-08 and k82-13 to k82-34 in generation). All generations use provider `chatgpt_login` and model `gpt-6-luna`. Processed PNGs are under `docs/assets/interface_pictograms/processed_png/` as `<asset>-<version>-p1.png`; preview sheets are under `contact_sheets/`.
 
 Route notes: an `uncertain_previous_attempt` on `batch2-02-construction-icon` (job `job-989a5a10cb85`) was retired with `abandon` and regenerated as `batch2-02b-construction-icon`. The provider could not confirm whether the abandoned attempt was charged; the ChatGPT plan reports no per-image cost. Every request used explicit ZIN anchors (see the anchor column). The automatic shelf was not used after the lead's note.
 
@@ -284,10 +284,18 @@ Owner review of the pilot sheet: the generator's alpha leaves a faint coloured h
 
 Frames: a vanilla frame that is the same mark in another state reuses the pictogram (`sameSubjectFrames`); a selected, hover or pressed frame lays the identical pictogram on a generated state plate (`plate_select`, `plate_hover`, `plate_press` of sheet k82-02; `lib/ui_pictograms.mjs`); a frame vanilla leaves empty (the normal priority) stays empty (`null`). Animated strips (battle puffs, phase chevrons) take one static pictogram for every frame: a simplification, the animation is not drawn.
 
-`hoi4.image_install` is not used for sheets: it would write the whole 1254x1254 sheet as an unreferenced DDS under `gfx/interface/interface_pictograms/`; the builder writes each vanilla texture at its vanilla path from the sliced art instead.
+Every slice gets a generation line (its cell subject as the prompt, with the sheet's model, provider request and anchors) and an accepted review line, in both the repository log and the art working log `$ZIN_ART/jobs/provenance.jsonl` that the build stages; the asset check counts only a line with a prompt as a generation record. `hoi4.image_install` is not used for sheets: it would write the whole 1254x1254 sheet as an unreferenced DDS under `gfx/interface/interface_pictograms/`; the builder writes each vanilla texture at its vanilla path from the sliced art instead.
 
 | Sheet | Artifact | Provider request | Approval | Kept / rejected cells | Textures wired |
 | --- | --- | --- | --- | --- | --- |
 | k82-01 | `sheet_pilot_land_a-v1-p1` | `resp_0253f30f76ebe720016aed9d9fce3887d297b5f1c2f2bcfda3` | `apr-f7005a26cf92a79c` | 23 / 2 (thin rectangle outlines) | 17 |
 | k82-02 | `sheet_k82_02-v1-p1` | `resp_0cf06277468fee38016aeda1f9764c87d29059f41d06d6ae1e` | `apr-840338b57e6cbc98` | 25 / 0 | 20 |
 | k82-03 | `sheet_k82_03-v1-p1` | `resp_0a99faa8c88df6a3016aeda3212e9c87d2b5786912c10d7dbb` | `apr-8dca7c7a396e58f2` | 24 / 1 (the disabled helm drawn in colour) | 22 |
+| k82-04 | `sheet_k82_04-v1-p1` | `resp_0459dc726eaac6d8016aeda476a0ec87d28d09b866e050242a` | `apr-0258616839f3c4d4` | 22 / 3 (order_fallback_ring, reach_far_faint, reach_medium_faint) | 16 |
+| k82-05 | `sheet_k82_05-v1-p1` | `resp_02f3057e2fa7990c016aeda560716887d2bb1471f78272bdfd` | `apr-f249d1e52b8d8e04` | 24 / 1 (reach_medium) | 27 |
+| k82-06 | `sheet_k82_06-v1-p1` | `resp_01e395d14df63ada016aeda5e9ff0087d2a054fd51010613f0` | `apr-7b4f8faa70986cf5` | 23 / 2 (aggr_aim, target_butt) | 11 |
+| k82-07 | `sheet_k82_07-v1-p1` | `resp_0db665cc053a7873016aeda675d81c87d2af4e964236f8dca7` | `apr-cd999b5110363a6d` | 25 / 0 | 24 |
+| k82-09 | `sheet_k82_09-v1-p1` | `resp_0ebca87072acfef0016aeda74ad56487d2bfc95f988360590b` | `apr-e934c75800fddc00` | 25 / 0 | 7 |
+| k82-10 | `sheet_k82_10-v1-p1` | `resp_0f8c7a30a3f280f4016aeda7ca46d887d28a88814bc277ae9a` | `apr-359292a9c6553c78` | 25 / 0 | 9 |
+| k82-11 | `sheet_k82_11-v1-p1` | `resp_02e88d2f1a0c4785016aeda86cbf1c87d296804022678c6edf` | `apr-c05818059f1ce5e7` | 25 / 0 | 46 |
+| k82-12 | `sheet_k82_12-v1-p1` | `resp_039d7a5b14ce0872016aeda904cda087d2931c3ae4c812f1ee` | `apr-583bf4a311822679` | 25 / 0 | 28 |

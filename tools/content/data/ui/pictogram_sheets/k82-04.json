@@ -1,0 +1,227 @@
+{
+ "id": "k82-04",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k82_04-v1",
+ "artifact": "interface_pictograms.sheet_k82_04-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k82_04-v1-p1.png",
+ "sha256": "e00c98f7316e6b240c25125cca88c14fcbdf84e049e07e05e73084d69c267fc3",
+ "providerRequest": "resp_0459dc726eaac6d8016aeda476a0ec87d28d09b866e050242a",
+ "idempotencyKey": "k82-sheet-04",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-host.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/sheets/k82-02.png",
+  "art/source/ui/pictograms/sheets/k82-03.png"
+ ],
+ "approval": "apr-0258616839f3c4d4",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T10:00:03.000Z",
+ "cells": [
+  {
+   "key": "role_helm_grey",
+   "subject": "a plumed commander's helm in plain grey iron with a grey plume, no colour"
+  },
+  {
+   "key": "order_stakes",
+   "subject": "a row of sharpened wooden stakes driven into the ground"
+  },
+  {
+   "key": "order_fallback_ring",
+   "subject": "a bronze arrow curving back on itself (drawn as a near-full ring: rejected)"
+  },
+  {
+   "key": "order_landing",
+   "subject": "a rowed landing boat grounding on a sandy beach, a bronze arrow onto the sand"
+  },
+  {
+   "key": "order_landing_quay",
+   "subject": "a landing boat moored at a stone quay, a bronze arrow onto the quay"
+  },
+  {
+   "key": "order_sky_drop",
+   "subject": "a winged beast carrying a soldier in its talons"
+  },
+  {
+   "key": "order_reshape",
+   "subject": "a thick bent rope with a bronze arrowhead at each end"
+  },
+  {
+   "key": "order_unassign",
+   "subject": "a foot soldier with a red minus mark and a red arrow beside him"
+  },
+  {
+   "key": "reach_far_faint",
+   "subject": "a war banner with three boot prints behind it (prints too faint: rejected)"
+  },
+  {
+   "key": "reach_free",
+   "subject": "a wooden marker peg driven into the ground"
+  },
+  {
+   "key": "reach_front",
+   "subject": "a war banner planted at a row of sharpened stakes"
+  },
+  {
+   "key": "reach_medium_faint",
+   "subject": "a war banner with two boot prints behind it (prints too faint: rejected)"
+  },
+  {
+   "key": "reach_mixed",
+   "subject": "a war banner, one half lit and the other half in deep shadow"
+  },
+  {
+   "key": "reserve_anchor",
+   "subject": "an iron anchor leaning on a coiled rope"
+  },
+  {
+   "key": "crates_full",
+   "subject": "a stack of supply crates and grain sacks"
+  },
+  {
+   "key": "crates_low",
+   "subject": "a half-empty stack of supply crates in amber light"
+  },
+  {
+   "key": "crates_out",
+   "subject": "a broken empty supply crate with a red mark on it"
+  },
+  {
+   "key": "cold_ready",
+   "subject": "a cluster of pale blue icicles"
+  },
+  {
+   "key": "cold_unready",
+   "subject": "a cluster of dull grey icicles"
+  },
+  {
+   "key": "heat_ready",
+   "subject": "a sunbaked palm frond in warm gold"
+  },
+  {
+   "key": "heat_unready",
+   "subject": "a withered grey palm frond"
+  },
+  {
+   "key": "move_march",
+   "subject": "a marching leather boot"
+  },
+  {
+   "key": "move_attack",
+   "subject": "a sword pointing forward"
+  },
+  {
+   "key": "combat_attack",
+   "subject": "a sword thrusting forward with a red streak behind it"
+  },
+  {
+   "key": "combat_defend",
+   "subject": "a raised shield with a blue streak behind it"
+  }
+ ],
+ "reject": [
+  "order_fallback_ring",
+  "reach_far_faint",
+  "reach_medium_faint"
+ ],
+ "textures": {
+  "gfx/interface/unitcontrol/give_role_disabled.dds": [
+   "role_helm_grey"
+  ],
+  "gfx/interface/unitcontrol/order_draw_defence_btn.dds": [
+   "order_stakes",
+   [
+    "plate_select",
+    "order_stakes"
+   ]
+  ],
+  "gfx/interface/unitcontrol/order_draw_naval_inv_btn.dds": [
+   "order_landing",
+   [
+    "plate_select",
+    "order_landing"
+   ]
+  ],
+  "gfx/interface/unitcontrol/order_draw_naval_inv_with_harbor_btn.dds": [
+   "order_landing_quay"
+  ],
+  "gfx/interface/unitcontrol/order_draw_paradrop_btn.dds": [
+   "order_sky_drop",
+   [
+    "plate_select",
+    "order_sky_drop"
+   ]
+  ],
+  "gfx/interface/unitcontrol/order_reshape_btn.dds": [
+   "order_reshape",
+   [
+    "plate_select",
+    "order_reshape"
+   ]
+  ],
+  "gfx/interface/unitcontrol/order_unassign_units_btn.dds": [
+   "order_unassign",
+   [
+    "plate_select",
+    "order_unassign"
+   ]
+  ],
+  "gfx/interface/unitcontrol/order_delete_btn.dds": [
+   "discard",
+   [
+    "plate_select",
+    "discard"
+   ]
+  ],
+  "gfx/interface/unitcontrol/proximity_free_control.dds": [
+   [
+    "plate_select",
+    "reach_free"
+   ],
+   "reach_free"
+  ],
+  "gfx/interface/unitcontrol/proximity_frontline.dds": [
+   [
+    "plate_select",
+    "reach_front"
+   ],
+   "reach_front"
+  ],
+  "gfx/interface/unitcontrol/proximity_mixed.dds": [
+   [
+    "plate_select",
+    "reach_mixed"
+   ],
+   "reach_mixed"
+  ],
+  "gfx/interface/unitcontrol/reserve_portrait.dds": [
+   "reserve_anchor",
+   "reserve_anchor"
+  ],
+  "gfx/interface/unitcontrol/supply_strip.dds": [
+   "crates_full",
+   "crates_low",
+   "crates_out"
+  ],
+  "gfx/interface/unitlist_acclimatizations.dds": [
+   "cold_ready",
+   "cold_unready",
+   "heat_ready",
+   "heat_unready"
+  ],
+  "gfx/interface/unitlist_movement_icon.dds": [
+   "move_march",
+   "move_attack",
+   "garrison_high_road"
+  ],
+  "gfx/interface/unitview_entry_combat_icon.dds": [
+   "combat_attack",
+   "combat_defend"
+  ]
+ }
+}
