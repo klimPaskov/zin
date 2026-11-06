@@ -30,7 +30,7 @@ If a call reports a rate limit, a refusal or a revoked login, stop the tranche, 
 
 ## At the end of the tranche
 
-Run `node tools/content/art/portrait-redraw-sheet.mjs <scratch>/sheet.png <every accepted out>` from the repository root and look at the sheet: it shows each portrait framed exactly as the game frames it (156 x 210) beside vanilla portraits, and prints the measured headroom, face share and eye line. Replace any portrait the sheet shows cut badly or looking like another member of the same pool, through the retry rule above.
+Run `node tools/content/art/portrait-redraw-sheet.mjs <scratch>/sheet.png <every accepted out>` from the repository root and look at the sheet: it shows each portrait framed exactly as the game frames it (156 x 210) beside vanilla portraits, and prints the measured headroom, face share and eye line. Replace any portrait the sheet shows cut badly or looking like another member of the same pool, through the retry rule above. Then free the disk (the owner's drive is nearly full): delete this tranche's candidates `docs/assets/owner_review_portraits/source_png/<id>-v*.png` once each job's accepted copy is at its `out` with the hash in the receipt, and delete your scratchpad pictures.
 
 ## Never
 
