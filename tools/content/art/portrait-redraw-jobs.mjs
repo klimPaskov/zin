@@ -81,7 +81,7 @@ const PEOPLE_AXES = {
   the_dead: [['a crowned skull with a broken iron crown', 'a bare skull with a cracked crest', 'a helmed skull, the visor raised', 'a skull with a broken jaw bound with wire', 'a skull under a mail coif', 'a skull with a rotted plume crest'], ['rusted plate armour', 'black mail and a tattered mantle', 'robes of rank with gold grave-cloth', 'lamellar scale armour'], ['grave-light green', 'pale blue light', 'amber light', 'cold grey dawn light']],
   spirits: [['a hood with a void inside and two glowing eyes', 'a hood with one great eye', 'a shape of bark and leaf-like wisps with glowing eyes'], ['green-gold light', 'pale silver light', 'deep amber light'], ['wisps drifting from the shoulders', 'leaves turning in the air around the hood', 'motes of light rising']],
   mycids: [['a broad grey-brown fungal cap', 'a cluster of small pale caps', 'a tall ribbed cap'], ['mycelium threads hanging in place of hair', 'thick white mycelium strands', 'spore dust drifting from the gills'], ['pale eyes', 'milky blind-looking eyes', 'small dark eyes']],
-  elves: [['long straight silver hair', 'long black hair', 'short-cropped dark hair', 'long ash-blond hair', 'red-brown hair tied in a knot', 'shaved sides and a long black tail', 'thin, greying straw-coloured hair', 'cropped iron-grey hair'], ['a bare brow', 'a green travelling cloak clasp', 'a plain leaf-shaped pin', 'a band of dark leather across the brow', 'a single silver ear cuff'], ['large grey eyes', 'large green eyes', 'large pale blue eyes']],
+  elves: [['short silver hair', 'long black hair', 'short-cropped dark hair', 'long ash-blond hair', 'red-brown hair tied in a knot', 'shaved sides and a long black tail', 'thin, greying straw-coloured hair', 'cropped iron-grey hair'], ['a bare brow', 'a green travelling cloak clasp', 'a plain bronze pin', 'a band of dark leather across the brow', 'a single silver ear cuff'], ['large grey eyes', 'large green eyes', 'large pale blue eyes']],
   sun_elves: [['long golden hair', 'close-bound pale gold hair', 'long white-gold hair'], ['a high gold collar', 'white and gold robes', 'a sun disc pendant'], ['amber eyes', 'pale gold eyes', 'clear grey eyes']],
   unknown: [['a hooded face in shadow'], ['heavy chains of office'], ['a guild cap']],
 };
@@ -129,7 +129,8 @@ const PLAIN_PEOPLE = {
   orcs: 'a flat, wide nose and a heavy lower brow; not a handsome face',
   goblins: 'a domed, knobbly skull, a long pointed nose and a receding chin; not an old man with pointed ears',
   hobgoblins: 'a long, heavy goblinoid skull, a jutting underbite with lower tusks, a flat snout-like nose and small deep-set eyes; not a man with tusks, not a soldier with a human face',
-  yeti: 'the fur on the chin is short and shaggy, never a long beard shape',
+  yeti: 'the fur under the mouth is short and ends well above the shoulder mantle, never a beard-length mass',
+  gnomes: 'the whole pointed cap, tip included, well below the top edge',
   small_folk: 'a broad, short, flat face wider than it is long, a wide upturned nose, wide-set small eyes and huge ears; not a small human, not a human face with pointed ears',
   giants: 'a head like a cracked weathered boulder, a craggy shelf of brow, no human nose, lips or beard; moss and lichen grow in patches on the rock, never as a beard; not a stone-skinned man',
   ogres: 'a sloping forehead, a broad lumpy nose and a slack, heavy jaw; not a fat human',
