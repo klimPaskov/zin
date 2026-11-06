@@ -261,3 +261,36 @@ Notes for the wiring pass:
 - `data/ui/pictograms.json` still lists these five under `pending`. Their `textures` entries (frames, art sha256, candidate, approval) are not added in this pass, so the wiring round adds them; nothing else was wired.
 - Two accepted subject calls the lead should know about: `mapicon_supply_airdrop` at 23 px reads as a winged creature with a load (the sack is a little ambiguous), and `mapicon_air_training` at 14 px reads as a beast, with the rider barely legible.
 - `agency_airforce_department` v1 and v2, `mapicon_supply_airdrop` v1, `mapicon_air_training` v1, `warning_icon_l` v1 and `category_fighter` v3 remain rejected.
+
+## From the interface windows lane (6 November 2026)
+
+The window sweep of the Linux captures (`drive4/d10.png` to `d30.png`, Aenor, 1 Lum 4A 1748) found these sprites still drawn as empty sockets or as chrome cut to a vanilla pictogram's outline. The windows lane leaves every socket in place and does not wire art for them; each needs a ZIN pictogram in its own shape.
+
+| Sprite (vanilla texture row in `data/ui/reskin.json`) | Where it shows | What the player sees now |
+| --- | --- | --- |
+| `GFX_officer_corp_spirit_icon_strip` (15 frames) | Officer corps, the three spirit slots of each command | Chrome cells (section, title, tab...) cut to the vanilla spirit outlines: black silhouettes and one madder-red silhouette (owner finding) |
+| `GFX_chief_and_theorist_strip` (6 frames) | Officer corps, the four chief and theorist slots in the top row | Round sockets |
+| `GFX_participants_icon`, `GFX_warview_wargoal_icon`, `GFX_warscore_icon`, `GFX_division_icon`, `GFX_casuality_icon`, `GFX_surrender_icon` (2 frames each) | War window, the column header row | Square sockets that read as flat orange squares |
+| `GFX_commonwealth_research` and the group picture `GFX_technology_sharing_default` (`common/technology_sharing/zin_tech_sharing.txt`) | Study (research) window, top right | A lone round socket |
+| `GFX_focus_bonuses_icon` | Study window, beside the limited bonuses count | A square socket |
+| `GFX_upgrades_icon` and the other recruitment priority icons that take `ui-sockets` cells | Recruit and Deploy, priority rows | Round sockets beside each row label |
+| `GFX_new_expedionary_forces_group_button` (iron cell cut to the vanilla outline) and `GFX_group_add_leader_bg` / `GFX_group_add_marshal_bg` (square sockets) | Map view, army bar at the bottom centre | Two empty bronze frames (owner finding); vanilla draws a plus and a figure in them |
+| `GFX_toggle_naval_repair_window` (3 frames, iron button cells cut to the vanilla outline) | Craft (production), top row after the four line buttons | A blank grey plate; vanilla draws a ship-repair mark |
+
+## Sheet route for the remaining sockets (6 November 2026)
+
+Owner complaint of 6 November 2026: "still the same circles are used everywhere." The reskin plan (`lib/ui_plan.mjs`, `iconSocket`) drew 1,266 sprite rows (1,056 textures, 2,371 frames) from the `ui-sockets` sheet; 731 of those textures are on the K82 pictogram list and 325 are not.
+
+Route (owner decision, 6 November 2026, after reviewing the pilot): pictograms are generated 25 to a sheet through hoi4-imagegen (`hoi4.image_interface`, family `gui_texture`, canvas 1254x1254, provider `chatgpt_login`, model `gpt-6-luna`, explicit ZIN style anchors per sheet), processed, validated, previewed and reviewed with `hoi4.image_review` as one artifact, then sliced in code by `tools/content/pictogram_sheets.mjs` into one PNG per subject under `art/source/ui/pictograms/` and wired through `data/ui/pictograms.json`. The sheet specs (cells, subjects, textures served, artifact, approval) are `tools/content/data/ui/pictogram_sheets/<id>.json`; each processed sheet is kept as `art/source/ui/pictograms/sheets/<id>.png`.
+
+Owner review of the pilot sheet: the generator's alpha leaves a faint coloured haze round each subject (7.9% of pixels at alpha 1 to 63 against 0.7% for single generations) and breaks thin standalone lines into streaks. Fixes: every brief forbids thin standalone lines and wire frames; the slicer clears alpha below 48 and islands smaller than 0.25% of a cell (a matte; colour is never changed); every sheet is judged at each target's native size on the dark interface ground (#2A2622) and on map sand before approval, and faulty cells are rejected and redrawn.
+
+Frames: a vanilla frame that is the same mark in another state reuses the pictogram (`sameSubjectFrames`); a selected, hover or pressed frame lays the identical pictogram on a generated state plate (`plate_select`, `plate_hover`, `plate_press` of sheet k82-02; `lib/ui_pictograms.mjs`); a frame vanilla leaves empty (the normal priority) stays empty (`null`). Animated strips (battle puffs, phase chevrons) take one static pictogram for every frame: a simplification, the animation is not drawn.
+
+`hoi4.image_install` is not used for sheets: it would write the whole 1254x1254 sheet as an unreferenced DDS under `gfx/interface/interface_pictograms/`; the builder writes each vanilla texture at its vanilla path from the sliced art instead.
+
+| Sheet | Artifact | Provider request | Approval | Kept / rejected cells | Textures wired |
+| --- | --- | --- | --- | --- | --- |
+| k82-01 | `sheet_pilot_land_a-v1-p1` | `resp_0253f30f76ebe720016aed9d9fce3887d297b5f1c2f2bcfda3` | `apr-f7005a26cf92a79c` | 23 / 2 (thin rectangle outlines) | 17 |
+| k82-02 | `sheet_k82_02-v1-p1` | `resp_0cf06277468fee38016aeda1f9764c87d29059f41d06d6ae1e` | `apr-840338b57e6cbc98` | 25 / 0 | 20 |
+| k82-03 | `sheet_k82_03-v1-p1` | `resp_0a99faa8c88df6a3016aeda3212e9c87d2b5786912c10d7dbb` | `apr-8dca7c7a396e58f2` | 24 / 1 (the disabled helm drawn in colour) | 22 |

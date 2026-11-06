@@ -28,7 +28,7 @@ import { acceptance } from './presentation.mjs';
 import { layoutCheck, validateSheet } from '../lib/ui_sheets.mjs';
 import { buildPlan, serializeReskin, sheetJson, framesOf, DISPOSITIONS, REASON_REQUIRED, OVERRIDE_FILES, WRITERS } from '../lib/ui_plan.mjs';
 import { loadInventory, INVENTORY_FILE } from './ui_inventory.mjs';
-import { loadPictograms, pictogramEntry, pictogramProblems, fitPictogram, PICTOGRAM_FIT } from '../lib/ui_pictograms.mjs';
+import { loadPictograms, pictogramEntry, pictogramProblems, pictogramFiles, fitPictogram, PICTOGRAM_FIT } from '../lib/ui_pictograms.mjs';
 
 export const RESKIN_FILE = fileURLToPath(new URL('../data/ui/reskin.json', import.meta.url));
 export const SHEETS_DIR = fileURLToPath(new URL('../data/ui/sheets/', import.meta.url));
@@ -320,7 +320,7 @@ export async function buildReskin(staged, { inventory, reskin, sheets, provenanc
 // One pictogram texture: every frame's art file must have the sha256 of data/ui/pictograms.json and an accepted review line in the provenance
 // log; the frames are fitted by lib/ui_pictograms.mjs and the texture is written at the vanilla path in the vanilla format.
 async function buildPictogram(staged, { s, t, entry, lines, artRoot }) {
-  const files = entry?.frames ?? [], arts = [], sources = new Map();
+  const files = pictogramFiles(entry), images = new Map(), sources = new Map();
   if (!files.length) return { pending: 'no pictogram entry in data/ui/pictograms.json' };
   for (const rel of files) {
     const file = path.join(artRoot, rel);
@@ -331,8 +331,10 @@ async function buildPictogram(staged, { s, t, entry, lines, artRoot }) {
     if (!acc.ok) return { pending: `pictogram art ${rel}: ${acc.why}` };
     sources.set(raw, { bytes, sha });
     const { data, info } = await sharp(bytes).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
-    arts.push(makeImg(info.width, info.height, data));
+    images.set(rel, makeImg(info.width, info.height, data));
   }
+  // One image per frame, or the [plate, pictogram] pair of a layered frame.
+  const arts = entry.frames.map(f => (f === null ? null : Array.isArray(f) ? f.map(rel => images.get(rel)) : images.get(f)));
   const { img, ops } = await fitPictogram(arts, { width: s.width, height: s.height, frames: t.frames });
   const bytes = encode(s.ext, img, s);
   staged.add(s.texture, bytes);

@@ -3,6 +3,44 @@
  "about": "Approved ZIN interface pictograms (owner decision K82) and the vanilla textures they replace. Each texture lists one art file per vanilla frame (frames), the sha256 of each art file (art), the vanilla size and frame size from the inventory, the hoi4-imagegen artifact it was copied from and the approval. lib/ui_plan.mjs gives every listed texture fit pictogram; lib/ui_pictograms.mjs writes it. Pending textures keep their current treatment.",
  "manifest": "docs/plans/owner_review_20261105/pictograms_log.md",
  "textures": {
+  "gfx/army_icons/any_role_icon.dds": {
+   "size": [
+    35,
+    36
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    35,
+    36
+   ],
+   "frames": [
+    "art/source/ui/pictograms/role_any.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/role_any.png": "126ef1a4ce86f0a94757ce86eb504f2260ac721a7d98206c36e36790842a4b79"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/army_icons/any_role_icon_selected.dds": {
+   "size": [
+    35,
+    36
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    35,
+    36
+   ],
+   "frames": [
+    "art/source/ui/pictograms/role_any_selected.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/role_any_selected.png": "6b4390eee6a56e29a53ca583c1836abb1bceadb17cd4c22bba4266ef135a6343"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
   "gfx/interface/airwing_carrier_icon.dds": {
    "size": [
     25,
@@ -40,6 +78,50 @@
    },
    "candidate": "interface_pictograms.army_composition_icon-v2-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (lead review of batches 3 and 4)"
+  },
+  "gfx/interface/army_group_toggle_armies_divisions_btn.dds": {
+   "size": [
+    88,
+    23
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    44,
+    23
+   ],
+   "frames": [
+    "art/source/ui/pictograms/army_group_tree.png",
+    "art/source/ui/pictograms/army_group_tree.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/army_group_tree.png": "63be521946260ffe9165cd8eba545033fbac4f79510885da796538596b08af0a"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/assign_railway_gun_to_army.dds": {
+   "size": [
+    75,
+    25
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    25,
+    25
+   ],
+   "frames": [
+    "art/source/ui/pictograms/railgun_assign.png",
+    "art/source/ui/pictograms/railgun.png",
+    "art/source/ui/pictograms/discard.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/discard.png": "995456fb30c537761e5b6509bff0f7086c61ae459b28eb94cb6ac9a2a47d98b6",
+    "art/source/ui/pictograms/railgun.png": "8e74fc2e37b1d988730ac04c4703eb7fb8c78de0b94def8a738adbf7ebf7e4f6",
+    "art/source/ui/pictograms/railgun_assign.png": "21cbf54284da8d89bbe3df19633fbf3b0f4a9c60eb002c807c55c5e63a0a58ba"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
   },
   "gfx/interface/battle_indicator_direction.dds": {
    "size": [
@@ -478,6 +560,48 @@
    "candidate": "interface_pictograms.conversion_mapicon_industry-v1-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (manifest of batches 1 and 2)"
   },
+  "gfx/interface/counters/divisions_large/unit_infantry_icon.dds": {
+   "size": [
+    152,
+    42
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    76,
+    42
+   ],
+   "frames": [
+    "art/source/ui/pictograms/helm_spear.png",
+    "art/source/ui/pictograms/helm_spear.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/helm_spear.png": "79429ce867dd7866ccf828739f420263a9810748b569a04f448f22cb696694cc"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/counters/divisions_large/unit_super_heavy_armor_icon.dds": {
+   "size": [
+    152,
+    42
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    76,
+    42
+   ],
+   "frames": [
+    "art/source/ui/pictograms/war_tortoise_tower.png",
+    "art/source/ui/pictograms/war_tortoise_tower.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/war_tortoise_tower.png": "596ecaeebc2b715739e9d52152dcd2c5cf5d13aa33f4465072511131fd8c6a60"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
   "gfx/interface/decisions/decision_category_generic.dds": {
    "size": [
     51,
@@ -516,6 +640,49 @@
    "candidate": "interface_pictograms.diplo_war_large_icon-v1-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (lead review of batches 3 and 4)"
   },
+  "gfx/interface/div_deploy_priority_icon_strip.dds": {
+   "size": [
+    48,
+    52
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    16,
+    52
+   ],
+   "frames": [
+    "art/source/ui/pictograms/priority_low.png",
+    null,
+    "art/source/ui/pictograms/priority_high.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/priority_high.png": "b9983d19d73270928b2489de458075b8665e87478d3ef8b943e212309078fa64",
+    "art/source/ui/pictograms/priority_low.png": "83ba3eca34a11b43944fbefe4d962375c16154dc24136b20855c5e4c0e9468d6"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/division_icon.dds": {
+   "size": [
+    70,
+    29
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    35,
+    29
+   ],
+   "frames": [
+    "art/source/ui/pictograms/spear_file.png",
+    "art/source/ui/pictograms/spear_file.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/spear_file.png": "99d7e41e6ab8a81cb94d9a06baf15575e1024206aec12b2173cd90c5e4d5972e"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
   "gfx/interface/division_nametag_icon.dds": {
    "size": [
     24,
@@ -535,6 +702,49 @@
    "candidate": "interface_pictograms.division_nametag_icon-v1-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (lead review of batches 3 and 4)"
   },
+  "gfx/interface/division_priority_icon_strip.dds": {
+   "size": [
+    48,
+    35
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    16,
+    35
+   ],
+   "frames": [
+    "art/source/ui/pictograms/priority_low.png",
+    null,
+    "art/source/ui/pictograms/priority_high.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/priority_high.png": "b9983d19d73270928b2489de458075b8665e87478d3ef8b943e212309078fa64",
+    "art/source/ui/pictograms/priority_low.png": "83ba3eca34a11b43944fbefe4d962375c16154dc24136b20855c5e4c0e9468d6"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/divisiondesigner/2d_3d.dds": {
+   "size": [
+    130,
+    27
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    65,
+    27
+   ],
+   "frames": [
+    "art/source/ui/pictograms/view_flat.png",
+    "art/source/ui/pictograms/view_model.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/view_flat.png": "4baf193d299b4f75ab6079959a138c8d2c75b1f8fef140e983198b8295362461",
+    "art/source/ui/pictograms/view_model.png": "331eee38549ffc28f0dd494e214e029ae6487de6624fc25cd07cece61c026cb6"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
   "gfx/interface/equipmentdesigner/blue_print_icon.dds": {
    "size": [
     28,
@@ -553,6 +763,25 @@
    },
    "candidate": "interface_pictograms.blue_print_icon-v1-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (manifest of batches 1 and 2)"
+  },
+  "gfx/interface/exiled_unit_icon.dds": {
+   "size": [
+    14,
+    14
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    14,
+    14
+   ],
+   "frames": [
+    "art/source/ui/pictograms/exile_bundle.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/exile_bundle.png": "32c845f43056b0c73b5b91b0bdcc3f73df6d5f0d63cc7265791b13b948542676"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
   },
   "gfx/interface/factions/faction_initiative_icon.dds": {
    "size": [
@@ -877,6 +1106,91 @@
    "candidate": "interface_pictograms.market_subsidy_trigger-v1-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (lead review of batches 3 and 4)"
   },
+  "gfx/interface/land_battle_heading_indicator_strip.dds": {
+   "size": [
+    60,
+    16
+   ],
+   "frameCount": 5,
+   "frameSize": [
+    12,
+    16
+   ],
+   "frames": [
+    "art/source/ui/pictograms/heading_push2.png",
+    "art/source/ui/pictograms/heading_push.png",
+    "art/source/ui/pictograms/heading_meet.png",
+    "art/source/ui/pictograms/heading_give.png",
+    "art/source/ui/pictograms/heading_give2.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/heading_give.png": "e544e156b3fe22ed3d5cce8623224afdbadc205d78e8ec9d6aa7f0be0993c5fb",
+    "art/source/ui/pictograms/heading_give2.png": "154af6c07c049215a341cda842c0e9ddc084cd203c4b42589e726cfe71eb4c18",
+    "art/source/ui/pictograms/heading_meet.png": "45e393d1f58c60db8a497c660690f14847c607dc737d33521a72874fcfff82d3",
+    "art/source/ui/pictograms/heading_push.png": "28a7fd783a7e49e7c5b026406ef82dfa051eaaadf2e39848eef5a4211e663d7d",
+    "art/source/ui/pictograms/heading_push2.png": "a5dd01611e431b98d36dc83470272aa06bda3a9e1e64742f6bfc881646e9b8ce"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/landbattle_strip.dds": {
+   "size": [
+    1020,
+    44
+   ],
+   "frameCount": 20,
+   "frameSize": [
+    51,
+    44
+   ],
+   "frames": [
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png",
+    "art/source/ui/pictograms/battle_clash.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/battle_clash.png": "52936578af029b7e79f3130a60766c4c41cd495cc3dd721e9d614485cce55a3b"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/landcombat/tactics/no_tactic.dds": {
+   "size": [
+    89,
+    47
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    89,
+    47
+   ],
+   "frames": [
+    "art/source/ui/pictograms/no_tactic_table.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/no_tactic_table.png": "931804117a66b8de867d5b0e523fa46fe7676dd0d5647210ad35ffa0b645a889"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
   "gfx/interface/mapicons/mapicon_area_defense_shield.dds": {
    "size": [
     15,
@@ -1162,6 +1476,120 @@
    "candidate": "interface_pictograms.sabotaged_resource-v1-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (lead review of batches 3 and 4)"
   },
+  "gfx/interface/officer_corp/officer_corp_army_banner_icon.dds": {
+   "size": [
+    22,
+    22
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    22,
+    22
+   ],
+   "frames": [
+    "art/source/ui/pictograms/corps_army_soldier.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/corps_army_soldier.png": "9b6071fc0e810f170173e4ddce765818715cfc1066cacf4c73c4376d61b3c73b"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/officer_corp/officer_corp_army_doctrine_banner_icon.dds": {
+   "size": [
+    22,
+    22
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    22,
+    22
+   ],
+   "frames": [
+    "art/source/ui/pictograms/corps_army_doctrine.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/corps_army_doctrine.png": "e62fca2ed7870f70f746725750ade8a73323d8a811f92d94b40add786b78f340"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/officer_corp/spirits/spirit_idea_battlefield_support.dds": {
+   "size": [
+    45,
+    45
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    45,
+    45
+   ],
+   "frames": [
+    "art/source/ui/pictograms/spirit_dive_support.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/spirit_dive_support.png": "95e6461c5dd760eb229e9862608616839d52f70cfb98146044091771682ae65c"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/officer_corp/spirits/spirit_idea_overbearing_army.dds": {
+   "size": [
+    45,
+    45
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    45,
+    45
+   ],
+   "frames": [
+    "art/source/ui/pictograms/spirit_overbearing_army.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/spirit_overbearing_army.png": "caab0532d369c01e418e23afdf89fce4b2901c27045674a38e9bfad1ce0eda32"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/officer_corp/spirits/spirit_idea_subservience_to_army.dds": {
+   "size": [
+    45,
+    45
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    45,
+    45
+   ],
+   "frames": [
+    "art/source/ui/pictograms/spirit_subservient_court.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/spirit_subservient_court.png": "fc84548b3d6f13f7945e3ea1eca1c85422524490e484e3e22c176c379e6d351b"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/officer_corp/spirits/spirit_idea_the_queen_of_battle.dds": {
+   "size": [
+    45,
+    45
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    45,
+    45
+   ],
+   "frames": [
+    "art/source/ui/pictograms/spirit_queen_of_battle.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/spirit_queen_of_battle.png": "dc82ca7fffac896b8af34d0ac0eaf2a291dc4fb494b5f687735544485b4bf81c"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
   "gfx/interface/onmap_naval_accident_icon.dds": {
    "size": [
     25,
@@ -1295,6 +1723,960 @@
    "candidate": "interface_pictograms.social_new_message-v1-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (lead review of batches 3 and 4)"
   },
+  "gfx/interface/toggle_navalbattle_details.dds": {
+   "size": [
+    92,
+    46
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    46,
+    46
+   ],
+   "frames": [
+    "art/source/ui/pictograms/battle_log_lens.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/battle_log_lens.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/battle_log_lens.png": "8e1e954d8a24c57bc927f4f95384b19cc3f415a5a55ca068b742f1dcccd1d99f",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/active_phase_anim.dds": {
+   "size": [
+    324,
+    20
+   ],
+   "frameCount": 12,
+   "frameSize": [
+    27,
+    20
+   ],
+   "frames": [
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png",
+    "art/source/ui/pictograms/phase_chevrons.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/phase_chevrons.png": "b03e7a3d4e6784ac654daeb2c57f7f2b408f4a839ba8923fef11428cc22881f6"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/army_railway_gun_toggles_button.dds": {
+   "size": [
+    44,
+    23
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    44,
+    23
+   ],
+   "frames": [
+    "art/source/ui/pictograms/railgun.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/railgun.png": "8e74fc2e37b1d988730ac04c4703eb7fb8c78de0b94def8a738adbf7ebf7e4f6"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/btn_unassign.dds": {
+   "size": [
+    31,
+    31
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    31,
+    31
+   ],
+   "frames": [
+    "art/source/ui/pictograms/unassign_gate.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/unassign_gate.png": "090a8cd23193140fd04f76766cd1dc1abf463a7cb2a8a2633e8375964b53a35f"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/cohesion_balanced.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/cohesion_balanced.png"
+    ],
+    "art/source/ui/pictograms/cohesion_balanced.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/cohesion_balanced.png": "69dd1ea5e75fde4a1ea493013cba362f4bda979c4e98a9c1845ba82dfe6dfcc3",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/cohesion_immobile.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/cohesion_immobile.png"
+    ],
+    "art/source/ui/pictograms/cohesion_immobile.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/cohesion_immobile.png": "32c163c514ec9d05093c23b526a6b63379b3409d4a56484b74cf32ddced76152",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/cohesion_loose.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/cohesion_loose.png"
+    ],
+    "art/source/ui/pictograms/cohesion_loose.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/cohesion_loose.png": "55261a5764a802f6d6ed1eaf3a41741fd90b1a6098e3a5213bf028bf1c141f90",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/cohesion_strict.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/cohesion_strict.png"
+    ],
+    "art/source/ui/pictograms/cohesion_strict.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/cohesion_strict.png": "bad19de7ce60d8d8ca3d5518a8c8557ce0be03d78c25dc2672767cca49e189a5",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/color_picker_close.dds": {
+   "size": [
+    37,
+    97
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    37,
+    97
+   ],
+   "frames": [
+    "art/source/ui/pictograms/pull_tab.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/pull_tab.png": "954f3c7c6ebd434a8862d4e3e6ef5eeff20d61f2cd69f4da9a176804320db0a5"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/commander_filter_FM.dds": {
+   "size": [
+    87,
+    29
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    29,
+    29
+   ],
+   "frames": [
+    "art/source/ui/pictograms/filter_marshal.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/filter_marshal.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/filter_marshal.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/filter_marshal.png": "e6d4af5f1f54a8aff6417f112b16082daf776c8f824f12eb9b57d605d5213722",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/commander_filter_admiral.dds": {
+   "size": [
+    87,
+    29
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    29,
+    29
+   ],
+   "frames": [
+    "art/source/ui/pictograms/filter_admiral.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/filter_admiral.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/filter_admiral.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/filter_admiral.png": "96a1f1f4b23fc8d3ffb9ee03ca57212df3b7c4fe353c8cca47189f8e9060734f",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/commander_filter_all.dds": {
+   "size": [
+    87,
+    29
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    29,
+    29
+   ],
+   "frames": [
+    "art/source/ui/pictograms/filter_all_commanders.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/filter_all_commanders.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/filter_all_commanders.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/filter_all_commanders.png": "98f91fbde625e356a88f1ab900dc1c7c9674d550307a8459bb5ae41b24802a74",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/commander_sort_blue.dds": {
+   "size": [
+    87,
+    29
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    29,
+    29
+   ],
+   "frames": [
+    "art/source/ui/pictograms/sort_rank.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/sort_rank.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/sort_rank.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9",
+    "art/source/ui/pictograms/sort_rank.png": "9aa17891a3f5d94b5d8d8ebad6278f98f7c1fb35cf9b5bb286932bddfc400851"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/commander_sort_green.dds": {
+   "size": [
+    87,
+    29
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    29,
+    29
+   ],
+   "frames": [
+    "art/source/ui/pictograms/sort_skill.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/sort_skill.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/sort_skill.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9",
+    "art/source/ui/pictograms/sort_skill.png": "f80897e9f3ae5bdb99315fdd1ef3bf5415870d5077f9078cef9dfd4a4967398d"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/disband.dds": {
+   "size": [
+    31,
+    31
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    31,
+    31
+   ],
+   "frames": [
+    "art/source/ui/pictograms/disband_spear.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/disband_spear.png": "b646ec04044767668c8d2fbf10bc0513f14845f1d5739338d88faf89b2586bb0"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/disband_orders_group.dds": {
+   "size": [
+    16,
+    16
+   ],
+   "frameCount": 1,
+   "frameSize": [
+    16,
+    16
+   ],
+   "frames": [
+    "art/source/ui/pictograms/torn_order.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/torn_order.png": "6dafbc27ee2d373047569876f7b434b813b6d3db671d8f504680b86d929098d8"
+   },
+   "candidate": "interface_pictograms.sheet_k82_02-v1-p1 (sheet k82-02)",
+   "approval": "hoi4.image_review apr-840338b57e6cbc98 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/execute_btn_play.dds": {
+   "size": [
+    102,
+    37
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    51,
+    37
+   ],
+   "frames": [
+    "art/source/ui/pictograms/exec_advance.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/exec_advance.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/exec_advance.png": "cd964334362146b6d1f16a994018b0499a145a5850da143bc52763b1520310a1",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/execute_btn_play_small.dds": {
+   "size": [
+    172,
+    23
+   ],
+   "frameCount": 4,
+   "frameSize": [
+    43,
+    23
+   ],
+   "frames": [
+    "art/source/ui/pictograms/exec_advance.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/exec_advance.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/exec_advance.png"
+    ],
+    "art/source/ui/pictograms/exec_advance.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/exec_advance.png": "cd964334362146b6d1f16a994018b0499a145a5850da143bc52763b1520310a1",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/execute_btn_play_small_ag.dds": {
+   "size": [
+    172,
+    23
+   ],
+   "frameCount": 4,
+   "frameSize": [
+    43,
+    23
+   ],
+   "frames": [
+    "art/source/ui/pictograms/exec_advance_group.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/exec_advance_group.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/exec_advance_group.png"
+    ],
+    "art/source/ui/pictograms/exec_advance_group.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/exec_advance_group.png": "cf95a565ede37f0dacc4ce9f1a08ca783cc9e32e680ba0554b6468c8a57b3aa1",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/execute_btn_stop_small.dds": {
+   "size": [
+    112,
+    23
+   ],
+   "frameCount": 4,
+   "frameSize": [
+    28,
+    23
+   ],
+   "frames": [
+    "art/source/ui/pictograms/exec_halt.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/exec_halt.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/exec_halt.png"
+    ],
+    "art/source/ui/pictograms/exec_halt.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/exec_halt.png": "10154e5e371c1ff11bbdf2f71fa14d9ac55954434344d235a06e992f800c8a0e",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/execute_btn_stop_small_ag.dds": {
+   "size": [
+    112,
+    23
+   ],
+   "frameCount": 4,
+   "frameSize": [
+    28,
+    23
+   ],
+   "frames": [
+    "art/source/ui/pictograms/exec_halt_group.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/exec_halt_group.png"
+    ],
+    [
+     "art/source/ui/pictograms/plate_press.png",
+     "art/source/ui/pictograms/exec_halt_group.png"
+    ],
+    "art/source/ui/pictograms/exec_halt_group.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/exec_halt_group.png": "1ae93b793bdf8206d0e38136831688365a8a2ba0491ee353812df2d9b721b5db",
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/plate_press.png": "e3065020a2aa2f35ac0067463d0778e89ffafe9874bfe676fe1b92e7d328e8e9"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/execute_fast.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/pace_fast.png"
+    ],
+    "art/source/ui/pictograms/pace_fast.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/pace_fast.png": "db00962fa455bd645e8f39a2104c279b31c27801a57c52db78d89a0f62e73b0f",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/execute_mid.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/pace_mid.png"
+    ],
+    "art/source/ui/pictograms/pace_mid.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/pace_mid.png": "cbc17a1687248b3c560b5604a7c50691954e5624c4c03187ce20cf0710eb7dfc",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/execute_slow.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/pace_slow.png"
+    ],
+    "art/source/ui/pictograms/pace_slow.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/pace_slow.png": "f6eb7d8beb2f86b8c405b1860f4e7fa045fe0eea560774e54bfded56ad4e518e",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/fuel_extended_strip.dds": {
+   "size": [
+    288,
+    24
+   ],
+   "frameCount": 12,
+   "frameSize": [
+    24,
+    24
+   ],
+   "frames": [
+    "art/source/ui/pictograms/essence_full.png",
+    "art/source/ui/pictograms/essence_full.png",
+    "art/source/ui/pictograms/essence_full.png",
+    "art/source/ui/pictograms/essence_full.png",
+    "art/source/ui/pictograms/essence_low.png",
+    "art/source/ui/pictograms/essence_low.png",
+    "art/source/ui/pictograms/essence_low.png",
+    "art/source/ui/pictograms/essence_low.png",
+    "art/source/ui/pictograms/essence_empty.png",
+    "art/source/ui/pictograms/essence_empty.png",
+    "art/source/ui/pictograms/essence_empty.png",
+    "art/source/ui/pictograms/essence_empty.png"
+   ],
+   "sameSubjectFrames": true,
+   "art": {
+    "art/source/ui/pictograms/essence_empty.png": "e94f9bb0c440c62f9a4ee26e35fb951dcde4ae115c76ac814da311bffafa7a10",
+    "art/source/ui/pictograms/essence_full.png": "ddf7f2acf018f8ab00d3ecf448bf365727adabc9450c3b5056a842ff40f9dcbc",
+    "art/source/ui/pictograms/essence_low.png": "c5624953b03340ad7b5e14a80acb79c0db92332349b19d955ea98ab2b2ca8c7d"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/fuel_strip.dds": {
+   "size": [
+    72,
+    24
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    24,
+    24
+   ],
+   "frames": [
+    "art/source/ui/pictograms/essence_full.png",
+    "art/source/ui/pictograms/essence_low.png",
+    "art/source/ui/pictograms/essence_empty.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/essence_empty.png": "e94f9bb0c440c62f9a4ee26e35fb951dcde4ae115c76ac814da311bffafa7a10",
+    "art/source/ui/pictograms/essence_full.png": "ddf7f2acf018f8ab00d3ecf448bf365727adabc9450c3b5056a842ff40f9dcbc",
+    "art/source/ui/pictograms/essence_low.png": "c5624953b03340ad7b5e14a80acb79c0db92332349b19d955ea98ab2b2ca8c7d"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/garr_coastline.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/garrison_coast.png"
+    ],
+    "art/source/ui/pictograms/garrison_coast.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/garrison_coast.png": "0b8347be7ed4cf405fbb5c0397bab8791576b4848f35e854455e998594df8d4c",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/garr_facility.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/garrison_works.png"
+    ],
+    "art/source/ui/pictograms/garrison_works.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/garrison_works.png": "49604e4b85396ca09845de52549ca4426967a74ce485a23aca27a38d8402d2a5",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/garr_fort.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/garrison_fort.png"
+    ],
+    "art/source/ui/pictograms/garrison_fort.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/garrison_fort.png": "8942c94c33ff1cfdefa20435e0a01205aced96dfdc8bb40c1d6cb71ca7c79e77",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/garr_port.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/garrison_harbour.png"
+    ],
+    "art/source/ui/pictograms/garrison_harbour.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/garrison_harbour.png": "6cbd13fa5d33ff6eadb5744ff6a6aa146f394bb7529967c3d5e8ed209510d003",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/garr_rail.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/garrison_high_road.png"
+    ],
+    "art/source/ui/pictograms/garrison_high_road.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/garrison_high_road.png": "8649263bd3daa0b2f94721f06b748f724b3f59146b6bb3525ec84011d7cf5b2a",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/garr_resistance.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/garrison_unrest.png"
+    ],
+    "art/source/ui/pictograms/garrison_unrest.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/garrison_unrest.png": "204c43438a566979d91a5a31e4fa71c767560abd78a596b3a8b438dbdff70fc1",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/garr_vp.dds": {
+   "size": [
+    80,
+    36
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    40,
+    36
+   ],
+   "frames": [
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/garrison_keep.png"
+    ],
+    "art/source/ui/pictograms/garrison_keep.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/garrison_keep.png": "16e6ebda4bcba582ce0af1e59c8a6b180323d8e300e93188cbbe276a77b6cffe",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/give_role_leader_strip.dds": {
+   "size": [
+    56,
+    28
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    28,
+    28
+   ],
+   "frames": [
+    "art/source/ui/pictograms/role_helm_plus.png",
+    [
+     "art/source/ui/pictograms/plate_hover.png",
+     "art/source/ui/pictograms/role_helm_plus.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/plate_hover.png": "fa29a067cd03b6ee2aa004202b2f301dfa7c6a17165f129f5fcf01085c0c564d",
+    "art/source/ui/pictograms/role_helm_plus.png": "68d679398d1e25ea66960655fc1aa3c1a00675e6682d3c7f63f2b8a1aec96188"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/motorization_level_toggle_strip.dds": {
+   "size": [
+    90,
+    23
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    30,
+    23
+   ],
+   "frames": [
+    "art/source/ui/pictograms/supply_mule.png",
+    "art/source/ui/pictograms/supply_oxcart.png",
+    "art/source/ui/pictograms/supply_wagons.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/supply_mule.png": "da70a0c7bd8bcf9248b46ddc59ad2c3f0b2f092e391abd7a631f700b0aecf220",
+    "art/source/ui/pictograms/supply_oxcart.png": "a8cf1299b85923becd0bcd3f5763f9004c8cd4e5164de3bfd92aef973e4ad833",
+    "art/source/ui/pictograms/supply_wagons.png": "0567b038db14dd74e3c115b1efeb1ca09835108ff0cb892dcea7f8d08bd2bdcd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/order_area_defense_btn.dds": {
+   "size": [
+    70,
+    34
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    35,
+    34
+   ],
+   "frames": [
+    "art/source/ui/pictograms/order_hold_area.png",
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/order_hold_area.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/order_hold_area.png": "1ec45c0e3785ee6a7d8e4a302f4429870fba1b7ff94ddacc79d89600bf6cd480",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/order_assign_units_btn.dds": {
+   "size": [
+    70,
+    34
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    35,
+    34
+   ],
+   "frames": [
+    "art/source/ui/pictograms/order_assign.png",
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/order_assign.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/order_assign.png": "9684b4c02e95c20d96add6637596a23d22a0bf47f94565d5f7729154b47071db",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
+  "gfx/interface/unitcontrol/order_draw_blitz_btn.dds": {
+   "size": [
+    70,
+    34
+   ],
+   "frameCount": 2,
+   "frameSize": [
+    35,
+    34
+   ],
+   "frames": [
+    "art/source/ui/pictograms/order_spearpoints.png",
+    [
+     "art/source/ui/pictograms/plate_select.png",
+     "art/source/ui/pictograms/order_spearpoints.png"
+    ]
+   ],
+   "art": {
+    "art/source/ui/pictograms/order_spearpoints.png": "f7d9cb5317b81a1a43ab94ec48af6b4f1ebdf11dfef4ab4fccac1868fa4d2eb5",
+    "art/source/ui/pictograms/plate_select.png": "4a7f5d9dac60a6d92dbd91cabccb035b4c3d32a8af4fbd4e6ef9d58a5b0186fd"
+   },
+   "candidate": "interface_pictograms.sheet_k82_03-v1-p1 (sheet k82-03)",
+   "approval": "hoi4.image_review apr-8dca7c7a396e58f2 (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
+  },
   "gfx/interface/unitlist_dig_in_icon.dds": {
    "size": [
     22,
@@ -1313,6 +2695,28 @@
    },
    "candidate": "interface_pictograms.unitlist_dig_in_icon-v1-p1",
    "approval": "approved in docs/plans/owner_review_20261105/pictograms_log.md (lead review of batches 3 and 4)"
+  },
+  "gfx/interface/unitlist_priority_icon_strip.dds": {
+   "size": [
+    48,
+    23
+   ],
+   "frameCount": 3,
+   "frameSize": [
+    16,
+    23
+   ],
+   "frames": [
+    "art/source/ui/pictograms/priority_low.png",
+    null,
+    "art/source/ui/pictograms/priority_high.png"
+   ],
+   "art": {
+    "art/source/ui/pictograms/priority_high.png": "b9983d19d73270928b2489de458075b8665e87478d3ef8b943e212309078fa64",
+    "art/source/ui/pictograms/priority_low.png": "83ba3eca34a11b43944fbefe4d962375c16154dc24136b20855c5e4c0e9468d6"
+   },
+   "candidate": "interface_pictograms.sheet_pilot_land_a-v1-p1 (sheet k82-01)",
+   "approval": "hoi4.image_review apr-f7005a26cf92a79c (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md"
   },
   "gfx/interface/volunteer_airwings_icon.dds": {
    "size": [

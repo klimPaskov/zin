@@ -8,7 +8,7 @@ import { createHash } from 'node:crypto';
 import os from 'node:os';
 import path from 'node:path';
 import sharp from 'sharp';
-import { loadPictograms, pictogramEntry, pictogramProblems, fitPictogram, PICTOGRAM_FIT, PICTOGRAM_DIR } from './lib/ui_pictograms.mjs';
+import { loadPictograms, pictogramEntry, pictogramProblems, pictogramFiles, fitPictogram, PICTOGRAM_FIT, PICTOGRAM_DIR } from './lib/ui_pictograms.mjs';
 import { makeImg } from './lib/fit.mjs';
 import { decodeRgba } from './lib/image_codec.mjs';
 import { Staged } from './lib/core.mjs';
@@ -26,14 +26,14 @@ test('every pictogram entry resolves to tracked art with the recorded sha256', (
   const entries = Object.entries(pictograms.textures);
   assert.ok(entries.length > 0);
   for (const [texture, e] of entries) {
-    for (const rel of e.frames) {
+    for (const rel of pictogramFiles(e)) {
       assert.ok(rel.startsWith(PICTOGRAM_DIR), `${texture}: ${rel} lies outside ${PICTOGRAM_DIR}`);
       assert.ok(!rel.includes('docs/assets/'), `${texture}: a runtime source may not point into docs/assets/`);
       const file = path.join(ZIN, rel);
       assert.ok(existsSync(file), `${texture}: ${rel} is missing`);
       assert.equal(sha256(readFileSync(file)), e.art[rel], `${texture}: ${rel} does not have the recorded sha256`);
     }
-    assert.deepEqual(Object.keys(e.art).sort(), [...new Set(e.frames)].sort(), `${texture}: art lists other files than frames`);
+    assert.deepEqual(Object.keys(e.art).sort(), pictogramFiles(e).sort(), `${texture}: art lists other files than frames`);
   }
 });
 
@@ -120,6 +120,20 @@ test('fitPictogram never enlarges small art and places one art per frame', async
   assert.equal(px(18, 2)[3], 0);
   assert.ok(r.ops.includes('scale 1'));
   await assert.rejects(fitPictogram([a], { width: 20, height: 10, frames: 2 }));
+});
+
+test('a layered frame stretches its plate over the frame and lays the same pictogram inside the rim', async () => {
+  const plate = testImg(8, 8, 255), pic = makeImg(4, 4);
+  for (let i = 0; i < 16; i++) { pic.data[i * 4] = 250; pic.data[i * 4 + 3] = 255; }
+  const r = await fitPictogram([pic, [plate, pic]], { width: 40, height: 20, frames: 2 });
+  const px = (x, y) => r.img.data.subarray((y * 40 + x) * 4, (y * 40 + x) * 4 + 4);
+  assert.equal(px(0, 0)[3], 0, 'the bare frame has no plate');
+  assert.equal(px(20, 0)[3], 255, 'the plate fills the layered frame to its corner');
+  assert.equal(px(39, 19)[3], 255);
+  assert.equal(px(30, 10)[0], 250, 'the pictogram lies over the plate in the middle');
+  assert.ok(r.ops.includes('plate'));
+  assert.deepEqual(pictogramProblems({ size: [40, 20], frameCount: 2, frames: ['art/source/ui/pictograms/a.png', ['art/source/ui/pictograms/p.png', 'art/source/ui/pictograms/a.png']], art: { 'art/source/ui/pictograms/a.png': 'a'.repeat(64), 'art/source/ui/pictograms/p.png': 'b'.repeat(64) } }, { width: 40, height: 20, frames: 2 }), []);
+  assert.ok(pictogramProblems({ size: [40, 20], frameCount: 2, frames: ['art/source/ui/pictograms/a.png', ['art/source/ui/pictograms/a.png']], art: { 'art/source/ui/pictograms/a.png': 'a'.repeat(64) } }, { width: 40, height: 20, frames: 2 }).some(p => p.includes('[plate, pictogram]')));
 });
 
 // A one-sprite synthetic inventory and table.
