@@ -1,0 +1,115 @@
+{
+  "checks": {
+    "boundary_edges": {
+      "limit": 700,
+      "measured": 624,
+      "raw_as_imported": 624,
+      "status": "passed"
+    },
+    "loose_components": {
+      "limit": 8,
+      "measured": 1,
+      "raw_as_imported": 1,
+      "status": "passed"
+    },
+    "material_slots": {
+      "limit": 6,
+      "measured": 1,
+      "status": "passed"
+    },
+    "non_manifold_edges": {
+      "limit": 0,
+      "measured": 0,
+      "raw_as_imported": 0,
+      "status": "passed"
+    },
+    "triangle_range": {
+      "limit": [
+        12000,
+        50000
+      ],
+      "measured": 21000,
+      "status": "passed"
+    },
+    "zero_weight_vertices": {
+      "reason": "the report carries no post-sanitize weight metrics",
+      "status": "not_evaluated"
+    }
+  },
+  "deferred": null,
+  "exceptions_applied": [],
+  "failures": [],
+  "geometry": {
+    "boundary_component_count": 150,
+    "bounds_max": [
+      2.1289148330688477,
+      0.6691042184829712,
+      7.351824760437012
+    ],
+    "bounds_min": [
+      -2.1238038539886475,
+      -0.6665173172950745,
+      0.0
+    ],
+    "branched_boundary_component_count": 9,
+    "closed_boundary_component_count": 141,
+    "degenerate_faces": 0,
+    "dimensions": [
+      4.252718925476074,
+      1.3356215953826904,
+      7.351824760437012
+    ],
+    "loose_boundary_edges": 624,
+    "loose_component_count": 1,
+    "max_boundary_component_edges": 12,
+    "negative_scale_objects": [],
+    "non_manifold_edges": 0,
+    "objects": 1,
+    "polygons": 21000,
+    "position_welded_topology": {
+      "boundary_component_count": 150,
+      "degenerate_faces": 0,
+      "loose_boundary_edges": 624,
+      "loose_component_count": 1,
+      "max_boundary_component_edges": 12,
+      "non_manifold_edges": 0,
+      "objects": [
+        {
+          "boundary_component_count": 150,
+          "branched_boundary_component_count": 9,
+          "closed_boundary_component_count": 141,
+          "degenerate_faces": 0,
+          "loose_boundary_edges": 624,
+          "loose_component_count": 1,
+          "max_boundary_component_edges": 12,
+          "non_manifold_edges": 0,
+          "object": "char1.001",
+          "triangles": 21000,
+          "vertices_after_position_weld": 9959,
+          "vertices_before": 9959,
+          "weld_distance": 1e-06,
+          "zero_length_normals": 0
+        }
+      ],
+      "policy": "diagnostic_position_weld_only; exported UV and normal seams remain unchanged",
+      "weld_distance": 1e-06
+    },
+    "triangles": 21000,
+    "uv_layers": {
+      "char1.001": [
+        "UVMap"
+      ]
+    },
+    "vertices": 9959,
+    "zero_length_normals": 0
+  },
+  "profile": "humanoid_unit",
+  "runtime_footprint": {
+    "max_runtime_footprint_m": null,
+    "policy": "reject",
+    "status": "not_configured"
+  },
+  "status": "passed",
+  "visual_review": "pending_parent_review",
+  "visual_review_required": true
+}

@@ -11,7 +11,8 @@
     "zin_trolls_brute": 1.6,
     "zin_men_knights": 1.1,
     "zin_elves_archers": 1,
-    "zin_elves_riders": 1
+    "zin_elves_riders": 1,
+    "zin_dead_grave_riders": 1
   },
   "units": {
     "zin_men_levy": {
@@ -197,10 +198,15 @@
       "own": true
     },
     "zin_dead_grave_riders": {
-      "asset": "zin_the_dead_revenant",
+      "asset": "zin_dead_grave_riders",
       "height": 1,
-      "own": false,
-      "note": "the rider's mount model is missing"
+      "own": true,
+      "rider": {
+        "asset": "zin_dead_grave_riders_rider",
+        "node": "Saddle_Node",
+        "scale": 0.8
+      },
+      "note": "the dead horse carries the grave rider at its Saddle_Node, as the knights do; the horse mesh is sized to vanilla cavalry_horse on the map at entity scale 0.8"
     },
     "zin_dead_necromancers": {
       "asset": "zin_the_dead_revenant",

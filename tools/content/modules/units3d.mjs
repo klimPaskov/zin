@@ -9,9 +9,9 @@
 import { readFile, stat } from 'node:fs/promises';
 
 export const JOBS = 'docs/assets/hoi4_3d_model_jobs/models_3d';
-export const UNITS = ['zin_men_infantry', 'zin_elves_warden', 'zin_orcs_warrior', 'zin_the_dead_revenant', 'zin_trolls_brute', 'zin_men_knights', 'zin_elves_archers', 'zin_elves_riders'];
+export const UNITS = ['zin_men_infantry', 'zin_elves_warden', 'zin_orcs_warrior', 'zin_the_dead_revenant', 'zin_trolls_brute', 'zin_men_knights', 'zin_elves_archers', 'zin_elves_riders', 'zin_dead_grave_riders'];
 // Rider meshes: each is its own kit job, shipped in its mount's folder, and seated on the mount by warfare.mjs (rider -> mount).
-export const RIDERS = { zin_men_knights_rider: 'zin_men_knights', zin_elves_riders_rider: 'zin_elves_riders' };
+export const RIDERS = { zin_men_knights_rider: 'zin_men_knights', zin_elves_riders_rider: 'zin_elves_riders', zin_dead_grave_riders_rider: 'zin_dead_grave_riders' };
 // people -> unit model. Interim borrowings until those peoples get their own models: Sunhot elves use the elf
 // warden; giants and yeti use the troll's large frame; ents use the troll; demons use the revenant.
 export const MODEL_FOR_PEOPLE = {
