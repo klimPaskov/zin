@@ -471,8 +471,11 @@ test('build: determinism, and a table that fails validation is not built', async
   for (const [k, v] of a.staged.files) assert.ok(v.equals(b.staged.files.get(k)), k);
   assert.equal(a.staged.files.size, b.staged.files.size);
   await assert.rejects(runBuild({ reskin: { ...plan.reskin, rows: plan.reskin.rows.slice(1) } }), /problems/);
-  const cells = await readSheetCells(sheetsOf(plan).get('ui-sockets'), path.join(rawDir, 'ui/reskin/ui-sockets.png'));
-  assert.equal(cells.size, sheetsOf(plan).get('ui-sockets').cells.length); assert.ok([...cells.values()].every(c => c.w > 4));
+  // The outline socket sheet: no sprite plans it any more (owner review of 6 November 2026), so it is drawn here to check that an outline sheet keeps its own alpha.
+  const outline = FIXED_SHEETS.find(s => s.id === 'ui-sockets'), file = path.join(rawDir, 'ui/reskin/ui-sockets-outline.png');
+  writeFileSync(file, await fakeSheet(outline));
+  const cells = await readSheetCells(outline, file);
+  assert.equal(cells.size, outline.cells.length); assert.ok([...cells.values()].every(c => c.w > 4));
   assert.ok([...cells.values()].some(c => px(c, 0, 0)[3] === 0), 'outline sheets take their own alpha');
 });
 

@@ -38,7 +38,7 @@ export const DECISIONS = [
   'Sprites in an overridden .gfx (frontendmainviewbg, frontendmainviewbg_basic, small_background and the DLC small_background files) are O; the DLC small_background rows are U because replace_path removes their pictures.',
   'Selected variants of icon strips (army_selected_icons and the like) share the cells of their normal strips.',
   'Initiator and receiver variants of a relation icon share the cell of the relation kind; flipping and rotating are allowed operations, so scroll arrows come from one cell.',
-  'Icons with no spec-named emblem use the neutral sockets of ui-sockets until their own emblem sheet exists; this is chrome-complete, not emblem-complete.',
+  'No sprite draws an empty socket (owner review, 6 November 2026): an icon with no spec-named emblem is a ZIN pictogram (data/ui/pictograms.json); a small frame, plate, slot, line or overlay keeps its vanilla outline in a neutral chrome cell, and a small button strip takes the neutral button cells.',
   'A texture listed in data/ui/pictograms.json (an approved ZIN pictogram, owner decision K82) that would ship is R with fit pictogram: one art file per vanilla frame, fitted into the frame by lib/ui_pictograms.mjs, its own alpha (cell), luma free. It never takes a socket or another cell. A listed texture whose entry does not match the inventory size and frames keeps its rule treatment.',
   'The 18 small map-mode emblems and 70 alert emblems follow the frame order of the vanilla strip; the alert meanings come from alert_frames.json, read by an agent from the alert tooltip keys.',
   'Army badges need 81 cells: three sheets (6x6, 6x6, 3x3), because a 9x9 sheet is beyond what the generator holds.',
@@ -348,22 +348,32 @@ function barCell(role, lum) {
   const c = best(found, lum);
   return { sheet: c.sheet, key: c.cell.key };
 }
-// Controls of one size that are different controls get different sockets (the same size and the same cell give the same bytes, so the
-// asset check reports them as one group). Keyed by the lower-case texture name; the controls of a group are listed in one place so the
-// sockets of the sheet stay distinct from each other (UI overhaul lane W4 follow-up: the endgame, market, sort and minimap controls).
-const SOCKET_ALLOC = {
-  boost_building_button: 'socket_round_lit', button_left: 'socket_round', button_right: 'socket_round_dull', minimap_ping_defensive: 'socket_round_gilt',
-  endgame_convoys_button: 'socket_round_lit', endgame_manpower_button: 'socket_round', endgame_province_button: 'socket_round_dull', endgame_score_button: 'socket_round_gilt',
-  exiled_unit_icon: 'socket_round_gilt', mapicon_air_training: 'socket_round_lit', support_ship_value_icon: 'socket_round_dull',
-  market_subsidy_several_countries: 'socket_round_lit', market_subsidy_trigger: 'socket_round',
-  sort_amount: 'socket_tall', sort_cost: 'socket_tall_lit', commander_filter_fm: 'socket_tall_dull', commander_filter_admiral: 'socket_tall_gilt',
-  commander_filter_all: 'socket_tall_iron', commander_sort_blue: 'socket_tall_rivet', commander_sort_green: 'chip_tall',
-};
-// The neutral socket of a shape in the class: every variant of the shape competes.
-function socketCell(shape, lum) {
-  const keys = [`socket_${shape}`, `socket_${shape}_mid`, `socket_${shape}_light`, `socket_${shape}_lit`, `socket_${shape}_dull`];
-  const cands = keys.map(k => CHROME_CELLS.get(`ui-sockets:${k}`)).filter(Boolean).map(cell => ({ sheet: 'ui-sockets', cell }));
-  return cands.length ? best(cands, lum).cell.key : pick('ui-sockets', ['socket_square'], lum);
+// The neutral cells that stand in for a socket (iconSocket in chromeRole), by the luminance class their measured luma falls in
+// (data/ui/cell_luma.json): button materials, and plates and bezels cut to a vanilla outline.
+const SOCKET_BUTTON_MATERIALS = ['iron', 'bronze', 'pale'];
+const SOCKET_CHROME_CELLS = ['body', 'dialog', 'flag_bezel', 'flag_bezel_gilt', 'mini_dialog', 'mini_dialog_grey', 'tooltip', 'plate_mid', 'plate_light'];
+// The socket candidates whose luma lies inside the class band (a button material by its normal cell); none inside it: the best cell.
+// Single cells come from both neutral sheets, so a class with one chrome plate (mid) still has several.
+const SOCKET_STATES = ['normal', 'hover', 'pressed', 'disabled', 'selected'];
+const SOCKET_CELLS = [...SOCKET_CHROME_CELLS.map(key => ({ sheet: 'ui-chrome-neutral', key })), ...SOCKET_BUTTON_MATERIALS.flatMap(m => SOCKET_STATES.map(st => ({ sheet: 'ui-buttons-neutral', key: `${m}_${st}` })))];
+const inBand = (sheet, key, lum) => bandGap(lumaOf(sheet, CHROME_CELLS.get(`${sheet}:${key}`)), lum) === 0;
+const socketMaterials = lum => SOCKET_BUTTON_MATERIALS.filter(m => inBand('ui-buttons-neutral', `${m}_normal`, lum));
+function socketCells(lum) {
+  const inside = SOCKET_CELLS.filter(c => inBand(c.sheet, c.key, lum));
+  if (inside.length) return inside;
+  const c = best(SOCKET_CELLS.map(x => ({ sheet: x.sheet, cell: CHROME_CELLS.get(`${x.sheet}:${x.key}`) })), lum);
+  return [{ sheet: c.sheet, key: c.cell.key }];
+}
+// The socket stand-ins already given out in this plan, by texture size: two textures of one size never take the same cell while the
+// size has a free one (equal cells at equal sizes would ship equal bytes). Set for the length of one plan; textures are planned in inventory order.
+let SOCKET_TAKEN = new Map();
+function allocSocket(texture, size, options, h) {
+  const taken = SOCKET_TAKEN.get(size) ?? new Map(); SOCKET_TAKEN.set(size, taken);
+  if (taken.has(texture)) return taken.get(texture);
+  const used = new Set(taken.values()), order = options.map((_, i) => options[(h + i) % options.length]);
+  const pick = order.find(o => !used.has(o)) ?? order[0];
+  taken.set(texture, pick);
+  return pick;
 }
 export const SOFT_COVERAGE = 0.05;   // below this share of pixels at alpha 128 or more a shaped picture is translucent, not outlined
 // Tooltip plates (design system §6.3, UI overhaul lane W5): an opaque neutral plate whose own 1 px bronze rim is its edge. The vanilla
@@ -484,12 +494,20 @@ function chromeRole(s) {
   const tag = `${stem} ${name}`;
   const strip = (sheet, cellsPerFrame, frameFit, extra = {}) => ({ sheet, cells: cellsPerFrame, fit: f > 1 ? 'strip' : frameFit, ...(f > 1 ? { frames: frameLabels(f), frameFit } : {}), alpha: extra.alpha ?? alpha });
   const repeatFrames = (cell, n = f) => Array.from({ length: n }, () => cell);
+  // No sprite draws the empty round socket (owner review, 6 November 2026: "still the same circles are used everywhere"). A small texture
+  // that carries a meaning is a ZIN pictogram (data/ui/pictograms.json, planned before this function); what reaches here is a frame, plate,
+  // slot, line or overlay. A button strip takes the neutral button cells frame by frame; anything else keeps its vanilla outline in a neutral
+  // chrome cell. The material or cell starts from a stable hash of the texture path and skips what another texture of the same size already took (allocSocket).
   const iconSocket = () => {
-    const shape = ar > 1.6 ? 'wide' : ar < 0.62 ? 'tall' : Math.abs(ar - 1) < 0.2 ? 'round' : 'square';
-    // Selected and deselected big map-mode buttons are two states of one control: the selected one is a bright socket, the deselected one dull iron.
-    const mapmodeBig = /^mapmode_buttons_(deselected|selected)_big$/.exec(stem);
-    const cell = mapmodeBig ? (mapmodeBig[1] === 'selected' ? 'socket_round_mid' : 'socket_round_dull') : (SOCKET_ALLOC[stem] ?? socketCell(shape, lum));
-    return { family: surfaceFamily(p, 'chrome_controls'), ...strip('ui-sockets', repeatFrames(cell), 'contain', { alpha: 'cell' }) };
+    const h = [...p].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) >>> 0, 7);
+    const materials = /button|btn/.test(tag) && f <= 5 ? socketMaterials(lum) : [], cells = socketCells(lum);
+    const pick = allocSocket(p, `${s.width}x${s.height}`, [...materials.map(m => `button:${m}`), ...cells.map(c => `${c.sheet}:${c.key}`)], h);
+    if (pick.startsWith('button:')) {
+      const material = pick.slice(7), state = i => SOCKET_STATES[i];
+      return { family: surfaceFamily(p, 'chrome_controls'), ...strip('ui-buttons-neutral', Array.from({ length: f }, (_, i) => `${material}_${state(i)}`), 'cover', { alpha: shapeOf(s) }) };
+    }
+    const [sheet, key] = pick.split(':');
+    return { family: surfaceFamily(p, 'chrome_controls'), ...strip(sheet, repeatFrames(key), 'same_shape', { alpha: shapeOf(s) }) };
   };
   // Bands: one role per frame, each resolved to a cell of the sprite's luminance class (the cells may sit in two sheets).
   const bars = (roles, fit, extra) => { const r = roles.map(x => barCell(x, lum)), sheets = [...new Set(r.map(x => x.sheet))].sort(); return strip(sheets.length === 1 ? sheets[0] : sheets, r.map(x => x.key), fit, extra); };
@@ -849,7 +867,8 @@ const isLumaFree = e => e.alpha === 'cell' || e.fit === 'same_shape';
 export function buildPlan(inventory, { alertFrames, cellLuma, pictograms = loadPictograms() } = {}) {
   TEXTURE_SPRITES = new Map(); for (const sp of inventory.sprites) if (sp.texture) { const k = sp.texture.toLowerCase(); if (!TEXTURE_SPRITES.has(k)) TEXTURE_SPRITES.set(k, []); TEXTURE_SPRITES.get(k).push(sp); }
   MEASURED = new Map(Object.entries(cellLuma?.sheets ?? {}).flatMap(([id, sh]) => Object.entries(sh.cells ?? {}).map(([key, luma]) => [`${id}:${key}`, luma])));
-  try { return planRows(inventory, { alertFrames, pictograms }); } finally { MEASURED = new Map(); }
+  SOCKET_TAKEN = new Map();
+  try { return planRows(inventory, { alertFrames, pictograms }); } finally { MEASURED = new Map(); SOCKET_TAKEN = new Map(); }
 }
 // The pictogram treatment of a sprite (data/ui/pictograms.json), or null when the texture is not listed or its entry does not match.
 function pictogramRow(s, family, pictograms) {

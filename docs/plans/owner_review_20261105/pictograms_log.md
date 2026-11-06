@@ -286,6 +286,8 @@ Frames: a vanilla frame that is the same mark in another state reuses the pictog
 
 Every slice gets a generation line (its cell subject as the prompt, with the sheet's model, provider request and anchors) and an accepted review line, in both the repository log and the art working log `$ZIN_ART/jobs/provenance.jsonl` that the build stages; the asset check counts only a line with a prompt as a generation record. `hoi4.image_install` is not used for sheets: it would write the whole 1254x1254 sheet as an unreferenced DDS under `gfx/interface/interface_pictograms/`; the builder writes each vanilla texture at its vanilla path from the sliced art instead.
 
+The socket sheet itself is gone from the plan. A texture that reaches `iconSocket` without a pictogram is a frame, plate, slot, line or overlay, not a mark. A button strip of up to five frames takes a neutral button material (iron, bronze or pale), frame by frame. Anything else keeps its vanilla outline, cut from a neutral cell of `ui-chrome-neutral` or `ui-buttons-neutral`. Only cells whose measured luma (`data/ui/cell_luma.json`) falls inside the texture's luminance class are candidates. Two textures of the same size take different cells while that size still has a free one (`allocSocket`), so the asset check finds no new byte-identical pairs. After this change no reskin row draws from `ui-sockets` (406 rows moved), and the build's asset gate reports no new errors.
+
 | Sheet | Artifact | Provider request | Approval | Kept / rejected cells | Textures wired |
 | --- | --- | --- | --- | --- | --- |
 | k82-01 | `sheet_pilot_land_a-v1-p1` | `resp_0253f30f76ebe720016aed9d9fce3887d297b5f1c2f2bcfda3` | `apr-f7005a26cf92a79c` | 23 / 2 (thin rectangle outlines) | 17 |
