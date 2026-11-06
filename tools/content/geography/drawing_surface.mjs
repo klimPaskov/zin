@@ -1701,7 +1701,8 @@ export function writeFeatureSurface(land, model = JSON.parse(readFileSync(path.j
  * is an unnamed island). A lake whose marker stands on no drawn land is held back; a river whose mouth lies on land
  * ends in the drawn lake whose box holds it, else at the nearest drawn water within GEO.reachPx, else is held back, and
  * its source and via points on water are dropped or moved onto land; sites, volcanoes, passes, places and strait ends
- * on water move to the nearest land within GEO.reachPx; a strait whose ends then stand on one drawn land, or cross more
+ * on water move to the nearest land within GEO.reachPx (a capital site to its realm's capital point, another site or a
+ * volcano to the one drawn label of its name); a strait whose ends then stand on one drawn land, or cross more
  * than GEO.maxCrossingPx of water (M6: no crossing over 60 px), is held back. Returns the counts and what was held back.
  */
 /**
@@ -1720,10 +1721,10 @@ export const STRATEGIC_RANGES = Object.freeze([
     decision: 'K88, K89 (5 November 2026)',
   },
 ]);
-export const GEO = Object.freeze({ minLandPx: 24, tolPx: 1, maxRingVertices: 2000, reachPx: 96, maxCrossingPx: 60, siteGapPx: 4, out: path.join(ROOT, '.tmp/drawing_surface/geography.json') });
+export const GEO = Object.freeze({ minLandPx: 24, tolPx: 1, maxRingVertices: 2000, reachPx: 96, maxCrossingPx: 60, siteGapPx: 4, labelMovePx: 40, out: path.join(ROOT, '.tmp/drawing_surface/geography.json') });
 export async function writeMapGeography(cls, { geography = JSON.parse(readFileSync(path.join(DATA, 'import/aoaz.geography.json'), 'utf8')), measures = JSON.parse(readFileSync(DEFAULTS.measures, 'utf8')), file = GEO.out } = {}) {
   const { outlines, simplifyRing } = await import('../../politics/geometry.mjs');
-  const n = W * H, land = landOf(cls), report = { lands: 0, landsHeld: [], lakesHeld: [], riversHeld: [], riversMoved: [], pointsMoved: [], pointsHeld: [], straitsHeld: [] };
+  const n = W * H, land = landOf(cls), report = { lands: 0, landsHeld: [], lakesHeld: [], riversHeld: [], riversMoved: [], pointsMoved: [], pointsHeld: [], pointsAtLabels: [], straitsHeld: [] };
   const inRing = (x, y, r) => { let a = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const p = r[j], q = r[i]; if ((p[1] > y) !== (q[1] > y) && x < p[0] + ((y - p[1]) * (q[0] - p[0])) / (q[1] - p[1])) a = !a; } return a; };
   // the model land under each pixel
   const modelOf = new Int16Array(n).fill(-1);
@@ -1806,6 +1807,33 @@ export async function writeMapGeography(cls, { geography = JSON.parse(readFileSy
     return { ...f, [key]: q };
   };
   const sites = geography.sites.map(f => movePoint(f, 'at')).filter(Boolean);
+  const volcanoes = geography.volcanoes.map(f => movePoint(f, 'at')).filter(Boolean);
+  // M8: a capital site stands at its realm's capital point (realm_seeds.json, placed at the drawn labels); another site or
+  // a volcano named by one drawn city or volcano label more than GEO.labelMovePx away moves onto that label's land
+  const seedsFile = path.join(ROOT, 'tools/politics/data/realm_seeds.json');
+  const capitalOf = existsSync(seedsFile) ? new Map(JSON.parse(readFileSync(seedsFile, 'utf8')).countries.realms.map(r => [r.tag, r.capital])) : new Map();
+  const labelKey = t => (t ?? '').normalize('NFD').replace(/[̀-ͯ]/gu, '').toLowerCase().replace(/^the\s+/u, '').replace(/[^a-z]/gu, '');
+  const placeLabels = drawnLabelPoints({ measures }).filter(l => /^(city|city_or_locality|volcano)/u.test(l.kind));
+  const toLabel = (f, key) => {
+    const cap = f.country && capitalOf.get(f.country);
+    if (cap) { const q = [+((cap.x + 0.5) / W).toFixed(5), +((cap.y + 0.5) / H).toFixed(5)]; if (Math.hypot((q[0] - f[key][0]) * W, (q[1] - f[key][1]) * H) > GEO.siteGapPx) { report.pointsAtLabels.push(f.id); return { ...f, [key]: q }; } return f; }
+    const hits = placeLabels.filter(l => labelKey(l.name) === labelKey(f.name));
+    if (hits.length !== 1) return f;
+    const l = hits[0], d = Math.hypot(l.at[0] - f[key][0] * W, l.at[1] - f[key][1] * H);
+    if (d <= GEO.labelMovePx) return f;
+    const at = [+((l.at[0] + 0.5) / W).toFixed(5), +((l.at[1] + 0.5) / H).toFixed(5)], q = onLand(...at) ? at : nearest(at, 1);
+    if (!q) return f;
+    report.pointsAtLabels.push(f.id);
+    return { ...f, [key]: q };
+  };
+  for (let k = 0; k < sites.length; k++) sites[k] = toLabel(sites[k], 'at');
+  for (let k = 0; k < volcanoes.length; k++) volcanoes[k] = toLabel(volcanoes[k], 'at');
+  // a point the drawn water left with no land near, but whose name the drawing writes, stands at that label
+  for (const [list, src] of [[sites, geography.sites], [volcanoes, geography.volcanoes]]) for (const f of src) {
+    if (list.some(g => g.id === f.id)) continue;
+    const g = toLabel({ ...f, at: [-1, -1] }, 'at');
+    if (g.at[0] >= 0) { list.push(g); report.pointsHeld = report.pointsHeld.filter(id => id !== f.id); }
+  }
   // two sites on one pixel: the later one steps to the nearest free land pixel GEO.siteGapPx away
   const taken = new Set();
   for (let k = 0; k < sites.length; k++) {
@@ -1819,7 +1847,6 @@ export async function writeMapGeography(cls, { geography = JSON.parse(readFileSy
     }
     if (best) { sites[k] = { ...sites[k], at: best }; taken.add(key(best)); report.pointsMoved.push(sites[k].id); }
   }
-  const volcanoes = geography.volcanoes.map(f => movePoint(f, 'at')).filter(Boolean);
   const passes = geography.passes.map(f => movePoint(f, 'position')).filter(Boolean);
   const places = geography.places.map(f => movePoint(f, 'at')).filter(Boolean);
   // strait ends stand on the drawn land
