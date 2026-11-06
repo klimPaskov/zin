@@ -107,6 +107,18 @@ The capital keeps `onmap_victorypoints_capital-v2` (already full height, approve
 3. Marginal: `category_fighter-v2` (dark-on-dark contrast). Decide whether to redraw.
 4. Victory point strip: the tier-to-frame mapping and the 20-frame assembly need the Linux capture.
 5. Batch 2 is 14 new subjects plus 8 redraws and fixes, not 20 new subjects. Confirm whether to extend it with `warning_icon` and `social/new_message` (candidates already exported).
+6. Sockets found by the interface windows lane (6 November 2026) in the Linux captures `drive4/d10.png` to `d30.png` (Aenor, 1 Lum 4A 1748): each sprite below still draws an empty socket, or chrome cut to a vanilla pictogram's outline, and needs a ZIN pictogram in its own shape. The windows lane leaves the sockets in place and wires no art for them.
+
+   | Sprite (vanilla texture row in `data/ui/reskin.json`) | Where it shows | What the player sees now |
+   | --- | --- | --- |
+   | `GFX_officer_corp_spirit_icon_strip` (15 frames) | Officer corps, the three spirit slots of each command | Chrome cells (section, title, tab...) cut to the vanilla spirit outlines: black silhouettes and one madder-red silhouette (owner finding) |
+   | `GFX_chief_and_theorist_strip` (6 frames) | Officer corps, the four chief and theorist slots in the top row | Round sockets |
+   | `GFX_participants_icon`, `GFX_warview_wargoal_icon`, `GFX_warscore_icon`, `GFX_division_icon`, `GFX_casuality_icon`, `GFX_surrender_icon` (2 frames each) | War window, the column header row | Square sockets that read as flat orange squares |
+   | `GFX_commonwealth_research` and the group picture `GFX_technology_sharing_default` (`common/technology_sharing/zin_tech_sharing.txt`) | Study (research) window, top right | A lone round socket |
+   | `GFX_focus_bonuses_icon` | Study window, beside the limited bonuses count | A square socket |
+   | `GFX_upgrades_icon` and the other recruitment priority icons that take `ui-sockets` cells | Recruit and Deploy, priority rows | Round sockets beside each row label |
+   | `GFX_new_expedionary_forces_group_button` (iron cell cut to the vanilla outline) and `GFX_group_add_leader_bg` / `GFX_group_add_marshal_bg` (square sockets) | Map view, army bar at the bottom centre | Two empty bronze frames (owner finding); vanilla draws a plus and a figure in them |
+   | `GFX_toggle_naval_repair_window` (3 frames, iron button cells cut to the vanilla outline) | Craft (production), top row after the four line buttons | A blank grey plate; vanilla draws a ship-repair mark |
 
 ## Redraw and batches 3 and 4 (state at the stop)
 
@@ -261,21 +273,6 @@ Notes for the wiring pass:
 - `data/ui/pictograms.json` still lists these five under `pending`. Their `textures` entries (frames, art sha256, candidate, approval) are not added in this pass, so the wiring round adds them; nothing else was wired.
 - Two accepted subject calls the lead should know about: `mapicon_supply_airdrop` at 23 px reads as a winged creature with a load (the sack is a little ambiguous), and `mapicon_air_training` at 14 px reads as a beast, with the rider barely legible.
 - `agency_airforce_department` v1 and v2, `mapicon_supply_airdrop` v1, `mapicon_air_training` v1, `warning_icon_l` v1 and `category_fighter` v3 remain rejected.
-
-## From the interface windows lane (6 November 2026)
-
-The window sweep of the Linux captures (`drive4/d10.png` to `d30.png`, Aenor, 1 Lum 4A 1748) found these sprites still drawn as empty sockets or as chrome cut to a vanilla pictogram's outline. The windows lane leaves every socket in place and does not wire art for them; each needs a ZIN pictogram in its own shape.
-
-| Sprite (vanilla texture row in `data/ui/reskin.json`) | Where it shows | What the player sees now |
-| --- | --- | --- |
-| `GFX_officer_corp_spirit_icon_strip` (15 frames) | Officer corps, the three spirit slots of each command | Chrome cells (section, title, tab...) cut to the vanilla spirit outlines: black silhouettes and one madder-red silhouette (owner finding) |
-| `GFX_chief_and_theorist_strip` (6 frames) | Officer corps, the four chief and theorist slots in the top row | Round sockets |
-| `GFX_participants_icon`, `GFX_warview_wargoal_icon`, `GFX_warscore_icon`, `GFX_division_icon`, `GFX_casuality_icon`, `GFX_surrender_icon` (2 frames each) | War window, the column header row | Square sockets that read as flat orange squares |
-| `GFX_commonwealth_research` and the group picture `GFX_technology_sharing_default` (`common/technology_sharing/zin_tech_sharing.txt`) | Study (research) window, top right | A lone round socket |
-| `GFX_focus_bonuses_icon` | Study window, beside the limited bonuses count | A square socket |
-| `GFX_upgrades_icon` and the other recruitment priority icons that take `ui-sockets` cells | Recruit and Deploy, priority rows | Round sockets beside each row label |
-| `GFX_new_expedionary_forces_group_button` (iron cell cut to the vanilla outline) and `GFX_group_add_leader_bg` / `GFX_group_add_marshal_bg` (square sockets) | Map view, army bar at the bottom centre | Two empty bronze frames (owner finding); vanilla draws a plus and a figure in them |
-| `GFX_toggle_naval_repair_window` (3 frames, iron button cells cut to the vanilla outline) | Craft (production), top row after the four line buttons | A blank grey plate; vanilla draws a ship-repair mark |
 
 ## Sheet route for the remaining sockets (6 November 2026)
 

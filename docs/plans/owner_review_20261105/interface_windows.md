@@ -8,7 +8,7 @@ Owner request of 6 November 2026: an imagegen preview of the assembled interface
 
 ## Defect register
 
-Owner is the lane that fixes it. "Windows" is this lane; "pictograms" is the ZIN pictograms session (its log `pictograms_log.md`, section "From the interface windows lane"); "map" is the map rebuild (note in the shared session notes, `interface-windows-to-map.md`).
+Owner is the lane that fixes it. "Windows" is this lane; "pictograms" is the ZIN pictograms session (its log `pictograms_log.md`, open item 6 for the lead); "map" is the map rebuild (note in the shared session notes, `interface-windows-to-map.md`).
 
 | Window | Defect (capture) | Owner | Fix |
 | --- | --- | --- | --- |
