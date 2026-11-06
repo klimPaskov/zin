@@ -1,6 +1,6 @@
 # Focus tree layout pass (owner review, 5 November 2026)
 
-Status: every one of the 99 focus trees is laid out again, built, applied and inspected with `hoi4.focus_inspect` (hoi4-agent-tools 4.9.0): 70 pass, 29 review, none revise or blocked (before: 15 pass, 27 review, 5 revise, 52 blocked). The Linux captures are not taken yet: see "Not verified".
+The owner found the focus trees cramped and messy. All 99 trees were laid out again in clean lanes, built, applied, inspected with `hoi4.focus_inspect` and checked in the isolated Linux game; the per-tree verdicts are at the end.
 
 ## Method
 
@@ -14,14 +14,14 @@ Status: every one of the 99 focus trees is laid out again, built, applied and in
 
 ## Verified
 
-- `hoi4.focus_inspect` on all 99 applied trees through the hoi4-agent-tools 4.9.0 server: no tree is revise or blocked; no tree has an overlapping plaque (H3), a duplicate position or a prerequisite below its focus; unrelated connector crossings (H5) and stems through plaques (H4) are within the vanilla range on every tree. The 29 review verdicts are advisory metrics only: fill ratio (S4) on 17 small regional trees and Velkhar, vertical slack (S10) on the 10 Islands and Sun trees whose copied crisis module sits at row 6 by spec, empty space (S1) on Varnondor, and merged connector bars (S9) on Aenor. All 13 S4 and S10 cases come from the authored low rows of late branches.
+- `hoi4.focus_inspect` on all 99 applied trees through the hoi4-agent-tools 4.9.0 server: 70 pass and 29 review (before the pass: 15 pass, 27 review, 5 revise, 52 blocked); no tree is revise or blocked; no tree has an overlapping plaque (H3), a duplicate position or a prerequisite below its focus; unrelated connector crossings (H5) and stems through plaques (H4) are within the vanilla range on every tree. The 29 review verdicts are advisory metrics only: fill ratio (S4) on 17 small regional trees and Velkhar, vertical slack (S10) on the 10 Islands and Sun trees whose copied crisis module sits at row 6 by spec, empty space (S1) on Varnondor, and merged connector bars (S9) on Aenor. All 13 S4 and S10 cases come from the authored low rows of late branches.
 - Mutual exclusions side by side: every exclusive pair sits next to its partner on one row except two cross-branch pairs whose focuses belong to different branches at different depths (Bloody Forest `a_truce_with_parim` and `river_names_spoken`, Worshipdom `parim_shall_not_fall` and `roads_to_the_dawn`).
 - `hoi4.focus_render` (game view) of the eight great-realm and featured majors looked at: lanes readable, no overlaps.
+- Linux game (6 November 2026, `tools/acceptance/drive.sh`, realm switched with the console `tag` command, focus window by alt+q): the trees of Aenor, Lerendor, the Magical Forest, Worshipdom, Mirolon, Goldoroth, Zol's Mistake and Puvulan and the regional trees of Selen, Erco and Adel open and draw as laid out, with exclusion markers between the paired focuses and no overlapping plaques. Captures kept in `screens/`: `focus_aenor_west.webp`, `focus_aenor_east.webp`, `focus_lerendor.webp`, `focus_magical_forest.webp`, `focus_goldoroth.webp`, `focus_zol.webp`, `focus_puvulan.webp`, `focus_regional_selen.webp`, `focus_regional_erco.webp` (two copied modules placed through `positions`) and `focus_regional_adel.webp`. The game's smallest zoom does not fit a great-realm tree on one screen, so those were taken in parts; Elvana was captured only at the smallest zoom, where its lanes show but its labels cannot be read. The run's `error.log` has 125 error lines and none names a focus file; the stage-1 error budget of 20 fails on other lanes' files (special-project rewards, buildings, music, doctrines).
 - Focus test suites (`focus*.test.mjs`, 438 tests): pass. Full suite `npm test` in `tools/`: 1,883 of 1,887 pass; the two failures lie outside this lane (the determinism test's own full build exits 1 while other lanes change files; `realm-flags-one-DND.png` in the shared default staging folder has no provenance record).
 
 ## Not verified
 
-- Linux captures. `tools/acceptance/drive.sh` stops at `zin-live.sh sync`: `art/source/provenance.jsonl` no longer matches `.zin-content.json` because other lanes append records without a rebuild and apply. The lead was asked for a window.
 - A few spec ranges whose branch membership the spec does not state: the flat tables of `shared_delving_holds.md`, `shared_middle_free.md` and `shared_small_folk.md`, the root rows of `shared_north_lands.md:87` and `shared_concord_dominions.md:113`, and the K64 deep-past and war-years rows of `middle_lands.md` (938, 1187, 1452). `yeldenne.md` and Poyang have no tree data.
 
 ## Puvulan
