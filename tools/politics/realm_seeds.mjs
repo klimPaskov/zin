@@ -58,7 +58,7 @@ import { FRAME, pointInPolygons, circleRing, components, outlines, bandMask, fil
 import { loadWorld, toPx, ZONE_GRID, PATHS, ZIN, SURFACE_EDGE } from './world_inputs.mjs';
 import { validateCountries, validateSubjects, RULES } from './countries_validator.mjs';
 import { cellClasses, stepCost, growTerritories, tidy, onePiecePerLand, slitMask, cellOf, groundNoise, valueNoise, TERRAIN, BALANCE } from './realm_territory.mjs';
-import { isLandClass as SURFACE_LAND, drawnLabelPoints } from '../content/geography/drawing_surface.mjs';
+import { isLandClass as SURFACE_LAND, drawnLabelPoints, STRATEGIC_RANGES } from '../content/geography/drawing_surface.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const OUT = Object.freeze({ seeds: path.join(here, 'data/realm_seeds.json'), report: path.join(here, 'data/realm_seeds_report.json'), call: path.join(here, 'data/create_world_call.json') });
@@ -339,11 +339,14 @@ export const BARRIERS = Object.freeze([
 
 // Wild lands the dossiers name (all proposed there). Shapes: a circle round a model point, a band along part of a
 // range, a model area shrunk by `erodePx`, or a whole model land.
-/** Land a realm keeps out of, in world pixels (soft walls of the territory growth, map rebuild M7). */
+/** Land a realm keeps out of, in world pixels (soft walls of the territory growth, map rebuild M7); a `hard` keep-out,
+ * an owner ruling, is closed to the realm, and `outside` closes everything outside a closed strategic range
+ * (drawing_surface.mjs STRATEGIC_RANGES) to it. */
 export const REALM_KEEP_OUT = Object.freeze({
   HIR: [
-    { name: 'The Novez shore below the ring', polygon: [[2790, 1588], [2866, 1590], [2905, 1594], [2935, 1650], [2790, 1650]], basis: 'K89: Hirolon lies inside its ring; the shore south of the ring\'s southern arc is outside it (the drawing: Holo and Novez).' },
-    { name: 'The coast west of the ring', polygon: [[2700, 1440], [2817, 1440], [2817, 1588], [2700, 1588]], basis: 'K89: the strip of coast west of the ring\'s sea face lies outside the ring.' },
+    { name: 'Outside the Hiloron ring', hard: true, outside: 'range_hiloron_ring', basis: 'K89: Hirolon is landlocked inside its ring, open only to the south by the Hilorn Gap; it holds nothing beyond the gap.' },
+    { name: 'The Novez shore below the ring', hard: true, polygon: [[2790, 1588], [2866, 1590], [2905, 1594], [2935, 1650], [2790, 1650]], basis: 'K89: Hirolon lies inside its ring; the shore south of the ring\'s southern arc is outside it (the drawing: Holo and Novez).' },
+    { name: 'The coast west of the ring', hard: true, polygon: [[2700, 1440], [2817, 1440], [2817, 1588], [2700, 1588]], basis: 'K89: the strip of coast west of the ring\'s sea face lies outside the ring.' },
   ],
 });
 export const WILD_LANDS = Object.freeze([
@@ -846,7 +849,7 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
   }
 
   // ---- territory over the drawn terrain (map rebuild M7)
-  const territory = world.classes ? growRealmTerritory({ world, realms, records, claims, claimSpecs, exclusionPolygons: tag => [...exclusionsFor(regionOf(tag)).map(e => e.polygon), ...(borderExclusions.get(tag) ?? []).flatMap(e => e.polygons), ...(REALM_KEEP_OUT[tag] ?? []).map(k => k.polygon)], wild: wildReport, features }) : null;
+  const territory = world.classes ? growRealmTerritory({ world, realms, records, claims, claimSpecs, exclusionPolygons: tag => [...exclusionsFor(regionOf(tag)).map(e => e.polygon), ...(borderExclusions.get(tag) ?? []).flatMap(e => e.polygons), ...(REALM_KEEP_OUT[tag] ?? []).filter(k => k.polygon).map(k => k.polygon)], wild: wildReport, features }) : null;
   const wildLands = territory ? territory.wild : wildReport;
 
   // ---- assemble, in the tool's schema: points are { x, y } objects of integer world pixels
@@ -887,10 +890,15 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
 /**
  * Territory tuning: the model lines that also mark borders, the smallest part of a realm sent as a claim ring, the
  * guard round the wild lands (cells), the rough classes a wild
- * range or mountain keeps (a wild land drawn along a range is its rough ground, not a band of the model's), and the
- * east and west wall bands (world pixels) no claim covers (the map write's impassable wall, HOI4 Agent Tools ZR-24).
+ * range or mountain keeps (a wild land drawn along a range is its rough ground, not a band of the model's), the
+ * east and west wall bands (world pixels) no claim covers (the map write's impassable wall, HOI4 Agent Tools ZR-24),
+ * the half width of the line no realm grows across along a strategic range outside its passes (world pixels, wide
+ * enough that no diagonal step jumps it), and the disc of its own land round each realm's capital and seeds (world
+ * pixels, about one mountain province across, over the land the realm may reach; land that close to points of two
+ * realms is left to the map tool): the map tool gives the province under a point to its realm and refuses another
+ * realm's claim over it (MAP_WORLD_REALM_CLAIM_OVERLAP).
  */
-export const TERRITORY = Object.freeze({ rangeLinePx: 6, riverLinePx: 4, minPartPx: 64, wildGuardCells: 1, guardReachCells: 6, edgeJitterCells: 6, edgeJitterCellsScale: 20, roughClasses: Object.freeze(['grey', 'black', 'brown', 'brown_range', 'red', 'white']), wallPx: SURFACE_EDGE.wallPx });
+export const TERRITORY = Object.freeze({ rangeLinePx: 6, riverLinePx: 4, minPartPx: 64, wildGuardCells: 1, guardReachCells: 6, edgeJitterCells: 6, edgeJitterCellsScale: 20, strategicWallPx: 6, pointClearPx: 32, roughClasses: Object.freeze(['grey', 'black', 'brown', 'brown_range', 'red', 'white']), wallPx: SURFACE_EDGE.wallPx });
 /** Claim kinds that fix land to a realm; area and band claims (the model's shapes) only seed the realm's growth. */
 const FIXED_CLAIM_KINDS = new Set(['zone', 'land']);
 /**
@@ -958,8 +966,23 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
   }));
   // a realm's own points come before another realm's claim (the map tool's order: points first)
   sources.forEach((cells, k) => { for (const c of cells) if (fixed[c] >= 0 && fixed[c] !== k) fixed[c] = -1; });
-  // the wild lands and a guard round them, so no claim outline touches an unowned one
-  const closed = (k, c) => guard[c] === 1;
+  // the strategic ranges are walls no realm grows across outside their passes (K88: borders follow the impassable ranges;
+  // the drawn ring can leave a gap the traced one closes)
+  const wall = new Uint8Array(n);
+  for (const sr of STRATEGIC_RANGES) {
+    const p = sr.range.pathPx, m = bandMask(sr.range.closed ? [...p, p[0]] : p, TERRITORY.strategicWallPx, grid.w, grid.h, cell);
+    for (let c = 0; c < n; c++) if (m[c]) wall[c] = 1;
+    for (const ps of sr.passes) { const m2 = bandMask([ps.atPx, ps.atPx], ps.widthPx / 2 + TERRITORY.strategicWallPx, grid.w, grid.h, cell); for (let c = 0; c < n; c++) if (m2[c]) wall[c] = 0; }
+  }
+  // the wild lands and a guard round them, so no claim outline touches an unowned one; the walls; a realm's hard keep-outs
+  const hard = list.map(r => {
+    const keep = (REALM_KEEP_OUT[r.tag] ?? []).filter(k2 => k2.hard);
+    if (!keep.length) return null;
+    const ps = keep.filter(k2 => k2.polygon).map(k2 => k2.polygon), m = ps.length ? gridMaskOfRings(ps) : new Uint8Array(n);
+    for (const k2 of keep.filter(k3 => k3.outside)) { const inside = gridMaskOfRings([STRATEGIC_RANGES.find(sr => sr.range.id === k2.outside).range.pathPx]); for (let c = 0; c < n; c++) if (!inside[c]) m[c] = 1; }
+    return m;
+  });
+  const closed = (k, c) => guard[c] === 1 || wall[c] === 1 || (hard[k] !== null && hard[k][c] === 1);
   // the canon's keep-out polygons are drawn with straight edges: their edge is read at a noise-displaced cell
   // (TERRITORY.edgeJitterCells), so the border a soft wall makes wanders like a drawn one
   const jitter = new Int32Array(n);
@@ -970,6 +993,27 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
   }
   const excl = list.map(r => { const ps = exclusionPolygons(r.tag); if (!ps.length) return null; const m = gridMaskOfRings(ps), out = new Uint8Array(n); for (let c = 0; c < n; c++) out[c] = m[jitter[c]]; return out; });
   const penalty = (k, c) => (excl[k] !== null && excl[k][c] === 1 ? TERRAIN.excludeFactor : 1);
+  // its capital and seeds hold a disc of its own land (TERRITORY.pointClearPx) over the land it may reach from them (no
+  // wall, keep-out or wild land crossed); two realms' discs are split by the nearer point
+  const clear = Math.ceil(TERRITORY.pointClearPx / cell), nearest = new Float64Array(n).fill(Infinity), seen = new Int32Array(n).fill(-1);
+  let flood = 0;
+  list.forEach((r, k) => {
+    const rec = records.get(r.tag);
+    for (const p of [rec.capital.point, ...(rec.seeds ?? []).map(s2 => s2.point)]) {
+      const c0 = cellOf(p, cell, grid.w), x0 = c0 % grid.w, y0 = Math.floor(c0 / grid.w), queue = [c0];
+      flood++; seen[c0] = flood;
+      while (queue.length) {
+        const c = queue.pop(), x = c % grid.w, y = (c - x) / grid.w, d = (x - x0) ** 2 + (y - y0) ** 2;
+        if (!grid.land[c] || closed(k, c) || penalty(k, c) > 1) continue;
+        if (d < nearest[c]) { nearest[c] = d; fixed[c] = k; }
+        for (const [nx2, ny2] of [[x - 1, y], [x + 1, y], [x, y - 1], [x, y + 1]]) {
+          const q = ny2 * grid.w + nx2;
+          if (nx2 < 0 || ny2 < 0 || nx2 >= grid.w || ny2 >= grid.h || seen[q] === flood || (nx2 - x0) ** 2 + (ny2 - y0) ** 2 > clear * clear) continue;
+          seen[q] = flood; queue.push(q);
+        }
+      }
+    }
+  });
   // targets: target states over the land the realms may own
   let free = 0;
   for (let c = 0; c < n; c++) if (grid.land[c] && !guard[c]) free++;
@@ -993,6 +1037,22 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
       if (owner[a] >= 0 && owner[a] === owner[d] && owner[b] >= 0 && owner[b] === owner[c] && owner[a] !== owner[b] && fixed[b] < 0) { owner[b] = owner[a]; corners++; changed = true; }
     }
   }
+  // land within TERRITORY.pointClearPx of points of two realms is claimed by neither: the map tool gives each point its
+  // own province and grows the land between them itself, while a claim over the other's point province is refused
+  const pointRealm = new Int16Array(n).fill(-1), contested = new Uint8Array(n);
+  list.forEach((r, k) => {
+    const rec = records.get(r.tag);
+    for (const p of [rec.capital.point, ...(rec.seeds ?? []).map(s2 => s2.point)]) {
+      const c0 = cellOf(p, cell, grid.w), x0 = c0 % grid.w, y0 = Math.floor(c0 / grid.w);
+      for (let dy = -clear; dy <= clear; dy++) for (let dx = -clear; dx <= clear; dx++) {
+        const x = x0 + dx, y = y0 + dy, c = y * grid.w + x;
+        if (dx * dx + dy * dy > clear * clear || x < 0 || y < 0 || x >= grid.w || y >= grid.h) continue;
+        if (pointRealm[c] < 0) pointRealm[c] = k; else if (pointRealm[c] !== k) contested[c] = 1;
+      }
+    }
+  });
+  let shared = 0;
+  for (let c = 0; c < n; c++) if (contested[c] && owner[c] >= 0) { owner[c] = -1; shared++; }
   // mainland pieces: a realm with more than one piece on one landmass is reported
   const land = components(grid.land, grid.w, grid.h);
   const claimsOut = new Map(), report = new Map();
@@ -1010,9 +1070,10 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
     report.set(r.tag, { areaPx: (area.get(k) ?? 0) * cell * cell, targetPx: Math.round(targets[k] * cell * cell), weight: round(grown.weights[k], 3), lands: perLand.size, ...(split ? { splitLands: split } : {}), rings: rings.length, ...(rings.length > RULES.maxClaimPolygons ? { ringsDropped: rings.length - RULES.maxClaimPolygons } : {}) });
   });
   const splitRealms = [...report].filter(([, v]) => v.splitLands).map(([t]) => t);
-  const summary = { grid: { w: grid.w, h: grid.h, cell }, terrain: TERRAIN, balance: BALANCE, tuning: TERRITORY, freeLandPx: free * cell * cell, perStatePx: Math.round(perState * cell * cell), tidiedPx: tidied * cell * cell, mergedPiecesPx: merged * cell * cell, cornerCells: corners, realmsSplitOnALand: splitRealms };
+  const summary = { grid: { w: grid.w, h: grid.h, cell }, terrain: TERRAIN, balance: BALANCE, tuning: TERRITORY, freeLandPx: free * cell * cell, perStatePx: Math.round(perState * cell * cell), tidiedPx: tidied * cell * cell, mergedPiecesPx: merged * cell * cell, cornerCells: corners, sharedPointLandPx: shared * cell * cell, realmsSplitOnALand: splitRealms };
   const index = new Map(list.map((r, k) => [r.tag, k]));
-  const owns = (tag, p) => owner[cellOf(p, cell, grid.w)] === index.get(tag);
+  // a point stands on its realm's land, or on land near points of two realms that the map tool divides
+  const owns = (tag, p) => { const c = cellOf(p, cell, grid.w); return owner[c] === index.get(tag) || (contested[c] === 1 && pointRealm[c] >= 0 && owner[c] < 0); };
   return { claims: claimsOut, wild: wildOut, report, summary, owns };
 }
 /** Chamfer distance (in cells) of each cell of a mask to its outside. */

@@ -1,5 +1,6 @@
 // Tests of the full-detail drawing surface (drawing_surface.mjs): the lettering mask and its inpainting (M1), the colour
-// classes, the placement of a sheet into the world, the smoothing, rivers, lakes and specks, and the measures (M2).
+// classes, the placement of a sheet into the world, the smoothing, rivers, lakes and specks, the measures (M2), and the
+// geography the map write reads (M9).
 //
 // Every rule has a positive case (lettering is found, a lake is a lake) and a negative case (a drawn blob, a brown range
 // or open sea is left as it was). All pictures are synthetic; the private drawing is never read.
@@ -456,7 +457,7 @@ test('rulings: land along the ruled line takes the ruled class, the sea beside i
   assert.equal(cls[20 * w + 30], CLASS.green);
 });
 
-test('the release gate: impassable areas, painted relief and one-province lakes only from HOI4 Agent Tools 4.10.0', async () => {
+test('the release gate: impassable areas, painted relief, pass notches and one-province lakes only from HOI4 Agent Tools 4.10.0', async () => {
   const { impassableMask, kindRaster, KINDS, paletteKinds, paletteCall, toolAtLeast, TOOL } = await import('./drawing_surface.mjs');
   // a black waste in its zone: the coastal belt stays passable, the inner waste is impassable; black elsewhere is not
   const w = 120, h = 40, cls = new Uint8Array(w * h).fill(CLASS.sea);
@@ -467,9 +468,23 @@ test('the release gate: impassable areas, painted relief and one-province lakes 
   assert.equal(m[20 * w + 30], 1, 'the inner waste');
   assert.equal(m[6 * w + 30], 0, 'the coastal belt');
   assert.equal(m[20 * w + 90], 0, 'another zone');
+  // a city or realm point keeps its province passable
+  const mp = impassableMask(cls, zones, w, h, [{ id: 't', zone: 'zols_mistake', classes: ['black'], coastClearPx: 10, pointClearPx: 5 }], [[30, 20]]);
+  assert.equal(mp[20 * w + 30], 0, 'beside the point');
+  assert.equal(mp[20 * w + 40], 1, 'beyond the point');
   const k = kindRaster(cls, w, h, m);
   assert.equal(KINDS[k[20 * w + 30]].kind, 'impassable_mountain');
   assert.equal(KINDS[k[6 * w + 30]].kind, 'hills');
+  // a pass through painted mountains gets a notch of hills, a pass on open ground none
+  const { notchPasses } = await import('./drawing_surface.mjs');
+  const rock = new Uint8Array(w * h).fill(CLASS.light_green);
+  for (let y = 0; y < h; y++) for (let x = 0; x < 60; x++) rock[y * w + x] = CLASS.grey;
+  const kr = kindRaster(rock, w, h);
+  const px = notchPasses(kr, rock, [{ id: 'p_rock', position: [30 / w, 20 / h], width: 8 / w }, { id: 'p_field', position: [90 / w, 20 / h], width: 8 / w }], w, h);
+  assert.ok(px > 0);
+  assert.equal(KINDS[kr[20 * w + 30]].kind, 'hills');
+  assert.equal(KINDS[kr[20 * w + 10]].kind, 'mountain');
+  assert.equal(KINDS[kr[20 * w + 90]].kind, 'plains');
   // the installed release decides the call and the palette
   const op = paletteCall().arguments.operations[0];
   assert.equal(op.edge.mode, 'wall');
@@ -482,4 +497,54 @@ test('the release gate: impassable areas, painted relief and one-province lakes 
     assert.ok(op.relief.painted && op.partitionTuning.lakeArea > 26193);
     assert.ok(paletteKinds().some(p => p.kind === 'impassable_mountain'));
   }
+});
+
+test('map geography: a lake takes its drawn outline, a river ends on its own land or is held back, a pass through painted mountains cuts deeper', async () => {
+  const { writeMapGeography, W, H, GEO } = await import('./drawing_surface.mjs');
+  const { mkdtempSync, readFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const path = await import('node:path');
+  // a mainland with a lake and an island off it, the rest sea (full frame: the writer works in world pixels)
+  const cls = new Uint8Array(W * H).fill(CLASS.sea);
+  const fill = (x0, y0, x1, y1, c) => { for (let y = y0; y < y1; y++) cls.fill(c, y * W + x0, y * W + x1); };
+  fill(1000, 1000, 1400, 1300, CLASS.green);
+  fill(1100, 1100, 1160, 1140, CLASS.lake);
+  fill(1500, 1000, 1540, 1040, CLASS.green);
+  fill(1200, 1150, 1260, 1210, CLASS.grey);
+  const nx = (x, y) => [+(x / W).toFixed(5), +(y / H).toFixed(5)];
+  const marker = Array.from({ length: 12 }, (_, k) => nx(1130 + 5 * Math.cos((k * Math.PI) / 6), 1120 + 5 * Math.sin((k * Math.PI) / 6)));
+  const geography = {
+    description: 'test', lands: [{ id: 'land_main', name: 'Main', polygons: [[nx(990, 990), nx(1410, 990), nx(1410, 1310), nx(990, 1310)]] }],
+    lakes: [{ id: 'lake_t', name: 'Lake', polygons: [marker] }],
+    rivers: [
+      { id: 'river_to_lake', source: nx(1300, 1200), mouth: { lake: 'lake_t' } },
+      { id: 'river_far_mouth', source: nx(1350, 1250), via: [nx(1370, 1255), nx(1395, 1259)], mouth: nx(1480, 1260) },
+      { id: 'river_island', source: nx(1520, 1020), mouth: { lake: 'lake_t' } },
+    ],
+    sites: [], volcanoes: [], places: [], straits: [], ranges: [],
+    passes: [{ id: 'pass_rock', position: nx(1230, 1180) }, { id: 'pass_field', position: nx(1050, 1050) }, { id: 'pass_set', position: nx(1232, 1182), depth: 0.4 }],
+  };
+  const dir = mkdtempSync(path.join(tmpdir(), 'zin-geo-')), file = path.join(dir, 'geography.json');
+  try {
+    const report = await writeMapGeography(cls, { geography, measures: {}, file });
+    const out = JSON.parse(readFileSync(file, 'utf8'));
+    // the lake's polygon is the drawn lake, so the land round it touches it
+    const xs = out.lakes[0].polygons[0].map(p => p[0] * W), ys = out.lakes[0].polygons[0].map(p => p[1] * H);
+    assert.ok(Math.min(...xs) <= 1101 && Math.max(...xs) >= 1159 && Math.min(...ys) <= 1101 && Math.max(...ys) >= 1139, 'outlined on the drawn lake');
+    assert.deepEqual(report.lakesOutlined, ['lake_t']);
+    assert.ok(out.rivers.some(r => r.id === 'river_to_lake' && r.mouth.lake === 'lake_t'));
+    // a mouth out at sea moves to the coast of its source's land
+    const far = out.rivers.find(r => r.id === 'river_far_mouth');
+    assert.ok(Math.abs(far.mouth[0] * W - 1400.5) < 1.5, `mouth at the coast, not ${far.mouth[0] * W}`);
+    // a via beside the mouth goes (the tool's river would wall its own mouth off), one farther up stays
+    assert.deepEqual(far.via.map(p => Math.round(p[0] * W)), [1370]);
+    // a river whose lake lies on other land is held back
+    assert.ok(!out.rivers.some(r => r.id === 'river_island'));
+    assert.match(report.riversHeld.find(r => r.id === 'river_island').why, /other land/);
+    // a pass through painted mountains cuts a deeper saddle, one on open ground or with its own depth keeps it
+    const depth = id => out.passes.find(p => p.id === id).depth;
+    assert.equal(depth('pass_rock'), GEO.paintedPassDepth);
+    assert.equal(depth('pass_field'), undefined);
+    assert.equal(depth('pass_set'), 0.4);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });

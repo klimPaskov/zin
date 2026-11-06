@@ -136,6 +136,31 @@ test('the committed realm seeds cover the roster once, in the schema\'s shape, w
   assert.deepEqual(v.errors, []);
 });
 
+test('the committed realm seeds keep Hirolon inside its ring and every point clear of other realms\' claims', async () => {
+  const { STRATEGIC_RANGES } = await import('../content/geography/drawing_surface.mjs');
+  const realms = committed.countries.realms;
+  // K89: Hirolon's land lies inside the traced Hiloron ring, leaving it only by the Hilorn Gap
+  const ring = STRATEGIC_RANGES.find(sr => sr.range.id === 'range_hiloron_ring'), gap = ring.passes[0];
+  const wall = ring.range.pathPx;
+  for (const r of realms.find(x => x.tag === 'HIR').claim) for (const p of r) {
+    const nearGap = Math.hypot(p.x - gap.atPx[0], p.y - gap.atPx[1]) <= gap.widthPx + ring.range.halfWidthPx;
+    assert.ok(pointInRing(p.x, p.y, wall) || nearGap, `Hirolon reaches (${p.x}, ${p.y}) outside its ring`);
+  }
+  // the map tool gives the province under a point to its realm: no other realm's claim comes nearer than the separation
+  // or most of the way to its own nearest point (two close points split the land between them)
+  const segment = (p, a, b) => { const dx = b.x - a.x, dy = b.y - a.y, t = Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.y - a.y) * dy) / (dx * dx + dy * dy || 1))); return Math.hypot(p.x - a.x - t * dx, p.y - a.y - t * dy); };
+  const points = r => [r.capital, ...(r.seeds ?? [])];
+  for (const a of realms) for (const p of points(a)) for (const b of realms) {
+    if (b === a) continue;
+    const toPoint = Math.min(...points(b).map(q => Math.hypot(q.x - p.x, q.y - p.y)));
+    for (const ring2 of b.claim ?? []) {
+      assert.ok(!pointInRing(p.x, p.y, ring2.map(q => [q.x, q.y])), `a point of ${a.tag} lies in a claim of ${b.tag}`);
+      const d = Math.min(...ring2.map((q, i) => segment(p, q, ring2[(i + 1) % ring2.length])));
+      assert.ok(d + 1 >= Math.min(PLACE.validatorMinSeparationPx, 0.4 * toPoint), `a claim of ${b.tag} comes ${d.toFixed(1)} px from a point of ${a.tag}`);
+    }
+  }
+});
+
 test('the roster\'s subject relations are in the report and valid', () => {
   const tagOf = new Map(roster.realms.map(r => [r.key, r.tag]));
   const expected = roster.realms.filter(r => r.overlord).map(r => ({ tag: r.tag, overlord: tagOf.get(r.overlord) }));

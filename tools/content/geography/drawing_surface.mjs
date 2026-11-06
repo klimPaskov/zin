@@ -78,11 +78,11 @@ export const CALL_PATHS = Object.freeze({ picture: '.tmp/drawing_surface/create_
  */
 export const EDGE = Object.freeze({ wanted: { mode: 'wall', polarPx: 0, wallTerrain: 'auto' }, fallback: { mode: 'none' } });
 /**
- * The installed HOI4 Agent Tools release the map write targets (runtime-v490 on 6 November 2026). From 4.10.0 (ZR-27,
+ * The installed HOI4 Agent Tools release the map write targets (runtime-v4100 on 6 November 2026). From 4.10.0 (ZR-27,
  * ZR-28) the call raises the painted ranges into the relief (RELIEF), keeps every drawn lake one province (LAKE_AREA)
  * and paints the impassable areas as `impassable_mountain` (IMPASSABLE_AREAS); before it the schema refuses all three.
  */
-export const TOOL = Object.freeze({ release: '4.9.0' });
+export const TOOL = Object.freeze({ release: '4.10.0' });
 export const toolAtLeast = v => { const a = TOOL.release.split('.').map(Number), b = v.split('.').map(Number); for (let k = 0; k < 3; k++) if (a[k] !== b[k]) return a[k] > b[k]; return true; };
 /** Painted relief (M4): the drawn mountain, hills and volcano classes raised into the height map, slopes blurred over
  * falloffPx so they read natural; the tool's peaks (mountain 0.82, hills 0.27, volcano 0.9, impassable 0.95). */
@@ -1411,13 +1411,22 @@ export const paletteKinds = () => KINDS.filter(k => !k.from || toolAtLeast(k.fro
  * without a gate: a gated range (the Great Wall of Aenor, the Hiloron ring) stays a range line with `barrier` and its
  * passes until the tool cuts pass corridors through impassable areas (ZR-28 part 2). Each area is the drawn classes
  * listed, inside the region zone, at least coastClearPx from the water (the Ashen Waste's belt keeps Furviatlon, 53 px
- * inland, on Umbravel's coast), on the zone's largest landmass only when mainlandOnly (the black islands stay).
+ * inland, on Umbravel's coast), on the zone's largest landmass only when mainlandOnly (the black islands stay), and at
+ * least pointClearPx from every city and realm point (impassablePoints), so a point's province stays passable (the tool
+ * refuses a city or capital on impassable land, MAP_FEATURE_IN_IMPASSABLE; waste provinces run about 30 px across).
  */
 export const IMPASSABLE_AREAS = Object.freeze([
-  { id: 'ashen_waste', name: 'The Ashen Waste', decision: 'K89 (5 November 2026): the inner Ashen Waste of the Dead Lands is impassable; Umbravel keeps the Furviatlon coast and the black islands', zone: 'zols_mistake', classes: Object.freeze(['black']), coastClearPx: 72, mainlandOnly: true },
+  { id: 'ashen_waste', name: 'The Ashen Waste', decision: 'K89 (5 November 2026): the inner Ashen Waste of the Dead Lands is impassable; Umbravel keeps the Furviatlon coast and the black islands', zone: 'zols_mistake', classes: Object.freeze(['black']), coastClearPx: 72, pointClearPx: 48, mainlandOnly: true },
 ]);
-/** The impassable areas as a mask (1 impassable). `zones` is the region zone grid of regionZones (4-pixel cells). */
-export function impassableMask(cls, zones, w = W, h = H, areas = IMPASSABLE_AREAS) {
+/** The points impassable land keeps clear of, in world pixels: the import geography's sites and the realms' capitals
+ * and seeds of the last realm_seeds.mjs run (they stand at sites and drawn labels, which the picture does not move). */
+export function impassablePoints(geography = JSON.parse(readFileSync(path.join(DATA, 'import/aoaz.geography.json'), 'utf8')), seedsFile = path.join(ROOT, 'tools/politics/data/realm_seeds.json')) {
+  const realms = existsSync(seedsFile) ? JSON.parse(readFileSync(seedsFile, 'utf8')).countries.realms : [];
+  return [...geography.sites.filter(s => s.at).map(s => [s.at[0] * W, s.at[1] * H]), ...realms.flatMap(r => [r.capital, ...(r.seeds ?? [])].map(p => [p.x, p.y]))];
+}
+/** The impassable areas as a mask (1 impassable). `zones` is the region zone grid of regionZones (4-pixel cells);
+ * `points` (world pixels) keep each area's pointClearPx clear. */
+export function impassableMask(cls, zones, w = W, h = H, areas = IMPASSABLE_AREAS, points = []) {
   const n = w * h, zw = Math.ceil(w / 4), out = new Uint8Array(n), land = new Uint8Array(n);
   for (let i = 0; i < n; i++) land[i] = isLandClass[cls[i]] ? 1 : 0;
   const depth = insideDistance(land, w, h);
@@ -1426,7 +1435,11 @@ export function impassableMask(cls, zones, w = W, h = H, areas = IMPASSABLE_AREA
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x; if (land[i] && zones[(y >> 2) * zw + (x >> 2)] === a.zone) inZone[i] = 1; }
     let keep = null;
     if (a.mainlandOnly) { const { labels, sizes } = components4(inZone, w, h); const big = sizes.indexOf(Math.max(...sizes)); keep = l => l === big; for (let i = 0; i < n; i++) if (inZone[i] && !keep(labels[i])) inZone[i] = 0; }
-    for (let i = 0; i < n; i++) if (inZone[i] && codes.has(cls[i]) && depth[i] >= 3 * a.coastClearPx) out[i] = 1;
+    const mask = new Uint8Array(n);
+    for (let i = 0; i < n; i++) if (inZone[i] && codes.has(cls[i]) && depth[i] >= 3 * a.coastClearPx) mask[i] = 1;
+    const r = a.pointClearPx ?? 0;
+    for (const [px, py] of r ? points : []) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { const x = Math.floor(px) + dx, y = Math.floor(py) + dy; if (dx * dx + dy * dy <= r * r && x >= 0 && y >= 0 && x < w && y < h) mask[y * w + x] = 0; }
+    for (let i = 0; i < n; i++) if (mask[i]) out[i] = 1;
   }
   return out;
 }
@@ -1438,7 +1451,7 @@ export const KIND_OF_CLASS = Object.freeze({
   river: { kind: null, why: 'the tool has no river kind: the nearest land class decides' },
   white: { kind: 'snow', why: "unpainted paper on land is the sheets' snow (Cold Lands, Lerenwaith, the Gunwaith neck)" },
   grey: { kind: 'mountain', why: 'grey and silver crayon draws ranges and bare rock (Gigantic Mountains, Magic Mountains, Stone Forest)' },
-  black: { kind: 'hills', later: 'impassable_mountain', why: "lead, 5 November 2026: the black waste of the Dead Lands (K85: formerly Zol's Mistake; The Darkness, Ergo) is hills for now; owner K89 makes the inner Ashen Waste impassable, painted impassable_mountain once ZR-28 lands" },
+  black: { kind: 'hills', why: "lead, 5 November 2026: the black waste of the Dead Lands (K85: formerly Zol's Mistake; The Darkness, Ergo) is hills; the inner Ashen Waste (owner K89) is painted impassable_mountain by IMPASSABLE_AREAS" },
   brown: { kind: 'hills', why: 'assumption: brown crayon draws hills and some ranges (Zilin Hills, the Rush Mountains ring); M4 lifts named ranges to mountains' },
   yellow: { kind: 'desert', why: 'yellow highlighter draws the deserts (Noris, Sun, Stabilo)' },
   orange: { kind: 'desert', why: 'assumption: orange crayon draws red deserts and badlands (Alodace)' },
@@ -1722,12 +1735,44 @@ function straightOwners(r, owner, doc) {
   return [...ids].map(k => (k === 255 ? 'layout' : doc.sheets[k].id)).sort();
 }
 // ---------------------------------------------------------------------------------------------------- the picture
+/**
+ * Passes through painted mountains (M4): those whose disc (their width, else the tool's GEO.toolPassWidth) is at least
+ * GEO.paintedPassShare drawn mountain or volcano. The painted relief only ever raises the ground, so it would fill the
+ * saddle back to the painted crest and the write stops on a pass no lower than the crest either side
+ * (MAP_PASS_NOT_LOWER); such a pass cuts a deeper saddle (writeMapGeography) and the picture paints a notch of hills
+ * GEO.passNotchWidths pass widths round it, the gap a road takes through the drawn range.
+ */
+export function paintedPasses(cls, passes, w = W, h = H) {
+  const high = new Set(CLASSES.filter(c => ['mountain', 'volcano'].includes(KIND_OF_CLASS[c.id]?.kind)).map(c => c.code));
+  return passes.filter(p => {
+    const cx = Math.floor(p.position[0] * w), cy = Math.floor(p.position[1] * h), r = Math.max(1, Math.round(((p.width ?? GEO.toolPassWidth) * w) / 2));
+    let on = 0, all = 0;
+    for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { const x = cx + dx, y = cy + dy; if (dx * dx + dy * dy > r * r || x < 0 || y < 0 || x >= w || y >= h) continue; all++; if (high.has(cls[y * w + x])) on++; }
+    return all > 0 && on / all >= GEO.paintedPassShare;
+  });
+}
+/** The passes of the map write before any move: the tracked import geography's and the strategic ones (STRATEGIC_RANGES). */
+export function mapPasses(geography = JSON.parse(readFileSync(path.join(DATA, 'import/aoaz.geography.json'), 'utf8'))) {
+  return [...geography.passes.filter(p => p.position), ...STRATEGIC_RANGES.flatMap(sr => sr.passes.map(ps => ({ id: ps.id, position: [ps.atPx[0] / W, ps.atPx[1] / H], width: ps.widthPx / W })))];
+}
+/** Paints the hills notch of each pass through painted mountains into a kind raster (in place); returns the pixels. */
+export function notchPasses(kinds, cls, passes, w = W, h = H) {
+  const idx = Object.fromEntries(KINDS.map((k, i) => [k.kind, i])), high = new Set([idx.mountain, idx.volcano]);
+  let px = 0;
+  for (const p of paintedPasses(cls, passes, w, h)) {
+    const cx = Math.floor(p.position[0] * w), cy = Math.floor(p.position[1] * h), r = Math.max(1, Math.round((p.width ?? GEO.toolPassWidth) * w * GEO.passNotchWidths));
+    for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) { const x = cx + dx, y = cy + dy, i = y * w + x; if (dx * dx + dy * dy > r * r || x < 0 || y < 0 || x >= w || y >= h || !high.has(kinds[i])) continue; kinds[i] = idx.hills; px++; }
+  }
+  return px;
+}
 /** The create_world picture (one paletteKinds colour per pixel), its palette record and the base call, from a class
- * raster; the impassable areas are painted when the installed tool takes them. Returns the pixels per kind. */
-export async function writePicture(cls, zones, outDir = DEFAULTS.out) {
+ * raster; the impassable areas are painted when the installed tool takes them, and with the painted relief the passes
+ * through painted mountains are notched. Returns the pixels per kind. */
+export async function writePicture(cls, zones, outDir = DEFAULTS.out, passes = mapPasses()) {
   const { default: sharp } = await import('sharp');
-  const impassable = toolAtLeast('4.10.0') ? impassableMask(cls, zones) : null;
+  const impassable = toolAtLeast('4.10.0') ? impassableMask(cls, zones, W, H, IMPASSABLE_AREAS, impassablePoints()) : null;
   const kinds = kindRaster(cls, W, H, impassable);
+  if (toolAtLeast('4.10.0')) notchPasses(kinds, cls, passes);
   const rgb = Buffer.alloc(W * H * 3), kindCount = {};
   for (let i = 0; i < kinds.length; i++) { const c = KINDS[kinds[i]]; rgb[i * 3] = c.color.r; rgb[i * 3 + 1] = c.color.g; rgb[i * 3 + 2] = c.color.b; kindCount[c.kind] = (kindCount[c.kind] ?? 0) + 1; }
   await sharp(rgb, { raw: { width: W, height: H, channels: 3 } }).png({ compressionLevel: 9 }).toFile(path.join(outDir, 'create_world_input.png'));
@@ -1759,9 +1804,16 @@ export function writeFeatureSurface(land, model = JSON.parse(readFileSync(path.j
  * agrees with the coast the picture draws. Each drawn landmass of at least GEO.minLandPx is outlined (simplified to
  * GEO.tolPx, more where a ring would pass the schema's GEO.maxRingVertices) and takes the id, name and region of the
  * model land it overlaps most (a second piece of one model land takes the id with a numeral; a piece over no model land
- * is an unnamed island). A lake whose marker stands on no drawn land is held back; a river whose mouth lies on land
- * ends in the drawn lake whose box holds it, else at the nearest drawn water within GEO.reachPx, else is held back, and
- * its source and via points on water are dropped or moved onto land; sites, volcanoes, passes, places and strait ends
+ * is an unnamed island). A lake whose marker stands on no drawn land is held back; a kept lake takes the outline of the
+ * drawn lake its marker stands in, since the tool ends a river in a lake only on land touching the lake's own polygon.
+ * A river runs over the drawn land its source stands on: a mouth on land ends in the drawn lake whose box holds it, else
+ * at the nearest drawn water within GEO.reachPx, else is held back; a mouth point more than GEO.mouthCoastPx from that
+ * land moves to its nearest coast within GEO.mouthReachPx; a river whose lake that land does not touch is held back;
+ * source and via points on water or other land are moved onto its land or dropped, and so are via points within
+ * GEO.viaMouthGapPx of a mouth point (the tool's river grid is half resolution, and a river never re-enters its own
+ * cells, so a via beside the mouth can wall it off). A pass through painted mountains (paintedPasses) cuts a
+ * paintedPassDepth saddle unless the model sets its depth, and the picture notches the range there (writePicture).
+ * Sites, volcanoes, passes, places and strait ends
  * on water move to the nearest land within GEO.reachPx (a capital site to its realm's capital point, another site or a
  * volcano to the one drawn label of its name); a strait whose ends then stand on one drawn land, or cross more
  * than GEO.maxCrossingPx of water (M6: no crossing over 60 px), is held back. Returns the counts and what was held back.
@@ -1782,7 +1834,7 @@ export const STRATEGIC_RANGES = Object.freeze([
     decision: 'K88, K89 (5 November 2026)',
   },
 ]);
-export const GEO = Object.freeze({ minLandPx: 24, tolPx: 1, maxRingVertices: 2000, reachPx: 96, maxCrossingPx: 60, siteGapPx: 4, labelMovePx: 40, out: path.join(ROOT, '.tmp/drawing_surface/geography.json') });
+export const GEO = Object.freeze({ minLandPx: 24, tolPx: 1, maxRingVertices: 2000, reachPx: 96, maxCrossingPx: 60, siteGapPx: 4, labelMovePx: 40, mouthCoastPx: 3, mouthReachPx: 480, viaMouthGapPx: 12, toolPassWidth: 0.006, paintedPassShare: 0.5, paintedPassDepth: 0.85, passNotchWidths: 1, out: path.join(ROOT, '.tmp/drawing_surface/geography.json') });
 export async function writeMapGeography(cls, { geography = JSON.parse(readFileSync(path.join(DATA, 'import/aoaz.geography.json'), 'utf8')), measures = JSON.parse(readFileSync(DEFAULTS.measures, 'utf8')), file = GEO.out } = {}) {
   const { outlines, simplifyRing } = await import('../../politics/geometry.mjs');
   const n = W * H, land = landOf(cls), report = { lands: 0, landsHeld: [], lakesHeld: [], riversHeld: [], riversMoved: [], pointsMoved: [], pointsHeld: [], pointsAtLabels: [], straitsHeld: [] };
@@ -1831,16 +1883,50 @@ export async function writeMapGeography(cls, { geography = JSON.parse(readFileSy
     }
     return null;
   };
-  // lakes: a marker on no drawn land is held back
+  // lakes: a marker on no drawn land is held back; a kept lake takes the outline of the drawn lake its marker stands in
   const lakeBox = new Map((measures.lakes ?? []).flatMap(d => (d.modelLakeIds ?? []).map(id => [id, d])));
+  const centreOf = l => { const r = l.polygons?.[0]; return r ? [r.reduce((a, p) => a + p[0], 0) / r.length, r.reduce((a, p) => a + p[1], 0) / r.length] : l.center; };
+  const water = new Uint8Array(n);
+  for (let i = 0; i < n; i++) water[i] = cls[i] === CLASS.lake ? 1 : 0;
+  const drawnLakes = components4(water, W, H), lakePart = new Map(), partTaken = new Set();
+  report.lakesOutlined = [];
   const lakes = geography.lakes.filter(l => {
-    const r = l.polygons?.[0];
-    const c = r ? [r.reduce((a, p) => a + p[0], 0) / r.length, r.reduce((a, p) => a + p[1], 0) / r.length] : l.center;
+    const c = centreOf(l);
     const inside = lands.some(g => g.polygons.some(q => inRing(c[0], c[1], q)));
     if (!inside) report.lakesHeld.push(l.id);
     return inside;
+  }).map(l => {
+    const c = centreOf(l), part = drawnLakes.labels[Math.min(H - 1, Math.floor(c[1] * H)) * W + Math.min(W - 1, Math.floor(c[0] * W))];
+    if (part < 0 || partTaken.has(part)) return l;
+    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    for (let i = 0; i < n; i++) if (drawnLakes.labels[i] === part) { const x = i % W, y = (i - x) / W; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    const bw = x1 - x0 + 1, bh = y1 - y0 + 1, crop = new Uint8Array(bw * bh);
+    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) crop[(y - y0) * bw + x - x0] = drawnLakes.labels[y * W + x] === part ? 1 : 0;
+    const ring = outlines(crop, bw, bh, 1, { tolPx: GEO.tolPx }).sort((a, b) => b.length - a.length)[0];
+    if (!ring || ring.length > GEO.maxRingVertices) return l;
+    partTaken.add(part); lakePart.set(l.id, part); report.lakesOutlined.push(l.id);
+    return { ...l, polygons: [ring.map(([x, y]) => [+((x + x0) / W).toFixed(5), +((y + y0) / H).toFixed(5)])] };
   });
   const lakeIds = new Set(lakes.map(l => l.id));
+  // the drawn land piece under a point, and the nearest water pixel beside a given piece (its coast)
+  const pieceAt = p => labels[Math.min(H - 1, Math.floor(p[1] * H)) * W + Math.min(W - 1, Math.floor(p[0] * W))];
+  const besidePiece = (i, piece) => { const x = i % W; return (x > 0 && labels[i - 1] === piece) || (x + 1 < W && labels[i + 1] === piece) || (i >= W && labels[i - W] === piece) || (i + W < n && labels[i + W] === piece); };
+  const coastOf = (p, piece, reach = GEO.mouthReachPx) => {
+    const cx = Math.floor(p[0] * W), cy = Math.floor(p[1] * H);
+    for (let r = 0; r <= reach; r++) {
+      let best = null, bd = Infinity;
+      for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) {
+        if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue;
+        const x = cx + dx, y = cy + dy, i = y * W + x;
+        if (x < 0 || y < 0 || x >= W || y >= H || land[i] || !besidePiece(i, piece)) continue;
+        const d = dx * dx + dy * dy;
+        if (d < bd) { bd = d; best = [+((x + 0.5) / W).toFixed(5), +((y + 0.5) / H).toFixed(5)]; }
+      }
+      if (best) return best;
+    }
+    return null;
+  };
+  const lakeTouches = (id, piece) => { const part = lakePart.get(id); if (part === undefined) return true; for (let i = 0; i < n; i++) if (drawnLakes.labels[i] === part && besidePiece(i, piece)) return true; return false; };
   // rivers
   const rivers = [];
   for (const r of geography.rivers) {
@@ -1854,7 +1940,15 @@ export async function writeMapGeography(cls, { geography = JSON.parse(readFileSy
       else if (onLand(...mouth)) { const m2 = nearest(mouth, 0); if (!m2) { report.riversHeld.push({ id: r.id, why: 'mouth on land, no water near' }); continue; } mouth = m2; report.riversMoved.push({ id: r.id, to: 'nearest water' }); }
     }
     if (mouth?.lake && !lakeIds.has(mouth.lake)) { const m2 = Array.isArray(r.mouth) ? r.mouth : null; if (!m2) { report.riversHeld.push({ id: r.id, why: `its lake ${mouth.lake} is held back` }); continue; } }
-    const via = (r.via ?? []).filter(p => onLand(...p));
+    // the river runs over the drawn land its source stands on: its lake touches that land, its mouth point is on its coast
+    const piece = pieceAt(source);
+    if (mouth?.lake && !lakeTouches(mouth.lake, piece)) { report.riversHeld.push({ id: r.id, why: `its lake ${mouth.lake} lies on other land` }); continue; }
+    if (Array.isArray(mouth)) {
+      const m2 = coastOf(mouth, piece);
+      if (!m2) { report.riversHeld.push({ id: r.id, why: `no coast of its land within ${GEO.mouthReachPx} px of its mouth` }); continue; }
+      if (Math.hypot((m2[0] - mouth[0]) * W, (m2[1] - mouth[1]) * H) > GEO.mouthCoastPx) { mouth = m2; report.riversMoved.push({ id: r.id, to: 'the coast of its land' }); }
+    }
+    const via = (r.via ?? []).filter(p => onLand(...p) && pieceAt(p) === piece && !(Array.isArray(mouth) && Math.hypot((p[0] - mouth[0]) * W, (p[1] - mouth[1]) * H) < GEO.viaMouthGapPx));
     rivers.push({ ...r, source, mouth, ...(via.length ? { via } : {}) });
     if (!via.length) delete rivers[rivers.length - 1].via;
   }
@@ -1908,7 +2002,13 @@ export async function writeMapGeography(cls, { geography = JSON.parse(readFileSy
     }
     if (best) { sites[k] = { ...sites[k], at: best }; taken.add(key(best)); report.pointsMoved.push(sites[k].id); }
   }
-  const passes = geography.passes.map(f => movePoint(f, 'position')).filter(Boolean);
+  const painted = new Set(paintedPasses(cls, geography.passes).map(p => p.id));
+  report.passesDeepened = [];
+  const passes = geography.passes.map(f => movePoint(f, 'position')).filter(Boolean).map(p => {
+    if (p.depth !== undefined || !painted.has(p.id)) return p;
+    report.passesDeepened.push(p.id);
+    return { ...p, depth: GEO.paintedPassDepth };
+  });
   const places = geography.places.map(f => movePoint(f, 'at')).filter(Boolean);
   // strait ends stand on the drawn land
   const straits = geography.straits.flatMap(f => {
@@ -1916,7 +2016,6 @@ export async function writeMapGeography(cls, { geography = JSON.parse(readFileSy
     const ends = f.between.map(p => (onLand(...p) ? p : nearest(p, 1)));
     if (ends.some(e => !e)) { report.pointsHeld.push(f.id); return []; }
     // a strait joins two drawn lands across at most GEO.maxCrossingPx of water (M6)
-    const pieceAt = p => labels[Math.min(H - 1, Math.floor(p[1] * H)) * W + Math.min(W - 1, Math.floor(p[0] * W))];
     const widthPx = Math.hypot((ends[0][0] - ends[1][0]) * W, (ends[0][1] - ends[1][1]) * H);
     if (pieceAt(ends[0]) === pieceAt(ends[1])) { report.straitsHeld.push({ id: f.id, why: 'one drawn land on both sides' }); return []; }
     if (widthPx > GEO.maxCrossingPx) { report.straitsHeld.push({ id: f.id, why: `${Math.round(widthPx)} px of water, over ${GEO.maxCrossingPx} (M6)` }); return []; }

@@ -104,12 +104,28 @@
         "g": 190,
         "b": 160
        }
+      },
+      {
+       "kind": "impassable_mountain",
+       "color": {
+        "r": 90,
+        "g": 72,
+        "b": 72
+       }
       }
      ],
      "paletteMatch": "exact",
      "fit": "frame"
     },
-    "geographyPath": ".tmp/drawing_surface/geography.json"
+    "geographyPath": ".tmp/drawing_surface/geography.json",
+    "relief": {
+     "painted": {
+      "falloffPx": 24
+     }
+    },
+    "partitionTuning": {
+     "lakeArea": 27000
+    }
    }
   ]
  }
