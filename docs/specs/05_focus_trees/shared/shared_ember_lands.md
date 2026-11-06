@@ -14,7 +14,7 @@ The tree is the **module library** for the Ember Lands tier B trees ([../regiona
 | Tier | C (shared) |
 | Countries (6) | Mencnon, Bennen, Dra, Gelon, Luminor, Mirodor |
 | Focuses | 47 (root and modules L1 to L10) |
-| Width | columns 0 to 29, rows 0 to 8 |
+| Width | columns 0 to 22, rows 0 to 8 |
 | Events | namespace `zin_shared_ember_lands` |
 | Spirits | `zin_shared_ember_lands_<key>` |
 
@@ -83,7 +83,7 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_freehold` | The Freehold of [ROOT.GetName] | – | – | 14,0 | 70 | political_power 50; stability 0.02; event `freehold_hall` | 100 | `banner_plain` |
+| `the_freehold` | The Freehold of [ROOT.GetName] | – | – | 11,0 | 70 | political_power 50; stability 0.02; event `freehold_hall` | 100 | `banner_plain` |
 
 ### L1. The Freehold
 
@@ -93,9 +93,9 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `the_lords_hall` | The Lord's Hall | the_freehold | – | 1,1 | 35 | political_power 25; stability 0.02 | 30 | `throne_gold` |
 | `the_free_folk` | The Free Folk | the_freehold | – | 3,1 | 35 | stability 0.03; manpower 500 | 25 | `banner_plain` |
-| `the_lords_writ` | The Lord's Writ | the_lords_hall / the_free_folk | the_freeholders_moot | 1,2 | 70 | add_spirit lords_writ | 20; hist ×1.5 | `seal_royal` |
-| `the_freeholders_moot` | The Freeholders' Moot | the_lords_hall / the_free_folk | the_lords_writ | 3,2 | 70 | add_spirit freeholders_moot | 20 | `council_table` |
-| `the_freehold_endures` | The Freehold Endures | the_lords_writ / the_freeholders_moot | – | 2,3 | 70 | political_power 75; stability 0.03 | 15 | `fort_wall` |
+| `the_lords_writ` | The Lord's Writ | the_lords_hall / the_free_folk | the_freeholders_moot | 0,2 | 70 | add_spirit lords_writ | 20; hist ×1.5 | `seal_royal` |
+| `the_freeholders_moot` | The Freeholders' Moot | the_lords_hall / the_free_folk | the_lords_writ | 2,2 | 70 | add_spirit freeholders_moot | 20 | `council_table` |
+| `the_freehold_endures` | The Freehold Endures | the_lords_writ / the_freeholders_moot | – | 0,3 | 70 | political_power 75; stability 0.03 | 15 | `fort_wall` |
 
 ### L2. Furnace Lands
 
@@ -103,12 +103,12 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `furnace_lands` | Furnace Lands | the_freehold | – | 6,1 | 70 | building industrial_complex 1 @capital | 35 | `ember_desert` |
-| `essence_vents` | The Essence Vents | furnace_lands | – | 5,2 | 35 | add_spirit essence_vents_spirit | 20 | `ward_circle` |
-| `cistern_roads` | Cistern Roads | furnace_lands | – | 7,2 | 35 | building infrastructure 1 @random_owned | 15 | `roads_paved` |
-| `ash_forges` | Ash Forges | essence_vents | – | 5,3 | 35 | building arms_factory 1 @capital | 15 | `forge_anvil` |
-| `stone_of_the_south` | Stone of the South | cistern_roads | – | 7,3 | 35 | add_spirit southern_stone | 15 | `quarry_stone` |
-| `the_furnace_provides` | The Furnace Provides | ash_forges + stone_of_the_south | – | 6,4 | 70 | building industrial_complex 1 @random_owned; political_power 25 | 15 | `foundry_fire` |
+| `furnace_lands` | Furnace Lands | the_freehold | – | 5,1 | 70 | building industrial_complex 1 @capital | 35 | `ember_desert` |
+| `essence_vents` | The Essence Vents | furnace_lands | – | 4,2 | 35 | add_spirit essence_vents_spirit | 20 | `ward_circle` |
+| `cistern_roads` | Cistern Roads | furnace_lands | – | 6,2 | 35 | building infrastructure 1 @random_owned | 15 | `roads_paved` |
+| `ash_forges` | Ash Forges | essence_vents | – | 4,3 | 35 | building arms_factory 1 @capital | 15 | `forge_anvil` |
+| `stone_of_the_south` | Stone of the South | cistern_roads | – | 6,3 | 35 | add_spirit southern_stone | 15 | `quarry_stone` |
+| `the_furnace_provides` | The Furnace Provides | ash_forges + stone_of_the_south | – | 4,4 | 70 | building industrial_complex 1 @random_owned; political_power 25 | 15 | `foundry_fire` |
 
 ### L3. Nafeher's Shadow
 
@@ -116,13 +116,13 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_southern_storm` | The Storm over Nafeher | the_freehold | – | 11,1 | 35 | allow_branch and Avail: exists Velkhar; not subject_of Velkhar. event `rumours_from_nafeher` | 30 | `storm_veil` |
-| `keep_the_old_quiet` | Keep the Old Quiet | the_southern_storm | the_wardens_friend, behind_our_walls | 9,2 | 35 | event_for Velkhar `freehold_offers_tribute` | 15; ×2 with check zin_shared_ember_lands_borders_velkhar | `tribute_chest` |
-| `the_wardens_friend` | The Wardens' Friend | the_southern_storm | keep_the_old_quiet, behind_our_walls | 11,2 | 35 | Avail: exists Mirolon. event_for Mirolon `freehold_offers_friendship`; Proof +2 | 15; ×2 with check zin_shared_ember_lands_borders_mirolon; hist ×1.5 | `warden_crown` |
-| `behind_our_walls` | Behind Our Walls | the_southern_storm | keep_the_old_quiet, the_wardens_friend | 13,2 | 35 | building bunker 2 @capital | 15 | `fort_wall` |
-| `the_quiet_kept` | The Quiet Kept | keep_the_old_quiet | – | 9,3 | 35 | Avail: flag zin_dominion_tributary_friend. stability 0.05; political_power 50 | 20 | `olive_branch` |
-| `join_the_warden_league` | Join the Heron Watch | the_wardens_friend | – | 11,3 | 35 | Avail: check zin_shared_ember_lands_league_open (flag zin_mirolon_league_friend; Mirolon leads a faction; ROOT in no faction). join_faction_of Mirolon | 30; hist ×2 | `banner_league` |
-| `the_walls_hold` | The Walls Hold | behind_our_walls | – | 13,3 | 35 | add_spirit walls_hold | 15 | `pass_fort` |
+| `the_southern_storm` | The Storm over Nafeher | the_freehold | – | 10,1 | 35 | allow_branch and Avail: exists Velkhar; not subject_of Velkhar. event `rumours_from_nafeher` | 30 | `storm_veil` |
+| `keep_the_old_quiet` | Keep the Old Quiet | the_southern_storm | the_wardens_friend, behind_our_walls | 8,2 | 35 | event_for Velkhar `freehold_offers_tribute` | 15; ×2 with check zin_shared_ember_lands_borders_velkhar | `tribute_chest` |
+| `the_wardens_friend` | The Wardens' Friend | the_southern_storm | keep_the_old_quiet, behind_our_walls | 10,2 | 35 | Avail: exists Mirolon. event_for Mirolon `freehold_offers_friendship`; Proof +2 | 15; ×2 with check zin_shared_ember_lands_borders_mirolon; hist ×1.5 | `warden_crown` |
+| `behind_our_walls` | Behind Our Walls | the_southern_storm | keep_the_old_quiet, the_wardens_friend | 12,2 | 35 | building bunker 2 @capital | 15 | `fort_wall` |
+| `the_quiet_kept` | The Quiet Kept | keep_the_old_quiet | – | 8,3 | 35 | Avail: flag zin_dominion_tributary_friend. stability 0.05; political_power 50 | 20 | `olive_branch` |
+| `join_the_warden_league` | Join the Heron Watch | the_wardens_friend | – | 10,3 | 35 | Avail: check zin_shared_ember_lands_league_open (flag zin_mirolon_league_friend; Mirolon leads a faction; ROOT in no faction). join_faction_of Mirolon | 30; hist ×2 | `banner_league` |
+| `the_walls_hold` | The Walls Hold | behind_our_walls | – | 12,3 | 35 | add_spirit walls_hold | 15 | `pass_fort` |
 
 ### L4. Storm Coasts
 
@@ -130,10 +130,10 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `storm_coast_harbour` | A Harbour on the Storm Coast | the_freehold | – | 16,1 | 35 | Avail: check zin_shared_ember_lands_is_coastal. building dockyard 1 @random_coastal | 25 | `harbour_lake` |
-| `storm_wise_sailors` | Storm-Wise Sailors | storm_coast_harbour | – | 15,2 | 35 | navy_experience 10; research [zin_cat_galleys] 50% ×1 | 15 | `storm_sea` |
-| `cliff_beacons` | Cliff Beacons | storm_coast_harbour | – | 17,2 | 35 | building coastal_bunker 1 @random_coastal | 15 | `beacon` |
-| `the_storm_shelters_us` | The Storm Shelters Us | storm_wise_sailors + cliff_beacons | – | 16,3 | 70 | add_spirit storm_shelter | 15 | `storm_sea` |
+| `storm_coast_harbour` | A Harbour on the Storm Coast | the_freehold | – | 15,1 | 35 | Avail: check zin_shared_ember_lands_is_coastal. building dockyard 1 @random_coastal | 25 | `harbour_lake` |
+| `storm_wise_sailors` | Storm-Wise Sailors | storm_coast_harbour | – | 14,2 | 35 | navy_experience 10; research [zin_cat_galleys] 50% ×1 | 15 | `storm_sea` |
+| `cliff_beacons` | Cliff Beacons | storm_coast_harbour | – | 16,2 | 35 | building coastal_bunker 1 @random_coastal | 15 | `beacon` |
+| `the_storm_shelters_us` | The Storm Shelters Us | storm_wise_sailors + cliff_beacons | – | 14,3 | 70 | add_spirit storm_shelter | 15 | `storm_sea` |
 
 ### L5. A Client Crown
 
@@ -141,12 +141,12 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `a_client_crown` | A Client Crown | the_freehold | – | 20,1 | 35 | allow_branch and Avail: subject_of Velkhar. stability 0.05 | 100 | `dead_crown` |
-| `tribute_to_nafeher` | Tribute to Nafeher | a_client_crown | – | 19,2 | 35 | political_power −25; Strength +1 | 20 | `tribute_chest` |
-| `quiet_hearts` | Quiet Hearts | a_client_crown | – | 21,2 | 35 | add_spirit quiet_hearts_spirit | 20 | `confessional` |
-| `serve_the_dark_crown` | Serve the Dark Crown | tribute_to_nafeher / quiet_hearts | wait_for_the_storm_to_pass | 19,3 | 70 | call zin_politics_add_drift(IDEOLOGY = shadow, VALUE = 3); Strength +1; political_power 50 | 10; free ×2 | `banner_black` |
-| `wait_for_the_storm_to_pass` | Wait for the Storm to Pass | tribute_to_nafeher / quiet_hearts | serve_the_dark_crown | 21,3 | 70 | Autonomy +0.10; call zin_politics_add_drift(IDEOLOGY = light, VALUE = 2) | 20; hist ×2 | `storm_veil` |
-| `the_crown_remembers` | The Crown Remembers | serve_the_dark_crown / wait_for_the_storm_to_pass | – | 20,4 | 35 | Avail: global_flag zin_velkhar_body_destroyed. Autonomy +0.30; stability 0.05 | 100 when available | `crown_broken` |
+| `a_client_crown` | A Client Crown | the_freehold | – | 17,4 | 35 | allow_branch and Avail: subject_of Velkhar. stability 0.05 | 100 | `dead_crown` |
+| `tribute_to_nafeher` | Tribute to Nafeher | a_client_crown | – | 16,5 | 35 | political_power −25; Strength +1 | 20 | `tribute_chest` |
+| `quiet_hearts` | Quiet Hearts | a_client_crown | – | 18,5 | 35 | add_spirit quiet_hearts_spirit | 20 | `confessional` |
+| `serve_the_dark_crown` | Serve the Dark Crown | tribute_to_nafeher / quiet_hearts | wait_for_the_storm_to_pass | 15,6 | 70 | call zin_politics_add_drift(IDEOLOGY = shadow, VALUE = 3); Strength +1; political_power 50 | 10; free ×2 | `banner_black` |
+| `wait_for_the_storm_to_pass` | Wait for the Storm to Pass | tribute_to_nafeher / quiet_hearts | serve_the_dark_crown | 17,6 | 70 | Autonomy +0.10; call zin_politics_add_drift(IDEOLOGY = light, VALUE = 2) | 20; hist ×2 | `storm_veil` |
+| `the_crown_remembers` | The Crown Remembers | serve_the_dark_crown / wait_for_the_storm_to_pass | – | 15,7 | 35 | Avail: global_flag zin_velkhar_body_destroyed. Autonomy +0.30; stability 0.05 | 100 when available | `crown_broken` |
 
 ### L6. Under the Wardens
 
@@ -154,10 +154,10 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_wardens_banner` | Under the Wardens' Banner | the_freehold | – | 24,1 | 35 | allow_branch and Avail: subject_of Mirolon. stability 0.05; political_power 25 | 100 | `warden_crown` |
-| `pass_levies` | Levies for the Passes | the_wardens_banner | – | 23,2 | 35 | Passes +3; manpower −500 | 30 | `pass_fort` |
-| `lake_trade` | Trade with the Lake Towns | the_wardens_banner | – | 25,2 | 35 | add_spirit lake_trade_spirit | 20 | `lake_town` |
-| `one_watch` | One Watch | pass_levies + lake_trade | – | 24,3 | 35 | Proof +2; add_spirit one_watch_spirit | 20 | `eye_watchful` |
+| `the_wardens_banner` | Under the Wardens' Banner | the_freehold | – | 19,1 | 35 | allow_branch and Avail: subject_of Mirolon. stability 0.05; political_power 25 | 100 | `warden_crown` |
+| `pass_levies` | Levies for the Passes | the_wardens_banner | – | 18,2 | 35 | Passes +3; manpower −500 | 30 | `pass_fort` |
+| `lake_trade` | Trade with the Lake Towns | the_wardens_banner | – | 20,2 | 35 | add_spirit lake_trade_spirit | 20 | `lake_town` |
+| `one_watch` | One Watch | pass_levies + lake_trade | – | 18,3 | 35 | Proof +2; add_spirit one_watch_spirit | 20 | `eye_watchful` |
 
 ### L7. The Houses Come South
 
@@ -165,9 +165,9 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_houses_come_south` | The Houses Come South | the_freehold | – | 28,1 | 35 | Avail: after 1749.1.1. event `houses_come_south` | 20 | `house_first_light` |
-| `houses_of_healing` | Houses of Healing | the_houses_come_south | our_own_healers | 27,2 | 35 | Footholds +1; add_spirit houses_of_healing_spirit. Text: the Houses bring healers, bread and scribes | 20; hist ×1.5 | `alms_bread` |
-| `our_own_healers` | Our Own Healers | the_houses_come_south | houses_of_healing | 29,2 | 35 | Footholds −1; add_spirit own_healers | 15 | `healer_herbs` |
+| `the_houses_come_south` | The Houses Come South | the_freehold | – | 21,3 | 35 | Avail: after 1749.1.1. event `houses_come_south` | 20 | `house_first_light` |
+| `houses_of_healing` | Houses of Healing | the_houses_come_south | our_own_healers | 20,4 | 35 | Footholds +1; add_spirit houses_of_healing_spirit. Text: the Houses bring healers, bread and scribes | 20; hist ×1.5 | `alms_bread` |
+| `our_own_healers` | Our Own Healers | the_houses_come_south | houses_of_healing | 22,4 | 35 | Footholds −1; add_spirit own_healers | 15 | `healer_herbs` |
 
 ### L8. The Old Customs
 
@@ -175,9 +175,9 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_night_cults` | The Night Cults | – | – | 0,6 | 35 | allow_branch and Avail: ideology shadow. add_spirit night_cults; war_support 0.05 | 50 | `banner_black` |
-| `the_wardens_way` | The Wardens' Way | – | – | 2,6 | 35 | allow_branch and Avail: ideology light. add_spirit wardens_way | 50 | `warden_crown` |
-| `a_warlords_rule` | A Warlord's Rule | – | – | 4,6 | 35 | allow_branch and Avail: ideology dominion. add_spirit warlords_rule; political_power 25 | 50 | `crown_iron` |
+| `the_night_cults` | The Night Cults | – | – | 3,6 | 35 | allow_branch and Avail: ideology shadow. add_spirit night_cults; war_support 0.05 | 50 | `banner_black` |
+| `the_wardens_way` | The Wardens' Way | – | – | 5,6 | 35 | allow_branch and Avail: ideology light. add_spirit wardens_way | 50 | `warden_crown` |
+| `a_warlords_rule` | A Warlord's Rule | – | – | 7,6 | 35 | allow_branch and Avail: ideology dominion. add_spirit warlords_rule; political_power 25 | 50 | `crown_iron` |
 
 ### L9. The Freehold at War
 
@@ -185,10 +185,10 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_freehold_at_war` | [ROOT.GetName] at War | – | – | 10,6 | 21 | Avail: at_war. war_support 0.10; manpower 1000 | 0; 300 when available | `sword_shield` |
-| `hold_the_walls` | Hold the Walls | the_freehold_at_war | – | 9,7 | 21 | building bunker 1 @capital; timed_spirit hold_the_walls_spirit 180 | 100 | `fort_wall` |
-| `the_freeholders_rise` | The Freeholders Rise | the_freehold_at_war | – | 11,7 | 21 | Avail: check zin_shared_ember_lands_core_occupied (an enemy controls a core state of ROOT). call zin_shared_ember_lands_raise_resistance | 100 when available | `banner_plain` |
-| `the_freehold_returns` | The Freehold Returns | hold_the_walls / the_freeholders_rise | – | 10,8 | 35 | Avail: not at_war. stability 0.10 | 100 | `olive_branch` |
+| `the_freehold_at_war` | [ROOT.GetName] at War | – | – | 9,6 | 21 | Avail: at_war. war_support 0.10; manpower 1000 | 0; 300 when available | `sword_shield` |
+| `hold_the_walls` | Hold the Walls | the_freehold_at_war | – | 8,7 | 21 | building bunker 1 @capital; timed_spirit hold_the_walls_spirit 180 | 100 | `fort_wall` |
+| `the_freeholders_rise` | The Freeholders Rise | the_freehold_at_war | – | 10,7 | 21 | Avail: check zin_shared_ember_lands_core_occupied (an enemy controls a core state of ROOT). call zin_shared_ember_lands_raise_resistance | 100 when available | `banner_plain` |
+| `the_freehold_returns` | The Freehold Returns | hold_the_walls / the_freeholders_rise | – | 8,8 | 35 | Avail: not at_war. stability 0.10 | 100 | `olive_branch` |
 
 ### L10. When the Storm Lifts
 
@@ -196,10 +196,10 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Freehold of [ROOT.Get
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_storm_lifts` | The Storm Lifts | – | – | 15,6 | 35 | allow_branch and Avail: global_flag zin_velkhar_body_destroyed. stability 0.05; event `the_storm_lifts`. Text: the storms over Nafeher thin; what remains of its master, no one living can say | 0; 300 when available | `silent_throne` |
-| `return_of_the_exiles` | The Exiles Return | the_storm_lifts | – | 14,7 | 35 | Avail: exists Mirolon. Opinion Mirolon +15 (exiles_return) both ways; manpower 1000 | 50 | `exile_court` |
-| `free_of_nafeher` | Free of Nafeher | the_storm_lifts | – | 16,7 | 35 | Avail: `subject_of: Velkhar`. Autonomy +0.50 | 100 when available | `chain_broken` |
-| `the_south_breathes` | The South Breathes | return_of_the_exiles / free_of_nafeher | – | 15,8 | 70 | political_power 75; stability 0.05 | 50 | `olive_branch` |
+| `the_storm_lifts` | The Storm Lifts | – | – | 19,6 | 35 | allow_branch and Avail: global_flag zin_velkhar_body_destroyed. stability 0.05; event `the_storm_lifts`. Text: the storms over Nafeher thin; what remains of its master, no one living can say | 0; 300 when available | `silent_throne` |
+| `return_of_the_exiles` | The Exiles Return | the_storm_lifts | – | 18,7 | 35 | Avail: exists Mirolon. Opinion Mirolon +15 (exiles_return) both ways; manpower 1000 | 50 | `exile_court` |
+| `free_of_nafeher` | Free of Nafeher | the_storm_lifts | – | 20,7 | 35 | Avail: `subject_of: Velkhar`. Autonomy +0.50 | 100 when available | `chain_broken` |
+| `the_south_breathes` | The South Breathes | return_of_the_exiles / free_of_nafeher | – | 18,8 | 70 | political_power 75; stability 0.05 | 50 | `olive_branch` |
 
 ### Spirits
 

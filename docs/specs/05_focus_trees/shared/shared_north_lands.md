@@ -13,7 +13,7 @@ It implements the small-crown side of the [Treaty of the Narrow Strait mechanic]
 | Tree id | `shared_north_lands` (focus ids `zin_shared_north_lands_<key>`) |
 | Tier | C (01_tiers: 40 to 70 focuses) |
 | Countries | Belg, Goran, Heodwa Lands, Pertawn, Solenkovi, The Hold, Allegro, Mine Din, Nuatax, Ashorn, Cinargo, Ferlinon, Filit, Gil'dul, Gul'dur, Keredor-Hellekton, Low-ness Islands, Mustnom, Oirt, Stork, Thowson, Tolhon (exactly the tier C list of [../01_tiers_and_coverage.md](../01_tiers_and_coverage.md)) |
-| Focuses | 55; columns 0–24, rows 0–9 |
+| Focuses | 55; columns 0–30, rows 0–9 |
 | Events | namespace `zin_shared_north_lands`, ids 1–6 |
 | Spirits | `zin_shared_north_lands_<key>` (18) |
 | Built by | `tools/content/modules/focus_compiler.mjs` ([../00_format_and_compiler.md](../00_format_and_compiler.md)) from `docs/design/focus/shared_north_lands.json` |
@@ -85,76 +85,76 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | Br. | Branch | Columns | Rows | Opens | Focuses |
 | --- | --- | --- | --- | --- | ---: |
 | — | Root | 14 | 0 | start | 1 |
-| A | Between Sonargur and Parim | 0–4 | 1–4 | all | 8 |
-| B | Hearth and Harbour | 6–8 | 1–5 | all | 7 |
-| C | The Shore | 10–12 | 1–4 | allow: coast | 6 |
-| D | Hills and Forests | 14–16 | 1–3 | allow: no coast | 4 |
-| E | Island Crowns | 17 | 1–3 | allow: island | 3 |
-| F | Moots, Councils and Lords | 19–21 | 1–2 | allow: by ideology | 6 |
-| G | Banner and Compact | 22–24 | 1–3 | allow: by overlord or faction | 6 |
-| H | Kin and Straits | 1–3 | 6–8 | allow: by people, by region | 5 |
-| I | The Houses | 5 | 6–7 | all | 2 |
-| J | The North at War | 10–14 | 6–9 | Shore | 7 |
+| A | Between Sonargur and Parim | 0–5 | 1–4 | all | 8 |
+| B | Hearth and Harbour | 13–15 | 1–6 | all | 7 |
+| C | The Shore | 9–11 | 1–4 | allow: coast | 6 |
+| D | Hills and Forests | 17–19 | 1–3 | allow: no coast | 4 |
+| E | Island Crowns | 17 | 1–4 | allow: island | 3 |
+| F | Moots, Councils and Lords | 7–26 | 1–2 | allow: by ideology | 6 |
+| G | Banner and Compact | 28–30 | 1–3 | allow: by overlord or faction | 6 |
+| H | Kin and Straits | 16–24 | 4–8 | allow: by people, by region | 5 |
+| I | The Houses | 5 | 4–7 | all | 2 |
+| J | The North at War | 2–10 | 6–8 | Shore | 7 |
 
 ### Focuses
 
 | Br. | Key | Name | Prerequisites | Excl. | x,y | Days | Icon | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| — | `crown_of_the_north` | **The Crown of [ROOT.GetName]** | — | — | 14,0 | 35 | `crown_iron` | pp 50; stab 0.02 | 100 |
-| A | `look_to_sonargur` | **Look to Sonargur** | crown_of_the_north | look_to_parim, our_own_counsel | 0,1 | 35 | `two_crowns` | lean(15) | 10; ×2 if lean ≥ 10; ×4 if lean ≥ 30; ×0.2 if lean < 0; hist: ×10 if lean ≥ 10, else 0 |
-| A | `look_to_parim` | **Look to Parim** | crown_of_the_north | look_to_sonargur, our_own_counsel | 2,1 | 35 | `palace_parim` | lean(−15) | 10; ×2 if lean < −9; ×4 if lean < −29; ×0.2 if lean ≥ 10; hist 0 |
-| A | `our_own_counsel` | **Our Own Counsel** | crown_of_the_north | look_to_sonargur, look_to_parim | 4,1 | 35 | `banner_plain` | spirit `own_counsel` | 20; hist: ×5 if lean < 10, else 0 |
+| — | `crown_of_the_north` | **The Crown of [ROOT.GetName]** | — | — | 15,0 | 35 | `crown_iron` | pp 50; stab 0.02 | 100 |
+| A | `look_to_sonargur` | **Look to Sonargur** | crown_of_the_north | look_to_parim, our_own_counsel | 1,1 | 35 | `two_crowns` | lean(15) | 10; ×2 if lean ≥ 10; ×4 if lean ≥ 30; ×0.2 if lean < 0; hist: ×10 if lean ≥ 10, else 0 |
+| A | `look_to_parim` | **Look to Parim** | crown_of_the_north | look_to_sonargur, our_own_counsel | 3,1 | 35 | `palace_parim` | lean(−15) | 10; ×2 if lean < −9; ×4 if lean < −29; ×0.2 if lean ≥ 10; hist 0 |
+| A | `our_own_counsel` | **Our Own Counsel** | crown_of_the_north | look_to_sonargur, look_to_parim | 5,1 | 35 | `banner_plain` | spirit `own_counsel` | 20; hist: ×5 if lean < 10, else 0 |
 | A | `ask_for_a_compact_seat` | Ask for a Seat in the Compact | look_to_sonargur | — | 0,2 | 35 | `banner_league` | Avail: lean ≥ 50; `check zin_north_can_ask_compact`. ask_compact | 60; hist 0 before 1752.1.1 |
-| A | `envoys_to_parim` | Envoys to Parim | look_to_parim | — | 2,2 | 35 | `envoy` | Avail: not `check zin_aenor_parim_lost`. ask_parim | 40 |
-| A | `join_the_free_crowns` | Join the Pine Crowns | our_own_counsel | — | 4,2 | 35 | `alliance_rings` | Avail: `check zin_north_free_crowns_open`. join_faction_of Tolvael | 40; ×0 if lean < −20 or lean ≥ 21; hist 0 |
+| A | `envoys_to_parim` | Envoys to Parim | look_to_parim | — | 3,2 | 35 | `envoy` | Avail: not `check zin_aenor_parim_lost`. ask_parim | 40 |
+| A | `join_the_free_crowns` | Join the Pine Crowns | our_own_counsel | — | 5,2 | 35 | `alliance_rings` | Avail: `check zin_north_free_crowns_open`. join_faction_of Tolvael | 40; ×0 if lean < −20 or lean ≥ 21; hist 0 |
 | A | `trade_with_both_shores` | Trade with Both Shores | look_to_sonargur / look_to_parim / our_own_counsel | — | 2,3 | 70 | `handshake_oath` | spirit `two_shore_trade` | 20 |
 | A | `a_crown_among_crowns` | A Crown Among Crowns | trade_with_both_shores | — | 2,4 | 70 | `seal_royal` | pp 50; stab 0.05 | 20 |
-| B | `hearth_and_harbour` | **Hearth and Harbour** | crown_of_the_north | — | 7,1 | 70 | `workshop_tools` | bld industrial_complex 1 @capital | 40 |
-| B | `timber_rights` | Timber Rights | hearth_and_harbour | — | 6,2 | 70 | `timber_mill` | bld industrial_complex 1 @random_owned | 30 |
-| B | `village_roads` | Village Roads | hearth_and_harbour | — | 8,2 | 70 | `roads_paved` | bld infrastructure 1 @random_owned ×2 | 20 |
-| B | `northern_smithies` | Northern Smithies | timber_rights | — | 6,3 | 70 | `forge_anvil` | bld arms_factory 1 @capital | 20 |
-| B | `grain_and_fish` | Grain and Fish | village_roads | — | 8,3 | 35 | `granary` | spirit `grain_and_fish` | 30 |
-| B | `market_fairs` | Market Fairs | northern_smithies / grain_and_fish | — | 7,4 | 70 | `market_stalls` | spirit `market_fairs` | 20 |
-| B | `a_prosperous_crown` | A Prosperous [ROOT.GetAdjective] Crown | market_fairs | — | 7,5 | 70 | `coin_chest` | bld industrial_complex 1 @random_owned; stab 0.03 | 20 |
-| C | `boats_and_nets` | **Boats and Nets** | crown_of_the_north | — | 11,1 | 35 | `fishing_boats` | allow: `check zin_shared_has_coast`. spirit `fisherfolk` | 40 |
-| C | `harbour_works` | Harbour Works | boats_and_nets | — | 10,2 | 70 | `harbour_lake` | bld naval_base 1 @random_coastal; bld dockyard 1 @random_coastal | 30 |
-| C | `watch_the_waters` | Watch the Waters | boats_and_nets | — | 12,2 | 35 | `black_hulls` | Avail: not global flag `zin_zol_rising`. event `black_sails_seen` | 20 |
-| C | `shore_towers` | Shore Towers | harbour_works | — | 10,3 | 70 | `lighthouse` | bld coastal_bunker 1 @random_coastal ×2 | 15; ×4 if global flag `zin_zol_rising` |
-| C | `galleys_of_the_crown` | Galleys of the Crown | watch_the_waters | — | 12,3 | 70 | `galley_oars` | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 | 15 |
-| C | `the_shore_watch` | The Shore Watch | shore_towers / galleys_of_the_crown | — | 11,4 | 70 | `eye_watchful` | spirit `shore_watch` | 20 |
-| D | `hill_holds` | **Hill Holds** | crown_of_the_north | — | 15,1 | 70 | `fort_wall` | allow: not `check zin_shared_has_coast`. bld bunker 1 @capital; res [zin_cat_walls] 0.5 ×1 | 30 |
-| D | `forest_trails` | Forest Trails | hill_holds | — | 14,2 | 35 | `scout_lantern` | spirit `forest_trails` | 20 |
-| D | `mines_in_the_hills` | Mines in the Hills | hill_holds | — | 16,2 | 70 | `mine_cart` | bld industrial_complex 1 @random_owned | 30 |
-| D | `the_upland_levy` | The Upland Levy | forest_trails / mines_in_the_hills | — | 15,3 | 70 | `spear_levy` | mp 2000; army_xp 5 | 15 |
-| E | `island_crown` | **An Island Crown** | crown_of_the_north | — | 17,1 | 35 | `island_shrine` | allow: `check zin_shared_is_island_realm`. spirit `island_crown` | 40 |
-| E | `island_pilots` | Island Pilots | island_crown | — | 17,2 | 70 | `sea_charts` | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 | 20 |
-| E | `the_isle_keeps` | The Isle Keeps | island_pilots | — | 17,3 | 70 | `fort_wall` | bld coastal_bunker 1 @capital ×2 | 15 |
-| F | `the_freeholders_moot` | **The Freeholders' Moot** | crown_of_the_north | — | 19,1 | 35 | `council_table` | allow: ideology `wild`. spirit `freeholders_moot` | 40 |
-| F | `old_rights_kept` | Old Rights Kept | the_freeholders_moot | — | 19,2 | 70 | `charter_old` | swap freeholders_moot→freeholders_moot_2 | 30 |
-| F | `the_free_towns_council` | The Free Towns' Council | crown_of_the_north | — | 20,1 | 35 | `guild_hall` | allow: ideology `light`. spirit `free_towns` | 40 |
-| F | `elected_wardens` | Elected Wardens | the_free_towns_council | — | 20,2 | 70 | `seal_wax` | pp 50; stab 0.03 | 30 |
-| F | `a_lords_hand` | A Lord's Hand | crown_of_the_north | — | 21,1 | 35 | `sceptre` | allow: ideology `dominion`. pp 75 | 40 |
-| F | `the_lords_men` | The Lord's Men | a_lords_hand | — | 21,2 | 70 | `seal_chancellor` | spirit `lords_men` | 30 |
-| G | `under_the_leren_banner` | **Under the Leren Banner** | crown_of_the_north | — | 22,1 | 35 | `two_crowns` | allow: `subject_of` Lerendor. spirit `leren_banner` | 60 |
-| G | `leren_garrisons` | Leren Garrisons | under_the_leren_banner | — | 22,2 | 70 | `pass_fort` | bld bunker 1 @capital; `if check zin_shared_has_coast`: bld coastal_bunker 1 @random_coastal | 30 |
-| G | `sonargurs_trust` | Sonargur's Trust | leren_garrisons | — | 22,3 | 70 | `handshake_oath` | lean(10); pp 50 | 30 |
-| G | `the_compact_member` | **The Compact Member** | crown_of_the_north | — | 24,1 | 35 | `banner_league` | allow: `check zin_shared_north_in_compact`. lean(5); spirit `compact_member` | 60 |
-| G | `compact_fleet_duty` | Compact Fleet Duty | the_compact_member | — | 24,2 | 70 | `warship_sail` | navy_xp 10 | 30 |
-| G | `compact_levies` | Compact Levies | compact_fleet_duty | — | 24,3 | 70 | `levy_muster` | army_xp 10; mp −500; lean(5) | 30 |
-| H | `kin_of_the_north` | Kin of the North | crown_of_the_north | — | 1,6 | 35 | `snow_peak` | allow: people `men`. mp 1000; stab 0.02 | 30 |
-| H | `northern_levies` | Northern Levies | kin_of_the_north | — | 1,7 | 70 | `spear_levy` | mp 1000; res [zin_cat_arms] 0.5 ×1 | 15 |
-| H | `across_the_dark_straits` | **Across the Dark Straits** | crown_of_the_north | — | 3,6 | 35 | `storm_sea` | allow: `check zin_shared_borders_dark_lands`. spirit `dark_strait_watch` | 40 |
-| H | `traders_of_the_dark_shore` | Traders of the Dark Shore | across_the_dark_straits | — | 3,7 | 70 | `caravan` | spirit `dark_shore_trade` | 20 |
-| H | `whispers_from_the_holds` | Whispers from the Holds | traders_of_the_dark_shore | — | 3,8 | 35 | `scroll_sealed` | event `whispers_from_the_holds` | 20 |
-| I | `temples_and_almshouses` | Temples and Almshouses | crown_of_the_north | — | 5,6 | 35 | `house_first_light` | stab 0.03; footholds(1); event `the_almoners_in_the_north` | 20; hist 40 |
-| I | `a_watchful_crown` | A Watchful Crown | temples_and_almshouses | — | 5,7 | 35 | `eye_watchful` | Avail: global flag `zin_afrit_revealed`, or flag `zin_afrit_suspicious`. spirit `houses_watched` | 100 |
-| J | `the_north_at_war` | **The North at War** | — | — | 12,6 | 35 | `beacon` | Avail: Shore. ws 0.10; spirit `north_at_war` | 100 |
-| J | `beacons_on_the_capes` | Beacons on the Capes | the_north_at_war | — | 10,7 | 70 | `lighthouse` | Avail: global flag `zin_zol_rising`; `check zin_shared_has_coast`. bld coastal_bunker 1 @random_coastal ×2 | 100 |
-| J | `stand_apart_with_sonargur` | Stand Apart with Sonargur | the_north_at_war | keep_faith_with_parim | 12,7 | 35 | `two_crowns` | Avail: global flag `zin_leren_withdrawal`. lean(10); stab 0.03 | 50; ×1.5 if lean ≥ 20; ×0.5 if lean < −20; hist: ×2 if lean ≥ 0, else 0 |
-| J | `keep_faith_with_parim` | Keep Faith with Parim | the_north_at_war | stand_apart_with_sonargur | 14,7 | 35 | `seal_royal` | Avail: global flag `zin_leren_withdrawal`; not `check zin_aenor_parim_lost`; not `check zin_north_with_lerendor`. lean(−20); `call zin_north_keep_faith` | 50; ×1.5 if lean < −19; ×0.5 if lean ≥ 20; hist: ×2 if lean < 0, else 0 |
-| J | `against_the_deathless` | Against the Deathless | the_north_at_war | — | 10,8 | 70 | `lone_sword` | Avail: global flag `zin_zol_rising`. army_xp 10; tooltip "Ordinary arms break Zol's dead; they do not end them." | 80 |
-| J | `northern_companies` | Northern Companies | the_north_at_war | — | 12,8 | 70 | `alliance_rings` | Avail: global flag `zin_einar_returned`. `if check zin_shared_bound_away_from_host`: aid; else coalition. regard(10); army_xp 5 | 30; ×2 if `check zin_einar_friend`; ×0.3 if `check zin_einar_resents`; hist: 40, ×0 if lean ≥ 20 |
-| J | `the_shore_quiet` | The Shore Is Quiet | beacons_on_the_capes / stand_apart_with_sonargur / keep_faith_with_parim / against_the_deathless / northern_companies | — | 12,9 | 70 | `olive_branch` | Avail: End. stab 0.10; remove `north_at_war` | 100 |
+| B | `hearth_and_harbour` | **Hearth and Harbour** | crown_of_the_north | — | 14,1 | 70 | `workshop_tools` | bld industrial_complex 1 @capital | 40 |
+| B | `timber_rights` | Timber Rights | hearth_and_harbour | — | 15,2 | 70 | `timber_mill` | bld industrial_complex 1 @random_owned | 30 |
+| B | `village_roads` | Village Roads | hearth_and_harbour | — | 13,2 | 70 | `roads_paved` | bld infrastructure 1 @random_owned ×2 | 20 |
+| B | `northern_smithies` | Northern Smithies | timber_rights | — | 15,3 | 70 | `forge_anvil` | bld arms_factory 1 @capital | 20 |
+| B | `grain_and_fish` | Grain and Fish | village_roads | — | 13,3 | 35 | `granary` | spirit `grain_and_fish` | 30 |
+| B | `market_fairs` | Market Fairs | northern_smithies / grain_and_fish | — | 15,5 | 70 | `market_stalls` | spirit `market_fairs` | 20 |
+| B | `a_prosperous_crown` | A Prosperous [ROOT.GetAdjective] Crown | market_fairs | — | 15,6 | 70 | `coin_chest` | bld industrial_complex 1 @random_owned; stab 0.03 | 20 |
+| C | `boats_and_nets` | **Boats and Nets** | crown_of_the_north | — | 10,1 | 35 | `fishing_boats` | allow: `check zin_shared_has_coast`. spirit `fisherfolk` | 40 |
+| C | `harbour_works` | Harbour Works | boats_and_nets | — | 9,2 | 70 | `harbour_lake` | bld naval_base 1 @random_coastal; bld dockyard 1 @random_coastal | 30 |
+| C | `watch_the_waters` | Watch the Waters | boats_and_nets | — | 11,2 | 35 | `black_hulls` | Avail: not global flag `zin_zol_rising`. event `black_sails_seen` | 20 |
+| C | `shore_towers` | Shore Towers | harbour_works | — | 9,3 | 70 | `lighthouse` | bld coastal_bunker 1 @random_coastal ×2 | 15; ×4 if global flag `zin_zol_rising` |
+| C | `galleys_of_the_crown` | Galleys of the Crown | watch_the_waters | — | 11,3 | 70 | `galley_oars` | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 | 15 |
+| C | `the_shore_watch` | The Shore Watch | shore_towers / galleys_of_the_crown | — | 9,4 | 70 | `eye_watchful` | spirit `shore_watch` | 20 |
+| D | `hill_holds` | **Hill Holds** | crown_of_the_north | — | 18,1 | 70 | `fort_wall` | allow: not `check zin_shared_has_coast`. bld bunker 1 @capital; res [zin_cat_walls] 0.5 ×1 | 30 |
+| D | `forest_trails` | Forest Trails | hill_holds | — | 17,2 | 35 | `scout_lantern` | spirit `forest_trails` | 20 |
+| D | `mines_in_the_hills` | Mines in the Hills | hill_holds | — | 19,2 | 70 | `mine_cart` | bld industrial_complex 1 @random_owned | 30 |
+| D | `the_upland_levy` | The Upland Levy | forest_trails / mines_in_the_hills | — | 17,3 | 70 | `spear_levy` | mp 2000; army_xp 5 | 15 |
+| E | `island_crown` | **An Island Crown** | crown_of_the_north | — | 20,1 | 35 | `island_shrine` | allow: `check zin_shared_is_island_realm`. spirit `island_crown` | 40 |
+| E | `island_pilots` | Island Pilots | island_crown | — | 20,3 | 70 | `sea_charts` | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 | 20 |
+| E | `the_isle_keeps` | The Isle Keeps | island_pilots | — | 20,4 | 70 | `fort_wall` | bld coastal_bunker 1 @capital ×2 | 15 |
+| F | `the_freeholders_moot` | **The Freeholders' Moot** | crown_of_the_north | — | 22,1 | 35 | `council_table` | allow: ideology `wild`. spirit `freeholders_moot` | 40 |
+| F | `old_rights_kept` | Old Rights Kept | the_freeholders_moot | — | 22,2 | 70 | `charter_old` | swap freeholders_moot→freeholders_moot_2 | 30 |
+| F | `the_free_towns_council` | The Free Towns' Council | crown_of_the_north | — | 7,1 | 35 | `guild_hall` | allow: ideology `light`. spirit `free_towns` | 40 |
+| F | `elected_wardens` | Elected Wardens | the_free_towns_council | — | 7,2 | 70 | `seal_wax` | pp 50; stab 0.03 | 30 |
+| F | `a_lords_hand` | A Lord's Hand | crown_of_the_north | — | 26,1 | 35 | `sceptre` | allow: ideology `dominion`. pp 75 | 40 |
+| F | `the_lords_men` | The Lord's Men | a_lords_hand | — | 26,2 | 70 | `seal_chancellor` | spirit `lords_men` | 30 |
+| G | `under_the_leren_banner` | **Under the Leren Banner** | crown_of_the_north | — | 28,1 | 35 | `two_crowns` | allow: `subject_of` Lerendor. spirit `leren_banner` | 60 |
+| G | `leren_garrisons` | Leren Garrisons | under_the_leren_banner | — | 28,2 | 70 | `pass_fort` | bld bunker 1 @capital; `if check zin_shared_has_coast`: bld coastal_bunker 1 @random_coastal | 30 |
+| G | `sonargurs_trust` | Sonargur's Trust | leren_garrisons | — | 28,3 | 70 | `handshake_oath` | lean(10); pp 50 | 30 |
+| G | `the_compact_member` | **The Compact Member** | crown_of_the_north | — | 30,1 | 35 | `banner_league` | allow: `check zin_shared_north_in_compact`. lean(5); spirit `compact_member` | 60 |
+| G | `compact_fleet_duty` | Compact Fleet Duty | the_compact_member | — | 30,2 | 70 | `warship_sail` | navy_xp 10 | 30 |
+| G | `compact_levies` | Compact Levies | compact_fleet_duty | — | 30,3 | 70 | `levy_muster` | army_xp 10; mp −500; lean(5) | 30 |
+| H | `kin_of_the_north` | Kin of the North | crown_of_the_north | — | 24,4 | 35 | `snow_peak` | allow: people `men`. mp 1000; stab 0.02 | 30 |
+| H | `northern_levies` | Northern Levies | kin_of_the_north | — | 24,7 | 70 | `spear_levy` | mp 1000; res [zin_cat_arms] 0.5 ×1 | 15 |
+| H | `across_the_dark_straits` | **Across the Dark Straits** | crown_of_the_north | — | 16,4 | 35 | `storm_sea` | allow: `check zin_shared_borders_dark_lands`. spirit `dark_strait_watch` | 40 |
+| H | `traders_of_the_dark_shore` | Traders of the Dark Shore | across_the_dark_straits | — | 16,7 | 70 | `caravan` | spirit `dark_shore_trade` | 20 |
+| H | `whispers_from_the_holds` | Whispers from the Holds | traders_of_the_dark_shore | — | 16,8 | 35 | `scroll_sealed` | event `whispers_from_the_holds` | 20 |
+| I | `temples_and_almshouses` | Temples and Almshouses | crown_of_the_north | — | 12,4 | 35 | `house_first_light` | stab 0.03; footholds(1); event `the_almoners_in_the_north` | 20; hist 40 |
+| I | `a_watchful_crown` | A Watchful Crown | temples_and_almshouses | — | 12,7 | 35 | `eye_watchful` | Avail: global flag `zin_afrit_revealed`, or flag `zin_afrit_suspicious`. spirit `houses_watched` | 100 |
+| J | `the_north_at_war` | **The North at War** | — | — | 6,6 | 35 | `beacon` | Avail: Shore. ws 0.10; spirit `north_at_war` | 100 |
+| J | `beacons_on_the_capes` | Beacons on the Capes | the_north_at_war | — | 4,7 | 70 | `lighthouse` | Avail: global flag `zin_zol_rising`; `check zin_shared_has_coast`. bld coastal_bunker 1 @random_coastal ×2 | 100 |
+| J | `stand_apart_with_sonargur` | Stand Apart with Sonargur | the_north_at_war | keep_faith_with_parim | 8,7 | 35 | `two_crowns` | Avail: global flag `zin_leren_withdrawal`. lean(10); stab 0.03 | 50; ×1.5 if lean ≥ 20; ×0.5 if lean < −20; hist: ×2 if lean ≥ 0, else 0 |
+| J | `keep_faith_with_parim` | Keep Faith with Parim | the_north_at_war | stand_apart_with_sonargur | 10,7 | 35 | `seal_royal` | Avail: global flag `zin_leren_withdrawal`; not `check zin_aenor_parim_lost`; not `check zin_north_with_lerendor`. lean(−20); `call zin_north_keep_faith` | 50; ×1.5 if lean < −19; ×0.5 if lean ≥ 20; hist: ×2 if lean < 0, else 0 |
+| J | `against_the_deathless` | Against the Deathless | the_north_at_war | — | 2,7 | 70 | `lone_sword` | Avail: global flag `zin_zol_rising`. army_xp 10; tooltip "Ordinary arms break Zol's dead; they do not end them." | 80 |
+| J | `northern_companies` | Northern Companies | the_north_at_war | — | 6,7 | 70 | `alliance_rings` | Avail: global flag `zin_einar_returned`. `if check zin_shared_bound_away_from_host`: aid; else coalition. regard(10); army_xp 5 | 30; ×2 if `check zin_einar_friend`; ×0.3 if `check zin_einar_resents`; hist: 40, ×0 if lean ≥ 20 |
+| J | `the_shore_quiet` | The Shore Is Quiet | beacons_on_the_capes / stand_apart_with_sonargur / keep_faith_with_parim / against_the_deathless / northern_companies | — | 6,8 | 70 | `olive_branch` | Avail: End. stab 0.10; remove `north_at_war` | 100 |
 
 **Total: 55 focuses.** A coastal Wild crown sees about 44; an inland one about 41.
 

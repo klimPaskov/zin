@@ -12,7 +12,7 @@ One focus tree for the two communities of the small folk (decision K35): **Dobbu
 | Tier | C, shared (40 to 70 focuses); 42 focuses |
 | Countries | Dobbum (DOB, West Lands), Tirlan (TIR, Middle Lands, subject of Hirolon) |
 | What one community sees | the 24 shared focuses and its own 9: 33 |
-| Columns, rows | 1 to 19, 0 to 10 (shared rows 0 to 4, community branches rows 6 to 10) |
+| Columns, rows | 0 to 12, 0 to 10 (shared rows 0 to 4, community branches rows 6 to 10) |
 | Events | namespace `zin_shared_small_folk`, ids 1 to 3 |
 | Spirits | 12 |
 | Data | `docs/design/focus/shared_small_folk.json` |
@@ -106,48 +106,48 @@ All catalog keys. Requested keys (proposed): `smoking_leaf` (drying sheds of bro
 
 | Key | Name | Prerequisites | Excl. | x,y | Days | Icon | Opens / available | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- | --- |
-| `the_warden_of_the_fields` | The Warden of the Fields | — | — | 10,0 | 35 | `farm_sowing` | — | stab 0.05; zin_small_folk_stores = 20; tooltip | 100 |
-| `the_householders_moot` | The Householders' Moot | the_warden_of_the_fields | — | 2,1 | 35 | `council_table` | — | pp 25 | 50 |
-| `the_old_households` | The Old Households | the_householders_moot | every_hearth_a_voice | 1,2 | 35 | `charter_old` | — | spirit `old_households` | 30; ×2 if hist |
-| `every_hearth_a_voice` | Every Hearth a Voice | the_householders_moot | the_old_households | 3,2 | 35 | `guild_hall` | — | spirit `every_hearth`; popularity light 0.1 | 20 |
-| `the_moot_hall_mended` | The Moot Hall Mended | the_old_households / every_hearth_a_voice | — | 2,3 | 70 | `seal_wax` | — | pp 50; stab 0.05; bld infrastructure 1 @capital | 25 |
-| `the_harvest` | The Harvest | the_warden_of_the_fields | — | 6,1 | 70 | `granary` | — | zin_small_folk_stores +10; res [zin_cat_granaries] 0.5 ×1; tooltip | 50 |
-| `barley_and_beans` | Barley and Beans | the_harvest | — | 5,2 | 70 | `farm_sowing` | — | zin_small_folk_stores +10; bld industrial_complex 1 @capital | 35 |
-| `orchards_and_bees` | Orchards and Bees | the_harvest | — | 7,2 | 70 | `sun_flowers` | — | zin_small_folk_stores +10; bld infrastructure 1 @random_owned | 35 |
-| `the_full_granaries` | The Full Granaries | barley_and_beans + orchards_and_bees | — | 6,3 | 70 | `granary` | — | zin_small_folk_stores +15; pp 50 | 30 |
-| `the_harvest_feast` | The Harvest Feast | the_full_granaries | — | 6,4 | 35 | `feast_table` | — | if zin_small_folk_stores > 39: timed `harvest_feast` 365d; zin_small_folk_stores -10 else: stab 0.05; tooltip | 30 |
-| `the_hearth_leaf` | The Hearth-Leaf | the_warden_of_the_fields | — | 10,1 | 70 | `healer_herbs` | — | pp 50; bld industrial_complex 1 @random_owned | 40 |
-| `leaf_for_the_guards` | Leaf for the Guards | the_hearth_leaf | leaf_for_the_markets | 9,2 | 35 | `handshake_oath` | — | if country Dobbum: if exists Thenon: opinion Thenon `watch_paid` both ways; if exists Brundahrim: opinion Brundahrim `small_folk_gifts` both ways; if country Tirlan: if exists Hirolon: opinion Hirolon `promise_honoured` both ways; pp 25 | 30; ×3 if hist |
-| `leaf_for_the_markets` | Leaf for the Markets | the_hearth_leaf | leaf_for_the_guards | 11,2 | 35 | `market_stalls` | — | pp 75; stab -0.05; flag zin_small_folk_open_markets | 10; ×0.3 if hist |
-| `pipes_at_every_door` | Pipes at Every Door | leaf_for_the_guards / leaf_for_the_markets | — | 10,3 | 70 | `lantern_chain` | — | bld industrial_complex 1 @capital; stab 0.05 | 25 |
-| `the_world_beyond_the_hills` | The World Beyond the Hills | the_warden_of_the_fields | — | 14,1 | 35 | `map_unrolled` | — | pp 25 | 40 |
-| `stay_home` | Stay Home | the_world_beyond_the_hills | a_friend_who_asks | 13,2 | 35 | `banner_plain` | — | spirit `gates_shut` | 40; ×3 if hist |
-| `a_friend_who_asks` | A Friend Who Asks | the_world_beyond_the_hills | stay_home | 15,2 | 35 | `footprints_snow` | — | spirit `travellers` | 10; ×0.3 if hist |
-| `the_gates_kept_shut` | The Gates Kept Shut | stay_home | — | 13,3 | 70 | `fort_wall` | — | bld bunker 1 @capital; stab 0.05 | 30 |
-| `the_first_travellers` | The First Travellers | a_friend_who_asks | — | 15,3 | 70 | `traders_road` | — | res [zin_cat_scholarship] 1 ×1; pp 50 | 30 |
-| `come_home_safe` | Come Home Safe | the_gates_kept_shut / the_first_travellers | — | 14,4 | 70 | `lantern_chain` | — | pp 75; stab 0.05 | 25 |
-| `when_the_war_comes` | When the War Comes | the_warden_of_the_fields | — | 18,1 | 35 | `beacon` | avail: (at war or global_flag zin_war_of_last_crowns) | zin_small_folk_stores +10; ws 0.05 | 60 |
-| `hide_the_children` | Hide the Children | when_the_war_comes | — | 17,2 | 35 | `ice_cavern` | — | timed `children_hidden` 365d | 40 |
-| `bread_for_the_hungry` | Bread for the Hungry | when_the_war_comes | — | 19,2 | 70 | `alms_bread` | avail: zin_small_folk_stores > 19 | zin_small_folk_stores -20; stab 0.05; ws 0.05 | 40 |
-| `the_small_folk_go_out` | The Small Folk Go Out | hide_the_children / bread_for_the_hungry | — | 18,3 | 70 | `caravan` | — | flag zin_small_folk_went_out; if is_subject true: OVERLORD: timed `small_folk_bread` 180d else: if exists Thenon: Thenon: timed `small_folk_bread` 180d | 30; ×2 if focus_done a_friend_who_asks |
-| `the_ronbo_watch` | The Ronbo Watch | — | — | 6,6 | 35 | `pass_fort` | allow: country Dobbum | spirit `ronbo_watch`; if exists Thenon: opinion Thenon `watch_paid` both ways | 60 |
-| `the_watch_paid_in_grain` | The Watch Paid in Grain | the_ronbo_watch | a_watch_of_our_own | 5,7 | 35 | `granary` | allow: country Dobbum | zin_small_folk_stores -10; stab 0.05; if exists Thenon: opinion Thenon `watch_paid` both ways; if exists Kradlon: opinion Kradlon `watch_paid` both ways | 40; ×3 if hist |
-| `a_watch_of_our_own` | A Watch of Our Own | the_ronbo_watch | the_watch_paid_in_grain | 7,7 | 35 | `scout_lantern` | allow: country Dobbum | mp 1000; flag zin_small_folk_own_watch | 10; ×0.3 if hist |
-| `the_standing_stone` | The Standing Stone | the_watch_paid_in_grain | — | 4,8 | 35 | `rune_stone` | allow: country Dobbum | if exists Thenon: Thenon: guarantee ROOT; stab 0.05 | 35 |
-| `the_two_passes` | The Two Passes | the_watch_paid_in_grain / a_watch_of_our_own | — | 6,8 | 70 | `mountain_pass` | allow: country Dobbum | bld bunker 1 @capital; bld bunker 1 @random_owned | 30 |
-| `slings_and_hedges` | Slings and Hedges | a_watch_of_our_own | — | 8,8 | 70 | `bow_archers` | allow: country Dobbum | zin_bows_equipment 200; army_xp 10 | 25 |
-| `leaf_and_cheese_for_the_dwarves` | Leaf and Cheese for the Dwarves | the_standing_stone / the_two_passes | — | 5,9 | 35 | `tribute_chest` | allow: country Dobbum | if exists Brundahrim: event `leaf_and_cheese_sent` for Brundahrim; zin_small_folk_stores -5 | 35 |
-| `the_orchard_gift` | The Orchard Gift | the_two_passes / slings_and_hedges | — | 7,9 | 35 | `sun_flowers` | allow: country Dobbum | if exists Thenon: opinion Thenon `orchard_gift` both ways; pp 50 | 30 |
-| `evil_does_not_enter` | Evil Does Not Enter | leaf_and_cheese_for_the_dwarves / the_orchard_gift | — | 6,10 | 105 | `warden_crown` | allow: country Dobbum | swap `ronbo_watch`→`ronbo_watch_2`; stab 0.05 | 30 |
-| `the_old_promise` | The Old Promise | — | — | 14,6 | 35 | `giant_hammer` | allow: country Tirlan | spirit `old_promise`; if exists Hirolon: opinion Hirolon `promise_honoured` both ways | 60 |
-| `the_harvest_share` | The Harvest Share | the_old_promise | — | 13,7 | 35 | `granary` | allow: country Tirlan | zin_small_folk_stores -10; if exists Hirolon: Hirolon: timed `fed_by_the_valleys` 365d; if exists Hirolon: opinion Hirolon `promise_honoured` both ways | 50; ×2 if hist |
-| `the_cairn_halls` | The Cairn-Halls | the_old_promise | — | 15,7 | 70 | `rune_stone` | allow: country Tirlan | bld bunker 1 @capital; flag zin_tirlan_cairn_halls | 30 |
-| `beer_for_the_halls` | Beer for the Halls | the_harvest_share | — | 12,8 | 35 | `feast_table` | allow: country Tirlan | pp 50; stab 0.05 | 30 |
-| `the_three_valleys` | The Three Valleys | the_harvest_share / the_cairn_halls | — | 14,8 | 70 | `farm_sowing` | allow: country Tirlan | zin_small_folk_stores +15; bld industrial_complex 1 @capital; bld infrastructure 1 @capital | 35 |
-| `a_stranger_at_the_saddle` | A Stranger at the Saddle | the_cairn_halls | — | 16,8 | 35 | `courier_pilgrim` | allow: country Tirlan | event `a_stranger_at_the_saddle` | 30 |
-| `the_saddle_road` | The Saddle Road | beer_for_the_halls / the_three_valleys | — | 13,9 | 70 | `roads_paved` | allow: country Tirlan | bld infrastructure 1 @capital; if exists Aenor: opinion Aenor `warden_at_court` both ways | 25 |
-| `the_warden_walks_to_parim` | The Warden Walks to Parim | the_three_valleys / a_stranger_at_the_saddle | — | 15,9 | 35 | `palace_parim` | allow: country Tirlan | call zin_aenor_event_for_parim(event: warden_at_court) | 30 |
-| `the_promise_kept` | The Promise Kept | the_saddle_road / the_warden_walks_to_parim | — | 14,10 | 105 | `warden_crown` | allow: country Tirlan | swap `old_promise`→`old_promise_2`; if exists Hirolon: opinion Hirolon `promise_honoured` both ways; stab 0.05 | 30 |
+| `the_warden_of_the_fields` | The Warden of the Fields | — | — | 6,0 | 35 | `farm_sowing` | — | stab 0.05; zin_small_folk_stores = 20; tooltip | 100 |
+| `the_householders_moot` | The Householders' Moot | the_warden_of_the_fields | — | 1,1 | 35 | `council_table` | — | pp 25 | 50 |
+| `the_old_households` | The Old Households | the_householders_moot | every_hearth_a_voice | 0,2 | 35 | `charter_old` | — | spirit `old_households` | 30; ×2 if hist |
+| `every_hearth_a_voice` | Every Hearth a Voice | the_householders_moot | the_old_households | 2,2 | 35 | `guild_hall` | — | spirit `every_hearth`; popularity light 0.1 | 20 |
+| `the_moot_hall_mended` | The Moot Hall Mended | the_old_households / every_hearth_a_voice | — | 0,3 | 70 | `seal_wax` | — | pp 50; stab 0.05; bld infrastructure 1 @capital | 25 |
+| `the_harvest` | The Harvest | the_warden_of_the_fields | — | 4,2 | 70 | `granary` | — | zin_small_folk_stores +10; res [zin_cat_granaries] 0.5 ×1; tooltip | 50 |
+| `barley_and_beans` | Barley and Beans | the_harvest | — | 3,3 | 70 | `farm_sowing` | — | zin_small_folk_stores +10; bld industrial_complex 1 @capital | 35 |
+| `orchards_and_bees` | Orchards and Bees | the_harvest | — | 5,3 | 70 | `sun_flowers` | — | zin_small_folk_stores +10; bld infrastructure 1 @random_owned | 35 |
+| `the_full_granaries` | The Full Granaries | barley_and_beans + orchards_and_bees | — | 3,4 | 70 | `granary` | — | zin_small_folk_stores +15; pp 50 | 30 |
+| `the_harvest_feast` | The Harvest Feast | the_full_granaries | — | 3,5 | 35 | `feast_table` | — | if zin_small_folk_stores > 39: timed `harvest_feast` 365d; zin_small_folk_stores -10 else: stab 0.05; tooltip | 30 |
+| `the_hearth_leaf` | The Hearth-Leaf | the_warden_of_the_fields | — | 7,1 | 70 | `healer_herbs` | — | pp 50; bld industrial_complex 1 @random_owned | 40 |
+| `leaf_for_the_guards` | Leaf for the Guards | the_hearth_leaf | leaf_for_the_markets | 6,2 | 35 | `handshake_oath` | — | if country Dobbum: if exists Thenon: opinion Thenon `watch_paid` both ways; if exists Brundahrim: opinion Brundahrim `small_folk_gifts` both ways; if country Tirlan: if exists Hirolon: opinion Hirolon `promise_honoured` both ways; pp 25 | 30; ×3 if hist |
+| `leaf_for_the_markets` | Leaf for the Markets | the_hearth_leaf | leaf_for_the_guards | 8,2 | 35 | `market_stalls` | — | pp 75; stab -0.05; flag zin_small_folk_open_markets | 10; ×0.3 if hist |
+| `pipes_at_every_door` | Pipes at Every Door | leaf_for_the_guards / leaf_for_the_markets | — | 6,4 | 70 | `lantern_chain` | — | bld industrial_complex 1 @capital; stab 0.05 | 25 |
+| `the_world_beyond_the_hills` | The World Beyond the Hills | the_warden_of_the_fields | — | 9,3 | 35 | `map_unrolled` | — | pp 25 | 40 |
+| `stay_home` | Stay Home | the_world_beyond_the_hills | a_friend_who_asks | 8,4 | 35 | `banner_plain` | — | spirit `gates_shut` | 40; ×3 if hist |
+| `a_friend_who_asks` | A Friend Who Asks | the_world_beyond_the_hills | stay_home | 10,4 | 35 | `footprints_snow` | — | spirit `travellers` | 10; ×0.3 if hist |
+| `the_gates_kept_shut` | The Gates Kept Shut | stay_home | — | 8,5 | 70 | `fort_wall` | — | bld bunker 1 @capital; stab 0.05 | 30 |
+| `the_first_travellers` | The First Travellers | a_friend_who_asks | — | 10,5 | 70 | `traders_road` | — | res [zin_cat_scholarship] 1 ×1; pp 50 | 30 |
+| `come_home_safe` | Come Home Safe | the_gates_kept_shut / the_first_travellers | — | 8,6 | 70 | `lantern_chain` | — | pp 75; stab 0.05 | 25 |
+| `when_the_war_comes` | When the War Comes | the_warden_of_the_fields | — | 11,1 | 35 | `beacon` | avail: (at war or global_flag zin_war_of_last_crowns) | zin_small_folk_stores +10; ws 0.05 | 60 |
+| `hide_the_children` | Hide the Children | when_the_war_comes | — | 12,2 | 35 | `ice_cavern` | — | timed `children_hidden` 365d | 40 |
+| `bread_for_the_hungry` | Bread for the Hungry | when_the_war_comes | — | 10,2 | 70 | `alms_bread` | avail: zin_small_folk_stores > 19 | zin_small_folk_stores -20; stab 0.05; ws 0.05 | 40 |
+| `the_small_folk_go_out` | The Small Folk Go Out | hide_the_children / bread_for_the_hungry | — | 12,3 | 70 | `caravan` | — | flag zin_small_folk_went_out; if is_subject true: OVERLORD: timed `small_folk_bread` 180d else: if exists Thenon: Thenon: timed `small_folk_bread` 180d | 30; ×2 if focus_done a_friend_who_asks |
+| `the_ronbo_watch` | The Ronbo Watch | — | — | 4,6 | 35 | `pass_fort` | allow: country Dobbum | spirit `ronbo_watch`; if exists Thenon: opinion Thenon `watch_paid` both ways | 60 |
+| `the_watch_paid_in_grain` | The Watch Paid in Grain | the_ronbo_watch | a_watch_of_our_own | 3,7 | 35 | `granary` | allow: country Dobbum | zin_small_folk_stores -10; stab 0.05; if exists Thenon: opinion Thenon `watch_paid` both ways; if exists Kradlon: opinion Kradlon `watch_paid` both ways | 40; ×3 if hist |
+| `a_watch_of_our_own` | A Watch of Our Own | the_ronbo_watch | the_watch_paid_in_grain | 6,7 | 35 | `scout_lantern` | allow: country Dobbum | mp 1000; flag zin_small_folk_own_watch | 10; ×0.3 if hist |
+| `the_standing_stone` | The Standing Stone | the_watch_paid_in_grain | — | 2,8 | 35 | `rune_stone` | allow: country Dobbum | if exists Thenon: Thenon: guarantee ROOT; stab 0.05 | 35 |
+| `the_two_passes` | The Two Passes | the_watch_paid_in_grain / a_watch_of_our_own | — | 4,8 | 70 | `mountain_pass` | allow: country Dobbum | bld bunker 1 @capital; bld bunker 1 @random_owned | 30 |
+| `slings_and_hedges` | Slings and Hedges | a_watch_of_our_own | — | 6,8 | 70 | `bow_archers` | allow: country Dobbum | zin_bows_equipment 200; army_xp 10 | 25 |
+| `leaf_and_cheese_for_the_dwarves` | Leaf and Cheese for the Dwarves | the_standing_stone / the_two_passes | — | 2,9 | 35 | `tribute_chest` | allow: country Dobbum | if exists Brundahrim: event `leaf_and_cheese_sent` for Brundahrim; zin_small_folk_stores -5 | 35 |
+| `the_orchard_gift` | The Orchard Gift | the_two_passes / slings_and_hedges | — | 4,9 | 35 | `sun_flowers` | allow: country Dobbum | if exists Thenon: opinion Thenon `orchard_gift` both ways; pp 50 | 30 |
+| `evil_does_not_enter` | Evil Does Not Enter | leaf_and_cheese_for_the_dwarves / the_orchard_gift | — | 2,10 | 105 | `warden_crown` | allow: country Dobbum | swap `ronbo_watch`→`ronbo_watch_2`; stab 0.05 | 30 |
+| `the_old_promise` | The Old Promise | — | — | 10,6 | 35 | `giant_hammer` | allow: country Tirlan | spirit `old_promise`; if exists Hirolon: opinion Hirolon `promise_honoured` both ways | 60 |
+| `the_harvest_share` | The Harvest Share | the_old_promise | — | 9,7 | 35 | `granary` | allow: country Tirlan | zin_small_folk_stores -10; if exists Hirolon: Hirolon: timed `fed_by_the_valleys` 365d; if exists Hirolon: opinion Hirolon `promise_honoured` both ways | 50; ×2 if hist |
+| `the_cairn_halls` | The Cairn-Halls | the_old_promise | — | 12,7 | 70 | `rune_stone` | allow: country Tirlan | bld bunker 1 @capital; flag zin_tirlan_cairn_halls | 30 |
+| `beer_for_the_halls` | Beer for the Halls | the_harvest_share | — | 8,8 | 35 | `feast_table` | allow: country Tirlan | pp 50; stab 0.05 | 30 |
+| `the_three_valleys` | The Three Valleys | the_harvest_share / the_cairn_halls | — | 10,8 | 70 | `farm_sowing` | allow: country Tirlan | zin_small_folk_stores +15; bld industrial_complex 1 @capital; bld infrastructure 1 @capital | 35 |
+| `a_stranger_at_the_saddle` | A Stranger at the Saddle | the_cairn_halls | — | 12,8 | 35 | `courier_pilgrim` | allow: country Tirlan | event `a_stranger_at_the_saddle` | 30 |
+| `the_saddle_road` | The Saddle Road | beer_for_the_halls / the_three_valleys | — | 8,9 | 70 | `roads_paved` | allow: country Tirlan | bld infrastructure 1 @capital; if exists Aenor: opinion Aenor `warden_at_court` both ways | 25 |
+| `the_warden_walks_to_parim` | The Warden Walks to Parim | the_three_valleys / a_stranger_at_the_saddle | — | 10,9 | 35 | `palace_parim` | allow: country Tirlan | call zin_aenor_event_for_parim(event: warden_at_court) | 30 |
+| `the_promise_kept` | The Promise Kept | the_saddle_road / the_warden_walks_to_parim | — | 8,10 | 105 | `warden_crown` | allow: country Tirlan | swap `old_promise`→`old_promise_2`; if exists Hirolon: opinion Hirolon `promise_honoured` both ways; stab 0.05 | 30 |
 
 ### Spirits
 

@@ -6,7 +6,7 @@
 
 The major focus tree for **Lerendor**, the united crown of Lerendor and Lerendor's North (tree id `lerendor`, focus ids `zin_lerendor_<key>`, data file `docs/design/focus/lerendor.json`). It plays the Treaty of the Narrow Strait mechanic ([../../04_mechanics/lerendor_narrow_strait.md](../../04_mechanics/lerendor_narrow_strait.md)): the politics of two crowns under one throne, the fleets and tolls of the strait, the Sounding Whale's lead over the North Lands, the Dark Lands across the straits, the watch against Zol's dead, and the one great choice: **honour Aenor, stand apart, or seize the strait**.
 
-The tree has 127 focuses in nine branches, 30 columns wide (x 0–29) and 16 rows deep (y 0–15). In the game today Lerendor runs the interim Long Peace tree; this tree replaces it when it is compiled.
+The tree has 127 focuses in nine branches, 38 columns wide (x 0–37) and 16 rows deep (y 0–15). In the game today Lerendor runs the interim Long Peace tree; this tree replaces it when it is compiled.
 
 ## Lore basis
 
@@ -26,15 +26,15 @@ On 1 Thaw 4A 1748 every available focus is about court, money, ships, envoys or 
 
 | # | Branch | Columns | Rows | Focuses | Opens | Drives |
 | --- | --- | --- | --- | ---: | --- | --- |
-| 1 | The Strait Treasury | 0–4 | 0–6 | 15 | start | Toll level, toll quarrel, economy |
-| 2 | Fleets of the Strait | 5–9 | 0–6 | 14 | start | Navy; `zin_leren_holds_strait`; supremacy access |
-| 3 | The Two Crowns | 10–16 | 0–7 | 21 | start | Union cohesion, court parties, the Question of the Strait |
-| 4 | The Sounding Whale | 17–22 | 0–6 | 15 | start | Lean, hegemony, Compact decisions |
-| 5 | Across the Dark Straits | 23–26 | 0–6 | 11 | start | Dark Lands lean, protection, Goldoroth and Dondor |
-| 6 | The Long Watch | 27–29 | 0–9 | 15 | start; war half needs `zin_zol_rising` | Defence against Zol's dead; `zin_leren_strait_barred` |
-| 7 | Honour the Treaty | 5–9 | 8–14 | 13 | The Question of the Strait | Call to war, crown or realm, the old alliance |
-| 8 | The North Stands Apart (historical) | 11–15 | 8–14 | 12 | The Question of the Strait | The withdrawal, armed neutrality, free companies |
-| 9 | Mastery of the Strait | 17–22 | 8–15 | 11 | The Question of the Strait | Supremacy, R'en, the far shore, the Dark Shore |
+| 1 | The Strait Treasury | 0–6 | 0–6 | 15 | start | Toll level, toll quarrel, economy |
+| 2 | Fleets of the Strait | 6–11 | 0–7 | 14 | start | Navy; `zin_leren_holds_strait`; supremacy access |
+| 3 | The Two Crowns | 13–21 | 0–7 | 21 | start | Union cohesion, court parties, the Question of the Strait |
+| 4 | The Sounding Whale | 23–27 | 0–6 | 15 | start | Lean, hegemony, Compact decisions |
+| 5 | Across the Dark Straits | 28–33 | 0–6 | 11 | start | Dark Lands lean, protection, Goldoroth and Dondor |
+| 6 | The Long Watch | 34–37 | 0–9 | 15 | start; war half needs `zin_zol_rising` | Defence against Zol's dead; `zin_leren_strait_barred` |
+| 7 | Honour the Treaty | 7–12 | 8–14 | 13 | The Question of the Strait | Call to war, crown or realm, the old alliance |
+| 8 | The North Stands Apart (historical) | 14–18 | 8–14 | 12 | The Question of the Strait | The withdrawal, armed neutrality, free companies |
+| 9 | Mastery of the Strait | 19–23 | 8–15 | 11 | The Question of the Strait | Supremacy, R'en, the far shore, the Dark Shore |
 
 The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns branch: the court must settle who leads it before it can answer for the realm. Its three route focuses (rows 8) are mutually exclusive.
 
@@ -58,21 +58,21 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `strait_treasury` | The Strait Treasury | – | – | 2,0 | 70 | political_power 50; building industrial_complex 1 @capital | 30 |
-| `toll_rolls` | Read the Toll Rolls | strait_treasury | – | 1,1 | 35 | event zin_leren.10 | 20; hist ×3 |
-| `sonargur_wharves` | The Wharves of Sonargur | strait_treasury | – | 3,1 | 70 | building dockyard 1 @sonargur; building naval_base 1 @sonargur | 15 |
-| `reopen_toll_quarrel` | Reopen the Toll Quarrel | toll_rolls | – | 0,2 | 70 | Avail: treaty in force (`zin_leren_treaty_in_force`); event_for Aenor zin_leren.11; tooltip "Parim will answer within weeks." | 20; hist ×3; hon ×0.3 |
+| `strait_treasury` | The Strait Treasury | – | – | 1,0 | 70 | political_power 50; building industrial_complex 1 @capital | 30 |
+| `toll_rolls` | Read the Toll Rolls | strait_treasury | – | 3,1 | 35 | event zin_leren.10 | 20; hist ×3 |
+| `sonargur_wharves` | The Wharves of Sonargur | strait_treasury | – | 0,1 | 70 | building dockyard 1 @sonargur; building naval_base 1 @sonargur | 15 |
+| `reopen_toll_quarrel` | Reopen the Toll Quarrel | toll_rolls | – | 5,2 | 70 | Avail: treaty in force (`zin_leren_treaty_in_force`); event_for Aenor zin_leren.11; tooltip "Parim will answer within weeks." | 20; hist ×3; hon ×0.3 |
 | `merchant_guilds` | The Merchant Guilds of the Strait | toll_rolls / sonargur_wharves | – | 2,2 | 70 | add_spirit strait_merchants | 15 |
-| `timber_of_lerendors_north` | Timber of Lerendor's North | sonargur_wharves | – | 4,2 | 70 | building dockyard 1 @random_coastal; cohesion +5 | 10 |
-| `treaty_toll` | Keep the Treaty Toll | reopen_toll_quarrel | full_strait_dues | 0,3 | 35 | call zin_leren_set_toll_level(1); standing +10; stability 0.03 | 10; hon ×5; brk, sup ×0 |
-| `full_strait_dues` | Full Strait Dues | reopen_toll_quarrel | treaty_toll | 2,3 | 35 | flag zin_lerendor_full_dues (permits toll level 3); call zin_leren_set_toll_level(2); political_power 50; standing -5 | 10; hist ×5; sup ×5; hon ×0 |
-| `northern_fairs` | The Northern Fairs | merchant_guilds | – | 4,3 | 70 | building industrial_complex 1 @random_owned; call zin_lerendor_compact_lean(5) | 10 |
-| `toll_houses` | Toll Houses on Both Shores | treaty_toll / full_strait_dues | – | 0,4 | 70 | add_spirit toll_houses_spirit; call zin_lerendor_recruit(zin_lerendor_brannoc) | 10 |
+| `timber_of_lerendors_north` | Timber of Lerendor's North | sonargur_wharves | – | 0,2 | 70 | building dockyard 1 @random_coastal; cohesion +5 | 10 |
+| `treaty_toll` | Keep the Treaty Toll | reopen_toll_quarrel | full_strait_dues | 4,3 | 35 | call zin_leren_set_toll_level(1); standing +10; stability 0.03 | 10; hon ×5; brk, sup ×0 |
+| `full_strait_dues` | Full Strait Dues | reopen_toll_quarrel | treaty_toll | 6,3 | 35 | flag zin_lerendor_full_dues (permits toll level 3); call zin_leren_set_toll_level(2); political_power 50; standing -5 | 10; hist ×5; sup ×5; hon ×0 |
+| `northern_fairs` | The Northern Fairs | merchant_guilds | – | 2,3 | 70 | building industrial_complex 1 @random_owned; call zin_lerendor_compact_lean(5) | 10 |
+| `toll_houses` | Toll Houses on Both Shores | treaty_toll / full_strait_dues | – | 4,4 | 70 | add_spirit toll_houses_spirit; call zin_lerendor_recruit(zin_lerendor_brannoc) | 10 |
 | `eekedor_bankers` | The Eekedor Bankers | northern_fairs | – | 2,4 | 70 | building industrial_complex 1 @capital; lean +10 on Eekedor | 10 |
-| `forges_of_sonargur` | The Forges of Sonargur | timber_of_lerendors_north | – | 4,4 | 70 | building arms_factory 2 @capital; research [zin_cat_arms] 50% ×1 | 10; ×2 after `zin_zol_rising` |
-| `colleges_of_sonargur` | The Colleges of Sonargur | toll_houses / eekedor_bankers | – | 1,5 | 70 | research [industry] 50% ×2 | 8 |
-| `strait_war_chest` | The Strait War Chest | eekedor_bankers / forges_of_sonargur | – | 3,5 | 70 | political_power 75; equipment zin_arms_equipment 1000; war_support 0.03 | 8; ×3 after `zin_war_of_last_crowns` |
-| `northern_industry` | A Northern Industry | colleges_of_sonargur + strait_war_chest | – | 2,6 | 70 | building industrial_complex 2 @random_owned; building arms_factory 1 @random_owned; add_spirit northern_industry_spirit | 8 |
+| `forges_of_sonargur` | The Forges of Sonargur | timber_of_lerendors_north | – | 0,4 | 70 | building arms_factory 2 @capital; research [zin_cat_arms] 50% ×1 | 10; ×2 after `zin_zol_rising` |
+| `colleges_of_sonargur` | The Colleges of Sonargur | toll_houses / eekedor_bankers | – | 4,5 | 70 | research [industry] 50% ×2 | 8 |
+| `strait_war_chest` | The Strait War Chest | eekedor_bankers / forges_of_sonargur | – | 2,5 | 70 | political_power 75; equipment zin_arms_equipment 1000; war_support 0.03 | 8; ×3 after `zin_war_of_last_crowns` |
+| `northern_industry` | A Northern Industry | colleges_of_sonargur + strait_war_chest | – | 4,6 | 70 | building industrial_complex 2 @random_owned; building arms_factory 1 @random_owned; add_spirit northern_industry_spirit | 8 |
 
 ### Branch 2: Fleets of the Strait
 
@@ -80,20 +80,20 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `fleets_of_the_strait` | Fleets of the Strait | – | – | 7,0 | 70 | navy_experience 15; building naval_base 2 @sonargur | 30 |
-| `sea_lords` | Bind the Sea Lords | fleets_of_the_strait | – | 6,1 | 70 | event zin_lerendor.5; political_power 25 | 15 |
-| `royal_dockyards` | The Royal Dockyards | fleets_of_the_strait | – | 8,1 | 70 | add_spirit royal_dockyards_spirit; building dockyard 1 @capital | 20 |
-| `strait_pilots` | Pilots of the Narrow Strait | sea_lords | – | 6,2 | 35 | add_spirit strait_pilots_spirit | 15 |
-| `galley_squadrons` | The Galley Squadrons | sea_lords / royal_dockyards | – | 8,2 | 70 | research [zin_cat_galleys] 50% ×2; call zin_lerendor_lay_down_ships(2) | 15 |
-| `great_ships` | Great Ships of the Line | royal_dockyards | – | 10,2 | 70 | research [zin_cat_warships] 50% ×1; building dockyard 1 @random_coastal | 10; sup ×2 |
-| `strait_watch` | The Strait Watch | strait_pilots / galley_squadrons | beyond_the_strait | 6,3 | 70 | add_spirit strait_watch_spirit; research [naval_doctrine] 50% ×1; tooltip "Permits Close the Strait." | 15; hist, hon ×2 |
-| `beyond_the_strait` | Beyond the Strait | galley_squadrons / great_ships | strait_watch | 8,3 | 70 | add_spirit blue_water; research [naval_doctrine] 50% ×1 | 10; sup ×3 |
-| `chain_of_sonargur` | The Chain of Sonargur | strait_watch | – | 6,4 | 70 | building coastal_bunker 2 @sonargur; building naval_base 1 @sonargur | 10 |
-| `leren_marines` | Marines of the Leren Shore | strait_watch / beyond_the_strait | – | 8,4 | 70 | research [zin_cat_arms] 50% ×1; army_experience 10 | 8; sup ×2 |
-| `lord_admiral` | A Lord Admiral of the Strait | beyond_the_strait / great_ships | – | 10,4 | 35 | call zin_lerendor_recruit(zin_lerendor_ostvar); navy_experience 10 | 15 |
-| `fleet_in_being` | The Fleet in Being | chain_of_sonargur / leren_marines | – | 6,5 | 70 | add_spirit fleet_in_being_spirit | 10 |
-| `convoy_lanes` | Guard the Convoy Lanes | leren_marines / lord_admiral | – | 8,5 | 70 | research [zin_cat_galleys] 50% ×1; equipment convoy_1 50 | 10 |
-| `masters_of_the_strait_waters` | Masters of the Strait Waters | fleet_in_being + convoy_lanes | – | 7,6 | 70 | navy_experience 25; add_spirit masters_of_the_strait; tooltip "Opens Mastery of the Strait without hegemony 40." | 10; sup ×3 |
+| `fleets_of_the_strait` | Fleets of the Strait | – | – | 9,0 | 70 | navy_experience 15; building naval_base 2 @sonargur | 30 |
+| `sea_lords` | Bind the Sea Lords | fleets_of_the_strait | – | 8,1 | 70 | event zin_lerendor.5; political_power 25 | 15 |
+| `royal_dockyards` | The Royal Dockyards | fleets_of_the_strait | – | 11,2 | 70 | add_spirit royal_dockyards_spirit; building dockyard 1 @capital | 20 |
+| `strait_pilots` | Pilots of the Narrow Strait | sea_lords | – | 7,2 | 35 | add_spirit strait_pilots_spirit | 15 |
+| `galley_squadrons` | The Galley Squadrons | sea_lords / royal_dockyards | – | 9,3 | 70 | research [zin_cat_galleys] 50% ×2; call zin_lerendor_lay_down_ships(2) | 15 |
+| `great_ships` | Great Ships of the Line | royal_dockyards | – | 11,3 | 70 | research [zin_cat_warships] 50% ×1; building dockyard 1 @random_coastal | 10; sup ×2 |
+| `strait_watch` | The Strait Watch | strait_pilots / galley_squadrons | beyond_the_strait | 7,4 | 70 | add_spirit strait_watch_spirit; research [naval_doctrine] 50% ×1; tooltip "Permits Close the Strait." | 15; hist, hon ×2 |
+| `beyond_the_strait` | Beyond the Strait | galley_squadrons / great_ships | strait_watch | 9,4 | 70 | add_spirit blue_water; research [naval_doctrine] 50% ×1 | 10; sup ×3 |
+| `chain_of_sonargur` | The Chain of Sonargur | strait_watch | – | 6,5 | 70 | building coastal_bunker 2 @sonargur; building naval_base 1 @sonargur | 10 |
+| `leren_marines` | Marines of the Leren Shore | strait_watch / beyond_the_strait | – | 8,5 | 70 | research [zin_cat_arms] 50% ×1; army_experience 10 | 8; sup ×2 |
+| `lord_admiral` | A Lord Admiral of the Strait | beyond_the_strait / great_ships | – | 11,5 | 35 | call zin_lerendor_recruit(zin_lerendor_ostvar); navy_experience 10 | 15 |
+| `fleet_in_being` | The Fleet in Being | chain_of_sonargur / leren_marines | – | 6,6 | 70 | add_spirit fleet_in_being_spirit | 10 |
+| `convoy_lanes` | Guard the Convoy Lanes | leren_marines / lord_admiral | – | 8,6 | 70 | research [zin_cat_galleys] 50% ×1; equipment convoy_1 50 | 10 |
+| `masters_of_the_strait_waters` | Masters of the Strait Waters | fleet_in_being + convoy_lanes | – | 6,7 | 70 | navy_experience 25; add_spirit masters_of_the_strait; tooltip "Opens Mastery of the Strait without hegemony 40." | 10; sup ×3 |
 
 ### Branch 3: The Two Crowns
 
@@ -101,27 +101,27 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `two_crowns` | The Two Crowns of Leren | – | – | 13,0 | 70 | event zin_lerendor.1; political_power 50; cohesion +5 | 50 |
-| `sonargur_household` | The Sonargur Household | two_crowns | – | 12,1 | 70 | add_spirit royal_household | 20 |
-| `lerendors_north_estates` | Summon the Lerendor's North Estates | two_crowns | – | 14,1 | 70 | cohesion +10; stability 0.03 | 15; hon ×2 |
-| `royal_progress` | The Royal Progress | sonargur_household | – | 12,2 | 35 | event zin_lerendor.2 | 15 |
-| `crown_marriage` | A Marriage for the Heir | sonargur_household / lerendors_north_estates | – | 14,2 | 70 | event zin_lerendor.3 | 15 |
-| `estates_council` | Seat the Estates in Council | lerendors_north_estates | – | 16,2 | 70 | add_spirit estates_in_council; cohesion +5 | 10; hon ×2 |
-| `endow_the_temples` | Endow the Temples of the Deliverer | royal_progress | crown_over_altar | 10,3 | 35 | event zin_lerendor.4; stability 0.05; call zin_afrit_add_footholds(1); standing +5 | 10; hon ×2 |
-| `crown_over_altar` | The Crown Over the Altar | royal_progress | endow_the_temples | 12,3 | 35 | political_power 75; stability -0.03; call zin_afrit_add_footholds(-1) | 10; hist ×1.5; sup ×2 |
-| `one_throne` | One Throne, Two Laws | royal_progress + crown_marriage | – | 14,3 | 70 | cohesion +10; political_power 25 | 15 |
-| `chancellor_of_lerendors_north` | The Chancellor of Lerendor's North | crown_marriage / estates_council | – | 16,3 | 35 | call zin_lerendor_recruit(zin_lerendor_agnolf); cohesion +5 | 10 |
-| `estates_purse` | The Estates' Purse | estates_council | – | 18,3 | 70 | building industrial_complex 1 @random_owned; political_power 25 | 8 |
-| `crown_ascendant` | The Crown Ascendant | one_throne | estates_ascendant, admiralty_ascendant | 12,4 | 70 | swap_spirit royal_household→crown_ascendant_spirit (add if missing); standing -5; cohesion -5 | 10; hist ×5; brk ×3 |
-| `estates_ascendant` | The Estates Ascendant | one_throne / chancellor_of_lerendors_north | crown_ascendant, admiralty_ascendant | 14,4 | 70 | swap_spirit estates_in_council→estates_ascendant_spirit (add if missing); standing +10; cohesion +10 | 10; hon ×5 |
-| `admiralty_ascendant` | The Admiralty Ascendant | chancellor_of_lerendors_north / estates_purse | crown_ascendant, estates_ascendant | 16,4 | 70 | add_spirit admiralty_ascendant_spirit; standing -5 | 10; sup ×5 |
-| `kings_peace` | The King's Peace | crown_ascendant | – | 11,5 | 70 | stability 0.05; war_support 0.05; popularity dominion 0.10 | 15 |
-| `estates_charters` | Charters for the Free Towns | estates_ascendant | – | 13,5 | 70 | building industrial_complex 1 @random_owned; popularity light 0.10; cohesion +10 | 15 |
-| `prize_courts` | The Prize Courts | admiralty_ascendant | – | 15,5 | 70 | navy_experience 20; political_power 50 | 15 |
-| `union_reforms` | The Union Reforms | kings_peace / estates_charters / prize_courts | – | 13,6 | 70 | event zin_lerendor.19; cohesion +10 | 20 |
-| `common_law_of_leren` | The Common Law of Leren | union_reforms | – | 11,7 | 70 | stability 0.05; cohesion +10 | 8 |
-| `question_of_the_strait` | The Question of the Strait | union_reforms | – | 13,7 | 35 | Avail: check zin_leren_question_open (`zin_golden_king_dead`, or after 1751.3.1, or standing ≥ 60 or ≤ -60); event zin_lerendor.20; tooltip "Opens the three routes." | 100 once available |
-| `hall_of_two_crowns` | The Hall of Two Crowns | union_reforms | – | 15,7 | 70 | political_power 50; stability 0.03; cohesion +5 | 8 |
+| `two_crowns` | The Two Crowns of Leren | – | – | 19,0 | 70 | event zin_lerendor.1; political_power 50; cohesion +5 | 50 |
+| `sonargur_household` | The Sonargur Household | two_crowns | – | 17,1 | 70 | add_spirit royal_household | 20 |
+| `lerendors_north_estates` | Summon the Lerendor's North Estates | two_crowns | – | 21,1 | 70 | cohesion +10; stability 0.03 | 15; hon ×2 |
+| `royal_progress` | The Royal Progress | sonargur_household | – | 15,2 | 35 | event zin_lerendor.2 | 15 |
+| `crown_marriage` | A Marriage for the Heir | sonargur_household / lerendors_north_estates | – | 19,2 | 70 | event zin_lerendor.3 | 15 |
+| `estates_council` | Seat the Estates in Council | lerendors_north_estates | – | 21,2 | 70 | add_spirit estates_in_council; cohesion +5 | 10; hon ×2 |
+| `endow_the_temples` | Endow the Temples of the Deliverer | royal_progress | crown_over_altar | 13,3 | 35 | event zin_lerendor.4; stability 0.05; call zin_afrit_add_footholds(1); standing +5 | 10; hon ×2 |
+| `crown_over_altar` | The Crown Over the Altar | royal_progress | endow_the_temples | 15,3 | 35 | political_power 75; stability -0.03; call zin_afrit_add_footholds(-1) | 10; hist ×1.5; sup ×2 |
+| `one_throne` | One Throne, Two Laws | royal_progress + crown_marriage | – | 17,3 | 70 | cohesion +10; political_power 25 | 15 |
+| `chancellor_of_lerendors_north` | The Chancellor of Lerendor's North | crown_marriage / estates_council | – | 19,3 | 35 | call zin_lerendor_recruit(zin_lerendor_agnolf); cohesion +5 | 10 |
+| `estates_purse` | The Estates' Purse | estates_council | – | 21,3 | 70 | building industrial_complex 1 @random_owned; political_power 25 | 8 |
+| `crown_ascendant` | The Crown Ascendant | one_throne | estates_ascendant, admiralty_ascendant | 16,4 | 70 | swap_spirit royal_household→crown_ascendant_spirit (add if missing); standing -5; cohesion -5 | 10; hist ×5; brk ×3 |
+| `estates_ascendant` | The Estates Ascendant | one_throne / chancellor_of_lerendors_north | crown_ascendant, admiralty_ascendant | 18,4 | 70 | swap_spirit estates_in_council→estates_ascendant_spirit (add if missing); standing +10; cohesion +10 | 10; hon ×5 |
+| `admiralty_ascendant` | The Admiralty Ascendant | chancellor_of_lerendors_north / estates_purse | crown_ascendant, estates_ascendant | 21,4 | 70 | add_spirit admiralty_ascendant_spirit; standing -5 | 10; sup ×5 |
+| `kings_peace` | The King's Peace | crown_ascendant | – | 16,5 | 70 | stability 0.05; war_support 0.05; popularity dominion 0.10 | 15 |
+| `estates_charters` | Charters for the Free Towns | estates_ascendant | – | 18,5 | 70 | building industrial_complex 1 @random_owned; popularity light 0.10; cohesion +10 | 15 |
+| `prize_courts` | The Prize Courts | admiralty_ascendant | – | 21,5 | 70 | navy_experience 20; political_power 50 | 15 |
+| `union_reforms` | The Union Reforms | kings_peace / estates_charters / prize_courts | – | 16,6 | 70 | event zin_lerendor.19; cohesion +10 | 20 |
+| `common_law_of_leren` | The Common Law of Leren | union_reforms | – | 14,7 | 70 | stability 0.05; cohesion +10 | 8 |
+| `question_of_the_strait` | The Question of the Strait | union_reforms | – | 16,7 | 35 | Avail: check zin_leren_question_open (`zin_golden_king_dead`, or after 1751.3.1, or standing ≥ 60 or ≤ -60); event zin_lerendor.20; tooltip "Opens the three routes." | 100 once available |
+| `hall_of_two_crowns` | The Hall of Two Crowns | union_reforms | – | 18,7 | 70 | political_power 50; stability 0.03; cohesion +5 | 8 |
 
 ### Branch 4: The Sounding Whale
 
@@ -129,21 +129,21 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_leren_compact` | The Sounding Whale | – | – | 19,0 | 70 | flag zin_lerendor_compact_open (decision category); political_power 25; lean +10 on Eekedor | 40 |
-| `compact_council` | Convene the Compact Council | the_leren_compact | – | 18,1 | 70 | event zin_lerendor.6; add_spirit compact_council_spirit; event_for Andos Enda zin_lerendor.26 (letters of friendship; Andos Enda is not a Compact member at the start, decision S5) | 20 |
-| `envoys_to_the_north` | Envoys to the Northern Crowns | the_leren_compact | – | 20,1 | 35 | flag zin_lerendor_envoys (unlocks `zin_leren_send_envoys`); political_power 25 | 20 |
-| `eekedor_partnership` | The Eekedor Partnership | compact_council | – | 18,2 | 70 | lean +15 on Eekedor; political_power 25; for_country Eekedor: political_power 25 | 10 |
-| `compact_tariff` | The Compact Tariff | compact_council / envoys_to_the_north | – | 20,2 | 70 | flag zin_lerendor_tariff (unlocks `zin_leren_trade_charter`); building industrial_complex 1 @capital | 15 |
-| `tolvael_question` | The Tolvael Question | envoys_to_the_north | – | 22,2 | 70 | event_for Tolvael zin_lerendor.7 | 15 |
-| `marriages_across_the_north` | Marriages Across the North | eekedor_partnership / compact_tariff | – | 20,3 | 70 | flag zin_lerendor_marriages (unlocks `zin_leren_marriage_pact`); stability 0.02 | 12 |
-| `molot_marches` | The Molot Marches | compact_tariff / tolvael_question | – | 22,3 | 70 | event_for Molot zin_lerendor.8 | 12 |
-| `mina_and_the_hold` | Mina and The Hold | tolvael_question | – | 24,3 | 70 | lean +15 on Mina; lean +15 on The Hold | 15 |
-| `open_the_compact` | Open the Compact to the Small Crowns | marriages_across_the_north / molot_marches | – | 19,4 | 70 | flag zin_lerendor_open_compact (unlocks `zin_leren_invite_to_compact`); political_power 50 | 20 |
-| `gateway_talks` | Talks at the Gateway | molot_marches / mina_and_the_hold | – | 21,4 | 70 | lean +20 on R'en; standing -3 | 10; sup ×3 |
-| `compact_fleet` | The Compact Fleet | open_the_compact | – | 18,5 | 70 | navy_experience 15; equipment convoy_1 25; for every Compact member: navy_experience 5 (via call zin_lerendor_compact_gift) | 10 |
-| `compact_levies` | The Compact Levies | open_the_compact / gateway_talks | – | 20,5 | 70 | add_spirit compact_levies_spirit; if hegemony ≥ 20: manpower 10000, else manpower 5000 | 12 |
-| `first_among_equals` | First Among Equals | compact_fleet / compact_levies | one_banner_for_the_north | 18,6 | 70 | call zin_lerendor_compact_lean(10); stability 0.05; political_power 50 | 10; hist, hon ×3 |
-| `one_banner_for_the_north` | One Banner for the North | compact_levies | first_among_equals | 21,6 | 70 | flag zin_lerendor_one_banner (unlocks `zin_leren_offer_protection`); war_support 0.05; call zin_lerendor_compact_lean(-5) | 10; sup ×5 |
+| `the_leren_compact` | The Sounding Whale | – | – | 24,0 | 70 | flag zin_lerendor_compact_open (decision category); political_power 25; lean +10 on Eekedor | 40 |
+| `compact_council` | Convene the Compact Council | the_leren_compact | – | 23,1 | 70 | event zin_lerendor.6; add_spirit compact_council_spirit; event_for Andos Enda zin_lerendor.26 (letters of friendship; Andos Enda is not a Compact member at the start, decision S5) | 20 |
+| `envoys_to_the_north` | Envoys to the Northern Crowns | the_leren_compact | – | 26,1 | 35 | flag zin_lerendor_envoys (unlocks `zin_leren_send_envoys`); political_power 25 | 20 |
+| `eekedor_partnership` | The Eekedor Partnership | compact_council | – | 23,2 | 70 | lean +15 on Eekedor; political_power 25; for_country Eekedor: political_power 25 | 10 |
+| `compact_tariff` | The Compact Tariff | compact_council / envoys_to_the_north | – | 25,2 | 70 | flag zin_lerendor_tariff (unlocks `zin_leren_trade_charter`); building industrial_complex 1 @capital | 15 |
+| `tolvael_question` | The Tolvael Question | envoys_to_the_north | – | 27,2 | 70 | event_for Tolvael zin_lerendor.7 | 15 |
+| `marriages_across_the_north` | Marriages Across the North | eekedor_partnership / compact_tariff | – | 23,3 | 70 | flag zin_lerendor_marriages (unlocks `zin_leren_marriage_pact`); stability 0.02 | 12 |
+| `molot_marches` | The Molot Marches | compact_tariff / tolvael_question | – | 25,3 | 70 | event_for Molot zin_lerendor.8 | 12 |
+| `mina_and_the_hold` | Mina and The Hold | tolvael_question | – | 27,3 | 70 | lean +15 on Mina; lean +15 on The Hold | 15 |
+| `open_the_compact` | Open the Compact to the Small Crowns | marriages_across_the_north / molot_marches | – | 24,4 | 70 | flag zin_lerendor_open_compact (unlocks `zin_leren_invite_to_compact`); political_power 50 | 20 |
+| `gateway_talks` | Talks at the Gateway | molot_marches / mina_and_the_hold | – | 26,4 | 70 | lean +20 on R'en; standing -3 | 10; sup ×3 |
+| `compact_fleet` | The Compact Fleet | open_the_compact | – | 23,5 | 70 | navy_experience 15; equipment convoy_1 25; for every Compact member: navy_experience 5 (via call zin_lerendor_compact_gift) | 10 |
+| `compact_levies` | The Compact Levies | open_the_compact / gateway_talks | – | 25,5 | 70 | add_spirit compact_levies_spirit; if hegemony ≥ 20: manpower 10000, else manpower 5000 | 12 |
+| `first_among_equals` | First Among Equals | compact_fleet / compact_levies | one_banner_for_the_north | 23,6 | 70 | call zin_lerendor_compact_lean(10); stability 0.05; political_power 50 | 10; hist, hon ×3 |
+| `one_banner_for_the_north` | One Banner for the North | compact_levies | first_among_equals | 25,6 | 70 | flag zin_lerendor_one_banner (unlocks `zin_leren_offer_protection`); war_support 0.05; call zin_lerendor_compact_lean(-5) | 10; sup ×5 |
 
 ### Branch 5: Across the Dark Straits
 
@@ -151,17 +151,17 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `across_the_dark_straits` | Across the Dark Straits | – | – | 24,0 | 70 | flag zin_lerendor_dark_shore (Dark Lands coastal countries become Compact decision targets); political_power 25 | 10 |
-| `sea_of_darkness_charts` | Charts of the Sea of Darkness | across_the_dark_straits | – | 23,1 | 35 | navy_experience 10; research [naval_doctrine] 30% ×1 | 10 |
-| `friends_of_the_dark_sea_accord` | Friends of the Hearth-Iron | across_the_dark_straits | – | 25,1 | 70 | lean +15 on Dondor; lean +10 on Belonton | 10 |
-| `blackton_free_towns` | The Free Towns of Blackton | sea_of_darkness_charts | – | 24,2 | 70 | lean +20 on Blackton; political_power 25 | 10 |
-| `watch_on_goldoroth` | Watch on Goldoroth | friends_of_the_dark_sea_accord / sea_of_darkness_charts | – | 26,2 | 70 | army_experience 10; flag zin_lerendor_watching_goldoroth | 10 |
-| `shield_of_dondor` | The Shield of Dondor | friends_of_the_dark_sea_accord | bargain_with_goldoroth | 26,3 | 70 | guarantee Dondor; lean +15 on Dondor; lean -20 on Goldoroth | 10; hist, hon ×2 |
-| `bargain_with_goldoroth` | Bargain with Goldoroth | watch_on_goldoroth | shield_of_dondor | 28,3 | 70 | event_for Goldoroth zin_lerendor.9; lean +25 on Goldoroth; lean -15 on Dondor | 5; sup ×3 |
-| `whispers_in_the_dark_holds` | Whispers in the Dark Holds | watch_on_goldoroth | – | 25,4 | 35 | event zin_lerendor.10; flag zin_leren_heard_whispers | 10 |
-| `dark_shore_protectorate` | The Dark Shore Protectorate | blackton_free_towns + (shield_of_dondor / bargain_with_goldoroth) | – | 23,5 | 70 | flag zin_lerendor_dark_protection (Dark Shore targets for `zin_leren_offer_protection` at lean 80, or 60 on supremacy); lean +10 on Blackton | 8; sup ×3 |
-| `close_the_dark_straits` | Close the Dark Straits | whispers_in_the_dark_holds | – | 25,5 | 70 | building coastal_bunker 1 @random_coastal ×2; building naval_base 1 @random_coastal | 8 |
-| `wardens_of_the_dark_straits` | Wardens of the Dark Straits | dark_shore_protectorate / close_the_dark_straits | – | 24,6 | 70 | navy_experience 15; political_power 50; if check zin_lerendor_dark_shore_war and focus shield_of_dondor done: wargoal Goldoroth puppet_wargoal_focus | 8; ×5 if Goldoroth attacks Dondor |
+| `across_the_dark_straits` | Across the Dark Straits | – | – | 29,0 | 70 | flag zin_lerendor_dark_shore (Dark Lands coastal countries become Compact decision targets); political_power 25 | 10 |
+| `sea_of_darkness_charts` | Charts of the Sea of Darkness | across_the_dark_straits | – | 28,1 | 35 | navy_experience 10; research [naval_doctrine] 30% ×1 | 10 |
+| `friends_of_the_dark_sea_accord` | Friends of the Hearth-Iron | across_the_dark_straits | – | 30,1 | 70 | lean +15 on Dondor; lean +10 on Belonton | 10 |
+| `blackton_free_towns` | The Free Towns of Blackton | sea_of_darkness_charts | – | 28,4 | 70 | lean +20 on Blackton; political_power 25 | 10 |
+| `watch_on_goldoroth` | Watch on Goldoroth | friends_of_the_dark_sea_accord / sea_of_darkness_charts | – | 32,2 | 70 | army_experience 10; flag zin_lerendor_watching_goldoroth | 10 |
+| `shield_of_dondor` | The Shield of Dondor | friends_of_the_dark_sea_accord | bargain_with_goldoroth | 29,3 | 70 | guarantee Dondor; lean +15 on Dondor; lean -20 on Goldoroth | 10; hist, hon ×2 |
+| `bargain_with_goldoroth` | Bargain with Goldoroth | watch_on_goldoroth | shield_of_dondor | 31,3 | 70 | event_for Goldoroth zin_lerendor.9; lean +25 on Goldoroth; lean -15 on Dondor | 5; sup ×3 |
+| `whispers_in_the_dark_holds` | Whispers in the Dark Holds | watch_on_goldoroth | – | 33,4 | 35 | event zin_lerendor.10; flag zin_leren_heard_whispers | 10 |
+| `dark_shore_protectorate` | The Dark Shore Protectorate | blackton_free_towns + (shield_of_dondor / bargain_with_goldoroth) | – | 29,5 | 70 | flag zin_lerendor_dark_protection (Dark Shore targets for `zin_leren_offer_protection` at lean 80, or 60 on supremacy); lean +10 on Blackton | 8; sup ×3 |
+| `close_the_dark_straits` | Close the Dark Straits | whispers_in_the_dark_holds | – | 33,5 | 70 | building coastal_bunker 1 @random_coastal ×2; building naval_base 1 @random_coastal | 8 |
+| `wardens_of_the_dark_straits` | Wardens of the Dark Straits | dark_shore_protectorate / close_the_dark_straits | – | 29,6 | 70 | navy_experience 15; political_power 50; if check zin_lerendor_dark_shore_war and focus shield_of_dondor done: wargoal Goldoroth puppet_wargoal_focus | 8; ×5 if Goldoroth attacks Dondor |
 
 ### Branch 6: The Long Watch
 
@@ -169,21 +169,21 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_long_watch` | The Long Watch | – | – | 28,0 | 70 | call zin_lerendor_recruit(zin_lerendor_hesk); army_experience 10 | 15 |
-| `hear_the_fishermen` | Hear the Fishermen | the_long_watch | – | 27,1 | 35 | flag zin_leren_heard_fishermen (enables `zin_leren.50`); navy_experience 5 | 10 |
-| `the_kings_army` | The King's Army | the_long_watch | – | 29,1 | 70 | research [land_doctrine] 50% ×1; army_experience 10 | 12 |
-| `watchfires_on_the_capes` | Watch-Fires on the Capes | hear_the_fishermen | – | 28,2 | 70 | building coastal_bunker 1 @strait_north; building infrastructure 1 @random_owned | 10 |
-| `muster_rolls` | Muster Rolls of the Two Crowns | the_kings_army | – | 30,2 | 70 | manpower 10000; cohesion +3 | 10 |
-| `keeps_on_the_northern_shore` | Keeps on the Northern Shore | watchfires_on_the_capes / muster_rolls | – | 30,3 | 70 | building coastal_bunker 2 @random_coastal; add_spirit long_watch | 10 |
-| `scholars_of_the_dead` | Scholars of the Dead | keeps_on_the_northern_shore | – | 27,4 | 70 | event zin_lerendor.11; political_power 25 | 8 |
-| `leren_shieldwall` | The Leren Shieldwall | keeps_on_the_northern_shore / muster_rolls | – | 29,4 | 70 | add_spirit shieldwall; research [land_doctrine] 50% ×1 | 10 |
-| `patrol_the_black_islands` | Patrol the Black Islands | scholars_of_the_dead / leren_shieldwall | – | 28,5 | 70 | navy_experience 10; if not flag zin_lerendor_black_ships_told: event zin_leren.50 and flag zin_lerendor_black_ships_told | 8 |
-| `the_dead_walk` | The Dead Walk | patrol_the_black_islands | – | 28,6 | 35 | Avail: global_flag zin_zol_rising; add_spirit dead_walk; manpower 10000 | 500 when available |
-| `fire_and_salt` | Fire and Salt | the_dead_walk | – | 27,7 | 70 | add_spirit fire_and_salt_spirit; equipment zin_arms_equipment 1000 | 50 |
-| `levy_of_the_north` | The Levy of the North | the_dead_walk | – | 29,7 | 70 | manpower 15000; equipment zin_arms_equipment 1500 | 50 |
-| `seek_the_old_wards` | Seek the Old Wards | fire_and_salt | – | 27,8 | 70 | flag zin_leren_seeks_wards; political_power 50; tooltip "The wardens' old craft is sought. What it can still do is unknown." | 30 |
-| `hold_the_capes` | Hold the Capes | levy_of_the_north | – | 29,8 | 70 | building coastal_bunker 2 @strait_north; tooltip "Counts toward barring the strait." | 40 |
-| `the_watch_holds` | The Watch Holds | seek_the_old_wards / hold_the_capes | – | 28,9 | 70 | swap_spirit long_watch→watch_holds; war_support 0.05 | 40 |
+| `the_long_watch` | The Long Watch | – | – | 36,0 | 70 | call zin_lerendor_recruit(zin_lerendor_hesk); army_experience 10 | 15 |
+| `hear_the_fishermen` | Hear the Fishermen | the_long_watch | – | 35,1 | 35 | flag zin_leren_heard_fishermen (enables `zin_leren.50`); navy_experience 5 | 10 |
+| `the_kings_army` | The King's Army | the_long_watch | – | 37,1 | 70 | research [land_doctrine] 50% ×1; army_experience 10 | 12 |
+| `watchfires_on_the_capes` | Watch-Fires on the Capes | hear_the_fishermen | – | 35,2 | 70 | building coastal_bunker 1 @strait_north; building infrastructure 1 @random_owned | 10 |
+| `muster_rolls` | Muster Rolls of the Two Crowns | the_kings_army | – | 37,2 | 70 | manpower 10000; cohesion +3 | 10 |
+| `keeps_on_the_northern_shore` | Keeps on the Northern Shore | watchfires_on_the_capes / muster_rolls | – | 35,3 | 70 | building coastal_bunker 2 @random_coastal; add_spirit long_watch | 10 |
+| `scholars_of_the_dead` | Scholars of the Dead | keeps_on_the_northern_shore | – | 35,4 | 70 | event zin_lerendor.11; political_power 25 | 8 |
+| `leren_shieldwall` | The Leren Shieldwall | keeps_on_the_northern_shore / muster_rolls | – | 37,4 | 70 | add_spirit shieldwall; research [land_doctrine] 50% ×1 | 10 |
+| `patrol_the_black_islands` | Patrol the Black Islands | scholars_of_the_dead / leren_shieldwall | – | 35,5 | 70 | navy_experience 10; if not flag zin_lerendor_black_ships_told: event zin_leren.50 and flag zin_lerendor_black_ships_told | 8 |
+| `the_dead_walk` | The Dead Walk | patrol_the_black_islands | – | 35,6 | 35 | Avail: global_flag zin_zol_rising; add_spirit dead_walk; manpower 10000 | 500 when available |
+| `fire_and_salt` | Fire and Salt | the_dead_walk | – | 34,7 | 70 | add_spirit fire_and_salt_spirit; equipment zin_arms_equipment 1000 | 50 |
+| `levy_of_the_north` | The Levy of the North | the_dead_walk | – | 36,7 | 70 | manpower 15000; equipment zin_arms_equipment 1500 | 50 |
+| `seek_the_old_wards` | Seek the Old Wards | fire_and_salt | – | 34,8 | 70 | flag zin_leren_seeks_wards; political_power 50; tooltip "The wardens' old craft is sought. What it can still do is unknown." | 30 |
+| `hold_the_capes` | Hold the Capes | levy_of_the_north | – | 36,8 | 70 | building coastal_bunker 2 @strait_north; tooltip "Counts toward barring the strait." | 40 |
+| `the_watch_holds` | The Watch Holds | seek_the_old_wards / hold_the_capes | – | 34,9 | 70 | swap_spirit long_watch→watch_holds; war_support 0.05 | 40 |
 
 ### Branch 7: Honour the Treaty
 
@@ -191,18 +191,18 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `honour_the_treaty` | Honour the Treaty | question_of_the_strait | stand_apart, master_of_the_strait | 7,8 | 70 | Avail: standing ≥ -30; flag zin_leren_route_honour; standing +15; call zin_leren_clear_grievances; add_spirit treaty_kept | route rule (see AI); free: 50 + standing |
-| `renew_the_oaths` | Renew the Oaths of 512 | honour_the_treaty | – | 6,9 | 70 | event_for Aenor zin_lerendor.12 | 50 |
-| `envoys_to_parim` | A Standing Embassy in Parim | honour_the_treaty | – | 8,9 | 35 | political_power 25; standing +5 | 30 |
-| `joint_squadron` | The Joint Squadron | renew_the_oaths | – | 6,10 | 70 | navy_experience 20; building naval_base 1 @sonargur | 30 |
-| `answer_the_lost_cause` | Answer the Lost Cause | envoys_to_parim | – | 8,10 | 70 | flag zin_leren_in_lost_cause (read by the Aenor spec); war_support 0.05; army_experience 10 | 30 |
-| `faithful_to_the_crown` | Faithful to the Crown of Parim | joint_squadron / answer_the_lost_cause | faithful_to_the_realm | 5,11 | 70 | standing +10; call zin_afrit_add_footholds(1); political_power 50 | 20; ×0.1 if Faithful to the Realm is available |
-| `shield_the_northern_coast` | Shield Aenor's Northern Coast | joint_squadron | – | 7,11 | 70 | navy_experience 15; flag zin_lerendor_guards_aenor_coast; tooltip "Leren squadrons patrol the strait for Aenor." | 30 |
-| `faithful_to_the_realm` | Faithful to the Realm | answer_the_lost_cause | faithful_to_the_crown | 9,11 | 70 | Avail: global_flag zin_afrit_revealed, or (zin_einar_named and zin_golden_king_dead); flag zin_lerendor_for_the_realm; call zin_afrit_add_footholds(-1); war_support 0.05 | 100 when available |
-| `when_aenor_calls` | When Aenor Calls | shield_the_northern_coast | – | 7,12 | 35 | Avail: check zin_lerendor_aenor_attacked, or zin_war_of_last_crowns; event zin_leren.20 (if already honoured: war_support 0.10) | 500 when available |
-| `the_crowns_fleet` | The Crown's Fleet | faithful_to_the_crown + when_aenor_calls | – | 5,13 | 70 | navy_experience 25; call zin_lerendor_lay_down_ships(2) | 40 |
-| `relief_of_parim` | The Relief of Parim | when_aenor_calls | – | 7,13 | 70 | Avail: check zin_lerendor_parim_lost; army_experience 25; war_support 0.10; timed_spirit relief_host 365d | 100 when available |
-| `northern_companies` | The Northern Companies | faithful_to_the_realm | – | 9,13 | 70 | Avail: global_flag zin_einar_returned; flag zin_leren_companies_with_einar (read by the Einar spec); army_experience 15; manpower -5000 | 100 when available |
+| `honour_the_treaty` | Honour the Treaty | question_of_the_strait | stand_apart, master_of_the_strait | 10,8 | 70 | Avail: standing ≥ -30; flag zin_leren_route_honour; standing +15; call zin_leren_clear_grievances; add_spirit treaty_kept | route rule (see AI); free: 50 + standing |
+| `renew_the_oaths` | Renew the Oaths of 512 | honour_the_treaty | – | 9,9 | 70 | event_for Aenor zin_lerendor.12 | 50 |
+| `envoys_to_parim` | A Standing Embassy in Parim | honour_the_treaty | – | 12,9 | 35 | political_power 25; standing +5 | 30 |
+| `joint_squadron` | The Joint Squadron | renew_the_oaths | – | 9,10 | 70 | navy_experience 20; building naval_base 1 @sonargur | 30 |
+| `answer_the_lost_cause` | Answer the Lost Cause | envoys_to_parim | – | 12,10 | 70 | flag zin_leren_in_lost_cause (read by the Aenor spec); war_support 0.05; army_experience 10 | 30 |
+| `faithful_to_the_crown` | Faithful to the Crown of Parim | joint_squadron / answer_the_lost_cause | faithful_to_the_realm | 10,11 | 70 | standing +10; call zin_afrit_add_footholds(1); political_power 50 | 20; ×0.1 if Faithful to the Realm is available |
+| `shield_the_northern_coast` | Shield Aenor's Northern Coast | joint_squadron | – | 8,11 | 70 | navy_experience 15; flag zin_lerendor_guards_aenor_coast; tooltip "Leren squadrons patrol the strait for Aenor." | 30 |
+| `faithful_to_the_realm` | Faithful to the Realm | answer_the_lost_cause | faithful_to_the_crown | 12,11 | 70 | Avail: global_flag zin_afrit_revealed, or (zin_einar_named and zin_golden_king_dead); flag zin_lerendor_for_the_realm; call zin_afrit_add_footholds(-1); war_support 0.05 | 100 when available |
+| `when_aenor_calls` | When Aenor Calls | shield_the_northern_coast | – | 8,12 | 35 | Avail: check zin_lerendor_aenor_attacked, or zin_war_of_last_crowns; event zin_leren.20 (if already honoured: war_support 0.10) | 500 when available |
+| `the_crowns_fleet` | The Crown's Fleet | faithful_to_the_crown + when_aenor_calls | – | 7,13 | 70 | navy_experience 25; call zin_lerendor_lay_down_ships(2) | 40 |
+| `relief_of_parim` | The Relief of Parim | when_aenor_calls | – | 9,13 | 70 | Avail: check zin_lerendor_parim_lost; army_experience 25; war_support 0.10; timed_spirit relief_host 365d | 100 when available |
+| `northern_companies` | The Northern Companies | faithful_to_the_realm | – | 12,13 | 70 | Avail: global_flag zin_einar_returned; flag zin_leren_companies_with_einar (read by the Einar spec); army_experience 15; manpower -5000 | 100 when available |
 | `the_old_alliance_restored` | The Old Alliance Restored | the_crowns_fleet / relief_of_parim / northern_companies | – | 7,14 | 70 | Avail: Aenor exists; Lerendor not at war with Aenor; zin_einar_crowned or zin_afrit_dead or check zin_lerendor_aenor_at_peace; standing +25; add_spirit old_alliance; tooltip "An outcome of this game, not history." | 50 |
 
 ### Branch 8: The North Stands Apart (historical)
@@ -211,18 +211,18 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `stand_apart` | The North Stands Apart | question_of_the_strait | honour_the_treaty, master_of_the_strait | 13,8 | 70 | Avail: standing ≤ 30; flag zin_leren_route_break; standing -10; add_spirit the_north_apart | hist 1000; free: 50 − standing ÷ 2 |
-| `count_the_grievances` | Count the Grievances | stand_apart | – | 12,9 | 35 | event zin_lerendor.13; political_power 50; war_support 0.03 | 40 |
-| `the_neutral_north` | The Neutral North | stand_apart | – | 14,9 | 70 | stability 0.05; call zin_lerendor_compact_lean(5) | 40 |
-| `withdraw_from_the_treaty` | Withdraw from the Treaty | count_the_grievances + the_neutral_north | – | 13,10 | 35 | Avail: not zin_leren_withdrawal; zin_war_of_last_crowns, or (zin_golden_king_dead and standing ≤ -60); call zin_leren_withdraw | hist: 0 before zin_war_of_last_crowns, 1000 after |
-| `close_the_northern_seas` | Close the Northern Seas | withdraw_from_the_treaty | – | 11,11 | 70 | flag zin_lerendor_seas_closed (permits Close the Strait); building coastal_bunker 1 @sonargur; navy_experience 15 | 50 |
-| `armed_neutrality` | Armed Neutrality | withdraw_from_the_treaty | – | 13,11 | 70 | add_spirit armed_neutrality_spirit; manpower 10000 | 60 |
-| `no_crown_above_ours` | No Crown Above Ours | withdraw_from_the_treaty | – | 15,11 | 70 | political_power 100; popularity dominion 0.10; cohesion +5; stability 0.03 | 30 |
-| `shelter_the_refugees` | Shelter the Refugees | close_the_northern_seas / armed_neutrality | – | 12,12 | 70 | Avail: zin_war_of_last_crowns; event zin_lerendor.17 | 40 |
-| `hold_the_north_alone` | Hold the North Alone | armed_neutrality / no_crown_above_ours | – | 14,12 | 70 | Avail: zin_zol_rising; add_spirit hold_north | 200 when available |
-| `free_companies` | Free Companies for the Coalition | shelter_the_refugees | – | 12,13 | 70 | Avail: zin_einar_returned; event zin_lerendor.18; flag zin_leren_companies_with_einar; army_experience 15 | 300 when available |
-| `a_treaty_among_equals` | A Treaty Among Equals | hold_the_north_alone | – | 14,13 | 70 | Avail: zin_afrit_dead or zin_einar_crowned; Aenor exists; event_for Aenor zin_lerendor.15; tooltip "An outcome of this game, not history." | 100 when available |
-| `the_free_north` | The Free North | free_companies / a_treaty_among_equals | – | 13,14 | 70 | swap_spirit the_north_apart→free_north | 50 |
+| `stand_apart` | The North Stands Apart | question_of_the_strait | honour_the_treaty, master_of_the_strait | 17,8 | 70 | Avail: standing ≤ 30; flag zin_leren_route_break; standing -10; add_spirit the_north_apart | hist 1000; free: 50 − standing ÷ 2 |
+| `count_the_grievances` | Count the Grievances | stand_apart | – | 16,9 | 35 | event zin_lerendor.13; political_power 50; war_support 0.03 | 40 |
+| `the_neutral_north` | The Neutral North | stand_apart | – | 18,9 | 70 | stability 0.05; call zin_lerendor_compact_lean(5) | 40 |
+| `withdraw_from_the_treaty` | Withdraw from the Treaty | count_the_grievances + the_neutral_north | – | 16,10 | 35 | Avail: not zin_leren_withdrawal; zin_war_of_last_crowns, or (zin_golden_king_dead and standing ≤ -60); call zin_leren_withdraw | hist: 0 before zin_war_of_last_crowns, 1000 after |
+| `close_the_northern_seas` | Close the Northern Seas | withdraw_from_the_treaty | – | 14,11 | 70 | flag zin_lerendor_seas_closed (permits Close the Strait); building coastal_bunker 1 @sonargur; navy_experience 15 | 50 |
+| `armed_neutrality` | Armed Neutrality | withdraw_from_the_treaty | – | 16,11 | 70 | add_spirit armed_neutrality_spirit; manpower 10000 | 60 |
+| `no_crown_above_ours` | No Crown Above Ours | withdraw_from_the_treaty | – | 18,11 | 70 | political_power 100; popularity dominion 0.10; cohesion +5; stability 0.03 | 30 |
+| `shelter_the_refugees` | Shelter the Refugees | close_the_northern_seas / armed_neutrality | – | 14,12 | 70 | Avail: zin_war_of_last_crowns; event zin_lerendor.17 | 40 |
+| `hold_the_north_alone` | Hold the North Alone | armed_neutrality / no_crown_above_ours | – | 16,12 | 70 | Avail: zin_zol_rising; add_spirit hold_north | 200 when available |
+| `free_companies` | Free Companies for the Coalition | shelter_the_refugees | – | 14,13 | 70 | Avail: zin_einar_returned; event zin_lerendor.18; flag zin_leren_companies_with_einar; army_experience 15 | 300 when available |
+| `a_treaty_among_equals` | A Treaty Among Equals | hold_the_north_alone | – | 16,13 | 70 | Avail: zin_afrit_dead or zin_einar_crowned; Aenor exists; event_for Aenor zin_lerendor.15; tooltip "An outcome of this game, not history." | 100 when available |
+| `the_free_north` | The Free North | free_companies / a_treaty_among_equals | – | 14,14 | 70 | swap_spirit the_north_apart→free_north | 50 |
 
 ### Branch 9: Mastery of the Strait
 
@@ -230,17 +230,17 @@ The Question of the Strait (column 13, row 7) sits at the foot of the Two Crowns
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `master_of_the_strait` | Mastery of the Strait | question_of_the_strait | honour_the_treaty, stand_apart | 20,8 | 70 | Avail: hegemony ≥ 40 or focus masters_of_the_strait_waters done; flag zin_leren_route_supremacy; standing -10; add_spirit strait_ambition | route rule; free: hegemony (×2 with Admiralty Ascendant) |
-| `claim_both_shores` | Claim Both Shores | master_of_the_strait | – | 19,9 | 70 | war_support 0.05; political_power 50; tooltip "Claims follow once the treaty is torn." | 50 |
-| `the_iron_toll` | The Iron Toll | master_of_the_strait | – | 21,9 | 35 | flag zin_lerendor_iron_toll (permits toll level 4); call zin_leren_set_toll_level(3); political_power 50; standing -10 | 50 |
-| `tear_up_the_treaty` | Tear Up the Treaty | claim_both_shores + the_iron_toll | – | 20,10 | 35 | Avail: not zin_leren_withdrawal; zin_war_of_last_crowns, or (zin_golden_king_dead and standing ≤ -60); call zin_leren_withdraw | 1000 when available |
-| `gateway_of_r_en` | The Gateway of R'en | tear_up_the_treaty | – | 19,11 | 70 | if check zin_lerendor_r_en_friendly: call zin_leren_offer_protection(R'en); else: call zin_leren_claim_r_en | 60 |
-| `fleet_of_dominion` | A Fleet of Dominion | tear_up_the_treaty | – | 21,11 | 70 | call zin_lerendor_lay_down_ships(3); add_spirit fleet_of_dominion_spirit | 60 |
+| `master_of_the_strait` | Mastery of the Strait | question_of_the_strait | honour_the_treaty, stand_apart | 22,8 | 70 | Avail: hegemony ≥ 40 or focus masters_of_the_strait_waters done; flag zin_leren_route_supremacy; standing -10; add_spirit strait_ambition | route rule; free: hegemony (×2 with Admiralty Ascendant) |
+| `claim_both_shores` | Claim Both Shores | master_of_the_strait | – | 21,9 | 70 | war_support 0.05; political_power 50; tooltip "Claims follow once the treaty is torn." | 50 |
+| `the_iron_toll` | The Iron Toll | master_of_the_strait | – | 23,9 | 35 | flag zin_lerendor_iron_toll (permits toll level 4); call zin_leren_set_toll_level(3); political_power 50; standing -10 | 50 |
+| `tear_up_the_treaty` | Tear Up the Treaty | claim_both_shores + the_iron_toll | – | 21,10 | 35 | Avail: not zin_leren_withdrawal; zin_war_of_last_crowns, or (zin_golden_king_dead and standing ≤ -60); call zin_leren_withdraw | 1000 when available |
+| `gateway_of_r_en` | The Gateway of R'en | tear_up_the_treaty | – | 20,11 | 70 | if check zin_lerendor_r_en_friendly: call zin_leren_offer_protection(R'en); else: call zin_leren_claim_r_en | 60 |
+| `fleet_of_dominion` | A Fleet of Dominion | tear_up_the_treaty | – | 22,11 | 70 | call zin_lerendor_lay_down_ships(3); add_spirit fleet_of_dominion_spirit | 60 |
 | `crown_of_the_strait` | Crown of the Strait | gateway_of_r_en / fleet_of_dominion | – | 20,12 | 70 | event zin_lerendor.16; political_power 100; stability 0.03 | 50 |
 | `the_far_shore` | The Far Shore | crown_of_the_strait | – | 19,13 | 70 | Avail: zin_war_of_last_crowns; call zin_leren_claim_far_shore | 80 when available |
 | `tribute_of_the_dark_shore` | Tribute of the Dark Shore | crown_of_the_strait | – | 21,13 | 70 | call zin_lerendor_dark_shore_tribute | 50 |
-| `sovereign_of_the_narrow_sea` | Sovereign of the Narrow Sea | the_far_shore / tribute_of_the_dark_shore | – | 20,14 | 70 | Avail: check zin_leren_holds_strait; call zin_leren_declare_supremacy; swap_spirit strait_ambition→sovereign | 500 when available |
-| `the_leren_hegemony` | The Leren Hegemony | sovereign_of_the_narrow_sea | – | 20,15 | 70 | Avail: hegemony ≥ 80; stability 0.05; war_support 0.05; call zin_lerendor_protect_compact; tooltip "An outcome of this game, not history." | 100 when available |
+| `sovereign_of_the_narrow_sea` | Sovereign of the Narrow Sea | the_far_shore / tribute_of_the_dark_shore | – | 19,14 | 70 | Avail: check zin_leren_holds_strait; call zin_leren_declare_supremacy; swap_spirit strait_ambition→sovereign | 500 when available |
+| `the_leren_hegemony` | The Leren Hegemony | sovereign_of_the_narrow_sea | – | 19,15 | 70 | Avail: hegemony ≥ 80; stability 0.05; war_support 0.05; call zin_lerendor_protect_compact; tooltip "An outcome of this game, not history." | 100 when available |
 
 ## Implementation
 
@@ -430,7 +430,7 @@ With `zin_rule_leren_route = historical` or `zin_rule_historical_path`, factors 
 
 1. The compiler builds `lerendor.json` with no errors: 127 focuses, unique positions, prerequisites above their focuses, the exclusions (*Keep the Treaty Toll* / *Full Strait Dues*, *The Strait Watch* / *Beyond the Strait*, *Endow the Temples* / *The Crown Over the Altar*, the three court parties, *First Among Equals* / *One Banner for the North*, *The Shield of Dondor* / *Bargain with Goldoroth*, the three routes, *Faithful to the Crown* / *Faithful to the Realm*) symmetric, days 35 or 70, no `raw` block, no unknown modifier, effect, trigger or event; compiler checks 1–7 pass.
 2. Every focus icon is a catalog key and every event picture a picture key with the standard crop; all 31 spirits load and every modifier key is in the game's `modifiers_documentation.md`.
-3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` shows nine readable branches within 30 columns and 16 rows.
+3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` shows nine readable branches within 38 columns and 16 rows.
 4. On 1 Thaw 4A 1748, no available focus can create a war goal, a claim or a war (offline scan of every focus reachable before 4A 1751 without story flags).
 5. *The Question of the Strait* is unavailable on day one and becomes available after `zin_golden_king_dead` or on 1 Thaw 4A 1751.
 6. Isolated Linux run, one in-game year under the historical rule: AI Lerendor takes *The Two Crowns of Leren*, *The Strait Treasury*, *Fleets of the Strait*, *Read the Toll Rolls* and *Reopen the Toll Quarrel* by Ironfrost 4A 1749 (±120 days) and declares no war.

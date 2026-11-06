@@ -14,7 +14,7 @@ The tree is also the **module library** for the four tier B island trees ([../re
 | Tier | C (shared; size 40 to 70 focuses) |
 | Countries (15) | Agla, Kea, Yumbo, Angsutz, Dunn, Finn, Jingar, Lua, Meng, Pon, Sidea Islands, Torsor, Yongrost, Yongyong, Yowi-yoor |
 | Focuses | 46 in ten parts (root and modules I1 to I9) |
-| Width | columns 0 to 24, rows 0 to 8 |
+| Width | columns 0 to 23, rows 0 to 8 |
 | Events | namespace `zin_shared_islands_of_the_south` (two events) |
 | Spirits | `zin_shared_islands_of_the_south_<key>` (13) |
 | Raw blocks | none |
@@ -81,7 +81,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. **The str
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `keepers_of_the_shore` | [ROOT.GetName] Keeps Its Shores | – | – | 12,0 | 70 | political_power 50; stability 0.02 | 100 | `fishing_boats` |
+| `keepers_of_the_shore` | [ROOT.GetName] Keeps Its Shores | – | – | 11,0 | 70 | political_power 50; stability 0.02 | 100 | `fishing_boats` |
 
 ### I1. The Sea Provides
 
@@ -94,7 +94,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. **The str
 | `pearl_divers` | The Pearl Divers | nets_and_boats | – | 2,2 | 35 | political_power 25; stability 0.02 | 25 | `coin_chest` |
 | `boatwrights_of_the_isles` | Boatwrights of the Isles | salt_pans | – | 0,3 | 70 | building industrial_complex 1 @capital | 25 | `shipwright_yard` |
 | `island_markets` | Island Markets | salt_pans / pearl_divers | – | 2,3 | 70 | add_spirit island_markets_spirit | 25 | `market_stalls` |
-| `the_fishing_fleets` | The Fishing Fleets | boatwrights_of_the_isles / island_markets | – | 1,4 | 70 | add_spirit fishing_fleets | 20 | `anchor_rope` |
+| `the_fishing_fleets` | The Fishing Fleets | boatwrights_of_the_isles / island_markets | – | 0,4 | 70 | add_spirit fishing_fleets | 20 | `anchor_rope` |
 
 ### I2. The Guest-Right
 
@@ -102,12 +102,12 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. **The str
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_guest_right` | The Guest-Right | keepers_of_the_shore | – | 5,1 | 70 | add_spirit guest_right | 40; hist ×1.5 | `feast_table` |
-| `island_feasts` | Island Feasts | the_guest_right | – | 4,2 | 35 | event .1 | 25 | `feast_table` |
-| `shelter_for_the_wrecked` | Shelter for the Wrecked | the_guest_right | – | 6,2 | 70 | building naval_base 1 @random_coastal; if stage 4 and check zin_einar_is_host: Regard +10 | 30 | `shipwreck` |
-| `lamps_on_the_reefs` | Lamps on the Reefs | island_feasts / shelter_for_the_wrecked | – | 4,3 | 70 | add_spirit reef_lamps | 20 | `lighthouse` |
-| `carry_it_to_gala` | Carry It to Gala | shelter_for_the_wrecked | – | 6,3 | 35 | Avail: exists Gala Elves. Counsel +3; political_power 25; tooltip "When the tales of men grow too old for any man to explain, carry them to Gala." | 20 | `book_lore` |
-| `a_welcome_on_every_shore` | A Welcome on Every Shore | lamps_on_the_reefs / carry_it_to_gala | – | 5,4 | 70 | stability 0.03; political_power 25; if stage 4 to 6: Regard +10 | 20 | `olive_branch` |
+| `the_guest_right` | The Guest-Right | keepers_of_the_shore | – | 10,1 | 70 | add_spirit guest_right | 40; hist ×1.5 | `feast_table` |
+| `island_feasts` | Island Feasts | the_guest_right | – | 9,2 | 35 | event .1 | 25 | `feast_table` |
+| `shelter_for_the_wrecked` | Shelter for the Wrecked | the_guest_right | – | 11,2 | 70 | building naval_base 1 @random_coastal; if stage 4 and check zin_einar_is_host: Regard +10 | 30 | `shipwreck` |
+| `lamps_on_the_reefs` | Lamps on the Reefs | island_feasts / shelter_for_the_wrecked | – | 9,3 | 70 | add_spirit reef_lamps | 20 | `lighthouse` |
+| `carry_it_to_gala` | Carry It to Gala | shelter_for_the_wrecked | – | 11,3 | 35 | Avail: exists Gala Elves. Counsel +3; political_power 25; tooltip "When the tales of men grow too old for any man to explain, carry them to Gala." | 20 | `book_lore` |
+| `a_welcome_on_every_shore` | A Welcome on Every Shore | lamps_on_the_reefs / carry_it_to_gala | – | 9,4 | 70 | stability 0.03; political_power 25; if stage 4 to 6: Regard +10 | 20 | `olive_branch` |
 
 ### I3. Old Tales of the Isles
 
@@ -115,10 +115,10 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. **The str
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `old_tales_of_the_isles` | Old Tales of the Isles | keepers_of_the_shore | – | 9,1 | 35 | political_power 25 | 25 | `book_lore` |
-| `the_reef_singers` | The Reef Singers | old_tales_of_the_isles | – | 8,2 | 35 | event .2 | 20 | `storm_sea` |
-| `keepers_of_old_names` | Keepers of Old Names | old_tales_of_the_isles | – | 10,2 | 70 | research [industry] 50% ×1 | 15 | `scroll_sealed` |
-| `songs_for_strangers` | Songs for Strangers | the_reef_singers / keepers_of_old_names | – | 9,3 | 70 | add_spirit old_tales | 15 | `hymn_choir` |
+| `old_tales_of_the_isles` | Old Tales of the Isles | keepers_of_the_shore | – | 7,3 | 35 | political_power 25 | 25 | `book_lore` |
+| `the_reef_singers` | The Reef Singers | old_tales_of_the_isles | – | 6,4 | 35 | event .2 | 20 | `storm_sea` |
+| `keepers_of_old_names` | Keepers of Old Names | old_tales_of_the_isles | – | 8,5 | 70 | research [industry] 50% ×1 | 15 | `scroll_sealed` |
+| `songs_for_strangers` | Songs for Strangers | the_reef_singers / keepers_of_old_names | – | 6,6 | 70 | add_spirit old_tales | 15 | `hymn_choir` |
 
 ### I4. Priests at the Quays
 
@@ -128,10 +128,10 @@ The journey's option "Sell news of him to the Deliverer's priests" needs priests
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `priests_at_the_quays` | Priests at the Quays | keepers_of_the_shore | – | 12,1 | 35 | stability 0.02 | 30 | `courier_pilgrim` |
-| `welcome_the_healers` | Welcome the Healers | priests_at_the_quays | send_them_on_their_way | 11,2 | 70 | Footholds +1; add_spirit healers_at_the_quays | 25; hist ×1.5 | `house_first_light` |
-| `send_them_on_their_way` | Send Them on Their Way | priests_at_the_quays | welcome_the_healers | 13,2 | 35 | Footholds −1; political_power 25 | 15; ×2 ideology light | `anchor_rope` |
-| `close_the_houses_of_the_isle` | Close the Houses of the Isle | welcome_the_healers / send_them_on_their_way | – | 12,3 | 35 | Avail: global_flag zin_afrit_revealed, or flag zin_afrit_suspicious; footholds ≥ 1. call zin_afrit_purge_houses; remove_spirit healers_at_the_quays | 40; ×0 not global_flag zin_afrit_revealed | `chain_broken` |
+| `priests_at_the_quays` | Priests at the Quays | keepers_of_the_shore | – | 5,1 | 35 | stability 0.02 | 30 | `courier_pilgrim` |
+| `welcome_the_healers` | Welcome the Healers | priests_at_the_quays | send_them_on_their_way | 4,2 | 70 | Footholds +1; add_spirit healers_at_the_quays | 25; hist ×1.5 | `house_first_light` |
+| `send_them_on_their_way` | Send Them on Their Way | priests_at_the_quays | welcome_the_healers | 6,2 | 35 | Footholds −1; political_power 25 | 15; ×2 ideology light | `anchor_rope` |
+| `close_the_houses_of_the_isle` | Close the Houses of the Isle | welcome_the_healers / send_them_on_their_way | – | 4,3 | 35 | Avail: global_flag zin_afrit_revealed, or flag zin_afrit_suspicious; footholds ≥ 1. call zin_afrit_purge_houses; remove_spirit healers_at_the_quays | 40; ×0 not global_flag zin_afrit_revealed | `chain_broken` |
 
 ### I5. The Island's Rule
 
@@ -139,13 +139,13 @@ The journey's option "Sell news of him to the Deliverer's priests" needs priests
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_islands_rule` | The Rule of [ROOT.GetName] | keepers_of_the_shore | – | 16,1 | 35 | political_power 25 | 30 | `charter_old` |
-| `the_speakers_council` | The Speakers' Council | the_islands_rule | the_chiefs_hall, a_sea_king | 14,2 | 70 | allow_branch: ideology light or wild. Drift light +5; stability 0.03 | 10; ×3 ideology light | `council_table` |
-| `the_chiefs_hall` | The Chief's Hall | the_islands_rule | the_speakers_council, a_sea_king | 16,2 | 70 | allow_branch: ideology wild. Drift wild +3; army_experience 5; stability 0.03 | 20; ×2 ideology wild | `banner_plain` |
-| `a_sea_king` | A Sea-King | the_islands_rule | the_speakers_council, the_chiefs_hall | 18,2 | 70 | allow_branch: ideology dominion or wild. Drift dominion +5; political_power 50 | 5 | `crown_iron` |
-| `council_of_the_isle` | Council of the Isle | the_speakers_council | – | 14,3 | 70 | add_spirit speakers_council | 20 | `concord_circle` |
-| `the_chiefs_moot` | The Chiefs' Moot | the_chiefs_hall | – | 16,3 | 70 | add_spirit chiefs_moot | 20 | `war_drums` |
-| `the_sea_kings_law` | The Sea-King's Law | a_sea_king | – | 18,3 | 70 | add_spirit sea_kings_law | 20 | `sceptre` |
+| `the_islands_rule` | The Rule of [ROOT.GetName] | keepers_of_the_shore | – | 15,1 | 35 | political_power 25 | 30 | `charter_old` |
+| `the_speakers_council` | The Speakers' Council | the_islands_rule | the_chiefs_hall, a_sea_king | 13,2 | 70 | allow_branch: ideology light or wild. Drift light +5; stability 0.03 | 10; ×3 ideology light | `council_table` |
+| `the_chiefs_hall` | The Chief's Hall | the_islands_rule | the_speakers_council, a_sea_king | 15,2 | 70 | allow_branch: ideology wild. Drift wild +3; army_experience 5; stability 0.03 | 20; ×2 ideology wild | `banner_plain` |
+| `a_sea_king` | A Sea-King | the_islands_rule | the_speakers_council, the_chiefs_hall | 17,2 | 70 | allow_branch: ideology dominion or wild. Drift dominion +5; political_power 50 | 5 | `crown_iron` |
+| `council_of_the_isle` | Council of the Isle | the_speakers_council | – | 13,3 | 70 | add_spirit speakers_council | 20 | `concord_circle` |
+| `the_chiefs_moot` | The Chiefs' Moot | the_chiefs_hall | – | 15,3 | 70 | add_spirit chiefs_moot | 20 | `war_drums` |
+| `the_sea_kings_law` | The Sea-King's Law | a_sea_king | – | 17,3 | 70 | add_spirit sea_kings_law | 20 | `sceptre` |
 
 ### I6. Two Shores
 
@@ -156,7 +156,7 @@ The journey's option "Sell news of him to the Deliverer's priests" needs priests
 | `two_shores` | Two Shores | keepers_of_the_shore | – | 20,1 | 35 | allow_branch: check zin_shared_islands_of_the_south_large. building infrastructure 1 @capital; political_power 25 | 30 | `map_unrolled` |
 | `roads_across_the_isle` | Roads Across the Isle | two_shores | – | 19,2 | 70 | building infrastructure 1 @random_owned | 20 | `roads_paved` |
 | `the_inland_fields` | The Inland Fields | two_shores | – | 21,2 | 70 | building industrial_complex 1 @random_owned | 20 | `farm_sowing` |
-| `one_isle_one_law` | One Isle, One Law | roads_across_the_isle / the_inland_fields | – | 20,3 | 70 | stability 0.05; political_power 25 | 20 | `seal_wax` |
+| `one_isle_one_law` | One Isle, One Law | roads_across_the_isle / the_inland_fields | – | 19,3 | 70 | stability 0.05; political_power 25 | 20 | `seal_wax` |
 
 ### I7. Ships and Navigators
 
@@ -164,12 +164,12 @@ The journey's option "Sell news of him to the Deliverer's priests" needs priests
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `island_navigators` | Island Navigators | keepers_of_the_shore | – | 23,1 | 70 | allow_branch: check zin_shared_has_coast; people men. navy_experience 10; add_spirit island_navigators_spirit | 30 | `compass_rose` |
-| `charts_of_the_southern_seas` | Charts of the Southern Seas | island_navigators | – | 22,2 | 70 | research [zin_cat_galleys] 50% ×1 | 20 | `sea_charts` |
-| `galleys_of_the_isles` | Galleys of the Isles | island_navigators | – | 24,2 | 70 | building dockyard 1 @random_coastal | 20 | `galley_oars` |
-| `hulls_for_hire` | Hulls for Hire | charts_of_the_southern_seas / galleys_of_the_isles | – | 22,3 | 35 | Avail: global_flag zin_west_route_crossing; not global_flag zin_western_crossing. call zin_west_add_fleet(value = 3); political_power 50 | 30 | `ship_voyage` |
-| `navigators_for_gala` | Navigators for Gala | charts_of_the_southern_seas / galleys_of_the_isles | – | 24,3 | 35 | Avail: exists Gala Elves. Counsel +3; navy_experience 5; if stage 5: Regard +5 | 20; ×3 stage 5 | `ship_voyage` |
-| `masters_of_the_southern_seas` | Masters of the Southern Seas | hulls_for_hire / navigators_for_gala | – | 23,4 | 70 | add_spirit southern_seas | 20 | `warship_sail` |
+| `island_navigators` | Island Navigators | keepers_of_the_shore | – | 22,3 | 70 | allow_branch: check zin_shared_has_coast; people men. navy_experience 10; add_spirit island_navigators_spirit | 30 | `compass_rose` |
+| `charts_of_the_southern_seas` | Charts of the Southern Seas | island_navigators | – | 21,4 | 70 | research [zin_cat_galleys] 50% ×1 | 20 | `sea_charts` |
+| `galleys_of_the_isles` | Galleys of the Isles | island_navigators | – | 23,4 | 70 | building dockyard 1 @random_coastal | 20 | `galley_oars` |
+| `hulls_for_hire` | Hulls for Hire | charts_of_the_southern_seas / galleys_of_the_isles | – | 20,5 | 35 | Avail: global_flag zin_west_route_crossing; not global_flag zin_western_crossing. call zin_west_add_fleet(value = 3); political_power 50 | 30 | `ship_voyage` |
+| `navigators_for_gala` | Navigators for Gala | charts_of_the_southern_seas / galleys_of_the_isles | – | 22,5 | 35 | Avail: exists Gala Elves. Counsel +3; navy_experience 5; if stage 5: Regard +5 | 20; ×3 stage 5 | `ship_voyage` |
+| `masters_of_the_southern_seas` | Masters of the Southern Seas | hulls_for_hire / navigators_for_gala | – | 20,6 | 70 | add_spirit southern_seas | 20 | `warship_sail` |
 
 ### I8. Under a Protector
 
@@ -177,9 +177,9 @@ The journey's option "Sell news of him to the Deliverer's priests" needs priests
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `oath_to_the_protector` | The Oath to the Protector | keepers_of_the_shore | – | 1,6 | 35 | Avail: is_subject. political_power 50 | 40 | `handshake_oath` |
-| `loyal_isle` | A Loyal Isle | oath_to_the_protector | our_own_shores | 0,7 | 70 | Avail: is_subject. timed_spirit protectors_favour 1095; call zin_shared_islands_of_the_south_loyal_isle | 30 | `tribute_chest` |
-| `our_own_shores` | Our Own Shores | oath_to_the_protector | loyal_isle | 2,7 | 70 | Avail: is_subject. call zin_shared_islands_of_the_south_own_shores; stability 0.03 | 20 | `charter_free` |
+| `oath_to_the_protector` | The Oath to the Protector | keepers_of_the_shore | – | 3,4 | 35 | Avail: is_subject. political_power 50 | 40 | `handshake_oath` |
+| `loyal_isle` | A Loyal Isle | oath_to_the_protector | our_own_shores | 2,7 | 70 | Avail: is_subject. timed_spirit protectors_favour 1095; call zin_shared_islands_of_the_south_loyal_isle | 30 | `tribute_chest` |
+| `our_own_shores` | Our Own Shores | oath_to_the_protector | loyal_isle | 4,7 | 70 | Avail: is_subject. call zin_shared_islands_of_the_south_own_shores; stability 0.03 | 20 | `charter_free` |
 
 ### I9. The Storm Years
 
@@ -187,11 +187,11 @@ The journey's option "Sell news of him to the Deliverer's priests" needs priests
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_storm_years` | The Storm Years | keepers_of_the_shore | – | 13,6 | 35 | Avail: global_flag zin_war_of_last_crowns. political_power 50; war_support 0.05 | 200 when available | `storm_sea` |
-| `far_from_the_kings_wars` | Far From the Kings' Wars | the_storm_years | – | 11,7 | 70 | timed_spirit far_from_the_war 730 | 40 | `olive_branch` |
-| `the_isles_stand_together` | The Isles Stand Together | the_storm_years | – | 13,7 | 70 | call zin_shared_islands_of_the_south_island_pacts; stability 0.03 | 30 | `alliance_rings` |
-| `ships_for_the_strangers_host` | Ships for the Gathering Host | the_storm_years | – | 15,7 | 35 | Avail: global_flag zin_einar_returned; check zin_einar_has_host. call zin_einar_aid_host(equipment = 100, manpower = 300) (infantry equipment, as the journey spec's effect sends); Regard +10 | 30; ×2 regard ≥ 25 | `ship_voyage` |
-| `watch_the_southern_waves` | Watch the Southern Waves | far_from_the_kings_wars / the_isles_stand_together / ships_for_the_strangers_host | – | 13,8 | 70 | building coastal_bunker 1 @random_coastal; navy_experience 5 | 20 | `beacon` |
+| `the_storm_years` | The Storm Years | keepers_of_the_shore | – | 12,4 | 35 | Avail: global_flag zin_war_of_last_crowns. political_power 50; war_support 0.05 | 200 when available | `storm_sea` |
+| `far_from_the_kings_wars` | Far From the Kings' Wars | the_storm_years | – | 10,7 | 70 | timed_spirit far_from_the_war 730 | 40 | `olive_branch` |
+| `the_isles_stand_together` | The Isles Stand Together | the_storm_years | – | 12,7 | 70 | call zin_shared_islands_of_the_south_island_pacts; stability 0.03 | 30 | `alliance_rings` |
+| `ships_for_the_strangers_host` | Ships for the Gathering Host | the_storm_years | – | 14,7 | 35 | Avail: global_flag zin_einar_returned; check zin_einar_has_host. call zin_einar_aid_host(equipment = 100, manpower = 300) (infantry equipment, as the journey spec's effect sends); Regard +10 | 30; ×2 regard ≥ 25 | `ship_voyage` |
+| `watch_the_southern_waves` | Watch the Southern Waves | far_from_the_kings_wars / the_isles_stand_together / ships_for_the_strangers_host | – | 10,8 | 70 | building coastal_bunker 1 @random_coastal; navy_experience 5 | 20 | `beacon` |
 
 `ships_for_the_strangers_host` keeps its key, which the tier B trees copy; only its name and description are neutral ("When a host gathers against the dead, the isles can send it boats and men.").
 

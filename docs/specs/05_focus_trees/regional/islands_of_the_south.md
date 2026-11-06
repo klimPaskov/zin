@@ -30,7 +30,7 @@ This spec defines the four tier B focus trees of the Islands of the South: **How
 - **Shorthands** as in the shared tree: **Footholds ±n** = `call zin_afrit_add_footholds(value = n)` on ROOT; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Regard +n** = `call zin_einar_add_regard(value = n)` on ROOT; **Renown +n** = `call zin_einar_add_renown(value = n)`. **Stage** is the global variable `zin_einar_stage`: "stage = 4" compiles to `variable global.zin_einar_stage above 3` and `not` above 4; "stage ≥ n" to above n − 1. **hist ×f** is an `ai` modifier with factor f under `check zin_rules_is_historical`.
 - **Days** are 70 unless marked 35d.
 - **Copied modules.** A tree that copies I4 takes that module of `shared_islands_of_the_south` whole: the same keys (ids become `zin_regional_<name>_<key>`), the same effects, icons, days and inner prerequisites, `allow_branch` dropped unless stated. The module root sits where the copy line says, every other focus at its shared offset from the root; the root's prerequisite becomes the tree's root focus. Copied spirits are re-declared under the tree's prefix with the shared modifiers and take the icon of the shared focus that adds them; a copied spirit whose key equals a focus key of the tree takes the suffix `_spirit`, so focus and idea localisation keys never collide (Nara: `island_navigators_spirit`; Enhis Is Rond: `island_markets_spirit`). Events of a module are referenced by full id (`zin_shared_islands_of_the_south.n`).
-- **Root.** Each tree's root sits at (10,0). The copied I9 sits with its root at (13,6) and uses rows 6 to 8 of columns 11 to 15 alone.
+- **Root.** Each tree's root sits in row 0, in columns 7 to 9. The copied I9 sits with its root in row 6 and uses rows 6 to 8 alone within its own columns.
 - **Rulers** keep `<TAG>_zin_ruler`; events use the namespace `zin_regional_<name>`.
 
 ### Overview
@@ -68,48 +68,48 @@ Speaker Tich Howa (`<Howan>_zin_ruler`), Light `zin_light_council`, trait `zin_t
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: Howan, the Rice Isle | 10 | 0 | 1 | start |
-| A. The Rice Terraces | 0–3 | 1–4 | 6 | start |
+| Root: Howan, the Rice Isle | 9 | 0 | 1 | start |
+| A. The Rice Terraces | 0–2 | 1–4 | 6 | start |
 | B. The Speakers of Howan | 4–6 | 1–3 | 4 | start |
-| C. The Western Harbour | 7–9 | 1–3 | 4 | start; one focus needs the West's crossing route |
-| D. Castaways and Guests | 12–14 | 1–4 | 6 | start; three focuses read journey stages |
-| E. Priests at the Quays (copy of I4) | 16–18 | 1–3 | 4 | start |
-| F. Old Tales of the Isles (copy of I3) | 20–22 | 1–3 | 4 | start |
-| G. The Storm Years (copy of I9) | 11–15 | 6–8 | 5 | `zin_war_of_last_crowns` |
+| C. The Western Harbour | 6–8 | 4–6 | 4 | start; one focus needs the West's crossing route |
+| D. Castaways and Guests | 8–10 | 1–4 | 6 | start; three focuses read journey stages |
+| E. Priests at the Quays (copy of I4) | 12–14 | 1–3 | 4 | start |
+| F. Old Tales of the Isles (copy of I3) | 16–18 | 1–3 | 4 | start |
+| G. The Storm Years (copy of I9) | 9–13 | 6–8 | 5 | `zin_war_of_last_crowns` |
 
-- `howan_the_rice_isle` **Howan, the Rice Isle** (10,0) `harbour_lake`: political_power 50; stability 0.02. AI 100.
+- `howan_the_rice_isle` **Howan, the Rice Isle** (9,0) `harbour_lake`: political_power 50; stability 0.02. AI 100.
 
 **A. The Rice Terraces.**
 
 - `terraces_of_howan` **The Terraces of Howan** (1,1; ← howan_the_rice_isle) `farm_sowing`: add_spirit rice_terraces. AI 40.
 - `the_water_stairs` **The Water Stairs** (0,2; ← terraces_of_howan) `canal_lock`: building infrastructure 1 @capital. AI 25.
 - `rice_for_the_ships` **Rice for the Ships** (2,2; ← terraces_of_howan; 35d) `market_stalls`: political_power 50. AI 30.
-- `the_granary_of_the_isles` **The Granary of the Isles** (1,3; ← the_water_stairs / rice_for_the_ships) `granary`: stability 0.05; manpower 300. AI 25.
-- `the_harvest_festival` **The Harvest Festival** (3,3; ← rice_for_the_ships; 35d) `feast_table`: event zin_regional_howan.1. AI 20.
-- `rice_merchants` **Rice Merchants** (2,4; ← the_granary_of_the_isles / the_harvest_festival) `coin_chest`: building industrial_complex 1 @capital. AI 20.
+- `the_granary_of_the_isles` **The Granary of the Isles** (0,3; ← the_water_stairs / rice_for_the_ships) `granary`: stability 0.05; manpower 300. AI 25.
+- `the_harvest_festival` **The Harvest Festival** (2,3; ← rice_for_the_ships; 35d) `feast_table`: event zin_regional_howan.1. AI 20.
+- `rice_merchants` **Rice Merchants** (0,4; ← the_granary_of_the_isles / the_harvest_festival) `coin_chest`: building industrial_complex 1 @capital. AI 20.
 
 **B. The Speakers of Howan.**
 
 - `the_speakers_house` **The Speakers' House** (5,1; ← howan_the_rice_isle) `council_table`: add_spirit speakers_house. AI 35.
 - `free_elections_of_howan` **Free Elections of Howan** (4,2; ← the_speakers_house) `charter_free`: Drift light +5; stability 0.03. AI 25.
 - `the_harbour_guilds` **The Harbour Guilds** (6,2; ← the_speakers_house) `guild_hall`: political_power 50. AI 25.
-- `the_republic_of_howan` **The Republic of Howan** (5,3; ← free_elections_of_howan / the_harbour_guilds) `seal_wax`: swap_spirit speakers_house → republic_of_howan. AI 20.
+- `the_republic_of_howan` **The Republic of Howan** (4,3; ← free_elections_of_howan / the_harbour_guilds) `seal_wax`: swap_spirit speakers_house → republic_of_howan. AI 20.
 
 **C. The Western Harbour.**
 
-- `the_western_harbour` **The Western Harbour** (8,1; ← howan_the_rice_isle) `anchor_rope`: building naval_base 1 @capital. AI 30.
-- `traders_to_the_west` **Traders to the West** (7,2; ← the_western_harbour) `ship_voyage`: political_power 50; add_spirit western_trade. AI 25.
-- `ships_of_howan` **Ships of Howan** (9,2; ← the_western_harbour) `shipwright_yard`: building dockyard 1 @capital; navy_experience 5. AI 20.
-- `hulls_for_the_west` **Hulls for the West** (8,3; ← traders_to_the_west / ships_of_howan; 35d) `galley_oars`: Avail: `global_flag` zin_west_route_crossing; not `global_flag` zin_western_crossing. call zin_west_add_fleet(value = 5); political_power 50. AI 40.
+- `the_western_harbour` **The Western Harbour** (7,4; ← howan_the_rice_isle) `anchor_rope`: building naval_base 1 @capital. AI 30.
+- `traders_to_the_west` **Traders to the West** (6,5; ← the_western_harbour) `ship_voyage`: political_power 50; add_spirit western_trade. AI 25.
+- `ships_of_howan` **Ships of Howan** (8,5; ← the_western_harbour) `shipwright_yard`: building dockyard 1 @capital; navy_experience 5. AI 20.
+- `hulls_for_the_west` **Hulls for the West** (6,6; ← traders_to_the_west / ships_of_howan; 35d) `galley_oars`: Avail: `global_flag` zin_west_route_crossing; not `global_flag` zin_western_crossing. call zin_west_add_fleet(value = 5); political_power 50. AI 40.
 
 **D. Castaways and Guests.** Howan's house for the shipwrecked, and what it does when the stranger comes.
 
-- `the_house_of_castaways` **The House of Castaways** (13,1; ← howan_the_rice_isle) `shipwreck`: stability 0.02; tooltip "Howan has kept a house for the shipwrecked for as long as there have been storms." AI 40; hist ×2.
-- `the_rescue_boats` **The Rescue Boats** (12,2; ← the_house_of_castaways) `fishing_boats`: navy_experience 5; add_spirit rescue_boats. AI 25.
-- `a_seat_by_the_fire` **A Seat by the Fire** (14,2; ← the_house_of_castaways; 35d) `feast_table`: Avail: stage = 4; check zin_einar_is_host. Bypass: stage ≥ 5, or `global_flag` zin_einar_lost. Regard +10; Renown +2; tooltip "A stranger from the wreck sits by our fire and asks the way to the old kingdom." AI 200 when available.
-- `the_stranger_mends_our_quarrels` **Mending Old Quarrels** (12,3; ← the_rescue_boats / a_seat_by_the_fire) `olive_branch`: stability 0.05; if stage = 4 and check zin_einar_is_host: Renown +3 and tooltip "The stranger among us helped the Speakers settle them." (established: he helped the islanders settle disputes). The description speaks only of the Speakers settling an old quarrel between the terraces and the harbour. AI 25.
-- `honour_his_choice` **Honour His Choice** (14,3; ← a_seat_by_the_fire; 35d) `banner_laid_down`: Avail: stage ≥ 5. Bypass: `global_flag` zin_einar_lost. Regard +5; political_power 25. AI 100 when available; hist ×2.
-- `the_road_to_gala` **The Road to Gala** (13,4; ← the_stranger_mends_our_quarrels / honour_his_choice) `compass_rose`: Counsel +3; stability 0.02; tooltip "When the tales of men grow too old for any man to explain, carry them to Gala." AI 25.
+- `the_house_of_castaways` **The House of Castaways** (9,1; ← howan_the_rice_isle) `shipwreck`: stability 0.02; tooltip "Howan has kept a house for the shipwrecked for as long as there have been storms." AI 40; hist ×2.
+- `the_rescue_boats` **The Rescue Boats** (8,2; ← the_house_of_castaways) `fishing_boats`: navy_experience 5; add_spirit rescue_boats. AI 25.
+- `a_seat_by_the_fire` **A Seat by the Fire** (10,2; ← the_house_of_castaways; 35d) `feast_table`: Avail: stage = 4; check zin_einar_is_host. Bypass: stage ≥ 5, or `global_flag` zin_einar_lost. Regard +10; Renown +2; tooltip "A stranger from the wreck sits by our fire and asks the way to the old kingdom." AI 200 when available.
+- `the_stranger_mends_our_quarrels` **Mending Old Quarrels** (8,3; ← the_rescue_boats / a_seat_by_the_fire) `olive_branch`: stability 0.05; if stage = 4 and check zin_einar_is_host: Renown +3 and tooltip "The stranger among us helped the Speakers settle them." (established: he helped the islanders settle disputes). The description speaks only of the Speakers settling an old quarrel between the terraces and the harbour. AI 25.
+- `honour_his_choice` **Honour His Choice** (10,3; ← a_seat_by_the_fire; 35d) `banner_laid_down`: Avail: stage ≥ 5. Bypass: `global_flag` zin_einar_lost. Regard +5; political_power 25. AI 100 when available; hist ×2.
+- `the_road_to_gala` **The Road to Gala** (10,4; ← the_stranger_mends_our_quarrels / honour_his_choice) `compass_rose`: Counsel +3; stability 0.02; tooltip "When the tales of men grow too old for any man to explain, carry them to Gala." AI 25.
 
 **E. Priests at the Quays.** Copy of I4, root `priests_at_the_quays` at (17,1), prerequisite `howan_the_rice_isle`. Focuses: `priests_at_the_quays` (17,1), `welcome_the_healers` (16,2), `send_them_on_their_way` (18,2), `close_the_houses_of_the_isle` (17,3).
 
@@ -167,38 +167,38 @@ Elder Ancha (`<Nara>_zin_ruler`), Light `zin_light_council`, trait `zin_trait_el
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: The Elders of Ancha | 10 | 0 | 1 | start |
+| Root: The Elders of Ancha | 9 | 0 | 1 | start |
 | A. The Elders' Moot | 0–2 | 1–3 | 4 | start |
-| B. The Reef of Drowned Voices | 5–7 | 1–4 | 5 | start; the last needs the journey's reef event |
-| C. Fisherfolk of Ancha | 9–11 | 1–3 | 4 | start |
-| D. The Guest-Right (copy of I2) | 13–15 | 1–4 | 6 | start |
-| E. Priests at the Quays (copy of I4) | 17–19 | 1–3 | 4 | start |
-| F. Ships and Navigators (copy of I7) | 21–23 | 1–4 | 6 | coast and people (kept) |
-| G. The Storm Years (copy of I9) | 11–15 | 6–8 | 5 | `zin_war_of_last_crowns` |
+| B. The Reef of Drowned Voices | 2–4 | 3–6 | 5 | start; the last needs the journey's reef event |
+| C. Fisherfolk of Ancha | 4–6 | 1–3 | 4 | start |
+| D. The Guest-Right (copy of I2) | 8–10 | 1–4 | 6 | start |
+| E. Priests at the Quays (copy of I4) | 12–14 | 1–3 | 4 | start |
+| F. Ships and Navigators (copy of I7) | 15–18 | 1–4 | 6 | coast and people (kept) |
+| G. The Storm Years (copy of I9) | 5–9 | 6–8 | 5 | `zin_war_of_last_crowns` |
 
-- `the_elders_of_ancha` **The Elders of Ancha** (10,0) `council_table`: political_power 50; stability 0.02. AI 100.
+- `the_elders_of_ancha` **The Elders of Ancha** (9,0) `council_table`: political_power 50; stability 0.02. AI 100.
 
 **A. The Elders' Moot.**
 
 - `the_elders_moot` **The Elders' Moot** (1,1; ← the_elders_of_ancha) `concord_circle`: add_spirit elders_moot. AI 40.
 - `voices_of_the_villages` **Voices of the Villages** (0,2; ← the_elders_moot) `charter_free`: Drift light +3; stability 0.02. AI 25.
 - `the_elders_law` **The Elders' Law** (2,2; ← the_elders_moot) `scroll_sealed`: political_power 50. AI 25.
-- `the_eldest_speaks` **The Eldest Speaks** (1,3; ← voices_of_the_villages / the_elders_law) `sceptre`: swap_spirit elders_moot → eldest_speaks. AI 20.
+- `the_eldest_speaks` **The Eldest Speaks** (0,3; ← voices_of_the_villages / the_elders_law) `sceptre`: swap_spirit elders_moot → eldest_speaks. AI 20.
 
 **B. The Reef of Drowned Voices.**
 
-- `the_reef_of_voices` **The Reef of Voices** (6,1; ← the_elders_of_ancha; 35d) `storm_sea`: event zin_regional_nara.1. AI 35.
-- `no_boat_at_night` **No Boat at Night** (5,2; ← the_reef_of_voices) `anchor_rope`: add_spirit night_custom (the custom is honoured; the fleet is smaller but safe). AI 25.
-- `lights_on_the_reef` **Lights on the Reef** (7,2; ← the_reef_of_voices) `lighthouse`: add_spirit reef_lights; building naval_base 1 @capital. AI 20.
-- `the_reef_pilots` **The Reef Pilots** (6,3; ← no_boat_at_night / lights_on_the_reef) `sea_charts`: navy_experience 10; political_power 25. AI 20.
-- `the_silent_reef` **The Silent Reef** (6,4; ← the_reef_pilots) `fishing_boats`: Avail: flag zin_einar_reef_island (country flag set by the journey's event `zin_einar.42` on the island that receives it). event zin_regional_nara.2; remove_spirit night_custom; stability 0.05; Renown +2. AI 100 when available.
+- `the_reef_of_voices` **The Reef of Voices** (3,3; ← the_elders_of_ancha; 35d) `storm_sea`: event zin_regional_nara.1. AI 35.
+- `no_boat_at_night` **No Boat at Night** (2,4; ← the_reef_of_voices) `anchor_rope`: add_spirit night_custom (the custom is honoured; the fleet is smaller but safe). AI 25.
+- `lights_on_the_reef` **Lights on the Reef** (4,4; ← the_reef_of_voices) `lighthouse`: add_spirit reef_lights; building naval_base 1 @capital. AI 20.
+- `the_reef_pilots` **The Reef Pilots** (2,5; ← no_boat_at_night / lights_on_the_reef) `sea_charts`: navy_experience 10; political_power 25. AI 20.
+- `the_silent_reef` **The Silent Reef** (2,6; ← the_reef_pilots) `fishing_boats`: Avail: flag zin_einar_reef_island (country flag set by the journey's event `zin_einar.42` on the island that receives it). event zin_regional_nara.2; remove_spirit night_custom; stability 0.05; Renown +2. AI 100 when available.
 
 **C. Fisherfolk of Ancha.**
 
-- `fisherfolk_of_ancha` **Fisherfolk of Ancha** (10,1; ← the_elders_of_ancha) `fishing_boats`: political_power 25; add_spirit ancha_fisheries. AI 35.
-- `smoked_fish_for_the_ships` **Smoked Fish for the Ships** (9,2; ← fisherfolk_of_ancha; 35d) `market_stalls`: political_power 50. AI 25.
-- `the_net_menders` **The Net-Menders** (11,2; ← fisherfolk_of_ancha) `workshop_tools`: building industrial_complex 1 @capital. AI 20.
-- `the_catch_of_ancha` **The Catch of Ancha** (10,3; ← smoked_fish_for_the_ships / the_net_menders) `granary`: stability 0.03; manpower 200. AI 20.
+- `fisherfolk_of_ancha` **Fisherfolk of Ancha** (5,1; ← the_elders_of_ancha) `fishing_boats`: political_power 25; add_spirit ancha_fisheries. AI 35.
+- `smoked_fish_for_the_ships` **Smoked Fish for the Ships** (6,2; ← fisherfolk_of_ancha; 35d) `market_stalls`: political_power 50. AI 25.
+- `the_net_menders` **The Net-Menders** (4,2; ← fisherfolk_of_ancha) `workshop_tools`: building industrial_complex 1 @capital. AI 20.
+- `the_catch_of_ancha` **The Catch of Ancha** (6,3; ← smoked_fish_for_the_ships / the_net_menders) `granary`: stability 0.03; manpower 200. AI 20.
 
 **D. The Guest-Right.** Copy of I2, root `the_guest_right` at (14,1), prerequisite `the_elders_of_ancha`. Focuses: `the_guest_right` (14,1), `island_feasts` (13,2), `shelter_for_the_wrecked` (15,2), `lamps_on_the_reefs` (13,3), `carry_it_to_gala` (15,3), `a_welcome_on_every_shore` (14,4).
 
@@ -257,40 +257,40 @@ Chief Lua Verd (`<Verde>_zin_ruler`), Wild `zin_wild_freeholds`, trait `zin_trai
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: The Green Isle | 10 | 0 | 1 | start |
+| Root: The Green Isle | 7 | 0 | 1 | start |
 | A. The Chief's Hall | 0–2 | 1–3 | 4 | start |
-| B. Green Woods and Timber | 5–7 | 1–4 | 6 | start; two focuses need Gala or the West |
-| C. Navigators of Verde | 10–12 | 1–4 | 6 | start; two focuses read journey stages |
-| D. The Guest-Right (copy of I2) | 14–16 | 1–4 | 6 | start |
-| E. Priests at the Quays (copy of I4) | 18–20 | 1–3 | 4 | start |
-| F. The Storm Years (copy of I9) | 11–15 | 6–8 | 5 | `zin_war_of_last_crowns` |
+| B. Green Woods and Timber | 1–4 | 4–7 | 6 | start; two focuses need Gala or the West |
+| C. Navigators of Verde | 4–6 | 1–4 | 6 | start; two focuses read journey stages |
+| D. The Guest-Right (copy of I2) | 8–10 | 1–4 | 6 | start |
+| E. Priests at the Quays (copy of I4) | 12–14 | 1–3 | 4 | start |
+| F. The Storm Years (copy of I9) | 5–9 | 6–8 | 5 | `zin_war_of_last_crowns` |
 
-- `the_green_isle` **The Green Isle** (10,0) `forest_ancient`: political_power 50; stability 0.02. AI 100.
+- `the_green_isle` **The Green Isle** (7,0) `forest_ancient`: political_power 50; stability 0.02. AI 100.
 
 **A. The Chief's Hall.**
 
 - `the_hall_of_verde` **The Hall of Verde** (1,1; ← the_green_isle) `banner_plain`: add_spirit hall_of_verde. AI 40.
 - `oaths_of_the_families` **Oaths of the Families** (0,2; ← the_hall_of_verde) `handshake_oath`: manpower 300; army_experience 5. AI 25.
 - `the_chiefs_gifts` **The Chief's Gifts** (2,2; ← the_hall_of_verde; 35d) `tribute_chest`: political_power 50. AI 25.
-- `chief_of_all_verde` **Chief of All Verde** (1,3; ← oaths_of_the_families / the_chiefs_gifts) `crown_iron`: swap_spirit hall_of_verde → one_chief_of_verde. AI 20.
+- `chief_of_all_verde` **Chief of All Verde** (0,3; ← oaths_of_the_families / the_chiefs_gifts) `crown_iron`: swap_spirit hall_of_verde → one_chief_of_verde. AI 20.
 
 **B. Green Woods and Timber.**
 
-- `the_green_woods` **The Green Woods** (6,1; ← the_green_isle) `forest_ancient`: political_power 25; stability 0.02. AI 35.
-- `timber_for_the_yards` **Timber for the Yards** (5,2; ← the_green_woods) `timber_mill`: building industrial_complex 1 @capital. AI 25.
-- `the_great_trees` **The Great Trees** (7,2; ← the_green_woods) `shipwright_yard`: building dockyard 1 @capital. AI 25.
-- `timber_for_gala` **Timber for Gala** (5,3; ← timber_for_the_yards; 35d) `gala_sun`: Avail: exists Gala Elves. Counsel +3; political_power 50. AI 20.
-- `timber_for_the_west` **Timber for the West** (7,3; ← the_great_trees; 35d) `galley_oars`: Avail: `global_flag` zin_west_route_crossing; not `global_flag` zin_western_crossing. call zin_west_add_fleet(value = 5); political_power 50. AI 30.
-- `the_forest_law` **The Forest Law** (6,4; ← timber_for_gala / timber_for_the_west / timber_for_the_yards) `scroll_sealed`: add_spirit forest_law. AI 20.
+- `the_green_woods` **The Green Woods** (3,4; ← the_green_isle) `forest_ancient`: political_power 25; stability 0.02. AI 35.
+- `timber_for_the_yards` **Timber for the Yards** (2,5; ← the_green_woods) `timber_mill`: building industrial_complex 1 @capital. AI 25.
+- `the_great_trees` **The Great Trees** (4,5; ← the_green_woods) `shipwright_yard`: building dockyard 1 @capital. AI 25.
+- `timber_for_gala` **Timber for Gala** (1,6; ← timber_for_the_yards; 35d) `gala_sun`: Avail: exists Gala Elves. Counsel +3; political_power 50. AI 20.
+- `timber_for_the_west` **Timber for the West** (4,6; ← the_great_trees; 35d) `galley_oars`: Avail: `global_flag` zin_west_route_crossing; not `global_flag` zin_western_crossing. call zin_west_add_fleet(value = 5); political_power 50. AI 30.
+- `the_forest_law` **The Forest Law** (3,7; ← timber_for_gala / timber_for_the_west / timber_for_the_yards) `scroll_sealed`: add_spirit forest_law. AI 20.
 
 **C. Navigators of Verde.**
 
-- `navigators_of_verde` **Navigators of Verde** (11,1; ← the_green_isle) `compass_rose`: navy_experience 10; add_spirit verde_navigators. AI 35.
-- `star_paths` **The Star Paths** (10,2; ← navigators_of_verde) `sea_charts`: research [zin_cat_galleys] 50% ×1. AI 25.
-- `the_long_canoes` **The Long Canoes** (12,2; ← navigators_of_verde) `galley_oars`: building dockyard 1 @capital. AI 20.
-- `pilots_for_passing_ships` **Pilots for Passing Ships** (10,3; ← star_paths; 35d) `lighthouse`: political_power 25; if stage = 6: Regard +10. AI 25; ×4 when stage = 6.
-- `a_navigator_sails_north` **A Navigator Sails North** (12,3; ← star_paths / the_long_canoes) `ship_voyage`: Avail: stage ≥ 5; exists Gala Elves. Regard +10; manpower −100; tooltip "One of our navigators signs on with the King of Gala's ship." AI 100 when available; hist ×2.
-- `the_navigators_guild` **The Navigators' Guild** (11,4; ← pilots_for_passing_ships / a_navigator_sails_north) `guild_hall`: swap_spirit verde_navigators → navigators_guild. AI 20.
+- `navigators_of_verde` **Navigators of Verde** (5,1; ← the_green_isle) `compass_rose`: navy_experience 10; add_spirit verde_navigators. AI 35.
+- `star_paths` **The Star Paths** (6,2; ← navigators_of_verde) `sea_charts`: research [zin_cat_galleys] 50% ×1. AI 25.
+- `the_long_canoes` **The Long Canoes** (4,2; ← navigators_of_verde) `galley_oars`: building dockyard 1 @capital. AI 20.
+- `pilots_for_passing_ships` **Pilots for Passing Ships** (6,3; ← star_paths; 35d) `lighthouse`: political_power 25; if stage = 6: Regard +10. AI 25; ×4 when stage = 6.
+- `a_navigator_sails_north` **A Navigator Sails North** (4,3; ← star_paths / the_long_canoes) `ship_voyage`: Avail: stage ≥ 5; exists Gala Elves. Regard +10; manpower −100; tooltip "One of our navigators signs on with the King of Gala's ship." AI 100 when available; hist ×2.
+- `the_navigators_guild` **The Navigators' Guild** (6,4; ← pilots_for_passing_ships / a_navigator_sails_north) `guild_hall`: swap_spirit verde_navigators → navigators_guild. AI 20.
 
 **D. The Guest-Right.** Copy of I2, root `the_guest_right` at (15,1), prerequisite `the_green_isle`. Focuses: (15,1), (14,2), (16,2), (14,3), (16,3), (15,4).
 
@@ -342,41 +342,41 @@ Priest-Elder Enhis (`<Enhis Is Rond>_zin_ruler`), Wild `zin_wild_freeholds`, tra
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: The Priest-Elders | 10 | 0 | 1 | start |
+| Root: The Priest-Elders | 7 | 0 | 1 | start |
 | A. The Old Rite | 0–2 | 1–3 | 4 | start |
-| B. The Shrine Beneath the Tide | 4–8 | 1–5 | 9 | start, while the island holds the shrine site; three focuses read journey stages |
-| C. The Most Peopled Isle | 10–12 | 1–3 | 4 | start |
-| D. The Sea Provides (copy of I1) | 14–16 | 1–4 | 6 | coast (kept) |
-| E. Priests at the Quays (copy of I4) | 18–20 | 1–3 | 4 | start |
-| F. The Storm Years (copy of I9) | 11–15 | 6–8 | 5 | `zin_war_of_last_crowns` |
+| B. The Shrine Beneath the Tide | 2–6 | 3–7 | 9 | start, while the island holds the shrine site; three focuses read journey stages |
+| C. The Most Peopled Isle | 4–6 | 1–3 | 4 | start |
+| D. The Sea Provides (copy of I1) | 8–10 | 1–4 | 6 | coast (kept) |
+| E. Priests at the Quays (copy of I4) | 12–14 | 1–3 | 4 | start |
+| F. The Storm Years (copy of I9) | 9–13 | 6–8 | 5 | `zin_war_of_last_crowns` |
 
-- `the_priest_elders` **The Priest-Elders** (10,0) `censer`: political_power 50; stability 0.02. AI 100.
+- `the_priest_elders` **The Priest-Elders** (7,0) `censer`: political_power 50; stability 0.02. AI 100.
 
 **A. The Old Rite.**
 
 - `the_old_rite` **The Old Rite** (1,1; ← the_priest_elders) `hymn_choir`: add_spirit old_rite. AI 40.
 - `the_council_of_priests` **The Council of Priests** (0,2; ← the_old_rite) `council_table`: political_power 50. AI 25.
 - `the_island_law` **The Island Law** (2,2; ← the_old_rite) `scroll_sealed`: stability 0.03. AI 25.
-- `the_eldest_priest` **The Eldest Priest** (1,3; ← the_council_of_priests / the_island_law) `sceptre`: swap_spirit old_rite → eldest_priest. AI 20.
+- `the_eldest_priest` **The Eldest Priest** (0,3; ← the_council_of_priests / the_island_law) `sceptre`: swap_spirit old_rite → eldest_priest. AI 20.
 
 **B. The Shrine Beneath the Tide.**
 
-- `the_shrine_beneath_the_tide` **The Shrine Beneath the Tide** (6,1; ← the_priest_elders; 35d) `island_shrine`: allow_branch: check zin_regional_enhis_is_rond_holds_shrine. event zin_regional_enhis_is_rond.1; political_power 25. AI 40.
-- `the_low_tide_rite` **The Low-Tide Rite** (5,2; ← the_shrine_beneath_the_tide) `hymn_choir`: add_spirit low_tide_rite. AI 30.
-- `divers_of_the_shrine` **Divers of the Shrine** (7,2; ← the_shrine_beneath_the_tide) `anchor_rope`: political_power 25; navy_experience 5. AI 25.
-- `copy_the_inscription` **Copy the Inscription** (4,3; ← the_low_tide_rite / divers_of_the_shrine) `scroll_sealed`: research [industry] 50% ×1; tooltip "The priests copy a name they repeat but do not understand." AI 20.
-- `scholars_at_the_shrine` **Scholars at the Shrine** (6,3; ← divers_of_the_shrine; 35d) `book_lore`: event zin_regional_enhis_is_rond.2 (scholars from the Deliverer's temples ask to copy the inscription). AI 25.
-- `the_shrine_wardens` **The Shrine Wardens** (8,3; ← divers_of_the_shrine) `eye_watchful`: add_spirit shrine_wardens. AI 20.
-- `the_stranger_reads_the_stones` **The Stranger Reads the Stones** (5,4; ← copy_the_inscription / scholars_at_the_shrine) `rune_stone`: Avail: stage ≥ 5 (stage 4, when event `zin_einar.43` reaches the shrine owner, is over). Bypass: `global_flag` zin_einar_lost. stability 0.03; Renown +2; tooltip "A stranger from the sea read the old stones with our priests and went away quiet." AI 100 when available.
-- `carry_the_name_to_gala` **Carry the Name to Gala** (7,4; ← scholars_at_the_shrine / the_shrine_wardens; 35d) `ship_voyage`: Avail: exists Gala Elves. Counsel +5; political_power 25; tooltip "A tale too old for any man to explain goes south to Gala." AI 25.
-- `the_name_is_answered` **The Name Is Answered** (6,5; ← the_stranger_reads_the_stones / carry_the_name_to_gala) `crown_aen`: Avail: stage ≥ 8 (he has named himself to the courts). Bypass: `global_flag` zin_einar_lost. event zin_regional_enhis_is_rond.3; Regard +10; stability 0.05. AI 100 when available.
+- `the_shrine_beneath_the_tide` **The Shrine Beneath the Tide** (3,3; ← the_priest_elders; 35d) `island_shrine`: allow_branch: check zin_regional_enhis_is_rond_holds_shrine. event zin_regional_enhis_is_rond.1; political_power 25. AI 40.
+- `the_low_tide_rite` **The Low-Tide Rite** (2,4; ← the_shrine_beneath_the_tide) `hymn_choir`: add_spirit low_tide_rite. AI 30.
+- `divers_of_the_shrine` **Divers of the Shrine** (5,4; ← the_shrine_beneath_the_tide) `anchor_rope`: political_power 25; navy_experience 5. AI 25.
+- `copy_the_inscription` **Copy the Inscription** (2,5; ← the_low_tide_rite / divers_of_the_shrine) `scroll_sealed`: research [industry] 50% ×1; tooltip "The priests copy a name they repeat but do not understand." AI 20.
+- `scholars_at_the_shrine` **Scholars at the Shrine** (4,5; ← divers_of_the_shrine; 35d) `book_lore`: event zin_regional_enhis_is_rond.2 (scholars from the Deliverer's temples ask to copy the inscription). AI 25.
+- `the_shrine_wardens` **The Shrine Wardens** (6,5; ← divers_of_the_shrine) `eye_watchful`: add_spirit shrine_wardens. AI 20.
+- `the_stranger_reads_the_stones` **The Stranger Reads the Stones** (2,6; ← copy_the_inscription / scholars_at_the_shrine) `rune_stone`: Avail: stage ≥ 5 (stage 4, when event `zin_einar.43` reaches the shrine owner, is over). Bypass: `global_flag` zin_einar_lost. stability 0.03; Renown +2; tooltip "A stranger from the sea read the old stones with our priests and went away quiet." AI 100 when available.
+- `carry_the_name_to_gala` **Carry the Name to Gala** (6,6; ← scholars_at_the_shrine / the_shrine_wardens; 35d) `ship_voyage`: Avail: exists Gala Elves. Counsel +5; political_power 25; tooltip "A tale too old for any man to explain goes south to Gala." AI 25.
+- `the_name_is_answered` **The Name Is Answered** (2,7; ← the_stranger_reads_the_stones / carry_the_name_to_gala) `crown_aen`: Avail: stage ≥ 8 (he has named himself to the courts). Bypass: `global_flag` zin_einar_lost. event zin_regional_enhis_is_rond.3; Regard +10; stability 0.05. AI 100 when available.
 
 **C. The Most Peopled Isle.**
 
-- `the_crowded_isle` **The Crowded Isle** (11,1; ← the_priest_elders) `levy_muster`: manpower 500. AI 35.
-- `terraced_villages` **Terraced Villages** (10,2; ← the_crowded_isle) `farm_sowing`: building industrial_complex 1 @capital. AI 25.
-- `the_island_levy` **The Island Levy** (12,2; ← the_crowded_isle) `spear_levy`: add_spirit island_levy. AI 20.
-- `many_hands` **Many Hands** (11,3; ← terraced_villages / the_island_levy) `workshop_tools`: political_power 50; stability 0.03. AI 20.
+- `the_crowded_isle` **The Crowded Isle** (5,1; ← the_priest_elders) `levy_muster`: manpower 500. AI 35.
+- `terraced_villages` **Terraced Villages** (6,2; ← the_crowded_isle) `farm_sowing`: building industrial_complex 1 @capital. AI 25.
+- `the_island_levy` **The Island Levy** (4,2; ← the_crowded_isle) `spear_levy`: add_spirit island_levy. AI 20.
+- `many_hands` **Many Hands** (6,3; ← terraced_villages / the_island_levy) `workshop_tools`: political_power 50; stability 0.03. AI 20.
 
 **D. The Sea Provides.** Copy of I1, root `nets_and_boats` at (15,1), prerequisite `the_priest_elders`; its `allow_branch` (owns a coastal state) is kept. Focuses: `nets_and_boats` (15,1), `salt_pans` (14,2), `pearl_divers` (16,2), `boatwrights_of_the_isles` (14,3), `island_markets` (16,3), `the_fishing_fleets` (15,4). Its spirits are `island_markets_spirit` and `fishing_fleets`.
 

@@ -101,7 +101,7 @@ Tolvael is the most populous crown of the North Lands: seven states of forest, t
 
 | Br. | Branch | Columns | Opens | Focuses |
 | --- | --- | --- | --- | ---: |
-| A | The Pride of Tolvael | 0–4 | start | 8 |
+| A | The Pride of Tolvael | 0–3 | start | 8 |
 | B | Timber and Tar | 5–7 | start | 7 |
 | C | The Tolvael Host | 9–11 | start | 7 |
 | D | Between Sonargur and Parim | 13–17 | start | 8 |
@@ -116,23 +116,23 @@ Tolvael is the most populous crown of the North Lands: seven states of forest, t
 | A | `the_lady_rides_out` | The Lady Rides Out | `horse_cavalry` | the_pride_of_tolvael | — | 3,1 | 35 | event `the_ladys_progress` |
 | A | `houses_of_tolvael` | The Great Houses | `seal_royal` | the_timber_halls | — | 0,2 | 70 | spirit `great_houses` |
 | A | `law_of_the_north_shore` | Law of the North Shore | `charter_old` | the_timber_halls / the_lady_rides_out | — | 2,2 | 70 | stab 0.05 |
-| A | `temples_in_the_halls` | Temples in the Halls | `house_first_light` | the_lady_rides_out | — | 4,2 | 35 | event `temples_in_the_halls` |
-| A | `one_hall_many_hearths` | One Hall, Many Hearths | `alliance_rings` | houses_of_tolvael + law_of_the_north_shore | — | 1,3 | 70 | swap pride_of_tolvael→pride_of_tolvael_2 |
-| A | `answers_to_no_crown` | **Tolvael Answers to No Crown** | `banner_plain` | law_of_the_north_shore / temples_in_the_halls | — | 3,3 | 70 | spirit `no_crown_above`; flag `zin_tolvael_no_crown` |
+| A | `temples_in_the_halls` | Temples in the Halls | `house_first_light` | the_lady_rides_out | — | 3,3 | 35 | event `temples_in_the_halls` |
+| A | `one_hall_many_hearths` | One Hall, Many Hearths | `alliance_rings` | houses_of_tolvael + law_of_the_north_shore | — | 0,3 | 70 | swap pride_of_tolvael→pride_of_tolvael_2 |
+| A | `answers_to_no_crown` | **Tolvael Answers to No Crown** | `banner_plain` | law_of_the_north_shore / temples_in_the_halls | — | 2,4 | 70 | spirit `no_crown_above`; flag `zin_tolvael_no_crown` |
 | B | `timber_and_tar` | **Timber and Tar** | `timber_mill` | — | — | 6,0 | 70 | bld industrial_complex 1 @capital |
 | B | `the_great_forests` | The Great Forests | `forest_ancient` | timber_and_tar | — | 5,1 | 70 | bld industrial_complex 1 @random_owned |
 | B | `shipwrights_of_tolvael` | Shipwrights of Tolvael | `shipwright_yard` | timber_and_tar | — | 7,1 | 70 | bld dockyard 1 @random_coastal; res [zin_cat_galleys] 0.5 ×1 |
 | B | `tar_and_rope` | Tar and Rope | `anchor_rope` | the_great_forests | — | 5,2 | 35 | spirit `tar_and_rope` |
 | B | `timber_for_the_world` | Timber for the World | `market_stalls` | shipwrights_of_tolvael | — | 7,2 | 70 | spirit `timber_trade` |
-| B | `iron_of_the_north` | Iron of the North | `forge_anvil` | tar_and_rope / timber_for_the_world | — | 6,3 | 70 | bld arms_factory 1 @random_owned |
-| B | `the_wealth_of_tolvael` | The Wealth of Tolvael | `coin_chest` | iron_of_the_north | — | 6,4 | 70 | bld industrial_complex 1 @random_owned ×2 |
+| B | `iron_of_the_north` | Iron of the North | `forge_anvil` | tar_and_rope / timber_for_the_world | — | 5,3 | 70 | bld arms_factory 1 @random_owned |
+| B | `the_wealth_of_tolvael` | The Wealth of Tolvael | `coin_chest` | iron_of_the_north | — | 5,4 | 70 | bld industrial_complex 1 @random_owned ×2 |
 | C | `the_tolvael_host` | The Tolvael Host | `war_drums` | — | — | 10,0 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
 | C | `many_hearths_muster` | The Many Hearths Muster | `spear_levy` | the_tolvael_host | — | 9,1 | 70 | mp 3000; spirit `hearth_muster` |
 | C | `shore_wardens` | Shore Wardens | `fort_wall` | the_tolvael_host | — | 11,1 | 70 | bld coastal_bunker 1 @random_coastal |
 | C | `axes_and_shields` | Axes and Shields | `sword_shield` | many_hearths_muster | — | 9,2 | 70 | res [zin_cat_arms] 0.5 ×1; res [zin_cat_armour] 0.5 ×1 |
 | C | `the_fleet_of_tolvael` | The Fleet of Tolvael | `warship_sail` | shore_wardens | — | 11,2 | 70 | navy_xp 10; res [zin_cat_warships] 0.5 ×1 |
-| C | `the_voivodes` | The Voivodes | `war_council_map` | axes_and_shields / the_fleet_of_tolvael | — | 10,3 | 70 | spirit `voivodes` |
-| C | `the_host_of_many` | The Host of Many | `levy_muster` | the_voivodes | — | 10,4 | 70 | swap hearth_muster→hearth_muster_2 (adds if missing) |
+| C | `the_voivodes` | The Voivodes | `war_council_map` | axes_and_shields / the_fleet_of_tolvael | — | 9,3 | 70 | spirit `voivodes` |
+| C | `the_host_of_many` | The Host of Many | `levy_muster` | the_voivodes | — | 9,4 | 70 | swap hearth_muster→hearth_muster_2 (adds if missing) |
 | D | `between_two_masters` | **Between Two Masters** | `strait_chain` | — | — | 15,0 | 35 | pp 25 |
 | D | `friendship_with_sonargur` | Friendship with Sonargur | `handshake_oath` | between_two_masters | parims_old_friend, a_third_way | 13,1 | 70 | lean(20); event_for Lerendor `tolvael_friendship` |
 | D | `parims_old_friend` | Parim's Old Friend | `palace_parim` | between_two_masters | friendship_with_sonargur, a_third_way | 15,1 | 70 | lean(−20); event_for the Aenor realm holding Parim `tolvael_friendship_parim` |
@@ -145,8 +145,8 @@ Tolvael is the most populous crown of the North Lands: seven states of forest, t
 | E | `fire_on_the_beaches` | Fire on the Beaches | `beacon` | the_shore_burns | — | 6,7 | 70 | Avail: `zin_zol_rising`. bld coastal_bunker 1 @random_coastal ×2; army_xp 10 |
 | E | `stand_with_sonargur` | Stand with Sonargur | `handshake_oath` | the_shore_burns | keep_faith_with_parim | 8,7 | 35 | Avail: `zin_leren_withdrawal`. lean(15); stab 0.03 |
 | E | `keep_faith_with_parim` | Keep Faith with Parim | `palace_parim` | the_shore_burns | stand_with_sonargur | 10,7 | 35 | Avail: `zin_leren_withdrawal`; an Aenor realm holds Parim. lean(−20); event_for that realm `tolvael_keeps_faith` |
-| E | `northern_companies` | Northern Companies | `lone_sword` | fire_on_the_beaches / stand_with_sonargur | — | 7,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(10); army_xp 10 |
-| E | `the_shore_holds` | The Shore Holds | `olive_branch` | stand_with_sonargur / keep_faith_with_parim | — | 9,8 | 70 | Avail: End. stab 0.10; remove `shore_burns` |
+| E | `northern_companies` | Northern Companies | `lone_sword` | fire_on_the_beaches / stand_with_sonargur | — | 6,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(10); army_xp 10 |
+| E | `the_shore_holds` | The Shore Holds | `olive_branch` | stand_with_sonargur / keep_faith_with_parim | — | 8,8 | 70 | Avail: End. stab 0.10; remove `shore_burns` |
 
 ### Spirits
 
@@ -202,7 +202,7 @@ Never hist: the_free_crowns_of_the_north, keep_faith_with_parim. Under `FREE`: f
 | --- | --- |
 | Tree id | `regional_mina` |
 | Country | Mina (North Lands; 4 states; men; Wild, Freeholds; independent) |
-| Focuses | 32; columns 0–16 |
+| Focuses | 32; columns 0–18 |
 | Events | `zin_regional_mina` |
 | Start values | lean 15; footholds 1 |
 
@@ -232,9 +232,9 @@ Mina is a crown of hills and mines: four states where the Delvings of Mina (prop
 | --- | --- | --- | --- | ---: |
 | A | The Lord of Mina | 0–2 | start | 6 |
 | B | The Delvings | 4–8 | start | 8 |
-| C | Hill Wardens | 9–11 | start | 6 |
-| D | Sonargur's Friend | 13–16 | start | 7 |
-| E | The Hills Arm | 5–9 | Shore | 5 |
+| C | Hill Wardens | 10–12 | start | 6 |
+| D | Sonargur's Friend | 14–18 | start | 7 |
+| E | The Hills Arm | 6–10 | Shore | 5 |
 
 ### Focuses
 
@@ -245,33 +245,33 @@ Mina is a crown of hills and mines: four states where the Delvings of Mina (prop
 | A | `chapels_in_the_hills` | Chapels in the Hills | `house_first_light` | the_lord_of_mina | — | 2,1 | 35 | event `chapel_in_the_hills` |
 | A | `the_reeves_law` | The Reeves' Law | `seal_royal` | the_hill_moot | — | 0,2 | 70 | swap lords_of_the_delvings→lords_of_the_delvings_2 |
 | A | `ledgers_of_iron` | Ledgers of Iron | `ledger_coins` | chapels_in_the_hills | — | 2,2 | 70 | pp 50 |
-| A | `mina_united` | Mina United | `banner_plain` | the_reeves_law / ledgers_of_iron | — | 1,3 | 70 | pp 50; stab 0.05 |
+| A | `mina_united` | Mina United | `banner_plain` | the_reeves_law / ledgers_of_iron | — | 0,3 | 70 | pp 50; stab 0.05 |
 | B | `the_delvings` | **The Delvings** | `mountain_pass` | — | — | 6,0 | 70 | bld industrial_complex 1 @capital |
 | B | `deep_shafts` | Deep Shafts | `mine_cart` | the_delvings | — | 4,1 | 70 | bld industrial_complex 1 @random_owned; spirit `deep_shafts` |
 | B | `river_barges` | River Barges | `canal_lock` | the_delvings | — | 6,1 | 70 | bld infrastructure 1 @random_owned ×2 |
 | B | `smelting_halls` | Smelting Halls | `foundry_fire` | the_delvings | — | 8,1 | 70 | bld arms_factory 1 @capital |
-| B | `iron_for_sonargur` | Iron for Sonargur | `scroll_treaty` | deep_shafts / river_barges | iron_for_parim | 5,2 | 35 | lean(10); event_for Lerendor `iron_contract` |
-| B | `iron_for_parim` | Iron for Parim | `palace_parim` | river_barges / smelting_halls | iron_for_sonargur | 7,2 | 35 | lean(−10); event_for the Aenor realm holding Parim `iron_contract` |
+| B | `iron_for_sonargur` | Iron for Sonargur | `scroll_treaty` | deep_shafts / river_barges | iron_for_parim | 4,2 | 35 | lean(10); event_for Lerendor `iron_contract` |
+| B | `iron_for_parim` | Iron for Parim | `palace_parim` | river_barges / smelting_halls | iron_for_sonargur | 6,2 | 35 | lean(−10); event_for the Aenor realm holding Parim `iron_contract` |
 | B | `quarries_of_mina` | The Quarries of Mina | `quarry_stone` | smelting_halls | — | 8,3 | 70 | bld industrial_complex 1 @random_owned |
-| B | `the_iron_hills` | The Iron Hills | `forge_anvil` | iron_for_sonargur / iron_for_parim | — | 6,3 | 70 | swap deep_shafts→deep_shafts_2 (adds if missing) |
-| C | `hill_wardens` | **Hill Wardens** | `pass_fort` | — | — | 10,0 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
-| C | `hill_companies` | Hill Companies | `spear_levy` | hill_wardens | — | 9,1 | 70 | res [zin_cat_arms] 0.5 ×1; spirit `hill_wardens` |
-| C | `pikes_of_mina_iron` | Pikes of Mina Iron | `sword_shield` | hill_wardens | — | 11,1 | 70 | eq 1000; res [zin_cat_armour] 0.5 ×1 |
-| C | `forts_in_the_passes` | Forts in the Passes | `fort_wall` | hill_companies | — | 9,2 | 70 | bld bunker 1 @random_owned ×2 |
-| C | `the_mina_levy` | The Mina Levy | `levy_muster` | pikes_of_mina_iron | — | 11,2 | 70 | mp 2000 |
+| B | `the_iron_hills` | The Iron Hills | `forge_anvil` | iron_for_sonargur / iron_for_parim | — | 4,3 | 70 | swap deep_shafts→deep_shafts_2 (adds if missing) |
+| C | `hill_wardens` | **Hill Wardens** | `pass_fort` | — | — | 11,0 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
+| C | `hill_companies` | Hill Companies | `spear_levy` | hill_wardens | — | 10,1 | 70 | res [zin_cat_arms] 0.5 ×1; spirit `hill_wardens` |
+| C | `pikes_of_mina_iron` | Pikes of Mina Iron | `sword_shield` | hill_wardens | — | 12,1 | 70 | eq 1000; res [zin_cat_armour] 0.5 ×1 |
+| C | `forts_in_the_passes` | Forts in the Passes | `fort_wall` | hill_companies | — | 10,2 | 70 | bld bunker 1 @random_owned ×2 |
+| C | `the_mina_levy` | The Mina Levy | `levy_muster` | pikes_of_mina_iron | — | 12,2 | 70 | mp 2000 |
 | C | `wardens_of_the_hills` | Wardens of the Hills | `eye_watchful` | forts_in_the_passes / the_mina_levy | — | 10,3 | 70 | swap hill_wardens→hill_wardens_2 (adds if missing) |
-| D | `sonargurs_friend` | Sonargur's Friend | `handshake_oath` | — | — | 14,0 | 35 | lean(10) |
-| D | `envoys_to_the_hold` | Envoys to The Hold | `envoy` | sonargurs_friend | — | 13,1 | 35 | Avail: exists The Hold. event_for The Hold `mina_envoys` |
-| D | `a_seat_in_the_compact` | **A Seat in the Compact** | `alliance_rings` | sonargurs_friend | mina_keeps_its_name | 15,1 | 35 | Avail: lean ≥ 50; ROOT in no faction. ask_compact |
-| D | `the_hill_road_pact` | The Hill Road Pact | `roads_paved` | envoys_to_the_hold | — | 13,2 | 70 | spirit `hill_road_pact` |
-| D | `compact_iron` | Compact Iron | `banner_league` | a_seat_in_the_compact | — | 15,2 | 70 | Avail: in a faction with Lerendor. lean(10); bld arms_factory 1 @random_owned |
-| D | `mina_keeps_its_name` | Mina Keeps Its Name | `banner_plain` | sonargurs_friend | a_seat_in_the_compact | 16,1 | 35 | spirit `own_counsel_mina` |
-| D | `the_watch_shared` | The Watch Shared | `beacon` | the_hill_road_pact / compact_iron / mina_keeps_its_name | — | 14,3 | 70 | army_xp 5; spirit `shared_watch` |
-| E | `the_hills_arm` | **The Hills Arm** | `war_drums` | — | — | 7,5 | 35 | Avail: Shore. ws 0.10; spirit `hills_arm` |
-| E | `iron_for_the_watch` | Iron for the Watch | `forge_anvil` | the_hills_arm | — | 5,6 | 70 | eq 1500; if in a faction with Lerendor: `for_country Lerendor: equipment zin_arms_equipment 1000` |
-| E | `hold_the_hills` | Hold the Hills | `fort_wall` | the_hills_arm | — | 7,6 | 70 | bld bunker 2 @capital |
-| E | `miners_with_the_heir` | Miners with the Heir | `lone_sword` | the_hills_arm | — | 9,6 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
-| E | `the_delvings_reopen` | The Delvings Reopen | `olive_branch` | iron_for_the_watch / hold_the_hills / miners_with_the_heir | — | 7,7 | 70 | Avail: End. stab 0.10; remove `hills_arm` |
+| D | `sonargurs_friend` | Sonargur's Friend | `handshake_oath` | — | — | 16,0 | 35 | lean(10) |
+| D | `envoys_to_the_hold` | Envoys to The Hold | `envoy` | sonargurs_friend | — | 14,1 | 35 | Avail: exists The Hold. event_for The Hold `mina_envoys` |
+| D | `a_seat_in_the_compact` | **A Seat in the Compact** | `alliance_rings` | sonargurs_friend | mina_keeps_its_name | 16,2 | 35 | Avail: lean ≥ 50; ROOT in no faction. ask_compact |
+| D | `the_hill_road_pact` | The Hill Road Pact | `roads_paved` | envoys_to_the_hold | — | 14,2 | 70 | spirit `hill_road_pact` |
+| D | `compact_iron` | Compact Iron | `banner_league` | a_seat_in_the_compact | — | 16,3 | 70 | Avail: in a faction with Lerendor. lean(10); bld arms_factory 1 @random_owned |
+| D | `mina_keeps_its_name` | Mina Keeps Its Name | `banner_plain` | sonargurs_friend | a_seat_in_the_compact | 18,2 | 35 | spirit `own_counsel_mina` |
+| D | `the_watch_shared` | The Watch Shared | `beacon` | the_hill_road_pact / compact_iron / mina_keeps_its_name | — | 14,4 | 70 | army_xp 5; spirit `shared_watch` |
+| E | `the_hills_arm` | **The Hills Arm** | `war_drums` | — | — | 8,5 | 35 | Avail: Shore. ws 0.10; spirit `hills_arm` |
+| E | `iron_for_the_watch` | Iron for the Watch | `forge_anvil` | the_hills_arm | — | 6,6 | 70 | eq 1500; if in a faction with Lerendor: `for_country Lerendor: equipment zin_arms_equipment 1000` |
+| E | `hold_the_hills` | Hold the Hills | `fort_wall` | the_hills_arm | — | 8,6 | 70 | bld bunker 2 @capital |
+| E | `miners_with_the_heir` | Miners with the Heir | `lone_sword` | the_hills_arm | — | 10,6 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
+| E | `the_delvings_reopen` | The Delvings Reopen | `olive_branch` | iron_for_the_watch / hold_the_hills / miners_with_the_heir | — | 6,7 | 70 | Avail: End. stab 0.10; remove `hills_arm` |
 
 ### Spirits
 
@@ -308,7 +308,7 @@ Historical: B, A, C; iron_for_sonargur (hist), sonargurs_friend, envoys_to_the_h
 | --- | --- |
 | Tree id | `regional_r_en` |
 | Country | R'en (North Lands; 3 states; men; Wild, Freeholds; independent) |
-| Focuses | 36; columns 0–17 |
+| Focuses | 36; columns 0–18 |
 | Events | `zin_regional_r_en` |
 | Start values | lean −25; footholds 1 |
 
@@ -338,8 +338,8 @@ R'en holds the southern gateway between the Leren sea and the Aenoran sea: three
 | --- | --- | --- | --- | ---: |
 | A | The Gateway Court | 0–2 | start | 7 |
 | B | Pilots and Harbours | 4–8 | start | 8 |
-| C | The Gateway Forts | 9–11 | start | 7 |
-| D | Between the Two Masters | 13–17 | start | 8 |
+| C | The Gateway Forts | 10–12 | start | 7 |
+| D | Between the Two Masters | 14–18 | start | 8 |
 | E | When the Strait Closes | 6–10 | Shore | 6 |
 
 ### Focuses
@@ -351,37 +351,37 @@ R'en holds the southern gateway between the Leren sea and the Aenoran sea: three
 | A | `the_princes_peace` | The Prince's Peace | `olive_branch` | the_gateway_court | — | 2,1 | 35 | stab 0.03; pp 25 |
 | A | `seats_for_the_harbour_houses` | Seats for the Harbour Houses | `council_table` | harbour_houses | — | 0,2 | 70 | swap gateway_court→gateway_court_2 |
 | A | `temples_on_the_quay` | Temples on the Quay | `house_first_light` | the_princes_peace | — | 2,2 | 35 | event `temples_on_the_quay` |
-| A | `neutral_waters` | **Neutral Waters** | `banner_plain` | seats_for_the_harbour_houses / temples_on_the_quay | — | 1,3 | 70 | spirit `neutral_waters`; flag `zin_r_en_neutral` |
-| A | `the_gateway_endures` | The Gateway Endures | `seal_royal` | neutral_waters | — | 1,4 | 70 | pp 75; stab 0.05 |
+| A | `neutral_waters` | **Neutral Waters** | `banner_plain` | seats_for_the_harbour_houses / temples_on_the_quay | — | 0,3 | 70 | spirit `neutral_waters`; flag `zin_r_en_neutral` |
+| A | `the_gateway_endures` | The Gateway Endures | `seal_royal` | neutral_waters | — | 0,4 | 70 | pp 75; stab 0.05 |
 | B | `pilots_of_the_gateway` | **Pilots of the Gateway** | `compass_rose` | — | — | 6,0 | 70 | navy_xp 5; spirit `gateway_pilots` |
 | B | `harbour_dues` | Harbour Dues | `ledger_coins` | pilots_of_the_gateway | — | 4,1 | 35 | pp 50; spirit `harbour_dues` |
 | B | `quays_and_cranes` | Quays and Cranes | `harbour_lake` | pilots_of_the_gateway | — | 6,1 | 70 | bld naval_base 1 @random_coastal; bld dockyard 1 @random_coastal |
 | B | `the_aenoran_trade` | The Aenoran Trade | `market_stalls` | pilots_of_the_gateway | — | 8,1 | 70 | lean(−5); spirit `aenoran_trade` |
-| B | `charts_of_the_two_seas` | Charts of the Two Seas | `sea_charts` | harbour_dues / quays_and_cranes | — | 5,2 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
-| B | `ropewalks` | Ropewalks | `anchor_rope` | quays_and_cranes | — | 7,2 | 70 | bld industrial_complex 1 @capital |
+| B | `charts_of_the_two_seas` | Charts of the Two Seas | `sea_charts` | harbour_dues / quays_and_cranes | — | 4,2 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
+| B | `ropewalks` | Ropewalks | `anchor_rope` | quays_and_cranes | — | 6,2 | 70 | bld industrial_complex 1 @capital |
 | B | `the_warehouse_quarter` | The Warehouse Quarter | `coin_chest` | the_aenoran_trade | — | 8,2 | 70 | bld industrial_complex 1 @random_owned |
-| B | `masters_of_the_gateway_waters` | Masters of the Gateway Waters | `ship_voyage` | charts_of_the_two_seas + ropewalks | — | 6,3 | 70 | swap gateway_pilots→gateway_pilots_2 |
-| C | `the_gateway_forts` | The Gateway Forts | `fort_wall` | — | — | 10,0 | 70 | bld coastal_bunker 1 @random_coastal |
-| C | `sea_soldiers_of_r_en` | Sea Soldiers of R'en | `sword_shield` | the_gateway_forts | — | 9,1 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
-| C | `towers_on_the_capes` | Towers on the Capes | `lighthouse` | the_gateway_forts | — | 11,1 | 70 | bld coastal_bunker 1 @random_coastal ×2 |
-| C | `the_galley_watch` | The Galley Watch | `galley_oars` | sea_soldiers_of_r_en | — | 9,2 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
-| C | `chains_across_the_gateway` | Chains Across the Gateway | `strait_chain` | towers_on_the_capes | — | 11,2 | 70 | bld coastal_bunker 1 @capital; spirit `gateway_chains` |
+| B | `masters_of_the_gateway_waters` | Masters of the Gateway Waters | `ship_voyage` | charts_of_the_two_seas + ropewalks | — | 4,3 | 70 | swap gateway_pilots→gateway_pilots_2 |
+| C | `the_gateway_forts` | The Gateway Forts | `fort_wall` | — | — | 11,0 | 70 | bld coastal_bunker 1 @random_coastal |
+| C | `sea_soldiers_of_r_en` | Sea Soldiers of R'en | `sword_shield` | the_gateway_forts | — | 10,1 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
+| C | `towers_on_the_capes` | Towers on the Capes | `lighthouse` | the_gateway_forts | — | 12,1 | 70 | bld coastal_bunker 1 @random_coastal ×2 |
+| C | `the_galley_watch` | The Galley Watch | `galley_oars` | sea_soldiers_of_r_en | — | 10,2 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
+| C | `chains_across_the_gateway` | Chains Across the Gateway | `strait_chain` | towers_on_the_capes | — | 12,2 | 70 | bld coastal_bunker 1 @capital; spirit `gateway_chains` |
 | C | `the_harbour_levy` | The Harbour Levy | `levy_muster` | the_galley_watch / chains_across_the_gateway | — | 10,3 | 70 | mp 2000 |
 | C | `the_gateway_bastion` | The Gateway Bastion | `fort_wall` | the_harbour_levy | — | 10,4 | 70 | bld bunker 1 @capital; bld coastal_bunker 1 @capital |
-| D | `between_the_two_masters` | **Between the Two Masters** | `scroll_treaty` | — | — | 15,0 | 35 | pp 25 |
-| D | `parims_friend` | Parim's Friend | `palace_parim` | between_the_two_masters | sonargurs_pilots, the_free_gateway | 13,1 | 70 | lean(−15); event_for the Aenor realm holding Parim `r_en_friendship` |
-| D | `sonargurs_pilots` | Sonargur's Pilots | `handshake_oath` | between_the_two_masters | parims_friend, the_free_gateway | 15,1 | 70 | lean(20); event_for Lerendor `r_en_overture` |
-| D | `the_free_gateway` | The Free Gateway | `toll_house` | between_the_two_masters | parims_friend, sonargurs_pilots | 17,1 | 70 | `call zin_regional_r_en_centre_lean`; spirit `free_gateway` |
-| D | `a_shield_from_parim` | A Shield from Parim | `charter_shield` | parims_friend | — | 13,2 | 35 | ask_parim |
-| D | `under_the_leren_banner` | Under the Leren Banner | `two_crowns` | sonargurs_pilots | — | 15,2 | 35 | Avail: lean ≥ 60. event_for Lerendor `r_en_asks_protection` |
-| D | `open_to_every_flag` | Open to Every Flag | `banner_league` | the_free_gateway | — | 17,2 | 70 | swap free_gateway→free_gateway_2 |
-| D | `the_gateway_question` | The Gateway Question | `envoy` | a_shield_from_parim / under_the_leren_banner / open_to_every_flag | — | 15,3 | 70 | pp 50; stab 0.05 |
+| D | `between_the_two_masters` | **Between the Two Masters** | `scroll_treaty` | — | — | 16,0 | 35 | pp 25 |
+| D | `parims_friend` | Parim's Friend | `palace_parim` | between_the_two_masters | sonargurs_pilots, the_free_gateway | 14,1 | 70 | lean(−15); event_for the Aenor realm holding Parim `r_en_friendship` |
+| D | `sonargurs_pilots` | Sonargur's Pilots | `handshake_oath` | between_the_two_masters | parims_friend, the_free_gateway | 16,1 | 70 | lean(20); event_for Lerendor `r_en_overture` |
+| D | `the_free_gateway` | The Free Gateway | `toll_house` | between_the_two_masters | parims_friend, sonargurs_pilots | 18,1 | 70 | `call zin_regional_r_en_centre_lean`; spirit `free_gateway` |
+| D | `a_shield_from_parim` | A Shield from Parim | `charter_shield` | parims_friend | — | 14,2 | 35 | ask_parim |
+| D | `under_the_leren_banner` | Under the Leren Banner | `two_crowns` | sonargurs_pilots | — | 16,2 | 35 | Avail: lean ≥ 60. event_for Lerendor `r_en_asks_protection` |
+| D | `open_to_every_flag` | Open to Every Flag | `banner_league` | the_free_gateway | — | 18,2 | 70 | swap free_gateway→free_gateway_2 |
+| D | `the_gateway_question` | The Gateway Question | `envoy` | a_shield_from_parim / under_the_leren_banner / open_to_every_flag | — | 14,3 | 70 | pp 50; stab 0.05 |
 | E | `the_strait_closes` | **The Strait Closes** | `strait_chain` | — | — | 8,6 | 35 | Avail: Shore. ws 0.10; spirit `gateway_at_war` |
 | E | `hold_the_gateway` | Hold the Gateway | `fort_wall` | the_strait_closes | — | 6,7 | 70 | bld coastal_bunker 1 @random_coastal ×2; mp 2000 |
 | E | `a_price_for_passage` | A Price for Passage | `coin_chest` | the_strait_closes | — | 8,7 | 35 | Avail: `zin_leren_withdrawal`. pp 75; timed `wartime_pilots` 365 |
 | E | `against_the_black_hulls` | Against the Black Hulls | `black_hulls` | the_strait_closes | — | 10,7 | 70 | Avail: `zin_zol_rising`. army_xp 10; navy_xp 10; bld coastal_bunker 1 @random_coastal |
-| E | `gateway_companies` | Gateway Companies for the Heir | `lone_sword` | hold_the_gateway / a_price_for_passage | — | 7,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
-| E | `the_gateway_reopens` | The Gateway Reopens | `olive_branch` | a_price_for_passage / against_the_black_hulls | — | 9,8 | 70 | Avail: End. stab 0.10; remove `gateway_at_war` |
+| E | `gateway_companies` | Gateway Companies for the Heir | `lone_sword` | hold_the_gateway / a_price_for_passage | — | 6,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
+| E | `the_gateway_reopens` | The Gateway Reopens | `olive_branch` | a_price_for_passage / against_the_black_hulls | — | 8,8 | 70 | Avail: End. stab 0.10; remove `gateway_at_war` |
 
 ### Spirits
 
@@ -425,7 +425,7 @@ Historical: A, B, C; the_free_gateway is not historical: the historical pick is 
 | --- | --- |
 | Tree id | `regional_molot` |
 | Country | Molot (North Lands; 2 states; men; Dominion, Warlordship; independent) |
-| Focuses | 33; columns 0–16 |
+| Focuses | 33; columns 0–18 |
 | Events | `zin_regional_molot` |
 | Start values | lean −20; footholds 1 |
 
@@ -455,8 +455,8 @@ Molot is the northern march: two states of towers and garrisons whose watch-fire
 | --- | --- | --- | --- | ---: |
 | A | The Margravate | 0–2 | start | 7 |
 | B | The March Fortresses | 4–8 | start | 8 |
-| C | The Balance of the North | 9–13 | start | 7 |
-| D | The March Economy | 14–16 | start | 5 |
+| C | The Balance of the North | 10–14 | start | 7 |
+| D | The March Economy | 16–18 | start | 5 |
 | E | The March at War | 6–10 | Shore | 6 |
 
 ### Focuses
@@ -468,34 +468,34 @@ Molot is the northern march: two states of towers and garrisons whose watch-fire
 | A | `the_margraves_court` | The Margrave's Court | `council_table` | the_margravate | — | 2,1 | 70 | pp 50 |
 | A | `iron_discipline` | Iron Discipline | `war_council_map` | the_march_lords | — | 0,2 | 70 | spirit `iron_discipline` |
 | A | `chapels_of_the_march` | Chapels of the March | `house_first_light` | the_margraves_court | — | 2,2 | 35 | event `chapels_of_the_march` |
-| A | `the_margraves_word` | The Margrave's Word | `seal_royal` | iron_discipline / chapels_of_the_march | — | 1,3 | 70 | swap margraves_house→margraves_house_2 |
-| A | `molot_stands_alone` | Molot Stands Alone | `sword_shield` | the_margraves_word | — | 1,4 | 70 | pp 75; stab 0.05 |
+| A | `the_margraves_word` | The Margrave's Word | `seal_royal` | iron_discipline / chapels_of_the_march | — | 0,3 | 70 | swap margraves_house→margraves_house_2 |
+| A | `molot_stands_alone` | Molot Stands Alone | `sword_shield` | the_margraves_word | — | 0,4 | 70 | pp 75; stab 0.05 |
 | B | `the_march_fortresses` | **The March Fortresses** | `fort_wall` | — | — | 6,0 | 70 | bld bunker 1 @capital; res [zin_cat_walls] 0.5 ×1 |
 | B | `the_northern_towers` | The Northern Towers | `eye_watchful` | the_march_fortresses | — | 4,1 | 70 | bld bunker 1 @random_owned ×2 |
 | B | `garrison_drill` | Garrison Drill | `levy_muster` | the_march_fortresses | — | 6,1 | 70 | spirit `garrison_drill` |
 | B | `sea_forts` | Sea Forts | `lighthouse` | the_march_fortresses | — | 8,1 | 70 | bld coastal_bunker 1 @random_coastal ×2 |
-| B | `the_watch_fires` | The Watch-Fires | `beacon` | the_northern_towers / garrison_drill | — | 5,2 | 35 | spirit `watch_fires` |
-| B | `march_engineers` | March Engineers | `siege_trebuchet` | garrison_drill | — | 7,2 | 70 | res [zin_cat_walls] 0.5 ×1; res [zin_cat_siege] 0.5 ×1 |
+| B | `the_watch_fires` | The Watch-Fires | `beacon` | the_northern_towers / garrison_drill | — | 4,2 | 35 | spirit `watch_fires` |
+| B | `march_engineers` | March Engineers | `siege_trebuchet` | garrison_drill | — | 6,2 | 70 | res [zin_cat_walls] 0.5 ×1; res [zin_cat_siege] 0.5 ×1 |
 | B | `the_long_garrison` | The Long Garrison | `spear_levy` | sea_forts | — | 8,2 | 70 | mp 2000 |
-| B | `the_iron_march` | The Iron March | `fort_wall` | the_watch_fires + march_engineers | — | 6,3 | 70 | bld bunker 2 @capital; swap garrison_drill→garrison_drill_2 |
-| C | `the_balance_of_the_north` | **The Balance of the North** | `scroll_treaty` | — | — | 11,0 | 35 | pp 25 |
-| C | `envoys_to_sonargur` | Envoys to Sonargur | `envoy` | the_balance_of_the_north | — | 9,1 | 35 | lean(5); event_for Lerendor `molot_envoys` |
-| C | `envoys_to_parim` | Envoys to Parim | `palace_parim` | the_balance_of_the_north | — | 11,1 | 35 | lean(−5); event_for the Aenor realm holding Parim `molot_envoys` |
-| C | `swords_for_hire` | Swords for Hire | `coin_chest` | the_balance_of_the_north | — | 13,1 | 70 | spirit `march_mercenaries` |
-| C | `play_one_against_the_other` | **Play One Against the Other** | `seal_wax` | envoys_to_sonargur + envoys_to_parim | oath_to_sonargur | 10,2 | 70 | Avail: lean between −40 and 40. spirit `balance_of_the_north` |
-| C | `oath_to_sonargur` | An Oath to Sonargur | `handshake_oath` | envoys_to_sonargur / swords_for_hire | play_one_against_the_other | 12,2 | 70 | Avail: lean ≥ 40; exists Lerendor. lean(20); `non_aggression` Lerendor |
-| C | `the_balance_holds` | The Balance Holds | `olive_branch` | play_one_against_the_other / oath_to_sonargur | — | 11,3 | 70 | pp 50; stab 0.05 |
-| D | `march_economy` | The March Economy | `workshop_tools` | — | — | 15,0 | 70 | bld industrial_complex 1 @capital |
-| D | `armouries_of_molot` | Armouries of Molot | `forge_anvil` | march_economy | — | 14,1 | 70 | bld arms_factory 1 @capital |
-| D | `march_roads` | March Roads | `roads_paved` | march_economy | — | 16,1 | 70 | bld infrastructure 1 @random_owned ×2 |
-| D | `herds_of_the_march` | Herds of the March | `herds` | armouries_of_molot | — | 14,2 | 35 | spirit `march_herds` |
-| D | `march_provisions` | March Provisions | `granary` | march_roads | — | 16,2 | 70 | bld industrial_complex 1 @random_owned |
+| B | `the_iron_march` | The Iron March | `fort_wall` | the_watch_fires + march_engineers | — | 4,3 | 70 | bld bunker 2 @capital; swap garrison_drill→garrison_drill_2 |
+| C | `the_balance_of_the_north` | **The Balance of the North** | `scroll_treaty` | — | — | 12,0 | 35 | pp 25 |
+| C | `envoys_to_sonargur` | Envoys to Sonargur | `envoy` | the_balance_of_the_north | — | 12,1 | 35 | lean(5); event_for Lerendor `molot_envoys` |
+| C | `envoys_to_parim` | Envoys to Parim | `palace_parim` | the_balance_of_the_north | — | 10,1 | 35 | lean(−5); event_for the Aenor realm holding Parim `molot_envoys` |
+| C | `swords_for_hire` | Swords for Hire | `coin_chest` | the_balance_of_the_north | — | 14,1 | 70 | spirit `march_mercenaries` |
+| C | `play_one_against_the_other` | **Play One Against the Other** | `seal_wax` | envoys_to_sonargur + envoys_to_parim | oath_to_sonargur | 12,2 | 70 | Avail: lean between −40 and 40. spirit `balance_of_the_north` |
+| C | `oath_to_sonargur` | An Oath to Sonargur | `handshake_oath` | envoys_to_sonargur / swords_for_hire | play_one_against_the_other | 14,2 | 70 | Avail: lean ≥ 40; exists Lerendor. lean(20); `non_aggression` Lerendor |
+| C | `the_balance_holds` | The Balance Holds | `olive_branch` | play_one_against_the_other / oath_to_sonargur | — | 12,3 | 70 | pp 50; stab 0.05 |
+| D | `march_economy` | The March Economy | `workshop_tools` | — | — | 17,0 | 70 | bld industrial_complex 1 @capital |
+| D | `armouries_of_molot` | Armouries of Molot | `forge_anvil` | march_economy | — | 16,1 | 70 | bld arms_factory 1 @capital |
+| D | `march_roads` | March Roads | `roads_paved` | march_economy | — | 18,1 | 70 | bld infrastructure 1 @random_owned ×2 |
+| D | `herds_of_the_march` | Herds of the March | `herds` | armouries_of_molot | — | 16,2 | 35 | spirit `march_herds` |
+| D | `march_provisions` | March Provisions | `granary` | march_roads | — | 18,2 | 70 | bld industrial_complex 1 @random_owned |
 | E | `the_march_holds` | **The March Holds** | `war_drums` | — | — | 8,5 | 35 | Avail: Shore. ws 0.10; spirit `march_at_war` |
 | E | `fire_the_beacons` | Fire the Beacons | `beacon` | the_march_holds | — | 6,6 | 70 | Avail: `zin_zol_rising`. bld coastal_bunker 1 @random_coastal ×2; army_xp 10 |
 | E | `the_march_stands_apart` | The March Stands Apart | `banner_plain` | the_march_holds | the_march_with_parim | 8,6 | 35 | Avail: `zin_leren_withdrawal`. lean(10); stab 0.05 |
 | E | `the_march_with_parim` | The March with Parim | `palace_parim` | the_march_holds | the_march_stands_apart | 10,6 | 35 | Avail: `zin_leren_withdrawal`; an Aenor realm holds Parim. lean(−20); event_for that realm `molot_offers_the_march` |
-| E | `march_companies_with_the_heir` | March Companies with the Heir | `lone_sword` | fire_the_beacons / the_march_stands_apart | — | 7,7 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
-| E | `the_watch_ends` | The Watch Ends | `olive_branch` | the_march_stands_apart / the_march_with_parim | — | 9,7 | 70 | Avail: End. stab 0.10; remove `march_at_war` |
+| E | `march_companies_with_the_heir` | March Companies with the Heir | `lone_sword` | fire_the_beacons / the_march_stands_apart | — | 6,7 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
+| E | `the_watch_ends` | The Watch Ends | `olive_branch` | the_march_stands_apart / the_march_with_parim | — | 8,7 | 70 | Avail: End. stab 0.10; remove `march_at_war` |
 
 ### Spirits
 
@@ -532,7 +532,7 @@ Historical: B, A, C with play_one_against_the_other (hist), D; E: the_march_hold
 | --- | --- |
 | Tree id | `regional_eekedor` |
 | Country | Eekedor (North Lands; 1 state; men; Light, Free Council with elections; Sounding Whale) |
-| Focuses | 33; columns 0–15 |
+| Focuses | 33; columns 0–16 |
 | Events | `zin_regional_eekedor` |
 | Start values | lean 60; footholds 1; in Lerendor's faction (the Sounding Whale) |
 
@@ -562,9 +562,9 @@ Eekedor is the commercial republic of the North Lands' east shore: one rich stat
 | --- | --- | --- | --- | ---: |
 | A | The Council of Eekedor | 0–2 | start | 6 |
 | B | The Counting Houses | 4–8 | start | 8 |
-| C | The Compact's Partner | 9–11 | start | 7 |
-| D | The Arbitration Court | 13–15 | start | 6 |
-| E | Ledgers at War | 5–9 | Shore | 6 |
+| C | The Compact's Partner | 10–12 | start | 7 |
+| D | The Arbitration Court | 14–16 | start | 6 |
+| E | Ledgers at War | 6–10 | Shore | 6 |
 
 ### Focuses
 
@@ -575,7 +575,7 @@ Eekedor is the commercial republic of the North Lands' east shore: one rich stat
 | A | `chapels_of_the_counting_houses` | Chapels of the Counting Houses | `house_first_light` | the_council_of_eekedor | — | 2,1 | 35 | event `a_gift_for_the_houses` |
 | A | `open_ledgers` | Open Ledgers | `ledger_coins` | the_houses_vote | — | 0,2 | 70 | swap merchant_council→merchant_council_2 |
 | A | `the_speakers_chair` | The Speaker's Chair | `sceptre` | chapels_of_the_counting_houses | — | 2,2 | 70 | pp 50; stab 0.03 |
-| A | `a_republic_of_ledgers` | A Republic of Ledgers | `charter_old` | open_ledgers / the_speakers_chair | — | 1,3 | 70 | pp 50; stab 0.05 |
+| A | `a_republic_of_ledgers` | A Republic of Ledgers | `charter_old` | open_ledgers / the_speakers_chair | — | 0,3 | 70 | pp 50; stab 0.05 |
 | B | `the_counting_houses` | **The Counting Houses** | `guild_hall` | — | — | 6,0 | 70 | bld industrial_complex 1 @capital; spirit `counting_houses` |
 | B | `bills_of_exchange` | Bills of Exchange | `scroll_sealed` | the_counting_houses | — | 4,1 | 70 | pp 75 |
 | B | `the_harbour_exchange` | The Harbour Exchange | `harbour_lake` | the_counting_houses | — | 6,1 | 70 | bld naval_base 1 @random_coastal; bld dockyard 1 @capital |
@@ -583,24 +583,24 @@ Eekedor is the commercial republic of the North Lands' east shore: one rich stat
 | B | `loans_to_parims_merchants` | Loans to Parim's Merchants | `palace_parim` | bills_of_exchange | — | 4,2 | 35 | lean(−5); pp 50 |
 | B | `insurance_for_cargoes` | Insurance for Cargoes | `anchor_rope` | the_harbour_exchange | — | 6,2 | 70 | spirit `cargo_insurance` |
 | B | `the_eekedor_mint` | The Eekedor Mint | `coin_chest` | loans_to_sonargur | — | 8,2 | 70 | bld industrial_complex 1 @capital |
-| B | `wealth_of_the_east_shore` | Wealth of the East Shore | `market_stalls` | (loans_to_parims_merchants / the_eekedor_mint) + insurance_for_cargoes | — | 6,3 | 70 | swap counting_houses→counting_houses_2 |
-| C | `the_compacts_partner` | The Compact's Partner | `two_crowns` | — | — | 10,0 | 35 | lean(5); pp 25 |
-| C | `compact_harbour_rights` | Compact Harbour Rights | `lighthouse` | the_compacts_partner | — | 9,1 | 70 | navy_xp 10; bld naval_base 1 @random_coastal |
-| C | `the_eastern_squadron` | The Eastern Squadron | `galley_oars` | the_compacts_partner | — | 11,1 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
-| C | `compact_tariffs` | Compact Tariffs | `toll_house` | compact_harbour_rights | — | 9,2 | 70 | spirit `compact_tariffs` |
-| C | `council_in_eekedor` | The Compact Council in Eekedor | `banner_league` | the_eastern_squadron | — | 11,2 | 35 | Avail: in a faction with Lerendor. event_for Lerendor `council_in_eekedor` |
+| B | `wealth_of_the_east_shore` | Wealth of the East Shore | `market_stalls` | (loans_to_parims_merchants / the_eekedor_mint) + insurance_for_cargoes | — | 4,3 | 70 | swap counting_houses→counting_houses_2 |
+| C | `the_compacts_partner` | The Compact's Partner | `two_crowns` | — | — | 11,0 | 35 | lean(5); pp 25 |
+| C | `compact_harbour_rights` | Compact Harbour Rights | `lighthouse` | the_compacts_partner | — | 10,1 | 70 | navy_xp 10; bld naval_base 1 @random_coastal |
+| C | `the_eastern_squadron` | The Eastern Squadron | `galley_oars` | the_compacts_partner | — | 12,1 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
+| C | `compact_tariffs` | Compact Tariffs | `toll_house` | compact_harbour_rights | — | 10,2 | 70 | spirit `compact_tariffs` |
+| C | `council_in_eekedor` | The Compact Council in Eekedor | `banner_league` | the_eastern_squadron | — | 12,2 | 35 | Avail: in a faction with Lerendor. event_for Lerendor `council_in_eekedor` |
 | C | `merchant_marines` | Merchant Marines | `sword_shield` | compact_tariffs / council_in_eekedor | — | 10,3 | 70 | army_xp 5; res [zin_cat_arms] 0.5 ×1 |
 | C | `the_partnership_sealed` | **The Partnership Sealed** | `handshake_oath` | merchant_marines | — | 10,4 | 70 | Avail: in a faction with Lerendor. spirit `partnership` |
-| D | `the_arbitration_court` | **The Arbitration Court** | `scroll_treaty` | — | — | 14,0 | 35 | pp 25; flag `zin_eekedor_court_open` |
-| D | `an_impartial_bench` | An Impartial Bench | `seal_royal` | the_arbitration_court | — | 13,1 | 70 | `call zin_regional_eekedor_impartial` (lean moves halfway toward 0, so the arbitration of `zin_leren.13` is near 50/50); spirit `impartial_bench` |
-| D | `judges_of_the_strait` | Judges of the Strait | `strait_chain` | the_arbitration_court | — | 15,1 | 70 | pp 50; stab 0.03 |
-| D | `the_law_merchant` | The Law Merchant | `book_lore` | an_impartial_bench | — | 13,2 | 70 | spirit `law_merchant` |
-| D | `offer_arbitration` | Offer Arbitration | `envoy` | judges_of_the_strait | — | 15,2 | 35 | Avail: `check zin_leren_treaty_in_force`; Lerendor has spirit `zin_leren_grievance_1716` or `zin_leren_grievance_unanswered` (the mockery swaps the first for the second and adds the opinion `zin_leren_envoys_mocked`). event_for the Aenor realm holding Parim `eekedor_offers_arbitration` |
+| D | `the_arbitration_court` | **The Arbitration Court** | `scroll_treaty` | — | — | 15,0 | 35 | pp 25; flag `zin_eekedor_court_open` |
+| D | `an_impartial_bench` | An Impartial Bench | `seal_royal` | the_arbitration_court | — | 14,1 | 70 | `call zin_regional_eekedor_impartial` (lean moves halfway toward 0, so the arbitration of `zin_leren.13` is near 50/50); spirit `impartial_bench` |
+| D | `judges_of_the_strait` | Judges of the Strait | `strait_chain` | the_arbitration_court | — | 16,1 | 70 | pp 50; stab 0.03 |
+| D | `the_law_merchant` | The Law Merchant | `book_lore` | an_impartial_bench | — | 14,2 | 70 | spirit `law_merchant` |
+| D | `offer_arbitration` | Offer Arbitration | `envoy` | judges_of_the_strait | — | 16,2 | 35 | Avail: `check zin_leren_treaty_in_force`; Lerendor has spirit `zin_leren_grievance_1716` or `zin_leren_grievance_unanswered` (the mockery swaps the first for the second and adds the opinion `zin_leren_envoys_mocked`). event_for the Aenor realm holding Parim `eekedor_offers_arbitration` |
 | D | `the_court_of_the_north` | The Court of the North | `alliance_rings` | the_law_merchant / offer_arbitration | — | 14,3 | 70 | pp 50; stab 0.05 |
-| E | `ledgers_at_war` | **Ledgers at War** | `war_council_map` | — | — | 7,6 | 35 | Avail: Shore. ws 0.05; spirit `war_ledgers` |
-| E | `war_loans` | War Loans | `coin_chest` | ledgers_at_war | — | 5,7 | 70 | lean(5); `for_country Lerendor: political_power 50` if Lerendor exists |
-| E | `convoy_the_compact` | Convoy the Compact | `warship_sail` | ledgers_at_war | — | 7,7 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
-| E | `neutral_counting_houses` | Neutral Counting Houses | `banner_plain` | ledgers_at_war | — | 9,7 | 35 | Avail: `zin_leren_withdrawal`. spirit `neutral_houses` |
+| E | `ledgers_at_war` | **Ledgers at War** | `war_council_map` | — | — | 8,6 | 35 | Avail: Shore. ws 0.05; spirit `war_ledgers` |
+| E | `war_loans` | War Loans | `coin_chest` | ledgers_at_war | — | 6,7 | 70 | lean(5); `for_country Lerendor: political_power 50` if Lerendor exists |
+| E | `convoy_the_compact` | Convoy the Compact | `warship_sail` | ledgers_at_war | — | 8,7 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
+| E | `neutral_counting_houses` | Neutral Counting Houses | `banner_plain` | ledgers_at_war | — | 10,7 | 35 | Avail: `zin_leren_withdrawal`. spirit `neutral_houses` |
 | E | `coin_for_the_coalition` | Coin for the Coalition | `lone_sword` | war_loans / convoy_the_compact | — | 6,8 | 70 | Avail: `zin_einar_returned`. `call zin_einar_aid_host {manpower: 0, equipment: 500}`; regard(10) |
 | E | `the_ledgers_balance` | The Ledgers Balance | `olive_branch` | convoy_the_compact / neutral_counting_houses | — | 8,8 | 70 | Avail: End. pp 100; stab 0.10; remove `war_ledgers` |
 

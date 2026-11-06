@@ -13,7 +13,7 @@ The tree also defines the helper effects the Middle Lands tier B trees ([../regi
 | Tree id | `shared_concord_dominions` (focus ids `zin_shared_concord_dominions_<key>`) |
 | Tier | C (01_tiers: 40 to 70 focuses) |
 | Countries | Freshon, Pazoma, Kunhrim, Belurithon, Klungori Guard, Mondon, Noloreh, Olvinc-un, Safeton, Svenlor, Tieri, Vothrim, Dariap, Fotan, Hilofrim, Novez, Stendorler, Ulgus (exactly the tier C list of [../01_tiers_and_coverage.md](../01_tiers_and_coverage.md)) |
-| Focuses | 66; columns 0–29, rows 0–9 |
+| Focuses | 66; columns 0–27, rows 0–9 |
 | Events | namespace `zin_shared_concord_dominions`, ids 1–8 |
 | Spirits | `zin_shared_concord_dominions_<key>` (22) |
 | Built by | `tools/content/modules/focus_compiler.mjs` ([../00_format_and_compiler.md](../00_format_and_compiler.md)) from `docs/design/focus/shared_concord_dominions.json` |
@@ -111,88 +111,88 @@ Prerequisites: `a / b` means a or b. **Bold** names mark key focuses. Days are 3
 | Br. | Branch | Columns | Rows | Opens | Focuses |
 | --- | --- | --- | --- | --- | ---: |
 | — | Root | 14 | 0 | start | 1 |
-| A | Under the Charter | 0–4 | 1–4 | allow: Oath dominion | 9 |
-| B | Fields and Markets | 6–8 | 1–5 | all | 7 |
-| C | Arms of the Dominion | 10–12 | 1–5 | all | 7 |
-| D | Harbours | 14–16 | 1–4 | allow: coast | 5 |
-| E | Councils and Moots | 17–21 | 1–3 | allow: by ideology | 8 |
-| F | The Free March | 23–25 | 1–4 | allow: not a subject | 6 |
-| G | Marches and Roads | 27–29 | 1–3 | allow: by region | 6 |
-| H | Peoples of the Charter | 1–3 | 6–7 | allow: by people | 4 |
-| I | The Thirty Days | 6–10 | 7–8 | `zin_golden_king_dead` | 4 |
-| J | The Houses | 12 | 7–8 | start | 2 |
-| K | The Dark Comes | 16–20 | 6–9 | Story | 7 |
+| A | Under the Charter | 15–20 | 3–6 | allow: Oath dominion | 9 |
+| B | Fields and Markets | 5–7 | 1–5 | all | 7 |
+| C | Arms of the Dominion | 9–11 | 1–5 | all | 7 |
+| D | Harbours | 1–3 | 1–4 | allow: coast | 5 |
+| E | Councils and Moots | 14–20 | 1–3 | allow: by ideology | 8 |
+| F | The Free March | 22–24 | 3–6 | allow: not a subject | 6 |
+| G | Marches and Roads | 25–27 | 1–3 | allow: by region | 6 |
+| H | Peoples of the Charter | 0–4 | 4–7 | allow: by people | 4 |
+| I | The Thirty Days | 14–18 | 7–8 | `zin_golden_king_dead` | 4 |
+| J | The Houses | 12 | 4–8 | start | 2 |
+| K | The Dark Comes | 22–26 | 6–9 | Story | 7 |
 
 ### Focuses
 
 | Br. | Key | Name | Prerequisites | Excl. | x,y | Days | Icon | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| — | `charter_of_the_dominion` | **The Charter of [ROOT.GetName]** | — | — | 14,0 | 35 | `charter_old` | pp 50; stab 0.02 | 100 |
-| A | `seat_at_the_concord_council` | **A Seat at the Oath Moot** | charter_of_the_dominion | — | 2,1 | 35 | `concord_circle` | allow: `check zin_aenor_is_concord_dominion`. loyalty(3); pp 25 | 40 |
-| A | `the_charter_read_aloud` | The Charter Read Aloud | seat_at_the_concord_council | — | 0,2 | 35 | `scroll_treaty` | stab 0.03; loyalty(2) | 30 |
-| A | `petition_for_a_free_charter` | Petition for a Free Charter | seat_at_the_concord_council | privileges_bought_in_parim | 2,2 | 35 | `charter_free` | Avail: not flag `zin_concord_charter_recent`. petition(free) | 10; ×3 if `zin_concord_loyalty` below 40; hist 0 |
-| A | `privileges_bought_in_parim` | Privileges Bought in Parim | seat_at_the_concord_council | petition_for_a_free_charter | 4,2 | 35 | `charter_golden` | Avail: `check zin_aenor_king_alive`; not `check zin_concord_has_golden_charter`; not flag `zin_concord_charter_recent`. petition(golden) | 10; hist: ×2 if `check zin_concord_overlord_corrupt`, else 0 |
-| A | `concord_levy_answered` | The Oath Levy Answered | the_charter_read_aloud | — | 1,3 | 70 | `levy_muster` | army_xp 10; mp −1000; loyalty(5); lost_cause(2) | 30 |
-| A | `the_kings_highway` | The King's Highway | petition_for_a_free_charter / privileges_bought_in_parim | — | 3,3 | 70 | `roads_paved` | bld infrastructure 1 @random_owned ×2; loyalty(2) | 30 |
-| A | `banners_of_the_lost_cause` | Banners of the Lost Cause | concord_levy_answered | — | 0,4 | 70 | `banner_league` | lost_cause(5); spirit `league_banners` | 20 |
-| A | `charter_loyalists` | **Charter Loyalists** | concord_levy_answered / the_kings_highway | — | 2,4 | 70 | `seal_royal` | loyalty(5); spirit `charter_loyalists` | 30; hist 50 |
-| A | `a_shield_for_the_concord` | A Shield for the Oath | the_kings_highway | — | 4,4 | 70 | `charter_shield` | Avail: global flag `zin_lost_cause_shield`; not flag `zin_concord_charter_recent`. petition(shield); spirit `concord_shield_drill` | 60 |
-| B | `home_fields` | **The Fields of [ROOT.GetName]** | charter_of_the_dominion | — | 7,1 | 70 | `farm_sowing` | bld infrastructure 1 @capital; stab 0.02 | 40 |
-| B | `market_charter` | Market Charter | home_fields | — | 6,2 | 70 | `market_stalls` | bld industrial_complex 1 @capital | 30 |
-| B | `granaries` | The Granaries | home_fields | — | 8,2 | 35 | `granary` | spirit `full_granaries` | 30 |
-| B | `roads_to_the_lake` | Roads to the Great Lake | market_charter | — | 6,3 | 70 | `lake_town` | bld infrastructure 1 @random_owned ×2 | 20 |
-| B | `guild_workshops` | Guild Workshops | granaries | — | 8,3 | 70 | `guild_hall` | bld industrial_complex 1 @random_owned | 20 |
+| — | `charter_of_the_dominion` | **The Charter of [ROOT.GetName]** | — | — | 13,0 | 35 | `charter_old` | pp 50; stab 0.02 | 100 |
+| A | `seat_at_the_concord_council` | **A Seat at the Oath Moot** | charter_of_the_dominion | — | 18,3 | 35 | `concord_circle` | allow: `check zin_aenor_is_concord_dominion`. loyalty(3); pp 25 | 40 |
+| A | `the_charter_read_aloud` | The Charter Read Aloud | seat_at_the_concord_council | — | 16,4 | 35 | `scroll_treaty` | stab 0.03; loyalty(2) | 30 |
+| A | `petition_for_a_free_charter` | Petition for a Free Charter | seat_at_the_concord_council | privileges_bought_in_parim | 18,4 | 35 | `charter_free` | Avail: not flag `zin_concord_charter_recent`. petition(free) | 10; ×3 if `zin_concord_loyalty` below 40; hist 0 |
+| A | `privileges_bought_in_parim` | Privileges Bought in Parim | seat_at_the_concord_council | petition_for_a_free_charter | 20,4 | 35 | `charter_golden` | Avail: `check zin_aenor_king_alive`; not `check zin_concord_has_golden_charter`; not flag `zin_concord_charter_recent`. petition(golden) | 10; hist: ×2 if `check zin_concord_overlord_corrupt`, else 0 |
+| A | `concord_levy_answered` | The Oath Levy Answered | the_charter_read_aloud | — | 16,5 | 70 | `levy_muster` | army_xp 10; mp −1000; loyalty(5); lost_cause(2) | 30 |
+| A | `the_kings_highway` | The King's Highway | petition_for_a_free_charter / privileges_bought_in_parim | — | 20,5 | 70 | `roads_paved` | bld infrastructure 1 @random_owned ×2; loyalty(2) | 30 |
+| A | `banners_of_the_lost_cause` | Banners of the Lost Cause | concord_levy_answered | — | 15,6 | 70 | `banner_league` | lost_cause(5); spirit `league_banners` | 20 |
+| A | `charter_loyalists` | **Charter Loyalists** | concord_levy_answered / the_kings_highway | — | 17,6 | 70 | `seal_royal` | loyalty(5); spirit `charter_loyalists` | 30; hist 50 |
+| A | `a_shield_for_the_concord` | A Shield for the Oath | the_kings_highway | — | 20,6 | 70 | `charter_shield` | Avail: global flag `zin_lost_cause_shield`; not flag `zin_concord_charter_recent`. petition(shield); spirit `concord_shield_drill` | 60 |
+| B | `home_fields` | **The Fields of [ROOT.GetName]** | charter_of_the_dominion | — | 6,1 | 70 | `farm_sowing` | bld infrastructure 1 @capital; stab 0.02 | 40 |
+| B | `market_charter` | Market Charter | home_fields | — | 7,2 | 70 | `market_stalls` | bld industrial_complex 1 @capital | 30 |
+| B | `granaries` | The Granaries | home_fields | — | 5,2 | 35 | `granary` | spirit `full_granaries` | 30 |
+| B | `roads_to_the_lake` | Roads to the Great Lake | market_charter | — | 7,3 | 70 | `lake_town` | bld infrastructure 1 @random_owned ×2 | 20 |
+| B | `guild_workshops` | Guild Workshops | granaries | — | 5,3 | 70 | `guild_hall` | bld industrial_complex 1 @random_owned | 20 |
 | B | `smithies` | The Smithies | roads_to_the_lake / guild_workshops | — | 7,4 | 70 | `forge_anvil` | bld arms_factory 1 @capital; res [zin_cat_arms] 0.5 ×1 | 20 |
 | B | `a_prosperous_land` | A Prosperous [ROOT.GetAdjective] Land | smithies | — | 7,5 | 70 | `coin_chest` | spirit `prosperous_land` | 20 |
-| C | `the_dominion_guard` | **The [ROOT.GetAdjective] Guard** | charter_of_the_dominion | — | 11,1 | 70 | `sword_shield` | army_xp 10; res [zin_cat_arms] 0.5 ×1 | 20 |
-| C | `wardens_of_the_roads` | Wardens of the Roads | the_dominion_guard | — | 10,2 | 35 | `scout_lantern` | spirit `road_wardens` | 15 |
-| C | `bowmen_of_the_villages` | Bowmen of the Villages | the_dominion_guard | — | 12,2 | 70 | `bow_archers` | mp 1000; res [zin_cat_bows] 0.5 ×1 | 15 |
-| C | `stone_forts` | Stone Forts | wardens_of_the_roads | — | 10,3 | 70 | `fort_wall` | bld bunker 1 @capital; bld bunker 1 @random_owned | 15 |
-| C | `levies_trained` | Levies Trained | bowmen_of_the_villages | — | 12,3 | 70 | `spear_levy` | spirit `trained_levies` | 15 |
-| C | `horse_and_lance` | Horse and Lance | stone_forts / levies_trained | — | 11,4 | 70 | `knight_lance` | army_xp 10; res [zin_cat_mounts] 0.5 ×1 | 15 |
-| C | `the_dominion_host` | The Dominion Host | horse_and_lance | — | 11,5 | 70 | `war_drums` | mp 2000; spirit `dominion_host` | 15; ×3 if `check zin_concord_dark_rising` |
-| D | `harbour_works` | **Harbour Works** | charter_of_the_dominion | — | 15,1 | 70 | `harbour_lake` | allow: `check zin_shared_has_coast`. bld naval_base 1 @random_coastal; bld dockyard 1 @random_coastal | 30 |
-| D | `fishing_fleets` | Fishing Fleets | harbour_works | — | 14,2 | 35 | `fishing_boats` | spirit `fishing_fleets` | 20 |
-| D | `coastal_watch` | Coastal Watch | harbour_works | — | 16,2 | 70 | `lighthouse` | bld coastal_bunker 1 @random_coastal | 15 |
-| D | `ships_for_the_concord` | Ships for the Oath | fishing_fleets / coastal_watch | — | 15,3 | 70 | `galley_oars` | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 | 15 |
-| D | `the_ocean_route` | The Ocean Route | ships_for_the_concord | — | 15,4 | 70 | `sea_charts` | spirit `ocean_route` | 20 |
-| E | `the_free_council` | **The Free Council** | charter_of_the_dominion | — | 17,1 | 35 | `council_table` | allow: ideology `light`. spirit `free_council` | 40 |
-| E | `elected_magistrates` | Elected Magistrates | the_free_council | — | 17,2 | 70 | `seal_wax` | pp 50; stab 0.03 | 30 |
-| E | `council_of_the_lake_towns` | Council of the Lake Towns | elected_magistrates | — | 17,3 | 70 | `lake_town` | swap free_council→free_council_2 | 30 |
-| E | `the_lords_moot` | **The Lords' Moot** | charter_of_the_dominion | — | 19,1 | 35 | `banner_plain` | allow: ideology `wild`. spirit `lords_moot` | 40 |
-| E | `old_customs` | Old Customs | the_lords_moot | — | 19,2 | 70 | `charter_old` | stab 0.03; ws 0.02 | 30 |
-| E | `the_moot_agrees` | The Moot Agrees | old_customs | — | 19,3 | 70 | `handshake_oath` | swap lords_moot→lords_moot_2 | 30 |
-| E | `a_governors_hand` | A Governor's Hand | charter_of_the_dominion | — | 21,1 | 35 | `sceptre` | allow: ideology `dominion`. pp 75; stab −0.02 | 40 |
-| E | `the_governors_men` | The Governor's Men | a_governors_hand | — | 21,2 | 70 | `seal_chancellor` | spirit `governors_men` | 30 |
-| F | `a_free_land` | **A Free Land** | charter_of_the_dominion | — | 24,1 | 35 | `chain_broken` | allow: not `is_subject`. pp 50; spirit `free_land` | 60 |
-| F | `ask_for_a_charter` | Ask Parim for a Charter | a_free_land | free_and_apart | 23,2 | 35 | `envoy` | Avail: not flag `zin_aenor_free_dominion`; `check zin_concord_parim_takes_charters`. `call zin_concord_ask_for_charter` | 10; hist 0 |
-| F | `free_and_apart` | Free and Apart | a_free_land | ask_for_a_charter | 25,2 | 35 | `banner_plain` | swap free_land→free_land_2 | 40; hist 100 |
-| F | `join_the_free_dominions` | Join the Free Dominions | ask_for_a_charter / free_and_apart | — | 23,3 | 35 | `alliance_rings` | Avail: `check zin_aenor_free_dominions_exist`; `check zin_concord_can_join_free_dominions`. `call zin_concord_join_free_dominions` | 10; ×6 if flag `zin_aenor_free_dominion` |
-| F | `march_walls` | March Walls | free_and_apart | — | 25,3 | 70 | `fort_wall` | bld bunker 2 @capital | 20 |
-| F | `free_banners` | Free Banners | join_the_free_dominions / march_walls | — | 24,4 | 70 | `war_drums` | Avail: Story. army_xp 15; ws 0.05 | 100 |
-| G | `watch_on_the_south` | **Watch on the South** | charter_of_the_dominion | — | 27,1 | 35 | `eye_watchful` | allow: `check zin_shared_borders_ember_lands`. spirit `southern_watch` | 30 |
-| G | `southern_forts` | Southern Forts | watch_on_the_south | — | 27,2 | 70 | `pass_fort` | bld bunker 1 @random_owned ×2 | 20; ×3 if global flag `zin_mirolon_fallen` |
-| G | `heed_mirolon` | Heed Mirolon | southern_forts | — | 27,3 | 35 | `mountain_pass` | Avail: exists Mirolon. lost_cause(3); `for_country Mirolon: call zin_mirolon_add_proof {value: 2}` | 20; hist ×0.5 |
-| G | `the_wall_road` | **The Wall Road** | charter_of_the_dominion | — | 29,1 | 35 | `caravan` | allow: `check zin_shared_borders_magical_lands`. spirit `wall_road_trade`; grievance(−3) | 30 |
-| G | `elven_markets` | Elven Markets | the_wall_road | — | 29,2 | 70 | `market_stalls` | bld industrial_complex 1 @capital | 20 |
-| G | `garrison_the_wall` | Garrison the Wall | elven_markets | — | 29,3 | 70 | `fort_wall` | `if check zin_concord_owns_wall_state`: bld bunker 1 @great_wall; else bld bunker 1 @capital | 15 |
-| H | `children_of_the_restoration` | **Children of the Restoration** | charter_of_the_dominion | — | 1,6 | 35 | `book_lore` | allow: flag `zin_tradition_middle_kingdom`. pp 25; stab 0.03 | 30 |
-| H | `middle_kingdom_levies` | Middle Kingdom Levies | children_of_the_restoration | — | 1,7 | 70 | `levy_muster` | mp 2000; res [zin_cat_arms] 0.5 ×1 | 20 |
-| H | `the_old_kin_of_the_land` | The Old Kin of the Land | charter_of_the_dominion | — | 3,6 | 70 | `giant_hammer` | allow: `check zin_people_includes_giants` or `check zin_people_includes_ents`. army_xp 10; res [zin_cat_kin] 0.5 ×2 | 40 |
-| H | `the_kin_stand_with_us` | The Kin Stand with Us | the_old_kin_of_the_land | — | 3,7 | 70 | `ent_branch` | spirit `old_kin` | 30 |
-| I | `the_golden_king_is_dead` | **The Golden King Is Dead** | — | — | 8,7 | 35 | `empty_throne` | Avail: global flag `zin_golden_king_dead`; `check zin_aenor_is_concord_dominion` or flag `zin_aenor_free_dominion`. stab 0.02; pp 25 | 100 |
-| I | `for_order_and_the_crown` | For Order and the Crown | the_golden_king_is_dead | for_the_free_dominions, for_the_popular_host | 6,8 | 35 | `crown_gold` | Avail: `check zin_aenor_is_concord_dominion`. loyalty(8) | 60; ×1.5 if `check zin_aenor_dominion_steadfast`; ×0.6 if `_restless`; ×0.2 if `_defiant`; hist 100 |
-| I | `for_the_free_dominions` | For the Free Dominions | the_golden_king_is_dead | for_order_and_the_crown, for_the_popular_host | 8,8 | 35 | `chain_broken` | camp(dominions, 5); loyalty(−5) | 40; ×0.25 if `check zin_aenor_dominion_steadfast`; ×1.5 if `_restless`; ×2.5 if `_defiant`; hist 0 |
-| I | `for_the_popular_host` | For the Popular Host | the_golden_king_is_dead | for_order_and_the_crown, for_the_free_dominions | 10,8 | 35 | `banner_plain` | Avail: `check zin_aenor_host_available`. camp(host, 5); regard(10) | 50; ×1.5 if `check zin_einar_friend`; ×0.3 if `check zin_einar_resents` |
-| J | `temples_and_almshouses` | Temples and Almshouses | charter_of_the_dominion | — | 12,7 | 35 | `house_first_light` | stab 0.03; footholds(1); event `houses_ask_for_land` (7 days) | 20; hist 40 |
+| C | `the_dominion_guard` | **The [ROOT.GetAdjective] Guard** | charter_of_the_dominion | — | 10,1 | 70 | `sword_shield` | army_xp 10; res [zin_cat_arms] 0.5 ×1 | 20 |
+| C | `wardens_of_the_roads` | Wardens of the Roads | the_dominion_guard | — | 9,2 | 35 | `scout_lantern` | spirit `road_wardens` | 15 |
+| C | `bowmen_of_the_villages` | Bowmen of the Villages | the_dominion_guard | — | 11,2 | 70 | `bow_archers` | mp 1000; res [zin_cat_bows] 0.5 ×1 | 15 |
+| C | `stone_forts` | Stone Forts | wardens_of_the_roads | — | 9,3 | 70 | `fort_wall` | bld bunker 1 @capital; bld bunker 1 @random_owned | 15 |
+| C | `levies_trained` | Levies Trained | bowmen_of_the_villages | — | 11,3 | 70 | `spear_levy` | spirit `trained_levies` | 15 |
+| C | `horse_and_lance` | Horse and Lance | stone_forts / levies_trained | — | 9,4 | 70 | `knight_lance` | army_xp 10; res [zin_cat_mounts] 0.5 ×1 | 15 |
+| C | `the_dominion_host` | The Dominion Host | horse_and_lance | — | 9,5 | 70 | `war_drums` | mp 2000; spirit `dominion_host` | 15; ×3 if `check zin_concord_dark_rising` |
+| D | `harbour_works` | **Harbour Works** | charter_of_the_dominion | — | 2,1 | 70 | `harbour_lake` | allow: `check zin_shared_has_coast`. bld naval_base 1 @random_coastal; bld dockyard 1 @random_coastal | 30 |
+| D | `fishing_fleets` | Fishing Fleets | harbour_works | — | 1,2 | 35 | `fishing_boats` | spirit `fishing_fleets` | 20 |
+| D | `coastal_watch` | Coastal Watch | harbour_works | — | 3,2 | 70 | `lighthouse` | bld coastal_bunker 1 @random_coastal | 15 |
+| D | `ships_for_the_concord` | Ships for the Oath | fishing_fleets / coastal_watch | — | 1,3 | 70 | `galley_oars` | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 | 15 |
+| D | `the_ocean_route` | The Ocean Route | ships_for_the_concord | — | 1,4 | 70 | `sea_charts` | spirit `ocean_route` | 20 |
+| E | `the_free_council` | **The Free Council** | charter_of_the_dominion | — | 20,1 | 35 | `council_table` | allow: ideology `light`. spirit `free_council` | 40 |
+| E | `elected_magistrates` | Elected Magistrates | the_free_council | — | 20,2 | 70 | `seal_wax` | pp 50; stab 0.03 | 30 |
+| E | `council_of_the_lake_towns` | Council of the Lake Towns | elected_magistrates | — | 20,3 | 70 | `lake_town` | swap free_council→free_council_2 | 30 |
+| E | `the_lords_moot` | **The Lords' Moot** | charter_of_the_dominion | — | 14,1 | 35 | `banner_plain` | allow: ideology `wild`. spirit `lords_moot` | 40 |
+| E | `old_customs` | Old Customs | the_lords_moot | — | 14,2 | 70 | `charter_old` | stab 0.03; ws 0.02 | 30 |
+| E | `the_moot_agrees` | The Moot Agrees | old_customs | — | 14,3 | 70 | `handshake_oath` | swap lords_moot→lords_moot_2 | 30 |
+| E | `a_governors_hand` | A Governor's Hand | charter_of_the_dominion | — | 16,1 | 35 | `sceptre` | allow: ideology `dominion`. pp 75; stab −0.02 | 40 |
+| E | `the_governors_men` | The Governor's Men | a_governors_hand | — | 16,2 | 70 | `seal_chancellor` | spirit `governors_men` | 30 |
+| F | `a_free_land` | **A Free Land** | charter_of_the_dominion | — | 23,3 | 35 | `chain_broken` | allow: not `is_subject`. pp 50; spirit `free_land` | 60 |
+| F | `ask_for_a_charter` | Ask Parim for a Charter | a_free_land | free_and_apart | 22,4 | 35 | `envoy` | Avail: not flag `zin_aenor_free_dominion`; `check zin_concord_parim_takes_charters`. `call zin_concord_ask_for_charter` | 10; hist 0 |
+| F | `free_and_apart` | Free and Apart | a_free_land | ask_for_a_charter | 24,4 | 35 | `banner_plain` | swap free_land→free_land_2 | 40; hist 100 |
+| F | `join_the_free_dominions` | Join the Free Dominions | ask_for_a_charter / free_and_apart | — | 22,5 | 35 | `alliance_rings` | Avail: `check zin_aenor_free_dominions_exist`; `check zin_concord_can_join_free_dominions`. `call zin_concord_join_free_dominions` | 10; ×6 if flag `zin_aenor_free_dominion` |
+| F | `march_walls` | March Walls | free_and_apart | — | 24,5 | 70 | `fort_wall` | bld bunker 2 @capital | 20 |
+| F | `free_banners` | Free Banners | join_the_free_dominions / march_walls | — | 22,6 | 70 | `war_drums` | Avail: Story. army_xp 15; ws 0.05 | 100 |
+| G | `watch_on_the_south` | **Watch on the South** | charter_of_the_dominion | — | 25,1 | 35 | `eye_watchful` | allow: `check zin_shared_borders_ember_lands`. spirit `southern_watch` | 30 |
+| G | `southern_forts` | Southern Forts | watch_on_the_south | — | 25,2 | 70 | `pass_fort` | bld bunker 1 @random_owned ×2 | 20; ×3 if global flag `zin_mirolon_fallen` |
+| G | `heed_mirolon` | Heed Mirolon | southern_forts | — | 25,3 | 35 | `mountain_pass` | Avail: exists Mirolon. lost_cause(3); `for_country Mirolon: call zin_mirolon_add_proof {value: 2}` | 20; hist ×0.5 |
+| G | `the_wall_road` | **The Wall Road** | charter_of_the_dominion | — | 27,1 | 35 | `caravan` | allow: `check zin_shared_borders_magical_lands`. spirit `wall_road_trade`; grievance(−3) | 30 |
+| G | `elven_markets` | Elven Markets | the_wall_road | — | 27,2 | 70 | `market_stalls` | bld industrial_complex 1 @capital | 20 |
+| G | `garrison_the_wall` | Garrison the Wall | elven_markets | — | 27,3 | 70 | `fort_wall` | `if check zin_concord_owns_wall_state`: bld bunker 1 @great_wall; else bld bunker 1 @capital | 15 |
+| H | `children_of_the_restoration` | **Children of the Restoration** | charter_of_the_dominion | — | 0,5 | 35 | `book_lore` | allow: flag `zin_tradition_middle_kingdom`. pp 25; stab 0.03 | 30 |
+| H | `middle_kingdom_levies` | Middle Kingdom Levies | children_of_the_restoration | — | 0,7 | 70 | `levy_muster` | mp 2000; res [zin_cat_arms] 0.5 ×1 | 20 |
+| H | `the_old_kin_of_the_land` | The Old Kin of the Land | charter_of_the_dominion | — | 4,4 | 70 | `giant_hammer` | allow: `check zin_people_includes_giants` or `check zin_people_includes_ents`. army_xp 10; res [zin_cat_kin] 0.5 ×2 | 40 |
+| H | `the_kin_stand_with_us` | The Kin Stand with Us | the_old_kin_of_the_land | — | 4,7 | 70 | `ent_branch` | spirit `old_kin` | 30 |
+| I | `the_golden_king_is_dead` | **The Golden King Is Dead** | — | — | 16,7 | 35 | `empty_throne` | Avail: global flag `zin_golden_king_dead`; `check zin_aenor_is_concord_dominion` or flag `zin_aenor_free_dominion`. stab 0.02; pp 25 | 100 |
+| I | `for_order_and_the_crown` | For Order and the Crown | the_golden_king_is_dead | for_the_free_dominions, for_the_popular_host | 14,8 | 35 | `crown_gold` | Avail: `check zin_aenor_is_concord_dominion`. loyalty(8) | 60; ×1.5 if `check zin_aenor_dominion_steadfast`; ×0.6 if `_restless`; ×0.2 if `_defiant`; hist 100 |
+| I | `for_the_free_dominions` | For the Free Dominions | the_golden_king_is_dead | for_order_and_the_crown, for_the_popular_host | 16,8 | 35 | `chain_broken` | camp(dominions, 5); loyalty(−5) | 40; ×0.25 if `check zin_aenor_dominion_steadfast`; ×1.5 if `_restless`; ×2.5 if `_defiant`; hist 0 |
+| I | `for_the_popular_host` | For the Popular Host | the_golden_king_is_dead | for_order_and_the_crown, for_the_free_dominions | 18,8 | 35 | `banner_plain` | Avail: `check zin_aenor_host_available`. camp(host, 5); regard(10) | 50; ×1.5 if `check zin_einar_friend`; ×0.3 if `check zin_einar_resents` |
+| J | `temples_and_almshouses` | Temples and Almshouses | charter_of_the_dominion | — | 12,4 | 35 | `house_first_light` | stab 0.03; footholds(1); event `houses_ask_for_land` (7 days) | 20; hist 40 |
 | J | `a_watchful_court` | A Watchful Court | temples_and_almshouses | — | 12,8 | 35 | `eye_watchful` | Avail: global flag `zin_afrit_revealed`, or flag `zin_afrit_suspicious`. spirit `houses_watched` | 100 |
-| K | `the_dark_comes` | **The Dark Comes** | — | — | 18,6 | 35 | `beacon` | Avail: Story. ws 0.10; spirit `the_dark_comes` | 100 |
-| K | `answer_the_muster` | Answer the Muster | the_dark_comes | — | 16,7 | 35 | `banner_league` | Avail: `check zin_aenor_is_concord_dominion` or flag `zin_lost_cause_member`. army_xp 10; lost_cause(3) | 80 |
-| K | `fortify_the_homeland` | Fortify the Homeland | the_dark_comes | — | 18,7 | 70 | `fort_wall` | bld bunker 2 @capital; mp 2000 | 80 |
-| K | `refugees_on_the_roads` | Refugees on the Roads | the_dark_comes | — | 20,7 | 35 | `alms_bread` | event `refugees` | 60 |
-| K | `against_the_deathless` | Against the Deathless | answer_the_muster / fortify_the_homeland | — | 16,8 | 70 | `lone_sword` | Avail: global flag `zin_zol_rising`. army_xp 10; tooltip "Ordinary arms break Zol's dead; they do not end them." | 80 |
-| K | `swords_for_the_coalition` | Swords for the Coalition | fortify_the_homeland / refugees_on_the_roads | — | 18,8 | 70 | `alliance_rings` | Avail: global flag `zin_einar_returned`. `if check zin_shared_bound_away_from_host`: aid; else coalition. regard(10) | 20; ×5 if `zin_einar_regard` above −1 or `check zin_concord_overlord_with_host`; hist ×5 after 1757.1.1 |
-| K | `after_the_last_crowns` | After the Last Crowns | against_the_deathless / swords_for_the_coalition | — | 18,9 | 70 | `olive_branch` | Avail: End. pp 75; stab 0.10; remove `the_dark_comes` | 100 |
+| K | `the_dark_comes` | **The Dark Comes** | — | — | 24,6 | 35 | `beacon` | Avail: Story. ws 0.10; spirit `the_dark_comes` | 100 |
+| K | `answer_the_muster` | Answer the Muster | the_dark_comes | — | 22,7 | 35 | `banner_league` | Avail: `check zin_aenor_is_concord_dominion` or flag `zin_lost_cause_member`. army_xp 10; lost_cause(3) | 80 |
+| K | `fortify_the_homeland` | Fortify the Homeland | the_dark_comes | — | 24,7 | 70 | `fort_wall` | bld bunker 2 @capital; mp 2000 | 80 |
+| K | `refugees_on_the_roads` | Refugees on the Roads | the_dark_comes | — | 26,7 | 35 | `alms_bread` | event `refugees` | 60 |
+| K | `against_the_deathless` | Against the Deathless | answer_the_muster / fortify_the_homeland | — | 22,8 | 70 | `lone_sword` | Avail: global flag `zin_zol_rising`. army_xp 10; tooltip "Ordinary arms break Zol's dead; they do not end them." | 80 |
+| K | `swords_for_the_coalition` | Swords for the Coalition | fortify_the_homeland / refugees_on_the_roads | — | 24,8 | 70 | `alliance_rings` | Avail: global flag `zin_einar_returned`. `if check zin_shared_bound_away_from_host`: aid; else coalition. regard(10) | 20; ×5 if `zin_einar_regard` above −1 or `check zin_concord_overlord_with_host`; hist ×5 after 1757.1.1 |
+| K | `after_the_last_crowns` | After the Last Crowns | against_the_deathless / swords_for_the_coalition | — | 22,9 | 70 | `olive_branch` | Avail: End. pp 75; stab 0.10; remove `the_dark_comes` | 100 |
 
 **Total: 66 focuses.** Only branches whose `allow_branch` holds are shown, so a coastal Wild dominion on the southern marches sees about 50; landlocked Fotan about 40.
 

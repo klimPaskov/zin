@@ -12,7 +12,7 @@ One focus tree for the four dwarf holds of Aoaz: Kunhrim in the Great Wall range
 | Tier | C, shared (01_tiers: 40 to 70 focuses); 69 focuses |
 | Countries | Kunhrim (KUN), Hrakbrund (HRA), Brundahrim (BRU), Gromkerm (GRO); `focusTree` of each in `tools/content/data/world/roster.json` |
 | What one hold sees | the 33 shared focuses and its own 9: 42 |
-| Columns, rows | 0 to 25, 0 to 10 (shared rows 0 to 4, hold branches rows 6 to 10) |
+| Columns, rows | 0 to 23, 0 to 10 (shared rows 0 to 4, hold branches rows 6 to 10) |
 | Events | namespace `zin_shared_delving_holds`, ids 1 to 4 |
 | Spirits | 23 (`zin_shared_delving_holds_<key>`) |
 | Data | `docs/design/focus/shared_delving_holds.json` |
@@ -46,7 +46,7 @@ Every hold gets the root *The Deep Hall Speaks* and six shared branches. Each ho
 
 | Br. | Branch | Columns | Rows | Opens | Focuses | Role |
 | --- | --- | --- | --- | --- | ---: | --- |
-| — | Root | 13 | 0 | start | 1 | opening |
+| — | Root | 12 | 0 | start | 1 | opening |
 | A | The council of the hold | 1 to 5 | 1 to 4 | all | 8 | politics: three exclusive councils, each with an ideology and a staged spirit |
 | B | The gate-trade | 7 to 9 | 1 to 4 | all | 5 | economy: open market or sworn buyers, the gate market |
 | C | The deep halls | 11 to 13 | 1 to 4 | all | 5 | construction: mines, forges, deep roads, the second hold |
@@ -144,75 +144,75 @@ All icons are catalog keys ([../02_icon_catalog.md](../02_icon_catalog.md)); the
 
 | Key | Name | Prerequisites | Excl. | x,y | Days | Icon | Opens / available | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- | --- |
-| `the_deep_hall` | The Deep Hall Speaks | — | — | 13,0 | 35 | `forge_anvil` | — | pp 50; stab 0.05 | 100 |
-| `the_clan_moot` | The Clan Moot | the_deep_hall | — | 3,1 | 35 | `council_table` | — | stab 0.05 | 60 |
-| `council_of_clans` | The Council of Clans | the_clan_moot | the_forge_masters, the_gate_wardens | 1,2 | 35 | `charter_old` | — | spirit `clan_council`; popularity wild 0.1 | 40; ×2 if hist; ×1.5 if country Kunhrim; ×1.5 if country Gromkerm |
-| `the_forge_masters` | The Forge-Masters | the_clan_moot | council_of_clans, the_gate_wardens | 3,2 | 35 | `foundry_fire` | — | spirit `forge_masters`; popularity dominion 0.15 | 20; ×2 if country Brundahrim; ×0.25 if hist |
-| `the_gate_wardens` | The Wardens of the Gate | the_clan_moot | council_of_clans, the_forge_masters | 5,2 | 35 | `toll_house` | — | spirit `gate_wardens`; popularity light 0.15 | 20; ×0.25 if country Gromkerm; ×0.25 if hist |
-| `elders_in_the_deep` | The Elders in the Deep | council_of_clans | — | 1,3 | 70 | `rune_stone` | — | swap `clan_council`→`clan_council_2`; stab 0.05 | 30 |
-| `forge_lord_rule` | The Rule of the Forge-Lord | the_forge_masters | — | 3,3 | 70 | `crown_iron` | — | government dominion; swap `forge_masters`→`forge_lord_rule_spirit`; bld arms_factory 1 @capital | 30 |
-| `charter_of_the_gate` | The Charter of the Gate | the_gate_wardens | — | 5,3 | 70 | `charter_free` | — | government light; swap `gate_wardens`→`gate_charter`; bld infrastructure 1 @capital | 30 |
-| `one_voice_at_the_gate` | One Voice at the Gate | elders_in_the_deep / forge_lord_rule / charter_of_the_gate | — | 3,4 | 70 | `seal_wax` | — | pp 75 | 30 |
-| `the_outer_gate` | The Outer Gate | the_deep_hall | — | 8,1 | 70 | `guild_hall` | — | bld industrial_complex 1 @capital | 40 |
-| `sell_to_all_comers` | Sell to All Comers | the_outer_gate | sworn_buyers_only | 7,2 | 35 | `market_stalls` | — | pp 50; flag zin_delving_open_market | 20; ×0.25 if country Gromkerm |
-| `sworn_buyers_only` | Sworn Buyers Only | the_outer_gate | sell_to_all_comers | 9,2 | 35 | `handshake_oath` | — | stab 0.05; flag zin_delving_sworn_buyers | 20; ×1.5 if hist; ×2 if country Gromkerm |
-| `the_gate_market` | The Gate Market | sell_to_all_comers / sworn_buyers_only | — | 8,3 | 70 | `ledger_coins` | — | bld industrial_complex 1 @random_owned; bld infrastructure 1 @capital | 30 |
-| `gold_and_gems` | Gold and Gems | the_gate_market | — | 8,4 | 70 | `coin_chest` | — | pp 75; bld industrial_complex 1 @capital | 25 |
-| `delve_deeper` | Delve Deeper | the_deep_hall | — | 12,1 | 70 | `mine_cart` | — | bld industrial_complex 1 @capital | 40 |
-| `the_iron_seams` | The Iron Seams | delve_deeper | — | 11,2 | 70 | `forge_anvil` | — | bld arms_factory 1 @capital; res [zin_cat_arms] 0.5 ×1 | 30 |
-| `the_deep_roads` | The Deep Roads | delve_deeper | — | 13,2 | 70 | `roads_paved` | — | bld infrastructure 1 @random_owned; bld infrastructure 1 @capital | 30 |
-| `the_great_forges` | The Great Forges | the_iron_seams | — | 11,3 | 70 | `foundry_fire` | — | bld arms_factory 1 @random_owned; res [zin_cat_armour] 0.5 ×1 | 25 |
-| `the_halls_below_the_halls` | The Halls Below the Halls | the_great_forges + the_deep_roads | — | 12,4 | 105 | `ice_cavern` | — | bld industrial_complex 1 @capital; bld arms_factory 1 @capital; mp 2000 | 25 |
-| `the_powder_secret` | The Powder Secret | the_deep_hall | — | 16,1 | 70 | `scroll_sealed` | — | res [zin_cat_siege] 1 ×1; tooltip | 50 |
-| `keep_the_secret` | Keep the Secret | the_powder_secret | sell_the_powder | 15,2 | 35 | `fort_wall` | — | spirit `powder_kept` | 25; ×1.5 if country Gromkerm; ×0.5 if hist |
-| `sell_the_powder` | Sell the Powder | the_powder_secret | keep_the_secret | 17,2 | 35 | `tribute_chest` | — | spirit `powder_trade` | 25; ×3 if hist |
-| `the_bombard_foundries` | The Bombard Foundries | keep_the_secret / sell_the_powder | — | 16,3 | 70 | `siege_trebuchet` | — | bld arms_factory 1 @capital; zin_bombard_equipment 20 | 30 |
-| `the_great_bombards` | The Great Bombards | the_bombard_foundries | — | 16,4 | 105 | `war_drums` | — | if spirit powder_kept: swap `powder_kept`→`powder_kept_2` else: swap `powder_trade`→`powder_trade_2`; res [zin_cat_siege] 1 ×1 | 25 |
-| `axes_and_hammers` | Axes and Hammers | the_deep_hall | — | 20,1 | 70 | `sword_shield` | — | army_xp 10; res [zin_cat_arms] 0.5 ×1 | 35 |
-| `the_hammer_companies` | The Hammer Companies | axes_and_hammers | — | 19,2 | 70 | `levy_muster` | — | zin_arms_equipment 500; mp 2000 | 25 |
-| `the_gate_forts` | The Gate-Forts | axes_and_hammers | — | 21,2 | 70 | `pass_fort` | — | bld bunker 1 @capital; res [zin_cat_walls] 0.5 ×1 | 25 |
-| `tunnel_fighters` | The Tunnel Companies | the_hammer_companies / the_gate_forts | — | 20,3 | 70 | `scout_lantern` | — | army_xp 15; flag zin_delving_tunnel_fighters | 25 |
-| `the_hold_marches` | The Hold Marches | tunnel_fighters | — | 20,4 | 35 | `war_council_map` | avail: (at war or global_flag zin_war_of_last_crowns) | timed `hold_marches` 365d; mp 3000; ws 0.1 | 50 |
-| `the_old_grudge` | The Old Grudge | the_deep_hall | — | 24,1 | 35 | `chain_broken` | — | ws 0.05 | 30 |
-| `no_elf_on_our_roads` | No Elf on Our Roads | the_old_grudge | bury_the_grudge | 23,2 | 35 | `banner_plain` | — | call zin_elves_add_wall_grievance(value: 5); pp 50; if exists Magical Forest: opinion Magical Forest `old_grudge` both ways | 30; ×2 if hist |
-| `bury_the_grudge` | Bury the Grudge | the_old_grudge | no_elf_on_our_roads | 25,2 | 35 | `olive_branch` | — | call zin_elves_add_wall_grievance(value: -5); stab -0.05; if exists Magical Forest: opinion Magical Forest `grudge_eased` both ways | 10; ×0.5 if hist |
-| `the_grudge_answered` | The Grudge Answered | no_elf_on_our_roads / bury_the_grudge | — | 24,3 | 35 | `envoy` | — | event `an_elf_at_the_gate` | 25 |
-| `the_iron_charter` | The Iron Charter | — | — | 2,6 | 35 | `charter_wall` | allow: country Kunhrim | spirit `iron_charter`; call zin_aenor_add_concord_loyalty(value: 5) | 60 |
-| `iron_for_the_crown` | Iron for the Crown | the_iron_charter | the_charter_reopened | 1,7 | 70 | `tribute_chest` | allow: country Kunhrim | swap `iron_charter`→`crown_iron`; call zin_aenor_add_concord_loyalty(value: 10); if exists Aenor: Aenor: zin_arms_equipment 500; opinion Aenor `crown_iron_paid` both ways | 40; ×3 if hist |
-| `the_charter_reopened` | The Charter Reopened | the_iron_charter | iron_for_the_crown | 3,7 | 35 | `charter_old` | allow: country Kunhrim; avail: is_subject true | call zin_aenor_event_for_parim(event: charter_petition) | 20; ×0.2 if hist |
-| `powder_for_the_pass_forts` | Powder for the Pass Forts | iron_for_the_crown | — | 0,8 | 35 | `pass_fort` | allow: country Kunhrim; avail: focus_done sell_the_powder | if exists Kingson: event `powder_offered` for Kingson; call zin_aenor_add_concord_loyalty(value: 5) | 40; ×2 if hist |
-| `packmen_of_the_notch` | Packmen of the Notch | iron_for_the_crown / the_charter_reopened | — | 2,8 | 70 | `mountain_pass` | allow: country Kunhrim | bld infrastructure 1 @random_owned; stab 0.05; flag zin_delving_notch_packmen | 30 |
-| `iron_withheld` | Iron Withheld | the_charter_reopened | — | 4,8 | 35 | `chain_broken` | allow: country Kunhrim; avail: global_flag zin_golden_king_dead | remove `iron_charter`; remove `crown_iron`; spirit `iron_withheld_spirit`; call zin_aenor_add_concord_loyalty(value: -15); if exists Aenor: opinion Aenor `iron_refused` both ways | 10; ×5 if flag zin_delving_charter_refused |
+| `the_deep_hall` | The Deep Hall Speaks | — | — | 12,0 | 35 | `forge_anvil` | — | pp 50; stab 0.05 | 100 |
+| `the_clan_moot` | The Clan Moot | the_deep_hall | — | 2,1 | 35 | `council_table` | — | stab 0.05 | 60 |
+| `council_of_clans` | The Council of Clans | the_clan_moot | the_forge_masters, the_gate_wardens | 0,2 | 35 | `charter_old` | — | spirit `clan_council`; popularity wild 0.1 | 40; ×2 if hist; ×1.5 if country Kunhrim; ×1.5 if country Gromkerm |
+| `the_forge_masters` | The Forge-Masters | the_clan_moot | council_of_clans, the_gate_wardens | 2,2 | 35 | `foundry_fire` | — | spirit `forge_masters`; popularity dominion 0.15 | 20; ×2 if country Brundahrim; ×0.25 if hist |
+| `the_gate_wardens` | The Wardens of the Gate | the_clan_moot | council_of_clans, the_forge_masters | 4,2 | 35 | `toll_house` | — | spirit `gate_wardens`; popularity light 0.15 | 20; ×0.25 if country Gromkerm; ×0.25 if hist |
+| `elders_in_the_deep` | The Elders in the Deep | council_of_clans | — | 0,3 | 70 | `rune_stone` | — | swap `clan_council`→`clan_council_2`; stab 0.05 | 30 |
+| `forge_lord_rule` | The Rule of the Forge-Lord | the_forge_masters | — | 2,3 | 70 | `crown_iron` | — | government dominion; swap `forge_masters`→`forge_lord_rule_spirit`; bld arms_factory 1 @capital | 30 |
+| `charter_of_the_gate` | The Charter of the Gate | the_gate_wardens | — | 4,3 | 70 | `charter_free` | — | government light; swap `gate_wardens`→`gate_charter`; bld infrastructure 1 @capital | 30 |
+| `one_voice_at_the_gate` | One Voice at the Gate | elders_in_the_deep / forge_lord_rule / charter_of_the_gate | — | 0,4 | 70 | `seal_wax` | — | pp 75 | 30 |
+| `the_outer_gate` | The Outer Gate | the_deep_hall | — | 7,1 | 70 | `guild_hall` | — | bld industrial_complex 1 @capital | 40 |
+| `sell_to_all_comers` | Sell to All Comers | the_outer_gate | sworn_buyers_only | 6,2 | 35 | `market_stalls` | — | pp 50; flag zin_delving_open_market | 20; ×0.25 if country Gromkerm |
+| `sworn_buyers_only` | Sworn Buyers Only | the_outer_gate | sell_to_all_comers | 8,2 | 35 | `handshake_oath` | — | stab 0.05; flag zin_delving_sworn_buyers | 20; ×1.5 if hist; ×2 if country Gromkerm |
+| `the_gate_market` | The Gate Market | sell_to_all_comers / sworn_buyers_only | — | 6,3 | 70 | `ledger_coins` | — | bld industrial_complex 1 @random_owned; bld infrastructure 1 @capital | 30 |
+| `gold_and_gems` | Gold and Gems | the_gate_market | — | 6,4 | 70 | `coin_chest` | — | pp 75; bld industrial_complex 1 @capital | 25 |
+| `delve_deeper` | Delve Deeper | the_deep_hall | — | 10,2 | 70 | `mine_cart` | — | bld industrial_complex 1 @capital | 40 |
+| `the_iron_seams` | The Iron Seams | delve_deeper | — | 9,3 | 70 | `forge_anvil` | — | bld arms_factory 1 @capital; res [zin_cat_arms] 0.5 ×1 | 30 |
+| `the_deep_roads` | The Deep Roads | delve_deeper | — | 11,3 | 70 | `roads_paved` | — | bld infrastructure 1 @random_owned; bld infrastructure 1 @capital | 30 |
+| `the_great_forges` | The Great Forges | the_iron_seams | — | 9,4 | 70 | `foundry_fire` | — | bld arms_factory 1 @random_owned; res [zin_cat_armour] 0.5 ×1 | 25 |
+| `the_halls_below_the_halls` | The Halls Below the Halls | the_great_forges + the_deep_roads | — | 11,5 | 105 | `ice_cavern` | — | bld industrial_complex 1 @capital; bld arms_factory 1 @capital; mp 2000 | 25 |
+| `the_powder_secret` | The Powder Secret | the_deep_hall | — | 14,1 | 70 | `scroll_sealed` | — | res [zin_cat_siege] 1 ×1; tooltip | 50 |
+| `keep_the_secret` | Keep the Secret | the_powder_secret | sell_the_powder | 13,2 | 35 | `fort_wall` | — | spirit `powder_kept` | 25; ×1.5 if country Gromkerm; ×0.5 if hist |
+| `sell_the_powder` | Sell the Powder | the_powder_secret | keep_the_secret | 15,2 | 35 | `tribute_chest` | — | spirit `powder_trade` | 25; ×3 if hist |
+| `the_bombard_foundries` | The Bombard Foundries | keep_the_secret / sell_the_powder | — | 13,3 | 70 | `siege_trebuchet` | — | bld arms_factory 1 @capital; zin_bombard_equipment 20 | 30 |
+| `the_great_bombards` | The Great Bombards | the_bombard_foundries | — | 13,4 | 105 | `war_drums` | — | if spirit powder_kept: swap `powder_kept`→`powder_kept_2` else: swap `powder_trade`→`powder_trade_2`; res [zin_cat_siege] 1 ×1 | 25 |
+| `axes_and_hammers` | Axes and Hammers | the_deep_hall | — | 18,1 | 70 | `sword_shield` | — | army_xp 10; res [zin_cat_arms] 0.5 ×1 | 35 |
+| `the_hammer_companies` | The Hammer Companies | axes_and_hammers | — | 17,2 | 70 | `levy_muster` | — | zin_arms_equipment 500; mp 2000 | 25 |
+| `the_gate_forts` | The Gate-Forts | axes_and_hammers | — | 19,2 | 70 | `pass_fort` | — | bld bunker 1 @capital; res [zin_cat_walls] 0.5 ×1 | 25 |
+| `tunnel_fighters` | The Tunnel Companies | the_hammer_companies / the_gate_forts | — | 17,3 | 70 | `scout_lantern` | — | army_xp 15; flag zin_delving_tunnel_fighters | 25 |
+| `the_hold_marches` | The Hold Marches | tunnel_fighters | — | 17,4 | 35 | `war_council_map` | avail: (at war or global_flag zin_war_of_last_crowns) | timed `hold_marches` 365d; mp 3000; ws 0.1 | 50 |
+| `the_old_grudge` | The Old Grudge | the_deep_hall | — | 22,1 | 35 | `chain_broken` | — | ws 0.05 | 30 |
+| `no_elf_on_our_roads` | No Elf on Our Roads | the_old_grudge | bury_the_grudge | 21,2 | 35 | `banner_plain` | — | call zin_elves_add_wall_grievance(value: 5); pp 50; if exists Magical Forest: opinion Magical Forest `old_grudge` both ways | 30; ×2 if hist |
+| `bury_the_grudge` | Bury the Grudge | the_old_grudge | no_elf_on_our_roads | 23,2 | 35 | `olive_branch` | — | call zin_elves_add_wall_grievance(value: -5); stab -0.05; if exists Magical Forest: opinion Magical Forest `grudge_eased` both ways | 10; ×0.5 if hist |
+| `the_grudge_answered` | The Grudge Answered | no_elf_on_our_roads / bury_the_grudge | — | 21,3 | 35 | `envoy` | — | event `an_elf_at_the_gate` | 25 |
+| `the_iron_charter` | The Iron Charter | — | — | 3,6 | 35 | `charter_wall` | allow: country Kunhrim | spirit `iron_charter`; call zin_aenor_add_concord_loyalty(value: 5) | 60 |
+| `iron_for_the_crown` | Iron for the Crown | the_iron_charter | the_charter_reopened | 2,7 | 70 | `tribute_chest` | allow: country Kunhrim | swap `iron_charter`→`crown_iron`; call zin_aenor_add_concord_loyalty(value: 10); if exists Aenor: Aenor: zin_arms_equipment 500; opinion Aenor `crown_iron_paid` both ways | 40; ×3 if hist |
+| `the_charter_reopened` | The Charter Reopened | the_iron_charter | iron_for_the_crown | 5,7 | 35 | `charter_old` | allow: country Kunhrim; avail: is_subject true | call zin_aenor_event_for_parim(event: charter_petition) | 20; ×0.2 if hist |
+| `powder_for_the_pass_forts` | Powder for the Pass Forts | iron_for_the_crown | — | 1,8 | 35 | `pass_fort` | allow: country Kunhrim; avail: focus_done sell_the_powder | if exists Kingson: event `powder_offered` for Kingson; call zin_aenor_add_concord_loyalty(value: 5) | 40; ×2 if hist |
+| `packmen_of_the_notch` | Packmen of the Notch | iron_for_the_crown / the_charter_reopened | — | 3,8 | 70 | `mountain_pass` | allow: country Kunhrim | bld infrastructure 1 @random_owned; stab 0.05; flag zin_delving_notch_packmen | 30 |
+| `iron_withheld` | Iron Withheld | the_charter_reopened | — | 5,8 | 35 | `chain_broken` | allow: country Kunhrim; avail: global_flag zin_golden_king_dead | remove `iron_charter`; remove `crown_iron`; spirit `iron_withheld_spirit`; call zin_aenor_add_concord_loyalty(value: -15); if exists Aenor: opinion Aenor `iron_refused` both ways | 10; ×5 if flag zin_delving_charter_refused |
 | `the_lamp_truce` | The Lamp Truce | powder_for_the_pass_forts / packmen_of_the_notch | — | 1,9 | 35 | `lantern_chain` | allow: country Kunhrim | if exists Burrikkrit: non_aggression Burrikkrit; opinion Burrikkrit `lamp_truce` both ways; stab 0.05 | 30; ×2 if hist |
 | `the_kingson_road` | The Kingson Road | packmen_of_the_notch / iron_withheld | — | 3,9 | 70 | `traders_road` | allow: country Kunhrim | bld infrastructure 1 @capital; if exists Kingson: opinion Kingson `kingson_road` both ways | 25 |
-| `lords_of_the_great_wall` | Lords of the Great Wall | the_lamp_truce / the_kingson_road | — | 2,10 | 105 | `snow_peak` | allow: country Kunhrim | remove `iron_charter`; remove `crown_iron`; remove `iron_withheld_spirit`; spirit `lords_of_the_range`; bld bunker 1 @capital; pp 50 | 30 |
+| `lords_of_the_great_wall` | Lords of the Great Wall | the_lamp_truce / the_kingson_road | — | 1,10 | 105 | `snow_peak` | allow: country Kunhrim | remove `iron_charter`; remove `crown_iron`; remove `iron_withheld_spirit`; spirit `lords_of_the_range`; bld bunker 1 @capital; pp 50 | 30 |
 | `the_white_hall` | The White Hall | — | — | 9,6 | 35 | `snow_peak` | allow: country Hrakbrund | res [zin_cat_walls] 0.5 ×1; stab 0.05 | 60 |
 | `the_hill_pact_renewed` | The Hill Pact Renewed | the_white_hall | our_own_mountains | 8,7 | 35 | `handshake_oath` | allow: country Hrakbrund | spirit `hill_pact_spirit`; if exists Heodwa Lands: guarantee Heodwa Lands; opinion Heodwa Lands `hill_pact` both ways | 50; ×3 if hist |
-| `our_own_mountains` | Our Own Mountains | the_white_hall | the_hill_pact_renewed | 10,7 | 35 | `fort_wall` | allow: country Hrakbrund | spirit `own_mountains` | 10; ×0.2 if hist |
+| `our_own_mountains` | Our Own Mountains | the_white_hall | the_hill_pact_renewed | 11,7 | 35 | `fort_wall` | allow: country Hrakbrund | spirit `own_mountains` | 10; ×0.2 if hist |
 | `the_nuatax_road` | The Road to Nuatax | the_hill_pact_renewed | — | 7,8 | 70 | `roads_paved` | allow: country Hrakbrund | bld infrastructure 1 @random_owned; if exists Heodwa Lands: Heodwa Lands: bld infrastructure 1 @capital | 30 |
 | `bombards_for_sonargur` | Bombards for Sonargur | the_hill_pact_renewed / our_own_mountains | — | 9,8 | 35 | `warship_sail` | allow: country Hrakbrund; avail: focus_done sell_the_powder | if exists Lerendor: event `powder_offered` for Lerendor; call zin_leren_add_lean(value: 10) | 40; ×2 if hist |
 | `the_loso_heights` | The Loso Heights | our_own_mountains | — | 11,8 | 70 | `pass_fort` | allow: country Hrakbrund | bld bunker 1 @capital; bld bunker 1 @random_owned | 25 |
-| `the_dwarves_come_down` | The Dwarves Come Down | the_nuatax_road / bombards_for_sonargur | — | 8,9 | 35 | `levy_muster` | allow: country Hrakbrund; avail: (at war or global_flag zin_war_of_last_crowns) | timed `dwarves_come_down` 180d; mp 3000 | 40 |
-| `the_price_of_the_north` | The Price of the North | bombards_for_sonargur / the_loso_heights | — | 10,9 | 70 | `ledger_coins` | allow: country Hrakbrund | pp 75; call zin_leren_add_lean(value: -5) | 25 |
-| `lords_of_the_high_mountains` | Lords of the High Mountains | the_dwarves_come_down / the_price_of_the_north | — | 9,10 | 105 | `crown_iron` | allow: country Hrakbrund | remove `hill_pact_spirit`; remove `own_mountains`; spirit `white_hall_lords`; bld arms_factory 1 @capital | 30 |
-| `hrennost_the_fire_hold` | Hrennost, the Fire-Hold | — | — | 16,6 | 35 | `foundry_fire` | allow: country Brundahrim | spirit `fire_hold`; res [zin_cat_siege] 0.5 ×1 | 60 |
-| `the_ronbo_oath_kept` | The Ronbo Oath Kept | hrennost_the_fire_hold | the_high_passes_opened | 15,7 | 35 | `mountain_pass` | allow: country Brundahrim | if exists Dobbum: guarantee Dobbum; opinion Dobbum `ronbo_oath` both ways; flag zin_delving_ronbo_oath | 50; ×3 if hist |
+| `the_dwarves_come_down` | The Dwarves Come Down | the_nuatax_road / bombards_for_sonargur | — | 7,9 | 35 | `levy_muster` | allow: country Hrakbrund; avail: (at war or global_flag zin_war_of_last_crowns) | timed `dwarves_come_down` 180d; mp 3000 | 40 |
+| `the_price_of_the_north` | The Price of the North | bombards_for_sonargur / the_loso_heights | — | 9,9 | 70 | `ledger_coins` | allow: country Hrakbrund | pp 75; call zin_leren_add_lean(value: -5) | 25 |
+| `lords_of_the_high_mountains` | Lords of the High Mountains | the_dwarves_come_down / the_price_of_the_north | — | 7,10 | 105 | `crown_iron` | allow: country Hrakbrund | remove `hill_pact_spirit`; remove `own_mountains`; spirit `white_hall_lords`; bld arms_factory 1 @capital | 30 |
+| `hrennost_the_fire_hold` | Hrennost, the Fire-Hold | — | — | 15,6 | 35 | `foundry_fire` | allow: country Brundahrim | spirit `fire_hold`; res [zin_cat_siege] 0.5 ×1 | 60 |
+| `the_ronbo_oath_kept` | The Ronbo Oath Kept | hrennost_the_fire_hold | the_high_passes_opened | 14,7 | 35 | `mountain_pass` | allow: country Brundahrim | if exists Dobbum: guarantee Dobbum; opinion Dobbum `ronbo_oath` both ways; flag zin_delving_ronbo_oath | 50; ×3 if hist |
 | `the_high_passes_opened` | The High Passes Opened | hrennost_the_fire_hold | the_ronbo_oath_kept | 17,7 | 35 | `traders_road` | allow: country Brundahrim | pp 50; flag zin_delving_passes_opened | 10; ×0.2 if hist |
-| `leaf_and_cheese` | Leaf and Cheese | the_ronbo_oath_kept | — | 14,8 | 35 | `farm_sowing` | allow: country Brundahrim | pp 50; stab 0.05 | 30 |
-| `fire_for_whoever_pays` | Fire for Whoever Pays | the_ronbo_oath_kept / the_high_passes_opened | — | 16,8 | 35 | `market_stalls` | allow: country Brundahrim; avail: focus_done sell_the_powder | if exists Kradlon: event `powder_offered` for Kradlon; if exists Buldor: event `powder_offered` for Buldor | 40; ×2 if hist |
-| `saltpetre_of_the_dusty_mountains` | Saltpetre of the Dusty Mountains | the_high_passes_opened | — | 18,8 | 70 | `quarry_stone` | allow: country Brundahrim | bld industrial_complex 1 @random_owned; res [zin_cat_siege] 0.5 ×1 | 25 |
-| `fire_for_the_crossing` | Fire for the Crossing | leaf_and_cheese / fire_for_whoever_pays | no_fire_beyond_the_sea | 15,9 | 35 | `ship_voyage` | allow: country Brundahrim; avail: (global_flag zin_west_route_crossing or global_flag zin_western_crossing) | call zin_west_add_unity(value: 5); if exists Gunwyn: event `powder_offered` for Gunwyn | 30 |
-| `no_fire_beyond_the_sea` | No Fire Beyond the Sea | fire_for_whoever_pays / saltpetre_of_the_dusty_mountains | fire_for_the_crossing | 17,9 | 35 | `banner_laid_down` | allow: country Brundahrim | call zin_west_add_unity(value: -5); stab 0.05; pp 50 | 20 |
-| `the_fire_hold_endures` | The Fire-Hold Endures | fire_for_the_crossing / no_fire_beyond_the_sea | — | 16,10 | 105 | `forge_anvil` | allow: country Brundahrim | swap `fire_hold`→`fire_hold_2`; bld arms_factory 1 @capital | 30 |
-| `hrunost_the_old_hold` | Hrunost, the Old Hold | — | — | 23,6 | 35 | `rune_stone` | allow: country Gromkerm | res [zin_cat_walls] 0.5 ×1; stab 0.05 | 60 |
-| `the_looting_remembered` | The Looting Remembered | hrunost_the_old_hold | the_kulolo_contract_renewed | 22,7 | 35 | `scroll_sealed` | allow: country Gromkerm | ws 0.05; flag zin_delving_looting_remembered; if exists Saopon: opinion Saopon `looting_remembered` both ways | 30; ×2 if hist |
-| `the_kulolo_contract_renewed` | The Kulolo Contract Renewed | hrunost_the_old_hold | the_looting_remembered | 24,7 | 35 | `scroll_treaty` | allow: country Gromkerm | pp 50; if exists Saopon: opinion Saopon `kulolo_contract` both ways | 20 |
-| `the_names_of_the_guild_masters` | The Names of the Guild Masters | the_looting_remembered | — | 21,8 | 35 | `envoy` | allow: country Gromkerm | if exists Saopon: event `weregild_demanded` for Saopon | 30 |
-| `the_bowshot_rule` | The Bowshot Rule | the_looting_remembered / the_kulolo_contract_renewed | — | 23,8 | 70 | `fort_wall` | allow: country Gromkerm | spirit `bowshot_rule`; bld bunker 1 @capital | 30 |
-| `iron_down_the_kulolo` | Iron Down the Kulolo | the_kulolo_contract_renewed | — | 25,8 | 70 | `harbour_lake` | allow: country Gromkerm | bld infrastructure 1 @random_owned; bld industrial_complex 1 @capital | 25 |
-| `bombards_for_one_court` | Bombards for One Court | the_names_of_the_guild_masters / the_bowshot_rule | — | 22,9 | 35 | `siege_trebuchet` | allow: country Gromkerm; avail: focus_done sell_the_powder | if exists Gunwyn: event `powder_offered` for Gunwyn; flag zin_delving_one_court | 30 |
-| `gate_forts_of_the_kulolo` | The Gate-Forts of the Kulolo | the_bowshot_rule / iron_down_the_kulolo | — | 24,9 | 70 | `pass_fort` | allow: country Gromkerm | bld arms_factory 1 @random_owned; army_xp 10 | 25 |
-| `the_old_hold_unbroken` | The Old Hold Unbroken | bombards_for_one_court / gate_forts_of_the_kulolo | — | 23,10 | 105 | `crown_iron` | allow: country Gromkerm | if spirit bowshot_rule: swap `bowshot_rule`→`old_hold_unbroken_spirit` else: spirit `old_hold_unbroken_spirit`; pp 50 | 30 |
+| `leaf_and_cheese` | Leaf and Cheese | the_ronbo_oath_kept | — | 13,8 | 35 | `farm_sowing` | allow: country Brundahrim | pp 50; stab 0.05 | 30 |
+| `fire_for_whoever_pays` | Fire for Whoever Pays | the_ronbo_oath_kept / the_high_passes_opened | — | 15,8 | 35 | `market_stalls` | allow: country Brundahrim; avail: focus_done sell_the_powder | if exists Kradlon: event `powder_offered` for Kradlon; if exists Buldor: event `powder_offered` for Buldor | 40; ×2 if hist |
+| `saltpetre_of_the_dusty_mountains` | Saltpetre of the Dusty Mountains | the_high_passes_opened | — | 17,8 | 70 | `quarry_stone` | allow: country Brundahrim | bld industrial_complex 1 @random_owned; res [zin_cat_siege] 0.5 ×1 | 25 |
+| `fire_for_the_crossing` | Fire for the Crossing | leaf_and_cheese / fire_for_whoever_pays | no_fire_beyond_the_sea | 13,9 | 35 | `ship_voyage` | allow: country Brundahrim; avail: (global_flag zin_west_route_crossing or global_flag zin_western_crossing) | call zin_west_add_unity(value: 5); if exists Gunwyn: event `powder_offered` for Gunwyn | 30 |
+| `no_fire_beyond_the_sea` | No Fire Beyond the Sea | fire_for_whoever_pays / saltpetre_of_the_dusty_mountains | fire_for_the_crossing | 15,9 | 35 | `banner_laid_down` | allow: country Brundahrim | call zin_west_add_unity(value: -5); stab 0.05; pp 50 | 20 |
+| `the_fire_hold_endures` | The Fire-Hold Endures | fire_for_the_crossing / no_fire_beyond_the_sea | — | 13,10 | 105 | `forge_anvil` | allow: country Brundahrim | swap `fire_hold`→`fire_hold_2`; bld arms_factory 1 @capital | 30 |
+| `hrunost_the_old_hold` | Hrunost, the Old Hold | — | — | 21,6 | 35 | `rune_stone` | allow: country Gromkerm | res [zin_cat_walls] 0.5 ×1; stab 0.05 | 60 |
+| `the_looting_remembered` | The Looting Remembered | hrunost_the_old_hold | the_kulolo_contract_renewed | 20,7 | 35 | `scroll_sealed` | allow: country Gromkerm | ws 0.05; flag zin_delving_looting_remembered; if exists Saopon: opinion Saopon `looting_remembered` both ways | 30; ×2 if hist |
+| `the_kulolo_contract_renewed` | The Kulolo Contract Renewed | hrunost_the_old_hold | the_looting_remembered | 23,7 | 35 | `scroll_treaty` | allow: country Gromkerm | pp 50; if exists Saopon: opinion Saopon `kulolo_contract` both ways | 20 |
+| `the_names_of_the_guild_masters` | The Names of the Guild Masters | the_looting_remembered | — | 19,8 | 35 | `envoy` | allow: country Gromkerm | if exists Saopon: event `weregild_demanded` for Saopon | 30 |
+| `the_bowshot_rule` | The Bowshot Rule | the_looting_remembered / the_kulolo_contract_renewed | — | 21,8 | 70 | `fort_wall` | allow: country Gromkerm | spirit `bowshot_rule`; bld bunker 1 @capital | 30 |
+| `iron_down_the_kulolo` | Iron Down the Kulolo | the_kulolo_contract_renewed | — | 23,8 | 70 | `harbour_lake` | allow: country Gromkerm | bld infrastructure 1 @random_owned; bld industrial_complex 1 @capital | 25 |
+| `bombards_for_one_court` | Bombards for One Court | the_names_of_the_guild_masters / the_bowshot_rule | — | 19,9 | 35 | `siege_trebuchet` | allow: country Gromkerm; avail: focus_done sell_the_powder | if exists Gunwyn: event `powder_offered` for Gunwyn; flag zin_delving_one_court | 30 |
+| `gate_forts_of_the_kulolo` | The Gate-Forts of the Kulolo | the_bowshot_rule / iron_down_the_kulolo | — | 21,9 | 70 | `pass_fort` | allow: country Gromkerm | bld arms_factory 1 @random_owned; army_xp 10 | 25 |
+| `the_old_hold_unbroken` | The Old Hold Unbroken | bombards_for_one_court / gate_forts_of_the_kulolo | — | 19,10 | 105 | `crown_iron` | allow: country Gromkerm | if spirit bowshot_rule: swap `bowshot_rule`→`old_hold_unbroken_spirit` else: spirit `old_hold_unbroken_spirit`; pp 50 | 30 |
 
 ### Spirits
 
@@ -284,7 +284,7 @@ The shared cap of 70 focuses (decision F6) leaves room for one: *Settle the Old 
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `read_the_names_on_the_door` | Read the Names on the Door | `ring_doors` | the_halls_below_the_halls | — | 12,5 | 70 | — | call `zin_deep_read_door` | base 20 |
+| `read_the_names_on_the_door` | Read the Names on the Door | `ring_doors` | the_halls_below_the_halls | — | 11,6 | 70 | — | call `zin_deep_read_door` | base 20 |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 

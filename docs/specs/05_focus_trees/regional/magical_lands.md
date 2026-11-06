@@ -10,11 +10,11 @@ Every tree plays the mechanic [The Elves of the Magical Lands, the Wall and the 
 
 | Tree id | Country | Focuses | Grid | Events | Spirits |
 | --- | --- | ---: | --- | --- | --- |
-| `regional_lccimio` | Lccimio | 40 | x 0–21, y 0–9 | `zin_regional_lccimio` | `zin_regional_lccimio_<key>` |
-| `regional_the_end` | The End | 39 | x 0–20, y 0–9 | `zin_regional_the_end` | `zin_regional_the_end_<key>` |
-| `regional_herrodon` | Herrodon | 34 | x 0–18, y 0–8 | `zin_regional_herrodon` | `zin_regional_herrodon_<key>` |
-| `regional_andos_enda` | Andos Enda | 36 | x 0–21, y 0–8 | `zin_regional_andos_enda` | `zin_regional_andos_enda_<key>` |
-| `regional_nolorim` | Nolorim | 32 | x 0–18, y 0–8 | `zin_regional_nolorim` | `zin_regional_nolorim_<key>` |
+| `regional_lccimio` | Lccimio | 40 | x 0–26, y 0–9 | `zin_regional_lccimio` | `zin_regional_lccimio_<key>` |
+| `regional_the_end` | The End | 39 | x 0–22, y 0–9 | `zin_regional_the_end` | `zin_regional_the_end_<key>` |
+| `regional_herrodon` | Herrodon | 34 | x 0–24, y 0–8 | `zin_regional_herrodon` | `zin_regional_herrodon_<key>` |
+| `regional_andos_enda` | Andos Enda | 36 | x 0–26, y 0–8 | `zin_regional_andos_enda` | `zin_regional_andos_enda_<key>` |
+| `regional_nolorim` | Nolorim | 32 | x 0–22, y 0–8 | `zin_regional_nolorim` | `zin_regional_nolorim_<key>` |
 
 ## Lore basis
 
@@ -82,14 +82,14 @@ Lccimio is the Long Shore (proposed): fourteen provinces of orchards, wellspring
 
 ### Tree `regional_lccimio` (40 focuses)
 
-**A. The Elders of Lccimio** (x 0–2, rows 0–4). Exclusive: *The Old Houses Hold* / *The Open Houses*.
-- `elders_of_lccimio` The Elders of Lccimio (1,0; 70) `elven_council`: political_power 50; event `elders_gather`. AI 40.
-- `lusmios_counsel` Lusmio's Counsel (0,1; ← elders_of_lccimio) `book_lore`: add_spirit `lusmios_counsel_spirit`. AI 20.
-- `houses_of_the_long_shore` Houses of the Long Shore (2,1; ← elders_of_lccimio) `tree_silver`: stability 0.05. AI 20.
-- `the_patient_council` The Patient Council (1,2; ← lusmios_counsel + houses_of_the_long_shore) `council_table`: political_power 50. AI 15.
-- `the_old_houses_hold` The Old Houses Hold (0,3; ← the_patient_council; excl the_open_houses) `forest_ancient`: add_spirit `old_houses`. AI 20; hist ×2.
-- `the_open_houses` The Open Houses (2,3; ← the_patient_council; excl the_old_houses_hold) `elven_council`: add_spirit `open_houses`. AI 15.
-- `council_of_the_long_shore` Council of the Long Shore (1,4; ← the_old_houses_hold / the_open_houses; 70) `elven_council`: political_power 75; stability 0.03. AI 15.
+**A. The Elders of Lccimio** (x 15–18, rows 0–4). Exclusive: *The Old Houses Hold* / *The Open Houses*.
+- `elders_of_lccimio` The Elders of Lccimio (17,0; 70) `elven_council`: political_power 50; event `elders_gather`. AI 40.
+- `lusmios_counsel` Lusmio's Counsel (16,1; ← elders_of_lccimio) `book_lore`: add_spirit `lusmios_counsel_spirit`. AI 20.
+- `houses_of_the_long_shore` Houses of the Long Shore (18,1; ← elders_of_lccimio) `tree_silver`: stability 0.05. AI 20.
+- `the_patient_council` The Patient Council (16,2; ← lusmios_counsel + houses_of_the_long_shore) `council_table`: political_power 50. AI 15.
+- `the_old_houses_hold` The Old Houses Hold (15,3; ← the_patient_council; excl the_open_houses) `forest_ancient`: add_spirit `old_houses`. AI 20; hist ×2.
+- `the_open_houses` The Open Houses (17,3; ← the_patient_council; excl the_old_houses_hold) `elven_council`: add_spirit `open_houses`. AI 15.
+- `council_of_the_long_shore` Council of the Long Shore (15,4; ← the_old_houses_hold / the_open_houses; 70) `elven_council`: political_power 75; stability 0.03. AI 15.
 
 **B. Groves and Wellsprings** (x 4–6, rows 0–3).
 - `groves_of_lccimio` Groves of Lccimio (5,0; 70) `forest_ancient`: building industrial_complex 1 @random_owned. AI 30.
@@ -97,46 +97,46 @@ Lccimio is the Long Shore (proposed): fourteen provinces of orchards, wellspring
 - `orchard_roads` Orchard Roads (6,1; ← groves_of_lccimio) `roads_paved`: building infrastructure 1 @random_owned (twice). AI 15.
 - `shipwrights_of_the_shore` Shipwrights of the Shore (4,2; ← wellsprings_of_the_shore) `shipwright_yard`: building dockyard 1 @random_coastal. AI 15.
 - `grove_workshops` Grove Workshops (6,2; ← orchard_roads) `workshop_tools`: building industrial_complex 1 @random_owned. AI 15.
-- `the_long_shore_prospers` The Long Shore Prospers (5,3; ← shipwrights_of_the_shore + grove_workshops; 70) `market_stalls`: add_spirit `long_shore_prospers`. AI 15.
+- `the_long_shore_prospers` The Long Shore Prospers (4,3; ← shipwrights_of_the_shore + grove_workshops; 70) `market_stalls`: add_spirit `long_shore_prospers`. AI 15.
 
-**C. The Watch on the Rift** (x 7–9, rows 0–3). `allow_branch` and `available` on the head: check `zin_elves_is_rift_realm`.
-- `watch_on_the_rift` The Watch on the Rift (8,0; 70) `lighthouse`: add_spirit `rift_watch`; navy_experience 5. AI 30.
-- `beacons_of_lccimio` Beacons of Lccimio (7,1; ← watch_on_the_rift) `beacon`: building coastal_bunker 1 @random_coastal. AI 15.
-- `elven_sails_of_the_shore` Elven Sails of the Shore (9,1; ← watch_on_the_rift) `warship_sail`: research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal. AI 15.
+**C. The Watch on the Rift** (x 8–10, rows 0–3). `allow_branch` and `available` on the head: check `zin_elves_is_rift_realm`.
+- `watch_on_the_rift` The Watch on the Rift (9,0; 70) `lighthouse`: add_spirit `rift_watch`; navy_experience 5. AI 30.
+- `beacons_of_lccimio` Beacons of Lccimio (8,1; ← watch_on_the_rift) `beacon`: building coastal_bunker 1 @random_coastal. AI 15.
+- `elven_sails_of_the_shore` Elven Sails of the Shore (10,1; ← watch_on_the_rift) `warship_sail`: research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal. AI 15.
 - `talk_on_the_eastern_quays` Talk on the Eastern Quays (8,2; ← beacons_of_lccimio / elven_sails_of_the_shore) `envoy`: Avail: after 1752.3.1 or global variable `zin_gathering_dark` above 29. event `eastern_quays`. AI 20.
 - `shore_wardens` Shore Wardens (8,3; ← talk_on_the_eastern_quays; 70) `ranger_cloak`: manpower 3000; building coastal_bunker 1 @random_coastal. AI 10; ×5 with flag `zin_regional_lccimio_forewarned`.
 
-**D. Kin of the Woods** (x 10–12, rows 0–2).
-- `kin_of_the_woods` Kin of the Woods (11,0) `alliance_rings`: kinship +3; goodwill Magical Forest. AI 30.
-- `answer_the_elder_moot` Answer the Elder Moot (10,1; ← kin_of_the_woods) `elven_council`: Avail: global variable `zin_elves_kinship` above 39. kinship +5; political_power 25. AI 20.
-- `songs_with_the_forest` Songs with the Forest (12,1; ← kin_of_the_woods) `hymn_choir`: research [zin_cat_wards] 50% ×1. AI 20.
-- `wardens_for_the_passes` Wardens for the Passes (10,2; ← answer_the_elder_moot) `mountain_pass`: Avail: exists Nolorim. pass watch +5; kinship +2. AI 15.
-- `stand_with_the_kindred` Stand with the Kindred (12,2; ← songs_with_the_forest) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred. join the Kindred. AI 0; 300 when available.
+**D. Kin of the Woods** (x 12–14, rows 0–2).
+- `kin_of_the_woods` Kin of the Woods (13,0) `alliance_rings`: kinship +3; goodwill Magical Forest. AI 30.
+- `answer_the_elder_moot` Answer the Elder Moot (12,1; ← kin_of_the_woods) `elven_council`: Avail: global variable `zin_elves_kinship` above 39. kinship +5; political_power 25. AI 20.
+- `songs_with_the_forest` Songs with the Forest (14,1; ← kin_of_the_woods) `hymn_choir`: research [zin_cat_wards] 50% ×1. AI 20.
+- `wardens_for_the_passes` Wardens for the Passes (12,2; ← answer_the_elder_moot) `mountain_pass`: Avail: exists Nolorim. pass watch +5; kinship +2. AI 15.
+- `stand_with_the_kindred` Stand with the Kindred (14,2; ← songs_with_the_forest) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred. join the Kindred. AI 0; 300 when available.
 
-**E. Healers, Not Hosts** (x 13–15, rows 0–2). The Refusal and the Wanderers.
-- `healers_of_lccimio` Healers of Lccimio (14,0) `healer_herbs`: flag `zin_elves_wanderers_extra`; political_power 25. AI 25.
-- `the_wizards_trail` The Wizard's Trail (13,1; ← healers_of_lccimio) `wizard_tower`: Avail: global variable `zin_gathering_dark` above 24, or global_flag `zin_einar_named`, or global_flag `zin_zol_rising`. research [zin_cat_wards] 50% ×1; political_power 25. Text never says where Varner is. AI 15.
-- `the_refusal_kept` The Refusal Kept (15,1; ← healers_of_lccimio) `banner_plain`: Avail: check `zin_elves_refusal_question_open`. stability 0.05; kinship +3. AI 10; hist ×5.
-- `wardens_for_friends` Wardens for Friends (14,2; ← the_wizards_trail / the_refusal_kept) `ranger_cloak`: Avail: global_flag `zin_war_of_last_crowns`. political_power 50; army_experience 5. AI 30.
+**E. Healers, Not Hosts** (x 0–2, rows 0–2). The Refusal and the Wanderers.
+- `healers_of_lccimio` Healers of Lccimio (1,0) `healer_herbs`: flag `zin_elves_wanderers_extra`; political_power 25. AI 25.
+- `the_wizards_trail` The Wizard's Trail (0,1; ← healers_of_lccimio) `wizard_tower`: Avail: global variable `zin_gathering_dark` above 24, or global_flag `zin_einar_named`, or global_flag `zin_zol_rising`. research [zin_cat_wards] 50% ×1; political_power 25. Text never says where Varner is. AI 15.
+- `the_refusal_kept` The Refusal Kept (2,1; ← healers_of_lccimio) `banner_plain`: Avail: check `zin_elves_refusal_question_open`. stability 0.05; kinship +3. AI 10; hist ×5.
+- `wardens_for_friends` Wardens for Friends (0,2; ← the_wizards_trail / the_refusal_kept) `ranger_cloak`: Avail: global_flag `zin_war_of_last_crowns`. political_power 50; army_experience 5. AI 30.
 
-**F. Pilgrims on the Shore Road** (x 16–18, rows 0–2). `allow_branch` and `available` on the head: check `zin_elves_is_pilgrim_road_realm`. Exclusive: *Keep the Roads Open* / *Toll the Pilgrims*.
-- `pilgrims_on_the_shore_road` Pilgrims on the Shore Road (17,0) `courier_pilgrim`: event `pilgrims_pass`. AI 20.
-- `keep_the_roads_open` Keep the Roads Open (16,1; ← pilgrims_on_the_shore_road; excl toll_the_pilgrims) `traders_road`: roads 2; stability 0.02. AI 20; hist ×2.
-- `toll_the_pilgrims` Toll the Pilgrims (18,1; ← pilgrims_on_the_shore_road; excl keep_the_roads_open) `toll_house`: roads 1; political_power 25. AI 10.
-- `the_temple_on_the_road` The Temple on the Road (17,2; ← keep_the_roads_open / toll_the_pilgrims) `hermitage_hills`: Avail: global_flag `zin_afrit_revealed`. roads 0; footholds −1; stability 0.05. AI 0; 100 when available.
+**F. Pilgrims on the Shore Road** (x 20–22, rows 0–2). `allow_branch` and `available` on the head: check `zin_elves_is_pilgrim_road_realm`. Exclusive: *Keep the Roads Open* / *Toll the Pilgrims*.
+- `pilgrims_on_the_shore_road` Pilgrims on the Shore Road (21,0) `courier_pilgrim`: event `pilgrims_pass`. AI 20.
+- `keep_the_roads_open` Keep the Roads Open (20,1; ← pilgrims_on_the_shore_road; excl toll_the_pilgrims) `traders_road`: roads 2; stability 0.02. AI 20; hist ×2.
+- `toll_the_pilgrims` Toll the Pilgrims (22,1; ← pilgrims_on_the_shore_road; excl keep_the_roads_open) `toll_house`: roads 1; political_power 25. AI 10.
+- `the_temple_on_the_road` The Temple on the Road (20,2; ← keep_the_roads_open / toll_the_pilgrims) `hermitage_hills`: Avail: global_flag `zin_afrit_revealed`. roads 0; footholds −1; stability 0.05. AI 0; 100 when available.
 
-**G. Lccimio's Wardens** (x 19–21, rows 0–2). Army.
-- `wardens_of_lccimio` Wardens of Lccimio (20,0; 70) `ranger_cloak`: research [zin_cat_bows] 50% ×1; army_experience 5. AI 25.
-- `longbow_companies` Longbow Companies (19,1; ← wardens_of_lccimio) `elven_bow`: equipment zin_elven_arms_equipment 300. AI 15.
-- `grove_riders` Grove Riders (21,1; ← wardens_of_lccimio) `white_deer`: research [zin_cat_mounts] 50% ×1. AI 10.
-- `elder_wardens` Elder Wardens (20,2; ← longbow_companies + grove_riders; 70) `elven_bow`: add_spirit `elder_wardens_spirit`. AI 15.
+**G. Lccimio's Wardens** (x 24–26, rows 0–2). Army.
+- `wardens_of_lccimio` Wardens of Lccimio (25,0; 70) `ranger_cloak`: research [zin_cat_bows] 50% ×1; army_experience 5. AI 25.
+- `longbow_companies` Longbow Companies (24,1; ← wardens_of_lccimio) `elven_bow`: equipment zin_elven_arms_equipment 300. AI 15.
+- `grove_riders` Grove Riders (26,1; ← wardens_of_lccimio) `white_deer`: research [zin_cat_mounts] 50% ×1. AI 10.
+- `elder_wardens` Elder Wardens (24,2; ← longbow_companies + grove_riders; 70) `elven_bow`: add_spirit `elder_wardens_spirit`. AI 15.
 
-**H. The Rift Burns** (x 7–11, rows 6–9). Head available when `at_war` and (global_flag `zin_eastern_invasion` or check `zin_elves_eastern_threat`).
-- `the_rift_burns` The Rift Burns (9,6; no prerequisite; 21) `storm_sea`: war_support 0.10; army_experience 10. AI 0; 500 when available.
-- `every_grove_a_fortress` Every Grove a Fortress (8,7; ← the_rift_burns; 21) `fort_wall`: building bunker 2 @random_coastal; manpower 3000. AI 100.
-- `the_kin_ride_to_the_shore` The Kin Ride to the Shore (10,7; ← the_rift_burns; 21) `banner_league`: kinship +10; war_support 0.05. AI 100.
-- `into_the_rift_sea` Into the Rift Sea (9,8; ← every_grove_a_fortress / the_kin_ride_to_the_shore; 70) `elven_bow`: timed_spirit `shore_holds` 365. AI 100.
-- `the_shore_is_quiet` The Shore Is Quiet (9,9; ← into_the_rift_sea) `olive_branch`: Avail: check `zin_regional_lccimio_east_quiet` (not at war with any country with `zin_region_east_lands`). stability 0.10; kinship +5; remove_spirit `shore_holds`. AI 100.
+**H. The Rift Burns** (x 10–12, rows 6–9). Head available when `at_war` and (global_flag `zin_eastern_invasion` or check `zin_elves_eastern_threat`).
+- `the_rift_burns` The Rift Burns (11,6; no prerequisite; 21) `storm_sea`: war_support 0.10; army_experience 10. AI 0; 500 when available.
+- `every_grove_a_fortress` Every Grove a Fortress (10,7; ← the_rift_burns; 21) `fort_wall`: building bunker 2 @random_coastal; manpower 3000. AI 100.
+- `the_kin_ride_to_the_shore` The Kin Ride to the Shore (12,7; ← the_rift_burns; 21) `banner_league`: kinship +10; war_support 0.05. AI 100.
+- `into_the_rift_sea` Into the Rift Sea (10,8; ← every_grove_a_fortress / the_kin_ride_to_the_shore; 70) `elven_bow`: timed_spirit `shore_holds` 365. AI 100.
+- `the_shore_is_quiet` The Shore Is Quiet (10,9; ← into_the_rift_sea) `olive_branch`: Avail: check `zin_regional_lccimio_east_quiet` (not at war with any country with `zin_region_east_lands`). stability 0.10; kinship +5; remove_spirit `shore_holds`. AI 100.
 
 ### Key focuses
 
@@ -205,14 +205,14 @@ The End is the realm at the end of the old roads (proposed), where the Magical L
 
 ### Tree `regional_the_end` (39 focuses)
 
-**A. The Warden's Seat** (x 0–2, rows 0–4). Exclusive: *A Warden for Life* / *Wardens by Turns*.
-- `seat_of_the_warden` The Warden's Seat (1,0; 70) `elven_council`: political_power 50; event `the_warden_speaks`. AI 40.
-- `endarils_watch` Endaril's Watch (0,1; ← seat_of_the_warden) `eye_watchful`: add_spirit `endarils_watch_spirit`. AI 20.
-- `the_houses_of_the_end` The Houses of the End (2,1; ← seat_of_the_warden) `tree_silver`: stability 0.05. AI 20.
-- `the_long_memory` The Long Memory (1,2; ← endarils_watch + the_houses_of_the_end) `book_lore`: political_power 50. AI 15.
-- `wardens_for_life` A Warden for Life (0,3; ← the_long_memory; excl wardens_by_turns) `crown_iron`: add_spirit `warden_for_life`. AI 20; hist ×2.
-- `wardens_by_turns` Wardens by Turns (2,3; ← the_long_memory; excl wardens_for_life) `elven_council`: add_spirit `wardens_by_turns_spirit`. AI 15.
-- `the_end_endures` The End Endures (1,4; ← wardens_for_life / wardens_by_turns; 70) `forest_ancient`: political_power 75; stability 0.03. AI 15.
+**A. The Warden's Seat** (x 19–22, rows 0–4). Exclusive: *A Warden for Life* / *Wardens by Turns*.
+- `seat_of_the_warden` The Warden's Seat (21,0; 70) `elven_council`: political_power 50; event `the_warden_speaks`. AI 40.
+- `endarils_watch` Endaril's Watch (20,1; ← seat_of_the_warden) `eye_watchful`: add_spirit `endarils_watch_spirit`. AI 20.
+- `the_houses_of_the_end` The Houses of the End (22,1; ← seat_of_the_warden) `tree_silver`: stability 0.05. AI 20.
+- `the_long_memory` The Long Memory (20,2; ← endarils_watch + the_houses_of_the_end) `book_lore`: political_power 50. AI 15.
+- `wardens_for_life` A Warden for Life (19,3; ← the_long_memory; excl wardens_by_turns) `crown_iron`: add_spirit `warden_for_life`. AI 20; hist ×2.
+- `wardens_by_turns` Wardens by Turns (21,3; ← the_long_memory; excl wardens_for_life) `elven_council`: add_spirit `wardens_by_turns_spirit`. AI 15.
+- `the_end_endures` The End Endures (19,4; ← wardens_for_life / wardens_by_turns; 70) `forest_ancient`: political_power 75; stability 0.03. AI 15.
 
 **B. Wellsprings of the End** (x 4–6, rows 0–3).
 - `wellsprings_of_the_end` Wellsprings of the End (5,0; 70) `tree_silver`: building industrial_complex 1 @random_owned. AI 30.
@@ -220,45 +220,45 @@ The End is the realm at the end of the old roads (proposed), where the Magical L
 - `stone_roads_of_the_end` Stone Roads of the End (6,1; ← wellsprings_of_the_end) `roads_paved`: building infrastructure 1 @random_owned (twice). AI 15.
 - `essence_workshops` Essence Workshops (4,2; ← deep_orchards) `workshop_tools`: building industrial_complex 1 @random_owned. AI 15.
 - `shipyards_of_the_end` Shipyards of the End (6,2; ← stone_roads_of_the_end) `shipwright_yard`: building dockyard 1 @random_coastal. AI 10.
-- `the_end_provides` The End Provides (5,3; ← essence_workshops + shipyards_of_the_end; 70) `market_stalls`: add_spirit `end_provides`; building industrial_complex 1 @random_owned. AI 15.
+- `the_end_provides` The End Provides (4,3; ← essence_workshops + shipyards_of_the_end; 70) `market_stalls`: add_spirit `end_provides`; building industrial_complex 1 @random_owned. AI 15.
 
-**C. The Archive of the End** (x 7–9, rows 0–3).
-- `archive_of_the_end` The Archive of the End (8,0) `university_hall`: research [zin_cat_wards] 50% ×1; political_power 25. AI 30.
-- `first_age_rolls` Rolls of the First Age (7,1; ← archive_of_the_end) `book_lore`: research [zin_cat_wards] 50% ×1. AI 15.
-- `star_readers` The Star-Readers (9,1; ← archive_of_the_end) `compass_rose`: add_spirit `star_readers_spirit`. AI 15.
-- `lore_of_the_unbinding` Lore of the Unbinding (8,2; ← first_age_rolls + star_readers) `lantern_chain`: Avail: global variable `zin_gathering_dark` above 24, or global_flag `zin_zol_rising`, or global_flag `zin_einar_named`. research [zin_cat_wards] 50% ×2. Text: copies of what the Third Age learned about lifting curses; it never says where Varner is. AI 20.
-- `rolls_of_the_first_men` Rolls of the First Men (8,3; ← lore_of_the_unbinding) `heir_rolls`: Avail: global_flag `zin_einar_named`. renown +5; regard +10. Description uses `[zin_loc_einar]`. AI 0; 100 when available.
+**C. The Archive of the End** (x 8–10, rows 0–3).
+- `archive_of_the_end` The Archive of the End (9,0) `university_hall`: research [zin_cat_wards] 50% ×1; political_power 25. AI 30.
+- `first_age_rolls` Rolls of the First Age (8,1; ← archive_of_the_end) `book_lore`: research [zin_cat_wards] 50% ×1. AI 15.
+- `star_readers` The Star-Readers (10,1; ← archive_of_the_end) `compass_rose`: add_spirit `star_readers_spirit`. AI 15.
+- `lore_of_the_unbinding` Lore of the Unbinding (9,2; ← first_age_rolls + star_readers) `lantern_chain`: Avail: global variable `zin_gathering_dark` above 24, or global_flag `zin_zol_rising`, or global_flag `zin_einar_named`. research [zin_cat_wards] 50% ×2. Text: copies of what the Third Age learned about lifting curses; it never says where Varner is. AI 20.
+- `rolls_of_the_first_men` Rolls of the First Men (9,3; ← lore_of_the_unbinding) `heir_rolls`: Avail: global_flag `zin_einar_named`. renown +5; regard +10. Description uses `[zin_loc_einar]`. AI 0; 100 when available.
 
-**D. The Last Shore** (x 10–12, rows 0–3). `allow_branch` and `available` on the head: check `zin_elves_is_rift_realm`.
-- `watch_the_last_shore` Watch the Last Shore (11,0; 70) `lighthouse`: add_spirit `last_shore_watch`; navy_experience 5. AI 30.
-- `beacon_towers` Beacon Towers (10,1; ← watch_the_last_shore) `beacon`: building coastal_bunker 1 @random_coastal. AI 15.
-- `silver_sails` Silver Sails (12,1; ← watch_the_last_shore) `warship_sail`: research [zin_cat_galleys] 50% ×1. AI 10.
-- `quays_of_the_end` Quays of the End (11,2; ← beacon_towers + silver_sails) `harbour_lake`: building naval_base 1 @random_coastal. AI 10.
-- `merchants_whisper` Merchants Whisper (11,3; ← quays_of_the_end) `envoy`: Avail: after 1752.3.1 or global variable `zin_gathering_dark` above 29. event `merchants_whisper`. AI 20.
+**D. The Last Shore** (x 0–2, rows 0–3). `allow_branch` and `available` on the head: check `zin_elves_is_rift_realm`.
+- `watch_the_last_shore` Watch the Last Shore (1,0; 70) `lighthouse`: add_spirit `last_shore_watch`; navy_experience 5. AI 30.
+- `beacon_towers` Beacon Towers (0,1; ← watch_the_last_shore) `beacon`: building coastal_bunker 1 @random_coastal. AI 15.
+- `silver_sails` Silver Sails (2,1; ← watch_the_last_shore) `warship_sail`: research [zin_cat_galleys] 50% ×1. AI 10.
+- `quays_of_the_end` Quays of the End (0,2; ← beacon_towers + silver_sails) `harbour_lake`: building naval_base 1 @random_coastal. AI 10.
+- `merchants_whisper` Merchants Whisper (0,3; ← quays_of_the_end) `envoy`: Avail: after 1752.3.1 or global variable `zin_gathering_dark` above 29. event `merchants_whisper`. AI 20.
 
-**E. Facing the Black North** (x 13–14, rows 0–2). `allow_branch` and `available` on the head: check `zin_regional_the_end_faces_the_mistake`.
-- `eyes_on_the_black_north` Eyes on the Black North (13,0) `black_isles`: event `black_ships_seen`. AI 30.
-- `wardens_of_the_black_shore` Wardens of the Black Shore (13,1; ← eyes_on_the_black_north) `fort_wall`: building coastal_bunker 1 @random_coastal; building bunker 1 @random_owned. AI 15.
-- `the_edge_of_the_woods` The Edge of the Woods (13,2; ← wardens_of_the_black_shore) `dead_ranks_far`: Avail: global_flag `zin_zol_rising`. add_spirit `edge_of_the_woods`. AI 0; 200 when available.
+**E. Facing the Black North** (x 15, rows 0–3). `allow_branch` and `available` on the head: check `zin_regional_the_end_faces_the_mistake`.
+- `eyes_on_the_black_north` Eyes on the Black North (15,0) `black_isles`: event `black_ships_seen`. AI 30.
+- `wardens_of_the_black_shore` Wardens of the Black Shore (15,2; ← eyes_on_the_black_north) `fort_wall`: building coastal_bunker 1 @random_coastal; building bunker 1 @random_owned. AI 15.
+- `the_edge_of_the_woods` The Edge of the Woods (15,3; ← wardens_of_the_black_shore) `dead_ranks_far`: Avail: global_flag `zin_zol_rising`. add_spirit `edge_of_the_woods`. AI 0; 200 when available.
 
-**F. Kin and the Refusal** (x 15–17, rows 0–2).
-- `with_the_kin` With the Kin (16,0) `alliance_rings`: kinship +3; goodwill Magical Forest. AI 30.
-- `the_kindred_called` The Kindred Called (15,1; ← with_the_kin) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred. join the Kindred. AI 0; 300 when available.
-- `healers_from_the_end` Healers from the End (17,1; ← with_the_kin) `healer_herbs`: flag `zin_elves_wanderers_extra`. AI 20.
-- `the_end_keeps_the_refusal` The End Keeps the Refusal (16,2; ← the_kindred_called / healers_from_the_end) `banner_plain`: Avail: check `zin_elves_refusal_question_open`. stability 0.05; kinship +3. AI 10; hist ×5.
+**F. Kin and the Refusal** (x 16–18, rows 0–2).
+- `with_the_kin` With the Kin (17,0) `alliance_rings`: kinship +3; goodwill Magical Forest. AI 30.
+- `the_kindred_called` The Kindred Called (18,1; ← with_the_kin) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred. join the Kindred. AI 0; 300 when available.
+- `healers_from_the_end` Healers from the End (16,1; ← with_the_kin) `healer_herbs`: flag `zin_elves_wanderers_extra`. AI 20.
+- `the_end_keeps_the_refusal` The End Keeps the Refusal (18,2; ← the_kindred_called / healers_from_the_end) `banner_plain`: Avail: check `zin_elves_refusal_question_open`. stability 0.05; kinship +3. AI 10; hist ×5.
 
-**G. Wardens of the End** (x 18–20, rows 0–2).
-- `wardens_of_the_end` Wardens of the End (19,0; 70) `ranger_cloak`: research [zin_cat_bows] 50% ×1; army_experience 5. AI 25.
-- `archers_of_the_end` Archers of the End (18,1; ← wardens_of_the_end) `elven_bow`: equipment zin_elven_arms_equipment 400. AI 15.
-- `white_riders` White Riders (20,1; ← wardens_of_the_end) `white_deer`: research [zin_cat_mounts] 50% ×1. AI 10.
-- `the_great_watch` The Great Watch (19,2; ← archers_of_the_end + white_riders; 70) `elven_bow`: add_spirit `great_watch`; manpower 3000. AI 15.
+**G. Wardens of the End** (x 12–14, rows 0–2).
+- `wardens_of_the_end` Wardens of the End (13,0; 70) `ranger_cloak`: research [zin_cat_bows] 50% ×1; army_experience 5. AI 25.
+- `archers_of_the_end` Archers of the End (12,1; ← wardens_of_the_end) `elven_bow`: equipment zin_elven_arms_equipment 400. AI 15.
+- `white_riders` White Riders (14,1; ← wardens_of_the_end) `white_deer`: research [zin_cat_mounts] 50% ×1. AI 10.
+- `the_great_watch` The Great Watch (12,2; ← archers_of_the_end + white_riders; 70) `elven_bow`: add_spirit `great_watch`; manpower 3000. AI 15.
 
-**H. The End Stands** (x 9–13, rows 6–9). Head available when `at_war` and (global_flag `zin_eastern_invasion` or check `zin_elves_eastern_threat`, or a non-elven enemy controls a state of The End).
+**H. The End Stands** (x 10–12, rows 6–9). Head available when `at_war` and (global_flag `zin_eastern_invasion` or check `zin_elves_eastern_threat`, or a non-elven enemy controls a state of The End).
 - `the_end_stands` The End Stands (11,6; no prerequisite; 21) `banner_plain`: war_support 0.10; army_experience 10. AI 0; 500 when available.
 - `hold_the_last_shore` Hold the Last Shore (10,7; ← the_end_stands; 21) `fort_wall`: building bunker 2 @random_coastal; manpower 4000. AI 100.
 - `the_kin_ride_to_the_end` The Kin Ride to the End (12,7; ← the_end_stands; 21) `banner_league`: kinship +10. AI 100.
-- `throw_them_back` Throw Them Back (11,8; ← hold_the_last_shore / the_kin_ride_to_the_end; 70) `elven_bow`: timed_spirit `the_end_holds` 365. AI 100.
-- `the_last_shore_quiet` The Last Shore Is Quiet (11,9; ← throw_them_back) `olive_branch`: Avail: not at_war. stability 0.10; kinship +5; remove_spirit `the_end_holds`. AI 100.
+- `throw_them_back` Throw Them Back (10,8; ← hold_the_last_shore / the_kin_ride_to_the_end; 70) `elven_bow`: timed_spirit `the_end_holds` 365. AI 100.
+- `the_last_shore_quiet` The Last Shore Is Quiet (10,9; ← throw_them_back) `olive_branch`: Avail: not at_war. stability 0.10; kinship +5; remove_spirit `the_end_holds`. AI 100.
 
 ### Key focuses
 
@@ -343,14 +343,14 @@ Herrodon is a woodland crown: an elven realm whose houses long ago chose a queen
 
 ### Tree `regional_herrodon` (34 focuses)
 
-**A. The Woodland Crown** (x 0–2, rows 0–4). Exclusive: *A Crown Above the Houses* / *A Crown Among the Houses*.
-- `the_woodland_crown` The Woodland Crown (1,0; 70) `crown_iron`: political_power 50; event `the_queens_court`. AI 40.
-- `herrowyns_court` Herrowyn's Court (0,1; ← the_woodland_crown) `throne_gold`: political_power 25; stability 0.02. AI 20.
-- `the_crowned_houses` The Crowned Houses (2,1; ← the_woodland_crown) `elven_council`: stability 0.05. AI 20.
-- `the_queens_peace` The Queen's Peace (1,2; ← herrowyns_court + the_crowned_houses) `olive_branch`: add_spirit `queens_peace`. AI 15.
-- `a_crown_above_the_houses` A Crown Above the Houses (0,3; ← the_queens_peace; excl a_crown_among_the_houses) `sceptre`: swap_spirit `queens_peace` → `crown_above`. AI 10.
-- `a_crown_among_the_houses` A Crown Among the Houses (2,3; ← the_queens_peace; excl a_crown_above_the_houses) `elven_council`: swap_spirit `queens_peace` → `crown_among`; kinship +5. AI 15; hist ×2.
-- `the_crown_of_herrodon` The Crown of Herrodon (1,4; ← a_crown_above_the_houses / a_crown_among_the_houses; 70) `crown_gold`: political_power 75. AI 15.
+**A. The Woodland Crown** (x 15–18, rows 0–4). Exclusive: *A Crown Above the Houses* / *A Crown Among the Houses*.
+- `the_woodland_crown` The Woodland Crown (17,0; 70) `crown_iron`: political_power 50; event `the_queens_court`. AI 40.
+- `herrowyns_court` Herrowyn's Court (16,1; ← the_woodland_crown) `throne_gold`: political_power 25; stability 0.02. AI 20.
+- `the_crowned_houses` The Crowned Houses (18,1; ← the_woodland_crown) `elven_council`: stability 0.05. AI 20.
+- `the_queens_peace` The Queen's Peace (16,2; ← herrowyns_court + the_crowned_houses) `olive_branch`: add_spirit `queens_peace`. AI 15.
+- `a_crown_above_the_houses` A Crown Above the Houses (15,3; ← the_queens_peace; excl a_crown_among_the_houses) `sceptre`: swap_spirit `queens_peace` → `crown_above`. AI 10.
+- `a_crown_among_the_houses` A Crown Among the Houses (17,3; ← the_queens_peace; excl a_crown_above_the_houses) `elven_council`: swap_spirit `queens_peace` → `crown_among`; kinship +5. AI 15; hist ×2.
+- `the_crown_of_herrodon` The Crown of Herrodon (15,4; ← a_crown_above_the_houses / a_crown_among_the_houses; 70) `crown_gold`: political_power 75. AI 15.
 
 **B. The Boundary Groves** (x 4–6, rows 0–3). Exclusive: *Honour the Old Slights* / *Let the Groves Grow Wild*.
 - `the_boundary_groves` The Boundary Groves (5,0) `forest_ancient`: event `markers_in_the_groves`. AI 30.
@@ -361,35 +361,35 @@ Herrodon is a woodland crown: an elven realm whose houses long ago chose a queen
 - `the_feud_of_the_groves` The Feud of the Groves (4,3; ← markers_of_stone) `banner_plain`: Avail: global variable `zin_elves_rivalry` above 89; after 1750.3.1; not at_war; Herrodon and Andos Enda not both in the Kindred. call `zin_elves_begin_feud(attacker = ROOT)`. AI 5; hist ×0; free ×2.
 - `groves_shared` The Groves Shared (6,3; ← ask_the_forest_to_judge) `olive_branch`: Avail: global variable `zin_elves_rivalry` below 31; exists Andos Enda. event_for Andos Enda `groves_shared`. AI 30.
 
-**C. The Lost Kin** (x 7–9, rows 0–2). Sacomananos and Velakton.
-- `songs_of_the_western_groves` Songs of the Western Groves (8,0) `hymn_choir`: goodwill Sacomananos (if it exists); goodwill Velakton (if it exists). AI 20.
-- `kin_bond_sacomananos` A Kin-Bond with Sacomananos (7,1; ← songs_of_the_western_groves) `handshake_oath`: Avail: exists Sacomananos; not at_war_with Sacomananos. non_aggression Sacomananos; kinship +2. AI 15.
-- `kin_bond_velakton` A Kin-Bond with Velakton (9,1; ← songs_of_the_western_groves) `handshake_oath`: Avail: exists Velakton; not at_war_with Velakton. non_aggression Velakton; kinship +2. AI 15.
+**C. The Lost Kin** (x 8–10, rows 0–2). Sacomananos and Velakton.
+- `songs_of_the_western_groves` Songs of the Western Groves (9,0) `hymn_choir`: goodwill Sacomananos (if it exists); goodwill Velakton (if it exists). AI 20.
+- `kin_bond_sacomananos` A Kin-Bond with Sacomananos (8,1; ← songs_of_the_western_groves) `handshake_oath`: Avail: exists Sacomananos; not at_war_with Sacomananos. non_aggression Sacomananos; kinship +2. AI 15.
+- `kin_bond_velakton` A Kin-Bond with Velakton (10,1; ← songs_of_the_western_groves) `handshake_oath`: Avail: exists Velakton; not at_war_with Velakton. non_aggression Velakton; kinship +2. AI 15.
 - `one_crown_of_the_woods` One Crown of the Woods (8,2; ← kin_bond_sacomananos + kin_bond_velakton; 70) `crown_iron`: Avail: global variable `zin_elves_kinship` above 59, or global_flag `zin_eastern_invasion`. event_for Sacomananos `under_one_crown`; event_for Velakton `under_one_crown`. AI 5; hist ×0.
 
-**D. Dragons over the Groves** (x 10–12, rows 0–2).
-- `wings_at_dusk` Wings at Dusk (11,0) `dragon_wing`: bond +2; political_power 25. AI 20.
-- `gifts_to_the_keeper` Gifts to the Keeper (10,1; ← wings_at_dusk) `tribute_chest`: call `zin_regional_herrodon_court_keeper` (goodwill both ways with the country passing `zin_world_is_dragon_keeper`, if it is not Herrodon). AI 15.
-- `roost_songs` Roost Songs (12,1; ← wings_at_dusk) `dragon_mountain`: bond +5. AI 15.
-- `a_wing_for_herrodon` A Wing for Herrodon (11,2; ← gifts_to_the_keeper) `dragon_wing`: Avail: check `zin_elves_dragon_need`; the Keeper's opinion of Herrodon ≥ 50 or Herrodon is the Keeper (check `zin_regional_herrodon_keeper_friend`); global variable `zin_dragons_free` above 0; variable `zin_world_dragon_pacts` below 3. call `zin_elves_focus_dragon_pact`. AI 0; 100 when available.
+**D. Dragons over the Groves** (x 12–14, rows 0–2).
+- `wings_at_dusk` Wings at Dusk (13,0) `dragon_wing`: bond +2; political_power 25. AI 20.
+- `gifts_to_the_keeper` Gifts to the Keeper (12,1; ← wings_at_dusk) `tribute_chest`: call `zin_regional_herrodon_court_keeper` (goodwill both ways with the country passing `zin_world_is_dragon_keeper`, if it is not Herrodon). AI 15.
+- `roost_songs` Roost Songs (14,1; ← wings_at_dusk) `dragon_mountain`: bond +5. AI 15.
+- `a_wing_for_herrodon` A Wing for Herrodon (12,2; ← gifts_to_the_keeper) `dragon_wing`: Avail: check `zin_elves_dragon_need`; the Keeper's opinion of Herrodon ≥ 50 or Herrodon is the Keeper (check `zin_regional_herrodon_keeper_friend`); global variable `zin_dragons_free` above 0; variable `zin_world_dragon_pacts` below 3. call `zin_elves_focus_dragon_pact`. AI 0; 100 when available.
 
-**E. The Queen's Wardens** (x 13–15, rows 0–2).
-- `queens_wardens` The Queen's Wardens (14,0; 70) `ranger_cloak`: research [zin_cat_bows] 50% ×1; army_experience 5. AI 25.
-- `bows_of_herrodon` Bows of Herrodon (13,1; ← queens_wardens) `elven_bow`: equipment zin_elven_arms_equipment 300. AI 15.
-- `grove_knights` Grove Knights (15,1; ← queens_wardens) `knight_lance`: research [zin_cat_mounts] 50% ×1. AI 10.
-- `the_queens_host` The Queen's Host (14,2; ← bows_of_herrodon + grove_knights; 70) `elven_bow`: add_spirit `queens_host`. AI 15.
+**E. The Queen's Wardens** (x 0–2, rows 0–2).
+- `queens_wardens` The Queen's Wardens (1,0; 70) `ranger_cloak`: research [zin_cat_bows] 50% ×1; army_experience 5. AI 25.
+- `bows_of_herrodon` Bows of Herrodon (0,1; ← queens_wardens) `elven_bow`: equipment zin_elven_arms_equipment 300. AI 15.
+- `grove_knights` Grove Knights (2,1; ← queens_wardens) `knight_lance`: research [zin_cat_mounts] 50% ×1. AI 10.
+- `the_queens_host` The Queen's Host (0,2; ← bows_of_herrodon + grove_knights; 70) `elven_bow`: add_spirit `queens_host`. AI 15.
 
-**F. Kin and the Wall** (x 16–18, rows 0–1).
-- `kin_of_herrodon` Kin of Herrodon (17,0) `alliance_rings`: kinship +3; goodwill Magical Forest. AI 30.
-- `stand_with_the_kindred` Stand with the Kindred (16,1; ← kin_of_herrodon) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred; not (Andos Enda in the Kindred and global variable `zin_elves_rivalry` above 59). join the Kindred. AI 0; 300 when available.
-- `healers_of_herrodon` Healers of Herrodon (17,1; ← kin_of_herrodon) `healer_herbs`: flag `zin_elves_wanderers_extra`. AI 20.
-- `customs_at_the_wall` Customs at the Wall (18,1; ← kin_of_herrodon) `charter_wall`: `allow_branch` and Avail: check `zin_elves_is_wall_realm`. grievance −5; add_spirit `wall_trade`. AI 20.
+**F. Kin and the Wall** (x 20–24, rows 0–1).
+- `kin_of_herrodon` Kin of Herrodon (22,0) `alliance_rings`: kinship +3; goodwill Magical Forest. AI 30.
+- `stand_with_the_kindred` Stand with the Kindred (20,1; ← kin_of_herrodon) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred; not (Andos Enda in the Kindred and global variable `zin_elves_rivalry` above 59). join the Kindred. AI 0; 300 when available.
+- `healers_of_herrodon` Healers of Herrodon (22,1; ← kin_of_herrodon) `healer_herbs`: flag `zin_elves_wanderers_extra`. AI 20.
+- `customs_at_the_wall` Customs at the Wall (24,1; ← kin_of_herrodon) `charter_wall`: `allow_branch` and Avail: check `zin_elves_is_wall_realm`. grievance −5; add_spirit `wall_trade`. AI 20.
 
-**G. The Groves Defended** (x 6–9, rows 6–8). Head available when `at_war` with a non-elven country that controls a Herrodon state, or global_flag `zin_eastern_invasion` and at war with an East Lands country.
-- `the_groves_defended` The Groves Defended (8,6; no prerequisite; 21) `forest_ancient`: war_support 0.10; timed_spirit `groves_defended` 365. AI 0; 500 when available.
-- `the_queen_rides` The Queen Rides (7,7; ← the_groves_defended; 21) `knight_lance`: army_experience 15. AI 100.
-- `the_kin_answer` The Kin Answer (9,7; ← the_groves_defended; 21) `banner_league`: kinship +10. AI 100.
-- `the_groves_quiet` The Groves Are Quiet (8,8; ← the_queen_rides / the_kin_answer) `olive_branch`: Avail: not at_war. stability 0.10; remove_spirit `groves_defended`. AI 100.
+**G. The Groves Defended** (x 10–12, rows 6–8). Head available when `at_war` with a non-elven country that controls a Herrodon state, or global_flag `zin_eastern_invasion` and at war with an East Lands country.
+- `the_groves_defended` The Groves Defended (11,6; no prerequisite; 21) `forest_ancient`: war_support 0.10; timed_spirit `groves_defended` 365. AI 0; 500 when available.
+- `the_queen_rides` The Queen Rides (10,7; ← the_groves_defended; 21) `knight_lance`: army_experience 15. AI 100.
+- `the_kin_answer` The Kin Answer (12,7; ← the_groves_defended; 21) `banner_league`: kinship +10. AI 100.
+- `the_groves_quiet` The Groves Are Quiet (10,8; ← the_queen_rides / the_kin_answer) `olive_branch`: Avail: not at_war. stability 0.10; remove_spirit `groves_defended`. AI 100.
 
 ### Key focuses
 
@@ -453,14 +453,14 @@ Andos Enda is a federation of eastern groves (proposed): five provinces whose gr
 
 ### Tree `regional_andos_enda` (36 focuses)
 
-**A. The Speakers' Federation** (x 0–2, rows 0–4). Exclusive: *One Voice for Andos Enda* / *Every Grove Its Voice*.
-- `the_speakers_federation` The Speakers' Federation (1,0; 70) `elven_council`: political_power 50; event `the_federal_moot`. AI 40.
-- `andosiels_voice` Andosiel's Voice (0,1; ← the_speakers_federation) `envoy`: political_power 25. AI 20.
-- `the_grove_speakers` The Grove-Speakers (2,1; ← the_speakers_federation) `council_table`: stability 0.05. AI 20.
-- `the_federal_moot` The Federal Moot (1,2; ← andosiels_voice + the_grove_speakers) `elven_council`: add_spirit `federal_moot`. AI 15.
-- `one_voice_for_andos_enda` One Voice for Andos Enda (0,3; ← the_federal_moot; excl every_grove_its_voice) `seal_royal`: swap_spirit `federal_moot` → `one_voice`. AI 10.
-- `every_grove_its_voice` Every Grove Its Voice (2,3; ← the_federal_moot; excl one_voice_for_andos_enda) `tree_silver`: swap_spirit `federal_moot` → `every_grove`. AI 15; hist ×2.
-- `the_federation_endures` The Federation Endures (1,4; ← one_voice_for_andos_enda / every_grove_its_voice; 70) `banner_league`: political_power 75. AI 15.
+**A. The Speakers' Federation** (x 15–18, rows 0–4). Exclusive: *One Voice for Andos Enda* / *Every Grove Its Voice*.
+- `the_speakers_federation` The Speakers' Federation (17,0; 70) `elven_council`: political_power 50; event `the_federal_moot`. AI 40.
+- `andosiels_voice` Andosiel's Voice (16,1; ← the_speakers_federation) `envoy`: political_power 25. AI 20.
+- `the_grove_speakers` The Grove-Speakers (18,1; ← the_speakers_federation) `council_table`: stability 0.05. AI 20.
+- `the_federal_moot` The Federal Moot (16,2; ← andosiels_voice + the_grove_speakers) `elven_council`: add_spirit `federal_moot`. AI 15.
+- `one_voice_for_andos_enda` One Voice for Andos Enda (17,3; ← the_federal_moot; excl every_grove_its_voice) `seal_royal`: swap_spirit `federal_moot` → `one_voice`. AI 10.
+- `every_grove_its_voice` Every Grove Its Voice (15,3; ← the_federal_moot; excl one_voice_for_andos_enda) `tree_silver`: swap_spirit `federal_moot` → `every_grove`. AI 15; hist ×2.
+- `the_federation_endures` The Federation Endures (17,4; ← one_voice_for_andos_enda / every_grove_its_voice; 70) `banner_league`: political_power 75. AI 15.
 
 **B. The Old Rivalry** (x 4–6, rows 0–3). Exclusive: *Remember Every Slight* / *Forgive the Old Slights*.
 - `a_slight_remembered` A Slight Remembered (5,0) `book_lore`: event `slight_remembered`. AI 30.
@@ -471,39 +471,39 @@ Andos Enda is a federation of eastern groves (proposed): five provinces whose gr
 - `the_feud_of_the_groves` The Feud of the Groves (4,3; ← answer_in_kind) `banner_plain`: Avail: global variable `zin_elves_rivalry` above 89; after 1750.3.1; not at_war; Herrodon and Andos Enda not both in the Kindred. call `zin_elves_begin_feud(attacker = ROOT)`. AI 5; hist ×0; free ×2.
 - `groves_shared_with_herrodon` The Groves Shared with Herrodon (6,3; ← seek_the_forests_word) `olive_branch`: Avail: global variable `zin_elves_rivalry` below 31; exists Herrodon. event_for Herrodon `groves_shared`. AI 30.
 
-**C. Letters from the North** (x 7–9, rows 0–1). Trade and opinion only; no faction.
-- `letters_from_sonargur` Letters from Sonargur (8,0) `scroll_sealed`: Avail: exists Lerendor. opinion Lerendor +15 (`northern_letters`) both ways; political_power 25. AI 20.
-- `timber_for_leren_ships` Timber for Leren Ships (7,1; ← letters_from_sonargur) `timber_mill`: add_spirit `northern_timber`. AI 15.
-- `the_elves_stand_apart` The Elves Stand Apart (9,1; ← letters_from_sonargur) `banner_plain`: add_spirit `stand_apart`. Description: the speakers write warmly to Sonargur and sign nothing. AI 15; hist ×2.
+**C. Letters from the North** (x 8–10, rows 0–1). Trade and opinion only; no faction.
+- `letters_from_sonargur` Letters from Sonargur (9,0) `scroll_sealed`: Avail: exists Lerendor. opinion Lerendor +15 (`northern_letters`) both ways; political_power 25. AI 20.
+- `timber_for_leren_ships` Timber for Leren Ships (8,1; ← letters_from_sonargur) `timber_mill`: add_spirit `northern_timber`. AI 15.
+- `the_elves_stand_apart` The Elves Stand Apart (10,1; ← letters_from_sonargur) `banner_plain`: add_spirit `stand_apart`. Description: the speakers write warmly to Sonargur and sign nothing. AI 15; hist ×2.
 
-**D. The Eastern Woods** (x 10–12, rows 0–2).
-- `eastern_woods` The Eastern Woods (11,0; 70) `forest_ancient`: building industrial_complex 1 @random_owned. AI 30.
-- `resin_and_timber` Resin and Timber (10,1; ← eastern_woods) `timber_mill`: add_spirit `resin_trade`. AI 15.
-- `grove_roads` Grove Roads (12,1; ← eastern_woods) `roads_paved`: building infrastructure 1 @random_owned (twice). AI 15.
-- `the_woods_prosper` The Woods Prosper (11,2; ← resin_and_timber + grove_roads; 70) `workshop_tools`: building industrial_complex 1 @random_owned; add_spirit `woods_prosper`. AI 15.
+**D. The Eastern Woods** (x 12–14, rows 0–2).
+- `eastern_woods` The Eastern Woods (13,0; 70) `forest_ancient`: building industrial_complex 1 @random_owned. AI 30.
+- `resin_and_timber` Resin and Timber (12,1; ← eastern_woods) `timber_mill`: add_spirit `resin_trade`. AI 15.
+- `grove_roads` Grove Roads (14,1; ← eastern_woods) `roads_paved`: building infrastructure 1 @random_owned (twice). AI 15.
+- `the_woods_prosper` The Woods Prosper (12,2; ← resin_and_timber + grove_roads; 70) `workshop_tools`: building industrial_complex 1 @random_owned; add_spirit `woods_prosper`. AI 15.
 
-**E. Kin and the Refusal** (x 13–15, rows 0–2).
-- `kin_of_andos_enda` Kin of Andos Enda (14,0) `alliance_rings`: kinship +3; goodwill Magical Forest. AI 30.
-- `stand_with_the_kindred` Stand with the Kindred (13,1; ← kin_of_andos_enda) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred; not (Herrodon in the Kindred and global variable `zin_elves_rivalry` above 59). join the Kindred. AI 0; 300 when available.
-- `wanderers_of_andos_enda` Wanderers of Andos Enda (15,1; ← kin_of_andos_enda) `healer_herbs`: flag `zin_elves_wanderers_extra`. AI 20.
-- `the_refusal_remembered` The Refusal Remembered (14,2; ← stand_with_the_kindred / wanderers_of_andos_enda) `banner_plain`: Avail: check `zin_elves_refusal_question_open`. stability 0.05; kinship +3. AI 10; hist ×5.
+**E. Kin and the Refusal** (x 0–2, rows 0–2).
+- `kin_of_andos_enda` Kin of Andos Enda (1,0) `alliance_rings`: kinship +3; goodwill Magical Forest. AI 30.
+- `stand_with_the_kindred` Stand with the Kindred (0,1; ← kin_of_andos_enda) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred; not (Herrodon in the Kindred and global variable `zin_elves_rivalry` above 59). join the Kindred. AI 0; 300 when available.
+- `wanderers_of_andos_enda` Wanderers of Andos Enda (2,1; ← kin_of_andos_enda) `healer_herbs`: flag `zin_elves_wanderers_extra`. AI 20.
+- `the_refusal_remembered` The Refusal Remembered (0,2; ← stand_with_the_kindred / wanderers_of_andos_enda) `banner_plain`: Avail: check `zin_elves_refusal_question_open`. stability 0.05; kinship +3. AI 10; hist ×5.
 
-**F. Watch on the Eastern Water** (x 16–18, rows 0–1). `allow_branch` and `available` on the head: check `zin_elves_is_rift_realm`.
-- `watch_the_eastern_water` Watch the Eastern Water (17,0) `lighthouse`: add_spirit `eastern_water_watch`. AI 25.
-- `shore_beacons` Shore Beacons (16,1; ← watch_the_eastern_water) `beacon`: building coastal_bunker 1 @random_coastal. AI 15.
-- `shore_levies` Shore Levies (18,1; ← watch_the_eastern_water) `levy_muster`: manpower 2000. AI 10; ×3 with `zin_magical_forest_forewarned_east` on the Magical Forest.
+**F. Watch on the Eastern Water** (x 20–22, rows 0–1). `allow_branch` and `available` on the head: check `zin_elves_is_rift_realm`.
+- `watch_the_eastern_water` Watch the Eastern Water (21,0) `lighthouse`: add_spirit `eastern_water_watch`. AI 25.
+- `shore_beacons` Shore Beacons (20,1; ← watch_the_eastern_water) `beacon`: building coastal_bunker 1 @random_coastal. AI 15.
+- `shore_levies` Shore Levies (22,1; ← watch_the_eastern_water) `levy_muster`: manpower 2000. AI 10; ×3 with `zin_magical_forest_forewarned_east` on the Magical Forest.
 
-**G. The Speakers' Wardens** (x 19–21, rows 0–2).
-- `speakers_wardens` The Speakers' Wardens (20,0; 70) `ranger_cloak`: research [zin_cat_bows] 50% ×1; army_experience 5. AI 25.
-- `longbows_of_andos_enda` Longbows of Andos Enda (19,1; ← speakers_wardens) `elven_bow`: equipment zin_elven_arms_equipment 300. AI 15.
-- `grove_scouts` Grove Scouts (21,1; ← speakers_wardens) `scout_lantern`: add_spirit `grove_scouts_spirit`. AI 10.
-- `the_federal_host` The Federal Host (20,2; ← longbows_of_andos_enda + grove_scouts; 70) `elven_bow`: add_spirit `federal_host`. AI 15.
+**G. The Speakers' Wardens** (x 24–26, rows 0–2).
+- `speakers_wardens` The Speakers' Wardens (25,0; 70) `ranger_cloak`: research [zin_cat_bows] 50% ×1; army_experience 5. AI 25.
+- `longbows_of_andos_enda` Longbows of Andos Enda (24,1; ← speakers_wardens) `elven_bow`: equipment zin_elven_arms_equipment 300. AI 15.
+- `grove_scouts` Grove Scouts (26,1; ← speakers_wardens) `scout_lantern`: add_spirit `grove_scouts_spirit`. AI 10.
+- `the_federal_host` The Federal Host (24,2; ← longbows_of_andos_enda + grove_scouts; 70) `elven_bow`: add_spirit `federal_host`. AI 15.
 
-**H. The Federation Defends** (x 10–12, rows 6–8). Head available as Herrodon's war head.
-- `the_federation_defends` The Federation Defends (11,6; no prerequisite; 21) `forest_ancient`: war_support 0.10; timed_spirit `federation_defends` 365. AI 0; 500 when available.
-- `hold_the_eastern_groves` Hold the Eastern Groves (10,7; ← the_federation_defends; 21) `fort_wall`: building bunker 2 @random_owned. AI 100.
-- `the_kin_answer` The Kin Answer (12,7; ← the_federation_defends; 21) `banner_league`: kinship +10. AI 100.
-- `peace_in_the_woods` Peace in the Woods (11,8; ← hold_the_eastern_groves / the_kin_answer) `olive_branch`: Avail: not at_war. stability 0.10; remove_spirit `federation_defends`. AI 100.
+**H. The Federation Defends** (x 14–16, rows 6–8). Head available as Herrodon's war head.
+- `the_federation_defends` The Federation Defends (15,6; no prerequisite; 21) `forest_ancient`: war_support 0.10; timed_spirit `federation_defends` 365. AI 0; 500 when available.
+- `hold_the_eastern_groves` Hold the Eastern Groves (14,7; ← the_federation_defends; 21) `fort_wall`: building bunker 2 @random_owned. AI 100.
+- `the_kin_answer` The Kin Answer (16,7; ← the_federation_defends; 21) `banner_league`: kinship +10. AI 100.
+- `peace_in_the_woods` Peace in the Woods (14,8; ← hold_the_eastern_groves / the_kin_answer) `olive_branch`: Avail: not at_war. stability 0.10; remove_spirit `federation_defends`. AI 100.
 
 ### Key focuses
 
@@ -570,51 +570,51 @@ Nolorim is the smallest of the five: two high valleys of the southern frontier, 
 
 ### Tree `regional_nolorim` (32 focuses)
 
-**A. The Pass-Wardens** (x 0–2, rows 0–4). Exclusive: *Wardens First* / *Valleys First*.
-- `pass_wardens_of_nolorim` The Pass-Wardens of Nolorim (1,0; 70) `pass_fort`: political_power 50; event `the_pass_wardens`. AI 40.
-- `nolwes_watch` Nolwe's Watch (0,1; ← pass_wardens_of_nolorim) `eye_watchful`: pass watch +3; political_power 25. AI 20.
-- `the_federated_valleys` The Federated Valleys (2,1; ← pass_wardens_of_nolorim) `elven_council`: stability 0.05. AI 20.
-- `the_wardens_oath` The Wardens' Oath (1,2; ← nolwes_watch + the_federated_valleys) `handshake_oath`: add_spirit `wardens_oath`. AI 15.
-- `wardens_first` Wardens First (0,3; ← the_wardens_oath; excl valleys_first) `ranger_cloak`: add_spirit `wardens_first_spirit`; pass watch +5. AI 15; hist ×2.
-- `valleys_first` Valleys First (2,3; ← the_wardens_oath; excl wardens_first) `herds`: add_spirit `valleys_first_spirit`. AI 15.
-- `nolorim_endures` Nolorim Endures (1,4; ← wardens_first / valleys_first; 70) `mountain_pass`: political_power 75; stability 0.03. AI 15.
+**A. The Pass-Wardens** (x 11–14, rows 0–4). Exclusive: *Wardens First* / *Valleys First*.
+- `pass_wardens_of_nolorim` The Pass-Wardens of Nolorim (13,0; 70) `pass_fort`: political_power 50; event `the_pass_wardens`. AI 40.
+- `nolwes_watch` Nolwe's Watch (12,1; ← pass_wardens_of_nolorim) `eye_watchful`: pass watch +3; political_power 25. AI 20.
+- `the_federated_valleys` The Federated Valleys (14,1; ← pass_wardens_of_nolorim) `elven_council`: stability 0.05. AI 20.
+- `the_wardens_oath` The Wardens' Oath (12,2; ← nolwes_watch + the_federated_valleys) `handshake_oath`: add_spirit `wardens_oath`. AI 15.
+- `wardens_first` Wardens First (11,3; ← the_wardens_oath; excl valleys_first) `ranger_cloak`: add_spirit `wardens_first_spirit`; pass watch +5. AI 15; hist ×2.
+- `valleys_first` Valleys First (13,3; ← the_wardens_oath; excl wardens_first) `herds`: add_spirit `valleys_first_spirit`. AI 15.
+- `nolorim_endures` Nolorim Endures (11,4; ← wardens_first / valleys_first; 70) `mountain_pass`: political_power 75; stability 0.03. AI 15.
 
-**B. Stone in the Passes** (x 3–6, rows 0–3). Mechanic: `zin_elves_pass_watch` (every 20 points is a fort level in each pass state, up to 5; at 60 the high passes modifier strengthens).
+**B. Stone in the Passes** (x 4–6, rows 0–3). Mechanic: `zin_elves_pass_watch` (every 20 points is a fort level in each pass state, up to 5; at 60 the high passes modifier strengthens).
 - `stone_in_the_passes` Stone in the Passes (5,0; 70) `quarry_stone`: pass watch +10. AI 40.
 - `watchtowers_on_the_heights` Watchtowers on the Heights (4,1; ← stone_in_the_passes) `pass_fort`: pass watch +5; add_spirit `heights_watch`. AI 20.
 - `the_high_roads` The High Roads (6,1; ← stone_in_the_passes) `mountain_pass`: building infrastructure 1 @capital; pass watch +5. AI 15.
 - `walls_across_the_passes` Walls Across the Passes (4,2; ← watchtowers_on_the_heights; 70) `fort_wall`: pass watch +10. AI 20.
 - `the_magic_mountains_road` The Magic Mountains Road (6,2; ← the_high_roads) `snow_peak`: building infrastructure 1 @random_owned; political_power 25. AI 10.
-- `beacons_to_the_kin` Beacons to the Kin (5,3; ← walls_across_the_passes / the_magic_mountains_road) `beacon`: kinship +5; pass watch +5. AI 15.
+- `beacons_to_the_kin` Beacons to the Kin (4,3; ← walls_across_the_passes / the_magic_mountains_road) `beacon`: kinship +5; pass watch +5. AI 15.
 
-**C. Kin Who Send Wardens** (x 7–9, rows 0–2).
-- `ask_the_kin` Ask the Kin (8,0) `envoy`: call `zin_regional_nolorim_ask_kin` (event `nolorim_asks_kin` to the three Magical Lands elven realms, other than the Magical Forest, with the highest opinion of Nolorim). AI 30.
-- `wardens_from_the_forest` Wardens from the Forest (7,1; ← ask_the_kin) `tree_silver`: Avail: exists Magical Forest. event_for Magical Forest `nolorim_asks_the_forest`. AI 20.
-- `kin_beacons` Kin Beacons (9,1; ← ask_the_kin) `beacon`: kinship +5. AI 15.
+**C. Kin Who Send Wardens** (x 8–10, rows 0–2).
+- `ask_the_kin` Ask the Kin (9,0) `envoy`: call `zin_regional_nolorim_ask_kin` (event `nolorim_asks_kin` to the three Magical Lands elven realms, other than the Magical Forest, with the highest opinion of Nolorim). AI 30.
+- `wardens_from_the_forest` Wardens from the Forest (8,1; ← ask_the_kin) `tree_silver`: Avail: exists Magical Forest. event_for Magical Forest `nolorim_asks_the_forest`. AI 20.
+- `kin_beacons` Kin Beacons (10,1; ← ask_the_kin) `beacon`: kinship +5. AI 15.
 - `the_kindred_at_the_passes` The Kindred at the Passes (8,2; ← wardens_from_the_forest / kin_beacons) `banner_league`: Avail: check `zin_elves_kindred_exists`; ROOT not in the Kindred. join the Kindred. AI 0; 300 when available.
 
-**D. Looking South and East** (x 10–12, rows 0–2).
-- `eyes_on_the_south` Eyes on the South (11,0) `scout_lantern`: add_spirit `southern_eyes`. AI 25.
-- `eastern_approaches` The Eastern Approaches (10,1; ← eyes_on_the_south) `map_unrolled`: Avail: after 1752.3.1 or global variable `zin_gathering_dark` above 29. event `herders_report`. AI 20.
-- `southern_road_watch` The Southern Road Watch (12,1; ← eyes_on_the_south) `fort_wall`: building bunker 1 @capital. AI 15.
-- `herders_of_the_heights` Herders of the Heights (11,2; ← eastern_approaches / southern_road_watch) `herds`: manpower 1000; add_spirit `herders`. AI 15.
+**D. Looking South and East** (x 0–2, rows 0–2).
+- `eyes_on_the_south` Eyes on the South (1,0) `scout_lantern`: add_spirit `southern_eyes`. AI 25.
+- `eastern_approaches` The Eastern Approaches (0,1; ← eyes_on_the_south) `map_unrolled`: Avail: after 1752.3.1 or global variable `zin_gathering_dark` above 29. event `herders_report`. AI 20.
+- `southern_road_watch` The Southern Road Watch (2,1; ← eyes_on_the_south) `fort_wall`: building bunker 1 @capital. AI 15.
+- `herders_of_the_heights` Herders of the Heights (0,2; ← eastern_approaches / southern_road_watch) `herds`: manpower 1000; add_spirit `herders`. AI 15.
 
-**E. A Guest in the Passes** (x 13–15, rows 0–1). `available` on every focus: check `zin_einar_is_host` (Nolorim is the host). Names are secret-safe; descriptions use `[zin_loc_einar]`.
-- `a_guest_in_the_passes` A Guest in the Passes (14,0) `scout_lantern`: regard +15; political_power 25. AI 0; 200 when available.
-- `hide_the_guest` Hide the Guest (13,1; ← a_guest_in_the_passes) `ice_cavern`: regard +10; stability 0.03. AI 100.
-- `the_mountain_paths` The Mountain Paths (15,1; ← a_guest_in_the_passes) `mountain_pass`: call `zin_einar_add_delay(value = −30)`; regard +5. AI 100.
+**E. A Guest in the Passes** (x 16–18, rows 0–1). `available` on every focus: check `zin_einar_is_host` (Nolorim is the host). Names are secret-safe; descriptions use `[zin_loc_einar]`.
+- `a_guest_in_the_passes` A Guest in the Passes (17,0) `scout_lantern`: regard +15; political_power 25. AI 0; 200 when available.
+- `hide_the_guest` Hide the Guest (16,1; ← a_guest_in_the_passes) `ice_cavern`: regard +10; stability 0.03. AI 100.
+- `the_mountain_paths` The Mountain Paths (18,1; ← a_guest_in_the_passes) `mountain_pass`: call `zin_einar_add_delay(value = −30)`; regard +5. AI 100.
 
-**F. Pass Companies** (x 16–18, rows 0–2).
-- `pass_companies` Pass Companies (17,0; 70) `pass_fort`: army_experience 10; research [zin_cat_bows] 50% ×1. AI 25.
-- `mountain_bows` Mountain Bows (16,1; ← pass_companies) `elven_bow`: equipment zin_elven_arms_equipment 200. AI 15.
-- `stone_throwers` Stone-Throwers (18,1; ← pass_companies) `siege_trebuchet`: research [zin_cat_siege] 50% ×1. AI 10.
-- `hold_every_pass` Hold Every Pass (17,2; ← mountain_bows + stone_throwers; 70) `fort_wall`: add_spirit `hold_every_pass_spirit`. AI 15.
+**F. Pass Companies** (x 20–22, rows 0–2).
+- `pass_companies` Pass Companies (21,0; 70) `pass_fort`: army_experience 10; research [zin_cat_bows] 50% ×1. AI 25.
+- `mountain_bows` Mountain Bows (20,1; ← pass_companies) `elven_bow`: equipment zin_elven_arms_equipment 200. AI 15.
+- `stone_throwers` Stone-Throwers (22,1; ← pass_companies) `siege_trebuchet`: research [zin_cat_siege] 50% ×1. AI 10.
+- `hold_every_pass` Hold Every Pass (20,2; ← mountain_bows + stone_throwers; 70) `fort_wall`: add_spirit `hold_every_pass_spirit`. AI 15.
 
-**G. The Passes Hold** (x 7–9, rows 6–8). Head available when `at_war` with a non-elven country, or global_flag `zin_eastern_invasion`.
-- `the_passes_hold` The Passes Hold (8,6; no prerequisite; 21) `pass_fort`: pass watch +10; war_support 0.10. AI 0; 500 when available.
-- `no_road_through_nolorim` No Road Through Nolorim (7,7; ← the_passes_hold; 21) `fort_wall`: timed_spirit `no_road` 180. AI 100.
-- `the_kin_send_more` The Kin Send More (9,7; ← the_passes_hold; 21) `banner_league`: kinship +5; manpower 1000. AI 100.
-- `the_passes_quiet` The Passes Are Quiet (8,8; ← no_road_through_nolorim / the_kin_send_more) `olive_branch`: Avail: not at_war. stability 0.10. AI 100.
+**G. The Passes Hold** (x 10–12, rows 6–8). Head available when `at_war` with a non-elven country, or global_flag `zin_eastern_invasion`.
+- `the_passes_hold` The Passes Hold (11,6; no prerequisite; 21) `pass_fort`: pass watch +10; war_support 0.10. AI 0; 500 when available.
+- `no_road_through_nolorim` No Road Through Nolorim (10,7; ← the_passes_hold; 21) `fort_wall`: timed_spirit `no_road` 180. AI 100.
+- `the_kin_send_more` The Kin Send More (12,7; ← the_passes_hold; 21) `banner_league`: kinship +5; manpower 1000. AI 100.
+- `the_passes_quiet` The Passes Are Quiet (10,8; ← no_road_through_nolorim / the_kin_send_more) `olive_branch`: Avail: not at_war. stability 0.10. AI 100.
 
 ### Key focuses
 

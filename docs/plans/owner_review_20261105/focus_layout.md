@@ -1,135 +1,146 @@
 # Focus tree layout pass (owner review, 5 November 2026)
 
-Status: partial. Seven major trees have a layout pass in source JSON, with matching spec tables and tests green. The after-change MCP verdicts are pending a staged build that the lead applies. Regional and shared trees are not patched. Puvulan has no focus file.
+Status: every one of the 99 focus trees is laid out again, built, applied and inspected with `hoi4.focus_inspect` (hoi4-agent-tools 4.9.0): 70 pass, 29 review, none revise or blocked (before: 15 pass, 27 review, 5 revise, 52 blocked). The Linux captures are not taken yet: see "Not verified".
 
 ## Method
 
-- Source of truth: `docs/design/focus/<tree>.json`. Compiled `common/national_focus/*.txt` were not edited, and `tools/content/apply.mts` was not run.
-- Layout pass: each focus keeps its row (`y`). Within a row, focuses move right only as far as needed to leave two columns between plaques (minimal displacement from the original `x`). Only the `x` values of the seven trees changed, through `"x":N,"y":M` edits on the focus lines.
-- Cross-branch prerequisites were added only from a higher row to a lower one, as OR groups, and only in Aenor. Rewards, effects, AI weights and availability conditions were not touched.
-- Spec tables (`docs/specs/05_focus_trees/major/`) were synced to the new coordinates, and Aenor's prerequisite column was updated for the eight new links. Test grid constants (`tools/content/focus_major_a.test.mjs`, `focus_major_b.test.mjs`) were raised to the new maxima for Aenor (42), Goldoroth (36), Lerendor (30), Magical Forest (33) and Mirolon (26).
-- The two-column rule widens the trees: a row of 21 plaques needs about 42 columns. Widths are a layout decision for the owner and lead to accept or reject.
+- Source of truth: `docs/design/focus/<tree>.json`. The positions were computed by `tools/focus_layout/` (README there) from the compiled trees of commit 918e94a8 and written into the JSON; the content builder compiled them. No compiled file was edited.
+- Route gap: `hoi4.focus_rewrite` fails on every ZIN tree with `INTERNAL_ERROR Unexpected ZodError ... path data` (compact and engine mode, whole tree or one branch, 4.8.0), after writing a `.focus-plan.json` sidecar and the compiled file. Both were reverted. The layout tools instead import the quality report of the installed package, the code behind `hoi4.focus_inspect`, and use it as their score; the package's own compact planner (`compactFocusTreePlanAsync`) was also run on all 99 trees (49 pass, 46 review, 3 revise, 1 blocked, against the tidy layouter's 80 pass and no revise or blocked in the same evaluation), so its output was not used.
+- Layout rules: plaques two columns apart (vanilla's spacing); each focus under its nearest parent, the parent centred over its children; mutually exclusive focuses side by side on one row; a focus without a prerequisite keeps its authored row (the war and crisis heads of the regional trees sit at rows 5 to 8 by design, and the tests hold them there); the root of a copied shared module keeps its authored row 6; other focuses keep their authored row up to three rows under the nearest parent. Local search then removes crossings, stems through plaques, off-centre fan-outs and sideways jogs and keeps the canvas small.
+- Copied modules: a regional tree now places the focuses of a module it copies with the new `positions` field of its `copy` entry (compiler `tools/content/lib/focus_model.mjs`, schema `focus_schema.mjs`, documented in `docs/design/focus/README.md` and `docs/specs/05_focus_trees/00_format_and_compiler.md`, test in `focus_regional_b.test.mjs`).
+- One hand correction: Goldoroth's `the_dark_lands_are_one` moved to column 22 so the connector from `overlord_of_the_holds` no longer runs through two plaques.
+- Not changed: rewards, effects, AI weights, availability, prerequisites, exclusions, rows of focuses without a prerequisite.
+- Spec tables: `node tools/focus_layout/sync.mjs` wrote every focus position into `docs/specs/05_focus_trees/` and the grid constants of the focus tests; the branch column and row ranges and the grid statements of the specs were recomputed from the data (documentation curator pass).
 
-## Verified in this pass
+## Verified
 
-- `node --test` on `focus_major_a`, `focus_major_b` and `focus_major_c`: exit 0.
-- Source checks on the seven trees: no duplicate coordinates, every prerequisite key exists, every prerequisite parent sits on a higher row than its child.
-- Same-row pairs closer than two columns (proxy for H3): Aenor 31 -> 0, Lerendor 5 -> 0, Magical Forest 11 -> 0, Worshipdom 16 -> 0, Mirolon 3 -> 0, Goldoroth 25 -> 0, Zol 2 -> 0.
+- `hoi4.focus_inspect` on all 99 applied trees through the hoi4-agent-tools 4.9.0 server: no tree is revise or blocked; no tree has an overlapping plaque (H3), a duplicate position or a prerequisite below its focus; unrelated connector crossings (H5) and stems through plaques (H4) are within the vanilla range on every tree. The 29 review verdicts are advisory metrics only: fill ratio (S4) on 17 small regional trees and Velkhar, vertical slack (S10) on the 10 Islands and Sun trees whose copied crisis module sits at row 6 by spec, empty space (S1) on Varnondor, and merged connector bars (S9) on Aenor. All 13 S4 and S10 cases come from the authored low rows of late branches.
+- Mutual exclusions side by side: every exclusive pair sits next to its partner on one row except two cross-branch pairs whose focuses belong to different branches at different depths (Bloody Forest `a_truce_with_parim` and `river_names_spoken`, Worshipdom `parim_shall_not_fall` and `roads_to_the_dawn`).
+- `hoi4.focus_render` (game view) of the eight great-realm and featured majors looked at: lanes readable, no overlaps.
+- Focus test suites (`focus*.test.mjs`, 438 tests): pass. Full suite `npm test` in `tools/`: 1,883 of 1,887 pass; the two failures lie outside this lane (the determinism test's own full build exits 1 while other lanes change files; `realm-flags-one-DND.png` in the shared default staging folder has no provenance record).
 
 ## Not verified
 
-- MCP `hoi4.focus_inspect` and `hoi4.focus_render` after the change. They read the compiled `.txt` in the repository, which is not regenerated here. The full build run in this pass wrote no focus output to its staging folder, and the default staging folder holds an 18:56 build from before these edits.
-- The full content build (`node tools/content/build.mjs`) did not produce a focus output in this pass. Its exit code was 0, but no `common/national_focus` files appeared in the chosen staging folder.
-- Visual review through `hoi4.focus_render`.
+- Linux captures. `tools/acceptance/drive.sh` stops at `zin-live.sh sync`: `art/source/provenance.jsonl` no longer matches `.zin-content.json` because other lanes append records without a rebuild and apply. The lead was asked for a window.
+- A few spec ranges whose branch membership the spec does not state: the flat tables of `shared_delving_holds.md`, `shared_middle_free.md` and `shared_small_folk.md`, the root rows of `shared_north_lands.md:87` and `shared_concord_dominions.md:113`, and the K64 deep-past and war-years rows of `middle_lands.md` (938, 1187, 1452). `yeldenne.md` and Poyang have no tree data.
 
-## Great realms
+## Puvulan
 
-| Tree | Focuses | Components before -> after | Close same-row pairs before -> after | Max column before -> after | MCP verdict | Notes |
-| --- | ---: | --- | --- | --- | --- | --- |
-| aenor | 140 | 14 -> 7 | 31 -> 0 | 28 -> 42 | before: blocked (H3 31, S6 3.59); after: not run | Layout pass, plus eight OR prerequisites: poison_in_the_cup and regency_of_gold (crown_purse); first_of_his_name (tribute_roads or peoples_of_the_concord); concord_of_equals (rangers_of_selen or watchers_on_the_wall); king_without_a_house (one_faith_one_realm or feast_of_the_deliverer); abandoned_throne (kings_host or mobilise_the_realm); a_kingdom_of_ruins (last_stand); treaties_not_conquest (a_common_cause). Six opening roots still have no link to each other. |
-| lerendor | 127 | 6 -> 6 | 5 -> 0 | 29 -> 30 | not run | Layout only. Six root clusters remain: strait_treasury, fleets_of_the_strait, two_crowns, the_leren_compact, across_the_dark_straits, the_long_watch. |
-| magical_forest | 121 | 8 -> 8 | 11 -> 0 | 29 -> 33 | not run | Layout only. Nine root focuses across eight clusters remain. |
-| worshipdom | 116 | 5 -> 5 | 16 -> 0 | 34 -> 34 | not run | Layout only. Six root focuses. |
-| mirolon | 83 | 6 -> 6 | 3 -> 0 | 25 -> 26 | not run | Layout only. |
-| goldoroth | 110 | 8 -> 8 | 25 -> 0 | 29 -> 36 | not run | Layout only. Nine root focuses. |
-| zol | 97 | 4 -> 4 | 2 -> 0 | 27 -> 27 | not run | Layout only. |
-| puvulan | - | - | - | - | - | No focus file under this name in `docs/design/focus/`, and no tier-A entry in `docs/specs/05_focus_trees/01_tiers_and_coverage.md`. The owner needs to confirm the tree id. |
+Puvulan's tree is `docs/design/focus/velkhar.json` (`countries: ["Puvulan"]`, 114 focuses, tier major, spec `docs/specs/05_focus_trees/major/velkhar.md`); the tree is named after its ruler. No new tree is needed and none was written. Of the great realms of K83, Buldor alone has only a regional tree (`regional_buldor`, 32 focuses); that is a content gap for the lead, not a layout one.
 
-## Regional, shared and other major trees
+## Per tree
 
-Not patched in this pass. Proxy metrics (same-row close pairs, prerequisite components, column count) were computed for all 99 trees and are recorded below. Most regional trees have zero to six close pairs, so they need the same layout pass.
+### Major trees
 
-| Tree | Focuses | Components | Close pairs | Width |
-| --- | ---: | ---: | ---: | ---: |
-| coldor | 107 | 10 | 3 | 30 |
-| gala | 82 | 4 | 4 | 26 |
-| gunwaith | 117 | 9 | 4 | 30 |
-| noris | 112 | 4 | 5 | 29 |
-| regional_adel | 34 | 7 | 3 | 19 |
-| regional_alerhia | 28 | 1 | 0 | 28 |
-| regional_andos_enda | 36 | 8 | 5 | 22 |
-| regional_asgard | 38 | 5 | 3 | 16 |
-| regional_avalon | 23 | 1 | 1 | 23 |
-| regional_blackton | 39 | 8 | 1 | 24 |
-| regional_bloody_forest | 36 | 5 | 0 | 15 |
-| regional_bordon | 31 | 8 | 1 | 23 |
-| regional_buldor | 32 | 6 | 1 | 20 |
-| regional_burrikkrit | 50 | 6 | 0 | 25 |
-| regional_corogon | 32 | 6 | 3 | 20 |
-| regional_cursed_lands | 36 | 5 | 3 | 14 |
-| regional_demon | 30 | 7 | 0 | 19 |
-| regional_dolon | 30 | 6 | 0 | 15 |
-| regional_dondor | 49 | 8 | 0 | 22 |
-| regional_drak | 23 | 1 | 0 | 22 |
-| regional_dreson | 31 | 7 | 0 | 23 |
-| regional_dulundur | 36 | 7 | 1 | 23 |
-| regional_eekedor | 33 | 5 | 2 | 16 |
-| regional_elvana | 14 | 1 | 0 | 11 |
-| regional_enhis_is_rond | 18 | 1 | 0 | 13 |
-| regional_erco | 30 | 1 | 0 | 25 |
-| regional_fearno | 37 | 6 | 1 | 20 |
-| regional_girdon | 37 | 6 | 1 | 21 |
-| regional_godland | 17 | 1 | 0 | 12 |
-| regional_gondolin | 24 | 1 | 1 | 23 |
-| regional_goodin | 18 | 1 | 0 | 13 |
-| regional_halenor | 33 | 7 | 4 | 20 |
-| regional_heaven | 17 | 1 | 0 | 13 |
-| regional_hengyang | 18 | 1 | 0 | 12 |
-| regional_herez | 33 | 5 | 0 | 17 |
-| regional_herrodon | 34 | 7 | 6 | 19 |
-| regional_hiloron | 36 | 6 | 2 | 17 |
-| regional_horidor | 32 | 6 | 1 | 19 |
-| regional_howan | 21 | 1 | 1 | 15 |
-| regional_hunhun | 31 | 5 | 1 | 16 |
-| regional_isengard | 45 | 7 | 3 | 23 |
-| regional_kilinti | 32 | 5 | 0 | 16 |
-| regional_kingson | 33 | 5 | 2 | 17 |
-| regional_konori | 31 | 5 | 0 | 16 |
-| regional_kradlon | 32 | 6 | 2 | 21 |
-| regional_lambin | 33 | 6 | 0 | 20 |
-| regional_lccimio | 40 | 8 | 5 | 22 |
-| regional_miaed | 20 | 1 | 0 | 23 |
-| regional_mina | 32 | 5 | 2 | 17 |
-| regional_molot | 33 | 5 | 3 | 17 |
-| regional_mora | 23 | 1 | 0 | 23 |
-| regional_nan | 30 | 6 | 0 | 21 |
-| regional_nara | 14 | 1 | 0 | 12 |
-| regional_nether | 46 | 7 | 0 | 26 |
-| regional_nezer | 32 | 7 | 0 | 19 |
-| regional_noleksun | 33 | 5 | 0 | 17 |
-| regional_nolorim | 32 | 7 | 4 | 19 |
-| regional_nondondor | 34 | 7 | 2 | 18 |
-| regional_olen | 32 | 6 | 0 | 21 |
-| regional_ostoroth | 23 | 1 | 0 | 23 |
-| regional_pertolor | 32 | 3 | 10 | 10 |
-| regional_plutondo | 24 | 1 | 1 | 22 |
-| regional_pollos | 31 | 7 | 5 | 19 |
-| regional_r_en | 36 | 5 | 3 | 18 |
-| regional_raerby | 32 | 7 | 6 | 18 |
-| regional_seite_islands | 32 | 7 | 2 | 19 |
-| regional_selen | 47 | 6 | 2 | 22 |
-| regional_the_end | 42 | 8 | 4 | 21 |
-| regional_the_lands_of_light | 26 | 1 | 0 | 19 |
-| regional_titanos | 31 | 6 | 1 | 19 |
-| regional_tolvael | 36 | 5 | 1 | 18 |
-| regional_troll_forest | 30 | 6 | 0 | 22 |
-| regional_varnondor | 32 | 6 | 2 | 20 |
-| regional_verde | 17 | 1 | 0 | 13 |
-| regional_windwaith | 34 | 6 | 0 | 20 |
-| regional_yeti_lands | 30 | 6 | 1 | 19 |
-| shared_cold_lands | 70 | 14 | 4 | 30 |
-| shared_concord_dominions | 66 | 3 | 1 | 30 |
-| shared_dark_lands | 57 | 8 | 4 | 32 |
-| shared_delving_holds | 70 | 5 | 0 | 26 |
-| shared_east_lands | 70 | 2 | 5 | 30 |
-| shared_ember_lands | 47 | 6 | 0 | 30 |
-| shared_islands_of_the_south | 46 | 1 | 4 | 25 |
-| shared_lands_of_the_sun | 44 | 1 | 4 | 28 |
-| shared_magical_lands | 56 | 7 | 6 | 32 |
-| shared_middle_free | 58 | 4 | 0 | 22 |
-| shared_north_lands | 55 | 2 | 7 | 25 |
-| shared_small_folk | 42 | 3 | 0 | 20 |
-| shared_tritons_islands | 54 | 12 | 7 | 26 |
-| shared_west_lands | 65 | 13 | 3 | 30 |
-| stabilo | 111 | 3 | 7 | 30 |
-| velkhar | 114 | 8 | 9 | 30 |
+| Tree | Focuses | Before: verdict (metrics not ok) | After: verdict (metrics not ok) | Grid before (columns x rows) | Grid after |
+| --- | ---: | --- | --- | --- | --- |
+| aenor | 140 | revise (S6 revise, S8 revise, H4 review, H5 review, S9 review) | review (S9 review) | 43 x 22 | 42 x 22 |
+| lerendor | 127 | review (H4 review, H5 review, S6 review, S9 review) | pass | 31 x 16 | 38 x 16 |
+| magical_forest | 121 | revise (S6 revise, H4 review, H5 review, S8 review, S9 review) | pass | 34 x 15 | 36 x 15 |
+| worshipdom | 116 | review (S8 revise, S6 review) | pass | 35 x 17 | 32 x 17 |
+| mirolon | 83 | revise (S6 revise) | pass | 27 x 17 | 25 x 17 |
+| goldoroth | 110 | revise (S6 revise, S8 revise, H4 review, S9 review) | pass | 37 x 15 | 36 x 15 |
+| zol | 97 | review (H4 review, H5 review, S6 review) | pass | 28 x 16 | 24 x 16 |
+| velkhar | 114 | blocked (H3 blocked, H4 review, S4 review) | review (S4 review) | 30 x 23 | 33 x 23 |
+| coldor | 107 | blocked (H3 blocked) | pass | 30 x 13 | 29 x 13 |
+| gala | 82 | blocked (H3 blocked, H4 review, H5 review) | pass | 26 x 14 | 27 x 14 |
+| gunwaith | 117 | blocked (H3 blocked, H4 review) | pass | 30 x 20 | 30 x 20 |
+| noris | 112 | blocked (H3 blocked, S8 revise, S5 review) | pass | 29 x 14 | 33 x 14 |
+| stabilo | 111 | blocked (H3 blocked, S8 revise, S5 review) | pass | 30 x 14 | 33 x 15 |
+
+### Shared trees
+
+| Tree | Focuses | Before: verdict (metrics not ok) | After: verdict (metrics not ok) | Grid before (columns x rows) | Grid after |
+| --- | ---: | --- | --- | --- | --- |
+| shared_cold_lands | 70 | blocked (H3 blocked) | pass | 30 x 9 | 34 x 9 |
+| shared_concord_dominions | 66 | review (H4 review, H5 review, S10 review) | pass | 30 x 10 | 28 x 10 |
+| shared_dark_lands | 57 | pass | pass | 32 x 9 | 27 x 9 |
+| shared_delving_holds | 70 | pass | pass | 26 x 11 | 24 x 11 |
+| shared_east_lands | 70 | blocked (H3 blocked, H4 review, H5 review, S10 review) | pass | 30 x 10 | 30 x 10 |
+| shared_ember_lands | 47 | pass | pass | 30 x 9 | 23 x 9 |
+| shared_islands_of_the_south | 46 | blocked (H3 blocked, H4 review, H5 review, S10 review) | pass | 25 x 9 | 24 x 9 |
+| shared_lands_of_the_sun | 44 | blocked (H3 blocked, H4 review, H5 review, S10 review) | pass | 28 x 9 | 24 x 9 |
+| shared_magical_lands | 56 | review (S5 review) | pass | 32 x 10 | 29 x 10 |
+| shared_middle_free | 58 | pass | pass | 22 x 13 | 19 x 13 |
+| shared_north_lands | 55 | review (H4 review, H5 review, S10 review, S11 review) | pass | 25 x 10 | 31 x 9 |
+| shared_small_folk | 42 | pass | pass | 20 x 11 | 13 x 11 |
+| shared_tritons_islands | 54 | blocked (H3 blocked, H5 review) | pass | 26 x 9 | 30 x 9 |
+| shared_west_lands | 65 | blocked (H3 blocked, H4 review) | pass | 30 x 11 | 29 x 11 |
+
+### Regional trees
+
+| Tree | Focuses | Before: verdict (metrics not ok) | After: verdict (metrics not ok) | Grid before (columns x rows) | Grid after |
+| --- | ---: | --- | --- | --- | --- |
+| regional_adel | 34 | blocked (H3 blocked) | pass | 19 x 8 | 19 x 8 |
+| regional_alerhia | 50 | blocked (H3 blocked, S8 revise, H4 review) | pass | 28 x 10 | 23 x 10 |
+| regional_andos_enda | 36 | blocked (H3 blocked) | review (S4 review) | 22 x 9 | 27 x 9 |
+| regional_asgard | 38 | blocked (H3 blocked, S6 review) | pass | 16 x 10 | 17 x 10 |
+| regional_avalon | 40 | blocked (H3 blocked, S8 revise, H4 review, H5 review, S4 review) | review (S4 review) | 23 x 10 | 26 x 10 |
+| regional_blackton | 39 | blocked (H3 blocked) | pass | 24 x 8 | 22 x 8 |
+| regional_bloody_forest | 36 | pass | pass | 15 x 9 | 15 x 9 |
+| regional_bordon | 31 | blocked (H3 blocked) | pass | 23 x 7 | 21 x 7 |
+| regional_buldor | 32 | blocked (H3 blocked) | pass | 20 x 8 | 21 x 8 |
+| regional_burrikkrit | 50 | pass | pass | 25 x 10 | 21 x 10 |
+| regional_corogon | 32 | blocked (H3 blocked, H4 review) | pass | 20 x 8 | 19 x 8 |
+| regional_cursed_lands | 36 | blocked (H3 blocked) | pass | 14 x 10 | 15 x 10 |
+| regional_demon | 30 | review (S4 review) | review (S4 review) | 19 x 9 | 19 x 9 |
+| regional_dolon | 30 | pass | pass | 15 x 9 | 15 x 9 |
+| regional_dondor | 49 | pass | pass | 22 x 10 | 19 x 10 |
+| regional_drak | 40 | blocked (H3 blocked, S8 revise, H4 review) | pass | 22 x 10 | 20 x 10 |
+| regional_dreson | 31 | review (S1 review, S4 review) | review (S4 review) | 23 x 9 | 23 x 9 |
+| regional_dulundur | 36 | blocked (H3 blocked, S4 review) | review (S4 review) | 23 x 10 | 23 x 10 |
+| regional_eekedor | 33 | blocked (H3 blocked) | pass | 16 x 9 | 17 x 9 |
+| regional_elvana | 33 | review (H4 review, S10 review, S4 review) | review (S10 review) | 22 x 9 | 15 x 9 |
+| regional_enhis_is_rond | 33 | review (S10 review, S4 review) | review (S10 review) | 21 x 9 | 15 x 9 |
+| regional_erco | 47 | revise (S5 revise, S8 revise, H4 review) | pass | 25 x 10 | 24 x 10 |
+| regional_fearno | 37 | blocked (H3 blocked) | pass | 20 x 9 | 21 x 9 |
+| regional_girdon | 37 | blocked (H3 blocked, H4 review, S1 review, S4 review) | review (S4 review) | 21 x 10 | 21 x 10 |
+| regional_godland | 32 | review (S10 review, S4 review) | review (S10 review) | 21 x 9 | 15 x 9 |
+| regional_gondolin | 41 | review (S8 revise, H4 review, S4 review, S5 review) | pass | 23 x 10 | 19 x 10 |
+| regional_goodin | 32 | review (H4 review, S10 review, S4 review) | review (S10 review) | 21 x 9 | 15 x 9 |
+| regional_halenor | 33 | blocked (H3 blocked) | pass | 20 x 8 | 22 x 8 |
+| regional_heaven | 32 | review (H4 review, S10 review, S4 review) | review (S10 review) | 21 x 9 | 15 x 9 |
+| regional_hengyang | 33 | review (S10 review, S4 review) | review (S10 review) | 21 x 9 | 15 x 9 |
+| regional_herez | 33 | pass | pass | 17 x 10 | 15 x 10 |
+| regional_herrodon | 34 | blocked (H3 blocked, S1 review) | review (S4 review) | 19 x 9 | 25 x 9 |
+| regional_hiloron | 36 | blocked (H3 blocked) | pass | 17 x 9 | 18 x 9 |
+| regional_horidor | 32 | blocked (H3 blocked, S1 review) | pass | 19 x 9 | 19 x 9 |
+| regional_howan | 34 | blocked (H3 blocked, H4 review, H5 review, S10 review, S4 review) | review (S10 review) | 23 x 9 | 19 x 9 |
+| regional_hunhun | 31 | blocked (H3 blocked) | pass | 16 x 8 | 17 x 8 |
+| regional_isengard | 45 | blocked (H3 blocked, H4 review) | pass | 23 x 9 | 22 x 9 |
+| regional_kilinti | 32 | pass | pass | 16 x 9 | 15 x 9 |
+| regional_kingson | 33 | blocked (H3 blocked, S6 review) | pass | 17 x 9 | 15 x 9 |
+| regional_konori | 31 | pass | pass | 16 x 9 | 15 x 9 |
+| regional_kradlon | 32 | blocked (H3 blocked) | pass | 21 x 5 | 20 x 5 |
+| regional_lambin | 33 | review (S4 review) | review (S4 review) | 20 x 10 | 19 x 10 |
+| regional_lccimio | 40 | blocked (H3 blocked, S1 review) | review (S4 review) | 22 x 10 | 27 x 10 |
+| regional_miaed | 42 | review (S8 revise, H4 review) | pass | 23 x 10 | 19 x 10 |
+| regional_mina | 32 | blocked (H3 blocked) | pass | 17 x 8 | 19 x 8 |
+| regional_molot | 33 | blocked (H3 blocked) | pass | 17 x 8 | 19 x 8 |
+| regional_mora | 40 | review (S8 revise, H4 review, H5 review, S4 review) | pass | 23 x 10 | 21 x 10 |
+| regional_nan | 30 | review (S1 review, S4 review) | review (S4 review) | 21 x 9 | 21 x 9 |
+| regional_nara | 35 | review (H4 review, S10 review, S4 review) | review (S10 review) | 24 x 9 | 19 x 9 |
+| regional_nether | 46 | pass | pass | 26 x 10 | 20 x 10 |
+| regional_nezer | 32 | pass | pass | 19 x 9 | 19 x 9 |
+| regional_noleksun | 33 | pass | pass | 17 x 9 | 15 x 9 |
+| regional_nolorim | 32 | blocked (H3 blocked, S1 review) | review (S4 review) | 19 x 9 | 23 x 9 |
+| regional_nondondor | 34 | blocked (H3 blocked, S2 review) | pass | 18 x 8 | 19 x 8 |
+| regional_olen | 32 | review (S1 review, S4 review) | pass | 21 x 9 | 20 x 9 |
+| regional_ostoroth | 40 | review (S8 revise, H4 review, S4 review) | pass | 23 x 10 | 20 x 10 |
+| regional_pertolor | 32 | review (S4 review, S6 review) | pass | 13 x 8 | 13 x 8 |
+| regional_plutondo | 41 | blocked (H3 blocked, S8 revise, H4 review) | pass | 22 x 10 | 19 x 10 |
+| regional_pollos | 31 | blocked (H3 blocked, S4 review) | review (S4 review) | 19 x 9 | 20 x 9 |
+| regional_r_en | 36 | blocked (H3 blocked) | pass | 18 x 9 | 19 x 9 |
+| regional_raerby | 32 | blocked (H3 blocked) | pass | 18 x 8 | 20 x 8 |
+| regional_seite_islands | 32 | blocked (H3 blocked) | pass | 19 x 8 | 19 x 8 |
+| regional_selen | 47 | blocked (H3 blocked, H5 review) | pass | 22 x 10 | 23 x 10 |
+| regional_the_end | 42 | blocked (H3 blocked) | pass | 21 x 10 | 23 x 10 |
+| regional_the_lands_of_light | 40 | review (H4 review, S10 review, S4 review) | review (S10 review) | 27 x 9 | 22 x 9 |
+| regional_titanos | 31 | blocked (H3 blocked, S4 review) | review (S4 review) | 19 x 9 | 19 x 9 |
+| regional_tolvael | 36 | blocked (H3 blocked) | pass | 18 x 9 | 18 x 9 |
+| regional_troll_forest | 30 | review (S4 review) | review (S4 review) | 22 x 9 | 21 x 9 |
+| regional_varnondor | 32 | blocked (H3 blocked) | review (S1 review) | 20 x 9 | 20 x 9 |
+| regional_verde | 32 | review (S10 review, S4 review) | review (S10 review) | 21 x 9 | 15 x 9 |
+| regional_windwaith | 34 | review (S1 review, S4 review) | review (S4 review) | 20 x 10 | 19 x 10 |
+| regional_yeti_lands | 30 | blocked (H3 blocked, S4 review) | review (S4 review) | 19 x 9 | 19 x 9 |
+

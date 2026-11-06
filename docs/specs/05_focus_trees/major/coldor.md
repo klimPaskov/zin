@@ -22,18 +22,18 @@ Tree id `coldor`; country Coldor (tier A, [01_tiers_and_coverage.md](../01_tiers
 
 | Columns | Rows | Branch | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| 0–4 | 0–6 | A. The Winter Crown (court) | start | Political power; ports or steadings; lean |
-| 5–7 | 0–6 | B. Iron and Furs (economy) | start | Industry; winter stores |
-| 9–11 | 0–6 | C. The Western Ports (trade and navy) | start | Timber for the West; Windwaith; navy |
-| 13–17 | 0–6 | D. The Kept Fire | start | Lean, reach, Accord decisions |
-| 18–20 | 0–8 | E. The Isengard Question | start; war half gated | Defiance; the March Forts; Isengard sworn or subdued |
-| 22–24 | 0–5 | F. The Old Peoples | start | Yeti and giant pacts |
-| 26–28 | 0–5 | G. The Silent Castle | start; one part hidden until `zin_horos_dead` | Mp'E hooks |
-| 0–4 | 7–11 | H. The Winter Army | start | Army |
-| 27–29 | 6–10 | I. The Far Ice | start; one part hidden until `zin_einar_awake` | The far north-west; journey hooks |
-| 10–15 | 8–12 | J. The World Beyond the Ice | `zin_war_of_last_crowns` or `zin_western_crossing` | Coldor's course in the final war |
+| 24–28 | 0–8 | A. The Winter Crown (court) | start | Political power; ports or steadings; lean |
+| 4–7 | 0–6 | B. Iron and Furs (economy) | start | Industry; winter stores |
+| 8–11 | 0–6 | C. The Western Ports (trade and navy) | start | Timber for the West; Windwaith; navy |
+| 12–16 | 0–6 | D. The Kept Fire | start | Lean, reach, Accord decisions |
+| 0–2 | 0–8 | E. The Isengard Question | start; war half gated | Defiance; the March Forts; Isengard sworn or subdued |
+| 17–20 | 0–5 | F. The Old Peoples | start | Yeti and giant pacts |
+| 21–24 | 0–5 | G. The Silent Castle | start; one part hidden until `zin_horos_dead` | Mp'E hooks |
+| 2–6 | 7–11 | H. The Winter Army | start | Army |
+| 16–19 | 6–10 | I. The Far Ice | start; one part hidden until `zin_einar_awake` | The far north-west; journey hooks |
+| 9–15 | 8–12 | J. The World Beyond the Ice | `zin_war_of_last_crowns` or `zin_western_crossing` | Coldor's course in the final war |
 
-The grid is 30 columns wide (x 0 to 29) and 13 rows deep (y 0 to 12).
+The grid is 29 columns wide (x 0 to 28) and 13 rows deep (y 0 to 12).
 
 ### The peaceful start
 
@@ -56,18 +56,18 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `winter_crown` | The Winter Crown of Fandanar | — | — | 2,0 | 70 | political_power 75; add_spirit winter_crown_spirit | 100 |
-| `queens_council` | The Queen's Council | winter_crown | — | 1,1 | 35 | political_power 50; stability 0.03 | 20 |
-| `crown_of_850` | The Crown of 850 | winter_crown | — | 3,1 | 35 | war_support 0.03; political_power 25; tooltip "The interior was made one in 850. Isengard remembers it too." | 15 |
-| `chancellors_ledgers` | The Chancellor's Ledgers | queens_council | — | 0,2 | 35 | add_spirit chancellors_ledgers_spirit | 12 |
-| `ports_and_steadings` | Ports and Steadings | queens_council or crown_of_850 | — | 2,2 | 35 | event ports_and_steadings (zin_coldor.1) | 15 |
-| `marshals_counsel` | The Marshal's Counsel | crown_of_850 | — | 4,2 | 35 | army_experience 10; political_power 25 | 12 |
-| `favour_the_ports` | Favour the Ports | chancellors_ledgers and ports_and_steadings | favour_the_steadings | 1,3 | 70 | swap_spirit ports_against_interior → ports_ascendant | 40; hist ×5 |
-| `favour_the_steadings` | Favour the Steadings | ports_and_steadings and marshals_counsel | favour_the_ports | 3,3 | 70 | swap_spirit ports_against_interior → steadings_ascendant | 40; hist ×0 |
-| `one_crown_of_ice` | One Crown of Ice | favour_the_ports or favour_the_steadings | — | 2,4 | 70 | political_power 100; stability 0.05 | 20 |
-| `queens_progress` | The Queen's Progress | one_crown_of_ice | — | 1,5 | 35 | lean +5 all; stability 0.03 | 15 |
-| `law_of_the_long_winter` | Law of the Long Winter | one_crown_of_ice | — | 3,5 | 35 | add_spirit law_of_the_long_winter_spirit | 12 |
-| `high_crown_of_the_north` | High Crown of the North | queens_progress and law_of_the_long_winter | — | 2,6 | 70 | swap_spirit winter_crown_spirit → high_crown_of_the_north_spirit | 15 |
+| `winter_crown` | The Winter Crown of Fandanar | — | — | 27,0 | 70 | political_power 75; add_spirit winter_crown_spirit | 100 |
+| `queens_council` | The Queen's Council | winter_crown | — | 26,2 | 35 | political_power 50; stability 0.03 | 20 |
+| `crown_of_850` | The Crown of 850 | winter_crown | — | 28,1 | 35 | war_support 0.03; political_power 25; tooltip "The interior was made one in 850. Isengard remembers it too." | 15 |
+| `chancellors_ledgers` | The Chancellor's Ledgers | queens_council | — | 25,3 | 35 | add_spirit chancellors_ledgers_spirit | 12 |
+| `ports_and_steadings` | Ports and Steadings | queens_council or crown_of_850 | — | 27,4 | 35 | event ports_and_steadings (zin_coldor.1) | 15 |
+| `marshals_counsel` | The Marshal's Counsel | crown_of_850 | — | 28,2 | 35 | army_experience 10; political_power 25 | 12 |
+| `favour_the_ports` | Favour the Ports | chancellors_ledgers and ports_and_steadings | favour_the_steadings | 25,5 | 70 | swap_spirit ports_against_interior → ports_ascendant | 40; hist ×5 |
+| `favour_the_steadings` | Favour the Steadings | ports_and_steadings and marshals_counsel | favour_the_ports | 28,5 | 70 | swap_spirit ports_against_interior → steadings_ascendant | 40; hist ×0 |
+| `one_crown_of_ice` | One Crown of Ice | favour_the_ports or favour_the_steadings | — | 25,6 | 70 | political_power 100; stability 0.05 | 20 |
+| `queens_progress` | The Queen's Progress | one_crown_of_ice | — | 24,7 | 35 | lean +5 all; stability 0.03 | 15 |
+| `law_of_the_long_winter` | Law of the Long Winter | one_crown_of_ice | — | 26,7 | 35 | add_spirit law_of_the_long_winter_spirit | 12 |
+| `high_crown_of_the_north` | High Crown of the North | queens_progress and law_of_the_long_winter | — | 24,8 | 70 | swap_spirit winter_crown_spirit → high_crown_of_the_north_spirit | 15 |
 
 ### Branch B: Iron and Furs
 
@@ -80,11 +80,11 @@ More notation:
 | `the_fur_trade` | The Fur Trade | iron_and_furs | — | 7,1 | 35 | political_power 50; add_spirit fur_trade | 10 |
 | `winter_stores` | Winter Stores | deep_iron_mines | — | 5,2 | 35 | flag zin_cold_winter_stores; stability 0.03 | 20; hist ×2 |
 | `sledge_roads` | The Sledge Roads | the_fur_trade | — | 7,2 | 70 | building infrastructure 1 random_owned; building infrastructure 1 random_owned | 10 |
-| `forges_of_fandanar` | The Forges of Fandanar | winter_stores or sledge_roads | — | 6,3 | 70 | building arms_factory 2 capital | 10 |
-| `halls_of_stone` | Halls of Stone | forges_of_fandanar | — | 5,4 | 70 | building industrial_complex 1 random_owned | 8 |
-| `hide_and_wool` | Hide and Wool | forges_of_fandanar | — | 7,4 | 35 | add_spirit hide_and_wool_spirit; equipment arms 1000 | 8 |
-| `fires_through_the_long_night` | Fires Through the Long Night | halls_of_stone and hide_and_wool | — | 6,5 | 70 | add_spirit long_night_fires | 8 |
-| `northern_workshops` | The Northern Workshops | fires_through_the_long_night | — | 6,6 | 70 | building industrial_complex 2 random_owned | 8 |
+| `forges_of_fandanar` | The Forges of Fandanar | winter_stores or sledge_roads | — | 5,3 | 70 | building arms_factory 2 capital | 10 |
+| `halls_of_stone` | Halls of Stone | forges_of_fandanar | — | 4,4 | 70 | building industrial_complex 1 random_owned | 8 |
+| `hide_and_wool` | Hide and Wool | forges_of_fandanar | — | 6,4 | 35 | add_spirit hide_and_wool_spirit; equipment arms 1000 | 8 |
+| `fires_through_the_long_night` | Fires Through the Long Night | halls_of_stone and hide_and_wool | — | 4,5 | 70 | add_spirit long_night_fires | 8 |
+| `northern_workshops` | The Northern Workshops | fires_through_the_long_night | — | 4,6 | 70 | building industrial_complex 2 random_owned | 8 |
 
 ### Branch C: The Western Ports
 
@@ -97,11 +97,11 @@ More notation:
 | `shipwrights_of_the_cold_coast` | Shipwrights of the Cold Coast | the_western_ports | — | 11,1 | 35 | building dockyard 1 random_coastal | 10 |
 | `grain_from_the_west` | Grain from the West | harbour_masters_charter | — | 9,2 | 35 | stability 0.03; political_power 25 | 10 |
 | `the_windwaith_question` | The Windwaith Question | shipwrights_of_the_cold_coast | — | 11,2 | 35 | event_for Windwaith zin_cold.71 | 12 |
-| `timber_for_the_west` | Timber for the West | grain_from_the_west or the_windwaith_question | — | 10,3 | 35 | flag zin_cold_timber_market; political_power 25 | 15; hist ×3 |
-| `long_sea_road` | The Long Sea Road to Parim | timber_for_the_west | — | 9,4 | 35 | equipment convoy_1 15 (merchant cogs); political_power 25 | 8 |
-| `coastal_watch` | The Coastal Watch | timber_for_the_west | — | 11,4 | 35 | building coastal_bunker 1 random_coastal; building naval_base 1 random_coastal | 8 |
-| `northern_squadrons` | The Northern Squadrons | long_sea_road or coastal_watch | — | 10,5 | 70 | research zin_cat_galleys 0.5 ×1; navy_experience 15; call zin_coldor_recruit (zin_coldor_harl) | 8 |
-| `masters_of_the_cold_seas` | Masters of the Cold Seas | northern_squadrons | — | 10,6 | 70 | add_spirit cold_seas | 8 |
+| `timber_for_the_west` | Timber for the West | grain_from_the_west or the_windwaith_question | — | 9,3 | 35 | flag zin_cold_timber_market; political_power 25 | 15; hist ×3 |
+| `long_sea_road` | The Long Sea Road to Parim | timber_for_the_west | — | 8,4 | 35 | equipment convoy_1 15 (merchant cogs); political_power 25 | 8 |
+| `coastal_watch` | The Coastal Watch | timber_for_the_west | — | 10,4 | 35 | building coastal_bunker 1 random_coastal; building naval_base 1 random_coastal | 8 |
+| `northern_squadrons` | The Northern Squadrons | long_sea_road or coastal_watch | — | 8,5 | 70 | research zin_cat_galleys 0.5 ×1; navy_experience 15; call zin_coldor_recruit (zin_coldor_harl) | 8 |
+| `masters_of_the_cold_seas` | Masters of the Cold Seas | northern_squadrons | — | 8,6 | 70 | add_spirit cold_seas | 8 |
 
 ### Branch D: The Kept Fire
 
@@ -109,17 +109,17 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `northern_accord` | The Kept Fire | — | — | 15,0 | 35 | political_power 50; lean +5 (Horidor) | 40 |
-| `kinship_with_horidor` | Kinship with Horidor | northern_accord | — | 14,1 | 35 | lean +15 (Horidor); for_country Horidor: stability 0.03 | 15 |
+| `northern_accord` | The Kept Fire | — | — | 14,0 | 35 | political_power 50; lean +5 (Horidor) | 40 |
+| `kinship_with_horidor` | Kinship with Horidor | northern_accord | — | 13,1 | 35 | lean +15 (Horidor); for_country Horidor: stability 0.03 | 15 |
 | `envoys_to_the_steadings` | Envoys to the Steadings | northern_accord | — | 16,1 | 35 | flag zin_coldor_accord_decisions; political_power 25 | 30 |
-| `highland_roads` | Highland Roads | kinship_with_horidor | — | 13,2 | 70 | for_country Horidor: building infrastructure 1 capital; lean +5 (Horidor) | 8 |
-| `winter_moot_gifts` | Gifts for the Winter Moot | kinship_with_horidor or envoys_to_the_steadings | — | 15,2 | 35 | lean +5 all | 15 |
-| `steading_charters` | Steading Charters | envoys_to_the_steadings | — | 17,2 | 35 | flag zin_coldor_cheap_envoys; lean +5 all | 12 |
-| `open_the_accord` | Open the Accord | winter_moot_gifts | — | 15,3 | 35 | flag zin_coldor_accord_open; political_power 25 | 20 |
-| `the_fearno_question` | The Fearno Question | open_the_accord | — | 14,4 | 35 | event_for Fearno fearno_question (zin_coldor.2) | 12 |
-| `the_coast_towns` | The Coast Towns | open_the_accord | — | 16,4 | 35 | lean +10 (Holdon); lean +10 (Wonderland) | 12 |
-| `the_frozen_crown` | The Frozen Crown | the_fearno_question or the_coast_towns | — | 15,5 | 70 | available: variable zin_cold_accord_reach above 24; add_spirit frozen_crown | 15 |
-| `one_banner_of_the_ice` | One Banner of the Ice | the_frozen_crown | — | 15,6 | 70 | available: variable zin_cold_accord_reach above 59; political_power 100; add_spirit one_banner | 15 |
+| `highland_roads` | Highland Roads | kinship_with_horidor | — | 12,3 | 70 | for_country Horidor: building infrastructure 1 capital; lean +5 (Horidor) | 8 |
+| `winter_moot_gifts` | Gifts for the Winter Moot | kinship_with_horidor or envoys_to_the_steadings | — | 14,2 | 35 | lean +5 all | 15 |
+| `steading_charters` | Steading Charters | envoys_to_the_steadings | — | 16,2 | 35 | flag zin_coldor_cheap_envoys; lean +5 all | 12 |
+| `open_the_accord` | Open the Accord | winter_moot_gifts | — | 14,3 | 35 | flag zin_coldor_accord_open; political_power 25 | 20 |
+| `the_fearno_question` | The Fearno Question | open_the_accord | — | 13,4 | 35 | event_for Fearno fearno_question (zin_coldor.2) | 12 |
+| `the_coast_towns` | The Coast Towns | open_the_accord | — | 15,4 | 35 | lean +10 (Holdon); lean +10 (Wonderland) | 12 |
+| `the_frozen_crown` | The Frozen Crown | the_fearno_question or the_coast_towns | — | 13,5 | 70 | available: variable zin_cold_accord_reach above 24; add_spirit frozen_crown | 15 |
+| `one_banner_of_the_ice` | One Banner of the Ice | the_frozen_crown | — | 13,6 | 70 | available: variable zin_cold_accord_reach above 59; political_power 100; add_spirit one_banner | 15 |
 
 ### Branch E: The Isengard Question
 
@@ -127,20 +127,20 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `isengard_question` | The Isengard Question | — | — | 19,0 | 35 | political_power 25 | 30 |
-| `count_isengards_forts` | Count Isengard's Forts | isengard_question | — | 18,1 | 35 | army_experience 5; flag zin_coldor_forts_counted | 12 |
-| `envoys_to_isengard` | Envoys to Isengard | isengard_question | — | 20,1 | 35 | defiance −5; for_country Isengard: political_power 25 | 12 |
-| `border_forts_of_coldor` | Border Forts of Coldor | count_isengards_forts | — | 18,2 | 35 | building bunker 2 isengard_march | 10 |
-| `marriage_across_the_march` | A Marriage Across the March | envoys_to_isengard | — | 20,2 | 35 | event_for Isengard zin_cold.33 | 12 |
-| `the_iron_hand` | The Iron Hand | border_forts_of_coldor | the_open_hand | 18,3 | 35 | flag zin_cold_iron_hand; war_support 0.05 | 40; hist ×10 |
-| `the_open_hand` | The Open Hand | marriage_across_the_march | the_iron_hand | 20,3 | 35 | flag zin_cold_open_hand; stability 0.03 | 40; hist ×0 |
-| `the_march_forts` | The March Forts | the_iron_hand | — | 18,4 | 35 | available: check zin_cold_march_war_allowed, not at_war; call zin_cold_start_march_war | 100 |
-| `charter_for_isengard` | A Charter for Isengard | the_open_hand | — | 20,4 | 35 | event_for Isengard zin_cold.30 | 30 |
-| `isengard_swears` | Isengard Swears | charter_for_isengard or the_march_forts | — | 19,5 | 35 | available: global_flag zin_cold_isengard_sworn; political_power 100; stability 0.05 | 100 |
-| `isengard_must_kneel` | Isengard Must Kneel | the_march_forts | — | 18,6 | 35 | available: flag zin_cold_march_war_fought, not global_flag zin_cold_isengard_sworn, (global_flag zin_war_of_last_crowns or variable zin_gathering_dark above 29), not at_war; flag zin_cold_conquest; wargoal Isengard puppet_wargoal_focus | 20; hist ×0 |
-| `kin_of_the_north` | Kin of the North | isengard_swears | — | 20,6 | 35 | for_country Isengard: stability 0.05; lean +5 all | 30 |
-| `walls_of_isengard` | The Walls of Isengard | isengard_must_kneel | — | 18,7 | 35 | available: at_war_with Isengard; timed_spirit walls_of_isengard_spirit 180 | 100 |
-| `the_cold_lands_at_peace` | The Cold Lands at Peace | walls_of_isengard or kin_of_the_north | — | 19,8 | 70 | available: check zin_cold_isengard_settled; add_spirit cold_lands_at_peace; political_power 50 | 30 |
+| `isengard_question` | The Isengard Question | — | — | 1,0 | 35 | political_power 25 | 30 |
+| `count_isengards_forts` | Count Isengard's Forts | isengard_question | — | 2,1 | 35 | army_experience 5; flag zin_coldor_forts_counted | 12 |
+| `envoys_to_isengard` | Envoys to Isengard | isengard_question | — | 0,1 | 35 | defiance −5; for_country Isengard: political_power 25 | 12 |
+| `border_forts_of_coldor` | Border Forts of Coldor | count_isengards_forts | — | 2,2 | 35 | building bunker 2 isengard_march | 10 |
+| `marriage_across_the_march` | A Marriage Across the March | envoys_to_isengard | — | 0,2 | 35 | event_for Isengard zin_cold.33 | 12 |
+| `the_iron_hand` | The Iron Hand | border_forts_of_coldor | the_open_hand | 2,3 | 35 | flag zin_cold_iron_hand; war_support 0.05 | 40; hist ×10 |
+| `the_open_hand` | The Open Hand | marriage_across_the_march | the_iron_hand | 0,3 | 35 | flag zin_cold_open_hand; stability 0.03 | 40; hist ×0 |
+| `the_march_forts` | The March Forts | the_iron_hand | — | 2,4 | 35 | available: check zin_cold_march_war_allowed, not at_war; call zin_cold_start_march_war | 100 |
+| `charter_for_isengard` | A Charter for Isengard | the_open_hand | — | 0,4 | 35 | event_for Isengard zin_cold.30 | 30 |
+| `isengard_swears` | Isengard Swears | charter_for_isengard or the_march_forts | — | 0,5 | 35 | available: global_flag zin_cold_isengard_sworn; political_power 100; stability 0.05 | 100 |
+| `isengard_must_kneel` | Isengard Must Kneel | the_march_forts | — | 2,6 | 35 | available: flag zin_cold_march_war_fought, not global_flag zin_cold_isengard_sworn, (global_flag zin_war_of_last_crowns or variable zin_gathering_dark above 29), not at_war; flag zin_cold_conquest; wargoal Isengard puppet_wargoal_focus | 20; hist ×0 |
+| `kin_of_the_north` | Kin of the North | isengard_swears | — | 0,6 | 35 | for_country Isengard: stability 0.05; lean +5 all | 30 |
+| `walls_of_isengard` | The Walls of Isengard | isengard_must_kneel | — | 2,7 | 35 | available: at_war_with Isengard; timed_spirit walls_of_isengard_spirit 180 | 100 |
+| `the_cold_lands_at_peace` | The Cold Lands at Peace | walls_of_isengard or kin_of_the_north | — | 0,8 | 70 | available: check zin_cold_isengard_settled; add_spirit cold_lands_at_peace; political_power 50 | 30 |
 
 ### Branch F: The Old Peoples
 
@@ -148,15 +148,15 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_old_peoples` | The Old Peoples of the Ice | — | — | 23,0 | 35 | political_power 25 | 15 |
-| `the_hunting_grounds` | Envoys to the Hunting Grounds | the_old_peoples | — | 22,1 | 35 | event_for Yeti Lands zin_cold.51 | 12 |
-| `the_frost_kings_hall` | Envoys to the Frost-King's Hall | the_old_peoples | — | 24,1 | 35 | event_for Titanos zin_cold.52 | 12 |
-| `gifts_of_salt_and_iron` | Gifts of Salt and Iron | the_hunting_grounds | — | 22,2 | 35 | available: variable zin_cold_yeti_pact above 0; call zin_cold_add_yeti_pact (1); lean +10 (Yeti Lands) | 10 |
-| `the_giants_toll` | The Giants' Toll | the_frost_kings_hall | — | 24,2 | 35 | available: variable zin_cold_giant_pact above 0; call zin_cold_add_giant_pact (1); lean +10 (Titanos) | 10 |
-| `the_old_pacts` | The Old Pacts | gifts_of_salt_and_iron or the_giants_toll | — | 23,3 | 35 | stability 0.03; political_power 25 | 10 |
-| `trackers_in_the_snow` | Trackers in the Snow | the_old_pacts | — | 22,4 | 35 | available: variable zin_cold_yeti_pact above 1; add_spirit yeti_trackers | 10 |
-| `giants_on_the_passes` | Giants on the Passes | the_old_pacts | — | 24,4 | 35 | available: variable zin_cold_giant_pact above 1; add_spirit giants_on_the_passes_spirit | 10 |
-| `hearth_and_height` | Hearth and Height | trackers_in_the_snow or giants_on_the_passes | — | 23,5 | 70 | if variable zin_cold_yeti_pact above 1: call zin_cold_add_yeti_pact (1); if variable zin_cold_giant_pact above 1: call zin_cold_add_giant_pact (1) | 10 |
+| `the_old_peoples` | The Old Peoples of the Ice | — | — | 19,0 | 35 | political_power 25 | 15 |
+| `the_hunting_grounds` | Envoys to the Hunting Grounds | the_old_peoples | — | 18,1 | 35 | event_for Yeti Lands zin_cold.51 | 12 |
+| `the_frost_kings_hall` | Envoys to the Frost-King's Hall | the_old_peoples | — | 20,1 | 35 | event_for Titanos zin_cold.52 | 12 |
+| `gifts_of_salt_and_iron` | Gifts of Salt and Iron | the_hunting_grounds | — | 18,2 | 35 | available: variable zin_cold_yeti_pact above 0; call zin_cold_add_yeti_pact (1); lean +10 (Yeti Lands) | 10 |
+| `the_giants_toll` | The Giants' Toll | the_frost_kings_hall | — | 20,2 | 35 | available: variable zin_cold_giant_pact above 0; call zin_cold_add_giant_pact (1); lean +10 (Titanos) | 10 |
+| `the_old_pacts` | The Old Pacts | gifts_of_salt_and_iron or the_giants_toll | — | 18,3 | 35 | stability 0.03; political_power 25 | 10 |
+| `trackers_in_the_snow` | Trackers in the Snow | the_old_pacts | — | 17,4 | 35 | available: variable zin_cold_yeti_pact above 1; add_spirit yeti_trackers | 10 |
+| `giants_on_the_passes` | Giants on the Passes | the_old_pacts | — | 19,4 | 35 | available: variable zin_cold_giant_pact above 1; add_spirit giants_on_the_passes_spirit | 10 |
+| `hearth_and_height` | Hearth and Height | trackers_in_the_snow or giants_on_the_passes | — | 17,5 | 70 | if variable zin_cold_yeti_pact above 1: call zin_cold_add_yeti_pact (1); if variable zin_cold_giant_pact above 1: call zin_cold_add_giant_pact (1) | 10 |
 
 ### Branch G: The Silent Castle
 
@@ -164,14 +164,14 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_silent_castle` | Legends of the Silent Castle | — | — | 27,0 | 35 | political_power 25; tooltip "Traders speak of a castle in the frozen north, and a light that does not fail." | 10 |
-| `leave_the_hall_in_peace` | Leave the Hall in Peace | the_silent_castle | — | 26,1 | 35 | flag zin_cold_hall_respected; non_aggression Yeldenne; stability 0.02 | 15; hist ×2 |
-| `northern_coast_watch` | The Northern Coast Watch | the_silent_castle | — | 28,1 | 35 | building coastal_bunker 1 random_coastal; navy_experience 5 | 10 |
-| `guides_of_the_snow` | Guides of the Snow | leave_the_hall_in_peace | — | 26,2 | 35 | flag zin_cold_guides_north; army_experience 5 | 5; hist ×0 |
-| `watch_fires_of_the_north` | Watch-Fires of the North | northern_coast_watch | — | 28,2 | 35 | flag zin_cold_watch_fires | 8 |
-| `guard_outside_the_hall` | Stand Guard Outside the Hall | guides_of_the_snow or watch_fires_of_the_north | — | 27,3 | 35 | available: not global_flag zin_horos_dead, flag zin_cold_hall_respected; event_for Yeldenne zin_cold.61 | 8; hist ×0 |
-| `the_empty_hall` | The Empty Hall | guides_of_the_snow or watch_fires_of_the_north | — | 27,4 | 35 | allow_branch and available: global_flag zin_horos_dead; event empty_hall (zin_coldor.3) | 20 |
-| `a_watch_on_mpe` | A Watch on Mp'E | the_empty_hall | — | 27,5 | 35 | available: Yeldenne exists; guarantee Yeldenne; stability 0.03 | 15 |
+| `the_silent_castle` | Legends of the Silent Castle | — | — | 23,0 | 35 | political_power 25; tooltip "Traders speak of a castle in the frozen north, and a light that does not fail." | 10 |
+| `leave_the_hall_in_peace` | Leave the Hall in Peace | the_silent_castle | — | 22,1 | 35 | flag zin_cold_hall_respected; non_aggression Yeldenne; stability 0.02 | 15; hist ×2 |
+| `northern_coast_watch` | The Northern Coast Watch | the_silent_castle | — | 24,1 | 35 | building coastal_bunker 1 random_coastal; navy_experience 5 | 10 |
+| `guides_of_the_snow` | Guides of the Snow | leave_the_hall_in_peace | — | 22,2 | 35 | flag zin_cold_guides_north; army_experience 5 | 5; hist ×0 |
+| `watch_fires_of_the_north` | Watch-Fires of the North | northern_coast_watch | — | 24,2 | 35 | flag zin_cold_watch_fires | 8 |
+| `guard_outside_the_hall` | Stand Guard Outside the Hall | guides_of_the_snow or watch_fires_of_the_north | — | 21,3 | 35 | available: not global_flag zin_horos_dead, flag zin_cold_hall_respected; event_for Yeldenne zin_cold.61 | 8; hist ×0 |
+| `the_empty_hall` | The Empty Hall | guides_of_the_snow or watch_fires_of_the_north | — | 23,4 | 35 | allow_branch and available: global_flag zin_horos_dead; event empty_hall (zin_coldor.3) | 20 |
+| `a_watch_on_mpe` | A Watch on Mp'E | the_empty_hall | — | 23,5 | 35 | available: Yeldenne exists; guarantee Yeldenne; stability 0.03 | 15 |
 
 ### Branch H: The Winter Army
 
@@ -179,14 +179,14 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_winter_army` | The Winter Army | — | — | 2,7 | 35 | army_experience 10; research land_doctrine 0.5 ×1 | 20 |
-| `snow_runners` | The Snow-Runners | the_winter_army | — | 1,8 | 35 | add_spirit snow_runners_spirit | 10 |
-| `grindoks_drill` | Marshal Grindok's Drill | the_winter_army | — | 3,8 | 35 | research land_doctrine 0.5 ×2 | 10 |
-| `wardens_of_the_peaks` | Wardens of the Peaks | snow_runners | — | 0,9 | 35 | research zin_cat_arms 0.5 ×1 | 8 |
-| `frost_hardened` | Frost-Hardened | snow_runners or grindoks_drill | — | 2,9 | 35 | equipment arms 1500 | 8 |
-| `the_iron_levy` | The Iron Levy | grindoks_drill | — | 4,9 | 35 | manpower 15000 | 10 |
-| `war_sledges` | War-Sledges | wardens_of_the_peaks or frost_hardened | — | 1,10 | 35 | add_spirit war_sledges_spirit | 8 |
-| `the_winter_host` | The Winter Host | frost_hardened or the_iron_levy | — | 3,10 | 70 | army_experience 25; manpower 10000 | 10 |
+| `the_winter_army` | The Winter Army | — | — | 4,7 | 35 | army_experience 10; research land_doctrine 0.5 ×1 | 20 |
+| `snow_runners` | The Snow-Runners | the_winter_army | — | 3,8 | 35 | add_spirit snow_runners_spirit | 10 |
+| `grindoks_drill` | Marshal Grindok's Drill | the_winter_army | — | 6,8 | 35 | research land_doctrine 0.5 ×2 | 10 |
+| `wardens_of_the_peaks` | Wardens of the Peaks | snow_runners | — | 2,9 | 35 | research zin_cat_arms 0.5 ×1 | 8 |
+| `frost_hardened` | Frost-Hardened | snow_runners or grindoks_drill | — | 4,9 | 35 | equipment arms 1500 | 8 |
+| `the_iron_levy` | The Iron Levy | grindoks_drill | — | 6,9 | 35 | manpower 15000 | 10 |
+| `war_sledges` | War-Sledges | wardens_of_the_peaks or frost_hardened | — | 2,10 | 35 | add_spirit war_sledges_spirit | 8 |
+| `the_winter_host` | The Winter Host | frost_hardened or the_iron_levy | — | 4,10 | 70 | army_experience 25; manpower 10000 | 10 |
 | `the_white_host` | The White Host | war_sledges and the_winter_host | — | 2,11 | 70 | add_spirit white_host | 15 |
 
 ### Branch I: The Far Ice
@@ -195,13 +195,13 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `beyond_the_last_steading` | Beyond the Last Steading | — | — | 28,6 | 70 | call zin_cold_chart_far_ice; call zin_coldor_recruit (zin_coldor_ysolde) | 8 |
-| `wardens_of_the_far_ice` | Wardens of the Far Ice | beyond_the_last_steading | — | 27,7 | 35 | add_spirit far_ice_wardens | 6 |
-| `the_hunters_trade` | The Hunters' Trade | beyond_the_last_steading | — | 29,7 | 35 | political_power 25; lean +5 all | 6 |
-| `the_white_road` | The White Road | wardens_of_the_far_ice or the_hunters_trade | — | 28,8 | 70 | building infrastructure 1 random_owned; building infrastructure 1 random_owned | 6 |
-| `word_from_the_far_ice` | Word from the Far Ice | the_white_road | — | 28,9 | 35 | allow_branch and available: global_flag zin_einar_awake; renown +2; political_power 25 | 20 |
-| `provisions_for_the_stranger` | Provisions for the Stranger | word_from_the_far_ice | — | 27,10 | 35 | available: variable zin_einar_stage below 3; regard +10; renown +2; call zin_cold_reward_ice_host (10) | 15; hist ×0 |
-| `the_houseless_king` | The King Without a House | word_from_the_far_ice | — | 29,10 | 35 | available: global_flag zin_einar_war_king; regard +5; war_support 0.02 | 10 |
+| `beyond_the_last_steading` | Beyond the Last Steading | — | — | 17,6 | 70 | call zin_cold_chart_far_ice; call zin_coldor_recruit (zin_coldor_ysolde) | 8 |
+| `wardens_of_the_far_ice` | Wardens of the Far Ice | beyond_the_last_steading | — | 16,7 | 35 | add_spirit far_ice_wardens | 6 |
+| `the_hunters_trade` | The Hunters' Trade | beyond_the_last_steading | — | 18,7 | 35 | political_power 25; lean +5 all | 6 |
+| `the_white_road` | The White Road | wardens_of_the_far_ice or the_hunters_trade | — | 18,8 | 70 | building infrastructure 1 random_owned; building infrastructure 1 random_owned | 6 |
+| `word_from_the_far_ice` | Word from the Far Ice | the_white_road | — | 18,9 | 35 | allow_branch and available: global_flag zin_einar_awake; renown +2; political_power 25 | 20 |
+| `provisions_for_the_stranger` | Provisions for the Stranger | word_from_the_far_ice | — | 17,10 | 35 | available: variable zin_einar_stage below 3; regard +10; renown +2; call zin_cold_reward_ice_host (10) | 15; hist ×0 |
+| `the_houseless_king` | The King Without a House | word_from_the_far_ice | — | 19,10 | 35 | available: global_flag zin_einar_war_king; regard +5; war_support 0.02 | 10 |
 
 ### Branch J: The World Beyond the Ice
 
@@ -209,18 +209,18 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_world_beyond_the_ice` | The World Beyond the Ice | — | — | 13,8 | 35 | available: global_flag zin_war_of_last_crowns or global_flag zin_western_crossing; political_power 50 | 200 |
-| `stand_apart` | The Cold Lands Stand Apart | the_world_beyond_the_ice | timber_and_ships, the_white_companies | 11,9 | 35 | flag zin_cold_route_apart; add_spirit stand_apart_spirit | 40; hist ×100 |
+| `the_world_beyond_the_ice` | The World Beyond the Ice | — | — | 12,8 | 35 | available: global_flag zin_war_of_last_crowns or global_flag zin_western_crossing; political_power 50 | 200 |
+| `stand_apart` | The Cold Lands Stand Apart | the_world_beyond_the_ice | timber_and_ships, the_white_companies | 10,9 | 35 | flag zin_cold_route_apart; add_spirit stand_apart_spirit | 40; hist ×100 |
 | `timber_and_ships` | Timber and Ships for the West | the_world_beyond_the_ice | stand_apart, the_white_companies | 13,9 | 35 | flag zin_cold_route_crossing; political_power 50 | 30; hist ×0 |
 | `the_white_companies` | The White Companies | the_world_beyond_the_ice | stand_apart, timber_and_ships | 15,9 | 35 | flag zin_cold_route_companies; flag zin_lost_cause_member; call zin_lost_cause_add_strength (5) | 30, ×2 if Coldor's regard ≥ 25; hist ×0 |
-| `close_the_ports_to_war` | Close the Ports to War | stand_apart | — | 10,10 | 35 | add_spirit neutral_ports | 30 |
-| `the_winter_wall` | The Winter Wall | stand_apart | — | 12,10 | 35 | building bunker 1 capital; building coastal_bunker 1 random_coastal; add_spirit winter_wall | 30 |
-| `the_cold_endures` | The Cold Endures | close_the_ports_to_war or the_winter_wall | — | 11,11 | 70 | stability 0.05; political_power 100 | 30 |
+| `close_the_ports_to_war` | Close the Ports to War | stand_apart | — | 9,10 | 35 | add_spirit neutral_ports | 30 |
+| `the_winter_wall` | The Winter Wall | stand_apart | — | 11,10 | 35 | building bunker 1 capital; building coastal_bunker 1 random_coastal; add_spirit winter_wall | 30 |
+| `the_cold_endures` | The Cold Endures | close_the_ports_to_war or the_winter_wall | — | 9,11 | 70 | stability 0.05; political_power 100 | 30 |
 | `the_western_contracts` | The Western Contracts | timber_and_ships | — | 13,10 | 35 | call zin_cold_sell_timber; political_power 25 | 30 |
 | `a_share_of_the_plunder` | A Share of the Plunder | the_western_contracts | — | 13,11 | 35 | available: global_flag zin_western_crossing, not at_war; call zin_cold_join_crossing | 10 |
 | `answer_the_heirs_call` | Answer the Heir's Call | the_white_companies | — | 15,10 | 35 | available: global_flag zin_einar_returned; call zin_cold_sail_white_companies | 100 |
 | `the_white_companies_hold` | The White Companies Hold | answer_the_heirs_call | — | 15,11 | 35 | timed_spirit white_companies_abroad 365; army_experience 15 | 40 |
-| `the_north_remembers` | The North Remembers | the_cold_endures or a_share_of_the_plunder or the_white_companies_hold | — | 13,12 | 35 | available: global_flag zin_einar_crowned or global_flag zin_afrit_dead; political_power 50; stability 0.05 | 50 |
+| `the_north_remembers` | The North Remembers | the_cold_endures or a_share_of_the_plunder or the_white_companies_hold | — | 9,12 | 35 | available: global_flag zin_einar_crowned or global_flag zin_afrit_dead; political_power 50; stability 0.05 | 50 |
 
 ### Count
 
@@ -245,11 +245,11 @@ The branch hangs from `high_crown_of_the_north`. Its decisions, events, relics a
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `songs_of_the_long_dark` | Songs of the Long Dark | `hymn_choir` | high_crown_of_the_north | — | 7,7 | 70 | — | call `zin_deep_open_ice`; stab 0.03 | base 15; ×0 if at_war true |
-| `ice_walkers` | Ice-Walkers | `ice_cavern` | songs_of_the_long_dark | — | 7,8 | 70 | — | flag `zin_deep_walkers_trained`; army_xp 15 | base 15; ×0 if at_war true |
-| `kin_over_the_neck` | Kin over the Neck | `courier_pilgrim` | ice_walkers | — | 6,9 | 70 | Avail: exists `Gunwyn` | flag `zin_deep_kin_neck`; opinion `kin_neck_opinion` with Gunwyn both ways | base 10 |
-| `kin_over_the_sea` | Kin over the Sea | `island_shrine` | ice_walkers | — | 8,9 | 70 | Avail: exists `Adel` | flag `zin_deep_kin_sea`; opinion `kin_sea_opinion` with Adel both ways | base 10 |
-| `the_sun_crown` | The Sun Crown | `crown_radiant` | kin_over_the_neck + kin_over_the_sea | — | 7,10 | 105 | Avail: check `zin_deep_holds_hearth_stone` | flag `zin_deep_sun_crown_route`; pp 50 | base 20; ×0 if at_war true |
+| `songs_of_the_long_dark` | Songs of the Long Dark | `hymn_choir` | high_crown_of_the_north | — | 24,9 | 70 | — | call `zin_deep_open_ice`; stab 0.03 | base 15; ×0 if at_war true |
+| `ice_walkers` | Ice-Walkers | `ice_cavern` | songs_of_the_long_dark | — | 24,10 | 70 | — | flag `zin_deep_walkers_trained`; army_xp 15 | base 15; ×0 if at_war true |
+| `kin_over_the_neck` | Kin over the Neck | `courier_pilgrim` | ice_walkers | — | 23,11 | 70 | Avail: exists `Gunwyn` | flag `zin_deep_kin_neck`; opinion `kin_neck_opinion` with Gunwyn both ways | base 10 |
+| `kin_over_the_sea` | Kin over the Sea | `island_shrine` | ice_walkers | — | 25,11 | 70 | Avail: exists `Adel` | flag `zin_deep_kin_sea`; opinion `kin_sea_opinion` with Adel both ways | base 10 |
+| `the_sun_crown` | The Sun Crown | `crown_radiant` | kin_over_the_neck + kin_over_the_sea | — | 23,12 | 105 | Avail: check `zin_deep_holds_hearth_stone` | flag `zin_deep_sun_crown_route`; pp 50 | base 20; ×0 if at_war true |
 
 Opinion modifiers added: `kin_neck_opinion` (Kin over the Neck, 15, decay 0.5), `kin_sea_opinion` (Kin over the Sea, 15, decay 0.5).
 
@@ -397,7 +397,7 @@ Both use the game's own unit-leader traits, as the characters spec does. The sta
 
 1. The compiler builds `coldor.json` with no errors: 102 focuses, unique keys and positions, every prerequisite above its focus, the exclusives (*Favour the Ports* / *Favour the Steadings*, *The Iron Hand* / *The Open Hand*, and the three final-war routes) symmetric, every cost 35 or 70 days, one `raw` block; compiler checks 1–7 pass.
 2. Every focus icon is a catalog key and every event picture a picture key with the standard crop; every modifier in the spirits table exists in the game's `modifiers_documentation.md`; every `zin_cold_*` call, check and event exists in the mechanic's files.
-3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` draws the tree within 30 columns (x 0 to 29) and 13 rows (y 0 to 12).
+3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` draws the tree within 29 columns (x 0 to 28) and 13 rows (y 0 to 12).
 4. On 1 Thaw 4A 1748: no war focus is available; no visible focus mentions the stranger, the ice or the war-king (branch I's lower half is hidden); no text names Afrit.
 5. Isolated Linux run, one in-game year under the historical rule: AI Coldor takes *The Winter Crown of Fandanar*, *The Kept Fire*, *The Queen's Council*, *Iron and Furs*, *The Isengard Question* and *The Western Ports* by Longnight 4A 1748 (±120 days) and declares no war.
 6. Long historical observer run: `the_iron_hand` by 4A 1751; `the_march_forts` in 4A 1752; `timber_for_the_west` before 4A 1753; `stand_apart` within 120 days of `zin_war_of_last_crowns`; Coldor never declares a full war.

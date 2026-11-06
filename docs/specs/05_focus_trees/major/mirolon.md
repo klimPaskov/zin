@@ -24,17 +24,17 @@ Tree id `mirolon`; country Mirolon (tier A, [01_tiers_and_coverage.md](../01_tie
 
 | Columns | Branch | Opens | Drives |
 | --- | --- | --- | --- |
-| 0–4 | Lake and Coast (economy) | Start | Industry, supply |
-| 5–7 | The Watch on the Passes | Start | `zin_mirolon_proof`, Velkhar's veil |
-| 9–10 | The Memory of the First Conquest | Start | War support, resistance |
-| 11–15 | The Wardens' Hall (government) | Start | Stability, PP, the elective choice |
-| 16–18 | Stone on the Passes | Start | `zin_mirolon_passes`, forts |
-| 21–25 | Voices to the North (diplomacy) | Start | Allies: Herez, the Lost Cause, the Heron Watch, Gala |
-| 5–9, rows 6–10 | The Army of the Passes | Hall or Memory | Army |
-| 11–15, rows 7–12 | The Storm Comes (war) | At war with Velkhar | Last stand or exile |
-| 12–14, rows 13–16 | Mirolon Rises Again | `zin_velkhar_body_destroyed` | Return |
+| 10–14 | Lake and Coast (economy) | Start | Industry, supply |
+| 5–8 | The Watch on the Passes | Start | `zin_mirolon_proof`, Velkhar's veil |
+| 9 | The Memory of the First Conquest | Start | War support, resistance |
+| 0–4 | The Wardens' Hall (government) | Start | Stability, PP, the elective choice |
+| 15–18 | Stone on the Passes | Start | `zin_mirolon_passes`, forts |
+| 20–24 | Voices to the North (diplomacy) | Start | Allies: Herez, the Lost Cause, the Heron Watch, Gala |
+| 2–6, rows 7–11 | The Army of the Passes | Hall or Memory | Army |
+| 12–16, rows 7–12 | The Storm Comes (war) | At war with Velkhar | Last stand or exile |
+| 11–13, rows 13–16 | Mirolon Rises Again | `zin_velkhar_body_destroyed` | Return |
 
-The grid is 26 columns wide (x 0 to 25) and 17 rows deep (y 0 to 16).
+The grid is 25 columns wide (x 0 to 24) and 17 rows deep (y 0 to 16).
 
 ### The peaceful start
 
@@ -50,18 +50,18 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `lake_and_coast` | Lake and Coast | — | — | 2,0 | 70 | building industrial_complex 1 capital; political_power 25 | 20 |
-| `lake_fisheries` | The Lake Fisheries | lake_and_coast | — | 1,1 | 35 | add_spirit lake_fisheries_spirit | 10 |
-| `coast_harbours` | Harbours of the Coast | lake_and_coast | — | 3,1 | 35 | building naval_base 2 random_coastal; building dockyard 1 random_coastal | 8 |
-| `storm_pilots` | Storm Pilots | lake_fisheries | — | 0,2 | 35 | navy_experience 10; research zin_cat_galleys [naval_equipment] bonus 0.5 uses 1 | 5 |
-| `trade_with_the_north` | Trade with the North | lake_fisheries and coast_harbours | — | 2,2 | 35 | building industrial_complex 1 random_owned; political_power 25 | 10 |
-| `coastal_watch_towers` | Coastal Watch-Towers | coast_harbours | — | 4,2 | 35 | building coastal_bunker 2 random_coastal; proof +2 | 8 |
-| `forest_timber` | Timber of the Forests | trade_with_the_north | — | 1,3 | 35 | building industrial_complex 1 random_owned | 10 |
-| `arms_of_the_lake` | Arms of the Lake Towns | trade_with_the_north and coastal_watch_towers | — | 3,3 | 35 | building arms_factory 1 capital | 12 |
-| `siege_granaries` | Granaries Against the Siege | forest_timber and arms_of_the_lake | — | 2,4 | 35 | add_spirit siege_granaries_spirit | 12 |
-| `parim_bankers` | Loans from Parim's Bankers | siege_granaries | own_coin | 1,5 | 35 | building industrial_complex 1 random_owned (twice); add_spirit parim_debts | 30 |
-| `own_coin` | Mirolon's Own Coin | siege_granaries | parim_bankers | 3,5 | 35 | add_spirit own_coin_spirit | 70 |
-| `war_footing` | A Realm on War Footing | parim_bankers or own_coin | — | 2,6 | 70 | building arms_factory 2 capital | 15 |
+| `lake_and_coast` | Lake and Coast | — | — | 12,0 | 70 | building industrial_complex 1 capital; political_power 25 | 20 |
+| `lake_fisheries` | The Lake Fisheries | lake_and_coast | — | 11,1 | 35 | add_spirit lake_fisheries_spirit | 10 |
+| `coast_harbours` | Harbours of the Coast | lake_and_coast | — | 14,1 | 35 | building naval_base 2 random_coastal; building dockyard 1 random_coastal | 8 |
+| `storm_pilots` | Storm Pilots | lake_fisheries | — | 10,2 | 35 | navy_experience 10; research zin_cat_galleys [naval_equipment] bonus 0.5 uses 1 | 5 |
+| `trade_with_the_north` | Trade with the North | lake_fisheries and coast_harbours | — | 12,2 | 35 | building industrial_complex 1 random_owned; political_power 25 | 10 |
+| `coastal_watch_towers` | Coastal Watch-Towers | coast_harbours | — | 14,2 | 35 | building coastal_bunker 2 random_coastal; proof +2 | 8 |
+| `forest_timber` | Timber of the Forests | trade_with_the_north | — | 11,3 | 35 | building industrial_complex 1 random_owned | 10 |
+| `arms_of_the_lake` | Arms of the Lake Towns | trade_with_the_north and coastal_watch_towers | — | 13,3 | 35 | building arms_factory 1 capital | 12 |
+| `siege_granaries` | Granaries Against the Siege | forest_timber and arms_of_the_lake | — | 11,4 | 35 | add_spirit siege_granaries_spirit | 12 |
+| `parim_bankers` | Loans from Parim's Bankers | siege_granaries | own_coin | 10,5 | 35 | building industrial_complex 1 random_owned (twice); add_spirit parim_debts | 30 |
+| `own_coin` | Mirolon's Own Coin | siege_granaries | parim_bankers | 12,5 | 35 | add_spirit own_coin_spirit | 70 |
+| `war_footing` | A Realm on War Footing | parim_bankers or own_coin | — | 12,6 | 70 | building arms_factory 2 capital | 15 |
 
 ### Branch 2: The Watch on the Passes
 
@@ -69,15 +69,15 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `watch_on_the_passes` | The Watch on the Passes | — | — | 6,0 | 35 | flag zin_mirolon_watch_open; proof +3 | 60 |
-| `scouts_beyond_the_heat` | Scouts Beyond the Heat | watch_on_the_passes | — | 5,1 | 35 | proof +5; for_country Velkhar: veil −3 | 20 |
-| `counting_the_fires` | Counting the Fires | watch_on_the_passes | — | 7,1 | 35 | proof +5; army_experience 5 | 15 |
+| `watch_on_the_passes` | The Watch on the Passes | — | — | 7,0 | 35 | flag zin_mirolon_watch_open; proof +3 | 60 |
+| `scouts_beyond_the_heat` | Scouts Beyond the Heat | watch_on_the_passes | — | 6,1 | 35 | proof +5; for_country Velkhar: veil −3 | 20 |
+| `counting_the_fires` | Counting the Fires | watch_on_the_passes | — | 8,1 | 35 | proof +5; army_experience 5 | 15 |
 | `scout_masters_school` | The Scout-Master's School | scouts_beyond_the_heat | — | 6,2 | 35 | raw: `recruit_character = zin_mirolon_hadric` (advisor, mechanic's character); proof +3 | 15 |
 | `signs_at_the_grave_fields` | Signs at the Grave-Fields | counting_the_fires | — | 8,2 | 35 | event grave_signs (zin_mirolon.2) | 15 |
 | `ledger_of_warnings` | The Ledger of Warnings | scout_masters_school and signs_at_the_grave_fields | — | 6,3 | 70 | proof +10; call zin_mirolon_tree_warn_parim | 20 |
 | `deep_patrols` | Deep Patrols | ledger_of_warnings | — | 5,4 | 35 | add_spirit deep_patrols_spirit; proof +5; for_country Velkhar: veil −5 | 15 |
 | `proof_no_court_can_laugh_at` | Proof No Court Can Laugh At | ledger_of_warnings | — | 7,4 | 70 | available: variable zin_mirolon_proof above 59; proof +15; remove_spirit unheeded_warnings; call zin_mirolon_tree_warn_parim | 50 (hist ×0) |
-| `watch_never_sleeps` | The Watch Never Sleeps | deep_patrols or proof_no_court_can_laugh_at | — | 6,5 | 35 | add_spirit watch_never_sleeps_spirit | 12 |
+| `watch_never_sleeps` | The Watch Never Sleeps | deep_patrols or proof_no_court_can_laugh_at | — | 5,5 | 35 | add_spirit watch_never_sleeps_spirit | 12 |
 
 ### Branch 3: The Memory of the First Conquest
 
@@ -86,10 +86,10 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `memory_of_the_first_conquest` | The Memory of the First Conquest | — | — | 9,0 | 35 | event archives (zin_mirolon.8); war_support 0.05 | 15 |
-| `chronicles_of_the_alliance` | Chronicles of the Grand Alliance | memory_of_the_first_conquest | — | 9,1 | 35 | army_experience 15 | 10 |
-| `songs_of_the_occupied_years` | Songs of the Occupied Years | chronicles_of_the_alliance | — | 10,2 | 35 | stability 0.05; add_spirit occupied_years_remembered | 12 |
-| `never_again` | Never Again | songs_of_the_occupied_years | — | 9,3 | 35 | war_support 0.1; army_experience 10 | 12 |
-| `what_the_elves_remember` | What the Elves Remember | never_again | — | 10,4 | 35 | flag zin_mirolon_elves_remember; political_power 25 | 8 |
+| `chronicles_of_the_alliance` | Chronicles of the Grand Alliance | memory_of_the_first_conquest | — | 9,3 | 35 | army_experience 15 | 10 |
+| `songs_of_the_occupied_years` | Songs of the Occupied Years | chronicles_of_the_alliance | — | 9,4 | 35 | stability 0.05; add_spirit occupied_years_remembered | 12 |
+| `never_again` | Never Again | songs_of_the_occupied_years | — | 9,6 | 35 | war_support 0.1; army_experience 10 | 12 |
+| `what_the_elves_remember` | What the Elves Remember | never_again | — | 9,7 | 35 | flag zin_mirolon_elves_remember; political_power 25 | 8 |
 
 ### Branch 4: The Wardens' Hall
 
@@ -97,17 +97,17 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `wardens_hall` | The Wardens' Hall | — | — | 13,0 | 70 | political_power 75; stability 0.05 | 100 |
-| `high_wardens_council` | The High Warden's Council | wardens_hall | — | 12,1 | 35 | event wardens_council (zin_mirolon.1); political_power 50 | 20 |
-| `charter_of_the_lake_towns` | Charter of the Lake Towns | wardens_hall | — | 14,1 | 35 | add_spirit lake_charter | 15 |
-| `seats_for_pass_lords` | Seats for the Pass-Lords | high_wardens_council | — | 12,2 | 35 | war_support 0.05; passes +5 | 15 |
-| `the_wardens_law` | The Wardens' Law | high_wardens_council and charter_of_the_lake_towns | — | 14,2 | 35 | popularity light 0.05; stability 0.05 | 12 |
-| `open_the_muster_rolls` | Open the Muster Rolls | charter_of_the_lake_towns | — | 16,2 | 35 | manpower 3000 | 12 |
-| `elective_crown` | The Elective Crown | seats_for_pass_lords and the_wardens_law | warden_assembly | 12,3 | 70 | add_spirit warden_kingship | 60 |
-| `warden_assembly` | The Assembly of Wardens | the_wardens_law and open_the_muster_rolls | elective_crown | 14,3 | 70 | add_spirit warden_assembly_spirit | 40 |
-| `one_realm_one_watch` | One Realm, One Watch | elective_crown or warden_assembly | — | 13,4 | 35 | political_power 100; proof +5 | 20 |
-| `mirolon_forests` | The Mirolon Forests | one_realm_one_watch | — | 12,5 | 35 | add_spirit forest_rangers | 12 |
-| `last_free_realm` | The Last Free Realm of the South | one_realm_one_watch | — | 14,5 | 35 | war_support 0.1; political_power 25 | 12 |
+| `wardens_hall` | The Wardens' Hall | — | — | 2,0 | 70 | political_power 75; stability 0.05 | 100 |
+| `high_wardens_council` | The High Warden's Council | wardens_hall | — | 1,1 | 35 | event wardens_council (zin_mirolon.1); political_power 50 | 20 |
+| `charter_of_the_lake_towns` | Charter of the Lake Towns | wardens_hall | — | 4,1 | 35 | add_spirit lake_charter | 15 |
+| `seats_for_pass_lords` | Seats for the Pass-Lords | high_wardens_council | — | 2,2 | 35 | war_support 0.05; passes +5 | 15 |
+| `the_wardens_law` | The Wardens' Law | high_wardens_council and charter_of_the_lake_towns | — | 0,2 | 35 | popularity light 0.05; stability 0.05 | 12 |
+| `open_the_muster_rolls` | Open the Muster Rolls | charter_of_the_lake_towns | — | 4,2 | 35 | manpower 3000 | 12 |
+| `elective_crown` | The Elective Crown | seats_for_pass_lords and the_wardens_law | warden_assembly | 2,3 | 70 | add_spirit warden_kingship | 60 |
+| `warden_assembly` | The Assembly of Wardens | the_wardens_law and open_the_muster_rolls | elective_crown | 4,3 | 70 | add_spirit warden_assembly_spirit | 40 |
+| `one_realm_one_watch` | One Realm, One Watch | elective_crown or warden_assembly | — | 2,5 | 35 | political_power 100; proof +5 | 20 |
+| `mirolon_forests` | The Mirolon Forests | one_realm_one_watch | — | 2,6 | 35 | add_spirit forest_rangers | 12 |
+| `last_free_realm` | The Last Free Realm of the South | one_realm_one_watch | — | 0,6 | 35 | war_support 0.1; political_power 25 | 12 |
 
 ### Branch 5: Stone on the Passes
 
@@ -118,12 +118,12 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 | `stone_on_the_passes` | Stone on the Passes | — | — | 17,0 | 70 | passes +10 | 60 |
 | `quarry_roads` | Quarry Roads | stone_on_the_passes | — | 16,1 | 35 | building infrastructure 1 @mirolon_passes | 15 |
 | `masons_guild` | The Masons' Guild | stone_on_the_passes | — | 18,1 | 35 | add_spirit masons_guild_spirit | 15 |
-| `the_first_gate` | The First Gate | quarry_roads | — | 18,2 | 35 | passes +10 | 20 |
-| `signal_towers` | Signal Towers | masons_guild | — | 20,2 | 35 | passes +5; proof +3 | 15 |
-| `the_second_gate` | The Second Gate | the_first_gate and signal_towers | — | 17,3 | 70 | passes +15 | 20 |
-| `fallback_lines` | Sunken Roads and Fallback Lines | the_second_gate | — | 16,4 | 35 | building bunker 1 capital; add_spirit fallback_lines_spirit | 12 |
-| `the_iron_gate` | The Iron Gate | the_second_gate | — | 18,4 | 70 | available: variable zin_mirolon_passes above 49; passes +15 | 20 |
-| `passes_are_shut` | The Passes Are Shut | fallback_lines and the_iron_gate | — | 17,5 | 35 | available: variable zin_mirolon_passes above 69; add_spirit passes_shut | 20 |
+| `the_first_gate` | The First Gate | quarry_roads | — | 16,2 | 35 | passes +10 | 20 |
+| `signal_towers` | Signal Towers | masons_guild | — | 18,2 | 35 | passes +5; proof +3 | 15 |
+| `the_second_gate` | The Second Gate | the_first_gate and signal_towers | — | 16,3 | 70 | passes +15 | 20 |
+| `fallback_lines` | Sunken Roads and Fallback Lines | the_second_gate | — | 15,4 | 35 | building bunker 1 capital; add_spirit fallback_lines_spirit | 12 |
+| `the_iron_gate` | The Iron Gate | the_second_gate | — | 17,4 | 70 | available: variable zin_mirolon_passes above 49; passes +15 | 20 |
+| `passes_are_shut` | The Passes Are Shut | fallback_lines and the_iron_gate | — | 15,5 | 35 | available: variable zin_mirolon_passes above 69; add_spirit passes_shut | 20 |
 
 ### Branch 6: Voices to the North
 
@@ -131,18 +131,18 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `voices_to_the_north` | Voices to the North | — | — | 23,0 | 35 | political_power 25 | 30 |
-| `envoy_to_parim` | An Envoy to Parim | voices_to_the_north | — | 21,1 | 35 | call zin_mirolon_tree_warn_parim | 30 |
-| `friendship_with_herez` | Friendship with Herez | voices_to_the_north | — | 23,1 | 35 | event_for Herez herez_friendship (zin_mirolon.3) | 20 |
-| `free_realms_of_the_ember_lands` | Free Realms of the Ember Lands | voices_to_the_north | — | 25,1 | 35 | event_for each of Olen, Luminor, Gelon, Mencnon, Bennen, Dra, Mirodor and Nan that exists: league_invite (zin_mirolon.4) | 20 |
-| `ask_the_lost_cause` | Ask the Lost Cause | envoy_to_parim | warden_league | 22,2 | 35 | event_for Aenor lost_cause_request (zin_mirolon.6) | 50, ×0.1 with flag zin_mirolon_parim_laughed |
+| `voices_to_the_north` | Voices to the North | — | — | 22,0 | 35 | political_power 25 | 30 |
+| `envoy_to_parim` | An Envoy to Parim | voices_to_the_north | — | 20,1 | 35 | call zin_mirolon_tree_warn_parim | 30 |
+| `friendship_with_herez` | Friendship with Herez | voices_to_the_north | — | 24,1 | 35 | event_for Herez herez_friendship (zin_mirolon.3) | 20 |
+| `free_realms_of_the_ember_lands` | Free Realms of the Ember Lands | voices_to_the_north | — | 22,1 | 35 | event_for each of Olen, Luminor, Gelon, Mencnon, Bennen, Dra, Mirodor and Nan that exists: league_invite (zin_mirolon.4) | 20 |
+| `ask_the_lost_cause` | Ask the Lost Cause | envoy_to_parim | warden_league | 20,2 | 35 | event_for Aenor lost_cause_request (zin_mirolon.6) | 50, ×0.1 with flag zin_mirolon_parim_laughed |
 | `southern_marches_pact` | The Southern Marches Pact | friendship_with_herez | — | 24,2 | 35 | available: flag zin_mirolon_herez_friend; event_for Herez marches_pact (zin_mirolon.5) | 15 |
-| `warden_league` | The Heron Watch | free_realms_of_the_ember_lands | ask_the_lost_cause | 26,2 | 35 | faction `warden_league` (template `zin_faction_warden_league`, E3); call zin_mirolon_tree_invite_league (invites every country with flag zin_mirolon_league_friend) | 50 |
-| `through_the_concord_doors` | Through the Oath's Doors | ask_the_lost_cause | — | 21,3 | 35 | available: flag zin_mirolon_lost_cause_friend; add_spirit concord_backing; equipment zin_arms_equipment 1000 | 20 |
-| `appeal_to_gala` | An Appeal to Gala | southern_marches_pact | — | 23,3 | 35 | event_for Gala Elves appeal_to_gala (zin_mirolon.7) | 10 |
-| `league_musters` | The League Musters | warden_league | — | 25,3 | 35 | add_spirit league_musters_spirit | 15 |
-| `a_wall_of_realms` | A Wall of Realms | through_the_concord_doors or league_musters | — | 23,4 | 35 | war_support 0.1; proof +5 | 15 |
-| `the_north_listens` | The North Listens | a_wall_of_realms | — | 23,5 | 35 | available: variable zin_mirolon_proof above 74; call zin_world_add_gathering_dark (3); flag zin_mirolon_north_listens (the guarantee option of `zin_dominion.5` gets AI ×3); call zin_mirolon_tree_warn_parim | 20 |
+| `warden_league` | The Heron Watch | free_realms_of_the_ember_lands | ask_the_lost_cause | 22,2 | 35 | faction `warden_league` (template `zin_faction_warden_league`, E3); call zin_mirolon_tree_invite_league (invites every country with flag zin_mirolon_league_friend) | 50 |
+| `through_the_concord_doors` | Through the Oath's Doors | ask_the_lost_cause | — | 20,3 | 35 | available: flag zin_mirolon_lost_cause_friend; add_spirit concord_backing; equipment zin_arms_equipment 1000 | 20 |
+| `appeal_to_gala` | An Appeal to Gala | southern_marches_pact | — | 24,3 | 35 | event_for Gala Elves appeal_to_gala (zin_mirolon.7) | 10 |
+| `league_musters` | The League Musters | warden_league | — | 22,3 | 35 | add_spirit league_musters_spirit | 15 |
+| `a_wall_of_realms` | A Wall of Realms | through_the_concord_doors or league_musters | — | 20,4 | 35 | war_support 0.1; proof +5 | 15 |
+| `the_north_listens` | The North Listens | a_wall_of_realms | — | 20,5 | 35 | available: variable zin_mirolon_proof above 74; call zin_world_add_gathering_dark (3); flag zin_mirolon_north_listens (the guarantee option of `zin_dominion.5` gets AI ×3); call zin_mirolon_tree_warn_parim | 20 |
 
 ### Branch 7: The Army of the Passes
 
@@ -150,15 +150,15 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `army_of_the_passes` | The Army of the Passes | one_realm_one_watch or never_again | — | 7,6 | 35 | army_experience 15 | 20 |
-| `pass_warden_companies` | Pass Warden Companies | army_of_the_passes | — | 6,7 | 35 | manpower 4000; equipment zin_arms_equipment 500 | 15 |
-| `levies_of_the_lake_towns` | Levies of the Lake Towns | army_of_the_passes | — | 8,7 | 35 | add_spirit lake_levies | 12 |
-| `doctrine_of_the_narrows` | Doctrine of the Narrows | pass_warden_companies | — | 5,8 | 35 | army_experience 25; add_spirit narrows_doctrine | 15 |
-| `rangers_of_the_forests` | Rangers of the Forests | pass_warden_companies and levies_of_the_lake_towns | — | 7,8 | 35 | army_experience 15; manpower 2000 | 12 |
-| `fire_against_the_dead` | Fire Against the Dead | levies_of_the_lake_towns | — | 9,8 | 35 | research zin_cat_siege [artillery] bonus 0.5 uses 1; add_spirit fire_against_dead | 12 |
-| `captain_of_the_passes` | The Captain of the Passes | doctrine_of_the_narrows and rangers_of_the_forests | — | 6,9 | 35 | raw: `recruit_character = zin_mirolon_almon` (general, mechanic's character); army_experience 10 | 15 |
-| `arms_from_the_lake_forges` | Arms from the Lake Forges | rangers_of_the_forests and fire_against_the_dead | — | 8,9 | 35 | equipment zin_arms_equipment 1000 | 12 |
-| `every_hand_a_warden` | Every Hand a Warden | captain_of_the_passes and arms_from_the_lake_forges | — | 7,10 | 70 | available: at_war_with Velkhar or variable zin_mirolon_proof above 49; add_spirit every_hand | 20 |
+| `army_of_the_passes` | The Army of the Passes | one_realm_one_watch or never_again | — | 4,7 | 35 | army_experience 15 | 20 |
+| `pass_warden_companies` | Pass Warden Companies | army_of_the_passes | — | 3,8 | 35 | manpower 4000; equipment zin_arms_equipment 500 | 15 |
+| `levies_of_the_lake_towns` | Levies of the Lake Towns | army_of_the_passes | — | 6,8 | 35 | add_spirit lake_levies | 12 |
+| `doctrine_of_the_narrows` | Doctrine of the Narrows | pass_warden_companies | — | 2,9 | 35 | army_experience 25; add_spirit narrows_doctrine | 15 |
+| `rangers_of_the_forests` | Rangers of the Forests | pass_warden_companies and levies_of_the_lake_towns | — | 4,9 | 35 | army_experience 15; manpower 2000 | 12 |
+| `fire_against_the_dead` | Fire Against the Dead | levies_of_the_lake_towns | — | 6,9 | 35 | research zin_cat_siege [artillery] bonus 0.5 uses 1; add_spirit fire_against_dead | 12 |
+| `captain_of_the_passes` | The Captain of the Passes | doctrine_of_the_narrows and rangers_of_the_forests | — | 2,10 | 35 | raw: `recruit_character = zin_mirolon_almon` (general, mechanic's character); army_experience 10 | 15 |
+| `arms_from_the_lake_forges` | Arms from the Lake Forges | rangers_of_the_forests and fire_against_the_dead | — | 6,10 | 35 | equipment zin_arms_equipment 1000 | 12 |
+| `every_hand_a_warden` | Every Hand a Warden | captain_of_the_passes and arms_from_the_lake_forges | — | 2,11 | 70 | available: at_war_with Velkhar or variable zin_mirolon_proof above 49; add_spirit every_hand | 20 |
 
 ### Branch 8: The Storm Comes
 
@@ -166,16 +166,16 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_storm_comes` | The Storm Comes | — | — | 13,7 | 14 | available: at_war_with Velkhar; war_support 0.15; event storm_comes (zin_mirolon.10) | 500 |
-| `last_stand_at_the_passes` | The Last Stand at the Passes | the_storm_comes | the_exile_court | 12,8 | 14 | add_spirit last_stand | 50 if proof ≥ 50; hist ×0 |
-| `the_exile_court` | The Exile Court | the_storm_comes | last_stand_at_the_passes | 14,8 | 14 | flag zin_mirolon_exile_ready; manpower 5000 | 50 if proof < 50; hist 100 |
-| `burn_the_bridges` | Burn the Bridges | last_stand_at_the_passes | — | 11,9 | 14 | call zin_mirolon_scorch | 50 |
-| `hold_every_stone` | Hold Every Stone | last_stand_at_the_passes or the_exile_court | — | 13,9 | 21 | timed_spirit hold_every_stone_spirit 180 | 100 |
-| `evacuate_the_lake_towns` | Evacuate the Lake Towns | the_exile_court | — | 15,9 | 21 | manpower 10000; flag zin_mirolon_evacuated | 80 |
+| `the_storm_comes` | The Storm Comes | — | — | 14,7 | 14 | available: at_war_with Velkhar; war_support 0.15; event storm_comes (zin_mirolon.10) | 500 |
+| `last_stand_at_the_passes` | The Last Stand at the Passes | the_storm_comes | the_exile_court | 13,8 | 14 | add_spirit last_stand | 50 if proof ≥ 50; hist ×0 |
+| `the_exile_court` | The Exile Court | the_storm_comes | last_stand_at_the_passes | 16,8 | 14 | flag zin_mirolon_exile_ready; manpower 5000 | 50 if proof < 50; hist 100 |
+| `burn_the_bridges` | Burn the Bridges | last_stand_at_the_passes | — | 12,9 | 14 | call zin_mirolon_scorch | 50 |
+| `hold_every_stone` | Hold Every Stone | last_stand_at_the_passes or the_exile_court | — | 14,9 | 21 | timed_spirit hold_every_stone_spirit 180 | 100 |
+| `evacuate_the_lake_towns` | Evacuate the Lake Towns | the_exile_court | — | 16,9 | 21 | manpower 10000; flag zin_mirolon_evacuated | 80 |
 | `the_passes_held` | The Passes Held | burn_the_bridges and hold_every_stone | — | 12,10 | 35 | available: flag zin_mirolon_holds; add_spirit pride_of_the_passes; event passes_held (zin_mirolon.9) | 100 |
-| `the_court_abroad` | The Court Abroad | evacuate_the_lake_towns | — | 15,10 | 35 | available: raw `is_government_in_exile = yes`; political_power 50; manpower 5000 | 100 |
+| `the_court_abroad` | The Court Abroad | evacuate_the_lake_towns | — | 16,10 | 35 | available: raw `is_government_in_exile = yes`; political_power 50; manpower 5000 | 100 |
 | `the_hidden_mirolon` | The Hidden Mirolon | hold_every_stone or the_court_abroad | — | 14,11 | 35 | available: check zin_mirolon_occupied; call zin_mirolon_raise_resistance | 60 |
-| `hope_from_the_north` | Hope from the North | the_passes_held or the_hidden_mirolon | — | 13,12 | 35 | available: global_flag zin_einar_returned or global_flag zin_velkhar_body_destroyed; war_support 0.1; army_experience 20 | 60 |
+| `hope_from_the_north` | Hope from the North | the_passes_held or the_hidden_mirolon | — | 12,12 | 35 | available: global_flag zin_einar_returned or global_flag zin_velkhar_body_destroyed; war_support 0.1; army_experience 20 | 60 |
 
 ### Branch 9: Mirolon Rises Again
 
@@ -183,12 +183,12 @@ As in the [Velkhar tree](velkhar.md): "a and b" means both, "a or b" either. "Pr
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `mirolon_rises_again` | Mirolon Rises Again | hope_from_the_north | — | 13,13 | 35 | available: global_flag zin_velkhar_body_destroyed; call zin_mirolon_restore; event mirolon_rises (zin_mirolon.11) | 500 |
-| `rebuild_the_gates` | Rebuild the Gates | mirolon_rises_again | — | 12,14 | 35 | passes +20; building bunker 2 @mirolon_passes | 50 |
-| `bury_the_dead_of_two_ages` | Bury the Dead of Two Ages | mirolon_rises_again | — | 14,14 | 35 | stability 0.15 | 50 |
-| `carry_the_war_south` | Carry the War South | rebuild_the_gates | a_watch_for_the_ages | 12,15 | 35 | event carry_war_south (zin_mirolon.12) | 10 |
-| `a_watch_for_the_ages` | A Watch for the Ages | bury_the_dead_of_two_ages | carry_the_war_south | 14,15 | 35 | add_spirit watch_for_ages | 90 |
-| `the_free_south` | The Free South | carry_the_war_south or a_watch_for_the_ages | — | 13,16 | 70 | political_power 100; stability 0.1; flag zin_mirolon_free_south | 50 |
+| `mirolon_rises_again` | Mirolon Rises Again | hope_from_the_north | — | 12,13 | 35 | available: global_flag zin_velkhar_body_destroyed; call zin_mirolon_restore; event mirolon_rises (zin_mirolon.11) | 500 |
+| `rebuild_the_gates` | Rebuild the Gates | mirolon_rises_again | — | 11,14 | 35 | passes +20; building bunker 2 @mirolon_passes | 50 |
+| `bury_the_dead_of_two_ages` | Bury the Dead of Two Ages | mirolon_rises_again | — | 13,14 | 35 | stability 0.15 | 50 |
+| `carry_the_war_south` | Carry the War South | rebuild_the_gates | a_watch_for_the_ages | 11,15 | 35 | event carry_war_south (zin_mirolon.12) | 10 |
+| `a_watch_for_the_ages` | A Watch for the Ages | bury_the_dead_of_two_ages | carry_the_war_south | 13,15 | 35 | add_spirit watch_for_ages | 90 |
+| `the_free_south` | The Free South | carry_the_war_south or a_watch_for_the_ages | — | 11,16 | 70 | political_power 100; stability 0.1; flag zin_mirolon_free_south | 50 |
 
 ### Count
 
@@ -363,12 +363,12 @@ Every key is from the icon catalog ([02_icon_catalog.md](../02_icon_catalog.md))
 
 Build checks (focus compiler and `npm test` in `tools/`):
 
-1. `mirolon.json` compiles: 83 focuses, unique keys and positions in columns 0–25 and rows 0–16, every prerequisite and exclusive exists, every focus sits below its prerequisites, the five exclusive pairs (Parim's Bankers / Own Coin, Elective Crown / Assembly, Ask the Lost Cause / Heron Watch, Last Stand / Exile Court, Carry the War South / A Watch for the Ages) are symmetric, every `days` is a multiple of 7, exactly three `raw` blocks.
+1. `mirolon.json` compiles: 83 focuses, unique keys and positions in columns 0–24 and rows 0–16, every prerequisite and exclusive exists, every focus sits below its prerequisites, the five exclusive pairs (Parim's Bankers / Own Coin, Elective Crown / Assembly, Ask the Lost Cause / Heron Watch, Last Stand / Exile Court, Carry the War South / A Watch for the Ages) are symmetric, every `days` is a multiple of 7, exactly three `raw` blocks.
 2. Every icon is a catalog key and every event picture a picture key; event 9 uses a news key.
 3. Every spirit modifier is in the 1.19.3 modifier documentation; every `call` and `check` resolves to the mechanic's, world systems' or this tree's effects and triggers; every research category is a warfare `zin_cat_*` key or its stated vanilla fallback.
 4. Offline scan: no focus reachable on 1 Thaw 4A 1748 has a war goal or war effect; "The Storm Comes" needs war with Velkhar; "Carry the War South" can only follow `zin_velkhar_body_destroyed`.
 5. Text scan: no Mirolon text places Dardan, names Afrit or Einar, or states Velkhar's fate (compiler secret check plus a read of event 11).
-6. HOI4 Agent Tools focus inspector reports no errors; the renderer shows the tree within 26 columns.
+6. HOI4 Agent Tools focus inspector reports no errors; the renderer shows the tree within 25 columns.
 
 Isolated Linux run:
 

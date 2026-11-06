@@ -8,7 +8,7 @@ The major focus tree for **Stabilo**, the merchant principality of the East Land
 
 Stabilo is a **merchant principality**: contracts, credit and hired swords. Its rival Noris ([noris.md](noris.md)) is a **rider kingdom** of clans and wells. Noris wins the East by riding; Stabilo wins it by lending. Stabilo's own tree mechanic is the Ledger, a creditor's hold on other courts, which also competes with the temples' generous friends.
 
-The tree has 111 focuses in ten branches, 30 columns wide (x 0 to 29).
+The tree has 111 focuses in ten branches, 33 columns wide (x 0 to 32).
 
 ## Lore basis
 
@@ -57,16 +57,16 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | # | Branch | Columns | Rows | Focuses | Opens | Drives |
 | --- | --- | --- | --- | ---: | --- | --- |
-| 1 | The Merchant Houses | 0–5 | 0–6 | 15 | start | Court: the Prince or the Council of Houses; the junction |
-| 2 | The Ledger of the East | 6–10 | 0–6 | 13 | start | Debts, ledger income, rivalry with the temple banks |
-| 3 | The Southern Roads | 11–15 | 0–5 | 12 | start | Gold and Sand Roads, wells, South Lands lean |
-| 4 | The Bronze Ox | 16–21 | 0–6 | 15 | start | Lean, invitations, protection, the southern kingdoms |
-| 5 | The Shield-Companies | 22–26 | 0–6 | 14 | start; last two need story flags | Hired army, forts on the Noris march |
-| 6 | The Temple Accounts | 27–29 | 0–4 | 8 | start | Footholds, temple loans, auditors |
-| 7 | Treasurer of the East | 1–4 | 8–13 | 8 | The Reckoning of the East | Financing the King of the East |
-| 8 | Paymaster of the Upturned Diadem | 7–11 | 8–12 | 9 | The Reckoning of the East | Refusal; paying the Upturned Diadem |
-| 9 | The Prince of All Roads | 15–19 | 8–12 | 9 | The Reckoning of the East | Unification by purchase (`zin_east_united`) |
-| 10 | Wars of the Roads | 22–28 | 7–10 | 7 | The Shield-Companies + story flags | The Caravan War; the rift coalition |
+| 1 | The Merchant Houses | 0–6 | 0–6 | 15 | start | Court: the Prince or the Council of Houses; the junction |
+| 2 | The Ledger of the East | 8–11 | 0–7 | 13 | start | Debts, ledger income, rivalry with the temple banks |
+| 3 | The Southern Roads | 12–16 | 0–6 | 12 | start | Gold and Sand Roads, wells, South Lands lean |
+| 4 | The Bronze Ox | 17–22 | 0–7 | 15 | start | Lean, invitations, protection, the southern kingdoms |
+| 5 | The Shield-Companies | 24–28 | 0–6 | 14 | start; last two need story flags | Hired army, forts on the Noris march |
+| 6 | The Temple Accounts | 30–32 | 0–4 | 8 | start | Footholds, temple loans, auditors |
+| 7 | Treasurer of the East | 0–3 | 9–14 | 8 | The Reckoning of the East | Financing the King of the East |
+| 8 | Paymaster of the Upturned Diadem | 4–8 | 9–13 | 9 | The Reckoning of the East | Refusal; paying the Upturned Diadem |
+| 9 | The Prince of All Roads | 9–12 | 9–14 | 9 | The Reckoning of the East | Unification by purchase (`zin_east_united`) |
+| 10 | Wars of the Roads | 22–26 | 7–10 | 7 | The Shield-Companies + story flags | The Caravan War; the rift coalition |
 
 **The Reckoning of the East** (column 14, row 7) needs The Prince and the Houses, Creditor of Kings, Prince of the Caravans or The Greater Pact. Its three route focuses (row 8) are mutually exclusive.
 
@@ -88,21 +88,21 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_merchant_houses` | The Merchant Houses | – | – | 2,0 | 70 | event zin_stabilo.1; political_power 50 | 50 |
-| `prince_of_postondoroth` | The Prince of Postondoroth | the_merchant_houses | – | 1,1 | 70 | add_spirit princes_household | 20 |
-| `house_of_azano` | The House of Azano | the_merchant_houses | – | 3,1 | 35 | political_power 25; stability 0.02 | 20 |
-| `seat_at_postondoroth` | The Seat at Postondoroth | prince_of_postondoroth | – | 0,2 | 70 | building industrial_complex 1 @postondoroth; political_power 25 | 15 |
+| `the_merchant_houses` | The Merchant Houses | – | – | 4,0 | 70 | event zin_stabilo.1; political_power 50 | 50 |
+| `prince_of_postondoroth` | The Prince of Postondoroth | the_merchant_houses | – | 6,1 | 70 | add_spirit princes_household | 20 |
+| `house_of_azano` | The House of Azano | the_merchant_houses | – | 2,1 | 35 | political_power 25; stability 0.02 | 20 |
+| `seat_at_postondoroth` | The Seat at Postondoroth | prince_of_postondoroth | – | 6,2 | 70 | building industrial_complex 1 @postondoroth; political_power 25 | 15 |
 | `contract_courts` | The Contract Courts | prince_of_postondoroth / house_of_azano | – | 2,2 | 70 | add_spirit contract_courts_spirit | 15 |
-| `house_of_shindor` | The House of Shindor | house_of_azano | – | 4,2 | 35 | army_experience 10; political_power 25 | 12 |
-| `guild_of_scales` | The Guild of Scales | house_of_azano | – | 5,2 | 70 | Inf +5 gold; Inf +5 sand | 12 |
-| `princes_purse` | The Prince's Purse | seat_at_postondoroth / contract_courts | council_of_houses | 1,3 | 70 | add_spirit princes_purse_spirit | 10; hist ×2 |
-| `council_of_houses` | The Council of Houses | contract_courts / house_of_shindor / guild_of_scales | princes_purse | 4,3 | 70 | add_spirit council_of_houses_spirit; popularity light 0.05 | 10; ×2 if stability < 40% |
-| `minted_crowns` | The Minted Crowns | princes_purse | – | 0,4 | 70 | building industrial_complex 1 @capital; political_power 50 | 15 |
-| `law_of_the_scales` | The Law of the Scales | princes_purse / council_of_houses | – | 2,4 | 70 | stability 0.05 | 15 |
-| `the_houses_vote` | The Houses Vote | council_of_houses | – | 4,4 | 35 | event zin_stabilo.3 | 15 |
-| `hall_of_the_golden_ledger` | The Hall of the Golden Ledger | minted_crowns / law_of_the_scales | – | 1,5 | 70 | building industrial_complex 1 @random_owned; political_power 25 | 12 |
+| `house_of_shindor` | The House of Shindor | house_of_azano | – | 0,2 | 35 | army_experience 10; political_power 25 | 12 |
+| `guild_of_scales` | The Guild of Scales | house_of_azano | – | 4,2 | 70 | Inf +5 gold; Inf +5 sand | 12 |
+| `princes_purse` | The Prince's Purse | seat_at_postondoroth / contract_courts | council_of_houses | 6,3 | 70 | add_spirit princes_purse_spirit | 10; hist ×2 |
+| `council_of_houses` | The Council of Houses | contract_courts / house_of_shindor / guild_of_scales | princes_purse | 2,3 | 70 | add_spirit council_of_houses_spirit; popularity light 0.05 | 10; ×2 if stability < 40% |
+| `minted_crowns` | The Minted Crowns | princes_purse | – | 6,4 | 70 | building industrial_complex 1 @capital; political_power 50 | 15 |
+| `law_of_the_scales` | The Law of the Scales | princes_purse / council_of_houses | – | 3,4 | 70 | stability 0.05 | 15 |
+| `the_houses_vote` | The Houses Vote | council_of_houses | – | 1,4 | 35 | event zin_stabilo.3 | 15 |
+| `hall_of_the_golden_ledger` | The Hall of the Golden Ledger | minted_crowns / law_of_the_scales | – | 6,5 | 70 | building industrial_complex 1 @random_owned; political_power 25 | 12 |
 | `the_pact_council_sits` | The Pact Council Sits | law_of_the_scales / the_houses_vote | – | 3,5 | 70 | political_power 50; call zin_stabilo_pact_lean(5) | 12 |
-| `prince_and_houses` | The Prince and the Houses | hall_of_the_golden_ledger / the_pact_council_sits | – | 2,6 | 70 | event zin_stabilo.4; stability 0.05; political_power 75 | 20 |
+| `prince_and_houses` | The Prince and the Houses | hall_of_the_golden_ledger / the_pact_council_sits | – | 6,6 | 70 | event zin_stabilo.4; stability 0.05; political_power 75 | 20 |
 
 ### Branch 2: The Ledger of the East
 
@@ -110,19 +110,19 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `ledger_of_the_east` | The Ledger of the East | – | – | 8,0 | 70 | flag zin_stabilo_ledger_open (Lend, Forgive a Debt); political_power 25 | 40 |
-| `bankers_of_fudol` | The Bankers of Fudol | ledger_of_the_east | – | 7,1 | 70 | building industrial_complex 1 @capital | 20 |
-| `letters_of_credit` | Letters of Credit | ledger_of_the_east | – | 9,1 | 70 | add_spirit letters_of_credit_spirit; Bonus +0.25 | 20 |
-| `loans_to_the_kings` | Loans to the Kings | bankers_of_fudol | – | 6,2 | 70 | flag zin_stabilo_loans_to_kings (Great Loan) | 15 |
-| `the_counting_houses` | The Counting Houses | bankers_of_fudol / letters_of_credit | – | 8,2 | 70 | political_power 50; stability 0.02 | 15 |
-| `caravan_insurance` | Caravan Insurance | letters_of_credit | – | 10,2 | 70 | call zin_stabilo_insure_roads; Bonus +0.25 | 12 |
-| `collect_the_debts` | Collect the Debts | loans_to_the_kings / the_counting_houses | – | 7,3 | 35 | flag zin_stabilo_collect (Call In a Debt) | 15 |
-| `interest_of_peace` | The Interest of Peace | the_counting_houses / caravan_insurance | – | 9,3 | 70 | Rivalry −5; political_power 25 | 12; hist ×2 |
-| `debts_paid_in_iron` | Debts Paid in Iron | collect_the_debts | – | 6,4 | 70 | call zin_stabilo_debt_tribute | 10 |
-| `rivals_of_the_temple_banks` | Rivals of the Temple Banks | collect_the_debts / interest_of_peace | – | 8,4 | 70 | flag zin_stabilo_rival_banks; tooltip "Courts in Postondoroth's debt listen less to the temples' friends." | 10; ×2 with Audit the Temples |
-| `credit_for_the_rift` | Credit for the Rift Ports | interest_of_peace | – | 10,4 | 70 | Inf +10 rift; Lean +10 on Delbiz Grasslands | 12 |
-| `the_great_ledger` | The Great Ledger | debts_paid_in_iron / rivals_of_the_temple_banks / credit_for_the_rift | – | 8,5 | 70 | add_spirit great_ledger | 12 |
-| `creditor_of_kings` | Creditor of Kings | the_great_ledger | – | 8,6 | 70 | political_power 100; call zin_stabilo_creditor | 15 |
+| `ledger_of_the_east` | The Ledger of the East | – | – | 10,0 | 70 | flag zin_stabilo_ledger_open (Lend, Forgive a Debt); political_power 25 | 40 |
+| `bankers_of_fudol` | The Bankers of Fudol | ledger_of_the_east | – | 9,1 | 70 | building industrial_complex 1 @capital | 20 |
+| `letters_of_credit` | Letters of Credit | ledger_of_the_east | – | 11,1 | 70 | add_spirit letters_of_credit_spirit; Bonus +0.25 | 20 |
+| `loans_to_the_kings` | Loans to the Kings | bankers_of_fudol | – | 8,2 | 70 | flag zin_stabilo_loans_to_kings (Great Loan) | 15 |
+| `the_counting_houses` | The Counting Houses | bankers_of_fudol / letters_of_credit | – | 10,2 | 70 | political_power 50; stability 0.02 | 15 |
+| `caravan_insurance` | Caravan Insurance | letters_of_credit | – | 11,3 | 70 | call zin_stabilo_insure_roads; Bonus +0.25 | 12 |
+| `collect_the_debts` | Collect the Debts | loans_to_the_kings / the_counting_houses | – | 8,3 | 35 | flag zin_stabilo_collect (Call In a Debt) | 15 |
+| `interest_of_peace` | The Interest of Peace | the_counting_houses / caravan_insurance | – | 10,4 | 70 | Rivalry −5; political_power 25 | 12; hist ×2 |
+| `debts_paid_in_iron` | Debts Paid in Iron | collect_the_debts | – | 8,4 | 70 | call zin_stabilo_debt_tribute | 10 |
+| `rivals_of_the_temple_banks` | Rivals of the Temple Banks | collect_the_debts / interest_of_peace | – | 9,5 | 70 | flag zin_stabilo_rival_banks; tooltip "Courts in Postondoroth's debt listen less to the temples' friends." | 10; ×2 with Audit the Temples |
+| `credit_for_the_rift` | Credit for the Rift Ports | interest_of_peace | – | 11,5 | 70 | Inf +10 rift; Lean +10 on Delbiz Grasslands | 12 |
+| `the_great_ledger` | The Great Ledger | debts_paid_in_iron / rivals_of_the_temple_banks / credit_for_the_rift | – | 8,6 | 70 | add_spirit great_ledger | 12 |
+| `creditor_of_kings` | Creditor of Kings | the_great_ledger | – | 8,7 | 70 | political_power 100; call zin_stabilo_creditor | 15 |
 
 ### Branch 3: The Southern Roads
 
@@ -130,18 +130,18 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_southern_roads` | The Southern Roads | – | – | 13,0 | 70 | Inf +10 gold; political_power 25 | 40 |
-| `caravanserais_of_the_gold_road` | Caravanserais of the Gold Road | the_southern_roads | – | 12,1 | 70 | building infrastructure 1 @road_gold ×2; Inf +5 gold | 15 |
-| `sand_road_charter` | The Sand Road Charter | the_southern_roads | – | 14,1 | 70 | Inf +15 sand | 20; ×2 if the sand road is free |
-| `west_to_alerhia` | West to Alerhia | caravanserais_of_the_gold_road | – | 11,2 | 70 | Lean +10 on Alerhia; Lean +10 on Kersian; Lean +10 on Azano; Inf +5 gold | 15 |
-| `wells_of_obmi` | The Wells of Obmi | caravanserais_of_the_gold_road / sand_road_charter | – | 13,2 | 70 | event_for Obmi zin_stabilo.5 | 12 |
-| `desert_patrols` | Desert Patrols | sand_road_charter | – | 15,2 | 35 | flag zin_east_wells_unlocked (Dig the Wells); army_experience 5 | 15 |
-| `markets_of_the_moco` | The Markets of The Moco | west_to_alerhia / wells_of_obmi | – | 12,3 | 70 | Lean +15 on The Moco; Inf +10 lake | 12 |
-| `trade_of_the_south_lands` | Trade of the South Lands | wells_of_obmi / desert_patrols | – | 14,3 | 70 | call zin_stabilo_south_lean(10) | 12 |
-| `a_bid_for_the_rift_road` | A Bid for the Rift Road | markets_of_the_moco | – | 11,4 | 70 | Inf +15 rift; Rivalry +3 | 10; hist ×0.5 |
-| `fortified_caravanserais` | Fortified Caravanserais | markets_of_the_moco / trade_of_the_south_lands | – | 13,4 | 70 | building bunker 1 @road_gold ×2; add_spirit fortified_caravanserais_spirit | 10 |
-| `beyond_the_dunes` | Beyond the Dunes | trade_of_the_south_lands | – | 15,4 | 70 | call zin_stabilo_tree_deep_sand (fires `zin_east.35`) | 5 |
-| `prince_of_the_caravans` | Prince of the Caravans | a_bid_for_the_rift_road / fortified_caravanserais / beyond_the_dunes | – | 13,5 | 70 | add_spirit prince_of_caravans; Bonus +0.5; building industrial_complex 2 @random_owned | 12 |
+| `the_southern_roads` | The Southern Roads | – | – | 14,0 | 70 | Inf +10 gold; political_power 25 | 40 |
+| `caravanserais_of_the_gold_road` | Caravanserais of the Gold Road | the_southern_roads | – | 13,1 | 70 | building infrastructure 1 @road_gold ×2; Inf +5 gold | 15 |
+| `sand_road_charter` | The Sand Road Charter | the_southern_roads | – | 16,1 | 70 | Inf +15 sand | 20; ×2 if the sand road is free |
+| `west_to_alerhia` | West to Alerhia | caravanserais_of_the_gold_road | – | 12,2 | 70 | Lean +10 on Alerhia; Lean +10 on Kersian; Lean +10 on Azano; Inf +5 gold | 15 |
+| `wells_of_obmi` | The Wells of Obmi | caravanserais_of_the_gold_road / sand_road_charter | – | 14,2 | 70 | event_for Obmi zin_stabilo.5 | 12 |
+| `desert_patrols` | Desert Patrols | sand_road_charter | – | 16,2 | 35 | flag zin_east_wells_unlocked (Dig the Wells); army_experience 5 | 15 |
+| `markets_of_the_moco` | The Markets of The Moco | west_to_alerhia / wells_of_obmi | – | 13,3 | 70 | Lean +15 on The Moco; Inf +10 lake | 12 |
+| `trade_of_the_south_lands` | Trade of the South Lands | wells_of_obmi / desert_patrols | – | 16,3 | 70 | call zin_stabilo_south_lean(10) | 12 |
+| `a_bid_for_the_rift_road` | A Bid for the Rift Road | markets_of_the_moco | – | 12,4 | 70 | Inf +15 rift; Rivalry +3 | 10; hist ×0.5 |
+| `fortified_caravanserais` | Fortified Caravanserais | markets_of_the_moco / trade_of_the_south_lands | – | 14,4 | 70 | building bunker 1 @road_gold ×2; add_spirit fortified_caravanserais_spirit | 10 |
+| `beyond_the_dunes` | Beyond the Dunes | trade_of_the_south_lands | – | 16,4 | 70 | call zin_stabilo_tree_deep_sand (fires `zin_east.35`) | 5 |
+| `prince_of_the_caravans` | Prince of the Caravans | a_bid_for_the_rift_road / fortified_caravanserais / beyond_the_dunes | – | 12,6 | 70 | add_spirit prince_of_caravans; Bonus +0.5; building industrial_complex 2 @random_owned | 12 |
 
 ### Branch 4: The Bronze Ox
 
@@ -149,21 +149,21 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `stabilo_pact` | The Bronze Ox | – | – | 18,0 | 70 | flag zin_east_courts_stabilo (decision category); Lean +10 on Drak; political_power 25 | 40 |
-| `friendship_of_drak` | The Friendship of Drak | stabilo_pact | – | 17,1 | 70 | event_for Drak zin_stabilo.6 | 20 |
-| `envoys_of_the_pact` | Envoys of the Pact | stabilo_pact | – | 19,1 | 35 | flag zin_stabilo_envoys (Court Gifts); political_power 25 | 20 |
-| `pact_council` | The Pact Council | friendship_of_drak | – | 16,2 | 70 | add_spirit pact_council_spirit | 12 |
-| `prince_blozan` | A Letter to Prince Blozan | friendship_of_drak / envoys_of_the_pact | – | 18,2 | 70 | event_for Plutondo zin_stabilo.7 | 20 |
-| `mines_of_erco` | The Mines of Erco | envoys_of_the_pact | – | 20,2 | 70 | event_for Erco zin_stabilo.8 | 15 |
-| `open_the_pact` | Open the Pact | pact_council / prince_blozan | – | 17,3 | 70 | flag zin_stabilo_open_pact (Invite to the Pact); political_power 50 | 20 |
-| `oreton_and_the_red_lands` | Oreton and the Red Lands | prince_blozan / mines_of_erco | – | 19,3 | 70 | Lean +15 on Oreton; Lean +10 on Avalon | 12 |
-| `bargain_with_miaed` | A Bargain with Miaed | mines_of_erco | – | 21,3 | 70 | event_for Miaed zin_stabilo.9 | 12 |
-| `pact_garrisons` | Pact Garrisons | open_the_pact | – | 16,4 | 70 | add_spirit pact_garrisons_spirit | 10 |
-| `marriage_in_the_pact` | A Marriage in the Pact | open_the_pact / oreton_and_the_red_lands | – | 18,4 | 70 | event zin_stabilo.10 | 12 |
-| `the_mountain_road` | The Mountain Road to Erco | oreton_and_the_red_lands / bargain_with_miaed | – | 20,4 | 70 | for_country Erco: building infrastructure 1 @capital; Lean +10 on Erco; Inf +5 sand | 10 |
-| `pact_of_equals` | The Pact of Equals | pact_garrisons / marriage_in_the_pact | pact_under_the_prince | 17,5 | 70 | call zin_stabilo_pact_lean(10); stability 0.05; political_power 50 | 10; hist ×3; refuser ×2 |
-| `pact_under_the_prince` | The Pact Under the Prince | marriage_in_the_pact / the_mountain_road | pact_of_equals | 19,5 | 70 | flag zin_stabilo_pact_under_prince (Offer Protection); war_support 0.05; call zin_stabilo_pact_lean(−5) | 10; ×5 with `zin_rule_ai_east` UNITE_WITHOUT_AFRIT |
-| `the_greater_pact` | The Greater Pact | pact_of_equals / pact_under_the_prince | – | 18,6 | 70 | political_power 75; call zin_stabilo_pact_gift | 15 |
+| `stabilo_pact` | The Bronze Ox | – | – | 20,0 | 70 | flag zin_east_courts_stabilo (decision category); Lean +10 on Drak; political_power 25 | 40 |
+| `friendship_of_drak` | The Friendship of Drak | stabilo_pact | – | 19,1 | 70 | event_for Drak zin_stabilo.6 | 20 |
+| `envoys_of_the_pact` | Envoys of the Pact | stabilo_pact | – | 22,2 | 35 | flag zin_stabilo_envoys (Court Gifts); political_power 25 | 20 |
+| `pact_council` | The Pact Council | friendship_of_drak | – | 18,2 | 70 | add_spirit pact_council_spirit | 12 |
+| `prince_blozan` | A Letter to Prince Blozan | friendship_of_drak / envoys_of_the_pact | – | 20,3 | 70 | event_for Plutondo zin_stabilo.7 | 20 |
+| `mines_of_erco` | The Mines of Erco | envoys_of_the_pact | – | 22,3 | 70 | event_for Erco zin_stabilo.8 | 15 |
+| `open_the_pact` | Open the Pact | pact_council / prince_blozan | – | 18,4 | 70 | flag zin_stabilo_open_pact (Invite to the Pact); political_power 50 | 20 |
+| `oreton_and_the_red_lands` | Oreton and the Red Lands | prince_blozan / mines_of_erco | – | 20,4 | 70 | Lean +15 on Oreton; Lean +10 on Avalon | 12 |
+| `bargain_with_miaed` | A Bargain with Miaed | mines_of_erco | – | 22,4 | 70 | event_for Miaed zin_stabilo.9 | 12 |
+| `pact_garrisons` | Pact Garrisons | open_the_pact | – | 17,5 | 70 | add_spirit pact_garrisons_spirit | 10 |
+| `marriage_in_the_pact` | A Marriage in the Pact | open_the_pact / oreton_and_the_red_lands | – | 19,5 | 70 | event zin_stabilo.10 | 12 |
+| `the_mountain_road` | The Mountain Road to Erco | oreton_and_the_red_lands / bargain_with_miaed | – | 22,5 | 70 | for_country Erco: building infrastructure 1 @capital; Lean +10 on Erco; Inf +5 sand | 10 |
+| `pact_of_equals` | The Pact of Equals | pact_garrisons / marriage_in_the_pact | pact_under_the_prince | 17,6 | 70 | call zin_stabilo_pact_lean(10); stability 0.05; political_power 50 | 10; hist ×3; refuser ×2 |
+| `pact_under_the_prince` | The Pact Under the Prince | marriage_in_the_pact / the_mountain_road | pact_of_equals | 19,6 | 70 | flag zin_stabilo_pact_under_prince (Offer Protection); war_support 0.05; call zin_stabilo_pact_lean(−5) | 10; ×5 with `zin_rule_ai_east` UNITE_WITHOUT_AFRIT |
+| `the_greater_pact` | The Greater Pact | pact_of_equals / pact_under_the_prince | – | 17,7 | 70 | political_power 75; call zin_stabilo_pact_gift | 15 |
 
 ### Branch 5: The Shield-Companies
 
@@ -171,20 +171,20 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `shield_companies` | The Shield-Companies | – | – | 24,0 | 70 | add_spirit shield_companies_spirit; army_experience 10 | 30 |
-| `hire_the_sellswords` | Hire the Sellswords | shield_companies | – | 23,1 | 35 | manpower 10000; political_power −25 | 15 |
-| `general_shindor` | General Hardfic Shindor | shield_companies | – | 25,1 | 35 | call zin_stabilo_honour_hardfic; army_experience 10 | 15 |
-| `contracts_of_service` | Contracts of Service | hire_the_sellswords | – | 22,2 | 70 | add_spirit contracts_of_service_spirit | 12 |
-| `arsenal_of_fudol` | The Arsenal of Fudol | hire_the_sellswords / general_shindor | – | 24,2 | 70 | building arms_factory 2 @capital | 15 |
-| `forts_on_the_noris_march` | Forts on the Noris March | general_shindor | – | 26,2 | 70 | call zin_stabilo_fortify_march | 8; ×2 if rivalry ≥ 60 |
-| `paid_in_full` | Paid in Full | contracts_of_service / arsenal_of_fudol | – | 23,3 | 70 | equipment zin_arms_equipment 1500 | 12 |
-| `pikes_of_postondoroth` | The Pikes of Postondoroth | arsenal_of_fudol / forts_on_the_noris_march | – | 25,3 | 70 | research [zin_cat_arms (infantry_weapons)] 50% ×2 | 10 |
-| `foreign_captains` | Foreign Captains | paid_in_full | – | 22,4 | 70 | army_experience 25 | 10 |
-| `siege_engineers` | Siege Engineers | paid_in_full / pikes_of_postondoroth | – | 24,4 | 70 | research [zin_cat_siege (artillery)] 50% ×1; research [zin_cat_walls (cat_fortification)] 50% ×1 | 8 |
-| `the_desert_shield` | The Desert Shield | pikes_of_postondoroth | – | 26,4 | 70 | add_spirit desert_shield | 10 |
-| `standing_companies` | The Standing Companies | foreign_captains / siege_engineers | – | 23,5 | 70 | swap_spirit shield_companies_spirit→standing_companies_spirit | 10 |
-| `war_chest_of_the_pact` | The War Chest of the Pact | siege_engineers / the_desert_shield | – | 25,5 | 35 | Avail: `zin_golden_king_dead` or after 1752.3.1; political_power 50; war_support 0.05 | 10; 0 hist before 1754.3.1 |
-| `army_of_the_pact` | The Army of the Pact | standing_companies + war_chest_of_the_pact | – | 24,6 | 70 | Avail: at war, or `zin_war_of_last_crowns`; manpower 15000; equipment zin_arms_equipment 2500 | 200 when available |
+| `shield_companies` | The Shield-Companies | – | – | 26,0 | 70 | add_spirit shield_companies_spirit; army_experience 10 | 30 |
+| `hire_the_sellswords` | Hire the Sellswords | shield_companies | – | 25,1 | 35 | manpower 10000; political_power −25 | 15 |
+| `general_shindor` | General Hardfic Shindor | shield_companies | – | 28,1 | 35 | call zin_stabilo_honour_hardfic; army_experience 10 | 15 |
+| `contracts_of_service` | Contracts of Service | hire_the_sellswords | – | 24,2 | 70 | add_spirit contracts_of_service_spirit | 12 |
+| `arsenal_of_fudol` | The Arsenal of Fudol | hire_the_sellswords / general_shindor | – | 26,2 | 70 | building arms_factory 2 @capital | 15 |
+| `forts_on_the_noris_march` | Forts on the Noris March | general_shindor | – | 28,2 | 70 | call zin_stabilo_fortify_march | 8; ×2 if rivalry ≥ 60 |
+| `paid_in_full` | Paid in Full | contracts_of_service / arsenal_of_fudol | – | 25,3 | 70 | equipment zin_arms_equipment 1500 | 12 |
+| `pikes_of_postondoroth` | The Pikes of Postondoroth | arsenal_of_fudol / forts_on_the_noris_march | – | 28,3 | 70 | research [zin_cat_arms (infantry_weapons)] 50% ×2 | 10 |
+| `foreign_captains` | Foreign Captains | paid_in_full | – | 24,4 | 70 | army_experience 25 | 10 |
+| `siege_engineers` | Siege Engineers | paid_in_full / pikes_of_postondoroth | – | 26,4 | 70 | research [zin_cat_siege (artillery)] 50% ×1; research [zin_cat_walls (cat_fortification)] 50% ×1 | 8 |
+| `the_desert_shield` | The Desert Shield | pikes_of_postondoroth | – | 28,4 | 70 | add_spirit desert_shield | 10 |
+| `standing_companies` | The Standing Companies | foreign_captains / siege_engineers | – | 24,5 | 70 | swap_spirit shield_companies_spirit→standing_companies_spirit | 10 |
+| `war_chest_of_the_pact` | The War Chest of the Pact | siege_engineers / the_desert_shield | – | 26,5 | 35 | Avail: `zin_golden_king_dead` or after 1752.3.1; political_power 50; war_support 0.05 | 10; 0 hist before 1754.3.1 |
+| `army_of_the_pact` | The Army of the Pact | standing_companies + war_chest_of_the_pact | – | 25,6 | 70 | Avail: at war, or `zin_war_of_last_crowns`; manpower 15000; equipment zin_arms_equipment 2500 | 200 when available |
 
 ### Branch 6: The Temple Accounts
 
@@ -192,20 +192,20 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `temple_accounts` | The Temple Accounts | – | – | 28,0 | 35 | event zin_stabilo.11; political_power 25 | 15 |
-| `partners_of_the_temple_banks` | Partners of the Temple Banks | temple_accounts | audit_the_temples | 27,1 | 70 | Footholds +1; add_spirit temple_partners | 10; ×2 if `zin_east_in_crisis` |
-| `audit_the_temples` | Audit the Temples | temple_accounts | partners_of_the_temple_banks | 29,1 | 70 | Footholds −1; flag zin_stabilo_audit; political_power 50; stability −0.02 | 10; ×2 with `zin_stabilo_ledger_open` |
-| `relief_houses_of_fudol` | The Relief Houses of Fudol | partners_of_the_temple_banks | – | 27,2 | 70 | stability 0.05 | 10 |
-| `the_princes_auditors` | The Prince's Auditors | audit_the_temples | – | 29,2 | 70 | add_spirit princes_auditors | 10 |
-| `temple_loans_for_the_roads` | Temple Loans for the Roads | relief_houses_of_fudol | – | 27,3 | 35 | call zin_stabilo_tree_temple_loan (fires `zin_east.30` at once); Inf +5 gold; Inf +5 sand | 8 |
-| `close_the_books_to_the_temples` | Close the Books to the Temples | the_princes_auditors | – | 29,3 | 70 | call zin_stabilo_debtor_lean(5); political_power 25 | 8 |
-| `faith_and_interest` | Faith and Interest | temple_loans_for_the_roads / close_the_books_to_the_temples | – | 28,4 | 70 | political_power 50; stability 0.03 | 8 |
+| `temple_accounts` | The Temple Accounts | – | – | 31,0 | 35 | event zin_stabilo.11; political_power 25 | 15 |
+| `partners_of_the_temple_banks` | Partners of the Temple Banks | temple_accounts | audit_the_temples | 30,1 | 70 | Footholds +1; add_spirit temple_partners | 10; ×2 if `zin_east_in_crisis` |
+| `audit_the_temples` | Audit the Temples | temple_accounts | partners_of_the_temple_banks | 32,1 | 70 | Footholds −1; flag zin_stabilo_audit; political_power 50; stability −0.02 | 10; ×2 with `zin_stabilo_ledger_open` |
+| `relief_houses_of_fudol` | The Relief Houses of Fudol | partners_of_the_temple_banks | – | 30,2 | 70 | stability 0.05 | 10 |
+| `the_princes_auditors` | The Prince's Auditors | audit_the_temples | – | 32,2 | 70 | add_spirit princes_auditors | 10 |
+| `temple_loans_for_the_roads` | Temple Loans for the Roads | relief_houses_of_fudol | – | 30,3 | 35 | call zin_stabilo_tree_temple_loan (fires `zin_east.30` at once); Inf +5 gold; Inf +5 sand | 8 |
+| `close_the_books_to_the_temples` | Close the Books to the Temples | the_princes_auditors | – | 32,3 | 70 | call zin_stabilo_debtor_lean(5); political_power 25 | 8 |
+| `faith_and_interest` | Faith and Interest | temple_loans_for_the_roads / close_the_books_to_the_temples | – | 30,4 | 70 | political_power 50; stability 0.03 | 8 |
 
 ### The Reckoning of the East
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `reckoning_of_the_east` | The Reckoning of the East | prince_and_houses / creditor_of_kings / prince_of_the_caravans / the_greater_pact | – | 14,7 | 35 | Avail: check `zin_east_question_open`; event zin_stabilo.13; tooltip "Opens three answers." | hist: 0 before `zin_afrit_king_of_east`, then 500; free: 100 when available |
+| `reckoning_of_the_east` | The Reckoning of the East | prince_and_houses / creditor_of_kings / prince_of_the_caravans / the_greater_pact | – | 6,8 | 35 | Avail: check `zin_east_question_open`; event zin_stabilo.13; tooltip "Opens three answers." | hist: 0 before `zin_afrit_king_of_east`, then 500; free: 100 when available |
 
 ### Branch 7: Treasurer of the East
 
@@ -213,14 +213,14 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `treasurer_of_the_east` | Treasurer of the East | reckoning_of_the_east | paymaster_of_the_free_crowns, prince_of_all_roads | 3,8 | 70 | Avail: footholds ≥ 3; not refuser; flag zin_east_pledged; flag zin_stabilo_route_treasurer; Footholds +1; political_power 50 | hist: 1000 if client, else 0; free: 10 × footholds + bias ÷ 2 |
-| `gold_for_the_deliverer` | Gold for the Deliverer | treasurer_of_the_east | – | 2,9 | 35 | political_power −50; for_country Worshipdom: political_power 100; tooltip "The temples will remember." | 50 |
-| `contracts_with_the_temple` | Contracts with the Temple | treasurer_of_the_east | – | 4,9 | 70 | Bonus +0.25; political_power 25 | 50 |
-| `kneel_with_open_ledgers` | Kneel with Open Ledgers | gold_for_the_deliverer / contracts_with_the_temple | – | 3,10 | 35 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; not refuser; if not client: call zin_stabilo_tree_kneel_offer (fires the Afrit spec's offer `zin_afrit.51`; its kneel option calls `zin_east_prepare_kneel` and makes Stabilo a subject with `zin_autonomy_eastern_client`); add_spirit treasury_of_the_east | 500 when available |
-| `paymaster_of_the_host` | Paymaster of the Eastern Host | kneel_with_open_ledgers | – | 2,11 | 70 | Avail: client; flag zin_stabilo_pays_host; equipment zin_arms_equipment 2000 | 60 |
-| `debts_of_the_refusers` | The Debts of the Refusers | kneel_with_open_ledgers | – | 4,11 | 70 | Avail: client; at war with a country with `zin_east_free_crown`; call zin_stabilo_seize_refuser_debts | 60 when available |
-| `the_kings_mint` | The King's Mint | paymaster_of_the_host / debts_of_the_refusers | – | 3,12 | 70 | Avail: `zin_afrit_returned` or `zin_afrit_claims_aoaz`; political_power 100; add_spirit kings_mint | 100 when available |
-| `close_the_kings_books` | Close the King's Books | the_kings_mint | – | 3,13 | 35 | Avail: `zin_afrit_dead`; remove_spirit treasury_of_the_east; remove_spirit kings_mint; political_power 50; tooltip "Postondoroth must answer for its loans." | 500 when available |
+| `treasurer_of_the_east` | Treasurer of the East | reckoning_of_the_east | paymaster_of_the_free_crowns, prince_of_all_roads | 1,9 | 70 | Avail: footholds ≥ 3; not refuser; flag zin_east_pledged; flag zin_stabilo_route_treasurer; Footholds +1; political_power 50 | hist: 1000 if client, else 0; free: 10 × footholds + bias ÷ 2 |
+| `gold_for_the_deliverer` | Gold for the Deliverer | treasurer_of_the_east | – | 2,10 | 35 | political_power −50; for_country Worshipdom: political_power 100; tooltip "The temples will remember." | 50 |
+| `contracts_with_the_temple` | Contracts with the Temple | treasurer_of_the_east | – | 0,10 | 70 | Bonus +0.25; political_power 25 | 50 |
+| `kneel_with_open_ledgers` | Kneel with Open Ledgers | gold_for_the_deliverer / contracts_with_the_temple | – | 2,11 | 35 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; not refuser; if not client: call zin_stabilo_tree_kneel_offer (fires the Afrit spec's offer `zin_afrit.51`; its kneel option calls `zin_east_prepare_kneel` and makes Stabilo a subject with `zin_autonomy_eastern_client`); add_spirit treasury_of_the_east | 500 when available |
+| `paymaster_of_the_host` | Paymaster of the Eastern Host | kneel_with_open_ledgers | – | 1,12 | 70 | Avail: client; flag zin_stabilo_pays_host; equipment zin_arms_equipment 2000 | 60 |
+| `debts_of_the_refusers` | The Debts of the Refusers | kneel_with_open_ledgers | – | 3,12 | 70 | Avail: client; at war with a country with `zin_east_free_crown`; call zin_stabilo_seize_refuser_debts | 60 when available |
+| `the_kings_mint` | The King's Mint | paymaster_of_the_host / debts_of_the_refusers | – | 1,13 | 70 | Avail: `zin_afrit_returned` or `zin_afrit_claims_aoaz`; political_power 100; add_spirit kings_mint | 100 when available |
+| `close_the_kings_books` | Close the King's Books | the_kings_mint | – | 1,14 | 35 | Avail: `zin_afrit_dead`; remove_spirit treasury_of_the_east; remove_spirit kings_mint; political_power 50; tooltip "Postondoroth must answer for its loans." | 500 when available |
 
 ### Branch 8: Paymaster of the Upturned Diadem
 
@@ -228,15 +228,15 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `paymaster_of_the_free_crowns` | Paymaster of the Upturned Diadem | reckoning_of_the_east | treasurer_of_the_east, prince_of_all_roads | 9,8 | 70 | flag zin_stabilo_route_free; Footholds −1; political_power 50 | hist: 1000 if refuser or neither client nor refuser, else 0; free: 60 − 10 × footholds − bias ÷ 2 |
-| `close_the_temple_accounts` | Close the Temple Accounts | paymaster_of_the_free_crowns | – | 7,9 | 35 | Avail: `zin_afrit_revealed` or has `zin_afrit_suspicious`; call zin_afrit_purge_houses | 100 when available |
-| `subsidies_for_the_courts` | Subsidies for the Courts | paymaster_of_the_free_crowns | – | 9,9 | 70 | call zin_stabilo_subsidise; political_power −50 | 50 |
-| `arms_for_the_elder_groves` | Arms for the Elder Groves | paymaster_of_the_free_crowns | – | 11,9 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_stabilo_arm_the_groves | 60 when available |
-| `the_free_crowns_purse` | The Upturned Diadem' Purse | subsidies_for_the_courts | – | 8,10 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_stabilo_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Stabilo and fires `zin_east.51`); add_spirit free_crowns_purse | 500 when available |
-| `buy_off_the_coalition` | Buy Off the Coalition | subsidies_for_the_courts / arms_for_the_elder_groves | – | 10,10 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_east_offer_coalition_peace; call zin_stabilo_buy_off; political_power −75 | 60 when available |
-| `war_for_the_free_crowns` | War for the Upturned Diadem | the_free_crowns_purse | – | 8,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
-| `companies_for_the_stranger` | Companies for the Stranger | buy_off_the_coalition | – | 10,11 | 70 | Avail: `zin_einar_returned`; flag zin_east_companies_with_einar; army_experience 15 | 200 when available |
-| `the_free_roads` | The Free Roads | war_for_the_free_crowns / companies_for_the_stranger | – | 9,12 | 70 | Avail: `zin_afrit_dead`, or no East Lands country has `zin_afrit_eastern_client` (no court is the Worshipdom's eastern client); add_spirit free_roads; tooltip "An outcome of this game, not history." | 100 when available |
+| `paymaster_of_the_free_crowns` | Paymaster of the Upturned Diadem | reckoning_of_the_east | treasurer_of_the_east, prince_of_all_roads | 6,9 | 70 | flag zin_stabilo_route_free; Footholds −1; political_power 50 | hist: 1000 if refuser or neither client nor refuser, else 0; free: 60 − 10 × footholds − bias ÷ 2 |
+| `close_the_temple_accounts` | Close the Temple Accounts | paymaster_of_the_free_crowns | – | 4,10 | 35 | Avail: `zin_afrit_revealed` or has `zin_afrit_suspicious`; call zin_afrit_purge_houses | 100 when available |
+| `subsidies_for_the_courts` | Subsidies for the Courts | paymaster_of_the_free_crowns | – | 6,10 | 70 | call zin_stabilo_subsidise; political_power −50 | 50 |
+| `arms_for_the_elder_groves` | Arms for the Elder Groves | paymaster_of_the_free_crowns | – | 8,10 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_stabilo_arm_the_groves | 60 when available |
+| `the_free_crowns_purse` | The Upturned Diadem' Purse | subsidies_for_the_courts | – | 5,11 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_stabilo_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Stabilo and fires `zin_east.51`); add_spirit free_crowns_purse | 500 when available |
+| `buy_off_the_coalition` | Buy Off the Coalition | subsidies_for_the_courts / arms_for_the_elder_groves | – | 7,11 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_east_offer_coalition_peace; call zin_stabilo_buy_off; political_power −75 | 60 when available |
+| `war_for_the_free_crowns` | War for the Upturned Diadem | the_free_crowns_purse | – | 5,12 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
+| `companies_for_the_stranger` | Companies for the Stranger | buy_off_the_coalition | – | 7,12 | 70 | Avail: `zin_einar_returned`; flag zin_east_companies_with_einar; army_experience 15 | 200 when available |
+| `the_free_roads` | The Free Roads | war_for_the_free_crowns / companies_for_the_stranger | – | 5,13 | 70 | Avail: `zin_afrit_dead`, or no East Lands country has `zin_afrit_eastern_client` (no court is the Worshipdom's eastern client); add_spirit free_roads; tooltip "An outcome of this game, not history." | 100 when available |
 
 ### Branch 9: The Prince of All Roads
 
@@ -244,15 +244,15 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `prince_of_all_roads` | The Prince of All Roads | reckoning_of_the_east | treasurer_of_the_east, paymaster_of_the_free_crowns | 17,8 | 70 | Avail: `zin_east_dominance` ≥ 10 or focus the_greater_pact done; flag zin_stabilo_route_empire; add_spirit princes_ambition | hist 0 (PLAUSIBLE 10); UNITE rule 1000 if chosen; free: dominance × 3 + total debt ÷ 50 |
-| `buy_the_charters` | Buy the Charters | prince_of_all_roads | – | 16,9 | 70 | call zin_east_add_all_roads(10); Rivalry +10; political_power −50 | 50 |
-| `protection_contracts` | Protection Contracts | prince_of_all_roads | – | 18,9 | 35 | political_power 25; tooltip "Courts at lean 60 may be offered protection." | 50 |
-| `vassals_by_contract` | Vassals by Contract | buy_the_charters | – | 15,10 | 70 | call zin_stabilo_debt_vassals | 40 |
-| `the_crowned_ledger` | The Crowned Ledger | buy_the_charters / protection_contracts | – | 17,10 | 70 | event zin_stabilo.12; political_power 100; stability 0.05 | 50 |
-| `the_princes_due` | The Prince's Due | protection_contracts | – | 19,10 | 70 | Avail: `zin_war_of_last_crowns` or `zin_afrit_king_of_east`; call zin_east_grant_high_king_cb; war_support 0.05 | 80 when available |
-| `the_great_kingdoms_sign` | The Great Kingdoms Sign | vassals_by_contract / the_crowned_ledger | – | 16,11 | 70 | call zin_stabilo_ask_homage | 60 |
-| `no_credit_for_a_god_king` | No Credit for a God-King | the_crowned_ledger / the_princes_due | – | 18,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.05 | 100 when available |
-| `one_east_under_postondoroth` | One East Under Postondoroth | the_great_kingdoms_sign / no_credit_for_a_god_king | – | 17,12 | 70 | Avail: `zin_east_dominance` ≥ 50; not client; call zin_east_declare_united; remove_spirit princes_ambition; tooltip "An outcome of this game, not history." | 500 when available |
+| `prince_of_all_roads` | The Prince of All Roads | reckoning_of_the_east | treasurer_of_the_east, paymaster_of_the_free_crowns | 11,9 | 70 | Avail: `zin_east_dominance` ≥ 10 or focus the_greater_pact done; flag zin_stabilo_route_empire; add_spirit princes_ambition | hist 0 (PLAUSIBLE 10); UNITE rule 1000 if chosen; free: dominance × 3 + total debt ÷ 50 |
+| `buy_the_charters` | Buy the Charters | prince_of_all_roads | – | 10,11 | 70 | call zin_east_add_all_roads(10); Rivalry +10; political_power −50 | 50 |
+| `protection_contracts` | Protection Contracts | prince_of_all_roads | – | 12,10 | 35 | political_power 25; tooltip "Courts at lean 60 may be offered protection." | 50 |
+| `vassals_by_contract` | Vassals by Contract | buy_the_charters | – | 9,12 | 70 | call zin_stabilo_debt_vassals | 40 |
+| `the_crowned_ledger` | The Crowned Ledger | buy_the_charters / protection_contracts | – | 11,12 | 70 | event zin_stabilo.12; political_power 100; stability 0.05 | 50 |
+| `the_princes_due` | The Prince's Due | protection_contracts | – | 12,11 | 70 | Avail: `zin_war_of_last_crowns` or `zin_afrit_king_of_east`; call zin_east_grant_high_king_cb; war_support 0.05 | 80 when available |
+| `the_great_kingdoms_sign` | The Great Kingdoms Sign | vassals_by_contract / the_crowned_ledger | – | 10,13 | 70 | call zin_stabilo_ask_homage | 60 |
+| `no_credit_for_a_god_king` | No Credit for a God-King | the_crowned_ledger / the_princes_due | – | 12,13 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.05 | 100 when available |
+| `one_east_under_postondoroth` | One East Under Postondoroth | the_great_kingdoms_sign / no_credit_for_a_god_king | – | 10,14 | 70 | Avail: `zin_east_dominance` ≥ 50; not client; call zin_east_declare_united; remove_spirit princes_ambition; tooltip "An outcome of this game, not history." | 500 when available |
 
 ### Branch 10: Wars of the Roads
 
@@ -260,13 +260,13 @@ AI acceptance of `zin_stabilo.30`: 40, +30 with `zin_east_in_crisis`, +20 if sta
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `close_the_roads_to_noris` | Close the Roads to Noris | war_chest_of_the_pact | – | 23,7 | 35 | Avail: check `zin_east_caravan_war_open`; call zin_diplo_grant_cb(cb=zin_cb_caravan_roads, target=Noris, days=365); Rivalry +5 | hist: 0 unless `zin_war_of_last_crowns` and Noris and Stabilo stand on opposite sides of the King of the East, then 50; free: 15, ×3 at rivalry ≥ 90 |
-| `seize_the_salt_road` | Seize the Salt Road | close_the_roads_to_noris | – | 22,8 | 70 | Avail: at war with Noris; call zin_east_claim_road(road=salt) | 100 when available |
-| `terms_at_postondoroth` | Terms at Postondoroth | seize_the_salt_road | – | 23,9 | 35 | Avail: at war with Noris; check zin_stabilo_holds_salt_road; call zin_stabilo_tree_caravan_peace (fires `zin_east.26` for Noris) | 200 when available |
-| `answer_the_coalition` | Answer the Eastern Coalition | standing_companies / war_chest_of_the_pact | – | 27,7 | 35 | Avail: flag `zin_east_coalition_member`; war_support 0.05; army_experience 10 | 300 when available |
-| `spoils_for_the_ledger` | Spoils for the Ledger | answer_the_coalition | – | 28,8 | 70 | Avail: at war with a Magical Lands realm; call zin_east_claim_rift; political_power 25 | 80 when available |
-| `the_road_to_parim` | The Road to Parim | answer_the_coalition / spoils_for_the_ledger | – | 27,9 | 70 | Avail: `zin_east_turns_west`; war_support 0.05; army_experience 15 | 80 when available |
-| `call_back_the_companies` | Call Back the Companies | the_road_to_parim | – | 27,10 | 35 | Avail: at war with a Magical Lands or Middle Lands country; call zin_stabilo_withdraw_from_rift; manpower 10000; tooltip "Some contracts will never be paid." | 0 before `zin_zol_rising` or `zin_velkhar_marches`; then 40, ×3 if Stabilo is a refuser |
+| `close_the_roads_to_noris` | Close the Roads to Noris | war_chest_of_the_pact | – | 26,7 | 35 | Avail: check `zin_east_caravan_war_open`; call zin_diplo_grant_cb(cb=zin_cb_caravan_roads, target=Noris, days=365); Rivalry +5 | hist: 0 unless `zin_war_of_last_crowns` and Noris and Stabilo stand on opposite sides of the King of the East, then 50; free: 15, ×3 at rivalry ≥ 90 |
+| `seize_the_salt_road` | Seize the Salt Road | close_the_roads_to_noris | – | 26,8 | 70 | Avail: at war with Noris; call zin_east_claim_road(road=salt) | 100 when available |
+| `terms_at_postondoroth` | Terms at Postondoroth | seize_the_salt_road | – | 26,9 | 35 | Avail: at war with Noris; check zin_stabilo_holds_salt_road; call zin_stabilo_tree_caravan_peace (fires `zin_east.26` for Noris) | 200 when available |
+| `answer_the_coalition` | Answer the Eastern Coalition | standing_companies / war_chest_of_the_pact | – | 23,7 | 35 | Avail: flag `zin_east_coalition_member`; war_support 0.05; army_experience 10 | 300 when available |
+| `spoils_for_the_ledger` | Spoils for the Ledger | answer_the_coalition | – | 24,8 | 70 | Avail: at war with a Magical Lands realm; call zin_east_claim_rift; political_power 25 | 80 when available |
+| `the_road_to_parim` | The Road to Parim | answer_the_coalition / spoils_for_the_ledger | – | 22,9 | 70 | Avail: `zin_east_turns_west`; war_support 0.05; army_experience 15 | 80 when available |
+| `call_back_the_companies` | Call Back the Companies | the_road_to_parim | – | 22,10 | 35 | Avail: at war with a Magical Lands or Middle Lands country; call zin_stabilo_withdraw_from_rift; manpower 10000; tooltip "Some contracts will never be paid." | 0 before `zin_zol_rising` or `zin_velkhar_marches`; then 40, ×3 if Stabilo is a refuser |
 
 ## Implementation
 
@@ -462,14 +462,14 @@ The Caravan War line is taken under the historical path only if Noris and Stabil
 
 Build checks (focus compiler, `npm test` in `tools/`, including `tools/content/mech_eastern_kings.test.mjs` for the stubs):
 
-1. `stabilo.json` compiles: 111 focuses, unique keys and positions in columns 0–29 and rows 0–13, every prerequisite and exclusive exists, every focus sits below its prerequisites, the exclusive pairs and the three route focuses are symmetric, every `days` is a multiple of 7, no `raw` block, no unknown modifier, effect or trigger.
+1. `stabilo.json` compiles: 111 focuses, unique keys and positions in columns 0–32 and rows 0–13, every prerequisite and exclusive exists, every focus sits below its prerequisites, the exclusive pairs and the three route focuses are symmetric, every `days` is a multiple of 7, no `raw` block, no unknown modifier, effect or trigger.
 2. Every icon is a catalog key and every event picture a picture key; no gated picture is used.
 3. Every `call` and `check` resolves to this tree's, the eastern mechanic's, the Afrit spec's or the diplomacy spec's effects and triggers; the mechanic's stubs `zin_stabilo_monthly`, `zin_stabilo_add_debt` and `zin_stabilo_debt` are replaced by the compiled ones.
 4. Offline scan: on 1 Thaw 4A 1748 no available focus can create a war goal, a claim or a war.
 5. The Reckoning of the East is unavailable on day one and opens on `zin_afrit_king_of_east`, on `zin_eastern_invasion`, or after 1 Thaw 4A 1753 once `zin_golden_king_dead` is set.
 6. Text scan: no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; no text names Einar; no text uses "Sunhot" as a place (compiler secret check).
 7. All 22 spirits and the dynamic modifier load; every modifier key is in the 1.19.3 modifier documentation.
-8. HOI4 Agent Tools focus inspector reports no errors; the focus renderer shows ten readable branches within 30 columns.
+8. HOI4 Agent Tools focus inspector reports no errors; the focus renderer shows ten readable branches within 33 columns.
 
 Isolated Linux run:
 

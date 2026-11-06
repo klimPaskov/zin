@@ -14,7 +14,7 @@ The tree implements the clan side of [the Cold Lands mechanic](../../04_mechanic
 | Tier | C (shared) |
 | Countries (23) | Worlond, Omar, Londor, Felkond, Orewele, Portogalor, Xison, Naepu, Poloto, Radeon, Wonderland, Celen, Neridor, Rion, Hendair, Hozoson, Holdon, Pertolor, Gaadon, Greenle, Agoron, Belor, Yeneldmore (exactly the tier C list in [01_tiers_and_coverage.md](../01_tiers_and_coverage.md)) |
 | Focuses | 70 (the tier C size of 40 to 70 applies to the tree; one country sees 38 to 55, by its branches) |
-| Grid | x 0–29, y 0–8 |
+| Grid | x 0–33, y 0–8 |
 | Events | namespace `zin_shared_cold_lands` |
 | Spirits | `zin_shared_cold_lands_<key>` |
 
@@ -35,19 +35,19 @@ The tree implements the clan side of [the Cold Lands mechanic](../../04_mechanic
 | Branch | Columns | Rows | Opens (`allow_branch` on the root) | Drives |
 | --- | --- | --- | --- | --- |
 | R. The Steading Hall | 0–2 | 0–3 | every country | Court |
-| E. Furs and Iron | 3–5 | 0–4 | every country | Economy; winter stores |
-| W. The Clan Host | 6–8 | 0–3 | people `men` (`zin_people_is_common_folk`) | Army |
-| L. Between the Two Halls | 9–15 | 0–4 | `zin_cold_is_clan_realm` (every country with a lean, Holdon included) | Lean; the Accord, the Iron Hall or the Bound Spears |
+| E. Furs and Iron | 4–6 | 0–4 | every country | Economy; winter stores |
+| W. The Clan Host | 8–10 | 0–3 | people `men` (`zin_people_is_common_folk`) | Army |
+| L. Between the Two Halls | 12–16 | 0–4 | `zin_cold_is_clan_realm` (every country with a lean, Holdon included) | Lean; the Accord, the Iron Hall or the Bound Spears |
 | H. The Houses of the First Light | 16 | 0 | every country | Afrit's footholds (public face) |
-| C. The Cold Coast | 17–20 | 0–4 | owns a coastal state | Navy, trade, ships for the West, the black water |
-| O. Under a Greater Crown | 21–23 | 0–3 | `is_subject` | Life as a subject |
-| F. The Far Edge | 24–26 | 0–3 | owns a far north-west state | The far ice; the stranger (hidden until `zin_einar_awake`) |
-| Y. Near the Silent Castle | 27–29 | 0–2 | owns a Mp'E approach state or the Yeldenne landing | The castle in peace |
-| T. The Free Towns | 0–2 | 5–7 | ideology `light` | Council towns |
-| N. The Neck Road | 3–5 | 6–7 | owns a Neck Road state | Trade with the West |
-| X. Word from the South | 9–13 | 6–8 | every country; root needs a story flag | The final war |
-| V. The Long Winters | 15–17 | 5–8 | every country | Winter, stores and the moot |
-| K. Kin of the High Snows | 24–26 | 6–7 | minor people `yeti` or `giants` | Kin units |
+| C. The Cold Coast | 18–21 | 0–4 | owns a coastal state | Navy, trade, ships for the West, the black water |
+| O. Under a Greater Crown | 23–25 | 0–3 | `is_subject` | Life as a subject |
+| F. The Far Edge | 27–29 | 0–3 | owns a far north-west state | The far ice; the stranger (hidden until `zin_einar_awake`) |
+| Y. Near the Silent Castle | 31–33 | 0–2 | owns a Mp'E approach state or the Yeldenne landing | The castle in peace |
+| T. The Free Towns | 10–12 | 5–7 | ideology `light` | Council towns |
+| N. The Neck Road | 6–8 | 6–7 | owns a Neck Road state | Trade with the West |
+| X. Word from the South | 2–4 | 6–8 | every country; root needs a story flag | The final war |
+| V. The Long Winters | 17–19 | 5–8 | every country | Winter, stores and the moot |
+| K. Kin of the High Snows | 25–27 | 6–7 | minor people `yeti` or `giants` | Kin units |
 
 `allow_branch` conditions (compiled on each branch root; the root's `available` repeats the same condition, so a stale layout never lets a wrong country take a branch). Region and ownership tests use the economy spec's startup flag `zin_region_cold_lands` for the country and the generated state triggers for states.
 
@@ -97,16 +97,16 @@ Days are 35 unless shown. Every AI value is a base weight; "×f at …" entries 
 | `the_steading_hall` | The Steading Hall of [ROOT.GetName] | `council_table` | — | — | 1,0 | 35 | political_power 50 | 100 |
 | `the_elders_speak` | The Elders Speak | `rune_stone` | the_steading_hall | — | 0,1 | 35 | stability 0.03 | 20 |
 | `hearth_law` | Hearth Law | `rune_stone` | the_steading_hall | — | 2,1 | 35 | political_power 25; add_spirit hearth_law_spirit | 15 |
-| `the_clan_moot_sits` | The Clan Moot Sits | `council_table` | the_elders_speak or hearth_law | — | 1,2 | 35 | event clan_moot (`zin_shared_cold_lands.1`) | 15 |
-| `one_hearth` | One Hearth for the [ROOT.GetAdjective] Clans | `feast_table` | the_clan_moot_sits | — | 1,3 | 70 | political_power 75; stability 0.05 | 15 |
+| `the_clan_moot_sits` | The Clan Moot Sits | `council_table` | the_elders_speak or hearth_law | — | 0,2 | 35 | event clan_moot (`zin_shared_cold_lands.1`) | 15 |
+| `one_hearth` | One Hearth for the [ROOT.GetAdjective] Clans | `feast_table` | the_clan_moot_sits | — | 0,3 | 70 | political_power 75; stability 0.05 | 15 |
 
 ### E. Furs and Iron (every country)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `furs_and_iron` | Furs and Iron | `forge_anvil` | — | — | 4,0 | 35 | building industrial_complex 1 capital | 25 |
-| `the_trading_post` | The Trading Post | `market_stalls` | furs_and_iron | — | 3,1 | 35 | political_power 25; add_spirit trading_post | 12 |
-| `smithies` | The Smithies | `foundry_fire` | furs_and_iron | — | 5,1 | 35 | building arms_factory 1 capital | 10 |
+| `furs_and_iron` | Furs and Iron | `forge_anvil` | — | — | 5,0 | 35 | building industrial_complex 1 capital | 25 |
+| `the_trading_post` | The Trading Post | `market_stalls` | furs_and_iron | — | 4,1 | 35 | political_power 25; add_spirit trading_post | 12 |
+| `smithies` | The Smithies | `foundry_fire` | furs_and_iron | — | 6,1 | 35 | building arms_factory 1 capital | 10 |
 | `sledge_tracks` | Sledge Tracks | `roads_paved` | the_trading_post or smithies | — | 4,2 | 35 | building infrastructure 1 random_owned | 10 |
 | `winter_stores` | Winter Stores | `granary` | sledge_tracks | — | 4,3 | 35 | flag zin_cold_winter_stores (the mechanic halves the winter for this country); stability 0.03 | 20; hist ×2 |
 | `fires_through_the_long_night` | Fires Through the Long Night | `foundry_fire` | winter_stores | — | 4,4 | 70 | building industrial_complex 1 random_owned; add_spirit long_night | 8 |
@@ -117,11 +117,11 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_clan_host` | The Clan Host | `levy_muster` | — | — | 7,0 | 35 | available: check zin_people_is_common_folk; army_experience 5; manpower 2000 | 15 |
-| `snow_runners` | Snow-Runners | `footprints_snow` | the_clan_host | — | 6,1 | 35 | add_spirit snow_runners_trained | 10 |
-| `bowmen_of_the_snow` | Bowmen of the Snow | `bow_archers` | the_clan_host | — | 8,1 | 35 | research [zin_cat_bows] 0.5 ×1 | 8 |
-| `hill_wardens` | Hill Wardens | `levy_muster` | snow_runners or bowmen_of_the_snow | — | 7,2 | 35 | research [zin_cat_arms] 0.5 ×1; army_experience 5 | 8 |
-| `the_muster_horn` | The Muster Horn | `war_drums` | hill_wardens | — | 7,3 | 35 | manpower 3000; add_spirit muster_horn | 8 |
+| `the_clan_host` | The Clan Host | `levy_muster` | — | — | 9,0 | 35 | available: check zin_people_is_common_folk; army_experience 5; manpower 2000 | 15 |
+| `snow_runners` | Snow-Runners | `footprints_snow` | the_clan_host | — | 8,1 | 35 | add_spirit snow_runners_trained | 10 |
+| `bowmen_of_the_snow` | Bowmen of the Snow | `bow_archers` | the_clan_host | — | 10,1 | 35 | research [zin_cat_bows] 0.5 ×1 | 8 |
+| `hill_wardens` | Hill Wardens | `levy_muster` | snow_runners or bowmen_of_the_snow | — | 8,2 | 35 | research [zin_cat_arms] 0.5 ×1; army_experience 5 | 8 |
+| `the_muster_horn` | The Muster Horn | `war_drums` | hill_wardens | — | 8,3 | 35 | manpower 3000; add_spirit muster_horn | 8 |
 
 ### L. Between the Two Halls (clan realms)
 
@@ -129,17 +129,17 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_two_halls` | Between the Two Halls | `two_crowns` | — | — | 12,0 | 35 | available: check zin_cold_is_clan_realm; political_power 25; tooltip "Fandanar sends envoys. The Iron Hall sends gifts. [ROOT.GetName] must answer one day." | 30 |
-| `friends_of_fandanar` | Friends of Fandanar | `banner_league` | the_two_halls | guests_of_the_iron_hall, our_own_snow | 10,1 | 35 | lean +15 self | 30; ×3 at lean ≥ 20; ×0.2 at lean ≤ −20 |
-| `guests_of_the_iron_hall` | Guests of the Iron Hall | `crown_iron` | the_two_halls | friends_of_fandanar, our_own_snow | 12,1 | 35 | lean −15 self | 30; ×3 at lean ≤ −20; ×0.2 at lean ≥ 20 |
-| `our_own_snow` | Our Own Snow | `charter_free` | the_two_halls | friends_of_fandanar, guests_of_the_iron_hall | 14,1 | 35 | add_spirit own_snow | 30; ×3 at lean above −20 and below 20 |
-| `envoys_to_fandanar` | Envoys to Fandanar | `envoy` | friends_of_fandanar | — | 10,2 | 35 | lean +10 self; political_power 25 | 15 |
-| `a_place_in_the_accord` | A Place in the Accord | `banner_league` | envoys_to_fandanar | — | 10,3 | 35 | available: lean ≥ 50; unaligned; check zin_shared_cold_lands_accord_open; event_for Coldor accord_request (`zin_shared_cold_lands.2`) | 20 |
-| `envoys_to_the_iron_hall` | Envoys to the Iron Hall | `envoy` | guests_of_the_iron_hall | — | 12,2 | 35 | lean −10 self; political_power 25 | 15 |
-| `the_iron_halls_shield` | The Iron Hall's Shield | `crown_iron` | envoys_to_the_iron_hall | — | 12,3 | 35 | available: lean ≤ −50; exists Isengard; event_for Isengard shield_request (`zin_shared_cold_lands.3`) | 20 |
-| `markets_for_all_comers` | Markets for All Comers | `market_stalls` | our_own_snow | — | 14,2 | 35 | political_power 50; add_spirit open_markets | 15 |
-| `the_steading_endures` | The Steading Endures | `charter_free` | markets_for_all_comers | — | 14,3 | 35 | stability 0.05; call zin_shared_cold_lands_lean_toward_zero (`value` 10) | 15 |
-| `answer_the_free_steadings` | Answer the Bound Spears | `handshake_oath` | the_steading_endures | — | 14,4 | 35 | available: check zin_shared_cold_lands_free_steadings_exist; unaligned; event_for Fearno steadings_join_request (`zin_shared_cold_lands.4`) | 20 |
+| `the_two_halls` | Between the Two Halls | `two_crowns` | — | — | 14,0 | 35 | available: check zin_cold_is_clan_realm; political_power 25; tooltip "Fandanar sends envoys. The Iron Hall sends gifts. [ROOT.GetName] must answer one day." | 30 |
+| `friends_of_fandanar` | Friends of Fandanar | `banner_league` | the_two_halls | guests_of_the_iron_hall, our_own_snow | 12,1 | 35 | lean +15 self | 30; ×3 at lean ≥ 20; ×0.2 at lean ≤ −20 |
+| `guests_of_the_iron_hall` | Guests of the Iron Hall | `crown_iron` | the_two_halls | friends_of_fandanar, our_own_snow | 14,1 | 35 | lean −15 self | 30; ×3 at lean ≤ −20; ×0.2 at lean ≥ 20 |
+| `our_own_snow` | Our Own Snow | `charter_free` | the_two_halls | friends_of_fandanar, guests_of_the_iron_hall | 16,1 | 35 | add_spirit own_snow | 30; ×3 at lean above −20 and below 20 |
+| `envoys_to_fandanar` | Envoys to Fandanar | `envoy` | friends_of_fandanar | — | 12,2 | 35 | lean +10 self; political_power 25 | 15 |
+| `a_place_in_the_accord` | A Place in the Accord | `banner_league` | envoys_to_fandanar | — | 12,3 | 35 | available: lean ≥ 50; unaligned; check zin_shared_cold_lands_accord_open; event_for Coldor accord_request (`zin_shared_cold_lands.2`) | 20 |
+| `envoys_to_the_iron_hall` | Envoys to the Iron Hall | `envoy` | guests_of_the_iron_hall | — | 14,2 | 35 | lean −10 self; political_power 25 | 15 |
+| `the_iron_halls_shield` | The Iron Hall's Shield | `crown_iron` | envoys_to_the_iron_hall | — | 14,3 | 35 | available: lean ≤ −50; exists Isengard; event_for Isengard shield_request (`zin_shared_cold_lands.3`) | 20 |
+| `markets_for_all_comers` | Markets for All Comers | `market_stalls` | our_own_snow | — | 16,2 | 35 | political_power 50; add_spirit open_markets | 15 |
+| `the_steading_endures` | The Steading Endures | `charter_free` | markets_for_all_comers | — | 16,3 | 35 | stability 0.05; call zin_shared_cold_lands_lean_toward_zero (`value` 10) | 15 |
+| `answer_the_free_steadings` | Answer the Bound Spears | `handshake_oath` | the_steading_endures | — | 16,4 | 35 | available: check zin_shared_cold_lands_free_steadings_exist; unaligned; event_for Fearno steadings_join_request (`zin_shared_cold_lands.4`) | 20 |
 
 On the historical path the AI picks by lean (the factors above): most clan realms start at lean 5 and take *Our Own Snow* or *Friends of Fandanar*; realms bordering Isengard (lean −20) take *Guests of the Iron Hall*; Holdon (lean 10) usually takes *Our Own Snow*. The joining focuses need leans that the historical path rarely reaches, so the factions stay small, as the mechanic intends.
 
@@ -155,14 +155,14 @@ The Houses are the public face of the Deliverer's network: a hospital and a grai
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_cold_coast` | The Cold Coast | `harbour_lake` | — | — | 18,0 | 35 | available: check zin_shared_cold_lands_is_coastal; building naval_base 1 random_coastal | 20 |
-| `fishing_fleets` | Fishing Fleets | `fishing_boats` | the_cold_coast | — | 17,1 | 35 | political_power 25; add_spirit fishing_fleets_spirit | 12 |
-| `the_harbour_wall` | The Harbour Wall | `fort_wall` | the_cold_coast | — | 19,1 | 35 | building coastal_bunker 1 random_coastal | 8 |
-| `the_carrying_boats` | The Carrying Boats | `shipwright_yard` | fishing_fleets | — | 17,2 | 35 | building dockyard 1 random_coastal; navy_experience 5 | 10 |
-| `ships_for_the_western_yards` | Ships for the Western Yards | `ship_voyage` | the_harbour_wall | — | 19,2 | 35 | available: global_flag zin_west_council; call zin_west_add_fleet (`value` 2); political_power 25 | 10 |
-| `fishermens_tales` | Fishermen's Tales | `lighthouse` | the_carrying_boats or ships_for_the_western_yards | — | 18,3 | 35 | flag zin_shared_cold_lands_heard_fishermen; navy_experience 5; tooltip "Black ships, the old men say. Nobody at court believes them." | 8 |
-| `against_the_black_water` | Against the Black Water | `black_isles` | fishermens_tales | — | 17,4 | 35 | available: global_flag zin_zol_rising; building coastal_bunker 1 random_coastal; building coastal_bunker 1 random_coastal; add_spirit black_water | 100 |
-| `a_harbour_for_strangers` | A Harbour for Strangers | `harbour_lake` | fishermens_tales | — | 19,4 | 35 | flag zin_einar_safe_harbour; stability 0.02 | 10; hist ×0 |
+| `the_cold_coast` | The Cold Coast | `harbour_lake` | — | — | 20,0 | 35 | available: check zin_shared_cold_lands_is_coastal; building naval_base 1 random_coastal | 20 |
+| `fishing_fleets` | Fishing Fleets | `fishing_boats` | the_cold_coast | — | 19,1 | 35 | political_power 25; add_spirit fishing_fleets_spirit | 12 |
+| `the_harbour_wall` | The Harbour Wall | `fort_wall` | the_cold_coast | — | 21,1 | 35 | building coastal_bunker 1 random_coastal | 8 |
+| `the_carrying_boats` | The Carrying Boats | `shipwright_yard` | fishing_fleets | — | 19,2 | 35 | building dockyard 1 random_coastal; navy_experience 5 | 10 |
+| `ships_for_the_western_yards` | Ships for the Western Yards | `ship_voyage` | the_harbour_wall | — | 21,2 | 35 | available: global_flag zin_west_council; call zin_west_add_fleet (`value` 2); political_power 25 | 10 |
+| `fishermens_tales` | Fishermen's Tales | `lighthouse` | the_carrying_boats or ships_for_the_western_yards | — | 19,3 | 35 | flag zin_shared_cold_lands_heard_fishermen; navy_experience 5; tooltip "Black ships, the old men say. Nobody at court believes them." | 8 |
+| `against_the_black_water` | Against the Black Water | `black_isles` | fishermens_tales | — | 18,4 | 35 | available: global_flag zin_zol_rising; building coastal_bunker 1 random_coastal; building coastal_bunker 1 random_coastal; add_spirit black_water | 100 |
+| `a_harbour_for_strangers` | A Harbour for Strangers | `harbour_lake` | fishermens_tales | — | 20,4 | 35 | flag zin_einar_safe_harbour; stability 0.02 | 10; hist ×0 |
 
 `zin_einar_safe_harbour` is a proposed journey hook (contract additions register): in stage 6 (ports of call), *Resupply the ship* gets AI weight ×2 under the dynamic rule. It does nothing under the historical rule, so the historical betrayal of one port still happens.
 
@@ -170,11 +170,11 @@ The Houses are the public face of the Deliverer's network: a hospital and a grai
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `under_a_greater_crown` | Under a Greater Crown | `seal_wax` | — | — | 22,0 | 35 | available: is_subject; stability 0.05; political_power 25 | 50 |
-| `tribute_of_furs` | Tribute of Furs | `tribute_chest` | under_a_greater_crown | — | 21,1 | 35 | call zin_shared_cold_lands_pay_tribute (overlord +25 political power); stability 0.02 | 20 |
-| `levies_for_the_overlord` | Levies for the Overlord | `spear_levy` | under_a_greater_crown | — | 23,1 | 35 | manpower 2000; army_experience 5 | 15 |
-| `a_voice_at_court` | A Voice at Court | `envoy` | tribute_of_furs or levies_for_the_overlord | — | 22,2 | 35 | political_power 50; call zin_shared_cold_lands_seek_voice (autonomy score +10) | 15 |
-| `the_charter_of_the_steading` | The Charter of the Steading | `charter_old` | a_voice_at_court | — | 22,3 | 35 | add_spirit steading_charter | 15 |
+| `under_a_greater_crown` | Under a Greater Crown | `seal_wax` | — | — | 24,0 | 35 | available: is_subject; stability 0.05; political_power 25 | 50 |
+| `tribute_of_furs` | Tribute of Furs | `tribute_chest` | under_a_greater_crown | — | 23,1 | 35 | call zin_shared_cold_lands_pay_tribute (overlord +25 political power); stability 0.02 | 20 |
+| `levies_for_the_overlord` | Levies for the Overlord | `spear_levy` | under_a_greater_crown | — | 25,1 | 35 | manpower 2000; army_experience 5 | 15 |
+| `a_voice_at_court` | A Voice at Court | `envoy` | tribute_of_furs or levies_for_the_overlord | — | 23,2 | 35 | political_power 50; call zin_shared_cold_lands_seek_voice (autonomy score +10) | 15 |
+| `the_charter_of_the_steading` | The Charter of the Steading | `charter_old` | a_voice_at_court | — | 23,3 | 35 | add_spirit steading_charter | 15 |
 
 ### F. The Far Edge (owns a far north-west state)
 
@@ -182,20 +182,20 @@ The Houses are the public face of the Deliverer's network: a hospital and a grai
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_far_edge` | The Far Edge of the World | `ice_field` | — | — | 25,0 | 35 | available: check zin_shared_cold_lands_owns_far_ice; political_power 25 | 15 |
-| `hunters_of_the_old_ice` | Hunters of the Old Ice | `wild_hunt` | the_far_edge | — | 24,1 | 35 | army_experience 5; add_spirit old_ice_hunters | 10 |
-| `the_ice_paths` | The Ice Paths | `footprints_snow` | the_far_edge | — | 26,1 | 35 | building infrastructure 1 random_owned | 10 |
-| `the_man_from_the_ice` | The Man from the Ice | `footprints_snow` | hunters_of_the_old_ice or the_ice_paths | — | 25,2 | 35 | allow_branch and available: global_flag zin_einar_awake; renown +2; regard +5; political_power 25 | 30 |
-| `songs_of_the_houseless_king` | Songs of the King Without a House | `traders_road` | the_man_from_the_ice | — | 25,3 | 35 | allow_branch and available: global_flag zin_einar_war_king; regard +5; war_support 0.02 | 15 |
+| `the_far_edge` | The Far Edge of the World | `ice_field` | — | — | 28,0 | 35 | available: check zin_shared_cold_lands_owns_far_ice; political_power 25 | 15 |
+| `hunters_of_the_old_ice` | Hunters of the Old Ice | `wild_hunt` | the_far_edge | — | 27,1 | 35 | army_experience 5; add_spirit old_ice_hunters | 10 |
+| `the_ice_paths` | The Ice Paths | `footprints_snow` | the_far_edge | — | 29,1 | 35 | building infrastructure 1 random_owned | 10 |
+| `the_man_from_the_ice` | The Man from the Ice | `footprints_snow` | hunters_of_the_old_ice or the_ice_paths | — | 27,2 | 35 | allow_branch and available: global_flag zin_einar_awake; renown +2; regard +5; political_power 25 | 30 |
+| `songs_of_the_houseless_king` | Songs of the King Without a House | `traders_road` | the_man_from_the_ice | — | 27,3 | 35 | allow_branch and available: global_flag zin_einar_war_king; regard +5; war_support 0.02 | 15 |
 
 ### Y. Near the Silent Castle (owns a Mp'E approach state or the Yeldenne landing)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_silent_castle` | The Silent Castle | `castle_ice` | — | — | 28,0 | 35 | available: check zin_shared_cold_lands_near_the_castle; stability 0.02; tooltip "A castle stands in the frozen north. Its lord does not ride out, and its light does not fail." | 15 |
-| `leave_the_castle_be` | Leave the Castle Be | `handshake_oath` | the_silent_castle | — | 27,1 | 35 | available: exists Yeldenne; non_aggression Yeldenne; flag zin_shared_cold_lands_friends_of_the_hall | 20 |
-| `watchers_on_the_snow` | Watchers on the Snow | `eye_watchful` | the_silent_castle | — | 29,1 | 35 | add_spirit snow_watch | 10 |
-| `the_light_is_gone` | The Light Is Gone | `castle_ice` | leave_the_castle_be or watchers_on_the_snow | — | 28,2 | 35 | available: global_flag zin_horos_dead; stability 0.03; political_power 25; tooltip "The green light in the north is gone. Nobody knows what the castle keeps now." | 30 |
+| `the_silent_castle` | The Silent Castle | `castle_ice` | — | — | 32,0 | 35 | available: check zin_shared_cold_lands_near_the_castle; stability 0.02; tooltip "A castle stands in the frozen north. Its lord does not ride out, and its light does not fail." | 15 |
+| `leave_the_castle_be` | Leave the Castle Be | `handshake_oath` | the_silent_castle | — | 31,1 | 35 | available: exists Yeldenne; non_aggression Yeldenne; flag zin_shared_cold_lands_friends_of_the_hall | 20 |
+| `watchers_on_the_snow` | Watchers on the Snow | `eye_watchful` | the_silent_castle | — | 33,1 | 35 | add_spirit snow_watch | 10 |
+| `the_light_is_gone` | The Light Is Gone | `castle_ice` | leave_the_castle_be or watchers_on_the_snow | — | 31,2 | 35 | available: global_flag zin_horos_dead; stability 0.03; political_power 25; tooltip "The green light in the north is gone. Nobody knows what the castle keeps now." | 30 |
 
 `zin_shared_cold_lands_friends_of_the_hall` is a proposed journey hook (contract additions register): when this country owns `zin_is_site_yeldenne_landing`, the AI weight of *Send guides inland* in *Landfall in the Frozen North* is ×2 under the dynamic rule (never under the historical rule). It adds no guide flag of its own, so the ambush formula is unchanged.
 
@@ -205,18 +205,18 @@ Holdon starts here. A clan realm whose government turns Light gains it.
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_free_towns` | The Free Towns of [ROOT.GetName] | `guild_hall` | — | — | 1,5 | 35 | available: ideology light; stability 0.03; political_power 25 | 30 |
-| `charters_of_the_coast_towns` | Charters of the Towns | `charter_free` | the_free_towns | — | 0,6 | 35 | add_spirit town_charters | 15 |
-| `the_towns_council` | The Towns' Council | `council_table` | the_free_towns | — | 2,6 | 35 | stability 0.05 | 15 |
-| `the_coast_league` | A League of Free Towns | `olive_branch` | charters_of_the_coast_towns or the_towns_council | — | 1,7 | 35 | available: check zin_shared_cold_lands_has_light_partner; call zin_shared_cold_lands_offer_coast_league (fires `zin_shared_cold_lands.5`) | 20 |
+| `the_free_towns` | The Free Towns of [ROOT.GetName] | `guild_hall` | — | — | 11,5 | 35 | available: ideology light; stability 0.03; political_power 25 | 30 |
+| `charters_of_the_coast_towns` | Charters of the Towns | `charter_free` | the_free_towns | — | 10,6 | 35 | add_spirit town_charters | 15 |
+| `the_towns_council` | The Towns' Council | `council_table` | the_free_towns | — | 12,6 | 35 | stability 0.05 | 15 |
+| `the_coast_league` | A League of Free Towns | `olive_branch` | charters_of_the_coast_towns or the_towns_council | — | 10,7 | 35 | available: check zin_shared_cold_lands_has_light_partner; call zin_shared_cold_lands_offer_coast_league (fires `zin_shared_cold_lands.5`) | 20 |
 
 ### N. The Neck Road (owns a Neck Road state)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_neck_steadings` | Steadings on the Neck | `traders_road` | — | — | 4,6 | 35 | available: check zin_shared_cold_lands_on_the_neck; building infrastructure 1 random_owned | 20 |
-| `toll_posts_on_the_neck` | Toll-Posts on the Neck | `toll_house` | the_neck_steadings | — | 3,7 | 35 | available: global_flag zin_cold_neck_road; political_power 50; add_spirit neck_tolls | 20 |
-| `traders_to_the_west` | Traders to the West | `caravan` | the_neck_steadings | — | 5,7 | 35 | political_power 25; add_spirit west_traders | 15 |
+| `the_neck_steadings` | Steadings on the Neck | `traders_road` | — | — | 7,6 | 35 | available: check zin_shared_cold_lands_on_the_neck; building infrastructure 1 random_owned | 20 |
+| `toll_posts_on_the_neck` | Toll-Posts on the Neck | `toll_house` | the_neck_steadings | — | 6,7 | 35 | available: global_flag zin_cold_neck_road; political_power 50; add_spirit neck_tolls | 20 |
+| `traders_to_the_west` | Traders to the West | `caravan` | the_neck_steadings | — | 8,7 | 35 | political_power 25; add_spirit west_traders | 15 |
 
 ### X. Word from the South (every country)
 
@@ -224,10 +224,10 @@ Holdon starts here. A clan realm whose government turns Light gains it.
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `word_from_the_south` | Word from the South | `banner_plain` | — | — | 11,6 | 35 | available: `or` [global_flag zin_war_of_last_crowns, global_flag zin_western_crossing, global_flag zin_zol_rising]; political_power 50 | 200 |
-| `keep_to_the_snows` | Keep to the Snows | `snow_peak` | word_from_the_south | send_spears_south | 10,7 | 35 | add_spirit keep_to_the_snows_spirit | 40; hist ×100 |
-| `send_spears_south` | Send Spears South | `spear_levy` | word_from_the_south | keep_to_the_snows | 12,7 | 35 | available: `or` [dark ≥ 50, global_flag zin_einar_named]; LC +2 | 15; ×2 if friend; hist ×0 |
-| `beside_the_heir` | Beside the Heir | `lone_sword` | send_spears_south | — | 12,8 | 35 | available: global_flag zin_einar_returned; friend; aid host {500, zin_arms_equipment 200}; join coalition | 100 |
+| `word_from_the_south` | Word from the South | `banner_plain` | — | — | 3,6 | 35 | available: `or` [global_flag zin_war_of_last_crowns, global_flag zin_western_crossing, global_flag zin_zol_rising]; political_power 50 | 200 |
+| `keep_to_the_snows` | Keep to the Snows | `snow_peak` | word_from_the_south | send_spears_south | 2,7 | 35 | add_spirit keep_to_the_snows_spirit | 40; hist ×100 |
+| `send_spears_south` | Send Spears South | `spear_levy` | word_from_the_south | keep_to_the_snows | 4,7 | 35 | available: `or` [dark ≥ 50, global_flag zin_einar_named]; LC +2 | 15; ×2 if friend; hist ×0 |
+| `beside_the_heir` | Beside the Heir | `lone_sword` | send_spears_south | — | 4,8 | 35 | available: global_flag zin_einar_returned; friend; aid host {500, zin_arms_equipment 200}; join coalition | 100 |
 
 ### V. The Long Winters (every country)
 
@@ -235,20 +235,20 @@ Holdon starts here. A clan realm whose government turns Light gains it.
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_long_winters` | The Long Winters | `ice_field` | — | — | 16,5 | 35 | political_power 25; tooltip "Every winter here is long. Some winters kill." | 30 |
-| `count_the_stores` | Count the Stores | `granary` | the_long_winters | — | 15,6 | 35 | political_power 25; stability 0.02 | 15 |
-| `furs_for_every_hearth` | Furs for Every Hearth | `herds` | the_long_winters | — | 17,6 | 35 | add_spirit winter_furs | 15 |
-| `bread_from_any_hand` | Bread from Any Hand | `alms_bread` | count_the_stores | — | 15,7 | 35 | available: check zin_cold_winter_is_hard; stability 0.03; call zin_shared_cold_lands_lean_toward_zero (`value` 5) | 20 |
-| `speak_at_the_winter_moot` | Speak at the Winter Moot | `council_table` | furs_for_every_hearth | — | 17,7 | 35 | political_power 50 | 15 |
-| `when_the_thaw_comes` | When the Thaw Comes | `farm_sowing` | bread_from_any_hand or speak_at_the_winter_moot | — | 16,8 | 70 | add_spirit thaw_markets | 10 |
+| `the_long_winters` | The Long Winters | `ice_field` | — | — | 18,5 | 35 | political_power 25; tooltip "Every winter here is long. Some winters kill." | 30 |
+| `count_the_stores` | Count the Stores | `granary` | the_long_winters | — | 17,6 | 35 | political_power 25; stability 0.02 | 15 |
+| `furs_for_every_hearth` | Furs for Every Hearth | `herds` | the_long_winters | — | 19,6 | 35 | add_spirit winter_furs | 15 |
+| `bread_from_any_hand` | Bread from Any Hand | `alms_bread` | count_the_stores | — | 17,7 | 35 | available: check zin_cold_winter_is_hard; stability 0.03; call zin_shared_cold_lands_lean_toward_zero (`value` 5) | 20 |
+| `speak_at_the_winter_moot` | Speak at the Winter Moot | `council_table` | furs_for_every_hearth | — | 19,7 | 35 | political_power 50 | 15 |
+| `when_the_thaw_comes` | When the Thaw Comes | `farm_sowing` | bread_from_any_hand or speak_at_the_winter_moot | — | 17,8 | 70 | add_spirit thaw_markets | 10 |
 
 ### K. Kin of the High Snows (minor people yeti or giants)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `kin_of_the_high_snows` | Kin of the High Snows | `snow_peak` | — | — | 25,6 | 35 | available: the K condition; political_power 25; stability 0.02 | 20 |
-| `hunting_bands` | Hunting Bands of the Kin | `yeti_claw` | kin_of_the_high_snows | — | 24,7 | 35 | research [zin_cat_kin] 0.5 ×1 | 15 |
-| `the_old_kin_muster` | The Old Kin Muster | `giant_hammer` | kin_of_the_high_snows | — | 26,7 | 35 | army_experience 10 | 15 |
+| `kin_of_the_high_snows` | Kin of the High Snows | `snow_peak` | — | — | 26,6 | 35 | available: the K condition; political_power 25; stability 0.02 | 20 |
+| `hunting_bands` | Hunting Bands of the Kin | `yeti_claw` | kin_of_the_high_snows | — | 25,7 | 35 | research [zin_cat_kin] 0.5 ×1 | 15 |
+| `the_old_kin_muster` | The Old Kin Muster | `giant_hammer` | kin_of_the_high_snows | — | 27,7 | 35 | army_experience 10 | 15 |
 
 ### Count
 

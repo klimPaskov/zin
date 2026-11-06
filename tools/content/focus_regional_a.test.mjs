@@ -19,22 +19,22 @@ const realm = old => countryTable().find(c => c.key === successor(old).primary).
 const DIR = `${ZIN}/docs/design/focus`;
 // tree id -> [country, focuses, spirits, events, max x, max y] (the spec tables)
 const TREES = {
-  regional_isengard: ['Isengard', 45, 8, 2, 22, 8],
+  regional_isengard: ['Isengard', 45, 8, 2, 21, 8],
   regional_horidor: ['Horidor', 32, 10, 1, 18, 8],
-  regional_windwaith: ['Windwaith', 34, 9, 2, 19, 9],
-  regional_fearno: ['Fearno', 37, 9, 3, 19, 8],
+  regional_windwaith: ['Windwaith', 34, 9, 2, 18, 9],
+  regional_fearno: ['Fearno', 37, 9, 3, 20, 8],
   regional_titanos: ['Titanos', 31, 6, 1, 18, 8],
   regional_yeti_lands: ['Yeti Lands', 30, 8, 1, 18, 8],
-  regional_dondor: ['Dondor', 49, 16, 8, 22, 9],
-  regional_blackton: ['Blackton', 39, 14, 6, 24, 7],
-  regional_dulundur: ['Dulundur', 36, 10, 4, 23, 9],
-  regional_bordon: ['Bordon', 31, 6, 4, 22, 6],
+  regional_dondor: ['Dondor', 49, 16, 8, 18, 9],
+  regional_blackton: ['Blackton', 39, 14, 6, 21, 7],
+  regional_dulundur: ['Dulundur', 36, 10, 4, 22, 9],
+  regional_bordon: ['Bordon', 31, 6, 4, 20, 6],
   regional_dreson: ['Dreson', 31, 10, 2, 22, 8],
-  regional_troll_forest: ['Troll Forest', 30, 9, 3, 22, 8],
+  regional_troll_forest: ['Troll Forest', 30, 9, 3, 20, 8],
   regional_nezer: ['Nezer', 32, 9, 3, 18, 8],
   regional_demon: ['Demon', 30, 6, 3, 18, 8],
   regional_dolon: ['Dolon', 30, 7, 2, 14, 8],
-  regional_olen: ['Olen', 32, 10, 6, 20, 8],
+  regional_olen: ['Olen', 32, 10, 6, 19, 8],
   regional_nan: ['Nan', 30, 10, 7, 20, 8],
 };
 const IDS = Object.keys(TREES);

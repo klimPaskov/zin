@@ -290,7 +290,16 @@ export function validateTree(data, ctx) {
   const copyEntry = (v, p) => obj(v, p, {
     from: (x, q) => str(x, q, { re: RE.id, what: 'a shared tree id' }), module: moduleTag,
     root_at: (x, q) => { if (!Array.isArray(x) || x.length !== 2 || !x.every(isInt)) err(q, 'must be [x, y]'); },
-  }, { root_prerequisite: prerequisite });
+  }, {
+    root_prerequisite: prerequisite,
+    positions: (x, q) => {
+      if (!isObj(x)) return err(q, 'must be an object');
+      for (const [k, xy] of Object.entries(x)) {
+        if (!RE.id.test(k)) err(`${q}.${k}`, 'is not a valid focus key');
+        if (!Array.isArray(xy) || xy.length !== 2 || !xy.every(isInt)) err(`${q}.${k}`, 'must be [x, y]');
+      }
+    },
+  });
 
   obj(data, '$', {
     ...top, focuses: (v, p) => list(v, p, focus, { min: 1 }),

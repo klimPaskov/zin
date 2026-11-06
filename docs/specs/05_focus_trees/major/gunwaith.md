@@ -23,17 +23,17 @@ Tree id `gunwaith`; country Gunwaith (tier A, [01_tiers_and_coverage.md](../01_t
 | Columns | Rows | Branch | Opens | Drives |
 | --- | --- | --- | --- | --- |
 | 0–3 | 0–6 | A. The Clan Halls (court) | start | Political power; the war-thanes or the king's peace; truce drift |
-| 5–7 | 0–5 | B. Horses and Timber (economy) | start | Industry; the Neck Road; the tariff protest |
-| 9–11 | 0–7 | C. The Grey Ford (Girdon) | start; war half after `zin_west_truce_broken` | `zin_west_truce`; the feud; peace or hegemony over Girdon |
-| 13–15 | 0–5 | D. The Lawspeaker's Rock (law) | start; lower half hidden until `zin_einar_awake` | The trial; regard; renown |
-| 16–18 | 0–5 | E. The Clans in Arms (army) | start | Army, manpower, spirits |
-| 20–24 | 0–6 | F. The Ford Council (western diplomacy) | start | Grudge, unity, the council, the West's course |
-| 25–29 | 0–6 | G. Ships for a Long Voyage (navy) | start | `zin_west_fleet` |
-| 15–18 | 7–15 | H. The Western Crossing (historical route) | *Cross for the Old Claims* | Pledges, launch, landings, Parim |
-| 15–18 | 16–19 | I. The Shore | Parim or the surrenders | Strain, evacuation, the stranded, or holding Parim |
-| 20–22 | 7–10 | L. Our Own Shore | *The West Keeps Its Own Shore* | Western hegemony and trade |
-| 23–25 | 7–11 | K. The Western Relief | *The Western Relief* | Landing as allies against the dark |
-| 26–28 | 12–16 | J. Beside Former Foes | hidden until `zin_einar_returned` | Einar's coalition; the way home |
+| 4–7 | 0–5 | B. Horses and Timber (economy) | start | Industry; the Neck Road; the tariff protest |
+| 7–11 | 0–7 | C. The Grey Ford (Girdon) | start; war half after `zin_west_truce_broken` | `zin_west_truce`; the feud; peace or hegemony over Girdon |
+| 12–16 | 0–5 | D. The Lawspeaker's Rock (law) | start; lower half hidden until `zin_einar_awake` | The trial; regard; renown |
+| 22–25 | 0–5 | E. The Clans in Arms (army) | start | Army, manpower, spirits |
+| 12–21 | 0–6 | F. The Ford Council (western diplomacy) | start | Grudge, unity, the council, the West's course |
+| 26–29 | 0–7 | G. Ships for a Long Voyage (navy) | start | `zin_west_fleet` |
+| 8–13 | 7–15 | H. The Western Crossing (historical route) | *Cross for the Old Claims* | Pledges, launch, landings, Parim |
+| 10–12 | 16–19 | I. The Shore | Parim or the surrenders | Strain, evacuation, the stranded, or holding Parim |
+| 15–17 | 7–10 | L. Our Own Shore | *The West Keeps Its Own Shore* | Western hegemony and trade |
+| 18–21 | 7–11 | K. The Western Relief | *The Western Relief* | Landing as allies against the dark |
+| 25–27 | 12–16 | J. Beside Former Foes | hidden until `zin_einar_returned` | Einar's coalition; the way home |
 
 The grid is 30 columns wide (x 0 to 29) and 20 rows deep (y 0 to 19).
 
@@ -65,10 +65,10 @@ More notation:
 | `datids_grievance` | Thane Datid's Grievance | thanes_speak | — | 3,2 | 35 | event datids_grievance (zin_gunwaith.2); truce −5 | 15; hist ×3 |
 | `the_kings_peace` | The King's Peace | call_the_clan_moot | heed_the_war_thanes | 1,3 | 70 | swap_spirit weary_clans → kings_peace; truce +10; unity +5 | 50; hist ×0 |
 | `heed_the_war_thanes` | Heed the War-Thanes | datids_grievance | the_kings_peace | 3,3 | 70 | swap_spirit weary_clans → war_thanes; truce −10; grudge +5 (Gunwaith) | 50; hist ×10 |
-| `one_law_one_crown` | One Law, One Crown | the_kings_peace or heed_the_war_thanes | — | 2,4 | 70 | political_power 100; stability 0.05 | 20 |
-| `clan_levies_charter` | The Clan Levies Charter | one_law_one_crown | — | 1,5 | 35 | manpower 8000; add_spirit clan_levies | 12 |
-| `taryns_banner` | Taryn's Banner | one_law_one_crown | — | 3,5 | 35 | war_support 0.05; army_experience 10; tooltip "Gunwaith's banner flew in the First Age under its own commanders." | 12 |
-| `clans_as_one` | The Clans as One | clan_levies_charter and taryns_banner | — | 2,6 | 70 | swap_spirit clan_halls_spirit → clans_as_one_spirit; stability 0.05 | 15 |
+| `one_law_one_crown` | One Law, One Crown | the_kings_peace or heed_the_war_thanes | — | 1,4 | 70 | political_power 100; stability 0.05 | 20 |
+| `clan_levies_charter` | The Clan Levies Charter | one_law_one_crown | — | 0,5 | 35 | manpower 8000; add_spirit clan_levies | 12 |
+| `taryns_banner` | Taryn's Banner | one_law_one_crown | — | 2,5 | 35 | war_support 0.05; army_experience 10; tooltip "Gunwaith's banner flew in the First Age under its own commanders." | 12 |
+| `clans_as_one` | The Clans as One | clan_levies_charter and taryns_banner | — | 0,6 | 70 | swap_spirit clan_halls_spirit → clans_as_one_spirit; stability 0.05 | 15 |
 
 ### Branch B: Horses and Timber
 
@@ -81,10 +81,10 @@ More notation:
 | `timber_rights` | Timber Rights of the Clans | horse_fairs | — | 7,1 | 35 | building dockyard 1 random_coastal; fleet +2 | 12 |
 | `market_towns` | The Market Towns | highland_studs | — | 5,2 | 70 | building industrial_complex 1 random_owned; building infrastructure 1 random_owned | 10 |
 | `sawmills_of_the_west` | Sawmills of the West | timber_rights | — | 7,2 | 70 | building industrial_complex 1 random_owned; fleet +2 | 10 |
-| `the_neck_road` | The Neck Road | market_towns or sawmills_of_the_west | — | 6,3 | 35 | event_for Coldor zin_cold.70; building infrastructure 1 random_owned | 15; hist ×2 |
-| `western_forges` | Western Forges | the_neck_road | — | 5,4 | 70 | building arms_factory 2 capital | 10; ×2 with `zin_west_route_crossing` |
-| `tariff_protest` | No Tariff Without Answer | the_neck_road | — | 7,4 | 35 | event_for Aenor zin_west.10; grudge +3 (Gunwaith) | 15; hist ×2 |
-| `war_chest_of_the_west` | The War Chest of the West | western_forges and tariff_protest | — | 6,5 | 70 | political_power 75; equipment zin_arms_equipment 1500; add_spirit war_chest | 10; ×3 after `zin_war_of_last_crowns` |
+| `the_neck_road` | The Neck Road | market_towns or sawmills_of_the_west | — | 5,3 | 35 | event_for Coldor zin_cold.70; building infrastructure 1 random_owned | 15; hist ×2 |
+| `western_forges` | Western Forges | the_neck_road | — | 4,4 | 70 | building arms_factory 2 capital | 10; ×2 with `zin_west_route_crossing` |
+| `tariff_protest` | No Tariff Without Answer | the_neck_road | — | 6,4 | 35 | event_for Aenor zin_west.10; grudge +3 (Gunwaith) | 15; hist ×2 |
+| `war_chest_of_the_west` | The War Chest of the West | western_forges and tariff_protest | — | 5,5 | 70 | political_power 75; equipment zin_arms_equipment 1500; add_spirit war_chest | 10; ×3 after `zin_war_of_last_crowns` |
 
 ### Branch C: The Grey Ford
 
@@ -97,15 +97,15 @@ More notation:
 | `garrisons_on_the_ford` | Garrisons on the Ford | the_grey_ford | — | 11,1 | 35 | building bunker 1 grey_ford; truce −5 | 15; hist ×3 |
 | `shared_tolls` | Shared Tolls at the Ford | ford_commission | — | 9,2 | 35 | political_power 50; truce +5; for_country Girdon: political_power 25 | 10 |
 | `answer_the_ford_raids` | Answer the Ford Raids | garrisons_on_the_ford | — | 11,2 | 35 | army_experience 5; war_support 0.03; truce −10 | 12; hist ×3 |
-| `the_ford_holds` | The Ford Holds | shared_tolls | blood_at_the_ford | 9,3 | 70 | available: variable zin_west_truce above 69, not global_flag zin_west_truce_broken; global_flag zin_west_truce_permanent; unity +15; for_country Girdon: stability 0.05 | 40; hist ×0 |
-| `blood_at_the_ford` | Blood at the Grey Ford | shared_tolls or answer_the_ford_raids | the_ford_holds | 11,3 | 35 | available: global_flag zin_west_truce_broken; war_support 0.05; timed_spirit ford_feud 180 | 100 |
-| `bridge_of_stone` | A Bridge of Stone at the Ford | the_ford_holds | — | 9,4 | 70 | building infrastructure 2 grey_ford; unity +5; for_country Girdon: building infrastructure 1 capital | 10 |
-| `ride_to_the_ford` | Ride to the Ford | blood_at_the_ford | — | 11,4 | 35 | available: global_flag zin_west_truce_broken; army_experience 10; if global_flag zin_west_grey_ford_war: timed_spirit ford_riders 90 | 80 |
-| `peace_at_the_ford` | Peace at the Ford | bridge_of_stone or ride_to_the_ford | — | 10,5 | 35 | available: not global_flag zin_west_grey_ford_war; stability 0.05; unity +5; remove_spirit ford_feud | 60 |
-| `brothers_of_the_ford` | Brothers of the Ford | peace_at_the_ford | girdon_must_bend | 9,6 | 35 | non_aggression Girdon; call zin_gunwaith_heal_the_ford; unity +10 | 40; hist ×2 |
-| `girdon_must_bend` | Girdon Must Bend | peace_at_the_ford | brothers_of_the_ford | 11,6 | 35 | claims_on Girdon; war_support 0.05; unity −10 | 5; hist ×0 |
-| `the_river_league` | The River League | brothers_of_the_ford | — | 9,7 | 70 | guarantee Girdon; for_country Girdon: building dockyard 1 capital; fleet +5 | 15 |
-| `the_river_mouths` | The River Mouths | girdon_must_bend | — | 11,7 | 35 | available: (global_flag zin_war_of_last_crowns or variable zin_gathering_dark above 24), not at_war; wargoal Girdon puppet_wargoal_focus | 30; hist ×0 |
+| `the_ford_holds` | The Ford Holds | shared_tolls | blood_at_the_ford | 8,3 | 70 | available: variable zin_west_truce above 69, not global_flag zin_west_truce_broken; global_flag zin_west_truce_permanent; unity +15; for_country Girdon: stability 0.05 | 40; hist ×0 |
+| `blood_at_the_ford` | Blood at the Grey Ford | shared_tolls or answer_the_ford_raids | the_ford_holds | 10,3 | 35 | available: global_flag zin_west_truce_broken; war_support 0.05; timed_spirit ford_feud 180 | 100 |
+| `bridge_of_stone` | A Bridge of Stone at the Ford | the_ford_holds | — | 8,4 | 70 | building infrastructure 2 grey_ford; unity +5; for_country Girdon: building infrastructure 1 capital | 10 |
+| `ride_to_the_ford` | Ride to the Ford | blood_at_the_ford | — | 10,4 | 35 | available: global_flag zin_west_truce_broken; army_experience 10; if global_flag zin_west_grey_ford_war: timed_spirit ford_riders 90 | 80 |
+| `peace_at_the_ford` | Peace at the Ford | bridge_of_stone or ride_to_the_ford | — | 8,5 | 35 | available: not global_flag zin_west_grey_ford_war; stability 0.05; unity +5; remove_spirit ford_feud | 60 |
+| `brothers_of_the_ford` | Brothers of the Ford | peace_at_the_ford | girdon_must_bend | 7,6 | 35 | non_aggression Girdon; call zin_gunwaith_heal_the_ford; unity +10 | 40; hist ×2 |
+| `girdon_must_bend` | Girdon Must Bend | peace_at_the_ford | brothers_of_the_ford | 9,6 | 35 | claims_on Girdon; war_support 0.05; unity −10 | 5; hist ×0 |
+| `the_river_league` | The River League | brothers_of_the_ford | — | 7,7 | 70 | guarantee Girdon; for_country Girdon: building dockyard 1 capital; fleet +5 | 15 |
+| `the_river_mouths` | The River Mouths | girdon_must_bend | — | 9,7 | 35 | available: (global_flag zin_war_of_last_crowns or variable zin_gathering_dark above 24), not at_war; wargoal Girdon puppet_wargoal_focus | 30; hist ×0 |
 
 ### Branch D: The Lawspeaker's Rock
 
@@ -113,14 +113,14 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `lawspeakers_rock` | The Lawspeaker's Rock | — | — | 14,0 | 35 | stability 0.03; political_power 25 | 15 |
-| `old_law_rolls` | The Old Law Rolls | lawspeakers_rock | — | 13,1 | 35 | political_power 50 | 10 |
-| `judges_on_circuit` | Judges on Circuit | lawspeakers_rock | — | 15,1 | 35 | stability 0.05 | 10 |
+| `lawspeakers_rock` | The Lawspeaker's Rock | — | — | 15,0 | 35 | stability 0.03; political_power 25 | 15 |
+| `old_law_rolls` | The Old Law Rolls | lawspeakers_rock | — | 14,1 | 35 | political_power 50 | 10 |
+| `judges_on_circuit` | Judges on Circuit | lawspeakers_rock | — | 16,1 | 35 | stability 0.05 | 10 |
 | `no_man_above_the_law` | No Man Above the Law | old_law_rolls and judges_on_circuit | — | 14,2 | 70 | add_spirit law_above_all; flag zin_gunwaith_law_above_all | 12; hist ×3 |
-| `judgment_remembered` | A Judgment Remembered | no_man_above_the_law | — | 14,3 | 35 | allow_branch: global_flag zin_einar_awake; available: variable zin_einar_stage above 2 (global; the Road South and its trial are past); regard +10; renown +3; stability 0.03 | 30 |
-| `war_king_remembered` | The War-King Remembered | judgment_remembered | — | 13,4 | 35 | available: global_flag zin_einar_war_king; unity +5; regard +5 | 20 |
-| `songs_of_the_houseless_king` | Songs of the King Without a House | judgment_remembered | — | 15,4 | 35 | available: global_flag zin_einar_war_king; renown +5; war_support 0.02 | 10 |
-| `weigh_the_warning` | Weigh the Warning from the East | war_king_remembered or songs_of_the_houseless_king | — | 14,5 | 35 | available: global_flag zin_einar_named; if flag zin_einar_heeded: grudge −10 (Gunwaith), flag zin_gunwaith_weighs_the_warning; else: political_power 25 | 10; hist ×0 |
+| `judgment_remembered` | A Judgment Remembered | no_man_above_the_law | — | 13,3 | 35 | allow_branch: global_flag zin_einar_awake; available: variable zin_einar_stage above 2 (global; the Road South and its trial are past); regard +10; renown +3; stability 0.03 | 30 |
+| `war_king_remembered` | The War-King Remembered | judgment_remembered | — | 12,4 | 35 | available: global_flag zin_einar_war_king; unity +5; regard +5 | 20 |
+| `songs_of_the_houseless_king` | Songs of the King Without a House | judgment_remembered | — | 14,4 | 35 | available: global_flag zin_einar_war_king; renown +5; war_support 0.02 | 10 |
+| `weigh_the_warning` | Weigh the Warning from the East | war_king_remembered or songs_of_the_houseless_king | — | 12,5 | 35 | available: global_flag zin_einar_named; if flag zin_einar_heeded: grudge −10 (Gunwaith), flag zin_gunwaith_weighs_the_warning; else: political_power 25 | 10; hist ×0 |
 
 ### Branch E: The Clans in Arms
 
@@ -128,15 +128,15 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `clans_in_arms` | The Clans in Arms | — | — | 17,0 | 35 | army_experience 10; research land_doctrine 0.5 ×1 | 20 |
-| `hill_fighters` | Hill Fighters of the North | clans_in_arms | — | 16,1 | 35 | research zin_cat_arms 0.5 ×1 | 10 |
-| `horse_clans` | The Horse Clans | clans_in_arms | — | 18,1 | 35 | add_spirit horse_clans_spirit | 10 |
-| `drill_on_the_moors` | Drill on the Moors | hill_fighters | — | 16,2 | 70 | research land_doctrine 0.5 ×2 | 8 |
-| `lancers_of_gunwaith` | Lancers of Gunwaith | horse_clans | — | 18,2 | 35 | equipment zin_mounts_equipment 1000; army_experience 10 | 8 |
-| `clan_war_bands` | The Clan War-Bands | drill_on_the_moors and lancers_of_gunwaith | — | 17,3 | 70 | add_spirit clan_war_bands_spirit; manpower 5000 | 10 |
-| `hill_forts` | The Hill Forts | clan_war_bands | — | 16,4 | 35 | building bunker 1 capital; building bunker 1 random_owned | 6 |
-| `muster_of_the_thanes` | Muster of the Thanes | clan_war_bands | — | 18,4 | 35 | available: global_flag zin_west_route_crossing or global_flag zin_west_route_relief or at_war; manpower 15000; war_support 0.05 | 30 |
-| `the_western_host` | The Western Host | hill_forts or muster_of_the_thanes | — | 17,5 | 70 | add_spirit western_host; army_experience 25 | 15; ×3 with `zin_west_route_crossing` |
+| `clans_in_arms` | The Clans in Arms | — | — | 24,0 | 35 | army_experience 10; research land_doctrine 0.5 ×1 | 20 |
+| `hill_fighters` | Hill Fighters of the North | clans_in_arms | — | 23,1 | 35 | research zin_cat_arms 0.5 ×1 | 10 |
+| `horse_clans` | The Horse Clans | clans_in_arms | — | 25,1 | 35 | add_spirit horse_clans_spirit | 10 |
+| `drill_on_the_moors` | Drill on the Moors | hill_fighters | — | 23,2 | 70 | research land_doctrine 0.5 ×2 | 8 |
+| `lancers_of_gunwaith` | Lancers of Gunwaith | horse_clans | — | 25,2 | 35 | equipment zin_mounts_equipment 1000; army_experience 10 | 8 |
+| `clan_war_bands` | The Clan War-Bands | drill_on_the_moors and lancers_of_gunwaith | — | 23,3 | 70 | add_spirit clan_war_bands_spirit; manpower 5000 | 10 |
+| `hill_forts` | The Hill Forts | clan_war_bands | — | 22,4 | 35 | building bunker 1 capital; building bunker 1 random_owned | 6 |
+| `muster_of_the_thanes` | Muster of the Thanes | clan_war_bands | — | 24,4 | 35 | available: global_flag zin_west_route_crossing or global_flag zin_west_route_relief or at_war; manpower 15000; war_support 0.05 | 30 |
+| `the_western_host` | The Western Host | hill_forts or muster_of_the_thanes | — | 22,5 | 70 | add_spirit western_host; army_experience 25 | 15; ×3 with `zin_west_route_crossing` |
 
 ### Branch F: The Ford Council
 
@@ -144,20 +144,20 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `voices_of_the_west` | Voices of the West | — | — | 22,0 | 35 | political_power 25; grudge +3 (Gunwaith) | 25 |
-| `envoys_to_the_courts` | Envoys to the Western Courts | voices_of_the_west | — | 21,1 | 35 | unity +3; political_power 25 | 15 |
-| `price_of_aenoran_gold` | The Price of Aenoran Gold | voices_of_the_west | — | 23,1 | 35 | event aenoran_gold (zin_gunwaith.3) | 12; hist ×2 |
-| `merchant_republics` | The Merchant Republics | envoys_to_the_courts | — | 20,2 | 35 | grudge +5 (Kradlon); grudge +5 (Corogon); unity +3 | 12 |
-| `old_crowns_of_the_west` | The Old Crowns of the West | envoys_to_the_courts | — | 22,2 | 35 | grudge +5 (Varnondor); grudge +5 (Lambin); unity +3 | 12 |
-| `buldor_contracts` | The Buldor Contracts | price_of_aenoran_gold | — | 24,2 | 35 | event_for Buldor buldor_contracts (zin_gunwaith.4) | 10 |
-| `convene_the_ford_council` | Convene the Ford Council | merchant_republics or old_crowns_of_the_west | — | 21,3 | 35 | available: check zin_west_council_can_meet; call zin_west_convene_council | 200 |
-| `western_purse` | The Western Purse | buldor_contracts | — | 24,3 | 35 | political_power 50; fleet +3 | 10 |
-| `grievances_of_the_west` | The Grievances of the West | convene_the_ford_council | — | 20,4 | 35 | grudge +5 all; unity +5 | 20; hist ×2 |
-| `a_god_on_aenors_throne` | A God on Aenor's Throne | convene_the_ford_council | — | 22,4 | 35 | available: global_flag zin_aurevan_crowned; grudge +3 all; war_support 0.03 | 20 |
-| `question_of_the_sea` | The Question of the Sea | grievances_of_the_west or a_god_on_aenors_throne | — | 22,5 | 70 | available: check zin_west_question_open; political_power 50 | 100 |
-| `cross_for_the_old_claims` | Cross for the Old Claims | question_of_the_sea | west_keeps_its_own_shore, the_western_relief | 18,6 | 35 | call zin_west_set_route (crossing); war_support 0.10; grudge +5 all | resolve; hist ×100 |
-| `west_keeps_its_own_shore` | The West Keeps Its Own Shore | question_of_the_sea | cross_for_the_old_claims, the_western_relief | 21,6 | 35 | call zin_west_set_route (divided); stability 0.05 | 100 − resolve; hist ×0 |
-| `the_western_relief` | The Western Relief | question_of_the_sea | cross_for_the_old_claims, west_keeps_its_own_shore | 24,6 | 35 | available: check zin_gunwaith_relief_possible; call zin_west_set_route (relief); regard +5 | 2 × average council regard; hist ×0 |
+| `voices_of_the_west` | Voices of the West | — | — | 19,0 | 35 | political_power 25; grudge +3 (Gunwaith) | 25 |
+| `envoys_to_the_courts` | Envoys to the Western Courts | voices_of_the_west | — | 18,1 | 35 | unity +3; political_power 25 | 15 |
+| `price_of_aenoran_gold` | The Price of Aenoran Gold | voices_of_the_west | — | 21,1 | 35 | event aenoran_gold (zin_gunwaith.3) | 12; hist ×2 |
+| `merchant_republics` | The Merchant Republics | envoys_to_the_courts | — | 17,2 | 35 | grudge +5 (Kradlon); grudge +5 (Corogon); unity +3 | 12 |
+| `old_crowns_of_the_west` | The Old Crowns of the West | envoys_to_the_courts | — | 19,2 | 35 | grudge +5 (Varnondor); grudge +5 (Lambin); unity +3 | 12 |
+| `buldor_contracts` | The Buldor Contracts | price_of_aenoran_gold | — | 21,2 | 35 | event_for Buldor buldor_contracts (zin_gunwaith.4) | 10 |
+| `convene_the_ford_council` | Convene the Ford Council | merchant_republics or old_crowns_of_the_west | — | 17,3 | 35 | available: check zin_west_council_can_meet; call zin_west_convene_council | 200 |
+| `western_purse` | The Western Purse | buldor_contracts | — | 21,3 | 35 | political_power 50; fleet +3 | 10 |
+| `grievances_of_the_west` | The Grievances of the West | convene_the_ford_council | — | 16,4 | 35 | grudge +5 all; unity +5 | 20; hist ×2 |
+| `a_god_on_aenors_throne` | A God on Aenor's Throne | convene_the_ford_council | — | 18,4 | 35 | available: global_flag zin_aurevan_crowned; grudge +3 all; war_support 0.03 | 20 |
+| `question_of_the_sea` | The Question of the Sea | grievances_of_the_west or a_god_on_aenors_throne | — | 16,5 | 70 | available: check zin_west_question_open; political_power 50 | 100 |
+| `cross_for_the_old_claims` | Cross for the Old Claims | question_of_the_sea | west_keeps_its_own_shore, the_western_relief | 12,6 | 35 | call zin_west_set_route (crossing); war_support 0.10; grudge +5 all | resolve; hist ×100 |
+| `west_keeps_its_own_shore` | The West Keeps Its Own Shore | question_of_the_sea | cross_for_the_old_claims, the_western_relief | 16,6 | 35 | call zin_west_set_route (divided); stability 0.05 | 100 − resolve; hist ×0 |
+| `the_western_relief` | The Western Relief | question_of_the_sea | cross_for_the_old_claims, west_keeps_its_own_shore | 20,6 | 35 | available: check zin_gunwaith_relief_possible; call zin_west_set_route (relief); regard +5 | 2 × average council regard; hist ×0 |
 
 ### Branch G: Ships for a Long Voyage
 
@@ -165,18 +165,18 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `western_shipwrights` | Western Shipwrights | — | — | 27,0 | 35 | building dockyard 1 random_coastal; fleet +3 | 15 |
-| `merchant_fleets` | Merchant Fleets of the West | western_shipwrights | — | 26,1 | 35 | equipment convoy_1 20; political_power 25 | 10 |
-| `harbours_of_gunwaith` | Harbours of Gunwaith | western_shipwrights | — | 28,1 | 35 | building naval_base 2 random_coastal | 10 |
-| `charts_of_the_pupor_ocean` | Charts of the Pupor Ocean | merchant_fleets | — | 25,2 | 35 | event_for Adel island_charter (zin_gunwaith.5); navy_experience 10 | 10; hist ×2 |
-| `timber_from_the_north` | Timber from the North | merchant_fleets or harbours_of_gunwaith | — | 27,2 | 35 | building dockyard 1 random_coastal; fleet +3 | 10 |
+| `western_shipwrights` | Western Shipwrights | — | — | 28,0 | 35 | building dockyard 1 random_coastal; fleet +3 | 15 |
+| `merchant_fleets` | Merchant Fleets of the West | western_shipwrights | — | 27,1 | 35 | equipment convoy_1 20; political_power 25 | 10 |
+| `harbours_of_gunwaith` | Harbours of Gunwaith | western_shipwrights | — | 29,1 | 35 | building naval_base 2 random_coastal | 10 |
+| `charts_of_the_pupor_ocean` | Charts of the Pupor Ocean | merchant_fleets | — | 26,3 | 35 | event_for Adel island_charter (zin_gunwaith.5); navy_experience 10 | 10; hist ×2 |
+| `timber_from_the_north` | Timber from the North | merchant_fleets or harbours_of_gunwaith | — | 28,3 | 35 | building dockyard 1 random_coastal; fleet +3 | 10 |
 | `war_galleys` | War Galleys | harbours_of_gunwaith | — | 29,2 | 70 | research zin_cat_galleys 0.5 ×2 | 8 |
-| `sea_captains_guild` | The Sea-Captains' Guild | charts_of_the_pupor_ocean or timber_from_the_north | — | 26,3 | 35 | add_spirit sea_captains; navy_experience 10 | 10 |
-| `the_great_yards` | The Great Yards | timber_from_the_north or war_galleys | — | 28,3 | 70 | building dockyard 2 random_coastal; fleet +3 | 10 |
-| `ships_for_a_long_voyage` | Ships for a Long Voyage | sea_captains_guild and the_great_yards | — | 27,4 | 70 | available: global_flag zin_west_council; fleet +10 | 20; ×5 with `zin_west_route_crossing` |
-| `transports_of_the_west` | Transports of the West | ships_for_a_long_voyage | — | 26,5 | 35 | available: global_flag zin_west_route_crossing or global_flag zin_west_route_relief; fleet +10; add_spirit transports | 30 |
-| `escorts_for_the_host` | Escorts for the Host | ships_for_a_long_voyage | — | 28,5 | 35 | available: global_flag zin_west_route_crossing or global_flag zin_west_route_relief; research naval_doctrine 0.5 ×1; navy_experience 20 | 25 |
-| `the_crossing_fleet` | The Crossing Fleet | transports_of_the_west and escorts_for_the_host | — | 27,6 | 70 | fleet +10; add_spirit crossing_fleet | 30 |
+| `sea_captains_guild` | The Sea-Captains' Guild | charts_of_the_pupor_ocean or timber_from_the_north | — | 27,4 | 35 | add_spirit sea_captains; navy_experience 10 | 10 |
+| `the_great_yards` | The Great Yards | timber_from_the_north or war_galleys | — | 29,4 | 70 | building dockyard 2 random_coastal; fleet +3 | 10 |
+| `ships_for_a_long_voyage` | Ships for a Long Voyage | sea_captains_guild and the_great_yards | — | 27,5 | 70 | available: global_flag zin_west_council; fleet +10 | 20; ×5 with `zin_west_route_crossing` |
+| `transports_of_the_west` | Transports of the West | ships_for_a_long_voyage | — | 26,6 | 35 | available: global_flag zin_west_route_crossing or global_flag zin_west_route_relief; fleet +10; add_spirit transports | 30 |
+| `escorts_for_the_host` | Escorts for the Host | ships_for_a_long_voyage | — | 28,6 | 35 | available: global_flag zin_west_route_crossing or global_flag zin_west_route_relief; research naval_doctrine 0.5 ×1; navy_experience 20 | 25 |
+| `the_crossing_fleet` | The Crossing Fleet | transports_of_the_west and escorts_for_the_host | — | 26,7 | 70 | fleet +10; add_spirit crossing_fleet | 30 |
 
 ### Branch H: The Western Crossing
 
@@ -184,19 +184,19 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `call_to_cross` | The Call to Cross | cross_for_the_old_claims | — | 17,7 | 35 | call zin_west_call_pledges | 200 |
-| `oaths_on_the_shore` | Oaths on the Shore | call_to_cross | — | 16,8 | 35 | manpower 10000; war_support 0.05; unity +5 | 50 |
-| `sea_lords_plan` | The Sea-Lords' Plan | call_to_cross | — | 18,8 | 35 | research naval_doctrine 0.5 ×1; fleet +5; call zin_gunwaith_recruit (zin_gunwaith_ostra) | 50 |
-| `launch_the_crossing` | Launch the Crossing | oaths_on_the_shore and sea_lords_plan | — | 17,9 | 35 | available: check zin_west_crossing_ready; call zin_west_launch_crossing | 500 |
-| `the_isle_first` | The Isle First | launch_the_crossing | — | 16,10 | 35 | available: global_flag zin_western_crossing; timed_spirit isle_landings 180; army_experience 10 | 60 |
-| `the_wide_sea_crossed` | The Wide Sea Crossed | launch_the_crossing | — | 18,10 | 35 | available: global_flag zin_western_crossing; navy_experience 15; fleet +5 | 50 |
-| `seize_the_western_ports` | Seize the Western Ports | the_isle_first or the_wide_sea_crossed | — | 17,11 | 35 | available: check zin_west_holds_aenor_states; timed_spirit beachheads 180 | 80 |
-| `march_on_parim` | The March on Parim | seize_the_western_ports | — | 16,12 | 35 | available: check zin_west_holds_aenor_states; timed_spirit march_on_parim_spirit 180; war_support 0.05 | 80 |
-| `accept_the_surrenders` | Accept the Surrenders | seize_the_western_ports | — | 18,12 | 35 | available: check zin_west_holds_aenor_states; call zin_west_grant_surrenders | 50 |
-| `keys_of_parim` | The Keys of Parim | march_on_parim | — | 17,13 | 35 | available: check zin_west_controls_parim; political_power 100; war_support 0.05 | 500 |
-| `claim_the_throne_of_men` | Claim the Throne of Men | keys_of_parim | parim_as_pledge | 16,14 | 35 | call zin_west_choose_parim (claim) | 20; hist ×100 |
-| `parim_as_pledge` | Hold Parim as a Pledge | keys_of_parim | claim_the_throne_of_men | 18,14 | 35 | call zin_west_choose_parim (pledge) | 20; hist ×0 |
-| `governors_of_parim` | Governors of Parim | claim_the_throne_of_men or parim_as_pledge | — | 17,15 | 35 | add_spirit western_garrison; strain −5 | 60 |
+| `call_to_cross` | The Call to Cross | cross_for_the_old_claims | — | 12,7 | 35 | call zin_west_call_pledges | 200 |
+| `oaths_on_the_shore` | Oaths on the Shore | call_to_cross | — | 11,8 | 35 | manpower 10000; war_support 0.05; unity +5 | 50 |
+| `sea_lords_plan` | The Sea-Lords' Plan | call_to_cross | — | 13,8 | 35 | research naval_doctrine 0.5 ×1; fleet +5; call zin_gunwaith_recruit (zin_gunwaith_ostra) | 50 |
+| `launch_the_crossing` | Launch the Crossing | oaths_on_the_shore and sea_lords_plan | — | 11,9 | 35 | available: check zin_west_crossing_ready; call zin_west_launch_crossing | 500 |
+| `the_isle_first` | The Isle First | launch_the_crossing | — | 10,10 | 35 | available: global_flag zin_western_crossing; timed_spirit isle_landings 180; army_experience 10 | 60 |
+| `the_wide_sea_crossed` | The Wide Sea Crossed | launch_the_crossing | — | 12,10 | 35 | available: global_flag zin_western_crossing; navy_experience 15; fleet +5 | 50 |
+| `seize_the_western_ports` | Seize the Western Ports | the_isle_first or the_wide_sea_crossed | — | 10,11 | 35 | available: check zin_west_holds_aenor_states; timed_spirit beachheads 180 | 80 |
+| `march_on_parim` | The March on Parim | seize_the_western_ports | — | 9,12 | 35 | available: check zin_west_holds_aenor_states; timed_spirit march_on_parim_spirit 180; war_support 0.05 | 80 |
+| `accept_the_surrenders` | Accept the Surrenders | seize_the_western_ports | — | 11,12 | 35 | available: check zin_west_holds_aenor_states; call zin_west_grant_surrenders | 50 |
+| `keys_of_parim` | The Keys of Parim | march_on_parim | — | 9,13 | 35 | available: check zin_west_controls_parim; political_power 100; war_support 0.05 | 500 |
+| `claim_the_throne_of_men` | Claim the Throne of Men | keys_of_parim | parim_as_pledge | 8,14 | 35 | call zin_west_choose_parim (claim) | 20; hist ×100 |
+| `parim_as_pledge` | Hold Parim as a Pledge | keys_of_parim | claim_the_throne_of_men | 10,14 | 35 | call zin_west_choose_parim (pledge) | 20; hist ×0 |
+| `governors_of_parim` | Governors of Parim | claim_the_throne_of_men or parim_as_pledge | — | 8,15 | 35 | add_spirit western_garrison; strain −5 | 60 |
 
 ### Branch I: The Shore
 
@@ -204,13 +204,13 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `dead_and_the_south` | Death from the North, Fire from the South | governors_of_parim or accept_the_surrenders | — | 17,16 | 35 | available: global_flag zin_zol_rising or global_flag zin_velkhar_marches; event dead_and_south (zin_gunwaith.6); army_experience 10 | 60 |
-| `sail_home` | Sail Home | dead_and_the_south | hold_what_we_took | 16,17 | 7 | available: global_flag zin_west_evacuation; fleet +5; remove_spirit western_garrison | 200 |
-| `hold_what_we_took` | Hold What We Took | dead_and_the_south | sail_home | 18,17 | 35 | available: global_flag zin_west_route_hold; war_support 0.05; strain −10 | 100 |
-| `fleet_at_the_shore` | The Fleet at the Shore | sail_home | — | 16,18 | 14 | available: global_flag zin_west_evacuation, not global_flag zin_west_evacuated; fleet +10; navy_experience 10 | 200 |
-| `a_crown_across_the_sea` | A Crown Across the Sea | hold_what_we_took | — | 18,18 | 70 | available: check zin_west_controls_parim; political_power 100; stability 0.05; add_spirit crown_across_the_sea | 50 |
-| `those_left_behind` | Those Left Behind | fleet_at_the_shore | — | 15,19 | 35 | available: global_flag zin_west_evacuated; stability 0.05; political_power 50 | 50 |
-| `the_western_regency` | The Western Regency of Parim | a_crown_across_the_sea | — | 18,19 | 35 | available: check zin_west_controls_parim; strain −10; political_power 50 | 30 |
+| `dead_and_the_south` | Death from the North, Fire from the South | governors_of_parim or accept_the_surrenders | — | 11,16 | 35 | available: global_flag zin_zol_rising or global_flag zin_velkhar_marches; event dead_and_south (zin_gunwaith.6); army_experience 10 | 60 |
+| `sail_home` | Sail Home | dead_and_the_south | hold_what_we_took | 10,17 | 7 | available: global_flag zin_west_evacuation; fleet +5; remove_spirit western_garrison | 200 |
+| `hold_what_we_took` | Hold What We Took | dead_and_the_south | sail_home | 12,17 | 35 | available: global_flag zin_west_route_hold; war_support 0.05; strain −10 | 100 |
+| `fleet_at_the_shore` | The Fleet at the Shore | sail_home | — | 10,18 | 14 | available: global_flag zin_west_evacuation, not global_flag zin_west_evacuated; fleet +10; navy_experience 10 | 200 |
+| `a_crown_across_the_sea` | A Crown Across the Sea | hold_what_we_took | — | 12,18 | 70 | available: check zin_west_controls_parim; political_power 100; stability 0.05; add_spirit crown_across_the_sea | 50 |
+| `those_left_behind` | Those Left Behind | fleet_at_the_shore | — | 10,19 | 35 | available: global_flag zin_west_evacuated; stability 0.05; political_power 50 | 50 |
+| `the_western_regency` | The Western Regency of Parim | a_crown_across_the_sea | — | 12,19 | 35 | available: check zin_west_controls_parim; strain −10; political_power 50 | 30 |
 
 ### Branch L: Our Own Shore
 
@@ -218,12 +218,12 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `our_own_shore` | Our Own Shore | west_keeps_its_own_shore | — | 21,7 | 35 | stability 0.05; political_power 50 | 50 |
-| `first_crown_of_the_west` | First Crown of the West | our_own_shore | — | 20,8 | 70 | available: variable zin_gathering_dark above 24; call zin_gunwaith_claim_lesser_crowns | 20 |
-| `accord_on_the_neck` | An Accord on the Neck | our_own_shore | — | 22,8 | 35 | non_aggression Coldor; political_power 25 | 15 |
-| `lesser_crowns_bend` | The Lesser Crowns Bend | first_crown_of_the_west | — | 20,9 | 35 | available: not at_war; call zin_gunwaith_wargoal_lesser_crown | 15 |
-| `western_trade_league` | The Western Trade League | accord_on_the_neck | — | 22,9 | 70 | add_spirit western_trade_league_spirit; unity +10 | 15 |
-| `the_western_peace` | The Western Peace | lesser_crowns_bend or western_trade_league | — | 21,10 | 70 | add_spirit western_peace; stability 0.05 | 15 |
+| `our_own_shore` | Our Own Shore | west_keeps_its_own_shore | — | 16,7 | 35 | stability 0.05; political_power 50 | 50 |
+| `first_crown_of_the_west` | First Crown of the West | our_own_shore | — | 15,8 | 70 | available: variable zin_gathering_dark above 24; call zin_gunwaith_claim_lesser_crowns | 20 |
+| `accord_on_the_neck` | An Accord on the Neck | our_own_shore | — | 17,8 | 35 | non_aggression Coldor; political_power 25 | 15 |
+| `lesser_crowns_bend` | The Lesser Crowns Bend | first_crown_of_the_west | — | 15,9 | 35 | available: not at_war; call zin_gunwaith_wargoal_lesser_crown | 15 |
+| `western_trade_league` | The Western Trade League | accord_on_the_neck | — | 17,9 | 70 | add_spirit western_trade_league_spirit; unity +10 | 15 |
+| `the_western_peace` | The Western Peace | lesser_crowns_bend or western_trade_league | — | 15,10 | 70 | add_spirit western_peace; stability 0.05 | 15 |
 
 ### Branch K: The Western Relief
 
@@ -231,13 +231,13 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `letters_to_parim` | Letters to Parim | the_western_relief | — | 24,7 | 35 | event_for Aenor zin_west.50 | 100 |
-| `answer_the_lost_cause` | Answer the Lost Cause | letters_to_parim | — | 23,8 | 35 | flag zin_lost_cause_member; call zin_lost_cause_add_strength (5); regard +5 | 50 |
-| `relief_fleet` | The Relief Fleet | letters_to_parim | — | 25,8 | 35 | fleet +10; navy_experience 10 | 50 |
-| `land_as_friends` | Land as Friends | answer_the_lost_cause and relief_fleet | — | 24,9 | 35 | available: global_flag zin_war_of_last_crowns; call zin_west_launch_relief | 500 |
-| `shields_on_the_shore` | Shields on the Shore | land_as_friends | — | 23,10 | 35 | add_spirit shields_on_the_shore_spirit | 50 |
-| `west_remembers_dardan` | The West Remembers Dardan | land_as_friends | — | 25,10 | 35 | war_support 0.10; army_experience 15; tooltip "Western banners stood with the Grand Alliance in the First Age." | 40 |
-| `wardens_beyond_the_sea` | Wardens Beyond the Sea | shields_on_the_shore or west_remembers_dardan | — | 24,11 | 70 | add_spirit wardens_beyond_the_sea_spirit; regard +10 | 40 |
+| `letters_to_parim` | Letters to Parim | the_western_relief | — | 20,7 | 35 | event_for Aenor zin_west.50 | 100 |
+| `answer_the_lost_cause` | Answer the Lost Cause | letters_to_parim | — | 19,8 | 35 | flag zin_lost_cause_member; call zin_lost_cause_add_strength (5); regard +5 | 50 |
+| `relief_fleet` | The Relief Fleet | letters_to_parim | — | 21,8 | 35 | fleet +10; navy_experience 10 | 50 |
+| `land_as_friends` | Land as Friends | answer_the_lost_cause and relief_fleet | — | 19,9 | 35 | available: global_flag zin_war_of_last_crowns; call zin_west_launch_relief | 500 |
+| `shields_on_the_shore` | Shields on the Shore | land_as_friends | — | 18,10 | 35 | add_spirit shields_on_the_shore_spirit | 50 |
+| `west_remembers_dardan` | The West Remembers Dardan | land_as_friends | — | 20,10 | 35 | war_support 0.10; army_experience 15; tooltip "Western banners stood with the Grand Alliance in the First Age." | 40 |
+| `wardens_beyond_the_sea` | Wardens Beyond the Sea | shields_on_the_shore or west_remembers_dardan | — | 18,11 | 70 | add_spirit wardens_beyond_the_sea_spirit; regard +10 | 40 |
 
 ### Branch J: Beside Former Foes
 
@@ -245,12 +245,12 @@ More notation:
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `beside_former_foes` | Beside Former Foes | — | — | 27,12 | 35 | allow_branch: global_flag zin_einar_returned; available: flag zin_west_stranded or global_flag zin_west_route_relief; call zin_einar_join_coalition; army_experience 10 | 300 |
-| `under_the_old_banner` | Under the War-King's Banner | beside_former_foes | — | 26,13 | 35 | available: global_flag zin_west_remembers_war_king; add_spirit old_banner; regard +5 | 60 |
-| `against_the_deathless` | Against the Deathless | beside_former_foes | — | 28,13 | 35 | timed_spirit against_the_deathless_spirit 365; research land_doctrine 0.5 ×1 | 60 |
-| `hailed_by_the_living` | Hailed by the Living | under_the_old_banner or against_the_deathless | — | 27,14 | 35 | available: global_flag zin_einar_restored or global_flag zin_velkhar_body_destroyed; war_support 0.05; regard +10 | 60 |
-| `the_long_way_home` | The Long Way Home | hailed_by_the_living | — | 27,15 | 35 | available: global_flag zin_afrit_dead or global_flag zin_einar_crowned; stability 0.05; political_power 50 | 60 |
-| `equals_across_the_sea` | Equals Across the Sea | the_long_way_home | — | 27,16 | 35 | available: global_flag zin_einar_crowned; event_for Aenor equals_across_the_sea (zin_gunwaith.7) | 60 |
+| `beside_former_foes` | Beside Former Foes | — | — | 26,12 | 35 | allow_branch: global_flag zin_einar_returned; available: flag zin_west_stranded or global_flag zin_west_route_relief; call zin_einar_join_coalition; army_experience 10 | 300 |
+| `under_the_old_banner` | Under the War-King's Banner | beside_former_foes | — | 25,13 | 35 | available: global_flag zin_west_remembers_war_king; add_spirit old_banner; regard +5 | 60 |
+| `against_the_deathless` | Against the Deathless | beside_former_foes | — | 27,13 | 35 | timed_spirit against_the_deathless_spirit 365; research land_doctrine 0.5 ×1 | 60 |
+| `hailed_by_the_living` | Hailed by the Living | under_the_old_banner or against_the_deathless | — | 25,14 | 35 | available: global_flag zin_einar_restored or global_flag zin_velkhar_body_destroyed; war_support 0.05; regard +10 | 60 |
+| `the_long_way_home` | The Long Way Home | hailed_by_the_living | — | 25,15 | 35 | available: global_flag zin_afrit_dead or global_flag zin_einar_crowned; stability 0.05; political_power 50 | 60 |
+| `equals_across_the_sea` | Equals Across the Sea | the_long_way_home | — | 25,16 | 35 | available: global_flag zin_einar_crowned; event_for Aenor equals_across_the_sea (zin_gunwaith.7) | 60 |
 
 ### Count
 
@@ -277,7 +277,7 @@ The branch hangs from `western_forges`. Its decisions, events, relics and script
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `kin_in_the_ice` | Kin in the Ice | `frozen_gate` | western_forges | — | 4,6 | 70 | — | flag `zin_deep_kin_in_ice`; if exists `Coldor`: opinion `ice_kin_opinion` with Coldor both ways; stab 0.02 | base 10 |
+| `kin_in_the_ice` | Kin in the Ice | `frozen_gate` | western_forges | — | 3,6 | 70 | — | flag `zin_deep_kin_in_ice`; if exists `Coldor`: opinion `ice_kin_opinion` with Coldor both ways; stab 0.02 | base 10 |
 
 Opinion modifiers added: `ice_kin_opinion` (Kin in the Ice, 15, decay 0.5).
 

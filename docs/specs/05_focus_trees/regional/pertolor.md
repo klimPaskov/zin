@@ -18,38 +18,38 @@ Rows are the tree's focuses in file order. A focus prerequisite list with severa
 
 | Key | Name | x | y | Days | Prerequisites | Exclusive | Icon |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `headmens_hall` | The Headmen's Hall | 0 | 0 | 35 | - | - | `council_table` |
-| `the_headmen_council` | The Headmen's Council | 2 | 1 | 35 | headmens_hall | - | `feast_table` |
+| `headmens_hall` | The Headmen's Hall | 4 | 0 | 35 | - | - | `council_table` |
+| `the_headmen_council` | The Headmen's Council | 8 | 1 | 35 | headmens_hall | - | `feast_table` |
 | `the_loaf_custom` | The Loaf Custom | 1 | 1 | 35 | headmens_hall | - | `alms_bread` |
-| `the_town_below` | The Town Below the Castle | 0 | 2 | 35 | headmens_hall | - | `guild_hall` |
-| `the_valley_treaty` | A Treaty with the Valley | 1 | 4 | 35 | the_town_below | - | `envoy` |
-| `simoto_charter` | The Charter of Simoto | 0 | 3 | 35 | the_town_below | - | `charter_old` |
-| `the_valley_road` | The Valley Road | 1 | 3 | 35 | the_loaf_custom | - | `traders_road` |
-| `the_valley_levy` | The Valley Levy | 3 | 4 | 35 | the_valley_road | - | `levy_muster` |
-| `the_town_wall` | The Wall of Simoto | 0 | 4 | 35 | simoto_charter | - | `fort_wall` |
-| `the_unyielding_hall` | The Unyielding Hall | 0 | 5 | 70 | the_town_wall | - | `palace_wards` |
-| `the_ram_s_due` | The Ram's Due | 4 | 0 | 35 | - | - | `herds` |
-| `the_due_paid` | The Due Paid | 4 | 1 | 35 | the_ram_s_due | - | `seal_wax` |
-| `the_due_untouched` | The Due Untouched | 3 | 2 | 35 | the_due_paid | - | `footprints_snow` |
-| `the_ram_fair` | The Ram Fair | 5 | 2 | 35 | the_due_paid | - | `banner_plain` |
-| `the_long_light` | The Long Light | 4 | 2 | 70 | the_due_paid | - | `castle_ice` |
-| `the_black_faced_flock` | The Black-Faced Flock | 5 | 3 | 35 | the_long_light | - | `herds` |
-| `the_wool_market` | The Wool Market | 5 | 4 | 35 | the_black_faced_flock | - | `market_stalls` |
-| `mutton_for_the_crowns` | Mutton for the Crowns | 6 | 4 | 35 | the_black_faced_flock | - | `caravan` |
-| `cousins_to_both_crowns` | Cousins to Both Crowns | 8 | 0 | 35 | - | - | `two_crowns` |
-| `the_hozening_match` | The Hozening Match | 8 | 1 | 35 | cousins_to_both_crowns | - | `banner_league` |
-| `a_melkgard_match` | A Match with Melkgard | 7 | 2 | 35 | the_hozening_match | a_coldor_match | `handshake_oath` |
-| `a_coldor_match` | A Match with Coldor | 9 | 2 | 35 | the_hozening_match | a_melkgard_match | `crown_iron` |
-| `marriage_gifts` | The Marriage Gifts | 9 | 3 | 35 | a_coldor_match | - | `feast_table` |
-| `the_tribes_of_the_ice` | The Tribes of the Ice | 2 | 4 | 35 | the_valley_road | - | `ice_field` |
-| `watchers_on_the_coast` | Watchers on the Coast | 2 | 5 | 35 | the_tribes_of_the_ice | - | `lighthouse` |
-| `light_the_shore_beacon` | Light the Shore Beacon | 2 | 6 | 35 | watchers_on_the_coast | - | `beacon` |
-| `await_the_worthy` | Await the Worthy | 3 | 5 | 70 | the_tribes_of_the_ice | - | `heir_rolls` |
-| `send_guides_to_the_landing` | Send Guides to the Landing | 3 | 7 | 35 | light_the_shore_beacon + await_the_worthy | - | `compass_rose` |
-| `seal_the_hall` | Seal the Hall | 4 | 7 | 35 | await_the_worthy | - | `crystal_green` |
-| `deny_the_dark` | Deny the Dark | 4 | 8 | 70 | seal_the_hall | - | `ward_circle` |
-| `open_for_the_heir` | Open for the Heir | 3 | 9 | 35 | deny_the_dark | seek_a_second_bearer | `frozen_gate` |
-| `seek_a_second_bearer` | Seek a Second Bearer | 5 | 9 | 70 | deny_the_dark | open_for_the_heir | `potent_blade` |
+| `the_town_below` | The Town Below the Castle | 6 | 1 | 35 | headmens_hall | - | `guild_hall` |
+| `the_valley_treaty` | A Treaty with the Valley | 7 | 2 | 35 | the_town_below | - | `envoy` |
+| `simoto_charter` | The Charter of Simoto | 5 | 2 | 35 | the_town_below | - | `charter_old` |
+| `the_valley_road` | The Valley Road | 1 | 2 | 35 | the_loaf_custom | - | `traders_road` |
+| `the_valley_levy` | The Valley Levy | 0 | 3 | 35 | the_valley_road | - | `levy_muster` |
+| `the_town_wall` | The Wall of Simoto | 5 | 3 | 35 | simoto_charter | - | `fort_wall` |
+| `the_unyielding_hall` | The Unyielding Hall | 5 | 4 | 70 | the_town_wall | - | `palace_wards` |
+| `the_ram_s_due` | The Ram's Due | 9 | 0 | 35 | - | - | `herds` |
+| `the_due_paid` | The Due Paid | 9 | 3 | 35 | the_ram_s_due | - | `seal_wax` |
+| `the_due_untouched` | The Due Untouched | 7 | 4 | 35 | the_due_paid | - | `footprints_snow` |
+| `the_ram_fair` | The Ram Fair | 9 | 4 | 35 | the_due_paid | - | `banner_plain` |
+| `the_long_light` | The Long Light | 11 | 4 | 70 | the_due_paid | - | `castle_ice` |
+| `the_black_faced_flock` | The Black-Faced Flock | 11 | 5 | 35 | the_long_light | - | `herds` |
+| `the_wool_market` | The Wool Market | 10 | 6 | 35 | the_black_faced_flock | - | `market_stalls` |
+| `mutton_for_the_crowns` | Mutton for the Crowns | 12 | 6 | 35 | the_black_faced_flock | - | `caravan` |
+| `cousins_to_both_crowns` | Cousins to Both Crowns | 11 | 0 | 35 | - | - | `two_crowns` |
+| `the_hozening_match` | The Hozening Match | 11 | 1 | 35 | cousins_to_both_crowns | - | `banner_league` |
+| `a_melkgard_match` | A Match with Melkgard | 10 | 2 | 35 | the_hozening_match | a_coldor_match | `handshake_oath` |
+| `a_coldor_match` | A Match with Coldor | 12 | 2 | 35 | the_hozening_match | a_melkgard_match | `crown_iron` |
+| `marriage_gifts` | The Marriage Gifts | 12 | 3 | 35 | a_coldor_match | - | `feast_table` |
+| `the_tribes_of_the_ice` | The Tribes of the Ice | 2 | 3 | 35 | the_valley_road | - | `ice_field` |
+| `watchers_on_the_coast` | Watchers on the Coast | 1 | 4 | 35 | the_tribes_of_the_ice | - | `lighthouse` |
+| `light_the_shore_beacon` | Light the Shore Beacon | 1 | 5 | 35 | watchers_on_the_coast | - | `beacon` |
+| `await_the_worthy` | Await the Worthy | 3 | 4 | 70 | the_tribes_of_the_ice | - | `heir_rolls` |
+| `send_guides_to_the_landing` | Send Guides to the Landing | 2 | 6 | 35 | light_the_shore_beacon + await_the_worthy | - | `compass_rose` |
+| `seal_the_hall` | Seal the Hall | 4 | 5 | 35 | await_the_worthy | - | `crystal_green` |
+| `deny_the_dark` | Deny the Dark | 4 | 6 | 70 | seal_the_hall | - | `ward_circle` |
+| `open_for_the_heir` | Open for the Heir | 3 | 7 | 35 | deny_the_dark | seek_a_second_bearer | `frozen_gate` |
+| `seek_a_second_bearer` | Seek a Second Bearer | 5 | 7 | 70 | deny_the_dark | open_for_the_heir | `potent_blade` |
 
 ## Events and spirits
 

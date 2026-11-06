@@ -12,7 +12,7 @@ One focus tree for the three small realms of the Middle Lands that never took th
 | Tier | C, shared (40 to 70 focuses); 58 focuses |
 | Countries | Olodor (OLO, gnomes), Dunelaeth (DNL, elves), Aenor Forest (ANR, the Baelim, a tree people separate from the ents) |
 | What one realm sees | the 21 shared focuses and its own 12 or 13 |
-| Columns, rows | 0 to 21, 0 to 12 (shared rows 0 to 4, realm branches rows 6 to 12) |
+| Columns, rows | 0 to 18, 0 to 12 (shared rows 0 to 4, realm branches rows 6 to 12) |
 | Events | namespace `zin_shared_middle_free`, ids 1 to 5 |
 | Spirits | 19 |
 | Data | `docs/design/focus/shared_middle_free.json` |
@@ -115,64 +115,64 @@ All catalog keys. Requested keys (proposed): `gnome_holt_door` (a round door in 
 
 | Key | Name | Prerequisites | Excl. | x,y | Days | Icon | Opens / available | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- | --- |
-| `outside_the_charters` | Outside the Charters | — | — | 9,0 | 35 | `banner_plain` | — | pp 50; stab 0.05 | 100 |
-| `how_the_world_finds_us` | How the World Finds Us | outside_the_charters | — | 3,1 | 35 | `compass_rose` | — | pp 25 | 60 |
-| `stay_unseen` | Stay Unseen | how_the_world_finds_us | friends_in_parim, the_near_neighbours | 1,2 | 35 | `mask_veiled` | — | spirit `unseen` | 30; ×3 if hist and country Olodor; ×2 if country Aenor Forest |
-| `friends_in_parim` | Friends in Parim | how_the_world_finds_us | stay_unseen, the_near_neighbours | 3,2 | 35 | `palace_parim` | — | spirit `parim_friends` | 20; ×0.5 if hist |
-| `the_near_neighbours` | The Near Neighbours | how_the_world_finds_us | stay_unseen, friends_in_parim | 5,2 | 35 | `handshake_oath` | — | spirit `near_friends` | 30; ×3 if hist and country Dunelaeth |
-| `the_hidden_ways` | The Hidden Ways | stay_unseen | — | 1,3 | 70 | `scout_lantern` | — | swap `unseen`→`unseen_2` | 30 |
-| `an_envoy_to_parim` | An Envoy to Parim | friends_in_parim | — | 3,3 | 35 | `envoy` | — | call zin_aenor_event_for_parim(event: free_realm_asks_friendship) | 40 |
-| `gifts_for_the_neighbours` | Gifts for the Neighbours | the_near_neighbours | — | 5,3 | 35 | `tribute_chest` | — | if country Olodor: if exists Aenor: opinion Aenor `good_neighbours` both ways; if exists Hirolon: opinion Hirolon `good_neighbours` both ways; if country Dunelaeth: if exists Kingson: opinion Kingson `good_neighbours` both ways; if exists Herrodon: opinion Herrodon `kin_letters` both ways; if country Aenor Forest: if exists Selen: opinion Selen `good_neighbours` both ways; if exists Konori: opinion Konori `good_neighbours` both ways | 40 |
-| `a_free_realm` | A Free Realm | the_hidden_ways / an_envoy_to_parim / gifts_for_the_neighbours | — | 3,4 | 70 | `chain_broken` | — | pp 75; stab 0.05 | 30 |
-| `what_the_land_gives` | What the Land Gives | outside_the_charters | — | 8,1 | 70 | `farm_sowing` | — | bld infrastructure 1 @capital; res [zin_cat_granaries] 0.5 ×1 | 40 |
-| `tend_the_land` | Tend the Land | what_the_land_gives | — | 7,2 | 70 | `granary` | — | bld industrial_complex 1 @capital | 30 |
-| `trade_at_the_edge` | Trade at the Edge | what_the_land_gives | — | 9,2 | 70 | `traders_road` | — | pp 50; bld infrastructure 1 @random_owned | 30 |
-| `the_edge_markets` | The Edge Markets | tend_the_land / trade_at_the_edge | — | 8,3 | 70 | `market_stalls` | — | bld industrial_complex 1 @random_owned; pp 25 | 25 |
-| `the_old_defences` | The Old Defences | outside_the_charters | — | 12,1 | 70 | `fort_wall` | — | bld bunker 1 @capital | 35 |
-| `watchers_at_the_edge` | Watchers at the Edge | the_old_defences | — | 11,2 | 70 | `eye_watchful` | — | res [zin_cat_beacons] 0.5 ×1; army_xp 5 | 25 |
-| `the_folk_under_arms` | The Folk Under Arms | the_old_defences | — | 13,2 | 70 | `levy_muster` | — | mp 1000; if country Dunelaeth: zin_elven_arms_equipment 200 else: zin_arms_equipment 200 | 25 |
-| `nobody_passes_uninvited` | Nobody Passes Uninvited | watchers_at_the_edge + the_folk_under_arms | — | 12,3 | 70 | `pass_fort` | — | bld bunker 1 @random_owned; army_xp 10 | 25 |
-| `when_the_dead_come` | When the Dead Come | outside_the_charters | — | 16,1 | 35 | `grave_host` | avail: (at war or global_flag zin_war_of_last_crowns) | ws 0.1 | 60 |
-| `shelter_the_fleeing` | Shelter the Fleeing | when_the_dead_come | — | 15,2 | 70 | `alms_bread` | — | timed `refuge` 365d; mp 1000 | 40; ×1.5 if focus_done stay_unseen |
-| `stand_with_the_living` | Stand with the Living | when_the_dead_come | — | 17,2 | 70 | `sword_shield` | — | army_xp 15; ws 0.05 | 30; ×1.5 if focus_done friends_in_parim |
-| `the_free_realms_endure` | The Free Realms Endure | shelter_the_fleeing / stand_with_the_living | — | 16,3 | 70 | `banner_laid_down` | — | pp 75; stab 0.05 | 30 |
-| `the_pots_of_tovodor` | The Pots of Tovodor | — | — | 3,6 | 35 | `coin_chest` | allow: country Olodor | spirit `luck_of_the_holts`; zin_olodor_luck = 10; tooltip | 60 |
+| `outside_the_charters` | Outside the Charters | — | — | 6,0 | 35 | `banner_plain` | — | pp 50; stab 0.05 | 100 |
+| `how_the_world_finds_us` | How the World Finds Us | outside_the_charters | — | 12,2 | 35 | `compass_rose` | — | pp 25 | 60 |
+| `stay_unseen` | Stay Unseen | how_the_world_finds_us | friends_in_parim, the_near_neighbours | 10,3 | 35 | `mask_veiled` | — | spirit `unseen` | 30; ×3 if hist and country Olodor; ×2 if country Aenor Forest |
+| `friends_in_parim` | Friends in Parim | how_the_world_finds_us | stay_unseen, the_near_neighbours | 12,3 | 35 | `palace_parim` | — | spirit `parim_friends` | 20; ×0.5 if hist |
+| `the_near_neighbours` | The Near Neighbours | how_the_world_finds_us | stay_unseen, friends_in_parim | 14,3 | 35 | `handshake_oath` | — | spirit `near_friends` | 30; ×3 if hist and country Dunelaeth |
+| `the_hidden_ways` | The Hidden Ways | stay_unseen | — | 10,4 | 70 | `scout_lantern` | — | swap `unseen`→`unseen_2` | 30 |
+| `an_envoy_to_parim` | An Envoy to Parim | friends_in_parim | — | 12,4 | 35 | `envoy` | — | call zin_aenor_event_for_parim(event: free_realm_asks_friendship) | 40 |
+| `gifts_for_the_neighbours` | Gifts for the Neighbours | the_near_neighbours | — | 14,4 | 35 | `tribute_chest` | — | if country Olodor: if exists Aenor: opinion Aenor `good_neighbours` both ways; if exists Hirolon: opinion Hirolon `good_neighbours` both ways; if country Dunelaeth: if exists Kingson: opinion Kingson `good_neighbours` both ways; if exists Herrodon: opinion Herrodon `kin_letters` both ways; if country Aenor Forest: if exists Selen: opinion Selen `good_neighbours` both ways; if exists Konori: opinion Konori `good_neighbours` both ways | 40 |
+| `a_free_realm` | A Free Realm | the_hidden_ways / an_envoy_to_parim / gifts_for_the_neighbours | — | 10,5 | 70 | `chain_broken` | — | pp 75; stab 0.05 | 30 |
+| `what_the_land_gives` | What the Land Gives | outside_the_charters | — | 5,1 | 70 | `farm_sowing` | — | bld infrastructure 1 @capital; res [zin_cat_granaries] 0.5 ×1 | 40 |
+| `tend_the_land` | Tend the Land | what_the_land_gives | — | 4,2 | 70 | `granary` | — | bld industrial_complex 1 @capital | 30 |
+| `trade_at_the_edge` | Trade at the Edge | what_the_land_gives | — | 6,2 | 70 | `traders_road` | — | pp 50; bld infrastructure 1 @random_owned | 30 |
+| `the_edge_markets` | The Edge Markets | tend_the_land / trade_at_the_edge | — | 4,3 | 70 | `market_stalls` | — | bld industrial_complex 1 @random_owned; pp 25 | 25 |
+| `the_old_defences` | The Old Defences | outside_the_charters | — | 1,1 | 70 | `fort_wall` | — | bld bunker 1 @capital | 35 |
+| `watchers_at_the_edge` | Watchers at the Edge | the_old_defences | — | 0,2 | 70 | `eye_watchful` | — | res [zin_cat_beacons] 0.5 ×1; army_xp 5 | 25 |
+| `the_folk_under_arms` | The Folk Under Arms | the_old_defences | — | 2,2 | 70 | `levy_muster` | — | mp 1000; if country Dunelaeth: zin_elven_arms_equipment 200 else: zin_arms_equipment 200 | 25 |
+| `nobody_passes_uninvited` | Nobody Passes Uninvited | watchers_at_the_edge + the_folk_under_arms | — | 0,3 | 70 | `pass_fort` | — | bld bunker 1 @random_owned; army_xp 10 | 25 |
+| `when_the_dead_come` | When the Dead Come | outside_the_charters | — | 9,1 | 35 | `grave_host` | avail: (at war or global_flag zin_war_of_last_crowns) | ws 0.1 | 60 |
+| `shelter_the_fleeing` | Shelter the Fleeing | when_the_dead_come | — | 8,2 | 70 | `alms_bread` | — | timed `refuge` 365d; mp 1000 | 40; ×1.5 if focus_done stay_unseen |
+| `stand_with_the_living` | Stand with the Living | when_the_dead_come | — | 10,2 | 70 | `sword_shield` | — | army_xp 15; ws 0.05 | 30; ×1.5 if focus_done friends_in_parim |
+| `the_free_realms_endure` | The Free Realms Endure | shelter_the_fleeing / stand_with_the_living | — | 8,3 | 70 | `banner_laid_down` | — | pp 75; stab 0.05 | 30 |
+| `the_pots_of_tovodor` | The Pots of Tovodor | — | — | 4,6 | 35 | `coin_chest` | allow: country Olodor | spirit `luck_of_the_holts`; zin_olodor_luck = 10; tooltip | 60 |
 | `each_holt_its_own_king` | Each Holt Its Own King | the_pots_of_tovodor | the_kings_meet_at_tovodor | 2,7 | 35 | `crown_gold` | allow: country Olodor | stab 0.05; flag zin_olodor_holts_apart | 40; ×3 if hist |
-| `the_kings_meet_at_tovodor` | The Kings Meet at Tovodor | the_pots_of_tovodor | each_holt_its_own_king | 4,7 | 35 | `council_table` | allow: country Olodor | pp 75; flag zin_olodor_kings_met; zin_olodor_luck -5 | 15 |
+| `the_kings_meet_at_tovodor` | The Kings Meet at Tovodor | the_pots_of_tovodor | each_holt_its_own_king | 6,7 | 35 | `council_table` | allow: country Olodor | pp 75; flag zin_olodor_kings_met; zin_olodor_luck -5 | 15 |
 | `chiromaw_hunts` | Chiromaw Hunts | each_holt_its_own_king | — | 1,8 | 70 | `scout_lantern` | allow: country Olodor | army_xp 10; zin_arms_equipment 100 | 30 |
-| `the_gold_seams` | The Gold Seams | each_holt_its_own_king / the_kings_meet_at_tovodor | — | 3,8 | 70 | `mine_cart` | allow: country Olodor | bld industrial_complex 1 @capital; zin_olodor_luck +10; tooltip | 35 |
-| `a_door_under_the_bridge` | A Door Under the Bridge | the_kings_meet_at_tovodor | — | 5,8 | 35 | `bridge_oaths` | allow: country Olodor | call zin_aenor_event_for_parim(event: gnome_in_the_bridge) | 30 |
+| `the_gold_seams` | The Gold Seams | each_holt_its_own_king / the_kings_meet_at_tovodor | — | 4,8 | 70 | `mine_cart` | allow: country Olodor | bld industrial_complex 1 @capital; zin_olodor_luck +10; tooltip | 35 |
+| `a_door_under_the_bridge` | A Door Under the Bridge | the_kings_meet_at_tovodor | — | 6,8 | 35 | `bridge_oaths` | allow: country Olodor | call zin_aenor_event_for_parim(event: gnome_in_the_bridge) | 30 |
 | `naisa_keeps_the_account` | Naisa Keeps the Account | chiromaw_hunts | — | 0,9 | 35 | `ledger_coins` | allow: country Olodor | zin_olodor_luck +10; stab 0.05; tooltip | 25 |
 | `luck_for_the_giver` | Luck for the Giver | chiromaw_hunts / the_gold_seams | — | 2,9 | 70 | `miracle_light` | allow: country Olodor | if global_flag zin_olodor_gold_brought: if exists Aenor: Aenor: timed `holts_luck` 365d; zin_olodor_luck +10 else: pp 50 | 30 |
 | `the_tunnels_under_deodolor` | The Tunnels Under Deodolor | the_gold_seams / a_door_under_the_bridge | — | 4,9 | 70 | `ice_cavern` | allow: country Olodor | bld bunker 1 @capital; flag zin_olodor_tunnels | 30 |
-| `a_chance_to_be_found` | A Chance to Be Found | luck_for_the_giver / the_tunnels_under_deodolor | — | 3,10 | 35 | `footprints_snow` | allow: country Olodor | stab 0.05 | 30 |
-| `found_at_last` | Found at Last | a_chance_to_be_found | never_found | 2,11 | 70 | `crown_witnesses` | allow: country Olodor | global flag zin_olodor_found; if zin_olodor_luck > 29: stab 0.1; pp 75; if exists Aenor: opinion Aenor `gold_brought` both ways else: stab -0.05; if spirit luck_of_the_holts: swap `luck_of_the_holts`→`ill_luck`; tooltip | 20; ×3 if zin_olodor_luck > 29; ×0.2 if hist |
-| `never_found` | Never Found | a_chance_to_be_found | found_at_last | 4,11 | 70 | `mask_veiled` | allow: country Olodor | zin_olodor_luck +10; bld bunker 1 @random_owned; stab 0.05 | 40; ×3 if hist |
-| `the_king_of_tovodor` | The King of Tovodor | found_at_last / never_found | — | 3,12 | 105 | `crown_gold` | allow: country Olodor | if spirit luck_of_the_holts: swap `luck_of_the_holts`→`luck_of_the_holts_2` else: pp 50; pp 75 | 30 |
+| `a_chance_to_be_found` | A Chance to Be Found | luck_for_the_giver / the_tunnels_under_deodolor | — | 2,10 | 35 | `footprints_snow` | allow: country Olodor | stab 0.05 | 30 |
+| `found_at_last` | Found at Last | a_chance_to_be_found | never_found | 1,11 | 70 | `crown_witnesses` | allow: country Olodor | global flag zin_olodor_found; if zin_olodor_luck > 29: stab 0.1; pp 75; if exists Aenor: opinion Aenor `gold_brought` both ways else: stab -0.05; if spirit luck_of_the_holts: swap `luck_of_the_holts`→`ill_luck`; tooltip | 20; ×3 if zin_olodor_luck > 29; ×0.2 if hist |
+| `never_found` | Never Found | a_chance_to_be_found | found_at_last | 3,11 | 70 | `mask_veiled` | allow: country Olodor | zin_olodor_luck +10; bld bunker 1 @random_owned; stab 0.05 | 40; ×3 if hist |
+| `the_king_of_tovodor` | The King of Tovodor | found_at_last / never_found | — | 1,12 | 105 | `crown_gold` | allow: country Olodor | if spirit luck_of_the_holts: swap `luck_of_the_holts`→`luck_of_the_holts_2` else: pp 50; pp 75 | 30 |
 | `the_graves_of_thamiel` | The Graves of Thamiel | — | — | 10,6 | 35 | `tree_silver` | allow: country Dunelaeth | spirit `household_of_thamiel`; stab 0.05 | 60 |
 | `the_herrodon_letters` | The Herrodon Letters | the_graves_of_thamiel | — | 9,7 | 35 | `scroll_sealed` | allow: country Dunelaeth | if exists Herrodon: opinion Herrodon `kin_letters` both ways; pp 25 | 40 |
-| `guides_of_the_pass_road` | Guides of the Pass Road | the_graves_of_thamiel | — | 11,7 | 35 | `mountain_pass` | allow: country Dunelaeth | pp 50; if exists Kingson: opinion Kingson `good_neighbours` both ways | 40 |
+| `guides_of_the_pass_road` | Guides of the Pass Road | the_graves_of_thamiel | — | 12,7 | 35 | `mountain_pass` | allow: country Dunelaeth | pp 50; if exists Kingson: opinion Kingson `good_neighbours` both ways | 40 |
 | `home_over_the_range` | Home over the Range | the_herrodon_letters | the_guides_stay, the_kindred_song | 8,8 | 70 | `elven_council` | allow: country Dunelaeth; avail: exists Herrodon | swap `household_of_thamiel`→`kin_of_the_east`; if exists Herrodon: event `lost_kin_come_home` for Herrodon | 10; ×0.2 if hist |
 | `the_guides_stay` | The Guides Stay | the_herrodon_letters / guides_of_the_pass_road | home_over_the_range, the_kindred_song | 10,8 | 70 | `ranger_cloak` | allow: country Dunelaeth | swap `household_of_thamiel`→`guides_spirit`; bld infrastructure 1 @capital | 40; ×3 if hist |
 | `the_kindred_song` | The Kindred Song | guides_of_the_pass_road | home_over_the_range, the_guides_stay | 12,8 | 35 | `elven_bow` | allow: country Dunelaeth; avail: check zin_elves_kindred_exists | swap `household_of_thamiel`→`kindred_verse`; call zin_elves_join_kindred | 20; ×5 if (at war or global_flag zin_war_of_last_crowns); ×0.5 if hist |
 | `kin_of_herrodon` | Kin of Herrodon | home_over_the_range | — | 8,9 | 70 | `book_lore` | allow: country Dunelaeth | res [zin_cat_wards] 1 ×1; if exists Herrodon: opinion Herrodon `kin_returned` both ways | 30 |
 | `the_notch_guides` | The Notch Guides | the_guides_stay | — | 10,9 | 70 | `footprints_snow` | allow: country Dunelaeth | army_xp 10; flag zin_dunelaeth_notch_guides | 30 |
 | `the_western_verse` | The Western Verse | the_kindred_song | — | 12,9 | 35 | `hymn_choir` | allow: country Dunelaeth | call zin_elves_add_kinship(value: 5); pp 50 | 30 |
-| `a_word_with_the_dwarves` | A Word with the Dwarves | kin_of_herrodon / the_notch_guides | — | 9,10 | 35 | `envoy` | allow: country Dunelaeth | if exists Kunhrim: event `elf_roads_asked` for Kunhrim | 25 |
-| `guides_for_an_army` | Guides for an Army | the_notch_guides / the_western_verse | — | 11,10 | 35 | `war_council_map` | allow: country Dunelaeth; avail: (at war or global_flag zin_war_of_last_crowns) | timed `hidden_ways_of_the_range` 180d; army_xp 15 | 40 |
-| `the_household_endures` | The Household Endures | a_word_with_the_dwarves / guides_for_an_army | — | 10,11 | 105 | `tree_silver` | allow: country Dunelaeth | pp 75; stab 0.05; res [zin_cat_bows] 1 ×1 | 30 |
-| `the_slow_moot` | The Slow Moot | — | — | 18,6 | 70 | `forest_ancient` | allow: country Aenor Forest | spirit `the_stands` | 60 |
-| `voices_in_the_wood` | Voices in the Wood | the_slow_moot | — | 16,7 | 70 | `kilinti_grove` | allow: country Aenor Forest | if exists Selen: event `the_baelim_speak` for Selen | 35 |
-| `the_felling_question` | The Felling Question | the_slow_moot | — | 20,7 | 70 | `timber_mill` | allow: country Aenor Forest | pp 50 | 35 |
-| `water_at_the_edge` | Water at the Edge | voices_in_the_wood | — | 16,8 | 70 | `river_ford` | allow: country Aenor Forest | if exists Selen: non_aggression Selen; opinion Selen `good_neighbours` both ways | 30 |
-| `no_axe_in_the_wood` | No Axe in the Wood | the_felling_question | fallen_wood_for_the_edge | 19,8 | 70 | `ent_branch` | allow: country Aenor Forest | stab 0.1; res [zin_cat_wards] 0.5 ×1; flag zin_baelim_no_axe | 30; ×3 if hist |
-| `fallen_wood_for_the_edge` | Fallen Wood for the Edge | the_felling_question | no_axe_in_the_wood | 21,8 | 70 | `workshop_tools` | allow: country Aenor Forest | bld industrial_complex 1 @random_owned; pp 50; if exists Konori: opinion Konori `good_neighbours` both ways | 15; ×0.3 if hist |
-| `the_burnt_edge_remembered` | The Burnt Edge Remembered | water_at_the_edge / no_axe_in_the_wood | — | 17,9 | 70 | `chain_broken` | allow: country Aenor Forest | ws 0.1; bld bunker 1 @capital; if exists Bloody Forest: opinion Bloody Forest `burnt_edge` both ways | 25 |
-| `the_tzikor_clearings` | The Tzikor Clearings | no_axe_in_the_wood / fallen_wood_for_the_edge | — | 20,9 | 70 | `sun_flowers` | allow: country Aenor Forest | army_xp 10; bld bunker 1 @random_owned | 25 |
-| `a_stand_that_moves` | A Stand That Moves | the_burnt_edge_remembered / the_tzikor_clearings | — | 18,10 | 140 | `forest_ancient` | allow: country Aenor Forest | swap `the_stands`→`stands_awake`; mp 500 | 25 |
-| `the_eldest_speaks` | The Eldest Speaks | a_stand_that_moves | — | 18,11 | 105 | `warden_crown` | allow: country Aenor Forest | pp 75; if exists Selen: opinion Selen `baelim_heard` both ways; if exists Konori: opinion Konori `baelim_heard` both ways | 30 |
-| `the_forest_shelters` | The Forest Shelters | the_eldest_speaks | — | 17,12 | 70 | `tree_silver` | allow: country Aenor Forest; avail: (at war or global_flag zin_war_of_last_crowns) | timed `forest_refuge` 365d; if exists Selen: opinion Selen `baelim_heard` both ways | 40 |
-| `the_forest_wakes` | The Forest Wakes | the_eldest_speaks | — | 19,12 | 35 | `wild_hunt` | allow: country Aenor Forest; avail: (at war or global_flag zin_war_of_last_crowns) | timed `forest_wakes_spirit` 180d; ws 0.1 | 40 |
+| `a_word_with_the_dwarves` | A Word with the Dwarves | kin_of_herrodon / the_notch_guides | — | 8,10 | 35 | `envoy` | allow: country Dunelaeth | if exists Kunhrim: event `elf_roads_asked` for Kunhrim | 25 |
+| `guides_for_an_army` | Guides for an Army | the_notch_guides / the_western_verse | — | 10,10 | 35 | `war_council_map` | allow: country Dunelaeth; avail: (at war or global_flag zin_war_of_last_crowns) | timed `hidden_ways_of_the_range` 180d; army_xp 15 | 40 |
+| `the_household_endures` | The Household Endures | a_word_with_the_dwarves / guides_for_an_army | — | 8,11 | 105 | `tree_silver` | allow: country Dunelaeth | pp 75; stab 0.05; res [zin_cat_bows] 1 ×1 | 30 |
+| `the_slow_moot` | The Slow Moot | — | — | 15,6 | 70 | `forest_ancient` | allow: country Aenor Forest | spirit `the_stands` | 60 |
+| `voices_in_the_wood` | Voices in the Wood | the_slow_moot | — | 14,7 | 70 | `kilinti_grove` | allow: country Aenor Forest | if exists Selen: event `the_baelim_speak` for Selen | 35 |
+| `the_felling_question` | The Felling Question | the_slow_moot | — | 17,7 | 70 | `timber_mill` | allow: country Aenor Forest | pp 50 | 35 |
+| `water_at_the_edge` | Water at the Edge | voices_in_the_wood | — | 14,8 | 70 | `river_ford` | allow: country Aenor Forest | if exists Selen: non_aggression Selen; opinion Selen `good_neighbours` both ways | 30 |
+| `no_axe_in_the_wood` | No Axe in the Wood | the_felling_question | fallen_wood_for_the_edge | 16,8 | 70 | `ent_branch` | allow: country Aenor Forest | stab 0.1; res [zin_cat_wards] 0.5 ×1; flag zin_baelim_no_axe | 30; ×3 if hist |
+| `fallen_wood_for_the_edge` | Fallen Wood for the Edge | the_felling_question | no_axe_in_the_wood | 18,8 | 70 | `workshop_tools` | allow: country Aenor Forest | bld industrial_complex 1 @random_owned; pp 50; if exists Konori: opinion Konori `good_neighbours` both ways | 15; ×0.3 if hist |
+| `the_burnt_edge_remembered` | The Burnt Edge Remembered | water_at_the_edge / no_axe_in_the_wood | — | 14,9 | 70 | `chain_broken` | allow: country Aenor Forest | ws 0.1; bld bunker 1 @capital; if exists Bloody Forest: opinion Bloody Forest `burnt_edge` both ways | 25 |
+| `the_tzikor_clearings` | The Tzikor Clearings | no_axe_in_the_wood / fallen_wood_for_the_edge | — | 16,9 | 70 | `sun_flowers` | allow: country Aenor Forest | army_xp 10; bld bunker 1 @random_owned | 25 |
+| `a_stand_that_moves` | A Stand That Moves | the_burnt_edge_remembered / the_tzikor_clearings | — | 14,10 | 140 | `forest_ancient` | allow: country Aenor Forest | swap `the_stands`→`stands_awake`; mp 500 | 25 |
+| `the_eldest_speaks` | The Eldest Speaks | a_stand_that_moves | — | 14,11 | 105 | `warden_crown` | allow: country Aenor Forest | pp 75; if exists Selen: opinion Selen `baelim_heard` both ways; if exists Konori: opinion Konori `baelim_heard` both ways | 30 |
+| `the_forest_shelters` | The Forest Shelters | the_eldest_speaks | — | 13,12 | 70 | `tree_silver` | allow: country Aenor Forest; avail: (at war or global_flag zin_war_of_last_crowns) | timed `forest_refuge` 365d; if exists Selen: opinion Selen `baelim_heard` both ways | 40 |
+| `the_forest_wakes` | The Forest Wakes | the_eldest_speaks | — | 15,12 | 35 | `wild_hunt` | allow: country Aenor Forest; avail: (at war or global_flag zin_war_of_last_crowns) | timed `forest_wakes_spirit` 180d; ws 0.1 | 40 |
 
 ### Spirits
 

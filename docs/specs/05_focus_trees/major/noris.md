@@ -8,7 +8,7 @@ The major focus tree for **Noris**, the desert crown of the East Lands (tree id 
 
 Noris is a **rider kingdom**: clans, wells, horses and camels, long roads and hard marches. Its rival Stabilo ([stabilo.md](stabilo.md)) is a **merchant principality** of houses, banks and hired companies. The two trees share the road mechanic but never the same answers.
 
-The tree has 112 focuses in ten branches, 30 columns wide (x 0 to 29).
+The tree has 112 focuses in ten branches, 33 columns wide (x 0 to 32).
 
 ## Lore basis
 
@@ -39,16 +39,16 @@ Noris is one crown over many tents. `zin_noris_clan_accord` (Noris, 0–100, sta
 
 | # | Branch | Columns | Rows | Focuses | Opens | Drives |
 | --- | --- | --- | --- | ---: | --- | --- |
-| 1 | The Desert Throne | 0–5 | 0–6 | 15 | start | Clan accord; Throne or Moot; the junction |
-| 2 | The Salt Road | 6–10 | 0–6 | 14 | start | Road influence, charters, caravan wealth |
-| 3 | Wells of the South Lands | 11–14 | 0–5 | 10 | start | Wells, dry land, South Lands courts, the deep sand |
-| 4 | The Eighth Well | 15–20 | 0–6 | 14 | start | Lean, invitations, protection, the great kingdoms |
-| 5 | Riders of the Sand | 21–25 | 0–6 | 14 | start; last two need story flags | Army, camel corps, the march with Stabilo |
-| 6 | Temples and Gold | 26–29 | 0–4 | 8 | start | Footholds (`zin_afrit_add_footholds`), temple loans |
-| 7 | The Deliverer's Sword | 1–5 | 8–13 | 10 | The Question of the East | Kneeling, the eastern host, spoils |
-| 8 | The Shield of the East | 7–12 | 8–12 | 10 | The Question of the East | Refusal, the Upturned Diadem, aid to the elves |
-| 9 | High King of the Sands | 16–20 | 8–12 | 9 | The Question of the East | Unification (`zin_east_united`) |
-| 10 | Wars of the Roads | 22–28 | 7–10 | 7 | Riders of the Sand + story flags | The Caravan War; the rift coalition |
+| 1 | The Desert Throne | 0–7 | 0–6 | 15 | start | Clan accord; Throne or Moot; the junction |
+| 2 | The Salt Road | 8–14 | 0–6 | 14 | start | Road influence, charters, caravan wealth |
+| 3 | Wells of the South Lands | 15–18 | 0–5 | 10 | start | Wells, dry land, South Lands courts, the deep sand |
+| 4 | The Eighth Well | 19–24 | 0–6 | 14 | start | Lean, invitations, protection, the great kingdoms |
+| 5 | Riders of the Sand | 24–29 | 0–8 | 14 | start; last two need story flags | Army, camel corps, the march with Stabilo |
+| 6 | Temples and Gold | 30–32 | 0–4 | 8 | start | Footholds (`zin_afrit_add_footholds`), temple loans |
+| 7 | The Deliverer's Sword | 0–4 | 8–13 | 10 | The Question of the East | Kneeling, the eastern host, spoils |
+| 8 | The Shield of the East | 6–10 | 8–13 | 10 | The Question of the East | Refusal, the Upturned Diadem, aid to the elves |
+| 9 | High King of the Sands | 12–16 | 8–12 | 9 | The Question of the East | Unification (`zin_east_united`) |
+| 10 | Wars of the Roads | 25–29 | 8–11 | 7 | Riders of the Sand + story flags | The Caravan War; the rift coalition |
 
 **The Question of the East** (column 14, row 7) joins the court, the road and the treaty: it needs Council of the Sands, The Greater Treaty or Furvior, Queen of Roads. Its three route focuses (row 8) are mutually exclusive.
 
@@ -71,21 +71,21 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `desert_throne` | The Desert Throne | – | – | 2,0 | 70 | event zin_noris.1; political_power 50; accord +5 | 50 |
-| `house_of_esiur` | The House of Esiur | desert_throne | – | 1,1 | 70 | add_spirit house_of_esiur_spirit | 20 |
-| `gathering_of_the_clans` | The Gathering of the Clans | desert_throne | – | 4,1 | 70 | event zin_noris.2; accord +5 | 20 |
-| `indigo_court` | The Indigo Court | house_of_esiur | – | 0,2 | 35 | political_power 50; stability 0.03 | 15 |
-| `bride_from_the_tents` | A Bride from the Tents | house_of_esiur / gathering_of_the_clans | – | 2,2 | 70 | event zin_noris.3 | 15 |
-| `oath_of_the_furan` | The Oath of the Furan | gathering_of_the_clans | – | 4,2 | 70 | accord +5; army_experience 10 | 15 |
-| `kersi_caravan_houses` | The Kersi Caravan Houses | gathering_of_the_clans | – | 5,2 | 70 | Inf +5 salt; political_power 25; accord +5 | 15 |
+| `desert_throne` | The Desert Throne | – | – | 4,0 | 70 | event zin_noris.1; political_power 50; accord +5 | 50 |
+| `house_of_esiur` | The House of Esiur | desert_throne | – | 2,1 | 70 | add_spirit house_of_esiur_spirit | 20 |
+| `gathering_of_the_clans` | The Gathering of the Clans | desert_throne | – | 6,1 | 70 | event zin_noris.2; accord +5 | 20 |
+| `indigo_court` | The Indigo Court | house_of_esiur | – | 1,2 | 35 | political_power 50; stability 0.03 | 15 |
+| `bride_from_the_tents` | A Bride from the Tents | house_of_esiur / gathering_of_the_clans | – | 3,2 | 70 | event zin_noris.3 | 15 |
+| `oath_of_the_furan` | The Oath of the Furan | gathering_of_the_clans | – | 5,2 | 70 | accord +5; army_experience 10 | 15 |
+| `kersi_caravan_houses` | The Kersi Caravan Houses | gathering_of_the_clans | – | 7,2 | 70 | Inf +5 salt; political_power 25; accord +5 | 15 |
 | `throne_of_furvior` | The Throne of Furvior | indigo_court / bride_from_the_tents | tent_moot | 1,3 | 70 | add_spirit throne_of_furvior_spirit; accord −10 | 10; hist ×2 |
-| `tent_moot` | The Tent Moot | bride_from_the_tents / oath_of_the_furan / kersi_caravan_houses | throne_of_furvior | 4,3 | 70 | add_spirit tent_moot_spirit; accord +15 | 10; ×2 if accord < 35 |
+| `tent_moot` | The Tent Moot | bride_from_the_tents / oath_of_the_furan / kersi_caravan_houses | throne_of_furvior | 5,3 | 70 | add_spirit tent_moot_spirit; accord +15 | 10; ×2 if accord < 35 |
 | `royal_tax_farms` | The Royal Tax Farms | throne_of_furvior | – | 0,4 | 70 | building industrial_complex 1 @capital; political_power 50 | 15 |
 | `kings_law_in_the_sand` | The King's Law in the Sand | throne_of_furvior | – | 2,4 | 70 | stability 0.05; popularity dominion 0.05; accord −5 | 15 |
-| `moot_at_the_wells` | The Moot at the Wells | tent_moot | – | 4,4 | 70 | accord +10; manpower 10000 | 15 |
-| `one_crown_many_tents` | One Crown, Many Tents | royal_tax_farms / kings_law_in_the_sand / moot_at_the_wells | – | 2,5 | 70 | event zin_noris.4; accord +10 | 20 |
-| `clan_marshals` | The Clan Marshals | moot_at_the_wells | – | 4,5 | 70 | add_spirit clan_marshals_spirit; army_experience 10 | 10 |
-| `council_of_the_sands` | The Council of the Sands | one_crown_many_tents | – | 2,6 | 70 | political_power 75; stability 0.05; accord +5 | 20 |
+| `moot_at_the_wells` | The Moot at the Wells | tent_moot | – | 5,4 | 70 | accord +10; manpower 10000 | 15 |
+| `one_crown_many_tents` | One Crown, Many Tents | royal_tax_farms / kings_law_in_the_sand / moot_at_the_wells | – | 0,5 | 70 | event zin_noris.4; accord +10 | 20 |
+| `clan_marshals` | The Clan Marshals | moot_at_the_wells | – | 5,5 | 70 | add_spirit clan_marshals_spirit; army_experience 10 | 10 |
+| `council_of_the_sands` | The Council of the Sands | one_crown_many_tents | – | 0,6 | 70 | political_power 75; stability 0.05; accord +5 | 20 |
 
 ### Branch 2: The Salt Road
 
@@ -93,19 +93,19 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `salt_road` | The Salt Road | – | – | 8,0 | 70 | Inf +10 salt; political_power 25 | 40 |
-| `master_of_caravans` | The Master of Caravans | salt_road | – | 7,1 | 70 | add_spirit master_of_caravans_spirit; Bonus +0.25 | 20 |
-| `wells_of_mylunur` | The Wells of Mylunur | salt_road | – | 9,1 | 70 | event_for Mylunur zin_noris.5; Inf +5 salt | 20 |
-| `caravanserais_of_the_north` | Caravanserais of the North | master_of_caravans | – | 6,2 | 70 | building infrastructure 1 @road_salt ×2; Inf +5 salt | 12 |
-| `harbours_of_gondolin` | The Harbours of Gondolin | master_of_caravans / wells_of_mylunur | – | 8,2 | 70 | Lean +10 on Gondolin; for_country Gondolin: building industrial_complex 1 @capital | 12 |
-| `claim_the_rift_road` | Claim the Rift Road | wells_of_mylunur | – | 10,2 | 70 | Inf +15 rift; Lean +10 on Delbiz Grasslands | 20; ×2 if the rift road is free |
-| `salt_markets_of_furvior` | The Salt Markets of Furvior | caravanserais_of_the_north / harbours_of_gondolin | – | 7,3 | 70 | building industrial_complex 2 @capital | 15 |
-| `down_the_lake_road` | Down the Lake Road | harbours_of_gondolin / claim_the_rift_road | – | 9,3 | 70 | Inf +15 lake; Lean +10 on Mora | 15 |
-| `caravan_guilds` | The Caravan Guilds | salt_markets_of_furvior | – | 6,4 | 70 | add_spirit caravan_guilds_spirit; Bonus +0.25 | 12 |
-| `rift_ports` | The Rift Ports | salt_markets_of_furvior / down_the_lake_road | – | 8,4 | 70 | building industrial_complex 1 @road_rift; event zin_noris.6 | 12 |
-| `undercut_the_gold_road` | Undercut the Gold Road | down_the_lake_road | – | 10,4 | 35 | Inf +10 gold; Rivalry +5; political_power 25 | 8; hist ×0.5 |
-| `gold_of_the_desert` | Gold of the Desert | caravan_guilds / rift_ports | – | 7,5 | 70 | building industrial_complex 1 @random_owned; political_power 50 | 12 |
-| `masters_of_the_charters` | Masters of the Charters | rift_ports / undercut_the_gold_road | – | 9,5 | 70 | flag zin_noris_charter_masters; Bonus +0.5; tooltip "Caravans favour Furvior on every road." | 12 |
+| `salt_road` | The Salt Road | – | – | 12,0 | 70 | Inf +10 salt; political_power 25 | 40 |
+| `master_of_caravans` | The Master of Caravans | salt_road | – | 10,1 | 70 | add_spirit master_of_caravans_spirit; Bonus +0.25 | 20 |
+| `wells_of_mylunur` | The Wells of Mylunur | salt_road | – | 14,1 | 70 | event_for Mylunur zin_noris.5; Inf +5 salt | 20 |
+| `caravanserais_of_the_north` | Caravanserais of the North | master_of_caravans | – | 9,2 | 70 | building infrastructure 1 @road_salt ×2; Inf +5 salt | 12 |
+| `harbours_of_gondolin` | The Harbours of Gondolin | master_of_caravans / wells_of_mylunur | – | 12,2 | 70 | Lean +10 on Gondolin; for_country Gondolin: building industrial_complex 1 @capital | 12 |
+| `claim_the_rift_road` | Claim the Rift Road | wells_of_mylunur | – | 14,2 | 70 | Inf +15 rift; Lean +10 on Delbiz Grasslands | 20; ×2 if the rift road is free |
+| `salt_markets_of_furvior` | The Salt Markets of Furvior | caravanserais_of_the_north / harbours_of_gondolin | – | 9,3 | 70 | building industrial_complex 2 @capital | 15 |
+| `down_the_lake_road` | Down the Lake Road | harbours_of_gondolin / claim_the_rift_road | – | 12,3 | 70 | Inf +15 lake; Lean +10 on Mora | 15 |
+| `caravan_guilds` | The Caravan Guilds | salt_markets_of_furvior | – | 8,4 | 70 | add_spirit caravan_guilds_spirit; Bonus +0.25 | 12 |
+| `rift_ports` | The Rift Ports | salt_markets_of_furvior / down_the_lake_road | – | 10,4 | 70 | building industrial_complex 1 @road_rift; event zin_noris.6 | 12 |
+| `undercut_the_gold_road` | Undercut the Gold Road | down_the_lake_road | – | 12,4 | 35 | Inf +10 gold; Rivalry +5; political_power 25 | 8; hist ×0.5 |
+| `gold_of_the_desert` | Gold of the Desert | caravan_guilds / rift_ports | – | 8,5 | 70 | building industrial_complex 1 @random_owned; political_power 50 | 12 |
+| `masters_of_the_charters` | Masters of the Charters | rift_ports / undercut_the_gold_road | – | 10,5 | 70 | flag zin_noris_charter_masters; Bonus +0.5; tooltip "Caravans favour Furvior on every road." | 12 |
 | `furvior_queen_of_roads` | Furvior, Queen of Roads | gold_of_the_desert + masters_of_the_charters | – | 8,6 | 70 | add_spirit queen_of_roads; Bonus +0.5; building industrial_complex 2 @random_owned | 12 |
 
 ### Branch 3: Wells of the South Lands
@@ -114,16 +114,16 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `wells_of_the_south` | The Wells of the South | – | – | 12,0 | 70 | flag zin_east_wells_unlocked (Dig the Wells); political_power 25 | 20 |
-| `survey_the_noris_desert` | Survey the Noris Desert | wells_of_the_south | – | 11,1 | 35 | building infrastructure 1 @south_lands; research [zin_cat_camp (support_tech)] 50% ×1 | 12 |
-| `oasis_keepers` | The Oasis-Keepers | wells_of_the_south | – | 13,1 | 70 | event zin_noris.7; call zin_noris_south_lean(10) | 12 |
-| `cisterns_of_furvior` | The Cisterns of Furvior | survey_the_noris_desert | – | 11,2 | 70 | building infrastructure 2 @capital; stability 0.03 | 10 |
-| `the_sand_road` | The Sand Road | oasis_keepers | – | 13,2 | 70 | Inf +15 sand | 12 |
-| `desert_wardens` | The Desert Wardens | cisterns_of_furvior / the_sand_road | – | 12,3 | 70 | add_spirit desert_wardens_spirit | 12 |
-| `into_the_deep_sand` | Into the Deep Sand | the_sand_road | – | 14,3 | 70 | call zin_noris_tree_deep_sand (fires `zin_east.35`) | 5 |
-| `water_rights_of_the_south` | Water Rights of the South | desert_wardens | – | 11,4 | 70 | call zin_noris_south_lean(10); political_power 50 | 10 |
-| `salt_pans` | The Salt Pans | desert_wardens / into_the_deep_sand | – | 13,4 | 70 | building industrial_complex 1 @south_lands | 10 |
-| `garden_in_the_sands` | A Garden in the Sands | water_rights_of_the_south / salt_pans | – | 12,5 | 70 | add_spirit garden_in_the_sands_spirit; call zin_east_wells_random; call zin_east_wells_random | 10 |
+| `wells_of_the_south` | The Wells of the South | – | – | 17,0 | 70 | flag zin_east_wells_unlocked (Dig the Wells); political_power 25 | 20 |
+| `survey_the_noris_desert` | Survey the Noris Desert | wells_of_the_south | – | 16,1 | 35 | building infrastructure 1 @south_lands; research [zin_cat_camp (support_tech)] 50% ×1 | 12 |
+| `oasis_keepers` | The Oasis-Keepers | wells_of_the_south | – | 18,1 | 70 | event zin_noris.7; call zin_noris_south_lean(10) | 12 |
+| `cisterns_of_furvior` | The Cisterns of Furvior | survey_the_noris_desert | – | 16,2 | 70 | building infrastructure 2 @capital; stability 0.03 | 10 |
+| `the_sand_road` | The Sand Road | oasis_keepers | – | 18,2 | 70 | Inf +15 sand | 12 |
+| `desert_wardens` | The Desert Wardens | cisterns_of_furvior / the_sand_road | – | 16,3 | 70 | add_spirit desert_wardens_spirit | 12 |
+| `into_the_deep_sand` | Into the Deep Sand | the_sand_road | – | 18,3 | 70 | call zin_noris_tree_deep_sand (fires `zin_east.35`) | 5 |
+| `water_rights_of_the_south` | Water Rights of the South | desert_wardens | – | 15,4 | 70 | call zin_noris_south_lean(10); political_power 50 | 10 |
+| `salt_pans` | The Salt Pans | desert_wardens / into_the_deep_sand | – | 17,4 | 70 | building industrial_complex 1 @south_lands | 10 |
+| `garden_in_the_sands` | A Garden in the Sands | water_rights_of_the_south / salt_pans | – | 15,5 | 70 | add_spirit garden_in_the_sands_spirit; call zin_east_wells_random; call zin_east_wells_random | 10 |
 
 ### Branch 4: The Eighth Well
 
@@ -131,20 +131,20 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `noris_treaty` | The Eighth Well | – | – | 17,0 | 70 | flag zin_east_courts_noris (decision category); Lean +10 on Gondolin; political_power 25 | 40 |
-| `friendship_with_gondolin` | Friendship with Gondolin | noris_treaty | – | 16,1 | 70 | event_for Gondolin zin_noris.8 | 20 |
-| `envoys_to_the_eastern_courts` | Envoys to the Eastern Courts | noris_treaty | – | 18,1 | 35 | flag zin_noris_envoys (Court Gifts); political_power 25 | 20 |
-| `treaty_council_at_furvior` | The Treaty Council at Furvior | friendship_with_gondolin | – | 15,2 | 70 | add_spirit treaty_council | 12 |
-| `embassy_to_alerhia` | An Embassy to Alerhia | friendship_with_gondolin / envoys_to_the_eastern_courts | – | 17,2 | 70 | event_for Alerhia zin_noris.9 | 20 |
-| `mora_and_the_lake_towns` | Mora and the Lake Towns | envoys_to_the_eastern_courts | – | 19,2 | 70 | Lean +15 on Mora; Lean +10 on Ernois; Lean +10 on Ostoroth | 12 |
-| `open_the_treaty` | Open the Treaty | treaty_council_at_furvior / embassy_to_alerhia | – | 16,3 | 70 | flag zin_noris_open_treaty (Invite to the Treaty); political_power 50 | 20 |
-| `passes_of_miaed` | The Passes of Miaed | embassy_to_alerhia / mora_and_the_lake_towns | – | 18,3 | 70 | event_for Miaed zin_noris.10 | 12 |
-| `treaty_levies` | The Treaty Levies | open_the_treaty | – | 15,4 | 70 | add_spirit treaty_levies_spirit | 10 |
-| `letters_to_erco_and_plutondo` | Letters to Erco and Plutondo | open_the_treaty / passes_of_miaed | – | 17,4 | 70 | Lean +10 on Erco; Lean +10 on Plutondo; Rivalry +2 | 10; hist ×0.5 |
-| `gondolins_watch` | Gondolin's Watch on the North | mora_and_the_lake_towns / passes_of_miaed | – | 19,4 | 35 | event_for Gondolin zin_noris.14; flag zin_noris_northern_watch | 8; ×3 after `zin_zol_rising` |
-| `first_among_the_eastern_crowns` | First Among the Eastern Crowns | treaty_levies / letters_to_erco_and_plutondo | banner_over_the_sands | 16,5 | 70 | call zin_noris_treaty_lean(10); stability 0.05; political_power 50 | 10; hist ×3; refuser ×2 |
-| `banner_over_the_sands` | One Banner Over the Sands | letters_to_erco_and_plutondo / gondolins_watch | first_among_the_eastern_crowns | 18,5 | 70 | flag zin_noris_banner (Offer Protection); war_support 0.05; call zin_noris_treaty_lean(−5) | 10; ×5 with `zin_rule_ai_east` UNITE_WITHOUT_AFRIT |
-| `the_greater_treaty` | The Greater Treaty | first_among_the_eastern_crowns / banner_over_the_sands | – | 17,6 | 70 | political_power 75; call zin_noris_treaty_gift | 15 |
+| `noris_treaty` | The Eighth Well | – | – | 22,0 | 70 | flag zin_east_courts_noris (decision category); Lean +10 on Gondolin; political_power 25 | 40 |
+| `friendship_with_gondolin` | Friendship with Gondolin | noris_treaty | – | 21,1 | 70 | event_for Gondolin zin_noris.8 | 20 |
+| `envoys_to_the_eastern_courts` | Envoys to the Eastern Courts | noris_treaty | – | 24,1 | 35 | flag zin_noris_envoys (Court Gifts); political_power 25 | 20 |
+| `treaty_council_at_furvior` | The Treaty Council at Furvior | friendship_with_gondolin | – | 20,2 | 70 | add_spirit treaty_council | 12 |
+| `embassy_to_alerhia` | An Embassy to Alerhia | friendship_with_gondolin / envoys_to_the_eastern_courts | – | 22,2 | 70 | event_for Alerhia zin_noris.9 | 20 |
+| `mora_and_the_lake_towns` | Mora and the Lake Towns | envoys_to_the_eastern_courts | – | 24,2 | 70 | Lean +15 on Mora; Lean +10 on Ernois; Lean +10 on Ostoroth | 12 |
+| `open_the_treaty` | Open the Treaty | treaty_council_at_furvior / embassy_to_alerhia | – | 20,3 | 70 | flag zin_noris_open_treaty (Invite to the Treaty); political_power 50 | 20 |
+| `passes_of_miaed` | The Passes of Miaed | embassy_to_alerhia / mora_and_the_lake_towns | – | 22,3 | 70 | event_for Miaed zin_noris.10 | 12 |
+| `treaty_levies` | The Treaty Levies | open_the_treaty | – | 19,4 | 70 | add_spirit treaty_levies_spirit | 10 |
+| `letters_to_erco_and_plutondo` | Letters to Erco and Plutondo | open_the_treaty / passes_of_miaed | – | 21,4 | 70 | Lean +10 on Erco; Lean +10 on Plutondo; Rivalry +2 | 10; hist ×0.5 |
+| `gondolins_watch` | Gondolin's Watch on the North | mora_and_the_lake_towns / passes_of_miaed | – | 24,4 | 35 | event_for Gondolin zin_noris.14; flag zin_noris_northern_watch | 8; ×3 after `zin_zol_rising` |
+| `first_among_the_eastern_crowns` | First Among the Eastern Crowns | treaty_levies / letters_to_erco_and_plutondo | banner_over_the_sands | 19,5 | 70 | call zin_noris_treaty_lean(10); stability 0.05; political_power 50 | 10; hist ×3; refuser ×2 |
+| `banner_over_the_sands` | One Banner Over the Sands | letters_to_erco_and_plutondo / gondolins_watch | first_among_the_eastern_crowns | 21,5 | 70 | flag zin_noris_banner (Offer Protection); war_support 0.05; call zin_noris_treaty_lean(−5) | 10; ×5 with `zin_rule_ai_east` UNITE_WITHOUT_AFRIT |
+| `the_greater_treaty` | The Greater Treaty | first_among_the_eastern_crowns / banner_over_the_sands | – | 19,6 | 70 | political_power 75; call zin_noris_treaty_gift | 15 |
 
 ### Branch 5: Riders of the Sand
 
@@ -152,20 +152,20 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `riders_of_the_sand` | Riders of the Sand | – | – | 23,0 | 70 | army_experience 25 | 30 |
-| `the_camel_corps` | The Camel Corps | riders_of_the_sand | – | 22,1 | 70 | add_spirit camel_corps; equipment zin_mounts_equipment 500 | 20 |
-| `rider_general_tumo` | Rider-General Tumo Furan | riders_of_the_sand | – | 24,1 | 35 | call zin_noris_honour_tumo; army_experience 10 | 15 |
-| `desert_fox_doctrine` | The Desert-Fox Doctrine | the_camel_corps | – | 21,2 | 70 | army_experience 35 | 12 |
-| `forges_of_furvior` | The Forges of Furvior | the_camel_corps / rider_general_tumo | – | 23,2 | 70 | building arms_factory 2 @capital | 15 |
-| `forts_on_the_stabilo_march` | Forts on the Stabilo March | rider_general_tumo | – | 25,2 | 70 | call zin_noris_fortify_march | 8; ×2 if rivalry ≥ 60 |
-| `the_long_ride` | The Long Ride | desert_fox_doctrine / forges_of_furvior | – | 22,3 | 70 | add_spirit long_ride | 12 |
-| `muster_of_the_tents` | The Muster of the Tents | forges_of_furvior / forts_on_the_stabilo_march | – | 24,3 | 70 | if accord ≥ 50: manpower 15000; else manpower 8000 | 12 |
-| `sun_and_steel` | Sun and Steel | the_long_ride | – | 21,4 | 70 | research [zin_cat_arms (infantry_weapons)] 50% ×2 | 10 |
-| `the_indigo_guard` | The Indigo Guard | the_long_ride / muster_of_the_tents | – | 23,4 | 70 | add_spirit indigo_guard | 10 |
-| `siege_trains` | Siege Trains | muster_of_the_tents | – | 25,4 | 70 | research [zin_cat_siege (artillery)] 50% ×1; equipment zin_catapult_equipment 100 | 8 |
-| `masters_of_the_desert_war` | Masters of the Desert War | sun_and_steel / the_indigo_guard | – | 22,5 | 70 | army_experience 25; add_spirit desert_war_masters | 10 |
-| `the_war_council` | The War Council | the_indigo_guard / siege_trains | – | 24,5 | 35 | Avail: `zin_golden_king_dead` or after 1752.3.1; war_support 0.05; political_power 25 | 10; 0 hist before 1754.3.1 |
-| `the_host_of_noris` | The Host of Noris | masters_of_the_desert_war + the_war_council | – | 23,6 | 70 | Avail: at war, or `zin_war_of_last_crowns`; manpower 20000; equipment zin_arms_equipment 2000 | 200 when available |
+| `riders_of_the_sand` | Riders of the Sand | – | – | 27,0 | 70 | army_experience 25 | 30 |
+| `the_camel_corps` | The Camel Corps | riders_of_the_sand | – | 26,2 | 70 | add_spirit camel_corps; equipment zin_mounts_equipment 500 | 20 |
+| `rider_general_tumo` | Rider-General Tumo Furan | riders_of_the_sand | – | 28,1 | 35 | call zin_noris_honour_tumo; army_experience 10 | 15 |
+| `desert_fox_doctrine` | The Desert-Fox Doctrine | the_camel_corps | – | 25,3 | 70 | army_experience 35 | 12 |
+| `forges_of_furvior` | The Forges of Furvior | the_camel_corps / rider_general_tumo | – | 27,4 | 70 | building arms_factory 2 @capital | 15 |
+| `forts_on_the_stabilo_march` | Forts on the Stabilo March | rider_general_tumo | – | 28,2 | 70 | call zin_noris_fortify_march | 8; ×2 if rivalry ≥ 60 |
+| `the_long_ride` | The Long Ride | desert_fox_doctrine / forges_of_furvior | – | 26,5 | 70 | add_spirit long_ride | 12 |
+| `muster_of_the_tents` | The Muster of the Tents | forges_of_furvior / forts_on_the_stabilo_march | – | 29,5 | 70 | if accord ≥ 50: manpower 15000; else manpower 8000 | 12 |
+| `sun_and_steel` | Sun and Steel | the_long_ride | – | 25,6 | 70 | research [zin_cat_arms (infantry_weapons)] 50% ×2 | 10 |
+| `the_indigo_guard` | The Indigo Guard | the_long_ride / muster_of_the_tents | – | 27,6 | 70 | add_spirit indigo_guard | 10 |
+| `siege_trains` | Siege Trains | muster_of_the_tents | – | 29,6 | 70 | research [zin_cat_siege (artillery)] 50% ×1; equipment zin_catapult_equipment 100 | 8 |
+| `masters_of_the_desert_war` | Masters of the Desert War | sun_and_steel / the_indigo_guard | – | 25,7 | 70 | army_experience 25; add_spirit desert_war_masters | 10 |
+| `the_war_council` | The War Council | the_indigo_guard / siege_trains | – | 29,7 | 35 | Avail: `zin_golden_king_dead` or after 1752.3.1; war_support 0.05; political_power 25 | 10; 0 hist before 1754.3.1 |
+| `the_host_of_noris` | The Host of Noris | masters_of_the_desert_war + the_war_council | – | 24,8 | 70 | Avail: at war, or `zin_war_of_last_crowns`; manpower 20000; equipment zin_arms_equipment 2000 | 200 when available |
 
 ### Branch 6: Temples and Gold
 
@@ -173,20 +173,20 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `temples_and_gold` | Temples and Gold | – | – | 27,0 | 35 | event zin_noris.11; political_power 25 | 15 |
-| `welcome_the_generous_friends` | Welcome the Generous Friends | temples_and_gold | count_the_temple_gold | 26,1 | 70 | Footholds +1; add_spirit temple_charity | 10; ×2 if `zin_east_in_crisis` |
-| `count_the_temple_gold` | Count the Temple Gold | temples_and_gold | welcome_the_generous_friends | 28,1 | 70 | Footholds −1; flag zin_noris_audit; political_power 50; stability −0.02 | 10; ×2 if accord ≥ 60 |
-| `houses_of_healing` | Houses of Healing | welcome_the_generous_friends | – | 26,2 | 70 | stability 0.05; political_power 25 | 10 |
-| `the_kings_own_coffers` | The King's Own Coffers | count_the_temple_gold | – | 28,2 | 70 | building industrial_complex 1 @capital; political_power 25 | 10 |
-| `the_temples_loans` | The Temples' Loans | houses_of_healing | – | 26,3 | 35 | call zin_noris_tree_temple_loan (fires `zin_east.30` at once) | 8 |
-| `eyes_on_the_priests` | Eyes on the Priests | the_kings_own_coffers | – | 28,3 | 70 | add_spirit watchful_court | 8 |
-| `faith_and_treasury` | Faith and Treasury | the_temples_loans / eyes_on_the_priests | – | 27,4 | 70 | political_power 50; stability 0.03 | 8 |
+| `temples_and_gold` | Temples and Gold | – | – | 31,0 | 35 | event zin_noris.11; political_power 25 | 15 |
+| `welcome_the_generous_friends` | Welcome the Generous Friends | temples_and_gold | count_the_temple_gold | 30,1 | 70 | Footholds +1; add_spirit temple_charity | 10; ×2 if `zin_east_in_crisis` |
+| `count_the_temple_gold` | Count the Temple Gold | temples_and_gold | welcome_the_generous_friends | 32,1 | 70 | Footholds −1; flag zin_noris_audit; political_power 50; stability −0.02 | 10; ×2 if accord ≥ 60 |
+| `houses_of_healing` | Houses of Healing | welcome_the_generous_friends | – | 30,2 | 70 | stability 0.05; political_power 25 | 10 |
+| `the_kings_own_coffers` | The King's Own Coffers | count_the_temple_gold | – | 32,2 | 70 | building industrial_complex 1 @capital; political_power 25 | 10 |
+| `the_temples_loans` | The Temples' Loans | houses_of_healing | – | 30,3 | 35 | call zin_noris_tree_temple_loan (fires `zin_east.30` at once) | 8 |
+| `eyes_on_the_priests` | Eyes on the Priests | the_kings_own_coffers | – | 32,3 | 70 | add_spirit watchful_court | 8 |
+| `faith_and_treasury` | Faith and Treasury | the_temples_loans / eyes_on_the_priests | – | 30,4 | 70 | political_power 50; stability 0.03 | 8 |
 
 ### The Question of the East
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `question_of_the_east` | The Question of the East | council_of_the_sands / the_greater_treaty / furvior_queen_of_roads | – | 14,7 | 35 | Avail: check `zin_east_question_open` (`zin_afrit_king_of_east`, or `zin_eastern_invasion`, or `zin_golden_king_dead` after 1753.3.1); event zin_noris.12; tooltip "Opens three answers." | hist: 0 before `zin_afrit_king_of_east`, then 500; free: 100 when available |
+| `question_of_the_east` | The Question of the East | council_of_the_sands / the_greater_treaty / furvior_queen_of_roads | – | 8,7 | 35 | Avail: check `zin_east_question_open` (`zin_afrit_king_of_east`, or `zin_eastern_invasion`, or `zin_golden_king_dead` after 1753.3.1); event zin_noris.12; tooltip "Opens three answers." | hist: 0 before `zin_afrit_king_of_east`, then 500; free: 100 when available |
 
 ### Branch 7: The Deliverer's Sword
 
@@ -197,13 +197,13 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 | `the_deliverers_sword` | The Deliverer's Sword | question_of_the_east | shield_of_the_east, high_king_of_the_sands | 3,8 | 70 | Avail: footholds ≥ 3; not refuser; flag zin_east_pledged; flag zin_noris_route_deliverer; Footholds +1; political_power 50 | hist: 1000 if client, else 0; free: 10 × footholds + bias ÷ 2 |
 | `captains_of_the_temple` | Captains of the Temple | the_deliverers_sword | – | 2,9 | 70 | army_experience 15; political_power 25 | 50 |
 | `envoys_to_zilin` | Envoys to the Zilin Hills | the_deliverers_sword | – | 4,9 | 35 | event zin_noris.13 | 50 |
-| `kneel_to_the_king` | Kneel to the King of the East | captains_of_the_temple / envoys_to_zilin | – | 3,10 | 35 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; not refuser; if not client: call zin_noris_tree_kneel_offer (fires the Afrit spec's offer `zin_afrit.51`; its kneel option calls `zin_east_prepare_kneel` and makes Noris a subject with `zin_autonomy_eastern_client`); add_spirit sword_of_the_east | 500 when available |
-| `riders_for_the_host` | Riders for the Eastern Host | kneel_to_the_king | – | 1,11 | 70 | Avail: client; flag zin_noris_riders_for_host (counts as levies in `zin_east.52`); army_experience 20 | 60 |
-| `promised_spoils` | Promised Spoils Beyond the Rift | kneel_to_the_king | – | 3,11 | 70 | Avail: client; `zin_eastern_invasion`; call zin_east_claim_rift; war_support 0.05 | 40 |
-| `tribute_of_the_free_crowns` | Tribute of the Upturned Diadem | kneel_to_the_king | – | 5,11 | 70 | Avail: client; at war with a country with `zin_east_free_crown`; call zin_noris_claim_free_crown | 60 when available |
-| `march_west_with_the_king` | March West with the King | riders_for_the_host / promised_spoils | – | 2,12 | 70 | Avail: `zin_afrit_returned`; add_spirit marching_west | 200 when available |
-| `satrap_of_the_sands` | Satrap of the Sands | promised_spoils / tribute_of_the_free_crowns | – | 4,12 | 70 | Avail: `zin_afrit_claims_aoaz`; political_power 100; stability 0.05 | 100 when available |
-| `when_the_king_falls` | When the King Falls | march_west_with_the_king / satrap_of_the_sands | – | 3,13 | 35 | Avail: `zin_afrit_dead`; remove_spirit sword_of_the_east; remove_spirit marching_west; political_power 50; accord +10; tooltip "Furvior must answer for its oaths." | 500 when available |
+| `kneel_to_the_king` | Kneel to the King of the East | captains_of_the_temple / envoys_to_zilin | – | 2,10 | 35 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; not refuser; if not client: call zin_noris_tree_kneel_offer (fires the Afrit spec's offer `zin_afrit.51`; its kneel option calls `zin_east_prepare_kneel` and makes Noris a subject with `zin_autonomy_eastern_client`); add_spirit sword_of_the_east | 500 when available |
+| `riders_for_the_host` | Riders for the Eastern Host | kneel_to_the_king | – | 0,11 | 70 | Avail: client; flag zin_noris_riders_for_host (counts as levies in `zin_east.52`); army_experience 20 | 60 |
+| `promised_spoils` | Promised Spoils Beyond the Rift | kneel_to_the_king | – | 2,11 | 70 | Avail: client; `zin_eastern_invasion`; call zin_east_claim_rift; war_support 0.05 | 40 |
+| `tribute_of_the_free_crowns` | Tribute of the Upturned Diadem | kneel_to_the_king | – | 4,11 | 70 | Avail: client; at war with a country with `zin_east_free_crown`; call zin_noris_claim_free_crown | 60 when available |
+| `march_west_with_the_king` | March West with the King | riders_for_the_host / promised_spoils | – | 0,12 | 70 | Avail: `zin_afrit_returned`; add_spirit marching_west | 200 when available |
+| `satrap_of_the_sands` | Satrap of the Sands | promised_spoils / tribute_of_the_free_crowns | – | 2,12 | 70 | Avail: `zin_afrit_claims_aoaz`; political_power 100; stability 0.05 | 100 when available |
+| `when_the_king_falls` | When the King Falls | march_west_with_the_king / satrap_of_the_sands | – | 0,13 | 35 | Avail: `zin_afrit_dead`; remove_spirit sword_of_the_east; remove_spirit marching_west; political_power 50; accord +10; tooltip "Furvior must answer for its oaths." | 500 when available |
 
 ### Branch 8: The Shield of the East
 
@@ -211,16 +211,16 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `shield_of_the_east` | The Shield of the East | question_of_the_east | the_deliverers_sword, high_king_of_the_sands | 10,8 | 70 | flag zin_noris_route_shield; Footholds −1; stability 0.03 | hist: 1000 if refuser or neither client nor refuser, else 0; free: 60 − 10 × footholds − bias ÷ 2 |
-| `close_the_temple_houses` | Close the Temple Houses | shield_of_the_east | – | 8,9 | 35 | Avail: `zin_afrit_revealed` or has `zin_afrit_suspicious`; call zin_afrit_purge_houses | 100 when available |
-| `letters_to_the_eastern_kings` | Letters to the Eastern Kings | shield_of_the_east | – | 10,9 | 35 | call zin_noris_treaty_lean(10); political_power 25 | 50 |
-| `guard_the_rift_ports` | Guard the Rift Ports | shield_of_the_east | – | 12,9 | 70 | building bunker 1 @road_rift; building bunker 1 @road_rift | 30 |
-| `first_of_the_free_crowns` | First of the Upturned Diadem | letters_to_the_eastern_kings | – | 9,10 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_noris_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Noris and fires `zin_east.51`); add_spirit free_crowns_banner | 500 when available |
-| `aid_to_the_elder_groves` | Aid to the Elder Groves | letters_to_the_eastern_kings / guard_the_rift_ports | – | 11,10 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_noris_guarantee_rift; political_power −25 | 60 when available |
-| `against_the_eastern_throne` | Against the King of the East | first_of_the_free_crowns | – | 8,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
-| `break_the_coalition` | Break the Coalition | first_of_the_free_crowns / aid_to_the_elder_groves | – | 10,11 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_east_offer_coalition_peace; political_power −50 | 60 when available |
-| `free_riders_for_the_coalition` | Free Riders for the Stranger | aid_to_the_elder_groves | – | 12,11 | 70 | Avail: `zin_einar_returned`; flag zin_east_companies_with_einar; army_experience 15 | 200 when available |
-| `the_free_east` | The Free East | against_the_eastern_throne / break_the_coalition / free_riders_for_the_coalition | – | 10,12 | 70 | Avail: `zin_afrit_dead`, or no East Lands country has `zin_afrit_eastern_client` (no court is the Worshipdom's eastern client); add_spirit free_east; tooltip "An outcome of this game, not history." | 100 when available |
+| `shield_of_the_east` | The Shield of the East | question_of_the_east | the_deliverers_sword, high_king_of_the_sands | 8,8 | 70 | flag zin_noris_route_shield; Footholds −1; stability 0.03 | hist: 1000 if refuser or neither client nor refuser, else 0; free: 60 − 10 × footholds − bias ÷ 2 |
+| `close_the_temple_houses` | Close the Temple Houses | shield_of_the_east | – | 6,9 | 35 | Avail: `zin_afrit_revealed` or has `zin_afrit_suspicious`; call zin_afrit_purge_houses | 100 when available |
+| `letters_to_the_eastern_kings` | Letters to the Eastern Kings | shield_of_the_east | – | 8,10 | 35 | call zin_noris_treaty_lean(10); political_power 25 | 50 |
+| `guard_the_rift_ports` | Guard the Rift Ports | shield_of_the_east | – | 10,10 | 70 | building bunker 1 @road_rift; building bunker 1 @road_rift | 30 |
+| `first_of_the_free_crowns` | First of the Upturned Diadem | letters_to_the_eastern_kings | – | 7,11 | 70 | Avail: `zin_afrit_king_of_east`; not client; if not refuser: flag zin_afrit_refused_east; call zin_noris_tree_lead_free_crowns (if no country has `zin_east_free_crowns_leader`: sets it on Noris and fires `zin_east.51`); add_spirit free_crowns_banner | 500 when available |
+| `aid_to_the_elder_groves` | Aid to the Elder Groves | letters_to_the_eastern_kings / guard_the_rift_ports | – | 10,11 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_noris_guarantee_rift; political_power −25 | 60 when available |
+| `against_the_eastern_throne` | Against the King of the East | first_of_the_free_crowns | – | 6,12 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.10 | 100 when available |
+| `break_the_coalition` | Break the Coalition | first_of_the_free_crowns / aid_to_the_elder_groves | – | 8,12 | 70 | Avail: `zin_eastern_invasion`; not `zin_east_coalition_member`; call zin_east_offer_coalition_peace; political_power −50 | 60 when available |
+| `free_riders_for_the_coalition` | Free Riders for the Stranger | aid_to_the_elder_groves | – | 10,12 | 70 | Avail: `zin_einar_returned`; flag zin_east_companies_with_einar; army_experience 15 | 200 when available |
+| `the_free_east` | The Free East | against_the_eastern_throne / break_the_coalition / free_riders_for_the_coalition | – | 6,13 | 70 | Avail: `zin_afrit_dead`, or no East Lands country has `zin_afrit_eastern_client` (no court is the Worshipdom's eastern client); add_spirit free_east; tooltip "An outcome of this game, not history." | 100 when available |
 
 ### Branch 9: High King of the Sands
 
@@ -228,15 +228,15 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `high_king_of_the_sands` | High King of the Sands | question_of_the_east | the_deliverers_sword, shield_of_the_east | 18,8 | 70 | Avail: `zin_east_dominance` ≥ 12 or focus the_greater_treaty done; flag zin_noris_route_high_king; add_spirit high_kings_ambition | hist 0 (PLAUSIBLE 10); UNITE rule 1000 if chosen; free: dominance × 3 |
-| `claim_every_road` | Claim Every Road | high_king_of_the_sands | – | 17,9 | 70 | call zin_east_add_all_roads(10); Rivalry +10 | 50 |
-| `oaths_of_the_tents` | Oaths of the Tents | high_king_of_the_sands | – | 19,9 | 70 | Accord +10; if accord ≥ 50: manpower 15000; else manpower 10000 | 50 |
-| `protectorate_of_the_sands` | The Protectorate of the Sands | claim_every_road | – | 16,10 | 70 | political_power 50; tooltip "Courts at lean 60 may be offered protection." | 40 |
-| `crown_of_the_high_king` | The Crown of the High King | claim_every_road / oaths_of_the_tents | – | 18,10 | 70 | event zin_noris.15; political_power 100; stability 0.05 | 50 |
-| `the_high_kings_due` | The High King's Due | oaths_of_the_tents | – | 20,10 | 70 | Avail: `zin_war_of_last_crowns` or `zin_afrit_king_of_east`; call zin_east_grant_high_king_cb; war_support 0.05 | 80 when available |
-| `the_great_kingdoms_bend` | The Great Kingdoms Bend | protectorate_of_the_sands / crown_of_the_high_king | – | 17,11 | 70 | call zin_noris_ask_homage | 60 |
-| `no_god_king_in_the_east` | No God-King in the East | crown_of_the_high_king / the_high_kings_due | – | 19,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.05 | 100 when available |
-| `one_east_under_furvior` | One East Under Furvior | the_great_kingdoms_bend / no_god_king_in_the_east | – | 18,12 | 70 | Avail: `zin_east_dominance` ≥ 50; not client; call zin_east_declare_united; remove_spirit high_kings_ambition; tooltip "An outcome of this game, not history." | 500 when available |
+| `high_king_of_the_sands` | High King of the Sands | question_of_the_east | the_deliverers_sword, shield_of_the_east | 14,8 | 70 | Avail: `zin_east_dominance` ≥ 12 or focus the_greater_treaty done; flag zin_noris_route_high_king; add_spirit high_kings_ambition | hist 0 (PLAUSIBLE 10); UNITE rule 1000 if chosen; free: dominance × 3 |
+| `claim_every_road` | Claim Every Road | high_king_of_the_sands | – | 13,9 | 70 | call zin_east_add_all_roads(10); Rivalry +10 | 50 |
+| `oaths_of_the_tents` | Oaths of the Tents | high_king_of_the_sands | – | 16,9 | 70 | Accord +10; if accord ≥ 50: manpower 15000; else manpower 10000 | 50 |
+| `protectorate_of_the_sands` | The Protectorate of the Sands | claim_every_road | – | 12,10 | 70 | political_power 50; tooltip "Courts at lean 60 may be offered protection." | 40 |
+| `crown_of_the_high_king` | The Crown of the High King | claim_every_road / oaths_of_the_tents | – | 14,10 | 70 | event zin_noris.15; political_power 100; stability 0.05 | 50 |
+| `the_high_kings_due` | The High King's Due | oaths_of_the_tents | – | 16,10 | 70 | Avail: `zin_war_of_last_crowns` or `zin_afrit_king_of_east`; call zin_east_grant_high_king_cb; war_support 0.05 | 80 when available |
+| `the_great_kingdoms_bend` | The Great Kingdoms Bend | protectorate_of_the_sands / crown_of_the_high_king | – | 12,11 | 70 | call zin_noris_ask_homage | 60 |
+| `no_god_king_in_the_east` | No God-King in the East | crown_of_the_high_king / the_high_kings_due | – | 14,11 | 70 | Avail: `zin_afrit_king_of_east`; not `zin_afrit_dead`; call zin_east_grant_free_cb; war_support 0.05 | 100 when available |
+| `one_east_under_furvior` | One East Under Furvior | the_great_kingdoms_bend / no_god_king_in_the_east | – | 12,12 | 70 | Avail: `zin_east_dominance` ≥ 50; not client; call zin_east_declare_united; remove_spirit high_kings_ambition; tooltip "An outcome of this game, not history." | 500 when available |
 
 ### Branch 10: Wars of the Roads
 
@@ -244,13 +244,13 @@ Research categories are the warfare spec's `zin_cat_*` with the vanilla category
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `close_the_roads_to_stabilo` | Close the Roads to Stabilo | the_war_council | – | 23,7 | 35 | Avail: check `zin_east_caravan_war_open`; call zin_diplo_grant_cb(cb=zin_cb_caravan_roads, target=Stabilo, days=365); Rivalry +5 | hist: 0 unless `zin_war_of_last_crowns` and (Noris client and Stabilo refuser, or the reverse), then 50; free: 20, ×3 at rivalry ≥ 90 |
-| `seize_the_gold_road` | Seize the Gold Road | close_the_roads_to_stabilo | – | 22,8 | 70 | Avail: at war with Stabilo; call zin_east_claim_road(road=gold) | 100 when available |
-| `the_caravan_peace` | The Caravan Peace | seize_the_gold_road | – | 23,9 | 35 | Avail: at war with Stabilo; check zin_noris_holds_gold_road; call zin_noris_tree_caravan_peace (fires `zin_east.26` for Stabilo) | 200 when available |
-| `answer_the_coalition` | Answer the Eastern Coalition | masters_of_the_desert_war / the_war_council | – | 27,7 | 35 | Avail: flag `zin_east_coalition_member`; war_support 0.05; army_experience 10 | 300 when available |
-| `spoils_of_the_elder_groves` | Spoils of the Elder Groves | answer_the_coalition | – | 28,8 | 70 | Avail: at war with a Magical Lands realm; call zin_east_claim_rift | 80 when available |
-| `the_road_to_parim` | The Road to Parim | answer_the_coalition / spoils_of_the_elder_groves | – | 27,9 | 70 | Avail: `zin_east_turns_west`; war_support 0.05; army_experience 15 | 80 when available |
-| `bring_the_riders_home` | Bring the Riders Home | the_road_to_parim | – | 27,10 | 35 | Avail: at war with a Magical Lands or Middle Lands country; call zin_noris_withdraw_from_rift; manpower 10000; tooltip "Some companies will not come home." | 0 before `zin_zol_rising` or `zin_velkhar_marches`; then 30, ×3 if Noris is a refuser |
+| `close_the_roads_to_stabilo` | Close the Roads to Stabilo | the_war_council | – | 29,8 | 35 | Avail: check `zin_east_caravan_war_open`; call zin_diplo_grant_cb(cb=zin_cb_caravan_roads, target=Stabilo, days=365); Rivalry +5 | hist: 0 unless `zin_war_of_last_crowns` and (Noris client and Stabilo refuser, or the reverse), then 50; free: 20, ×3 at rivalry ≥ 90 |
+| `seize_the_gold_road` | Seize the Gold Road | close_the_roads_to_stabilo | – | 29,9 | 70 | Avail: at war with Stabilo; call zin_east_claim_road(road=gold) | 100 when available |
+| `the_caravan_peace` | The Caravan Peace | seize_the_gold_road | – | 29,10 | 35 | Avail: at war with Stabilo; check zin_noris_holds_gold_road; call zin_noris_tree_caravan_peace (fires `zin_east.26` for Stabilo) | 200 when available |
+| `answer_the_coalition` | Answer the Eastern Coalition | masters_of_the_desert_war / the_war_council | – | 26,8 | 35 | Avail: flag `zin_east_coalition_member`; war_support 0.05; army_experience 10 | 300 when available |
+| `spoils_of_the_elder_groves` | Spoils of the Elder Groves | answer_the_coalition | – | 27,9 | 70 | Avail: at war with a Magical Lands realm; call zin_east_claim_rift | 80 when available |
+| `the_road_to_parim` | The Road to Parim | answer_the_coalition / spoils_of_the_elder_groves | – | 25,10 | 70 | Avail: `zin_east_turns_west`; war_support 0.05; army_experience 15 | 80 when available |
+| `bring_the_riders_home` | Bring the Riders Home | the_road_to_parim | – | 25,11 | 35 | Avail: at war with a Magical Lands or Middle Lands country; call zin_noris_withdraw_from_rift; manpower 10000; tooltip "Some companies will not come home." | 0 before `zin_zol_rising` or `zin_velkhar_marches`; then 30, ×3 if Noris is a refuser |
 
 ## Implementation
 
@@ -437,14 +437,14 @@ The Caravan War line is taken under the historical path only if Noris and Stabil
 
 Build checks (focus compiler, `npm test` in `tools/`, including `tools/content/mech_eastern_kings.test.mjs` for the stubs):
 
-1. `noris.json` compiles: 112 focuses, unique keys and positions in columns 0–29 and rows 0–13, every prerequisite and exclusive exists, every focus sits below its prerequisites, the exclusive pairs and the three route focuses are symmetric, every `days` is a multiple of 7, no `raw` block, no unknown modifier, effect or trigger.
+1. `noris.json` compiles: 112 focuses, unique keys and positions in columns 0–32 and rows 0–13, every prerequisite and exclusive exists, every focus sits below its prerequisites, the exclusive pairs and the three route focuses are symmetric, every `days` is a multiple of 7, no `raw` block, no unknown modifier, effect or trigger.
 2. Every icon is a catalog key and every event picture a picture key; no gated picture is used.
 3. Every `call` and `check` resolves to this tree's, the eastern mechanic's, the Afrit spec's (`zin_afrit_add_footholds`, `zin_afrit_purge_houses`) or the diplomacy spec's (`zin_diplo_grant_cb`) effects and triggers; the mechanic's stub `zin_noris_monthly` is replaced by the compiled one.
 4. Offline scan: on 1 Thaw 4A 1748 no available focus can create a war goal, a claim or a war (every focus reachable without story flags).
 5. The Question of the East is unavailable on day one and becomes available on `zin_afrit_king_of_east`, on `zin_eastern_invasion`, or after 1 Thaw 4A 1753 once `zin_golden_king_dead` is set.
 6. Text scan: no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; no text names Einar; no text uses "Sunhot" as a place (compiler secret check).
 7. All 22 spirits and the dynamic modifier load; every modifier key is in the 1.19.3 modifier documentation.
-8. HOI4 Agent Tools focus inspector reports no errors; the focus renderer shows ten readable branches within 30 columns.
+8. HOI4 Agent Tools focus inspector reports no errors; the focus renderer shows ten readable branches within 33 columns.
 
 Isolated Linux run:
 

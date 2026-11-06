@@ -136,10 +136,10 @@ Specs write such calls as `call effect(args)` or `call effect{name: value}`; bot
 | `scripted_triggers` | `{ "<full id>": { "conditions": [ … ] } }` | `common/scripted_triggers/zin_<tree>.txt` |
 | `opinion_modifiers` | `{ "<key>": { "value": 20, "decay": 0.5, "months": 0, "trade": false } }` | `common/opinion_modifiers/zin_<tree>.txt`, ids `zin_<tree>_<key>` |
 | `ai_strategies` | List of `{ "country": "Name" or "all", "type": "befriend", "target": "Name", "value": 20, "if": [conditions] }`; `type` is an engine strategy (`befriend`, `alliance`, `antagonize`, `conquer`, `protect`, `prepare_for_war`, `area_priority`, …) | `common/ai_strategy/zin_<tree>.txt`; one plan per entry, enabled by the country and the `if` conditions |
-| `copy` | List of `{ "from": "<shared tree>", "module": "<tag>", "root_at": [x, y], "root_prerequisite": [[…]] }` | The module's focuses copied into this tree (below) |
+| `copy` | List of `{ "from": "<shared tree>", "module": "<tag>", "root_at": [x, y], "root_prerequisite": [[…]], "positions": { "<key>": [x, y] } }` | The module's focuses copied into this tree (below) |
 | spirit `cancel` | List of conditions on a spirit | The idea's `cancel` trigger |
 
-**Copies.** A `copy` entry takes every focus of the shared tree tagged with that `module`, gives it this tree's id (`zin_<tree>_<key>`), moves it by the offset between the module's root and `root_at`, replaces the root's prerequisite with `root_prerequisite` (or none), and re-declares the module's spirits, opinion modifiers and tree-declared effects under this tree's prefix. The compiler then checks the whole tree as one; a copied key or position that collides with the tree's own fails the build.
+**Copies.** A `copy` entry takes every focus of the shared tree tagged with that `module`, gives it this tree's id (`zin_<tree>_<key>`), moves it by the offset between the module's root and `root_at` (or to the absolute position `positions` gives its key, so a tree can lay out a copied module in its own lanes), replaces the root's prerequisite with `root_prerequisite` (or none), and re-declares the module's spirits, opinion modifiers and tree-declared effects under this tree's prefix. The compiler then checks the whole tree as one; a copied key or position that collides with the tree's own fails the build.
 
 ### Conditions
 

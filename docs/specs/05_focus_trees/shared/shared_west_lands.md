@@ -14,7 +14,7 @@ The tree implements the small courts' side of [the Western Crossing mechanic](..
 | Tier | C (shared) |
 | Countries (14) | Werlendor, Hky, Thenon, Argo, Lothoro, Saopon, Sobre, Canako, Oslinod, Pernogon, Forbo, Sarudon, Toples, Trilino (exactly the tier C list in [01_tiers_and_coverage.md](../01_tiers_and_coverage.md)) |
 | Focuses | 65 (the tier C size of 40 to 70 applies to the tree; one country sees 36 to 49, by its branches and the West's route) |
-| Grid | x 0–29, y 0–10 |
+| Grid | x 0–28, y 0–10 |
 | Events | namespace `zin_shared_west_lands` |
 | Spirits | `zin_shared_west_lands_<key>` |
 
@@ -36,18 +36,18 @@ All fourteen are freeholds of men (`zin_wild_freeholds`) at the start, with grud
 | Branch | Columns | Rows | Opens (`allow_branch` on the root) | Drives |
 | --- | --- | --- | --- | --- |
 | R. The Freehold Hall | 0–2 | 0–3 | every country | Court |
-| E. Horses, Grain and Timber | 3–5 | 0–4 | every country | Economy |
-| W. The Freehold Levy | 6–8 | 0–3 | people `men` | Army |
-| G. The Old Grudge | 9–15 | 0–4 | every country | Grudge; Parim's coin; the Ford Council |
-| T. Between the Banks | 16–18 | 0–2 | borders Gunwaith or Girdon | The truce on the doorstep |
+| E. Horses, Grain and Timber | 16–18 | 0–4 | every country | Economy |
+| W. The Freehold Levy | 4–6 | 0–3 | people `men` | Army |
+| G. The Old Grudge | 24–28 | 0–4 | every country | Grudge; Parim's coin; the Ford Council |
+| T. Between the Banks | 12–14 | 0–2 | borders Gunwaith or Girdon | The truce on the doorstep |
 | H. The Houses of the First Light | 19 | 0 | every country | Afrit's footholds (public face) |
 | C. The Western Shore | 20–22 | 0–3 | owns a coastal state | Navy; ships for the council |
-| S. The Man on the Road South | 24–26 | 0–2 | `zin_einar_awake` | Regard and renown |
-| X. The Crossing | 9–12 | 6–10 | `zin_west_route_crossing` | Pledge, landing, stranded, coalition |
-| D. Our Own Shore | 15–17 | 6–8 | `zin_west_route_divided` | Safety from the bigger crowns |
-| K. The Western Relief | 19–21 | 6–8 | `zin_west_route_relief` | Sail as friends |
-| O. Under a Greater Banner | 23–25 | 6–8 | `is_subject` | Life as a subject |
-| L. The Town Council | 27–29 | 6–8 | ideology `light` | Council towns |
+| S. The Man on the Road South | 8–10 | 0–2 | `zin_einar_awake` | Regard and renown |
+| X. The Crossing | 5–8 | 6–10 | `zin_west_route_crossing` | Pledge, landing, stranded, coalition |
+| D. Our Own Shore | 10–12 | 6–8 | `zin_west_route_divided` | Safety from the bigger crowns |
+| K. The Western Relief | 18–20 | 6–8 | `zin_west_route_relief` | Sail as friends |
+| O. Under a Greater Banner | 22–24 | 6–8 | `is_subject` | Life as a subject |
+| L. The Town Council | 2–4 | 6–8 | ideology `light` | Council towns |
 
 `allow_branch` conditions (compiled on each branch root; the root's `available` repeats the same condition, so a stale layout never lets a wrong country take a branch). "West Lands country" means a country with the economy spec's startup flag `zin_region_west_lands`.
 
@@ -94,19 +94,19 @@ Days are 35 unless shown. Every AI value is a base weight; "×f at …" entries 
 | `the_freehold_hall` | The Freehold Hall of [ROOT.GetName] | `council_table` | — | — | 1,0 | 35 | political_power 50 | 100 |
 | `the_lords_moot` | The Lords' Moot | `council_table` | the_freehold_hall | — | 0,1 | 35 | stability 0.03 | 20 |
 | `freehold_law` | Freehold Law | `charter_free` | the_freehold_hall | — | 2,1 | 35 | add_spirit freehold_law_spirit | 15 |
-| `old_banners` | Old Banners | `banner_plain` | the_lords_moot or freehold_law | — | 1,2 | 35 | war_support 0.02; political_power 25; tooltip "[ROOT.GetAdjective] banners flew under their own commanders in the First Age." | 15 |
-| `one_freehold` | One Freehold | `charter_free` | old_banners | — | 1,3 | 70 | political_power 75; stability 0.05 | 15 |
+| `old_banners` | Old Banners | `banner_plain` | the_lords_moot or freehold_law | — | 0,2 | 35 | war_support 0.02; political_power 25; tooltip "[ROOT.GetAdjective] banners flew under their own commanders in the First Age." | 15 |
+| `one_freehold` | One Freehold | `charter_free` | old_banners | — | 0,3 | 70 | political_power 75; stability 0.05 | 15 |
 
 ### E. Horses, Grain and Timber (every country)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `horses_and_grain` | Horses and Grain | `farm_sowing` | — | — | 4,0 | 35 | building industrial_complex 1 capital | 25 |
-| `the_horse_fair` | The Horse Fair | `horse_cavalry` | horses_and_grain | — | 3,1 | 35 | add_spirit horse_fair | 12 |
-| `timber_and_tar` | Timber and Tar | `timber_mill` | horses_and_grain | — | 5,1 | 35 | building infrastructure 1 random_owned; political_power 25 | 10 |
-| `the_mill` | The Mill on the River | `granary` | the_horse_fair or timber_and_tar | — | 4,2 | 35 | building industrial_complex 1 random_owned | 10 |
-| `market_roads` | Market Roads | `roads_paved` | the_mill | — | 4,3 | 35 | building infrastructure 1 random_owned; political_power 25 | 10 |
-| `the_freehold_stores` | The Freehold Stores | `market_stalls` | market_roads | — | 4,4 | 70 | stability 0.05; add_spirit freehold_stores | 8 |
+| `horses_and_grain` | Horses and Grain | `farm_sowing` | — | — | 17,0 | 35 | building industrial_complex 1 capital | 25 |
+| `the_horse_fair` | The Horse Fair | `horse_cavalry` | horses_and_grain | — | 16,1 | 35 | add_spirit horse_fair | 12 |
+| `timber_and_tar` | Timber and Tar | `timber_mill` | horses_and_grain | — | 18,1 | 35 | building infrastructure 1 random_owned; political_power 25 | 10 |
+| `the_mill` | The Mill on the River | `granary` | the_horse_fair or timber_and_tar | — | 16,2 | 35 | building industrial_complex 1 random_owned | 10 |
+| `market_roads` | Market Roads | `roads_paved` | the_mill | — | 16,3 | 35 | building infrastructure 1 random_owned; political_power 25 | 10 |
+| `the_freehold_stores` | The Freehold Stores | `market_stalls` | market_roads | — | 16,4 | 70 | stability 0.05; add_spirit freehold_stores | 8 |
 
 Building keys are the engine keys the economy spec keeps and renames (`industrial_complex` Guild Workshops, `dockyard` Shipwrights).
 
@@ -114,11 +114,11 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_freehold_levy` | The Freehold Levy | `levy_muster` | — | — | 7,0 | 35 | available: check zin_people_is_common_folk; manpower 2000; army_experience 5 | 15 |
-| `hill_spears` | Hill Spears | `spear_levy` | the_freehold_levy | — | 6,1 | 35 | research [zin_cat_arms] 0.5 ×1 | 8 |
-| `riders_of_the_freehold` | Riders of the Freehold | `horse_cavalry` | the_freehold_levy | — | 8,1 | 35 | research [zin_cat_mounts] 0.5 ×1 | 8 |
-| `bowmen_of_the_hedges` | Bowmen of the Hedges | `bow_archers` | hill_spears or riders_of_the_freehold | — | 7,2 | 35 | research [zin_cat_bows] 0.5 ×1 | 8 |
-| `the_muster_field` | The Muster Field | `levy_muster` | bowmen_of_the_hedges | — | 7,3 | 35 | manpower 3000; add_spirit muster_field | 8 |
+| `the_freehold_levy` | The Freehold Levy | `levy_muster` | — | — | 5,0 | 35 | available: check zin_people_is_common_folk; manpower 2000; army_experience 5 | 15 |
+| `hill_spears` | Hill Spears | `spear_levy` | the_freehold_levy | — | 4,1 | 35 | research [zin_cat_arms] 0.5 ×1 | 8 |
+| `riders_of_the_freehold` | Riders of the Freehold | `horse_cavalry` | the_freehold_levy | — | 6,1 | 35 | research [zin_cat_mounts] 0.5 ×1 | 8 |
+| `bowmen_of_the_hedges` | Bowmen of the Hedges | `bow_archers` | hill_spears or riders_of_the_freehold | — | 4,2 | 35 | research [zin_cat_bows] 0.5 ×1 | 8 |
+| `the_muster_field` | The Muster Field | `levy_muster` | bowmen_of_the_hedges | — | 4,3 | 35 | manpower 3000; add_spirit muster_field | 8 |
 
 ### G. The Old Grudge (every country)
 
@@ -126,26 +126,26 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_old_grudge` | The Old Grudge | `charter_old` | — | — | 12,0 | 35 | grudge +2 self; political_power 25 | 30 |
-| `nurse_the_grudge` | Nurse the Grudge | `charter_old` | the_old_grudge | take_parims_coin, look_to_our_own | 10,1 | 35 | grudge +10 self | 30; ×3 at grudge ≥ 50; hist ×2 at grudge ≥ 40 |
-| `take_parims_coin` | Take Parim's Coin | `coin_chest` | the_old_grudge | nurse_the_grudge, look_to_our_own | 12,1 | 35 | grudge −10 self; call zin_shared_west_lands_ask_parim (event freehold_seeks_coin, `zin_shared_west_lands.1`, to the country that owns Parim) | 20; ×3 at grudge below 35; hist ×0 |
-| `look_to_our_own` | Look to Our Own | `charter_free` | the_old_grudge | nurse_the_grudge, take_parims_coin | 14,1 | 35 | add_spirit our_own_affairs | 30 |
-| `songs_of_the_conquest` | Songs of the Conquest | `banner_league` | nurse_the_grudge | — | 10,2 | 35 | war_support 0.03; unity +1 | 15 |
-| `the_grudge_spoken` | The Grudge Spoken Aloud | `banner_league` | songs_of_the_conquest | — | 10,3 | 35 | grudge +3 self; war_support 0.02 | 15 |
-| `a_western_factor` | Parim's Factor in Our Market | `coin_chest` | take_parims_coin | — | 12,2 | 35 | political_power 50; tooltip "Parim's factor keeps an office in our market town." | 15 |
-| `the_coin_and_the_grudge` | The Coin and the Grudge | `scroll_treaty` | a_western_factor | — | 12,3 | 35 | grudge −5 self; stability 0.03 | 15 |
-| `the_freehold_first` | The Freehold First | `charter_free` | look_to_our_own | — | 14,2 | 35 | political_power 50 | 15 |
-| `neighbours_first` | Neighbours First | `handshake_oath` | the_freehold_first | — | 14,3 | 35 | call zin_shared_west_lands_neighbour_pacts | 20 |
-| `a_delegate_to_the_ford` | A Delegate to the Ford Council | `grey_ford` | the_grudge_spoken or the_coin_and_the_grudge or neighbours_first | — | 12,4 | 35 | available: global_flag zin_west_council; unity +2; political_power 25 | 50 |
+| `the_old_grudge` | The Old Grudge | `charter_old` | — | — | 26,0 | 35 | grudge +2 self; political_power 25 | 30 |
+| `nurse_the_grudge` | Nurse the Grudge | `charter_old` | the_old_grudge | take_parims_coin, look_to_our_own | 24,1 | 35 | grudge +10 self | 30; ×3 at grudge ≥ 50; hist ×2 at grudge ≥ 40 |
+| `take_parims_coin` | Take Parim's Coin | `coin_chest` | the_old_grudge | nurse_the_grudge, look_to_our_own | 26,1 | 35 | grudge −10 self; call zin_shared_west_lands_ask_parim (event freehold_seeks_coin, `zin_shared_west_lands.1`, to the country that owns Parim) | 20; ×3 at grudge below 35; hist ×0 |
+| `look_to_our_own` | Look to Our Own | `charter_free` | the_old_grudge | nurse_the_grudge, take_parims_coin | 28,1 | 35 | add_spirit our_own_affairs | 30 |
+| `songs_of_the_conquest` | Songs of the Conquest | `banner_league` | nurse_the_grudge | — | 24,2 | 35 | war_support 0.03; unity +1 | 15 |
+| `the_grudge_spoken` | The Grudge Spoken Aloud | `banner_league` | songs_of_the_conquest | — | 24,3 | 35 | grudge +3 self; war_support 0.02 | 15 |
+| `a_western_factor` | Parim's Factor in Our Market | `coin_chest` | take_parims_coin | — | 26,2 | 35 | political_power 50; tooltip "Parim's factor keeps an office in our market town." | 15 |
+| `the_coin_and_the_grudge` | The Coin and the Grudge | `scroll_treaty` | a_western_factor | — | 26,3 | 35 | grudge −5 self; stability 0.03 | 15 |
+| `the_freehold_first` | The Freehold First | `charter_free` | look_to_our_own | — | 28,2 | 35 | political_power 50 | 15 |
+| `neighbours_first` | Neighbours First | `handshake_oath` | the_freehold_first | — | 28,3 | 35 | call zin_shared_west_lands_neighbour_pacts | 20 |
+| `a_delegate_to_the_ford` | A Delegate to the Ford Council | `grey_ford` | the_grudge_spoken or the_coin_and_the_grudge or neighbours_first | — | 24,4 | 35 | available: global_flag zin_west_council; unity +2; political_power 25 | 50 |
 
 ### T. Between the Banks (borders Gunwaith or Girdon)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `between_the_banks` | Between the Banks | `grey_ford` | — | — | 17,0 | 35 | available: check zin_shared_west_lands_by_the_ford; political_power 25; tooltip "The Grey Ford is a day's ride away. Its truce is our peace too." | 20 |
-| `neither_bank` | Neither Bank | `river_ford` | between_the_banks | — | 16,1 | 35 | stability 0.03; add_spirit neither_bank_spirit | 15 |
-| `the_bridge_watch` | The Bridge Watch | `bridge_oaths` | between_the_banks | — | 18,1 | 35 | available: check zin_shared_west_lands_holds_three_oaths; building infrastructure 1 random_owned; political_power 25; tooltip "Two lordships quarrel at the bridge every bad harvest." | 15 |
-| `grain_for_the_feud` | Grain for the Feud | `granary` | neither_bank or the_bridge_watch | — | 17,2 | 35 | available: global_flag zin_west_grey_ford_war; political_power 50; tooltip "Both banks pay well for grain." | 30 |
+| `between_the_banks` | Between the Banks | `grey_ford` | — | — | 13,0 | 35 | available: check zin_shared_west_lands_by_the_ford; political_power 25; tooltip "The Grey Ford is a day's ride away. Its truce is our peace too." | 20 |
+| `neither_bank` | Neither Bank | `river_ford` | between_the_banks | — | 12,1 | 35 | stability 0.03; add_spirit neither_bank_spirit | 15 |
+| `the_bridge_watch` | The Bridge Watch | `bridge_oaths` | between_the_banks | — | 14,1 | 35 | available: check zin_shared_west_lands_holds_three_oaths; building infrastructure 1 random_owned; political_power 25; tooltip "Two lordships quarrel at the bridge every bad harvest." | 15 |
+| `grain_for_the_feud` | Grain for the Feud | `granary` | neither_bank or the_bridge_watch | — | 12,2 | 35 | available: global_flag zin_west_grey_ford_war; political_power 50; tooltip "Both banks pay well for grain." | 30 |
 
 ### H. The Houses of the First Light (every country)
 
@@ -153,7 +153,7 @@ The Afrit spec starts these countries at footholds 1 with cap 3, so one House (f
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `a_house_of_healing` | A House of Healing | `house_first_light` | — | — | 19,0 | 35 | available: not flag zin_afrit_houses_purged; not global_flag zin_afrit_revealed; call zin_afrit_add_footholds (`value` 1; the Afrit spec clamps it to the cap and its tooltip shows only the public name "Houses of the First Light"); stability 0.03; tooltip "The Houses of the First Light offer a hospital and a grain store." | 15; ×0 with flag zin_afrit_suspicious |
+| `a_house_of_healing` | A House of Healing | `house_first_light` | — | — | 28,0 | 35 | available: not flag zin_afrit_houses_purged; not global_flag zin_afrit_revealed; call zin_afrit_add_footholds (`value` 1; the Afrit spec clamps it to the cap and its tooltip shows only the public name "Houses of the First Light"); stability 0.03; tooltip "The Houses of the First Light offer a hospital and a grain store." | 15; ×0 with flag zin_afrit_suspicious |
 
 ### C. The Western Shore (owns a coastal state)
 
@@ -162,9 +162,9 @@ The Afrit spec starts these countries at footholds 1 with cap 3, so one House (f
 | `the_western_shore` | The Western Shore | `harbour_lake` | — | — | 21,0 | 35 | available: check zin_shared_west_lands_is_coastal; building naval_base 1 random_coastal | 20 |
 | `fishing_villages` | Fishing Villages | `fishing_boats` | the_western_shore | — | 20,1 | 35 | political_power 25; add_spirit fishing_villages_spirit | 12 |
 | `the_harbour` | The Harbour of [ROOT.GetName] | `shipwright_yard` | the_western_shore | — | 22,1 | 35 | building dockyard 1 random_coastal | 10 |
-| `ships_for_the_council` | Ships for the Council | `ship_voyage` | fishing_villages or the_harbour | — | 21,2 | 35 | available: global_flag zin_west_council; fleet +2; political_power 25 | 15 |
+| `ships_for_the_council` | Ships for the Council | `ship_voyage` | fishing_villages or the_harbour | — | 20,2 | 35 | available: global_flag zin_west_council; fleet +2; political_power 25 | 15 |
 | `the_shore_watch` | The Shore Watch | `fort_wall` | the_harbour | — | 22,2 | 35 | building coastal_bunker 1 random_coastal | 8 |
-| `the_long_voyage` | Ready for the Long Voyage | `ship_voyage` | ships_for_the_council | — | 21,3 | 35 | available: `or` [global_flag zin_west_route_crossing, global_flag zin_west_route_relief]; fleet +2; navy_experience 5 | 30 |
+| `the_long_voyage` | Ready for the Long Voyage | `ship_voyage` | ships_for_the_council | — | 20,3 | 35 | available: `or` [global_flag zin_west_route_crossing, global_flag zin_west_route_relief]; fleet +2; navy_experience 5 | 30 |
 
 ### S. The Man on the Road South (`zin_einar_awake`)
 
@@ -172,10 +172,10 @@ Hidden until a man has been found alive in the ice. The journey's own events dec
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_man_on_the_road_south` | The Man on the Road South | `traders_road` | — | — | 25,0 | 35 | available: global_flag zin_einar_awake; renown +1; political_power 25 | 20 |
-| `songs_on_the_road` | Songs on the Road | `traders_road` | the_man_on_the_road_south | — | 24,1 | 35 | regard +5 | 15 |
-| `the_war_kings_peace_kept` | The War-King's Peace Kept | `banner_laid_down` | the_man_on_the_road_south | — | 26,1 | 35 | allow_branch and available: global_flag zin_einar_war_king; unity +2; regard +5 | 30 |
-| `heed_the_warning_from_the_east` | Heed the Warning | `scroll_sealed` | songs_on_the_road or the_war_kings_peace_kept | — | 25,2 | 35 | available: global_flag zin_einar_named; flag zin_einar_heeded (the journey's flag; the mechanic reads it for grudge drift and the relief route); grudge −10 self; regard +10 | 20; hist ×0 |
+| `the_man_on_the_road_south` | The Man on the Road South | `traders_road` | — | — | 9,0 | 35 | available: global_flag zin_einar_awake; renown +1; political_power 25 | 20 |
+| `songs_on_the_road` | Songs on the Road | `traders_road` | the_man_on_the_road_south | — | 8,1 | 35 | regard +5 | 15 |
+| `the_war_kings_peace_kept` | The War-King's Peace Kept | `banner_laid_down` | the_man_on_the_road_south | — | 10,1 | 35 | allow_branch and available: global_flag zin_einar_war_king; unity +2; regard +5 | 30 |
+| `heed_the_warning_from_the_east` | Heed the Warning | `scroll_sealed` | songs_on_the_road or the_war_kings_peace_kept | — | 8,2 | 35 | available: global_flag zin_einar_named; flag zin_einar_heeded (the journey's flag; the mechanic reads it for grudge drift and the relief route); grudge −10 self; regard +10 | 20; hist ×0 |
 
 The warning focus never says what the warning is; per decision D3, any text that quotes it says only that "the king in Parim is not what the temples say".
 
@@ -185,13 +185,13 @@ The warning focus never says what the warning is; per decision D3, any text that
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_call_to_cross_heard` | The Call to Cross | `banner_league` | — | — | 11,6 | 35 | available: global_flag zin_west_route_crossing; political_power 25 | 100 |
-| `pledge_the_freehold` | Pledge the Freehold | `levy_muster` | the_call_to_cross_heard | — | 10,7 | 35 | available: flag zin_west_pledged; manpower 2000; war_support 0.05 | 100 |
-| `ships_not_men` | Ships, Not Men | `ship_voyage` | the_call_to_cross_heard | — | 12,7 | 35 | available: flag zin_west_ships_only; fleet +2; political_power 25 | 100 |
-| `ashore_beyond_the_sea` | Ashore Beyond the Sea | `sword_shield` | pledge_the_freehold | — | 10,8 | 35 | available: global_flag zin_western_crossing; timed_spirit ashore 180 days | 100 |
-| `those_who_stayed` | Those Who Stayed | `banner_laid_down` | ashore_beyond_the_sea | — | 9,9 | 35 | available: flag zin_west_stranded; stability 0.03 | 60 |
-| `beside_old_foes` | Beside Old Foes | `lone_sword` | ashore_beyond_the_sea | — | 11,9 | 35 | available: flag zin_west_stranded; global_flag zin_einar_returned; join coalition | 300 |
-| `the_road_home` | The Road Home | `roads_paved` | those_who_stayed or beside_old_foes or ships_not_men | — | 11,10 | 35 | available: `or` [global_flag zin_afrit_dead, global_flag zin_einar_crowned]; stability 0.05; political_power 50; tooltip "In this telling, some came home and some did not." | 60 |
+| `the_call_to_cross_heard` | The Call to Cross | `banner_league` | — | — | 7,6 | 35 | available: global_flag zin_west_route_crossing; political_power 25 | 100 |
+| `pledge_the_freehold` | Pledge the Freehold | `levy_muster` | the_call_to_cross_heard | — | 6,7 | 35 | available: flag zin_west_pledged; manpower 2000; war_support 0.05 | 100 |
+| `ships_not_men` | Ships, Not Men | `ship_voyage` | the_call_to_cross_heard | — | 8,7 | 35 | available: flag zin_west_ships_only; fleet +2; political_power 25 | 100 |
+| `ashore_beyond_the_sea` | Ashore Beyond the Sea | `sword_shield` | pledge_the_freehold | — | 6,8 | 35 | available: global_flag zin_western_crossing; timed_spirit ashore 180 days | 100 |
+| `those_who_stayed` | Those Who Stayed | `banner_laid_down` | ashore_beyond_the_sea | — | 5,9 | 35 | available: flag zin_west_stranded; stability 0.03 | 60 |
+| `beside_old_foes` | Beside Old Foes | `lone_sword` | ashore_beyond_the_sea | — | 7,9 | 35 | available: flag zin_west_stranded; global_flag zin_einar_returned; join coalition | 300 |
+| `the_road_home` | The Road Home | `roads_paved` | those_who_stayed or beside_old_foes or ships_not_men | — | 8,10 | 35 | available: `or` [global_flag zin_afrit_dead, global_flag zin_einar_crowned]; stability 0.05; political_power 50; tooltip "In this telling, some came home and some did not." | 60 |
 
 ### D. Our Own Shore (`zin_west_route_divided`)
 
@@ -199,28 +199,28 @@ The warning focus never says what the warning is; per decision D3, any text that
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `our_own_shore_kept` | Our Own Shore | `fort_wall` | — | — | 16,6 | 35 | available: global_flag zin_west_route_divided; stability 0.05 | 50 |
-| `the_small_crowns_stand_together` | The Small Crowns Stand Together | `alliance_rings` | our_own_shore_kept | — | 15,7 | 35 | call zin_shared_west_lands_neighbour_pacts | 30 |
-| `seek_a_guarantee` | Seek a Guarantee | `handshake_oath` | our_own_shore_kept | — | 17,7 | 35 | call zin_shared_west_lands_seek_guarantee (event guarantee_request, `zin_shared_west_lands.2`) | 30; ×3 if check zin_shared_west_lands_claimed_by_gunwaith |
-| `the_western_peace_kept` | The Western Peace Kept | `olive_branch` | the_small_crowns_stand_together or seek_a_guarantee | — | 16,8 | 35 | stability 0.05; political_power 50 | 30 |
+| `our_own_shore_kept` | Our Own Shore | `fort_wall` | — | — | 11,6 | 35 | available: global_flag zin_west_route_divided; stability 0.05 | 50 |
+| `the_small_crowns_stand_together` | The Small Crowns Stand Together | `alliance_rings` | our_own_shore_kept | — | 10,7 | 35 | call zin_shared_west_lands_neighbour_pacts | 30 |
+| `seek_a_guarantee` | Seek a Guarantee | `handshake_oath` | our_own_shore_kept | — | 12,7 | 35 | call zin_shared_west_lands_seek_guarantee (event guarantee_request, `zin_shared_west_lands.2`) | 30; ×3 if check zin_shared_west_lands_claimed_by_gunwaith |
+| `the_western_peace_kept` | The Western Peace Kept | `olive_branch` | the_small_crowns_stand_together or seek_a_guarantee | — | 10,8 | 35 | stability 0.05; political_power 50 | 30 |
 
 ### K. The Western Relief (`zin_west_route_relief`)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `letters_of_the_relief` | Letters of the Relief | `scroll_sealed` | — | — | 20,6 | 35 | available: global_flag zin_west_route_relief; political_power 25 | 100 |
-| `answer_the_lost_cause` | Answer the Lost Cause | `banner_league` | letters_of_the_relief | — | 19,7 | 35 | LC +2; regard +5 | 50 |
-| `sail_as_friends` | Sail as Friends | `ship_voyage` | letters_of_the_relief | — | 21,7 | 35 | available: global_flag zin_war_of_last_crowns; fleet +2; army_experience 5 | 50 |
-| `shields_beside_the_concord` | Shields Beside the Oath | `sword_shield` | answer_the_lost_cause or sail_as_friends | — | 20,8 | 35 | add_spirit shields_beside_the_concord_spirit | 50 |
+| `letters_of_the_relief` | Letters of the Relief | `scroll_sealed` | — | — | 19,6 | 35 | available: global_flag zin_west_route_relief; political_power 25 | 100 |
+| `answer_the_lost_cause` | Answer the Lost Cause | `banner_league` | letters_of_the_relief | — | 18,7 | 35 | LC +2; regard +5 | 50 |
+| `sail_as_friends` | Sail as Friends | `ship_voyage` | letters_of_the_relief | — | 20,7 | 35 | available: global_flag zin_war_of_last_crowns; fleet +2; army_experience 5 | 50 |
+| `shields_beside_the_concord` | Shields Beside the Oath | `sword_shield` | answer_the_lost_cause or sail_as_friends | — | 18,8 | 35 | add_spirit shields_beside_the_concord_spirit | 50 |
 
 ### O. Under a Greater Banner (subjects)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `under_a_greater_banner` | Under a Greater Banner | `seal_wax` | — | — | 24,6 | 35 | available: is_subject; stability 0.05; political_power 25 | 50 |
-| `tribute_and_levies` | Tribute and Levies | `tribute_chest` | under_a_greater_banner | — | 23,7 | 35 | call zin_shared_west_lands_pay_tribute (overlord +25 political power); manpower 1000 | 20 |
-| `a_voice_in_the_hall` | A Voice in the Hall | `envoy` | under_a_greater_banner | — | 25,7 | 35 | political_power 50; call zin_shared_west_lands_seek_voice (autonomy score +10) | 15 |
-| `the_charter_of_freedom` | The Charter of Freedom | `charter_old` | tribute_and_levies or a_voice_in_the_hall | — | 24,8 | 35 | add_spirit freedom_charter | 15 |
+| `under_a_greater_banner` | Under a Greater Banner | `seal_wax` | — | — | 23,6 | 35 | available: is_subject; stability 0.05; political_power 25 | 50 |
+| `tribute_and_levies` | Tribute and Levies | `tribute_chest` | under_a_greater_banner | — | 22,7 | 35 | call zin_shared_west_lands_pay_tribute (overlord +25 political power); manpower 1000 | 20 |
+| `a_voice_in_the_hall` | A Voice in the Hall | `envoy` | under_a_greater_banner | — | 24,7 | 35 | political_power 50; call zin_shared_west_lands_seek_voice (autonomy score +10) | 15 |
+| `the_charter_of_freedom` | The Charter of Freedom | `charter_old` | tribute_and_levies or a_voice_in_the_hall | — | 22,8 | 35 | add_spirit freedom_charter | 15 |
 
 ### L. The Town Council (ideology `light`)
 
@@ -228,10 +228,10 @@ No freehold starts here; a freehold whose government turns Light gains it.
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_town_council` | The Town Council of [ROOT.GetName] | `guild_hall` | — | — | 28,6 | 35 | available: ideology light; stability 0.03; political_power 25 | 30 |
-| `council_charters` | Council Charters | `charter_free` | the_town_council | — | 27,7 | 35 | add_spirit council_charters_spirit | 15 |
-| `the_open_assembly` | The Open Assembly | `council_table` | the_town_council | — | 29,7 | 35 | stability 0.05 | 15 |
-| `a_league_of_councils` | A League of Councils | `olive_branch` | council_charters or the_open_assembly | — | 28,8 | 35 | available: check zin_shared_west_lands_has_light_partner; call zin_shared_west_lands_offer_council_league (event council_league_offer, `zin_shared_west_lands.3`) | 20 |
+| `the_town_council` | The Town Council of [ROOT.GetName] | `guild_hall` | — | — | 3,6 | 35 | available: ideology light; stability 0.03; political_power 25 | 30 |
+| `council_charters` | Council Charters | `charter_free` | the_town_council | — | 2,7 | 35 | add_spirit council_charters_spirit | 15 |
+| `the_open_assembly` | The Open Assembly | `council_table` | the_town_council | — | 4,7 | 35 | stability 0.05 | 15 |
+| `a_league_of_councils` | A League of Councils | `olive_branch` | council_charters or the_open_assembly | — | 2,8 | 35 | available: check zin_shared_west_lands_has_light_partner; call zin_shared_west_lands_offer_council_league (event council_league_offer, `zin_shared_west_lands.3`) | 20 |
 
 ### Count
 

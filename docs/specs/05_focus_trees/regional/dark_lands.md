@@ -17,12 +17,12 @@ Every tree here plays the region's mechanic, [The Dark Lands](../../04_mechanics
 
 | Tree id | Country | Focuses | Grid | Events | Spirits |
 | --- | --- | ---: | --- | --- | --- |
-| `regional_dondor` | Dondor | 49 | x 0–22, y 0–9 | `zin_regional_dondor` | `zin_regional_dondor_<key>` |
-| `regional_blackton` | Blackton | 39 | x 0–24, y 0–7 | `zin_regional_blackton` | `zin_regional_blackton_<key>` |
-| `regional_dulundur` | Dulundur | 36 | x 0–23, y 0–9 | `zin_regional_dulundur` | `zin_regional_dulundur_<key>` |
-| `regional_bordon` | Bordon | 31 | x 0–22, y 0–6 | `zin_regional_bordon` | `zin_regional_bordon_<key>` |
+| `regional_dondor` | Dondor | 49 | x 0–18, y 0–9 | `zin_regional_dondor` | `zin_regional_dondor_<key>` |
+| `regional_blackton` | Blackton | 39 | x 0–21, y 0–7 | `zin_regional_blackton` | `zin_regional_blackton_<key>` |
+| `regional_dulundur` | Dulundur | 36 | x 0–22, y 0–9 | `zin_regional_dulundur` | `zin_regional_dulundur_<key>` |
+| `regional_bordon` | Bordon | 31 | x 0–20, y 0–6 | `zin_regional_bordon` | `zin_regional_bordon_<key>` |
 | `regional_dreson` | Dreson | 31 | x 0–22, y 0–8 | `zin_regional_dreson` | `zin_regional_dreson_<key>` |
-| `regional_troll_forest` | Troll Forest | 30 | x 0–22, y 0–8 | `zin_regional_troll_forest` | `zin_regional_troll_forest_<key>` |
+| `regional_troll_forest` | Troll Forest | 30 | x 0–20, y 0–8 | `zin_regional_troll_forest` | `zin_regional_troll_forest_<key>` |
 
 ## Lore basis
 
@@ -94,70 +94,70 @@ Country flag `zin_tradition_dondor_brutes` (peoples spec) is set at start.
 
 ### Tree `regional_dondor` (49 focuses)
 
-**A. The Brute-King's Hall** (x 0–4, rows 0–4). Government. Opens at start. Exclusive: *The King's Peace* / *The Brute Muster*.
-- `the_brute_kings_hall` The Brute-King's Hall (2,0; 70) `crown_iron`: political_power 50; event `the_hall_assembles`. AI 40.
-- `oath_of_the_brutes` The Oath of the Brutes (1,1; ← the_brute_kings_hall) `handshake_oath`: add_spirit `oath_of_the_brutes_spirit`. AI 20.
-- `lords_of_the_marches` Lords of the Marches (3,1; ← the_brute_kings_hall) `banner_plain`: stability 0.05; political_power 25. AI 20.
-- `rovek_remembered` Rovek Remembered (1,2; ← oath_of_the_brutes) `book_lore`: event `rovek_remembered`. AI 10.
-- `the_kings_justice` The King's Justice (3,2; ← lords_of_the_marches) `seal_royal`: add_spirit `kings_justice`. AI 15.
-- `the_kings_peace` The King's Peace (1,3; ← rovek_remembered / the_kings_justice; excl the_brute_muster) `olive_branch`: add_spirit `the_kings_peace_spirit`; tension −5. AI 20; hist ×3.
-- `the_brute_muster` The Brute Muster (3,3; ← rovek_remembered / the_kings_justice; excl the_kings_peace) `levy_muster`: add_spirit `the_brute_muster_spirit`; war_support 0.05; tension +3. AI 15; free ×2.
-- `crown_of_iron_and_salt` A Crown of Iron and Salt (2,4; ← the_kings_peace / the_brute_muster; 70) `crown_iron`: swap_spirit `kings_justice` → `crown_of_iron_and_salt_spirit`; political_power 50. AI 15.
+**A. The Brute-King's Hall** (x 15–18, rows 0–4). Government. Opens at start. Exclusive: *The King's Peace* / *The Brute Muster*.
+- `the_brute_kings_hall` The Brute-King's Hall (17,0; 70) `crown_iron`: political_power 50; event `the_hall_assembles`. AI 40.
+- `oath_of_the_brutes` The Oath of the Brutes (16,1; ← the_brute_kings_hall) `handshake_oath`: add_spirit `oath_of_the_brutes_spirit`. AI 20.
+- `lords_of_the_marches` Lords of the Marches (18,1; ← the_brute_kings_hall) `banner_plain`: stability 0.05; political_power 25. AI 20.
+- `rovek_remembered` Rovek Remembered (16,2; ← oath_of_the_brutes) `book_lore`: event `rovek_remembered`. AI 10.
+- `the_kings_justice` The King's Justice (18,2; ← lords_of_the_marches) `seal_royal`: add_spirit `kings_justice`. AI 15.
+- `the_kings_peace` The King's Peace (15,3; ← rovek_remembered / the_kings_justice; excl the_brute_muster) `olive_branch`: add_spirit `the_kings_peace_spirit`; tension −5. AI 20; hist ×3.
+- `the_brute_muster` The Brute Muster (17,3; ← rovek_remembered / the_kings_justice; excl the_kings_peace) `levy_muster`: add_spirit `the_brute_muster_spirit`; war_support 0.05; tension +3. AI 15; free ×2.
+- `crown_of_iron_and_salt` A Crown of Iron and Salt (15,4; ← the_kings_peace / the_brute_muster; 70) `crown_iron`: swap_spirit `kings_justice` → `crown_of_iron_and_salt_spirit`; political_power 50. AI 15.
 
-**B. Notbuton and the Marches** (x 5–8, rows 0–4). Economy and walls. Opens at start.
-- `harbour_of_notbuton` The Harbour of Notbuton (6,0; 70) `harbour_lake`: building naval_base 1 @capital; building dockyard 1 @capital. AI 30.
-- `brute_forges` The Brute Forges (5,1; ← harbour_of_notbuton) `forge_anvil`: building arms_factory 1 @capital. AI 20.
-- `salt_and_fish` Salt and Fish of the Dark Sea (7,1; ← harbour_of_notbuton) `fishing_boats`: add_spirit `dark_sea_fisheries`. AI 15.
-- `walls_on_the_march` Walls on the March (5,2; ← brute_forges) `fort_wall`: building bunker 2 @capital. AI 20.
-- `the_beacon_hills` The Beacon Hills (7,2; ← salt_and_fish) `beacon`: building coastal_bunker 1 @capital; flag `zin_regional_dondor_beacon_chain`; resolve +3. AI 20.
-- `notbuton_stands` Notbuton Stands (6,3; ← walls_on_the_march + the_beacon_hills; 70) `pass_fort`: building bunker 2 @capital; add_spirit `notbuton_stands_spirit`. AI 20.
-- `iron_from_the_holds` Iron Bought from the Holds (6,4; ← notbuton_stands) `caravan`: equipment zin_arms_equipment 500; call `zin_regional_dondor_iron_trade`. AI 10.
+**B. Notbuton and the Marches** (x 0–2, rows 0–4). Economy and walls. Opens at start.
+- `harbour_of_notbuton` The Harbour of Notbuton (1,0; 70) `harbour_lake`: building naval_base 1 @capital; building dockyard 1 @capital. AI 30.
+- `brute_forges` The Brute Forges (0,1; ← harbour_of_notbuton) `forge_anvil`: building arms_factory 1 @capital. AI 20.
+- `salt_and_fish` Salt and Fish of the Dark Sea (2,1; ← harbour_of_notbuton) `fishing_boats`: add_spirit `dark_sea_fisheries`. AI 15.
+- `walls_on_the_march` Walls on the March (0,2; ← brute_forges) `fort_wall`: building bunker 2 @capital. AI 20.
+- `the_beacon_hills` The Beacon Hills (2,2; ← salt_and_fish) `beacon`: building coastal_bunker 1 @capital; flag `zin_regional_dondor_beacon_chain`; resolve +3. AI 20.
+- `notbuton_stands` Notbuton Stands (0,3; ← walls_on_the_march + the_beacon_hills; 70) `pass_fort`: building bunker 2 @capital; add_spirit `notbuton_stands_spirit`. AI 20.
+- `iron_from_the_holds` Iron Bought from the Holds (0,4; ← notbuton_stands) `caravan`: equipment zin_arms_equipment 500; call `zin_regional_dondor_iron_trade`. AI 10.
 
-**C. The Hearth-Iron** (x 9–13, rows 0–4). Diplomacy. Opens at start. Mechanic: resolve, the beacons, invitations, the Free Moot.
-- `the_dark_sea_accord` The Hearth-Iron (11,0) `banner_league`: resolve +5; political_power 25. AI 40.
-- `light_the_sea_beacons` Light the Sea Beacons (10,1; ← the_dark_sea_accord) `beacon`: resolve +5; event_for Belonton `beacons_answered`. AI 25.
-- `belontons_oath` Belonton's Oath (12,1; ← the_dark_sea_accord) `handshake_oath`: Avail: exists Belonton; check `zin_regional_dondor_belonton_in_accord`. event_for Belonton `oath_renewed`. AI 25.
-- `custom_of_the_blood_price` The Custom of the Blood-Price (10,2; ← light_the_sea_beacons) `tribute_chest`: tension −10; political_power 25. AI 15; ×2 if tension ≥ 50.
-- `doors_open_to_the_holds` Doors Open to the Holds (12,2; ← belontons_oath) `envoy`: call `zin_regional_dondor_invite_holds`. AI 15.
-- `brothers_of_blackton` Brothers of Blackton (11,3; ← custom_of_the_blood_price / doors_open_to_the_holds) `handshake_oath`: Avail: exists Blackton; check `zin_regional_dondor_blackton_unbound`. event_for Blackton `the_accord_asks`. AI 15.
-- `moot_and_accord` The Moot and the Accord (13,3; ← doors_open_to_the_holds) `alliance_rings`: Avail: global_flag `zin_dark_free_moot`. resolve +5; call `zin_regional_dondor_greet_moot`. AI 30 when available.
-- `one_shore_one_watch` One Shore, One Watch (11,4; ← brothers_of_blackton; 70) `eye_watchful`: resolve +10; add_spirit `accord_watch`. AI 20.
+**C. The Hearth-Iron** (x 8–10, rows 0–4). Diplomacy. Opens at start. Mechanic: resolve, the beacons, invitations, the Free Moot.
+- `the_dark_sea_accord` The Hearth-Iron (9,0) `banner_league`: resolve +5; political_power 25. AI 40.
+- `light_the_sea_beacons` Light the Sea Beacons (8,1; ← the_dark_sea_accord) `beacon`: resolve +5; event_for Belonton `beacons_answered`. AI 25.
+- `belontons_oath` Belonton's Oath (10,1; ← the_dark_sea_accord) `handshake_oath`: Avail: exists Belonton; check `zin_regional_dondor_belonton_in_accord`. event_for Belonton `oath_renewed`. AI 25.
+- `custom_of_the_blood_price` The Custom of the Blood-Price (8,2; ← light_the_sea_beacons) `tribute_chest`: tension −10; political_power 25. AI 15; ×2 if tension ≥ 50.
+- `doors_open_to_the_holds` Doors Open to the Holds (10,2; ← belontons_oath) `envoy`: call `zin_regional_dondor_invite_holds`. AI 15.
+- `brothers_of_blackton` Brothers of Blackton (8,3; ← custom_of_the_blood_price / doors_open_to_the_holds) `handshake_oath`: Avail: exists Blackton; check `zin_regional_dondor_blackton_unbound`. event_for Blackton `the_accord_asks`. AI 15.
+- `moot_and_accord` The Moot and the Accord (10,3; ← doors_open_to_the_holds) `alliance_rings`: Avail: global_flag `zin_dark_free_moot`. resolve +5; call `zin_regional_dondor_greet_moot`. AI 30 when available.
+- `one_shore_one_watch` One Shore, One Watch (8,4; ← brothers_of_blackton; 70) `eye_watchful`: resolve +10; add_spirit `accord_watch`. AI 20.
 
-**D. Friends Beyond the Straits** (x 14–18, rows 0–4). Guarantors and the wider world.
-- `friends_beyond_the_straits` Friends Beyond the Straits (16,0) `envoy`: political_power 25. AI 40; hist ×2.
-- `notbuton_asks_parim` Notbuton Asks Parim (15,1; ← friends_beyond_the_straits) `scroll_sealed`: Avail: exists Aenor; not flag `zin_dark_petitioned_parim`. event_for Aenor `zin_dark.30`; flag `zin_dark_petitioned_parim`. AI 50; hist ×2 (taken in 4A 1748).
-- `notbuton_calls_on_the_north` Notbuton Calls on the North (17,1; ← friends_beyond_the_straits) `two_crowns`: Avail: exists Lerendor; not at_war_with Lerendor. event_for Lerendor `zin_dark.31`; lean +10. AI 40; hist ×2.
-- `under_the_lost_causes_banner` Under the Lost Cause's Banner (15,2; ← notbuton_asks_parim) `banner_league`: Avail: check `zin_lost_cause_exists`; not flag `zin_lost_cause_member`. event_for Aenor `dondor_seeks_the_league`. AI 15.
-- `ships_for_notbuton` Ships for Notbuton (17,2; ← notbuton_calls_on_the_north) `warship_sail`: Avail: check `zin_regional_dondor_leren_shield` (Lerendor guarantees Dondor, or `zin_leren_lean` above 29). add_spirit `leren_ship_masters`; lean +10. AI 20.
-- `old_debts_of_the_alliance` Old Debts of the Alliance (16,3; ← under_the_lost_causes_banner / ships_for_notbuton) `scroll_treaty`: Avail: variable global `zin_gathering_dark` above 29 or global_flag `zin_golden_king_dead`. resolve +5; political_power 50. AI 20.
-- `a_strangers_warning` A Stranger's Warning (16,4; ← old_debts_of_the_alliance) `scout_lantern`: Avail: global_flag `zin_einar_named`; variable global `zin_einar_stage` above 7. call `zin_einar_add_regard(value = 25)` (Dondor then receives the journey's Warnings of the Heir); research [zin_cat_wards] 50% ×1. Description uses `[zin_loc_einar]`. AI 10; hist ×0.
+**D. Friends Beyond the Straits** (x 12–14, rows 0–4). Guarantors and the wider world.
+- `friends_beyond_the_straits` Friends Beyond the Straits (13,0) `envoy`: political_power 25. AI 40; hist ×2.
+- `notbuton_asks_parim` Notbuton Asks Parim (12,1; ← friends_beyond_the_straits) `scroll_sealed`: Avail: exists Aenor; not flag `zin_dark_petitioned_parim`. event_for Aenor `zin_dark.30`; flag `zin_dark_petitioned_parim`. AI 50; hist ×2 (taken in 4A 1748).
+- `notbuton_calls_on_the_north` Notbuton Calls on the North (14,1; ← friends_beyond_the_straits) `two_crowns`: Avail: exists Lerendor; not at_war_with Lerendor. event_for Lerendor `zin_dark.31`; lean +10. AI 40; hist ×2.
+- `under_the_lost_causes_banner` Under the Lost Cause's Banner (12,2; ← notbuton_asks_parim) `banner_league`: Avail: check `zin_lost_cause_exists`; not flag `zin_lost_cause_member`. event_for Aenor `dondor_seeks_the_league`. AI 15.
+- `ships_for_notbuton` Ships for Notbuton (14,2; ← notbuton_calls_on_the_north) `warship_sail`: Avail: check `zin_regional_dondor_leren_shield` (Lerendor guarantees Dondor, or `zin_leren_lean` above 29). add_spirit `leren_ship_masters`; lean +10. AI 20.
+- `old_debts_of_the_alliance` Old Debts of the Alliance (12,3; ← under_the_lost_causes_banner / ships_for_notbuton) `scroll_treaty`: Avail: variable global `zin_gathering_dark` above 29 or global_flag `zin_golden_king_dead`. resolve +5; political_power 50. AI 20.
+- `a_strangers_warning` A Stranger's Warning (12,4; ← old_debts_of_the_alliance) `scout_lantern`: Avail: global_flag `zin_einar_named`; variable global `zin_einar_stage` above 7. call `zin_einar_add_regard(value = 25)` (Dondor then receives the journey's Warnings of the Heir); research [zin_cat_wards] 50% ×1. Description uses `[zin_loc_einar]`. AI 10; hist ×0.
 
-**E. The Brutes** (x 19–22, rows 0–4). Army.
-- `brutes_of_dondor` The Brutes of Dondor (20,0; 70) `sword_shield`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 30.
-- `the_shield_line` The Shield-Line (19,1; ← brutes_of_dondor) `sword_shield`: research [zin_cat_armour] 50% ×1. AI 15.
-- `riders_of_the_march` Riders of the March (21,1; ← brutes_of_dondor) `horse_cavalry`: research [zin_cat_mounts] 50% ×1. AI 10.
-- `brute_companies` Brute Companies (19,2; ← the_shield_line) `war_drums`: add_spirit `brute_companies_spirit`. AI 15.
-- `beacon_scouts` Beacon Scouts (21,2; ← riders_of_the_march) `scout_lantern`: army_experience 5; add_spirit `beacon_scouts_spirit`. AI 10.
-- `muster_drill` The Muster Drill (20,3; ← brute_companies + beacon_scouts; 70) `levy_muster`: manpower 2000; flag `zin_regional_dondor_muster_drill`. AI 15; ×2 if tension ≥ 60.
-- `the_unbroken_line` The Unbroken Line (20,4; ← muster_drill) `fort_wall`: research [zin_cat_walls] 50% ×1; add_spirit `unbroken_line`. AI 15.
+**E. The Brutes** (x 4–6, rows 0–4). Army.
+- `brutes_of_dondor` The Brutes of Dondor (5,0; 70) `sword_shield`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 30.
+- `the_shield_line` The Shield-Line (4,1; ← brutes_of_dondor) `sword_shield`: research [zin_cat_armour] 50% ×1. AI 15.
+- `riders_of_the_march` Riders of the March (6,1; ← brutes_of_dondor) `horse_cavalry`: research [zin_cat_mounts] 50% ×1. AI 10.
+- `brute_companies` Brute Companies (4,2; ← the_shield_line) `war_drums`: add_spirit `brute_companies_spirit`. AI 15.
+- `beacon_scouts` Beacon Scouts (6,2; ← riders_of_the_march) `scout_lantern`: army_experience 5; add_spirit `beacon_scouts_spirit`. AI 10.
+- `muster_drill` The Muster Drill (4,3; ← brute_companies + beacon_scouts; 70) `levy_muster`: manpower 2000; flag `zin_regional_dondor_muster_drill`. AI 15; ×2 if tension ≥ 60.
+- `the_unbroken_line` The Unbroken Line (4,4; ← muster_drill) `fort_wall`: research [zin_cat_walls] 50% ×1; add_spirit `unbroken_line`. AI 15.
 
-**F. The Accord at War** (x 9–14, rows 6–9). Opens when the root is available: `at_war` and (at_war_with Goldoroth, or global_flag `zin_velkhar_marches`, or global_flag `zin_war_of_last_crowns`).
-- `the_accord_at_war` The Accord at War (12,6; no prerequisite) `banner_league`: war_support 0.10; resolve +10. AI 0; 300 when available.
-- `every_beacon_lit` Every Beacon Lit (11,7; ← the_accord_at_war; 21) `beacon`: timed_spirit `every_beacon_lit_spirit` 180. AI 100.
-- `hold_notbuton` Hold Notbuton (13,7; ← the_accord_at_war; 21) `fort_wall`: building bunker 2 @capital; manpower 3000. AI 100.
-- `call_the_guarantors` Call the Guarantors (12,8; ← every_beacon_lit / hold_notbuton) `envoy`: event_for Lerendor `notbuton_burns`; event_for Aenor `notbuton_burns`. AI 100.
-- `the_counterstroke` The Counterstroke (11,9; ← call_the_guarantors) `knight_lance`: Avail: at_war_with Goldoroth; check `zin_regional_dondor_cores_held`. call `zin_regional_dondor_claim_march`; army_experience 15. AI 20; hist ×0.
-- `the_shield_holds` The Shield Holds (13,9; ← call_the_guarantors) `sword_shield`: army_experience 20; stability 0.05. AI 50.
+**F. The Accord at War** (x 9–12, rows 6–9). Opens when the root is available: `at_war` and (at_war_with Goldoroth, or global_flag `zin_velkhar_marches`, or global_flag `zin_war_of_last_crowns`).
+- `the_accord_at_war` The Accord at War (11,6; no prerequisite) `banner_league`: war_support 0.10; resolve +10. AI 0; 300 when available.
+- `every_beacon_lit` Every Beacon Lit (10,7; ← the_accord_at_war; 21) `beacon`: timed_spirit `every_beacon_lit_spirit` 180. AI 100.
+- `hold_notbuton` Hold Notbuton (12,7; ← the_accord_at_war; 21) `fort_wall`: building bunker 2 @capital; manpower 3000. AI 100.
+- `call_the_guarantors` Call the Guarantors (10,8; ← every_beacon_lit / hold_notbuton) `envoy`: event_for Lerendor `notbuton_burns`; event_for Aenor `notbuton_burns`. AI 100.
+- `the_counterstroke` The Counterstroke (9,9; ← call_the_guarantors) `knight_lance`: Avail: at_war_with Goldoroth; check `zin_regional_dondor_cores_held`. call `zin_regional_dondor_claim_march`; army_experience 15. AI 20; hist ×0.
+- `the_shield_holds` The Shield Holds (11,9; ← call_the_guarantors) `sword_shield`: army_experience 20; stability 0.05. AI 50.
 
-**G. The Dead on the Shore** (x 18–22, rows 6–8). Opens on `zin_zol_rising`.
-- `dead_on_the_dark_shore` Dead on the Dark Shore (20,6; no prerequisite) `black_hulls`: Avail: global_flag `zin_zol_rising`. building coastal_bunker 2 @capital; army_experience 5. AI 0; 200 when available.
-- `stand_with_the_living` Stand with the Living (19,7; ← dead_on_the_dark_shore) `handshake_oath`: Avail: at_war_with Zol. flag `zin_regional_dondor_stands_with_living`; tension −10. AI 100.
-- `fire_breaks_their_shapes` Fire Breaks Their Shapes (21,7; ← dead_on_the_dark_shore) `beacon`: add_spirit `shore_fires`. Description: "Fire breaks their shapes. It does not end them." AI 50.
-- `the_strait_watch` The Strait Watch (20,8; ← stand_with_the_living / fire_breaks_their_shapes) `strait_chain`: building coastal_bunker 1 @capital; navy_experience 10; add_spirit `strait_watch`. AI 50.
+**G. The Dead on the Shore** (x 14–16, rows 6–8). Opens on `zin_zol_rising`.
+- `dead_on_the_dark_shore` Dead on the Dark Shore (15,6; no prerequisite) `black_hulls`: Avail: global_flag `zin_zol_rising`. building coastal_bunker 2 @capital; army_experience 5. AI 0; 200 when available.
+- `stand_with_the_living` Stand with the Living (14,7; ← dead_on_the_dark_shore) `handshake_oath`: Avail: at_war_with Zol. flag `zin_regional_dondor_stands_with_living`; tension −10. AI 100.
+- `fire_breaks_their_shapes` Fire Breaks Their Shapes (16,7; ← dead_on_the_dark_shore) `beacon`: add_spirit `shore_fires`. Description: "Fire breaks their shapes. It does not end them." AI 50.
+- `the_strait_watch` The Strait Watch (14,8; ← stand_with_the_living / fire_breaks_their_shapes) `strait_chain`: building coastal_bunker 1 @capital; navy_experience 10; add_spirit `strait_watch`. AI 50.
 
-**H. After the Storm** (x 1–3, rows 6–7). Peace after the great war.
-- `the_accord_endures` The Accord Endures (2,6; no prerequisite) `banner_league`: Avail: after 1757.1.1; not at_war. resolve +10; political_power 50; stability 0.05. AI 0; 50 when available.
-- `charter_of_the_dark_sea` A Charter of the Dark Sea (2,7; ← the_accord_endures; 70) `scroll_treaty`: Avail: global variable `zin_dark_accord_resolve` above 59. add_spirit `charter_of_the_dark_sea_spirit`; resolve +10. AI 50.
+**H. After the Storm** (x 3, rows 6–7). Peace after the great war.
+- `the_accord_endures` The Accord Endures (3,6; no prerequisite) `banner_league`: Avail: after 1757.1.1; not at_war. resolve +10; political_power 50; stability 0.05. AI 0; 50 when available.
+- `charter_of_the_dark_sea` A Charter of the Dark Sea (3,7; ← the_accord_endures; 70) `scroll_treaty`: Avail: global variable `zin_dark_accord_resolve` above 59. add_spirit `charter_of_the_dark_sea_spirit`; resolve +10. AI 50.
 
 ### Key focuses
 
@@ -244,58 +244,58 @@ Blackton is five walled towns of men on the coast of the Sea of Darkness: the Fi
 
 ### Tree `regional_blackton` (39 focuses)
 
-**A. The Five Towns** (x 0–4, rows 0–4). Government. Exclusive: *The Lord's Charter* / *The Free Towns' Charter*.
-- `the_five_towns` The Five Towns (2,0; 70) `guild_hall`: political_power 50; event `the_town_moot`. AI 40.
-- `haclton_of_the_harbour` Haclton of the Harbour (1,1; ← the_five_towns) `seal_wax`: stability 0.03; political_power 25. AI 20.
-- `the_town_moot_sits` The Town Moot Sits (3,1; ← the_five_towns) `council_table`: add_spirit `town_moot`. AI 20.
-- `the_lords_charter` The Lord's Charter (1,2; ← haclton_of_the_harbour / the_town_moot_sits; excl the_free_towns_charter) `charter_old`: political_power 50; swap_spirit `town_moot` → `lords_charter`. AI 20; hist ×3.
-- `the_free_towns_charter` The Free Towns' Charter (3,2; ← haclton_of_the_harbour / the_town_moot_sits; excl the_lords_charter) `charter_free`: popularity light +0.25; government light; call `zin_politics_set_stance(stance = zin_light_council)`; swap_spirit `town_moot` → `free_towns_charter`. AI 10; hist ×0.
-- `walls_of_the_five_towns` Walls of the Five Towns (2,3; ← the_lords_charter / the_free_towns_charter) `fort_wall`: building bunker 1 @capital; building coastal_bunker 1 @random_coastal. AI 20.
-- `a_freehold_among_holds` A Freehold Among the Holds (2,4; ← walls_of_the_five_towns; 70) `banner_plain`: add_spirit `freehold_among_holds`. AI 20.
+**A. The Five Towns** (x 11–13, rows 0–5). Government. Exclusive: *The Lord's Charter* / *The Free Towns' Charter*.
+- `the_five_towns` The Five Towns (12,0; 70) `guild_hall`: political_power 50; event `the_town_moot`. AI 40.
+- `haclton_of_the_harbour` Haclton of the Harbour (11,2; ← the_five_towns) `seal_wax`: stability 0.03; political_power 25. AI 20.
+- `the_town_moot_sits` The Town Moot Sits (13,1; ← the_five_towns) `council_table`: add_spirit `town_moot`. AI 20.
+- `the_lords_charter` The Lord's Charter (11,3; ← haclton_of_the_harbour / the_town_moot_sits; excl the_free_towns_charter) `charter_old`: political_power 50; swap_spirit `town_moot` → `lords_charter`. AI 20; hist ×3.
+- `the_free_towns_charter` The Free Towns' Charter (13,3; ← haclton_of_the_harbour / the_town_moot_sits; excl the_lords_charter) `charter_free`: popularity light +0.25; government light; call `zin_politics_set_stance(stance = zin_light_council)`; swap_spirit `town_moot` → `free_towns_charter`. AI 10; hist ×0.
+- `walls_of_the_five_towns` Walls of the Five Towns (11,4; ← the_lords_charter / the_free_towns_charter) `fort_wall`: building bunker 1 @capital; building coastal_bunker 1 @random_coastal. AI 20.
+- `a_freehold_among_holds` A Freehold Among the Holds (11,5; ← walls_of_the_five_towns; 70) `banner_plain`: add_spirit `freehold_among_holds`. AI 20.
 
-**B. Salt, Iron and Sails** (x 5–8, rows 0–3). Economy.
-- `salt_iron_and_sails` Salt, Iron and Sails (6,0; 70) `market_stalls`: building dockyard 1 @capital; political_power 25. AI 35.
-- `the_salt_pans` The Salt-Pans (5,1; ← salt_iron_and_sails) `granary`: building industrial_complex 1 @random_owned. AI 20.
-- `the_iron_market` The Iron Market (7,1; ← salt_iron_and_sails) `forge_anvil`: add_spirit `iron_market`; call `zin_regional_blackton_iron_trade`. AI 20.
-- `charts_of_the_dark_sea` Charts of the Dark Sea (5,2; ← the_salt_pans) `sea_charts`: navy_experience 10; research [zin_cat_galleys] 50% ×1. AI 15.
-- `harbour_of_the_five_towns` Harbour of the Five Towns (7,2; ← the_iron_market) `harbour_lake`: building naval_base 1 @capital; building dockyard 1 @random_coastal. AI 15.
-- `merchant_houses` The Merchant Houses (6,3; ← charts_of_the_dark_sea + harbour_of_the_five_towns; 70) `coin_chest`: add_spirit `merchant_houses_spirit`; building industrial_complex 1 @random_owned. AI 15.
+**B. Salt, Iron and Sails** (x 4–6, rows 0–3). Economy.
+- `salt_iron_and_sails` Salt, Iron and Sails (5,0; 70) `market_stalls`: building dockyard 1 @capital; political_power 25. AI 35.
+- `the_salt_pans` The Salt-Pans (4,1; ← salt_iron_and_sails) `granary`: building industrial_complex 1 @random_owned. AI 20.
+- `the_iron_market` The Iron Market (6,1; ← salt_iron_and_sails) `forge_anvil`: add_spirit `iron_market`; call `zin_regional_blackton_iron_trade`. AI 20.
+- `charts_of_the_dark_sea` Charts of the Dark Sea (4,2; ← the_salt_pans) `sea_charts`: navy_experience 10; research [zin_cat_galleys] 50% ×1. AI 15.
+- `harbour_of_the_five_towns` Harbour of the Five Towns (6,2; ← the_iron_market) `harbour_lake`: building naval_base 1 @capital; building dockyard 1 @random_coastal. AI 15.
+- `merchant_houses` The Merchant Houses (4,3; ← charts_of_the_dark_sea + harbour_of_the_five_towns; 70) `coin_chest`: add_spirit `merchant_houses_spirit`; building industrial_complex 1 @random_owned. AI 15.
 
-**C. The Northern Friend** (x 9–12, rows 0–3). Lerendor. Exclusive: *Under the Leren Banner* / *The Free Harbour*.
-- `sails_to_sonargur` Sails to Sonargur (10,0) `ship_voyage`: Avail: exists Lerendor. lean +15; political_power 25. AI 30.
-- `the_leren_quarter` The Leren Quarter (9,1; ← sails_to_sonargur) `guild_hall`: lean +10; add_spirit `leren_quarter`. AI 15.
-- `strait_pilots` Strait Pilots (11,1; ← sails_to_sonargur) `strait_chain`: navy_experience 10; lean +5. AI 15.
-- `ask_for_leren_ships` Ask for Leren Ships (10,2; ← the_leren_quarter / strait_pilots) `warship_sail`: Avail: exists Lerendor; not at_war_with Lerendor. event_for Lerendor `blackton_asks_for_ships`. AI 20.
-- `under_the_leren_banner` Under the Leren Banner (9,3; ← ask_for_leren_ships; excl the_free_harbour) `two_crowns`: Avail: variable `zin_leren_lean` above 59. lean +20; flag `zin_regional_blackton_seeks_protection`. AI 10; hist ×0.2; ×3 if at war with Goldoroth.
-- `the_free_harbour` The Free Harbour (11,3; ← ask_for_leren_ships; excl under_the_leren_banner) `anchor_rope`: add_spirit `free_harbour`; flag `zin_regional_blackton_free_harbour`. AI 20; hist ×3.
+**C. The Northern Friend** (x 7–10, rows 0–3). Lerendor. Exclusive: *Under the Leren Banner* / *The Free Harbour*.
+- `sails_to_sonargur` Sails to Sonargur (9,0) `ship_voyage`: Avail: exists Lerendor. lean +15; political_power 25. AI 30.
+- `the_leren_quarter` The Leren Quarter (8,1; ← sails_to_sonargur) `guild_hall`: lean +10; add_spirit `leren_quarter`. AI 15.
+- `strait_pilots` Strait Pilots (10,1; ← sails_to_sonargur) `strait_chain`: navy_experience 10; lean +5. AI 15.
+- `ask_for_leren_ships` Ask for Leren Ships (8,2; ← the_leren_quarter / strait_pilots) `warship_sail`: Avail: exists Lerendor; not at_war_with Lerendor. event_for Lerendor `blackton_asks_for_ships`. AI 20.
+- `under_the_leren_banner` Under the Leren Banner (7,3; ← ask_for_leren_ships; excl the_free_harbour) `two_crowns`: Avail: variable `zin_leren_lean` above 59. lean +20; flag `zin_regional_blackton_seeks_protection`. AI 10; hist ×0.2; ×3 if at war with Goldoroth.
+- `the_free_harbour` The Free Harbour (9,3; ← ask_for_leren_ships; excl under_the_leren_banner) `anchor_rope`: add_spirit `free_harbour`; flag `zin_regional_blackton_free_harbour`. AI 20; hist ×3.
 
-**D. Between Cocanoor and the Accord** (x 13–17, rows 0–3). The Dark Lands question. Exclusive: *With the Accord* / *The Coin of Cocanoor*.
-- `between_two_shores` Between Two Shores (15,0) `scroll_treaty`: political_power 25. AI 30.
-- `our_walls_our_own` Our Walls, Our Own (14,1; ← between_two_shores) `fort_wall`: sway −10. AI 20.
-- `the_corsair_question` The Corsair Question (16,1; ← between_two_shores) `corsair_raider`: event `corsair_sails`. AI 20.
-- `with_the_accord` With the Accord (14,2; ← our_walls_our_own; excl coin_of_cocanoor) `banner_league`: Avail: exists Dondor; check `zin_regional_blackton_unbound`. event_for Dondor `blackton_seeks_the_accord`. AI 10; hist ×0.5; ×3 if tension ≥ 70.
-- `coin_of_cocanoor` The Coin of Cocanoor (16,2; ← the_corsair_question; excl with_the_accord) `coin_chest`: sway +10; opinion Goldoroth +15 (`good_customers`); equipment zin_arms_equipment 300; political_power 25. AI 5; hist ×0; free ×2.
-- `neither_master_nor_tribute` Neither Master nor Tribute (15,3; ← with_the_accord / coin_of_cocanoor) `chain_broken`: add_spirit `between_two_shores_spirit`; tension −3. AI 20.
+**D. Between Cocanoor and the Accord** (x 0–2, rows 0–3). The Dark Lands question. Exclusive: *With the Accord* / *The Coin of Cocanoor*.
+- `between_two_shores` Between Two Shores (1,0) `scroll_treaty`: political_power 25. AI 30.
+- `our_walls_our_own` Our Walls, Our Own (0,1; ← between_two_shores) `fort_wall`: sway −10. AI 20.
+- `the_corsair_question` The Corsair Question (2,1; ← between_two_shores) `corsair_raider`: event `corsair_sails`. AI 20.
+- `with_the_accord` With the Accord (0,2; ← our_walls_our_own; excl coin_of_cocanoor) `banner_league`: Avail: exists Dondor; check `zin_regional_blackton_unbound`. event_for Dondor `blackton_seeks_the_accord`. AI 10; hist ×0.5; ×3 if tension ≥ 70.
+- `coin_of_cocanoor` The Coin of Cocanoor (2,2; ← the_corsair_question; excl with_the_accord) `coin_chest`: sway +10; opinion Goldoroth +15 (`good_customers`); equipment zin_arms_equipment 300; political_power 25. AI 5; hist ×0; free ×2.
+- `neither_master_nor_tribute` Neither Master nor Tribute (0,3; ← with_the_accord / coin_of_cocanoor) `chain_broken`: add_spirit `between_two_shores_spirit`; tension −3. AI 20.
 
-**E. Strangers from the South** (x 18–20, rows 0–2). Velkhar's envoys. Exclusive: *Hang the Envoys* / *Southern Silver*.
-- `strangers_in_the_harbour` Strangers in the Harbour (19,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `strangers_in_the_harbour`; political_power 25. AI 30.
-- `hang_the_envoys` Send Them Back in Chains (18,1; ← strangers_in_the_harbour; excl southern_silver) `chain_broken`: pact −1; opinion Velkhar −15 (`chains_for_envoys`); stability 0.03. AI 30; hist ×3.
-- `southern_silver` Southern Silver (20,1; ← strangers_in_the_harbour; excl hang_the_envoys) `coin_chest`: pact +1; political_power 50; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
-- `watchers_on_the_quay` Watchers on the Quay (19,2; ← hang_the_envoys / southern_silver) `eye_watchful`: add_spirit `quay_watch`. AI 20.
+**E. Strangers from the South** (x 15–17, rows 0–2). Velkhar's envoys. Exclusive: *Hang the Envoys* / *Southern Silver*.
+- `strangers_in_the_harbour` Strangers in the Harbour (16,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `strangers_in_the_harbour`; political_power 25. AI 30.
+- `hang_the_envoys` Send Them Back in Chains (15,1; ← strangers_in_the_harbour; excl southern_silver) `chain_broken`: pact −1; opinion Velkhar −15 (`chains_for_envoys`); stability 0.03. AI 30; hist ×3.
+- `southern_silver` Southern Silver (17,1; ← strangers_in_the_harbour; excl hang_the_envoys) `coin_chest`: pact +1; political_power 50; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
+- `watchers_on_the_quay` Watchers on the Quay (15,2; ← hang_the_envoys / southern_silver) `eye_watchful`: add_spirit `quay_watch`. AI 20.
 
-**F. The Town Companies** (x 21–24, rows 0–3). Army and navy.
-- `town_companies` The Town Companies (22,0; 70) `spear_levy`: army_experience 10; research [zin_cat_bows] 50% ×1. AI 30.
-- `crossbows_on_the_walls` Crossbows on the Walls (21,1; ← town_companies) `bow_archers`: research [zin_cat_bows] 50% ×1; building bunker 1 @capital. AI 15.
-- `the_harbour_chain` The Harbour Chain (23,1; ← town_companies) `strait_chain`: building coastal_bunker 1 @capital. AI 15.
-- `sea_companies` Sea Companies (22,2; ← crossbows_on_the_walls + the_harbour_chain) `galley_oars`: navy_experience 15; research [zin_cat_galleys] 50% ×1. AI 15.
-- `militia_of_the_five_towns` Militia of the Five Towns (22,3; ← sea_companies; 70) `levy_muster`: manpower 3000; add_spirit `five_towns_militia`. AI 15.
+**F. The Town Companies** (x 19–21, rows 0–3). Army and navy.
+- `town_companies` The Town Companies (20,0; 70) `spear_levy`: army_experience 10; research [zin_cat_bows] 50% ×1. AI 30.
+- `crossbows_on_the_walls` Crossbows on the Walls (19,1; ← town_companies) `bow_archers`: research [zin_cat_bows] 50% ×1; building bunker 1 @capital. AI 15.
+- `the_harbour_chain` The Harbour Chain (21,1; ← town_companies) `strait_chain`: building coastal_bunker 1 @capital. AI 15.
+- `sea_companies` Sea Companies (19,2; ← crossbows_on_the_walls + the_harbour_chain) `galley_oars`: navy_experience 15; research [zin_cat_galleys] 50% ×1. AI 15.
+- `militia_of_the_five_towns` Militia of the Five Towns (19,3; ← sea_companies; 70) `levy_muster`: manpower 3000; add_spirit `five_towns_militia`. AI 15.
 
-**G. War and the Shore** (x 5–11, rows 6–7).
-- `the_towns_close_their_gates` The Towns Close Their Gates (6,6; no prerequisite) `fort_wall`: Avail: at_war, or global_flag `zin_war_of_last_crowns`. war_support 0.10; building bunker 1 @capital. AI 0; 200 when available.
-- `privateers_of_blackton` Privateers of Blackton (5,7; ← the_towns_close_their_gates) `corsair_raider`: Avail: at_war. navy_experience 15; timed_spirit `privateers` 365. AI 100.
-- `the_five_towns_stand` The Five Towns Stand (7,7; ← the_towns_close_their_gates) `sword_shield`: timed_spirit `five_towns_stand` 365. AI 100.
-- `dead_on_our_shore` Dead on Our Shore (10,6; no prerequisite) `black_hulls`: Avail: global_flag `zin_zol_rising`. building coastal_bunker 1 @random_coastal; army_experience 5. AI 0; 200 when available.
-- `shore_lanterns` Shore Lanterns (10,7; ← dead_on_our_shore) `lighthouse`: add_spirit `shore_lanterns_spirit`. Description: the lanterns show where the dead come ashore; they do not stop them. AI 100.
+**G. War and the Shore** (x 6–14, rows 6–7).
+- `the_towns_close_their_gates` The Towns Close Their Gates (7,6; no prerequisite) `fort_wall`: Avail: at_war, or global_flag `zin_war_of_last_crowns`. war_support 0.10; building bunker 1 @capital. AI 0; 200 when available.
+- `privateers_of_blackton` Privateers of Blackton (6,7; ← the_towns_close_their_gates) `corsair_raider`: Avail: at_war. navy_experience 15; timed_spirit `privateers` 365. AI 100.
+- `the_five_towns_stand` The Five Towns Stand (8,7; ← the_towns_close_their_gates) `sword_shield`: timed_spirit `five_towns_stand` 365. AI 100.
+- `dead_on_our_shore` Dead on Our Shore (14,6; no prerequisite) `black_hulls`: Avail: global_flag `zin_zol_rising`. building coastal_bunker 1 @random_coastal; army_experience 5. AI 0; 200 when available.
+- `shore_lanterns` Shore Lanterns (14,7; ← dead_on_our_shore) `lighthouse`: add_spirit `shore_lanterns_spirit`. Description: the lanterns show where the dead come ashore; they do not stop them. AI 100.
 
 ### Key focuses
 
@@ -374,55 +374,55 @@ Dulundur is the largest free hold of the Dark Lands: four valleys of orc clans u
 
 ### Tree `regional_dulundur` (36 focuses)
 
-**A. The Four Fires** (x 0–4, rows 0–3). Exclusive: *One Chief, One Hall* / *The Valleys Speak*.
-- `the_four_fires` The Four Fires (2,0; 70) `war_drums`: political_power 50; event `the_four_fires`. AI 40.
-- `chiefs_of_four_valleys` Chiefs of the Four Valleys (1,1; ← the_four_fires) `banner_plain`: stability 0.03; manpower 1000. AI 20.
-- `dulgashs_law` Dulgash's Law (3,1; ← the_four_fires) `seal_royal`: add_spirit `dulgashs_law_spirit`. AI 20.
-- `one_chief_one_hall` One Chief, One Hall (1,2; ← chiefs_of_four_valleys / dulgashs_law; excl the_valleys_speak) `crown_iron`: political_power 50; swap_spirit `dulgashs_law_spirit` → `one_hall`. AI 15; hist ×2.
-- `the_valleys_speak` The Valleys Speak (3,2; ← chiefs_of_four_valleys / dulgashs_law; excl one_chief_one_hall) `council_table`: swap_spirit `dulgashs_law_spirit` → `valleys_speak`. AI 15.
+**A. The Four Fires** (x 0–2, rows 0–3). Exclusive: *One Chief, One Hall* / *The Valleys Speak*.
+- `the_four_fires` The Four Fires (1,0; 70) `war_drums`: political_power 50; event `the_four_fires`. AI 40.
+- `chiefs_of_four_valleys` Chiefs of the Four Valleys (0,1; ← the_four_fires) `banner_plain`: stability 0.03; manpower 1000. AI 20.
+- `dulgashs_law` Dulgash's Law (2,1; ← the_four_fires) `seal_royal`: add_spirit `dulgashs_law_spirit`. AI 20.
+- `one_chief_one_hall` One Chief, One Hall (2,2; ← chiefs_of_four_valleys / dulgashs_law; excl the_valleys_speak) `crown_iron`: political_power 50; swap_spirit `dulgashs_law_spirit` → `one_hall`. AI 15; hist ×2.
+- `the_valleys_speak` The Valleys Speak (0,2; ← chiefs_of_four_valleys / dulgashs_law; excl one_chief_one_hall) `council_table`: swap_spirit `dulgashs_law_spirit` → `valleys_speak`. AI 15.
 - `pride_of_dulundur` The Pride of Dulundur (2,3; ← one_chief_one_hall / the_valleys_speak; 70) `orc_axe`: war_support 0.05; political_power 25. AI 20.
 
-**B. Iron of the Hills** (x 5–8, rows 0–3).
-- `iron_of_the_hills` Iron of the Hills (6,0; 70) `mine_cart`: building arms_factory 1 @capital. AI 30.
-- `ore_roads` Ore Roads (5,1; ← iron_of_the_hills) `roads_paved`: building infrastructure 1 @random_owned (twice). AI 15.
-- `the_deep_pits` The Deep Pits (7,1; ← iron_of_the_hills) `foundry_fire`: building industrial_complex 1 @random_owned; equipment zin_arms_equipment 300. AI 15.
-- `iron_for_blackton` Iron for Blackton (5,2; ← ore_roads) `caravan`: Avail: exists Blackton. add_spirit `iron_trade`; opinion Blackton +15 (`iron_friends`) both ways. AI 10.
-- `hall_forges` Hall Forges (7,2; ← the_deep_pits) `forge_anvil`: building arms_factory 1 @random_owned. AI 15.
-- `the_hills_provide` The Hills Provide (6,3; ← iron_for_blackton + hall_forges; 70) `workshop_tools`: add_spirit `hills_provide`. AI 15.
+**B. Iron of the Hills** (x 4–6, rows 0–3).
+- `iron_of_the_hills` Iron of the Hills (5,0; 70) `mine_cart`: building arms_factory 1 @capital. AI 30.
+- `ore_roads` Ore Roads (4,1; ← iron_of_the_hills) `roads_paved`: building infrastructure 1 @random_owned (twice). AI 15.
+- `the_deep_pits` The Deep Pits (6,1; ← iron_of_the_hills) `foundry_fire`: building industrial_complex 1 @random_owned; equipment zin_arms_equipment 300. AI 15.
+- `iron_for_blackton` Iron for Blackton (4,2; ← ore_roads) `caravan`: Avail: exists Blackton. add_spirit `iron_trade`; opinion Blackton +15 (`iron_friends`) both ways. AI 10.
+- `hall_forges` Hall Forges (6,2; ← the_deep_pits) `forge_anvil`: building arms_factory 1 @random_owned. AI 15.
+- `the_hills_provide` The Hills Provide (4,3; ← iron_for_blackton + hall_forges; 70) `workshop_tools`: add_spirit `hills_provide`. AI 15.
 
-**C. No Yoke for Dulundur** (x 9–12, rows 0–3). Defence against sway.
-- `no_yoke` No Yoke for Dulundur (10,0) `chain_broken`: sway −10. AI 40; hist ×2.
-- `send_back_the_gifts` Send Back the Gifts (9,1; ← no_yoke) `tribute_chest`: sway −5; flag `zin_dark_gifts_returned`; opinion Goldoroth −10 (`gifts_returned`). AI 20; hist ×2.
-- `hill_forts` Hill Forts (11,1; ← no_yoke) `pass_fort`: building bunker 2 @capital. AI 20.
-- `the_proud_hold` The Proud Hold (10,2; ← send_back_the_gifts + hill_forts; 70) `fort_wall`: add_spirit `proud_hold`; sway −10. AI 20.
-- `hall_answers_no_one` The Hall Answers No One (10,3; ← the_proud_hold) `orc_axe`: Avail: flag `zin_dark_refused_yoke` or after 1752.1.1. war_support 0.10; building bunker 1 @capital. AI 30.
+**C. No Yoke for Dulundur** (x 8–10, rows 0–3). Defence against sway.
+- `no_yoke` No Yoke for Dulundur (9,0) `chain_broken`: sway −10. AI 40; hist ×2.
+- `send_back_the_gifts` Send Back the Gifts (8,1; ← no_yoke) `tribute_chest`: sway −5; flag `zin_dark_gifts_returned`; opinion Goldoroth −10 (`gifts_returned`). AI 20; hist ×2.
+- `hill_forts` Hill Forts (10,1; ← no_yoke) `pass_fort`: building bunker 2 @capital. AI 20.
+- `the_proud_hold` The Proud Hold (8,2; ← send_back_the_gifts + hill_forts; 70) `fort_wall`: add_spirit `proud_hold`; sway −10. AI 20.
+- `hall_answers_no_one` The Hall Answers No One (8,3; ← the_proud_hold) `orc_axe`: Avail: flag `zin_dark_refused_yoke` or after 1752.1.1. war_support 0.10; building bunker 1 @capital. AI 30.
 
-**D. The Free Moot** (x 13–16, rows 0–3).
-- `speak_to_the_holds` Speak to the Holds (14,0) `envoy`: call `zin_regional_dulundur_kin_goodwill` (opinion `holds_kin` +10 with every free hold, both ways). AI 30.
-- `the_moot_stone` The Moot Stone (13,1; ← speak_to_the_holds) `rune_stone`: Avail: not global_flag `zin_dark_free_moot`; check `zin_regional_dulundur_moot_allowed`. found the Moot. AI 0; 300 when available.
-- `gifts_to_the_small_halls` Gifts to the Small Halls (15,1; ← speak_to_the_holds) `tribute_chest`: call `zin_regional_dulundur_steady_small_halls` (each free hold with sway ≥ 40: `zin_goldoroth_add_sway(target = it, value = −5)`); political_power −25. AI 15.
-- `first_among_the_holds` First Among the Holds (14,2; ← the_moot_stone / gifts_to_the_small_halls) `banner_league`: Avail: flag `zin_dark_moot_member`. add_spirit `first_among_holds`. AI 30.
-- `the_moot_rides` The Moot Rides (14,3; ← first_among_the_holds) `war_drums`: Avail: at_war, or check `zin_regional_dulundur_moot_threatened` (Goldoroth holds a live `zin_cb_hold_defiance` against a Moot member). war_support 0.05; army_experience 10. AI 100 when available.
+**D. The Free Moot** (x 12–14, rows 0–3).
+- `speak_to_the_holds` Speak to the Holds (13,0) `envoy`: call `zin_regional_dulundur_kin_goodwill` (opinion `holds_kin` +10 with every free hold, both ways). AI 30.
+- `the_moot_stone` The Moot Stone (12,1; ← speak_to_the_holds) `rune_stone`: Avail: not global_flag `zin_dark_free_moot`; check `zin_regional_dulundur_moot_allowed`. found the Moot. AI 0; 300 when available.
+- `gifts_to_the_small_halls` Gifts to the Small Halls (14,1; ← speak_to_the_holds) `tribute_chest`: call `zin_regional_dulundur_steady_small_halls` (each free hold with sway ≥ 40: `zin_goldoroth_add_sway(target = it, value = −5)`); political_power −25. AI 15.
+- `first_among_the_holds` First Among the Holds (12,2; ← the_moot_stone / gifts_to_the_small_halls) `banner_league`: Avail: flag `zin_dark_moot_member`. add_spirit `first_among_holds`. AI 30.
+- `the_moot_rides` The Moot Rides (12,3; ← first_among_the_holds) `war_drums`: Avail: at_war, or check `zin_regional_dulundur_moot_threatened` (Goldoroth holds a live `zin_cb_hold_defiance` against a Moot member). war_support 0.05; army_experience 10. AI 100 when available.
 
-**E. Strangers from the South** (x 17–19, rows 0–2). Exclusive: *Send Them South* / *The Price of Spoils*.
-- `envoys_at_the_fires` Envoys at the Fires (18,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `envoys_at_the_fires`. AI 30.
-- `send_them_south` Send Them South (17,1; ← envoys_at_the_fires; excl the_price_of_spoils) `chain_broken`: pact −1; opinion Velkhar −15 (`sent_south`); stability 0.03. AI 30; hist ×3.
-- `the_price_of_spoils` The Price of Spoils (19,1; ← envoys_at_the_fires; excl send_them_south) `coin_chest`: pact +1; equipment zin_arms_equipment 300; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
-- `whispers_in_the_hills` Whispers in the Hills (18,2; ← send_them_south / the_price_of_spoils) `eye_watchful`: add_spirit `hill_watch`. AI 20.
+**E. Strangers from the South** (x 16–18, rows 0–2). Exclusive: *Send Them South* / *The Price of Spoils*.
+- `envoys_at_the_fires` Envoys at the Fires (17,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `envoys_at_the_fires`. AI 30.
+- `send_them_south` Send Them South (16,1; ← envoys_at_the_fires; excl the_price_of_spoils) `chain_broken`: pact −1; opinion Velkhar −15 (`sent_south`); stability 0.03. AI 30; hist ×3.
+- `the_price_of_spoils` The Price of Spoils (18,1; ← envoys_at_the_fires; excl send_them_south) `coin_chest`: pact +1; equipment zin_arms_equipment 300; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
+- `whispers_in_the_hills` Whispers in the Hills (16,2; ← send_them_south / the_price_of_spoils) `eye_watchful`: add_spirit `hill_watch`. AI 20.
 
-**F. Warbands** (x 20–23, rows 0–2).
+**F. Warbands** (x 20–22, rows 0–2).
 - `warbands_of_dulundur` Warbands of Dulundur (21,0; 70) `orc_axe`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 30.
 - `hill_runners` Hill Runners (20,1; ← warbands_of_dulundur) `bow_archers`: research [zin_cat_bows] 50% ×1. AI 15.
 - `shields_of_the_valleys` Shields of the Four Valleys (22,1; ← warbands_of_dulundur) `sword_shield`: research [zin_cat_armour] 50% ×1. AI 15.
-- `war_drums_of_dulundur` War-Drums of Dulundur (21,2; ← hill_runners + shields_of_the_valleys) `war_drums`: add_spirit `war_drums`. AI 15.
+- `war_drums_of_dulundur` War-Drums of Dulundur (20,2; ← hill_runners + shields_of_the_valleys) `war_drums`: add_spirit `war_drums`. AI 15.
 
-**G. The War for the Holds** (x 9–15, rows 6–9). Root available when at war with Goldoroth.
-- `defy_cocanoor` Defy Cocanoor (12,6; no prerequisite) `orc_axe`: Avail: at_war_with Goldoroth. war_support 0.10; timed_spirit `defiance` 180. AI 0; 300 when available.
-- `every_hall_a_fortress` Every Hall a Fortress (11,7; ← defy_cocanoor; 21) `fort_wall`: building bunker 2 @capital; manpower 2000. AI 100.
-- `the_moot_answers` The Moot Answers (13,7; ← defy_cocanoor; 21) `banner_league`: Avail: flag `zin_dark_moot_member`. call `zin_regional_dulundur_rally_moot` (every Moot member not in the war gets `zin_dark.71` "The Moot Rides"). AI 100.
-- `strike_the_tributaries` Strike the Tributaries (11,8; ← every_hall_a_fortress) `knight_lance`: Avail: at_war_with Goldoroth. call `zin_regional_dulundur_wargoal_tributaries` (`create_wargoal` `take_state` on one state of each Goldoroth tributary that borders Dulundur). AI 15; hist ×0.
-- `peace_of_the_hills` Peace of the Hills (13,8; ← the_moot_answers) `olive_branch`: Avail: at_war_with Goldoroth; check `zin_regional_dulundur_cores_held`. event_for Goldoroth `peace_of_the_hills`. AI 50.
-- `the_hold_endures` The Hold Endures (12,9; ← strike_the_tributaries / peace_of_the_hills) `banner_plain`: Avail: not at_war; after 1756.1.1. stability 0.10; remove_spirit `defiance`. AI 100.
+**G. The War for the Holds** (x 10–12, rows 6–9). Root available when at war with Goldoroth.
+- `defy_cocanoor` Defy Cocanoor (11,6; no prerequisite) `orc_axe`: Avail: at_war_with Goldoroth. war_support 0.10; timed_spirit `defiance` 180. AI 0; 300 when available.
+- `every_hall_a_fortress` Every Hall a Fortress (10,7; ← defy_cocanoor; 21) `fort_wall`: building bunker 2 @capital; manpower 2000. AI 100.
+- `the_moot_answers` The Moot Answers (12,7; ← defy_cocanoor; 21) `banner_league`: Avail: flag `zin_dark_moot_member`. call `zin_regional_dulundur_rally_moot` (every Moot member not in the war gets `zin_dark.71` "The Moot Rides"). AI 100.
+- `strike_the_tributaries` Strike the Tributaries (10,8; ← every_hall_a_fortress) `knight_lance`: Avail: at_war_with Goldoroth. call `zin_regional_dulundur_wargoal_tributaries` (`create_wargoal` `take_state` on one state of each Goldoroth tributary that borders Dulundur). AI 15; hist ×0.
+- `peace_of_the_hills` Peace of the Hills (12,8; ← the_moot_answers) `olive_branch`: Avail: at_war_with Goldoroth; check `zin_regional_dulundur_cores_held`. event_for Goldoroth `peace_of_the_hills`. AI 50.
+- `the_hold_endures` The Hold Endures (10,9; ← strike_the_tributaries / peace_of_the_hills) `banner_plain`: Avail: not at_war; after 1756.1.1. stability 0.10; remove_spirit `defiance`. AI 100.
 
 ### Key focuses
 
@@ -498,46 +498,46 @@ Bordon is a single hold astride the Black Road (proposed name), the old track th
 - `the_road_hold` The Road-Hold (1,0; 70) `traders_road`: political_power 50; event `the_road_hold`. AI 40.
 - `bordags_tollmen` Bordag's Tollmen (0,1; ← the_road_hold) `toll_house`: add_spirit `tollmen`. AI 20.
 - `the_old_road` The Old Road (2,1; ← the_road_hold) `roads_paved`: building infrastructure 1 @capital. AI 20.
-- `road_hold_council` The Road-Hold Council (1,2; ← bordags_tollmen + the_old_road) `council_table`: stability 0.05. AI 15.
-- `bordags_feast` Bordag's Feast (1,3; ← road_hold_council) `feast_table`: stability 0.03; political_power 25. AI 15.
+- `road_hold_council` The Road-Hold Council (0,2; ← bordags_tollmen + the_old_road) `council_table`: stability 0.05. AI 15.
+- `bordags_feast` Bordag's Feast (0,3; ← road_hold_council) `feast_table`: stability 0.03; political_power 25. AI 15.
 
 **B. Tolls of the Black Road** (x 4–6, rows 0–3).
 - `tolls_of_the_black_road` Tolls of the Black Road (5,0) `ledger_coins`: political_power 25. AI 30.
 - `caravan_inns` Caravan Inns (4,1; ← tolls_of_the_black_road) `market_stalls`: building industrial_complex 1 @capital. AI 15.
 - `road_forges` Road Forges (6,1; ← tolls_of_the_black_road) `forge_anvil`: building arms_factory 1 @capital. AI 15.
-- `the_road_pays` The Road Pays (5,2; ← caravan_inns + road_forges; 70) `coin_chest`: add_spirit `road_pays`. AI 15.
-- `milestones` Milestones of Iron (5,3; ← the_road_pays) `roads_paved`: building infrastructure 1 @capital. AI 10.
+- `the_road_pays` The Road Pays (4,2; ← caravan_inns + road_forges; 70) `coin_chest`: add_spirit `road_pays`. AI 15.
+- `milestones` Milestones of Iron (4,3; ← the_road_pays) `roads_paved`: building infrastructure 1 @capital. AI 10.
 
-**C. The Bordon Question** (x 7–12, rows 0–2). Three-way exclusive at row 1.
-- `the_bordon_question` The Bordon Question (9,0) `envoy`: political_power 25; event `cocanoor_asks`. AI 30.
-- `markets_of_cocanoor` The Markets of Cocanoor (7,1; ← the_bordon_question; excl a_hold_of_our_own, ask_notbuton) `market_stalls`: sway +10; opinion Goldoroth +15 (`road_friends`); equipment zin_arms_equipment 300. AI 20; hist ×3.
-- `a_hold_of_our_own` A Hold of Our Own (9,1; ← the_bordon_question; excl markets_of_cocanoor, ask_notbuton) `banner_plain`: sway −15; add_spirit `own_hold`. AI 15; hist ×0.3.
-- `ask_notbuton` Ask Notbuton (11,1; ← the_bordon_question; excl markets_of_cocanoor, a_hold_of_our_own) `handshake_oath`: Avail: exists Dondor; check `zin_regional_bordon_unbound`. event_for Dondor `bordon_asks`. AI 10; hist ×0.3.
-- `the_road_to_cocanoor` The Road to Cocanoor (7,2; ← markets_of_cocanoor) `caravan`: sway +10; political_power 25. AI 20.
-- `walls_on_the_road` Walls on the Road (9,2; ← a_hold_of_our_own) `fort_wall`: building bunker 2 @capital; sway −5. AI 20.
-- `brutes_on_the_road` Brutes on the Road (11,2; ← ask_notbuton) `sword_shield`: Avail: check `zin_dark_is_accord_member`. resolve +5; add_spirit `accord_road`. AI 20.
+**C. The Bordon Question** (x 16–20, rows 0–2). Three-way exclusive at row 1.
+- `the_bordon_question` The Bordon Question (18,0) `envoy`: political_power 25; event `cocanoor_asks`. AI 30.
+- `markets_of_cocanoor` The Markets of Cocanoor (16,1; ← the_bordon_question; excl a_hold_of_our_own, ask_notbuton) `market_stalls`: sway +10; opinion Goldoroth +15 (`road_friends`); equipment zin_arms_equipment 300. AI 20; hist ×3.
+- `a_hold_of_our_own` A Hold of Our Own (18,1; ← the_bordon_question; excl markets_of_cocanoor, ask_notbuton) `banner_plain`: sway −15; add_spirit `own_hold`. AI 15; hist ×0.3.
+- `ask_notbuton` Ask Notbuton (20,1; ← the_bordon_question; excl markets_of_cocanoor, a_hold_of_our_own) `handshake_oath`: Avail: exists Dondor; check `zin_regional_bordon_unbound`. event_for Dondor `bordon_asks`. AI 10; hist ×0.3.
+- `the_road_to_cocanoor` The Road to Cocanoor (16,2; ← markets_of_cocanoor) `caravan`: sway +10; political_power 25. AI 20.
+- `walls_on_the_road` Walls on the Road (18,2; ← a_hold_of_our_own) `fort_wall`: building bunker 2 @capital; sway −5. AI 20.
+- `brutes_on_the_road` Brutes on the Road (20,2; ← ask_notbuton) `sword_shield`: Avail: check `zin_dark_is_accord_member`. resolve +5; add_spirit `accord_road`. AI 20.
 
-**D. Under the Iron Yoke** (x 13–16, rows 0–3). Root has no prerequisite; `allow_branch` and `available`: check `zin_dark_is_tributary`. Exclusive: *Wear the Light Yoke* / *Slip the Yoke*.
-- `the_iron_tithe_paid` The Iron Tithe Paid (14,0) `tribute_chest`: stability 0.05; political_power 25. AI 100 when available.
-- `road_wardens_for_cocanoor` Road-Wardens for Cocanoor (13,1; ← the_iron_tithe_paid) `spear_levy`: army_experience 10; opinion Goldoroth +10 (`road_friends`). AI 30.
-- `a_voice_at_cocanoor` A Voice at Cocanoor (15,1; ← the_iron_tithe_paid) `council_table`: add_spirit `voice_at_cocanoor`. AI 30.
-- `wear_the_light_yoke` Wear the Light Yoke (13,2; ← road_wardens_for_cocanoor / a_voice_at_cocanoor; excl slip_the_yoke) `charter_golden`: sway +10; political_power 50. AI 20; hist ×2.
-- `slip_the_yoke` Slip the Yoke (15,2; ← road_wardens_for_cocanoor / a_voice_at_cocanoor; excl wear_the_light_yoke) `chain_broken`: Avail: Goldoroth at_war with a country other than Bordon, or global_flag `zin_velkhar_body_destroyed`. call `zin_regional_bordon_gain_autonomy` (`add_autonomy_ratio` 0.20); sway −15. AI 10; hist ×0.
-- `the_road_serves` The Road Serves (14,3; ← wear_the_light_yoke / slip_the_yoke) `roads_paved`: building infrastructure 1 @capital; political_power 50. AI 20.
+**D. Under the Iron Yoke** (x 8–11, rows 0–3). Root has no prerequisite; `allow_branch` and `available`: check `zin_dark_is_tributary`. Exclusive: *Wear the Light Yoke* / *Slip the Yoke*.
+- `the_iron_tithe_paid` The Iron Tithe Paid (9,0) `tribute_chest`: stability 0.05; political_power 25. AI 100 when available.
+- `road_wardens_for_cocanoor` Road-Wardens for Cocanoor (8,1; ← the_iron_tithe_paid) `spear_levy`: army_experience 10; opinion Goldoroth +10 (`road_friends`). AI 30.
+- `a_voice_at_cocanoor` A Voice at Cocanoor (10,1; ← the_iron_tithe_paid) `council_table`: add_spirit `voice_at_cocanoor`. AI 30.
+- `wear_the_light_yoke` Wear the Light Yoke (9,2; ← road_wardens_for_cocanoor / a_voice_at_cocanoor; excl slip_the_yoke) `charter_golden`: sway +10; political_power 50. AI 20; hist ×2.
+- `slip_the_yoke` Slip the Yoke (11,2; ← road_wardens_for_cocanoor / a_voice_at_cocanoor; excl wear_the_light_yoke) `chain_broken`: Avail: Goldoroth at_war with a country other than Bordon, or global_flag `zin_velkhar_body_destroyed`. call `zin_regional_bordon_gain_autonomy` (`add_autonomy_ratio` 0.20); sway −15. AI 10; hist ×0.
+- `the_road_serves` The Road Serves (9,3; ← wear_the_light_yoke / slip_the_yoke) `roads_paved`: building infrastructure 1 @capital; political_power 50. AI 20.
 
-**E. Strangers from the South** (x 17–19, rows 0–1). Exclusive: *Turn Them Back* / *Let Them Pass*.
-- `envoys_on_the_road` Envoys on the Road (18,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `envoys_on_the_road`. AI 30.
-- `turn_them_back` Turn Them Back (17,1; ← envoys_on_the_road; excl let_them_pass) `chain_broken`: pact −1; opinion Velkhar −15 (`turned_back`). AI 30; hist ×2; ×0.2 if tributary and south.
-- `let_them_pass` Let Them Pass (19,1; ← envoys_on_the_road; excl turn_them_back) `traders_road`: pact +1; political_power 50; flag `zin_dark_took_southern_gifts`. AI 10; ×5 if tributary and south; hist ×0 unless south.
+**E. Strangers from the South** (x 12–14, rows 0–1). Exclusive: *Turn Them Back* / *Let Them Pass*.
+- `envoys_on_the_road` Envoys on the Road (13,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `envoys_on_the_road`. AI 30.
+- `turn_them_back` Turn Them Back (12,1; ← envoys_on_the_road; excl let_them_pass) `chain_broken`: pact −1; opinion Velkhar −15 (`turned_back`). AI 30; hist ×2; ×0.2 if tributary and south.
+- `let_them_pass` Let Them Pass (14,1; ← envoys_on_the_road; excl turn_them_back) `traders_road`: pact +1; political_power 50; flag `zin_dark_took_southern_gifts`. AI 10; ×5 if tributary and south; hist ×0 unless south.
 
-**F. The Moot and the Warband** (x 20–22, rows 0–2).
-- `word_from_the_moot` Word from the Moot (20,0; no prerequisite) `rune_stone`: Avail: global_flag `zin_dark_free_moot`; not check `zin_dark_is_tributary`; not flag `zin_dark_moot_member`. join the Moot. AI 0; 20 when available; hist ×0.5.
-- `warband_of_the_road` Warband of the Road (22,0; no prerequisite) `orc_axe`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 20.
-- `road_ambushes` Road Ambushes (22,1; ← warband_of_the_road) `goblin_raiders`: add_spirit `road_ambush`. AI 15.
-- `bordon_at_war` Bordon at War (22,2; ← road_ambushes) `war_drums`: Avail: at_war. war_support 0.10; manpower 1000. AI 100 when available.
+**F. The Moot and the Warband** (x 7–15, rows 0–3).
+- `word_from_the_moot` Word from the Moot (15,0; no prerequisite) `rune_stone`: Avail: global_flag `zin_dark_free_moot`; not check `zin_dark_is_tributary`; not flag `zin_dark_moot_member`. join the Moot. AI 0; 20 when available; hist ×0.5.
+- `warband_of_the_road` Warband of the Road (7,0; no prerequisite) `orc_axe`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 20.
+- `road_ambushes` Road Ambushes (7,2; ← warband_of_the_road) `goblin_raiders`: add_spirit `road_ambush`. AI 15.
+- `bordon_at_war` Bordon at War (7,3; ← road_ambushes) `war_drums`: Avail: at_war. war_support 0.10; manpower 1000. AI 100 when available.
 
 **G. After the Storm** (x 14, row 6).
-- `the_road_after_the_war` The Road After the War (14,6; no prerequisite) `traders_road`: Avail: after 1757.1.1; not at_war. stability 0.05; political_power 50. AI 50 when available.
+- `the_road_after_the_war` The Road After the War (11,6; no prerequisite) `traders_road`: Avail: after 1757.1.1; not at_war. stability 0.05; political_power 50. AI 50 when available.
 
 ### Key focuses
 
@@ -604,46 +604,46 @@ Dreson is a hold of the fens: reed islands, eel-weirs and peat fires, joined by 
 - `the_fen_hold` The Fen-Hold (1,0; 70) `river_ford`: political_power 50; event `the_fen_hold`. AI 40.
 - `dresks_reed_council` Dresk's Reed-Council (0,1; ← the_fen_hold) `council_table`: stability 0.03; political_power 25. AI 20.
 - `the_eel_feasts` The Eel Feasts (2,1; ← the_fen_hold) `feast_table`: stability 0.03. AI 15.
-- `fen_law` Fen Law (1,2; ← dresks_reed_council + the_eel_feasts) `scroll_sealed`: add_spirit `fen_law_spirit`. AI 15.
-- `the_reed_crown` The Reed Crown (1,3; ← fen_law) `crown_broken`: political_power 50; stability 0.03. AI 15.
+- `fen_law` Fen Law (0,2; ← dresks_reed_council + the_eel_feasts) `scroll_sealed`: add_spirit `fen_law_spirit`. AI 15.
+- `the_reed_crown` The Reed Crown (0,3; ← fen_law) `crown_broken`: political_power 50; stability 0.03. AI 15.
 
 **B. Wealth of the Fens** (x 4–6, rows 0–3).
 - `reed_and_eel` Reed and Eel (5,0; 70) `fishing_boats`: add_spirit `reed_and_eel_spirit`. AI 30.
 - `peat_fires` Peat Fires (4,1; ← reed_and_eel) `foundry_fire`: building industrial_complex 1 @capital. AI 15.
 - `fen_roads` Causeways (6,1; ← reed_and_eel) `roads_paved`: building infrastructure 1 @capital. AI 15.
-- `bog_iron` Bog-Iron (5,2; ← peat_fires + fen_roads) `mine_cart`: building arms_factory 1 @capital; equipment zin_arms_equipment 300. AI 15.
-- `eel_markets` Eel Markets (5,3; ← bog_iron) `market_stalls`: add_spirit `eel_markets_spirit`. AI 10.
+- `bog_iron` Bog-Iron (4,2; ← peat_fires + fen_roads) `mine_cart`: building arms_factory 1 @capital; equipment zin_arms_equipment 300. AI 15.
+- `eel_markets` Eel Markets (4,3; ← bog_iron) `market_stalls`: add_spirit `eel_markets_spirit`. AI 10.
 
 **C. The Fens Swallow Armies** (x 8–10, rows 0–3). Defence against sway and war.
 - `fens_swallow_armies` The Fens Swallow Armies (9,0) `river_ford`: add_spirit `fens_swallow_armies_spirit`; sway −5. AI 40.
 - `hidden_paths` Hidden Paths (8,1; ← fens_swallow_armies) `footprints_snow`: building bunker 1 @capital. AI 15.
 - `no_chains_in_the_fens` No Chains in the Fens (10,1; ← fens_swallow_armies) `chain_broken`: sway −10; opinion Goldoroth −5 (`no_chains`). AI 20; hist ×2.
-- `the_drowned_road` The Drowned Road (9,2; ← hidden_paths + no_chains_in_the_fens; 70) `storm_sea`: swap_spirit `fens_swallow_armies_spirit` → `drowned_road`. AI 15.
-- `dresons_answer` Dreson's Answer (9,3; ← the_drowned_road) `orc_axe`: Avail: flag `zin_dark_refused_yoke` or after 1752.1.1. war_support 0.10. AI 30.
+- `the_drowned_road` The Drowned Road (8,2; ← hidden_paths + no_chains_in_the_fens; 70) `storm_sea`: swap_spirit `fens_swallow_armies_spirit` → `drowned_road`. AI 15.
+- `dresons_answer` Dreson's Answer (8,3; ← the_drowned_road) `orc_axe`: Avail: flag `zin_dark_refused_yoke` or after 1752.1.1. war_support 0.10. AI 30.
 
 **D. Reed Boats** (x 12–14, rows 0–2). `allow_branch`: check `zin_regional_dreson_is_coastal` (owns a coastal state).
 - `reed_boats` Reed Boats (13,0) `galley_oars`: building dockyard 1 @random_coastal; navy_experience 10. AI 20.
 - `fen_fishers_watch` The Fen-Fishers' Watch (12,1; ← reed_boats) `eye_watchful`: add_spirit `fen_fishers`. AI 15.
 - `smugglers_of_the_fens` Smugglers of the Fens (14,1; ← reed_boats) `corsair_raider`: political_power 50; add_spirit `smugglers`. AI 15.
-- `coast_beacons_of_dreson` Coast Beacons (13,2; ← fen_fishers_watch + smugglers_of_the_fens) `beacon`: building coastal_bunker 1 @random_coastal. AI 10.
+- `coast_beacons_of_dreson` Coast Beacons (12,2; ← fen_fishers_watch + smugglers_of_the_fens) `beacon`: building coastal_bunker 1 @random_coastal. AI 10.
 
 **E. The Free Moot** (x 16–18, rows 0–2).
 - `kin_of_the_moot` Kin of the Moot (17,0) `envoy`: call `zin_regional_dreson_kin_goodwill` (opinion `fen_kin` +10 with every free hold). AI 20.
 - `answer_the_moot` Answer the Moot (16,1; ← kin_of_the_moot) `rune_stone`: Avail: global_flag `zin_dark_free_moot`; not flag `zin_dark_moot_member`; not check `zin_dark_is_tributary`. join the Moot. AI 0; 200 when available.
 - `moot_scouts` Moot Scouts (18,1; ← kin_of_the_moot) `scout_lantern`: army_experience 5; add_spirit `fen_scouts`. AI 15.
-- `the_fens_ride_with_the_moot` The Fens Ride with the Moot (17,2; ← answer_the_moot / moot_scouts) `war_drums`: Avail: flag `zin_dark_moot_member`. war_support 0.05; army_experience 10. AI 30.
+- `the_fens_ride_with_the_moot` The Fens Ride with the Moot (16,2; ← answer_the_moot / moot_scouts) `war_drums`: Avail: flag `zin_dark_moot_member`. war_support 0.05; army_experience 10. AI 30.
 
 **F. Strangers from the South** (x 20–22, rows 0–2). Exclusive: *Drown Their Gifts* / *Southern Coin*.
 - `envoys_in_the_reeds` Envoys in the Reeds (21,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `envoys_in_the_reeds`. AI 30.
 - `drown_their_gifts` Drown Their Gifts (20,1; ← envoys_in_the_reeds; excl southern_coin) `storm_sea`: pact −1; opinion Velkhar −15 (`gifts_drowned`). AI 30; hist ×3.
 - `southern_coin` Southern Coin (22,1; ← envoys_in_the_reeds; excl drown_their_gifts) `coin_chest`: pact +1; political_power 50; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
-- `eyes_in_the_reeds` Eyes in the Reeds (21,2; ← drown_their_gifts / southern_coin) `eye_watchful`: add_spirit `reed_eyes`. AI 15.
+- `eyes_in_the_reeds` Eyes in the Reeds (20,2; ← drown_their_gifts / southern_coin) `eye_watchful`: add_spirit `reed_eyes`. AI 15.
 
-**G. The Fens at War** (x 8–10, rows 6–8).
-- `the_fens_rise` The Fens Rise (9,6; no prerequisite) `river_ford`: Avail: at_war. war_support 0.10; timed_spirit `fens_rise` 180. AI 0; 300 when available.
-- `ambush_in_the_reeds` Ambush in the Reeds (8,7; ← the_fens_rise) `goblin_raiders`: army_experience 15. AI 100.
-- `call_the_moot_to_the_fens` Call the Moot to the Fens (10,7; ← the_fens_rise) `banner_league`: Avail: flag `zin_dark_moot_member`. call `zin_regional_dreson_rally_moot` (as Dulundur's). AI 100.
-- `peace_in_the_fens` Peace in the Fens (9,8; ← ambush_in_the_reeds / call_the_moot_to_the_fens) `olive_branch`: Avail: not at_war. stability 0.10. AI 100.
+**G. The Fens at War** (x 10–12, rows 6–8).
+- `the_fens_rise` The Fens Rise (11,6; no prerequisite) `river_ford`: Avail: at_war. war_support 0.10; timed_spirit `fens_rise` 180. AI 0; 300 when available.
+- `ambush_in_the_reeds` Ambush in the Reeds (10,7; ← the_fens_rise) `goblin_raiders`: army_experience 15. AI 100.
+- `call_the_moot_to_the_fens` Call the Moot to the Fens (12,7; ← the_fens_rise) `banner_league`: Avail: flag `zin_dark_moot_member`. call `zin_regional_dreson_rally_moot` (as Dulundur's). AI 100.
+- `peace_in_the_fens` Peace in the Fens (10,8; ← ambush_in_the_reeds / call_the_moot_to_the_fens) `olive_branch`: Avail: not at_war. stability 0.10. AI 100.
 
 ### Key focuses
 
@@ -708,47 +708,47 @@ The mechanic's start spirit `zin_dark_forest_nobody_enters` and state modifier `
 
 ### Tree `regional_troll_forest` (30 focuses)
 
-**A. The Old One's Forest** (x 0–4, rows 0–4). Exclusive: *The Old Ways* / *The Young Ways*.
-- `the_old_ones_forest` The Old One's Forest (2,0; 70) `forest_ancient`: political_power 50; event `troy_speaks`. AI 40.
-- `troy_speaks` Troy Speaks (1,1; ← the_old_ones_forest) `book_lore`: stability 0.05. AI 20.
-- `the_younger_trolls` The Younger Trolls (3,1; ← the_old_ones_forest) `troll_club`: manpower 1000; war_support 0.03. AI 20.
-- `the_forest_law` The Forest Law (2,2; ← troy_speaks + the_younger_trolls) `scroll_sealed`: add_spirit `forest_law`. AI 15.
-- `the_old_ways` The Old Ways (1,3; ← the_forest_law; excl the_young_ways) `forest_ancient`: add_spirit `old_ways`. AI 20; hist ×3.
-- `the_young_ways` The Young Ways (3,3; ← the_forest_law; excl the_old_ways) `troll_club`: add_spirit `young_ways`. AI 10; free ×2.
-- `the_forest_moot` The Forest Moot (2,4; ← the_old_ways / the_young_ways; 70) `council_table`: political_power 50; stability 0.05. AI 15.
+**A. The Old One's Forest** (x 11–14, rows 0–4). Exclusive: *The Old Ways* / *The Young Ways*.
+- `the_old_ones_forest` The Old One's Forest (13,0; 70) `forest_ancient`: political_power 50; event `troy_speaks`. AI 40.
+- `troy_speaks` Troy Speaks (12,1; ← the_old_ones_forest) `book_lore`: stability 0.05. AI 20.
+- `the_younger_trolls` The Younger Trolls (14,1; ← the_old_ones_forest) `troll_club`: manpower 1000; war_support 0.03. AI 20.
+- `the_forest_law` The Forest Law (12,2; ← troy_speaks + the_younger_trolls) `scroll_sealed`: add_spirit `forest_law`. AI 15.
+- `the_old_ways` The Old Ways (11,3; ← the_forest_law; excl the_young_ways) `forest_ancient`: add_spirit `old_ways`. AI 20; hist ×3.
+- `the_young_ways` The Young Ways (13,3; ← the_forest_law; excl the_old_ways) `troll_club`: add_spirit `young_ways`. AI 10; free ×2.
+- `the_forest_moot` The Forest Moot (11,4; ← the_old_ways / the_young_ways; 70) `council_table`: political_power 50; stability 0.05. AI 15.
 
-**B. Troll Silver** (x 5–9, rows 0–3). Three-way exclusive at row 1.
-- `troll_silver` Troll Silver (7,0) `coin_chest`: flag `zin_dark_trolls_for_pay`; political_power 25. AI 40.
-- `kin_for_the_accord` Troll-Kin for the Accord (5,1; ← troll_silver; excl kin_for_cocanoor, kin_for_any_coin) `handshake_oath`: Avail: exists Dondor. event_for Dondor `troll_kin_offered`. AI 10.
-- `kin_for_cocanoor` Troll-Kin for Cocanoor (7,1; ← troll_silver; excl kin_for_the_accord, kin_for_any_coin) `tribute_chest`: Avail: exists Goldoroth. event_for Goldoroth `troll_kin_offered`; sway +5. AI 10.
-- `kin_for_any_coin` Troll-Kin for Any Coin (9,1; ← troll_silver; excl kin_for_the_accord, kin_for_cocanoor) `ledger_coins`: political_power 50; flag `zin_regional_troll_forest_any_coin`. AI 20; hist ×3.
-- `troll_bands` Troll Bands (7,2; ← kin_for_the_accord / kin_for_cocanoor / kin_for_any_coin) `troll_club`: add_spirit `troll_bands_spirit`. AI 15.
-- `the_silver_hoard` The Silver Hoard (7,3; ← troll_bands) `coin_chest`: political_power 50; equipment zin_troll_gear_equipment 200. AI 10.
+**B. Troll Silver** (x 16–20, rows 0–3). Three-way exclusive at row 1.
+- `troll_silver` Troll Silver (18,0) `coin_chest`: flag `zin_dark_trolls_for_pay`; political_power 25. AI 40.
+- `kin_for_the_accord` Troll-Kin for the Accord (16,1; ← troll_silver; excl kin_for_cocanoor, kin_for_any_coin) `handshake_oath`: Avail: exists Dondor. event_for Dondor `troll_kin_offered`. AI 10.
+- `kin_for_cocanoor` Troll-Kin for Cocanoor (18,1; ← troll_silver; excl kin_for_the_accord, kin_for_any_coin) `tribute_chest`: Avail: exists Goldoroth. event_for Goldoroth `troll_kin_offered`; sway +5. AI 10.
+- `kin_for_any_coin` Troll-Kin for Any Coin (20,1; ← troll_silver; excl kin_for_the_accord, kin_for_cocanoor) `ledger_coins`: political_power 50; flag `zin_regional_troll_forest_any_coin`. AI 20; hist ×3.
+- `troll_bands` Troll Bands (16,2; ← kin_for_the_accord / kin_for_cocanoor / kin_for_any_coin) `troll_club`: add_spirit `troll_bands_spirit`. AI 15.
+- `the_silver_hoard` The Silver Hoard (16,3; ← troll_bands) `coin_chest`: political_power 50; equipment zin_troll_gear_equipment 200. AI 10.
 
-**C. The Forest Nobody Enters** (x 11–13, rows 0–3). Defence against sway.
-- `paths_that_wander` Paths That Wander (12,0) `forest_ancient`: building bunker 1 @capital; sway −10. AI 40.
-- `stone_hides` Stone Hides (11,1; ← paths_that_wander) `troll_club`: research [zin_cat_armour] 50% ×1. AI 15.
-- `old_trees_watch` The Old Trees Watch (13,1; ← paths_that_wander) `eye_watchful`: add_spirit `old_trees_watch_spirit`. AI 15.
-- `nobody_enters` Nobody Enters (12,2; ← stone_hides + old_trees_watch; 70) `forest_ancient`: sway −10; add_spirit `deep_forest`. AI 20.
-- `the_forest_answers_none` The Forest Answers None (12,3; ← nobody_enters) `troll_club`: Avail: flag `zin_dark_refused_yoke` or after 1752.1.1. war_support 0.10. AI 30.
+**C. The Forest Nobody Enters** (x 8–10, rows 0–3). Defence against sway.
+- `paths_that_wander` Paths That Wander (9,0) `forest_ancient`: building bunker 1 @capital; sway −10. AI 40.
+- `stone_hides` Stone Hides (8,1; ← paths_that_wander) `troll_club`: research [zin_cat_armour] 50% ×1. AI 15.
+- `old_trees_watch` The Old Trees Watch (10,1; ← paths_that_wander) `eye_watchful`: add_spirit `old_trees_watch_spirit`. AI 15.
+- `nobody_enters` Nobody Enters (8,2; ← stone_hides + old_trees_watch; 70) `forest_ancient`: sway −10; add_spirit `deep_forest`. AI 20.
+- `the_forest_answers_none` The Forest Answers None (8,3; ← nobody_enters) `troll_club`: Avail: flag `zin_dark_refused_yoke` or after 1752.1.1. war_support 0.10. AI 30.
 
-**D. Strangers Under the Eaves** (x 15–17, rows 0–2). Exclusive: *Send Them Back Lighter* / *Stone for the South*.
-- `strangers_under_the_eaves` Strangers Under the Eaves (16,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `strangers_under_the_eaves`. AI 30.
-- `send_them_back_lighter` Send Them Back Lighter (15,1; ← strangers_under_the_eaves; excl stone_for_the_south) `chain_broken`: pact −1; political_power 25 (their gifts stay); opinion Velkhar −10 (`lighter_envoys`). AI 30; hist ×3.
-- `stone_for_the_south` Stone for the South (17,1; ← strangers_under_the_eaves; excl send_them_back_lighter) `troll_club`: pact +1; equipment zin_troll_gear_equipment 200; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
-- `long_memories` Long Memories (16,2; ← send_them_back_lighter / stone_for_the_south) `book_lore`: stability 0.05; add_spirit `long_memories_spirit`. AI 15.
+**D. Strangers Under the Eaves** (x 0–2, rows 0–2). Exclusive: *Send Them Back Lighter* / *Stone for the South*.
+- `strangers_under_the_eaves` Strangers Under the Eaves (1,0) `envoy`: Avail: variable `zin_velkhar_pact` above 0 or after 1750.1.1. event `strangers_under_the_eaves`. AI 30.
+- `send_them_back_lighter` Send Them Back Lighter (0,1; ← strangers_under_the_eaves; excl stone_for_the_south) `chain_broken`: pact −1; political_power 25 (their gifts stay); opinion Velkhar −10 (`lighter_envoys`). AI 30; hist ×3.
+- `stone_for_the_south` Stone for the South (2,1; ← strangers_under_the_eaves; excl send_them_back_lighter) `troll_club`: pact +1; equipment zin_troll_gear_equipment 200; flag `zin_dark_took_southern_gifts`. AI 10; hist ×0.
+- `long_memories` Long Memories (0,2; ← send_them_back_lighter / stone_for_the_south) `book_lore`: stability 0.05; add_spirit `long_memories_spirit`. AI 15.
 
-**E. Troll Brutes** (x 19–22, rows 0–2).
-- `troll_brutes` Troll Brutes (20,0; 70) `troll_club`: equipment zin_troll_gear_equipment 200; army_experience 10. AI 30.
-- `stone_clubs` Stone Clubs (19,1; ← troll_brutes) `troll_club`: research [zin_cat_arms] 50% ×1. AI 15.
-- `hide_plates` Hide Plates (21,1; ← troll_brutes) `troll_club`: research [zin_cat_armour] 50% ×1. AI 15.
-- `the_trolls_march` The Trolls March (20,2; ← stone_clubs + hide_plates) `war_drums`: add_spirit `trolls_march`. AI 15.
+**E. Troll Brutes** (x 4–6, rows 0–2).
+- `troll_brutes` Troll Brutes (5,0; 70) `troll_club`: equipment zin_troll_gear_equipment 200; army_experience 10. AI 30.
+- `stone_clubs` Stone Clubs (4,1; ← troll_brutes) `troll_club`: research [zin_cat_arms] 50% ×1. AI 15.
+- `hide_plates` Hide Plates (6,1; ← troll_brutes) `troll_club`: research [zin_cat_armour] 50% ×1. AI 15.
+- `the_trolls_march` The Trolls March (4,2; ← stone_clubs + hide_plates) `war_drums`: add_spirit `trolls_march`. AI 15.
 
-**F. The Forest at War** (x 11–13, rows 6–8).
-- `the_forest_wakes` The Forest Wakes (12,6; no prerequisite) `forest_ancient`: Avail: at_war. war_support 0.10; timed_spirit `forest_wakes` 180. AI 0; 300 when available.
-- `the_moot_and_the_forest` The Moot and the Forest (11,7; ← the_forest_wakes) `rune_stone`: Avail: global_flag `zin_dark_free_moot`; not flag `zin_dark_moot_member`. join the Moot. AI 100.
-- `trolls_in_the_line` Trolls in the Line (13,7; ← the_forest_wakes) `troll_club`: army_experience 15; manpower 500. AI 100.
-- `the_forest_endures` The Forest Endures (12,8; ← the_moot_and_the_forest / trolls_in_the_line) `forest_ancient`: Avail: not at_war. stability 0.10; remove_spirit `forest_wakes`. AI 100.
+**F. The Forest at War** (x 10–12, rows 6–8).
+- `the_forest_wakes` The Forest Wakes (11,6; no prerequisite) `forest_ancient`: Avail: at_war. war_support 0.10; timed_spirit `forest_wakes` 180. AI 0; 300 when available.
+- `the_moot_and_the_forest` The Moot and the Forest (10,7; ← the_forest_wakes) `rune_stone`: Avail: global_flag `zin_dark_free_moot`; not flag `zin_dark_moot_member`. join the Moot. AI 100.
+- `trolls_in_the_line` Trolls in the Line (12,7; ← the_forest_wakes) `troll_club`: army_experience 15; manpower 500. AI 100.
+- `the_forest_endures` The Forest Endures (10,8; ← the_moot_and_the_forest / trolls_in_the_line) `forest_ancient`: Avail: not at_war. stability 0.10; remove_spirit `forest_wakes`. AI 100.
 
 ### Key focuses
 

@@ -6,7 +6,7 @@
 
 The major focus tree for the **Magical Forest**, the oldest and most peaceful elven realm of the Magical Lands (tree id `magical_forest`, focus ids `zin_magical_forest_<key>`, data file `docs/design/focus/magical_forest.json`). It plays the mechanic of [../../04_mechanics/elves_wall_and_dragons.md](../../04_mechanics/elves_wall_and_dragons.md): the council of houses, the old groves, the Wall Accord and its customs quarrel, the Kinship of the elven realms and the old rivalry of Herrodon and Andos Enda, Nolorim's passes, the dragons of Dragon Mountain, the pilgrim roads to the Zilin Hills, the wardens of the woods, the memory of Varner, and the defence of the rift coast. Its one great choice is **the Question of the Refusal**: keep the Refusal (historical), set it aside and march, or hide the woods from men.
 
-The tree has 121 focuses in thirteen groups, 30 columns wide (x 0–29), 15 rows deep (y 0–14).
+The tree has 121 focuses in thirteen groups, 36 columns wide (x 0–35), 15 rows deep (y 0–14).
 
 ## Lore basis
 
@@ -28,21 +28,21 @@ On 1 Thaw 4A 1748 every available focus concerns the council, the groves, the Wa
 
 | # | Branch | Columns | Rows | Focuses | Opens | Drives |
 | --- | --- | --- | --- | ---: | --- | --- |
-| 1 | The Council of Houses | 0–2 | 0–7 | 11 | start | Elections, Old or Open Houses, the road to the Question |
-| 2 | The Old Groves | 3–7 | 0–6 | 11 | start | Economy, research, Essence |
-| 3 | The Accord of the Wall | 8–11 | 0–6 | 11 | start | `zin_elves_wall_grievance`, Wall Moot, Accord renewal, wartime gates |
-| 4 | The Elder Kinship | 12–15 | 0–7 | 13 | start | `zin_elves_kinship`, `zin_elves_rivalry`, pass watch, the Kindred |
-| 5 | Keepers of the Roosts | 16–18 | 0–6 | 10 | start | `zin_elves_roost_bond`, defence against corruption, dragon pacts |
-| 6 | Pilgrims on the Elven Roads | 19–21 | 0–5 | 9 | start; lower half on `zin_afrit_revealed` | Pilgrim-road policy, footholds, the temple after the reveal |
-| 7 | Wardens of the Woods | 22–25 | 0–6 | 11 | start; last two on war flags | Army, elven technology |
-| 8 | Varner's Trail | 26–27 | 0–4 | 6 | start | Seek the Wizard, wards, the wizard's death |
-| 9 | The Rift Sea | 28–29 / 24–28 | 0–3 / 8–12 | 13 | start (watch); `zin_eastern_invasion` (war) | Defence of the rift coast and the passes |
+| 1 | The Council of Houses | 24–28 | 0–7 | 11 | start | Elections, Old or Open Houses, the road to the Question |
+| 2 | The Old Groves | 4–8 | 0–6 | 11 | start | Economy, research, Essence |
+| 3 | The Accord of the Wall | 32–35 | 0–6 | 11 | start | `zin_elves_wall_grievance`, Wall Moot, Accord renewal, wartime gates |
+| 4 | The Elder Kinship | 12–16 | 0–7 | 13 | start | `zin_elves_kinship`, `zin_elves_rivalry`, pass watch, the Kindred |
+| 5 | Keepers of the Roosts | 17–20 | 0–6 | 10 | start | `zin_elves_roost_bond`, defence against corruption, dragon pacts |
+| 6 | Pilgrims on the Elven Roads | 20–24 | 0–5 | 9 | start; lower half on `zin_afrit_revealed` | Pilgrim-road policy, footholds, the temple after the reveal |
+| 7 | Wardens of the Woods | 0–3 | 0–7 | 11 | start; last two on war flags | Army, elven technology |
+| 8 | Varner's Trail | 29–31 | 0–5 | 6 | start | Seek the Wizard, wards, the wizard's death |
+| 9 | The Rift Sea | 8–12 / 24–28 | 0–3 / 8–12 | 13 | start (watch); `zin_eastern_invasion` (war) | Defence of the rift coast and the passes |
 | 10 | The Question of the Refusal | 12 | 8 | 1 | `zin_elves_refusal_question_open` | Route choice |
-| 11 | The Refusal Stands (historical) | 8–10 | 9–14 | 9 | route | Wanderers, the bearer, the dragon for him, a new Accord |
-| 12 | The Kindred Marches | 14–18 | 9–14 | 9 | route; `zin_elves_march_allowed` | Refusal set aside; war against the dark |
-| 13 | The Hidden Woods | 2–4 | 9–13 | 7 | route | Isolation |
+| 11 | The Refusal Stands (historical) | 21–25 | 9–14 | 9 | route | Wanderers, the bearer, the dragon for him, a new Accord |
+| 12 | The Kindred Marches | 26–30 | 9–14 | 9 | route; `zin_elves_march_allowed` | Refusal set aside; war against the dark |
+| 13 | The Hidden Woods | 18–21 | 9–13 | 7 | route | Isolation |
 
-The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (rows 8–12) hangs under its peaceful watch and is open on every route: the elves always defend their own lands.
+The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (rows 7–12) hangs under its peaceful watch and is open on every route: the elves always defend their own lands.
 
 ### Notation used in the tables
 
@@ -63,17 +63,17 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `council_of_houses` | The Council of Houses | – | – | 1,0 | 70 | political_power 50; event zin_magical_forest.1 | 50 |
-| `speakers_chair` | The First Speaker's Chair | council_of_houses | – | 0,1 | 35 | add_spirit speakers_chair_spirit | 20 |
-| `roll_of_houses` | The Roll of the Houses | council_of_houses | – | 2,1 | 70 | stability 0.05; kinship +3 | 20 |
-| `long_election` | The Long Election | speakers_chair / roll_of_houses | – | 1,2 | 70 | Avail: after 1748.9.1; event zin_magical_forest.2; popularity light 0.05 | 20; ×3 before 1749.3.1 (election month) |
-| `old_houses` | The Old Houses Speak | long_election | open_houses | 0,3 | 35 | add_spirit old_houses_spirit; grievance +5 | 10; hid ×4; mar ×0.2 |
-| `open_houses` | The Open Houses Speak | long_election | old_houses | 2,3 | 35 | add_spirit open_houses_spirit; grievance -5 | 10; hist ×2; mar ×2 |
-| `speakers_of_peace` | Speakers of Peace | old_houses / open_houses | – | 1,4 | 70 | swap_spirit speakers_chair_spirit→speakers_of_peace_spirit; political_power 50 | 15 |
-| `remember_edrans_folly` | Remember Edran's Folly | speakers_of_peace | aoaz_is_shared | 0,5 | 35 | political_power 50; flag zin_magical_forest_folly_remembered (route weights) | 10; hist ×2; hid ×3 |
-| `aoaz_is_shared` | Aoaz Is Shared | speakers_of_peace | remember_edrans_folly | 2,5 | 35 | goodwill Aenor; goodwill Kingson; flag zin_magical_forest_aoaz_shared (route weights) | 10; mar ×5 |
-| `houses_in_harmony` | Houses in Harmony | remember_edrans_folly / aoaz_is_shared | – | 1,6 | 70 | stability 0.05; political_power 50 | 15 |
-| `counsel_of_ancients` | Counsel of the Ancients | houses_in_harmony | – | 1,7 | 70 | add_spirit counsel_of_ancients_spirit | 15 |
+| `council_of_houses` | The Council of Houses | – | – | 27,0 | 70 | political_power 50; event zin_magical_forest.1 | 50 |
+| `speakers_chair` | The First Speaker's Chair | council_of_houses | – | 26,1 | 35 | add_spirit speakers_chair_spirit | 20 |
+| `roll_of_houses` | The Roll of the Houses | council_of_houses | – | 28,1 | 70 | stability 0.05; kinship +3 | 20 |
+| `long_election` | The Long Election | speakers_chair / roll_of_houses | – | 26,2 | 70 | Avail: after 1748.9.1; event zin_magical_forest.2; popularity light 0.05 | 20; ×3 before 1749.3.1 (election month) |
+| `old_houses` | The Old Houses Speak | long_election | open_houses | 25,3 | 35 | add_spirit old_houses_spirit; grievance +5 | 10; hid ×4; mar ×0.2 |
+| `open_houses` | The Open Houses Speak | long_election | old_houses | 27,3 | 35 | add_spirit open_houses_spirit; grievance -5 | 10; hist ×2; mar ×2 |
+| `speakers_of_peace` | Speakers of Peace | old_houses / open_houses | – | 25,4 | 70 | swap_spirit speakers_chair_spirit→speakers_of_peace_spirit; political_power 50 | 15 |
+| `remember_edrans_folly` | Remember Edran's Folly | speakers_of_peace | aoaz_is_shared | 24,5 | 35 | political_power 50; flag zin_magical_forest_folly_remembered (route weights) | 10; hist ×2; hid ×3 |
+| `aoaz_is_shared` | Aoaz Is Shared | speakers_of_peace | remember_edrans_folly | 26,5 | 35 | goodwill Aenor; goodwill Kingson; flag zin_magical_forest_aoaz_shared (route weights) | 10; mar ×5 |
+| `houses_in_harmony` | Houses in Harmony | remember_edrans_folly / aoaz_is_shared | – | 24,6 | 70 | stability 0.05; political_power 50 | 15 |
+| `counsel_of_ancients` | Counsel of the Ancients | houses_in_harmony | – | 24,7 | 70 | add_spirit counsel_of_ancients_spirit | 15 |
 
 ### Branch 2: The Old Groves
 
@@ -81,17 +81,17 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `old_groves` | The Old Groves | – | – | 5,0 | 70 | building infrastructure 1 @capital; political_power 25 | 40 |
-| `elder_archive` | The Elder Archive | old_groves | – | 4,1 | 70 | add_spirit elder_archive_spirit | 20 |
-| `wellsprings` | The Essence Wellsprings | old_groves | – | 6,1 | 70 | building synthetic_refinery 1 @capital (Essence Distillery) | 15 |
-| `loremasters` | The Loremasters | elder_archive | – | 3,2 | 35 | army_experience 15; political_power 25 | 15 |
-| `deep_timber` | Timber of the Deep Woods | old_groves | – | 5,2 | 70 | building industrial_complex 1 @random_owned | 20 |
-| `songs_of_making` | Songs of Making | loremasters | – | 4,3 | 70 | research [industry] 50% ×2 | 15 |
-| `grove_workshops` | The Grove Workshops | deep_timber | – | 6,3 | 70 | building arms_factory 1 @capital; equipment zin_elven_arms_equipment 500 | 15 |
-| `mushroom_trade` | Trade With the Mushroom Forest | grove_workshops / wellsprings | – | 7,4 | 70 | building infrastructure 1 @random_owned; political_power 25 | 10 |
-| `harvest_moots` | The Harvest Moots | songs_of_making / grove_workshops | – | 4,4 | 70 | add_spirit harvest_moots_spirit | 15 |
-| `living_halls` | The Living Halls | harvest_moots + mushroom_trade | – | 5,5 | 70 | building industrial_complex 2 @random_owned; add_spirit living_halls_spirit | 10 |
-| `forest_provides` | The Forest Provides | living_halls | – | 5,6 | 70 | building arms_factory 1 @random_owned; research [zin_cat_arms] 50% ×1 | 8; ×3 after zin_eastern_invasion |
+| `old_groves` | The Old Groves | – | – | 6,0 | 70 | building infrastructure 1 @capital; political_power 25 | 40 |
+| `elder_archive` | The Elder Archive | old_groves | – | 6,1 | 70 | add_spirit elder_archive_spirit | 20 |
+| `wellsprings` | The Essence Wellsprings | old_groves | – | 4,1 | 70 | building synthetic_refinery 1 @capital (Essence Distillery) | 15 |
+| `loremasters` | The Loremasters | elder_archive | – | 6,2 | 35 | army_experience 15; political_power 25 | 15 |
+| `deep_timber` | Timber of the Deep Woods | old_groves | – | 8,2 | 70 | building industrial_complex 1 @random_owned | 20 |
+| `songs_of_making` | Songs of Making | loremasters | – | 6,3 | 70 | research [industry] 50% ×2 | 15 |
+| `grove_workshops` | The Grove Workshops | deep_timber | – | 8,3 | 70 | building arms_factory 1 @capital; equipment zin_elven_arms_equipment 500 | 15 |
+| `mushroom_trade` | Trade With the Mushroom Forest | grove_workshops / wellsprings | – | 4,4 | 70 | building infrastructure 1 @random_owned; political_power 25 | 10 |
+| `harvest_moots` | The Harvest Moots | songs_of_making / grove_workshops | – | 6,4 | 70 | add_spirit harvest_moots_spirit | 15 |
+| `living_halls` | The Living Halls | harvest_moots + mushroom_trade | – | 6,5 | 70 | building industrial_complex 2 @random_owned; add_spirit living_halls_spirit | 10 |
+| `forest_provides` | The Forest Provides | living_halls | – | 6,6 | 70 | building arms_factory 1 @random_owned; research [zin_cat_arms] 50% ×1 | 8; ×3 after zin_eastern_invasion |
 
 ### Branch 3: The Accord of the Wall
 
@@ -99,17 +99,17 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `wall_accord` | The Accord of the Wall | – | – | 9,0 | 70 | event zin_magical_forest.4; goodwill Kingson; political_power 25 | 40 |
-| `customs_at_the_gate` | Customs at the Gate | wall_accord | – | 8,1 | 35 | event_for Aenor zin_magical_forest.5 | 20; hist ×2 |
-| `wall_traders` | Traders of the Wall Roads | wall_accord | – | 10,1 | 70 | add_spirit wall_traders_spirit | 20 |
-| `friends_at_kingson` | Friends at Kingson | customs_at_the_gate / wall_traders | – | 9,2 | 70 | goodwill Kingson; political_power 25; grievance -5 | 15 |
-| `watch_from_our_side` | Watch From Our Side | wall_traders | – | 11,2 | 70 | building bunker 1 @elven_wall; army_experience 5 | 10 |
-| `wall_moot` | The Wall Moot | friends_at_kingson | – | 8,3 | 70 | flag zin_magical_forest_wall_moot (decision cost 25); grievance -10 | 20; hist ×2 |
-| `guard_against_wyrms` | A Guard Against the Wyrms | friends_at_kingson / watch_from_our_side | – | 10,3 | 35 | flag zin_magical_forest_wyrm_guard; grievance -5 | 10 |
-| `fair_tolls` | Ask for Fair Tolls | wall_moot | – | 9,4 | 35 | event_for Aenor zin_magical_forest.6 | 15 |
-| `close_the_wall_roads` | Close the Wall Roads | guard_against_wyrms / watch_from_our_side | renew_accord | 11,4 | 35 | Avail: grievance ≥ 60; call zin_elves_close_wall_roads; political_power 50 | 5; hid ×5; hist ×0 |
-| `renew_accord` | Renew the Accord of 4A 96 | fair_tolls / guard_against_wyrms | close_the_wall_roads | 9,5 | 70 | Avail: not zin_wall_accord_broken; event_for Aenor zin_magical_forest.7 | 15; hist ×2 |
-| `gates_in_war` | Gates in Time of War | renew_accord / close_the_wall_roads | – | 10,6 | 35 | Avail: zin_war_of_last_crowns or zin_eastern_invasion; flag zin_magical_forest_wall_gates (decisions Open the Wall Gates / Bar the Wall Gates); political_power 25 | 20; ×5 when available |
+| `wall_accord` | The Accord of the Wall | – | – | 34,0 | 70 | event zin_magical_forest.4; goodwill Kingson; political_power 25 | 40 |
+| `customs_at_the_gate` | Customs at the Gate | wall_accord | – | 33,1 | 35 | event_for Aenor zin_magical_forest.5 | 20; hist ×2 |
+| `wall_traders` | Traders of the Wall Roads | wall_accord | – | 35,1 | 70 | add_spirit wall_traders_spirit | 20 |
+| `friends_at_kingson` | Friends at Kingson | customs_at_the_gate / wall_traders | – | 33,2 | 70 | goodwill Kingson; political_power 25; grievance -5 | 15 |
+| `watch_from_our_side` | Watch From Our Side | wall_traders | – | 35,3 | 70 | building bunker 1 @elven_wall; army_experience 5 | 10 |
+| `wall_moot` | The Wall Moot | friends_at_kingson | – | 32,3 | 70 | flag zin_magical_forest_wall_moot (decision cost 25); grievance -10 | 20; hist ×2 |
+| `guard_against_wyrms` | A Guard Against the Wyrms | friends_at_kingson / watch_from_our_side | – | 34,4 | 35 | flag zin_magical_forest_wyrm_guard; grievance -5 | 10 |
+| `fair_tolls` | Ask for Fair Tolls | wall_moot | – | 32,4 | 35 | event_for Aenor zin_magical_forest.6 | 15 |
+| `close_the_wall_roads` | Close the Wall Roads | guard_against_wyrms / watch_from_our_side | renew_accord | 35,5 | 35 | Avail: grievance ≥ 60; call zin_elves_close_wall_roads; political_power 50 | 5; hid ×5; hist ×0 |
+| `renew_accord` | Renew the Accord of 4A 96 | fair_tolls / guard_against_wyrms | close_the_wall_roads | 33,5 | 70 | Avail: not zin_wall_accord_broken; event_for Aenor zin_magical_forest.7 | 15; hist ×2 |
+| `gates_in_war` | Gates in Time of War | renew_accord / close_the_wall_roads | – | 33,6 | 35 | Avail: zin_war_of_last_crowns or zin_eastern_invasion; flag zin_magical_forest_wall_gates (decisions Open the Wall Gates / Bar the Wall Gates); political_power 25 | 20; ×5 when available |
 
 ### Branch 4: The Elder Kinship
 
@@ -117,19 +117,19 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `elder_kinship` | The Elder Kinship | – | – | 13,0 | 70 | kinship +5; political_power 25 | 40 |
-| `envoys_to_kin` | Envoys to the Kin Realms | elder_kinship | – | 12,1 | 35 | call zin_magical_forest_kin_goodwill; kinship +3 | 25 |
-| `old_rivalry` | The Old Rivalry | elder_kinship | – | 14,1 | 35 | event zin_magical_forest.10 | 25 |
+| `elder_kinship` | The Elder Kinship | – | – | 14,0 | 70 | kinship +5; political_power 25 | 40 |
+| `envoys_to_kin` | Envoys to the Kin Realms | elder_kinship | – | 13,1 | 35 | call zin_magical_forest_kin_goodwill; kinship +3 | 25 |
+| `old_rivalry` | The Old Rivalry | elder_kinship | – | 15,1 | 35 | event zin_magical_forest.10 | 25 |
 | `gifts_to_great_realms` | Gifts to Lccimio and The End | envoys_to_kin | – | 13,2 | 70 | goodwill Lccimio; goodwill The End; kinship +5 | 15 |
 | `mediate_rivals` | Mediate Between the Rivals | old_rivalry | – | 15,2 | 70 | rivalry -15; kinship +5; flag zin_magical_forest_mediator (mediation decision cooldown 180 days) | 25; hist ×2 |
-| `wardens_for_passes` | Wardens for Nolorim's Passes | envoys_to_kin / mediate_rivals | – | 13,3 | 70 | Avail: exists Nolorim; pass watch +15; kinship +3 | 15; ×3 with zin_magical_forest_forewarned_east |
-| `boundary_groves` | The Boundary Groves | mediate_rivals | – | 15,3 | 35 | event_for Herrodon zin_magical_forest.11; event_for Andos Enda zin_magical_forest.11 | 20 |
+| `wardens_for_passes` | Wardens for Nolorim's Passes | envoys_to_kin / mediate_rivals | – | 14,3 | 70 | Avail: exists Nolorim; pass watch +15; kinship +3 | 15; ×3 with zin_magical_forest_forewarned_east |
+| `boundary_groves` | The Boundary Groves | mediate_rivals | – | 16,3 | 35 | event_for Herrodon zin_magical_forest.11; event_for Andos Enda zin_magical_forest.11 | 20 |
 | `elder_moot` | The Elder Moot | gifts_to_great_realms / wardens_for_passes | – | 13,4 | 70 | Avail: kinship ≥ 40; call zin_magical_forest_call_moot (fires the mechanic's `zin_elves.30`, the Elder Moot); kinship +10 | 20 |
 | `stone_in_passes` | Stone in the High Passes | wardens_for_passes | – | 15,4 | 70 | Avail: exists Nolorim; pass watch +15; for_country Nolorim: equipment zin_elven_arms_equipment 300 | 10; ×3 with zin_magical_forest_forewarned_east |
 | `shared_songs` | Shared Songs of the Kin | elder_moot | – | 12,5 | 70 | add_spirit shared_songs_spirit; research [zin_cat_wards] 50% ×1 | 15 |
 | `bind_the_rivals` | Bind the Old Rivals | elder_moot + boundary_groves | – | 14,5 | 70 | Avail: rivalry ≤ 40; rivalry -20; kinship +10 | 10 |
-| `kindred_of_the_woods` | The Kindred of the Woods | shared_songs / bind_the_rivals | – | 13,6 | 70 | Avail: check zin_elves_kindred_ready; call zin_elves_raise_kindred | 10; ×20 when available after zin_eastern_invasion |
-| `first_among_kin` | First Among the Kin | kindred_of_the_woods | – | 13,7 | 70 | add_spirit first_among_kin_spirit; kinship +10 | 15 |
+| `kindred_of_the_woods` | The Kindred of the Woods | shared_songs / bind_the_rivals | – | 12,6 | 70 | Avail: check zin_elves_kindred_ready; call zin_elves_raise_kindred | 10; ×20 when available after zin_eastern_invasion |
+| `first_among_kin` | First Among the Kin | kindred_of_the_woods | – | 12,7 | 70 | add_spirit first_among_kin_spirit; kinship +10 | 15 |
 
 ### Branch 5: Keepers of the Roosts
 
@@ -137,12 +137,12 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `keepers_of_roosts` | Keepers of the Roosts | – | – | 17,0 | 70 | bond +5; event zin_magical_forest.13 | 40 |
-| `count_the_roosts` | Count the Roosts | keepers_of_roosts | – | 16,1 | 35 | bond +5; tooltip shows zin_dragons_free | 20 |
-| `lore_of_dragons` | The Lore of Dragons | keepers_of_roosts | – | 18,1 | 70 | research [zin_cat_skies] 50% ×1 (Dragon Lore) | 15 |
-| `songs_for_wyrms` | Songs for the Wyrms | count_the_roosts | – | 17,2 | 70 | add_spirit wyrm_songs; bond +10 | 15 |
-| `eyries` | Eyries of the Magic Mountains | lore_of_dragons | – | 19,2 | 70 | Avail: zin_rule_skies not none; building air_base 2 @capital | 10 |
-| `roost_wardens` | Perlan's Roost Wardens | songs_for_wyrms / eyries | – | 17,3 | 70 | call zin_magical_forest_recruit(zin_magical_forest_perlan); bond +5 | 15 |
+| `keepers_of_roosts` | Keepers of the Roosts | – | – | 19,0 | 70 | bond +5; event zin_magical_forest.13 | 40 |
+| `count_the_roosts` | Count the Roosts | keepers_of_roosts | – | 18,1 | 35 | bond +5; tooltip shows zin_dragons_free | 20 |
+| `lore_of_dragons` | The Lore of Dragons | keepers_of_roosts | – | 20,1 | 70 | research [zin_cat_skies] 50% ×1 (Dragon Lore) | 15 |
+| `songs_for_wyrms` | Songs for the Wyrms | count_the_roosts | – | 18,2 | 70 | add_spirit wyrm_songs; bond +10 | 15 |
+| `eyries` | Eyries of the Magic Mountains | lore_of_dragons | – | 20,2 | 70 | Avail: zin_rule_skies not none; building air_base 2 @capital | 10 |
+| `roost_wardens` | Perlan's Roost Wardens | songs_for_wyrms / eyries | – | 18,3 | 70 | call zin_magical_forest_recruit(zin_magical_forest_perlan); bond +5 | 15 |
 | `guard_the_roosts` | Guard the Roosts | roost_wardens | – | 17,4 | 35 | call zin_afrit_add_footholds(-1) on ROOT; timed flag zin_elves_roosts_guarded 365 days; bond +5 | 10; ×5 with zin_elves_roost_sickness |
 | `dragon_kinship` | Dragon Kinship | roost_wardens | – | 19,4 | 70 | research [zin_cat_skies] 50% ×1 (Dragon Kinship); bond +5 | 10 |
 | `old_pact` | The Old Pact With the Mountain | guard_the_roosts / dragon_kinship | – | 17,5 | 70 | flag zin_magical_forest_old_pact (Dragon Pact costs 100); bond +10 | 10 |
@@ -154,15 +154,15 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `pilgrim_roads` | Pilgrims on the Elven Roads | – | – | 20,0 | 35 | event zin_magical_forest.14 | 30 |
-| `pilgrim_hostels` | Hostels for the Pilgrims | pilgrim_roads | road_tolls | 20,1 | 70 | call zin_elves_set_pilgrim_roads(2); stability 0.03 | 15; hist ×2 |
-| `road_tolls` | Tolls on the Pilgrim Roads | pilgrim_roads | pilgrim_hostels | 22,1 | 70 | call zin_elves_set_pilgrim_roads(1); political_power 75 | 10 |
-| `eyes_on_roads` | Eyes on the Roads | pilgrim_hostels / road_tolls | – | 21,2 | 70 | add_spirit eyes_on_roads_spirit | 10 |
-| `courtesy_to_hermitage` | Courtesy to the Hermitage | eyes_on_roads | – | 19,3 | 35 | goodwill Worshipdom; political_power 25 | 10; hist ×2 |
-| `quiet_valleys` | Questions About the Quiet Valleys | eyes_on_roads | – | 21,3 | 70 | event zin_magical_forest.15 | 10 |
+| `pilgrim_roads` | Pilgrims on the Elven Roads | – | – | 23,0 | 35 | event zin_magical_forest.14 | 30 |
+| `pilgrim_hostels` | Hostels for the Pilgrims | pilgrim_roads | road_tolls | 22,1 | 70 | call zin_elves_set_pilgrim_roads(2); stability 0.03 | 15; hist ×2 |
+| `road_tolls` | Tolls on the Pilgrim Roads | pilgrim_roads | pilgrim_hostels | 24,1 | 70 | call zin_elves_set_pilgrim_roads(1); political_power 75 | 10 |
+| `eyes_on_roads` | Eyes on the Roads | pilgrim_hostels / road_tolls | – | 22,2 | 70 | add_spirit eyes_on_roads_spirit | 10 |
+| `courtesy_to_hermitage` | Courtesy to the Hermitage | eyes_on_roads | – | 21,3 | 35 | goodwill Worshipdom; political_power 25 | 10; hist ×2 |
+| `quiet_valleys` | Questions About the Quiet Valleys | eyes_on_roads | – | 23,3 | 70 | event zin_magical_forest.15 | 10 |
 | `temple_in_our_woods` | The Temple in Our Woods | courtesy_to_hermitage / quiet_valleys | – | 21,4 | 35 | Avail: zin_afrit_revealed; event zin_magical_forest.16; call zin_elves_set_pilgrim_roads(0) | 0; 100 when available |
-| `close_every_road` | Close Every Road | temple_in_our_woods | drive_out_temple | 19,5 | 35 | call zin_magical_forest_purge_footholds (footholds -2 on every Kindred member and ROOT); stability 0.03 | 50; hist ×2 |
-| `drive_out_temple` | Drive Out the Temple | temple_in_our_woods | close_every_road | 21,5 | 70 | wargoal Worshipdom take_state_focus (Zilin Hills states); war_support 0.05 | 5; free ×6; mar ×6 |
+| `close_every_road` | Close Every Road | temple_in_our_woods | drive_out_temple | 20,5 | 35 | call zin_magical_forest_purge_footholds (footholds -2 on every Kindred member and ROOT); stability 0.03 | 50; hist ×2 |
+| `drive_out_temple` | Drive Out the Temple | temple_in_our_woods | close_every_road | 22,5 | 70 | wargoal Worshipdom take_state_focus (Zilin Hills states); war_support 0.05 | 5; free ×6; mar ×6 |
 
 ### Branch 7: Wardens of the Woods
 
@@ -170,17 +170,17 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `wardens_of_woods` | Wardens of the Woods | – | – | 23,0 | 70 | army_experience 10; research [zin_cat_arms] 50% ×1 | 40 |
-| `forest_rangers` | Forest Rangers | wardens_of_woods | – | 24,1 | 70 | research [zin_cat_bows] 50% ×1 (Forest Rangers) | 20 |
-| `elven_steeds` | Elven Steeds | wardens_of_woods | – | 26,1 | 70 | research [zin_cat_mounts] 50% ×1 | 15 |
-| `wardsong` | The Wardsong | forest_rangers | – | 23,2 | 70 | research [zin_cat_wards] 50% ×2 | 15 |
-| `archers_of_houses` | Archers of the Houses | forest_rangers / elven_steeds | – | 25,2 | 70 | equipment zin_elven_arms_equipment 1000; army_experience 10 | 15 |
-| `long_patrols` | The Long Patrols | elven_steeds | – | 27,2 | 70 | add_spirit long_patrols_spirit | 15 |
-| `leaf_steel` | Leaf-Steel | archers_of_houses | – | 23,3 | 70 | research [zin_cat_arms] 50% ×2 | 10 |
-| `old_ways` | The Old Ways | wardsong / leaf_steel | – | 23,4 | 70 | add_spirit old_ways_spirit; army_experience 15 | 10 |
-| `captains_of_houses` | Captains of the Houses | leaf_steel / long_patrols | – | 25,4 | 35 | call zin_magical_forest_recruit(zin_magical_forest_ithrandel); army_experience 5 | 10 |
-| `house_musters` | Every House a Muster | old_ways + captains_of_houses | – | 23,5 | 70 | Avail: at_war or zin_war_of_last_crowns or zin_eastern_invasion; add_spirit house_musters_spirit; manpower 5000 | 0; 100 when available |
-| `host_of_woods` | The Host of the Woods | house_musters | – | 23,6 | 70 | add_spirit host_of_woods_spirit; equipment zin_elven_arms_equipment 1500 | 0; 100 when available |
+| `wardens_of_woods` | Wardens of the Woods | – | – | 1,0 | 70 | army_experience 10; research [zin_cat_arms] 50% ×1 | 40 |
+| `forest_rangers` | Forest Rangers | wardens_of_woods | – | 0,1 | 70 | research [zin_cat_bows] 50% ×1 (Forest Rangers) | 20 |
+| `elven_steeds` | Elven Steeds | wardens_of_woods | – | 2,1 | 70 | research [zin_cat_mounts] 50% ×1 | 15 |
+| `wardsong` | The Wardsong | forest_rangers | – | 0,2 | 70 | research [zin_cat_wards] 50% ×2 | 15 |
+| `archers_of_houses` | Archers of the Houses | forest_rangers / elven_steeds | – | 1,3 | 70 | equipment zin_elven_arms_equipment 1000; army_experience 10 | 15 |
+| `long_patrols` | The Long Patrols | elven_steeds | – | 3,2 | 70 | add_spirit long_patrols_spirit | 15 |
+| `leaf_steel` | Leaf-Steel | archers_of_houses | – | 1,4 | 70 | research [zin_cat_arms] 50% ×2 | 10 |
+| `old_ways` | The Old Ways | wardsong / leaf_steel | – | 0,5 | 70 | add_spirit old_ways_spirit; army_experience 15 | 10 |
+| `captains_of_houses` | Captains of the Houses | leaf_steel / long_patrols | – | 2,5 | 35 | call zin_magical_forest_recruit(zin_magical_forest_ithrandel); army_experience 5 | 10 |
+| `house_musters` | Every House a Muster | old_ways + captains_of_houses | – | 0,6 | 70 | Avail: at_war or zin_war_of_last_crowns or zin_eastern_invasion; add_spirit house_musters_spirit; manpower 5000 | 0; 100 when available |
+| `host_of_woods` | The Host of the Woods | house_musters | – | 0,7 | 70 | add_spirit host_of_woods_spirit; equipment zin_elven_arms_equipment 1500 | 0; 100 when available |
 
 ### Branch 8: Varner's Trail
 
@@ -188,12 +188,12 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `tales_of_wizard` | Tales of the Wizard | – | – | 26,0 | 35 | event zin_magical_forest.17; research [zin_cat_wards] 50% ×1 | 25 |
-| `lantern_memory` | The Lantern Memory | tales_of_wizard | – | 28,1 | 70 | add_spirit lantern_memory_spirit | 15 |
-| `wards_against_death` | Wards Against Death | lantern_memory | – | 29,2 | 70 | Avail: zin_zol_rising; research [zin_cat_wards] 100% ×2 | 0; 200 when available |
-| `seek_the_wizard` | Seek the Wizard | lantern_memory | – | 31,2 | 35 | Avail: gathering dark ≥ 25 or zin_einar_named or zin_zol_rising; flag zin_elves_varner_sought; call zin_magical_forest_seek_wizard (fires the mechanic's `zin_elves.50` in 60 days) | 30 |
-| `wizard_and_servant` | The Wizard and His Servant | seek_the_wizard | – | 27,3 | 35 | Avail: check zin_magical_forest_hosts_bearer; flag zin_magical_forest_wizard_found (Einar event .87 after 30 days, not 90) | 0; 200 when available |
-| `wizard_falls` | When the Wizard Falls | wards_against_death / wizard_and_servant | – | 27,4 | 35 | Avail: zin_varner_dead; remove_spirit lantern_memory_spirit; add_spirit wizard_remembered | 0; 200 when available |
+| `tales_of_wizard` | Tales of the Wizard | – | – | 30,0 | 35 | event zin_magical_forest.17; research [zin_cat_wards] 50% ×1 | 25 |
+| `lantern_memory` | The Lantern Memory | tales_of_wizard | – | 30,1 | 70 | add_spirit lantern_memory_spirit | 15 |
+| `wards_against_death` | Wards Against Death | lantern_memory | – | 31,2 | 70 | Avail: zin_zol_rising; research [zin_cat_wards] 100% ×2 | 0; 200 when available |
+| `seek_the_wizard` | Seek the Wizard | lantern_memory | – | 29,3 | 35 | Avail: gathering dark ≥ 25 or zin_einar_named or zin_zol_rising; flag zin_elves_varner_sought; call zin_magical_forest_seek_wizard (fires the mechanic's `zin_elves.50` in 60 days) | 30 |
+| `wizard_and_servant` | The Wizard and His Servant | seek_the_wizard | – | 29,4 | 35 | Avail: check zin_magical_forest_hosts_bearer; flag zin_magical_forest_wizard_found (Einar event .87 after 30 days, not 90) | 0; 200 when available |
+| `wizard_falls` | When the Wizard Falls | wards_against_death / wizard_and_servant | – | 31,5 | 35 | Avail: zin_varner_dead; remove_spirit lantern_memory_spirit; add_spirit wizard_remembered | 0; 200 when available |
 
 ### Branch 9: The Rift Sea
 
@@ -201,19 +201,19 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `watch_rift_sea` | Watch the Rift Sea | – | – | 28,0 | 70 | call zin_magical_forest_rift_watch; navy_experience 5 | 30 |
-| `beacons` | Beacons on the Eastern Shore | watch_rift_sea | – | 30,1 | 70 | add_spirit eastern_beacons | 15 |
-| `elven_sails` | Elven Sails | watch_rift_sea | – | 32,1 | 70 | research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal | 15 |
-| `merchants_of_rift` | Merchants Across the Rift | beacons / elven_sails | – | 33,2 | 35 | Avail: after 1752.3.1 or gathering dark ≥ 30; event zin_magical_forest.18 | 10 |
-| `shore_levies` | Levies of the Shore | beacons | – | 29,3 | 70 | call zin_magical_forest_rift_watch; manpower 2000; army_experience 5 | 10; ×5 with zin_magical_forest_forewarned_east |
-| `sails_on_rift` | Sails on the Rift Sea | shore_levies / merchants_of_rift | – | 26,8 | 35 | Avail: zin_eastern_invasion or check zin_elves_eastern_threat; war_support 0.10; army_experience 10; kinship +5 | 0; 500 when available |
-| `call_the_kindred` | Call the Kindred | sails_on_rift | – | 24,9 | 35 | Bypass: check zin_elves_kindred_exists; call zin_elves_raise_kindred | 0; 300 when available |
-| `hold_high_passes` | Hold the High Passes | sails_on_rift | – | 26,9 | 70 | Avail: exists Nolorim; pass watch +20; for_country Nolorim: equipment zin_elven_arms_equipment 500 | 0; 200 when available |
-| `every_tree_a_wall` | Every Tree a Wall | sails_on_rift | – | 28,9 | 70 | add_spirit every_tree | 0; 300 when available |
-| `into_the_sea` | Throw Them Into the Sea | hold_high_passes / every_tree_a_wall | – | 27,10 | 70 | add_spirit into_the_sea_spirit | 0; 150 when available |
-| `no_elf_pursues` | No Elf Pursues | into_the_sea | war_across_rift | 26,11 | 35 | flag zin_magical_forest_no_pursuit (AI seeks white peace once the invader holds no Magical Lands state); stability 0.05 | 50; hist ×10; free ×1 |
-| `war_across_rift` | Carry the War Across the Rift | into_the_sea | no_elf_pursues | 28,11 | 70 | call zin_magical_forest_wargoal_on_invader; war_support 0.05 | 10; hist ×0; free ×2; mar ×2 |
-| `woods_stand` | The Woods Stand | no_elf_pursues / war_across_rift | – | 27,12 | 70 | Avail: zin_eastern_invasion, not at war with an East Lands country; remove_spirit every_tree; remove_spirit into_the_sea_spirit; add_spirit woods_stand_spirit; kinship +10 | 0; 100 when available |
+| `watch_rift_sea` | Watch the Rift Sea | – | – | 10,0 | 70 | call zin_magical_forest_rift_watch; navy_experience 5 | 30 |
+| `beacons` | Beacons on the Eastern Shore | watch_rift_sea | – | 11,1 | 70 | add_spirit eastern_beacons | 15 |
+| `elven_sails` | Elven Sails | watch_rift_sea | – | 9,1 | 70 | research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal | 15 |
+| `merchants_of_rift` | Merchants Across the Rift | beacons / elven_sails | – | 10,2 | 35 | Avail: after 1752.3.1 or gathering dark ≥ 30; event zin_magical_forest.18 | 10 |
+| `shore_levies` | Levies of the Shore | beacons | – | 12,3 | 70 | call zin_magical_forest_rift_watch; manpower 2000; army_experience 5 | 10; ×5 with zin_magical_forest_forewarned_east |
+| `sails_on_rift` | Sails on the Rift Sea | shore_levies / merchants_of_rift | – | 10,7 | 35 | Avail: zin_eastern_invasion or check zin_elves_eastern_threat; war_support 0.10; army_experience 10; kinship +5 | 0; 500 when available |
+| `call_the_kindred` | Call the Kindred | sails_on_rift | – | 8,9 | 35 | Bypass: check zin_elves_kindred_exists; call zin_elves_raise_kindred | 0; 300 when available |
+| `hold_high_passes` | Hold the High Passes | sails_on_rift | – | 10,9 | 70 | Avail: exists Nolorim; pass watch +20; for_country Nolorim: equipment zin_elven_arms_equipment 500 | 0; 200 when available |
+| `every_tree_a_wall` | Every Tree a Wall | sails_on_rift | – | 12,9 | 70 | add_spirit every_tree | 0; 300 when available |
+| `into_the_sea` | Throw Them Into the Sea | hold_high_passes / every_tree_a_wall | – | 10,10 | 70 | add_spirit into_the_sea_spirit | 0; 150 when available |
+| `no_elf_pursues` | No Elf Pursues | into_the_sea | war_across_rift | 9,11 | 35 | flag zin_magical_forest_no_pursuit (AI seeks white peace once the invader holds no Magical Lands state); stability 0.05 | 50; hist ×10; free ×1 |
+| `war_across_rift` | Carry the War Across the Rift | into_the_sea | no_elf_pursues | 11,11 | 70 | call zin_magical_forest_wargoal_on_invader; war_support 0.05 | 10; hist ×0; free ×2; mar ×2 |
+| `woods_stand` | The Woods Stand | no_elf_pursues / war_across_rift | – | 9,12 | 70 | Avail: zin_eastern_invasion, not at war with an East Lands country; remove_spirit every_tree; remove_spirit into_the_sea_spirit; add_spirit woods_stand_spirit; kinship +10 | 0; 100 when available |
 
 ### Branch 10: The Question of the Refusal
 
@@ -221,7 +221,7 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `question_of_refusal` | The Question of the Refusal | counsel_of_ancients / first_among_kin | – | 12,8 | 70 | Avail: check zin_elves_refusal_question_open; event zin_magical_forest.19 | 50 |
+| `question_of_refusal` | The Question of the Refusal | counsel_of_ancients / first_among_kin | – | 24,8 | 70 | Avail: check zin_elves_refusal_question_open; event zin_magical_forest.19 | 50 |
 
 ### Branch 11: The Refusal Stands (historical)
 
@@ -229,15 +229,15 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `refusal_stands` | The Refusal Stands | question_of_refusal | hidden_woods, kindred_marches | 9,9 | 35 | add_spirit refusal_stands_spirit; flag zin_magical_forest_route_refusal | 30; hist ×10; free ×2 |
-| `healers_not_hosts` | Healers, Not Hosts | refusal_stands | – | 8,10 | 35 | flag zin_magical_forest_healers (Wanderer decisions -15 PP, 3 active instead of 2); political_power 25 | 20 |
-| `defend_what_is_ours` | Defend What Is Ours | refusal_stands | – | 10,10 | 70 | add_spirit defend_ours; building bunker 1 @capital | 20 |
-| `heed_the_warning` | Heed the Warning | healers_not_hosts / defend_what_is_ours | – | 9,11 | 35 | Avail: zin_einar_named, zin_einar_stage ≥ 8; war_support 0.05; kinship +5; research [zin_cat_wards] 50% ×1 | 0; 200 when available |
-| `shelter_the_bearer` | Shelter the Bearer | heed_the_warning | – | 8,12 | 35 | Avail: check zin_magical_forest_hosts_bearer; flag zin_magical_forest_shelters_bearer (discovery rolls halved); stability 0.03 | 0; 200 when available |
-| `free_ally` | A Free Ally From the Mountain | heed_the_warning | – | 10,12 | 35 | Avail: zin_einar_named, zin_einar_stage ≥ 8, check zin_world_is_dragon_keeper or opinion of the Keeper ≥ 50; flag zin_magical_forest_bearer_dragon_ready; bond -5 | 0; 200 when available |
-| `elder_wanderers` | The Elder Wanderers | shelter_the_bearer / free_ally | – | 9,13 | 70 | Avail: zin_war_of_last_crowns; timed flag zin_magical_forest_free_wanderers 180 days (Wanderer decisions cost 0); political_power 50 | 50 |
-| `refusal_remembered` | The Refusal Remembered | elder_wanderers | – | 8,14 | 70 | Avail: zin_einar_crowned or after 1760.1.1; swap_spirit refusal_stands_spirit→refusal_remembered_spirit | 50 |
-| `new_accord` | A New Accord at the Wall | elder_wanderers | – | 10,14 | 70 | Avail: zin_afrit_dead or zin_einar_crowned; not zin_wall_accord_broken; event_for Aenor zin_magical_forest.20 | 50 |
+| `refusal_stands` | The Refusal Stands | question_of_refusal | hidden_woods, kindred_marches | 24,9 | 35 | add_spirit refusal_stands_spirit; flag zin_magical_forest_route_refusal | 30; hist ×10; free ×2 |
+| `healers_not_hosts` | Healers, Not Hosts | refusal_stands | – | 23,10 | 35 | flag zin_magical_forest_healers (Wanderer decisions -15 PP, 3 active instead of 2); political_power 25 | 20 |
+| `defend_what_is_ours` | Defend What Is Ours | refusal_stands | – | 25,10 | 70 | add_spirit defend_ours; building bunker 1 @capital | 20 |
+| `heed_the_warning` | Heed the Warning | healers_not_hosts / defend_what_is_ours | – | 23,11 | 35 | Avail: zin_einar_named, zin_einar_stage ≥ 8; war_support 0.05; kinship +5; research [zin_cat_wards] 50% ×1 | 0; 200 when available |
+| `shelter_the_bearer` | Shelter the Bearer | heed_the_warning | – | 22,12 | 35 | Avail: check zin_magical_forest_hosts_bearer; flag zin_magical_forest_shelters_bearer (discovery rolls halved); stability 0.03 | 0; 200 when available |
+| `free_ally` | A Free Ally From the Mountain | heed_the_warning | – | 24,12 | 35 | Avail: zin_einar_named, zin_einar_stage ≥ 8, check zin_world_is_dragon_keeper or opinion of the Keeper ≥ 50; flag zin_magical_forest_bearer_dragon_ready; bond -5 | 0; 200 when available |
+| `elder_wanderers` | The Elder Wanderers | shelter_the_bearer / free_ally | – | 22,13 | 70 | Avail: zin_war_of_last_crowns; timed flag zin_magical_forest_free_wanderers 180 days (Wanderer decisions cost 0); political_power 50 | 50 |
+| `refusal_remembered` | The Refusal Remembered | elder_wanderers | – | 21,14 | 70 | Avail: zin_einar_crowned or after 1760.1.1; swap_spirit refusal_stands_spirit→refusal_remembered_spirit | 50 |
+| `new_accord` | A New Accord at the Wall | elder_wanderers | – | 23,14 | 70 | Avail: zin_afrit_dead or zin_einar_crowned; not zin_wall_accord_broken; event_for Aenor zin_magical_forest.20 | 50 |
 
 ### Branch 12: The Kindred Marches
 
@@ -245,15 +245,15 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `kindred_marches` | The Kindred Marches | question_of_refusal | refusal_stands, hidden_woods | 16,9 | 35 | Avail: check zin_elves_march_allowed; event zin_magical_forest.21; call zin_diplo_lift_refusal (sets `zin_refusal_lifted`; news `zin_diplo.30`); call zin_elves_sync_refusal; global_flag zin_elves_march | 0; hist ×0; mar 100; free 5 |
-| `elven_host` | The Elven Host | kindred_marches | – | 15,10 | 70 | add_spirit elven_host_spirit; manpower 5000 | 100 |
-| `kin_beside_us` | Kin Beside Us | kindred_marches | – | 17,10 | 35 | if not check zin_elves_kindred_exists: call zin_elves_raise_kindred; event_for each Kindred member zin_magical_forest.22 | 100 |
-| `over_wall_as_friends` | Over the Wall as Friends | elven_host | – | 14,11 | 70 | Avail: not zin_wall_accord_broken; Aenor at war with a dark power; event_for Aenor zin_magical_forest.23 | 30 |
-| `against_the_dark` | Against the Dark | elven_host / kin_beside_us | – | 16,11 | 70 | Avail: check zin_magical_forest_dark_war_open; call zin_magical_forest_join_war_against_dark; war_support 0.10 | 100 when available |
-| `dragons_of_march` | Dragons of the March | kin_beside_us | – | 18,11 | 35 | Avail: zin_dragons_free ≥ 1, bond ≥ 40, `zin_world_dragon_pacts` < 3; call zin_elves_focus_dragon_pact | 100 when available |
-| `grand_alliance_remembered` | The Grand Alliance Remembered | against_the_dark / over_wall_as_friends | – | 15,12 | 70 | event zin_magical_forest.24; add_spirit grand_alliance_remembered_spirit | 50 |
-| `no_crown_from_victory` | No Crown From Victory | grand_alliance_remembered / dragons_of_march | – | 17,13 | 35 | stability 0.05; flag zin_magical_forest_asks_nothing (no claims or cores in peace deals); goodwill Aenor | 50 |
-| `home_to_woods` | Home to the Woods | no_crown_from_victory | – | 16,14 | 70 | Avail: not at war; clear_flag zin_refusal_lifted (an early return; otherwise the diplomacy spec returns the realm 365 days after its last war with a dark power); call zin_magical_forest_return_to_refusal (fires the diplomacy spec's news `zin_diplo.31`); call zin_elves_sync_refusal; remove_spirit elven_host_spirit; remove_spirit grand_alliance_remembered_spirit; stability 0.05 | 100 when available |
+| `kindred_marches` | The Kindred Marches | question_of_refusal | refusal_stands, hidden_woods | 28,9 | 35 | Avail: check zin_elves_march_allowed; event zin_magical_forest.21; call zin_diplo_lift_refusal (sets `zin_refusal_lifted`; news `zin_diplo.30`); call zin_elves_sync_refusal; global_flag zin_elves_march | 0; hist ×0; mar 100; free 5 |
+| `elven_host` | The Elven Host | kindred_marches | – | 27,10 | 70 | add_spirit elven_host_spirit; manpower 5000 | 100 |
+| `kin_beside_us` | Kin Beside Us | kindred_marches | – | 30,10 | 35 | if not check zin_elves_kindred_exists: call zin_elves_raise_kindred; event_for each Kindred member zin_magical_forest.22 | 100 |
+| `over_wall_as_friends` | Over the Wall as Friends | elven_host | – | 26,11 | 70 | Avail: not zin_wall_accord_broken; Aenor at war with a dark power; event_for Aenor zin_magical_forest.23 | 30 |
+| `against_the_dark` | Against the Dark | elven_host / kin_beside_us | – | 28,11 | 70 | Avail: check zin_magical_forest_dark_war_open; call zin_magical_forest_join_war_against_dark; war_support 0.10 | 100 when available |
+| `dragons_of_march` | Dragons of the March | kin_beside_us | – | 30,11 | 35 | Avail: zin_dragons_free ≥ 1, bond ≥ 40, `zin_world_dragon_pacts` < 3; call zin_elves_focus_dragon_pact | 100 when available |
+| `grand_alliance_remembered` | The Grand Alliance Remembered | against_the_dark / over_wall_as_friends | – | 28,12 | 70 | event zin_magical_forest.24; add_spirit grand_alliance_remembered_spirit | 50 |
+| `no_crown_from_victory` | No Crown From Victory | grand_alliance_remembered / dragons_of_march | – | 30,13 | 35 | stability 0.05; flag zin_magical_forest_asks_nothing (no claims or cores in peace deals); goodwill Aenor | 50 |
+| `home_to_woods` | Home to the Woods | no_crown_from_victory | – | 30,14 | 70 | Avail: not at war; clear_flag zin_refusal_lifted (an early return; otherwise the diplomacy spec returns the realm 365 days after its last war with a dark power); call zin_magical_forest_return_to_refusal (fires the diplomacy spec's news `zin_diplo.31`); call zin_elves_sync_refusal; remove_spirit elven_host_spirit; remove_spirit grand_alliance_remembered_spirit; stability 0.05 | 100 when available |
 
 ### Branch 13: The Hidden Woods
 
@@ -261,13 +261,13 @@ The three route roots (row 9) are mutually exclusive. The Rift Sea's war half (r
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `hidden_woods` | The Hidden Woods | question_of_refusal | refusal_stands, kindred_marches | 3,9 | 35 | add_spirit hidden_woods_spirit | 5; hid 100; free ×2 with old_houses |
-| `wandering_paths` | Paths That Wander | hidden_woods | – | 2,10 | 70 | call zin_magical_forest_wandering_paths | 50 |
-| `no_men_in_woods` | No Men in the Woods | hidden_woods | – | 4,10 | 35 | call zin_elves_set_pilgrim_roads(0); call zin_elves_close_wall_roads (bypass-safe); political_power 25 | 50 |
-| `forest_forgets` | The Forest Forgets Men | wandering_paths / no_men_in_woods | – | 3,11 | 70 | call zin_afrit_add_footholds(-2) on ROOT; political_power 100 | 50 |
-| `groves_of_refuge` | Groves of Refuge | forest_forgets | – | 2,12 | 70 | building bunker 2 @capital; building bunker 1 @random_owned | 50 |
-| `secret_roosts` | The Secret Roosts | forest_forgets | – | 4,12 | 35 | flag zin_elves_roosts_sealed (Gifts for the Mountain unavailable while the Keeper holds it); bond +10 | 50 |
-| `woods_endure` | The Woods Endure | groves_of_refuge / secret_roosts | – | 3,13 | 70 | add_spirit woods_endure_spirit | 50 |
+| `hidden_woods` | The Hidden Woods | question_of_refusal | refusal_stands, kindred_marches | 20,9 | 35 | add_spirit hidden_woods_spirit | 5; hid 100; free ×2 with old_houses |
+| `wandering_paths` | Paths That Wander | hidden_woods | – | 19,10 | 70 | call zin_magical_forest_wandering_paths | 50 |
+| `no_men_in_woods` | No Men in the Woods | hidden_woods | – | 21,10 | 35 | call zin_elves_set_pilgrim_roads(0); call zin_elves_close_wall_roads (bypass-safe); political_power 25 | 50 |
+| `forest_forgets` | The Forest Forgets Men | wandering_paths / no_men_in_woods | – | 19,11 | 70 | call zin_afrit_add_footholds(-2) on ROOT; political_power 100 | 50 |
+| `groves_of_refuge` | Groves of Refuge | forest_forgets | – | 18,12 | 70 | building bunker 2 @capital; building bunker 1 @random_owned | 50 |
+| `secret_roosts` | The Secret Roosts | forest_forgets | – | 20,12 | 35 | flag zin_elves_roosts_sealed (Gifts for the Mountain unavailable while the Keeper holds it); bond +10 | 50 |
+| `woods_endure` | The Woods Endure | groves_of_refuge / secret_roosts | – | 18,13 | 70 | add_spirit woods_endure_spirit | 50 |
 
 ## Implementation
 
@@ -451,13 +451,13 @@ With `zin_rule_historical_path = HISTORICAL` (and `zin_rule_ai_elves = DEFAULT`)
 
 Build checks (focus compiler and `npm test` in `tools/`):
 
-1. `magical_forest.json` compiles: 121 focuses, unique keys and positions in columns 0–29 and rows 0–14, every prerequisite and exclusive exists, every focus sits below its prerequisites, the exclusive pairs and the three route roots are symmetric, every `days` is a multiple of 7, no `raw` block, no unknown modifier, effect or trigger.
+1. `magical_forest.json` compiles: 121 focuses, unique keys and positions in columns 0–35 and rows 0–14, every prerequisite and exclusive exists, every focus sits below its prerequisites, the exclusive pairs and the three route roots are symmetric, every `days` is a multiple of 7, no `raw` block, no unknown modifier, effect or trigger.
 2. Every icon is a catalog key; every event picture is a picture key, and `unmasking` is used only by `.16`, whose focus needs `zin_afrit_revealed`.
 3. Every `call` and `check` resolves to this tree's, the elves mechanic's, the Afrit spec's (`zin_afrit_add_footholds`), the diplomacy spec's (`zin_diplo_lift_refusal`) or the economy spec's (`zin_economy_add_gold`) effects and triggers; all 30 spirits load and every modifier key is in the 1.19.3 modifier documentation.
 4. Offline scan: on 1 Thaw 4A 1748 no available focus can create a war goal, a claim or a war (every focus reachable before 4A 1751 without story flags).
 5. The Question of the Refusal is unavailable on day one and becomes available after `zin_golden_king_dead`, `zin_einar_named`, `zin_eastern_invasion` or on 1 Thaw 4A 1751; *The Kindred Marches* is never available under `HISTORICAL` with `zin_rule_ai_elves = DEFAULT` before `zin_zol_manifested`.
 6. Text scan: no focus name contains "Einar", "son of Ein" or "Afrit"; no text reachable before `zin_afrit_revealed` names Afrit or the Hidden Council; none before `zin_einar_named` names Einar (compiler secret check).
-7. HOI4 Agent Tools focus inspector reports no errors; the focus renderer's review image shows thirteen readable groups within 30 columns.
+7. HOI4 Agent Tools focus inspector reports no errors; the focus renderer's review image shows thirteen readable groups within 36 columns.
 
 Isolated Linux run:
 

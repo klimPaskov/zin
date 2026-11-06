@@ -78,19 +78,19 @@ Start spirit (country history): `chart_hall_pride`.
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
 | A. The Speaker's Hall | 0–2 | 0–2 | start | Court; elections |
-| B. The Chart Hall | 4–7 | 0–3 | start; exclusive at the end | Chart house; charts for the West or kept close |
-| C. The Sealed Chart | 8–11 | 0–3 | start | Envoys; the Charter; patrols |
-| D. Ships of the North Isles | 12–14 | 0–3 | start | Navy |
-| E. Harbour of the Isles | 15–17 | 0–2 | start | Economy |
-| F. Strangers | 18 | 0–1 | start; second focus hidden | Safe harbour; the southern ship |
-| G. The Great War at Sea | 8–11 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Neutral charter, or charts for the Crossing |
+| B. The Chart Hall | 4–6 | 0–2 | start; exclusive at the end | Chart house; charts for the West or kept close |
+| C. The Sealed Chart | 16–18 | 0–3 | start | Envoys; the Charter; patrols |
+| D. Ships of the North Isles | 8–10 | 0–3 | start | Navy |
+| E. Harbour of the Isles | 12–14 | 0–2 | start | Economy |
+| F. Strangers | 18 | 0–2 | start; second focus hidden | Safe harbour; the southern ship |
+| G. The Great War at Sea | 10–12 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Neutral charter, or charts for the Crossing |
 
 **A. The Speaker's Hall.**
 
 - `the_speakers_hall` **The Speaker's Hall** (1,0) 70d: political power 75. AI 100.
 - `the_island_assembly` **The Island Assembly** (0,1) ← the_speakers_hall: stability 0.03.
 - `the_chart_masters` **The Chart-Masters** (2,1) ← the_speakers_hall: recruit `zin_regional_adel_ysmay`; political power 25.
-- `the_federation_oath` **The Federation Oath** (1,2) 70d ← the_island_assembly, the_chart_masters: spirit `federation_of_the_north_isles`.
+- `the_federation_oath` **The Federation Oath** (0,2) 70d ← the_island_assembly, the_chart_masters: spirit `federation_of_the_north_isles`.
 - `elections_of_the_isles` **Elections of the Isles** (2,2) ← the_chart_masters: event `isles_vote`.
 
 **B. The Chart Hall.**
@@ -98,44 +98,44 @@ Start spirit (country history): `chart_hall_pride`.
 - `the_chart_hall` **The Chart Hall** (5,0): side chart; navy experience 5. AI 30.
 - `new_soundings` **New Soundings** (4,1) ← the_chart_hall: research {zin_cat_galleys} 0.5×1.
 - `charts_for_every_crown` **Charts for Every Crown** (6,1) ← the_chart_hall: political power 50.
-- `the_great_chart` **The Great Chart** (5,2) 70d ← new_soundings, charts_for_every_crown: spirit `great_chart`.
+- `the_great_chart` **The Great Chart** (4,2) 70d ← new_soundings, charts_for_every_crown: spirit `great_chart`.
 - ★ `charts_for_the_west` **Charts for the West** (4,3) ← the_great_chart; exclusive with charts_kept_close.
 - ★ `charts_kept_close` **Charts Kept Close** (6,3) ← the_great_chart; exclusive with charts_for_the_west.
 
 **C. The Sealed Chart.**
 
-- `the_pupor_charter` **The Sealed Chart** (9,0): piracy −3. AI 30.
-- `envoys_to_pollos` **Envoys to Pollos** (8,1) ← the_pupor_charter: available Pollos exists; event `adel_envoys` to Pollos.
-- `envoys_to_raerby` **Envoys to Raerby** (10,1) ← the_pupor_charter: available Raerby exists; event `adel_envoys` to Raerby.
+- `the_pupor_charter` **The Sealed Chart** (17,0): piracy −3. AI 30.
+- `envoys_to_pollos` **Envoys to Pollos** (16,1) ← the_pupor_charter: available Pollos exists; event `adel_envoys` to Pollos.
+- `envoys_to_raerby` **Envoys to Raerby** (18,1) ← the_pupor_charter: available Raerby exists; event `adel_envoys` to Raerby.
 - ★ `a_charter_of_the_isles` **A Charter of the Isles** (9,2) 70d ← envoys_to_pollos, envoys_to_raerby.
-- `charter_patrols_of_adel` **Patrols of the North Isles** (9,3) ← a_charter_of_the_isles: piracy −5; navy experience 5.
+- `charter_patrols_of_adel` **Patrols of the North Isles** (16,3) ← a_charter_of_the_isles: piracy −5; navy experience 5.
 
 **D. Ships of the North Isles.**
 
-- `northern_yards` **The Northern Yards** (13,0): building dockyard 1 random_coastal. AI 20.
-- `galleys_of_adel` **Galleys of Adel** (12,1) ← northern_yards: research {zin_cat_galleys} 0.5×1.
-- `the_sea_wardens` **The Sea-Wardens** (14,1) ← northern_yards: recruit `zin_regional_adel_edda`; navy experience 10.
-- `the_northern_squadron` **The Northern Squadron** (13,2) 70d ← galleys_of_adel, the_sea_wardens: spirit `northern_squadron`.
-- `island_marines` **Island Marines** (13,3) ← the_northern_squadron: manpower 500; spirit `adel_marines`.
+- `northern_yards` **The Northern Yards** (9,0): building dockyard 1 random_coastal. AI 20.
+- `galleys_of_adel` **Galleys of Adel** (10,1) ← northern_yards: research {zin_cat_galleys} 0.5×1.
+- `the_sea_wardens` **The Sea-Wardens** (8,1) ← northern_yards: recruit `zin_regional_adel_edda`; navy experience 10.
+- `the_northern_squadron` **The Northern Squadron** (10,2) 70d ← galleys_of_adel, the_sea_wardens: spirit `northern_squadron`.
+- `island_marines` **Island Marines** (10,3) ← the_northern_squadron: manpower 500; spirit `adel_marines`.
 
 **E. Harbour of the Isles.**
 
-- `harbour_of_adel` **The Harbour of Adel** (16,0): building naval_base 1 random_coastal. AI 20.
-- `fisheries` **The Fisheries** (15,1) ← harbour_of_adel: political power 25.
-- `the_rope_walks` **The Rope-Walks** (17,1) ← harbour_of_adel: building industrial_complex 1 capital.
-- `stores_and_salt` **Stores and Salt** (16,2) ← fisheries, the_rope_walks: stability 0.03.
+- `harbour_of_adel` **The Harbour of Adel** (13,0): building naval_base 1 random_coastal. AI 20.
+- `fisheries` **The Fisheries** (12,1) ← harbour_of_adel: political power 25.
+- `the_rope_walks` **The Rope-Walks** (14,1) ← harbour_of_adel: building industrial_complex 1 capital.
+- `stores_and_salt` **Stores and Salt** (12,2) ← fisheries, the_rope_walks: stability 0.03.
 
 **F. Strangers.**
 
-- `a_harbour_for_any_sail` **A Harbour for Any Sail** (18,0): safe harbour; stability 0.02. AI 10; hist ×0.
-- `the_southern_ship` **The Southern Ship** (18,1) ← a_harbour_for_any_sail: `allow_branch` `check zin_tritons_ship_has_sailed`; renown +1; regard +5. AI 20.
+- `a_harbour_for_any_sail` **A Harbour for Any Sail** (7,0): safe harbour; stability 0.02. AI 10; hist ×0.
+- `the_southern_ship` **The Southern Ship** (7,2) ← a_harbour_for_any_sail: `allow_branch` `check zin_tritons_ship_has_sailed`; renown +1; regard +5. AI 20.
 
 **G. The Great War at Sea.**
 
-- `the_great_war_at_sea` **The Great War at Sea** (9,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
-- `the_charter_stays_neutral` **The Charter Stays Neutral** (8,6) ← the_great_war_at_sea; exclusive with charts_for_the_crossing: spirit `charter_neutral`. AI 40; hist ×100.
-- `charts_for_the_crossing` **Charts for the Crossing** (10,6) ← the_great_war_at_sea; exclusive with the_charter_stays_neutral: available `zin_western_crossing`, not at war; `call zin_tritons_join_crossing`; fleet +3. AI 5; hist ×0.
-- `pilots_for_the_living` **Pilots for the Living** (9,7) ← the_charter_stays_neutral, charts_for_the_crossing: available `zin_einar_returned`, friend; join coalition; regard +5. AI 100.
+- `the_great_war_at_sea` **The Great War at Sea** (11,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
+- `the_charter_stays_neutral` **The Charter Stays Neutral** (10,6) ← the_great_war_at_sea; exclusive with charts_for_the_crossing: spirit `charter_neutral`. AI 40; hist ×100.
+- `charts_for_the_crossing` **Charts for the Crossing** (12,6) ← the_great_war_at_sea; exclusive with the_charter_stays_neutral: available `zin_western_crossing`, not at war; `call zin_tritons_join_crossing`; fleet +3. AI 5; hist ×0.
+- `pilots_for_the_living` **Pilots for the Living** (10,7) ← the_charter_stays_neutral, charts_for_the_crossing: available `zin_einar_returned`, friend; join coalition; regard +5. AI 100.
 
 ### Icons
 
@@ -198,9 +198,9 @@ The branch hangs from `the_great_chart`. Its decisions, events, relics and scrip
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_leagues_oldest_charts` | The League's Oldest Charts | `shipwreck` | the_great_chart | — | 5,4 | 70 | — | call `zin_deep_read_league_charts`; pp 25 | base 15 |
-| `whose_square` | Whose Square? | `corsair_raider` | the_leagues_oldest_charts | — | 5,5 | 70 | — | flag `zin_deep_square_question`; pp 25 | base 15 |
-| `the_sea_roads_rejoined` | The Sea-Roads Rejoined | `lantern_chain` | whose_square | — | 5,6 | 105 | — | flag `zin_deep_sea_roads_route`; navy_xp 25 | base 20; ×0 if at_war true |
+| `the_leagues_oldest_charts` | The League's Oldest Charts | `shipwreck` | the_great_chart | — | 6,4 | 70 | — | call `zin_deep_read_league_charts`; pp 25 | base 15 |
+| `whose_square` | Whose Square? | `corsair_raider` | the_leagues_oldest_charts | — | 6,5 | 70 | — | flag `zin_deep_square_question`; pp 25 | base 15 |
+| `the_sea_roads_rejoined` | The Sea-Roads Rejoined | `lantern_chain` | whose_square | — | 6,6 | 105 | — | flag `zin_deep_sea_roads_route`; navy_xp 25 | base 20; ×0 if at_war true |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 
@@ -208,7 +208,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 
 ## Pollos
 
-**Tree** `regional_pollos` · 1 state · Light (`zin_light_council`, elections every 48 months) · ruler **Guild-Master Hesos Pol** (proposed, characters spec) · 31 focuses · grid x 0–18, y 0–8.
+**Tree** `regional_pollos` · 1 state · Light (`zin_light_council`, elections every 48 months) · ruler **Guild-Master Hesos Pol** (proposed, characters spec) · 31 focuses · grid x 0–19, y 0–8.
 
 ### Situation in 4A 1748
 
@@ -235,27 +235,27 @@ Start spirit (country history): `the_market_isle`.
 | --- | --- | --- | --- | --- |
 | A. The Guild-Masters | 0–2 | 0–2 | start | Court |
 | B. The Market of the Isles | 3–6 | 0–3 | start | Trade |
-| C. The Charter Houses | 7–11 | 0–4 | start | Founding the Sealed Chart; piracy |
-| D. Factors on the Mainland | 12–14 | 0–2 | start | Trade with Corogon; ships for the West |
-| E. Guard of the Quays | 15–17 | 0–2 | start | Navy |
-| F. Strangers | 18 | 0–1 | start; second focus hidden | Safe harbour; the southern ship |
-| G. The Great War at Sea | 7–11 | 6–8 | `zin_war_of_last_crowns` or `zin_western_crossing` | Profit; the evacuation |
+| C. The Charter Houses | 8–10 | 0–4 | start | Founding the Sealed Chart; piracy |
+| D. Factors on the Mainland | 11–14 | 0–2 | start | Trade with Corogon; ships for the West |
+| E. Guard of the Quays | 16–18 | 0–2 | start | Navy |
+| F. Strangers | 18 | 0–2 | start; second focus hidden | Safe harbour; the southern ship |
+| G. The Great War at Sea | 10–12 | 6–8 | `zin_war_of_last_crowns` or `zin_western_crossing` | Profit; the evacuation |
 
 **A. The Guild-Masters.**
 
 - `the_guild_masters` **The Guild-Masters** (1,0) 70d: political power 75. AI 100.
 - `the_market_court` **The Market Court** (0,1) ← the_guild_masters: stability 0.03.
 - `hesos_ledger` **Hesos's Ledger** (2,1) ← the_guild_masters: political power 50.
-- `the_league_charter` **The League Charter** (1,2) 70d ← the_market_court, hesos_ledger: swap spirit `the_market_isle` → `league_of_the_isles`.
+- `the_league_charter` **The League Charter** (0,2) 70d ← the_market_court, hesos_ledger: swap spirit `the_market_isle` → `league_of_the_isles`.
 
 **B. The Market of the Isles.**
 
-- `market_of_the_isles` **The Market of the Isles** (4,0): building industrial_complex 1 capital. AI 25.
-- `fish_fairs` **Fish Fairs** (3,1) ← market_of_the_isles: political power 25.
-- `the_salt_pans_of_pollos` **The Salt Pans** (5,1) ← market_of_the_isles: political power 25.
+- `market_of_the_isles` **The Market of the Isles** (5,0): building industrial_complex 1 capital. AI 25.
+- `fish_fairs` **Fish Fairs** (4,1) ← market_of_the_isles: political power 25.
+- `the_salt_pans_of_pollos` **The Salt Pans** (6,1) ← market_of_the_isles: political power 25.
 - `pearl_divers` **Pearl Divers** (3,2) ← fish_fairs: political power 25.
-- `buyers_from_every_crown` **Buyers from Every Crown** (4,2) ← fish_fairs, the_salt_pans_of_pollos: spirit `every_crown`.
-- `the_counting_quay` **The Counting Quay** (4,3) ← buyers_from_every_crown: recruit `zin_regional_pollos_marra`; political power 25.
+- `buyers_from_every_crown` **Buyers from Every Crown** (5,2) ← fish_fairs, the_salt_pans_of_pollos: spirit `every_crown`.
+- `the_counting_quay` **The Counting Quay** (5,3) ← buyers_from_every_crown: recruit `zin_regional_pollos_marra`; political power 25.
 
 **C. The Charter Houses.**
 
@@ -263,35 +263,35 @@ Start spirit (country history): `the_market_isle`.
 - `invite_adel` **Invite Adel** (8,1) ← call_the_charter_houses: available Adel exists; event `charter_invite` to Adel.
 - `invite_raerby` **Invite Raerby** (10,1) ← call_the_charter_houses: available Raerby exists; event `charter_invite` to Raerby.
 - ★ `found_the_pupor_charter` **Found the Sealed Chart** (9,2) 70d ← invite_adel, invite_raerby.
-- `the_charter_fleet` **The Charter Fleet** (9,3) ← found_the_pupor_charter: piracy −10; spirit `charter_fleet`. AI 30.
-- `courts_of_the_charter` **Courts of the Charter** (9,4) ← the_charter_fleet: piracy −5; stability 0.03; event `charter_court`.
+- `the_charter_fleet` **The Charter Fleet** (8,3) ← found_the_pupor_charter: piracy −10; spirit `charter_fleet`. AI 30.
+- `courts_of_the_charter` **Courts of the Charter** (8,4) ← the_charter_fleet: piracy −5; stability 0.03; event `charter_court`.
 
 **D. Factors on the Mainland.**
 
 - `mainland_factors` **Factors on the Mainland** (13,0): political power 25.
 - `the_corogon_route` **The Corogon Route** (12,1) ← mainland_factors: available Corogon exists; political power 25; tooltip "Corogon's ships take our fish south."
 - `ships_for_sale` **Ships for Sale** (14,1) ← mainland_factors: available `zin_west_council`; fleet +3; political power 50. AI 30; hist ×2.
-- `the_sunward_route` **The Sunward Route** (12,2) ← the_corogon_route: political power 25; stability 0.02.
+- `the_sunward_route` **The Sunward Route** (11,2) ← the_corogon_route: political power 25; stability 0.02.
 - `the_neutral_market` **The Neutral Market** (13,2) 70d ← the_corogon_route, ships_for_sale: spirit `neutral_market`.
 
 **E. Guard of the Quays.**
 
-- `quay_guard` **The Quay Guard** (16,0): manpower 300.
-- `market_galleys` **Market Galleys** (15,1) ← quay_guard: building dockyard 1 random_coastal; research {zin_cat_galleys} 0.5×1.
-- `the_harbour_chain` **The Harbour Chain** (17,1) ← quay_guard: building coastal_bunker 1 random_coastal.
+- `quay_guard` **The Quay Guard** (17,0): manpower 300.
+- `market_galleys` **Market Galleys** (16,1) ← quay_guard: building dockyard 1 random_coastal; research {zin_cat_galleys} 0.5×1.
+- `the_harbour_chain` **The Harbour Chain** (18,1) ← quay_guard: building coastal_bunker 1 random_coastal.
 - `league_captains` **League Captains** (16,2) ← market_galleys, the_harbour_chain: navy experience 10; recruit `zin_regional_pollos_teo`.
 
 **F. Strangers.**
 
-- `every_sail_welcome` **Every Sail Welcome** (18,0): safe harbour; stability 0.02. AI 10; hist ×0.
-- `news_from_the_south` **News from the South** (18,1) ← every_sail_welcome: `allow_branch` `check zin_tritons_ship_has_sailed`; renown +1; regard +5. AI 20.
+- `every_sail_welcome` **Every Sail Welcome** (19,0): safe harbour; stability 0.02. AI 10; hist ×0.
+- `news_from_the_south` **News from the South** (19,2) ← every_sail_welcome: `allow_branch` `check zin_tritons_ship_has_sailed`; renown +1; regard +5. AI 20.
 
 **G. The Great War at Sea.**
 
-- `the_great_war_at_sea` **The Great War at Sea** (9,6): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
-- `the_market_stays_open` **The Market Stays Open** (8,7) ← the_great_war_at_sea: spirit `open_market_in_war`. AI 50; hist ×10.
-- `profit_from_the_crossing` **Profit from the Crossing** (10,7) ← the_great_war_at_sea: available `zin_western_crossing`; political power 100; fleet +3. AI 30.
-- `ships_for_the_evacuation` **Ships for the Evacuation** (9,8) ← the_market_stays_open, profit_from_the_crossing: available `zin_west_evacuation`, not `zin_west_evacuated`; fleet +5. AI 60.
+- `the_great_war_at_sea` **The Great War at Sea** (11,6): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
+- `the_market_stays_open` **The Market Stays Open** (10,7) ← the_great_war_at_sea: spirit `open_market_in_war`. AI 50; hist ×10.
+- `profit_from_the_crossing` **Profit from the Crossing** (12,7) ← the_great_war_at_sea: available `zin_western_crossing`; political power 100; fleet +3. AI 30.
+- `ships_for_the_evacuation` **Ships for the Evacuation** (10,8) ← the_market_stays_open, profit_from_the_crossing: available `zin_west_evacuation`, not `zin_west_evacuated`; fleet +5. AI 60.
 
 ### Icons
 
@@ -348,7 +348,7 @@ Corogon's `zin_regional_corogon.4` (*The Island Routes*) also reaches Pollos.
 
 ## Raerby
 
-**Tree** `regional_raerby` · 1 state · Light (`zin_light_council`, elections every 48 months) · ruler **Captain-Speaker Lemo Raer** (proposed, characters spec) · 31 focuses · grid x 0–17, y 0–7.
+**Tree** `regional_raerby` · 1 state · Light (`zin_light_council`, elections every 48 months) · ruler **Captain-Speaker Lemo Raer** (proposed, characters spec) · 31 focuses · grid x 0–19, y 0–7.
 
 ### Situation in 4A 1748
 
@@ -373,65 +373,65 @@ Start spirit (country history): `broker_captains`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. The Captains' Council | 0–2 | 0–2 | start | Court; elections |
-| B. Brokers of the Isles | 3–6 | 0–3 | start | Arbitration; the banks; piracy |
-| C. Envoys to the Mainland | 7–10 | 0–3 | start | Diplomacy |
-| D. The Raerby Fleet | 11–13 | 0–3 | start | Navy; corsair hunters |
-| E. Harbour of Raerby | 14–16 | 0–2 | start | Economy |
-| F. Strangers | 17 | 0–1 | start; second focus hidden | Safe harbour; the southern ship |
-| G. The Great War at Sea | 7–10 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Peace brokers; envoys to the heir |
+| A. The Captains' Council | 0–2 | 0–3 | start | Court; elections |
+| B. Brokers of the Isles | 3–5 | 0–3 | start | Arbitration; the banks; piracy |
+| C. Envoys to the Mainland | 8–10 | 0–3 | start | Diplomacy |
+| D. The Raerby Fleet | 12–14 | 0–3 | start | Navy; corsair hunters |
+| E. Harbour of Raerby | 16–18 | 0–2 | start | Economy |
+| F. Strangers | 17 | 0–2 | start; second focus hidden | Safe harbour; the southern ship |
+| G. The Great War at Sea | 10–12 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Peace brokers; envoys to the heir |
 
 **A. The Captains' Council.**
 
 - `captains_council` **The Captains' Council** (1,0) 70d: political power 75. AI 100.
 - `the_speakers_wheel` **The Speaker's Wheel** (0,1) ← captains_council: stability 0.03.
 - `the_old_captains` **The Old Captains** (2,1) ← captains_council: political power 25.
-- `raers_compass` **Raer's Compass** (1,2) 70d ← the_speakers_wheel, the_old_captains: swap spirit `broker_captains` → `compass_of_raer`.
-- `the_council_elects` **The Council Elects** (2,2) ← the_old_captains: event `raerby_vote`.
+- `raers_compass` **Raer's Compass** (0,2) 70d ← the_speakers_wheel, the_old_captains: swap spirit `broker_captains` → `compass_of_raer`.
+- `the_council_elects` **The Council Elects** (2,3) ← the_old_captains: event `raerby_vote`.
 
 **B. Brokers of the Isles.**
 
-- `brokers_of_the_isles` **Brokers of the Isles** (4,0): political power 25; side chart. AI 30.
-- `arbiters_at_sea` **Arbiters at Sea** (3,1) ← brokers_of_the_isles: piracy −3; spirit `arbiters`; recruit `zin_regional_raerby_osk`.
+- `brokers_of_the_isles` **Brokers of the Isles** (5,0): political power 25; side chart. AI 30.
+- `arbiters_at_sea` **Arbiters at Sea** (4,1) ← brokers_of_the_isles: piracy −3; spirit `arbiters`; recruit `zin_regional_raerby_osk`.
 - ★ `the_banks_dispute` **The Banks Dispute** (5,1) ← brokers_of_the_isles.
 - `fishing_rights_registry` **A Registry of Fishing Rights** (3,2) ← arbiters_at_sea: stability 0.03; piracy −2.
-- `the_moot_of_captains` **The Moot of Captains** (4,2) ← arbiters_at_sea, the_banks_dispute: stability 0.03; political power 25.
-- `peace_of_the_pupor` **The Peace of the Pupor** (4,3) 70d ← the_moot_of_captains: piracy −10; spirit `peace_of_the_pupor_spirit`. AI 20.
+- `the_moot_of_captains` **The Moot of Captains** (5,2) ← arbiters_at_sea, the_banks_dispute: stability 0.03; political power 25.
+- `peace_of_the_pupor` **The Peace of the Pupor** (5,3) 70d ← the_moot_of_captains: piracy −10; spirit `peace_of_the_pupor_spirit`. AI 20.
 
 **C. Envoys to the Mainland.**
 
-- `envoys_to_the_mainland` **Envoys to the Mainland** (8,0): political power 25.
-- `the_western_courts` **The Western Courts** (7,1) ← envoys_to_the_mainland: political power 25; tooltip "Raerby's captains carry letters for every court of the western shore."
-- `a_word_for_parim` **A Word for Parim** (9,1) ← envoys_to_the_mainland: `call zin_aenor_event_for_parim {event: isles_envoy}` (the Aenor mechanic's `zin_aenor_event_for_parim` (decision F7): to the Aenor realm that holds Parim).
+- `envoys_to_the_mainland` **Envoys to the Mainland** (9,0): political power 25.
+- `the_western_courts` **The Western Courts** (8,1) ← envoys_to_the_mainland: political power 25; tooltip "Raerby's captains carry letters for every court of the western shore."
+- `a_word_for_parim` **A Word for Parim** (10,1) ← envoys_to_the_mainland: `call zin_aenor_event_for_parim {event: isles_envoy}` (the Aenor mechanic's `zin_aenor_event_for_parim` (decision F7): to the Aenor realm that holds Parim).
 - `brokers_of_charters` **Brokers of Charters** (8,2) ← the_western_courts, a_word_for_parim: spirit `brokers_of_charters_spirit`; if the Sealed Chart exists: `call zin_tritons_join_charter`.
 - `the_brokers_seal` **The Brokers' Seal** (8,3) 70d ← brokers_of_charters: political power 50; stability 0.03.
 
 **D. The Raerby Fleet.**
 
-- `raerby_yards` **The Raerby Yards** (12,0): building dockyard 1 random_coastal. AI 20.
-- `fast_hulls` **Fast Hulls** (11,1) ← raerby_yards: research {zin_cat_galleys} 0.5×1.
-- `the_broker_fleet` **The Broker Fleet** (13,1) ← raerby_yards: recruit `zin_regional_raerby_ilka`; navy experience 10.
+- `raerby_yards` **The Raerby Yards** (13,0): building dockyard 1 random_coastal. AI 20.
+- `fast_hulls` **Fast Hulls** (12,1) ← raerby_yards: research {zin_cat_galleys} 0.5×1.
+- `the_broker_fleet` **The Broker Fleet** (14,1) ← raerby_yards: recruit `zin_regional_raerby_ilka`; navy experience 10.
 - `the_long_patrol` **The Long Patrol** (12,2) 70d ← fast_hulls, the_broker_fleet: spirit `long_patrol`.
 - `corsair_hunters` **Corsair Hunters** (12,3) ← the_long_patrol: piracy −5; navy experience 10.
 
 **E. Harbour of Raerby.**
 
-- `harbour_of_raerby` **The Harbour of Raerby** (15,0): building naval_base 1 random_coastal. AI 20.
-- `rope_and_sail` **Rope and Sail** (14,1) ← harbour_of_raerby: building industrial_complex 1 capital.
-- `the_exchange` **The Exchange** (16,1) ← harbour_of_raerby: political power 50.
-- `raerby_stores` **Raerby's Stores** (15,2) ← rope_and_sail, the_exchange: stability 0.03.
+- `harbour_of_raerby` **The Harbour of Raerby** (17,0): building naval_base 1 random_coastal. AI 20.
+- `rope_and_sail` **Rope and Sail** (16,1) ← harbour_of_raerby: building industrial_complex 1 capital.
+- `the_exchange` **The Exchange** (18,1) ← harbour_of_raerby: political power 50.
+- `raerby_stores` **Raerby's Stores** (16,2) ← rope_and_sail, the_exchange: stability 0.03.
 
 **F. Strangers.**
 
-- `every_sail_welcome` **Every Sail Welcome** (17,0): safe harbour; stability 0.02. AI 10; hist ×0.
-- `a_southern_ship` **A Southern Ship** (17,1) ← every_sail_welcome: `allow_branch` `check zin_tritons_ship_has_sailed`; renown +1; regard +5. AI 20.
+- `every_sail_welcome` **Every Sail Welcome** (19,0): safe harbour; stability 0.02. AI 10; hist ×0.
+- `a_southern_ship` **A Southern Ship** (19,2) ← every_sail_welcome: `allow_branch` `check zin_tritons_ship_has_sailed`; renown +1; regard +5. AI 20.
 
 **G. The Great War at Sea.**
 
-- `the_great_war_at_sea` **The Great War at Sea** (8,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
-- `brokers_of_peace` **Brokers of Peace** (7,6) ← the_great_war_at_sea: spirit `brokers_of_peace_spirit`. AI 50; hist ×10.
-- `ships_for_the_crossing` **Ships for the Crossing** (9,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +3; political power 50. AI 20; hist ×0.5.
-- `envoys_to_the_heir` **Envoys to the Heir** (8,7) ← brokers_of_peace, ships_for_the_crossing: available `zin_einar_returned`; regard +10; if friend: join coalition. AI 100.
+- `the_great_war_at_sea` **The Great War at Sea** (11,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
+- `brokers_of_peace` **Brokers of Peace** (10,6) ← the_great_war_at_sea: spirit `brokers_of_peace_spirit`. AI 50; hist ×10.
+- `ships_for_the_crossing` **Ships for the Crossing** (12,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +3; political power 50. AI 20; hist ×0.5.
+- `envoys_to_the_heir` **Envoys to the Heir** (10,7) ← brokers_of_peace, ships_for_the_crossing: available `zin_einar_returned`; regard +10; if friend: join coalition. AI 100.
 
 ### Icons
 
@@ -493,7 +493,7 @@ The branch hangs from `peace_of_the_pupor`. Its decisions, events, relics and sc
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_banks_court_remembered` | The Banks-Court Remembered | `regency_seals` | peace_of_the_pupor | — | 4,4 | 70 | — | flag `zin_deep_banks_court`; pp 25 | base 15 |
+| `the_banks_court_remembered` | The Banks-Court Remembered | `regency_seals` | peace_of_the_pupor | — | 5,4 | 70 | — | flag `zin_deep_banks_court`; pp 25 | base 15 |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 
@@ -501,7 +501,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 
 ## Nondondor
 
-**Tree** `regional_nondondor` · 1 state · Wild (`zin_wild_clans`) · ruler **King Benan of Nondondor** (proposed, characters spec) · 32 focuses · grid x 0–17, y 0–7.
+**Tree** `regional_nondondor` · 1 state · Wild (`zin_wild_clans`) · ruler **King Benan of Nondondor** (proposed, characters spec) · 32 focuses · grid x 0–18, y 0–7.
 
 ### Situation in 4A 1748
 
@@ -527,11 +527,11 @@ Start spirit (country history): `the_contested_banks`.
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
 | A. King Benan's Hall | 0–2 | 0–2 | start | Court |
-| B. The Southern Banks | 3–6 | 0–5 | start; exclusive; war half gated | The banks: press, share, accord, or claim |
-| C. The Corsair Question | 7–10 | 0–2 | start; exclusive | Corsair haven or chart house |
-| D. The Royal Galleys | 11–13 | 0–2 | start | Navy |
-| E. The Harbour Town | 14–16 | 0–2 | start | Economy |
-| F. The Great War at Sea | 7–10 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Late |
+| B. The Southern Banks | 3–6 | 0–4 | start; exclusive; war half gated | The banks: press, share, accord, or claim |
+| C. The Corsair Question | 8–10 | 0–2 | start; exclusive | Corsair haven or chart house |
+| D. The Royal Galleys | 12–14 | 0–2 | start | Navy |
+| E. The Harbour Town | 16–18 | 0–2 | start | Economy |
+| F. The Great War at Sea | 10–12 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Late |
 | G. Strangers | 17 | 0 | start | Safe harbour |
 
 **A. King Benan's Hall.**
@@ -539,13 +539,13 @@ Start spirit (country history): `the_contested_banks`.
 - `king_benans_hall` **King Benan's Hall** (1,0) 70d: political power 75. AI 100.
 - `the_royal_galleys` **The Royal Galleys** (0,1) ← king_benans_hall: research {zin_cat_galleys} 0.5×1.
 - `the_island_clans` **The Island Clans** (2,1) ← king_benans_hall: stability 0.03.
-- `the_crown_of_the_banks` **The Crown of the Banks** (1,2) 70d ← the_royal_galleys, the_island_clans: spirit `crown_of_the_banks`.
+- `the_crown_of_the_banks` **The Crown of the Banks** (0,2) 70d ← the_royal_galleys, the_island_clans: spirit `crown_of_the_banks`.
 
 **B. The Southern Banks.**
 
-- `the_southern_banks` **The Southern Banks** (4,0): political power 25. AI 30.
-- `patrol_the_banks` **Patrol the Banks** (3,1) ← the_southern_banks: navy experience 5; piracy −2.
-- `fishers_of_the_banks` **Fishers of the Banks** (5,1) ← the_southern_banks: political power 25; spirit `banks_fishers`.
+- `the_southern_banks` **The Southern Banks** (5,0): political power 25. AI 30.
+- `patrol_the_banks` **Patrol the Banks** (4,1) ← the_southern_banks: navy experience 5; piracy −2.
+- `fishers_of_the_banks` **Fishers of the Banks** (6,1) ← the_southern_banks: political power 25; spirit `banks_fishers`.
 - ★ `press_the_banks` **Press Our Claim to the Banks** (3,2) ← patrol_the_banks, fishers_of_the_banks; exclusive with share_the_banks.
 - ★ `share_the_banks` **Share the Banks** (5,2) ← patrol_the_banks, fishers_of_the_banks; exclusive with press_the_banks.
 - `banks_war_galleys` **Galleys on the Banks** (3,3) ← press_the_banks: spirit `banks_galleys`.
@@ -556,36 +556,36 @@ Start spirit (country history): `the_contested_banks`.
 
 **C. The Corsair Question.**
 
-- `the_corsair_coves` **The Corsair Coves** (8,0): political power 25. AI 20.
+- `the_corsair_coves` **The Corsair Coves** (9,0): political power 25. AI 20.
 - ★ `corsair_letters` **Letters for the Corsairs** (7,1) ← the_corsair_coves; exclusive with hang_the_corsairs.
 - ★ `hang_the_corsairs` **Hang the Corsairs** (9,1) ← the_corsair_coves; exclusive with corsair_letters.
-- `corsair_kings` **Corsair Kings** (7,2) 70d ← corsair_letters: piracy +10; spirit `corsair_kings_spirit`.
-- `the_royal_peace_at_sea` **The King's Peace at Sea** (9,2) ← hang_the_corsairs: side chart; if the Sealed Chart exists: `call zin_tritons_join_charter`, else flag `zin_tritons_charter_invited`; political power 25.
+- `corsair_kings` **Corsair Kings** (8,2) 70d ← corsair_letters: piracy +10; spirit `corsair_kings_spirit`.
+- `the_royal_peace_at_sea` **The King's Peace at Sea** (10,2) ← hang_the_corsairs: side chart; if the Sealed Chart exists: `call zin_tritons_join_charter`, else flag `zin_tritons_charter_invited`; political power 25.
 
 **D. The Royal Galleys.**
 
-- `galley_yards` **The Galley Yards** (12,0): building dockyard 1 random_coastal. AI 20.
-- `the_royal_fleet` **The Royal Fleet** (11,1) ← galley_yards: recruit `zin_regional_nondondor_saric`; navy experience 10.
-- `the_rams` **The Rams** (13,1) ← galley_yards: research {zin_cat_galleys} 0.5×1.
+- `galley_yards` **The Galley Yards** (13,0): building dockyard 1 random_coastal. AI 20.
+- `the_royal_fleet` **The Royal Fleet** (12,1) ← galley_yards: recruit `zin_regional_nondondor_saric`; navy experience 10.
+- `the_rams` **The Rams** (14,1) ← galley_yards: research {zin_cat_galleys} 0.5×1.
 - `the_southern_squadron` **The Southern Squadron** (12,2) 70d ← the_royal_fleet, the_rams: spirit `southern_squadron`.
 
 **E. The Harbour Town.**
 
-- `the_harbour_town` **The Harbour Town** (15,0): building naval_base 1 random_coastal. AI 20.
-- `salt_fish` **Salt Fish** (14,1) ← the_harbour_town: political power 25.
-- `the_kings_market` **The King's Market** (16,1) ← the_harbour_town: building industrial_complex 1 capital.
-- `royal_stores` **Royal Stores** (15,2) ← salt_fish, the_kings_market: stability 0.03.
+- `the_harbour_town` **The Harbour Town** (17,0): building naval_base 1 random_coastal. AI 20.
+- `salt_fish` **Salt Fish** (16,1) ← the_harbour_town: political power 25.
+- `the_kings_market` **The King's Market** (18,1) ← the_harbour_town: building industrial_complex 1 capital.
+- `royal_stores` **Royal Stores** (16,2) ← salt_fish, the_kings_market: stability 0.03.
 
 **F. The Great War at Sea.**
 
-- `the_great_war_at_sea` **The Great War at Sea** (8,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
-- `the_banks_stay_quiet` **The Banks Stay Quiet** (7,6) ← the_great_war_at_sea: spirit `banks_quiet`. AI 50; hist ×10.
-- `galleys_for_hire` **Galleys for Hire** (9,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +3; political power 50. AI 20; hist ×0.
-- `the_kings_galleys_for_the_living` **The King's Galleys for the Living** (8,7) ← the_banks_stay_quiet, galleys_for_hire: available `zin_einar_returned`, friend; join coalition. AI 100.
+- `the_great_war_at_sea` **The Great War at Sea** (11,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
+- `the_banks_stay_quiet` **The Banks Stay Quiet** (10,6) ← the_great_war_at_sea: spirit `banks_quiet`. AI 50; hist ×10.
+- `galleys_for_hire` **Galleys for Hire** (12,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +3; political power 50. AI 20; hist ×0.
+- `the_kings_galleys_for_the_living` **The King's Galleys for the Living** (10,7) ← the_banks_stay_quiet, galleys_for_hire: available `zin_einar_returned`, friend; join coalition. AI 100.
 
 **G. Strangers.**
 
-- `harbour_for_strangers` **A Harbour for Strangers** (17,0): safe harbour; stability 0.02. Icon `harbour_lake`. AI 10; hist ×0.
+- `harbour_for_strangers` **A Harbour for Strangers** (15,0): safe harbour; stability 0.02. Icon `harbour_lake`. AI 10; hist ×0.
 
 ### Icons
 
@@ -654,8 +654,8 @@ The branch hangs from `the_banks_by_right`. Its decisions, events, relics and sc
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_high_speakers_seat` | The High Speaker's Seat | `seal_chancellor` | the_banks_by_right | — | 1,5 | 70 | — | call `zin_deep_open_sea_roads`; pp 50 | base 15 |
-| `the_sea_roads_by_the_crown` | The Sea-Roads by the Crown | `great_warship` | the_high_speakers_seat | — | 1,6 | 105 | — | flag `zin_deep_crown_route`; flag `zin_deep_sea_roads_route`; navy_xp 25 | base 1; +15 if `naval_strength_comparison = { other = RAE ratio > 1 }` |
+| `the_high_speakers_seat` | The High Speaker's Seat | `seal_chancellor` | the_banks_by_right | — | 2,5 | 70 | — | call `zin_deep_open_sea_roads`; pp 50 | base 15 |
+| `the_sea_roads_by_the_crown` | The Sea-Roads by the Crown | `great_warship` | the_high_speakers_seat | — | 2,6 | 105 | — | flag `zin_deep_crown_route`; flag `zin_deep_sea_roads_route`; navy_xp 25 | base 1; +15 if `naval_strength_comparison = { other = RAE ratio > 1 }` |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 
@@ -663,7 +663,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 
 ## Halenor
 
-**Tree** `regional_halenor` · 4 states · Wild (`zin_wild_clans`) · ruler **Sea-Lord Orvak Halen** (proposed by this spec) · 33 focuses · grid x 0–19, y 0–7.
+**Tree** `regional_halenor` · 4 states · Wild (`zin_wild_clans`) · ruler **Sea-Lord Orvak Halen** (proposed by this spec) · 33 focuses · grid x 0–21, y 0–7.
 
 ### Situation in 4A 1748
 
@@ -690,29 +690,29 @@ Start spirit (country history): `wreck_right`.
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
 | A. The Sea-Lords' Hall | 0–2 | 0–2 | start | Court |
-| B. The Wreck-Right | 3–6 | 0–3 | start; exclusive | Wreckers (haven) or pilots (chart house) |
-| C. First of the Isles | 7–10 | 0–2 | start; war focus gated | Protection of the small isles |
-| D. The Storm Fleet | 11–13 | 0–3 | start | Navy |
-| E. The Isles' Wealth | 14–16 | 0–2 | start | Economy |
-| F. The Isle Levy | 17–19 | 0–2 | start | Army |
-| G. The Great War at Sea | 7–10 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Late |
+| B. The Wreck-Right | 11–13 | 0–3 | start; exclusive | Wreckers (haven) or pilots (chart house) |
+| C. First of the Isles | 8–9 | 0–3 | start; war focus gated | Protection of the small isles |
+| D. The Storm Fleet | 4–6 | 0–3 | start | Navy |
+| E. The Isles' Wealth | 15–17 | 0–2 | start | Economy |
+| F. The Isle Levy | 19–21 | 0–2 | start | Army |
+| G. The Great War at Sea | 9–11 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Late |
 
 **A. The Sea-Lords' Hall.**
 
 - `sea_lords_hall` **The Sea-Lords' Hall** (1,0) 70d: political power 75. AI 100.
 - `the_four_isles` **The Four Isles** (0,1) ← sea_lords_hall: stability 0.03.
 - `orvaks_oath` **Orvak's Oath** (2,1) ← sea_lords_hall: recruit `zin_regional_halenor_gull`; political power 25.
-- `the_storm_crown` **The Storm Crown** (1,2) 70d ← the_four_isles, orvaks_oath: spirit `storm_crown`.
+- `the_storm_crown` **The Storm Crown** (0,2) 70d ← the_four_isles, orvaks_oath: spirit `storm_crown`.
 
 **B. The Wreck-Right.**
 
-- `the_wreck_right` **The Wreck-Right** (4,0): political power 25. AI 30.
+- `the_wreck_right` **The Wreck-Right** (12,0): political power 25. AI 30.
 - ★ `wreckers_of_the_storm_isles` **Wreckers of the Storm Isles** (3,1) ← the_wreck_right; exclusive with pilots_of_the_storms.
 - ★ `pilots_of_the_storms` **Pilots of the Storms** (5,1) ← the_wreck_right; exclusive with wreckers_of_the_storm_isles.
-- `false_lights` **False Lights** (3,2) ← wreckers_of_the_storm_isles: piracy +5; political power 50.
-- `pilots_for_hire` **Pilots for Hire** (5,2) ← pilots_of_the_storms: political power 50.
-- `the_corsair_harbours` **The Corsair Harbours** (3,3) 70d ← false_lights: spirit `corsair_harbours`.
-- `pilots_for_the_west` **Pilots for the West** (5,3) ← pilots_for_hire: available `zin_west_council`; fleet +3; political power 25. AI 30; hist ×2.
+- `false_lights` **False Lights** (11,2) ← wreckers_of_the_storm_isles: piracy +5; political power 50.
+- `pilots_for_hire` **Pilots for Hire** (13,2) ← pilots_of_the_storms: political power 50.
+- `the_corsair_harbours` **The Corsair Harbours** (11,3) 70d ← false_lights: spirit `corsair_harbours`.
+- `pilots_for_the_west` **Pilots for the West** (13,3) ← pilots_for_hire: available `zin_west_council`; fleet +3; political power 25. AI 30; hist ×2.
 
 **C. First of the Isles.**
 
@@ -720,36 +720,36 @@ Start spirit (country history): `wreck_right`.
 - ★ `envoys_to_the_lesser_isles` **Envoys to the Lesser Isles** (7,1) ← first_of_the_isles.
 - `the_isles_protection` **The Isles' Protector** (9,1) ← first_of_the_isles: available `num_subjects` ≥ 1; spirit `isles_protector`.
 - ★ `the_isles_by_the_sword` **The Isles by the Sword** (7,2) ← envoys_to_the_lesser_isles.
-- `a_crown_over_the_isles` **A Crown Over the Isles** (8,2) 70d ← envoys_to_the_lesser_isles, the_isles_protection: available `num_subjects` ≥ 3; political power 100; stability 0.05. AI 20.
+- `a_crown_over_the_isles` **A Crown Over the Isles** (8,3) 70d ← envoys_to_the_lesser_isles, the_isles_protection: available `num_subjects` ≥ 3; political power 100; stability 0.05. AI 20.
 
 **D. The Storm Fleet.**
 
-- `storm_yards` **The Storm Yards** (12,0): building dockyard 1 random_coastal. AI 20.
-- `storm_galleys` **Storm Galleys** (11,1) ← storm_yards: research {zin_cat_galleys} 0.5×1.
-- `the_storm_fleet` **The Storm Fleet** (13,1) ← storm_yards: recruit `zin_regional_halenor_rhea`; navy experience 10.
-- `ships_that_ride_the_storm` **Ships That Ride the Storm** (12,2) 70d ← storm_galleys, the_storm_fleet: spirit `storm_riders`.
-- `island_raiders` **Island Raiders** (12,3) ← ships_that_ride_the_storm: research {zin_cat_warships} 0.5×1.
+- `storm_yards` **The Storm Yards** (5,0): building dockyard 1 random_coastal. AI 20.
+- `storm_galleys` **Storm Galleys** (4,1) ← storm_yards: research {zin_cat_galleys} 0.5×1.
+- `the_storm_fleet` **The Storm Fleet** (6,1) ← storm_yards: recruit `zin_regional_halenor_rhea`; navy experience 10.
+- `ships_that_ride_the_storm` **Ships That Ride the Storm** (4,2) 70d ← storm_galleys, the_storm_fleet: spirit `storm_riders`.
+- `island_raiders` **Island Raiders** (4,3) ← ships_that_ride_the_storm: research {zin_cat_warships} 0.5×1.
 
 **E. The Isles' Wealth.**
 
-- `harbours_of_halenor` **Harbours of Halenor** (15,0): building naval_base 1 random_coastal. AI 20.
-- `salvage_yards` **Salvage Yards** (14,1) ← harbours_of_halenor: political power 50.
-- `the_storm_markets` **The Storm Markets** (16,1) ← harbours_of_halenor: building industrial_complex 1 capital.
+- `harbours_of_halenor` **Harbours of Halenor** (16,0): building naval_base 1 random_coastal. AI 20.
+- `salvage_yards` **Salvage Yards** (15,1) ← harbours_of_halenor: political power 50.
+- `the_storm_markets` **The Storm Markets** (17,1) ← harbours_of_halenor: building industrial_complex 1 capital.
 - `rope_tar_and_timber` **Rope, Tar and Timber** (15,2) ← salvage_yards, the_storm_markets: building industrial_complex 1 random_owned.
 
 **F. The Isle Levy.**
 
-- `the_isle_levy` **The Isle Levy** (18,0): manpower 1,000.
-- `sea_soldiers_of_the_storm` **Sea Soldiers of the Storm** (17,1) ← the_isle_levy: spirit `storm_sea_soldiers`.
-- `isle_bows` **Bows of the Isles** (19,1) ← the_isle_levy: research {zin_cat_bows} 0.5×1.
-- `the_storm_host` **The Storm Host** (18,2) ← sea_soldiers_of_the_storm, isle_bows: army experience 10.
+- `the_isle_levy` **The Isle Levy** (20,0): manpower 1,000.
+- `sea_soldiers_of_the_storm` **Sea Soldiers of the Storm** (19,1) ← the_isle_levy: spirit `storm_sea_soldiers`.
+- `isle_bows` **Bows of the Isles** (21,1) ← the_isle_levy: research {zin_cat_bows} 0.5×1.
+- `the_storm_host` **The Storm Host** (19,2) ← sea_soldiers_of_the_storm, isle_bows: army experience 10.
 
 **G. The Great War at Sea.**
 
-- `the_great_war_at_sea` **The Great War at Sea** (8,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
-- `the_storm_isles_apart` **The Storm Isles Keep Apart** (7,6) ← the_great_war_at_sea; exclusive with pilots_for_the_crossing: spirit `storm_isles_apart`. AI 40; hist ×100.
-- `pilots_for_the_crossing` **Pilots for the Crossing** (9,6) ← the_great_war_at_sea; exclusive with the_storm_isles_apart: available `zin_western_crossing`, not at war; `call zin_tritons_join_crossing`; fleet +3. AI 10; hist ×0.
-- `storm_pilots_for_the_living` **Storm Pilots for the Living** (8,7) ← the_storm_isles_apart, pilots_for_the_crossing: available `zin_einar_returned`, friend; join coalition. AI 100.
+- `the_great_war_at_sea` **The Great War at Sea** (10,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
+- `the_storm_isles_apart` **The Storm Isles Keep Apart** (9,6) ← the_great_war_at_sea; exclusive with pilots_for_the_crossing: spirit `storm_isles_apart`. AI 40; hist ×100.
+- `pilots_for_the_crossing` **Pilots for the Crossing** (11,6) ← the_great_war_at_sea; exclusive with the_storm_isles_apart: available `zin_western_crossing`, not at war; `call zin_tritons_join_crossing`; fleet +3. AI 10; hist ×0.
+- `storm_pilots_for_the_living` **Storm Pilots for the Living** (9,7) ← the_storm_isles_apart, pilots_for_the_crossing: available `zin_einar_returned`, friend; join coalition. AI 100.
 
 ### Icons
 
@@ -837,11 +837,11 @@ Start spirit (country history): `isle_moot_custom`.
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
 | A. The Isle Moot | 0–2 | 0–2 | start | Court |
-| B. Our Fathers' Banks | 3–6 | 0–4 | start; exclusive | Defy the king or seek the brokers |
-| C. The Isle Harbours | 7–10 | 0–3 | start | Economy |
-| D. The Isle Boats | 11–13 | 0–2 | start | Navy |
-| E. Charter or Coves | 14–16 | 0–2 | start; exclusive | Piracy; chart house or haven |
-| F. The Great War at Sea | 7–10 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Late |
+| B. Our Fathers' Banks | 7–10 | 0–4 | start; exclusive | Defy the king or seek the brokers |
+| C. The Isle Harbours | 4–6 | 0–3 | start | Economy |
+| D. The Isle Boats | 12–14 | 0–2 | start | Navy |
+| E. Charter or Coves | 16–18 | 0–2 | start; exclusive | Piracy; chart house or haven |
+| F. The Great War at Sea | 10–12 | 5–7 | `zin_war_of_last_crowns` or `zin_western_crossing` | Late |
 | G. Strangers | 18 | 0 | start | Safe harbour |
 
 **A. The Isle Moot.**
@@ -849,52 +849,52 @@ Start spirit (country history): `isle_moot_custom`.
 - `the_isle_moot` **The Isle Moot** (1,0) 70d: political power 75. AI 100.
 - `elders_of_the_isles` **Elders of the Isles** (0,1) ← the_isle_moot: stability 0.03.
 - `the_fishers_voice` **The Fishers' Voice** (2,1) ← the_isle_moot: political power 25.
-- `the_moot_stone` **The Moot Stone** (1,2) 70d ← elders_of_the_isles, the_fishers_voice: swap spirit `isle_moot_custom` → `moot_stone`.
+- `the_moot_stone` **The Moot Stone** (0,2) 70d ← elders_of_the_isles, the_fishers_voice: swap spirit `isle_moot_custom` → `moot_stone`.
 
 **B. Our Fathers' Banks.**
 
-- `our_fathers_banks` **Our Fathers' Banks** (4,0): political power 25. AI 30.
-- `boats_on_the_banks` **Boats on the Banks** (3,1) ← our_fathers_banks: political power 25.
-- `watch_the_kings_galleys` **Watch the King's Galleys** (5,1) ← our_fathers_banks: available Nondondor exists; building coastal_bunker 1 random_coastal.
+- `our_fathers_banks` **Our Fathers' Banks** (9,0): political power 25. AI 30.
+- `boats_on_the_banks` **Boats on the Banks** (8,1) ← our_fathers_banks: political power 25.
+- `watch_the_kings_galleys` **Watch the King's Galleys** (10,1) ← our_fathers_banks: available Nondondor exists; building coastal_bunker 1 random_coastal.
 - ★ `defy_the_king` **Defy the King** (3,2) ← boats_on_the_banks, watch_the_kings_galleys; exclusive with seek_the_brokers.
 - ★ `seek_the_brokers` **Seek the Brokers' Judgment** (5,2) ← boats_on_the_banks, watch_the_kings_galleys; exclusive with defy_the_king.
-- `the_banks_fleet` **The Banks Fleet** (3,3) ← defy_the_king: spirit `banks_fleet`.
-- `the_banks_accord_kept` **The Banks Accord** (5,3) ← seek_the_brokers, defy_the_king: available global flag `zin_tritons_banks_accord`; stability 0.05; piracy −2.
-- `call_on_friends` **Call on Friends** (3,4) ← the_banks_fleet: available `variable zin_gathering_dark above 24`; `call zin_regional_seite_islands_ask_guarantee`. AI 20.
+- `the_banks_fleet` **The Banks Fleet** (7,3) ← defy_the_king: spirit `banks_fleet`.
+- `the_banks_accord_kept` **The Banks Accord** (9,3) ← seek_the_brokers, defy_the_king: available global flag `zin_tritons_banks_accord`; stability 0.05; piracy −2.
+- `call_on_friends` **Call on Friends** (7,4) ← the_banks_fleet: available `variable zin_gathering_dark above 24`; `call zin_regional_seite_islands_ask_guarantee`. AI 20.
 
 **C. The Isle Harbours.**
 
-- `the_isle_harbours` **The Isle Harbours** (8,0): building naval_base 1 random_coastal. AI 20.
-- `drying_racks` **Drying Racks** (7,1) ← the_isle_harbours: political power 25.
-- `boatwrights` **Boatwrights** (9,1) ← the_isle_harbours: building dockyard 1 random_coastal.
-- `the_isle_market` **The Isle Market** (8,2) ← drying_racks, boatwrights: building industrial_complex 1 capital.
-- `stores_of_salt_fish` **Stores of Salt Fish** (8,3) ← the_isle_market: stability 0.03.
+- `the_isle_harbours` **The Isle Harbours** (5,0): building naval_base 1 random_coastal. AI 20.
+- `drying_racks` **Drying Racks** (4,1) ← the_isle_harbours: political power 25.
+- `boatwrights` **Boatwrights** (6,1) ← the_isle_harbours: building dockyard 1 random_coastal.
+- `the_isle_market` **The Isle Market** (4,2) ← drying_racks, boatwrights: building industrial_complex 1 capital.
+- `stores_of_salt_fish` **Stores of Salt Fish** (4,3) ← the_isle_market: stability 0.03.
 
 **D. The Isle Boats.**
 
-- `isle_boats` **The Isle Boats** (12,0): research {zin_cat_galleys} 0.5×1. AI 15.
-- `the_fishing_fleet_armed` **The Fishing Fleet Armed** (11,1) ← isle_boats: spirit `armed_fishers`.
-- `the_moots_captain` **The Moot's Captain** (13,1) ← isle_boats: recruit `zin_regional_seite_islands_brann`; navy experience 5.
+- `isle_boats` **The Isle Boats** (13,0): research {zin_cat_galleys} 0.5×1. AI 15.
+- `the_fishing_fleet_armed` **The Fishing Fleet Armed** (12,1) ← isle_boats: spirit `armed_fishers`.
+- `the_moots_captain` **The Moot's Captain** (14,1) ← isle_boats: recruit `zin_regional_seite_islands_brann`; navy experience 5.
 - `the_banks_squadron` **The Banks Squadron** (12,2) 70d ← the_fishing_fleet_armed, the_moots_captain: spirit `banks_squadron`.
 
 **E. Charter or Coves.**
 
-- `the_pupor_question` **The Pupor Question** (15,0): political power 25. AI 30.
+- `the_pupor_question` **The Pupor Question** (17,0): political power 25. AI 30.
 - ★ `join_the_charter` **Join the Sealed Chart** (14,1) ← the_pupor_question; exclusive with the_free_coves.
 - ★ `the_free_coves` **The Free Coves** (16,1) ← the_pupor_question; exclusive with join_the_charter.
-- `charter_watch` **The Charter Watch** (14,2) ← join_the_charter: piracy −2; navy experience 5.
-- `cove_raiders` **Cove Raiders** (16,2) ← the_free_coves: piracy +3; political power 50.
+- `charter_watch` **The Charter Watch** (16,2) ← join_the_charter: piracy −2; navy experience 5.
+- `cove_raiders` **Cove Raiders** (18,2) ← the_free_coves: piracy +3; political power 50.
 
 **F. The Great War at Sea.**
 
-- `the_great_war_at_sea` **The Great War at Sea** (8,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
-- `the_isles_keep_apart` **The Isles Keep Apart** (7,6) ← the_great_war_at_sea: spirit `isles_apart`. AI 50; hist ×10.
-- `boats_for_the_crossing` **Boats for the Crossing** (9,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +2; political power 25. AI 15; hist ×0.5.
-- `fishers_for_the_living` **Fishers for the Living** (8,7) ← the_isles_keep_apart, boats_for_the_crossing: available `zin_einar_returned`, friend; join coalition. AI 100.
+- `the_great_war_at_sea` **The Great War at Sea** (11,5): available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 25. AI 200.
+- `the_isles_keep_apart` **The Isles Keep Apart** (10,6) ← the_great_war_at_sea: spirit `isles_apart`. AI 50; hist ×10.
+- `boats_for_the_crossing` **Boats for the Crossing** (12,6) ← the_great_war_at_sea: available `zin_western_crossing`; fleet +2; political power 25. AI 15; hist ×0.5.
+- `fishers_for_the_living` **Fishers for the Living** (10,7) ← the_isles_keep_apart, boats_for_the_crossing: available `zin_einar_returned`, friend; join coalition. AI 100.
 
 **G. Strangers.**
 
-- `harbour_for_strangers` **A Harbour for Strangers** (18,0): safe harbour; stability 0.02. Icon `harbour_lake`. AI 10; hist ×0.
+- `harbour_for_strangers` **A Harbour for Strangers** (15,0): safe harbour; stability 0.02. Icon `harbour_lake`. AI 10; hist ×0.
 
 ### Icons
 
@@ -962,7 +962,7 @@ The branch hangs from `the_moot_stone`. Its decisions, events, relics and script
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_fathers_fished_under_the_league` | The Fathers Fished Under the League | `heir_rolls` | the_moot_stone | — | 1,3 | 70 | — | flag `zin_deep_fathers_refuse`; stab 0.03 | base 15 |
+| `the_fathers_fished_under_the_league` | The Fathers Fished Under the League | `heir_rolls` | the_moot_stone | — | 0,3 | 70 | — | flag `zin_deep_fathers_refuse`; stab 0.03 | base 15 |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 

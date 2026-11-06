@@ -180,26 +180,27 @@ test('Mutual exclusions are written on both focuses and name focuses of the tree
 
 test('The copy blocks put each module root where the spec says and carry the module with it', () => {
   const rootAt = (id, module) => OWN[id].copy.find(c => c.module === module).root_at;
-  assert.deepEqual(rootAt('regional_alerhia', 'E2'), [15, 2]);
+  assert.deepEqual(rootAt('regional_alerhia', 'E2'), [7, 2]);
   assert.deepEqual(rootAt('regional_alerhia', 'E4'), [18, 1]);
-  assert.deepEqual(rootAt('regional_miaed', 'E2'), [10, 1]);
-  assert.deepEqual(rootAt('regional_plutondo', 'E4'), [15, 1]);
-  assert.deepEqual(rootAt('regional_mora', 'E5'), [14, 1]);
-  assert.deepEqual(rootAt('regional_nara', 'I7'), [22, 1]);
-  assert.deepEqual(rootAt('regional_howan', 'I3'), [21, 1]);
-  assert.deepEqual(rootAt('regional_elvana', 'S2'), [12, 1]);
+  assert.deepEqual(rootAt('regional_miaed', 'E2'), [17, 1]);
+  assert.deepEqual(rootAt('regional_plutondo', 'E4'), [7, 1]);
+  assert.deepEqual(rootAt('regional_mora', 'E5'), [13, 1]);
+  assert.deepEqual(rootAt('regional_nara', 'I7'), [17, 1]);
+  assert.deepEqual(rootAt('regional_howan', 'I3'), [17, 1]);
+  assert.deepEqual(rootAt('regional_elvana', 'S2'), [9, 1]);
   const pos = (id, key) => absolutePositions(eff(id)).pos.get(key);
-  assert.deepEqual(pos('regional_alerhia', 'riders_of_the_dunes'), { x: 14, y: 4 });
-  assert.deepEqual(pos('regional_alerhia', 'close_the_houses'), { x: 18, y: 4 });
-  assert.deepEqual(pos('regional_nara', 'masters_of_the_southern_seas'), { x: 22, y: 4 });
-  assert.deepEqual(pos('regional_howan', 'songs_for_strangers'), { x: 21, y: 3 });
-  assert.deepEqual(pos('regional_the_lands_of_light', 'orchards_and_vines'), { x: 20, y: 2 });
-  assert.deepEqual(pos('regional_elvana', 'ready_for_the_noon_league'), { x: 13, y: 3 });
-  // every East tree places E9 with its root at (14,6)
-  for (const id of IDS.filter(i => EXPECT[i].region === 'east')) assert.deepEqual(pos(id, 'question_of_the_east'), { x: 14, y: 6 }, id);
-  // every Islands tree places I9 at (13,6); every Sun tree S10 at (12,6)
-  for (const id of IDS.filter(i => EXPECT[i].region === 'islands')) assert.deepEqual(pos(id, 'the_storm_years'), { x: 13, y: 6 }, id);
-  for (const id of IDS.filter(i => EXPECT[i].region === 'sun')) assert.deepEqual(pos(id, 'when_shadows_reach_the_sun'), { x: 12, y: 6 }, id);
+  assert.deepEqual(pos('regional_alerhia', 'riders_of_the_dunes'), { x: 6, y: 4 });
+  assert.deepEqual(pos('regional_alerhia', 'close_the_houses'), { x: 17, y: 4 });
+  assert.deepEqual(pos('regional_nara', 'masters_of_the_southern_seas'), { x: 15, y: 4 });
+  assert.deepEqual(pos('regional_howan', 'songs_for_strangers'), { x: 16, y: 3 });
+  assert.deepEqual(pos('regional_the_lands_of_light', 'orchards_and_vines'), { x: 16, y: 3 });
+  assert.deepEqual(pos('regional_elvana', 'ready_for_the_noon_league'), { x: 10, y: 4 });
+  // every East tree places E9 with its root on row 6, every Islands tree I9 and every Sun tree S10 too
+  const late = { east: ['E9', 'question_of_the_east'], islands: ['I9', 'the_storm_years'], sun: ['S10', 'when_shadows_reach_the_sun'] };
+  for (const id of IDS) {
+    const [module, key] = late[EXPECT[id].region];
+    assert.deepEqual(pos(id, key), { x: rootAt(id, module)[0], y: 6 }, id);
+  }
 });
 
 test('Copied focuses take the tree prefix and the module spirits are re-declared under it', () => {
@@ -474,8 +475,12 @@ test('Negative: a copy of a module the shared tree lacks is reported', async () 
   const a = await analyse(own => { own.regional_erco.copy[0].module = 'E99'; });
   assert(a.problems.some(p => p.code === 'copy' && /no focus tagged module E99/.test(p.message)));
 });
+test('Negative: a copy position for a focus outside its module is reported', async () => {
+  const a = await analyse(own => { own.regional_erco.copy[0].positions = { no_such_focus: [0, 9] }; });
+  assert(a.problems.some(p => p.code === 'copy' && /positions\.no_such_focus is not a focus of module/.test(p.message)));
+});
 test('Negative: a copied position on top of an own focus is reported', async () => {
-  await fails(own => { own.regional_erco.copy[0].root_at = [10, 1]; }, 'duplicate_position');
+  await fails(own => { const own0 = own.regional_erco.focuses.find(f => f.y === own.regional_erco.copy[0].root_at[1]); own.regional_erco.copy[0].root_at = [own0.x, own0.y]; }, 'duplicate_position');
 });
 test('Negative: a banned secret name in a text is reported', async () => {
   await fails(own => { own.regional_gondolin.focuses[0].desc = 'Afrit holds the Hidden Council in the northern hall.'; }, 'secret_leak');

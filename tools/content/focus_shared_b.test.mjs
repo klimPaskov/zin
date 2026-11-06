@@ -347,7 +347,7 @@ test('Negative: duplicate keys, missing prerequisites, misplaced focuses and bad
   await failsWith(r => r.shared_north_lands.focuses.push({ ...focus(r, 'shared_north_lands', 'timber_rights'), x: 30, y: 9 }), 'duplicate_key', /timber_rights/);
   await failsWith(r => focus(r, 'shared_north_lands', 'timber_rights').prerequisite = [['no_such_focus']], 'prerequisite_missing', /no_such_focus/);
   await failsWith(r => { focus(r, 'shared_north_lands', 'timber_rights').y = 0; }, 'prerequisite_above');
-  await failsWith(r => { Object.assign(focus(r, 'shared_north_lands', 'timber_rights'), { x: 8, y: 2 }); }, 'duplicate_position');
+  await failsWith(r => { const t = focus(r, 'shared_north_lands', 'timber_rights'), o = r.shared_north_lands.focuses.find(f => f !== t && f.y === t.y); Object.assign(t, { x: o.x, y: o.y }); }, 'duplicate_position');
   await failsWith(r => { focus(r, 'shared_north_lands', 'timber_rights').days = 36; }, 'days_multiple');
   await failsWith(r => { focus(r, 'shared_north_lands', 'timber_rights').prerequisite = [['a_prosperous_crown']]; }, 'prerequisite_above');
 });

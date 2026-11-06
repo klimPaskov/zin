@@ -14,7 +14,7 @@ The tree is also the **module library** for the Dark Lands tier B trees. Its mod
 | Tier | C (shared) |
 | Countries (17) | The Darks, Colost, Dunbulinor, Fondor, Bold, Dark Gate, Belonton, Beriath, Britadon, Dun, Gord, Gull Kingdom, Lestern Isles, Sungodor, The Doltu, Wild Lands, Zuriath |
 | Focuses | 57 (root and modules D1 to D12) |
-| Width | columns 0 to 31, rows 0 to 8 |
+| Width | columns 0 to 26, rows 0 to 8 |
 | Events | namespace `zin_shared_dark_lands` |
 | Spirits | `zin_shared_dark_lands_<key>` |
 
@@ -90,7 +90,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `hall_of_the_hold` | The Hall of [ROOT.GetName] | – | – | 16,0 | 70 | political_power 50; stability 0.02; event `the_holds_fire` | 100 | `war_drums` |
+| `hall_of_the_hold` | The Hall of [ROOT.GetName] | – | – | 13,0 | 70 | political_power 50; stability 0.02; event `the_holds_fire` | 100 | `war_drums` |
 
 ### D1. The Hold's Fire
 
@@ -100,10 +100,10 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `the_chiefs_word` | The Chief's Word | hall_of_the_hold | – | 1,1 | 35 | stability 0.03; political_power 25 | 30 | `seal_royal` |
 | `the_clan_meet` | The Clan-Meet | hall_of_the_hold | – | 3,1 | 35 | add_spirit clan_meet | 25 | `council_table` |
-| `one_chief_one_fire` | One Chief, One Fire | the_chiefs_word / the_clan_meet | every_clan_a_voice | 1,2 | 70 | add_spirit chiefs_fire; remove_spirit clan_meet | 20; hist ×1.5 | `crown_iron` |
-| `every_clan_a_voice` | Every Clan a Voice | the_chiefs_word / the_clan_meet | one_chief_one_fire | 3,2 | 70 | swap_spirit clan_meet → every_clan | 20 | `banner_league` |
-| `the_great_hall` | The Great Hall of [ROOT.GetName] | one_chief_one_fire / every_clan_a_voice | – | 2,3 | 70 | political_power 50; stability 0.05 | 20 | `throne_gold` |
-| `feast_of_the_hold` | Feast of the Hold | the_great_hall | – | 2,4 | 35 | stability 0.03; war_support 0.03 | 15 | `feast_table` |
+| `one_chief_one_fire` | One Chief, One Fire | the_chiefs_word / the_clan_meet | every_clan_a_voice | 0,2 | 70 | add_spirit chiefs_fire; remove_spirit clan_meet | 20; hist ×1.5 | `crown_iron` |
+| `every_clan_a_voice` | Every Clan a Voice | the_chiefs_word / the_clan_meet | one_chief_one_fire | 2,2 | 70 | swap_spirit clan_meet → every_clan | 20 | `banner_league` |
+| `the_great_hall` | The Great Hall of [ROOT.GetName] | one_chief_one_fire / every_clan_a_voice | – | 0,3 | 70 | political_power 50; stability 0.05 | 20 | `throne_gold` |
+| `feast_of_the_hold` | Feast of the Hold | the_great_hall | – | 0,4 | 35 | stability 0.03; war_support 0.03 | 15 | `feast_table` |
 
 ### D2. Forge-Pits and Herds
 
@@ -111,12 +111,12 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `forge_pits_of_the_hold` | Forge-Pits of [ROOT.GetName] | hall_of_the_hold | – | 6,1 | 70 | building arms_factory 1 @capital | 35 | `forge_anvil` |
-| `herds_of_the_hills` | Herds of the Hills | forge_pits_of_the_hold | – | 5,2 | 35 | add_spirit hill_herds | 20 | `herds` |
-| `slag_roads` | Roads of Slag | forge_pits_of_the_hold | – | 7,2 | 35 | building infrastructure 1 @random_owned | 15 | `roads_paved` |
-| `black_iron_seams` | Black Iron Seams | herds_of_the_hills | – | 5,3 | 35 | equipment zin_arms_equipment 300; building industrial_complex 1 @random_owned | 15 | `mine_cart` |
-| `market_of_the_holds` | A Market for the Holds | slag_roads | – | 7,3 | 35 | add_spirit hold_market | 15 | `market_stalls` |
-| `the_hold_provides` | The Hold Provides | black_iron_seams + market_of_the_holds | – | 6,4 | 70 | add_spirit hold_provides; building arms_factory 1 @random_owned | 15 | `foundry_fire` |
+| `forge_pits_of_the_hold` | Forge-Pits of [ROOT.GetName] | hall_of_the_hold | – | 5,1 | 70 | building arms_factory 1 @capital | 35 | `forge_anvil` |
+| `herds_of_the_hills` | Herds of the Hills | forge_pits_of_the_hold | – | 4,2 | 35 | add_spirit hill_herds | 20 | `herds` |
+| `slag_roads` | Roads of Slag | forge_pits_of_the_hold | – | 6,2 | 35 | building infrastructure 1 @random_owned | 15 | `roads_paved` |
+| `black_iron_seams` | Black Iron Seams | herds_of_the_hills | – | 4,3 | 35 | equipment zin_arms_equipment 300; building industrial_complex 1 @random_owned | 15 | `mine_cart` |
+| `market_of_the_holds` | A Market for the Holds | slag_roads | – | 6,3 | 35 | add_spirit hold_market | 15 | `market_stalls` |
+| `the_hold_provides` | The Hold Provides | black_iron_seams + market_of_the_holds | – | 4,4 | 70 | add_spirit hold_provides; building arms_factory 1 @random_owned | 15 | `foundry_fire` |
 
 ### D3. No Master but Our Own
 
@@ -124,11 +124,11 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `no_master_but_our_own` | No Master but Our Own | hall_of_the_hold | – | 10,1 | 35 | Sway −10 | 30; ×0.3 if sway ≥ 50; hist ×1 | `chain_broken` |
-| `return_cocanoors_gifts` | Return Cocanoor's Gifts | no_master_but_our_own | – | 9,2 | 35 | Sway −5; flag zin_dark_gifts_returned; Opinion Goldoroth −10 (gifts_returned) | 15; ×0 if sway ≥ 50 | `tribute_chest` |
-| `walls_of_the_hold` | Walls of [ROOT.GetName] | no_master_but_our_own | – | 11,2 | 35 | building bunker 2 @capital | 20 | `fort_wall` |
-| `the_proud_hall` | The Proud Hall | return_cocanoors_gifts + walls_of_the_hold | – | 10,3 | 70 | add_spirit proud_hall; Sway −10 | 15 | `banner_plain` |
-| `the_hall_answers_no_one` | The Hall Answers No One | the_proud_hall | – | 10,4 | 35 | Avail: flag zin_dark_refused_yoke or after 1752.1.1. war_support 0.10; building bunker 1 @capital | 25 | `orc_axe` |
+| `no_master_but_our_own` | No Master but Our Own | hall_of_the_hold | – | 9,1 | 35 | Sway −10 | 30; ×0.3 if sway ≥ 50; hist ×1 | `chain_broken` |
+| `return_cocanoors_gifts` | Return Cocanoor's Gifts | no_master_but_our_own | – | 8,2 | 35 | Sway −5; flag zin_dark_gifts_returned; Opinion Goldoroth −10 (gifts_returned) | 15; ×0 if sway ≥ 50 | `tribute_chest` |
+| `walls_of_the_hold` | Walls of [ROOT.GetName] | no_master_but_our_own | – | 10,2 | 35 | building bunker 2 @capital | 20 | `fort_wall` |
+| `the_proud_hall` | The Proud Hall | return_cocanoors_gifts + walls_of_the_hold | – | 8,3 | 70 | add_spirit proud_hall; Sway −10 | 15 | `banner_plain` |
+| `the_hall_answers_no_one` | The Hall Answers No One | the_proud_hall | – | 8,4 | 35 | Avail: flag zin_dark_refused_yoke or after 1752.1.1. war_support 0.10; building bunker 1 @capital | 25 | `orc_axe` |
 
 ### D4. Under the Iron Yoke
 
@@ -136,12 +136,12 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_iron_tithe` | The Iron Tithe | hall_of_the_hold | – | 14,1 | 35 | stability 0.05; political_power 25 | 60 | `tribute_chest` |
-| `warbands_for_cocanoor` | Warbands of [ROOT.GetName] for Cocanoor | the_iron_tithe | – | 13,2 | 35 | army_experience 10; Opinion Goldoroth +10 (warbands_sent) | 20 | `orc_axe` |
-| `a_chief_at_cocanoor` | A Chief at Cocanoor | the_iron_tithe | – | 15,2 | 35 | add_spirit chief_at_cocanoor | 20 | `council_table` |
-| `bear_the_yoke` | Bear the Yoke | warbands_for_cocanoor / a_chief_at_cocanoor | slip_the_yoke | 13,3 | 70 | Sway +10; political_power 50 | 20; hist ×2; ×0 if flag zin_dark_moot_member | `charter_golden` |
-| `slip_the_yoke` | Slip the Yoke | warbands_for_cocanoor / a_chief_at_cocanoor | bear_the_yoke | 15,3 | 70 | Avail: check zin_shared_dark_lands_goldoroth_busy, or global_flag zin_velkhar_body_destroyed. call zin_shared_dark_lands_gain_autonomy; Sway −15 | 10; hist ×0; free ×2 | `chain_broken` |
-| `the_yoke_lies_lighter` | The Yoke Lies Lighter | bear_the_yoke / slip_the_yoke | – | 14,4 | 35 | stability 0.05; political_power 25 | 15 | `scroll_treaty` |
+| `the_iron_tithe` | The Iron Tithe | hall_of_the_hold | – | 13,1 | 35 | stability 0.05; political_power 25 | 60 | `tribute_chest` |
+| `warbands_for_cocanoor` | Warbands of [ROOT.GetName] for Cocanoor | the_iron_tithe | – | 12,2 | 35 | army_experience 10; Opinion Goldoroth +10 (warbands_sent) | 20 | `orc_axe` |
+| `a_chief_at_cocanoor` | A Chief at Cocanoor | the_iron_tithe | – | 14,2 | 35 | add_spirit chief_at_cocanoor | 20 | `council_table` |
+| `bear_the_yoke` | Bear the Yoke | warbands_for_cocanoor / a_chief_at_cocanoor | slip_the_yoke | 11,3 | 70 | Sway +10; political_power 50 | 20; hist ×2; ×0 if flag zin_dark_moot_member | `charter_golden` |
+| `slip_the_yoke` | Slip the Yoke | warbands_for_cocanoor / a_chief_at_cocanoor | bear_the_yoke | 13,3 | 70 | Avail: check zin_shared_dark_lands_goldoroth_busy, or global_flag zin_velkhar_body_destroyed. call zin_shared_dark_lands_gain_autonomy; Sway −15 | 10; hist ×0; free ×2 | `chain_broken` |
+| `the_yoke_lies_lighter` | The Yoke Lies Lighter | bear_the_yoke / slip_the_yoke | – | 11,4 | 35 | stability 0.05; political_power 25 | 15 | `scroll_treaty` |
 
 ### D5. The Hearth-Iron
 
@@ -149,10 +149,10 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `oath_of_the_accord` | The Oath of the Accord | hall_of_the_hold | – | 17,1 | 35 | flag zin_dark_oath_sworn; Resolve +3; Opinion Dondor +10 (accord_oath) | 40; hist ×2 | `handshake_oath` |
-| `hills_with_beacons` | Beacons on Our Hills | oath_of_the_accord | – | 16,2 | 35 | building bunker 1 @capital; Resolve +2 | 20 | `beacon` |
-| `axes_for_the_accord` | Axes for the Accord | oath_of_the_accord | – | 18,2 | 35 | army_experience 10; add_spirit accord_kin | 20 | `orc_axe` |
-| `brutes_and_axes` | Brutes and Axes | hills_with_beacons + axes_for_the_accord | – | 17,3 | 70 | add_spirit brutes_and_axes_spirit; Resolve +5 | 15 | `alliance_rings` |
+| `oath_of_the_accord` | The Oath of the Accord | hall_of_the_hold | – | 16,2 | 35 | flag zin_dark_oath_sworn; Resolve +3; Opinion Dondor +10 (accord_oath) | 40; hist ×2 | `handshake_oath` |
+| `hills_with_beacons` | Beacons on Our Hills | oath_of_the_accord | – | 15,3 | 35 | building bunker 1 @capital; Resolve +2 | 20 | `beacon` |
+| `axes_for_the_accord` | Axes for the Accord | oath_of_the_accord | – | 17,3 | 35 | army_experience 10; add_spirit accord_kin | 20 | `orc_axe` |
+| `brutes_and_axes` | Brutes and Axes | hills_with_beacons + axes_for_the_accord | – | 15,4 | 70 | add_spirit brutes_and_axes_spirit; Resolve +5 | 15 | `alliance_rings` |
 
 ### D6. The Free Moot
 
@@ -160,10 +160,10 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `speak_at_the_moot_stone` | Speak at the Moot Stone | hall_of_the_hold | – | 21,1 | 35 | call zin_shared_dark_lands_moot_goodwill | 25 | `rune_stone` |
-| `answer_the_moot` | Answer the Moot | speak_at_the_moot_stone | – | 20,2 | 35 | Avail: global_flag zin_dark_free_moot; not flag zin_dark_moot_member. call zin_dark_join_free_moot | 0; 60 when available; ×0.3 if sway ≥ 50 | `banner_league` |
-| `call_the_moot` | Call the Moot | speak_at_the_moot_stone | – | 22,2 | 35 | Avail: not global_flag zin_dark_free_moot; check zin_shared_dark_lands_moot_allowed. call zin_dark_found_free_moot | 0; 30 when available; ×0.5 with check zin_shared_dark_lands_dulundur_free | `rune_stone` |
-| `the_moot_rides` | The Moot Rides | answer_the_moot / call_the_moot | – | 21,3 | 35 | Avail: flag zin_dark_moot_member; at_war. war_support 0.05; army_experience 10 | 100 when available | `war_drums` |
+| `speak_at_the_moot_stone` | Speak at the Moot Stone | hall_of_the_hold | – | 19,1 | 35 | call zin_shared_dark_lands_moot_goodwill | 25 | `rune_stone` |
+| `answer_the_moot` | Answer the Moot | speak_at_the_moot_stone | – | 18,2 | 35 | Avail: global_flag zin_dark_free_moot; not flag zin_dark_moot_member. call zin_dark_join_free_moot | 0; 60 when available; ×0.3 if sway ≥ 50 | `banner_league` |
+| `call_the_moot` | Call the Moot | speak_at_the_moot_stone | – | 20,2 | 35 | Avail: not global_flag zin_dark_free_moot; check zin_shared_dark_lands_moot_allowed. call zin_dark_found_free_moot | 0; 30 when available; ×0.5 with check zin_shared_dark_lands_dulundur_free | `rune_stone` |
+| `the_moot_rides` | The Moot Rides | answer_the_moot / call_the_moot | – | 18,4 | 35 | Avail: flag zin_dark_moot_member; at_war. war_support 0.05; army_experience 10 | 100 when available | `war_drums` |
 
 ### D7. Strangers from the South
 
@@ -171,12 +171,12 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `strangers_from_the_south` | Strangers from the South | hall_of_the_hold | – | 24,1 | 35 | Avail: variable zin_velkhar_pact above 0 or after 1750.1.1. event `strangers_at_the_hall` | 30 | `envoy` |
-| `send_them_back_south` | Send Them Back South | strangers_from_the_south | spoils_from_the_south | 23,2 | 35 | Pact −1; Opinion Velkhar −15 (south_refused); stability 0.03 | 30; hist ×3; ×0.2 if tributary and south | `chain_broken` |
-| `spoils_from_the_south` | Spoils from the South | strangers_from_the_south | send_them_back_south | 25,2 | 35 | Pact +1; equipment zin_arms_equipment 300; flag zin_dark_took_southern_gifts | 10; hist ×0.3; ×5 if tributary and south | `coin_chest` |
-| `the_long_memory` | The Long Memory | send_them_back_south | – | 23,3 | 35 | add_spirit long_memory | 20 | `book_lore` |
-| `the_southern_road` | The Southern Road | spoils_from_the_south | – | 25,3 | 35 | Avail: global_flag zin_velkhar_marches; variable zin_velkhar_pact above 1. war_support 0.10; army_experience 10 | 100 when available | `banner_black` |
-| `when_the_south_falls_silent` | When the South Falls Silent | the_long_memory / the_southern_road | – | 24,4 | 35 | Avail: global_flag zin_velkhar_body_destroyed. stability 0.05; war_support −0.05. Text: the southern camps are quiet; what remains of their master, no one at the hall can say | 100 when available | `silent_throne` |
+| `strangers_from_the_south` | Strangers from the South | hall_of_the_hold | – | 21,3 | 35 | Avail: variable zin_velkhar_pact above 0 or after 1750.1.1. event `strangers_at_the_hall` | 30 | `envoy` |
+| `send_them_back_south` | Send Them Back South | strangers_from_the_south | spoils_from_the_south | 20,4 | 35 | Pact −1; Opinion Velkhar −15 (south_refused); stability 0.03 | 30; hist ×3; ×0.2 if tributary and south | `chain_broken` |
+| `spoils_from_the_south` | Spoils from the South | strangers_from_the_south | send_them_back_south | 22,4 | 35 | Pact +1; equipment zin_arms_equipment 300; flag zin_dark_took_southern_gifts | 10; hist ×0.3; ×5 if tributary and south | `coin_chest` |
+| `the_long_memory` | The Long Memory | send_them_back_south | – | 20,5 | 35 | add_spirit long_memory | 20 | `book_lore` |
+| `the_southern_road` | The Southern Road | spoils_from_the_south | – | 22,5 | 35 | Avail: global_flag zin_velkhar_marches; variable zin_velkhar_pact above 1. war_support 0.10; army_experience 10 | 100 when available | `banner_black` |
+| `when_the_south_falls_silent` | When the South Falls Silent | the_long_memory / the_southern_road | – | 20,6 | 35 | Avail: global_flag zin_velkhar_body_destroyed. stability 0.05; war_support −0.05. Text: the southern camps are quiet; what remains of their master, no one at the hall can say | 100 when available | `silent_throne` |
 
 ### D8. The Sea of Darkness
 
@@ -184,11 +184,11 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `fishers_of_the_dark_sea` | Fishers of the Dark Sea | hall_of_the_hold | – | 28,1 | 70 | Avail: check zin_shared_dark_lands_on_dark_sea. building dockyard 1 @sea_of_darkness_coast; add_spirit dark_sea_fishers | 25 | `fishing_boats` |
-| `hide_and_reed_boats` | Hide and Reed Boats | fishers_of_the_dark_sea | – | 27,2 | 35 | navy_experience 10; research [zin_cat_galleys] 50% ×1 | 15 | `galley_oars` |
-| `watch_for_black_sails` | Watch for Black Sails | fishers_of_the_dark_sea | – | 29,2 | 35 | add_spirit black_sail_watch; building coastal_bunker 1 @random_coastal | 20 | `corsair_raider` |
-| `harbour_of_the_hold` | Harbour of [ROOT.GetName] | hide_and_reed_boats + watch_for_black_sails | – | 28,3 | 70 | building naval_base 1 @sea_of_darkness_coast; building naval_base 1 @sea_of_darkness_coast (site key: a random owned state with `zin_is_site_sea_of_darkness_coast`, so the bases count toward sea mastery) | 15 | `harbour_lake` |
-| `swing_of_the_dark_seas` | The Swing of the Dark Seas | harbour_of_the_hold | – | 28,4 | 35 | add_spirit dark_sea_traders; political_power 50 | 15 | `warship_sail` |
+| `fishers_of_the_dark_sea` | Fishers of the Dark Sea | hall_of_the_hold | – | 23,1 | 70 | Avail: check zin_shared_dark_lands_on_dark_sea. building dockyard 1 @sea_of_darkness_coast; add_spirit dark_sea_fishers | 25 | `fishing_boats` |
+| `hide_and_reed_boats` | Hide and Reed Boats | fishers_of_the_dark_sea | – | 24,2 | 35 | navy_experience 10; research [zin_cat_galleys] 50% ×1 | 15 | `galley_oars` |
+| `watch_for_black_sails` | Watch for Black Sails | fishers_of_the_dark_sea | – | 22,2 | 35 | add_spirit black_sail_watch; building coastal_bunker 1 @random_coastal | 20 | `corsair_raider` |
+| `harbour_of_the_hold` | Harbour of [ROOT.GetName] | hide_and_reed_boats + watch_for_black_sails | – | 24,3 | 70 | building naval_base 1 @sea_of_darkness_coast; building naval_base 1 @sea_of_darkness_coast (site key: a random owned state with `zin_is_site_sea_of_darkness_coast`, so the bases count toward sea mastery) | 15 | `harbour_lake` |
+| `swing_of_the_dark_seas` | The Swing of the Dark Seas | harbour_of_the_hold | – | 24,4 | 35 | add_spirit dark_sea_traders; political_power 50 | 15 | `warship_sail` |
 
 ### D9. The Dead on the Shore
 
@@ -196,9 +196,9 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `dead_on_our_shore` | Dead on Our Shore | hall_of_the_hold | – | 31,1 | 35 | Avail: check zin_shared_dark_lands_faces_the_north; global_flag zin_zol_rising. building coastal_bunker 1 @random_coastal; army_experience 5 | 0; 200 when available | `black_hulls` |
-| `fire_on_the_beaches` | Fire on the Beaches | dead_on_our_shore | – | 31,2 | 35 | add_spirit beach_fires. Text: "Fire breaks their shapes. It does not end them." | 100 | `beacon` |
-| `the_living_stand_together` | The Living Stand Together | fire_on_the_beaches | – | 31,3 | 35 | Avail: at_war_with Zol. call zin_shared_dark_lands_access_against_dead; Tension −5 | 100 | `handshake_oath` |
+| `dead_on_our_shore` | Dead on Our Shore | hall_of_the_hold | – | 26,1 | 35 | Avail: check zin_shared_dark_lands_faces_the_north; global_flag zin_zol_rising. building coastal_bunker 1 @random_coastal; army_experience 5 | 0; 200 when available | `black_hulls` |
+| `fire_on_the_beaches` | Fire on the Beaches | dead_on_our_shore | – | 26,2 | 35 | add_spirit beach_fires. Text: "Fire breaks their shapes. It does not end them." | 100 | `beacon` |
+| `the_living_stand_together` | The Living Stand Together | fire_on_the_beaches | – | 26,3 | 35 | Avail: at_war_with Zol. call zin_shared_dark_lands_access_against_dead; Tension −5 | 100 | `handshake_oath` |
 
 ### D10. Kin of the Hold
 
@@ -209,10 +209,10 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Hall
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_warrens_below` | The Warrens Below | – | – | 1,6 | 35 | allow_branch and Avail: check zin_people_includes_goblins. manpower 2000; add_spirit warrens | 30 | `goblin_raiders` |
-| `knife_runners` | Knife-Runners | the_warrens_below | – | 1,7 | 35 | research [zin_cat_bows] 50% ×1; army_experience 5 | 20 | `goblin_raiders` |
-| `troll_kin_of_the_hold` | Troll-Kin of [ROOT.GetName] | – | – | 3,6 | 35 | allow_branch and Avail: check zin_people_includes_trolls. equipment zin_troll_gear_equipment 200; add_spirit troll_kin | 30 | `troll_club` |
-| `ogre_chiefs` | Ogre Chiefs | – | – | 5,6 | 35 | allow_branch and Avail: check zin_people_includes_ogres. equipment zin_ogre_gear_equipment 200; add_spirit ogre_chiefs_spirit | 30 | `troll_club` |
+| `the_warrens_below` | The Warrens Below | – | – | 3,6 | 35 | allow_branch and Avail: check zin_people_includes_goblins. manpower 2000; add_spirit warrens | 30 | `goblin_raiders` |
+| `knife_runners` | Knife-Runners | the_warrens_below | – | 3,7 | 35 | research [zin_cat_bows] 50% ×1; army_experience 5 | 20 | `goblin_raiders` |
+| `troll_kin_of_the_hold` | Troll-Kin of [ROOT.GetName] | – | – | 5,6 | 35 | allow_branch and Avail: check zin_people_includes_trolls. equipment zin_troll_gear_equipment 200; add_spirit troll_kin | 30 | `troll_club` |
+| `ogre_chiefs` | Ogre Chiefs | – | – | 7,6 | 35 | allow_branch and Avail: check zin_people_includes_ogres. equipment zin_ogre_gear_equipment 200; add_spirit ogre_chiefs_spirit | 30 | `troll_club` |
 
 Texts of these focuses speak of "the warrens below the hall" and "the big folk of the hills"; no text names a hold of this tree as goblin or ogre.
 
@@ -222,9 +222,9 @@ Texts of these focuses speak of "the warrens below the hall" and "the big folk o
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `hearth_speakers` | The Hearth Speakers | – | – | 7,6 | 35 | allow_branch and Avail: ideology light. add_spirit hearth_speakers_spirit; stability 0.05 | 50 | `beacon` |
-| `the_warchiefs_host` | The Warchief's Host | – | – | 8,6 | 35 | allow_branch and Avail: ideology dominion. add_spirit warchiefs_host; political_power 25 | 50 | `war_drums` |
-| `heralds_of_the_south` | Heralds of the South | – | – | 9,6 | 35 | allow_branch and Avail: ideology shadow. add_spirit heralds; war_support 0.10 | 50 | `banner_black` |
+| `hearth_speakers` | The Hearth Speakers | – | – | 9,6 | 35 | allow_branch and Avail: ideology light. add_spirit hearth_speakers_spirit; stability 0.05 | 50 | `beacon` |
+| `the_warchiefs_host` | The Warchief's Host | – | – | 11,6 | 35 | allow_branch and Avail: ideology dominion. add_spirit warchiefs_host; political_power 25 | 50 | `war_drums` |
+| `heralds_of_the_south` | Heralds of the South | – | – | 24,6 | 35 | allow_branch and Avail: ideology shadow. add_spirit heralds; war_support 0.10 | 50 | `banner_black` |
 
 ### D12. The Hold at War
 
@@ -232,10 +232,10 @@ Texts of these focuses speak of "the warrens below the hall" and "the big folk o
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_hold_at_war` | [ROOT.GetName] at War | – | – | 14,6 | 21 | Avail: at_war. war_support 0.10; manpower 1000 | 0; 300 when available | `war_drums` |
-| `hold_the_hall` | Hold the Hall | the_hold_at_war | – | 13,7 | 21 | building bunker 1 @capital; timed_spirit hold_the_hall_spirit 180 | 100 | `fort_wall` |
-| `raiders_of_the_hold` | Raiders of the Hold | the_hold_at_war | – | 15,7 | 21 | army_experience 15; timed_spirit hold_raiders 180 | 100 | `goblin_raiders` |
-| `the_holds_peace` | The Hold's Peace | hold_the_hall / raiders_of_the_hold | – | 14,8 | 35 | Avail: not at_war. stability 0.10; war_support −0.05 | 100 | `olive_branch` |
+| `the_hold_at_war` | [ROOT.GetName] at War | – | – | 22,6 | 21 | Avail: at_war. war_support 0.10; manpower 1000 | 0; 300 when available | `war_drums` |
+| `hold_the_hall` | Hold the Hall | the_hold_at_war | – | 21,7 | 21 | building bunker 1 @capital; timed_spirit hold_the_hall_spirit 180 | 100 | `fort_wall` |
+| `raiders_of_the_hold` | Raiders of the Hold | the_hold_at_war | – | 23,7 | 21 | army_experience 15; timed_spirit hold_raiders 180 | 100 | `goblin_raiders` |
+| `the_holds_peace` | The Hold's Peace | hold_the_hall / raiders_of_the_hold | – | 21,8 | 35 | Avail: not at_war. stability 0.10; war_support −0.05 | 100 | `olive_branch` |
 
 ### Spirits
 

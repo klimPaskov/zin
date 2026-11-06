@@ -14,7 +14,7 @@ Triton's Islands have no great power and no mechanics spec. This spec therefore 
 | Tier | C (shared) |
 | Countries (28) | Fineger, Hiohon, Tses - The Vestes, Ziza, Aatah, Amarelo, Anbei, Arpos, Beemste, Benan, Bono, Cheko, Dani, Hesos, Kile Islands, Kim, Kusu, Lemo, Li, Mondeluz, Previous Dark, Santon, Sondor, The Cursed Square, The Lens, Tined, Urbolon, Windy Lands (exactly the tier C list in [01_tiers_and_coverage.md](../01_tiers_and_coverage.md)) |
 | Focuses | 52 (within the tier C size of 40 to 70; one island sees 45 to 52, by its branches) |
-| Grid | x 0–25, y 0–8 |
+| Grid | x 0–29, y 0–8 |
 | Events | namespace `zin_shared_tritons_islands` |
 | Spirits | `zin_shared_tritons_islands_<key>` |
 
@@ -68,18 +68,18 @@ The diplomacy spec's joining rule `zin_faction_rule_join_crossing` admits Triton
 
 | Branch | Columns | Rows | Opens (`allow_branch` on the root) | Drives |
 | --- | --- | --- | --- | --- |
-| R. The Island Hall | 0–2 | 0–2 | every country | Court |
-| E. Fish, Salt and Sail | 3–5 | 0–4 | every country | Economy |
-| N. The Island Boats | 6–8 | 0–3 | every country | Navy |
-| W. The Island Levy | 9–11 | 0–1 | people `men` | A small levy |
-| P. Charter or Coves | 12–17 | 0–3 | every country | Piracy; chart house, haven or neither |
-| C. The Old Charts | 18–20 | 0–2 | every country | Charts; range |
-| M. The Mainland Courts | 21–23 | 0–2 | every country | Trade; neutrality |
+| R. The Island Hall | 14–16 | 0–2 | every country | Court |
+| E. Fish, Salt and Sail | 2–4 | 0–4 | every country | Economy |
+| N. The Island Boats | 18–20 | 0–3 | every country | Navy |
+| W. The Island Levy | 22–24 | 0–2 | people `men` | A small levy |
+| P. Charter or Coves | 25–29 | 0–4 | every country | Piracy; chart house, haven or neither |
+| C. The Old Charts | 6–8 | 0–2 | every country | Charts; range |
+| M. The Mainland Courts | 10–12 | 0–2 | every country | Trade; neutrality |
 | H. The Houses of the First Light | 24 | 0 | every country | Afrit's footholds (public face) |
 | S. A Harbour for Any Sail | 25 | 0–1 | every country; the second focus hidden until the voyage north | Journey hook |
-| X. The Great War at Sea | 12–17 | 6–8 | every country; root needs a story flag | The final war |
-| O. Under a Greater Flag | 18–20 | 6–8 | `is_subject` | Life as a subject |
-| L. The Isle Council | 21–23 | 6–7 | ideology `light` | Council isles |
+| X. The Great War at Sea | 10–16 | 6–8 | every country; root needs a story flag | The final war |
+| O. Under a Greater Flag | 20–22 | 6–8 | `is_subject` | Life as a subject |
+| L. The Isle Council | 24–26 | 6–7 | ideology `light` | Council isles |
 
 `allow_branch` conditions: W `check zin_people_is_common_folk`; O `is_subject`; L `ideology light`; the focus `the_southern_ship` `check zin_tritons_ship_has_sailed` (global `zin_einar_stage` ≥ 6). Each root's `available` repeats its condition, so a stale layout never lets a wrong country take a branch.
 
@@ -109,21 +109,21 @@ Days are 35 unless shown. Every AI value is a base weight; "×f at …" entries 
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_island_hall` | The Island Hall of [ROOT.GetName] | `council_table` | — | — | 1,0 | 35 | political_power 50 | 100 |
-| `the_island_elders` | The Island Elders | `council_table` | the_island_hall | — | 0,1 | 35 | stability 0.03 | 20 |
-| `hearth_and_harbour` | Hearth and Harbour | `fishing_boats` | the_island_hall | — | 2,1 | 35 | political_power 25 | 15 |
-| `the_islanders_oath` | The Islanders' Oath | `handshake_oath` | the_island_elders or hearth_and_harbour | — | 1,2 | 70 | political_power 50; stability 0.03; add_spirit islanders_oath | 15 |
+| `the_island_hall` | The Island Hall of [ROOT.GetName] | `council_table` | — | — | 15,0 | 35 | political_power 50 | 100 |
+| `the_island_elders` | The Island Elders | `council_table` | the_island_hall | — | 14,1 | 35 | stability 0.03 | 20 |
+| `hearth_and_harbour` | Hearth and Harbour | `fishing_boats` | the_island_hall | — | 16,1 | 35 | political_power 25 | 15 |
+| `the_islanders_oath` | The Islanders' Oath | `handshake_oath` | the_island_elders or hearth_and_harbour | — | 14,2 | 70 | political_power 50; stability 0.03; add_spirit islanders_oath | 15 |
 
 ### E. Fish, Salt and Sail (every country)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `fish_salt_and_sail` | Fish, Salt and Sail | `fishing_boats` | — | — | 4,0 | 35 | building industrial_complex 1 capital | 25 |
-| `the_drying_sheds` | The Drying Sheds | `granary` | fish_salt_and_sail | — | 3,1 | 35 | political_power 25; add_spirit drying_sheds | 12 |
-| `the_salt_pans` | The Salt Pans | `market_stalls` | fish_salt_and_sail | — | 5,1 | 35 | political_power 25 | 10 |
-| `the_boatyard` | The Boatyard | `shipwright_yard` | the_drying_sheds or the_salt_pans | — | 4,2 | 35 | building dockyard 1 random_coastal | 12 |
-| `the_island_market` | The Island Market | `market_stalls` | the_boatyard | — | 4,3 | 35 | political_power 50 | 10 |
-| `stores_against_the_storm` | Stores Against the Storm | `granary` | the_island_market | — | 4,4 | 35 | stability 0.05 | 10 |
+| `fish_salt_and_sail` | Fish, Salt and Sail | `fishing_boats` | — | — | 3,0 | 35 | building industrial_complex 1 capital | 25 |
+| `the_drying_sheds` | The Drying Sheds | `granary` | fish_salt_and_sail | — | 2,1 | 35 | political_power 25; add_spirit drying_sheds | 12 |
+| `the_salt_pans` | The Salt Pans | `market_stalls` | fish_salt_and_sail | — | 4,1 | 35 | political_power 25 | 10 |
+| `the_boatyard` | The Boatyard | `shipwright_yard` | the_drying_sheds or the_salt_pans | — | 2,2 | 35 | building dockyard 1 random_coastal | 12 |
+| `the_island_market` | The Island Market | `market_stalls` | the_boatyard | — | 2,3 | 35 | political_power 50 | 10 |
+| `stores_against_the_storm` | Stores Against the Storm | `granary` | the_island_market | — | 2,4 | 35 | stability 0.05 | 10 |
 
 Building keys are the engine keys the economy spec keeps and renames (`industrial_complex` Guild Workshops, `dockyard` Shipwrights).
 
@@ -131,19 +131,19 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_island_boats` | The Island Boats | `harbour_lake` | — | — | 7,0 | 35 | building naval_base 1 random_coastal | 20 |
-| `galleys_of_the_isle` | Galleys of the Isle | `galley_oars` | the_island_boats | — | 6,1 | 35 | research [zin_cat_galleys] 0.5 ×1 | 10 |
-| `island_pilots` | Island Pilots | `compass_rose` | the_island_boats | — | 8,1 | 35 | navy_experience 10; add_spirit island_pilots_spirit | 10 |
-| `the_sea_watch` | The Sea Watch | `lighthouse` | galleys_of_the_isle or island_pilots | — | 7,2 | 35 | building coastal_bunker 1 random_coastal | 8 |
-| `the_isle_squadron` | The Isle Squadron | `warship_sail` | the_sea_watch | — | 7,3 | 70 | add_spirit isle_squadron | 8 |
+| `the_island_boats` | The Island Boats | `harbour_lake` | — | — | 19,0 | 35 | building naval_base 1 random_coastal | 20 |
+| `galleys_of_the_isle` | Galleys of the Isle | `galley_oars` | the_island_boats | — | 18,1 | 35 | research [zin_cat_galleys] 0.5 ×1 | 10 |
+| `island_pilots` | Island Pilots | `compass_rose` | the_island_boats | — | 20,1 | 35 | navy_experience 10; add_spirit island_pilots_spirit | 10 |
+| `the_sea_watch` | The Sea Watch | `lighthouse` | galleys_of_the_isle or island_pilots | — | 18,2 | 35 | building coastal_bunker 1 random_coastal | 8 |
+| `the_isle_squadron` | The Isle Squadron | `warship_sail` | the_sea_watch | — | 18,3 | 70 | add_spirit isle_squadron | 8 |
 
 ### W. The Island Levy (people `men`)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_island_levy` | The Island Levy | `levy_muster` | — | — | 10,0 | 35 | available: check zin_people_is_common_folk; manpower 500; army_experience 5 | 10 |
-| `sea_soldiers` | Sea Soldiers | `sword_shield` | the_island_levy | — | 9,1 | 35 | add_spirit sea_soldiers_isle | 8 |
-| `isle_bows` | Bows of the Isle | `bow_archers` | the_island_levy | — | 11,1 | 35 | research [zin_cat_bows] 0.5 ×1 | 8 |
+| `the_island_levy` | The Island Levy | `levy_muster` | — | — | 23,0 | 35 | available: check zin_people_is_common_folk; manpower 500; army_experience 5 | 10 |
+| `sea_soldiers` | Sea Soldiers | `sword_shield` | the_island_levy | — | 22,1 | 35 | add_spirit sea_soldiers_isle | 8 |
+| `isle_bows` | Bows of the Isle | `bow_archers` | the_island_levy | — | 24,2 | 35 | research [zin_cat_bows] 0.5 ×1 | 8 |
 
 ### P. Charter or Coves (every country)
 
@@ -151,34 +151,34 @@ Building keys are the engine keys the economy spec keeps and renames (`industria
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_pupor_question` | The Pupor Question | `sea_charts` | — | — | 14,0 | 35 | political_power 25; tooltip "Some islands keep the sea lanes. Some shelter those who prey on them." | 30 |
-| `join_the_pupor_charter` | Join the Sealed Chart | `sea_charts` | the_pupor_question | the_free_coves, keep_to_our_own_waters | 12,1 | 35 | side chart; piracy −2; `if` check zin_tritons_charter_exists: call zin_tritons_join_charter, `else` flag zin_tritons_charter_invited | 30; ×2 at piracy ≥ 40; hist ×3 |
-| `the_free_coves` | The Free Coves | `corsair_raider` | the_pupor_question | join_the_pupor_charter, keep_to_our_own_waters | 14,1 | 35 | side haven; piracy +3 | 15; ×2 at piracy ≥ 60; hist ×0 |
-| `keep_to_our_own_waters` | Keep to Our Own Waters | `fishing_boats` | the_pupor_question | join_the_pupor_charter, the_free_coves | 16,1 | 35 | add_spirit own_waters | 30 |
-| `charter_patrols` | Charter Patrols | `galley_oars` | join_the_pupor_charter | — | 12,2 | 35 | piracy −3; navy_experience 5 | 15 |
-| `courts_of_the_charter` | A Pirate Trial | `scroll_sealed` | charter_patrols | — | 12,3 | 35 | stability 0.03; event pirate_trial (`zin_shared_tritons_islands.1`) | 15 |
-| `the_cove_raiders` | The Cove Raiders | `corsair_raider` | the_free_coves | — | 14,2 | 35 | piracy +3; navy_experience 10 | 15 |
-| `sell_to_any_buyer` | Sell to Any Buyer | `coin_chest` | the_cove_raiders | — | 14,3 | 35 | political_power 50 | 15 |
-| `fishers_not_fighters` | Fishers, Not Fighters | `fishing_boats` | keep_to_our_own_waters | — | 16,2 | 35 | political_power 25; stability 0.02 | 15 |
-| `the_quiet_isle` | The Quiet Isle | `island_shrine` | fishers_not_fighters | — | 16,3 | 35 | stability 0.05 | 15 |
+| `the_pupor_question` | The Pupor Question | `sea_charts` | — | — | 27,0 | 35 | political_power 25; tooltip "Some islands keep the sea lanes. Some shelter those who prey on them." | 30 |
+| `join_the_pupor_charter` | Join the Sealed Chart | `sea_charts` | the_pupor_question | the_free_coves, keep_to_our_own_waters | 25,1 | 35 | side chart; piracy −2; `if` check zin_tritons_charter_exists: call zin_tritons_join_charter, `else` flag zin_tritons_charter_invited | 30; ×2 at piracy ≥ 40; hist ×3 |
+| `the_free_coves` | The Free Coves | `corsair_raider` | the_pupor_question | join_the_pupor_charter, keep_to_our_own_waters | 27,1 | 35 | side haven; piracy +3 | 15; ×2 at piracy ≥ 60; hist ×0 |
+| `keep_to_our_own_waters` | Keep to Our Own Waters | `fishing_boats` | the_pupor_question | join_the_pupor_charter, the_free_coves | 29,1 | 35 | add_spirit own_waters | 30 |
+| `charter_patrols` | Charter Patrols | `galley_oars` | join_the_pupor_charter | — | 25,3 | 35 | piracy −3; navy_experience 5 | 15 |
+| `courts_of_the_charter` | A Pirate Trial | `scroll_sealed` | charter_patrols | — | 25,4 | 35 | stability 0.03; event pirate_trial (`zin_shared_tritons_islands.1`) | 15 |
+| `the_cove_raiders` | The Cove Raiders | `corsair_raider` | the_free_coves | — | 27,2 | 35 | piracy +3; navy_experience 10 | 15 |
+| `sell_to_any_buyer` | Sell to Any Buyer | `coin_chest` | the_cove_raiders | — | 27,3 | 35 | political_power 50 | 15 |
+| `fishers_not_fighters` | Fishers, Not Fighters | `fishing_boats` | keep_to_our_own_waters | — | 29,2 | 35 | political_power 25; stability 0.02 | 15 |
+| `the_quiet_isle` | The Quiet Isle | `island_shrine` | fishers_not_fighters | — | 29,3 | 35 | stability 0.05 | 15 |
 
 ### C. The Old Charts (every country)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_old_charts` | The Old Charts | `sea_charts` | — | — | 19,0 | 35 | political_power 25; tooltip "Our forebears charted the Pupor Ocean and sold the charts to every crown." | 15 |
-| `charts_for_sale` | Charts for Sale | `map_unrolled` | the_old_charts | — | 18,1 | 35 | political_power 50 | 12 |
-| `soundings_of_the_pupor` | Soundings of the Pupor | `compass_rose` | the_old_charts | — | 20,1 | 35 | navy_experience 10 | 10 |
-| `the_chart_makers_guild` | The Chart-Makers' Guild | `map_unrolled` | charts_for_sale or soundings_of_the_pupor | — | 19,2 | 35 | add_spirit chart_makers | 10 |
+| `the_old_charts` | The Old Charts | `sea_charts` | — | — | 7,0 | 35 | political_power 25; tooltip "Our forebears charted the Pupor Ocean and sold the charts to every crown." | 15 |
+| `charts_for_sale` | Charts for Sale | `map_unrolled` | the_old_charts | — | 6,1 | 35 | political_power 50 | 12 |
+| `soundings_of_the_pupor` | Soundings of the Pupor | `compass_rose` | the_old_charts | — | 8,1 | 35 | navy_experience 10 | 10 |
+| `the_chart_makers_guild` | The Chart-Makers' Guild | `map_unrolled` | charts_for_sale or soundings_of_the_pupor | — | 6,2 | 35 | add_spirit chart_makers | 10 |
 
 ### M. The Mainland Courts (every country)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_mainland_courts` | The Mainland Courts | `envoy` | — | — | 22,0 | 35 | political_power 25 | 15 |
-| `envoys_to_the_west` | Envoys to the Western Shore | `envoy` | the_mainland_courts | — | 21,1 | 35 | add_spirit mainland_trade | 10 |
-| `a_word_from_parim` | A Word from Parim | `crown_gold` | the_mainland_courts | — | 23,1 | 35 | political_power 50; tooltip "Parim's tariffs reach even the islands." | 10 |
-| `island_neutrality` | Island Neutrality | `olive_branch` | envoys_to_the_west or a_word_from_parim | — | 22,2 | 35 | add_spirit island_neutrality_spirit | 10 |
+| `the_mainland_courts` | The Mainland Courts | `envoy` | — | — | 11,0 | 35 | political_power 25 | 15 |
+| `envoys_to_the_west` | Envoys to the Western Shore | `envoy` | the_mainland_courts | — | 10,1 | 35 | add_spirit mainland_trade | 10 |
+| `a_word_from_parim` | A Word from Parim | `crown_gold` | the_mainland_courts | — | 12,1 | 35 | political_power 50; tooltip "Parim's tariffs reach even the islands." | 10 |
+| `island_neutrality` | Island Neutrality | `olive_branch` | envoys_to_the_west or a_word_from_parim | — | 10,2 | 35 | add_spirit island_neutrality_spirit | 10 |
 
 ### H. The Houses of the First Light (every country)
 
@@ -186,14 +186,14 @@ The Afrit spec starts these countries at footholds 1 with cap 3, so one House (f
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `a_house_of_healing` | A House of Healing | `house_first_light` | — | — | 24,0 | 35 | available: not flag zin_afrit_houses_purged; not global_flag zin_afrit_revealed; call zin_afrit_add_footholds (`value` 1; the Afrit spec clamps it to the cap and its tooltip shows only the public name "Houses of the First Light"); stability 0.03; tooltip "The Houses of the First Light offer a hospital and a grain store." | 15; ×0 with flag zin_afrit_suspicious |
+| `a_house_of_healing` | A House of Healing | `house_first_light` | — | — | 29,0 | 35 | available: not flag zin_afrit_houses_purged; not global_flag zin_afrit_revealed; call zin_afrit_add_footholds (`value` 1; the Afrit spec clamps it to the cap and its tooltip shows only the public name "Houses of the First Light"); stability 0.03; tooltip "The Houses of the First Light offer a hospital and a grain store." | 15; ×0 with flag zin_afrit_suspicious |
 
 ### S. A Harbour for Any Sail (every country)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `a_harbour_for_any_sail` | A Harbour for Any Sail | `harbour_lake` | — | — | 25,0 | 35 | flag zin_einar_safe_harbour; stability 0.02 | 10; hist ×0 |
-| `the_southern_ship` | The Southern Ship | `ship_voyage` | a_harbour_for_any_sail | — | 25,1 | 35 | allow_branch and available: check zin_tritons_ship_has_sailed; renown +1; regard +5; tooltip "Sailors speak of a fast ship from the south, with elves among its crew." | 20 |
+| `a_harbour_for_any_sail` | A Harbour for Any Sail | `harbour_lake` | — | — | 0,0 | 35 | flag zin_einar_safe_harbour; stability 0.02 | 10; hist ×0 |
+| `the_southern_ship` | The Southern Ship | `ship_voyage` | a_harbour_for_any_sail | — | 0,1 | 35 | allow_branch and available: check zin_tritons_ship_has_sailed; renown +1; regard +5; tooltip "Sailors speak of a fast ship from the south, with elves among its crew." | 20 |
 
 `zin_einar_safe_harbour` is a proposed journey hook (contract additions register): in stage 6 (ports of call) *Resupply the ship* gets AI weight ×2 under the dynamic rule. It does nothing under the historical rule.
 
@@ -203,21 +203,21 @@ The Afrit spec starts these countries at footholds 1 with cap 3, so one House (f
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_great_war_at_sea` | The Great War at Sea | `storm_sea` | — | — | 14,6 | 35 | available: `or` [global_flag zin_war_of_last_crowns, global_flag zin_western_crossing]; political_power 25 | 200 |
-| `the_isle_keeps_apart` | The Isle Keeps Apart | `island_shrine` | the_great_war_at_sea | sail_with_the_crossing | 12,7 | 35 | add_spirit isle_apart | 40; hist ×100 |
-| `ships_for_the_crossing` | Ships for the Crossing | `ship_voyage` | the_great_war_at_sea | — | 14,7 | 35 | available: global_flag zin_western_crossing; fleet +2; political_power 50 | 20; hist ×0.5 |
-| `sail_with_the_crossing` | Sail with the Crossing | `banner_league` | the_great_war_at_sea | the_isle_keeps_apart | 16,7 | 35 | available: global_flag zin_western_crossing; `not` [at_war]; call zin_tritons_join_crossing; fleet +3 | 5; ×4 if check zin_tritons_likes_convener; hist ×0 |
-| `beside_the_heir` | Beside the Heir | `lone_sword` | the_great_war_at_sea | — | 13,8 | 35 | available: global_flag zin_einar_returned; friend; join coalition | 100 |
-| `boats_for_the_evacuation` | Boats for the Evacuation | `anchor_rope` | ships_for_the_crossing or the_isle_keeps_apart | — | 15,8 | 35 | available: global_flag zin_west_evacuation; not global_flag zin_west_evacuated; fleet +3; political_power 25 | 50 |
+| `the_great_war_at_sea` | The Great War at Sea | `storm_sea` | — | — | 13,6 | 35 | available: `or` [global_flag zin_war_of_last_crowns, global_flag zin_western_crossing]; political_power 25 | 200 |
+| `the_isle_keeps_apart` | The Isle Keeps Apart | `island_shrine` | the_great_war_at_sea | sail_with_the_crossing | 14,7 | 35 | add_spirit isle_apart | 40; hist ×100 |
+| `ships_for_the_crossing` | Ships for the Crossing | `ship_voyage` | the_great_war_at_sea | — | 16,7 | 35 | available: global_flag zin_western_crossing; fleet +2; political_power 50 | 20; hist ×0.5 |
+| `sail_with_the_crossing` | Sail with the Crossing | `banner_league` | the_great_war_at_sea | the_isle_keeps_apart | 12,7 | 35 | available: global_flag zin_western_crossing; `not` [at_war]; call zin_tritons_join_crossing; fleet +3 | 5; ×4 if check zin_tritons_likes_convener; hist ×0 |
+| `beside_the_heir` | Beside the Heir | `lone_sword` | the_great_war_at_sea | — | 10,8 | 35 | available: global_flag zin_einar_returned; friend; join coalition | 100 |
+| `boats_for_the_evacuation` | Boats for the Evacuation | `anchor_rope` | ships_for_the_crossing or the_isle_keeps_apart | — | 16,8 | 35 | available: global_flag zin_west_evacuation; not global_flag zin_west_evacuated; fleet +3; political_power 25 | 50 |
 
 ### O. Under a Greater Flag (subjects)
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `under_a_greater_flag` | Under a Greater Flag | `seal_wax` | — | — | 19,6 | 35 | available: is_subject; stability 0.05 | 50 |
-| `tribute_of_fish` | Tribute of Fish and Salt | `tribute_chest` | under_a_greater_flag | — | 18,7 | 35 | call zin_shared_tritons_islands_pay_tribute (overlord +25 political power) | 20 |
-| `a_voice_in_the_hall` | A Voice in the Hall | `envoy` | under_a_greater_flag | — | 20,7 | 35 | political_power 50; call zin_shared_tritons_islands_seek_voice (autonomy score +10) | 15 |
-| `the_old_freedoms` | The Old Freedoms of the Isle | `charter_old` | tribute_of_fish or a_voice_in_the_hall | — | 19,8 | 35 | add_spirit old_freedoms | 15 |
+| `under_a_greater_flag` | Under a Greater Flag | `seal_wax` | — | — | 21,6 | 35 | available: is_subject; stability 0.05 | 50 |
+| `tribute_of_fish` | Tribute of Fish and Salt | `tribute_chest` | under_a_greater_flag | — | 20,7 | 35 | call zin_shared_tritons_islands_pay_tribute (overlord +25 political power) | 20 |
+| `a_voice_in_the_hall` | A Voice in the Hall | `envoy` | under_a_greater_flag | — | 22,7 | 35 | political_power 50; call zin_shared_tritons_islands_seek_voice (autonomy score +10) | 15 |
+| `the_old_freedoms` | The Old Freedoms of the Isle | `charter_old` | tribute_of_fish or a_voice_in_the_hall | — | 20,8 | 35 | add_spirit old_freedoms | 15 |
 
 ### L. The Isle Council (ideology `light`)
 
@@ -225,9 +225,9 @@ No island in this tree starts Light; an island whose government turns Light gain
 
 | Key | Name | Icon | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `the_isle_council` | The Isle Council | `council_table` | — | — | 22,6 | 35 | available: ideology light; stability 0.03; political_power 25 | 30 |
-| `council_of_harbours` | Council of Harbours | `charter_free` | the_isle_council | — | 21,7 | 35 | add_spirit harbour_charters | 15 |
-| `the_open_assembly` | The Open Assembly | `guild_hall` | the_isle_council | — | 23,7 | 35 | stability 0.05 | 15 |
+| `the_isle_council` | The Isle Council | `council_table` | — | — | 25,6 | 35 | available: ideology light; stability 0.03; political_power 25 | 30 |
+| `council_of_harbours` | Council of Harbours | `charter_free` | the_isle_council | — | 24,7 | 35 | add_spirit harbour_charters | 15 |
+| `the_open_assembly` | The Open Assembly | `guild_hall` | the_isle_council | — | 26,7 | 35 | stability 0.05 | 15 |
 
 ### Count
 
@@ -302,8 +302,8 @@ The branch hangs from `the_chart_makers_guild`. Its decisions, events, relics an
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_square_belongs_to_nobody` | The Square Belongs to Nobody | `black_hulls` | the_chart_makers_guild | sell_the_square | 18,3 | 70 | Branch: country `Benan` | flag `zin_deep_square_nobodys`; ws 0.03 | base 20 |
-| `sell_the_square` | Sell the Square | `bracelet_seal` | the_chart_makers_guild | the_square_belongs_to_nobody | 20,3 | 70 | Branch: country `Benan` | flag `zin_deep_square_for_sale`; pp 50 | base 10 |
+| `the_square_belongs_to_nobody` | The Square Belongs to Nobody | `black_hulls` | the_chart_makers_guild | sell_the_square | 5,3 | 70 | Branch: country `Benan` | flag `zin_deep_square_nobodys`; ws 0.03 | base 20 |
+| `sell_the_square` | Sell the Square | `bracelet_seal` | the_chart_makers_guild | the_square_belongs_to_nobody | 7,3 | 70 | Branch: country `Benan` | flag `zin_deep_square_for_sale`; pp 50 | base 10 |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 

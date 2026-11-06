@@ -77,7 +77,7 @@ Unless a row says otherwise: base 10; economy and court focuses 20 in the first 
 | --- | --- |
 | Tree id | `regional_selen` (focus ids `zin_regional_selen_<key>`) |
 | Country | Selen (Middle Lands; 7 states; men; Light, Warden Host; dominion of Aenor) |
-| Focuses | 47; columns 0–21 |
+| Focuses | 47; columns 0–22 |
 | Events | namespace `zin_regional_selen` |
 | Start values (owners' specs) | `zin_concord_loyalty` 45 (Old Charter); `zin_footholds` 1 |
 
@@ -106,13 +106,13 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 
 | Br. | Branch | Columns | Opens | Focuses | Drives |
 | --- | --- | --- | --- | ---: | --- |
-| A | The Rangers of Selen | 0–4 | start | 8 | rangers, Luisa's company |
-| B | Harion's Country | 5–9 | start | 8 | the Wardens' Moot, the university, petitions |
-| C | Fields and Forges | 10–13 | start | 7 | economy |
-| D | The Frontier Watch | 14–17 | start | 6 | Lost Cause strength, the Houses, the coast |
-| E | The Stranger on the Shore | 18–21 | `zin_einar_named` | 7 | regard, renown, the oath |
-| F | The Thirty Days | 5–9 | `zin_golden_king_dead` | 5 | camp backing, secession |
-| G | The Host of the Heir | 15–19 | Story or `zin_einar_returned` | 6 | the Host, the ravine, the palace |
+| A | The Rangers of Selen | 0–3 | start | 8 | rangers, Luisa's company |
+| B | Harion's Country | 4–10 | start | 8 | the Wardens' Moot, the university, petitions |
+| C | Fields and Forges | 12–14 | start | 7 | economy |
+| D | The Frontier Watch | 19–22 | start | 6 | Lost Cause strength, the Houses, the coast |
+| E | The Stranger on the Shore | 15–18 | `zin_einar_named` | 7 | regard, renown, the oath |
+| F | The Thirty Days | 8–12 | `zin_golden_king_dead` | 5 | camp backing, secession |
+| G | The Host of the Heir | 17–21 | Story or `zin_einar_returned` | 6 | the Host, the ravine, the palace |
 
 ### Focuses
 
@@ -123,48 +123,48 @@ Selen is the land of rangers on the Middle Lands' coast, seven states of farms, 
 | A | `luisa_s_company` | **Luisa's Company** | `ranger_cloak` | rangers_of_selen | — | 3,1 | 70 | army_xp 15; `call zin_regional_selen_raise_rangers` (one ranger division, "The Greenwood Company", led by `zin_luisa` while Selen employs her) |
 | A | `woodcraft_and_bow` | Woodcraft and Bow | `bow_archers` | the_long_patrol | — | 0,2 | 70 | res [zin_cat_bows] 0.5 ×2 |
 | A | `lodges_on_every_road` | Lodges on Every Road | `roads_paved` | the_long_patrol / luisa_s_company | — | 2,2 | 70 | swap ranger_lodges→ranger_lodges_2 |
-| A | `hunters_of_the_coast` | Hunters of the Coast | `lighthouse` | luisa_s_company | — | 4,2 | 35 | bld coastal_bunker 1 @random_coastal; event `ranger_reports` |
-| A | `the_greenwood_ways` | The Greenwood Ways | `forest_ancient` | woodcraft_and_bow / lodges_on_every_road | — | 1,3 | 70 | spirit `greenwood_ways` |
-| A | `warden_host` | The Warden Host | `levy_muster` | lodges_on_every_road + hunters_of_the_coast | — | 3,3 | 70 | mp 3000; spirit `warden_host` |
-| B | `harions_country` | **Harion's Country** | `seal_royal` | — | — | 7,0 | 35 | pp 50; stab 0.03; spirit `the_restorers_land` |
+| A | `hunters_of_the_coast` | Hunters of the Coast | `lighthouse` | luisa_s_company | — | 3,3 | 35 | bld coastal_bunker 1 @random_coastal; event `ranger_reports` |
+| A | `the_greenwood_ways` | The Greenwood Ways | `forest_ancient` | woodcraft_and_bow / lodges_on_every_road | — | 0,3 | 70 | spirit `greenwood_ways` |
+| A | `warden_host` | The Warden Host | `levy_muster` | lodges_on_every_road + hunters_of_the_coast | — | 2,4 | 70 | mp 3000; spirit `warden_host` |
+| B | `harions_country` | **Harion's Country** | `seal_royal` | — | — | 8,0 | 35 | pp 50; stab 0.03; spirit `the_restorers_land` |
 | B | `the_wardens_moot` | The Wardens' Moot | `council_table` | harions_country | — | 6,1 | 70 | spirit `wardens_moot` |
-| B | `university_of_selen` | The University of Selen | `university_hall` | harions_country | — | 8,1 | 70 | pp 25; spirit `university_of_selen` |
-| B | `petition_for_the_old_liberties` | Petition for the Old Liberties | `charter_free` | the_wardens_moot | — | 5,2 | 35 | Avail: Oath dominion. petition(free) |
-| B | `the_kings_taxes` | The King's Taxes | `ledger_coins` | the_wardens_moot | — | 7,2 | 70 | Avail: Oath dominion. event `the_kings_taxes` |
-| B | `scholars_of_the_first_men` | **Scholars of the First Men** | `heir_rolls` | university_of_selen | — | 9,2 | 70 | pp 25; flag `zin_selen_genealogies`; lost_cause(3) |
+| B | `university_of_selen` | The University of Selen | `university_hall` | harions_country | — | 10,1 | 70 | pp 25; spirit `university_of_selen` |
+| B | `petition_for_the_old_liberties` | Petition for the Old Liberties | `charter_free` | the_wardens_moot | — | 4,2 | 35 | Avail: Oath dominion. petition(free) |
+| B | `the_kings_taxes` | The King's Taxes | `ledger_coins` | the_wardens_moot | — | 8,2 | 70 | Avail: Oath dominion. event `the_kings_taxes` |
+| B | `scholars_of_the_first_men` | **Scholars of the First Men** | `heir_rolls` | university_of_selen | — | 10,2 | 70 | pp 25; flag `zin_selen_genealogies`; lost_cause(3) |
 | B | `voice_of_the_dominions` | A Voice for the Dominions | `banner_league` | the_wardens_moot + petition_for_the_old_liberties | — | 6,3 | 70 | spirit `first_among_dominions`; flag `zin_selen_voice_of_dominions` (proposed hook: +5 to the Dominions camp when the Aenor mechanic computes support) |
 | B | `harions_heirs` | Harion's Heirs | `sceptre` | the_kings_taxes / scholars_of_the_first_men | — | 8,3 | 70 | stab 0.05; swap the_restorers_land→restorers_land_2 |
-| C | `fields_and_forges` | Fields and Forges | `farm_sowing` | — | — | 11,0 | 70 | pp 25; bld industrial_complex 1 @capital |
-| C | `granaries_of_selen` | The Granaries of Selen | `granary` | fields_and_forges | — | 10,1 | 70 | spirit `selen_granaries` |
-| C | `river_mills` | River Mills | `timber_mill` | fields_and_forges | — | 12,1 | 70 | bld industrial_complex 1 @random_owned; bld infrastructure 1 @random_owned |
-| C | `the_ploughmens_roads` | The Ploughmen's Roads | `roads_paved` | granaries_of_selen | — | 10,2 | 70 | bld infrastructure 1 @random_owned ×2 |
-| C | `smithies_of_selen` | The Smithies of Selen | `forge_anvil` | river_mills | — | 12,2 | 70 | bld arms_factory 1 @capital; res [zin_cat_arms] 0.5 ×1 |
-| C | `trade_with_the_lake` | Trade with the Great Lake | `harbour_lake` | the_ploughmens_roads / smithies_of_selen | — | 11,3 | 70 | spirit `lake_trade` |
-| C | `armouries_of_selen` | The Armouries of Selen | `foundry_fire` | smithies_of_selen | — | 12,4 | 70 | bld arms_factory 2 @random_owned |
-| D | `the_frontier_watch` | The Frontier Watch | `eye_watchful` | — | — | 15,0 | 35 | army_xp 5; lost_cause(3) |
-| D | `companies_for_the_league` | Companies for the League | `banner_league` | the_frontier_watch | — | 14,1 | 70 | Avail: Oath dominion or flag `zin_lost_cause_member`. lost_cause(5); mp −1000; ws 0.02 |
-| D | `eyes_on_the_south` | Eyes on the South | `scout_lantern` | the_frontier_watch | — | 16,1 | 35 | event `southern_rumours` |
-| D | `count_the_almoners` | Count the Almoners | `house_first_light` | companies_for_the_league | — | 14,2 | 35 | Avail: flag `zin_selen_genealogies`, after 1749.3.1, `zin_footholds` ≥ 1. `call zin_regional_selen_suspect_houses` (country flag `zin_afrit_suspicious` for 730 days, which opens the world systems' *Close the Houses*; `zin_afrit_add_veil` −2). hist 0 |
-| D | `the_coast_watch` | The Coast Watch | `beacon` | eyes_on_the_south | — | 16,2 | 70 | bld coastal_bunker 1 @random_coastal; bld naval_base 1 @random_coastal |
-| D | `the_frontier_hub` | **The Frontier Hub** | `war_council_map` | companies_for_the_league + eyes_on_the_south | — | 15,3 | 70 | lost_cause(10); spirit `frontier_hub` |
-| E | `rumours_of_an_heir` | Rumours of an Heir | `scroll_sealed` | — | — | 20,0 | 35 | Avail: `zin_einar_named`. pp 25; regard(5); flag `zin_selen_heard_of_heir` |
-| E | `luisa_investigates` | **Luisa Investigates** | `footprints_snow` | rumours_of_an_heir | — | 19,1 | 35 | Avail: global `zin_einar_stage` above 7. regard(10); renown(3); event `luisa_reports` |
-| E | `the_rangers_shelter` | The Rangers' Shelter | `ranger_cloak` | rumours_of_an_heir | — | 21,1 | 70 | Avail: `check zin_einar_is_host`. regard(10); spirit `shelter_of_the_stranger` |
-| E | `heed_the_warning` | Heed the Warning | `beacon` | luisa_investigates / the_rangers_shelter | — | 20,2 | 35 | Avail: `zin_einar_stage` above 7. If not flag `zin_einar_heeded`: flag `zin_einar_heeded`, timed `zin_einar_warning_heeded` 730; else ws 0.03. regard(10) |
-| E | `proof_in_the_rolls` | **Proof in the Old Rolls** | `heir_rolls` | luisa_investigates + scholars_of_the_first_men | — | 18,3 | 70 | renown(5); camp(host, 10); flag `zin_selen_proof_of_blood`; `call zin_afrit_add_veil {value: -4}` |
-| E | `keep_him_hidden` | Keep Him Hidden | `scout_lantern` | the_rangers_shelter | — | 21,3 | 35 | Avail: `check zin_einar_is_host`. flag `zin_selen_hidden_paths` (proposed hook: the journey's discovery roll −10 %) |
-| E | `oath_to_the_heir` | **An Oath to the Heir** | `lone_sword` | proof_in_the_rolls / heed_the_warning | — | 19,4 | 70 | Avail: after 1755.3.1; `check zin_einar_friend`; global `zin_einar_renown` ≥ 40. flag `zin_einar_sworn`; regard(15) |
-| F | `mourning_in_selen` | Mourning in Selen | `empty_throne` | — | — | 7,5 | 35 | Avail: `zin_golden_king_dead`. pp 50; stab 0.03 |
-| F | `for_the_free_dominions` | For the Free Dominions | `chain_broken` | mourning_in_selen | for_order_in_parim, for_the_strangers_host | 5,6 | 35 | Avail: Oath dominion. camp(dominions, 10); loyalty(−5). hist 0 |
-| F | `for_order_in_parim` | For Order in Parim | `palace_parim` | mourning_in_selen | for_the_free_dominions, for_the_strangers_host | 7,6 | 35 | loyalty(8); stab 0.03 |
-| F | `for_the_strangers_host` | For the Stranger's Host | `lone_sword` | mourning_in_selen | for_the_free_dominions, for_order_in_parim | 9,6 | 35 | Avail: `check zin_aenor_host_available`. camp(host, 10); regard(10) |
-| F | `break_the_charter` | Break the Charter | `chain_broken` | for_the_free_dominions | — | 5,7 | 35 | Avail: Oath dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. `call zin_aenor_secede_dominion` (Selen joins the Free Dominions). hist 0 |
-| G | `selen_under_arms` | Selen Under Arms | `war_drums` | — | — | 17,6 | 35 | Avail: Story or `zin_einar_returned`. ws 0.10; spirit `selen_under_arms` |
-| G | `men_of_selen` | **The Men of Selen** | `banner_league` | selen_under_arms | — | 15,7 | 70 | Avail: `zin_einar_returned`. If not `check zin_einar_is_host`: coalition; `call zin_einar_aid_host {manpower: 3000, equipment: 300}`. regard(10); remove `shelter_of_the_stranger` |
+| C | `fields_and_forges` | Fields and Forges | `farm_sowing` | — | — | 13,0 | 70 | pp 25; bld industrial_complex 1 @capital |
+| C | `granaries_of_selen` | The Granaries of Selen | `granary` | fields_and_forges | — | 12,1 | 70 | spirit `selen_granaries` |
+| C | `river_mills` | River Mills | `timber_mill` | fields_and_forges | — | 14,1 | 70 | bld industrial_complex 1 @random_owned; bld infrastructure 1 @random_owned |
+| C | `the_ploughmens_roads` | The Ploughmen's Roads | `roads_paved` | granaries_of_selen | — | 12,2 | 70 | bld infrastructure 1 @random_owned ×2 |
+| C | `smithies_of_selen` | The Smithies of Selen | `forge_anvil` | river_mills | — | 14,2 | 70 | bld arms_factory 1 @capital; res [zin_cat_arms] 0.5 ×1 |
+| C | `trade_with_the_lake` | Trade with the Great Lake | `harbour_lake` | the_ploughmens_roads / smithies_of_selen | — | 12,3 | 70 | spirit `lake_trade` |
+| C | `armouries_of_selen` | The Armouries of Selen | `foundry_fire` | smithies_of_selen | — | 14,4 | 70 | bld arms_factory 2 @random_owned |
+| D | `the_frontier_watch` | The Frontier Watch | `eye_watchful` | — | — | 21,0 | 35 | army_xp 5; lost_cause(3) |
+| D | `companies_for_the_league` | Companies for the League | `banner_league` | the_frontier_watch | — | 20,1 | 70 | Avail: Oath dominion or flag `zin_lost_cause_member`. lost_cause(5); mp −1000; ws 0.02 |
+| D | `eyes_on_the_south` | Eyes on the South | `scout_lantern` | the_frontier_watch | — | 22,1 | 35 | event `southern_rumours` |
+| D | `count_the_almoners` | Count the Almoners | `house_first_light` | companies_for_the_league | — | 19,2 | 35 | Avail: flag `zin_selen_genealogies`, after 1749.3.1, `zin_footholds` ≥ 1. `call zin_regional_selen_suspect_houses` (country flag `zin_afrit_suspicious` for 730 days, which opens the world systems' *Close the Houses*; `zin_afrit_add_veil` −2). hist 0 |
+| D | `the_coast_watch` | The Coast Watch | `beacon` | eyes_on_the_south | — | 22,2 | 70 | bld coastal_bunker 1 @random_coastal; bld naval_base 1 @random_coastal |
+| D | `the_frontier_hub` | **The Frontier Hub** | `war_council_map` | companies_for_the_league + eyes_on_the_south | — | 21,3 | 70 | lost_cause(10); spirit `frontier_hub` |
+| E | `rumours_of_an_heir` | Rumours of an Heir | `scroll_sealed` | — | — | 17,0 | 35 | Avail: `zin_einar_named`. pp 25; regard(5); flag `zin_selen_heard_of_heir` |
+| E | `luisa_investigates` | **Luisa Investigates** | `footprints_snow` | rumours_of_an_heir | — | 16,1 | 35 | Avail: global `zin_einar_stage` above 7. regard(10); renown(3); event `luisa_reports` |
+| E | `the_rangers_shelter` | The Rangers' Shelter | `ranger_cloak` | rumours_of_an_heir | — | 18,1 | 70 | Avail: `check zin_einar_is_host`. regard(10); spirit `shelter_of_the_stranger` |
+| E | `heed_the_warning` | Heed the Warning | `beacon` | luisa_investigates / the_rangers_shelter | — | 17,2 | 35 | Avail: `zin_einar_stage` above 7. If not flag `zin_einar_heeded`: flag `zin_einar_heeded`, timed `zin_einar_warning_heeded` 730; else ws 0.03. regard(10) |
+| E | `proof_in_the_rolls` | **Proof in the Old Rolls** | `heir_rolls` | luisa_investigates + scholars_of_the_first_men | — | 15,3 | 70 | renown(5); camp(host, 10); flag `zin_selen_proof_of_blood`; `call zin_afrit_add_veil {value: -4}` |
+| E | `keep_him_hidden` | Keep Him Hidden | `scout_lantern` | the_rangers_shelter | — | 18,3 | 35 | Avail: `check zin_einar_is_host`. flag `zin_selen_hidden_paths` (proposed hook: the journey's discovery roll −10 %) |
+| E | `oath_to_the_heir` | **An Oath to the Heir** | `lone_sword` | proof_in_the_rolls / heed_the_warning | — | 17,4 | 70 | Avail: after 1755.3.1; `check zin_einar_friend`; global `zin_einar_renown` ≥ 40. flag `zin_einar_sworn`; regard(15) |
+| F | `mourning_in_selen` | Mourning in Selen | `empty_throne` | — | — | 10,5 | 35 | Avail: `zin_golden_king_dead`. pp 50; stab 0.03 |
+| F | `for_the_free_dominions` | For the Free Dominions | `chain_broken` | mourning_in_selen | for_order_in_parim, for_the_strangers_host | 8,6 | 35 | Avail: Oath dominion. camp(dominions, 10); loyalty(−5). hist 0 |
+| F | `for_order_in_parim` | For Order in Parim | `palace_parim` | mourning_in_selen | for_the_free_dominions, for_the_strangers_host | 10,6 | 35 | loyalty(8); stab 0.03 |
+| F | `for_the_strangers_host` | For the Stranger's Host | `lone_sword` | mourning_in_selen | for_the_free_dominions, for_order_in_parim | 12,6 | 35 | Avail: `check zin_aenor_host_available`. camp(host, 10); regard(10) |
+| F | `break_the_charter` | Break the Charter | `chain_broken` | for_the_free_dominions | — | 8,7 | 35 | Avail: Oath dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. `call zin_aenor_secede_dominion` (Selen joins the Free Dominions). hist 0 |
+| G | `selen_under_arms` | Selen Under Arms | `war_drums` | — | — | 19,6 | 35 | Avail: Story or `zin_einar_returned`. ws 0.10; spirit `selen_under_arms` |
+| G | `men_of_selen` | **The Men of Selen** | `banner_league` | selen_under_arms | — | 19,7 | 70 | Avail: `zin_einar_returned`. If not `check zin_einar_is_host`: coalition; `call zin_einar_aid_host {manpower: 3000, equipment: 300}`. regard(10); remove `shelter_of_the_stranger` |
 | G | `the_ravine_road` | The Ravine Road | `cliff_edge` | selen_under_arms | — | 17,7 | 35 | Avail: `zin_einar_cast_down`, not `zin_afrit_dead`. army_xp 10; regard(10) |
-| G | `the_old_service_passages` | The Old Service Passages | `scout_lantern` | selen_under_arms | — | 19,7 | 70 | Avail: `zin_einar_cast_down`; Selen employs `zin_luisa`. flag `zin_selen_knows_the_passages` (proposed hook: the Host's *Find the Old Service Passages* takes 15 days, not 30) |
-| G | `free_banners_of_selen` | Free Banners of Selen | `banner_plain` | men_of_selen / the_ravine_road | — | 16,8 | 70 | spirit `free_banners` |
-| G | `a_treaty_not_a_crown` | **A Treaty, Not a Crown** | `scroll_treaty` | free_banners_of_selen / the_old_service_passages | — | 18,9 | 70 | Avail: End. pp 100; stab 0.10; remove `selen_under_arms`; spirit `peace_of_the_wardens` |
+| G | `the_old_service_passages` | The Old Service Passages | `scout_lantern` | selen_under_arms | — | 21,7 | 70 | Avail: `zin_einar_cast_down`; Selen employs `zin_luisa`. flag `zin_selen_knows_the_passages` (proposed hook: the Host's *Find the Old Service Passages* takes 15 days, not 30) |
+| G | `free_banners_of_selen` | Free Banners of Selen | `banner_plain` | men_of_selen / the_ravine_road | — | 19,8 | 70 | spirit `free_banners` |
+| G | `a_treaty_not_a_crown` | **A Treaty, Not a Crown** | `scroll_treaty` | free_banners_of_selen / the_old_service_passages | — | 21,9 | 70 | Avail: End. pp 100; stab 0.10; remove `selen_under_arms`; spirit `peace_of_the_wardens` |
 
 ### Spirits
 
@@ -226,7 +226,7 @@ Never on the historical route: petition_for_the_old_liberties, voice_of_the_domi
 | --- | --- |
 | Tree id | `regional_noleksun` |
 | Country | Noleksun (Middle Lands; 8 states; men; Wild, Freeholds; dominion of Aenor) |
-| Focuses | 32; columns 0–16 |
+| Focuses | 32; columns 0–14 |
 | Events | `zin_regional_noleksun` |
 | Start values | loyalty 40 (Old Charter); footholds 2 |
 
@@ -254,11 +254,11 @@ Noleksun is the Oath's south-eastern frontier: eight valley towns that share one
 
 | Br. | Branch | Columns | Opens | Focuses |
 | --- | --- | --- | --- | ---: |
-| A | The Moot of the Eight Towns | 0–3 | start | 7 |
-| B | The South-East March | 5–8 | start | 7 |
-| C | Valley Livelihoods | 10–12 | start | 6 |
-| D | The Charter Quarrel | 14–17 | start; last two after the King's death | 7 |
-| E | The Frontier Burns | 7–11 | Story | 5 |
+| A | The Moot of the Eight Towns | 0–2 | start | 7 |
+| B | The South-East March | 4–6 | start | 7 |
+| C | Valley Livelihoods | 8–10 | start | 6 |
+| D | The Charter Quarrel | 12–14 | start; last two after the King's death | 7 |
+| E | The Frontier Burns | 5–8 | Story | 5 |
 
 ### Focuses
 
@@ -269,33 +269,33 @@ Noleksun is the Oath's south-eastern frontier: eight valley towns that share one
 | A | `town_charters` | Town Charters | `charter_old` | the_eight_towns | — | 2,1 | 70 | bld infrastructure 1 @random_owned; stab 0.02 |
 | A | `one_moot_one_voice` | One Moot, One Voice | `council_table` | speakers_circuit | — | 0,2 | 70 | swap moot_of_eight→moot_of_eight_2 |
 | A | `the_temple_question` | The Temple Question | `house_first_light` | town_charters | — | 2,2 | 35 | event `houses_in_the_valleys` |
-| A | `frontier_law` | Frontier Law | `seal_royal` | one_moot_one_voice / the_temple_question | — | 1,3 | 70 | spirit `frontier_law` |
-| A | `the_confederacy_stands` | The Confederacy Stands | `alliance_rings` | frontier_law | — | 1,4 | 70 | pp 75; stab 0.05 |
-| B | `the_south_east_march` | The South-East March | `war_council_map` | — | — | 6,0 | 35 | army_xp 10 |
-| B | `valley_forts` | Valley Forts | `fort_wall` | the_south_east_march | — | 5,1 | 70 | bld bunker 1 @random_owned ×2 |
-| B | `march_riders` | March Riders | `horse_cavalry` | the_south_east_march | — | 7,1 | 70 | army_xp 5; res [zin_cat_mounts] 0.5 ×1 |
-| B | `watchtowers_on_the_passes` | Watchtowers on the Passes | `pass_fort` | valley_forts | — | 5,2 | 35 | spirit `frontier_watch` |
-| B | `frontier_levies` | Frontier Levies | `spear_levy` | march_riders | — | 7,2 | 70 | mp 2000; spirit `frontier_levies` |
-| B | `the_long_border` | The Long Border | `fort_wall` | watchtowers_on_the_passes + frontier_levies | — | 6,3 | 70 | bld bunker 1 @capital; res [zin_cat_walls] 0.5 ×1 |
-| B | `hosts_of_the_march` | Hosts of the March | `levy_muster` | the_long_border | — | 6,4 | 70 | army_xp 15; eq 1000 |
-| C | `valley_markets` | Valley Markets | `market_stalls` | — | — | 11,0 | 70 | bld industrial_complex 1 @capital |
-| C | `herds_and_hides` | Herds and Hides | `herds` | valley_markets | — | 10,1 | 35 | spirit `valley_herds` |
-| C | `salt_and_iron` | Salt and Iron | `mine_cart` | valley_markets | — | 12,1 | 70 | bld industrial_complex 1 @random_owned |
-| C | `the_frontier_road` | The Frontier Road | `roads_paved` | herds_and_hides | — | 10,2 | 70 | bld infrastructure 1 @random_owned ×2 |
-| C | `smiths_of_the_eight` | Smiths of the Eight | `forge_anvil` | salt_and_iron | — | 12,2 | 70 | bld arms_factory 1 @random_owned |
-| C | `prosperous_valleys` | Prosperous Valleys | `coin_chest` | the_frontier_road / smiths_of_the_eight | — | 11,3 | 70 | spirit `prosperous_valleys` |
-| D | `the_charter_quarrel` | **The Charter Quarrel** | `charter_old` | — | — | 15,0 | 35 | Avail: Oath dominion. event `tax_farmers_at_the_moot` |
-| D | `petition_parim` | Petition Parim | `charter_free` | the_charter_quarrel | — | 14,1 | 35 | petition(free) |
-| D | `book_of_grievances` | The Book of Grievances | `ledger_coins` | the_charter_quarrel | — | 16,1 | 70 | pp 50; loyalty(−3); flag `zin_noleksun_grievances` |
-| D | `speak_with_selen` | Speak with Selen | `envoy` | petition_parim | — | 14,2 | 35 | Avail: exists Selen. event_for Selen `noleksun_envoys` |
-| D | `the_old_liberties` | The Old Liberties | `charter_free` | book_of_grievances | — | 16,2 | 70 | spirit `old_liberties` |
-| D | `the_free_dominion` | **The Free Dominion** | `chain_broken` | speak_with_selen / the_old_liberties | — | 15,3 | 35 | Avail: `zin_golden_king_dead`; Oath dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. Bypass: flag `zin_aenor_free_dominion`. `call zin_aenor_secede_dominion`. hist 0 |
-| D | `league_of_free_dominions` | **The League of Free Dominions** | `banner_league` | the_free_dominion | — | 15,4 | 70 | Avail: flag `zin_aenor_free_dominion`. If no country leads the Free Dominions: `faction` `free_dominions` (the Aenor mechanic's template `zin_faction_free_dominions`, `create_faction_from_template`, decision E3); `call zin_regional_noleksun_call_the_free`; pp 50 |
-| E | `the_frontier_burns` | The Frontier Burns | `war_drums` | — | — | 9,6 | 35 | Avail: Story. ws 0.10; spirit `frontier_burns` |
-| E | `hold_the_valleys` | Hold the Valleys | `fort_wall` | the_frontier_burns | — | 8,7 | 70 | bld bunker 2 @capital; mp 3000 |
-| E | `the_free_muster` | The Free Muster | `levy_muster` | the_frontier_burns | — | 10,7 | 70 | Avail: at war. mp 5000; army_xp 10 |
-| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | hold_the_valleys / the_free_muster | — | 8,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(15) |
-| E | `the_eight_rebuild` | The Eight Rebuild | `workshop_tools` | hold_the_valleys / the_free_muster | — | 10,8 | 70 | Avail: End. pp 100; stab 0.05; remove `frontier_burns` |
+| A | `frontier_law` | Frontier Law | `seal_royal` | one_moot_one_voice / the_temple_question | — | 0,3 | 70 | spirit `frontier_law` |
+| A | `the_confederacy_stands` | The Confederacy Stands | `alliance_rings` | frontier_law | — | 0,4 | 70 | pp 75; stab 0.05 |
+| B | `the_south_east_march` | The South-East March | `war_council_map` | — | — | 5,0 | 35 | army_xp 10 |
+| B | `valley_forts` | Valley Forts | `fort_wall` | the_south_east_march | — | 4,1 | 70 | bld bunker 1 @random_owned ×2 |
+| B | `march_riders` | March Riders | `horse_cavalry` | the_south_east_march | — | 6,1 | 70 | army_xp 5; res [zin_cat_mounts] 0.5 ×1 |
+| B | `watchtowers_on_the_passes` | Watchtowers on the Passes | `pass_fort` | valley_forts | — | 4,2 | 35 | spirit `frontier_watch` |
+| B | `frontier_levies` | Frontier Levies | `spear_levy` | march_riders | — | 6,2 | 70 | mp 2000; spirit `frontier_levies` |
+| B | `the_long_border` | The Long Border | `fort_wall` | watchtowers_on_the_passes + frontier_levies | — | 4,3 | 70 | bld bunker 1 @capital; res [zin_cat_walls] 0.5 ×1 |
+| B | `hosts_of_the_march` | Hosts of the March | `levy_muster` | the_long_border | — | 4,4 | 70 | army_xp 15; eq 1000 |
+| C | `valley_markets` | Valley Markets | `market_stalls` | — | — | 9,0 | 70 | bld industrial_complex 1 @capital |
+| C | `herds_and_hides` | Herds and Hides | `herds` | valley_markets | — | 8,1 | 35 | spirit `valley_herds` |
+| C | `salt_and_iron` | Salt and Iron | `mine_cart` | valley_markets | — | 10,1 | 70 | bld industrial_complex 1 @random_owned |
+| C | `the_frontier_road` | The Frontier Road | `roads_paved` | herds_and_hides | — | 8,2 | 70 | bld infrastructure 1 @random_owned ×2 |
+| C | `smiths_of_the_eight` | Smiths of the Eight | `forge_anvil` | salt_and_iron | — | 10,2 | 70 | bld arms_factory 1 @random_owned |
+| C | `prosperous_valleys` | Prosperous Valleys | `coin_chest` | the_frontier_road / smiths_of_the_eight | — | 9,3 | 70 | spirit `prosperous_valleys` |
+| D | `the_charter_quarrel` | **The Charter Quarrel** | `charter_old` | — | — | 13,0 | 35 | Avail: Oath dominion. event `tax_farmers_at_the_moot` |
+| D | `petition_parim` | Petition Parim | `charter_free` | the_charter_quarrel | — | 12,1 | 35 | petition(free) |
+| D | `book_of_grievances` | The Book of Grievances | `ledger_coins` | the_charter_quarrel | — | 14,1 | 70 | pp 50; loyalty(−3); flag `zin_noleksun_grievances` |
+| D | `speak_with_selen` | Speak with Selen | `envoy` | petition_parim | — | 12,2 | 35 | Avail: exists Selen. event_for Selen `noleksun_envoys` |
+| D | `the_old_liberties` | The Old Liberties | `charter_free` | book_of_grievances | — | 14,2 | 70 | spirit `old_liberties` |
+| D | `the_free_dominion` | **The Free Dominion** | `chain_broken` | speak_with_selen / the_old_liberties | — | 12,3 | 35 | Avail: `zin_golden_king_dead`; Oath dominion; `check zin_aenor_dominion_restless` or `check zin_aenor_dominion_defiant`; not at war. Bypass: flag `zin_aenor_free_dominion`. `call zin_aenor_secede_dominion`. hist 0 |
+| D | `league_of_free_dominions` | **The League of Free Dominions** | `banner_league` | the_free_dominion | — | 12,4 | 70 | Avail: flag `zin_aenor_free_dominion`. If no country leads the Free Dominions: `faction` `free_dominions` (the Aenor mechanic's template `zin_faction_free_dominions`, `create_faction_from_template`, decision E3); `call zin_regional_noleksun_call_the_free`; pp 50 |
+| E | `the_frontier_burns` | The Frontier Burns | `war_drums` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `frontier_burns` |
+| E | `hold_the_valleys` | Hold the Valleys | `fort_wall` | the_frontier_burns | — | 6,7 | 70 | bld bunker 2 @capital; mp 3000 |
+| E | `the_free_muster` | The Free Muster | `levy_muster` | the_frontier_burns | — | 8,7 | 70 | Avail: at war. mp 5000; army_xp 10 |
+| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | hold_the_valleys / the_free_muster | — | 5,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(15) |
+| E | `the_eight_rebuild` | The Eight Rebuild | `workshop_tools` | hold_the_valleys / the_free_muster | — | 7,8 | 70 | Avail: End. pp 100; stab 0.05; remove `frontier_burns` |
 
 ### Spirits
 
@@ -334,7 +334,7 @@ The branch hangs from `the_frontier_road`. Its decisions, events, relics and scr
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_old_ditches` | The Old Ditches | `canal_lock` | the_frontier_road | — | 9,3 | 70 | — | call `zin_deep_trace_ditches`; bld infrastructure 1 @capital | base 15 |
+| `the_old_ditches` | The Old Ditches | `canal_lock` | the_frontier_road | — | 7,3 | 70 | — | call `zin_deep_trace_ditches`; bld infrastructure 1 @capital | base 15 |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 
@@ -346,7 +346,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | --- | --- |
 | Tree id | `regional_herez` |
 | Country | Herez (Middle Lands; 5 states; men; Wild, Freeholds; dominion of Aenor) |
-| Focuses | 32; columns 0–16 |
+| Focuses | 32; columns 0–14 |
 | Events | `zin_regional_herez` |
 | Start values | loyalty 50 (Old Charter); footholds 2 |
 
@@ -374,48 +374,48 @@ Herez holds the southern marches of the Oath, where the Middle Lands fall away t
 
 | Br. | Branch | Columns | Opens | Focuses |
 | --- | --- | --- | --- | ---: |
-| A | The Southern Marches | 0–4 | start | 8 |
-| B | Friends Across the Border | 5–8 | start (needs Mirolon) | 6 |
-| C | The Marcher Lords | 10–12 | start | 7 |
-| D | Parim and the Charter | 14–16 | start | 4 |
-| E | The Storm from the South | 6–11 | `zin_velkhar_marches` or at war with Velkhar | 7 |
+| A | The Southern Marches | 3–7 | start | 8 |
+| B | Friends Across the Border | 0–3 | start (needs Mirolon) | 6 |
+| C | The Marcher Lords | 8–10 | start | 7 |
+| D | Parim and the Charter | 12–14 | start | 4 |
+| E | The Storm from the South | 5–9 | `zin_velkhar_marches` or at war with Velkhar | 7 |
 
 ### Focuses
 
 | Br. | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Effects |
 | --- | --- | --- | --- | --- | --- | --- | ---: | --- |
-| A | `the_southern_marches` | **The Southern Marches** | `pass_fort` | — | — | 2,0 | 35 | army_xp 10; spirit `marcher_watch` |
-| A | `march_wardens` | March Wardens | `fort_wall` | the_southern_marches | — | 1,1 | 70 | bld bunker 1 @random_owned; res [zin_cat_walls] 0.5 ×1 |
-| A | `scouts_beyond_the_border` | **Scouts Beyond the Border** | `scout_lantern` | the_southern_marches | — | 3,1 | 35 | event `what_the_scouts_found` |
-| A | `the_storm_wall_watch` | Watch on the Storm Wall | `storm_veil` | march_wardens | — | 0,2 | 70 | swap marcher_watch→marcher_watch_2 |
-| A | `forts_of_the_marches` | Forts of the Marches | `fort_wall` | march_wardens | — | 2,2 | 70 | bld bunker 2 @random_owned |
-| A | `hill_companies` | Hill Companies | `spear_levy` | scouts_beyond_the_border | — | 4,2 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
-| A | `the_marcher_levy` | The Marcher Levy | `levy_muster` | the_storm_wall_watch / forts_of_the_marches | — | 1,3 | 70 | mp 3000; spirit `marcher_levy` |
-| A | `shield_of_the_south` | Shield of the South | `sword_shield` | forts_of_the_marches + hill_companies | — | 3,3 | 70 | bld bunker 1 @capital; ws 0.03 |
-| B | `friends_across_the_border` | Friends Across the Border | `envoy` | — | — | 7,0 | 35 | Avail: exists Mirolon. event_for Mirolon `herez_greetings` |
-| B | `hear_the_mirolonese` | Hear the Mirolonese | `warden_crown` | friends_across_the_border | — | 6,1 | 35 | lost_cause(3); flag `zin_herez_heard_mirolon`; Oath dominion: event_for overlord `herez_warns_parim` |
-| B | `the_marches_pact` | The Southern Marches Pact | `handshake_oath` | friends_across_the_border | — | 8,1 | 35 | Avail: `check zin_regional_herez_mirolon_friend`. flag `zin_herez_marches_pact` (Mirolon spec: Herez AI sends volunteers to Mirolon at war); pp 25 |
-| B | `stand_with_the_lost_cause` | Stand with the Lost Cause | `banner_league` | hear_the_mirolonese / the_marches_pact | a_league_of_the_south | 6,2 | 70 | Avail: Oath dominion. loyalty(5); lost_cause(5) |
-| B | `a_league_of_the_south` | A League of the South | `alliance_rings` | hear_the_mirolonese / the_marches_pact | stand_with_the_lost_cause | 8,2 | 70 | Avail: not Oath dominion; `check zin_regional_herez_league_exists`. join_faction_of Mirolon; flag `zin_mirolon_league_friend` |
-| B | `shelter_for_mirolon` | **Shelter for Mirolon** | `exile_court` | stand_with_the_lost_cause / a_league_of_the_south | — | 7,3 | 70 | Avail: exists Mirolon. flag `zin_herez_shelters_mirolon`; `for_country Mirolon: call zin_mirolon_add_passes {value: 3}`; stab 0.02 |
-| C | `the_marcher_lords` | The Marcher Lords | `crown_iron` | — | — | 11,0 | 35 | pp 50; spirit `marcher_lords` |
-| C | `southern_pastures` | Southern Pastures | `herds` | the_marcher_lords | — | 10,1 | 70 | bld infrastructure 1 @random_owned; stab 0.02 |
-| C | `the_iron_road_south` | The Iron Road South | `roads_paved` | the_marcher_lords | — | 12,1 | 70 | bld industrial_complex 1 @capital |
-| C | `houses_on_the_march` | Houses on the March | `house_first_light` | southern_pastures | — | 10,2 | 35 | event `the_almoners_come_south` |
-| C | `marcher_smiths` | Marcher Smiths | `forge_anvil` | the_iron_road_south | — | 12,2 | 70 | bld arms_factory 1 @random_owned |
-| C | `the_lords_council` | The Lords' Council | `council_table` | houses_on_the_march / marcher_smiths | — | 11,3 | 70 | stab 0.05; swap marcher_lords→marcher_lords_2 |
-| C | `a_march_of_plenty` | A March of Plenty | `granary` | the_lords_council | — | 11,4 | 70 | bld industrial_complex 1 @random_owned; bld infrastructure 1 @capital |
-| D | `the_march_charter` | The March Charter | `charter_old` | — | — | 15,0 | 35 | loyalty(3); pp 25 |
-| D | `petition_for_shields` | Petition for Shields | `charter_shield` | the_march_charter | — | 14,1 | 35 | Avail: Oath dominion. petition(shield) |
-| D | `the_kings_garrison` | Ask for the King's Garrison | `levy_muster` | the_march_charter | — | 16,1 | 70 | Avail: Oath dominion. event_for overlord `herez_asks_for_garrison` |
-| D | `southern_shield_of_the_concord` | The Southern Shield of the Oath | `concord_circle` | petition_for_shields / the_kings_garrison | — | 15,2 | 70 | loyalty(5); spirit `concord_shield_south` |
-| E | `the_storm_breaks` | **The Storm Breaks** | `war_drums` | — | — | 9,6 | 35 | Avail: `zin_velkhar_marches`, or at war with Velkhar. ws 0.10; spirit `storm_from_the_south` |
-| E | `hold_every_ford` | Hold Every Ford | `river_ford` | the_storm_breaks | — | 7,7 | 70 | bld bunker 1 @random_owned ×2 |
-| E | `call_the_concord` | Call the Oath | `concord_circle` | the_storm_breaks | — | 9,7 | 35 | ws 0.05; army_xp 10; lost_cause(3) |
-| E | `marches_in_the_dark` | The Marches in the Dark | `scout_lantern` | the_storm_breaks | — | 11,7 | 70 | Avail: `check zin_regional_herez_cores_occupied`. spirit `marcher_resistance` |
-| E | `the_southern_front` | The Southern Front | `war_council_map` | hold_every_ford / call_the_concord | — | 8,8 | 70 | mp 5000; eq 1000 |
-| E | `march_with_the_heir` | March with the Heir | `lone_sword` | call_the_concord / marches_in_the_dark | — | 10,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(15) |
-| E | `the_marches_restored` | **The Marches Restored** | `olive_branch` | the_southern_front / march_with_the_heir | — | 9,9 | 70 | Avail: `zin_velkhar_body_destroyed`, or (not at war with Velkhar and Herez controls its capital). pp 100; stab 0.10; remove `storm_from_the_south`, `marcher_resistance` |
+| A | `the_southern_marches` | **The Southern Marches** | `pass_fort` | — | — | 5,0 | 35 | army_xp 10; spirit `marcher_watch` |
+| A | `march_wardens` | March Wardens | `fort_wall` | the_southern_marches | — | 4,2 | 70 | bld bunker 1 @random_owned; res [zin_cat_walls] 0.5 ×1 |
+| A | `scouts_beyond_the_border` | **Scouts Beyond the Border** | `scout_lantern` | the_southern_marches | — | 6,1 | 35 | event `what_the_scouts_found` |
+| A | `the_storm_wall_watch` | Watch on the Storm Wall | `storm_veil` | march_wardens | — | 3,3 | 70 | swap marcher_watch→marcher_watch_2 |
+| A | `forts_of_the_marches` | Forts of the Marches | `fort_wall` | march_wardens | — | 6,3 | 70 | bld bunker 2 @random_owned |
+| A | `hill_companies` | Hill Companies | `spear_levy` | scouts_beyond_the_border | — | 6,2 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
+| A | `the_marcher_levy` | The Marcher Levy | `levy_muster` | the_storm_wall_watch / forts_of_the_marches | — | 3,4 | 70 | mp 3000; spirit `marcher_levy` |
+| A | `shield_of_the_south` | Shield of the South | `sword_shield` | forts_of_the_marches + hill_companies | — | 7,4 | 70 | bld bunker 1 @capital; ws 0.03 |
+| B | `friends_across_the_border` | Friends Across the Border | `envoy` | — | — | 2,0 | 35 | Avail: exists Mirolon. event_for Mirolon `herez_greetings` |
+| B | `hear_the_mirolonese` | Hear the Mirolonese | `warden_crown` | friends_across_the_border | — | 1,1 | 35 | lost_cause(3); flag `zin_herez_heard_mirolon`; Oath dominion: event_for overlord `herez_warns_parim` |
+| B | `the_marches_pact` | The Southern Marches Pact | `handshake_oath` | friends_across_the_border | — | 3,1 | 35 | Avail: `check zin_regional_herez_mirolon_friend`. flag `zin_herez_marches_pact` (Mirolon spec: Herez AI sends volunteers to Mirolon at war); pp 25 |
+| B | `stand_with_the_lost_cause` | Stand with the Lost Cause | `banner_league` | hear_the_mirolonese / the_marches_pact | a_league_of_the_south | 0,2 | 70 | Avail: Oath dominion. loyalty(5); lost_cause(5) |
+| B | `a_league_of_the_south` | A League of the South | `alliance_rings` | hear_the_mirolonese / the_marches_pact | stand_with_the_lost_cause | 2,2 | 70 | Avail: not Oath dominion; `check zin_regional_herez_league_exists`. join_faction_of Mirolon; flag `zin_mirolon_league_friend` |
+| B | `shelter_for_mirolon` | **Shelter for Mirolon** | `exile_court` | stand_with_the_lost_cause / a_league_of_the_south | — | 0,3 | 70 | Avail: exists Mirolon. flag `zin_herez_shelters_mirolon`; `for_country Mirolon: call zin_mirolon_add_passes {value: 3}`; stab 0.02 |
+| C | `the_marcher_lords` | The Marcher Lords | `crown_iron` | — | — | 9,0 | 35 | pp 50; spirit `marcher_lords` |
+| C | `southern_pastures` | Southern Pastures | `herds` | the_marcher_lords | — | 8,1 | 70 | bld infrastructure 1 @random_owned; stab 0.02 |
+| C | `the_iron_road_south` | The Iron Road South | `roads_paved` | the_marcher_lords | — | 10,1 | 70 | bld industrial_complex 1 @capital |
+| C | `houses_on_the_march` | Houses on the March | `house_first_light` | southern_pastures | — | 8,2 | 35 | event `the_almoners_come_south` |
+| C | `marcher_smiths` | Marcher Smiths | `forge_anvil` | the_iron_road_south | — | 10,2 | 70 | bld arms_factory 1 @random_owned |
+| C | `the_lords_council` | The Lords' Council | `council_table` | houses_on_the_march / marcher_smiths | — | 10,3 | 70 | stab 0.05; swap marcher_lords→marcher_lords_2 |
+| C | `a_march_of_plenty` | A March of Plenty | `granary` | the_lords_council | — | 10,4 | 70 | bld industrial_complex 1 @random_owned; bld infrastructure 1 @capital |
+| D | `the_march_charter` | The March Charter | `charter_old` | — | — | 13,0 | 35 | loyalty(3); pp 25 |
+| D | `petition_for_shields` | Petition for Shields | `charter_shield` | the_march_charter | — | 12,1 | 35 | Avail: Oath dominion. petition(shield) |
+| D | `the_kings_garrison` | Ask for the King's Garrison | `levy_muster` | the_march_charter | — | 14,1 | 70 | Avail: Oath dominion. event_for overlord `herez_asks_for_garrison` |
+| D | `southern_shield_of_the_concord` | The Southern Shield of the Oath | `concord_circle` | petition_for_shields / the_kings_garrison | — | 12,2 | 70 | loyalty(5); spirit `concord_shield_south` |
+| E | `the_storm_breaks` | **The Storm Breaks** | `war_drums` | — | — | 7,6 | 35 | Avail: `zin_velkhar_marches`, or at war with Velkhar. ws 0.10; spirit `storm_from_the_south` |
+| E | `hold_every_ford` | Hold Every Ford | `river_ford` | the_storm_breaks | — | 5,7 | 70 | bld bunker 1 @random_owned ×2 |
+| E | `call_the_concord` | Call the Oath | `concord_circle` | the_storm_breaks | — | 7,7 | 35 | ws 0.05; army_xp 10; lost_cause(3) |
+| E | `marches_in_the_dark` | The Marches in the Dark | `scout_lantern` | the_storm_breaks | — | 9,7 | 70 | Avail: `check zin_regional_herez_cores_occupied`. spirit `marcher_resistance` |
+| E | `the_southern_front` | The Southern Front | `war_council_map` | hold_every_ford / call_the_concord | — | 5,8 | 70 | mp 5000; eq 1000 |
+| E | `march_with_the_heir` | March with the Heir | `lone_sword` | call_the_concord / marches_in_the_dark | — | 7,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(15) |
+| E | `the_marches_restored` | **The Marches Restored** | `olive_branch` | the_southern_front / march_with_the_heir | — | 5,9 | 70 | Avail: `zin_velkhar_body_destroyed`, or (not at war with Velkhar and Herez controls its capital). pp 100; stab 0.10; remove `storm_from_the_south`, `marcher_resistance` |
 
 ### Spirits
 
@@ -454,7 +454,7 @@ The branch hangs from `forts_of_the_marches`. Its decisions, events, relics and 
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_eastern_forts` | The Eastern Forts | `palace_wards` | forts_of_the_marches | — | 2,4 | 70 | — | flag `zin_deep_eastern_forts`; spirit `eastern_forts_spirit`; bld bunker 1 @capital | base 15 |
+| `the_eastern_forts` | The Eastern Forts | `palace_wards` | forts_of_the_marches | — | 5,4 | 70 | — | flag `zin_deep_eastern_forts`; spirit `eastern_forts_spirit`; bld bunker 1 @capital | base 15 |
 
 Spirits added: `eastern_forts_spirit` (The Raiders' Forts: `army_core_defence_factor` 0.05, `dig_in_speed_factor` 0.1).
 
@@ -468,7 +468,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | --- | --- |
 | Tree id | `regional_konori` |
 | Country | Konori (Middle Lands; 5 states; men; Wild, Freeholds; dominion of Aenor) |
-| Focuses | 31; columns 0–15 |
+| Focuses | 31; columns 0–14 |
 | Events | `zin_regional_konori` |
 | Start values | loyalty 55 (Old Charter); footholds 2 |
 
@@ -496,10 +496,10 @@ Konori is the steppe kingdom of the eastern Middle Lands: five states of grass, 
 
 | Br. | Branch | Columns | Opens | Focuses |
 | --- | --- | --- | --- | ---: |
-| A | The Steppe Crown | 0–3 | start | 7 |
-| B | The Horse Fairs | 5–7 | start | 7 |
-| C | Riders of the Steppe | 9–11 | start | 7 |
-| D | The Eastern Road | 13–15 | start | 5 |
+| A | The Steppe Crown | 0–2 | start | 7 |
+| B | The Horse Fairs | 4–6 | start | 7 |
+| C | Riders of the Steppe | 8–10 | start | 7 |
+| D | The Eastern Road | 12–14 | start | 5 |
 | E | War on the Steppe | 5–9 | Story | 5 |
 
 ### Focuses
@@ -511,32 +511,32 @@ Konori is the steppe kingdom of the eastern Middle Lands: five states of grass, 
 | A | `the_kings_progress` | The King's Progress | `banner_plain` | the_steppe_crown | — | 2,1 | 35 | stab 0.03; event `progress_through_the_hundreds` |
 | A | `oaths_of_the_hundreds` | Oaths of the Hundreds | `handshake_oath` | the_hundreds | — | 0,2 | 70 | swap steppe_crown→steppe_crown_2 |
 | A | `law_of_the_fords` | The Law of the Fords | `river_ford` | the_kings_progress | — | 2,2 | 70 | stab 0.05; pp 25 |
-| A | `temples_at_the_fairs` | Temples at the Fairs | `house_first_light` | law_of_the_fords | — | 3,3 | 35 | event `the_deliverers_tent` |
-| A | `a_crown_of_grass_and_iron` | A Crown of Grass and Iron | `crown_hailed` | oaths_of_the_hundreds + law_of_the_fords | — | 1,3 | 70 | pp 75; stab 0.05 |
-| B | `the_great_horse_fair` | **The Great Horse Fair** | `market_stalls` | — | — | 6,0 | 70 | bld infrastructure 1 @capital; spirit `horse_fairs` |
-| B | `remounts_for_parim` | Remounts for Parim | `herds` | the_great_horse_fair | — | 5,1 | 35 | Avail: Oath dominion. loyalty(5); pp 25 |
-| B | `river_markets` | River Markets | `caravan` | the_great_horse_fair | — | 7,1 | 70 | bld industrial_complex 1 @capital |
-| B | `stud_farms_of_konori` | The Stud Farms of Konori | `horse_cavalry` | remounts_for_parim | — | 5,2 | 70 | res [zin_cat_mounts] 0.5 ×2 |
-| B | `the_steppe_roads` | The Steppe Roads | `roads_paved` | river_markets | — | 7,2 | 70 | bld infrastructure 1 @random_owned ×2 |
-| B | `saddlers_and_smiths` | Saddlers and Smiths | `forge_anvil` | the_steppe_roads | — | 7,3 | 70 | bld arms_factory 1 @random_owned; bld industrial_complex 1 @random_owned |
-| B | `wealth_of_the_herds` | Wealth of the Herds | `coin_chest` | (stud_farms_of_konori / the_steppe_roads) + saddlers_and_smiths | — | 6,4 | 70 | swap horse_fairs→horse_fairs_2 |
-| C | `riders_of_konori` | **Riders of Konori** | `horse_cavalry` | — | — | 10,0 | 70 | army_xp 10; res [zin_cat_mounts] 0.5 ×1 |
-| C | `horse_archers` | Horse Archers | `bow_archers` | riders_of_konori | — | 9,1 | 70 | res [zin_cat_bows] 0.5 ×1; spirit `steppe_archers` |
-| C | `the_royal_lances` | The Royal Lances | `knight_lance` | riders_of_konori | — | 11,1 | 70 | army_xp 5; res [zin_cat_armour] 0.5 ×1 |
-| C | `outriders` | Outriders | `scout_lantern` | horse_archers | — | 9,2 | 35 | spirit `outriders` |
-| C | `cavalry_drill` | Cavalry Drill | `war_drums` | the_royal_lances | — | 11,2 | 70 | swap steppe_archers→steppe_archers_2 |
-| C | `the_steppe_host` | The Steppe Host | `levy_muster` | outriders / cavalry_drill | — | 10,3 | 70 | mp 3000; army_xp 10 |
-| C | `riders_for_the_concord` | Riders for the Oath | `concord_circle` | the_steppe_host | — | 10,4 | 70 | Avail: Oath dominion. loyalty(5); lost_cause(3); army_xp 5 |
-| D | `the_eastern_road` | The Eastern Road | `roads_paved` | — | — | 14,0 | 35 | pp 25; bld infrastructure 1 @random_owned |
-| D | `friends_at_the_gate` | Friends at the Gate | `envoy` | the_eastern_road | — | 13,1 | 35 | Avail: exists Kingson. event_for Kingson `konori_greetings` |
-| D | `customs_of_the_road` | Customs of the Road | `toll_house` | the_eastern_road | — | 15,1 | 70 | spirit `eastern_road_trade` |
-| D | `watch_on_the_east` | Watch on the East | `eye_watchful` | friends_at_the_gate / customs_of_the_road | — | 14,2 | 70 | bld bunker 1 @random_owned; spirit `eastern_watch` |
-| D | `envoys_beyond_the_wall` | Envoys Beyond the Wall | `tree_silver` | watch_on_the_east | — | 14,3 | 35 | Avail: exists Magical Forest. event_for Magical Forest `konori_envoys` |
+| A | `temples_at_the_fairs` | Temples at the Fairs | `house_first_light` | law_of_the_fords | — | 2,3 | 35 | event `the_deliverers_tent` |
+| A | `a_crown_of_grass_and_iron` | A Crown of Grass and Iron | `crown_hailed` | oaths_of_the_hundreds + law_of_the_fords | — | 0,3 | 70 | pp 75; stab 0.05 |
+| B | `the_great_horse_fair` | **The Great Horse Fair** | `market_stalls` | — | — | 5,0 | 70 | bld infrastructure 1 @capital; spirit `horse_fairs` |
+| B | `remounts_for_parim` | Remounts for Parim | `herds` | the_great_horse_fair | — | 4,1 | 35 | Avail: Oath dominion. loyalty(5); pp 25 |
+| B | `river_markets` | River Markets | `caravan` | the_great_horse_fair | — | 6,1 | 70 | bld industrial_complex 1 @capital |
+| B | `stud_farms_of_konori` | The Stud Farms of Konori | `horse_cavalry` | remounts_for_parim | — | 4,2 | 70 | res [zin_cat_mounts] 0.5 ×2 |
+| B | `the_steppe_roads` | The Steppe Roads | `roads_paved` | river_markets | — | 6,2 | 70 | bld infrastructure 1 @random_owned ×2 |
+| B | `saddlers_and_smiths` | Saddlers and Smiths | `forge_anvil` | the_steppe_roads | — | 6,3 | 70 | bld arms_factory 1 @random_owned; bld industrial_complex 1 @random_owned |
+| B | `wealth_of_the_herds` | Wealth of the Herds | `coin_chest` | (stud_farms_of_konori / the_steppe_roads) + saddlers_and_smiths | — | 4,4 | 70 | swap horse_fairs→horse_fairs_2 |
+| C | `riders_of_konori` | **Riders of Konori** | `horse_cavalry` | — | — | 9,0 | 70 | army_xp 10; res [zin_cat_mounts] 0.5 ×1 |
+| C | `horse_archers` | Horse Archers | `bow_archers` | riders_of_konori | — | 8,1 | 70 | res [zin_cat_bows] 0.5 ×1; spirit `steppe_archers` |
+| C | `the_royal_lances` | The Royal Lances | `knight_lance` | riders_of_konori | — | 10,1 | 70 | army_xp 5; res [zin_cat_armour] 0.5 ×1 |
+| C | `outriders` | Outriders | `scout_lantern` | horse_archers | — | 8,2 | 35 | spirit `outriders` |
+| C | `cavalry_drill` | Cavalry Drill | `war_drums` | the_royal_lances | — | 10,2 | 70 | swap steppe_archers→steppe_archers_2 |
+| C | `the_steppe_host` | The Steppe Host | `levy_muster` | outriders / cavalry_drill | — | 8,3 | 70 | mp 3000; army_xp 10 |
+| C | `riders_for_the_concord` | Riders for the Oath | `concord_circle` | the_steppe_host | — | 8,4 | 70 | Avail: Oath dominion. loyalty(5); lost_cause(3); army_xp 5 |
+| D | `the_eastern_road` | The Eastern Road | `roads_paved` | — | — | 13,0 | 35 | pp 25; bld infrastructure 1 @random_owned |
+| D | `friends_at_the_gate` | Friends at the Gate | `envoy` | the_eastern_road | — | 12,1 | 35 | Avail: exists Kingson. event_for Kingson `konori_greetings` |
+| D | `customs_of_the_road` | Customs of the Road | `toll_house` | the_eastern_road | — | 14,1 | 70 | spirit `eastern_road_trade` |
+| D | `watch_on_the_east` | Watch on the East | `eye_watchful` | friends_at_the_gate / customs_of_the_road | — | 12,2 | 70 | bld bunker 1 @random_owned; spirit `eastern_watch` |
+| D | `envoys_beyond_the_wall` | Envoys Beyond the Wall | `tree_silver` | watch_on_the_east | — | 12,3 | 35 | Avail: exists Magical Forest. event_for Magical Forest `konori_envoys` |
 | E | `the_steppe_rides_to_war` | **The Steppe Rides to War** | `horse_cavalry` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `war_on_the_steppe` |
 | E | `burn_the_grass` | Burn the Grass | `war_drums` | the_steppe_rides_to_war | — | 5,7 | 70 | Avail: at war. bld bunker 1 @random_owned ×2; army_xp 10 |
 | E | `the_hundreds_muster` | The Hundreds Muster | `levy_muster` | the_steppe_rides_to_war | — | 7,7 | 70 | mp 5000; eq 500 |
 | E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | the_steppe_rides_to_war | — | 9,7 | 70 | Avail: `zin_einar_returned`. coalition (if not already in its war as Aenor's dominion); regard(10) |
-| E | `the_steppe_endures` | The Steppe Endures | `olive_branch` | burn_the_grass / the_hundreds_muster / ride_with_the_heir | — | 7,8 | 70 | Avail: End. pp 75; stab 0.10; remove `war_on_the_steppe` |
+| E | `the_steppe_endures` | The Steppe Endures | `olive_branch` | burn_the_grass / the_hundreds_muster / ride_with_the_heir | — | 5,8 | 70 | Avail: End. pp 75; stab 0.10; remove `war_on_the_steppe` |
 
 ### Spirits
 
@@ -574,7 +574,7 @@ Historical: B and A first (loyal and rich), C from 1750, D from 1751; E when ava
 | --- | --- |
 | Tree id | `regional_kilinti` |
 | Country | Kilinti (Middle Lands; 4 states; ents, minor people men; Light, Warden Host; dominion of Aenor) |
-| Focuses | 32; columns 0–15 |
+| Focuses | 32; columns 0–14 |
 | Events | `zin_regional_kilinti` |
 | Start values | loyalty 60 (Old Charter); footholds 1 |
 
@@ -604,11 +604,11 @@ No text states the ents' rank, age or mortality.
 
 | Br. | Branch | Columns | Opens | Focuses |
 | --- | --- | --- | --- | ---: |
-| A | The Great Moot | 0–3 | start | 7 |
-| B | The Forest Peoples | 5–7 | start | 7 |
-| C | The Groves | 9–11 | start | 7 |
-| D | Under the Charter | 13–15 | start | 5 |
-| E | When the Woods March | 6–10 | Story | 6 |
+| A | The Great Moot | 0–2 | start | 7 |
+| B | The Forest Peoples | 4–6 | start | 7 |
+| C | The Groves | 8–10 | start | 7 |
+| D | Under the Charter | 12–14 | start | 5 |
+| E | When the Woods March | 5–9 | Story | 6 |
 
 ### Focuses
 
@@ -619,33 +619,33 @@ No text states the ents' rank, age or mortality.
 | A | `the_burning_remembered` | The Burning Remembered | `book_lore` | the_great_moot | — | 2,1 | 35 | ws 0.03; event `the_burning_remembered` |
 | A | `a_moot_of_seasons` | A Moot of Seasons | `elven_council` | voices_of_the_old_trees | — | 0,2 | 70 | swap slow_counsel→slow_counsel_2 |
 | A | `oaths_older_than_crowns` | Oaths Older Than Crowns | `handshake_oath` | the_burning_remembered | — | 2,2 | 70 | stab 0.05; loyalty(3) |
-| A | `the_hush_of_the_forest` | The Hush of the Forest | `forest_ancient` | oaths_older_than_crowns | — | 3,3 | 35 | event `pilgrims_at_the_forest_edge` |
-| A | `the_moot_decides` | The Moot Decides | `kilinti_grove` | a_moot_of_seasons + oaths_older_than_crowns | — | 1,3 | 70 | pp 75; stab 0.05 |
-| B | `the_forest_peoples` | **The Forest Peoples** | `forest_ancient` | — | — | 6,0 | 35 | mp 1500 |
-| B | `woodsmen_and_charcoal` | Woodsmen and Charcoal | `timber_mill` | the_forest_peoples | — | 5,1 | 70 | bld industrial_complex 1 @capital |
-| B | `clearings_and_villages` | Clearings and Villages | `farm_sowing` | the_forest_peoples | — | 7,1 | 70 | bld infrastructure 1 @random_owned; spirit `forest_villages` |
-| B | `bows_of_the_clearings` | Bows of the Clearings | `bow_archers` | woodsmen_and_charcoal | — | 5,2 | 70 | army_xp 5; res [zin_cat_bows] 0.5 ×1 |
-| B | `rangers_of_the_deep_woods` | Rangers of the Deep Woods | `ranger_cloak` | clearings_and_villages | — | 7,2 | 70 | res [zin_cat_bows] 0.5 ×1; spirit `forest_rangers` |
-| B | `the_timber_buyers` | The Timber-Buyers | `ledger_coins` | bows_of_the_clearings / rangers_of_the_deep_woods | — | 6,3 | 70 | Avail: Oath dominion. event `the_timber_buyers` |
-| B | `people_of_the_eaves` | The People of the Eaves | `granary` | the_timber_buyers | — | 6,4 | 70 | swap forest_villages→forest_villages_2 |
-| C | `wake_the_groves` | **Wake the Groves** | `ent_branch` | — | — | 10,0 | 70 | army_xp 10; res [zin_cat_kin] 0.5 ×1 |
-| C | `grove_wardings` | Grove Wardings | `ward_circle` | wake_the_groves | — | 9,1 | 70 | res [zin_cat_kin] 0.5 ×1 |
-| C | `paths_only_we_know` | Paths Only We Know | `scout_lantern` | wake_the_groves | — | 11,1 | 35 | spirit `secret_paths` |
-| C | `the_slow_march` | The Slow March | `ent_branch` | grove_wardings | — | 9,2 | 70 | spirit `slow_march` |
-| C | `rooted_defence` | Rooted Defence | `fort_wall` | paths_only_we_know | — | 11,2 | 70 | bld bunker 1 @capital ×2 |
-| C | `grove_hosts` | Grove Hosts | `kilinti_grove` | the_slow_march / rooted_defence | — | 10,3 | 70 | mp 1000; army_xp 10 |
-| C | `the_forest_stands` | The Forest Stands | `forest_ancient` | grove_hosts | — | 10,4 | 70 | swap slow_march→slow_march_2 |
-| D | `the_old_charter` | The Old Charter | `charter_old` | — | — | 14,0 | 35 | loyalty(3); pp 25 |
-| D | `timber_for_the_crown` | Timber for the Crown | `timber_mill` | the_old_charter | no_axe_in_the_old_wood | 13,1 | 70 | Avail: Oath dominion. loyalty(5); bld industrial_complex 1 @random_owned |
-| D | `no_axe_in_the_old_wood` | No Axe in the Old Wood | `charter_free` | the_old_charter | timber_for_the_crown | 15,1 | 35 | petition(free); stab 0.03 |
-| D | `scholars_among_the_trees` | Scholars Among the Trees | `university_hall` | timber_for_the_crown / no_axe_in_the_old_wood | — | 14,2 | 35 | timed `scholars_in_the_woods` 365 |
-| D | `wardens_of_the_concord` | Wardens of the Oath | `concord_circle` | scholars_among_the_trees | — | 14,3 | 70 | lost_cause(3); army_xp 5; loyalty(3) |
-| E | `the_woods_awake` | **The Woods Awake** | `ent_branch` | — | — | 8,6 | 35 | Avail: Story. ws 0.10; spirit `woods_awake` |
-| E | `refuge_in_the_trees` | Refuge in the Trees | `forest_ancient` | the_woods_awake | — | 6,7 | 35 | event `refugees_under_the_eaves` |
-| E | `the_groves_march` | The Groves March | `kilinti_grove` | the_woods_awake | — | 8,7 | 70 | Avail: at war. mp 1000; spirit `groves_march` |
-| E | `against_the_deathless` | Against the Deathless | `grave_host` | the_woods_awake | — | 10,7 | 70 | Avail: `zin_zol_rising`. army_xp 10; tooltip "Root and branch break the dead; they do not end them." |
-| E | `the_heirs_woodsmen` | The Heir's Woodsmen | `lone_sword` | refuge_in_the_trees / the_groves_march | — | 7,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
-| E | `the_forest_heals` | The Forest Heals | `tree_silver` | the_groves_march / against_the_deathless | — | 9,8 | 70 | Avail: End. stab 0.10; remove `woods_awake`, `groves_march`; spirit `forest_heals` |
+| A | `the_hush_of_the_forest` | The Hush of the Forest | `forest_ancient` | oaths_older_than_crowns | — | 2,3 | 35 | event `pilgrims_at_the_forest_edge` |
+| A | `the_moot_decides` | The Moot Decides | `kilinti_grove` | a_moot_of_seasons + oaths_older_than_crowns | — | 0,3 | 70 | pp 75; stab 0.05 |
+| B | `the_forest_peoples` | **The Forest Peoples** | `forest_ancient` | — | — | 5,0 | 35 | mp 1500 |
+| B | `woodsmen_and_charcoal` | Woodsmen and Charcoal | `timber_mill` | the_forest_peoples | — | 4,1 | 70 | bld industrial_complex 1 @capital |
+| B | `clearings_and_villages` | Clearings and Villages | `farm_sowing` | the_forest_peoples | — | 6,1 | 70 | bld infrastructure 1 @random_owned; spirit `forest_villages` |
+| B | `bows_of_the_clearings` | Bows of the Clearings | `bow_archers` | woodsmen_and_charcoal | — | 4,2 | 70 | army_xp 5; res [zin_cat_bows] 0.5 ×1 |
+| B | `rangers_of_the_deep_woods` | Rangers of the Deep Woods | `ranger_cloak` | clearings_and_villages | — | 6,2 | 70 | res [zin_cat_bows] 0.5 ×1; spirit `forest_rangers` |
+| B | `the_timber_buyers` | The Timber-Buyers | `ledger_coins` | bows_of_the_clearings / rangers_of_the_deep_woods | — | 4,3 | 70 | Avail: Oath dominion. event `the_timber_buyers` |
+| B | `people_of_the_eaves` | The People of the Eaves | `granary` | the_timber_buyers | — | 4,4 | 70 | swap forest_villages→forest_villages_2 |
+| C | `wake_the_groves` | **Wake the Groves** | `ent_branch` | — | — | 9,0 | 70 | army_xp 10; res [zin_cat_kin] 0.5 ×1 |
+| C | `grove_wardings` | Grove Wardings | `ward_circle` | wake_the_groves | — | 8,1 | 70 | res [zin_cat_kin] 0.5 ×1 |
+| C | `paths_only_we_know` | Paths Only We Know | `scout_lantern` | wake_the_groves | — | 10,1 | 35 | spirit `secret_paths` |
+| C | `the_slow_march` | The Slow March | `ent_branch` | grove_wardings | — | 8,2 | 70 | spirit `slow_march` |
+| C | `rooted_defence` | Rooted Defence | `fort_wall` | paths_only_we_know | — | 10,2 | 70 | bld bunker 1 @capital ×2 |
+| C | `grove_hosts` | Grove Hosts | `kilinti_grove` | the_slow_march / rooted_defence | — | 8,3 | 70 | mp 1000; army_xp 10 |
+| C | `the_forest_stands` | The Forest Stands | `forest_ancient` | grove_hosts | — | 8,4 | 70 | swap slow_march→slow_march_2 |
+| D | `the_old_charter` | The Old Charter | `charter_old` | — | — | 13,0 | 35 | loyalty(3); pp 25 |
+| D | `timber_for_the_crown` | Timber for the Crown | `timber_mill` | the_old_charter | no_axe_in_the_old_wood | 12,1 | 70 | Avail: Oath dominion. loyalty(5); bld industrial_complex 1 @random_owned |
+| D | `no_axe_in_the_old_wood` | No Axe in the Old Wood | `charter_free` | the_old_charter | timber_for_the_crown | 14,1 | 35 | petition(free); stab 0.03 |
+| D | `scholars_among_the_trees` | Scholars Among the Trees | `university_hall` | timber_for_the_crown / no_axe_in_the_old_wood | — | 12,2 | 35 | timed `scholars_in_the_woods` 365 |
+| D | `wardens_of_the_concord` | Wardens of the Oath | `concord_circle` | scholars_among_the_trees | — | 12,3 | 70 | lost_cause(3); army_xp 5; loyalty(3) |
+| E | `the_woods_awake` | **The Woods Awake** | `ent_branch` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `woods_awake` |
+| E | `refuge_in_the_trees` | Refuge in the Trees | `forest_ancient` | the_woods_awake | — | 5,7 | 35 | event `refugees_under_the_eaves` |
+| E | `the_groves_march` | The Groves March | `kilinti_grove` | the_woods_awake | — | 7,7 | 70 | Avail: at war. mp 1000; spirit `groves_march` |
+| E | `against_the_deathless` | Against the Deathless | `grave_host` | the_woods_awake | — | 9,7 | 70 | Avail: `zin_zol_rising`. army_xp 10; tooltip "Root and branch break the dead; they do not end them." |
+| E | `the_heirs_woodsmen` | The Heir's Woodsmen | `lone_sword` | refuge_in_the_trees / the_groves_march | — | 5,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
+| E | `the_forest_heals` | The Forest Heals | `tree_silver` | the_groves_march / against_the_deathless | — | 7,8 | 70 | Avail: End. stab 0.10; remove `woods_awake`, `groves_march`; spirit `forest_heals` |
 
 ### Spirits
 
@@ -685,7 +685,7 @@ Historical: A, B and D first (timber_for_the_crown, hist), C from 1751; E when a
 | --- | --- |
 | Tree id | `regional_kingson` |
 | Country | Kingson (Middle Lands; 4 states; men; Wild, Freeholds; dominion of Aenor) |
-| Focuses | 33; columns 0–16 |
+| Focuses | 33; columns 0–14 |
 | Events | `zin_regional_kingson` |
 | Start values | loyalty 65 (Wall Charter); footholds 2; `zin_elves_wall_grievance` 25 (global, elves spec) |
 
@@ -713,49 +713,49 @@ Kingson keeps the gate in the Great Wall of Aenor, east of the Giant Mountains, 
 
 | Br. | Branch | Columns | Opens | Focuses |
 | --- | --- | --- | --- | ---: |
-| A | The Gate | 0–4 | start | 8 |
-| B | Customs and Caravans | 5–9 | start | 7 |
-| C | The Giant Mountains | 10–12 | start | 6 |
-| D | Under the Charter | 14–16 | start | 5 |
-| E | When the Gates Are Tested | 6–10 | Story, or `zin_wall_accord_broken` | 7 |
+| A | The Gate | 11–14 | start | 8 |
+| B | Customs and Caravans | 3–6 | start | 7 |
+| C | The Giant Mountains | 8–10 | start | 6 |
+| D | Under the Charter | 0–2 | start | 5 |
+| E | When the Gates Are Tested | 5–9 | Story, or `zin_wall_accord_broken` | 7 |
 
 ### Focuses
 
 | Br. | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Effects |
 | --- | --- | --- | --- | --- | --- | --- | ---: | --- |
-| A | `the_gate_of_kingson` | **The Gate of Kingson** | `fort_wall` | — | — | 2,0 | 35 | army_xp 5; spirit `gate_wardens` |
-| A | `wardens_of_the_gate` | Wardens of the Gate | `eye_watchful` | the_gate_of_kingson | — | 1,1 | 70 | res [zin_cat_walls] 0.5 ×1 |
-| A | `the_wall_charter_kept` | The Wall Charter Kept | `charter_wall` | the_gate_of_kingson | — | 3,1 | 35 | loyalty(3); bld bunker 1 @great_wall |
-| A | `towers_on_the_wall` | Towers on the Wall | `fort_wall` | wardens_of_the_gate | — | 0,2 | 70 | bld bunker 1 @great_wall ×2 |
-| A | `the_gatehouse_keep` | The Gatehouse Keep | `fort_wall` | wardens_of_the_gate / the_wall_charter_kept | — | 2,2 | 70 | bld bunker 1 @capital; swap gate_wardens→gate_wardens_2 |
-| A | `beacons_along_the_wall` | Beacons Along the Wall | `beacon` | the_wall_charter_kept | — | 4,2 | 35 | spirit `wall_beacons` |
-| A | `the_wall_garrison` | The Wall Garrison | `levy_muster` | towers_on_the_wall | — | 1,3 | 70 | mp 2000; army_xp 10 |
-| A | `the_gate_holds` | The Gate Holds | `fort_wall` | the_gatehouse_keep + beacons_along_the_wall | — | 3,3 | 70 | bld bunker 1 @great_wall; res [zin_cat_walls] 0.5 ×1 |
-| B | `the_customs_house` | **The Customs House** | `toll_house` | — | — | 7,0 | 35 | pp 50; spirit `customs_house` |
-| B | `elven_traders` | Elven Traders | `tree_silver` | the_customs_house | — | 6,1 | 70 | event `an_elven_caravan` |
-| B | `pilgrim_road_to_the_hills` | The Pilgrim Road | `courier_pilgrim` | the_customs_house | — | 8,1 | 35 | event `pilgrims_at_the_gate` |
-| B | `honest_tolls` | **Honest Tolls** | `olive_branch` | elven_traders | the_full_toll | 5,2 | 70 | grievance(−10); swap customs_house→honest_tolls_house |
-| B | `the_full_toll` | The Full Toll | `coin_chest` | elven_traders | honest_tolls | 7,2 | 70 | grievance(5); pp 75; swap customs_house→full_toll_house; overlord: `call zin_economy_add_gold {value: 30}` if it is an Aenor realm |
-| B | `caravan_inns` | Caravan Inns | `caravan` | pilgrim_road_to_the_hills | — | 9,2 | 70 | bld infrastructure 1 @capital; bld industrial_complex 1 @random_owned |
-| B | `the_gate_market` | The Gate Market | `market_stalls` | (honest_tolls / the_full_toll) + caravan_inns | — | 7,3 | 70 | bld industrial_complex 1 @capital; spirit `gate_market` |
-| C | `the_giant_mountains` | The Giant Mountains | `snow_peak` | — | — | 11,0 | 35 | bld infrastructure 1 @random_owned |
-| C | `mountain_quarries` | Mountain Quarries | `quarry_stone` | the_giant_mountains | — | 10,1 | 70 | bld industrial_complex 1 @random_owned |
-| C | `hill_folk` | The Hill Folk | `spear_levy` | the_giant_mountains | — | 12,1 | 70 | mp 1500; res [zin_cat_arms] 0.5 ×1 |
-| C | `stone_for_the_wall` | Stone for the Wall | `quarry_stone` | mountain_quarries | — | 10,2 | 70 | res [zin_cat_walls] 0.5 ×1; bld bunker 1 @random_owned |
-| C | `mountain_passes` | Mountain Passes | `mountain_pass` | hill_folk | — | 12,2 | 35 | spirit `mountain_paths` |
-| C | `iron_of_the_mountains` | Iron of the Mountains | `mine_cart` | stone_for_the_wall / mountain_passes | — | 11,3 | 70 | bld arms_factory 1 @random_owned |
-| D | `the_kings_gate` | The King's Gate | `crown_iron` | — | — | 15,0 | 35 | loyalty(5); pp 25 |
-| D | `customs_for_parim` | Customs for Parim | `ledger_coins` | the_kings_gate | a_gate_not_a_toll | 14,1 | 35 | Avail: Oath dominion. pp −25; loyalty(3); overlord: `call zin_economy_add_gold {value: 20}` |
-| D | `a_gate_not_a_toll` | A Gate, Not a Toll | `charter_free` | the_kings_gate | customs_for_parim | 16,1 | 35 | petition(free); grievance(−5) |
-| D | `the_wall_moot` | Call the Wall Moot | `envoy` | customs_for_parim / a_gate_not_a_toll | — | 15,2 | 35 | Avail: exists Magical Forest. grievance(−5); stab 0.03; event_for Magical Forest `kingson_envoys` |
-| D | `keepers_of_the_accord` | Keepers of the Accord | `scroll_treaty` | the_wall_moot | — | 15,3 | 70 | Avail: global `zin_wall_accord`. spirit `keepers_of_the_accord` |
-| E | `the_gates_are_tested` | **The Gates Are Tested** | `war_drums` | — | — | 8,5 | 35 | Avail: Story or `zin_wall_accord_broken`. ws 0.10; spirit `gates_tested` |
+| A | `the_gate_of_kingson` | **The Gate of Kingson** | `fort_wall` | — | — | 13,0 | 35 | army_xp 5; spirit `gate_wardens` |
+| A | `wardens_of_the_gate` | Wardens of the Gate | `eye_watchful` | the_gate_of_kingson | — | 12,1 | 70 | res [zin_cat_walls] 0.5 ×1 |
+| A | `the_wall_charter_kept` | The Wall Charter Kept | `charter_wall` | the_gate_of_kingson | — | 14,1 | 35 | loyalty(3); bld bunker 1 @great_wall |
+| A | `towers_on_the_wall` | Towers on the Wall | `fort_wall` | wardens_of_the_gate | — | 11,3 | 70 | bld bunker 1 @great_wall ×2 |
+| A | `the_gatehouse_keep` | The Gatehouse Keep | `fort_wall` | wardens_of_the_gate / the_wall_charter_kept | — | 13,2 | 70 | bld bunker 1 @capital; swap gate_wardens→gate_wardens_2 |
+| A | `beacons_along_the_wall` | Beacons Along the Wall | `beacon` | the_wall_charter_kept | — | 14,3 | 35 | spirit `wall_beacons` |
+| A | `the_wall_garrison` | The Wall Garrison | `levy_muster` | towers_on_the_wall | — | 11,4 | 70 | mp 2000; army_xp 10 |
+| A | `the_gate_holds` | The Gate Holds | `fort_wall` | the_gatehouse_keep + beacons_along_the_wall | — | 13,4 | 70 | bld bunker 1 @great_wall; res [zin_cat_walls] 0.5 ×1 |
+| B | `the_customs_house` | **The Customs House** | `toll_house` | — | — | 5,0 | 35 | pp 50; spirit `customs_house` |
+| B | `elven_traders` | Elven Traders | `tree_silver` | the_customs_house | — | 4,1 | 70 | event `an_elven_caravan` |
+| B | `pilgrim_road_to_the_hills` | The Pilgrim Road | `courier_pilgrim` | the_customs_house | — | 6,1 | 35 | event `pilgrims_at_the_gate` |
+| B | `honest_tolls` | **Honest Tolls** | `olive_branch` | elven_traders | the_full_toll | 3,2 | 70 | grievance(−10); swap customs_house→honest_tolls_house |
+| B | `the_full_toll` | The Full Toll | `coin_chest` | elven_traders | honest_tolls | 5,2 | 70 | grievance(5); pp 75; swap customs_house→full_toll_house; overlord: `call zin_economy_add_gold {value: 30}` if it is an Aenor realm |
+| B | `caravan_inns` | Caravan Inns | `caravan` | pilgrim_road_to_the_hills | — | 6,3 | 70 | bld infrastructure 1 @capital; bld industrial_complex 1 @random_owned |
+| B | `the_gate_market` | The Gate Market | `market_stalls` | (honest_tolls / the_full_toll) + caravan_inns | — | 3,4 | 70 | bld industrial_complex 1 @capital; spirit `gate_market` |
+| C | `the_giant_mountains` | The Giant Mountains | `snow_peak` | — | — | 9,0 | 35 | bld infrastructure 1 @random_owned |
+| C | `mountain_quarries` | Mountain Quarries | `quarry_stone` | the_giant_mountains | — | 8,1 | 70 | bld industrial_complex 1 @random_owned |
+| C | `hill_folk` | The Hill Folk | `spear_levy` | the_giant_mountains | — | 10,1 | 70 | mp 1500; res [zin_cat_arms] 0.5 ×1 |
+| C | `stone_for_the_wall` | Stone for the Wall | `quarry_stone` | mountain_quarries | — | 8,2 | 70 | res [zin_cat_walls] 0.5 ×1; bld bunker 1 @random_owned |
+| C | `mountain_passes` | Mountain Passes | `mountain_pass` | hill_folk | — | 10,2 | 35 | spirit `mountain_paths` |
+| C | `iron_of_the_mountains` | Iron of the Mountains | `mine_cart` | stone_for_the_wall / mountain_passes | — | 8,3 | 70 | bld arms_factory 1 @random_owned |
+| D | `the_kings_gate` | The King's Gate | `crown_iron` | — | — | 1,0 | 35 | loyalty(5); pp 25 |
+| D | `customs_for_parim` | Customs for Parim | `ledger_coins` | the_kings_gate | a_gate_not_a_toll | 0,1 | 35 | Avail: Oath dominion. pp −25; loyalty(3); overlord: `call zin_economy_add_gold {value: 20}` |
+| D | `a_gate_not_a_toll` | A Gate, Not a Toll | `charter_free` | the_kings_gate | customs_for_parim | 2,1 | 35 | petition(free); grievance(−5) |
+| D | `the_wall_moot` | Call the Wall Moot | `envoy` | customs_for_parim / a_gate_not_a_toll | — | 0,2 | 35 | Avail: exists Magical Forest. grievance(−5); stab 0.03; event_for Magical Forest `kingson_envoys` |
+| D | `keepers_of_the_accord` | Keepers of the Accord | `scroll_treaty` | the_wall_moot | — | 0,3 | 70 | Avail: global `zin_wall_accord`. spirit `keepers_of_the_accord` |
+| E | `the_gates_are_tested` | **The Gates Are Tested** | `war_drums` | — | — | 7,5 | 35 | Avail: Story or `zin_wall_accord_broken`. ws 0.10; spirit `gates_tested` |
 | E | `shut_the_gates` | Shut the Gates | `fort_wall` | the_gates_are_tested | open_the_gates | 6,6 | 35 | flag `zin_kingson_gates_shut`; bld bunker 1 @great_wall; stab 0.03 |
-| E | `open_the_gates` | Open the Gates | `handshake_oath` | the_gates_are_tested | shut_the_gates | 10,6 | 35 | Avail: `zin_eastern_invasion`; `zin_wall_accord` set. flag `zin_kingson_gates_open` (proposed hook: the elves' *Offer Aenoran companies* outcome is available even if Aenor declines); event_for Magical Forest `gates_opened` |
-| E | `the_wall_holds` | The Wall Holds | `fort_wall` | shut_the_gates | — | 6,7 | 70 | bld bunker 2 @great_wall; mp 3000 |
-| E | `refugees_through_the_gate` | Refugees Through the Gate | `alms_bread` | shut_the_gates / open_the_gates | — | 8,7 | 35 | event `refugees_at_the_gate` |
-| E | `companies_beyond_the_wall` | Companies Beyond the Wall | `banner_league` | open_the_gates | — | 10,7 | 70 | army_xp 15; grievance(−10) |
-| E | `the_heirs_gate` | The Heir's Gate | `lone_sword` | the_wall_holds / refugees_through_the_gate / companies_beyond_the_wall | — | 8,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
+| E | `open_the_gates` | Open the Gates | `handshake_oath` | the_gates_are_tested | shut_the_gates | 9,6 | 35 | Avail: `zin_eastern_invasion`; `zin_wall_accord` set. flag `zin_kingson_gates_open` (proposed hook: the elves' *Offer Aenoran companies* outcome is available even if Aenor declines); event_for Magical Forest `gates_opened` |
+| E | `the_wall_holds` | The Wall Holds | `fort_wall` | shut_the_gates | — | 5,7 | 70 | bld bunker 2 @great_wall; mp 3000 |
+| E | `refugees_through_the_gate` | Refugees Through the Gate | `alms_bread` | shut_the_gates / open_the_gates | — | 7,7 | 35 | event `refugees_at_the_gate` |
+| E | `companies_beyond_the_wall` | Companies Beyond the Wall | `banner_league` | open_the_gates | — | 9,7 | 70 | army_xp 15; grievance(−10) |
+| E | `the_heirs_gate` | The Heir's Gate | `lone_sword` | the_wall_holds / refugees_through_the_gate / companies_beyond_the_wall | — | 5,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
 
 ### Spirits
 
@@ -796,7 +796,7 @@ Historical: A and B first; the_full_toll (hist; the Golden Court sets the tolls)
 | --- | --- |
 | Tree id | `regional_hunhun` |
 | Country | Hunhun (Middle Lands; 3 states; men, tradition riders; Wild, Freeholds; dominion of Aenor) |
-| Focuses | 31; columns 0–15 |
+| Focuses | 31; columns 0–16 |
 | Events | `zin_regional_hunhun` |
 | Start values | loyalty 55 (Old Charter); footholds 2 |
 
@@ -826,9 +826,9 @@ The riders of Hunhun are the Oath's horsemen: three states of open grass where b
 | --- | --- | --- | --- | ---: |
 | A | The Riders' Moot | 0–2 | start | 6 |
 | B | Herds and Remounts | 4–6 | start | 6 |
-| C | The Riders of Hunhun | 8–12 | start | 8 |
-| D | Charter and Saddle | 13–15 | start | 6 |
-| E | The Long Ride | 6–10 | Story | 5 |
+| C | The Riders of Hunhun | 7–12 | start | 8 |
+| D | Charter and Saddle | 14–16 | start | 6 |
+| E | The Long Ride | 5–9 | Story | 5 |
 
 ### Focuses
 
@@ -839,32 +839,32 @@ The riders of Hunhun are the Oath's horsemen: three states of open grass where b
 | A | `the_open_grass` | The Open Grass | `herds` | the_riders_moot | — | 2,1 | 35 | event `a_quarrel_over_grazing` |
 | A | `horse_lords_law` | The Horse-Lord's Law | `seal_royal` | elect_the_ride_captains | — | 0,2 | 70 | swap riders_moot→riders_moot_2 |
 | A | `the_temple_tents` | The Temple Tents | `house_first_light` | the_open_grass | — | 2,2 | 35 | event `deliverers_tents` |
-| A | `one_ride_one_lord` | One Ride, One Lord | `crown_iron` | horse_lords_law / the_temple_tents | — | 1,3 | 70 | pp 75; stab 0.05 |
+| A | `one_ride_one_lord` | One Ride, One Lord | `crown_iron` | horse_lords_law / the_temple_tents | — | 0,3 | 70 | pp 75; stab 0.05 |
 | B | `herds_of_hunhun` | Herds of Hunhun | `herds` | — | — | 5,0 | 70 | spirit `great_herds` |
 | B | `remount_contracts` | **Remount Contracts** | `scroll_treaty` | herds_of_hunhun | — | 4,1 | 35 | Avail: Oath dominion. event_for overlord `remount_contracts` |
 | B | `saddleries` | Saddleries | `workshop_tools` | herds_of_hunhun | — | 6,1 | 70 | bld industrial_complex 1 @capital |
 | B | `horse_roads` | Horse Roads | `roads_paved` | remount_contracts | — | 4,2 | 70 | bld infrastructure 1 @random_owned ×2 |
 | B | `escort_companies` | Escort Companies | `caravan` | saddleries | — | 6,2 | 70 | mp −500; spirit `escort_companies` |
-| B | `wealth_on_hooves` | Wealth on Hooves | `coin_chest` | horse_roads / escort_companies | — | 5,3 | 70 | bld arms_factory 1 @random_owned; swap great_herds→great_herds_2 |
+| B | `wealth_on_hooves` | Wealth on Hooves | `coin_chest` | horse_roads / escort_companies | — | 4,3 | 70 | bld arms_factory 1 @random_owned; swap great_herds→great_herds_2 |
 | C | `riders_of_hunhun` | **The Riders of Hunhun** | `horse_cavalry` | — | — | 10,0 | 70 | army_xp 15; res [zin_cat_mounts] 0.5 ×1 |
 | C | `horse_archery` | Horse Archery | `bow_archers` | riders_of_hunhun | — | 8,1 | 70 | res [zin_cat_bows] 0.5 ×1; res [zin_cat_mounts] 0.5 ×1 |
 | C | `the_scouting_ride` | The Scouting Ride | `scout_lantern` | riders_of_hunhun | — | 10,1 | 35 | spirit `scouting_ride` |
 | C | `heavy_riders` | Heavy Riders | `knight_lance` | riders_of_hunhun | — | 12,1 | 70 | res [zin_cat_armour] 0.5 ×1 |
-| C | `riding_drills` | Riding Drills | `war_drums` | horse_archery / the_scouting_ride | — | 9,2 | 70 | spirit `riding_drills` |
-| C | `swift_as_wind` | Swift as Wind | `horse_cavalry` | the_scouting_ride / heavy_riders | — | 11,2 | 70 | swap riding_drills→riding_drills_2 (adds the spirit if missing) |
-| C | `ride_captains` | The Ride-Captains | `banner_league` | riding_drills | — | 8,3 | 70 | spirit `ride_captains` |
-| C | `the_great_ride` | The Great Ride | `horse_cavalry` | riding_drills + swift_as_wind | — | 10,3 | 70 | mp 2000; army_xp 10 |
-| D | `the_saddle_charter` | The Saddle Charter | `charter_old` | — | — | 14,0 | 35 | loyalty(3); pp 25 |
-| D | `riders_for_the_royal_army` | Riders for the Royal Army | `sword_shield` | the_saddle_charter | — | 13,1 | 70 | Avail: Oath dominion. loyalty(5); army_xp 10; mp −1000 |
-| D | `old_freedoms_of_the_ride` | The Old Freedoms of the Ride | `charter_free` | the_saddle_charter | — | 15,1 | 35 | pp 50; petition(free). hist 0 |
-| D | `scouts_for_the_lost_cause` | Scouts for the Lost Cause | `eye_watchful` | riders_for_the_royal_army | — | 13,2 | 70 | lost_cause(5); army_xp 5 |
-| D | `riders_of_the_free_dominions` | Riders of the Free Dominions | `chain_broken` | old_freedoms_of_the_ride | — | 15,2 | 35 | Avail: `zin_golden_king_dead`. camp(dominions, 5); flag `zin_hunhun_free_riders`. hist 0 |
+| C | `riding_drills` | Riding Drills | `war_drums` | horse_archery / the_scouting_ride | — | 8,2 | 70 | spirit `riding_drills` |
+| C | `swift_as_wind` | Swift as Wind | `horse_cavalry` | the_scouting_ride / heavy_riders | — | 10,2 | 70 | swap riding_drills→riding_drills_2 (adds the spirit if missing) |
+| C | `ride_captains` | The Ride-Captains | `banner_league` | riding_drills | — | 7,3 | 70 | spirit `ride_captains` |
+| C | `the_great_ride` | The Great Ride | `horse_cavalry` | riding_drills + swift_as_wind | — | 9,3 | 70 | mp 2000; army_xp 10 |
+| D | `the_saddle_charter` | The Saddle Charter | `charter_old` | — | — | 15,0 | 35 | loyalty(3); pp 25 |
+| D | `riders_for_the_royal_army` | Riders for the Royal Army | `sword_shield` | the_saddle_charter | — | 14,1 | 70 | Avail: Oath dominion. loyalty(5); army_xp 10; mp −1000 |
+| D | `old_freedoms_of_the_ride` | The Old Freedoms of the Ride | `charter_free` | the_saddle_charter | — | 16,1 | 35 | pp 50; petition(free). hist 0 |
+| D | `scouts_for_the_lost_cause` | Scouts for the Lost Cause | `eye_watchful` | riders_for_the_royal_army | — | 14,2 | 70 | lost_cause(5); army_xp 5 |
+| D | `riders_of_the_free_dominions` | Riders of the Free Dominions | `chain_broken` | old_freedoms_of_the_ride | — | 16,2 | 35 | Avail: `zin_golden_king_dead`. camp(dominions, 5); flag `zin_hunhun_free_riders`. hist 0 |
 | D | `lords_of_horses` | Lords of Horses, Not of Men | `banner_plain` | scouts_for_the_lost_cause / riders_of_the_free_dominions | — | 14,3 | 70 | stab 0.05; spirit `free_riders` |
-| E | `the_long_ride` | **The Long Ride** | `horse_cavalry` | — | — | 8,5 | 35 | Avail: Story. ws 0.10; spirit `the_long_ride` |
-| E | `harry_the_invaders` | Harry the Invaders | `war_drums` | the_long_ride | — | 6,6 | 70 | Avail: at war. army_xp 15 |
-| E | `riders_at_the_crossings` | Riders at the Crossings | `river_ford` | the_long_ride | — | 8,6 | 70 | mp 3000 |
-| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | the_long_ride | — | 10,6 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
-| E | `home_to_the_grass` | Home to the Grass | `olive_branch` | harry_the_invaders / riders_at_the_crossings / ride_with_the_heir | — | 8,7 | 70 | Avail: End. pp 50; stab 0.10; remove `the_long_ride` |
+| E | `the_long_ride` | **The Long Ride** | `horse_cavalry` | — | — | 7,5 | 35 | Avail: Story. ws 0.10; spirit `the_long_ride` |
+| E | `harry_the_invaders` | Harry the Invaders | `war_drums` | the_long_ride | — | 5,6 | 70 | Avail: at war. army_xp 15 |
+| E | `riders_at_the_crossings` | Riders at the Crossings | `river_ford` | the_long_ride | — | 7,6 | 70 | mp 3000 |
+| E | `ride_with_the_heir` | Ride with the Heir | `lone_sword` | the_long_ride | — | 9,6 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
+| E | `home_to_the_grass` | Home to the Grass | `olive_branch` | harry_the_invaders / riders_at_the_crossings / ride_with_the_heir | — | 5,7 | 70 | Avail: End. pp 50; stab 0.10; remove `the_long_ride` |
 
 ### Spirits
 
@@ -902,7 +902,7 @@ Historical: B and C first, A, then D (riders_for_the_royal_army, scouts_for_the_
 | --- | --- |
 | Tree id | `regional_hiloron` |
 | Country | Hiloron (Middle Lands; 2 states; giants; Light, Warden Host; sovereign, bound to Aenor by the Cairn Treaty; spelt Hirolon in game text) |
-| Focuses | 36; columns 0–16 |
+| Focuses | 36; columns 0–17 |
 | Events | `zin_regional_hiloron` |
 | Start values | loyalty 60 (Old Charter); footholds 1 |
 
@@ -932,8 +932,8 @@ Hirolon's giants keep a ring of grey hills between the Crown Sea and the Great L
 | --- | --- | --- | --- | ---: |
 | A | The Council of Chiefs | 0–2 | start | 6 |
 | B | Memory of the Crossings | 4–6 | start | 6 |
-| C | The Giant Host | 8–10 | start | 7 |
-| D | Cairn, Quarry and Treaty | 12–16 | start | 8 |
+| C | The Giant Host | 9–11 | start | 7 |
+| D | Cairn, Quarry and Treaty | 13–17 | start | 8 |
 | E | The Giants Wake | 5–9 | Story | 5 |
 | F | The Eldest Cairn (K64) | 6–8 | after Keepers of the Old Ways | 4 |
 
@@ -946,33 +946,33 @@ Hirolon's giants keep a ring of grey hills between the Crown Sea and the Great L
 | A | `the_long_memory` | The Long Memory | `book_lore` | the_lake_council | — | 2,1 | 35 | event `the_crossings_remembered` |
 | A | `council_of_stone` | Council of Stone | `rune_stone` | chiefs_of_the_shore | — | 0,2 | 70 | swap lake_council→lake_council_2 |
 | A | `law_of_the_lake` | Law of the Ring | `seal_royal` | the_long_memory | — | 2,2 | 70 | stab 0.05 |
-| A | `the_council_endures` | The Council Endures | `council_table` | council_of_stone / law_of_the_lake | — | 1,3 | 70 | pp 75 |
+| A | `the_council_endures` | The Council Endures | `council_table` | council_of_stone / law_of_the_lake | — | 0,3 | 70 | pp 75 |
 | B | `memory_of_the_crossings` | **Memory of the Crossings** | `river_ford` | — | — | 5,0 | 35 | spirit `memory_of_the_crossings` |
 | B | `songs_of_the_alliance` | Songs of the Alliance | `alliance_rings` | memory_of_the_crossings | — | 4,1 | 35 | ws 0.03; stab 0.02 |
 | B | `keepers_of_the_old_ways` | Keepers of the Old Ways | `scroll_sealed` | memory_of_the_crossings | — | 6,1 | 70 | res [zin_cat_wards] 0.5 ×1 |
 | B | `the_first_men_remembered` | The First Men Remembered | `heir_rolls` | songs_of_the_alliance | — | 4,2 | 70 | pp 25; if `zin_einar_named`: regard(10) |
-| B | `hear_the_stranger` | **Hear the Stranger** | `lone_sword` | keepers_of_the_old_ways | — | 6,2 | 35 | Avail: `zin_einar_stage` above 7. If not flag `zin_einar_heeded`: flag it and timed `zin_einar_warning_heeded` 730. regard(15) |
-| B | `an_old_debt_repaid` | An Old Debt Repaid | `handshake_oath` | the_first_men_remembered / hear_the_stranger | — | 5,3 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
-| C | `the_giant_host` | **The Giant Host** | `giant_hammer` | — | — | 9,0 | 70 | army_xp 10; res [zin_cat_kin] 0.5 ×1 |
-| C | `hurlers_of_stone` | Hurlers of Stone | `siege_trebuchet` | the_giant_host | — | 8,1 | 70 | res [zin_cat_siege] 0.5 ×1 |
-| C | `great_mauls` | Great Mauls | `giant_hammer` | the_giant_host | — | 10,1 | 70 | res [zin_cat_kin] 0.5 ×1 |
-| C | `the_stride` | The Stride | `mountain_pass` | hurlers_of_stone | — | 8,2 | 70 | spirit `giants_stride` |
-| C | `shield_of_giants` | Shield of Giants | `sword_shield` | great_mauls | — | 10,2 | 70 | spirit `shield_of_giants` |
+| B | `hear_the_stranger` | **Hear the Stranger** | `lone_sword` | keepers_of_the_old_ways | — | 5,3 | 35 | Avail: `zin_einar_stage` above 7. If not flag `zin_einar_heeded`: flag it and timed `zin_einar_warning_heeded` 730. regard(15) |
+| B | `an_old_debt_repaid` | An Old Debt Repaid | `handshake_oath` | the_first_men_remembered / hear_the_stranger | — | 4,4 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
+| C | `the_giant_host` | **The Giant Host** | `giant_hammer` | — | — | 10,0 | 70 | army_xp 10; res [zin_cat_kin] 0.5 ×1 |
+| C | `hurlers_of_stone` | Hurlers of Stone | `siege_trebuchet` | the_giant_host | — | 9,1 | 70 | res [zin_cat_siege] 0.5 ×1 |
+| C | `great_mauls` | Great Mauls | `giant_hammer` | the_giant_host | — | 11,1 | 70 | res [zin_cat_kin] 0.5 ×1 |
+| C | `the_stride` | The Stride | `mountain_pass` | hurlers_of_stone | — | 9,2 | 70 | spirit `giants_stride` |
+| C | `shield_of_giants` | Shield of Giants | `sword_shield` | great_mauls | — | 11,2 | 70 | spirit `shield_of_giants` |
 | C | `war_chiefs` | War-Chiefs | `war_council_map` | the_stride / shield_of_giants | — | 9,3 | 70 | army_xp 15; spirit `war_chiefs` |
 | C | `the_host_of_hiloron` | The Host of Hirolon | `levy_muster` | war_chiefs | — | 9,4 | 70 | mp 500; swap giants_stride→giants_stride_2 (adds if missing) |
-| D | `lake_and_quarry` | Cairn and Quarry | `quarry_stone` | — | — | 13,0 | 70 | bld industrial_complex 1 @capital |
-| D | `the_quarries` | The Quarries | `quarry_stone` | lake_and_quarry | — | 12,1 | 70 | bld industrial_complex 1 @random_owned |
-| D | `lake_boats` | Boats of Maruunos | `fishing_boats` | lake_and_quarry | — | 14,1 | 70 | bld infrastructure 1 @capital; spirit `lake_boats` |
-| D | `stone_roads` | Stone Roads | `roads_paved` | the_quarries | — | 12,2 | 70 | bld infrastructure 1 @random_owned |
-| D | `trade_with_novez` | Trade with Novez | `caravan` | lake_boats | — | 14,2 | 35 | Avail: exists Novez. event_for Novez `hiloron_trade` |
+| D | `lake_and_quarry` | Cairn and Quarry | `quarry_stone` | — | — | 14,0 | 70 | bld industrial_complex 1 @capital |
+| D | `the_quarries` | The Quarries | `quarry_stone` | lake_and_quarry | — | 13,1 | 70 | bld industrial_complex 1 @random_owned |
+| D | `lake_boats` | Boats of Maruunos | `fishing_boats` | lake_and_quarry | — | 15,1 | 70 | bld infrastructure 1 @capital; spirit `lake_boats` |
+| D | `stone_roads` | Stone Roads | `roads_paved` | the_quarries | — | 13,2 | 70 | bld infrastructure 1 @random_owned |
+| D | `trade_with_novez` | Trade with Novez | `caravan` | lake_boats | — | 15,2 | 35 | Avail: exists Novez. event_for Novez `hiloron_trade` |
 | D | `a_rich_shore` | A Rich Ring | `coin_chest` | stone_roads / trade_with_novez | — | 13,3 | 70 | bld arms_factory 1 @random_owned; stab 0.03 |
-| D | `the_old_charter_of_hiloron` | The Cairn Treaty | `charter_old` | — | — | 16,0 | 35 | loyalty(3); pp 25 |
-| D | `levies_of_giants` | Giants for Hire | `spear_levy` | the_old_charter_of_hiloron | — | 16,1 | 70 | Avail: Oath dominion. loyalty(5); army_xp 5; mp −300 |
+| D | `the_old_charter_of_hiloron` | The Cairn Treaty | `charter_old` | — | — | 17,0 | 35 | loyalty(3); pp 25 |
+| D | `levies_of_giants` | Giants for Hire | `spear_levy` | the_old_charter_of_hiloron | — | 17,1 | 70 | Avail: Oath dominion. loyalty(5); army_xp 5; mp −300 |
 | E | `the_giants_wake` | **The Giants Wake** | `giant_hammer` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `giants_wake` |
 | E | `stones_against_the_dead` | Stones Against the Dead | `bones_risen` | the_giants_wake | — | 5,7 | 70 | Avail: `zin_zol_rising` or `zin_velkhar_marches`. army_xp 10; res [zin_cat_siege] 0.5 ×1 |
 | E | `the_lake_holds` | The Ring Holds | `fort_wall` | the_giants_wake | — | 7,7 | 70 | bld bunker 2 @capital |
 | E | `charter_and_shield` | Treaty and Shield | `charter_shield` | the_giants_wake | — | 9,7 | 70 | Avail: Oath dominion. loyalty(5); lost_cause(3) |
-| E | `hiloron_endures` | Hirolon Endures | `olive_branch` | stones_against_the_dead / the_lake_holds / charter_and_shield | — | 7,8 | 70 | Avail: End. stab 0.10; remove `giants_wake` |
+| E | `hiloron_endures` | Hirolon Endures | `olive_branch` | stones_against_the_dead / the_lake_holds / charter_and_shield | — | 5,8 | 70 | Avail: End. stab 0.10; remove `giants_wake` |
 
 ### Spirits
 
@@ -1065,21 +1065,21 @@ The Bloody Forest is a hostile woodland enclave in the north of the Middle Lands
 | A | `blood_feuds_settled` | Blood-Feuds Settled | `handshake_oath` | the_red_woods | — | 2,1 | 70 | stab 0.05; mp 1000 |
 | A | `the_redbark_oath` | The Redbark Oath | `banner_plain` | the_tribal_moot | — | 0,2 | 70 | swap red_woods→red_woods_2 |
 | A | `the_closed_border` | The Closed Border | `fort_wall` | blood_feuds_settled | — | 2,2 | 35 | spirit `closed_border` |
-| A | `chieftains_of_the_hollows` | Chieftains of the Hollows | `crown_iron` | the_redbark_oath / the_closed_border | — | 1,3 | 70 | pp 50; army_xp 10 |
-| A | `one_forest` | One Forest | `banner_league` | chieftains_of_the_hollows | — | 1,4 | 70 | pp 50; stab 0.05 |
+| A | `chieftains_of_the_hollows` | Chieftains of the Hollows | `crown_iron` | the_redbark_oath / the_closed_border | — | 0,3 | 70 | pp 50; army_xp 10 |
+| A | `one_forest` | One Forest | `banner_league` | chieftains_of_the_hollows | — | 0,4 | 70 | pp 50; stab 0.05 |
 | B | `the_blood_price` | The Blood-Price | `coin_chest` | — | — | 5,0 | 35 | event `tax_cart_on_the_forest_road` |
 | B | `smugglers_paths` | Smugglers' Paths | `scout_lantern` | the_blood_price | — | 4,1 | 70 | spirit `smugglers` |
 | B | `furs_and_amber` | Furs and Amber | `market_stalls` | the_blood_price | — | 6,1 | 70 | bld industrial_complex 1 @capital |
 | B | `hired_axes` | Hired Axes | `levy_muster` | smugglers_paths | — | 4,2 | 70 | spirit `hired_axes` |
 | B | `the_forest_market` | The Forest Market | `market_stalls` | furs_and_amber | — | 6,2 | 70 | bld infrastructure 1 @capital; bld industrial_complex 1 @random_owned |
-| B | `wealth_of_the_woods` | Wealth of the Woods | `tribute_chest` | hired_axes / the_forest_market | — | 5,3 | 70 | bld arms_factory 1 @capital |
+| B | `wealth_of_the_woods` | Wealth of the Woods | `tribute_chest` | hired_axes / the_forest_market | — | 4,3 | 70 | bld arms_factory 1 @capital |
 | C | `the_thorn_defence` | **The Thorn Defence** | `fort_wall` | — | — | 9,0 | 70 | army_xp 10; bld bunker 1 @capital |
 | C | `forest_ambush` | Forest Ambush | `wild_hunt` | the_thorn_defence | — | 8,1 | 70 | spirit `forest_ambush` |
 | C | `bowmen_of_the_hollows` | Bowmen of the Hollows | `bow_archers` | the_thorn_defence | — | 10,1 | 70 | res [zin_cat_bows] 0.5 ×1 |
 | C | `deadfalls_and_snares` | Deadfalls and Snares | `workshop_tools` | forest_ambush | — | 8,2 | 35 | bld bunker 1 @random_owned ×2 |
 | C | `war_bands` | War-Bands | `war_drums` | bowmen_of_the_hollows | — | 10,2 | 70 | mp 2000; res [zin_cat_arms] 0.5 ×1 |
-| C | `the_red_ambush` | The Red Ambush | `goblin_raiders` | deadfalls_and_snares / war_bands | — | 9,3 | 70 | swap forest_ambush→forest_ambush_2 (adds if missing) |
-| C | `no_road_through` | No Road Through | `fort_wall` | the_red_ambush | — | 9,4 | 70 | bld bunker 2 @capital |
+| C | `the_red_ambush` | The Red Ambush | `goblin_raiders` | deadfalls_and_snares / war_bands | — | 8,3 | 70 | swap forest_ambush→forest_ambush_2 (adds if missing) |
+| C | `no_road_through` | No Road Through | `fort_wall` | the_red_ambush | — | 8,4 | 70 | bld bunker 2 @capital |
 | D | `between_the_crowns` | Between the Crowns | `banner_plain` | — | — | 13,0 | 35 | pp 25 |
 | D | `a_truce_with_parim` | **A Truce with Parim** | `olive_branch` | between_the_crowns | the_old_defiance | 12,1 | 35 | Avail: an Aenor realm exists; not at war with it. event_for the ruling Aenor realm `forest_truce_offer` |
 | D | `the_old_defiance` | The Old Defiance | `chain_broken` | between_the_crowns | a_truce_with_parim | 14,1 | 35 | ws 0.05; spirit `old_defiance` |
@@ -1088,10 +1088,10 @@ The Bloody Forest is a hostile woodland enclave in the north of the Middle Lands
 | D | `masters_of_our_woods` | Masters of Our Woods | `forest_ancient` | words_with_the_veiled / outlaws_welcome | — | 13,3 | 70 | pp 75; stab 0.05 |
 | E | `the_woods_close` | **The Woods Close** | `fort_wall` | — | — | 7,6 | 35 | Avail: Story. ws 0.10; spirit `woods_closed` |
 | E | `blood_for_the_living` | Blood for the Living | `handshake_oath` | the_woods_close | gifts_from_the_south | 5,7 | 70 | Avail: `zin_velkhar_marches` or `zin_zol_rising`. flag `zin_bloody_forest_with_the_living`; ws 0.05; event_for the ruling Aenor realm `the_forest_offers_blades` |
-| E | `the_hunters_war` | The Hunters' War | `wild_hunt` | the_woods_close | — | 7,7 | 70 | Avail: at war. army_xp 15; mp 2000 |
-| E | `gifts_from_the_south` | Gifts from the South | `tribute_chest` | the_woods_close | blood_for_the_living | 9,7 | 70 | Avail: `zin_velkhar_marches`, not `zin_velkhar_body_destroyed`. eq 1000; flag `zin_bloody_forest_took_gifts`; `call zin_politics_add_drift {IDEOLOGY: shadow, VALUE: 5}`. hist 0 |
-| E | `the_forest_follows_the_heir` | The Forest Follows the Heir | `lone_sword` | blood_for_the_living / the_hunters_war | — | 6,8 | 70 | Avail: `zin_einar_returned`; not flag `zin_bloody_forest_took_gifts`. coalition; regard(10) |
-| E | `the_forest_endures` | The Forest Endures | `olive_branch` | the_hunters_war / gifts_from_the_south | — | 8,8 | 70 | Avail: End. stab 0.10; remove `woods_closed` |
+| E | `the_hunters_war` | The Hunters' War | `wild_hunt` | the_woods_close | — | 9,7 | 70 | Avail: at war. army_xp 15; mp 2000 |
+| E | `gifts_from_the_south` | Gifts from the South | `tribute_chest` | the_woods_close | blood_for_the_living | 7,7 | 70 | Avail: `zin_velkhar_marches`, not `zin_velkhar_body_destroyed`. eq 1000; flag `zin_bloody_forest_took_gifts`; `call zin_politics_add_drift {IDEOLOGY: shadow, VALUE: 5}`. hist 0 |
+| E | `the_forest_follows_the_heir` | The Forest Follows the Heir | `lone_sword` | blood_for_the_living / the_hunters_war | — | 5,8 | 70 | Avail: `zin_einar_returned`; not flag `zin_bloody_forest_took_gifts`. coalition; regard(10) |
+| E | `the_forest_endures` | The Forest Endures | `olive_branch` | the_hunters_war / gifts_from_the_south | — | 7,8 | 70 | Avail: End. stab 0.10; remove `woods_closed` |
 
 ### Spirits
 
@@ -1149,7 +1149,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | --- | --- |
 | Tree id | `regional_cursed_lands` |
 | Country | Cursed Lands (Middle Lands; 1 state; men; Wild, Seclusion; independent) |
-| Focuses | 36; columns 0–13 |
+| Focuses | 36; columns 0–14 |
 | Events | `zin_regional_cursed_lands` |
 | Start values | no loyalty; footholds 0 |
 
@@ -1182,8 +1182,8 @@ Portraits show veiled or hooded figures; no faces.
 | A | The Veil | 0–2 | start | 7 |
 | B | The Barrow-Keepers | 4–6 | start | 6 |
 | C | The Hidden Downs | 8–10 | start | 5 |
-| D | Strangers at the Edge | 11–13 | start | 6 |
-| E | When the Dead Walk | 4–8 | `zin_zol_rising`, `zin_velkhar_marches` or `zin_war_of_last_crowns` | 6 |
+| D | Strangers at the Edge | 12–14 | start | 6 |
+| E | When the Dead Walk | 6–8 | `zin_zol_rising`, `zin_velkhar_marches` or `zin_war_of_last_crowns` | 6 |
 | F | The Count Beneath the Sea (K64) | 6–9 | after The Old Tallies | 6 |
 
 ### Focuses
@@ -1195,29 +1195,29 @@ Portraits show veiled or hooded figures; no faces.
 | A | `the_elders_silence` | The Mothers' Silence | `scroll_sealed` | the_veil | — | 2,1 | 35 | pp 25; stab 0.05 |
 | A | `watchers_at_the_edge` | Watchers at the Edge | `eye_watchful` | no_road_in | — | 0,2 | 70 | spirit `edge_watchers` |
 | A | `the_unspoken_law` | The Unspoken Law | `seal_royal` | the_elders_silence | — | 2,2 | 70 | stab 0.05 |
-| A | `a_people_apart` | A People Apart | `banner_plain` | watchers_at_the_edge / the_unspoken_law | — | 1,3 | 70 | swap the_veil→the_veil_2 |
-| A | `the_veil_holds` | The Veil Holds | `ward_circle` | a_people_apart | — | 1,4 | 70 | pp 50; stab 0.05 |
+| A | `a_people_apart` | A People Apart | `banner_plain` | watchers_at_the_edge / the_unspoken_law | — | 0,3 | 70 | swap the_veil→the_veil_2 |
+| A | `the_veil_holds` | The Veil Holds | `ward_circle` | a_people_apart | — | 0,4 | 70 | pp 50; stab 0.05 |
 | B | `the_barrow_keepers` | **The Barrow-Keepers** | `grave_field` | — | — | 5,0 | 35 | res [zin_cat_wards] 0.5 ×1 |
 | B | `lanterns_on_the_mounds` | Lanterns on the Mounds | `beacon` | the_barrow_keepers | — | 4,1 | 70 | spirit `barrow_lanterns` |
-| B | `the_old_tallies` | The Old Tallies | `ledger_coins` | the_barrow_keepers | — | 6,1 | 35 | event `the_old_tallies` |
+| B | `the_old_tallies` | The Old Tallies | `ledger_coins` | the_barrow_keepers | — | 6,2 | 35 | event `the_old_tallies` |
 | B | `quiet_earth` | Quiet Earth | `grave_field` | lanterns_on_the_mounds | — | 4,2 | 70 | res [zin_cat_wards] 0.5 ×1 |
-| B | `the_keepers_oath` | The Keepers' Oath | `handshake_oath` | the_old_tallies | — | 6,2 | 70 | stab 0.05; ws 0.03 |
-| B | `the_mounds_are_quiet` | The Mounds Are Quiet | `rune_stone` | quiet_earth / the_keepers_oath | — | 5,3 | 70 | swap barrow_lanterns→barrow_lanterns_2 (adds if missing) |
+| B | `the_keepers_oath` | The Keepers' Oath | `handshake_oath` | the_old_tallies | — | 5,3 | 70 | stab 0.05; ws 0.03 |
+| B | `the_mounds_are_quiet` | The Mounds Are Quiet | `rune_stone` | quiet_earth / the_keepers_oath | — | 4,4 | 70 | swap barrow_lanterns→barrow_lanterns_2 (adds if missing) |
 | C | `the_hidden_valley` | The Hidden Downs | `mountain_pass` | — | — | 9,0 | 70 | bld infrastructure 1 @capital |
-| C | `terraced_fields` | Beds in the Sour Ground | `farm_sowing` | the_hidden_valley | — | 8,1 | 70 | spirit `terraces` |
+| C | `terraced_fields` | Beds in the Sour Ground | `farm_sowing` | the_hidden_valley | — | 8,2 | 70 | spirit `terraces` |
 | C | `charcoal_and_iron` | Charcoal and Iron | `foundry_fire` | the_hidden_valley | — | 10,1 | 70 | bld industrial_complex 1 @capital |
 | C | `the_inner_smithy` | The Inner Smithy | `forge_anvil` | charcoal_and_iron | — | 10,2 | 70 | bld arms_factory 1 @capital |
-| C | `enough_for_ourselves` | Enough for Ourselves | `granary` | terraced_fields + the_inner_smithy | — | 9,3 | 70 | stab 0.05; spirit `self_sufficient` |
-| D | `strangers_at_the_edge` | Strangers at the Edge | `envoy` | — | — | 12,0 | 35 | pp 25 |
-| D | `words_with_the_redbarks` | Words with the Redbarks | `forest_ancient` | strangers_at_the_edge | — | 11,1 | 35 | Avail: exists Bloody Forest. event_for Bloody Forest `veiled_envoys` |
-| D | `tax_men_turned_back` | The Tax-Men Turned Back | `toll_house` | strangers_at_the_edge | — | 13,1 | 35 | event `tax_men_at_the_edge` |
-| D | `a_scholar_at_the_edge` | A Scholar at the Edge | `book_lore` | words_with_the_redbarks | — | 11,2 | 35 | Avail: after 1750.3.1 or `zin_lost_cause_shield`. event `a_scholar_asks` |
-| D | `healers_from_outside` | Healers from Outside | `healer_herbs` | tax_men_turned_back | — | 13,2 | 35 | event `almoners_at_the_edge` |
+| C | `enough_for_ourselves` | Enough for Ourselves | `granary` | terraced_fields + the_inner_smithy | — | 10,3 | 70 | stab 0.05; spirit `self_sufficient` |
+| D | `strangers_at_the_edge` | Strangers at the Edge | `envoy` | — | — | 13,0 | 35 | pp 25 |
+| D | `words_with_the_redbarks` | Words with the Redbarks | `forest_ancient` | strangers_at_the_edge | — | 12,1 | 35 | Avail: exists Bloody Forest. event_for Bloody Forest `veiled_envoys` |
+| D | `tax_men_turned_back` | The Tax-Men Turned Back | `toll_house` | strangers_at_the_edge | — | 14,1 | 35 | event `tax_men_at_the_edge` |
+| D | `a_scholar_at_the_edge` | A Scholar at the Edge | `book_lore` | words_with_the_redbarks | — | 12,2 | 35 | Avail: after 1750.3.1 or `zin_lost_cause_shield`. event `a_scholar_asks` |
+| D | `healers_from_outside` | Healers from Outside | `healer_herbs` | tax_men_turned_back | — | 14,2 | 35 | event `almoners_at_the_edge` |
 | D | `a_crack_in_the_veil` | A Crack in the Veil | `scroll_treaty` | a_scholar_at_the_edge / healers_from_outside | — | 12,3 | 70 | pp 50; stab −0.02; spirit `crack_in_the_veil` |
-| E | `when_the_dead_walk` | **When the Dead Walk** | `bones_risen` | — | — | 6,6 | 35 | Avail: `zin_zol_rising`, `zin_velkhar_marches` or `zin_war_of_last_crowns`. ws 0.10; spirit `the_dead_walk` |
-| E | `bar_the_barrows` | Bar the Barrows | `ward_circle` | when_the_dead_walk | open_the_veil | 4,7 | 70 | res [zin_cat_wards] 0.5 ×1; bld bunker 2 @capital; flag `zin_cursed_lands_barred` |
+| E | `when_the_dead_walk` | **When the Dead Walk** | `bones_risen` | — | — | 7,6 | 35 | Avail: `zin_zol_rising`, `zin_velkhar_marches` or `zin_war_of_last_crowns`. ws 0.10; spirit `the_dead_walk` |
+| E | `bar_the_barrows` | Bar the Barrows | `ward_circle` | when_the_dead_walk | open_the_veil | 6,7 | 70 | res [zin_cat_wards] 0.5 ×1; bld bunker 2 @capital; flag `zin_cursed_lands_barred` |
 | E | `open_the_veil` | Open the Veil | `handshake_oath` | when_the_dead_walk | bar_the_barrows | 8,7 | 70 | remove `the_veil` and `the_veil_2`; stab −0.05; ws 0.05; flag `zin_cursed_lands_open` |
-| E | `the_long_night_watch` | The Long Night Watch | `scout_lantern` | bar_the_barrows | — | 4,8 | 70 | army_xp 10; mp 1000 |
+| E | `the_long_night_watch` | The Long Night Watch | `scout_lantern` | bar_the_barrows | — | 6,8 | 70 | army_xp 10; mp 1000 |
 | E | `with_the_living` | With the Living | `banner_league` | open_the_veil | — | 8,8 | 70 | Avail: `zin_einar_returned`. coalition; regard(10) |
 | E | `the_veil_mended` | The Veil Mended | `ward_circle` | the_long_night_watch / with_the_living | — | 6,9 | 70 | Avail: End. stab 0.10; remove `the_dead_walk`; if flag `zin_cursed_lands_open`: spirit `the_veil` |
 
@@ -1258,12 +1258,12 @@ Only the Shown route leads to the words with the giants and the isle queens and 
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `what_the_cords_count` | What the Cords Count | `birth_rolls` | the_old_tallies | — | 7,2 | 70 | — | call `zin_deep_cords_counted`; pp 25 | base 15; ×0.5 if at_war true |
-| `the_last_cord_shown` | The Last Cord Shown | `necklace_deep` | what_the_cords_count | the_last_cord_hidden | 8,4 | 70 | Avail: focus_done `a_crack_in_the_veil` | call `zin_deep_show_last_cord` | base 10; ×2 if focus_done `words_with_the_redbarks`; ×0.2 if at_war_with `Aenor` or focus_done `tax_men_turned_back` |
-| `the_last_cord_hidden` | The Last Cord Hidden | `mask_veiled` | what_the_cords_count | the_last_cord_shown | 6,4 | 70 | Avail: focus_done `the_veil_holds` | call `zin_deep_hide_last_cord` | base 10; ×3 if at_war_with `Aenor` or focus_done `tax_men_turned_back`; ×0.5 if focus_done `words_with_the_redbarks`, not (at_war_with `Aenor`) |
-| `words_with_the_stone_counters` | Words with the Stone-Counters | `giant_hammer` | the_last_cord_shown | — | 7,5 | 70 | Avail: exists `Hirolon` | flag `zin_deep_words_stone`; opinion `cairn_words` with Hirolon both ways; pp 25 | base 15 |
-| `words_with_the_tide_queens` | Words with the Tide-Queens | `island_shrine` | the_last_cord_shown | — | 9,5 | 70 | Avail: exists `Orohaf` | flag `zin_deep_words_tide`; opinion `tide_words` with Orohaf both ways; pp 25 | base 15 |
-| `the_moot_of_mothers` | The Moot of Mothers | `crown_witnesses` | words_with_the_stone_counters + words_with_the_tide_queens | — | 9,6 | 105 | Avail: check `zin_deep_two_counts_done`. Avail: not (global_flag `zin_deep_cord_burned`) | flag `zin_deep_moot_route`; pp 75 | base 20; ×0 if at_war true |
+| `what_the_cords_count` | What the Cords Count | `birth_rolls` | the_old_tallies | — | 7,3 | 70 | — | call `zin_deep_cords_counted`; pp 25 | base 15; ×0.5 if at_war true |
+| `the_last_cord_shown` | The Last Cord Shown | `necklace_deep` | what_the_cords_count | the_last_cord_hidden | 6,4 | 70 | Avail: focus_done `a_crack_in_the_veil` | call `zin_deep_show_last_cord` | base 10; ×2 if focus_done `words_with_the_redbarks`; ×0.2 if at_war_with `Aenor` or focus_done `tax_men_turned_back` |
+| `the_last_cord_hidden` | The Last Cord Hidden | `mask_veiled` | what_the_cords_count | the_last_cord_shown | 8,4 | 70 | Avail: focus_done `the_veil_holds` | call `zin_deep_hide_last_cord` | base 10; ×3 if at_war_with `Aenor` or focus_done `tax_men_turned_back`; ×0.5 if focus_done `words_with_the_redbarks`, not (at_war_with `Aenor`) |
+| `words_with_the_stone_counters` | Words with the Stone-Counters | `giant_hammer` | the_last_cord_shown | — | 5,5 | 70 | Avail: exists `Hirolon` | flag `zin_deep_words_stone`; opinion `cairn_words` with Hirolon both ways; pp 25 | base 15 |
+| `words_with_the_tide_queens` | Words with the Tide-Queens | `island_shrine` | the_last_cord_shown | — | 7,5 | 70 | Avail: exists `Orohaf` | flag `zin_deep_words_tide`; opinion `tide_words` with Orohaf both ways; pp 25 | base 15 |
+| `the_moot_of_mothers` | The Moot of Mothers | `crown_witnesses` | words_with_the_stone_counters + words_with_the_tide_queens | — | 5,6 | 105 | Avail: check `zin_deep_two_counts_done`. Avail: not (global_flag `zin_deep_cord_burned`) | flag `zin_deep_moot_route`; pp 75 | base 20; ×0 if at_war true |
 
 Opinion modifiers added: `cairn_words` (Words with the Stone-Counters, 15, decay 0.5), `tide_words` (Words with the Tide-Queens, 15, decay 0.5).
 
@@ -1277,7 +1277,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | --- | --- |
 | Tree id | `regional_asgard` |
 | Country | Asgard (Aenor Isle, part of the Middle Lands; 1 state; men, tradition isle houses; Wild, Freeholds; dominion of Aenor) |
-| Focuses | 33; columns 0–15 |
+| Focuses | 33; columns 0–16 |
 | Events | `zin_regional_asgard` |
 | Start values | loyalty 75 (Old Charter); footholds 2 |
 
@@ -1307,47 +1307,47 @@ Asgard is the kingdom of Aenor Isle, off the Middle Lands' west coast, and the O
 | --- | --- | --- | --- | ---: |
 | A | The Isle Houses | 0–2 | start | 7 |
 | B | Harbours of the Isle | 4–8 | start | 8 |
-| C | The Sea Watch | 9–11 | start | 7 |
-| D | Crown and Isle | 13–15 | start | 5 |
-| E | The Western Sails | 4–8 | `zin_western_crossing` or `zin_war_of_last_crowns` | 6 |
+| C | The Sea Watch | 10–12 | start | 7 |
+| D | Crown and Isle | 14–16 | start | 5 |
+| E | The Western Sails | 7–9 | `zin_western_crossing` or `zin_war_of_last_crowns` | 6 |
 
 ### Focuses
 
 | Br. | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Effects |
 | --- | --- | --- | --- | --- | --- | --- | ---: | --- |
 | A | `the_isle_houses` | **The Isle Houses** | `council_table` | — | — | 1,0 | 35 | pp 50; spirit `house_moot` |
-| A | `the_four_houses` | The Four Houses | `seal_royal` | the_isle_houses | — | 0,1 | 70 | pp 25; stab 0.03; event `the_house_moot` |
-| A | `the_first_port` | The First Port | `harbour_lake` | the_isle_houses | — | 2,1 | 35 | stab 0.02; ws 0.02; loyalty(3) |
-| A | `the_queens_peace` | The Queen's Peace | `olive_branch` | the_four_houses | — | 0,2 | 70 | swap house_moot→house_moot_2 |
-| A | `chapels_by_the_harbour` | Chapels by the Harbour | `house_first_light` | the_first_port | — | 2,2 | 35 | event `chapel_by_the_harbour` |
-| A | `the_house_ledgers` | The House Ledgers | `ledger_coins` | the_queens_peace / chapels_by_the_harbour | — | 1,3 | 70 | pp 50; spirit `house_ledgers` |
-| A | `one_isle_one_queen` | One Isle, One Queen | `crown_iron` | the_house_ledgers | — | 1,4 | 70 | pp 50; stab 0.05 |
+| A | `the_four_houses` | The Four Houses | `seal_royal` | the_isle_houses | — | 2,1 | 70 | pp 25; stab 0.03; event `the_house_moot` |
+| A | `the_first_port` | The First Port | `harbour_lake` | the_isle_houses | — | 0,1 | 35 | stab 0.02; ws 0.02; loyalty(3) |
+| A | `the_queens_peace` | The Queen's Peace | `olive_branch` | the_four_houses | — | 2,2 | 70 | swap house_moot→house_moot_2 |
+| A | `chapels_by_the_harbour` | Chapels by the Harbour | `house_first_light` | the_first_port | — | 0,2 | 35 | event `chapel_by_the_harbour` |
+| A | `the_house_ledgers` | The House Ledgers | `ledger_coins` | the_queens_peace / chapels_by_the_harbour | — | 2,3 | 70 | pp 50; spirit `house_ledgers` |
+| A | `one_isle_one_queen` | One Isle, One Queen | `crown_iron` | the_house_ledgers | — | 2,4 | 70 | pp 50; stab 0.05 |
 | B | `harbours_of_the_isle` | **Harbours of the Isle** | `harbour_lake` | — | — | 6,0 | 70 | bld naval_base 1 @capital; bld dockyard 1 @capital |
 | B | `the_fishing_fleets` | The Fishing Fleets | `fishing_boats` | harbours_of_the_isle | — | 4,1 | 35 | spirit `isle_fisheries` |
 | B | `isle_shipwrights` | Isle Shipwrights | `shipwright_yard` | harbours_of_the_isle | — | 6,1 | 70 | bld dockyard 1 @capital; res [zin_cat_galleys] 0.5 ×1 |
 | B | `the_western_lanes` | The Western Lanes | `ship_voyage` | harbours_of_the_isle | — | 8,1 | 70 | spirit `western_lanes` |
-| B | `charts_of_the_central_sea` | Charts of the Central Sea | `sea_charts` | the_fishing_fleets | — | 5,2 | 70 | navy_xp 10; res [zin_cat_warships] 0.5 ×1 |
-| B | `the_isle_galleys` | The Isle Galleys | `galley_oars` | isle_shipwrights | — | 7,2 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
+| B | `charts_of_the_central_sea` | Charts of the Central Sea | `sea_charts` | the_fishing_fleets | — | 4,2 | 70 | navy_xp 10; res [zin_cat_warships] 0.5 ×1 |
+| B | `the_isle_galleys` | The Isle Galleys | `galley_oars` | isle_shipwrights | — | 6,2 | 70 | navy_xp 10; res [zin_cat_galleys] 0.5 ×1 |
 | B | `warehouses_of_asgard` | Warehouses of Asgard | `market_stalls` | the_western_lanes | — | 8,2 | 70 | bld industrial_complex 1 @capital |
-| B | `the_isle_fleet` | The Isle Fleet | `warship_sail` | charts_of_the_central_sea + the_isle_galleys | — | 6,3 | 70 | spirit `isle_fleet` |
-| C | `the_sea_watch` | **The Sea Watch** | `eye_watchful` | — | — | 10,0 | 35 | spirit `sea_watch` |
-| C | `lighthouses` | Lighthouses | `lighthouse` | the_sea_watch | — | 9,1 | 70 | bld coastal_bunker 1 @capital |
-| C | `the_western_beacons` | The Western Beacons | `beacon` | the_sea_watch | — | 11,1 | 35 | navy_xp 5; bld coastal_bunker 1 @capital |
-| C | `sea_soldiers` | Sea Soldiers | `sword_shield` | lighthouses | — | 9,2 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
-| C | `harbour_chains` | Harbour Chains | `strait_chain` | the_western_beacons | — | 11,2 | 70 | bld coastal_bunker 1 @capital; tooltip "Chains across the harbour slow a landing." |
+| B | `the_isle_fleet` | The Isle Fleet | `warship_sail` | charts_of_the_central_sea + the_isle_galleys | — | 4,3 | 70 | spirit `isle_fleet` |
+| C | `the_sea_watch` | **The Sea Watch** | `eye_watchful` | — | — | 11,0 | 35 | spirit `sea_watch` |
+| C | `lighthouses` | Lighthouses | `lighthouse` | the_sea_watch | — | 10,1 | 70 | bld coastal_bunker 1 @capital |
+| C | `the_western_beacons` | The Western Beacons | `beacon` | the_sea_watch | — | 12,1 | 35 | navy_xp 5; bld coastal_bunker 1 @capital |
+| C | `sea_soldiers` | Sea Soldiers | `sword_shield` | lighthouses | — | 10,2 | 70 | army_xp 10; res [zin_cat_arms] 0.5 ×1 |
+| C | `harbour_chains` | Harbour Chains | `strait_chain` | the_western_beacons | — | 12,2 | 70 | bld coastal_bunker 1 @capital; tooltip "Chains across the harbour slow a landing." |
 | C | `the_isle_garrison` | The Isle Garrison | `levy_muster` | sea_soldiers / harbour_chains | — | 10,3 | 70 | mp 1000; army_xp 10 |
 | C | `the_isle_stands` | The Isle Stands | `fort_wall` | the_isle_garrison | — | 10,4 | 70 | bld bunker 1 @capital; swap sea_watch→sea_watch_2 |
-| D | `crown_and_isle` | Crown and Isle | `crown_gold` | — | — | 14,0 | 35 | loyalty(3); pp 25 |
-| D | `ships_for_the_kings_fleet` | Ships for the King's Fleet | `great_warship` | crown_and_isle | — | 13,1 | 70 | Avail: Oath dominion. loyalty(5); navy_xp 10 |
-| D | `the_isle_charter_confirmed` | The Isle Charter Confirmed | `charter_old` | crown_and_isle | — | 15,1 | 35 | loyalty(5); stab 0.03 |
+| D | `crown_and_isle` | Crown and Isle | `crown_gold` | — | — | 15,0 | 35 | loyalty(3); pp 25 |
+| D | `ships_for_the_kings_fleet` | Ships for the King's Fleet | `great_warship` | crown_and_isle | — | 14,1 | 70 | Avail: Oath dominion. loyalty(5); navy_xp 10 |
+| D | `the_isle_charter_confirmed` | The Isle Charter Confirmed | `charter_old` | crown_and_isle | — | 16,1 | 35 | loyalty(5); stab 0.03 |
 | D | `isle_lords_at_parim` | Isle Lords at Parim | `palace_parim` | ships_for_the_kings_fleet / the_isle_charter_confirmed | — | 14,2 | 35 | Avail: Oath dominion. pp −25; loyalty(5) |
 | D | `the_loyal_isle` | The Loyal Isle | `concord_circle` | isle_lords_at_parim | — | 14,3 | 70 | spirit `loyal_isle` |
-| E | `the_western_sails` | **The Western Sails** | `storm_sea` | — | — | 6,6 | 35 | Avail: `zin_western_crossing` or `zin_war_of_last_crowns`. ws 0.10; spirit `western_sails` |
-| E | `bar_the_harbours` | Bar the Harbours | `strait_chain` | the_western_sails | spare_the_isle | 4,7 | 70 | Avail: not `zin_western_crossing`. bld coastal_bunker 2 @capital; flag `zin_asgard_harbours_barred` (proposed hook: the West's leader sails straight to the mainland shore when set) |
-| E | `spare_the_isle` | Spare the Isle | `olive_branch` | the_western_sails | bar_the_harbours | 8,7 | 35 | Avail: `zin_western_crossing`, or an enemy controls Asgard's capital. flag `zin_asgard_spared`; stab 0.05; spirit `isle_spared` |
-| E | `the_isle_rises` | The Isle Rises | `spear_levy` | bar_the_harbours | — | 4,8 | 70 | Avail: at war. mp 2000; army_xp 10 |
-| E | `harbours_for_the_heir` | Harbours for the Heir | `lone_sword` | spare_the_isle | — | 8,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
-| E | `the_isle_rebuilt` | The Isle Rebuilt | `workshop_tools` | the_isle_rises / harbours_for_the_heir | — | 6,9 | 70 | Avail: End or `zin_west_evacuated`. bld naval_base 1 @capital; stab 0.10; remove `western_sails`, `isle_spared` |
+| E | `the_western_sails` | **The Western Sails** | `storm_sea` | — | — | 8,6 | 35 | Avail: `zin_western_crossing` or `zin_war_of_last_crowns`. ws 0.10; spirit `western_sails` |
+| E | `bar_the_harbours` | Bar the Harbours | `strait_chain` | the_western_sails | spare_the_isle | 7,7 | 70 | Avail: not `zin_western_crossing`. bld coastal_bunker 2 @capital; flag `zin_asgard_harbours_barred` (proposed hook: the West's leader sails straight to the mainland shore when set) |
+| E | `spare_the_isle` | Spare the Isle | `olive_branch` | the_western_sails | bar_the_harbours | 9,7 | 35 | Avail: `zin_western_crossing`, or an enemy controls Asgard's capital. flag `zin_asgard_spared`; stab 0.05; spirit `isle_spared` |
+| E | `the_isle_rises` | The Isle Rises | `spear_levy` | bar_the_harbours | — | 7,8 | 70 | Avail: at war. mp 2000; army_xp 10 |
+| E | `harbours_for_the_heir` | Harbours for the Heir | `lone_sword` | spare_the_isle | — | 9,8 | 70 | Avail: `zin_einar_returned`. coalition (if not already in his war); regard(10) |
+| E | `the_isle_rebuilt` | The Isle Rebuilt | `workshop_tools` | the_isle_rises / harbours_for_the_heir | — | 7,9 | 70 | Avail: End or `zin_west_evacuated`. bld naval_base 1 @capital; stab 0.10; remove `western_sails`, `isle_spared` |
 
 ### Spirits
 
@@ -1384,9 +1384,9 @@ The branch hangs from `one_isle_one_queen`. Its decisions, events, relics and sc
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_tide_chambers_opened` | The Tide-Chambers Opened | `ring_doors` | one_isle_one_queen | — | 1,5 | 70 | — | call `zin_deep_open_tide_chambers`; navy_xp 10 | base 15 |
-| `nets_of_field_stone_kept` | Nets of Field-Stone Kept | `glyph_fading` | the_tide_chambers_opened | — | 0,6 | 70 | — | flag `zin_deep_nets_kept`; stab 0.02 | base 10 |
-| `the_queens_rite` | The Queens' Rite | `regency_seals` | the_tide_chambers_opened | — | 2,6 | 70 | — | call `zin_deep_queens_rite`; pp 50 | base 15 |
+| `the_tide_chambers_opened` | The Tide-Chambers Opened | `ring_doors` | one_isle_one_queen | — | 2,5 | 70 | — | call `zin_deep_open_tide_chambers`; navy_xp 10 | base 15 |
+| `nets_of_field_stone_kept` | Nets of Field-Stone Kept | `glyph_fading` | the_tide_chambers_opened | — | 1,6 | 70 | — | flag `zin_deep_nets_kept`; stab 0.02 | base 10 |
+| `the_queens_rite` | The Queens' Rite | `regency_seals` | the_tide_chambers_opened | — | 3,6 | 70 | — | call `zin_deep_queens_rite`; pp 50 | base 15 |
 | `divers_of_borrak` | Divers of Borrak | `necklace_deep` | nets_of_field_stone_kept + the_queens_rite | — | 1,7 | 70 | — | flag `zin_deep_divers_of_borrak`; navy_xp 25; bld naval_base 1 @capital | base 10 |
 | `the_mound_at_low_water` | The Mound at Low Water | `shipwreck` | divers_of_borrak | — | 1,8 | 105 | Avail: flag `zin_deep_keeps_tide` | flag `zin_deep_mound_own_name`; navy_xp 15 | base 15; ×0 if at_war true |
 
@@ -1402,7 +1402,7 @@ Every focus of the branch carries search filters; its icon is a catalog stand-in
 | --- | --- |
 | Tree id | `regional_burrikkrit` |
 | Country | Burrikkrit (tag BRR; Middle Lands, the Cursed and Giant Mountains; 2 states; goblins 0.88 and hobgoblins 0.12; culture `king_warrens`; faith the Warren Luck; Wild, `zin_wild_tribes`; independent, outside the Oath) |
-| Focuses | 50; columns 0–24, rows 0–9 |
+| Focuses | 50; columns 0–20, rows 0–9 |
 | Events | `zin_regional_burrikkrit` (9) |
 | Spirits | 20 |
 | Former labels | Glimik (Middle Lands dossier), Ellenmoor (card 29) |
@@ -1444,11 +1444,11 @@ All six are records of `tools/content/data/world/characters/middle_lands.json`; 
 
 | Br. | Branch | Columns | Opens | Focuses | Payoff |
 | --- | --- | --- | --- | ---: | --- |
-| A | The Throne-Cave (the hobgoblin succession) | 0–4, rows 0–5 | start | 11 | Three exclusive successions, each with its own spirit and follow-up, converging on `the_lamp_passes` (upgrade `warren_luck` → `warren_luck_2`) |
-| B | The Lamp Truce | 6–8, rows 0–6 | start | 10 | Exclusive: relight (non-aggression with Kunhrim and the Guard, iron, the truce sworn anew) or let it gutter (tunnels under the Deep Hall, a war goal on Kunhrim in the war-years, the galleries held) |
-| C | The Under-Roads | 10–16, rows 0–5 | start; the sale needs the war-years | 11 | Four exclusive answers to the buyers (south, crown, west, nobody), each with a mechanic consequence, converging on `what_the_road_was_worth` |
-| D | Wurgh Riders and the Shield-Wall | 18–20, rows 0–3 | start | 6 | Wurgh mounts and riders (`eyes_in_the_dark`), the shield-wall, fire-pots, `hobgoblins_carry_stone`, and the `warren_host` |
-| E | Gold-Hunger | 22–24, rows 0–4 | start | 7 | The Counting-Cave, then exclusive Spend the Hoard (`open_purse`, workshops) or Fill the Hoard (`hoard_of_glimzig`) |
+| A | The Throne-Cave (the hobgoblin succession) | 16–20, rows 0–5 | start | 11 | Three exclusive successions, each with its own spirit and follow-up, converging on `the_lamp_passes` (upgrade `warren_luck` → `warren_luck_2`) |
+| B | The Lamp Truce | 4–7, rows 0–6 | start | 10 | Exclusive: relight (non-aggression with Kunhrim and the Guard, iron, the truce sworn anew) or let it gutter (tunnels under the Deep Hall, a war goal on Kunhrim in the war-years, the galleries held) |
+| C | The Under-Roads | 8–14, rows 0–6 | start; the sale needs the war-years | 11 | Four exclusive answers to the buyers (south, crown, west, nobody), each with a mechanic consequence, converging on `what_the_road_was_worth` |
+| D | Wurgh Riders and the Shield-Wall | 13–15, rows 0–3 | start | 6 | Wurgh mounts and riders (`eyes_in_the_dark`), the shield-wall, fire-pots, `hobgoblins_carry_stone`, and the `warren_host` |
+| E | Gold-Hunger | 0–3, rows 0–4 | start | 7 | The Counting-Cave, then exclusive Spend the Hoard (`open_purse`, workshops) or Fill the Hoard (`hoard_of_glimzig`) |
 | F | The War-Years | 3–5, rows 7–9 | `zin_war_of_last_crowns` or at war | 4 | Exclusive: stand with the Pass-Lord of Kingson or raid the southern roads; then `nobody_digs_us_out` |
 
 Mutual exclusions: A `the_old_custom` / `chosen_at_the_lamp` / `feed_an_heir`; B `relight_the_lamp` / `let_the_lamp_gutter`; C `sell_the_road_south` / `sell_the_road_to_the_crown` / `sell_the_road_west` / `keep_the_road_dark`; E `spend_the_hoard` / `fill_the_hoard`; F `stand_with_the_pass_lord` / `raid_the_southern_roads`.
@@ -1461,56 +1461,56 @@ The notation is this file's ("Effect notation"); "res", "bld" and "eq" are the c
 
 | Br. | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Available | Effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| A | `the_lamp_in_the_throne_cave` | The Lamp in the Throne-Cave | `lantern_chain` | — | — | 2,0 | 35 | — | pp 50; spirit `warren_luck` | AI 30 |
-| A | `king_dwibriks_court` | King Dwibrik's Court | `throne_gold` | the_lamp_in_the_throne_cave | — | 1,1 | 35 | — | pp 25; recruit `zin_burrikkrit_snikit` | AI 20 |
-| A | `the_warren_bosses` | The Warren-Bosses | `council_table` | the_lamp_in_the_throne_cave | — | 3,1 | 35 | — | stab 0.03; event `bosses_grumble` | AI 20 |
-| A | `who_is_biggest` | Who Is Biggest? | `crown_broken` | king_dwibriks_court + the_warren_bosses | — | 2,2 | 35 | — | pp 25; event `the_question_of_size` | AI 20 |
-| A | `the_old_custom` | The Old Custom | `giant_hammer` | who_is_biggest | chosen_at_the_lamp, feed_an_heir | 0,3 | 35 | — | spirit `the_biggest_rules`; army_xp 10 | AI 15; ×2 if `zin_rules_is_historical` |
-| A | `chosen_at_the_lamp` | Chosen at the Lamp | `seal_wax` | who_is_biggest | the_old_custom, feed_an_heir | 2,3 | 35 | — | spirit `lamp_council`; pp 50 | AI 10 |
-| A | `feed_an_heir` | Feed an Heir | `feast_table` | who_is_biggest | the_old_custom, chosen_at_the_lamp | 4,3 | 35 | — | spirit `the_fed_heir`; recruit `zin_burrikkrit_nubbix` | AI 10 |
-| A | `the_throne_cave_fight` | A Fight in the Throne-Cave | `war_drums` | the_old_custom | — | 0,4 | 35 | — | event `throne_cave_fight` | AI 15 |
-| A | `the_lamps_raised` | The Lamps Raised | `seal_royal` | chosen_at_the_lamp | — | 2,4 | 35 | — | pp 75 | AI 15 |
-| A | `the_heir_grows` | The Heir Grows | `granary` | feed_an_heir | — | 4,4 | 35 | — | mp 1000; army_xp 5 | AI 15 |
-| A | `the_lamp_passes` | The Lamp Passes | `lantern_chain` | the_throne_cave_fight / the_lamps_raised / the_heir_grows | — | 2,5 | 70 | — | swap `warren_luck`→`warren_luck_2`; stab 0.05 | AI 15 |
-| B | `the_lamp_truce` | The Lamp Truce | `handshake_oath` | — | — | 7,0 | 35 | — | pp 25; if exists Kunhrim: opinion Kunhrim `lamp_truce` both ways | AI 30 |
-| B | `salvage_for_iron` | Salvage for Iron | `traders_road` | the_lamp_truce | — | 6,1 | 35 | exists Kunhrim | event_for Kunhrim `salvage_for_iron` | AI 20 |
-| B | `a_word_at_the_tower` | A Word at the Tower | `pass_fort` | the_lamp_truce | — | 8,1 | 35 | exists Klungori Guard | event_for Klungori Guard `goblins_at_the_tower` | AI 20 |
-| B | `the_truce_questioned` | The Truce Questioned | `scroll_sealed` | salvage_for_iron / a_word_at_the_tower | — | 7,2 | 35 | — | event `truce_questioned` | AI 20 |
-| B | `relight_the_lamp` | Relight the Lamp | `beacon` | the_truce_questioned | let_the_lamp_gutter | 6,3 | 35 | — | spirit `truce_renewed`; flag `zin_burrikkrit_truce_renewed`; if exists Kunhrim: non-aggression Kunhrim; if exists Klungori Guard: non-aggression Klungori Guard | AI 20; ×3 if `zin_rules_is_historical` |
-| B | `let_the_lamp_gutter` | Let the Lamp Gutter | `chain_broken` | the_truce_questioned | relight_the_lamp | 8,3 | 35 | — | spirit `lamp_guttering`; flag `zin_burrikkrit_truce_breaking`; if exists Kunhrim: opinion Kunhrim `truce_strained` both ways | AI 5; ×0 if `zin_rules_is_historical` |
-| B | `dwarf_iron_in_goblin_hands` | Dwarf Iron in Goblin Hands | `forge_anvil` | relight_the_lamp | — | 6,4 | 70 | — | bld arms_factory 1 @capital; eq zin_arms_equipment 300 | AI 15 |
-| B | `tunnels_under_the_deep_hall` | Tunnels under the Deep Hall | `mine_cart` | let_the_lamp_gutter | — | 8,4 | 70 | — | army_xp 10; res [zin_cat_siege] 0.5 ×1 | AI 10 |
-| B | `the_lamp_truce_sworn_anew` | The Lamp Truce Sworn Anew | `scroll_treaty` | dwarf_iron_in_goblin_hands | — | 6,5 | 70 | — | swap `truce_renewed`→`truce_sworn`; if exists Klungori Guard: opinion Klungori Guard `lamp_truce` both ways | AI 15 |
-| B | `the_second_tunnel_fight` | The Second Tunnel Fight | `goblin_raiders` | tunnels_under_the_deep_hall | — | 8,5 | 35 | exists Kunhrim; (global_flag zin_war_of_last_crowns or at_war); not at_war_with Kunhrim | claims on Kunhrim; war goal take_claimed_state on Kunhrim; ws 0.05 | AI 5; ×0 if `zin_rules_is_historical` |
-| B | `the_galleries_taken` | The Galleries Taken | `quarry_stone` | the_second_tunnel_fight | — | 8,6 | 70 | `zin_regional_burrikkrit_holds_galleries` | spirit `the_galleries`; bld industrial_complex 1 @random_owned; pp 50 | AI 100 |
-| C | `the_under_roads` | The Under-Roads | `map_unrolled` | — | — | 13,0 | 35 | — | pp 25; recruit `zin_burrikkrit_blikip` | AI 30 |
-| C | `chalk_marks_in_the_dark` | Chalk Marks in the Dark | `scout_lantern` | the_under_roads | — | 12,1 | 70 | — | bld infrastructure 1 @capital | AI 20 |
-| C | `the_smugglers_rate` | The Smugglers' Rate | `coin_chest` | the_under_roads | — | 14,1 | 35 | — | spirit `road_tolls`; pp 25 | AI 20 |
-| C | `a_secret_worth_keeping` | A Secret Worth Keeping | `ring_doors` | chalk_marks_in_the_dark + the_smugglers_rate | — | 13,2 | 70 | — | spirit `the_secret_roads` | AI 20 |
-| C | `sell_the_road_south` | Sell the Road to the South | `banner_black` | a_secret_worth_keeping | sell_the_road_to_the_crown, sell_the_road_west, keep_the_road_dark | 10,3 | 35 | (global_flag zin_war_of_last_crowns or at_war); exists Puvulan; not at_war_with Puvulan | flag `zin_burrikkrit_road_sold_south`; event_for Puvulan `a_road_through_the_range`; call `zin_world_add_gathering_dark`(value 2); call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical`; ×3 if global_flag zin_mirolon_fallen |
-| C | `sell_the_road_to_the_crown` | Sell the Road to the Crown | `palace_parim` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_west, keep_the_road_dark | 12,3 | 35 | (global_flag zin_war_of_last_crowns or at_war); exists Aenor; not at_war_with Aenor | flag `zin_burrikkrit_road_sold_crown`; event_for Aenor `goblin_guides_for_the_crown`; call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical`; ×2 if global_flag zin_velkhar_marches |
-| C | `sell_the_road_west` | Sell the Road to the West | `ship_voyage` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_to_the_crown, keep_the_road_dark | 14,3 | 35 | global_flag zin_western_crossing; exists Gunwyn; not at_war_with Gunwyn | flag `zin_burrikkrit_road_sold_west`; event_for Gunwyn `guides_for_the_west`; call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical` |
-| C | `keep_the_road_dark` | Keep the Road Dark | `fort_wall` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_to_the_crown, sell_the_road_west | 16,3 | 35 | (global_flag zin_war_of_last_crowns or at_war) | flag `zin_burrikkrit_road_kept`; stab 0.03; if exists Kunhrim: opinion Kunhrim `lamp_truce` both ways | AI 20; ×5 if `zin_rules_is_historical` |
-| C | `hosts_in_the_under_roads` | Hosts in the Under-Roads | `grave_host` | sell_the_road_south | — | 10,4 | 35 | global_flag zin_velkhar_marches; exists Puvulan | pp 100; ws 0.05; Puvulan: call `zin_velkhar_add_dominion_strength`(value 2); call `zin_world_add_gathering_dark`(value 2) | AI 100 |
-| C | `nobody_gets_through` | Nobody Gets Through | `fort_wall` | keep_the_road_dark | — | 16,4 | 70 | — | spirit `the_road_dark`; bld bunker 2 @capital | AI 100 |
-| C | `what_the_road_was_worth` | What the Road Was Worth | `tribute_chest` | hosts_in_the_under_roads / sell_the_road_to_the_crown / sell_the_road_west / nobody_gets_through | — | 13,5 | 70 | — | pp 100; stab 0.05 | AI 100 |
-| D | `wurgh_pens_of_darkhere` | Wurgh Pens in Darkhere | `goblin_raiders` | — | — | 19,0 | 35 | — | eq zin_mounts_equipment 100; res [zin_cat_mounts] 0.5 ×1 | AI 25 |
-| D | `riders_by_night` | Riders by Night | `wild_hunt` | wurgh_pens_of_darkhere | — | 18,1 | 70 | — | spirit `eyes_in_the_dark`; recruit `zin_burrikkrit_blikkit` | AI 20 |
-| D | `the_hobgoblin_shield_wall` | The Hobgoblin Shield-Wall | `sword_shield` | wurgh_pens_of_darkhere | — | 20,1 | 70 | — | army_xp 10; res [zin_cat_armour] 0.5 ×1 | AI 20 |
-| D | `fire_pots` | Fire-Pots | `foundry_fire` | riders_by_night | — | 18,2 | 70 | — | bld arms_factory 1 @capital; res [zin_cat_siege] 0.5 ×1; recruit `zin_burrikkrit_krittik` | AI 15 |
-| D | `hobgoblins_carry_the_stone` | Hobgoblins Carry the Stone | `quarry_stone` | the_hobgoblin_shield_wall | — | 20,2 | 70 | — | spirit `hobgoblins_carry_stone` | AI 15 |
-| D | `the_warren_host` | The Warren Host | `war_drums` | fire_pots + hobgoblins_carry_the_stone | — | 19,3 | 70 | — | spirit `warren_host`; mp 2000 | AI 15 |
-| E | `gold_hunger` | Gold-Hunger | `ledger_coins` | — | — | 23,0 | 70 | — | bld industrial_complex 1 @capital; spirit `gold_hunger_spirit` | AI 25 |
-| E | `salvage_at_the_edges` | Salvage at the Edges | `market_stalls` | gold_hunger | — | 22,1 | 35 | — | pp 50; stab 0.02 | AI 20 |
-| E | `deep_seams` | Deep Seams | `mine_cart` | gold_hunger | — | 24,1 | 70 | — | bld industrial_complex 1 @random_owned | AI 20 |
-| E | `the_counting_cave` | The Counting-Cave | `council_table` | salvage_at_the_edges + deep_seams | — | 23,2 | 35 | — | pp 50 | AI 20 |
-| E | `spend_the_hoard` | Spend the Hoard | `workshop_tools` | the_counting_cave | fill_the_hoard | 22,3 | 70 | — | swap `gold_hunger_spirit`→`open_purse`; bld arms_factory 1 @capital; bld infrastructure 1 @random_owned | AI 15; ×0.5 if `zin_rules_is_historical` |
-| E | `fill_the_hoard` | Fill the Hoard | `coin_chest` | the_counting_cave | spend_the_hoard | 24,3 | 70 | — | swap `gold_hunger_spirit`→`hoard_of_glimzig`; pp 50 | AI 15; ×2 if `zin_rules_is_historical` |
-| E | `gold_enough_for_a_king` | Gold Enough for a King | `crown_gold` | spend_the_hoard / fill_the_hoard | — | 23,4 | 70 | — | pp 75; stab 0.05 | AI 15 |
+| A | `the_lamp_in_the_throne_cave` | The Lamp in the Throne-Cave | `lantern_chain` | — | — | 19,0 | 35 | — | pp 50; spirit `warren_luck` | AI 30 |
+| A | `king_dwibriks_court` | King Dwibrik's Court | `throne_gold` | the_lamp_in_the_throne_cave | — | 18,1 | 35 | — | pp 25; recruit `zin_burrikkrit_snikit` | AI 20 |
+| A | `the_warren_bosses` | The Warren-Bosses | `council_table` | the_lamp_in_the_throne_cave | — | 20,1 | 35 | — | stab 0.03; event `bosses_grumble` | AI 20 |
+| A | `who_is_biggest` | Who Is Biggest? | `crown_broken` | king_dwibriks_court + the_warren_bosses | — | 18,2 | 35 | — | pp 25; event `the_question_of_size` | AI 20 |
+| A | `the_old_custom` | The Old Custom | `giant_hammer` | who_is_biggest | chosen_at_the_lamp, feed_an_heir | 16,3 | 35 | — | spirit `the_biggest_rules`; army_xp 10 | AI 15; ×2 if `zin_rules_is_historical` |
+| A | `chosen_at_the_lamp` | Chosen at the Lamp | `seal_wax` | who_is_biggest | the_old_custom, feed_an_heir | 18,3 | 35 | — | spirit `lamp_council`; pp 50 | AI 10 |
+| A | `feed_an_heir` | Feed an Heir | `feast_table` | who_is_biggest | the_old_custom, chosen_at_the_lamp | 20,3 | 35 | — | spirit `the_fed_heir`; recruit `zin_burrikkrit_nubbix` | AI 10 |
+| A | `the_throne_cave_fight` | A Fight in the Throne-Cave | `war_drums` | the_old_custom | — | 16,4 | 35 | — | event `throne_cave_fight` | AI 15 |
+| A | `the_lamps_raised` | The Lamps Raised | `seal_royal` | chosen_at_the_lamp | — | 18,4 | 35 | — | pp 75 | AI 15 |
+| A | `the_heir_grows` | The Heir Grows | `granary` | feed_an_heir | — | 20,4 | 35 | — | mp 1000; army_xp 5 | AI 15 |
+| A | `the_lamp_passes` | The Lamp Passes | `lantern_chain` | the_throne_cave_fight / the_lamps_raised / the_heir_grows | — | 16,5 | 70 | — | swap `warren_luck`→`warren_luck_2`; stab 0.05 | AI 15 |
+| B | `the_lamp_truce` | The Lamp Truce | `handshake_oath` | — | — | 6,0 | 35 | — | pp 25; if exists Kunhrim: opinion Kunhrim `lamp_truce` both ways | AI 30 |
+| B | `salvage_for_iron` | Salvage for Iron | `traders_road` | the_lamp_truce | — | 5,1 | 35 | exists Kunhrim | event_for Kunhrim `salvage_for_iron` | AI 20 |
+| B | `a_word_at_the_tower` | A Word at the Tower | `pass_fort` | the_lamp_truce | — | 7,1 | 35 | exists Klungori Guard | event_for Klungori Guard `goblins_at_the_tower` | AI 20 |
+| B | `the_truce_questioned` | The Truce Questioned | `scroll_sealed` | salvage_for_iron / a_word_at_the_tower | — | 5,2 | 35 | — | event `truce_questioned` | AI 20 |
+| B | `relight_the_lamp` | Relight the Lamp | `beacon` | the_truce_questioned | let_the_lamp_gutter | 4,3 | 35 | — | spirit `truce_renewed`; flag `zin_burrikkrit_truce_renewed`; if exists Kunhrim: non-aggression Kunhrim; if exists Klungori Guard: non-aggression Klungori Guard | AI 20; ×3 if `zin_rules_is_historical` |
+| B | `let_the_lamp_gutter` | Let the Lamp Gutter | `chain_broken` | the_truce_questioned | relight_the_lamp | 6,3 | 35 | — | spirit `lamp_guttering`; flag `zin_burrikkrit_truce_breaking`; if exists Kunhrim: opinion Kunhrim `truce_strained` both ways | AI 5; ×0 if `zin_rules_is_historical` |
+| B | `dwarf_iron_in_goblin_hands` | Dwarf Iron in Goblin Hands | `forge_anvil` | relight_the_lamp | — | 4,4 | 70 | — | bld arms_factory 1 @capital; eq zin_arms_equipment 300 | AI 15 |
+| B | `tunnels_under_the_deep_hall` | Tunnels under the Deep Hall | `mine_cart` | let_the_lamp_gutter | — | 6,4 | 70 | — | army_xp 10; res [zin_cat_siege] 0.5 ×1 | AI 10 |
+| B | `the_lamp_truce_sworn_anew` | The Lamp Truce Sworn Anew | `scroll_treaty` | dwarf_iron_in_goblin_hands | — | 4,5 | 70 | — | swap `truce_renewed`→`truce_sworn`; if exists Klungori Guard: opinion Klungori Guard `lamp_truce` both ways | AI 15 |
+| B | `the_second_tunnel_fight` | The Second Tunnel Fight | `goblin_raiders` | tunnels_under_the_deep_hall | — | 6,5 | 35 | exists Kunhrim; (global_flag zin_war_of_last_crowns or at_war); not at_war_with Kunhrim | claims on Kunhrim; war goal take_claimed_state on Kunhrim; ws 0.05 | AI 5; ×0 if `zin_rules_is_historical` |
+| B | `the_galleries_taken` | The Galleries Taken | `quarry_stone` | the_second_tunnel_fight | — | 6,6 | 70 | `zin_regional_burrikkrit_holds_galleries` | spirit `the_galleries`; bld industrial_complex 1 @random_owned; pp 50 | AI 100 |
+| C | `the_under_roads` | The Under-Roads | `map_unrolled` | — | — | 10,0 | 35 | — | pp 25; recruit `zin_burrikkrit_blikip` | AI 30 |
+| C | `chalk_marks_in_the_dark` | Chalk Marks in the Dark | `scout_lantern` | the_under_roads | — | 11,1 | 70 | — | bld infrastructure 1 @capital | AI 20 |
+| C | `the_smugglers_rate` | The Smugglers' Rate | `coin_chest` | the_under_roads | — | 9,1 | 35 | — | spirit `road_tolls`; pp 25 | AI 20 |
+| C | `a_secret_worth_keeping` | A Secret Worth Keeping | `ring_doors` | chalk_marks_in_the_dark + the_smugglers_rate | — | 11,3 | 70 | — | spirit `the_secret_roads` | AI 20 |
+| C | `sell_the_road_south` | Sell the Road to the South | `banner_black` | a_secret_worth_keeping | sell_the_road_to_the_crown, sell_the_road_west, keep_the_road_dark | 8,4 | 35 | (global_flag zin_war_of_last_crowns or at_war); exists Puvulan; not at_war_with Puvulan | flag `zin_burrikkrit_road_sold_south`; event_for Puvulan `a_road_through_the_range`; call `zin_world_add_gathering_dark`(value 2); call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical`; ×3 if global_flag zin_mirolon_fallen |
+| C | `sell_the_road_to_the_crown` | Sell the Road to the Crown | `palace_parim` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_west, keep_the_road_dark | 10,4 | 35 | (global_flag zin_war_of_last_crowns or at_war); exists Aenor; not at_war_with Aenor | flag `zin_burrikkrit_road_sold_crown`; event_for Aenor `goblin_guides_for_the_crown`; call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical`; ×2 if global_flag zin_velkhar_marches |
+| C | `sell_the_road_west` | Sell the Road to the West | `ship_voyage` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_to_the_crown, keep_the_road_dark | 12,4 | 35 | global_flag zin_western_crossing; exists Gunwyn; not at_war_with Gunwyn | flag `zin_burrikkrit_road_sold_west`; event_for Gunwyn `guides_for_the_west`; call `zin_elves_add_pass_watch`(value 5) | AI 10; ×0 if `zin_rules_is_historical` |
+| C | `keep_the_road_dark` | Keep the Road Dark | `fort_wall` | a_secret_worth_keeping | sell_the_road_south, sell_the_road_to_the_crown, sell_the_road_west | 14,4 | 35 | (global_flag zin_war_of_last_crowns or at_war) | flag `zin_burrikkrit_road_kept`; stab 0.03; if exists Kunhrim: opinion Kunhrim `lamp_truce` both ways | AI 20; ×5 if `zin_rules_is_historical` |
+| C | `hosts_in_the_under_roads` | Hosts in the Under-Roads | `grave_host` | sell_the_road_south | — | 8,5 | 35 | global_flag zin_velkhar_marches; exists Puvulan | pp 100; ws 0.05; Puvulan: call `zin_velkhar_add_dominion_strength`(value 2); call `zin_world_add_gathering_dark`(value 2) | AI 100 |
+| C | `nobody_gets_through` | Nobody Gets Through | `fort_wall` | keep_the_road_dark | — | 14,5 | 70 | — | spirit `the_road_dark`; bld bunker 2 @capital | AI 100 |
+| C | `what_the_road_was_worth` | What the Road Was Worth | `tribute_chest` | hosts_in_the_under_roads / sell_the_road_to_the_crown / sell_the_road_west / nobody_gets_through | — | 10,6 | 70 | — | pp 100; stab 0.05 | AI 100 |
+| D | `wurgh_pens_of_darkhere` | Wurgh Pens in Darkhere | `goblin_raiders` | — | — | 14,0 | 35 | — | eq zin_mounts_equipment 100; res [zin_cat_mounts] 0.5 ×1 | AI 25 |
+| D | `riders_by_night` | Riders by Night | `wild_hunt` | wurgh_pens_of_darkhere | — | 13,1 | 70 | — | spirit `eyes_in_the_dark`; recruit `zin_burrikkrit_blikkit` | AI 20 |
+| D | `the_hobgoblin_shield_wall` | The Hobgoblin Shield-Wall | `sword_shield` | wurgh_pens_of_darkhere | — | 15,1 | 70 | — | army_xp 10; res [zin_cat_armour] 0.5 ×1 | AI 20 |
+| D | `fire_pots` | Fire-Pots | `foundry_fire` | riders_by_night | — | 13,2 | 70 | — | bld arms_factory 1 @capital; res [zin_cat_siege] 0.5 ×1; recruit `zin_burrikkrit_krittik` | AI 15 |
+| D | `hobgoblins_carry_the_stone` | Hobgoblins Carry the Stone | `quarry_stone` | the_hobgoblin_shield_wall | — | 15,2 | 70 | — | spirit `hobgoblins_carry_stone` | AI 15 |
+| D | `the_warren_host` | The Warren Host | `war_drums` | fire_pots + hobgoblins_carry_the_stone | — | 13,3 | 70 | — | spirit `warren_host`; mp 2000 | AI 15 |
+| E | `gold_hunger` | Gold-Hunger | `ledger_coins` | — | — | 2,0 | 70 | — | bld industrial_complex 1 @capital; spirit `gold_hunger_spirit` | AI 25 |
+| E | `salvage_at_the_edges` | Salvage at the Edges | `market_stalls` | gold_hunger | — | 1,1 | 35 | — | pp 50; stab 0.02 | AI 20 |
+| E | `deep_seams` | Deep Seams | `mine_cart` | gold_hunger | — | 3,1 | 70 | — | bld industrial_complex 1 @random_owned | AI 20 |
+| E | `the_counting_cave` | The Counting-Cave | `council_table` | salvage_at_the_edges + deep_seams | — | 1,2 | 35 | — | pp 50 | AI 20 |
+| E | `spend_the_hoard` | Spend the Hoard | `workshop_tools` | the_counting_cave | fill_the_hoard | 0,3 | 70 | — | swap `gold_hunger_spirit`→`open_purse`; bld arms_factory 1 @capital; bld infrastructure 1 @random_owned | AI 15; ×0.5 if `zin_rules_is_historical` |
+| E | `fill_the_hoard` | Fill the Hoard | `coin_chest` | the_counting_cave | spend_the_hoard | 2,3 | 70 | — | swap `gold_hunger_spirit`→`hoard_of_glimzig`; pp 50 | AI 15; ×2 if `zin_rules_is_historical` |
+| E | `gold_enough_for_a_king` | Gold Enough for a King | `crown_gold` | spend_the_hoard / fill_the_hoard | — | 0,4 | 70 | — | pp 75; stab 0.05 | AI 15 |
 | F | `lamps_in_the_war_years` | Lamps in the War-Years | `scout_lantern` | — | — | 4,7 | 35 | (global_flag zin_war_of_last_crowns or at_war) | ws 0.1; mp 1500 | AI 100 |
 | F | `stand_with_the_pass_lord` | Stand with the Pass-Lord | `pass_fort` | lamps_in_the_war_years | raid_the_southern_roads | 3,8 | 35 | exists Kingson; not at_war_with Kingson | non-aggression Kingson; opinion Kingson `pass_friends` both ways; army_xp 5 | AI 20; ×3 if `zin_rules_is_historical` |
 | F | `raid_the_southern_roads` | Raid the Southern Roads | `goblin_raiders` | lamps_in_the_war_years | stand_with_the_pass_lord | 5,8 | 35 | at_war | timed `wurgh_raids` 180; ws 0.05 | AI 15 |
-| F | `nobody_digs_us_out` | Nobody Digs Us Out | `fort_wall` | stand_with_the_pass_lord / raid_the_southern_roads | — | 4,9 | 70 | — | bld bunker 2 @capital; if at_war: spirit `dug_in_deep` | AI 100 |
+| F | `nobody_digs_us_out` | Nobody Digs Us Out | `fort_wall` | stand_with_the_pass_lord / raid_the_southern_roads | — | 3,9 | 70 | — | bld bunker 2 @capital; if at_war: spirit `dug_in_deep` | AI 100 |
 
 ### Spirits
 

@@ -21,12 +21,12 @@ const FOCUS_DIR = `${ZIN}/docs/design/focus`;
 
 // Per tree: [country, focuses, spirits, events, grid width (max x), grid depth (max y)] from the four specs.
 const SPEC = {
-  regional_tolvael: ['Tolvael', 36, 11, 6, 17, 8], regional_mina: ['Mina', 32, 10, 3, 16, 7], regional_r_en: ["R'en", 36, 12, 4, 17, 8],
-  regional_molot: ['Molot', 33, 10, 3, 16, 7], regional_eekedor: ['Eekedor', 33, 11, 4, 15, 8],
-  regional_adel: ['Adel', 34, 6, 2, 18, 7], regional_pollos: ['Pollos', 31, 6, 2, 18, 8], regional_raerby: ['Raerby', 32, 7, 2, 17, 7],
-  regional_nondondor: ['Nondondor', 34, 8, 2, 17, 7], regional_halenor: ['Halenor', 33, 9, 1, 19, 7], regional_seite_islands: ['Seite Islands', 32, 6, 2, 18, 7],
-  regional_girdon: ['Girdon', 37, 8, 4, 20, 9], regional_lambin: ['Lambin', 33, 9, 1, 19, 9], regional_buldor: ['Buldor', 32, 8, 3, 19, 7],
-  regional_kradlon: ['Kradlon', 32, 7, 1, 20, 4], regional_corogon: ['Corogon', 32, 8, 4, 19, 7], regional_varnondor: ['Varnondor', 32, 9, 1, 19, 8],
+  regional_tolvael: ['Tolvael', 36, 11, 6, 17, 8], regional_mina: ['Mina', 32, 10, 3, 18, 7], regional_r_en: ["R'en", 36, 12, 4, 18, 8],
+  regional_molot: ['Molot', 33, 10, 3, 18, 7], regional_eekedor: ['Eekedor', 33, 11, 4, 16, 8],
+  regional_adel: ['Adel', 34, 6, 2, 18, 7], regional_pollos: ['Pollos', 31, 6, 2, 19, 8], regional_raerby: ['Raerby', 32, 7, 2, 19, 7],
+  regional_nondondor: ['Nondondor', 34, 8, 2, 18, 7], regional_halenor: ['Halenor', 33, 9, 1, 21, 7], regional_seite_islands: ['Seite Islands', 32, 6, 2, 18, 7],
+  regional_girdon: ['Girdon', 37, 8, 4, 20, 9], regional_lambin: ['Lambin', 33, 9, 1, 18, 9], regional_buldor: ['Buldor', 32, 8, 3, 20, 7],
+  regional_kradlon: ['Kradlon', 32, 7, 1, 19, 4], regional_corogon: ['Corogon', 32, 8, 4, 18, 7], regional_varnondor: ['Varnondor', 32, 9, 1, 19, 8],
 };
 const IDS = Object.keys(SPEC);
 // The start spirit of every tree whose country history adds one at game start (the tier B island and western specs).

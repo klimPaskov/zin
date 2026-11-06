@@ -16,7 +16,7 @@ The tree is also the **module library** for the seven tier B trees of the region
 | Peoples | `sun_elves` (35), `elves` (Gala, North Gala), `men` (Goodton, Guuden) |
 | Ideology today | Light (the game's `democratic`) for the Sunhot and elven realms; Wild (`neutrality`) for Goodton and Guuden |
 | Focuses | 44 in eleven parts (root and modules S1 to S10) |
-| Width | columns 0 to 27, rows 0 to 8 |
+| Width | columns 0 to 23, rows 0 to 8 |
 | Events | namespace `zin_shared_lands_of_the_sun` (one event) |
 | Spirits | `zin_shared_lands_of_the_sun_<key>` (13) |
 | Raw blocks | none |
@@ -83,7 +83,7 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `under_the_sun` | [ROOT.GetName] Under the Sun | – | – | 14,0 | 70 | political_power 50; stability 0.02 | 100 | `sun_flowers` |
+| `under_the_sun` | [ROOT.GetName] Under the Sun | – | – | 11,0 | 70 | political_power 50; stability 0.02 | 100 | `sun_flowers` |
 
 ### S1. Sun-Blessed Fields
 
@@ -91,11 +91,11 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `sun_terraces` | Sun Terraces | under_the_sun | – | 1,1 | 70 | building industrial_complex 1 @capital; political_power 25 | 40 | `farm_sowing` |
-| `orchards_and_vines` | Orchards and Vines | sun_terraces | – | 0,2 | 70 | add_spirit orchards | 25 | `farm_sowing` |
-| `granaries_of_the_sun` | Granaries of the Sun | sun_terraces | – | 2,2 | 35 | political_power 25; stability 0.03 | 25 | `granary` |
-| `stone_of_the_high_places` | Stone of the High Places | orchards_and_vines | – | 0,3 | 70 | building industrial_complex 1 @random_owned | 20 | `quarry_stone` |
-| `the_sun_markets` | The Sun Markets | orchards_and_vines / granaries_of_the_sun | – | 2,3 | 70 | add_spirit sun_markets | 20 | `market_stalls` |
+| `sun_terraces` | Sun Terraces | under_the_sun | – | 14,3 | 70 | building industrial_complex 1 @capital; political_power 25 | 40 | `farm_sowing` |
+| `orchards_and_vines` | Orchards and Vines | sun_terraces | – | 13,4 | 70 | add_spirit orchards | 25 | `farm_sowing` |
+| `granaries_of_the_sun` | Granaries of the Sun | sun_terraces | – | 15,4 | 35 | political_power 25; stability 0.03 | 25 | `granary` |
+| `stone_of_the_high_places` | Stone of the High Places | orchards_and_vines | – | 13,5 | 70 | building industrial_complex 1 @random_owned | 20 | `quarry_stone` |
+| `the_sun_markets` | The Sun Markets | orchards_and_vines / granaries_of_the_sun | – | 15,5 | 70 | add_spirit sun_markets | 20 | `market_stalls` |
 
 ### S2. The Noon Council
 
@@ -103,12 +103,12 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `a_seat_at_noon` | A Seat at Noon | under_the_sun | – | 6,1 | 35 | allow_branch: people sun_elves. Avail: global_flag zin_sun_noon_council. Oath +3; political_power 25 | 40 | `council_table` |
-| `honour_the_president` | Honour the President | a_seat_at_noon | – | 5,2 | 35 | Avail: exists The Lands of Light. Goodwill The Lands of Light; Oath +2 | 30 | `envoy` |
-| `peace_among_the_realms` | Peace Among the Realms | a_seat_at_noon | – | 7,2 | 70 | add_spirit peace_of_noon; Oath +3 | 30 | `olive_branch` |
-| `our_share_of_the_sun_guard` | Our Share of the Sun Guard | honour_the_president | – | 5,3 | 70 | army_experience 5; add_spirit sun_guard_share | 20 | `sunhot_spear` |
-| `ready_for_the_noon_league` | Ready for the Shadowless Noon | peace_among_the_realms | – | 7,3 | 35 | Avail: global_flag zin_sun_noon_league; check zin_shared_lands_of_the_sun_can_join_league. call zin_shared_lands_of_the_sun_join_league | 100 when available | `alliance_rings` |
-| `the_council_endures` | The Council Endures | our_share_of_the_sun_guard / ready_for_the_noon_league / peace_among_the_realms | – | 6,4 | 70 | Oath +5; stability 0.03 | 20 | `concord_circle` |
+| `a_seat_at_noon` | A Seat at Noon | under_the_sun | – | 4,1 | 35 | allow_branch: people sun_elves. Avail: global_flag zin_sun_noon_council. Oath +3; political_power 25 | 40 | `council_table` |
+| `honour_the_president` | Honour the President | a_seat_at_noon | – | 3,2 | 35 | Avail: exists The Lands of Light. Goodwill The Lands of Light; Oath +2 | 30 | `envoy` |
+| `peace_among_the_realms` | Peace Among the Realms | a_seat_at_noon | – | 5,2 | 70 | add_spirit peace_of_noon; Oath +3 | 30 | `olive_branch` |
+| `our_share_of_the_sun_guard` | Our Share of the Sun Guard | honour_the_president | – | 3,3 | 70 | army_experience 5; add_spirit sun_guard_share | 20 | `sunhot_spear` |
+| `ready_for_the_noon_league` | Ready for the Shadowless Noon | peace_among_the_realms | – | 6,3 | 35 | Avail: global_flag zin_sun_noon_league; check zin_shared_lands_of_the_sun_can_join_league. call zin_shared_lands_of_the_sun_join_league | 100 when available | `alliance_rings` |
+| `the_council_endures` | The Council Endures | our_share_of_the_sun_guard / ready_for_the_noon_league / peace_among_the_realms | – | 4,4 | 70 | Oath +5; stability 0.03 | 20 | `concord_circle` |
 
 ### S3. The Quiet Woods
 
@@ -116,10 +116,10 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_quiet_woods` | The Quiet Woods | under_the_sun | – | 10,1 | 70 | allow_branch: people elves. stability 0.03; political_power 25 | 40 | `forest_ancient` |
-| `old_songs_of_the_woods` | Old Songs of the Woods | the_quiet_woods | – | 9,2 | 70 | research [industry] 50% ×1 | 25 | `book_lore` |
-| `rangers_of_the_groves` | Rangers of the Groves | the_quiet_woods | – | 11,2 | 70 | research [zin_cat_bows] 50% ×1; army_experience 5 | 25 | `elven_bow` |
-| `the_woods_keep_apart` | The Woods Keep Apart | old_songs_of_the_woods / rangers_of_the_groves | – | 10,3 | 70 | add_spirit woods_apart | 20 | `tree_silver` |
+| `the_quiet_woods` | The Quiet Woods | under_the_sun | – | 16,1 | 70 | allow_branch: people elves. stability 0.03; political_power 25 | 40 | `forest_ancient` |
+| `old_songs_of_the_woods` | Old Songs of the Woods | the_quiet_woods | – | 17,2 | 70 | research [industry] 50% ×1 | 25 | `book_lore` |
+| `rangers_of_the_groves` | Rangers of the Groves | the_quiet_woods | – | 15,2 | 70 | research [zin_cat_bows] 50% ×1; army_experience 5 | 25 | `elven_bow` |
+| `the_woods_keep_apart` | The Woods Keep Apart | old_songs_of_the_woods / rangers_of_the_groves | – | 17,3 | 70 | add_spirit woods_apart | 20 | `tree_silver` |
 
 ### S4. Men Under the Sun
 
@@ -127,10 +127,10 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `men_under_the_sun` | Men Under the Sun | under_the_sun | – | 13,1 | 35 | allow_branch: people men. political_power 25; stability 0.02 | 40 | `banner_plain` |
-| `traders_among_the_tall` | Traders Among the Tall | men_under_the_sun | – | 12,2 | 70 | add_spirit sunfolk_trade | 25 | `caravan` |
-| `hired_spears` | Hired Spears | men_under_the_sun | – | 14,2 | 70 | manpower 500; army_experience 5 | 20 | `spear_levy` |
-| `a_guest_at_noon` | A Guest at Noon | traders_among_the_tall / hired_spears | – | 13,3 | 35 | Avail: global_flag zin_sun_noon_council; exists The Lands of Light. Goodwill The Lands of Light; Oath +2; political_power 25 | 20 | `envoy` |
+| `men_under_the_sun` | Men Under the Sun | under_the_sun | – | 8,1 | 35 | allow_branch: people men. political_power 25; stability 0.02 | 40 | `banner_plain` |
+| `traders_among_the_tall` | Traders Among the Tall | men_under_the_sun | – | 9,2 | 70 | add_spirit sunfolk_trade | 25 | `caravan` |
+| `hired_spears` | Hired Spears | men_under_the_sun | – | 7,2 | 70 | manpower 500; army_experience 5 | 20 | `spear_levy` |
+| `a_guest_at_noon` | A Guest at Noon | traders_among_the_tall / hired_spears | – | 9,3 | 35 | Avail: global_flag zin_sun_noon_council; exists The Lands of Light. Goodwill The Lands of Light; Oath +2; political_power 25 | 20 | `envoy` |
 
 ### S5. The Sea of Gods
 
@@ -138,10 +138,10 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `harbours_on_the_sea_of_gods` | Harbours on the Sea of Gods | under_the_sun | – | 16,1 | 70 | allow_branch: check zin_shared_has_coast. building naval_base 1 @random_coastal | 30 | `harbour_lake` |
-| `pilgrims_of_the_sea_of_gods` | Pilgrims of the Sea of Gods | harbours_on_the_sea_of_gods | – | 15,2 | 35 | stability 0.03; event .1; if people sun_elves: Oath +2 | 25 | `courier_pilgrim` |
-| `white_sails` | White Sails | harbours_on_the_sea_of_gods | – | 17,2 | 70 | research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal | 20 | `warship_sail` |
-| `ships_for_the_isles` | Ships for the Isles | pilgrims_of_the_sea_of_gods / white_sails | – | 16,3 | 70 | call zin_shared_lands_of_the_sun_islands_goodwill; navy_experience 5 | 15 | `ship_voyage` |
+| `harbours_on_the_sea_of_gods` | Harbours on the Sea of Gods | under_the_sun | – | 12,1 | 70 | allow_branch: check zin_shared_has_coast. building naval_base 1 @random_coastal | 30 | `harbour_lake` |
+| `pilgrims_of_the_sea_of_gods` | Pilgrims of the Sea of Gods | harbours_on_the_sea_of_gods | – | 11,2 | 35 | stability 0.03; event .1; if people sun_elves: Oath +2 | 25 | `courier_pilgrim` |
+| `white_sails` | White Sails | harbours_on_the_sea_of_gods | – | 13,2 | 70 | research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal | 20 | `warship_sail` |
+| `ships_for_the_isles` | Ships for the Isles | pilgrims_of_the_sea_of_gods / white_sails | – | 11,3 | 70 | call zin_shared_lands_of_the_sun_islands_goodwill; navy_experience 5 | 15 | `ship_voyage` |
 
 ### S6. The Counsel of Gala
 
@@ -149,9 +149,9 @@ Names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`. Before `z
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `envoys_to_gala` | Envoys to Gala | under_the_sun | – | 20,1 | 35 | Avail: exists Gala Elves. Counsel +3; Goodwill Gala Elves | 30 | `gala_sun` |
-| `heed_the_old_king` | Heed the Old King | envoys_to_gala | – | 19,2 | 70 | add_spirit heeding_court | 20 | `book_lore` |
-| `mourning_for_lorien` | Mourning for Lorien | under_the_sun | – | 21,2 | 35 | Avail: global_flag zin_lorien_dead. stability 0.03; Oath +2; tooltip "The realms under the sun keep a season of mourning." | 100 when available | `empty_throne` |
+| `envoys_to_gala` | Envoys to Gala | under_the_sun | – | 0,1 | 35 | Avail: exists Gala Elves. Counsel +3; Goodwill Gala Elves | 30 | `gala_sun` |
+| `heed_the_old_king` | Heed the Old King | envoys_to_gala | – | 0,2 | 70 | add_spirit heeding_court | 20 | `book_lore` |
+| `mourning_for_lorien` | Mourning for Lorien | under_the_sun | – | 6,1 | 35 | Avail: global_flag zin_lorien_dead. stability 0.03; Oath +2; tooltip "The realms under the sun keep a season of mourning." | 100 when available | `empty_throne` |
 
 The focus is visible from the start but says only that the realms will mourn; it never says how or when he falls. If Lorien never dies it is never available. The mechanic adds its own idea `zin_sun_mourning` (180 days) to every elven and Sunhot realm.
 
@@ -161,10 +161,10 @@ The focus is visible from the start but says only that the realms will mourn; it
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `priests_from_afar` | Priests From Afar | under_the_sun | – | 23,1 | 35 | stability 0.02 | 30 | `courier_pilgrim` |
-| `welcome_the_healing_houses` | Welcome the Healing Houses | priests_from_afar | a_courteous_distance | 22,2 | 70 | Footholds +1; add_spirit healing_houses | 20; hist ×1.5 | `house_first_light` |
-| `a_courteous_distance` | A Courteous Distance | priests_from_afar | welcome_the_healing_houses | 24,2 | 35 | Footholds −1; stability 0.02 | 20; ×1.5 people elves | `olive_branch` |
-| `close_the_houses_under_the_sun` | Close the Houses Under the Sun | welcome_the_healing_houses / a_courteous_distance | – | 23,3 | 35 | Avail: global_flag zin_afrit_revealed, or flag zin_afrit_suspicious; footholds ≥ 1. call zin_afrit_purge_houses; remove_spirit healing_houses | 60; ×0 not global_flag zin_afrit_revealed (Light realms close at 60% after the reveal, Afrit spec) | `chain_broken` |
+| `priests_from_afar` | Priests From Afar | under_the_sun | – | 20,1 | 35 | stability 0.02 | 30 | `courier_pilgrim` |
+| `welcome_the_healing_houses` | Welcome the Healing Houses | priests_from_afar | a_courteous_distance | 19,2 | 70 | Footholds +1; add_spirit healing_houses | 20; hist ×1.5 | `house_first_light` |
+| `a_courteous_distance` | A Courteous Distance | priests_from_afar | welcome_the_healing_houses | 21,2 | 35 | Footholds −1; stability 0.02 | 20; ×1.5 people elves | `olive_branch` |
+| `close_the_houses_under_the_sun` | Close the Houses Under the Sun | welcome_the_healing_houses / a_courteous_distance | – | 19,3 | 35 | Avail: global_flag zin_afrit_revealed, or flag zin_afrit_suspicious; footholds ≥ 1. call zin_afrit_purge_houses; remove_spirit healing_houses | 60; ×0 not global_flag zin_afrit_revealed (Light realms close at 60% after the reveal, Afrit spec) | `chain_broken` |
 
 ### S8. The Sanctuary's Way
 
@@ -172,11 +172,11 @@ The focus is visible from the start but says only that the realms will mourn; it
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_sanctuarys_way` | The Way of [ROOT.GetName] | under_the_sun | – | 26,1 | 35 | political_power 25 | 30 | `charter_old` |
-| `the_sanctuary_endures` | The Sanctuary Endures | the_sanctuarys_way | free_steadings_of_the_sun | 25,2 | 70 | allow_branch: ideology light. Drift light +3; stability 0.03 | 30 | `sun_flowers` |
-| `free_steadings_of_the_sun` | Bound Spears | the_sanctuarys_way | the_sanctuary_endures | 27,2 | 70 | allow_branch: ideology wild. Drift wild +3; stability 0.03 | 30 | `charter_free` |
-| `keepers_of_the_sanctuary` | Keepers of the Sanctuary | the_sanctuary_endures | – | 25,3 | 70 | add_spirit sanctuary_keepers | 20 | `ward_circle` |
-| `the_free_steadings` | The Bound Spears | free_steadings_of_the_sun | – | 27,3 | 70 | add_spirit free_steadings | 20 | `banner_plain` |
+| `the_sanctuarys_way` | The Way of [ROOT.GetName] | under_the_sun | – | 22,3 | 35 | political_power 25 | 30 | `charter_old` |
+| `the_sanctuary_endures` | The Sanctuary Endures | the_sanctuarys_way | free_steadings_of_the_sun | 21,4 | 70 | allow_branch: ideology light. Drift light +3; stability 0.03 | 30 | `sun_flowers` |
+| `free_steadings_of_the_sun` | Bound Spears | the_sanctuarys_way | the_sanctuary_endures | 23,4 | 70 | allow_branch: ideology wild. Drift wild +3; stability 0.03 | 30 | `charter_free` |
+| `keepers_of_the_sanctuary` | Keepers of the Sanctuary | the_sanctuary_endures | – | 21,5 | 70 | add_spirit sanctuary_keepers | 20 | `ward_circle` |
+| `the_free_steadings` | The Bound Spears | free_steadings_of_the_sun | – | 23,5 | 70 | add_spirit free_steadings | 20 | `banner_plain` |
 
 ### S9. Under a Protector
 
@@ -184,9 +184,9 @@ The focus is visible from the start but says only that the realms will mourn; it
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `oath_to_the_protector` | The Oath to the Protector | under_the_sun | – | 1,6 | 35 | Avail: is_subject. political_power 50 | 40 | `handshake_oath` |
-| `a_loyal_realm` | A Loyal Realm | oath_to_the_protector | our_own_sun | 0,7 | 70 | Avail: is_subject. timed_spirit protectors_favour 1095; call zin_shared_lands_of_the_sun_loyal_realm | 30 | `tribute_chest` |
-| `our_own_sun` | Our Own Sun | oath_to_the_protector | a_loyal_realm | 2,7 | 70 | Avail: is_subject. call zin_shared_lands_of_the_sun_own_sun; stability 0.03 | 25 | `charter_free` |
+| `oath_to_the_protector` | The Oath to the Protector | under_the_sun | – | 2,4 | 35 | Avail: is_subject. political_power 50 | 40 | `handshake_oath` |
+| `a_loyal_realm` | A Loyal Realm | oath_to_the_protector | our_own_sun | 1,7 | 70 | Avail: is_subject. timed_spirit protectors_favour 1095; call zin_shared_lands_of_the_sun_loyal_realm | 30 | `tribute_chest` |
+| `our_own_sun` | Our Own Sun | oath_to_the_protector | a_loyal_realm | 3,7 | 70 | Avail: is_subject. call zin_shared_lands_of_the_sun_own_sun; stability 0.03 | 25 | `charter_free` |
 
 ### S10. When Shadows Reach the Sun
 
@@ -194,11 +194,11 @@ The focus is visible from the start but says only that the realms will mourn; it
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `when_shadows_reach_the_sun` | When Shadows Reach the Sun | under_the_sun | – | 14,6 | 35 | Avail: check zin_sun_league_needed, or at_war, or variable global.zin_gathering_dark above 49. political_power 50; war_support 0.05 | 200 when available | `sunhot_spear` |
-| `the_old_strength` | The Old Strength | when_shadows_reach_the_sun | – | 12,7 | 70 | add_spirit old_strength; research [zin_cat_arms] 50% ×1 | 60 | `sunhot_spear` |
-| `walls_of_white_stone` | Walls of White Stone | when_shadows_reach_the_sun | – | 14,7 | 70 | building bunker 2 @capital | 40 | `fort_wall` |
-| `the_realms_close_ranks` | The Realms Close Ranks | when_shadows_reach_the_sun | – | 16,7 | 35 | Avail: global_flag zin_sun_noon_league; check zin_shared_lands_of_the_sun_can_join_league. call zin_shared_lands_of_the_sun_join_league; stability 0.03 | 100 when available | `alliance_rings` |
-| `reclaim_the_sunlit_fields` | Reclaim the Sunlit Fields | the_old_strength / walls_of_white_stone / the_realms_close_ranks | – | 14,8 | 35 | Avail: at_war; check zin_shared_lands_of_the_sun_lost_ground. timed_spirit reclaim_the_fields 365 | 100 when available | `banner_league` |
+| `when_shadows_reach_the_sun` | When Shadows Reach the Sun | under_the_sun | – | 10,4 | 35 | Avail: check zin_sun_league_needed, or at_war, or variable global.zin_gathering_dark above 49. political_power 50; war_support 0.05 | 200 when available | `sunhot_spear` |
+| `the_old_strength` | The Old Strength | when_shadows_reach_the_sun | – | 8,7 | 70 | add_spirit old_strength; research [zin_cat_arms] 50% ×1 | 60 | `sunhot_spear` |
+| `walls_of_white_stone` | Walls of White Stone | when_shadows_reach_the_sun | – | 10,7 | 70 | building bunker 2 @capital | 40 | `fort_wall` |
+| `the_realms_close_ranks` | The Realms Close Ranks | when_shadows_reach_the_sun | – | 12,7 | 35 | Avail: global_flag zin_sun_noon_league; check zin_shared_lands_of_the_sun_can_join_league. call zin_shared_lands_of_the_sun_join_league; stability 0.03 | 100 when available | `alliance_rings` |
+| `reclaim_the_sunlit_fields` | Reclaim the Sunlit Fields | the_old_strength / walls_of_white_stone / the_realms_close_ranks | – | 8,8 | 35 | Avail: at_war; check zin_shared_lands_of_the_sun_lost_ground. timed_spirit reclaim_the_fields 365 | 100 when available | `banner_league` |
 
 ### Spirits
 

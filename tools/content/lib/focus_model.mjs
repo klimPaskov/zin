@@ -140,8 +140,8 @@ function rewrite(node, fn) {
 
 // Expands every tree's `copy` entries (F1). Returns { trees: Map id -> effective tree, problems: [{ tree, message }] }.
 // A copy takes each focus of the shared tree tagged with the module, gives it this tree's ids (ids are computed from
-// the tree, so only keys are carried), moves it by the offset between the module's root and root_at, replaces the
-// root's prerequisite, and re-declares the module's spirits, opinion modifiers and scripted effects and triggers
+// the tree, so only keys are carried), moves it by the offset between the module's root and root_at (or to the position
+// the copy's `positions` gives it), replaces the root's prerequisite, and re-declares the module's spirits, opinion modifiers and scripted effects and triggers
 // under this tree's prefix.
 export function expandCopies(trees) {
   const problems = [], byId = new Map(trees.map(t => [t.id, t])), out = new Map();
@@ -159,6 +159,7 @@ export function expandCopies(trees) {
       if (roots.length !== 1) { fail(`module ${cp.module} of ${cp.from} needs exactly one root (a focus with no prerequisite inside the module), found ${roots.length}`); continue; }
       const root = roots[0];
       if (root.relative_to !== undefined) { fail(`the root ${root.key} must have an absolute position`); continue; }
+      for (const k of Object.keys(cp.positions ?? {})) if (!keys.has(k)) fail(`positions.${k} is not a focus of module ${cp.module}`);
       const dx = cp.root_at[0] - root.x, dy = cp.root_at[1] - root.y;
       // Names of the module's effects and triggers move to this tree's prefix.
       const renames = new Map();
@@ -183,6 +184,9 @@ export function expandCopies(trees) {
         delete c.module; c.copied_from = `${cp.from}:${cp.module}`;
         if (c.relative_to === undefined) { c.x += dx; c.y += dy; }
         else if (!keys.has(c.relative_to)) fail(`${c.key}: relative_to ${c.relative_to} is outside the module`);
+        // A tree may place the module's focuses itself; the position is absolute in this tree.
+        const at = cp.positions?.[f.key];
+        if (at) { c.x = at[0]; c.y = at[1]; delete c.relative_to; }
         if (f === root) { if (cp.root_prerequisite) c.prerequisite = structuredClone(cp.root_prerequisite); else delete c.prerequisite; }
         else if ((f.prerequisite ?? []).flat().some(k => !keys.has(k))) fail(`${c.key}: a prerequisite lies outside module ${cp.module}`);
         if ((f.mutually_exclusive ?? []).some(k => !keys.has(k))) fail(`${c.key}: an exclusive lies outside module ${cp.module}`);

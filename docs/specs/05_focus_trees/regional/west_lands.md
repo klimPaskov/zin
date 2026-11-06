@@ -88,49 +88,49 @@ Start spirit (country history): `long_feuds_toll`, beside the start spec's `zin_
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. The Wardens' Assembly | 0–3 | 0–3 | start | Court; truce party or feud party |
-| B. The Grey Ford | 4–8 | 0–4 | start; the defence after `zin_west_truce_broken`; one focus hidden until `zin_einar_awake` | `zin_west_truce`; the feud's defence; peace |
-| C. The River's Wealth | 9–12 | 0–3 | start | Economy |
-| D. Girdon's Friends | 13–17 | 0–3 | when no feud runs; three-way exclusive | Gunwaith's brotherhood, Parim's guarantee, or the councils' pact |
+| A. The Wardens' Assembly | 0–2 | 0–3 | start | Court; truce party or feud party |
+| B. The Grey Ford | 8–10 | 0–5 | start; the defence after `zin_west_truce_broken`; one focus hidden until `zin_einar_awake` | `zin_west_truce`; the feud's defence; peace |
+| C. The River's Wealth | 4–6 | 0–3 | start | Economy |
+| D. Girdon's Friends | 12–16 | 0–2 | when no feud runs; three-way exclusive | Gunwaith's brotherhood, Parim's guarantee, or the councils' pact |
 | E. The Wardens' Host | 18–20 | 0–3 | start | Army |
-| F. The Sea Question | 4–8 | 6–9 | the Ford Council and the routes | Delegate, pledge, ships, stranded, relief |
+| F. The Sea Question | 2–5 | 6–9 | the Ford Council and the routes | Delegate, pledge, ships, stranded, relief |
 
 **A. The Wardens' Assembly.**
 
 - `wardens_assembly` **The Wardens' Assembly** (1,0) 70d: political power 75. AI 100.
 - `the_truce_party` **The Truce Party** (0,1) ← wardens_assembly: truce +3; stability 0.02. AI 15; hist ×0.5.
 - `the_old_feud_party` **The Old Feud Party** (2,1) ← wardens_assembly: war support 0.03; truce −3. AI 15; hist ×2.
-- `pernias_seal` **Pernia's Seal** (1,2) ← the_truce_party, the_old_feud_party: political power 50; stability 0.03.
-- `the_assembly_united` **The Assembly United** (1,3) 70d ← pernias_seal: swap spirit `long_feuds_toll` → `wardens_of_the_river`.
+- `pernias_seal` **Pernia's Seal** (0,2) ← the_truce_party, the_old_feud_party: political power 50; stability 0.03.
+- `the_assembly_united` **The Assembly United** (0,3) 70d ← pernias_seal: swap spirit `long_feuds_toll` → `wardens_of_the_river`.
 
 **B. The Grey Ford.**
 
-- `the_ford_wardens` **The Ford Wardens** (6,0): political power 25; truce +2. AI 20.
+- `the_ford_wardens` **The Ford Wardens** (9,0): political power 25; truce +2. AI 20.
 - ★ `propose_the_commission` **Propose a Commission** (5,1) ← the_ford_wardens.
-- `walls_at_the_ford` **Walls at the Ford** (7,1) ← the_ford_wardens: building bunker 1 `grey_ford`; truce −3. AI 20; hist ×2.
-- `the_blood_price` **The Blood-Price** (5,2) ← propose_the_commission: truce +5; political power −25.
+- `walls_at_the_ford` **Walls at the Ford** (10,2) ← the_ford_wardens: building bunker 1 `grey_ford`; truce −3. AI 20; hist ×2.
+- `the_blood_price` **The Blood-Price** (8,2) ← propose_the_commission: truce +5; political power −25.
 - ★ `defend_the_ford` **Defend the Ford** (7,2) ← walls_at_the_ford.
 - ★ `a_lasting_peace` **A Lasting Peace** (5,3) ← the_blood_price.
 - ★ `the_winter_ford_remembered` **The Winter Ford Remembered** (7,3) ← defend_the_ford, walls_at_the_ford.
-- `peace_on_the_river` **Peace on the River** (6,4) ← a_lasting_peace, defend_the_ford, the_winter_ford_remembered: available not `zin_west_grey_ford_war`; stability 0.05; unity +5. AI 60.
+- `peace_on_the_river` **Peace on the River** (9,5) ← a_lasting_peace, defend_the_ford, the_winter_ford_remembered: available not `zin_west_grey_ford_war`; stability 0.05; unity +5. AI 60.
 
 **C. The River's Wealth.**
 
-- `river_barges` **River Barges** (10,0): building infrastructure 1 random_owned. AI 25.
-- `the_mills_of_girdon` **The Mills of Girdon** (9,1) ← river_barges: building industrial_complex 1 capital; recruit `zin_regional_girdon_corla`.
-- `river_tolls` **River Tolls** (11,1) ← river_barges: political power 50.
-- `the_river_mouth_yards` **The River-Mouth Yards** (10,2) ← the_mills_of_girdon, river_tolls: building dockyard 1 random_coastal; if `zin_west_council`: fleet +1.
-- `arsenal_of_the_wardens` **The Wardens' Arsenal** (10,3) 70d ← the_river_mouth_yards: building arms_factory 1 capital.
+- `river_barges` **River Barges** (5,0): building infrastructure 1 random_owned. AI 25.
+- `the_mills_of_girdon` **The Mills of Girdon** (6,1) ← river_barges: building industrial_complex 1 capital; recruit `zin_regional_girdon_corla`.
+- `river_tolls` **River Tolls** (4,1) ← river_barges: political power 50.
+- `the_river_mouth_yards` **The River-Mouth Yards** (6,2) ← the_mills_of_girdon, river_tolls: building dockyard 1 random_coastal; if `zin_west_council`: fleet +1.
+- `arsenal_of_the_wardens` **The Wardens' Arsenal** (6,3) 70d ← the_river_mouth_yards: building arms_factory 1 capital.
 
 **D. Girdon's Friends.**
 
-- `girdons_friends` **Girdon's Friends** (15,0): available not `zin_west_grey_ford_war`; political power 25. AI 30.
+- `girdons_friends` **Girdon's Friends** (14,0): available not `zin_west_grey_ford_war`; political power 25. AI 30.
 - ★ `brothers_across_the_ford` **Brothers Across the Ford** (13,1) ← girdons_friends; exclusive with aenors_old_friend, the_southern_councils.
 - ★ `aenors_old_friend` **Parim's Old Friend** (15,1) ← girdons_friends; exclusive with brothers_across_the_ford, the_southern_councils.
 - ★ `the_southern_councils` **The Southern Councils** (17,1) ← girdons_friends; exclusive with brothers_across_the_ford, aenors_old_friend.
-- `the_river_league_answered` **The River League Answered** (13,2) ← brothers_across_the_ford: available flag `zin_regional_girdon_brothers`; stability 0.05; unity +5.
-- `the_kings_guarantee` **The King's Guarantee** (15,2) ← aenors_old_friend: available flag `zin_regional_girdon_parims_friend`; spirit `kings_guarantee`.
-- `a_league_of_councils` **A League of Councils** (17,2) ← the_southern_councils: available flag `zin_regional_girdon_council_pact`; spirit `council_league`.
+- `the_river_league_answered` **The River League Answered** (12,2) ← brothers_across_the_ford: available flag `zin_regional_girdon_brothers`; stability 0.05; unity +5.
+- `the_kings_guarantee` **The King's Guarantee** (14,2) ← aenors_old_friend: available flag `zin_regional_girdon_parims_friend`; spirit `kings_guarantee`.
+- `a_league_of_councils` **A League of Councils** (16,2) ← the_southern_councils: available flag `zin_regional_girdon_council_pact`; spirit `council_league`.
 - ★ `the_river_will_not_bend` **The River Will Not Bend** (15,3) ← the_river_league_answered, the_kings_guarantee, a_league_of_councils.
 
 **E. The Wardens' Host.**
@@ -138,17 +138,17 @@ Start spirit (country history): `long_feuds_toll`, beside the start spec's `zin_
 - `warden_companies` **Warden Companies** (19,0): army experience 10. AI 20.
 - `river_bows` **River Bows** (18,1) ← warden_companies: research {zin_cat_bows} 0.5×1.
 - `pike_and_shield` **Pike and Shield** (20,1) ← warden_companies: research {zin_cat_armour} 0.5×1.
-- `aldos_wardens` **Aldo's Wardens** (19,2) ← river_bows, pike_and_shield: recruit `zin_regional_girdon_aldo`; spirit `warden_drill`.
-- `the_river_levy` **The River Levy** (19,3) ← aldos_wardens: manpower 2,000.
+- `aldos_wardens` **Aldo's Wardens** (18,2) ← river_bows, pike_and_shield: recruit `zin_regional_girdon_aldo`; spirit `warden_drill`.
+- `the_river_levy` **The River Levy** (18,3) ← aldos_wardens: manpower 2,000.
 
 **F. The Sea Question.**
 
-- `a_delegate_to_the_ford` **A Delegate to the Ford Council** (6,6): available `zin_west_council`; unity +2; political power 25. AI 50.
-- `the_wardens_cross` **The Wardens Cross** (5,7) ← a_delegate_to_the_ford: available flag `zin_west_pledged`; manpower 2,000; army experience 10. AI 100.
-- `girdon_sends_ships` **Girdon Sends Ships** (7,7) ← a_delegate_to_the_ford: available `zin_west_route_crossing` or `zin_west_route_relief`; fleet +2; navy experience 5. AI 30.
-- `stranded_wardens` **Wardens Beyond the Sea** (5,8) ← the_wardens_cross: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
-- `wardens_for_the_relief` **Wardens for the Relief** (7,8) ← girdon_sends_ships: available `zin_west_route_relief`; LC +3; regard +5. AI 50.
-- `home_from_the_sea` **Home from the Sea** (6,9) ← stranded_wardens, wardens_for_the_relief, girdon_sends_ships: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50. AI 60.
+- `a_delegate_to_the_ford` **A Delegate to the Ford Council** (3,6): available `zin_west_council`; unity +2; political power 25. AI 50.
+- `the_wardens_cross` **The Wardens Cross** (2,7) ← a_delegate_to_the_ford: available flag `zin_west_pledged`; manpower 2,000; army experience 10. AI 100.
+- `girdon_sends_ships` **Girdon Sends Ships** (4,7) ← a_delegate_to_the_ford: available `zin_west_route_crossing` or `zin_west_route_relief`; fleet +2; navy experience 5. AI 30.
+- `stranded_wardens` **Wardens Beyond the Sea** (2,8) ← the_wardens_cross: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
+- `wardens_for_the_relief` **Wardens for the Relief** (5,8) ← girdon_sends_ships: available `zin_west_route_relief`; LC +3; regard +5. AI 50.
+- `home_from_the_sea` **Home from the Sea** (3,9) ← stranded_wardens, wardens_for_the_relief, girdon_sends_ships: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50. AI 60.
 
 ### Icons
 
@@ -218,7 +218,7 @@ The AI never takes `propose_the_commission`, `a_lasting_peace`, `aenors_old_frie
 
 ## Lambin
 
-**Tree** `regional_lambin` · 10 states · men · Wild (`zin_wild_freeholds`) · ruler **Lord Werl of Lambin** (proposed, characters spec) · 33 focuses · grid x 0–19, y 0–9.
+**Tree** `regional_lambin` · 10 states · men · Wild (`zin_wild_freeholds`) · ruler **Lord Werl of Lambin** (proposed, characters spec) · 33 focuses · grid x 0–18, y 0–9.
 
 ### Situation in 4A 1748
 
@@ -244,63 +244,63 @@ Start spirit (country history): `downs_granaries`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. Lord Werl's Court | 0–3 | 0–3 | start | Court; the old stations |
-| B. Downs and Granaries | 4–7 | 0–3 | start | Economy |
-| C. The Peacemakers | 8–12 | 0–4 | start; two focuses hidden until `zin_einar_awake` | Truce; the stranger; the confederation |
-| D. The Old Claims | 13–16 | 0–3 | start; exclusive | Grudge; council; pledge |
-| E. Lambin's Lances | 17–19 | 0–3 | start | Army |
-| F. The Far Shore | 8–12 | 6–9 | a western route chosen | The Crossing, the downs kept, the stranded |
+| A. Lord Werl's Court | 0–2 | 0–3 | start | Court; the old stations |
+| B. Downs and Granaries | 4–6 | 0–3 | start | Economy |
+| C. The Peacemakers | 8–10 | 0–4 | start; two focuses hidden until `zin_einar_awake` | Truce; the stranger; the confederation |
+| D. The Old Claims | 11–13 | 0–3 | start; exclusive | Grudge; council; pledge |
+| E. Lambin's Lances | 16–18 | 0–3 | start | Army |
+| F. The Far Shore | 6–8 | 6–9 | a western route chosen | The Crossing, the downs kept, the stranded |
 
 **A. Lord Werl's Court.**
 
 - `lord_werls_court` **Lord Werl's Court** (1,0) 70d: political power 75. AI 100.
 - `ruins_of_the_old_stations` **Ruins of the Old Stations** (0,1) ← lord_werls_court: grudge +3 self; tooltip "Aenor's traders built here in the First Age. Their stones still stand." AI 15.
 - `the_grain_lords` **The Grain Lords** (2,1) ← lord_werls_court: recruit `zin_regional_lambin_orrin`; political power 25.
-- `a_neutral_hall` **A Neutral Hall** (1,2) ← ruins_of_the_old_stations, the_grain_lords: stability 0.03.
-- `the_downs_united` **The Downs United** (1,3) 70d ← a_neutral_hall: swap spirit `downs_granaries` → `downs_united`.
+- `a_neutral_hall` **A Neutral Hall** (0,2) ← ruins_of_the_old_stations, the_grain_lords: stability 0.03.
+- `the_downs_united` **The Downs United** (0,3) 70d ← a_neutral_hall: swap spirit `downs_granaries` → `downs_united`.
 
 **B. Downs and Granaries.**
 
 - `granaries_of_the_downs` **Granaries of the Downs** (5,0): building industrial_complex 1 capital. AI 25.
 - `horse_runs` **Horse Runs** (4,1) ← granaries_of_the_downs: spirit `horse_runs_kept`.
 - `grain_for_the_sea` **Grain for the Sea** (6,1) ← granaries_of_the_downs: political power 50.
-- `the_mill_towns` **The Mill Towns** (5,2) ← horse_runs, grain_for_the_sea: building industrial_complex 1 random_owned; building infrastructure 1 random_owned.
-- `the_great_granary` **The Great Granary** (5,3) 70d ← the_mill_towns: stability 0.05; flag `zin_regional_lambin_great_granary`.
+- `the_mill_towns` **The Mill Towns** (4,2) ← horse_runs, grain_for_the_sea: building industrial_complex 1 random_owned; building infrastructure 1 random_owned.
+- `the_great_granary` **The Great Granary** (4,3) 70d ← the_mill_towns: stability 0.05; flag `zin_regional_lambin_great_granary`.
 
 **C. The Peacemakers.**
 
-- `the_peace_of_the_west` **The Peace of the West** (10,0): political power 25; truce +3. AI 30.
-- `envoys_to_the_ford` **Envoys to the Ford** (9,1) ← the_peace_of_the_west: truce +5; unity +2. AI 20; hist ×2.
-- `grain_for_both_banks` **Grain for Both Banks** (11,1) ← the_peace_of_the_west: truce +5; stability 0.02.
-- `the_neutral_ground` **The Neutral Ground** (10,2) ← envoys_to_the_ford, grain_for_both_banks: spirit `neutral_ground`.
+- `the_peace_of_the_west` **The Peace of the West** (9,0): political power 25; truce +3. AI 30.
+- `envoys_to_the_ford` **Envoys to the Ford** (8,1) ← the_peace_of_the_west: truce +5; unity +2. AI 20; hist ×2.
+- `grain_for_both_banks` **Grain for Both Banks** (10,1) ← the_peace_of_the_west: truce +5; stability 0.02.
+- `the_neutral_ground` **The Neutral Ground** (8,2) ← envoys_to_the_ford, grain_for_both_banks: spirit `neutral_ground`.
 - ★ `a_stranger_on_the_downs` **A Stranger on the Downs** (9,3) ← the_neutral_ground.
 - ★ `host_the_peace_talks` **Host the Peace Talks** (11,3) ← the_neutral_ground.
-- `the_war_kings_hosts` **Hosts of the War-King** (10,4) ← a_stranger_on_the_downs, host_the_peace_talks: available `zin_einar_war_king`; regard +10; unity +5. AI 40.
+- `the_war_kings_hosts` **Hosts of the War-King** (9,4) ← a_stranger_on_the_downs, host_the_peace_talks: available `zin_einar_war_king`; regard +10; unity +5. AI 40.
 
 **D. The Old Claims.**
 
-- `the_old_claims` **The Old Claims** (14,0): grudge +3 self; political power 25. AI 20.
+- `the_old_claims` **The Old Claims** (13,0): grudge +3 self; political power 25. AI 20.
 - ★ `aenoran_grain_buyers` **Aenoran Grain Buyers** (13,1) ← the_old_claims; exclusive with the_claims_remembered.
 - ★ `the_claims_remembered` **The Claims Remembered** (15,1) ← the_old_claims; exclusive with aenoran_grain_buyers.
-- `a_delegate_from_lambin` **A Delegate from Lambin** (14,2) ← aenoran_grain_buyers, the_claims_remembered: available `zin_west_council`; unity +3; political power 25. AI 50.
-- `bread_for_the_host` **Bread for the Host** (13,3) ← a_delegate_from_lambin: available `zin_west_route_crossing` or `zin_west_route_relief`; `call zin_regional_lambin_supply_convener`; political power 25. AI 30.
-- `the_downs_pledge` **The Downs' Pledge** (15,3) ← a_delegate_from_lambin: available flag `zin_west_pledged`; manpower 4,000; war support 0.05. AI 60.
+- `a_delegate_from_lambin` **A Delegate from Lambin** (12,2) ← aenoran_grain_buyers, the_claims_remembered: available `zin_west_council`; unity +3; political power 25. AI 50.
+- `bread_for_the_host` **Bread for the Host** (11,3) ← a_delegate_from_lambin: available `zin_west_route_crossing` or `zin_west_route_relief`; `call zin_regional_lambin_supply_convener`; political power 25. AI 30.
+- `the_downs_pledge` **The Downs' Pledge** (13,3) ← a_delegate_from_lambin: available flag `zin_west_pledged`; manpower 4,000; war support 0.05. AI 60.
 
 **E. Lambin's Lances.**
 
-- `lances_of_lambin` **Lances of Lambin** (18,0): army experience 10. AI 20.
-- `riders_of_the_downs` **Riders of the Downs** (17,1) ← lances_of_lambin: research {zin_cat_mounts} 0.5×1; recruit `zin_regional_lambin_essa`.
-- `foot_of_the_mill_towns` **Foot of the Mill Towns** (19,1) ← lances_of_lambin: research {zin_cat_arms} 0.5×1.
-- `the_lances_ride` **The Lances Ride** (18,2) 70d ← riders_of_the_downs, foot_of_the_mill_towns: spirit `lances_ride`.
-- `the_downs_levy` **The Downs Levy** (18,3) ← the_lances_ride: manpower 5,000.
+- `lances_of_lambin` **Lances of Lambin** (17,0): army experience 10. AI 20.
+- `riders_of_the_downs` **Riders of the Downs** (16,1) ← lances_of_lambin: research {zin_cat_mounts} 0.5×1; recruit `zin_regional_lambin_essa`.
+- `foot_of_the_mill_towns` **Foot of the Mill Towns** (18,1) ← lances_of_lambin: research {zin_cat_arms} 0.5×1.
+- `the_lances_ride` **The Lances Ride** (16,2) 70d ← riders_of_the_downs, foot_of_the_mill_towns: spirit `lances_ride`.
+- `the_downs_levy` **The Downs Levy** (16,3) ← the_lances_ride: manpower 5,000.
 
 **F. The Far Shore.**
 
-- `the_call_from_the_ford` **The Call from the Ford** (10,6): available `zin_west_route_crossing`, `zin_west_route_relief` or `zin_west_route_divided`; political power 50. AI 100.
-- `lambin_crosses` **Lambin Crosses** (9,7) ← the_call_from_the_ford: available flag `zin_west_pledged` + `zin_western_crossing`; timed spirit `across_the_sea` 180 days. AI 100.
-- `lambin_keeps_the_downs` **Lambin Keeps the Downs** (11,7) ← the_call_from_the_ford: available `zin_west_route_divided`, or no flag `zin_west_pledged`; stability 0.05; spirit `downs_kept`. AI 40.
-- `bread_for_the_stranded` **Bread for the Stranded** (9,8) ← lambin_crosses: available flag `zin_west_stranded`; stability 0.03; political power 25. AI 60.
-- `under_the_war_kings_banner_again` **Under the War-King's Banner Again** (9,9) ← bread_for_the_stranded: available `zin_einar_returned`; join coalition; war support 0.05. AI 300.
+- `the_call_from_the_ford` **The Call from the Ford** (7,6): available `zin_west_route_crossing`, `zin_west_route_relief` or `zin_west_route_divided`; political power 50. AI 100.
+- `lambin_crosses` **Lambin Crosses** (6,7) ← the_call_from_the_ford: available flag `zin_west_pledged` + `zin_western_crossing`; timed spirit `across_the_sea` 180 days. AI 100.
+- `lambin_keeps_the_downs` **Lambin Keeps the Downs** (8,7) ← the_call_from_the_ford: available `zin_west_route_divided`, or no flag `zin_west_pledged`; stability 0.05; spirit `downs_kept`. AI 40.
+- `bread_for_the_stranded` **Bread for the Stranded** (6,8) ← lambin_crosses: available flag `zin_west_stranded`; stability 0.03; political power 25. AI 60.
+- `under_the_war_kings_banner_again` **Under the War-King's Banner Again** (6,9) ← bread_for_the_stranded: available `zin_einar_returned`; join coalition; war support 0.05. AI 300.
 
 ### Icons
 
@@ -365,7 +365,7 @@ The AI never takes `aenoran_grain_buyers` on the historical path.
 
 ## Buldor
 
-**Tree** `regional_buldor` · 6 states · men (tradition `zin_tradition_buldor_companies`) · Wild (`zin_wild_freeholds`) · ruler **Company-Lord Datidon Rook** (proposed, characters spec) · 32 focuses · grid x 0–19, y 0–8.
+**Tree** `regional_buldor` · 6 states · men (tradition `zin_tradition_buldor_companies`) · Wild (`zin_wild_freeholds`) · ruler **Company-Lord Datidon Rook** (proposed, characters spec) · 32 focuses · grid x 0–20, y 0–7.
 
 ### Situation in 4A 1748
 
@@ -391,20 +391,20 @@ Start spirit (country history): `company_books`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. The Company Hall | 0–3 | 0–3 | start | Court |
-| B. Contracts | 4–9 | 0–3 | start; three-way exclusive | Who the companies serve; contract decisions |
-| C. The Company Drill | 10–13 | 0–3 | start | Army quality |
+| A. The Company Hall | 0–2 | 0–3 | start | Court |
+| B. Contracts | 4–8 | 2–3 | start; three-way exclusive | Who the companies serve; contract decisions |
+| C. The Company Drill | 10–12 | 0–3 | start | Army quality |
 | D. Arsenals and Pay | 14–16 | 0–2 | start | Economy |
-| E. Recruiting Drums | 17–19 | 0–2 | start | Manpower |
-| F. The Great War Pays | 10–13 | 5–7 | `zin_war_of_last_crowns` | Stranded companies; Einar's contract |
+| E. Recruiting Drums | 18–20 | 0–2 | start | Manpower |
+| F. The Great War Pays | 12–14 | 5–7 | `zin_war_of_last_crowns` | Stranded companies; Einar's contract |
 
 **A. The Company Hall.**
 
 - `the_company_hall` **The Company Hall** (1,0) 70d: political power 75. AI 100.
 - `council_of_captains` **The Council of Captains** (0,1) ← the_company_hall: political power 25.
 - `the_paymasters_ledger` **The Paymaster's Ledger** (2,1) ← the_company_hall: recruit `zin_regional_buldor_ulric`; political power 25.
-- `articles_of_the_companies` **Articles of the Companies** (1,2) ← council_of_captains, the_paymasters_ledger: stability 0.03.
-- `the_free_companies` **The Free Companies** (1,3) 70d ← articles_of_the_companies: swap spirit `company_books` → `free_companies_sworn`.
+- `articles_of_the_companies` **Articles of the Companies** (0,2) ← council_of_captains, the_paymasters_ledger: stability 0.03.
+- `the_free_companies` **The Free Companies** (0,3) 70d ← articles_of_the_companies: swap spirit `company_books` → `free_companies_sworn`.
 
 **B. Contracts.**
 
@@ -424,29 +424,29 @@ Start spirit (country history): `company_books`.
 - `company_drill` **Company Drill** (11,0): army experience 10. AI 20.
 - `pike_and_crossbow` **Pike and Crossbow** (10,1) ← company_drill: research {zin_cat_bows} 0.5×1.
 - `veterans_of_many_wars` **Veterans of Many Wars** (12,1) ← company_drill: spirit `veterans`.
-- `captains_school` **The Captains' School** (11,2) ← pike_and_crossbow, veterans_of_many_wars: recruit `zin_regional_buldor_mara`; army experience 5.
-- `the_iron_discipline` **The Iron Discipline** (11,3) 70d ← captains_school: spirit `iron_discipline`.
+- `captains_school` **The Captains' School** (10,2) ← pike_and_crossbow, veterans_of_many_wars: recruit `zin_regional_buldor_mara`; army experience 5.
+- `the_iron_discipline` **The Iron Discipline** (10,3) 70d ← captains_school: spirit `iron_discipline`.
 
 **D. Arsenals and Pay.**
 
 - `the_arsenals` **The Arsenals** (15,0): building arms_factory 1 capital. AI 20.
 - `plunder_markets` **The Plunder Markets** (14,1) ← the_arsenals: political power 50.
 - `the_pay_chests` **The Pay-Chests** (16,1) ← the_arsenals: political power 50.
-- `armourers_row` **Armourers' Row** (15,2) ← plunder_markets, the_pay_chests: building arms_factory 1 random_owned; equipment zin_armour_equipment 200.
+- `armourers_row` **Armourers' Row** (14,2) ← plunder_markets, the_pay_chests: building arms_factory 1 random_owned; equipment zin_armour_equipment 200.
 
 **E. Recruiting Drums.**
 
-- `recruiting_drums` **Recruiting Drums** (18,0): manpower 3,000.
-- `sons_of_every_land` **Sons of Every Land** (17,1) ← recruiting_drums: spirit `sons_of_every_land_spirit`.
-- `the_company_roll` **The Company Roll** (19,1) ← recruiting_drums: manpower 3,000.
+- `recruiting_drums` **Recruiting Drums** (19,0): manpower 3,000.
+- `sons_of_every_land` **Sons of Every Land** (18,1) ← recruiting_drums: spirit `sons_of_every_land_spirit`.
+- `the_company_roll` **The Company Roll** (20,1) ← recruiting_drums: manpower 3,000.
 - `the_great_muster` **The Great Muster** (18,2) ← sons_of_every_land, the_company_roll: available at war, or `zin_war_of_last_crowns`; manpower 5,000.
 
 **F. The Great War Pays.**
 
-- `the_great_war_pays` **The Great War Pays** (11,5): available `zin_war_of_last_crowns`; political power 100. AI 200.
-- `stranded_companies` **Companies Beyond the Sea** (10,6) ← the_great_war_pays: available flag `zin_west_stranded`; stability 0.03; army experience 10. AI 60.
-- `contracts_with_the_heir` **A Contract with the Heir** (12,6) ← the_great_war_pays: available `zin_einar_returned`, and friend or flag `zin_west_stranded`; join coalition; regard +5. AI 300.
-- `the_companies_come_home` **The Companies Come Home** (11,7) ← stranded_companies, contracts_with_the_heir: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50.
+- `the_great_war_pays` **The Great War Pays** (13,5): available `zin_war_of_last_crowns`; political power 100. AI 200.
+- `stranded_companies` **Companies Beyond the Sea** (12,6) ← the_great_war_pays: available flag `zin_west_stranded`; stability 0.03; army experience 10. AI 60.
+- `contracts_with_the_heir` **A Contract with the Heir** (14,6) ← the_great_war_pays: available `zin_einar_returned`, and friend or flag `zin_west_stranded`; join coalition; regard +5. AI 300.
+- `the_companies_come_home` **The Companies Come Home** (12,7) ← stranded_companies, contracts_with_the_heir: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50.
 
 ### Icons
 
@@ -522,7 +522,7 @@ The AI never takes `swords_for_the_west` or `swords_for_parim` on the historical
 
 ## Kradlon
 
-**Tree** `regional_kradlon` · 6 states · men · Wild (`zin_wild_freeholds`) · ruler **First Guildsman Trilo Kradd** (proposed, characters spec) · 32 focuses · grid x 0–20, y 0–4.
+**Tree** `regional_kradlon` · 6 states · men · Wild (`zin_wild_freeholds`) · ruler **First Guildsman Trilo Kradd** (proposed, characters spec) · 32 focuses · grid x 0–19, y 0–4.
 
 ### Situation in 4A 1748
 
@@ -548,47 +548,47 @@ Start spirit (country history): `aenoran_duties`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. The Guild Moot | 0–3 | 0–3 | start | Court |
-| B. Workshops of the West | 4–7 | 0–3 | start | Industry |
-| C. The Tariff Quarrel | 8–12 | 0–3 | start; exclusive | Grudge; Aenor's market or the guilds' memory |
-| D. The Guild Militia | 13–15 | 0–2 | start | Army |
-| E. The Ford Council and the Sea | 16–19 | 0–4 | the Ford Council and the routes | Hulls, pledge, arms for the host, the stranded |
-| F. The Stranger at the Forge | 20 | 0–1 | hidden until `zin_einar_awake` | Regard |
+| A. The Guild Moot | 0–2 | 0–3 | start | Court |
+| B. Workshops of the West | 4–6 | 0–3 | start | Industry |
+| C. The Tariff Quarrel | 8–10 | 0–3 | start; exclusive | Grudge; Aenor's market or the guilds' memory |
+| D. The Guild Militia | 12–14 | 0–2 | start | Army |
+| E. The Ford Council and the Sea | 15–18 | 0–4 | the Ford Council and the routes | Hulls, pledge, arms for the host, the stranded |
+| F. The Stranger at the Forge | 20 | 0–2 | hidden until `zin_einar_awake` | Regard |
 
 **A. The Guild Moot.**
 
 - `the_guild_moot` **The Guild Moot** (1,0) 70d: political power 75. AI 100.
 - `masters_of_the_forges` **Masters of the Forges** (0,1) ← the_guild_moot: political power 25.
 - `the_journeymen` **The Journeymen** (2,1) ← the_guild_moot: stability 0.03.
-- `the_first_guildsmans_chain` **The First Guildsman's Chain** (1,2) ← masters_of_the_forges, the_journeymen: political power 50.
+- `the_first_guildsmans_chain` **The First Guildsman's Chain** (0,2) ← masters_of_the_forges, the_journeymen: political power 50.
 - `apprentice_rolls` **Apprentice Rolls** (2,2) ← the_journeymen: manpower 1,500.
-- `charter_of_the_guilds` **Charter of the Guilds** (1,3) 70d ← the_first_guildsmans_chain: swap spirit `aenoran_duties` → `guild_charter`.
+- `charter_of_the_guilds` **Charter of the Guilds** (0,3) 70d ← the_first_guildsmans_chain: swap spirit `aenoran_duties` → `guild_charter`.
 
 **B. Workshops of the West.**
 
 - `workshops_of_the_west` **Workshops of the West** (5,0): building industrial_complex 1 capital. AI 25.
 - `the_wagon_works` **The Wagon-Works** (4,1) ← workshops_of_the_west: building infrastructure 1 random_owned, twice.
 - `forge_rows` **Forge Rows** (6,1) ← workshops_of_the_west: building arms_factory 1 capital; recruit `zin_regional_kradlon_hesta`.
-- `the_great_hammer_halls` **The Great Hammer-Halls** (5,2) 70d ← the_wagon_works, forge_rows: building industrial_complex 1 random_owned.
-- `coal_and_ore_carts` **Coal and Ore Carts** (7,2) ← forge_rows: building infrastructure 1 random_owned; political power 25.
-- `master_smiths` **Master Smiths** (5,3) ← the_great_hammer_halls: research {zin_cat_arms} 0.5×2.
+- `the_great_hammer_halls` **The Great Hammer-Halls** (4,2) 70d ← the_wagon_works, forge_rows: building industrial_complex 1 random_owned.
+- `coal_and_ore_carts` **Coal and Ore Carts** (6,2) ← forge_rows: building infrastructure 1 random_owned; political power 25.
+- `master_smiths` **Master Smiths** (4,3) ← the_great_hammer_halls: research {zin_cat_arms} 0.5×2.
 
 **C. The Tariff Quarrel.**
 
-- `the_tariff_quarrel` **The Tariff Quarrel** (10,0): grudge +3 self. AI 20.
-- `the_guilds_petition` **The Guilds' Petition** (9,1) ← the_tariff_quarrel: `call zin_aenor_event_for_parim {event: zin_west.10}` (*A Protest from the West*, protester = Kradlon as FROM). AI 15; hist ×2.
-- `count_the_duties` **Count the Duties** (11,1) ← the_tariff_quarrel: political power 50.
+- `the_tariff_quarrel` **The Tariff Quarrel** (9,0): grudge +3 self. AI 20.
+- `the_guilds_petition` **The Guilds' Petition** (8,1) ← the_tariff_quarrel: `call zin_aenor_event_for_parim {event: zin_west.10}` (*A Protest from the West*, protester = Kradlon as FROM). AI 15; hist ×2.
+- `count_the_duties` **Count the Duties** (10,1) ← the_tariff_quarrel: political power 50.
 - ★ `trade_before_grudge` **Trade Before Grudge** (9,2) ← the_guilds_petition, count_the_duties; exclusive with the_guilds_remember.
 - ★ `the_guilds_remember` **The Guilds Remember** (11,2) ← the_guilds_petition, count_the_duties; exclusive with trade_before_grudge.
-- `markets_across_the_sea` **Markets Across the Sea** (9,3) ← trade_before_grudge: spirit `sea_markets`.
-- `arms_for_the_west` **Arms for the West** (11,3) ← the_guilds_remember: spirit `western_arsenal`; flag `zin_regional_kradlon_arms_west`.
+- `markets_across_the_sea` **Markets Across the Sea** (8,3) ← trade_before_grudge: spirit `sea_markets`.
+- `arms_for_the_west` **Arms for the West** (10,3) ← the_guilds_remember: spirit `western_arsenal`; flag `zin_regional_kradlon_arms_west`.
 
 **D. The Guild Militia.**
 
-- `guild_militia` **The Guild Militia** (14,0): manpower 3,000. AI 15.
-- `crossbow_guilds` **Crossbow Guilds** (13,1) ← guild_militia: research {zin_cat_bows} 0.5×1.
-- `wagon_forts` **Wagon-Forts** (15,1) ← guild_militia: recruit `zin_regional_kradlon_bram`; spirit `wagon_forts_drill`.
-- `the_militia_drilled` **The Militia Drilled** (14,2) ← crossbow_guilds, wagon_forts: army experience 10.
+- `guild_militia` **The Guild Militia** (13,0): manpower 3,000. AI 15.
+- `crossbow_guilds` **Crossbow Guilds** (12,1) ← guild_militia: research {zin_cat_bows} 0.5×1.
+- `wagon_forts` **Wagon-Forts** (14,1) ← guild_militia: recruit `zin_regional_kradlon_bram`; spirit `wagon_forts_drill`.
+- `the_militia_drilled` **The Militia Drilled** (12,2) ← crossbow_guilds, wagon_forts: army experience 10.
 
 **E. The Ford Council and the Sea.**
 
@@ -596,14 +596,14 @@ Start spirit (country history): `aenoran_duties`.
 - `hulls_from_kradlon` **Hulls from Kradlon** (16,1) ← voices_at_the_ford: available `check zin_regional_kradlon_is_coastal`; fleet +3; building dockyard 1 random_coastal. AI 30.
 - `the_guild_pledge` **The Guild Pledge** (18,1) ← voices_at_the_ford: available flag `zin_west_pledged`; manpower 4,000. AI 60.
 - ★ `arm_the_western_host` **Arm the Western Host** (17,2) ← hulls_from_kradlon, the_guild_pledge.
-- `the_guilds_across_the_sea` **The Guilds Across the Sea** (16,3) ← arm_the_western_host: available `zin_western_crossing`; timed spirit `guilds_abroad` 180 days. AI 60.
-- `stranded_journeymen` **Journeymen Beyond the Sea** (18,3) ← arm_the_western_host: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
-- `the_long_road_home` **The Long Road Home** (17,4) ← the_guilds_across_the_sea, stranded_journeymen: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05. AI 60.
+- `the_guilds_across_the_sea` **The Guilds Across the Sea** (15,3) ← arm_the_western_host: available `zin_western_crossing`; timed spirit `guilds_abroad` 180 days. AI 60.
+- `stranded_journeymen` **Journeymen Beyond the Sea** (17,3) ← arm_the_western_host: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
+- `the_long_road_home` **The Long Road Home** (15,4) ← the_guilds_across_the_sea, stranded_journeymen: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05. AI 60.
 
 **F. The Stranger at the Forge.**
 
-- `the_stranger_at_the_forge` **The Stranger at the Forge** (20,0): `allow_branch` `zin_einar_awake`; renown +2; regard +5. AI 20.
-- `heed_the_warning` **Heed the Warning** (20,1) ← the_stranger_at_the_forge: available `zin_einar_named` + flag `zin_einar_heeded`; grudge −10 self; regard +10. AI 20; hist ×0.
+- `the_stranger_at_the_forge` **The Stranger at the Forge** (19,0): `allow_branch` `zin_einar_awake`; renown +2; regard +5. AI 20.
+- `heed_the_warning` **Heed the Warning** (19,2) ← the_stranger_at_the_forge: available `zin_einar_named` + flag `zin_einar_heeded`; grudge −10 self; regard +10. AI 20; hist ×0.
 
 ### Icons
 
@@ -663,7 +663,7 @@ The AI never takes `trade_before_grudge` or `heed_the_warning` on the historical
 
 ## Corogon
 
-**Tree** `regional_corogon` · 5 states · men · Light (`zin_light_council`, elections every 48 months) · ruler **Consul Sobra Canak** (proposed, characters spec) · 32 focuses · grid x 0–19, y 0–7.
+**Tree** `regional_corogon` · 5 states · men · Light (`zin_light_council`, elections every 48 months) · ruler **Consul Sobra Canak** (proposed, characters spec) · 32 focuses · grid x 0–18, y 0–7.
 
 ### Situation in 4A 1748
 
@@ -689,62 +689,62 @@ Start spirit (country history): `tariff_squeeze`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. The Consuls | 0–3 | 0–3 | start | Court; elections; Raerby embassy |
-| B. Southern Trade | 4–7 | 0–3 | start | Trade; island routes with Pollos |
-| C. The Merchant Fleet | 8–11 | 0–3 | start | Navy; hulls for the West |
-| D. Tariffs and the Sea | 12–16 | 0–3 | start; exclusive | Grudge; charter or crossing purse; relief |
-| E. The Harbour Guard | 17–19 | 0–2 | start | Army |
-| F. The Purse Spent | 8–11 | 5–7 | the stranger, the Crossing, the stranded | Late |
+| A. The Consuls | 0–2 | 0–3 | start | Court; elections; Raerby embassy |
+| B. Southern Trade | 4–6 | 0–3 | start | Trade; island routes with Pollos |
+| C. The Merchant Fleet | 16–18 | 0–3 | start | Navy; hulls for the West |
+| D. Tariffs and the Sea | 11–14 | 0–4 | start; exclusive | Grudge; charter or crossing purse; relief |
+| E. The Harbour Guard | 8–10 | 0–2 | start | Army |
+| F. The Purse Spent | 7–11 | 5–7 | the stranger, the Crossing, the stranded | Late |
 
 **A. The Consuls.**
 
 - `the_consuls` **The Consuls of Corogon** (1,0) 70d: political power 75. AI 100.
 - `the_harbour_assembly` **The Harbour Assembly** (0,1) ← the_consuls: stability 0.03.
 - `the_counting_houses` **The Counting-Houses** (2,1) ← the_consuls: political power 50; recruit `zin_regional_corogon_ves`.
-- `elections_at_the_harbour` **Elections at the Harbour** (1,2) ← the_harbour_assembly, the_counting_houses: event `harbour_election`.
+- `elections_at_the_harbour` **Elections at the Harbour** (0,2) ← the_harbour_assembly, the_counting_houses: event `harbour_election`.
 - `consul_canaks_embassy` **Consul Canak's Embassy** (2,2) ← the_counting_houses: available Raerby exists; event `corogon_embassy` to Raerby.
-- `the_consular_charter` **The Consular Charter** (1,3) 70d ← elections_at_the_harbour: swap spirit `tariff_squeeze` → `consular_charter`.
+- `the_consular_charter` **The Consular Charter** (0,3) 70d ← elections_at_the_harbour: swap spirit `tariff_squeeze` → `consular_charter`.
 
 **B. Southern Trade.**
 
 - `southern_trade` **Southern Trade** (5,0): building naval_base 1 random_coastal. AI 25.
 - `the_island_routes` **The Island Routes** (4,1) ← southern_trade: available Pollos exists; event `island_routes` to Pollos.
 - `spice_and_salt` **Spice and Salt** (6,1) ← southern_trade: political power 50.
-- `the_market_quays` **The Market Quays** (5,2) ← the_island_routes, spice_and_salt: building industrial_complex 1 capital.
-- `consulates_abroad` **Consulates Abroad** (5,3) ← the_market_quays: spirit `consulates`.
+- `the_market_quays` **The Market Quays** (4,2) ← the_island_routes, spice_and_salt: building industrial_complex 1 capital.
+- `consulates_abroad` **Consulates Abroad** (4,3) ← the_market_quays: spirit `consulates`.
 
 **C. The Merchant Fleet.**
 
-- `merchant_fleet` **The Merchant Fleet** (9,0): building dockyard 1 random_coastal. AI 20.
-- `convoy_charters` **Convoy Charters** (8,1) ← merchant_fleet: political power 25; spirit `convoy_charters_kept`.
-- `sea_captains_of_corogon` **Sea-Captains of Corogon** (10,1) ← merchant_fleet: recruit `zin_regional_corogon_lio`; navy experience 10.
-- `the_long_keels` **The Long Keels** (9,2) 70d ← convoy_charters, sea_captains_of_corogon: building dockyard 1 random_coastal; research {zin_cat_warships} 0.5×1.
-- `war_galleys_of_corogon` **War Galleys of Corogon** (11,2) ← sea_captains_of_corogon: research {zin_cat_galleys} 0.5×1.
-- `hulls_for_hire` **Hulls for Hire** (9,3) ← the_long_keels: available `zin_west_council`; fleet +5; political power 25. AI 30; hist ×2.
+- `merchant_fleet` **The Merchant Fleet** (17,0): building dockyard 1 random_coastal. AI 20.
+- `convoy_charters` **Convoy Charters** (16,1) ← merchant_fleet: political power 25; spirit `convoy_charters_kept`.
+- `sea_captains_of_corogon` **Sea-Captains of Corogon** (18,1) ← merchant_fleet: recruit `zin_regional_corogon_lio`; navy experience 10.
+- `the_long_keels` **The Long Keels** (16,2) 70d ← convoy_charters, sea_captains_of_corogon: building dockyard 1 random_coastal; research {zin_cat_warships} 0.5×1.
+- `war_galleys_of_corogon` **War Galleys of Corogon** (18,2) ← sea_captains_of_corogon: research {zin_cat_galleys} 0.5×1.
+- `hulls_for_hire` **Hulls for Hire** (16,3) ← the_long_keels: available `zin_west_council`; fleet +5; political power 25. AI 30; hist ×2.
 
 **D. Tariffs and the Sea.**
 
-- `tariffs_and_the_sea` **Tariffs and the Sea** (14,0): grudge +3 self. AI 20.
+- `tariffs_and_the_sea` **Tariffs and the Sea** (13,0): grudge +3 self. AI 20.
 - ★ `the_merchants_peace` **The Merchants' Peace** (12,1) ← tariffs_and_the_sea; exclusive with the_sea_remembers.
 - ★ `the_sea_remembers` **The Sea Remembers** (16,1) ← tariffs_and_the_sea; exclusive with the_merchants_peace.
-- `under_parims_charter` **Under Parim's Charter** (12,2) ← the_merchants_peace: available flag `zin_regional_corogon_charter_signed`; spirit `parims_charter_ships`.
-- `relief_from_the_south_sea` **Relief from the South Sea** (14,2) ← the_merchants_peace, the_sea_remembers: available `zin_west_route_relief`; LC +3; fleet +3. AI 50.
-- `the_purse_of_the_crossing` **The Purse of the Crossing** (16,2) ← the_sea_remembers: available `zin_west_route_crossing`; fleet +5; political power −50. AI 50.
-- `the_corogon_pledge` **The Corogon Pledge** (16,3) ← the_purse_of_the_crossing: available flag `zin_west_pledged`; manpower 3,000. AI 60.
+- `under_parims_charter` **Under Parim's Charter** (11,2) ← the_merchants_peace: available flag `zin_regional_corogon_charter_signed`; spirit `parims_charter_ships`.
+- `relief_from_the_south_sea` **Relief from the South Sea** (13,2) ← the_merchants_peace, the_sea_remembers: available `zin_west_route_relief`; LC +3; fleet +3. AI 50.
+- `the_purse_of_the_crossing` **The Purse of the Crossing** (14,3) ← the_sea_remembers: available `zin_west_route_crossing`; fleet +5; political power −50. AI 50.
+- `the_corogon_pledge` **The Corogon Pledge** (14,4) ← the_purse_of_the_crossing: available flag `zin_west_pledged`; manpower 3,000. AI 60.
 
 **E. The Harbour Guard.**
 
-- `harbour_guard` **The Harbour Guard** (18,0): manpower 2,000. AI 15.
-- `sea_soldiers_of_corogon` **Sea Soldiers of Corogon** (17,1) ← harbour_guard: spirit `corogon_sea_soldiers`.
-- `crossbow_decks` **Crossbow Decks** (19,1) ← harbour_guard: research {zin_cat_bows} 0.5×1.
-- `the_harbour_host` **The Harbour Host** (18,2) 70d ← sea_soldiers_of_corogon, crossbow_decks: army experience 10.
+- `harbour_guard` **The Harbour Guard** (9,0): manpower 2,000. AI 15.
+- `sea_soldiers_of_corogon` **Sea Soldiers of Corogon** (8,1) ← harbour_guard: spirit `corogon_sea_soldiers`.
+- `crossbow_decks` **Crossbow Decks** (10,1) ← harbour_guard: research {zin_cat_bows} 0.5×1.
+- `the_harbour_host` **The Harbour Host** (8,2) 70d ← sea_soldiers_of_corogon, crossbow_decks: army experience 10.
 
 **F. The Purse Spent.**
 
-- `a_ship_for_the_houseless_king` **A Ship for the King Without a House** (9,5): `allow_branch` `zin_einar_awake`; available `zin_einar_war_king`; regard +5; renown +2. AI 20.
+- `a_ship_for_the_houseless_king` **A Ship for the King Without a House** (7,5): `allow_branch` `zin_einar_awake`; available `zin_einar_war_king`; regard +5; renown +2. AI 20.
 - `the_crossing_purse_spent` **The Crossing Purse Spent** (11,5): available `zin_western_crossing`; timed spirit `crossing_purse` 180 days. AI 50.
-- `corogons_stranded` **Corogon's Stranded Marines** (10,6) ← a_ship_for_the_houseless_king, the_crossing_purse_spent: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
-- `home_ports` **Home Ports** (10,7) ← corogons_stranded, the_crossing_purse_spent: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05. AI 60.
+- `corogons_stranded` **Corogon's Stranded Marines** (7,6) ← a_ship_for_the_houseless_king, the_crossing_purse_spent: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
+- `home_ports` **Home Ports** (11,7) ← corogons_stranded, the_crossing_purse_spent: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05. AI 60.
 
 ### Icons
 
@@ -831,62 +831,62 @@ Start spirit (country history): `approach_watchers`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. King Oslin's Court | 0–3 | 0–3 | start | Court |
-| B. The Blue-Sea Approaches | 4–7 | 0–3 | start | Coast forts, lighthouses, sea watch |
-| C. Harbours for the Host | 8–11 | 0–2 | start; one focus needs a sailing route | Naval bases, dockyards, the staging harbour |
-| D. The Old Grudge | 12–16 | 0–3 | start; three-way exclusive | Open, close or watch for Parim |
+| A. King Oslin's Court | 0–2 | 0–3 | start | Court |
+| B. The Blue-Sea Approaches | 7–9 | 0–3 | start | Coast forts, lighthouses, sea watch |
+| C. Harbours for the Host | 4–7 | 0–3 | start; one focus needs a sailing route | Naval bases, dockyards, the staging harbour |
+| D. The Old Grudge | 11–15 | 0–3 | start; three-way exclusive | Open, close or watch for Parim |
 | E. The Cape Levy | 17–19 | 0–2 | start | Army |
-| F. The Fleets Gather | 8–12 | 5–8 | `zin_western_crossing` | The landing, the stranded |
+| F. The Fleets Gather | 2–4 | 5–8 | `zin_western_crossing` | The landing, the stranded |
 
 **A. King Oslin's Court.**
 
 - `king_oslins_court` **King Oslin's Court** (1,0) 70d: political power 75. AI 100.
 - `the_cape_lords` **The Cape Lords** (0,1) ← king_oslins_court: political power 25.
 - `the_kings_harbour` **The King's Harbour** (2,1) ← king_oslins_court: building naval_base 1 random_coastal.
-- `old_landings_remembered` **The Old Landings Remembered** (1,2) ← the_cape_lords, the_kings_harbour: grudge +3 self; tooltip "Aenor's fleets came ashore on these capes in the First Age."
-- `the_peninsula_crown` **The Peninsula Crown** (1,3) 70d ← old_landings_remembered: spirit `peninsula_crown`.
+- `old_landings_remembered` **The Old Landings Remembered** (0,2) ← the_cape_lords, the_kings_harbour: grudge +3 self; tooltip "Aenor's fleets came ashore on these capes in the First Age."
+- `the_peninsula_crown` **The Peninsula Crown** (0,3) 70d ← old_landings_remembered: spirit `peninsula_crown`.
 
 **B. The Blue-Sea Approaches.**
 
-- `the_approaches` **The Blue-Sea Approaches** (5,0): building coastal_bunker 1 random_coastal. AI 25.
-- `lighthouses_of_the_capes` **Lighthouses of the Capes** (4,1) ← the_approaches: spirit `cape_lights`.
-- `cape_forts` **Cape Forts** (6,1) ← the_approaches: building coastal_bunker 1 random_coastal, twice.
-- `the_sea_watch` **The Sea Watch** (5,2) ← lighthouses_of_the_capes, cape_forts: recruit `zin_regional_varnondor_branwyn`; navy experience 10.
-- `watch_on_the_far_shore` **Watch on the Far Shore** (5,3) 70d ← the_sea_watch: spirit `far_shore_watch`.
+- `the_approaches` **The Blue-Sea Approaches** (8,0): building coastal_bunker 1 random_coastal. AI 25.
+- `lighthouses_of_the_capes` **Lighthouses of the Capes** (9,1) ← the_approaches: spirit `cape_lights`.
+- `cape_forts` **Cape Forts** (7,1) ← the_approaches: building coastal_bunker 1 random_coastal, twice.
+- `the_sea_watch` **The Sea Watch** (9,2) ← lighthouses_of_the_capes, cape_forts: recruit `zin_regional_varnondor_branwyn`; navy experience 10.
+- `watch_on_the_far_shore` **Watch on the Far Shore** (9,3) 70d ← the_sea_watch: spirit `far_shore_watch`.
 
 **C. Harbours for the Host.**
 
-- `harbours_for_the_host` **Harbours of the Peninsula** (9,0): building naval_base 1 random_coastal. AI 20.
-- `the_staging_yards` **The Staging Yards** (8,1) ← harbours_for_the_host: building dockyard 1 random_coastal; if `zin_west_council`: fleet +2.
-- `anchorages_of_the_peninsula` **Anchorages of the Peninsula** (10,1) ← harbours_for_the_host: building naval_base 1 random_coastal.
+- `harbours_for_the_host` **Harbours of the Peninsula** (5,0): building naval_base 1 random_coastal. AI 20.
+- `the_staging_yards` **The Staging Yards** (4,2) ← harbours_for_the_host: building dockyard 1 random_coastal; if `zin_west_council`: fleet +2.
+- `anchorages_of_the_peninsula` **Anchorages of the Peninsula** (6,2) ← harbours_for_the_host: building naval_base 1 random_coastal.
 - ★ `the_muster_harbour` **The Muster Harbour** (9,2) 70d ← the_staging_yards, anchorages_of_the_peninsula.
-- `pilots_of_the_approaches` **Pilots of the Approaches** (10,2) ← anchorages_of_the_peninsula: navy experience 10; research {zin_cat_galleys} 0.5×1.
+- `pilots_of_the_approaches` **Pilots of the Approaches** (7,3) ← anchorages_of_the_peninsula: navy experience 10; research {zin_cat_galleys} 0.5×1.
 
 **D. The Old Grudge.**
 
-- `the_old_grudge` **The Old Grudge** (14,0): grudge +3 self. AI 20.
+- `the_old_grudge` **The Old Grudge** (13,0): grudge +3 self. AI 20.
 - ★ `close_the_approaches` **Close the Approaches** (12,1) ← the_old_grudge; exclusive with open_the_approaches, watch_for_parim.
 - ★ `open_the_approaches` **Open the Approaches** (14,1) ← the_old_grudge; exclusive with close_the_approaches, watch_for_parim.
 - ★ `watch_for_parim` **Lanterns for Parim** (16,1) ← the_old_grudge; exclusive with close_the_approaches, open_the_approaches.
-- `the_neutral_capes` **The Neutral Capes** (12,2) ← close_the_approaches: political power 50; stability 0.03.
-- `a_delegate_from_the_capes` **A Delegate from the Capes** (14,2) ← open_the_approaches: available `zin_west_council`; unity +3. AI 50.
-- `the_kings_lanterns` **The King's Lanterns** (16,2) ← watch_for_parim: available flag `zin_regional_varnondor_parims_friend`; spirit `kings_lanterns`; political power 25.
-- `the_varnondor_pledge` **The Varnondor Pledge** (14,3) ← a_delegate_from_the_capes: available flag `zin_west_pledged`; manpower 2,500. AI 60.
+- `the_neutral_capes` **The Neutral Capes** (11,2) ← close_the_approaches: political power 50; stability 0.03.
+- `a_delegate_from_the_capes` **A Delegate from the Capes** (13,2) ← open_the_approaches: available `zin_west_council`; unity +3. AI 50.
+- `the_kings_lanterns` **The King's Lanterns** (15,2) ← watch_for_parim: available flag `zin_regional_varnondor_parims_friend`; spirit `kings_lanterns`; political power 25.
+- `the_varnondor_pledge` **The Varnondor Pledge** (13,3) ← a_delegate_from_the_capes: available flag `zin_west_pledged`; manpower 2,500. AI 60.
 
 **E. The Cape Levy.**
 
 - `the_cape_levy` **The Cape Levy** (18,0): manpower 2,000. AI 15.
 - `sea_soldiers_of_the_capes` **Sea Soldiers of the Capes** (17,1) ← the_cape_levy: recruit `zin_regional_varnondor_tomas`; spirit `cape_sea_soldiers`.
 - `bows_of_the_capes` **Bows of the Capes** (19,1) ← the_cape_levy: research {zin_cat_bows} 0.5×1.
-- `the_peninsula_host` **The Peninsula Host** (18,2) 70d ← sea_soldiers_of_the_capes, bows_of_the_capes: army experience 10.
+- `the_peninsula_host` **The Peninsula Host** (17,2) 70d ← sea_soldiers_of_the_capes, bows_of_the_capes: army experience 10.
 
 **F. The Fleets Gather.**
 
-- `the_fleets_gather` **The Fleets Gather** (10,5): available `zin_western_crossing`; political power 50; fleet +3. AI 200.
-- `first_ashore` **First Ashore** (9,6) ← the_fleets_gather: available flag `zin_west_pledged`; timed spirit `first_ashore_host` 180 days. AI 100.
-- `the_capes_hold` **The Capes Hold** (11,6) ← the_fleets_gather: available no flag `zin_west_pledged`; building coastal_bunker 1 random_coastal; stability 0.03. AI 50.
-- `stranded_on_the_far_shore` **Stranded on the Far Shore** (9,7) ← first_ashore: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
-- `the_capes_remember` **The Capes Remember** (10,8) ← first_ashore, the_capes_hold, stranded_on_the_far_shore: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50. AI 60.
+- `the_fleets_gather` **The Fleets Gather** (3,5): available `zin_western_crossing`; political power 50; fleet +3. AI 200.
+- `first_ashore` **First Ashore** (2,6) ← the_fleets_gather: available flag `zin_west_pledged`; timed spirit `first_ashore_host` 180 days. AI 100.
+- `the_capes_hold` **The Capes Hold** (4,6) ← the_fleets_gather: available no flag `zin_west_pledged`; building coastal_bunker 1 random_coastal; stability 0.03. AI 50.
+- `stranded_on_the_far_shore` **Stranded on the Far Shore** (2,7) ← first_ashore: available flag `zin_west_stranded` + `zin_einar_returned`; join coalition. AI 300.
+- `the_capes_remember` **The Capes Remember** (4,8) ← first_ashore, the_capes_hold, stranded_on_the_far_shore: available `zin_afrit_dead` or `zin_einar_crowned`; stability 0.05; political power 50. AI 60.
 
 ### Icons
 

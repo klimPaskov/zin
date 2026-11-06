@@ -24,175 +24,175 @@ Tree id `zol`; tier `major`; countries: Zol. Focus ids compile to `zin_zol_<key>
 
 | Branch | Columns | Opens | Drives |
 | --- | --- | --- | --- |
-| A. The Servants | 0–6 | Start | Bonds of the three orders; servant decisions; concealed or open service |
-| B. The Presence | 8–12 | Start | Power growth and the Fading; ends in the route choice |
-| C. Furviatlon and Šodolôrō | 14–17 | Start | The faceless seat, the wastes, the wandering dead, muster sites |
-| D. The Black Islands | 18–22 | Start | Waking islands, rumours, black hulls, the crossing |
-| E. The Dead | 23–27 | Start (war focuses need the rising) | Hosts, the deathless spirit line, the returning fallen |
-| F. The Rising | 7–12 | Route "The Appointed Hour" or "The Hastened Hour" | The rising, war targets, Velkhar, the deathfield |
-| G. The Long Patience | 13–16 | Route "The Long Patience" | Dormancy, a late rising or none |
-| H. The Convergence | 17–20 | Branch C or D for the routes; rising for the rest | Convergence, manifestation, withdrawal, aftermath |
+| A. The Servants | 0–5 | Start | Bonds of the three orders; servant decisions; concealed or open service |
+| B. The Presence | 4–11 | Start | Power growth and the Fading; ends in the route choice |
+| C. Furviatlon and Šodolôrō | 11–14 | Start | The faceless seat, the wastes, the wandering dead, muster sites |
+| D. The Black Islands | 15–19 | Start | Waking islands, rumours, black hulls, the crossing |
+| E. The Dead | 20–23 | Start (war focuses need the rising) | Hosts, the deathless spirit line, the returning fallen |
+| F. The Rising | 0–11 | Route "The Appointed Hour" or "The Hastened Hour" | The rising, war targets, Velkhar, the deathfield |
+| G. The Long Patience | 8–10 | Route "The Long Patience" | Dormancy, a late rising or none |
+| H. The Convergence | 10–14 | Branch C or D for the routes; rising for the rest | Convergence, manifestation, withdrawal, aftermath |
 
 **Peaceful start.** Every focus a player can take before the rising is about presence, service, the seat, the islands or preparation inside the Mistake. The mechanic keeps the rule `set_rule = { can_not_declare_war = yes }` on Zol until `zin_zol_rise` clears it. No focus creates a wargoal before the rising: every war focus has `available` `{ "global_flag": "zin_zol_rising" }`.
 
 **Route choice (B, row 5).** "The Appointed Hour", "The Hastened Hour" and "The Long Patience" are mutually exclusive. They set the earliest rising date (mechanic section 7).
 
-**Grid.** Columns 0–27 (28 wide), rows 0–15. All positions are unique; every focus sits below all its prerequisites.
+**Grid.** Columns 0–23 (24 wide), rows 0–15. All positions are unique; every focus sits below all its prerequisites.
 
 Notation: prerequisites `a + b` means both; `a | b` means either. `@site` is a building `where` key (capital or a key-site trigger `zin_is_site_<site>`). Effects use the compiler vocabulary; `call X(v)` is `{ "call": "X", "args": { "value": v } }`; `power +N` is `call zin_zol_add_mistake_power(N)`; `conv +N` is `call zin_zol_add_convergence(N)`; `bond great +N` is `call zin_zol_add_bond_great(N)` (likewise lesser, divine); `rising` is `{ "global_flag": "zin_zol_rising" }`.
 
-## A. The Servants (columns 0–6)
+## A. The Servants (columns 0–5)
 
 **Purpose:** deepen the service of the three orders. Opens at the start. Mid-branch choice: keep the service hidden (fewer rumours) or let it be open (more power, more rumours). The last focus needs the rising.
 
 | key | name | prerequisites | exclusive with | x,y | days | effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `servants_unseen` | Servants Unseen | — | — | 3,0 | 70 | political_power 25; flag `zin_zol_calls_open` (Call Upon decisions) | base 10; ×3 before 1749 |
-| `the_great_who_serve` | The Great Who Serve | servants_unseen | — | 1,1 | 35 | bond great +1 | 10 |
-| `the_lesser_multitude` | The Lesser Multitude | servants_unseen | — | 3,1 | 35 | bond lesser +1 | 10 |
-| `gods_who_serve` | Gods Who Serve an Older God | servants_unseen | — | 5,1 | 35 | bond divine +1 | 10 |
-| `old_strength_bent` | Old Strength Bent to Service | the_great_who_serve | — | 0,2 | 70 | bond great +1 | 8 |
-| `labours_of_the_lesser` | Labours of the Lesser | the_lesser_multitude | — | 3,2 | 70 | bond lesser +1; political_power 50 | 8 |
-| `reluctance_of_gods` | The Reluctance of Gods | gods_who_serve | — | 5,2 | 70 | event `reluctance_of_gods` | 8 |
-| `the_tending` | The Tending | old_strength_bent | — | 1,3 | 70 | flag `zin_zol_tending` (Tend the Presence 25 PP, cooldown 90) | 6 |
-| `orders_apart` | Orders Apart | old_strength_bent + labours_of_the_lesser | — | 3,3 | 70 | call zin_zol_add_fading_pressure(−0.02) | 8 |
-| `the_divine_keep_silence` | The Divine Keep Their Silence | reluctance_of_gods | — | 6,3 | 70 | bond divine +1 | 6 |
-| `a_concealed_allegiance` | A Concealed Allegiance | orders_apart \| reluctance_of_gods | service_without_shame | 3,4 | 70 | add_spirit `veiled_service`; flag `zin_zol_veiled` (rumour chance halved) | 10; historical ×5 |
-| `service_without_shame` | Service Without Shame | orders_apart \| reluctance_of_gods | a_concealed_allegiance | 5,4 | 70 | add_spirit `open_service`; bond great +1; bond divine +1; call zin_zol_add_growth_bonus(0.03); rumour chance doubled | 10; historical ×0.2 |
-| `the_great_bear_the_weight` | The Great Bear the Weight | the_tending | — | 0,4 | 70 | bond great +1; army_experience 10 | 5 |
-| `when_servants_falter` | When Servants Falter | the_great_bear_the_weight | — | 0,5 | 70 | flag `zin_zol_bonds_steadfast` (falter chance halved; lost point returns after 180 days) | 5 |
-| `service_without_end` | Service Without End | a_concealed_allegiance \| service_without_shame | — | 4,5 | 70 | call zin_zol_add_growth_bonus(0.05); bond lesser +1 | 8 |
-| `the_whole_service` | The Whole Service | service_without_end + (the_great_bear_the_weight \| the_divine_keep_silence) | — | 3,6 | 70 | bond great +1; bond lesser +1; bond divine +1; power +3 | 6 |
-| `servants_at_war` | Servants at War | the_whole_service | — | 3,7 | 70 | available rising; add_spirit `servants_at_war_spirit`; conv +5 | 15 if rising |
+| `servants_unseen` | Servants Unseen | — | — | 2,0 | 70 | political_power 25; flag `zin_zol_calls_open` (Call Upon decisions) | base 10; ×3 before 1749 |
+| `the_great_who_serve` | The Great Who Serve | servants_unseen | — | 5,1 | 35 | bond great +1 | 10 |
+| `the_lesser_multitude` | The Lesser Multitude | servants_unseen | — | 2,1 | 35 | bond lesser +1 | 10 |
+| `gods_who_serve` | Gods Who Serve an Older God | servants_unseen | — | 0,1 | 35 | bond divine +1 | 10 |
+| `old_strength_bent` | Old Strength Bent to Service | the_great_who_serve | — | 5,2 | 70 | bond great +1 | 8 |
+| `labours_of_the_lesser` | Labours of the Lesser | the_lesser_multitude | — | 2,2 | 70 | bond lesser +1; political_power 50 | 8 |
+| `reluctance_of_gods` | The Reluctance of Gods | gods_who_serve | — | 0,2 | 70 | event `reluctance_of_gods` | 8 |
+| `the_tending` | The Tending | old_strength_bent | — | 5,3 | 70 | flag `zin_zol_tending` (Tend the Presence 25 PP, cooldown 90) | 6 |
+| `orders_apart` | Orders Apart | old_strength_bent + labours_of_the_lesser | — | 2,3 | 70 | call zin_zol_add_fading_pressure(−0.02) | 8 |
+| `the_divine_keep_silence` | The Divine Keep Their Silence | reluctance_of_gods | — | 0,3 | 70 | bond divine +1 | 6 |
+| `a_concealed_allegiance` | A Concealed Allegiance | orders_apart \| reluctance_of_gods | service_without_shame | 1,4 | 70 | add_spirit `veiled_service`; flag `zin_zol_veiled` (rumour chance halved) | 10; historical ×5 |
+| `service_without_shame` | Service Without Shame | orders_apart \| reluctance_of_gods | a_concealed_allegiance | 3,4 | 70 | add_spirit `open_service`; bond great +1; bond divine +1; call zin_zol_add_growth_bonus(0.03); rumour chance doubled | 10; historical ×0.2 |
+| `the_great_bear_the_weight` | The Great Bear the Weight | the_tending | — | 5,4 | 70 | bond great +1; army_experience 10 | 5 |
+| `when_servants_falter` | When Servants Falter | the_great_bear_the_weight | — | 5,5 | 70 | flag `zin_zol_bonds_steadfast` (falter chance halved; lost point returns after 180 days) | 5 |
+| `service_without_end` | Service Without End | a_concealed_allegiance \| service_without_shame | — | 1,5 | 70 | call zin_zol_add_growth_bonus(0.05); bond lesser +1 | 8 |
+| `the_whole_service` | The Whole Service | service_without_end + (the_great_bear_the_weight \| the_divine_keep_silence) | — | 0,6 | 70 | bond great +1; bond lesser +1; bond divine +1; power +3 | 6 |
+| `servants_at_war` | Servants at War | the_whole_service | — | 0,7 | 70 | available rising; add_spirit `servants_at_war_spirit`; conv +5 | 15 if rising |
 
-## B. The Presence (columns 8–12)
+## B. The Presence (columns 4–11)
 
 **Purpose:** the heart of the tree. Grow `zin_mistake_power`, ease the Fading, open the Expressions of the Presence, and choose the hour. Opens at the start. Row 5 is the route choice (mutually exclusive).
 
 | key | name | prerequisites | exclusive with | x,y | days | effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `silence_of_the_north` | The Silence of the North | — | — | 10,0 | 70 | political_power 50; power +2 | 50 (first focus) |
-| `it_grows_each_day` | It Grows Each Day | silence_of_the_north | — | 10,1 | 70 | call zin_zol_add_growth_bonus(0.05) | 20 |
-| `against_the_fading` | Against the Fading | it_grows_each_day | — | 9,2 | 70 | call zin_zol_add_fading_pressure(−0.03) | 15 |
-| `held_and_spent` | What Is Held, What Is Spent | it_grows_each_day | — | 11,2 | 70 | flag `zin_zol_expressions_open`; political_power 50 | 12 |
-| `the_unanswering_magic` | The Unanswering Magic | against_the_fading | — | 9,3 | 70 | call zin_zol_add_fading_pressure(−0.02); power +2 | 10 |
-| `a_presence_deepened` | A Presence Deepened | held_and_spent | — | 11,3 | 70 | call zin_zol_add_growth_bonus(0.05) | 10 |
-| `older_than_kings` | Older Than Kings | the_unanswering_magic + a_presence_deepened | — | 10,4 | 70 | available `zin_mistake_power` ≥ 40; event `older_than_kings`; power +4; stability 0.05 | 15 |
-| `the_appointed_hour` | The Appointed Hour | older_than_kings | the_hastened_hour, the_long_patience | 8,5 | 35 | flag `zin_zol_route_appointed`; power +3 | 10; ×10 with check `zin_zol_ai_route_appointed` |
-| `the_hastened_hour` | The Hastened Hour | older_than_kings | the_appointed_hour, the_long_patience | 10,5 | 35 | flag `zin_zol_route_hastened`; call zin_zol_add_fading_pressure(0.03) | 5; ×20 with check `zin_zol_ai_route_hastened`; ×0 with `zin_zol_ai_route_appointed` |
-| `the_long_patience` | The Long Patience | older_than_kings | the_appointed_hour, the_hastened_hour | 12,5 | 35 | flag `zin_zol_route_patience`; call zin_zol_add_growth_bonus(0.05) | 5; ×20 with check `zin_zol_ai_route_patience`; ×0 with `zin_zol_ai_route_appointed` |
+| `silence_of_the_north` | The Silence of the North | — | — | 8,0 | 70 | political_power 50; power +2 | 50 (first focus) |
+| `it_grows_each_day` | It Grows Each Day | silence_of_the_north | — | 8,2 | 70 | call zin_zol_add_growth_bonus(0.05) | 20 |
+| `against_the_fading` | Against the Fading | it_grows_each_day | — | 7,3 | 70 | call zin_zol_add_fading_pressure(−0.03) | 15 |
+| `held_and_spent` | What Is Held, What Is Spent | it_grows_each_day | — | 9,3 | 70 | flag `zin_zol_expressions_open`; political_power 50 | 12 |
+| `the_unanswering_magic` | The Unanswering Magic | against_the_fading | — | 7,4 | 70 | call zin_zol_add_fading_pressure(−0.02); power +2 | 10 |
+| `a_presence_deepened` | A Presence Deepened | held_and_spent | — | 9,4 | 70 | call zin_zol_add_growth_bonus(0.05) | 10 |
+| `older_than_kings` | Older Than Kings | the_unanswering_magic + a_presence_deepened | — | 7,5 | 70 | available `zin_mistake_power` ≥ 40; event `older_than_kings`; power +4; stability 0.05 | 15 |
+| `the_appointed_hour` | The Appointed Hour | older_than_kings | the_hastened_hour, the_long_patience | 4,6 | 35 | flag `zin_zol_route_appointed`; power +3 | 10; ×10 with check `zin_zol_ai_route_appointed` |
+| `the_hastened_hour` | The Hastened Hour | older_than_kings | the_appointed_hour, the_long_patience | 11,6 | 35 | flag `zin_zol_route_hastened`; call zin_zol_add_fading_pressure(0.03) | 5; ×20 with check `zin_zol_ai_route_hastened`; ×0 with `zin_zol_ai_route_appointed` |
+| `the_long_patience` | The Long Patience | older_than_kings | the_appointed_hour, the_hastened_hour | 9,6 | 35 | flag `zin_zol_route_patience`; call zin_zol_add_growth_bonus(0.05) | 5; ×20 with check `zin_zol_ai_route_patience`; ×0 with `zin_zol_ai_route_appointed` |
 
-## C. Furviatlon and Šodolôrō (columns 14–17)
+## C. Furviatlon and Šodolôrō (columns 11–14)
 
 **Purpose:** the seat and the land. Furviatlon is a seat with no keeper the game will name; Šodolôrō becomes a muster site; the black wastes turn hostile to intruders; the wandering dead stay their own. Opens at the start. Leads into the Convergence branch.
 
 | key | name | prerequisites | exclusive with | x,y | days | effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `the_seat_at_furviatlon` | The Seat at Furviatlon | — | — | 15,0 | 70 | political_power 50; stability 0.05; tooltip "Who keeps the seat is not known." | 30 |
-| `a_seat_without_a_face` | A Seat Without a Face | the_seat_at_furviatlon | — | 14,1 | 70 | add_spirit `faceless_seat` | 10 |
-| `sodoloro` | Šodolôro | the_seat_at_furviatlon | — | 16,1 | 70 | flag `zin_zol_muster_sodoloro`; power +2 | 10 |
-| `the_black_wastes` | The Black Wastes | a_seat_without_a_face | — | 14,2 | 70 | call zin_zol_harden_wastes | 8 |
-| `the_wandering_dead` | The Wandering Dead | sodoloro | — | 16,2 | 35 | event `the_wanderers` | 8 |
-| `the_seats_long_reach` | The Seat's Long Reach | the_black_wastes \| the_wandering_dead | — | 15,3 | 70 | political_power 75; call zin_zol_add_host_cap(2) | 8 |
-| `the_unpeopled_land` | The Unpeopled Land | the_seats_long_reach | — | 14,4 | 70 | add_spirit `unpeopled_land` | 6 |
-| `sodoloro_stirs` | Šodolôro Stirs | the_seats_long_reach | — | 16,4 | 70 | conv +5; power +3 | 8 |
-| `the_seat_endures` | The Seat Endures | the_unpeopled_land \| sodoloro_stirs | — | 15,5 | 70 | swap_spirit [`faceless_seat`, `faceless_seat_2`]; building bunker 2 @capital | 8 |
+| `the_seat_at_furviatlon` | The Seat at Furviatlon | — | — | 13,0 | 70 | political_power 50; stability 0.05; tooltip "Who keeps the seat is not known." | 30 |
+| `a_seat_without_a_face` | A Seat Without a Face | the_seat_at_furviatlon | — | 12,1 | 70 | add_spirit `faceless_seat` | 10 |
+| `sodoloro` | Šodolôro | the_seat_at_furviatlon | — | 14,1 | 70 | flag `zin_zol_muster_sodoloro`; power +2 | 10 |
+| `the_black_wastes` | The Black Wastes | a_seat_without_a_face | — | 12,2 | 70 | call zin_zol_harden_wastes | 8 |
+| `the_wandering_dead` | The Wandering Dead | sodoloro | — | 14,2 | 35 | event `the_wanderers` | 8 |
+| `the_seats_long_reach` | The Seat's Long Reach | the_black_wastes \| the_wandering_dead | — | 12,3 | 70 | political_power 75; call zin_zol_add_host_cap(2) | 8 |
+| `the_unpeopled_land` | The Unpeopled Land | the_seats_long_reach | — | 13,4 | 70 | add_spirit `unpeopled_land` | 6 |
+| `sodoloro_stirs` | Šodolôro Stirs | the_seats_long_reach | — | 11,4 | 70 | conv +5; power +3 | 8 |
+| `the_seat_endures` | The Seat Endures | the_unpeopled_land \| sodoloro_stirs | — | 13,5 | 70 | swap_spirit [`faceless_seat`, `faceless_seat_2`]; building bunker 2 @capital | 8 |
 
-## D. The Black Islands (columns 18–22)
+## D. The Black Islands (columns 15–19)
 
 **Purpose:** wake the black islands of the Kusmeel, choose whether the fishermen's tales spread, gather black hulls and prepare the crossing "through islands and straits". Opens at the start. The last two focuses need the rising.
 
 | key | name | prerequisites | exclusive with | x,y | days | effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `the_black_islands` | The Black Islands | — | — | 20,0 | 70 | call zin_zol_wake_island(count 1) | 25 |
-| `stirring_among_the_isles` | Stirring Among the Isles | the_black_islands | — | 19,1 | 70 | call zin_zol_wake_island(count 2) | 15 |
-| `black_hulls` | Black Hulls | the_black_islands | — | 21,1 | 70 | equipment convoy_1 20 (the kept convoy equipment, "merchant cogs"); navy_experience 5 | 8 |
-| `let_them_talk` | Let Them Talk | stirring_among_the_isles | keep_the_isles_dark | 18,2 | 35 | flag `zin_zol_isles_loud` (Wake an Island 12 PP, 15 days; rumour 50%) | 10; historical ×3 |
-| `keep_the_isles_dark` | Keep the Isles Dark | stirring_among_the_isles | let_them_talk | 20,2 | 35 | flag `zin_zol_isles_dark` (Wake an Island 45 days; rumour 10%) | 10 |
-| `the_outer_arc` | The Outer Arc | let_them_talk \| keep_the_isles_dark | — | 19,3 | 70 | call zin_zol_wake_island(count 2) | 12 |
-| `hulls_without_living_crews` | Hulls Without Living Crews | black_hulls | — | 21,3 | 70 | equipment convoy_1 30; add_spirit `black_hulls_spirit` | 6 |
-| `the_island_hosts` | The Island Hosts | the_outer_arc | — | 18,4 | 70 | flag `zin_zol_muster_islands` | 8 |
-| `toward_the_straits` | Toward the Straits | the_outer_arc + hulls_without_living_crews | — | 21,4 | 70 | navy_experience 15; political_power 25 | 6 |
-| `every_black_isle` | Every Black Isle | the_island_hosts + toward_the_straits | — | 19,5 | 70 | call zin_zol_wake_island(count all); conv +5; power +2 | 10 |
-| `landing_grounds` | Landing Grounds | toward_the_straits | — | 22,5 | 70 | add_spirit `landing_grounds_spirit` | 5 |
-| `the_black_fleet` | The Black Fleet | every_black_isle + landing_grounds | — | 20,6 | 70 | equipment convoy_1 40; navy_experience 25 | 5; ×3 if rising |
-| `out_of_the_isles` | Out of the Isles | the_black_fleet | — | 19,7 | 35 | available rising; timed_spirit `out_of_the_isles_spirit` 180 | 15 if rising |
-| `through_islands_and_straits` | Through Islands and Straits | the_black_fleet | — | 21,7 | 35 | available rising; timed_spirit `through_the_straits` 180 | 10 if rising |
+| `the_black_islands` | The Black Islands | — | — | 18,0 | 70 | call zin_zol_wake_island(count 1) | 25 |
+| `stirring_among_the_isles` | Stirring Among the Isles | the_black_islands | — | 17,1 | 70 | call zin_zol_wake_island(count 2) | 15 |
+| `black_hulls` | Black Hulls | the_black_islands | — | 19,1 | 70 | equipment convoy_1 20 (the kept convoy equipment, "merchant cogs"); navy_experience 5 | 8 |
+| `let_them_talk` | Let Them Talk | stirring_among_the_isles | keep_the_isles_dark | 16,2 | 35 | flag `zin_zol_isles_loud` (Wake an Island 12 PP, 15 days; rumour 50%) | 10; historical ×3 |
+| `keep_the_isles_dark` | Keep the Isles Dark | stirring_among_the_isles | let_them_talk | 18,2 | 35 | flag `zin_zol_isles_dark` (Wake an Island 45 days; rumour 10%) | 10 |
+| `the_outer_arc` | The Outer Arc | let_them_talk \| keep_the_isles_dark | — | 16,3 | 70 | call zin_zol_wake_island(count 2) | 12 |
+| `hulls_without_living_crews` | Hulls Without Living Crews | black_hulls | — | 19,4 | 70 | equipment convoy_1 30; add_spirit `black_hulls_spirit` | 6 |
+| `the_island_hosts` | The Island Hosts | the_outer_arc | — | 15,4 | 70 | flag `zin_zol_muster_islands` | 8 |
+| `toward_the_straits` | Toward the Straits | the_outer_arc + hulls_without_living_crews | — | 17,5 | 70 | navy_experience 15; political_power 25 | 6 |
+| `every_black_isle` | Every Black Isle | the_island_hosts + toward_the_straits | — | 15,6 | 70 | call zin_zol_wake_island(count all); conv +5; power +2 | 10 |
+| `landing_grounds` | Landing Grounds | toward_the_straits | — | 17,6 | 70 | add_spirit `landing_grounds_spirit` | 5 |
+| `the_black_fleet` | The Black Fleet | every_black_isle + landing_grounds | — | 17,7 | 70 | equipment convoy_1 40; navy_experience 25 | 5; ×3 if rising |
+| `out_of_the_isles` | Out of the Isles | the_black_fleet | — | 16,8 | 35 | available rising; timed_spirit `out_of_the_isles_spirit` 180 | 15 if rising |
+| `through_islands_and_straits` | Through Islands and Straits | the_black_fleet | — | 18,8 | 35 | available rising; timed_spirit `through_the_straits` 180 | 10 if rising |
 
-## E. The Dead (columns 23–27)
+## E. The Dead (columns 20–23)
 
 **Purpose:** Zol's own dead, sustained by his death-magic. Open "Raise a Host", build the deathless spirit line, raise the return rate of the fallen, and gather grave arms. Pre-rising focuses work only inside the Mistake (host cap 4). Focuses from row 6 on that create forces need the rising. The wandering dead are never recruited here.
 
 | key | name | prerequisites | exclusive with | x,y | days | effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `the_dead_of_zol` | The Dead of Zol | — | — | 25,0 | 70 | flag `zin_zol_hosts_open`; army_experience 10 | 15 |
-| `not_as_elzons_dead` | Not as Elzon's Dead | the_dead_of_zol | — | 24,1 | 70 | add_spirit `deathless_1` | 12 |
-| `the_fallen_return` | The Fallen Return | the_dead_of_zol | — | 26,1 | 70 | call zin_zol_add_return_rate(0.15) | 10; ×3 if rising |
-| `shapes_broken_not_ended` | Shapes Broken, Not Ended | not_as_elzons_dead | — | 24,2 | 70 | swap_spirit [`deathless_1`, `deathless_2`] | 10; ×3 if rising |
-| `no_hunger_no_cold` | No Hunger, No Cold | the_fallen_return | — | 26,2 | 70 | add_spirit `no_hunger` | 6 |
-| `grave_arms` | Grave Arms | shapes_broken_not_ended \| no_hunger_no_cold | — | 25,3 | 70 | call zin_war_feed_deathless (one extra month of deathless bonds) | 8 |
-| `the_first_host` | The First Host | shapes_broken_not_ended | — | 23,3 | 35 | call zin_zol_raise_host(count 2, free); event `first_host` | 10 |
-| `the_grave_march` | The Grave March | no_hunger_no_cold | — | 27,3 | 70 | army_experience 25 (doctrines cost experience in 1.19.3) | 5 |
-| `deathless_endurance` | Deathless Endurance | the_first_host + grave_arms | — | 24,4 | 70 | swap_spirit [`deathless_2`, `deathless_3`] | 10 |
-| `the_tireless_march` | The Tireless March | grave_arms + the_grave_march | — | 26,4 | 70 | add_spirit `tireless` | 5 |
-| `the_gathered_hosts` | The Gathered Hosts | deathless_endurance \| the_tireless_march | — | 25,5 | 70 | call zin_zol_add_host_cap(4) | 8 |
-| `what_can_end_them` | What Can End Them | the_gathered_hosts | — | 24,6 | 70 | flag `zin_zol_knows_bane` (bane attack bonus 0.3 → 0.2); tooltip "Only potent magic can end them." | 5; ×4 if an enemy has potent magic |
-| `the_dead_rise_armed` | The Dead Rise Armed | the_gathered_hosts | — | 26,6 | 35 | available rising; call zin_war_feed_deathless; call zin_zol_raise_host(count 2, free) (the mechanic adds each host's 200 manpower; the tree grants no manpower of its own, because Zol's recruitable manpower comes only from the mechanic) | 15 if rising |
-| `the_great_host` | The Great Host | what_can_end_them \| the_dead_rise_armed | — | 25,7 | 70 | available rising; call zin_zol_raise_host(count 4, free); add_spirit `great_host`; army_experience 25 | 15 if rising |
-| `death_marches_south` | Death Marches South | the_great_host | — | 25,8 | 35 | available rising + at_war; timed_spirit `death_marches` 365 | 10 |
+| `the_dead_of_zol` | The Dead of Zol | — | — | 22,0 | 70 | flag `zin_zol_hosts_open`; army_experience 10 | 15 |
+| `not_as_elzons_dead` | Not as Elzon's Dead | the_dead_of_zol | — | 21,1 | 70 | add_spirit `deathless_1` | 12 |
+| `the_fallen_return` | The Fallen Return | the_dead_of_zol | — | 23,1 | 70 | call zin_zol_add_return_rate(0.15) | 10; ×3 if rising |
+| `shapes_broken_not_ended` | Shapes Broken, Not Ended | not_as_elzons_dead | — | 21,2 | 70 | swap_spirit [`deathless_1`, `deathless_2`] | 10; ×3 if rising |
+| `no_hunger_no_cold` | No Hunger, No Cold | the_fallen_return | — | 23,2 | 70 | add_spirit `no_hunger` | 6 |
+| `grave_arms` | Grave Arms | shapes_broken_not_ended \| no_hunger_no_cold | — | 22,4 | 70 | call zin_war_feed_deathless (one extra month of deathless bonds) | 8 |
+| `the_first_host` | The First Host | shapes_broken_not_ended | — | 20,3 | 35 | call zin_zol_raise_host(count 2, free); event `first_host` | 10 |
+| `the_grave_march` | The Grave March | no_hunger_no_cold | — | 23,3 | 70 | army_experience 25 (doctrines cost experience in 1.19.3) | 5 |
+| `deathless_endurance` | Deathless Endurance | the_first_host + grave_arms | — | 21,5 | 70 | swap_spirit [`deathless_2`, `deathless_3`] | 10 |
+| `the_tireless_march` | The Tireless March | grave_arms + the_grave_march | — | 23,5 | 70 | add_spirit `tireless` | 5 |
+| `the_gathered_hosts` | The Gathered Hosts | deathless_endurance \| the_tireless_march | — | 21,6 | 70 | call zin_zol_add_host_cap(4) | 8 |
+| `what_can_end_them` | What Can End Them | the_gathered_hosts | — | 20,7 | 70 | flag `zin_zol_knows_bane` (bane attack bonus 0.3 → 0.2); tooltip "Only potent magic can end them." | 5; ×4 if an enemy has potent magic |
+| `the_dead_rise_armed` | The Dead Rise Armed | the_gathered_hosts | — | 22,7 | 35 | available rising; call zin_war_feed_deathless; call zin_zol_raise_host(count 2, free) (the mechanic adds each host's 200 manpower; the tree grants no manpower of its own, because Zol's recruitable manpower comes only from the mechanic) | 15 if rising |
+| `the_great_host` | The Great Host | what_can_end_them \| the_dead_rise_armed | — | 20,8 | 70 | available rising; call zin_zol_raise_host(count 4, free); add_spirit `great_host`; army_experience 25 | 15 if rising |
+| `death_marches_south` | Death Marches South | the_great_host | — | 20,9 | 35 | available rising + at_war; timed_spirit `death_marches` 365 | 10 |
 
-## F. The Rising (columns 7–12)
+## F. The Rising (columns 0–11)
 
 **Purpose:** the war branch. Opens only after "The Appointed Hour" or "The Hastened Hour". "The Dead Rise" is available only when `zin_zol_can_rise` holds, and is bypassed if Zol has already risen by decision. Every other focus here needs the rising. Mutually exclusive pair: "The Brief Accord" or "Alone Against All".
 
 | key | name | prerequisites | exclusive with | x,y | days | effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `the_dead_rise` | The Dead Rise | the_appointed_hour \| the_hastened_hour | — | 9,6 | 35 | available check `zin_zol_can_rise`; bypass rising; call zin_zol_rise | 1000 when available |
-| `strike_while_they_sleep` | Strike While They Sleep | the_hastened_hour | — | 11,6 | 35 | available rising; timed_spirit `strike_while_they_sleep_spirit` 180 | 50 if rising |
-| `southward_to_aenor` | Southward to Aenor | the_dead_rise | — | 8,7 | 35 | available rising; if not at_war_with Aenor: wargoal Aenor annex_everything; timed_spirit `against_the_middle_kingdom` 365 | 100 |
-| `the_northern_shores` | The Northern Shores | the_dead_rise | — | 10,7 | 35 | available rising; if not at_war_with Lerendor: wargoal Lerendor annex_everything | HISTORICAL: 0; FREE: 5 |
-| `the_edge_of_the_woods` | The Edge of the Elven Woods | the_dead_rise | — | 12,7 | 35 | available rising; call zin_zol_wargoal_elven_edge | HISTORICAL: 0; FREE: 3 |
-| `two_darknesses_meet` | Two Darknesses Meet | southward_to_aenor | — | 8,8 | 35 | available rising + global_flag `zin_velkhar_marches`; call zin_zol_tree_clash (Zol strikes first through the mechanic's `zin_zol_strike_velkhar`; decisions F2, O4) | 50 |
-| `the_land_made_waste` | The Land Made Waste | southward_to_aenor \| the_northern_shores \| the_edge_of_the_woods | — | 10,8 | 70 | available rising + at_war; call zin_zol_spread_deathfield; power +3 | 20 |
-| `the_brief_accord` | The Brief Accord | two_darknesses_meet | alone_against_all | 7,9 | 35 | available global_flag `zin_einar_returned` + not global_flag `zin_velkhar_body_destroyed` + not global_flag `zin_black_compact`; flag `zin_zol_accord_sought` (Zol is ready to accept Velkhar's offer `zin_dominion.14`; the Compact itself is offered only by Velkhar, decision O4, and its acceptance sets `zin_black_compact`, N2) | 20; ×5 under `zin_rules_is_historical` |
-| `alone_against_all` | Alone Against All | two_darknesses_meet | the_brief_accord | 9,9 | 35 | available rising; add_spirit `alone_against_all_spirit` | HISTORICAL: 0; FREE: 10 |
-| `the_isles_hold` | The Isles Hold | the_land_made_waste | — | 11,9 | 70 | building bunker 2 @ocean_of_zol_island, three times (three owned island states) | 5 |
-| `the_long_war_of_the_dead` | The Long War of the Dead | the_brief_accord \| alone_against_all | — | 8,10 | 70 | add_spirit `long_war`; call zin_zol_add_return_rate(0.10) | 10 |
-| `what_the_war_leaves` | What the War Leaves | the_long_war_of_the_dead \| the_isles_hold | — | 9,11 | 70 | available rising; conv +10; event `what_the_war_leaves` | 10 |
+| `the_dead_rise` | The Dead Rise | the_appointed_hour \| the_hastened_hour | — | 4,7 | 35 | available check `zin_zol_can_rise`; bypass rising; call zin_zol_rise | 1000 when available |
+| `strike_while_they_sleep` | Strike While They Sleep | the_hastened_hour | — | 11,7 | 35 | available rising; timed_spirit `strike_while_they_sleep_spirit` 180 | 50 if rising |
+| `southward_to_aenor` | Southward to Aenor | the_dead_rise | — | 2,8 | 35 | available rising; if not at_war_with Aenor: wargoal Aenor annex_everything; timed_spirit `against_the_middle_kingdom` 365 | 100 |
+| `the_northern_shores` | The Northern Shores | the_dead_rise | — | 4,8 | 35 | available rising; if not at_war_with Lerendor: wargoal Lerendor annex_everything | HISTORICAL: 0; FREE: 5 |
+| `the_edge_of_the_woods` | The Edge of the Elven Woods | the_dead_rise | — | 6,9 | 35 | available rising; call zin_zol_wargoal_elven_edge | HISTORICAL: 0; FREE: 3 |
+| `two_darknesses_meet` | Two Darknesses Meet | southward_to_aenor | — | 1,9 | 35 | available rising + global_flag `zin_velkhar_marches`; call zin_zol_tree_clash (Zol strikes first through the mechanic's `zin_zol_strike_velkhar`; decisions F2, O4) | 50 |
+| `the_land_made_waste` | The Land Made Waste | southward_to_aenor \| the_northern_shores \| the_edge_of_the_woods | — | 4,10 | 70 | available rising + at_war; call zin_zol_spread_deathfield; power +3 | 20 |
+| `the_brief_accord` | The Brief Accord | two_darknesses_meet | alone_against_all | 2,10 | 35 | available global_flag `zin_einar_returned` + not global_flag `zin_velkhar_body_destroyed` + not global_flag `zin_black_compact`; flag `zin_zol_accord_sought` (Zol is ready to accept Velkhar's offer `zin_dominion.14`; the Compact itself is offered only by Velkhar, decision O4, and its acceptance sets `zin_black_compact`, N2) | 20; ×5 under `zin_rules_is_historical` |
+| `alone_against_all` | Alone Against All | two_darknesses_meet | the_brief_accord | 0,10 | 35 | available rising; add_spirit `alone_against_all_spirit` | HISTORICAL: 0; FREE: 10 |
+| `the_isles_hold` | The Isles Hold | the_land_made_waste | — | 4,11 | 70 | building bunker 2 @ocean_of_zol_island, three times (three owned island states) | 5 |
+| `the_long_war_of_the_dead` | The Long War of the Dead | the_brief_accord \| alone_against_all | — | 2,11 | 70 | add_spirit `long_war`; call zin_zol_add_return_rate(0.10) | 10 |
+| `what_the_war_leaves` | What the War Leaves | the_long_war_of_the_dead \| the_isles_hold | — | 2,12 | 70 | available rising; conv +10; event `what_the_war_leaves` | 10 |
 
-## G. The Long Patience (columns 13–16)
+## G. The Long Patience (columns 8–10)
 
 **Purpose:** the dormant route. Zol waits while the living destroy each other. Opens only after "The Long Patience". Choice at row 9: "A Greater Hour" (rise from 4A 1760, stronger) or "The Unending Patience" (never rise this game unless attacked).
 
 | key | name | prerequisites | exclusive with | x,y | days | effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `the_patient_dark` | The Patient Dark | the_long_patience | — | 14,6 | 70 | add_spirit `patience`; call zin_zol_add_growth_bonus(0.05) | 50 on route |
-| `watch_from_the_north` | Watch from the North | the_patient_dark | — | 14,7 | 70 | power +4 | 30 |
-| `the_unwatched_north` | The Unwatched North | watch_from_the_north | — | 13,8 | 70 | flag `zin_zol_unwatched` (no more rumours); call zin_world_add_gathering_dark(−3) | 20 |
-| `deeper_service` | Deeper Service | watch_from_the_north | — | 15,8 | 70 | bond great +1; bond lesser +1; bond divine +1 | 25 |
-| `a_greater_hour` | A Greater Hour | the_unwatched_north \| deeper_service | the_unending_patience | 14,9 | 70 | flag `zin_zol_greater_hour` (rising from 1760.1.1; on rising hosts ×1.5 and conv +20); event `a_greater_hour` | 20 |
-| `the_unending_patience` | The Unending Patience | deeper_service | a_greater_hour | 16,9 | 70 | flag `zin_zol_unending` (never rises unless attacked); call zin_zol_add_growth_bonus(0.10); event `unending_patience` | 5; ×20 with check `zin_zol_ai_route_patience` |
-| `the_late_rising` | The Late Rising | a_greater_hour | — | 14,10 | 35 | available rising; if not at_war_with Aenor: wargoal Aenor annex_everything; timed_spirit `against_the_middle_kingdom` 365 | 100 if rising |
-| `a_presence_vast_and_quiet` | A Presence Vast and Quiet | the_unending_patience | — | 16,10 | 70 | power +10; swap_spirit [`patience`, `patience_2`] | 30 |
+| `the_patient_dark` | The Patient Dark | the_long_patience | — | 9,7 | 70 | add_spirit `patience`; call zin_zol_add_growth_bonus(0.05) | 50 on route |
+| `watch_from_the_north` | Watch from the North | the_patient_dark | — | 9,8 | 70 | power +4 | 30 |
+| `the_unwatched_north` | The Unwatched North | watch_from_the_north | — | 8,9 | 70 | flag `zin_zol_unwatched` (no more rumours); call zin_world_add_gathering_dark(−3) | 20 |
+| `deeper_service` | Deeper Service | watch_from_the_north | — | 10,9 | 70 | bond great +1; bond lesser +1; bond divine +1 | 25 |
+| `a_greater_hour` | A Greater Hour | the_unwatched_north \| deeper_service | the_unending_patience | 8,10 | 70 | flag `zin_zol_greater_hour` (rising from 1760.1.1; on rising hosts ×1.5 and conv +20); event `a_greater_hour` | 20 |
+| `the_unending_patience` | The Unending Patience | deeper_service | a_greater_hour | 10,10 | 70 | flag `zin_zol_unending` (never rises unless attacked); call zin_zol_add_growth_bonus(0.10); event `unending_patience` | 5; ×20 with check `zin_zol_ai_route_patience` |
+| `the_late_rising` | The Late Rising | a_greater_hour | — | 8,11 | 35 | available rising; if not at_war_with Aenor: wargoal Aenor annex_everything; timed_spirit `against_the_middle_kingdom` 365 | 100 if rising |
+| `a_presence_vast_and_quiet` | A Presence Vast and Quiet | the_unending_patience | — | 10,11 | 70 | power +10; swap_spirit [`patience`, `patience_2`] | 30 |
 
-## H. The Convergence (columns 17–20)
+## H. The Convergence (columns 10–14)
 
 **Purpose:** prepare the brief form and live with its cost. The first three focuses (the routes of power, proposed) can be taken before the rising; they open from the seat (C) and the islands (D). From row 10 the branch needs the rising; rows 12–15 follow the manifestation and the withdrawal. Manifestation itself is the decision "Come Forth", opened by "A Fraction of a God".
 
 | key | name | prerequisites | exclusive with | x,y | days | effects | AI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `the_old_roads_of_power` | The Old Roads of Power | the_seat_endures | — | 17,7 | 70 | conv +10; event `old_roads` | 12 |
-| `routes_beneath_the_isles` | Routes Beneath the Isles | every_black_isle | — | 20,8 | 70 | conv +10 | 12 |
-| `a_road_toward_the_south` | A Road Toward the South | the_old_roads_of_power + routes_beneath_the_isles | — | 18,9 | 70 | conv +10 | 12 |
-| `the_weight_of_the_dead` | The Weight of the Dead | a_road_toward_the_south | — | 18,10 | 70 | available rising; call zin_zol_add_convergence_rate(1) | 30 |
-| `when_hosts_are_broken` | When Hosts Are Broken | a_road_toward_the_south | — | 20,10 | 70 | available rising; flag `zin_zol_breaking_attuned` | 25 |
-| `a_fraction_of_a_god` | A Fraction of a God | the_weight_of_the_dead \| when_hosts_are_broken | — | 18,11 | 70 | available rising + `zin_zol_convergence` ≥ 60; flag `zin_zol_manifest_open` (decision Come Forth); power +3 | 40 |
-| `the_cost_of_form` | The Cost of Form | a_fraction_of_a_god | — | 17,12 | 14 | available global_flag `zin_zol_manifested`; bypass global_flag `zin_zol_withdrawn`; call zin_zol_set_manifest_cost(2) | 200 when available |
-| `the_presence_takes_form` | The Presence Takes Form | a_fraction_of_a_god | — | 19,12 | 14 | available global_flag `zin_zol_manifested`; bypass global_flag `zin_zol_withdrawn`; timed_spirit `presence_takes_form` 42 | 150 when available |
-| `into_the_dark_again` | Into the Dark Again | the_cost_of_form \| the_presence_takes_form | — | 18,13 | 35 | available global_flag `zin_zol_withdrawn`; stability 0.1; political_power 50; call zin_zol_shorten_wound(180) | 100 when available |
-| `wounded_not_slain` | Wounded, Not Slain | into_the_dark_again | — | 17,14 | 70 | call zin_zol_add_fading_pressure(−0.02); call zin_zol_add_growth_bonus(0.05); event `wounded_not_slain` | 30 |
-| `the_mistake_endures` | The Mistake Endures | into_the_dark_again | — | 19,14 | 70 | building bunker 3 @capital; call zin_zol_add_host_cap(2) | 20 |
-| `matters_for_another_age` | Matters for Another Age | wounded_not_slain + the_mistake_endures | — | 18,15 | 70 | available after 1760.3.1; flag `zin_zol_second_stirring_open`; power +5; event `another_age` | 20 |
+| `the_old_roads_of_power` | The Old Roads of Power | the_seat_endures | — | 13,7 | 70 | conv +10; event `old_roads` | 12 |
+| `routes_beneath_the_isles` | Routes Beneath the Isles | every_black_isle | — | 14,8 | 70 | conv +10 | 12 |
+| `a_road_toward_the_south` | A Road Toward the South | the_old_roads_of_power + routes_beneath_the_isles | — | 13,9 | 70 | conv +10 | 12 |
+| `the_weight_of_the_dead` | The Weight of the Dead | a_road_toward_the_south | — | 12,10 | 70 | available rising; call zin_zol_add_convergence_rate(1) | 30 |
+| `when_hosts_are_broken` | When Hosts Are Broken | a_road_toward_the_south | — | 14,10 | 70 | available rising; flag `zin_zol_breaking_attuned` | 25 |
+| `a_fraction_of_a_god` | A Fraction of a God | the_weight_of_the_dead \| when_hosts_are_broken | — | 12,11 | 70 | available rising + `zin_zol_convergence` ≥ 60; flag `zin_zol_manifest_open` (decision Come Forth); power +3 | 40 |
+| `the_cost_of_form` | The Cost of Form | a_fraction_of_a_god | — | 11,12 | 14 | available global_flag `zin_zol_manifested`; bypass global_flag `zin_zol_withdrawn`; call zin_zol_set_manifest_cost(2) | 200 when available |
+| `the_presence_takes_form` | The Presence Takes Form | a_fraction_of_a_god | — | 13,12 | 14 | available global_flag `zin_zol_manifested`; bypass global_flag `zin_zol_withdrawn`; timed_spirit `presence_takes_form` 42 | 150 when available |
+| `into_the_dark_again` | Into the Dark Again | the_cost_of_form \| the_presence_takes_form | — | 11,13 | 35 | available global_flag `zin_zol_withdrawn`; stability 0.1; political_power 50; call zin_zol_shorten_wound(180) | 100 when available |
+| `wounded_not_slain` | Wounded, Not Slain | into_the_dark_again | — | 10,14 | 70 | call zin_zol_add_fading_pressure(−0.02); call zin_zol_add_growth_bonus(0.05); event `wounded_not_slain` | 30 |
+| `the_mistake_endures` | The Mistake Endures | into_the_dark_again | — | 12,14 | 70 | building bunker 3 @capital; call zin_zol_add_host_cap(2) | 20 |
+| `matters_for_another_age` | Matters for Another Age | wounded_not_slain + the_mistake_endures | — | 10,15 | 70 | available after 1760.3.1; flag `zin_zol_second_stirring_open`; power +5; event `another_age` | 20 |
 
 Total: 17 + 10 + 9 + 14 + 15 + 12 + 8 + 12 = **97 focuses**.
 
@@ -351,7 +351,7 @@ Weights are in the tables. General rules:
 
 Build checks (focus compiler and `npm test` in `tools/`):
 
-1. `zol.json` compiles: 97 focuses, unique keys, unique positions in columns 0–27 and rows 0–15, every prerequisite and exclusive exists, every focus sits below its prerequisites, the three route focuses and the two pairs (`a_concealed_allegiance`/`service_without_shame`, `let_them_talk`/`keep_the_isles_dark`, `the_brief_accord`/`alone_against_all`, `a_greater_hour`/`the_unending_patience`) are mutually exclusive both ways, every `days` is a multiple of 7.
+1. `zol.json` compiles: 97 focuses, unique keys, unique positions in columns 0–23 and rows 0–15, every prerequisite and exclusive exists, every focus sits below its prerequisites, the three route focuses and the two pairs (`a_concealed_allegiance`/`service_without_shame`, `let_them_talk`/`keep_the_isles_dark`, `the_brief_accord`/`alone_against_all`, `a_greater_hour`/`the_unending_patience`) are mutually exclusive both ways, every `days` is a multiple of 7.
 2. Every icon is a catalog key, every event picture a picture key; `vast_shadow` and `zol_rising` are used only by events whose focuses require their gate flags.
 3. Every spirit modifier is in the 1.19.3 modifier documentation; every `call` and `check` resolves to the mechanic's, the warfare spec's, the world-systems spec's or this tree's scripted effects and triggers; no `raw` block.
 4. Offline scan: no focus reachable without `zin_zol_rising` contains a `wargoal` or war effect; the earliest a route can set `zin_zol_rising` is 1 Thaw 4A 1753 (Hastened Hour).

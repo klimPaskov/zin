@@ -14,7 +14,7 @@ The tree is the **module library** for the Magical Lands tier B trees: modules M
 | Tier | C (shared) |
 | Countries (15) | Luv-zhise, Lengoli, Filion, Kingdom, Ossa, Heron, Nolivorak, Perloia, Endelond, Greenland, Teste, Dulo-Dulo, Sacomananos, Velakton, Lusteli |
 | Focuses | 55 (root and modules M1 to M13) |
-| Width | columns 0 to 31, rows 0 to 9 |
+| Width | columns 0 to 28, rows 0 to 9 |
 | Events | namespace `zin_shared_magical_lands` |
 | Spirits | `zin_shared_magical_lands_<key>` |
 
@@ -89,7 +89,7 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `council_of_the_grove` | The Council of [ROOT.GetName] | – | – | 17,0 | 70 | political_power 50; stability 0.02; event `council_meets` | 100 | `elven_council` |
+| `council_of_the_grove` | The Council of [ROOT.GetName] | – | – | 14,0 | 70 | political_power 50; stability 0.02; event `council_meets` | 100 | `elven_council` |
 
 ### M1. Council of Houses
 
@@ -99,9 +99,9 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `elders_speak` | The Elders Speak | council_of_the_grove | – | 1,1 | 35 | stability 0.03; political_power 25 | 30 | `book_lore` |
 | `the_young_houses` | The Young Houses | council_of_the_grove | – | 3,1 | 35 | research [zin_cat_wards] 50% ×1 | 20 | `tree_silver` |
-| `the_old_houses` | The Old Houses | elders_speak / the_young_houses | the_open_houses | 1,2 | 70 | add_spirit old_houses | 20; hist ×2 | `forest_ancient` |
-| `the_open_houses` | The Open Houses | elders_speak / the_young_houses | the_old_houses | 3,2 | 70 | add_spirit open_houses | 15 | `elven_council` |
-| `a_council_in_harmony` | A Council in Harmony | the_old_houses / the_open_houses | – | 2,3 | 70 | political_power 75; stability 0.03 | 15 | `council_table` |
+| `the_old_houses` | The Old Houses | elders_speak / the_young_houses | the_open_houses | 0,2 | 70 | add_spirit old_houses | 20; hist ×2 | `forest_ancient` |
+| `the_open_houses` | The Open Houses | elders_speak / the_young_houses | the_old_houses | 2,2 | 70 | add_spirit open_houses | 15 | `elven_council` |
+| `a_council_in_harmony` | A Council in Harmony | the_old_houses / the_open_houses | – | 0,3 | 70 | political_power 75; stability 0.03 | 15 | `council_table` |
 
 ### M2. Elder Groves
 
@@ -109,12 +109,12 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `elder_groves` | Elder Groves of [ROOT.GetName] | council_of_the_grove | – | 6,1 | 70 | building industrial_complex 1 @random_owned | 35 | `forest_ancient` |
-| `wellspring_keepers` | Wellspring Keepers | elder_groves | – | 5,2 | 35 | add_spirit wellspring_keepers_spirit | 20 | `tree_silver` |
-| `grove_roads` | Grove Roads | elder_groves | – | 7,2 | 35 | building infrastructure 1 @random_owned | 15 | `roads_paved` |
-| `essence_workshops` | Essence Workshops | wellspring_keepers | – | 5,3 | 35 | building industrial_complex 1 @random_owned | 15 | `workshop_tools` |
-| `timber_of_the_old_woods` | Timber of the Old Woods | grove_roads | – | 7,3 | 35 | add_spirit old_woods_timber | 15 | `timber_mill` |
-| `the_groves_provide` | The Groves Provide | essence_workshops + timber_of_the_old_woods | – | 6,4 | 70 | add_spirit groves_provide; building industrial_complex 1 @random_owned | 15 | `market_stalls` |
+| `elder_groves` | Elder Groves of [ROOT.GetName] | council_of_the_grove | – | 5,1 | 70 | building industrial_complex 1 @random_owned | 35 | `forest_ancient` |
+| `wellspring_keepers` | Wellspring Keepers | elder_groves | – | 4,2 | 35 | add_spirit wellspring_keepers_spirit | 20 | `tree_silver` |
+| `grove_roads` | Grove Roads | elder_groves | – | 6,2 | 35 | building infrastructure 1 @random_owned | 15 | `roads_paved` |
+| `essence_workshops` | Essence Workshops | wellspring_keepers | – | 4,3 | 35 | building industrial_complex 1 @random_owned | 15 | `workshop_tools` |
+| `timber_of_the_old_woods` | Timber of the Old Woods | grove_roads | – | 6,3 | 35 | add_spirit old_woods_timber | 15 | `timber_mill` |
+| `the_groves_provide` | The Groves Provide | essence_workshops + timber_of_the_old_woods | – | 4,4 | 70 | add_spirit groves_provide; building industrial_complex 1 @random_owned | 15 | `market_stalls` |
 
 ### M3. The Kinship
 
@@ -122,11 +122,11 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `kin_envoys` | Envoys to the Kin | council_of_the_grove | – | 10,1 | 35 | allow_branch and Avail: people elves. Kinship +3; Goodwill Magical Forest | 30 | `envoy` |
-| `answer_the_elder_moot` | Answer the Elder Moot | kin_envoys | – | 9,2 | 35 | Avail: global variable zin_elves_kinship above 39. Kinship +5; political_power 25 | 20 | `elven_council` |
-| `wardens_to_nolorim` | Wardens to Nolorim | kin_envoys | – | 11,2 | 35 | Avail: exists Nolorim. Pass watch +5; Kinship +2; manpower −500 | 15; ×3 if global_flag zin_eastern_invasion | `mountain_pass` |
-| `shared_songs_of_the_kin` | Shared Songs of the Kin | answer_the_elder_moot / wardens_to_nolorim | – | 10,3 | 35 | research [zin_cat_wards] 50% ×1; Kinship +2 | 15 | `hymn_choir` |
-| `stand_with_the_kindred` | Stand with the Kindred | shared_songs_of_the_kin | – | 10,4 | 35 | Avail: check zin_shared_magical_lands_may_join_kindred (the Kindred exists; ROOT is in no faction). Join the Kindred | 0; 300 when available | `banner_league` |
+| `kin_envoys` | Envoys to the Kin | council_of_the_grove | – | 9,1 | 35 | allow_branch and Avail: people elves. Kinship +3; Goodwill Magical Forest | 30 | `envoy` |
+| `answer_the_elder_moot` | Answer the Elder Moot | kin_envoys | – | 8,2 | 35 | Avail: global variable zin_elves_kinship above 39. Kinship +5; political_power 25 | 20 | `elven_council` |
+| `wardens_to_nolorim` | Wardens to Nolorim | kin_envoys | – | 10,2 | 35 | Avail: exists Nolorim. Pass watch +5; Kinship +2; manpower −500 | 15; ×3 if global_flag zin_eastern_invasion | `mountain_pass` |
+| `shared_songs_of_the_kin` | Shared Songs of the Kin | answer_the_elder_moot / wardens_to_nolorim | – | 8,3 | 35 | research [zin_cat_wards] 50% ×1; Kinship +2 | 15 | `hymn_choir` |
+| `stand_with_the_kindred` | Stand with the Kindred | shared_songs_of_the_kin | – | 8,4 | 35 | Avail: check zin_shared_magical_lands_may_join_kindred (the Kindred exists; ROOT is in no faction). Join the Kindred | 0; 300 when available | `banner_league` |
 
 ### M4. Healers, Not Hosts
 
@@ -137,7 +137,7 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 | `healers_of_the_house` | Healers of [ROOT.GetName] | council_of_the_grove | – | 13,1 | 35 | allow_branch and Avail: people elves. flag zin_elves_wanderers_extra; political_power 25 | 20 | `healer_herbs` |
 | `loremasters_abroad` | Loremasters Abroad | healers_of_the_house | – | 12,2 | 35 | research [zin_cat_wards] 50% ×1; political_power 25 | 15 | `book_lore` |
 | `the_refusal_kept` | The Refusal Kept | healers_of_the_house | – | 14,2 | 35 | Avail: check zin_elves_refusal_question_open. stability 0.05; Kinship +3 | 10; hist ×5 | `banner_plain` |
-| `wardens_for_friends` | Wardens for Friends | loremasters_abroad / the_refusal_kept | – | 13,3 | 35 | Avail: global_flag zin_war_of_last_crowns. political_power 50; army_experience 5 | 30 | `ranger_cloak` |
+| `wardens_for_friends` | Wardens for Friends | loremasters_abroad / the_refusal_kept | – | 12,3 | 35 | Avail: global_flag zin_war_of_last_crowns. political_power 50; army_experience 5 | 30 | `ranger_cloak` |
 
 ### M5. Customs at the Wall
 
@@ -145,10 +145,10 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `customs_at_the_wall` | Customs at the Wall | council_of_the_grove | – | 16,1 | 35 | Grievance −3; political_power 25 | 25 | `charter_wall` |
-| `traders_at_kingson` | Traders at Kingson | customs_at_the_wall | – | 15,2 | 35 | Avail: exists Kingson; not at_war_with Kingson. Opinion Kingson (gate_traders) both ways; add_spirit wall_traders | 15 | `market_stalls` |
-| `a_word_at_the_gate` | A Word at the Gate | customs_at_the_wall | – | 17,2 | 35 | Avail: global variable zin_elves_wall_grievance above 29. Grievance −5 | 15 | `scroll_treaty` |
-| `wall_roads_open` | The Wall Roads Open | traders_at_kingson / a_word_at_the_gate | – | 16,3 | 35 | Avail: not global_flag zin_elves_wall_roads_closed. add_spirit wall_roads; Grievance −3 | 15 | `traders_road` |
+| `customs_at_the_wall` | Customs at the Wall | council_of_the_grove | – | 15,3 | 35 | Grievance −3; political_power 25 | 25 | `charter_wall` |
+| `traders_at_kingson` | Traders at Kingson | customs_at_the_wall | – | 14,4 | 35 | Avail: exists Kingson; not at_war_with Kingson. Opinion Kingson (gate_traders) both ways; add_spirit wall_traders | 15 | `market_stalls` |
+| `a_word_at_the_gate` | A Word at the Gate | customs_at_the_wall | – | 16,5 | 35 | Avail: global variable zin_elves_wall_grievance above 29. Grievance −5 | 15 | `scroll_treaty` |
+| `wall_roads_open` | The Wall Roads Open | traders_at_kingson / a_word_at_the_gate | – | 14,6 | 35 | Avail: not global_flag zin_elves_wall_roads_closed. add_spirit wall_roads; Grievance −3 | 15 | `traders_road` |
 
 ### M6. Pilgrims on Our Roads
 
@@ -156,10 +156,10 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `pilgrims_on_our_roads` | Pilgrims on Our Roads | council_of_the_grove | – | 20,1 | 35 | event `pilgrims_pass` | 20 | `courier_pilgrim` |
-| `keep_the_roads_open` | Keep the Roads Open | pilgrims_on_our_roads | toll_the_pilgrims | 19,2 | 35 | Roads 2; stability 0.02 | 20; hist ×2 | `traders_road` |
-| `toll_the_pilgrims` | Toll the Pilgrims | pilgrims_on_our_roads | keep_the_roads_open | 21,2 | 35 | Roads 1; political_power 25 | 10; ×2 with check zin_shared_magical_lands_short_of_power | `toll_house` |
-| `the_temple_in_the_hills` | The Temple in the Hills | keep_the_roads_open / toll_the_pilgrims | – | 20,3 | 35 | Avail: global_flag zin_afrit_revealed. Roads 0 (closing the roads costs the realm's network 1 foothold through the mechanic's policy effect); stability 0.05 | 0; 100 when available | `hermitage_hills` |
+| `pilgrims_on_our_roads` | Pilgrims on Our Roads | council_of_the_grove | – | 18,1 | 35 | event `pilgrims_pass` | 20 | `courier_pilgrim` |
+| `keep_the_roads_open` | Keep the Roads Open | pilgrims_on_our_roads | toll_the_pilgrims | 17,2 | 35 | Roads 2; stability 0.02 | 20; hist ×2 | `traders_road` |
+| `toll_the_pilgrims` | Toll the Pilgrims | pilgrims_on_our_roads | keep_the_roads_open | 19,2 | 35 | Roads 1; political_power 25 | 10; ×2 with check zin_shared_magical_lands_short_of_power | `toll_house` |
+| `the_temple_in_the_hills` | The Temple in the Hills | keep_the_roads_open / toll_the_pilgrims | – | 17,3 | 35 | Avail: global_flag zin_afrit_revealed. Roads 0 (closing the roads costs the realm's network 1 foothold through the mechanic's policy effect); stability 0.05 | 0; 100 when available | `hermitage_hills` |
 
 ### M7. The Rift Shore
 
@@ -167,11 +167,11 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `watch_the_rift` | Watch the Rift | council_of_the_grove | – | 23,1 | 70 | add_spirit rift_watch; navy_experience 5 | 30 | `lighthouse` |
-| `shore_beacons` | Shore Beacons | watch_the_rift | – | 22,2 | 35 | building coastal_bunker 1 @random_coastal | 15 | `beacon` |
-| `elven_sails` | [ROOT.GetAdjective] Sails | watch_the_rift | – | 24,2 | 35 | research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal | 10 | `warship_sail` |
-| `rumours_across_the_rift` | Rumours Across the Rift | shore_beacons / elven_sails | – | 23,3 | 35 | Avail: after 1752.3.1 or global variable zin_gathering_dark above 29. event `rift_rumours` | 20 | `envoy` |
-| `shore_levies` | Shore Levies | rumours_across_the_rift | – | 23,4 | 35 | manpower 2000; building coastal_bunker 1 @random_coastal | 10; ×5 with flag zin_shared_magical_lands_forewarned | `levy_muster` |
+| `watch_the_rift` | Watch the Rift | council_of_the_grove | – | 20,3 | 70 | add_spirit rift_watch; navy_experience 5 | 30 | `lighthouse` |
+| `shore_beacons` | Shore Beacons | watch_the_rift | – | 19,4 | 35 | building coastal_bunker 1 @random_coastal | 15 | `beacon` |
+| `elven_sails` | [ROOT.GetAdjective] Sails | watch_the_rift | – | 21,4 | 35 | research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal | 10 | `warship_sail` |
+| `rumours_across_the_rift` | Rumours Across the Rift | shore_beacons / elven_sails | – | 19,5 | 35 | Avail: after 1752.3.1 or global variable zin_gathering_dark above 29. event `rift_rumours` | 20 | `envoy` |
+| `shore_levies` | Shore Levies | rumours_across_the_rift | – | 19,6 | 35 | manpower 2000; building coastal_bunker 1 @random_coastal | 10; ×5 with flag zin_shared_magical_lands_forewarned | `levy_muster` |
 
 ### M8. The Black North
 
@@ -179,9 +179,9 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `eyes_on_the_black_north` | Eyes on the Black North | council_of_the_grove | – | 25,1 | 35 | event `black_ships_seen` | 30 | `black_isles` |
-| `black_shore_wardens` | Wardens of the Black Shore | eyes_on_the_black_north | – | 25,2 | 35 | building coastal_bunker 1 @random_coastal; building bunker 1 @random_owned | 15 | `fort_wall` |
-| `the_edge_of_the_woods` | The Edge of the Woods | black_shore_wardens | – | 25,3 | 35 | Avail: global_flag zin_zol_rising. add_spirit edge_of_the_woods | 0; 200 when available | `dead_ranks_far` |
+| `eyes_on_the_black_north` | Eyes on the Black North | council_of_the_grove | – | 22,1 | 35 | event `black_ships_seen` | 30 | `black_isles` |
+| `black_shore_wardens` | Wardens of the Black Shore | eyes_on_the_black_north | – | 22,2 | 35 | building coastal_bunker 1 @random_coastal; building bunker 1 @random_owned | 15 | `fort_wall` |
+| `the_edge_of_the_woods` | The Edge of the Woods | black_shore_wardens | – | 22,3 | 35 | Avail: global_flag zin_zol_rising. add_spirit edge_of_the_woods | 0; 200 when available | `dead_ranks_far` |
 
 ### M9. Keepers of the Roosts
 
@@ -189,9 +189,9 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `roost_keepers` | Keepers of the Roosts | council_of_the_grove | – | 27,1 | 35 | Bond +5; political_power 25 | 40 | `dragon_mountain` |
-| `songs_for_the_wyrms` | Songs for the Wyrms | roost_keepers | – | 27,2 | 35 | Bond +5; add_spirit wyrm_songs | 20 | `dragon_wing` |
-| `guard_the_roosts` | Guard the Roosts | songs_for_the_wyrms | – | 27,3 | 35 | Avail: global_flag zin_elves_roost_sickness or global_flag zin_afrit_revealed. call zin_shared_magical_lands_guard_roosts | 0; 100 when available | `fort_wall` |
+| `roost_keepers` | Keepers of the Roosts | council_of_the_grove | – | 24,1 | 35 | Bond +5; political_power 25 | 40 | `dragon_mountain` |
+| `songs_for_the_wyrms` | Songs for the Wyrms | roost_keepers | – | 24,2 | 35 | Bond +5; add_spirit wyrm_songs | 20 | `dragon_wing` |
+| `guard_the_roosts` | Guard the Roosts | songs_for_the_wyrms | – | 24,3 | 35 | Avail: global_flag zin_elves_roost_sickness or global_flag zin_afrit_revealed. call zin_shared_magical_lands_guard_roosts | 0; 100 when available | `fort_wall` |
 
 ### M10. Under a Foreign Banner
 
@@ -199,9 +199,9 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `a_banner_not_our_own` | A Banner Not Our Own | – | – | 1,6 | 35 | stability 0.05 | 50 | `banner_plain` |
-| `the_kin_remember_us` | The Kin Remember Us | a_banner_not_our_own | – | 0,7 | 35 | Kinship +5; Goodwill Magical Forest | 30 | `alliance_rings` |
-| `the_old_freedom` | The Old Freedom | a_banner_not_our_own | – | 2,7 | 70 | call zin_shared_magical_lands_gain_autonomy | 30; ×0.2 with check zin_shared_magical_lands_elven_overlord | `chain_broken` |
+| `a_banner_not_our_own` | A Banner Not Our Own | – | – | 4,6 | 35 | stability 0.05 | 50 | `banner_plain` |
+| `the_kin_remember_us` | The Kin Remember Us | a_banner_not_our_own | – | 3,7 | 35 | Kinship +5; Goodwill Magical Forest | 30 | `alliance_rings` |
+| `the_old_freedom` | The Old Freedom | a_banner_not_our_own | – | 5,7 | 70 | call zin_shared_magical_lands_gain_autonomy | 30; ×0.2 with check zin_shared_magical_lands_elven_overlord | `chain_broken` |
 
 ### M11. The Old Customs
 
@@ -209,9 +209,9 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `lords_of_the_high_seat` | Lords of the High Seat | – | – | 4,6 | 35 | allow_branch and Avail: ideology dominion. add_spirit high_seat; political_power 25 | 50 | `throne_gold` |
-| `the_secluded` | The Secluded | – | – | 5,6 | 35 | allow_branch and Avail: ideology wild. add_spirit secluded | 50 | `forest_ancient` |
-| `the_fallen_among_us` | The Fallen Among Us | – | – | 6,6 | 35 | allow_branch and Avail: ideology shadow. add_spirit fallen; war_support 0.05. Text: some houses have turned from the old songs; it never says to whom before `zin_afrit_revealed` | 50 | `banner_black` |
+| `lords_of_the_high_seat` | Lords of the High Seat | – | – | 6,6 | 35 | allow_branch and Avail: ideology dominion. add_spirit high_seat; political_power 25 | 50 | `throne_gold` |
+| `the_secluded` | The Secluded | – | – | 8,6 | 35 | allow_branch and Avail: ideology wild. add_spirit secluded | 50 | `forest_ancient` |
+| `the_fallen_among_us` | The Fallen Among Us | – | – | 10,6 | 35 | allow_branch and Avail: ideology shadow. add_spirit fallen; war_support 0.05. Text: some houses have turned from the old songs; it never says to whom before `zin_afrit_revealed` | 50 | `banner_black` |
 
 ### M12. The Woods Defended
 
@@ -219,11 +219,11 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_woods_defended` | The Woods Defended | – | – | 10,6 | 21 | Avail: check zin_shared_magical_lands_woods_invaded or check zin_elves_eastern_threat. war_support 0.10; army_experience 10 | 0; 500 when available | `forest_ancient` |
-| `every_tree_a_wall` | Every Grove a Fort | the_woods_defended | – | 9,7 | 21 | building bunker 1 @random_owned; manpower 2000 | 100 | `fort_wall` |
-| `the_kin_answer` | The Kin Answer | the_woods_defended | – | 11,7 | 21 | Kinship +10 | 100 | `banner_league` |
-| `throw_them_out` | Throw Them Out of the Woods | every_tree_a_wall / the_kin_answer | – | 10,8 | 70 | timed_spirit woods_hold 365 | 100 | `elven_bow` |
-| `the_woods_quiet` | The Woods Are Quiet | throw_them_out | – | 10,9 | 35 | Avail: not at_war. stability 0.10; remove_spirit woods_hold | 100 | `olive_branch` |
+| `the_woods_defended` | The Woods Defended | – | – | 12,6 | 21 | Avail: check zin_shared_magical_lands_woods_invaded or check zin_elves_eastern_threat. war_support 0.10; army_experience 10 | 0; 500 when available | `forest_ancient` |
+| `every_tree_a_wall` | Every Grove a Fort | the_woods_defended | – | 11,7 | 21 | building bunker 1 @random_owned; manpower 2000 | 100 | `fort_wall` |
+| `the_kin_answer` | The Kin Answer | the_woods_defended | – | 13,7 | 21 | Kinship +10 | 100 | `banner_league` |
+| `throw_them_out` | Throw Them Out of the Woods | every_tree_a_wall / the_kin_answer | – | 11,8 | 70 | timed_spirit woods_hold 365 | 100 | `elven_bow` |
+| `the_woods_quiet` | The Woods Are Quiet | throw_them_out | – | 11,9 | 35 | Avail: not at_war. stability 0.10; remove_spirit woods_hold | 100 | `olive_branch` |
 
 ### M13. House Wardens
 
@@ -231,10 +231,10 @@ Names use `[ROOT.GetName]` and `[ROOT.GetAdjective]`: "The Council of [ROOT.GetN
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `house_wardens` | House Wardens of [ROOT.GetName] | council_of_the_grove | – | 30,1 | 70 | research [zin_cat_bows] 50% ×1; army_experience 5 | 25 | `ranger_cloak` |
-| `longbows_of_the_house` | [ROOT.GetAdjective] Longbows | house_wardens | – | 29,2 | 35 | equipment zin_elven_arms_equipment 200 | 15 | `elven_bow` |
-| `grove_riders` | Grove Riders | house_wardens | – | 31,2 | 35 | research [zin_cat_mounts] 50% ×1 | 10 | `white_deer` |
-| `wardens_of_the_house` | Wardens of the House | longbows_of_the_house + grove_riders | – | 30,3 | 70 | add_spirit house_wardens_spirit | 15 | `elven_bow` |
+| `house_wardens` | House Wardens of [ROOT.GetName] | council_of_the_grove | – | 27,1 | 70 | research [zin_cat_bows] 50% ×1; army_experience 5 | 25 | `ranger_cloak` |
+| `longbows_of_the_house` | [ROOT.GetAdjective] Longbows | house_wardens | – | 26,2 | 35 | equipment zin_elven_arms_equipment 200 | 15 | `elven_bow` |
+| `grove_riders` | Grove Riders | house_wardens | – | 28,2 | 35 | research [zin_cat_mounts] 50% ×1 | 10 | `white_deer` |
+| `wardens_of_the_house` | Wardens of the House | longbows_of_the_house + grove_riders | – | 26,3 | 70 | add_spirit house_wardens_spirit | 15 | `elven_bow` |
 
 ### Spirits
 
@@ -281,7 +281,7 @@ Placed as a root at row 5 because the rift-coast branch (M7) is gated on `zin_el
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `ferries_over_the_drowned_road` | Ferries over the Drowned Road | `river_ford` | — | — | 27,5 | 70 | Branch: country `Luv-zhise` | call `zin_deep_open_two_shores`; flag `zin_deep_ferry_leave`; pp 25 | base 15 |
+| `ferries_over_the_drowned_road` | Ferries over the Drowned Road | `river_ford` | — | — | 21,5 | 70 | Branch: country `Luv-zhise` | call `zin_deep_open_two_shores`; flag `zin_deep_ferry_leave`; pp 25 | base 15 |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 

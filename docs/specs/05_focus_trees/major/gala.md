@@ -6,7 +6,7 @@
 
 The major focus tree for the **Gala Elves**, King Lorien's ancient court in the Lands of the Sun (tree id `gala`, focus ids `zin_gala_<key>`, data file `docs/design/focus/gala.json`). It plays the mechanic of [../../04_mechanics/lands_of_the_sun.md](../../04_mechanics/lands_of_the_sun.md): Lorien's memory and counsel, the Mirror of First Rain, the King's Ships, Gala's place among the Sunhot realms and the Noon Council, the quiet watch on foreign agents, the Sunward Guard, the long estrangement from Aenor, the stranger who comes to Gala, Lorien's last march with the old lords, and Gala after its king.
 
-Gala holds one state and almost no levy. Its tree is about memory, ships and counsel, not conquest. It has 82 focuses in ten branches, 26 columns wide (x 0–25), 14 rows deep (y 0–13). In the game today the Gala Elves run the interim Long Peace tree; this tree replaces it when it is compiled.
+Gala holds one state and almost no levy. Its tree is about memory, ships and counsel, not conquest. It has 82 focuses in ten branches, 27 columns wide (x 0–26), 14 rows deep (y 0–13). In the game today the Gala Elves run the interim Long Peace tree; this tree replaces it when it is compiled.
 
 ## Lore basis
 
@@ -28,16 +28,16 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 | # | Branch | Columns | Rows | Focuses | Opens | Drives |
 | --- | --- | --- | --- | ---: | --- | --- |
-| 1 | What Lorien Remembers | 0–2 | 0–6 | 10 | start | Court, memory, Lorien's audiences |
-| 2 | The Mirror of First Rain | 4–7 | 0–5 | 10 | start | `zin_mirror_clarity`, visions, warnings |
-| 3 | The King's Ships | 8–10 | 0–5 | 9 | start | Navy; the ship Lorien gives |
-| 4 | Among the Sun Realms | 12–15 | 0–6 | 11 | start | `zin_sun_concord`, `zin_gala_counsel`, the Shadowless Noon |
-| 5 | Watch on the Harbours | 17–19 | 0–4 | 7 | start | Footholds in Gala; the hub's report |
-| 6 | The Sunward Guard | 20–22 | 0–4 | 8 | start | Army, walls, wards |
-| 7 | The Long Estrangement | 23–25 | 0–3 | 6 | start | Relations with Aenor; the Refusal; Wanderers |
-| 8 | The Stranger at Gala | 5–7 | 8–13 | 8 | `zin_einar_stage` ≥ 5 | The journey's stage 5 at Gala |
-| 9 | The Old Lords Ride | 12–15 | 8–11 | 7 | `zin_gathering_dark` ≥ 50, `zin_einar_named` or `zin_zol_rising` | `zin_gala_old_lords`; Lorien's ride |
-| 10 | After the King | 19–21 | 9–12 | 6 | `zin_lorien_dead` | Gala after Lorien |
+| 1 | What Lorien Remembers | 11–14 | 0–6 | 10 | start | Court, memory, Lorien's audiences |
+| 2 | The Mirror of First Rain | 4–6 | 0–6 | 10 | start | `zin_mirror_clarity`, visions, warnings |
+| 3 | The King's Ships | 7–10 | 0–5 | 9 | start | Navy; the ship Lorien gives |
+| 4 | Among the Sun Realms | 15–18 | 0–6 | 11 | start | `zin_sun_concord`, `zin_gala_counsel`, the Shadowless Noon |
+| 5 | Watch on the Harbours | 0–2 | 0–4 | 7 | start | Footholds in Gala; the hub's report |
+| 6 | The Sunward Guard | 19–22 | 0–4 | 8 | start | Army, walls, wards |
+| 7 | The Long Estrangement | 23–26 | 0–3 | 6 | start | Relations with Aenor; the Refusal; Wanderers |
+| 8 | The Stranger at Gala | 0–3 | 8–13 | 8 | `zin_einar_stage` ≥ 5 | The journey's stage 5 at Gala |
+| 9 | The Old Lords Ride | 13–16 | 8–11 | 7 | `zin_gathering_dark` ≥ 50, `zin_einar_named` or `zin_zol_rising` | `zin_gala_old_lords`; Lorien's ride |
+| 10 | After the King | 17–20 | 9–12 | 6 | `zin_lorien_dead` | Gala after Lorien |
 
 *After the King* is a free-standing branch: its root has no prerequisite, because Lorien may fall whatever Gala has done. Every other story branch hangs under the peaceful branches.
 
@@ -60,16 +60,16 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `what_lorien_remembers` | What Lorien Remembers | – | – | 1,0 | 70 | political_power 50; event zin_gala.1 | 50 |
-| `kings_audiences` | The King's Audiences | what_lorien_remembers | – | 0,1 | 35 | counsel +5; flag zin_gala_audiences (decision Lorien's Audience) | 25 |
-| `songs_of_dardan` | The Songs of Dardan | what_lorien_remembers | – | 2,1 | 70 | add_spirit songs_of_dardan_spirit; army_experience 10 | 20 |
-| `eldest_court` | The Eldest Court | kings_audiences / songs_of_dardan | – | 1,2 | 70 | add_spirit eldest_court_spirit; stability 0.05 | 20 |
-| `tales_from_the_shores` | Tales From Every Shore | eldest_court | – | 0,3 | 35 | event zin_gala.2; counsel +5; political_power 25 | 15 |
-| `first_men_records` | Records of the First Men | eldest_court | – | 2,3 | 70 | research [land_doctrine] 50% ×1; flag zin_gala_first_men_records | 15 |
-| `memory_before_aen` | Memory Before Aen | tales_from_the_shores / first_men_records | – | 1,4 | 70 | add_spirit memory_before_aen_spirit | 15 |
-| `kings_patience` | The King's Patience | memory_before_aen | kings_warning | 0,5 | 35 | add_spirit kings_patience_spirit | 10; hist ×2 |
-| `kings_warning` | The King's Warning | memory_before_aen | kings_patience | 2,5 | 35 | flag zin_gala_kings_warning (Send Word of the Vision costs 25 less); counsel +10 | 10; free ×2 |
-| `king_beyond_ages` | A King Beyond the Ages | kings_patience / kings_warning | – | 1,6 | 70 | political_power 100; stability 0.05 | 15 |
+| `what_lorien_remembers` | What Lorien Remembers | – | – | 13,0 | 70 | political_power 50; event zin_gala.1 | 50 |
+| `kings_audiences` | The King's Audiences | what_lorien_remembers | – | 12,1 | 35 | counsel +5; flag zin_gala_audiences (decision Lorien's Audience) | 25 |
+| `songs_of_dardan` | The Songs of Dardan | what_lorien_remembers | – | 14,1 | 70 | add_spirit songs_of_dardan_spirit; army_experience 10 | 20 |
+| `eldest_court` | The Eldest Court | kings_audiences / songs_of_dardan | – | 12,2 | 70 | add_spirit eldest_court_spirit; stability 0.05 | 20 |
+| `tales_from_the_shores` | Tales From Every Shore | eldest_court | – | 11,3 | 35 | event zin_gala.2; counsel +5; political_power 25 | 15 |
+| `first_men_records` | Records of the First Men | eldest_court | – | 13,3 | 70 | research [land_doctrine] 50% ×1; flag zin_gala_first_men_records | 15 |
+| `memory_before_aen` | Memory Before Aen | tales_from_the_shores / first_men_records | – | 13,4 | 70 | add_spirit memory_before_aen_spirit | 15 |
+| `kings_patience` | The King's Patience | memory_before_aen | kings_warning | 12,5 | 35 | add_spirit kings_patience_spirit | 10; hist ×2 |
+| `kings_warning` | The King's Warning | memory_before_aen | kings_patience | 14,5 | 35 | flag zin_gala_kings_warning (Send Word of the Vision costs 25 less); counsel +10 | 10; free ×2 |
+| `king_beyond_ages` | A King Beyond the Ages | kings_patience / kings_warning | – | 12,6 | 70 | political_power 100; stability 0.05 | 15 |
 
 ### Branch 2: The Mirror of First Rain
 
@@ -79,14 +79,14 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 | --- | --- | --- | --- | --- | ---: | --- | --- |
 | `mirror_of_first_rain` | The Mirror of First Rain | – | – | 5,0 | 70 | event zin_gala.3; flag zin_gala_mirror_open (decision Look Into the Mirror) | 40 |
 | `keeper_of_mirror` | The Keeper of the Mirror | mirror_of_first_rain | – | 4,1 | 35 | call zin_gala_recruit(zin_gala_caleon); clarity +10 | 20 |
-| `courtyard_of_rain` | The Courtyard of Rain | mirror_of_first_rain | – | 6,1 | 70 | clarity +15; stability 0.02 | 15 |
+| `courtyard_of_rain` | The Courtyard of Rain | mirror_of_first_rain | – | 6,2 | 70 | clarity +15; stability 0.02 | 15 |
 | `true_traces` | Reading True Traces | keeper_of_mirror | – | 4,2 | 70 | flag zin_gala_true_traces (a vision costs 10 clarity less) | 15 |
-| `uncertain_futures` | Uncertain Futures | courtyard_of_rain | – | 6,2 | 35 | event zin_gala.4; flag zin_gala_cautious_seers (fear chance of a warning 10 instead of 20) | 15 |
-| `still_water` | Still Water | true_traces / uncertain_futures | – | 5,3 | 70 | add_spirit still_water_spirit | 15 |
-| `visions_north` | Visions of the North | still_water | – | 4,4 | 35 | Avail: clarity ≥ 30; call zin_sun_mirror_vision(north) | 15; ×3 if zin_mistake_power ≥ 30 |
-| `visions_south` | Visions of the South | still_water | – | 6,4 | 35 | Avail: clarity ≥ 30; call zin_sun_mirror_vision(south) | 15; ×3 if zin_dominion_strength ≥ 50 |
-| `visions_across_seas` | Visions Across the Seas | visions_south | – | 7,5 | 35 | Avail: clarity ≥ 30; call zin_sun_mirror_vision(seas) | 10 |
-| `share_the_sight` | Share the Sight | visions_north / visions_south | – | 5,5 | 35 | flag zin_gala_share_sight (warnings cost 25 less); counsel +5 | 10 |
+| `uncertain_futures` | Uncertain Futures | courtyard_of_rain | – | 6,3 | 35 | event zin_gala.4; flag zin_gala_cautious_seers (fear chance of a warning 10 instead of 20) | 15 |
+| `still_water` | Still Water | true_traces / uncertain_futures | – | 4,4 | 70 | add_spirit still_water_spirit | 15 |
+| `visions_north` | Visions of the North | still_water | – | 4,5 | 35 | Avail: clarity ≥ 30; call zin_sun_mirror_vision(north) | 15; ×3 if zin_mistake_power ≥ 30 |
+| `visions_south` | Visions of the South | still_water | – | 6,5 | 35 | Avail: clarity ≥ 30; call zin_sun_mirror_vision(south) | 15; ×3 if zin_dominion_strength ≥ 50 |
+| `visions_across_seas` | Visions Across the Seas | visions_south | – | 6,6 | 35 | Avail: clarity ≥ 30; call zin_sun_mirror_vision(seas) | 10 |
+| `share_the_sight` | Share the Sight | visions_north / visions_south | – | 4,6 | 35 | flag zin_gala_share_sight (warnings cost 25 less); counsel +5 | 10 |
 
 ### Branch 3: The King's Ships
 
@@ -99,9 +99,9 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 | `elven_hulls` | Elven Hulls | kings_ships | – | 10,1 | 70 | research [zin_cat_galleys] 50% ×2 | 20 |
 | `sun_harbour` | The Sun Harbour | shipwrights | – | 8,2 | 70 | building naval_base 2 @capital | 15 |
 | `southern_charts` | Charts of the Southern Seas | elven_hulls | – | 10,2 | 35 | add_spirit southern_charts_spirit | 15 |
-| `ships_to_islands` | Ships Calling at the Islands | sun_harbour / southern_charts | – | 9,3 | 70 | call zin_gala_islands_goodwill; counsel +5 | 15 |
-| `ship_beyond_compare` | A Ship Beyond Compare | ships_to_islands | – | 8,4 | 70 | flag zin_gala_great_ship (Lorien's ship: voyage north 120 days, not 150); research [zin_cat_warships] 50% ×1 | 10; ×5 when zin_einar_stage ≥ 5 |
-| `warships_of_gala` | Warships of Gala | ships_to_islands | – | 10,4 | 70 | research [zin_cat_warships] 50% ×1; call zin_gala_lay_down_ships(2) | 10 |
+| `ships_to_islands` | Ships Calling at the Islands | sun_harbour / southern_charts | – | 8,3 | 70 | call zin_gala_islands_goodwill; counsel +5 | 15 |
+| `ship_beyond_compare` | A Ship Beyond Compare | ships_to_islands | – | 9,4 | 70 | flag zin_gala_great_ship (Lorien's ship: voyage north 120 days, not 150); research [zin_cat_warships] 50% ×1 | 10; ×5 when zin_einar_stage ≥ 5 |
+| `warships_of_gala` | Warships of Gala | ships_to_islands | – | 7,4 | 70 | research [zin_cat_warships] 50% ×1; call zin_gala_lay_down_ships(2) | 10 |
 | `fleet_of_sun` | The Fleet of the Sun | ship_beyond_compare / warships_of_gala | – | 9,5 | 70 | add_spirit fleet_of_sun_spirit | 10 |
 
 ### Branch 4: Among the Sun Realms
@@ -110,17 +110,17 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `sun_realms` | Among the Sun Realms | – | – | 14,0 | 70 | concord +5; political_power 25 | 40 |
-| `envoys_lands_of_light` | Envoys to the Lands of Light | sun_realms | – | 13,1 | 35 | goodwill The Lands of Light; counsel +5 | 25 |
-| `sun_festivals` | The Sun Festivals | sun_realms | – | 15,1 | 70 | add_spirit sun_festivals_spirit | 15 |
-| `guest_at_noon` | A Guest at the Noon Council | envoys_lands_of_light | – | 13,2 | 70 | Avail: zin_sun_noon_council; event_for The Lands of Light zin_gala.5 | 20 |
-| `sea_of_gods` | Pilgrims to the Sea of Gods | sun_festivals | – | 15,2 | 70 | building infrastructure 1 @capital; concord +3 | 10 |
-| `sun_guard_friends` | Friends Among the Sun Guard | guest_at_noon | – | 12,3 | 35 | call zin_gala_neighbour_goodwill (goodwill with every Sunhot realm bordering Gala); counsel +5 | 10 |
-| `honour_sunhot` | Honour the Sunhot Elves | guest_at_noon / sea_of_gods | – | 14,3 | 70 | concord +10; call zin_gala_sunhot_goodwill | 15 |
-| `mediator_of_south` | Mediator of the South | honour_sunhot | – | 13,4 | 70 | flag zin_gala_mediator (opens the Lands of the Sun decision *Speak for a Sunhot Quarrel*); counsel +10 | 10 |
-| `carry_it_to_gala` | Carry It to Gala | honour_sunhot | – | 15,4 | 35 | event zin_gala.6; counsel +5; research [industry] 50% ×1 | 15 |
-| `voice_of_memory` | The Voice of Memory | mediator_of_south / carry_it_to_gala | – | 14,5 | 70 | add_spirit voice_of_memory_spirit | 10 |
-| `noon_council_arms` | The Noon Council Arms | voice_of_memory | – | 14,6 | 70 | Avail: check zin_sun_league_needed; event_for The Lands of Light zin_gala.7 | 0; 100 when available |
+| `sun_realms` | Among the Sun Realms | – | – | 17,0 | 70 | concord +5; political_power 25 | 40 |
+| `envoys_lands_of_light` | Envoys to the Lands of Light | sun_realms | – | 16,1 | 35 | goodwill The Lands of Light; counsel +5 | 25 |
+| `sun_festivals` | The Sun Festivals | sun_realms | – | 18,1 | 70 | add_spirit sun_festivals_spirit | 15 |
+| `guest_at_noon` | A Guest at the Noon Council | envoys_lands_of_light | – | 16,2 | 70 | Avail: zin_sun_noon_council; event_for The Lands of Light zin_gala.5 | 20 |
+| `sea_of_gods` | Pilgrims to the Sea of Gods | sun_festivals | – | 18,2 | 70 | building infrastructure 1 @capital; concord +3 | 10 |
+| `sun_guard_friends` | Friends Among the Sun Guard | guest_at_noon | – | 15,3 | 35 | call zin_gala_neighbour_goodwill (goodwill with every Sunhot realm bordering Gala); counsel +5 | 10 |
+| `honour_sunhot` | Honour the Sunhot Elves | guest_at_noon / sea_of_gods | – | 17,3 | 70 | concord +10; call zin_gala_sunhot_goodwill | 15 |
+| `mediator_of_south` | Mediator of the South | honour_sunhot | – | 16,4 | 70 | flag zin_gala_mediator (opens the Lands of the Sun decision *Speak for a Sunhot Quarrel*); counsel +10 | 10 |
+| `carry_it_to_gala` | Carry It to Gala | honour_sunhot | – | 18,4 | 35 | event zin_gala.6; counsel +5; research [industry] 50% ×1 | 15 |
+| `voice_of_memory` | The Voice of Memory | mediator_of_south / carry_it_to_gala | – | 16,5 | 70 | add_spirit voice_of_memory_spirit | 10 |
+| `noon_council_arms` | The Noon Council Arms | voice_of_memory | – | 17,6 | 70 | Avail: check zin_sun_league_needed; event_for The Lands of Light zin_gala.7 | 0; 100 when available |
 
 ### Branch 5: Watch on the Harbours
 
@@ -128,13 +128,13 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `strangers_at_quays` | Strangers at the Quays | – | – | 18,0 | 35 | event zin_gala.8 | 20 |
-| `harbour_wardens` | Harbour Wardens | strangers_at_quays | – | 17,1 | 70 | add_spirit harbour_wardens_spirit | 15 |
-| `pilgrim_priests` | The Pilgrim Priests | strangers_at_quays | – | 19,1 | 35 | event zin_gala.9 | 15 |
-| `courteous_distance` | A Courteous Distance | harbour_wardens / pilgrim_priests | welcome_priests | 17,2 | 35 | call zin_afrit_add_footholds(-1) on ROOT; political_power 25 | 10; hist ×0; free ×2 |
-| `welcome_priests` | Welcome the Healing Houses | harbour_wardens / pilgrim_priests | courteous_distance | 19,2 | 35 | call zin_afrit_add_footholds(1) on ROOT; stability 0.03; goodwill Worshipdom | 10; hist ×3 |
-| `quiet_questions` | Quiet Questions | courteous_distance / welcome_priests | – | 18,3 | 70 | add_spirit quiet_questions_spirit | 10 |
-| `no_word_leaves` | No Word Leaves Gala | quiet_questions | – | 18,4 | 35 | Avail: zin_einar_stage ≥ 5; call zin_afrit_add_footholds(-1) on ROOT; flag zin_gala_word_kept (the report to the hub is 60 days later) | 0; hist ×0; free 30 |
+| `strangers_at_quays` | Strangers at the Quays | – | – | 1,0 | 35 | event zin_gala.8 | 20 |
+| `harbour_wardens` | Harbour Wardens | strangers_at_quays | – | 0,1 | 70 | add_spirit harbour_wardens_spirit | 15 |
+| `pilgrim_priests` | The Pilgrim Priests | strangers_at_quays | – | 2,1 | 35 | event zin_gala.9 | 15 |
+| `courteous_distance` | A Courteous Distance | harbour_wardens / pilgrim_priests | welcome_priests | 0,2 | 35 | call zin_afrit_add_footholds(-1) on ROOT; political_power 25 | 10; hist ×0; free ×2 |
+| `welcome_priests` | Welcome the Healing Houses | harbour_wardens / pilgrim_priests | courteous_distance | 2,2 | 35 | call zin_afrit_add_footholds(1) on ROOT; stability 0.03; goodwill Worshipdom | 10; hist ×3 |
+| `quiet_questions` | Quiet Questions | courteous_distance / welcome_priests | – | 0,3 | 70 | add_spirit quiet_questions_spirit | 10 |
+| `no_word_leaves` | No Word Leaves Gala | quiet_questions | – | 0,4 | 35 | Avail: zin_einar_stage ≥ 5; call zin_afrit_add_footholds(-1) on ROOT; flag zin_gala_word_kept (the report to the hub is 60 days later) | 0; hist ×0; free 30 |
 
 ### Branch 6: The Sunward Guard
 
@@ -147,7 +147,7 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 | `arms_of_gala` | Arms of Gala | sunward_guard | – | 22,1 | 70 | equipment zin_elven_arms_equipment 500; research [zin_cat_arms] 50% ×1 | 15 |
 | `walls_of_gala` | The Walls of Gala | tangsiel_command | – | 20,2 | 70 | building bunker 2 @capital; building coastal_bunker 1 @capital | 10 |
 | `court_archers` | Archers of the King's Court | arms_of_gala | – | 22,2 | 70 | research [zin_cat_bows] 50% ×1; army_experience 5 | 10 |
-| `guard_courtyard` | Guard the Courtyard of Rain | walls_of_gala | – | 20,3 | 35 | building bunker 1 @capital; flag zin_gala_courtyard_guarded (the Mirror is stilled 30 days after the capital is lost, not at once) | 10 |
+| `guard_courtyard` | Guard the Courtyard of Rain | walls_of_gala | – | 19,3 | 35 | building bunker 1 @capital; flag zin_gala_courtyard_guarded (the Mirror is stilled 30 days after the capital is lost, not at once) | 10 |
 | `veterans_of_dardan` | Veterans of Dardan | walls_of_gala / court_archers | – | 21,3 | 70 | add_spirit veterans_of_dardan_spirit | 10 |
 | `wardsong_of_gala` | The Wardsong of Gala | veterans_of_dardan | – | 21,4 | 70 | research [zin_cat_wards] 50% ×2 | 10; ×5 after zin_zol_rising |
 
@@ -157,9 +157,9 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `long_estrangement` | The Long Estrangement | – | – | 24,0 | 35 | event zin_gala.10 | 30 |
-| `letters_to_parim` | Letters to Parim | long_estrangement | refusal_holds | 23,1 | 70 | goodwill Aenor; political_power -25 | 5; hist ×0.5 |
-| `refusal_holds` | The Refusal Holds | long_estrangement | letters_to_parim | 25,1 | 35 | stability 0.03; political_power 25 | 15; hist ×3 |
+| `long_estrangement` | The Long Estrangement | – | – | 25,0 | 35 | event zin_gala.10 | 30 |
+| `letters_to_parim` | Letters to Parim | long_estrangement | refusal_holds | 24,1 | 70 | goodwill Aenor; political_power -25 | 5; hist ×0.5 |
+| `refusal_holds` | The Refusal Holds | long_estrangement | letters_to_parim | 26,1 | 35 | stability 0.03; political_power 25 | 15; hist ×3 |
 | `friends_not_allies` | Friends, Not Allies | letters_to_parim / refusal_holds | – | 24,2 | 70 | flag zin_gala_friends_not_allies (Wanderer decisions cost 10 less); counsel +5 | 10 |
 | `healers_of_gala` | Healers of Gala | friends_not_allies | – | 23,3 | 70 | flag zin_gala_healers (Wanderers from Gala give research 0.05 instead of 0.03) | 10 |
 | `care_for_aoaz` | Care for All Aoaz | friends_not_allies | – | 25,3 | 35 | Avail: gathering dark ≥ 40 or zin_einar_named; war_support 0.03; counsel +5 | 10 |
@@ -172,14 +172,14 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `stranger_from_islands` | A Stranger From the Islands | eldest_court / still_water / sun_harbour | – | 6,8 | 35 | Avail: zin_einar_stage ≥ 5; counsel +5; political_power 25 | 0; 200 when available |
-| `weeks_of_memory` | Weeks of Memory | stranger_from_islands | – | 5,9 | 14 | research [land_doctrine] 50% ×1; flag zin_gala_weeks_of_memory | 0; 200 when available |
-| `mirror_shows_a_name` | The Mirror Shows a Name | stranger_from_islands | – | 7,9 | 14 | clarity +20 (so the naming's cost of 30 leaves the Mirror usable); flag zin_gala_mirror_ready | 0; 200 when available |
-| `armour_and_sword` | Armour and Sword | weeks_of_memory / mirror_shows_a_name | – | 5,10 | 14 | Avail: zin_einar_stage = 5; equipment zin_elven_arms_equipment 500 (the arms of the Gift); flag zin_gala_gift_armour (Lorien's Gift: regard +5 more, proposed dependency) | 0; 150 when available |
-| `crew_of_many_peoples` | A Crew of Many Peoples | weeks_of_memory / mirror_shows_a_name | – | 7,10 | 14 | Avail: zin_einar_stage = 5; manpower 1000 (western friends, island navigators and Gala elves sign on); flag zin_gala_crew_chosen | 0; 150 when available |
-| `name_in_the_water` | The Name in the Water | armour_and_sword / crew_of_many_peoples | – | 6,11 | 14 | Avail: zin_einar_named; event zin_gala.11; stability 0.05; war_support 0.05 | 0; 200 when available |
-| `ship_sails_north` | The Ship Sails North | name_in_the_water | – | 6,12 | 35 | Avail: zin_einar_stage ≥ 6; political_power 50; counsel +10 | 0; 100 when available |
-| `bearer_of_glo` | Word From the North | ship_sails_north | – | 6,13 | 35 | Avail: zin_glo_with_einar; event zin_gala.12; war_support 0.05; counsel +5 | 0; 100 when available |
+| `stranger_from_islands` | A Stranger From the Islands | eldest_court / still_water / sun_harbour | – | 2,8 | 35 | Avail: zin_einar_stage ≥ 5; counsel +5; political_power 25 | 0; 200 when available |
+| `weeks_of_memory` | Weeks of Memory | stranger_from_islands | – | 1,9 | 14 | research [land_doctrine] 50% ×1; flag zin_gala_weeks_of_memory | 0; 200 when available |
+| `mirror_shows_a_name` | The Mirror Shows a Name | stranger_from_islands | – | 3,9 | 14 | clarity +20 (so the naming's cost of 30 leaves the Mirror usable); flag zin_gala_mirror_ready | 0; 200 when available |
+| `armour_and_sword` | Armour and Sword | weeks_of_memory / mirror_shows_a_name | – | 0,10 | 14 | Avail: zin_einar_stage = 5; equipment zin_elven_arms_equipment 500 (the arms of the Gift); flag zin_gala_gift_armour (Lorien's Gift: regard +5 more, proposed dependency) | 0; 150 when available |
+| `crew_of_many_peoples` | A Crew of Many Peoples | weeks_of_memory / mirror_shows_a_name | – | 2,10 | 14 | Avail: zin_einar_stage = 5; manpower 1000 (western friends, island navigators and Gala elves sign on); flag zin_gala_crew_chosen | 0; 150 when available |
+| `name_in_the_water` | The Name in the Water | armour_and_sword / crew_of_many_peoples | – | 0,11 | 14 | Avail: zin_einar_named; event zin_gala.11; stability 0.05; war_support 0.05 | 0; 200 when available |
+| `ship_sails_north` | The Ship Sails North | name_in_the_water | – | 0,12 | 35 | Avail: zin_einar_stage ≥ 6; political_power 50; counsel +10 | 0; 100 when available |
+| `bearer_of_glo` | Word From the North | ship_sails_north | – | 0,13 | 35 | Avail: zin_glo_with_einar; event zin_gala.12; war_support 0.05; counsel +5 | 0; 100 when available |
 
 ### Branch 9: The Old Lords Ride
 
@@ -187,13 +187,13 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `old_lords` | The Old Lords | voice_of_memory / wardsong_of_gala / king_beyond_ages | – | 13,8 | 70 | Avail: gathering dark ≥ 50 or zin_einar_named or zin_zol_rising; old lords +1; event zin_gala.13 | 30; ×5 after zin_zol_rising |
-| `summon_ancient_lords` | Summon the Ancient Lords | old_lords | – | 12,9 | 70 | old lords +1; political_power -50 | 20; ×5 after zin_zol_rising |
-| `spirits_who_remember` | Spirits Who Remember Dardan | old_lords | – | 14,9 | 70 | old lords +1 | 20; ×5 after zin_zol_rising |
-| `kings_last_armour` | The King's Last Armour | summon_ancient_lords / spirits_who_remember | – | 13,10 | 35 | add_spirit kings_last_armour_spirit | 20; ×5 after zin_zol_rising |
-| `ships_north_for_king` | Ships North for the King | spirits_who_remember | – | 15,10 | 35 | flag zin_gala_fleet_ready; navy_experience 10 | 10; ×5 after zin_zol_rising |
-| `what_death_cannot_end` | What Death Cannot End | kings_last_armour | – | 12,11 | 35 | Avail: zin_zol_rising; research [zin_cat_wards] 100% ×1 | 0; 200 when available |
-| `for_all_the_living` | For All the Living | kings_last_armour / ships_north_for_king | – | 14,11 | 35 | Avail: zin_zol_rising; flag zin_gala_ready_to_ride (old lords +1 when the King rides) | 0; 200 when available; hist ×1 |
+| `old_lords` | The Old Lords | voice_of_memory / wardsong_of_gala / king_beyond_ages | – | 15,8 | 70 | Avail: gathering dark ≥ 50 or zin_einar_named or zin_zol_rising; old lords +1; event zin_gala.13 | 30; ×5 after zin_zol_rising |
+| `summon_ancient_lords` | Summon the Ancient Lords | old_lords | – | 14,9 | 70 | old lords +1; political_power -50 | 20; ×5 after zin_zol_rising |
+| `spirits_who_remember` | Spirits Who Remember Dardan | old_lords | – | 16,9 | 70 | old lords +1 | 20; ×5 after zin_zol_rising |
+| `kings_last_armour` | The King's Last Armour | summon_ancient_lords / spirits_who_remember | – | 14,10 | 35 | add_spirit kings_last_armour_spirit | 20; ×5 after zin_zol_rising |
+| `ships_north_for_king` | Ships North for the King | spirits_who_remember | – | 16,10 | 35 | flag zin_gala_fleet_ready; navy_experience 10 | 10; ×5 after zin_zol_rising |
+| `what_death_cannot_end` | What Death Cannot End | kings_last_armour | – | 13,11 | 35 | Avail: zin_zol_rising; research [zin_cat_wards] 100% ×1 | 0; 200 when available |
+| `for_all_the_living` | For All the Living | kings_last_armour / ships_north_for_king | – | 15,11 | 35 | Avail: zin_zol_rising; flag zin_gala_ready_to_ride (old lords +1 when the King rides) | 0; 200 when available; hist ×1 |
 
 ### Branch 10: After the King
 
@@ -201,12 +201,12 @@ On 1 Thaw 4A 1748 every available focus concerns the court, the Mirror, ships, e
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `king_has_fallen` | The King Has Fallen | – | – | 20,9 | 35 | Avail: zin_lorien_dead; stability 0.10; political_power 100 | 0; 500 when available |
-| `keep_his_memory` | Keep His Memory | king_has_fallen | – | 19,10 | 70 | add_spirit his_memory | 100 when available |
-| `mirror_without_king` | The Mirror Without Its King | king_has_fallen | – | 21,10 | 35 | clarity +20; flag zin_gala_mirror_kept | 100 when available |
-| `gala_endures` | Gala Endures | keep_his_memory / mirror_without_king | – | 20,11 | 70 | swap_spirit zin_sun_king_fallen→gala_endures_spirit; counsel +10 | 100 |
-| `new_voice_at_noon` | A New Voice at Noon | gala_endures | – | 19,12 | 35 | concord +10; goodwill The Lands of Light | 50 |
-| `home_from_last_war` | Home From the Last War | gala_endures | – | 21,12 | 35 | Avail: not at war; if has flag zin_refusal_lifted: clear_flag zin_refusal_lifted and event zin_diplo.31 (an early return; otherwise the diplomacy spec returns Gala 365 days after its last war with a dark power); stability 0.05 | 50 |
+| `king_has_fallen` | The King Has Fallen | – | – | 19,9 | 35 | Avail: zin_lorien_dead; stability 0.10; political_power 100 | 0; 500 when available |
+| `keep_his_memory` | Keep His Memory | king_has_fallen | – | 18,10 | 70 | add_spirit his_memory | 100 when available |
+| `mirror_without_king` | The Mirror Without Its King | king_has_fallen | – | 20,10 | 35 | clarity +20; flag zin_gala_mirror_kept | 100 when available |
+| `gala_endures` | Gala Endures | keep_his_memory / mirror_without_king | – | 18,11 | 70 | swap_spirit zin_sun_king_fallen→gala_endures_spirit; counsel +10 | 100 |
+| `new_voice_at_noon` | A New Voice at Noon | gala_endures | – | 17,12 | 35 | concord +10; goodwill The Lands of Light | 50 |
+| `home_from_last_war` | Home From the Last War | gala_endures | – | 19,12 | 35 | Avail: not at war; if has flag zin_refusal_lifted: clear_flag zin_refusal_lifted and event zin_diplo.31 (an early return; otherwise the diplomacy spec returns Gala 365 days after its last war with a dark power); stability 0.05 | 50 |
 
 ## Implementation
 
@@ -357,7 +357,7 @@ With `zin_rule_historical_path = HISTORICAL`, factors marked "hist" apply. Dates
 
 1. The compiler builds `gala.json` with no errors: 82 focuses, unique positions, prerequisites above their focuses, the exclusions (*The King's Patience* / *The King's Warning*, *A Courteous Distance* / *Welcome the Healing Houses*, *Letters to Parim* / *The Refusal Holds*) symmetric, days multiples of 7 between 14 and 70, no `raw` block, no unknown modifier, effect, trigger or event; compiler checks 1–7 pass.
 2. Every focus icon is a catalog key and every event picture a picture key with the standard crop; `.11` uses no gated picture.
-3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` shows ten readable branches within 26 columns.
+3. The HOI4 Agent Tools focus inspector reports no errors; `hoi4_focus_render` shows ten readable branches within 27 columns.
 4. No focus of the tree ever creates a war goal, claim or war (offline scan of the compiled file).
 5. No focus name contains "Einar" or "son of Ein"; no focus description, tooltip or event text reachable before `zin_einar_named` contains them; none names Afrit before `zin_afrit_revealed` (compiler secret check).
 6. No text states a relationship between the Gala elves and the Sunhot elves (review checklist).

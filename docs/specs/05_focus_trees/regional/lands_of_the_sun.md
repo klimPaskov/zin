@@ -29,7 +29,7 @@ This spec defines the seven tier B focus trees of the Lands of the Sun: **The La
 - **Shorthands** as in the shared tree: **Oath +n** = `call zin_sun_add_concord(value = n)`; **Counsel +n** = `call zin_sun_add_gala_counsel(value = n)`; **Goodwill X** = `call zin_elves_goodwill(target = X)` (opinion modifier `zin_opinion_elven_goodwill` both ways); **Footholds ±n** = `call zin_afrit_add_footholds(value = n)`; **Drift X +n** = `call zin_politics_add_drift(IDEOLOGY = X, VALUE = n)`; **Clarity +n** = `call zin_sun_add_clarity(value = n)`. `research [cat] 50% ×1` is the compiler's `research` effect (bonus 0.5, one use) on a warfare category (`zin_cat_*`) or the economy's `industry`. Days are 70 unless marked 35d. **hist ×f** is an AI modifier while `check zin_rules_is_historical` holds. AI weights are `ai.base`; "100 when available" means base 100 with the focus's `available` as its gate.
 - **Prerequisites.** `a / b` is or, `a + b` is and; every prerequisite names a focus key of the same tree.
 - **Copied modules.** A tree that "copies S7" takes that module of [`shared_lands_of_the_sun`](../shared/shared_lands_of_the_sun.md) whole: same keys (ids `zin_regional_<name>_<key>`), same names, icons, effects, AI and inner prerequisites, `allow_branch` dropped unless stated, the root placed where this spec says and the other focuses at their shared offsets. A prerequisite on the shared root `under_the_sun` becomes the tree's root. Each tree's "Copied modules" table gives every copied focus's absolute position. Spirits are re-declared under the tree's prefix (`zin_regional_<name>_<key>`). The one shared event a copied module fires (`zin_shared_lands_of_the_sun.1`, from S5's `pilgrims_of_the_sea_of_gods`) is re-declared in the tree's own namespace with the shared text, as event `.2` of Poyang and `.4` of Elvana, so every effect fires an event of its own tree.
-- **Root.** Each tree's root sits at (10,0), except The Lands of Light's (12,0). The copied S10 sits with its root at (12,6) and uses rows 6 to 8 of columns 10 to 14 alone.
+- **Root.** Each tree's root sits in row 0, in column 7, except The Lands of Light's (10,0). The copied S10 sits with its root in row 6 and uses rows 6 to 8 alone within its own columns.
 - **Rulers** keep `<TAG>_zin_ruler`. New proper names come from `zin_name_<key>` keys. Events use the namespace `zin_regional_<name>`.
 
 ### Overview
@@ -69,16 +69,16 @@ Radiant Speaker Soyan (`<The Lands of Light>_zin_ruler`), Light `zin_light_sanct
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: The Radiant Seat | 12 | 0 | 1 | start |
+| Root: The Radiant Seat | 10 | 0 | 1 | start |
 | A. The Radiant Speaker | 0–3 | 1–3 | 5 | start |
-| B. Presidency of the Noon Council | 4–8 | 1–4 | 8 | `zin_sun_noon_council` |
-| C. The Sun Guard | 11–13 | 1–4 | 6 | start; one focus needs danger |
-| D. The Eastern Border | 16–18 | 1–4 | 6 | start; two focuses need eastern war |
-| E. Sun-Blessed Fields (copy of S1) | 20–22 | 1–3 | 5 | start |
-| F. Priests From Afar (copy of S7) | 24–26 | 1–3 | 4 | start |
-| G. When Shadows Reach the Sun (copy of S10) | 10–14 | 6–8 | 5 | danger |
+| B. Presidency of the Noon Council | 3–6 | 1–5 | 8 | `zin_sun_noon_council` |
+| C. The Sun Guard | 8–10 | 1–4 | 6 | start; one focus needs danger |
+| D. The Eastern Border | 12–14 | 1–4 | 6 | start; two focuses need eastern war |
+| E. Sun-Blessed Fields (copy of S1) | 15–18 | 1–4 | 5 | start |
+| F. Priests From Afar (copy of S7) | 19–21 | 1–4 | 4 | start |
+| G. When Shadows Reach the Sun (copy of S10) | 9–13 | 6–8 | 5 | danger |
 
-- `the_radiant_seat` **The Radiant Seat** (12,0): political_power 50; stability 0.03. AI 100.
+- `the_radiant_seat` **The Radiant Seat** (10,0): political_power 50; stability 0.03. AI 100.
 
 **A. The Radiant Speaker.**
 
@@ -86,36 +86,36 @@ Radiant Speaker Soyan (`<The Lands of Light>_zin_ruler`), Light `zin_light_sanct
 - `the_bright_roads` **The Bright Roads** (3,1; ← the_radiant_seat): building infrastructure 1 @capital; building infrastructure 1 @random_owned. AI 30.
 - `halls_of_light` **Halls of Light** (0,2; ← the_radiant_speaker): political_power 75. AI 25.
 - `the_long_noon` **The Long Noon** (2,2; ← the_radiant_speaker / the_bright_roads): stability 0.05. AI 25.
-- `light_over_every_valley` **Light Over Every Valley** (1,3; ← halls_of_light / the_long_noon): swap_spirit radiant_speaker → light_over_valleys. AI 25.
+- `light_over_every_valley` **Light Over Every Valley** (0,3; ← halls_of_light / the_long_noon): swap_spirit radiant_speaker → light_over_valleys. AI 25.
 
 **B. Presidency of the Noon Council.**
 
-- `presidency_of_noon` **The Presidency of Noon** (6,1; ← the_radiant_seat; 35d): Avail: `global_flag` zin_sun_noon_council. Oath +5; political_power 50. AI 60.
-- `the_council_meets` **The Council Meets** (5,2; ← presidency_of_noon): event regional_the_lands_of_light.1. AI 40.
-- `a_guest_from_gala` **A Guest From Gala** (7,2; ← presidency_of_noon): Avail: exists Gala Elves. Goodwill Gala Elves; Counsel +5. AI 40; hist ×1.5.
-- `judges_of_quarrels` **Judges of Quarrels** (4,3; ← the_council_meets): call zin_regional_the_lands_of_light_settle_quarrels; Oath +3. AI 25.
-- `one_voice_at_noon` **One Voice at Noon** (6,3; ← the_council_meets / a_guest_from_gala): key focus.
-- `the_noon_charter` **The Noon Charter** (8,3; ← a_guest_from_gala): political_power 50; stability 0.03. AI 20.
-- `raise_the_noon_league` **Raise the Shadowless Noon** (5,4; ← judges_of_quarrels / one_voice_at_noon): key focus.
-- `first_among_the_sun_realms` **First Among the Sun Realms** (7,4; ← one_voice_at_noon / the_noon_charter): add_spirit first_among_sun_realms. AI 20.
+- `presidency_of_noon` **The Presidency of Noon** (5,1; ← the_radiant_seat; 35d): Avail: `global_flag` zin_sun_noon_council. Oath +5; political_power 50. AI 60.
+- `the_council_meets` **The Council Meets** (4,2; ← presidency_of_noon): event regional_the_lands_of_light.1. AI 40.
+- `a_guest_from_gala` **A Guest From Gala** (6,2; ← presidency_of_noon): Avail: exists Gala Elves. Goodwill Gala Elves; Counsel +5. AI 40; hist ×1.5.
+- `judges_of_quarrels` **Judges of Quarrels** (3,3; ← the_council_meets): call zin_regional_the_lands_of_light_settle_quarrels; Oath +3. AI 25.
+- `one_voice_at_noon` **One Voice at Noon** (5,3; ← the_council_meets / a_guest_from_gala): key focus.
+- `the_noon_charter` **The Noon Charter** (6,4; ← a_guest_from_gala): political_power 50; stability 0.03. AI 20.
+- `raise_the_noon_league` **Raise the Shadowless Noon** (3,4; ← judges_of_quarrels / one_voice_at_noon): key focus.
+- `first_among_the_sun_realms` **First Among the Sun Realms** (5,5; ← one_voice_at_noon / the_noon_charter): add_spirit first_among_sun_realms. AI 20.
 
 **C. The Sun Guard.**
 
-- `the_sun_guard` **The Sun Guard** (12,1; ← the_radiant_seat): add_spirit sun_guard; army_experience 5. AI 30.
-- `the_tall_spears` **The Tall Spears** (11,2; ← the_sun_guard): research [zin_cat_arms] 50% ×1. AI 20.
-- `ballistae_of_the_sun` **Ballistae of the Sun** (13,2; ← the_sun_guard): research [zin_cat_siege] 50% ×1. AI 15.
-- `watch_over_gala` **Watch Over Gala** (11,3; ← the_tall_spears): key focus.
-- `the_guard_drills` **The Guard Drills** (13,3; ← ballistae_of_the_sun): army_experience 10. AI 15.
-- `the_sun_guard_rides` **The Sun Guard Rides** (12,4; ← watch_over_gala / the_guard_drills): swap_spirit sun_guard → sun_guard_rides. AI 15; ×4 if `zin_sun_noon_league` is set.
+- `the_sun_guard` **The Sun Guard** (9,1; ← the_radiant_seat): add_spirit sun_guard; army_experience 5. AI 30.
+- `the_tall_spears` **The Tall Spears** (8,2; ← the_sun_guard): research [zin_cat_arms] 50% ×1. AI 20.
+- `ballistae_of_the_sun` **Ballistae of the Sun** (10,2; ← the_sun_guard): research [zin_cat_siege] 50% ×1. AI 15.
+- `watch_over_gala` **Watch Over Gala** (8,3; ← the_tall_spears): key focus.
+- `the_guard_drills` **The Guard Drills** (10,3; ← ballistae_of_the_sun): army_experience 10. AI 15.
+- `the_sun_guard_rides` **The Sun Guard Rides** (8,4; ← watch_over_gala / the_guard_drills): swap_spirit sun_guard → sun_guard_rides. AI 15; ×4 if `zin_sun_noon_league` is set.
 
 **D. The Eastern Border.** The Lands of Light meets the East Lands at Alerhia and Miaed.
 
-- `the_eastern_border` **The Eastern Border** (17,1; ← the_radiant_seat; 35d): political_power 25; tooltip "Our valleys end where the eastern courts begin." AI 30.
-- `traders_from_alerhia` **Traders From Alerhia** (16,2; ← the_eastern_border): Avail: exists Alerhia; not at war with Alerhia. Goodwill Alerhia; political_power 50. AI 25.
-- `the_passes_of_miaed` **The Passes of Miaed** (18,2; ← the_eastern_border): Avail: exists Miaed; not at war with Miaed. non_aggression Miaed. AI 20.
-- `border_forts_of_light` **Border Forts of Light** (16,3; ← traders_from_alerhia / the_passes_of_miaed): call zin_regional_the_lands_of_light_fortify_east. AI 10; ×5 after `zin_eastern_invasion`.
-- `watch_the_rift_war` **Watch the Rift War** (18,3; ← the_passes_of_miaed): Avail: `global_flag` zin_eastern_invasion. add_spirit eastern_watch; war_support 0.05. AI 100 when available.
-- `no_eastern_banner_here` **No Eastern Banner Here** (17,4; ← border_forts_of_light / watch_the_rift_war): Avail: `zin_eastern_invasion` or `zin_afrit_king_of_east`. building bunker 1 @capital; Oath +5. AI 100 when available.
+- `the_eastern_border` **The Eastern Border** (13,1; ← the_radiant_seat; 35d): political_power 25; tooltip "Our valleys end where the eastern courts begin." AI 30.
+- `traders_from_alerhia` **Traders From Alerhia** (12,2; ← the_eastern_border): Avail: exists Alerhia; not at war with Alerhia. Goodwill Alerhia; political_power 50. AI 25.
+- `the_passes_of_miaed` **The Passes of Miaed** (14,2; ← the_eastern_border): Avail: exists Miaed; not at war with Miaed. non_aggression Miaed. AI 20.
+- `border_forts_of_light` **Border Forts of Light** (12,3; ← traders_from_alerhia / the_passes_of_miaed): call zin_regional_the_lands_of_light_fortify_east. AI 10; ×5 after `zin_eastern_invasion`.
+- `watch_the_rift_war` **Watch the Rift War** (14,3; ← the_passes_of_miaed): Avail: `global_flag` zin_eastern_invasion. add_spirit eastern_watch; war_support 0.05. AI 100 when available.
+- `no_eastern_banner_here` **No Eastern Banner Here** (12,4; ← border_forts_of_light / watch_the_rift_war): Avail: `zin_eastern_invasion` or `zin_afrit_king_of_east`. building bunker 1 @capital; Oath +5. AI 100 when available.
 
 **E. Copy of S1:** root `sun_terraces` at (21,1). **F. Copy of S7:** root `priests_from_afar` at (25,1). **G. Copy of S10:** root `when_shadows_reach_the_sun` at (12,6). Outside prerequisites become the root.
 
@@ -312,40 +312,40 @@ Keeper Aldoreth of the High Places (`<Godland>_zin_ruler`, proposed), Light `zin
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: The High Places | 10 | 0 | 1 | start |
+| Root: The High Places | 7 | 0 | 1 | start |
 | A. The Keepers' Court | 0–2 | 1–4 | 5 | start |
-| B. The Old Stones | 4–8 | 1–4 | 7 | start |
-| C. Stones and Quarries | 9–11 | 1–3 | 4 | start |
-| D. The Noon Council (copy of S2) | 14–16 | 1–4 | 6 | start (Godland is Sunhot) |
-| E. Priests From Afar (copy of S7) | 18–20 | 1–3 | 4 | start |
-| F. When Shadows Reach the Sun (copy of S10) | 10–14 | 6–8 | 5 | danger |
+| B. The Old Stones | 2–4 | 3–6 | 7 | start |
+| C. Stones and Quarries | 4–6 | 1–3 | 4 | start |
+| D. The Noon Council (copy of S2) | 8–11 | 1–4 | 6 | start (Godland is Sunhot) |
+| E. Priests From Afar (copy of S7) | 12–14 | 1–3 | 4 | start |
+| F. When Shadows Reach the Sun (copy of S10) | 5–9 | 6–8 | 5 | danger |
 
-- `the_high_places` **The High Places** (10,0): political_power 50; stability 0.02. AI 100.
+- `the_high_places` **The High Places** (7,0): political_power 50; stability 0.02. AI 100.
 
 **A. The Keepers' Court.**
 
 - `keeper_aldoreth` **The Keeper of the High Places** (1,1; ← the_high_places): add_spirit keepers_court. AI 40.
 - `the_keepers_law` **The Keepers' Law** (0,2; ← keeper_aldoreth): stability 0.03. AI 25.
 - `the_four_lands` **The Four Lands** (2,2; ← keeper_aldoreth): building infrastructure 1 @random_owned. AI 25.
-- `the_keepers_council` **The Keepers' Council** (1,3; ← the_keepers_law / the_four_lands): political_power 75. AI 20.
-- `the_long_keeping` **The Long Keeping** (1,4; ← the_keepers_council): swap_spirit keepers_court → long_keeping. AI 20.
+- `the_keepers_council` **The Keepers' Council** (0,3; ← the_keepers_law / the_four_lands): political_power 75. AI 20.
+- `the_long_keeping` **The Long Keeping** (0,4; ← the_keepers_council): swap_spirit keepers_court → long_keeping. AI 20.
 
 **B. The Old Stones.**
 
-- `the_old_stones` **The Old Stones** (6,1; ← the_high_places; 35d): event regional_godland.1. AI 35.
-- `stone_readers` **The Stone-Readers** (5,2; ← the_old_stones): research [industry] 50% ×1. AI 20.
-- `the_sanctuary_paths` **The Sanctuary Paths** (7,2; ← the_old_stones): building infrastructure 1 @capital. AI 20.
-- `pilgrims_to_the_high_places` **Pilgrims to the High Places** (5,3; ← stone_readers / the_sanctuary_paths): stability 0.03; Oath +2. AI 25.
-- `the_hidden_terraces` **The Hidden Terraces** (7,3; ← the_sanctuary_paths): building industrial_complex 1 @random_owned. AI 20.
-- `songs_of_the_old_stones` **Songs of the Old Stones** (6,4; ← pilgrims_to_the_high_places / the_hidden_terraces): add_spirit songs_of_stones. AI 20.
-- `carry_the_stones_tale_to_gala` **Carry the Stones' Tale to Gala** (8,4; ← the_hidden_terraces; 35d): Avail: exists Gala Elves. Counsel +3; research [industry] 30% ×1; tooltip "A tale too old for anyone here to explain." AI 15.
+- `the_old_stones` **The Old Stones** (3,3; ← the_high_places; 35d): event regional_godland.1. AI 35.
+- `stone_readers` **The Stone-Readers** (2,4; ← the_old_stones): research [industry] 50% ×1. AI 20.
+- `the_sanctuary_paths` **The Sanctuary Paths** (4,4; ← the_old_stones): building infrastructure 1 @capital. AI 20.
+- `pilgrims_to_the_high_places` **Pilgrims to the High Places** (2,5; ← stone_readers / the_sanctuary_paths): stability 0.03; Oath +2. AI 25.
+- `the_hidden_terraces` **The Hidden Terraces** (4,5; ← the_sanctuary_paths): building industrial_complex 1 @random_owned. AI 20.
+- `songs_of_the_old_stones` **Songs of the Old Stones** (2,6; ← pilgrims_to_the_high_places / the_hidden_terraces): add_spirit songs_of_stones. AI 20.
+- `carry_the_stones_tale_to_gala` **Carry the Stones' Tale to Gala** (4,6; ← the_hidden_terraces; 35d): Avail: exists Gala Elves. Counsel +3; research [industry] 30% ×1; tooltip "A tale too old for anyone here to explain." AI 15.
 
 **C. Stones and Quarries.**
 
-- `white_stone_quarries` **White Stone Quarries** (10,1; ← the_high_places): building industrial_complex 1 @capital. AI 30.
-- `masons_of_godland` **Masons of Godland** (9,2; ← white_stone_quarries): political_power 50; add_spirit masons. AI 20.
-- `the_stone_roads` **The Stone Roads** (11,2; ← white_stone_quarries): building infrastructure 1 @random_owned. AI 20.
-- `walls_of_the_high_places` **Walls of the High Places** (10,3; ← masons_of_godland / the_stone_roads): building bunker 1 @capital; research [zin_cat_walls] 50% ×1. AI 15; ×3 when `zin_sun_league_needed`.
+- `white_stone_quarries` **White Stone Quarries** (5,1; ← the_high_places): building industrial_complex 1 @capital. AI 30.
+- `masons_of_godland` **Masons of Godland** (6,2; ← white_stone_quarries): political_power 50; add_spirit masons. AI 20.
+- `the_stone_roads` **The Stone Roads** (4,2; ← white_stone_quarries): building infrastructure 1 @random_owned. AI 20.
+- `walls_of_the_high_places` **Walls of the High Places** (6,3; ← masons_of_godland / the_stone_roads): building bunker 1 @capital; research [zin_cat_walls] 50% ×1. AI 15; ×3 when `zin_sun_league_needed`.
 
 **D. Copy of S2:** root `a_seat_at_noon` at (15,1). **E. Copy of S7:** root at (19,1). **F. Copy of S10:** root at (12,6).
 
@@ -416,41 +416,41 @@ Tide-Speaker Hengara (`<Hengyang>_zin_ruler`, proposed), Light `zin_light_sanctu
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: The Archipelago Council | 10 | 0 | 1 | start |
+| Root: The Archipelago Council | 7 | 0 | 1 | start |
 | A. The Tide-Speaker | 0–2 | 1–4 | 5 | start |
-| B. The Sun-Sea Fleets | 4–8 | 1–4 | 7 | start; one focus needs the League |
-| C. Sea Roads to the Isles | 9–11 | 1–4 | 5 | start |
-| D. The Noon Council (copy of S2) | 14–16 | 1–4 | 6 | start |
-| E. Priests From Afar (copy of S7) | 18–20 | 1–3 | 4 | start |
-| F. When Shadows Reach the Sun (copy of S10) | 10–14 | 6–8 | 5 | danger |
+| B. The Sun-Sea Fleets | 2–4 | 3–6 | 7 | start; one focus needs the League |
+| C. Sea Roads to the Isles | 4–6 | 1–4 | 5 | start |
+| D. The Noon Council (copy of S2) | 8–11 | 1–4 | 6 | start |
+| E. Priests From Afar (copy of S7) | 12–14 | 1–3 | 4 | start |
+| F. When Shadows Reach the Sun (copy of S10) | 5–9 | 6–8 | 5 | danger |
 
-- `the_archipelago_council` **The Archipelago Council** (10,0): political_power 50; stability 0.02. AI 100.
+- `the_archipelago_council` **The Archipelago Council** (7,0): political_power 50; stability 0.02. AI 100.
 
 **A. The Tide-Speaker.**
 
 - `tide_speaker_hengara` **The Tide-Speaker** (1,1; ← the_archipelago_council): add_spirit tide_speaker. AI 40.
 - `the_three_isles` **The Three Isles** (0,2; ← tide_speaker_hengara): building infrastructure 1 @random_owned. AI 25.
 - `the_isle_councils` **The Isle Councils** (2,2; ← tide_speaker_hengara): stability 0.03. AI 25.
-- `voices_of_the_tides` **Voices of the Tides** (1,3; ← the_three_isles / the_isle_councils): political_power 75. AI 20.
-- `the_tide_charter` **The Tide Charter** (1,4; ← voices_of_the_tides): swap_spirit tide_speaker → tide_charter. AI 20.
+- `voices_of_the_tides` **Voices of the Tides** (0,3; ← the_three_isles / the_isle_councils): political_power 75. AI 20.
+- `the_tide_charter` **The Tide Charter** (0,4; ← voices_of_the_tides): swap_spirit tide_speaker → tide_charter. AI 20.
 
 **B. The Sun-Sea Fleets.**
 
-- `the_sun_sea_fleets` **The Sun-Sea Fleets** (6,1; ← the_archipelago_council): building dockyard 1 @random_coastal; navy_experience 5. AI 35.
-- `elven_hulls_of_hengyang` **Elven Hulls of Hengyang** (5,2; ← the_sun_sea_fleets): research [zin_cat_galleys] 50% ×1. AI 25.
-- `harbour_of_the_three_isles` **Harbour of the Three Isles** (7,2; ← the_sun_sea_fleets): building naval_base 1 @random_coastal. AI 25.
-- `the_white_fleet` **The White Fleet** (5,3; ← elven_hulls_of_hengyang): research [zin_cat_warships] 50% ×1. AI 20.
-- `pilots_of_the_sun_sea` **Pilots of the Sun-Sea** (7,3; ← harbour_of_the_three_isles): navy_experience 10. AI 20.
-- `masters_of_the_sun_sea` **Masters of the Sun-Sea** (6,4; ← the_white_fleet / pilots_of_the_sun_sea): add_spirit sun_sea_masters. AI 20.
-- `ships_with_the_league` **Ships With the League** (8,4; ← pilots_of_the_sun_sea; 35d): Avail: `global_flag` zin_sun_noon_league. navy_experience 15; war_support 0.03. AI 100 when available.
+- `the_sun_sea_fleets` **The Sun-Sea Fleets** (3,3; ← the_archipelago_council): building dockyard 1 @random_coastal; navy_experience 5. AI 35.
+- `elven_hulls_of_hengyang` **Elven Hulls of Hengyang** (2,4; ← the_sun_sea_fleets): research [zin_cat_galleys] 50% ×1. AI 25.
+- `harbour_of_the_three_isles` **Harbour of the Three Isles** (4,4; ← the_sun_sea_fleets): building naval_base 1 @random_coastal. AI 25.
+- `the_white_fleet` **The White Fleet** (2,5; ← elven_hulls_of_hengyang): research [zin_cat_warships] 50% ×1. AI 20.
+- `pilots_of_the_sun_sea` **Pilots of the Sun-Sea** (4,5; ← harbour_of_the_three_isles): navy_experience 10. AI 20.
+- `masters_of_the_sun_sea` **Masters of the Sun-Sea** (2,6; ← the_white_fleet / pilots_of_the_sun_sea): add_spirit sun_sea_masters. AI 20.
+- `ships_with_the_league` **Ships With the League** (4,6; ← pilots_of_the_sun_sea; 35d): Avail: `global_flag` zin_sun_noon_league. navy_experience 15; war_support 0.03. AI 100 when available.
 
 **C. Sea Roads to the Isles.**
 
-- `sea_roads_to_the_isles` **Sea Roads to the Isles** (10,1; ← the_archipelago_council): political_power 25; navy_experience 5. AI 30.
-- `trade_with_the_southern_isles` **Trade With the Southern Isles** (9,2; ← sea_roads_to_the_isles): political_power 50; call zin_shared_lands_of_the_sun_islands_goodwill. AI 25.
-- `tales_from_the_isles` **Tales From the Isles** (11,2; ← sea_roads_to_the_isles): research [industry] 50% ×1. AI 20.
-- `the_saying_of_the_isles` **The Saying of the Isles** (10,3; ← trade_with_the_southern_isles / tales_from_the_isles; 35d): event regional_hengyang.1. AI 25.
-- `a_harbour_for_strangers` **A Harbour for Strangers** (10,4; ← the_saying_of_the_isles): building naval_base 1 @random_coastal; if `zin_einar_stage` = 6: call zin_einar_add_regard(value = 10). AI 20; ×3 when `zin_einar_stage` = 6.
+- `sea_roads_to_the_isles` **Sea Roads to the Isles** (5,1; ← the_archipelago_council): political_power 25; navy_experience 5. AI 30.
+- `trade_with_the_southern_isles` **Trade With the Southern Isles** (6,2; ← sea_roads_to_the_isles): political_power 50; call zin_shared_lands_of_the_sun_islands_goodwill. AI 25.
+- `tales_from_the_isles` **Tales From the Isles** (4,2; ← sea_roads_to_the_isles): research [industry] 50% ×1. AI 20.
+- `the_saying_of_the_isles` **The Saying of the Isles** (6,3; ← trade_with_the_southern_isles / tales_from_the_isles; 35d): event regional_hengyang.1. AI 25.
+- `a_harbour_for_strangers` **A Harbour for Strangers** (6,4; ← the_saying_of_the_isles): building naval_base 1 @random_coastal; if `zin_einar_stage` = 6: call zin_einar_add_regard(value = 10). AI 20; ×3 when `zin_einar_stage` = 6.
 
 **D. Copy of S2:** root at (15,1). **E. Copy of S7:** root at (19,1). **F. Copy of S10:** root at (12,6).
 
@@ -521,34 +521,34 @@ Speaker Vinael of the Two Shores (`<Elvana>_zin_ruler`, proposed), Light `zin_li
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: Elvana and Elvini | 10 | 0 | 1 | start |
+| Root: Elvana and Elvini | 7 | 0 | 1 | start |
 | A. The Two Shores United | 0–2 | 1–4 | 5 | start |
-| B. The Markets of Elvana | 4–8 | 1–4 | 8 | start |
-| C. The Noon Council (copy of S2) | 11–13 | 1–4 | 6 | start |
-| D. The Sea of Gods (copy of S5) | 15–17 | 1–3 | 4 | coastal state (`allow_branch` kept) |
-| E. Priests From Afar (copy of S7) | 19–21 | 1–3 | 4 | start |
-| F. When Shadows Reach the Sun (copy of S10) | 10–14 | 6–8 | 5 | danger |
+| B. The Markets of Elvana | 1–5 | 3–6 | 8 | start |
+| C. The Noon Council (copy of S2) | 8–10 | 1–5 | 6 | start |
+| D. The Sea of Gods (copy of S5) | 4–6 | 1–3 | 4 | coastal state (`allow_branch` kept) |
+| E. Priests From Afar (copy of S7) | 12–14 | 1–3 | 4 | start |
+| F. When Shadows Reach the Sun (copy of S10) | 5–9 | 6–8 | 5 | danger |
 
-- `elvana_and_elvini` **Elvana and Elvini** (10,0): political_power 50; stability 0.02. AI 100.
+- `elvana_and_elvini` **Elvana and Elvini** (7,0): political_power 50; stability 0.02. AI 100.
 
 **A. The Two Shores United.**
 
 - `speaker_of_two_shores` **The Speaker of Two Shores** (1,1; ← elvana_and_elvini): add_spirit two_shores_speaker. AI 40.
 - `the_union_feast` **The Union Feast** (0,2; ← speaker_of_two_shores; 35d): event regional_elvana.1. AI 25.
 - `elvini_remembers` **Elvini Remembers** (2,2; ← speaker_of_two_shores): stability 0.03. AI 25.
-- `one_council_two_shores` **One Council, Two Shores** (1,3; ← the_union_feast / elvini_remembers): political_power 75. AI 20.
-- `the_union_endures` **The Union Endures** (1,4; ← one_council_two_shores): swap_spirit two_shores_speaker → union_endures. AI 20.
+- `one_council_two_shores` **One Council, Two Shores** (0,3; ← the_union_feast / elvini_remembers): political_power 75. AI 20.
+- `the_union_endures` **The Union Endures** (0,4; ← one_council_two_shores): swap_spirit two_shores_speaker → union_endures. AI 20.
 
 **B. The Markets of Elvana.** **Mutual exclusions:** `undercut_igara` / `a_fair_market_with_igara`.
 
-- `markets_of_elvana` **The Markets of Elvana** (6,1; ← elvana_and_elvini): building industrial_complex 1 @capital. AI 35.
-- `the_rival_at_igara` **The Rival at Igara** (5,2; ← markets_of_elvana; 35d): Avail: exists Igara. event regional_elvana.2. AI 30.
-- `the_sun_fairs` **The Sun Fairs** (7,2; ← markets_of_elvana): add_spirit sun_fairs. AI 25.
-- `undercut_igara` **Undercut Igara** (4,3; ← the_rival_at_igara; ✕ a_fair_market_with_igara): political_power 75; Oath −2. AI 15.
-- `a_fair_market_with_igara` **A Fair Market With Igara** (6,3; ← the_rival_at_igara; ✕ undercut_igara): Goodwill Igara; Oath +3; political_power 25. AI 25; hist ×1.5.
-- `ask_gala_to_judge` **Ask Gala to Judge** (8,3; ← the_sun_fairs; 35d): Avail: exists Gala Elves; exists Igara. event_for Gala Elves regional_elvana.3. AI 15.
-- `merchant_houses_of_elvana` **Merchant Houses of Elvana** (5,4; ← undercut_igara / a_fair_market_with_igara): add_spirit merchant_houses. AI 20.
-- `the_first_market_of_the_sun` **The First Market of the Sun** (7,4; ← a_fair_market_with_igara / ask_gala_to_judge / the_sun_fairs): political_power 50; stability 0.03. AI 20.
+- `markets_of_elvana` **The Markets of Elvana** (3,3; ← elvana_and_elvini): building industrial_complex 1 @capital. AI 35.
+- `the_rival_at_igara` **The Rival at Igara** (2,4; ← markets_of_elvana; 35d): Avail: exists Igara. event regional_elvana.2. AI 30.
+- `the_sun_fairs` **The Sun Fairs** (5,4; ← markets_of_elvana): add_spirit sun_fairs. AI 25.
+- `undercut_igara` **Undercut Igara** (1,5; ← the_rival_at_igara; ✕ a_fair_market_with_igara): political_power 75; Oath −2. AI 15.
+- `a_fair_market_with_igara` **A Fair Market With Igara** (3,5; ← the_rival_at_igara; ✕ undercut_igara): Goodwill Igara; Oath +3; political_power 25. AI 25; hist ×1.5.
+- `ask_gala_to_judge` **Ask Gala to Judge** (5,5; ← the_sun_fairs; 35d): Avail: exists Gala Elves; exists Igara. event_for Gala Elves regional_elvana.3. AI 15.
+- `merchant_houses_of_elvana` **Merchant Houses of Elvana** (2,6; ← undercut_igara / a_fair_market_with_igara): add_spirit merchant_houses. AI 20.
+- `the_first_market_of_the_sun` **The First Market of the Sun** (4,6; ← a_fair_market_with_igara / ask_gala_to_judge / the_sun_fairs): political_power 50; stability 0.03. AI 20.
 
 **C. Copy of S2:** root at (12,1). **D. Copy of S5:** root at (16,1). **E. Copy of S7:** root at (20,1). **F. Copy of S10:** root at (12,6).
 
@@ -623,41 +623,41 @@ Steward Odun of Goodin (`<Goodin>_zin_ruler`, proposed), Wild `zin_wild_freehold
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: The Sunfolk Steadings | 10 | 0 | 1 | start |
+| Root: The Sunfolk Steadings | 7 | 0 | 1 | start |
 | A. The Steward and the Moot | 0–2 | 1–4 | 5 | start |
-| B. Men Among the Sunhot | 4–8 | 1–4 | 6 | start |
-| C. Caravans and Spears | 10–12 | 1–4 | 6 | start |
-| D. Sun-Blessed Fields (copy of S1) | 14–16 | 1–3 | 5 | start |
-| E. Priests From Afar (copy of S7) | 18–20 | 1–3 | 4 | start |
-| F. When Shadows Reach the Sun (copy of S10) | 10–14 | 6–8 | 5 | danger |
+| B. Men Among the Sunhot | 2–4 | 4–7 | 6 | start |
+| C. Caravans and Spears | 4–6 | 1–4 | 6 | start |
+| D. Sun-Blessed Fields (copy of S1) | 11–14 | 1–3 | 5 | start |
+| E. Priests From Afar (copy of S7) | 8–10 | 1–3 | 4 | start |
+| F. When Shadows Reach the Sun (copy of S10) | 5–9 | 6–8 | 5 | danger |
 
-- `the_sunfolk_steadings` **The Sunfolk Steadings** (10,0): political_power 50; stability 0.02. AI 100.
+- `the_sunfolk_steadings` **The Sunfolk Steadings** (7,0): political_power 50; stability 0.02. AI 100.
 
 **A. The Steward and the Moot.**
 
 - `steward_odun` **The Steward** (1,1; ← the_sunfolk_steadings): add_spirit steward_of_goodin. AI 40.
 - `the_steading_moot` **The Steading Moot** (0,2; ← steward_odun): Drift wild +3; stability 0.02. AI 25.
 - `sunfolk_customs` **Sunfolk Customs** (2,2; ← steward_odun): stability 0.03. AI 25.
-- `the_sunfolk_way` **The Sunfolk Way** (1,3; ← the_steading_moot / sunfolk_customs): political_power 50. AI 20.
-- `the_steadings_endure` **The Steadings Endure** (1,4; ← the_sunfolk_way): swap_spirit steward_of_goodin → steadings_endure. AI 20.
+- `the_sunfolk_way` **The Sunfolk Way** (0,3; ← the_steading_moot / sunfolk_customs): political_power 50. AI 20.
+- `the_steadings_endure` **The Steadings Endure** (0,4; ← the_sunfolk_way): swap_spirit steward_of_goodin → steadings_endure. AI 20.
 
 **B. Men Among the Sunhot.**
 
-- `men_among_the_tall` **Men Among the Tall** (6,1; ← the_sunfolk_steadings; 35d): political_power 25. AI 35.
-- `gifts_to_the_lands_of_light` **Gifts to the Lands of Light** (5,2; ← men_among_the_tall): Avail: exists The Lands of Light. Goodwill The Lands of Light; political_power −10. AI 25.
-- `a_guest_seat_at_noon` **A Guest's Seat at Noon** (7,2; ← men_among_the_tall; 35d): Avail: `zin_sun_noon_council`; exists The Lands of Light. event_for The Lands of Light regional_goodin.1. AI 25.
-- `neighbours_of_goodton_and_guuden` **Neighbours of Goodton and Guuden** (5,3; ← gifts_to_the_lands_of_light): non_aggression Goodton (if it exists); non_aggression Guuden (if it exists); stability 0.02. AI 25.
-- `sunfolk_and_sunhot` **Sunfolk and Sunhot** (7,3; ← a_guest_seat_at_noon): stability 0.03; if flag zin_regional_goodin_guest_seat: Oath +2 and political_power 25. AI 20.
-- `the_tall_folks_trust` **The Tall Folk's Trust** (6,4; ← neighbours_of_goodton_and_guuden / sunfolk_and_sunhot): add_spirit tall_folks_trust. AI 20.
+- `men_among_the_tall` **Men Among the Tall** (3,4; ← the_sunfolk_steadings; 35d): political_power 25. AI 35.
+- `gifts_to_the_lands_of_light` **Gifts to the Lands of Light** (2,5; ← men_among_the_tall): Avail: exists The Lands of Light. Goodwill The Lands of Light; political_power −10. AI 25.
+- `a_guest_seat_at_noon` **A Guest's Seat at Noon** (4,5; ← men_among_the_tall; 35d): Avail: `zin_sun_noon_council`; exists The Lands of Light. event_for The Lands of Light regional_goodin.1. AI 25.
+- `neighbours_of_goodton_and_guuden` **Neighbours of Goodton and Guuden** (2,6; ← gifts_to_the_lands_of_light): non_aggression Goodton (if it exists); non_aggression Guuden (if it exists); stability 0.02. AI 25.
+- `sunfolk_and_sunhot` **Sunfolk and Sunhot** (4,6; ← a_guest_seat_at_noon): stability 0.03; if flag zin_regional_goodin_guest_seat: Oath +2 and political_power 25. AI 20.
+- `the_tall_folks_trust` **The Tall Folk's Trust** (2,7; ← neighbours_of_goodton_and_guuden / sunfolk_and_sunhot): add_spirit tall_folks_trust. AI 20.
 
 **C. Caravans and Spears.**
 
-- `caravans_of_the_sunfolk` **Caravans of the Sunfolk** (11,1; ← the_sunfolk_steadings): add_spirit sunfolk_caravans. AI 30.
-- `markets_beyond_the_sun` **Markets Beyond the Sun** (10,2; ← caravans_of_the_sunfolk; 35d): political_power 50. AI 20.
-- `hired_spears_of_goodin` **Hired Spears of Goodin** (12,2; ← caravans_of_the_sunfolk): manpower 500; army_experience 5. AI 20.
-- `sunfolk_bows` **Sunfolk Bows** (10,3; ← markets_beyond_the_sun / hired_spears_of_goodin): research [zin_cat_bows] 50% ×1. AI 15.
-- `the_spear_companies` **The Spear Companies** (12,3; ← hired_spears_of_goodin): add_spirit spear_companies. AI 15.
-- `captains_of_the_sunfolk` **Captains of the Sunfolk** (11,4; ← sunfolk_bows / the_spear_companies): army_experience 10. AI 15.
+- `caravans_of_the_sunfolk` **Caravans of the Sunfolk** (5,1; ← the_sunfolk_steadings): add_spirit sunfolk_caravans. AI 30.
+- `markets_beyond_the_sun` **Markets Beyond the Sun** (4,2; ← caravans_of_the_sunfolk; 35d): political_power 50. AI 20.
+- `hired_spears_of_goodin` **Hired Spears of Goodin** (6,2; ← caravans_of_the_sunfolk): manpower 500; army_experience 5. AI 20.
+- `sunfolk_bows` **Sunfolk Bows** (4,3; ← markets_beyond_the_sun / hired_spears_of_goodin): research [zin_cat_bows] 50% ×1. AI 15.
+- `the_spear_companies` **The Spear Companies** (6,3; ← hired_spears_of_goodin): add_spirit spear_companies. AI 15.
+- `captains_of_the_sunfolk` **Captains of the Sunfolk** (6,4; ← sunfolk_bows / the_spear_companies): army_experience 10. AI 15.
 
 **D. Copy of S1:** root at (15,1). **E. Copy of S7:** root at (19,1). **F. Copy of S10:** root at (12,6); its `the_realms_close_ranks` is never available to Goodin (the League admits only Sunhot and elven realms) and stays as a visible dead end with its availability tooltip.
 
@@ -729,40 +729,40 @@ Cloud-Warden Ithrael (`<Heaven>_zin_ruler`, proposed), Light `zin_light_sanctuar
 
 | Branch | Columns | Rows | Focuses | Opens |
 | --- | --- | --- | ---: | --- |
-| Root: The High Terraces | 10 | 0 | 1 | start |
+| Root: The High Terraces | 7 | 0 | 1 | start |
 | A. The Cloud-Warden | 0–2 | 1–4 | 5 | start |
-| B. Watchers of the Sky | 4–8 | 1–4 | 7 | start |
-| C. Pilgrims to Heaven | 10–12 | 1–3 | 4 | start |
-| D. The Noon Council (copy of S2) | 14–16 | 1–4 | 6 | start |
-| E. Priests From Afar (copy of S7) | 18–20 | 1–3 | 4 | start |
-| F. When Shadows Reach the Sun (copy of S10) | 10–14 | 6–8 | 5 | danger |
+| B. Watchers of the Sky | 2–4 | 3–6 | 7 | start |
+| C. Pilgrims to Heaven | 4–6 | 1–3 | 4 | start |
+| D. The Noon Council (copy of S2) | 8–11 | 1–4 | 6 | start |
+| E. Priests From Afar (copy of S7) | 12–14 | 1–3 | 4 | start |
+| F. When Shadows Reach the Sun (copy of S10) | 5–9 | 6–8 | 5 | danger |
 
-- `the_high_terraces` **The High Terraces** (10,0): political_power 50; stability 0.02. AI 100.
+- `the_high_terraces` **The High Terraces** (7,0): political_power 50; stability 0.02. AI 100.
 
 **A. The Cloud-Warden.**
 
 - `cloud_warden_ithrael` **The Cloud-Warden** (1,1; ← the_high_terraces): add_spirit cloud_warden. AI 40.
 - `terraces_above_the_clouds` **Terraces Above the Clouds** (0,2; ← cloud_warden_ithrael): building infrastructure 1 @capital. AI 25.
 - `the_wardens_hall` **The Warden's Hall** (2,2; ← cloud_warden_ithrael): political_power 50. AI 25.
-- `the_still_air` **The Still Air** (1,3; ← terraces_above_the_clouds / the_wardens_hall): stability 0.05. AI 20.
-- `heaven_keeps_its_peace` **Heaven Keeps Its Peace** (1,4; ← the_still_air): swap_spirit cloud_warden → heavens_peace. AI 20.
+- `the_still_air` **The Still Air** (0,3; ← terraces_above_the_clouds / the_wardens_hall): stability 0.05. AI 20.
+- `heaven_keeps_its_peace` **Heaven Keeps Its Peace** (0,4; ← the_still_air): swap_spirit cloud_warden → heavens_peace. AI 20.
 
 **B. Watchers of the Sky.**
 
-- `watchers_of_the_sky` **Watchers of the Sky** (6,1; ← the_high_terraces): research [industry] 50% ×1. AI 35.
-- `the_star_tables` **The Star Tables** (5,2; ← watchers_of_the_sky): research [industry] 30% ×1; political_power 25. AI 25.
-- `storm_readers` **The Storm-Readers** (7,2; ← watchers_of_the_sky): add_spirit storm_readers_spirit. AI 25.
-- `omens_in_the_sky` **Omens in the Sky** (5,3; ← the_star_tables; 35d): event regional_heaven.1. AI 20.
-- `letters_to_the_mirror_keepers` **Letters to the Mirror's Keepers** (7,3; ← storm_readers): key focus.
-- `the_long_sight` **The Long Sight** (6,4; ← omens_in_the_sky / letters_to_the_mirror_keepers): add_spirit long_sight. AI 20.
-- `what_the_sky_cannot_show` **What the Sky Cannot Show** (8,4; ← letters_to_the_mirror_keepers): key focus.
+- `watchers_of_the_sky` **Watchers of the Sky** (3,3; ← the_high_terraces): research [industry] 50% ×1. AI 35.
+- `the_star_tables` **The Star Tables** (2,4; ← watchers_of_the_sky): research [industry] 30% ×1; political_power 25. AI 25.
+- `storm_readers` **The Storm-Readers** (4,4; ← watchers_of_the_sky): add_spirit storm_readers_spirit. AI 25.
+- `omens_in_the_sky` **Omens in the Sky** (2,5; ← the_star_tables; 35d): event regional_heaven.1. AI 20.
+- `letters_to_the_mirror_keepers` **Letters to the Mirror's Keepers** (4,5; ← storm_readers): key focus.
+- `the_long_sight` **The Long Sight** (2,6; ← omens_in_the_sky / letters_to_the_mirror_keepers): add_spirit long_sight. AI 20.
+- `what_the_sky_cannot_show` **What the Sky Cannot Show** (4,6; ← letters_to_the_mirror_keepers): key focus.
 
 **C. Pilgrims to Heaven.**
 
-- `pilgrims_to_heaven` **Pilgrims to Heaven** (11,1; ← the_high_terraces): stability 0.03. AI 30.
-- `the_pilgrim_stairs` **The Pilgrim Stairs** (10,2; ← pilgrims_to_heaven): building infrastructure 1 @capital. AI 20.
-- `houses_for_pilgrims` **Houses for Pilgrims** (12,2; ← pilgrims_to_heaven): political_power 50. AI 20.
-- `heaven_welcomes_all` **Heaven Welcomes All** (11,3; ← the_pilgrim_stairs / houses_for_pilgrims): Oath +3; add_spirit heaven_welcomes. AI 20.
+- `pilgrims_to_heaven` **Pilgrims to Heaven** (5,1; ← the_high_terraces): stability 0.03. AI 30.
+- `the_pilgrim_stairs` **The Pilgrim Stairs** (6,2; ← pilgrims_to_heaven): building infrastructure 1 @capital. AI 20.
+- `houses_for_pilgrims` **Houses for Pilgrims** (4,2; ← pilgrims_to_heaven): political_power 50. AI 20.
+- `heaven_welcomes_all` **Heaven Welcomes All** (6,3; ← the_pilgrim_stairs / houses_for_pilgrims): Oath +3; add_spirit heaven_welcomes. AI 20.
 
 **D. Copy of S2:** root at (15,1). **E. Copy of S7:** root at (19,1). **F. Copy of S10:** root at (12,6).
 

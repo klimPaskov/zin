@@ -72,7 +72,7 @@ Yeldenne's tree (`regional_yeldenne`, 36 focuses) is specified in [yeldenne.md](
 
 ## Isengard
 
-**Tree** `regional_isengard` · 12 states · men · Dominion (`zin_dom_warlord`) · ruler **Warlord Ezhan Isenmar** (proposed, characters spec) · 45 focuses · grid x 0–22, y 0–8.
+**Tree** `regional_isengard` · 12 states · men · Dominion (`zin_dom_warlord`) · ruler **Warlord Ezhan Isenmar** (proposed, characters spec) · 45 focuses · grid x 0–21, y 0–8.
 
 ### Situation in 4A 1748
 
@@ -97,76 +97,76 @@ Start spirit (start-situation data): `refusal_of_850`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. The Iron Hall | 0–4 | 0–3 | start | Political power, court spirits |
-| B. The March Forts | 5–8 | 0–4 | start; war half gated | Forts on the march; the border war |
-| C. Gifts to the Steadings | 9–12 | 0–4 | start | Lean toward Isengard; winter stores; guarantees |
-| D. The Answer to Fandanar | 13–16 | 0–4 | start; exclusive | Defiance; the Accord or the free north |
-| E. The Iron Hills | 17–19 | 0–3 | start | Industry |
-| F. The Iron Host | 20–22 | 0–3 | start | Army |
-| G. Beyond the March | 9–12 | 6–8 | `zin_war_of_last_crowns` | The final war |
+| A. The Iron Hall | 2–5 | 0–5 | start | Political power, court spirits |
+| B. The March Forts | 19–21 | 0–3 | start; war half gated | Forts on the march; the border war |
+| C. Gifts to the Steadings | 6–9 | 0–4 | start | Lean toward Isengard; winter stores; guarantees |
+| D. The Answer to Fandanar | 11–13 | 0–5 | start; exclusive | Defiance; the Accord or the free north |
+| E. The Iron Hills | 15–17 | 0–3 | start | Industry |
+| F. The Iron Host | 0–2 | 0–3 | start | Army |
+| G. Beyond the March | 6 | 6 | `zin_war_of_last_crowns` | The final war |
 
 **A. The Iron Hall.** The warlord's court and the memory of 850.
 
-- `the_iron_hall` **The Iron Hall** (2,0) `crown_iron` 70d: political power 75; spirit `warlords_hall`. AI 100.
-- `warband_chiefs` **The Warband Chiefs** (1,1) `war_council_map` ← the_iron_hall: war support 0.03; political power 25.
-- `the_old_refusal` **The Old Refusal** (3,1) `chain_broken` ← the_iron_hall: defiance +5; stability 0.02; tooltip "In 850 the hall said no. It still says no." AI 15; hist ×2.
-- `counsel_of_the_forges` **Counsel of the Forges** (0,2) `forge_anvil` ← warband_chiefs: political power 50.
-- `law_of_the_hall` **Law of the Hall** (2,2) `seal_royal` ← warband_chiefs, the_old_refusal: stability 0.05.
-- `heirs_of_isenmar` **Heirs of Isenmar** (4,2) `sword_shield` ← the_old_refusal: war support 0.02; army experience 5.
-- `one_hall_many_forts` **One Hall, Many Forts** (2,3) `fort_wall` 70d ← law_of_the_hall: swap spirit `warlords_hall` → `iron_crown`.
+- `the_iron_hall` **The Iron Hall** (4,0) `crown_iron` 70d: political power 75; spirit `warlords_hall`. AI 100.
+- `warband_chiefs` **The Warband Chiefs** (3,2) `war_council_map` ← the_iron_hall: war support 0.03; political power 25.
+- `the_old_refusal` **The Old Refusal** (5,1) `chain_broken` ← the_iron_hall: defiance +5; stability 0.02; tooltip "In 850 the hall said no. It still says no." AI 15; hist ×2.
+- `counsel_of_the_forges` **Counsel of the Forges** (2,3) `forge_anvil` ← warband_chiefs: political power 50.
+- `law_of_the_hall` **Law of the Hall** (4,4) `seal_royal` ← warband_chiefs, the_old_refusal: stability 0.05.
+- `heirs_of_isenmar` **Heirs of Isenmar** (5,2) `sword_shield` ← the_old_refusal: war support 0.02; army experience 5.
+- `one_hall_many_forts` **One Hall, Many Forts** (4,5) `fort_wall` 70d ← law_of_the_hall: swap spirit `warlords_hall` → `iron_crown`.
 
 **B. The March Forts.** Forts on the border with Coldor and the border war.
 
-- `man_the_march` **Man the March** (6,0) `fort_wall`: building bunker 1 `isengard_march`. AI 30.
-- `count_the_stones` **Count the Stones** (5,1) `quarry_stone` ← man_the_march: army experience 5; research {zin_cat_walls} 0.5×1.
-- `watchtowers_of_the_march` **Watchtowers of the March** (7,1) `eye_watchful` ← man_the_march: spirit `march_watch`.
-- `the_ninth_fort` **The Ninth Fort** (6,2) `pass_fort` 70d ← count_the_stones, watchtowers_of_the_march: building bunker 2 `isengard_march`; recruit `zin_regional_isengard_alddok`.
+- `man_the_march` **Man the March** (20,0) `fort_wall`: building bunker 1 `isengard_march`. AI 30.
+- `count_the_stones` **Count the Stones** (19,1) `quarry_stone` ← man_the_march: army experience 5; research {zin_cat_walls} 0.5×1.
+- `watchtowers_of_the_march` **Watchtowers of the March** (21,1) `eye_watchful` ← man_the_march: spirit `march_watch`.
+- `the_ninth_fort` **The Ninth Fort** (19,2) `pass_fort` 70d ← count_the_stones, watchtowers_of_the_march: building bunker 2 `isengard_march`; recruit `zin_regional_isengard_alddok`.
 - ★ `meet_them_at_the_forts` **Meet Them at the Forts** (5,3) `war_drums` ← the_ninth_fort: see key focuses.
-- `stone_upon_stone` **Stone upon Stone** (6,3) `fort_wall` ← the_ninth_fort: building bunker 1 capital; building bunker 1 random_owned.
+- `stone_upon_stone` **Stone upon Stone** (19,3) `fort_wall` ← the_ninth_fort: building bunker 1 capital; building bunker 1 random_owned.
 - ★ `ride_to_the_forts` **Ride to the Forts** (7,3) `horse_cavalry` ← the_ninth_fort: see key focuses.
 - ★ `the_march_remembers` **The March Remembers** (6,4) `banner_plain` ← meet_them_at_the_forts, ride_to_the_forts: see key focuses.
 
 **C. Gifts to the Steadings.** Isengard's answer to the Accord: gifts, bread and promises to the clans along the march.
 
-- `winter_gifts` **Winter Gifts** (10,0) `tribute_chest`: lean −5 neighbours; political power 25. AI 30.
-- `the_gift_giver` **The Gift-Giver** (9,1) `envoy` ← winter_gifts: recruit `zin_regional_isengard_veska`; political power 25.
-- `salt_and_iron_for_the_clans` **Salt and Iron for the Clans** (11,1) `caravan` ← winter_gifts: lean −5 neighbours.
-- `granaries_of_the_hall` **Granaries of the Hall** (10,2) `granary` ← the_gift_giver, salt_and_iron_for_the_clans: flag `zin_cold_winter_stores`; stability 0.03.
-- `hosts_at_the_winter_moot` **Hosts at the Winter Moot** (9,3) `feast_table` ← granaries_of_the_hall: lean −3 all; political power 25.
+- `winter_gifts` **Winter Gifts** (8,0) `tribute_chest`: lean −5 neighbours; political power 25. AI 30.
+- `the_gift_giver` **The Gift-Giver** (7,1) `envoy` ← winter_gifts: recruit `zin_regional_isengard_veska`; political power 25.
+- `salt_and_iron_for_the_clans` **Salt and Iron for the Clans** (9,1) `caravan` ← winter_gifts: lean −5 neighbours.
+- `granaries_of_the_hall` **Granaries of the Hall** (7,2) `granary` ← the_gift_giver, salt_and_iron_for_the_clans: flag `zin_cold_winter_stores`; stability 0.03.
+- `hosts_at_the_winter_moot` **Hosts at the Winter Moot** (6,3) `feast_table` ← granaries_of_the_hall: lean −3 all; political power 25.
 - ★ `oath_brothers` **Oath-Brothers of the March** (11,3) `handshake_oath` ← granaries_of_the_hall: see key focuses.
-- `the_iron_halls_bread` **The Iron Hall's Bread** (10,4) `alms_bread` ← hosts_at_the_winter_moot, oath_brothers: lean −5 neighbours; stability 0.03.
+- `the_iron_halls_bread` **The Iron Hall's Bread** (6,4) `alms_bread` ← hosts_at_the_winter_moot, oath_brothers: lean −5 neighbours; stability 0.03.
 
 **D. The Answer to Fandanar.** Never kneel, or take a seat at Fandanar.
 
-- `envoys_from_fandanar` **The Envoys from Fandanar** (14,0) `envoy`: political power 25. AI 30.
+- `envoys_from_fandanar` **The Envoys from Fandanar** (12,0) `envoy`: political power 25. AI 30.
 - ★ `never_kneel` **Never Kneel** (13,1) `chain_broken` ← envoys_from_fandanar; exclusive with a_seat_at_fandanar: see key focuses.
 - ★ `a_seat_at_fandanar` **A Seat at Fandanar** (15,1) `two_crowns` ← envoys_from_fandanar; exclusive with never_kneel: see key focuses.
-- `the_free_north` **The Free North** (13,2) `banner_plain` ← never_kneel: lean −5 neighbours; war support 0.03.
-- `a_daughter_of_the_hall` **A Daughter of the Hall** (15,2) `seal_wax` ← a_seat_at_fandanar: event `marriage_offer` to Coldor.
+- `the_free_north` **The Free North** (11,2) `banner_plain` ← never_kneel: lean −5 neighbours; war support 0.03.
+- `a_daughter_of_the_hall` **A Daughter of the Hall** (13,2) `seal_wax` ← a_seat_at_fandanar: event `marriage_offer` to Coldor.
 - ★ `iron_against_the_crown` **Iron Against the Crown** (13,3) `war_council_map` ← the_free_north: see key focuses.
 - ★ `under_the_accords_banner` **Under the Accord's Banner** (15,3) `banner_league` ← a_daughter_of_the_hall: see key focuses.
-- `the_hall_unbowed` **The Hall Unbowed** (13,4) `crown_iron` ← the_free_north: stability 0.05; political power 50.
-- `kin_across_the_march` **Kin Across the March** (15,4) `handshake_oath` ← under_the_accords_banner: lean +5 all; stability 0.03.
+- `the_hall_unbowed` **The Hall Unbowed** (12,5) `crown_iron` ← the_free_north: stability 0.05; political power 50.
+- `kin_across_the_march` **Kin Across the March** (13,4) `handshake_oath` ← under_the_accords_banner: lean +5 all; stability 0.03.
 
 **E. The Iron Hills.**
 
-- `iron_hills` **The Iron Hills** (18,0) `mine_cart`: building industrial_complex 1 capital. AI 25.
-- `deep_shafts` **Deep Shafts** (17,1) `mine_cart` ← iron_hills: building industrial_complex 1 random_owned.
-- `forge_halls` **Forge-Halls** (19,1) `forge_anvil` ← iron_hills: building arms_factory 1 capital.
-- `sledge_ways` **Sledge-Ways** (18,2) `roads_paved` 70d ← deep_shafts, forge_halls: building infrastructure 1 random_owned, twice.
-- `iron_for_the_forts` **Iron for the Forts** (18,3) `foundry_fire` ← sledge_ways: building arms_factory 1 random_owned; equipment zin_arms_equipment 500.
+- `iron_hills` **The Iron Hills** (16,0) `mine_cart`: building industrial_complex 1 capital. AI 25.
+- `deep_shafts` **Deep Shafts** (15,1) `mine_cart` ← iron_hills: building industrial_complex 1 random_owned.
+- `forge_halls` **Forge-Halls** (17,1) `forge_anvil` ← iron_hills: building arms_factory 1 capital.
+- `sledge_ways` **Sledge-Ways** (15,2) `roads_paved` 70d ← deep_shafts, forge_halls: building infrastructure 1 random_owned, twice.
+- `iron_for_the_forts` **Iron for the Forts** (15,3) `foundry_fire` ← sledge_ways: building arms_factory 1 random_owned; equipment zin_arms_equipment 500.
 
 **F. The Iron Host.**
 
-- `the_iron_host` **The Iron Host** (21,0) `sword_shield`: army experience 10. AI 20.
-- `shield_wall_drill` **Shield-Wall Drill** (20,1) `sword_shield` ← the_iron_host: research {zin_cat_armour} 0.5×1.
-- `valley_spears` **Valley Spears** (22,1) `spear_levy` ← the_iron_host: research {zin_cat_arms} 0.5×1.
-- `heavy_hosts` **Heavy Hosts** (21,2) `war_drums` 70d ← shield_wall_drill, valley_spears: spirit `heavy_hosts_drilled`.
-- `levy_of_the_valleys` **Levy of the Valleys** (21,3) `levy_muster` ← heavy_hosts: manpower 8,000.
+- `the_iron_host` **The Iron Host** (1,0) `sword_shield`: army experience 10. AI 20.
+- `shield_wall_drill` **Shield-Wall Drill** (0,1) `sword_shield` ← the_iron_host: research {zin_cat_armour} 0.5×1.
+- `valley_spears` **Valley Spears** (2,1) `spear_levy` ← the_iron_host: research {zin_cat_arms} 0.5×1.
+- `heavy_hosts` **Heavy Hosts** (0,2) `war_drums` 70d ← shield_wall_drill, valley_spears: spirit `heavy_hosts_drilled`.
+- `levy_of_the_valleys` **Levy of the Valleys** (0,3) `levy_muster` ← heavy_hosts: manpower 8,000.
 
 **G. Beyond the March.** Opens with the War of the Last Crowns.
 
-- `beyond_the_march` **Beyond the March** (10,6) `banner_plain`: available `zin_war_of_last_crowns`; political power 50. AI 200.
+- `beyond_the_march` **Beyond the March** (6,6) `banner_plain`: available `zin_war_of_last_crowns`; political power 50. AI 200.
 - ★ `hold_the_north` **Hold the North** (9,7) `fort_wall` ← beyond_the_march; exclusive with iron_for_the_living: see key focuses.
 - ★ `iron_for_the_living` **Iron for the Living** (11,7) `lone_sword` ← beyond_the_march; exclusive with hold_the_north: see key focuses.
 - ★ `the_iron_companies_march` **The Iron Companies March South** (11,8) `banner_league` ← iron_for_the_living.
@@ -253,62 +253,62 @@ Start spirit (start-situation data): `chiefs_of_the_cairns`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. The Highland Moot | 0–3 | 0–3 | start | Court |
-| B. The Accord Question | 4–8 | 0–4 | start; exclusive | Lean; the Accord's shield or the Cairn Crown |
-| C. Herds and Passes | 9–12 | 0–3 | start | Economy; winter stores |
-| D. The Highland Host | 13–15 | 0–3 | start | Army |
-| E. Neighbours of the High Snows | 16–18 | 0–2 | start | Lean on the valleys |
-| F. When the South Burns | 4–8 | 6–8 | `zin_war_of_last_crowns` or `zin_western_crossing` | The final war |
+| A. The Highland Moot | 0–2 | 0–3 | start | Court |
+| B. The Accord Question | 16–18 | 0–4 | start; exclusive | Lean; the Accord's shield or the Cairn Crown |
+| C. Herds and Passes | 8–10 | 0–3 | start | Economy; winter stores |
+| D. The Highland Host | 12–14 | 0–3 | start | Army |
+| E. Neighbours of the High Snows | 4–6 | 0–2 | start | Lean on the valleys |
+| F. When the South Burns | 6–8 | 6–8 | `zin_war_of_last_crowns` or `zin_western_crossing` | The final war |
 
 **A. The Highland Moot.**
 
 - `highland_moot` **The Highland Moot** (1,0) `council_table`: political power 50. AI 100.
 - `voices_of_the_cairns` **Voices of the Cairns** (0,1) `rune_stone` ← highland_moot: stability 0.03.
 - `ollons_hearth` **Ollon's Hearth** (2,1) `feast_table` ← highland_moot: recruit `zin_regional_horidor_tarvo`; political power 25.
-- `the_chiefs_grumble` **The Chiefs Grumble** (1,2) `war_drums` ← voices_of_the_cairns, ollons_hearth: event `chiefs_grumble`.
-- `one_moot_one_voice` **One Moot, One Voice** (1,3) `council_table` 70d ← the_chiefs_grumble: swap spirit `chiefs_of_the_cairns` → `highland_moot_united`.
+- `the_chiefs_grumble` **The Chiefs Grumble** (0,2) `war_drums` ← voices_of_the_cairns, ollons_hearth: event `chiefs_grumble`.
+- `one_moot_one_voice` **One Moot, One Voice** (0,3) `council_table` 70d ← the_chiefs_grumble: swap spirit `chiefs_of_the_cairns` → `highland_moot_united`.
 
 **B. The Accord Question.**
 
-- `the_accord_question` **The Accord Question** (6,0) `envoy`: political power 25. AI 30.
+- `the_accord_question` **The Accord Question** (17,0) `envoy`: political power 25. AI 30.
 - ★ `shield_of_the_accord` **Shield of the Accord** (5,1) `banner_league` ← the_accord_question; exclusive with the_highland_crown: see key focuses.
 - ★ `the_highland_crown` **The Highland Crown** (7,1) `crown_iron` ← the_accord_question; exclusive with shield_of_the_accord: see key focuses.
-- `highland_envoys` **Highland Envoys** (5,2) `envoy` ← shield_of_the_accord: lean +5 neighbours.
-- `accord_war_council` **The Accord's War Council** (5,3) `war_council_map` ← highland_envoys: available `check zin_regional_horidor_in_accord`; army experience 10; Coldor army experience 5.
-- `two_banners` **Two Banners, One March** (5,4) `banner_league` 70d ← accord_war_council: spirit `two_banners_raised`.
-- `our_own_hearth` **Our Own Hearth** (7,2) `banner_plain` ← the_highland_crown: spirit `own_hearth`; stability 0.05.
-- `king_of_the_cairns` **King of the Cairns** (7,3) `rune_stone` ← our_own_hearth: `call zin_politics_add_drift {ideology dominion, value 10}`; political power 50.
+- `highland_envoys` **Highland Envoys** (16,2) `envoy` ← shield_of_the_accord: lean +5 neighbours.
+- `accord_war_council` **The Accord's War Council** (16,3) `war_council_map` ← highland_envoys: available `check zin_regional_horidor_in_accord`; army experience 10; Coldor army experience 5.
+- `two_banners` **Two Banners, One March** (16,4) `banner_league` 70d ← accord_war_council: spirit `two_banners_raised`.
+- `our_own_hearth` **Our Own Hearth** (18,2) `banner_plain` ← the_highland_crown: spirit `own_hearth`; stability 0.05.
+- `king_of_the_cairns` **King of the Cairns** (18,3) `rune_stone` ← our_own_hearth: `call zin_politics_add_drift {ideology dominion, value 10}`; political power 50.
 - ★ `the_cairn_crown` **The Cairn Crown** (7,4) `crown_iron` 70d ← king_of_the_cairns.
 
 **C. Herds and Passes.**
 
-- `highland_herds` **Herds of the High Pastures** (10,0) `herds`: building industrial_complex 1 capital. AI 25.
-- `the_cairn_roads` **The Cairn Roads** (9,1) `roads_paved` ← highland_herds: building infrastructure 1 random_owned.
-- `wool_and_hide` **Wool and Hide** (11,1) `market_stalls` ← highland_herds: spirit `wool_and_hide_trade`.
-- `granite_and_iron` **Granite and Iron** (10,2) `quarry_stone` ← the_cairn_roads, wool_and_hide: building industrial_complex 1 random_owned.
-- `highland_stores` **Highland Stores** (10,3) `granary` ← granite_and_iron: flag `zin_cold_winter_stores`; stability 0.03.
+- `highland_herds` **Herds of the High Pastures** (9,0) `herds`: building industrial_complex 1 capital. AI 25.
+- `the_cairn_roads` **The Cairn Roads** (8,1) `roads_paved` ← highland_herds: building infrastructure 1 random_owned.
+- `wool_and_hide` **Wool and Hide** (10,1) `market_stalls` ← highland_herds: spirit `wool_and_hide_trade`.
+- `granite_and_iron` **Granite and Iron** (8,2) `quarry_stone` ← the_cairn_roads, wool_and_hide: building industrial_complex 1 random_owned.
+- `highland_stores` **Highland Stores** (8,3) `granary` ← granite_and_iron: flag `zin_cold_winter_stores`; stability 0.03.
 
 **D. The Highland Host.**
 
-- `clan_levies` **The Clan Levies** (14,0) `spear_levy`: manpower 5,000. AI 20.
-- `cairn_wardens` **Cairn Wardens** (13,1) `rune_stone` ← clan_levies: research {zin_cat_arms} 0.5×1.
-- `high_pass_scouts` **High-Pass Scouts** (15,1) `scout_lantern` ← clan_levies: recruit `zin_regional_horidor_maela`; spirit `pass_scouts`.
-- `the_highland_host` **The Highland Host** (14,2) `levy_muster` 70d ← cairn_wardens, high_pass_scouts: army experience 15; spirit `highland_host`.
-- `hill_forts` **Hill Forts** (14,3) `pass_fort` ← the_highland_host: building bunker 1 capital; building bunker 1 random_owned.
+- `clan_levies` **The Clan Levies** (13,0) `spear_levy`: manpower 5,000. AI 20.
+- `cairn_wardens` **Cairn Wardens** (12,1) `rune_stone` ← clan_levies: research {zin_cat_arms} 0.5×1.
+- `high_pass_scouts` **High-Pass Scouts** (14,1) `scout_lantern` ← clan_levies: recruit `zin_regional_horidor_maela`; spirit `pass_scouts`.
+- `the_highland_host` **The Highland Host** (12,2) `levy_muster` 70d ← cairn_wardens, high_pass_scouts: army experience 15; spirit `highland_host`.
+- `hill_forts` **Hill Forts** (12,3) `pass_fort` ← the_highland_host: building bunker 1 capital; building bunker 1 random_owned.
 
 **E. Neighbours of the High Snows.**
 
-- `the_independent_valleys` **The Independent Valleys** (17,0) `envoy`: lean +3 neighbours; political power 25.
-- `watch_on_isengard` **A Watch on Isengard** (16,1) `eye_watchful` ← the_independent_valleys: available Isengard exists; building bunker 1 random_owned.
-- `markets_for_the_valleys` **Markets for the Valleys** (18,1) `market_stalls` ← the_independent_valleys: spirit `valley_markets`.
-- `a_seat_at_the_moot_fire` **A Seat at the Moot Fire** (17,2) `handshake_oath` ← watch_on_isengard, markets_for_the_valleys: lean +3 neighbours; stability 0.03.
+- `the_independent_valleys` **The Independent Valleys** (5,0) `envoy`: lean +3 neighbours; political power 25.
+- `watch_on_isengard` **A Watch on Isengard** (4,1) `eye_watchful` ← the_independent_valleys: available Isengard exists; building bunker 1 random_owned.
+- `markets_for_the_valleys` **Markets for the Valleys** (6,1) `market_stalls` ← the_independent_valleys: spirit `valley_markets`.
+- `a_seat_at_the_moot_fire` **A Seat at the Moot Fire** (4,2) `handshake_oath` ← watch_on_isengard, markets_for_the_valleys: lean +3 neighbours; stability 0.03.
 
 **F. When the South Burns.**
 
-- `when_the_south_burns` **When the South Burns** (6,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
-- `stand_with_fandanar` **Stand with Fandanar** (5,7) `banner_league` ← when_the_south_burns; exclusive with ride_with_the_white_companies: spirit `beside_fandanar`. AI 40; hist ×100.
+- `when_the_south_burns` **When the South Burns** (7,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
+- `stand_with_fandanar` **Stand with Fandanar** (6,7) `banner_league` ← when_the_south_burns; exclusive with ride_with_the_white_companies: spirit `beside_fandanar`. AI 40; hist ×100.
 - ★ `ride_with_the_white_companies` **Ride with the White Companies** (7,7) `horse_cavalry` ← when_the_south_burns; exclusive with stand_with_fandanar: see key focuses.
-- `highlanders_beside_the_heir` **Highlanders Beside the Heir** (7,8) `lone_sword` ← ride_with_the_white_companies: available `zin_einar_returned`, friend; aid host {2000, zin_arms_equipment 400}; join coalition. AI 100.
+- `highlanders_beside_the_heir` **Highlanders Beside the Heir** (8,8) `lone_sword` ← ride_with_the_white_companies: available `zin_einar_returned`, friend; aid host {2000, zin_arms_equipment 400}; join coalition. AI 100.
 
 ### Key focuses
 
@@ -358,7 +358,7 @@ The AI never takes `the_highland_crown` or its children, or `ride_with_the_white
 
 ## Windwaith
 
-**Tree** `regional_windwaith` · 12 states · men · Light (`zin_light_council`, elections every 48 months) · ruler **Speaker Furla Hozen** (proposed, characters spec) · 34 focuses · grid x 0–19, y 0–9.
+**Tree** `regional_windwaith` · 12 states · men · Light (`zin_light_council`, elections every 48 months) · ruler **Speaker Furla Hozen** (proposed, characters spec) · 34 focuses · grid x 0–18, y 0–9.
 
 ### Situation in 4A 1748
 
@@ -383,64 +383,64 @@ Start spirit (start-situation data): `sails_council`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. The Council of Sails | 0–3 | 0–3 | start | Court, elections |
-| B. The Windward Harbours | 4–8 | 0–5 | start; exclusive | Trade; Harbour Compact or Free Harbours; hulls for the West |
-| C. The Shipwrights of the Arm | 9–12 | 0–3 | start | Navy |
-| D. The Cold Sea Watch | 13–16 | 0–3 | start; one focus needs `zin_zol_rising` | Coast watch; fishermen's tales; a harbour for strangers |
-| E. Sails in the Great War | 4–8 | 7–9 | `zin_war_of_last_crowns` or `zin_western_crossing` | The final war |
-| F. The Harbour Levy | 17–19 | 0–2 | start | Army |
+| A. The Council of Sails | 4–6 | 0–3 | start | Court, elections |
+| B. The Windward Harbours | 7–10 | 0–5 | start; exclusive | Trade; Harbour Compact or Free Harbours; hulls for the West |
+| C. The Shipwrights of the Arm | 0–2 | 0–3 | start | Navy |
+| D. The Cold Sea Watch | 11–14 | 0–3 | start; one focus needs `zin_zol_rising` | Coast watch; fishermen's tales; a harbour for strangers |
+| E. Sails in the Great War | 6–8 | 7–9 | `zin_war_of_last_crowns` or `zin_western_crossing` | The final war |
+| F. The Harbour Levy | 16–18 | 0–2 | start | Army |
 
 **A. The Council of Sails.**
 
-- `council_of_sails` **The Council of Sails** (1,0) `council_table`: political power 50. AI 100.
-- `harbour_guilds` **The Harbour Guilds** (0,1) `guild_hall` ← council_of_sails: political power 25.
-- `inland_freeholders` **The Inland Freeholders** (2,1) `farm_sowing` ← council_of_sails: stability 0.03.
-- `the_speakers_seat` **The Speaker's Seat** (1,2) `seal_wax` ← harbour_guilds, inland_freeholders: event `speakers_vote`.
-- `open_council_rolls` **Open Council Rolls** (1,3) `charter_free` 70d ← the_speakers_seat: swap spirit `sails_council` → `windward_council`.
+- `council_of_sails` **The Council of Sails** (5,0) `council_table`: political power 50. AI 100.
+- `harbour_guilds` **The Harbour Guilds** (4,1) `guild_hall` ← council_of_sails: political power 25.
+- `inland_freeholders` **The Inland Freeholders** (6,1) `farm_sowing` ← council_of_sails: stability 0.03.
+- `the_speakers_seat` **The Speaker's Seat** (4,2) `seal_wax` ← harbour_guilds, inland_freeholders: event `speakers_vote`.
+- `open_council_rolls` **Open Council Rolls** (4,3) `charter_free` 70d ← the_speakers_seat: swap spirit `sails_council` → `windward_council`.
 
 **B. The Windward Harbours.**
 
-- `windward_harbours` **The Windward Harbours** (6,0) `harbour_lake`: building naval_base 1 random_coastal. AI 30.
-- `fish_and_seal` **Fish and Seal** (5,1) `fishing_boats` ← windward_harbours: spirit `fish_and_seal_trade`.
-- `the_carrying_trade` **The Carrying Trade** (7,1) `ship_voyage` ← windward_harbours: recruit `zin_regional_windwaith_odo`; political power 25.
-- `terms_from_fandanar` **Terms from Fandanar** (6,2) `scroll_treaty` ← fish_and_seal, the_carrying_trade: political power 25; tooltip "Fandanar's harbour-masters want a share of our trade."
+- `windward_harbours` **The Windward Harbours** (9,0) `harbour_lake`: building naval_base 1 random_coastal. AI 30.
+- `fish_and_seal` **Fish and Seal** (8,1) `fishing_boats` ← windward_harbours: spirit `fish_and_seal_trade`.
+- `the_carrying_trade` **The Carrying Trade** (10,1) `ship_voyage` ← windward_harbours: recruit `zin_regional_windwaith_odo`; political power 25.
+- `terms_from_fandanar` **Terms from Fandanar** (8,2) `scroll_treaty` ← fish_and_seal, the_carrying_trade: political power 25; tooltip "Fandanar's harbour-masters want a share of our trade."
 - ★ `a_harbour_compact` **A Harbour Compact** (5,3) `handshake_oath` ← terms_from_fandanar; exclusive with free_harbours: see key focuses.
 - ★ `free_harbours` **Free Harbours** (7,3) `charter_free` ← terms_from_fandanar; exclusive with a_harbour_compact: see key focuses.
-- `shared_lighthouses` **Shared Lighthouses** (5,4) `lighthouse` ← a_harbour_compact: available Windwaith has idea `zin_cold_harbour_compact`; building naval_base 1 random_coastal; lean +5 self.
+- `shared_lighthouses` **Shared Lighthouses** (7,4) `lighthouse` ← a_harbour_compact: available Windwaith has idea `zin_cold_harbour_compact`; building naval_base 1 random_coastal; lean +5 self.
 - ★ `hulls_for_the_west` **Hulls for the West** (7,4) `shipwright_yard` ← free_harbours.
-- `charts_and_soundings` **Charts and Soundings** (6,5) `sea_charts` ← shared_lighthouses, hulls_for_the_west: navy experience 10; research {zin_cat_galleys} 0.5×1.
+- `charts_and_soundings` **Charts and Soundings** (7,5) `sea_charts` ← shared_lighthouses, hulls_for_the_west: navy experience 10; research {zin_cat_galleys} 0.5×1.
 
 **C. The Shipwrights of the Arm.**
 
-- `shipwrights_of_the_arm` **Shipwrights of the Arm** (10,0) `shipwright_yard`: building dockyard 1 random_coastal. AI 20.
-- `war_galleys` **War Galleys** (9,1) `galley_oars` ← shipwrights_of_the_arm: research {zin_cat_galleys} 0.5×1.
-- `sea_wardens` **Sea-Wardens** (11,1) `warship_sail` ← shipwrights_of_the_arm: recruit `zin_regional_windwaith_tamsin`; navy experience 10.
-- `the_long_hulls` **The Long Hulls** (10,2) `shipwright_yard` 70d ← war_galleys, sea_wardens: building dockyard 1 random_coastal; research {zin_cat_warships} 0.5×1.
-- `the_windward_squadron` **The Windward Squadron** (10,3) `warship_sail` ← the_long_hulls: spirit `windward_squadron`.
+- `shipwrights_of_the_arm` **Shipwrights of the Arm** (1,0) `shipwright_yard`: building dockyard 1 random_coastal. AI 20.
+- `war_galleys` **War Galleys** (0,1) `galley_oars` ← shipwrights_of_the_arm: research {zin_cat_galleys} 0.5×1.
+- `sea_wardens` **Sea-Wardens** (2,1) `warship_sail` ← shipwrights_of_the_arm: recruit `zin_regional_windwaith_tamsin`; navy experience 10.
+- `the_long_hulls` **The Long Hulls** (0,2) `shipwright_yard` 70d ← war_galleys, sea_wardens: building dockyard 1 random_coastal; research {zin_cat_warships} 0.5×1.
+- `the_windward_squadron` **The Windward Squadron** (0,3) `warship_sail` ← the_long_hulls: spirit `windward_squadron`.
 
 **D. The Cold Sea Watch.**
 
-- `the_cold_sea_watch` **The Cold Sea Watch** (14,0) `lighthouse`: building coastal_bunker 1 random_coastal.
-- `hear_the_fishermen` **Hear the Fishermen** (13,1) `black_isles` ← the_cold_sea_watch: flag `zin_regional_windwaith_heard_fishermen`; navy experience 5; tooltip "Black ships in the north, the old men say. Nobody else believes them."
-- `lighthouses_of_the_arm` **Lighthouses of the Arm** (15,1) `lighthouse` ← the_cold_sea_watch: spirit `arm_lights`.
+- `the_cold_sea_watch` **The Cold Sea Watch** (13,0) `lighthouse`: building coastal_bunker 1 random_coastal.
+- `hear_the_fishermen` **Hear the Fishermen** (12,1) `black_isles` ← the_cold_sea_watch: flag `zin_regional_windwaith_heard_fishermen`; navy experience 5; tooltip "Black ships in the north, the old men say. Nobody else believes them."
+- `lighthouses_of_the_arm` **Lighthouses of the Arm** (14,1) `lighthouse` ← the_cold_sea_watch: spirit `arm_lights`.
 - ★ `harbour_for_strangers` **A Harbour for Strangers** (14,2) `anchor_rope` ← hear_the_fishermen, lighthouses_of_the_arm.
-- `against_the_black_water` **Against the Black Water** (13,3) `beacon` ← hear_the_fishermen: available `zin_zol_rising`; building coastal_bunker 1 random_coastal, twice; spirit `black_water_watch`. AI 100.
-- `pilots_of_the_cold_coast` **Pilots of the Cold Coast** (15,3) `compass_rose` ← lighthouses_of_the_arm: navy experience 10; research {zin_cat_galleys} 0.5×1.
+- `against_the_black_water` **Against the Black Water** (11,3) `beacon` ← hear_the_fishermen: available `zin_zol_rising`; building coastal_bunker 1 random_coastal, twice; spirit `black_water_watch`. AI 100.
+- `pilots_of_the_cold_coast` **Pilots of the Cold Coast** (14,3) `compass_rose` ← lighthouses_of_the_arm: navy experience 10; research {zin_cat_galleys} 0.5×1.
 
 **E. Sails in the Great War.**
 
-- `when_the_south_burns` **When the South Burns** (6,7) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
-- `neutral_sails` **Neutral Sails** (5,8) `ship_voyage` ← when_the_south_burns; exclusive with sails_for_the_living: spirit `sails_neutral`. AI 40; hist ×100.
+- `when_the_south_burns` **When the South Burns** (7,7) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
+- `neutral_sails` **Neutral Sails** (6,8) `ship_voyage` ← when_the_south_burns; exclusive with sails_for_the_living: spirit `sails_neutral`. AI 40; hist ×100.
 - ★ `sails_for_the_living` **Sails for the Living** (7,8) `warship_sail` ← when_the_south_burns; exclusive with neutral_sails: see key focuses.
-- `the_free_harbours_endure` **The Free Harbours Endure** (5,9) `olive_branch` ← neutral_sails: available `zin_afrit_dead` or `zin_einar_crowned`; political power 50; stability 0.05.
-- `convoys_to_the_heir` **Convoys to the Heir** (7,9) `banner_league` ← sails_for_the_living: available `zin_einar_returned`, friend; aid host {1000, zin_arms_equipment 500}; join coalition. AI 100.
+- `the_free_harbours_endure` **The Free Harbours Endure** (6,9) `olive_branch` ← neutral_sails: available `zin_afrit_dead` or `zin_einar_crowned`; political power 50; stability 0.05.
+- `convoys_to_the_heir` **Convoys to the Heir** (8,9) `banner_league` ← sails_for_the_living: available `zin_einar_returned`, friend; aid host {1000, zin_arms_equipment 500}; join coalition. AI 100.
 
 **F. The Harbour Levy.**
 
-- `harbour_militia` **The Harbour Militia** (18,0) `levy_muster`: manpower 3,000.
-- `sea_soldiers` **Sea Soldiers** (17,1) `sword_shield` ← harbour_militia: spirit `sea_soldiers_drilled`.
-- `coast_bows` **Bows of the Coast** (19,1) `bow_archers` ← harbour_militia: research {zin_cat_bows} 0.5×1.
-- `the_windward_host` **The Windward Host** (18,2) `spear_levy` 70d ← sea_soldiers, coast_bows: army experience 10; manpower 3,000.
+- `harbour_militia` **The Harbour Militia** (17,0) `levy_muster`: manpower 3,000.
+- `sea_soldiers` **Sea Soldiers** (16,1) `sword_shield` ← harbour_militia: spirit `sea_soldiers_drilled`.
+- `coast_bows` **Bows of the Coast** (18,1) `bow_archers` ← harbour_militia: research {zin_cat_bows} 0.5×1.
+- `the_windward_host` **The Windward Host** (16,2) `spear_levy` 70d ← sea_soldiers, coast_bows: army experience 10; manpower 3,000.
 
 ### Key focuses
 
@@ -493,7 +493,7 @@ The AI never takes `a_harbour_compact`, `harbour_for_strangers` or `sails_for_th
 
 ## Fearno
 
-**Tree** `regional_fearno` · 25 states · men · Wild (`zin_wild_clans`) · ruler **Lord Esrom of Fearno** (proposed, characters spec) · 37 focuses · grid x 0–19, y 0–8.
+**Tree** `regional_fearno` · 25 states · men · Wild (`zin_wild_clans`) · ruler **Lord Esrom of Fearno** (proposed, characters spec) · 37 focuses · grid x 0–20, y 0–8.
 
 ### Situation in 4A 1748
 
@@ -519,20 +519,20 @@ Start spirit (start-situation data): `proud_fearno`.
 
 | Branch | Columns | Rows | Opens | Drives |
 | --- | --- | --- | --- | --- |
-| A. Lord Esrom's Hall | 0–3 | 0–3 | start | Court |
-| B. Between Two Crowns | 4–9 | 0–4 | start; three-way exclusive | Lean; the Accord, independence or the Bound Spears |
-| C. Furs, Timber and Iron | 10–13 | 0–3 | start | Economy; winter stores |
+| A. Lord Esrom's Hall | 0–2 | 0–3 | start | Court |
+| B. Between Two Crowns | 4–8 | 0–4 | start; three-way exclusive | Lean; the Accord, independence or the Bound Spears |
+| C. Furs, Timber and Iron | 10–12 | 0–3 | start | Economy; winter stores |
 | D. Hunters and Wardens | 14–16 | 0–3 | start | Army |
-| E. Tales of the North | 17–19 | 0–3 | start; lower half hidden until `zin_einar_awake` | Legends; Einar regard |
-| F. The South Burns | 10–13 | 6–8 | `zin_war_of_last_crowns` or `zin_western_crossing` | The final war |
+| E. Tales of the North | 18–20 | 0–3 | start; lower half hidden until `zin_einar_awake` | Legends; Einar regard |
+| F. The South Burns | 12–14 | 6–8 | `zin_war_of_last_crowns` or `zin_western_crossing` | The final war |
 
 **A. Lord Esrom's Hall.**
 
 - `lord_esroms_hall` **Lord Esrom's Hall** (1,0) `council_table` 70d: political power 75. AI 100.
 - `the_lords_of_fearno` **The Lords of Fearno** (0,1) `feast_table` ← lord_esroms_hall: recruit `zin_regional_fearno_ilse`; political power 25.
 - `the_great_hunt` **The Great Hunt** (2,1) `wild_hunt` ← lord_esroms_hall: army experience 5; stability 0.02.
-- `the_hall_of_many_lords` **The Hall of Many Lords** (1,2) `council_table` ← the_lords_of_fearno, the_great_hunt: event `many_lords`.
-- `pride_of_fearno` **The Pride of Fearno** (1,3) `banner_plain` 70d ← the_hall_of_many_lords: swap spirit `proud_fearno` → `fearno_united`.
+- `the_hall_of_many_lords` **The Hall of Many Lords** (0,2) `council_table` ← the_lords_of_fearno, the_great_hunt: event `many_lords`.
+- `pride_of_fearno` **The Pride of Fearno** (0,3) `banner_plain` 70d ← the_hall_of_many_lords: swap spirit `proud_fearno` → `fearno_united`.
 
 **B. Between Two Crowns.**
 
@@ -555,31 +555,31 @@ Start spirit (start-situation data): `proud_fearno`.
 - `the_fur_markets` **The Fur Markets** (11,0) `market_stalls`: building industrial_complex 1 capital. AI 25.
 - `timber_of_fearno` **Timber of Fearno** (10,1) `timber_mill` ← the_fur_markets: building industrial_complex 1 random_owned.
 - `iron_of_the_north_hills` **Iron of the North Hills** (12,1) `mine_cart` ← the_fur_markets: building arms_factory 1 capital.
-- `the_long_roads` **The Long Roads** (11,2) `roads_paved` 70d ← timber_of_fearno, iron_of_the_north_hills: building infrastructure 1 random_owned, twice.
-- `stores_against_the_winter` **Stores Against the Winter** (11,3) `granary` ← the_long_roads: flag `zin_cold_winter_stores`; stability 0.03.
+- `the_long_roads` **The Long Roads** (10,2) `roads_paved` 70d ← timber_of_fearno, iron_of_the_north_hills: building infrastructure 1 random_owned, twice.
+- `stores_against_the_winter` **Stores Against the Winter** (10,3) `granary` ← the_long_roads: flag `zin_cold_winter_stores`; stability 0.03.
 
 **D. Hunters and Wardens.**
 
 - `the_hunting_host` **The Hunting Host** (15,0) `wild_hunt`: army experience 10. AI 20.
 - `snow_trackers` **Snow Trackers** (14,1) `footprints_snow` ← the_hunting_host: spirit `snow_trackers_trained`.
 - `bowmen_of_the_pines` **Bowmen of the Pines** (16,1) `bow_archers` ← the_hunting_host: research {zin_cat_bows} 0.5×1.
-- `the_huntmaster` **The Huntmaster** (15,2) `ranger_cloak` ← snow_trackers, bowmen_of_the_pines: recruit `zin_regional_fearno_hroth`; manpower 10,000.
-- `wardens_of_fearno` **Wardens of Fearno** (15,3) `ranger_cloak` 70d ← the_huntmaster: spirit `fearno_wardens`.
+- `the_huntmaster` **The Huntmaster** (14,2) `ranger_cloak` ← snow_trackers, bowmen_of_the_pines: recruit `zin_regional_fearno_hroth`; manpower 10,000.
+- `wardens_of_fearno` **Wardens of Fearno** (14,3) `ranger_cloak` 70d ← the_huntmaster: spirit `fearno_wardens`.
 
 **E. Tales of the North.**
 
-- `tales_of_the_north` **Tales of the North** (18,0) `book_lore`: political power 25.
-- `the_silent_castle_tale` **The Silent Castle** (17,1) `castle_ice` ← tales_of_the_north: stability 0.02; tooltip "A green light in the north, and a castle no hunter reaches."
-- `hunters_of_the_far_ice` **Hunters of the Far Ice** (19,1) `ice_field` ← tales_of_the_north: building infrastructure 1 random_owned; political power 25.
+- `tales_of_the_north` **Tales of the North** (19,0) `book_lore`: political power 25.
+- `the_silent_castle_tale` **The Silent Castle** (18,1) `castle_ice` ← tales_of_the_north: stability 0.02; tooltip "A green light in the north, and a castle no hunter reaches."
+- `hunters_of_the_far_ice` **Hunters of the Far Ice** (20,1) `ice_field` ← tales_of_the_north: building infrastructure 1 random_owned; political power 25.
 - `the_stranger_of_the_ice` **The Stranger from the Ice** (18,2) `footprints_snow` ← the_silent_castle_tale, hunters_of_the_far_ice: `allow_branch` `global_flag zin_einar_awake`; renown +2; regard +5; political power 25.
 - `songs_of_the_houseless_king` **Songs of the King Without a House** (18,3) `banner_laid_down` ← the_stranger_of_the_ice: available `zin_einar_war_king`; regard +5; war support 0.02.
 
 **F. The South Burns.**
 
-- `the_south_burns` **The South Burns** (11,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
-- `fearno_keeps_its_snows` **Fearno Keeps Its Snows** (10,7) `snow_peak` ← the_south_burns; exclusive with hunters_for_the_living: spirit `keeps_its_snows`. AI 40; hist ×100.
-- `hunters_for_the_living` **Hunters for the Living** (12,7) `wild_hunt` ← the_south_burns; exclusive with fearno_keeps_its_snows: available `variable zin_gathering_dark above 49` or `zin_einar_named`; LC +3. AI 20, ×2 if regard ≥ 25; hist ×0.
-- `the_hunt_rides_south` **The Hunt Rides South** (12,8) `lone_sword` ← hunters_for_the_living: available `zin_einar_returned`, friend; aid host {4000, zin_arms_equipment 800}; join coalition. AI 100.
+- `the_south_burns` **The South Burns** (13,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_western_crossing`; political power 50. AI 200.
+- `fearno_keeps_its_snows` **Fearno Keeps Its Snows** (12,7) `snow_peak` ← the_south_burns; exclusive with hunters_for_the_living: spirit `keeps_its_snows`. AI 40; hist ×100.
+- `hunters_for_the_living` **Hunters for the Living** (14,7) `wild_hunt` ← the_south_burns; exclusive with fearno_keeps_its_snows: available `variable zin_gathering_dark above 49` or `zin_einar_named`; LC +3. AI 20, ×2 if regard ≥ 25; hist ×0.
+- `the_hunt_rides_south` **The Hunt Rides South** (14,8) `lone_sword` ← hunters_for_the_living: available `zin_einar_returned`, friend; aid host {4000, zin_arms_equipment 800}; join coalition. AI 100.
 
 ### Key focuses
 
@@ -658,58 +658,58 @@ Start spirit (start-situation data): `the_frost_kings_court`.
 | --- | --- | --- | --- | --- |
 | A. The Frost-King's Hall | 0–2 | 0–2 | start | Court |
 | B. The Passes and the Toll | 4–6 | 0–3 | start | Economy |
-| C. Answers to Crowns | 8–12 | 0–4 | start; exclusive | Coldor's pacts or the high snows apart |
-| D. The Giants' Host | 13–15 | 0–3 | start | Army |
+| C. Answers to Crowns | 8–10 | 0–4 | start; exclusive | Coldor's pacts or the high snows apart |
+| D. The Giants' Host | 12–14 | 0–3 | start | Army |
 | E. The Snow's Edge | 16–18 | 0–2 | start | Neighbours |
-| F. The Dark Wakes | 8–12 | 6–8 | `zin_war_of_last_crowns` or `zin_zol_rising` | The final war |
+| F. The Dark Wakes | 10–12 | 6–8 | `zin_war_of_last_crowns` or `zin_zol_rising` | The final war |
 
 **A. The Frost-King's Hall.**
 
 - `frost_kings_hall` **The Frost-King's Hall** (1,0) `giant_hammer` 70d: political power 50. AI 100.
 - `moot_of_the_high_snows` **Moot of the High Snows** (0,1) `council_table` ← frost_kings_hall: stability 0.03.
 - `the_old_mothers` **The Old Mothers** (2,1) `book_lore` ← frost_kings_hall: recruit `zin_regional_titanos_hrimla`; political power 25.
-- `memory_of_the_giants` **Memory of the Giants** (1,2) `rune_stone` ← moot_of_the_high_snows, the_old_mothers: political power 25; tooltip "The giants keep their own count of years."
+- `memory_of_the_giants` **Memory of the Giants** (0,2) `rune_stone` ← moot_of_the_high_snows, the_old_mothers: political power 25; tooltip "The giants keep their own count of years."
 
 **B. The Passes and the Toll.**
 
 - `the_giants_toll_roads` **The Toll Roads** (5,0) `mountain_pass`: political power 25. AI 20.
 - `salt_and_iron_traders` **Salt and Iron Traders** (4,1) `caravan` ← the_giants_toll_roads: political power 50; event `trader_at_the_toll`.
 - `toll_halls_on_the_passes` **Toll-Halls on the Passes** (6,1) `toll_house` ← the_giants_toll_roads: building infrastructure 1 random_owned; spirit `toll_halls`.
-- `quarries_of_the_ice` **Quarries of the Ice** (5,2) `quarry_stone` ← salt_and_iron_traders, toll_halls_on_the_passes: building industrial_complex 1 capital.
-- `ice_halls` **Halls in the Ice** (5,3) `ice_cavern` 70d ← quarries_of_the_ice: building industrial_complex 1 random_owned.
+- `quarries_of_the_ice` **Quarries of the Ice** (4,2) `quarry_stone` ← salt_and_iron_traders, toll_halls_on_the_passes: building industrial_complex 1 capital.
+- `ice_halls` **Halls in the Ice** (4,3) `ice_cavern` 70d ← quarries_of_the_ice: building industrial_complex 1 random_owned.
 
 **C. Answers to Crowns.**
 
-- `envoys_in_the_snow` **Envoys in the Snow** (10,0) `envoy`: political power 25. AI 30.
+- `envoys_in_the_snow` **Envoys in the Snow** (9,0) `envoy`: political power 25. AI 30.
 - ★ `the_old_pacts_kept` **The Old Pacts Kept** (9,1) `handshake_oath` ← envoys_in_the_snow; exclusive with the_high_snows_apart: see key focuses.
 - ★ `the_high_snows_apart` **The High Snows Apart** (11,1) `frozen_gate` ← envoys_in_the_snow; exclusive with the_old_pacts_kept: see key focuses.
-- `gifts_for_the_frost_king` **Gifts for the Frost-King** (9,2) `tribute_chest` ← the_old_pacts_kept: political power 25; stability 0.03.
-- `giants_on_the_passes_sworn` **Giants on the Passes** (9,3) `pass_fort` ← gifts_for_the_frost_king: available `check zin_regional_titanos_pact_two`; army experience 10; spirit `pass_guardians`.
-- `hearth_and_height_answered` **Hearth and Height** (9,4) `alliance_rings` ← giants_on_the_passes_sworn: available `check zin_regional_titanos_pact_three`; stability 0.05; political power 50.
-- `doors_of_ice_closed` **The Doors of Ice Closed** (11,2) `frozen_gate` ← the_high_snows_apart: building bunker 1 capital; building bunker 1 random_owned.
-- `no_crown_above_the_snow` **No Crown Above the Snow** (11,3) `snow_peak` 70d ← doors_of_ice_closed: stability 0.05; political power 50.
+- `gifts_for_the_frost_king` **Gifts for the Frost-King** (8,2) `tribute_chest` ← the_old_pacts_kept: political power 25; stability 0.03.
+- `giants_on_the_passes_sworn` **Giants on the Passes** (8,3) `pass_fort` ← gifts_for_the_frost_king: available `check zin_regional_titanos_pact_two`; army experience 10; spirit `pass_guardians`.
+- `hearth_and_height_answered` **Hearth and Height** (8,4) `alliance_rings` ← giants_on_the_passes_sworn: available `check zin_regional_titanos_pact_three`; stability 0.05; political power 50.
+- `doors_of_ice_closed` **The Doors of Ice Closed** (10,2) `frozen_gate` ← the_high_snows_apart: building bunker 1 capital; building bunker 1 random_owned.
+- `no_crown_above_the_snow` **No Crown Above the Snow** (10,3) `snow_peak` 70d ← doors_of_ice_closed: stability 0.05; political power 50.
 
 **D. The Giants' Host.**
 
-- `the_giants_host` **The Giants' Host** (14,0) `giant_hammer`: army experience 10. AI 20.
-- `great_hammers` **Great Hammers** (13,1) `giant_hammer` ← the_giants_host: research {zin_cat_kin} 0.5×1.
-- `the_hurlers` **The Hurlers** (15,1) `siege_trebuchet` ← the_giants_host: research {zin_cat_siege} 0.5×1.
-- `skarns_band` **Skarn's Band** (14,2) `levy_muster` ← great_hammers, the_hurlers: recruit `zin_regional_titanos_skarn`; spirit `glacier_host`.
-- `the_frost_levy` **The Frost Levy** (14,3) `spear_levy` ← skarns_band: manpower 2,000; equipment zin_giant_gear_equipment 200.
+- `the_giants_host` **The Giants' Host** (13,0) `giant_hammer`: army experience 10. AI 20.
+- `great_hammers` **Great Hammers** (12,1) `giant_hammer` ← the_giants_host: research {zin_cat_kin} 0.5×1.
+- `the_hurlers` **The Hurlers** (14,1) `siege_trebuchet` ← the_giants_host: research {zin_cat_siege} 0.5×1.
+- `skarns_band` **Skarn's Band** (12,2) `levy_muster` ← great_hammers, the_hurlers: recruit `zin_regional_titanos_skarn`; spirit `glacier_host`.
+- `the_frost_levy` **The Frost Levy** (12,3) `spear_levy` ← skarns_band: manpower 2,000; equipment zin_giant_gear_equipment 200.
 
 **E. The Snow's Edge.**
 
 - `the_snows_edge` **The Snow's Edge** (17,0) `snow_peak`: political power 25.
 - `the_yeti_neighbours` **The Yeti Neighbours** (16,1) `yeti_claw` ← the_snows_edge: available Yeti Lands exists; non-aggression Yeti Lands.
 - `the_light_in_the_north` **The Light in the North** (18,1) `snow_peak` ← the_snows_edge: stability 0.02; tooltip "A green light burns in the north. The giants do not go there."
-- `old_peoples_of_the_ice` **Old Peoples of the Ice** (17,2) `ice_field` ← the_yeti_neighbours, the_light_in_the_north: stability 0.05.
+- `old_peoples_of_the_ice` **Old Peoples of the Ice** (16,2) `ice_field` ← the_yeti_neighbours, the_light_in_the_north: stability 0.05.
 
 **F. The Dark Wakes.**
 
-- `the_dark_wakes` **The Dark Wakes** (10,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_zol_rising`; political power 50. AI 200.
-- `the_high_snows_hold` **The High Snows Hold** (9,7) `frozen_gate` ← the_dark_wakes; exclusive with giants_against_the_dark: spirit `high_snows_hold`. AI 40; hist ×100.
-- `giants_against_the_dark` **Giants Against the Dark** (11,7) `giant_hammer` ← the_dark_wakes; exclusive with the_high_snows_hold: available `variable zin_gathering_dark above 49`, `zin_einar_named` or `zin_zol_rising`; LC +3. AI 15; hist ×0.
-- `giants_on_the_southern_road` **Giants on the Southern Road** (11,8) `lone_sword` ← giants_against_the_dark: available `zin_einar_returned`, friend; aid host {800, zin_giant_gear_equipment 200}; join coalition. AI 100.
+- `the_dark_wakes` **The Dark Wakes** (11,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_zol_rising`; political power 50. AI 200.
+- `the_high_snows_hold` **The High Snows Hold** (10,7) `frozen_gate` ← the_dark_wakes; exclusive with giants_against_the_dark: spirit `high_snows_hold`. AI 40; hist ×100.
+- `giants_against_the_dark` **Giants Against the Dark** (12,7) `giant_hammer` ← the_dark_wakes; exclusive with the_high_snows_hold: available `variable zin_gathering_dark above 49`, `zin_einar_named` or `zin_zol_rising`; LC +3. AI 15; hist ×0.
+- `giants_on_the_southern_road` **Giants on the Southern Road** (12,8) `lone_sword` ← giants_against_the_dark: available `zin_einar_returned`, friend; aid host {800, zin_giant_gear_equipment 200}; join coalition. AI 100.
 
 ### Key focuses
 
@@ -754,7 +754,7 @@ The branch hangs from `memory_of_the_giants`. Its decisions, events, relics and 
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_snows_long_breath` | The Snow's Long Breath | `storm_veil` | memory_of_the_giants | — | 1,3 | 70 | — | global flag `zin_deep_snow_breath`; stab 0.03 | base 15 |
+| `the_snows_long_breath` | The Snow's Long Breath | `storm_veil` | memory_of_the_giants | — | 0,3 | 70 | — | global flag `zin_deep_snow_breath`; stab 0.03 | base 15 |
 
 Every focus of the branch carries search filters; its icon is a catalog stand-in until the branch's own icon is drawn (pending art rows in `docs/plans/zin-art/pending_from_integration.md`).
 
@@ -790,58 +790,58 @@ Start spirit (start-situation data): `eldests_fire`.
 | --- | --- | --- | --- | --- |
 | A. The Eldest's Fire | 0–2 | 0–2 | start | Court |
 | B. The Hunting Grounds | 4–6 | 0–3 | start | Economy; winter stores |
-| C. The Old Truces | 8–12 | 0–4 | start; exclusive | Coldor's truce, Yeldenne's compact, or the deep snow apart |
-| D. The Deep Snow Host | 13–15 | 0–3 | start | Army |
+| C. The Old Truces | 8–10 | 0–4 | start; exclusive | Coldor's truce, Yeldenne's compact, or the deep snow apart |
+| D. The Deep Snow Host | 12–14 | 0–3 | start | Army |
 | E. The Far Snows | 16–18 | 0–2 | start; one focus hidden until `zin_einar_awake` | Legends; Einar regard |
-| F. The Dead and the Snow | 8–12 | 6–8 | `zin_war_of_last_crowns` or `zin_zol_rising` | The final war |
+| F. The Dead and the Snow | 6–8 | 6–8 | `zin_war_of_last_crowns` or `zin_zol_rising` | The final war |
 
 **A. The Eldest's Fire.**
 
 - `the_eldests_fire` **The Eldest's Fire** (1,0) `yeti_claw` 70d: political power 50. AI 100.
 - `the_fire_moot` **The Fire Moot** (0,1) `council_table` ← the_eldests_fire: stability 0.03.
 - `songs_of_the_long_snow` **Songs of the Long Snow** (2,1) `book_lore` ← the_eldests_fire: recruit `zin_regional_yeti_lands_garam`; political power 25.
-- `the_clans_of_the_deep_snow` **The Clans of the Deep Snow** (1,2) `banner_league` 70d ← the_fire_moot, songs_of_the_long_snow: swap spirit `eldests_fire` → `moot_of_fires`.
+- `the_clans_of_the_deep_snow` **The Clans of the Deep Snow** (0,2) `banner_league` 70d ← the_fire_moot, songs_of_the_long_snow: swap spirit `eldests_fire` → `moot_of_fires`.
 
 **B. The Hunting Grounds.**
 
 - `the_hunting_grounds` **The Hunting Grounds** (5,0) `wild_hunt`: political power 25; event `traders_at_the_snowline`. AI 20.
 - `herds_of_the_high_snow` **Herds of the High Snow** (4,1) `herds` ← the_hunting_grounds: stability 0.03.
 - `bone_and_hide` **Bone and Hide** (6,1) `workshop_tools` ← the_hunting_grounds: equipment zin_yeti_gear_equipment 300.
-- `snowline_fairs` **Snowline Fairs** (5,2) `market_stalls` ← herds_of_the_high_snow, bone_and_hide: political power 50; building industrial_complex 1 capital.
-- `stores_of_the_long_winter` **Stores of the Long Winter** (5,3) `granary` ← snowline_fairs: flag `zin_cold_winter_stores`.
+- `snowline_fairs` **Snowline Fairs** (4,2) `market_stalls` ← herds_of_the_high_snow, bone_and_hide: political power 50; building industrial_complex 1 capital.
+- `stores_of_the_long_winter` **Stores of the Long Winter** (4,3) `granary` ← snowline_fairs: flag `zin_cold_winter_stores`.
 
 **C. The Old Truces.**
 
-- `the_old_truces` **The Old Truces** (10,0) `handshake_oath`: political power 25. AI 30.
+- `the_old_truces` **The Old Truces** (9,0) `handshake_oath`: political power 25. AI 30.
 - ★ `the_hunting_truce` **The Hunting Truce** (9,1) `scroll_treaty` ← the_old_truces; exclusive with the_deep_snow_is_ours: see key focuses.
 - ★ `the_deep_snow_is_ours` **The Deep Snow Is Ours** (11,1) `ice_field` ← the_old_truces; exclusive with the_hunting_truce: see key focuses.
-- `the_castles_compact` **The Castle's Compact** (9,2) `castle_ice` ← the_hunting_truce: available Yeldenne exists; non-aggression Yeldenne; stability 0.02.
-- `trackers_for_the_crown` **Trackers for the Crown** (9,3) `footprints_snow` ← the_castles_compact: available `check zin_regional_yeti_lands_pact_two`; army experience 10; spirit `crown_trackers`.
-- `hearth_and_height_kept` **Hearth and Height** (9,4) `alliance_rings` ← trackers_for_the_crown: available `check zin_regional_yeti_lands_pact_three`; stability 0.05; political power 50.
-- `the_white_silence` **The White Silence** (11,2) `snow_peak` ← the_deep_snow_is_ours: swap spirit `deep_snow` → `white_silence`.
-- `no_road_through_the_snow` **No Road Through the Snow** (11,3) `frozen_gate` ← the_white_silence: army experience 10; stability 0.05.
+- `the_castles_compact` **The Castle's Compact** (8,2) `castle_ice` ← the_hunting_truce: available Yeldenne exists; non-aggression Yeldenne; stability 0.02.
+- `trackers_for_the_crown` **Trackers for the Crown** (8,3) `footprints_snow` ← the_castles_compact: available `check zin_regional_yeti_lands_pact_two`; army experience 10; spirit `crown_trackers`.
+- `hearth_and_height_kept` **Hearth and Height** (8,4) `alliance_rings` ← trackers_for_the_crown: available `check zin_regional_yeti_lands_pact_three`; stability 0.05; political power 50.
+- `the_white_silence` **The White Silence** (10,2) `snow_peak` ← the_deep_snow_is_ours: swap spirit `deep_snow` → `white_silence`.
+- `no_road_through_the_snow` **No Road Through the Snow** (10,3) `frozen_gate` ← the_white_silence: army experience 10; stability 0.05.
 
 **D. The Deep Snow Host.**
 
-- `the_deep_snow_host` **The Deep Snow Host** (14,0) `yeti_claw`: army experience 10. AI 20.
-- `long_stride` **Long Stride** (13,1) `footprints_snow` ← the_deep_snow_host: recruit `zin_regional_yeti_lands_oruk`; spirit `long_stride_bands`.
-- `claws_in_the_storm` **Claws in the Storm** (15,1) `yeti_claw` ← the_deep_snow_host: research {zin_cat_kin} 0.5×1.
-- `the_storm_bands` **The Storm Bands** (14,2) `war_drums` 70d ← long_stride, claws_in_the_storm: manpower 3,000; spirit `storm_bands`.
-- `the_great_hunt_mustered` **The Great Hunt Mustered** (14,3) `wild_hunt` ← the_storm_bands: equipment zin_yeti_gear_equipment 500.
+- `the_deep_snow_host` **The Deep Snow Host** (13,0) `yeti_claw`: army experience 10. AI 20.
+- `long_stride` **Long Stride** (12,1) `footprints_snow` ← the_deep_snow_host: recruit `zin_regional_yeti_lands_oruk`; spirit `long_stride_bands`.
+- `claws_in_the_storm` **Claws in the Storm** (14,1) `yeti_claw` ← the_deep_snow_host: research {zin_cat_kin} 0.5×1.
+- `the_storm_bands` **The Storm Bands** (12,2) `war_drums` 70d ← long_stride, claws_in_the_storm: manpower 3,000; spirit `storm_bands`.
+- `the_great_hunt_mustered` **The Great Hunt Mustered** (12,3) `wild_hunt` ← the_storm_bands: equipment zin_yeti_gear_equipment 500.
 
 **E. The Far Snows.**
 
 - `the_far_snows` **The Far Snows** (17,0) `ice_field`: political power 25.
 - `tracks_without_end` **Tracks Without End** (16,1) `footprints_snow` ← the_far_snows: building infrastructure 1 random_owned.
 - `the_light_in_the_north` **The Light in the North** (18,1) `snow_peak` ← the_far_snows: stability 0.02; tooltip "The green light in the north does not move with the stars."
-- `the_man_who_walked_from_the_ice` **The Man Who Walked from the Ice** (17,2) `footprints_snow` ← tracks_without_end, the_light_in_the_north: `allow_branch` `global_flag zin_einar_awake`; renown +2; regard +5.
+- `the_man_who_walked_from_the_ice` **The Man Who Walked from the Ice** (16,2) `footprints_snow` ← tracks_without_end, the_light_in_the_north: `allow_branch` `global_flag zin_einar_awake`; renown +2; regard +5.
 
 **F. The Dead and the Snow.**
 
-- `the_dead_and_the_snow` **The Dead and the Snow** (10,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_zol_rising`; political power 50. AI 200.
-- `the_snows_stay_silent` **The Snows Stay Silent** (9,7) `snow_peak` ← the_dead_and_the_snow; exclusive with hunters_against_the_dead: spirit `silent_snows`. AI 40; hist ×100.
-- `hunters_against_the_dead` **Hunters Against the Dead** (11,7) `bones_risen` ← the_dead_and_the_snow; exclusive with the_snows_stay_silent: available `variable zin_gathering_dark above 49` or `zin_zol_rising`; LC +3. AI 15; hist ×0.
-- `the_storm_walks_south` **The Storm Walks South** (11,8) `lone_sword` ← hunters_against_the_dead: available `zin_einar_returned`, friend; aid host {1000, zin_yeti_gear_equipment 300}; join coalition. AI 100.
+- `the_dead_and_the_snow` **The Dead and the Snow** (7,6) `banner_plain`: available `zin_war_of_last_crowns` or `zin_zol_rising`; political power 50. AI 200.
+- `the_snows_stay_silent` **The Snows Stay Silent** (6,7) `snow_peak` ← the_dead_and_the_snow; exclusive with hunters_against_the_dead: spirit `silent_snows`. AI 40; hist ×100.
+- `hunters_against_the_dead` **Hunters Against the Dead** (8,7) `bones_risen` ← the_dead_and_the_snow; exclusive with the_snows_stay_silent: available `variable zin_gathering_dark above 49` or `zin_zol_rising`; LC +3. AI 15; hist ×0.
+- `the_storm_walks_south` **The Storm Walks South** (8,8) `lone_sword` ← hunters_against_the_dead: available `zin_einar_returned`, friend; aid host {1000, zin_yeti_gear_equipment 300}; join coalition. AI 100.
 
 ### Key focuses
 

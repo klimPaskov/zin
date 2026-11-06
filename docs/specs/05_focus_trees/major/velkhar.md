@@ -22,20 +22,20 @@ Tree id `velkhar`; country Velkhar (tier A, [01_tiers_and_coverage.md](../01_tie
 
 | Columns | Branch | Opens | Drives |
 | --- | --- | --- | --- |
-| 0–2 | Forges in the Heat (economy) | Start | Industry |
-| 5–7 | The Grave-Fields (musters) | Start | `zin_dominion_strength`, grave hosts |
-| 9–11 | The Veil of Storms (secrecy) | Start | `zin_velkhar_veil`; the war gate |
-| 12–16 | The Court of Nafeher (politics) | Start | Strength, government, the claim on Mirolon |
-| 17–19 | The Southern Dominion (members) | Start | `zin_dominion_oath` |
-| 21–23 | The Nether | Start | `zin_nether_pact` |
-| 24–26 | The Abyss | Start | Abyss-folk outcomes |
-| 27–29 | Voices to the Dark Lands | Start | `zin_velkhar_pact` |
+| 24–28 | Forges in the Heat (economy) | Start | Industry |
+| 2–6 | The Grave-Fields (musters) | Start | `zin_dominion_strength`, grave hosts |
+| 21–24 | The Veil of Storms (secrecy) | Start | `zin_velkhar_veil`; the war gate |
+| 10–15 | The Court of Nafeher (politics) | Start | Strength, government, the claim on Mirolon |
+| 15–21 | The Southern Dominion (members) | Start | `zin_dominion_oath` |
+| 7–10 | The Nether | Start | `zin_nether_pact` |
+| 0–2 | The Abyss | Start | Abyss-folk outcomes |
+| 29–32 | Voices to the Dark Lands | Start | `zin_velkhar_pact` |
 | 9–13, rows 7–12 | The Old Conquest (war on Mirolon) | `zin_velkhar_war_open` | Reconquest of Mirolon |
-| 9–13, rows 13–21 | The March North | Mirolon taken | `zin_velkhar_marches`, Children of Velkhar |
-| 13–16, rows 14–17 | The Two Darks | `zin_zol_rising`, `zin_einar_returned` | Clash and Black Compact |
-| 18–20, rows 18–22 | The Silent Throne | `zin_velkhar_body_destroyed` | Aftermath |
+| 5–9, rows 13–21 | The March North | Mirolon taken | `zin_velkhar_marches`, Children of Velkhar |
+| 9–13, rows 14–17 | The Two Darks | `zin_zol_rising`, `zin_einar_returned` | Clash and Black Compact |
+| 20–22, rows 18–22 | The Silent Throne | `zin_velkhar_body_destroyed` | Aftermath |
 
-The grid is 30 columns wide (x 0 to 29) and 23 rows deep (y 0 to 22).
+The grid is 33 columns wide (x 0 to 32) and 23 rows deep (y 0 to 22).
 
 ### The peaceful start
 
@@ -51,18 +51,18 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `forges_in_the_heat` | Forges in the Heat | — | — | 1,0 | 70 | building industrial_complex 1 capital; political_power 25 | 15 |
-| `ash_mines` | The Ash Mines | forges_in_the_heat | — | 0,1 | 35 | raw: `random_owned_state = { add_resource = { type = steel amount = 8 } }` (`steel` is the economy spec's Iron) | 10 |
-| `bone_kilns` | The Bone Kilns | forges_in_the_heat | — | 2,1 | 35 | building arms_factory 1 capital | 10 |
-| `roads_under_storms` | Roads Under the Storms | ash_mines | — | 0,2 | 35 | building infrastructure 1 random_owned (twice) | 8 |
-| `war_forges` | War-Forges of Nafeher | bone_kilns | — | 2,2 | 70 | building arms_factory 2 capital | 10 |
-| `heat_hardened_steel` | Heat-Hardened Steel | roads_under_storms and war_forges | — | 1,3 | 35 | research zin_cat_arms [infantry_weapons] bonus 0.5 uses 2 | 8 |
-| `labour_never_tires` | Labour That Never Tires | heat_hardened_steel | — | 0,4 | 70 | add_spirit tireless_labour | 10 |
-| `storm_harbours` | Harbours Behind the Storms | heat_hardened_steel | — | 2,4 | 35 | building naval_base 2 random_coastal; building dockyard 1 random_coastal | 5 |
-| `iron_for_the_host` | Iron for the Host | labour_never_tires or storm_harbours | — | 1,5 | 35 | equipment zin_grave_arms_equipment 1500; building industrial_complex 1 random_owned | 10 |
-| `siege_engines` | Siege Engines of the Old War | iron_for_the_host | — | 0,6 | 35 | research zin_cat_siege [artillery] bonus 0.5 uses 2 | 8 |
-| `dominion_at_war` | The Dominion at War | iron_for_the_host | — | 2,6 | 35 | available: check zin_velkhar_war_open; add_spirit dominion_war_economy | 20 at war |
-| `forges_never_cool` | Forges That Never Cool | siege_engines or dominion_at_war | — | 1,7 | 70 | building arms_factory 2 capital | 10 |
+| `forges_in_the_heat` | Forges in the Heat | — | — | 27,0 | 70 | building industrial_complex 1 capital; political_power 25 | 15 |
+| `ash_mines` | The Ash Mines | forges_in_the_heat | — | 26,1 | 35 | raw: `random_owned_state = { add_resource = { type = steel amount = 8 } }` (`steel` is the economy spec's Iron) | 10 |
+| `bone_kilns` | The Bone Kilns | forges_in_the_heat | — | 28,1 | 35 | building arms_factory 1 capital | 10 |
+| `roads_under_storms` | Roads Under the Storms | ash_mines | — | 26,2 | 35 | building infrastructure 1 random_owned (twice) | 8 |
+| `war_forges` | War-Forges of Nafeher | bone_kilns | — | 28,2 | 70 | building arms_factory 2 capital | 10 |
+| `heat_hardened_steel` | Heat-Hardened Steel | roads_under_storms and war_forges | — | 26,3 | 35 | research zin_cat_arms [infantry_weapons] bonus 0.5 uses 2 | 8 |
+| `labour_never_tires` | Labour That Never Tires | heat_hardened_steel | — | 25,4 | 70 | add_spirit tireless_labour | 10 |
+| `storm_harbours` | Harbours Behind the Storms | heat_hardened_steel | — | 27,4 | 35 | building naval_base 2 random_coastal; building dockyard 1 random_coastal | 5 |
+| `iron_for_the_host` | Iron for the Host | labour_never_tires or storm_harbours | — | 25,5 | 35 | equipment zin_grave_arms_equipment 1500; building industrial_complex 1 random_owned | 10 |
+| `siege_engines` | Siege Engines of the Old War | iron_for_the_host | — | 24,6 | 35 | research zin_cat_siege [artillery] bonus 0.5 uses 2 | 8 |
+| `dominion_at_war` | The Dominion at War | iron_for_the_host | — | 26,6 | 35 | available: check zin_velkhar_war_open; add_spirit dominion_war_economy | 20 at war |
+| `forges_never_cool` | Forges That Never Cool | siege_engines or dominion_at_war | — | 24,7 | 70 | building arms_factory 2 capital | 10 |
 
 ### Branch 2: The Grave-Fields
 
@@ -70,17 +70,17 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `grave_fields` | The Grave-Fields of the South | — | — | 6,0 | 35 | flag zin_velkhar_musters_open; strength +2 | 30 |
-| `old_barrows` | Wake the Old Barrows | grave_fields | — | 5,1 | 35 | manpower 10000; strength +3; veil −2 | 15 |
-| `deep_barrows` | The Deep Barrows | grave_fields | — | 7,1 | 35 | call zin_velkhar_spawn_grave_host (count 2, where capital); veil −1 | 15 |
-| `bone_road` | The Bone Road | old_barrows | — | 5,2 | 35 | building infrastructure 1 capital; building infrastructure 1 random_owned | 8 |
-| `grave_warden_order` | The Grave-Warden's Order | deep_barrows | — | 7,2 | 35 | add_spirit grave_wardens | 12 |
-| `drowned_musters` | The Drowned Musters | bone_road and grave_warden_order | — | 6,3 | 35 | call zin_velkhar_spawn_grave_host (count 2, where capital); strength +3 | 12 |
-| `tireless_dead` | The Tireless Dead | drowned_musters | — | 5,4 | 70 | add_spirit tireless_dead_spirit | 10 |
-| `hosts_without_number` | Hosts Without Number | drowned_musters | — | 7,4 | 70 | manpower 25000; research zin_cat_arms [infantry_weapons] bonus 0.5 uses 1 | 10 |
-| `great_muster` | The Great Muster | tireless_dead and hosts_without_number | — | 6,5 | 70 | available: check zin_velkhar_war_open; call zin_velkhar_spawn_grave_host (count 6, where capital); strength +10; veil −100 | 50 at war |
-| `bind_the_restless` | Bind the Restless | great_muster | — | 5,6 | 35 | add_spirit bound_restless; flag zin_velkhar_bind_open (decision "Bind the Restless") | 15 |
-| `a_host_greater` | A Host Greater Than the First Age | great_muster | — | 7,6 | 70 | available: variable zin_dominion_strength above 85; add_spirit host_of_first_age; call zin_world_add_gathering_dark (5) | 30 |
+| `grave_fields` | The Grave-Fields of the South | — | — | 5,0 | 35 | flag zin_velkhar_musters_open; strength +2 | 30 |
+| `old_barrows` | Wake the Old Barrows | grave_fields | — | 4,1 | 35 | manpower 10000; strength +3; veil −2 | 15 |
+| `deep_barrows` | The Deep Barrows | grave_fields | — | 6,1 | 35 | call zin_velkhar_spawn_grave_host (count 2, where capital); veil −1 | 15 |
+| `bone_road` | The Bone Road | old_barrows | — | 4,2 | 35 | building infrastructure 1 capital; building infrastructure 1 random_owned | 8 |
+| `grave_warden_order` | The Grave-Warden's Order | deep_barrows | — | 6,2 | 35 | add_spirit grave_wardens | 12 |
+| `drowned_musters` | The Drowned Musters | bone_road and grave_warden_order | — | 4,3 | 35 | call zin_velkhar_spawn_grave_host (count 2, where capital); strength +3 | 12 |
+| `tireless_dead` | The Tireless Dead | drowned_musters | — | 3,4 | 70 | add_spirit tireless_dead_spirit | 10 |
+| `hosts_without_number` | Hosts Without Number | drowned_musters | — | 5,4 | 70 | manpower 25000; research zin_cat_arms [infantry_weapons] bonus 0.5 uses 1 | 10 |
+| `great_muster` | The Great Muster | tireless_dead and hosts_without_number | — | 3,5 | 70 | available: check zin_velkhar_war_open; call zin_velkhar_spawn_grave_host (count 6, where capital); strength +10; veil −100 | 50 at war |
+| `bind_the_restless` | Bind the Restless | great_muster | — | 2,6 | 35 | add_spirit bound_restless; flag zin_velkhar_bind_open (decision "Bind the Restless") | 15 |
+| `a_host_greater` | A Host Greater Than the First Age | great_muster | — | 4,6 | 70 | available: variable zin_dominion_strength above 85; add_spirit host_of_first_age; call zin_world_add_gathering_dark (5) | 30 |
 
 ### Branch 3: The Veil of Storms
 
@@ -88,15 +88,15 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `raise_the_veil` | The Veil of Storms | — | — | 10,0 | 35 | add_spirit veil_of_storms; veil +5 | 30 |
-| `storm_coast_wardens` | Wardens of the Storm Coast | raise_the_veil | — | 9,1 | 35 | building coastal_bunker 1 random_coastal; veil +3 | 8 |
-| `false_quiet` | The False Quiet | raise_the_veil | — | 11,1 | 35 | event_for Mirolon words_from_nafeher (zin_velkhar.2) | 15 |
-| `silence_the_watchers` | Silence the Watchers | storm_coast_wardens | — | 9,2 | 35 | flag zin_velkhar_silence_open; political_power 25 | 12 |
-| `whispers_in_parim` | Whispers in Parim | false_quiet | — | 11,2 | 35 | flag zin_velkhar_whispers_parim (the "nursery tale" option of zin_dominion.5 gets +50 AI weight); veil +5 | 12 |
-| `rites_of_the_storm` | Rites of the Storm | silence_the_watchers and whispers_in_parim | — | 10,3 | 70 | add_spirit storm_rites | 12 |
-| `break_the_veil` | Break the Veil | rites_of_the_storm | wait_for_the_storm | 9,4 | 35 | available: check zin_velkhar_may_break_veil; flag zin_velkhar_veil_broken; remove_spirit veil_of_storms; remove_spirit storm_rites; veil −100; call zin_world_add_gathering_dark (8); war_support 0.15 | 0 (hist ×0; rule AI_FREE: 10 when strength ≥ 80) |
-| `wait_for_the_storm` | Wait for the Storm | rites_of_the_storm | break_the_veil | 11,4 | 35 | add_spirit patience_of_ages | 100 |
-| `storm_breaks` | The Storm Breaks | break_the_veil or wait_for_the_storm | — | 10,5 | 14 | available: check zin_velkhar_war_open; remove_spirit patience_of_ages; war_support 0.1; political_power 50 | 200 |
+| `raise_the_veil` | The Veil of Storms | — | — | 23,0 | 35 | add_spirit veil_of_storms; veil +5 | 30 |
+| `storm_coast_wardens` | Wardens of the Storm Coast | raise_the_veil | — | 22,2 | 35 | building coastal_bunker 1 random_coastal; veil +3 | 8 |
+| `false_quiet` | The False Quiet | raise_the_veil | — | 24,2 | 35 | event_for Mirolon words_from_nafeher (zin_velkhar.2) | 15 |
+| `silence_the_watchers` | Silence the Watchers | storm_coast_wardens | — | 22,3 | 35 | flag zin_velkhar_silence_open; political_power 25 | 12 |
+| `whispers_in_parim` | Whispers in Parim | false_quiet | — | 24,3 | 35 | flag zin_velkhar_whispers_parim (the "nursery tale" option of zin_dominion.5 gets +50 AI weight); veil +5 | 12 |
+| `rites_of_the_storm` | Rites of the Storm | silence_the_watchers and whispers_in_parim | — | 22,4 | 70 | add_spirit storm_rites | 12 |
+| `break_the_veil` | Break the Veil | rites_of_the_storm | wait_for_the_storm | 21,5 | 35 | available: check zin_velkhar_may_break_veil; flag zin_velkhar_veil_broken; remove_spirit veil_of_storms; remove_spirit storm_rites; veil −100; call zin_world_add_gathering_dark (8); war_support 0.15 | 0 (hist ×0; rule AI_FREE: 10 when strength ≥ 80) |
+| `wait_for_the_storm` | Wait for the Storm | rites_of_the_storm | break_the_veil | 23,5 | 35 | add_spirit patience_of_ages | 100 |
+| `storm_breaks` | The Storm Breaks | break_the_veil or wait_for_the_storm | — | 21,6 | 14 | available: check zin_velkhar_war_open; remove_spirit patience_of_ages; war_support 0.1; political_power 50 | 200 |
 
 ### Branch 4: The Court of Nafeher
 
@@ -104,18 +104,18 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `court_of_nafeher` | The Court of Nafeher | — | — | 14,0 | 70 | political_power 100; add_spirit court_of_nafeher_spirit | 100 |
-| `voice_in_the_heat` | The Voice in the Heat | court_of_nafeher | — | 13,1 | 35 | stability 0.05; strength +2 | 15 |
+| `court_of_nafeher` | The Court of Nafeher | — | — | 13,0 | 70 | political_power 100; add_spirit court_of_nafeher_spirit | 100 |
+| `voice_in_the_heat` | The Voice in the Heat | court_of_nafeher | — | 12,1 | 35 | stability 0.05; strength +2 | 15 |
 | `patient_lord` | The Patient Lord | court_of_nafeher | — | 15,1 | 35 | veil +5; political_power 50 | 15 |
-| `lieutenants_assemble` | The Lieutenants Assemble | voice_in_the_heat | — | 12,2 | 35 | event lieutenants (zin_velkhar.1); army_experience 10 | 20 |
-| `ledger_of_the_dead` | The Ledger of the Dead | voice_in_the_heat or patient_lord | — | 14,2 | 35 | strength +3; manpower 5000; veil −1 | 12 |
-| `hidden_century` | The Hidden Century | patient_lord | — | 16,2 | 35 | army_experience 15; strength +2 | 10 |
-| `rule_through_orders` | Rule Through the Orders | lieutenants_assemble and ledger_of_the_dead | rule_through_warlords | 13,3 | 70 | add_spirit orders_ascendant | 60 (hist ×2) |
-| `rule_through_warlords` | Rule Through the Warlords | ledger_of_the_dead and hidden_century | rule_through_orders | 15,3 | 70 | add_spirit warlords_seated | 40 |
-| `one_will` | One Will in Nafeher | rule_through_orders or rule_through_warlords | — | 14,4 | 70 | political_power 100; stability 0.1; strength +3 | 15 |
-| `dread_doctrine` | The Dread Doctrine | one_will | — | 14,5 | 35 | popularity shadow 0.1; swap_spirit court_of_nafeher_spirit → throne_of_dread | 15 |
-| `old_claim` | The Old Claim on Mirolon | dread_doctrine | — | 13,6 | 35 | claims_on Mirolon; veil −5; tooltip "Mirolon was Velkhar's in the First Age." | 0 before 1754.1.1 (hist), else 20 |
-| `dominion_endures` | The Dominion Endures | dread_doctrine | — | 15,6 | 70 | remove_spirit long_recovery; strength +5; army_experience 25 | 15 |
+| `lieutenants_assemble` | The Lieutenants Assemble | voice_in_the_heat | — | 11,2 | 35 | event lieutenants (zin_velkhar.1); army_experience 10 | 20 |
+| `ledger_of_the_dead` | The Ledger of the Dead | voice_in_the_heat or patient_lord | — | 13,2 | 35 | strength +3; manpower 5000; veil −1 | 12 |
+| `hidden_century` | The Hidden Century | patient_lord | — | 15,2 | 35 | army_experience 15; strength +2 | 10 |
+| `rule_through_orders` | Rule Through the Orders | lieutenants_assemble and ledger_of_the_dead | rule_through_warlords | 11,3 | 70 | add_spirit orders_ascendant | 60 (hist ×2) |
+| `rule_through_warlords` | Rule Through the Warlords | ledger_of_the_dead and hidden_century | rule_through_orders | 13,3 | 70 | add_spirit warlords_seated | 40 |
+| `one_will` | One Will in Nafeher | rule_through_orders or rule_through_warlords | — | 11,4 | 70 | political_power 100; stability 0.1; strength +3 | 15 |
+| `dread_doctrine` | The Dread Doctrine | one_will | — | 11,5 | 35 | popularity shadow 0.1; swap_spirit court_of_nafeher_spirit → throne_of_dread | 15 |
+| `old_claim` | The Old Claim on Mirolon | dread_doctrine | — | 12,6 | 35 | claims_on Mirolon; veil −5; tooltip "Mirolon was Velkhar's in the First Age." | 0 before 1754.1.1 (hist), else 20 |
+| `dominion_endures` | The Dominion Endures | dread_doctrine | — | 10,6 | 70 | remove_spirit long_recovery; strength +5; army_experience 25 | 15 |
 
 ### Branch 5: The Southern Dominion
 
@@ -123,18 +123,18 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `southern_dominion` | The Southern Dominion | — | — | 18,0 | 35 | political_power 50; oath all +10 | 25 |
+| `southern_dominion` | The Southern Dominion | — | — | 19,0 | 35 | political_power 50; oath all +10 | 25 |
 | `oath_of_demon` | The Oath of Demon | southern_dominion | — | 17,1 | 35 | oath Demon +15; event_for Demon summoned (zin_velkhar.3) | 12 |
-| `dolon_sworn_anew` | Dolon Sworn Anew | southern_dominion | — | 18,1 | 35 | oath Dolon +15; event_for Dolon summoned (zin_velkhar.3) | 12 |
-| `nezer_confederacy` | The Confederacy of Nezer | southern_dominion | — | 19,1 | 35 | oath Nezer +15; event_for Nezer summoned (zin_velkhar.3) | 12 |
+| `dolon_sworn_anew` | Dolon Sworn Anew | southern_dominion | — | 19,1 | 35 | oath Dolon +15; event_for Dolon summoned (zin_velkhar.3) | 12 |
+| `nezer_confederacy` | The Confederacy of Nezer | southern_dominion | — | 21,1 | 35 | oath Nezer +15; event_for Nezer summoned (zin_velkhar.3) | 12 |
 | `the_dominions_tribute` | The Dominion's Tribute | oath_of_demon and dolon_sworn_anew | — | 17,2 | 35 | add_spirit dominion_tribute | 12 |
 | `hold_court_at_nafeher` | Hold Court at Nafeher | dolon_sworn_anew and nezer_confederacy | — | 19,2 | 35 | stability 0.05; flag zin_velkhar_court_open | 12 |
-| `netherborn_levies` | Demon's Netherborn Levies | the_dominions_tribute | — | 17,3 | 35 | manpower 8000; oath Demon −5 | 8 |
+| `netherborn_levies` | Demon's Netherborn Levies | the_dominions_tribute | — | 16,3 | 35 | manpower 8000; oath Demon −5 | 8 |
 | `forges_of_dolon` | The Forges of Dolon | the_dominions_tribute and hold_court_at_nafeher | — | 18,3 | 35 | equipment zin_grave_arms_equipment 1000; for_country Dolon: building arms_factory 1 capital | 8 |
-| `nezer_war_bands` | Nezer's War-Bands | hold_court_at_nafeher | — | 19,3 | 35 | army_experience 15; for_country Nezer: army_experience 10 | 8 |
-| `one_dominion_under_nafeher` | One Dominion Under Nafeher | netherborn_levies and forges_of_dolon and nezer_war_bands | — | 18,4 | 70 | add_spirit one_dominion; oath all +10 | 15 |
-| `dominion_war_council` | The Dominion War-Council | one_dominion_under_nafeher | — | 17,5 | 35 | event war_council (zin_velkhar.4); strength +5 | 12 |
-| `spoils_promised` | Spoils Promised | one_dominion_under_nafeher | — | 19,5 | 35 | oath all +15; flag zin_velkhar_spoils_promised (Grant Spoils cooldown halved) | 10 |
+| `nezer_war_bands` | Nezer's War-Bands | hold_court_at_nafeher | — | 19,4 | 35 | army_experience 15; for_country Nezer: army_experience 10 | 8 |
+| `one_dominion_under_nafeher` | One Dominion Under Nafeher | netherborn_levies and forges_of_dolon and nezer_war_bands | — | 16,5 | 70 | add_spirit one_dominion; oath all +10 | 15 |
+| `dominion_war_council` | The Dominion War-Council | one_dominion_under_nafeher | — | 15,6 | 35 | event war_council (zin_velkhar.4); strength +5 | 12 |
+| `spoils_promised` | Spoils Promised | one_dominion_under_nafeher | — | 17,6 | 35 | oath all +15; flag zin_velkhar_spoils_promised (Grant Spoils cooldown halved) | 10 |
 
 ### Branch 6: The Nether
 
@@ -142,14 +142,14 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `envoys_to_the_nether` | Envoys to the Nether | — | — | 22,0 | 35 | event nether_court (zin_velkhar.5) | 20 |
-| `bargain_with_the_king` | Bargain with the King of Demons | envoys_to_the_nether | bend_the_nether | 21,1 | 70 | flag zin_velkhar_nether_bargain; add_spirit nether_bargain; pact +15 | 70 (hist ×2) |
-| `bend_the_nether` | Bend the Nether to Nafeher | envoys_to_the_nether | bargain_with_the_king | 23,1 | 35 | flag zin_velkhar_nether_bent; pact +10; manpower 15000; timed_spirit nether_unrest 365 | 30 |
-| `netherborn_companies` | Netherborn Companies | bargain_with_the_king or bend_the_nether | — | 22,2 | 35 | available: variable zin_nether_pact above 39; add_spirit netherborn_companies_spirit | 15 |
-| `old_portals` | The Old Portals | netherborn_companies | — | 21,3 | 35 | pact +10; tooltip "At 70, the gates open in war." | 12 |
-| `fire_of_the_nether` | Fire of the Nether | netherborn_companies | — | 23,3 | 35 | research zin_cat_dark_rites [artillery] bonus 0.5 uses 1; strength +2 | 8 |
-| `kings_due` | The King's Due | old_portals and fire_of_the_nether | — | 22,4 | 35 | event kings_due (zin_velkhar.6) | 10 |
-| `the_gates_opened` | The Gates Opened | kings_due | — | 22,5 | 35 | available: check zin_velkhar_war_open and flag zin_velkhar_gate_pact; add_spirit gates_opened | 30 at war |
+| `envoys_to_the_nether` | Envoys to the Nether | — | — | 9,0 | 35 | event nether_court (zin_velkhar.5) | 20 |
+| `bargain_with_the_king` | Bargain with the King of Demons | envoys_to_the_nether | bend_the_nether | 8,1 | 70 | flag zin_velkhar_nether_bargain; add_spirit nether_bargain; pact +15 | 70 (hist ×2) |
+| `bend_the_nether` | Bend the Nether to Nafeher | envoys_to_the_nether | bargain_with_the_king | 10,1 | 35 | flag zin_velkhar_nether_bent; pact +10; manpower 15000; timed_spirit nether_unrest 365 | 30 |
+| `netherborn_companies` | Netherborn Companies | bargain_with_the_king or bend_the_nether | — | 8,2 | 35 | available: variable zin_nether_pact above 39; add_spirit netherborn_companies_spirit | 15 |
+| `old_portals` | The Old Portals | netherborn_companies | — | 7,3 | 35 | pact +10; tooltip "At 70, the gates open in war." | 12 |
+| `fire_of_the_nether` | Fire of the Nether | netherborn_companies | — | 9,3 | 35 | research zin_cat_dark_rites [artillery] bonus 0.5 uses 1; strength +2 | 8 |
+| `kings_due` | The King's Due | old_portals and fire_of_the_nether | — | 7,4 | 35 | event kings_due (zin_velkhar.6) | 10 |
+| `the_gates_opened` | The Gates Opened | kings_due | — | 7,5 | 35 | available: check zin_velkhar_war_open and flag zin_velkhar_gate_pact; add_spirit gates_opened | 30 at war |
 
 ### Branch 7: The Abyss
 
@@ -157,12 +157,12 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `watchers_at_the_abyss` | Watchers at the Abyss | — | — | 25,0 | 35 | event abyss_watch (zin_velkhar.7); political_power 25 | 10 |
-| `descend_into_the_abyss` | Descend into the Abyss | watchers_at_the_abyss | — | 25,1 | 35 | event abyss_descent (zin_velkhar.8) | 10 |
-| `empty_setting` | The Empty Setting | descend_into_the_abyss | — | 24,2 | 35 | event empty_setting (zin_velkhar.12); political_power 50 | 8 |
-| `abyss_born_companies` | Abyss-Born Companies | descend_into_the_abyss | — | 26,2 | 35 | available: flag zin_velkhar_abyss_answered; add_spirit abyss_born | 15 |
-| `seal_the_depths` | Seal the Depths | empty_setting or abyss_born_companies | — | 25,3 | 35 | stability 0.05; strength +2; veil +3 | 8 |
-| `lords_of_the_deep` | Lords of the Deep | seal_the_depths | — | 25,4 | 70 | available: flag zin_velkhar_abyss_answered; flag zin_velkhar_abyss_march; strength +3; tooltip "Two Abyss Host divisions join the march." (spawned by zin_velkhar_begin_march, or by the next mechanic pulse if the march has begun) | 12 |
+| `watchers_at_the_abyss` | Watchers at the Abyss | — | — | 1,0 | 35 | event abyss_watch (zin_velkhar.7); political_power 25 | 10 |
+| `descend_into_the_abyss` | Descend into the Abyss | watchers_at_the_abyss | — | 1,1 | 35 | event abyss_descent (zin_velkhar.8) | 10 |
+| `empty_setting` | The Empty Setting | descend_into_the_abyss | — | 0,2 | 35 | event empty_setting (zin_velkhar.12); political_power 50 | 8 |
+| `abyss_born_companies` | Abyss-Born Companies | descend_into_the_abyss | — | 2,2 | 35 | available: flag zin_velkhar_abyss_answered; add_spirit abyss_born | 15 |
+| `seal_the_depths` | Seal the Depths | empty_setting or abyss_born_companies | — | 0,3 | 35 | stability 0.05; strength +2; veil +3 | 8 |
+| `lords_of_the_deep` | Lords of the Deep | seal_the_depths | — | 0,4 | 70 | available: flag zin_velkhar_abyss_answered; flag zin_velkhar_abyss_march; strength +3; tooltip "Two Abyss Host divisions join the march." (spawned by zin_velkhar_begin_march, or by the next mechanic pulse if the march has begun) | 12 |
 
 ### Branch 8: Voices to the Dark Lands
 
@@ -170,15 +170,15 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `voices_to_the_dark_lands` | Voices to the Dark Lands | — | — | 28,0 | 35 | flag zin_velkhar_envoys_open; political_power 25 | 15 |
-| `gifts_to_the_orc_holds` | Gifts to the Orc Holds | voices_to_the_dark_lands | — | 27,1 | 35 | call zin_velkhar_court_dark_lands (target orcs) | 12 |
-| `troll_forest_price` | The Troll Forest's Price | voices_to_the_dark_lands | — | 29,1 | 35 | call zin_velkhar_court_dark_lands (target Troll Forest) | 10 |
-| `goldoroth_question` | The Goldoroth Question | gifts_to_the_orc_holds | — | 27,2 | 35 | event_for Goldoroth envoy_from_the_south (zin_velkhar.13) | 10 |
-| `monster_clans` | The Monster Clans | troll_forest_price | — | 29,2 | 35 | manpower 10000; add_spirit monster_clans_spirit | 10 |
-| `not_all_will_answer` | Not All Will Answer | goldoroth_question | — | 27,3 | 35 | political_power 50; flag zin_velkhar_envoys_cheap (envoys cost 15 PP) | 8 |
-| `pact_of_spoils` | The Pact of Spoils | goldoroth_question or monster_clans | — | 28,3 | 35 | flag zin_velkhar_pact_of_spoils; call zin_velkhar_tree_offer_spoils (every Dark Lands country at pact 1 gets `zin_dominion.8` again; acceptance raises it to 2) | 10 |
-| `sworn_to_nafeher` | Sworn to Nafeher | not_all_will_answer and pact_of_spoils | — | 28,4 | 70 | available: check zin_velkhar_war_open; call zin_velkhar_tree_offer_oath (up to three countries at pact 2 get `zin_dominion.8`; acceptance raises them to 3) | 20 at war |
-| `second_front_north` | A Second Front in the North | sworn_to_nafeher | — | 28,5 | 35 | available: global_flag zin_velkhar_marches; call zin_velkhar_raise_northern_front | 30 |
+| `voices_to_the_dark_lands` | Voices to the Dark Lands | — | — | 31,0 | 35 | flag zin_velkhar_envoys_open; political_power 25 | 15 |
+| `gifts_to_the_orc_holds` | Gifts to the Orc Holds | voices_to_the_dark_lands | — | 30,1 | 35 | call zin_velkhar_court_dark_lands (target orcs) | 12 |
+| `troll_forest_price` | The Troll Forest's Price | voices_to_the_dark_lands | — | 32,1 | 35 | call zin_velkhar_court_dark_lands (target Troll Forest) | 10 |
+| `goldoroth_question` | The Goldoroth Question | gifts_to_the_orc_holds | — | 30,2 | 35 | event_for Goldoroth envoy_from_the_south (zin_velkhar.13) | 10 |
+| `monster_clans` | The Monster Clans | troll_forest_price | — | 32,2 | 35 | manpower 10000; add_spirit monster_clans_spirit | 10 |
+| `not_all_will_answer` | Not All Will Answer | goldoroth_question | — | 29,3 | 35 | political_power 50; flag zin_velkhar_envoys_cheap (envoys cost 15 PP) | 8 |
+| `pact_of_spoils` | The Pact of Spoils | goldoroth_question or monster_clans | — | 31,3 | 35 | flag zin_velkhar_pact_of_spoils; call zin_velkhar_tree_offer_spoils (every Dark Lands country at pact 1 gets `zin_dominion.8` again; acceptance raises it to 2) | 10 |
+| `sworn_to_nafeher` | Sworn to Nafeher | not_all_will_answer and pact_of_spoils | — | 29,4 | 70 | available: check zin_velkhar_war_open; call zin_velkhar_tree_offer_oath (up to three countries at pact 2 get `zin_dominion.8`; acceptance raises them to 3) | 20 at war |
+| `second_front_north` | A Second Front in the North | sworn_to_nafeher | — | 29,5 | 35 | available: global_flag zin_velkhar_marches; call zin_velkhar_raise_northern_front | 30 |
 
 ### Branch 9: The Old Conquest
 
@@ -186,15 +186,15 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `old_conquest` | The Old Conquest | storm_breaks and old_claim | — | 11,7 | 14 | available: check zin_velkhar_hosts_ready; wargoal Mirolon annex_everything | 500 |
-| `out_of_the_storms` | Out of the Storms | old_conquest | — | 10,8 | 21 | available: at_war_with Mirolon; army_experience 20; if spirit `zin_dominion_out_of_the_storms` (the mechanic gave it at the declaration because the veil was intact): timed_spirit `zin_dominion_out_of_the_storms` 60 (refreshes it; full mechanic id, S9) | 50 |
-| `storm_the_passes` | Storm the Passes | old_conquest | — | 12,8 | 21 | available: at_war_with Mirolon; timed_spirit pass_breakers 180; army_experience 10 | 50 |
-| `gates_behind_the_passes` | Gates Behind the Passes | out_of_the_storms | — | 9,9 | 14 | available: flag zin_velkhar_gate_pact; flag zin_velkhar_free_gates (next two Nether Gate decisions cost no PP) | 20 |
-| `the_lake_towns` | The Lake Towns | out_of_the_storms and storm_the_passes | — | 11,9 | 21 | timed_spirit lake_assault 180; army_experience 15 | 30 |
-| `mirolon_retaken` | Mirolon Retaken | gates_behind_the_passes or the_lake_towns | — | 11,10 | 35 | available: check zin_velkhar_mirolon_taken; cores_on Mirolon; strength +5; political_power 100 | 100 |
-| `dead_garrison` | A Garrison of the Dead | mirolon_retaken | client_crown_of_mirolon | 10,11 | 14 | add_spirit dead_garrison_spirit | 60 |
-| `client_crown_of_mirolon` | A Client Crown in Mirolon | mirolon_retaken | dead_garrison | 12,11 | 14 | available: check zin_velkhar_mirolon_clientable; call zin_velkhar_make_client (target Mirolon); oath all +5 | 40 |
-| `passes_are_ours` | The Passes Are Ours | dead_garrison or client_crown_of_mirolon | — | 11,12 | 14 | army_experience 30; strength +5 | 50 |
+| `old_conquest` | The Old Conquest | storm_breaks and old_claim | — | 12,7 | 14 | available: check zin_velkhar_hosts_ready; wargoal Mirolon annex_everything | 500 |
+| `out_of_the_storms` | Out of the Storms | old_conquest | — | 11,8 | 21 | available: at_war_with Mirolon; army_experience 20; if spirit `zin_dominion_out_of_the_storms` (the mechanic gave it at the declaration because the veil was intact): timed_spirit `zin_dominion_out_of_the_storms` 60 (refreshes it; full mechanic id, S9) | 50 |
+| `storm_the_passes` | Storm the Passes | old_conquest | — | 13,8 | 21 | available: at_war_with Mirolon; timed_spirit pass_breakers 180; army_experience 10 | 50 |
+| `gates_behind_the_passes` | Gates Behind the Passes | out_of_the_storms | — | 10,9 | 14 | available: flag zin_velkhar_gate_pact; flag zin_velkhar_free_gates (next two Nether Gate decisions cost no PP) | 20 |
+| `the_lake_towns` | The Lake Towns | out_of_the_storms and storm_the_passes | — | 12,9 | 21 | timed_spirit lake_assault 180; army_experience 15 | 30 |
+| `mirolon_retaken` | Mirolon Retaken | gates_behind_the_passes or the_lake_towns | — | 10,10 | 35 | available: check zin_velkhar_mirolon_taken; cores_on Mirolon; strength +5; political_power 100 | 100 |
+| `dead_garrison` | A Garrison of the Dead | mirolon_retaken | client_crown_of_mirolon | 9,11 | 14 | add_spirit dead_garrison_spirit | 60 |
+| `client_crown_of_mirolon` | A Client Crown in Mirolon | mirolon_retaken | dead_garrison | 11,11 | 14 | available: check zin_velkhar_mirolon_clientable; call zin_velkhar_make_client (target Mirolon); oath all +5 | 40 |
+| `passes_are_ours` | The Passes Are Ours | dead_garrison or client_crown_of_mirolon | — | 9,12 | 14 | army_experience 30; strength +5 | 50 |
 
 ### Branch 10: The March North
 
@@ -202,19 +202,19 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `march_north` | The March North | passes_are_ours | — | 11,13 | 35 | available: check zin_velkhar_great_host; call zin_velkhar_begin_march | 500 |
-| `velkhar_takes_the_field` | Velkhar Takes the Field | march_north | — | 10,14 | 14 | call zin_velkhar_take_field | 100 |
-| `southern_marches` | Through the Southern Marches | march_north | — | 12,14 | 21 | timed_spirit southern_marches_spirit 180 | 50 |
-| `terror_before_the_host` | Terror Before the Host | velkhar_takes_the_field | — | 9,15 | 35 | add_spirit terror_host | 30 |
-| `road_to_parim` | The Road to Parim | velkhar_takes_the_field and southern_marches | — | 11,15 | 21 | call zin_velkhar_wargoal_parim; war_support 0.05 | 60 |
-| `green_crystal` | The Green Crystal | southern_marches | — | 13,15 | 35 | event green_crystal (zin_velkhar.14) | 20 |
-| `break_concord_south` | Break the Oath's South | terror_before_the_host and road_to_parim | — | 10,16 | 35 | claims_on Herez; army_experience 20 | 30 |
-| `client_crowns` | Client Crowns | road_to_parim | — | 12,16 | 35 | flag zin_velkhar_client_crowns | 30 |
-| `old_battlefields` | Wake the Old Battlefields | break_concord_south or client_crowns | — | 11,17 | 35 | flag zin_velkhar_battlefields_open; strength +5 | 30 |
-| `siege_of_parim` | The Siege of Parim | old_battlefields | — | 11,18 | 35 | available: check zin_velkhar_tree_at_war_for_parim; timed_spirit siege_of_parim_spirit 180 | 50 |
-| `throne_in_parim` | A Throne in Parim | siege_of_parim | — | 10,19 | 70 | available: check zin_velkhar_tree_holds_parim; political_power 150; strength +10 | 100 |
-| `children_of_velkhar` | The Children of Velkhar | throne_in_parim and client_crowns | — | 11,20 | 70 | available: check zin_velkhar_children_ready; flag zin_velkhar_children_proclaimed; add_spirit children_dominion | 500 |
-| `monster_and_grave` | Rule by Monster and Grave | children_of_velkhar | — | 12,21 | 35 | oath all +20; stability 0.1; strength +5 | 50 |
+| `march_north` | The March North | passes_are_ours | — | 9,13 | 35 | available: check zin_velkhar_great_host; call zin_velkhar_begin_march | 500 |
+| `velkhar_takes_the_field` | Velkhar Takes the Field | march_north | — | 6,14 | 14 | call zin_velkhar_take_field | 100 |
+| `southern_marches` | Through the Southern Marches | march_north | — | 9,14 | 21 | timed_spirit southern_marches_spirit 180 | 50 |
+| `terror_before_the_host` | Terror Before the Host | velkhar_takes_the_field | — | 5,15 | 35 | add_spirit terror_host | 30 |
+| `road_to_parim` | The Road to Parim | velkhar_takes_the_field and southern_marches | — | 7,15 | 21 | call zin_velkhar_wargoal_parim; war_support 0.05 | 60 |
+| `green_crystal` | The Green Crystal | southern_marches | — | 9,15 | 35 | event green_crystal (zin_velkhar.14) | 20 |
+| `break_concord_south` | Break the Oath's South | terror_before_the_host and road_to_parim | — | 5,16 | 35 | claims_on Herez; army_experience 20 | 30 |
+| `client_crowns` | Client Crowns | road_to_parim | — | 7,16 | 35 | flag zin_velkhar_client_crowns | 30 |
+| `old_battlefields` | Wake the Old Battlefields | break_concord_south or client_crowns | — | 5,17 | 35 | flag zin_velkhar_battlefields_open; strength +5 | 30 |
+| `siege_of_parim` | The Siege of Parim | old_battlefields | — | 5,18 | 35 | available: check zin_velkhar_tree_at_war_for_parim; timed_spirit siege_of_parim_spirit 180 | 50 |
+| `throne_in_parim` | A Throne in Parim | siege_of_parim | — | 5,19 | 70 | available: check zin_velkhar_tree_holds_parim; political_power 150; strength +10 | 100 |
+| `children_of_velkhar` | The Children of Velkhar | throne_in_parim and client_crowns | — | 7,20 | 70 | available: check zin_velkhar_children_ready; flag zin_velkhar_children_proclaimed; add_spirit children_dominion | 500 |
+| `monster_and_grave` | Rule by Monster and Grave | children_of_velkhar | — | 7,21 | 35 | oath all +20; stability 0.1; strength +5 | 50 |
 
 "Wake the Old Battlefields" speaks of "the fields where the First Age died" and never places Dardan.
 
@@ -224,12 +224,12 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `dead_of_the_north` | The Dead of the North | march_north | — | 15,14 | 14 | available: global_flag zin_zol_rising; army_experience 10 | 40 |
-| `dead_against_dead` | The Dead Against the Dead | dead_of_the_north | leave_north_to_its_dead | 14,15 | 21 | available: global_flag zin_velkhar_zol_clash; timed_spirit clash_of_darks 180; army_experience 20 | 100 |
-| `leave_north_to_its_dead` | Leave the North to Its Dead | dead_of_the_north | dead_against_dead | 16,15 | 35 | event_for Zol word_to_the_mistake (zin_velkhar.15) | 0 (hist ×0), else 20 |
-| `black_compact` | The Black Compact | dead_against_dead or leave_north_to_its_dead | — | 15,16 | 14 | available: global_flag zin_einar_returned and check zin_velkhar_tree_compact_open and not global_flag zin_black_compact; call zin_velkhar_tree_offer_compact (fires `zin_dominion.14` for Zol; acceptance sets `zin_black_compact`) | 300; ×5 while Zol has `zin_zol_accord_sought` |
-| `two_darks_one_field` | Two Darks, One Field | black_compact | — | 15,17 | 21 | available: global_flag zin_black_compact and not global_flag zin_black_compact_ended; add_spirit two_darks | 100 |
-| `champion_of_men` | The Champion of Men | green_crystal | — | 13,17 | 14 | available: global_flag zin_einar_returned; timed_spirit hunt_the_champion 180; event champion (zin_velkhar.16) | 100 |
+| `dead_of_the_north` | The Dead of the North | march_north | — | 12,14 | 14 | available: global_flag zin_zol_rising; army_experience 10 | 40 |
+| `dead_against_dead` | The Dead Against the Dead | dead_of_the_north | leave_north_to_its_dead | 11,15 | 21 | available: global_flag zin_velkhar_zol_clash; timed_spirit clash_of_darks 180; army_experience 20 | 100 |
+| `leave_north_to_its_dead` | Leave the North to Its Dead | dead_of_the_north | dead_against_dead | 13,15 | 35 | event_for Zol word_to_the_mistake (zin_velkhar.15) | 0 (hist ×0), else 20 |
+| `black_compact` | The Black Compact | dead_against_dead or leave_north_to_its_dead | — | 11,16 | 14 | available: global_flag zin_einar_returned and check zin_velkhar_tree_compact_open and not global_flag zin_black_compact; call zin_velkhar_tree_offer_compact (fires `zin_dominion.14` for Zol; acceptance sets `zin_black_compact`) | 300; ×5 while Zol has `zin_zol_accord_sought` |
+| `two_darks_one_field` | Two Darks, One Field | black_compact | — | 11,17 | 21 | available: global_flag zin_black_compact and not global_flag zin_black_compact_ended; add_spirit two_darks | 100 |
+| `champion_of_men` | The Champion of Men | green_crystal | — | 9,17 | 14 | available: global_flag zin_einar_returned; timed_spirit hunt_the_champion 180; event champion (zin_velkhar.16) | 100 |
 
 ### Branch 12: The Silent Throne
 
@@ -237,13 +237,13 @@ Prerequisites: "a and b" means both; "a or b" means either. Effects use the comp
 
 | Key | Name | Prerequisites | Exclusive | x,y | Days | Effects | AI |
 | --- | --- | --- | --- | --- | ---: | --- | --- |
-| `silent_throne` | The Silent Throne | — | — | 19,18 | 14 | allow_branch and available: global_flag zin_velkhar_body_destroyed; call zin_velkhar_steward_rule; political_power 100; stability 0.1 | 500 |
-| `hold_the_ember_lands` | Hold the Ember Lands | silent_throne | host_fights_on | 18,19 | 35 | add_spirit retreat_south | 80 (hist ×2) |
-| `host_fights_on` | The Host Fights On | silent_throne | hold_the_ember_lands | 20,19 | 35 | war_support 0.1; stability −0.1; strength +5 | 20 |
-| `keep_the_oaths` | Keep the Oaths | hold_the_ember_lands | — | 18,20 | 35 | oath all +20 | 30 |
-| `stewards_war` | The Steward's War | host_fights_on | — | 20,20 | 35 | timed_spirit steward_war 180; army_experience 20 | 30 |
-| `what_remains` | What Remains of Velkhar | keep_the_oaths or stewards_war | — | 19,21 | 35 | event what_remains (zin_velkhar.17); remove_spirit zin_dominion_silent_throne | 30 |
-| `ember_lands_endure` | The Ember Lands Endure | what_remains | — | 19,22 | 70 | add_spirit ember_lands_endure_spirit | 30 |
+| `silent_throne` | The Silent Throne | — | — | 21,18 | 14 | allow_branch and available: global_flag zin_velkhar_body_destroyed; call zin_velkhar_steward_rule; political_power 100; stability 0.1 | 500 |
+| `hold_the_ember_lands` | Hold the Ember Lands | silent_throne | host_fights_on | 20,19 | 35 | add_spirit retreat_south | 80 (hist ×2) |
+| `host_fights_on` | The Host Fights On | silent_throne | hold_the_ember_lands | 22,19 | 35 | war_support 0.1; stability −0.1; strength +5 | 20 |
+| `keep_the_oaths` | Keep the Oaths | hold_the_ember_lands | — | 20,20 | 35 | oath all +20 | 30 |
+| `stewards_war` | The Steward's War | host_fights_on | — | 22,20 | 35 | timed_spirit steward_war 180; army_experience 20 | 30 |
+| `what_remains` | What Remains of Velkhar | keep_the_oaths or stewards_war | — | 20,21 | 35 | event what_remains (zin_velkhar.17); remove_spirit zin_dominion_silent_throne | 30 |
+| `ember_lands_endure` | The Ember Lands Endure | what_remains | — | 20,22 | 70 | add_spirit ember_lands_endure_spirit | 30 |
 
 ### Count
 
@@ -455,12 +455,12 @@ Every key is from the icon catalog ([02_icon_catalog.md](../02_icon_catalog.md))
 
 Build checks (focus compiler and `npm test` in `tools/`):
 
-1. `velkhar.json` compiles: 114 focuses, unique keys and positions in columns 0–29 and rows 0–22, every prerequisite and exclusive exists, every focus sits below its prerequisites, the six exclusive pairs (Break the Veil / Wait for the Storm, the Orders / the Warlords, Bargain / Bend, Dead Garrison / Client Crown, the Dead Against the Dead / Leave the North, Hold the Ember Lands / The Host Fights On) are symmetric, every `days` is a multiple of 7, exactly one `raw` block.
+1. `velkhar.json` compiles: 114 focuses, unique keys and positions in columns 0–32 and rows 0–22, every prerequisite and exclusive exists, every focus sits below its prerequisites, the six exclusive pairs (Break the Veil / Wait for the Storm, the Orders / the Warlords, Bargain / Bend, Dead Garrison / Client Crown, the Dead Against the Dead / Leave the North, Hold the Ember Lands / The Host Fights On) are symmetric, every `days` is a multiple of 7, exactly one `raw` block.
 2. Every icon is a catalog key and every event picture a picture key; `velkhar_broken` is used only by event 17, whose focus needs `zin_velkhar_body_destroyed`.
 3. Every spirit modifier is in the 1.19.3 modifier documentation; every `call` and `check` resolves to the mechanic's, world systems' or this tree's effects and triggers; every research category is a warfare `zin_cat_*` key or its stated vanilla fallback.
 4. Offline scan: no focus reachable on 1 Thaw 4A 1748 without `zin_velkhar_war_open` has a `wargoal` or war effect; `old_claim` is the only claim; Break the Veil requires `zin_velkhar_may_break_veil` (date ≥ 1750.1.1, strength ≥ 70).
 5. Text scan: no Velkhar tree text names Afrit, names Einar without `zin_einar_returned`, states Roka's fate, places Dardan or states Velkhar's fate after his body breaks (compiler secret check plus a read of event 17).
-6. HOI4 Agent Tools focus inspector reports no errors; the focus renderer shows the tree within 30 columns.
+6. HOI4 Agent Tools focus inspector reports no errors; the focus renderer shows the tree within 33 columns.
 
 Isolated Linux run:
 

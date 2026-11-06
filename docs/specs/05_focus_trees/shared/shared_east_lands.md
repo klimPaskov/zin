@@ -90,7 +90,7 @@ Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `courts_of_the_east` | The Court of [ROOT.GetName] | – | – | 14,0 | 70 | political_power 50; stability 0.02 | 100 | `crown_iron` |
+| `courts_of_the_east` | The Court of [ROOT.GetName] | – | – | 15,0 | 70 | political_power 50; stability 0.02 | 100 | `crown_iron` |
 
 ### E1. Roads and Markets
 
@@ -98,13 +98,13 @@ Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `market_of_the_court` | Markets of the [ROOT.GetAdjective] Towns | courts_of_the_east | – | 2,1 | 70 | building industrial_complex 1 @capital; political_power 25 | 40 | `market_stalls` |
-| `lords_of_the_road` | Lords of the Road | market_of_the_court | – | 1,2 | 70 | allow_branch: check zin_shared_east_lands_on_road. call zin_shared_east_lands_road_infra; stability 0.02 | 30 | `traders_road` |
-| `guild_of_factors` | The Factors' Guild | market_of_the_court | – | 3,2 | 70 | research [industry] 50% ×1; political_power 25 | 25 | `guild_hall` |
-| `caravanserais` | Caravanserais of [ROOT.GetName] | lords_of_the_road | – | 0,3 | 70 | add_spirit caravanserai_trade | 25 | `caravan` |
-| `tolls_at_the_gates` | Tolls at the Gates | lords_of_the_road / guild_of_factors | – | 2,3 | 35 | political_power 75 | 20 | `toll_house` |
-| `workshops_of_the_towns` | Workshops of the Towns | guild_of_factors | – | 4,3 | 70 | building industrial_complex 1 @random_owned | 25 | `workshop_tools` |
-| `richest_road_in_the_east` | The Richest Road in the East | caravanserais / tolls_at_the_gates / workshops_of_the_towns | – | 2,4 | 70 | building industrial_complex 1 @capital; political_power 50; stability 0.03 | 20 | `coin_chest` |
+| `market_of_the_court` | Markets of the [ROOT.GetAdjective] Towns | courts_of_the_east | – | 4,3 | 70 | building industrial_complex 1 @capital; political_power 25 | 40 | `market_stalls` |
+| `lords_of_the_road` | Lords of the Road | market_of_the_court | – | 3,4 | 70 | allow_branch: check zin_shared_east_lands_on_road. call zin_shared_east_lands_road_infra; stability 0.02 | 30 | `traders_road` |
+| `guild_of_factors` | The Factors' Guild | market_of_the_court | – | 5,4 | 70 | research [industry] 50% ×1; political_power 25 | 25 | `guild_hall` |
+| `caravanserais` | Caravanserais of [ROOT.GetName] | lords_of_the_road | – | 2,5 | 70 | add_spirit caravanserai_trade | 25 | `caravan` |
+| `tolls_at_the_gates` | Tolls at the Gates | lords_of_the_road / guild_of_factors | – | 4,5 | 35 | political_power 75 | 20 | `toll_house` |
+| `workshops_of_the_towns` | Workshops of the Towns | guild_of_factors | – | 5,6 | 70 | building industrial_complex 1 @random_owned | 25 | `workshop_tools` |
+| `richest_road_in_the_east` | The Richest Road in the East | caravanserais / tolls_at_the_gates / workshops_of_the_towns | – | 2,7 | 70 | building industrial_complex 1 @capital; political_power 50; stability 0.03 | 20 | `coin_chest` |
 
 ### E2. Wells of the South Lands
 
@@ -112,11 +112,11 @@ Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_dry_roads` | The Dry Roads | courts_of_the_east | – | 6,1 | 70 | allow_branch: check zin_east_is_south_court. flag zin_east_wells_unlocked; call zin_east_wells_random | 40 | `traders_road` |
-| `diggers_of_wells` | Diggers of Wells | the_dry_roads | – | 5,2 | 70 | call zin_east_wells_random; call zin_east_wells_random | 30 | `workshop_tools` |
-| `oasis_gardens` | Oasis Gardens | the_dry_roads | – | 7,2 | 70 | add_spirit oasis_gardens_spirit | 20 | `farm_sowing` |
-| `riders_of_the_dunes` | Riders of the Dunes | diggers_of_wells | – | 5,3 | 70 | allow_branch: people men. research [zin_cat_mounts] 50% ×1; add_spirit dune_riders | 20 | `camel_rider` |
-| `into_the_deep_sand` | Into the Deep Sand | oasis_gardens | – | 7,3 | 35 | call zin_shared_east_lands_deep_sand (fires the mechanic's `zin_east.35`; its text never says what lies beyond the map's edge) | 15 | `compass_rose` |
+| `the_dry_roads` | The Dry Roads | courts_of_the_east | – | 1,1 | 70 | allow_branch: check zin_east_is_south_court. flag zin_east_wells_unlocked; call zin_east_wells_random | 40 | `traders_road` |
+| `diggers_of_wells` | Diggers of Wells | the_dry_roads | – | 0,2 | 70 | call zin_east_wells_random; call zin_east_wells_random | 30 | `workshop_tools` |
+| `oasis_gardens` | Oasis Gardens | the_dry_roads | – | 2,2 | 70 | add_spirit oasis_gardens_spirit | 20 | `farm_sowing` |
+| `riders_of_the_dunes` | Riders of the Dunes | diggers_of_wells | – | 0,3 | 70 | allow_branch: people men. research [zin_cat_mounts] 50% ×1; add_spirit dune_riders | 20 | `camel_rider` |
+| `into_the_deep_sand` | Into the Deep Sand | oasis_gardens | – | 2,3 | 35 | call zin_shared_east_lands_deep_sand (fires the mechanic's `zin_east.35`; its text never says what lies beyond the map's edge) | 15 | `compass_rose` |
 
 ### E3. Between Furvior and Postondoroth
 
@@ -124,14 +124,14 @@ Focus names and descriptions use `[ROOT.GetName]` and `[ROOT.GetAdjective]`, for
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `envoys_from_both_roads` | Envoys From Both Roads | courts_of_the_east | – | 10,1 | 35 | political_power 25; tooltip "Riders from Furvior and bankers from Postondoroth both bring gifts." | 40 | `envoy` |
+| `envoys_from_both_roads` | Envoys From Both Roads | courts_of_the_east | – | 11,1 | 35 | political_power 25; tooltip "Riders from Furvior and bankers from Postondoroth both bring gifts." | 40 | `envoy` |
 | `lean_to_furvior` | The Riders' Friendship | envoys_from_both_roads | servant_of_no_road, lean_to_postondoroth | 8,2 | 70 | Lean +25; political_power 25 | 10; ×3 lean ≥ 20; ×0.2 lean ≤ −20; ×2 check zin_shared_east_lands_borders_noris | `camel_rider` |
 | `servant_of_no_road` | Servant of No Road | envoys_from_both_roads | lean_to_furvior, lean_to_postondoroth | 10,2 | 70 | call zin_shared_east_lands_halve_lean; stability 0.05 | 20; ×2 check zin_shared_east_lands_lean_balanced | `banner_plain` |
 | `lean_to_postondoroth` | The Bankers' Friendship | envoys_from_both_roads | lean_to_furvior, servant_of_no_road | 12,2 | 70 | Lean −25; political_power 25 | 10; ×3 lean ≤ −20; ×0.2 lean ≥ 20; ×2 check zin_shared_east_lands_borders_stabilo | `ledger_coins` |
 | `ask_for_the_treaty` | Ask for the Treaty | lean_to_furvior | – | 8,3 | 35 | Avail: check zin_shared_east_lands_can_ask_treaty. event_for Noris .1 | 20; hist ×0.5 | `scroll_treaty` |
 | `the_open_road` | The Open Road | servant_of_no_road | – | 10,3 | 70 | add_spirit open_road | 20 | `roads_paved` |
-| `ask_for_the_pact` | Ask for the Pact | lean_to_postondoroth | – | 12,3 | 35 | Avail: check zin_shared_east_lands_can_ask_pact. event_for Stabilo .2 | 20; hist ×0.5 | `scroll_treaty` |
-| `riders_of_the_treaty` | Riders of the Treaty | ask_for_the_treaty | – | 9,4 | 70 | Avail: check zin_shared_east_lands_in_treaty. army_experience 10; research [zin_cat_mounts] 50% ×1 | 20 | `horse_cavalry` |
+| `ask_for_the_pact` | Ask for the Pact | lean_to_postondoroth | – | 13,3 | 35 | Avail: check zin_shared_east_lands_can_ask_pact. event_for Stabilo .2 | 20; hist ×0.5 | `scroll_treaty` |
+| `riders_of_the_treaty` | Riders of the Treaty | ask_for_the_treaty | – | 8,4 | 70 | Avail: check zin_shared_east_lands_in_treaty. army_experience 10; research [zin_cat_mounts] 50% ×1 | 20 | `horse_cavalry` |
 | `credit_from_postondoroth` | Credit From Postondoroth | ask_for_the_pact / lean_to_postondoroth | – | 11,4 | 35 | Avail: check zin_shared_east_lands_can_borrow. Debt +15; political_power 100 | 20; ×0 debt ≥ 50 | `coin_chest` |
 
 ### E4. The Generous Friends
@@ -142,12 +142,12 @@ Text before `zin_afrit_revealed` speaks only of temples, Houses of the First Lig
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `temples_of_the_deliverer` | Temples of the Deliverer | courts_of_the_east | – | 14,1 | 35 | stability 0.02; political_power 25 | 40 | `censer` |
-| `welcome_the_generous_friends` | Welcome the Generous Friends | temples_of_the_deliverer | count_the_temple_gold | 13,2 | 70 | Footholds +1; add_spirit generous_friends | 20; ×2 footholds ≥ 2; ×1.5 footholds ≥ 3; ×1.5 flag zin_east_in_crisis; hist ×1.5; refuse rule ×0.3 | `house_first_light` |
-| `count_the_temple_gold` | Count the Temple Gold | temples_of_the_deliverer | welcome_the_generous_friends | 15,2 | 70 | Footholds −1; flag zin_east_court_audit; political_power 50 | 20; ×2 ideology light; refuse rule ×3 | `ledger_coins` |
-| `houses_of_healing` | Houses of Healing | welcome_the_generous_friends | – | 13,3 | 70 | add_spirit healing_houses | 30 | `healer_herbs` |
-| `watch_the_quays` | Watch the Quays | count_the_temple_gold | – | 15,3 | 35 | add_spirit watchful_quays | 30 | `eye_watchful` |
-| `close_the_houses` | Close the Houses | houses_of_healing / watch_the_quays | – | 14,4 | 35 | Avail: global_flag zin_afrit_revealed, or flag zin_afrit_suspicious; footholds ≥ 1. call zin_afrit_purge_houses; remove_spirit generous_friends | 40; ×0 not global_flag zin_afrit_revealed; ×2 refuser; ×0 client | `chain_broken` |
+| `temples_of_the_deliverer` | Temples of the Deliverer | courts_of_the_east | – | 16,1 | 35 | stability 0.02; political_power 25 | 40 | `censer` |
+| `welcome_the_generous_friends` | Welcome the Generous Friends | temples_of_the_deliverer | count_the_temple_gold | 15,2 | 70 | Footholds +1; add_spirit generous_friends | 20; ×2 footholds ≥ 2; ×1.5 footholds ≥ 3; ×1.5 flag zin_east_in_crisis; hist ×1.5; refuse rule ×0.3 | `house_first_light` |
+| `count_the_temple_gold` | Count the Temple Gold | temples_of_the_deliverer | welcome_the_generous_friends | 17,2 | 70 | Footholds −1; flag zin_east_court_audit; political_power 50 | 20; ×2 ideology light; refuse rule ×3 | `ledger_coins` |
+| `houses_of_healing` | Houses of Healing | welcome_the_generous_friends | – | 15,3 | 70 | add_spirit healing_houses | 30 | `healer_herbs` |
+| `watch_the_quays` | Watch the Quays | count_the_temple_gold | – | 17,3 | 35 | add_spirit watchful_quays | 30 | `eye_watchful` |
+| `close_the_houses` | Close the Houses | houses_of_healing / watch_the_quays | – | 15,4 | 35 | Avail: global_flag zin_afrit_revealed, or flag zin_afrit_suspicious; footholds ≥ 1. call zin_afrit_purge_houses; remove_spirit generous_friends | 40; ×0 not global_flag zin_afrit_revealed; ×2 refuser; ×0 client | `chain_broken` |
 
 ### E5. Levies of the East
 
@@ -155,12 +155,12 @@ Text before `zin_afrit_revealed` speaks only of temples, Houses of the First Lig
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_court_guard` | The [ROOT.GetAdjective] Guard | courts_of_the_east | – | 18,1 | 35 | army_experience 5; manpower 1000 | 30 | `spear_levy` |
-| `drill_the_levies` | Drill the Levies | the_court_guard | – | 17,2 | 70 | add_spirit drilled_levies | 25 | `levy_muster` |
-| `forts_on_the_marches` | Forts on the Marches | the_court_guard | – | 19,2 | 70 | building bunker 1 @capital; building bunker 1 @random_owned | 15; ×3 global_flag zin_war_of_last_crowns | `fort_wall` |
-| `bows_of_the_east` | Bows of the East | drill_the_levies | – | 17,3 | 70 | research [zin_cat_bows] 50% ×1 | 20 | `bow_archers` |
-| `horse_and_camel` | Horse and Camel | drill_the_levies / forts_on_the_marches | – | 19,3 | 70 | research [zin_cat_mounts] 50% ×1; army_experience 5 | 20 | `horse_cavalry` |
-| `captains_of_the_court` | Captains of the Court | bows_of_the_east / horse_and_camel | – | 18,4 | 70 | army_experience 10; research [zin_cat_arms] 50% ×1 | 20 | `war_council_map` |
+| `the_court_guard` | The [ROOT.GetAdjective] Guard | courts_of_the_east | – | 25,1 | 35 | army_experience 5; manpower 1000 | 30 | `spear_levy` |
+| `drill_the_levies` | Drill the Levies | the_court_guard | – | 24,2 | 70 | add_spirit drilled_levies | 25 | `levy_muster` |
+| `forts_on_the_marches` | Forts on the Marches | the_court_guard | – | 26,2 | 70 | building bunker 1 @capital; building bunker 1 @random_owned | 15; ×3 global_flag zin_war_of_last_crowns | `fort_wall` |
+| `bows_of_the_east` | Bows of the East | drill_the_levies | – | 23,3 | 70 | research [zin_cat_bows] 50% ×1 | 20 | `bow_archers` |
+| `horse_and_camel` | Horse and Camel | drill_the_levies / forts_on_the_marches | – | 25,3 | 70 | research [zin_cat_mounts] 50% ×1; army_experience 5 | 20 | `horse_cavalry` |
+| `captains_of_the_court` | Captains of the Court | bows_of_the_east / horse_and_camel | – | 23,4 | 70 | army_experience 10; research [zin_cat_arms] 50% ×1 | 20 | `war_council_map` |
 
 ### E6. Coasts
 
@@ -170,13 +170,13 @@ Text before `zin_afrit_revealed` speaks only of temples, Houses of the First Lig
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `fishers_of_the_north_sea` | Fishers of the Northern Sea | courts_of_the_east | – | 21,1 | 70 | allow_branch: check zin_shared_east_lands_north_coast. building dockyard 1 @zol_coast; navy_experience 5 | 25 | `fishing_boats` |
-| `tales_of_black_ships` | Tales of Black Ships | fishers_of_the_north_sea | – | 21,2 | 35 | event .3 | 20 | `storm_sea` |
-| `watch_fires_on_the_coast` | Watch-Fires on the Coast | tales_of_black_ships | – | 21,3 | 70 | building coastal_bunker 1 @zol_coast; flag zin_shared_east_lands_watch_fires | 10; ×4 global_flag zin_zol_rising | `beacon` |
-| `ships_against_the_dead` | Ships Against the Dead | watch_fires_on_the_coast | – | 21,4 | 70 | Avail: global_flag zin_zol_rising. add_spirit north_sea_watch; research [zin_cat_galleys] 50% ×1 | 100 when available | `galley_oars` |
-| `rift_harbours` | Harbours on the Rift | courts_of_the_east | – | 23,1 | 70 | allow_branch: check zin_east_faces_rift. building naval_base 1 @rift_east; political_power 25 | 25 | `harbour_lake` |
-| `traders_across_the_rift` | Traders Across the Rift | rift_harbours | – | 23,2 | 70 | add_spirit rift_trade; call zin_shared_east_lands_rift_goodwill | 20; ×0 flag zin_east_coalition_member | `envoy` |
-| `guard_the_rift_shore` | Guard the Rift Shore | traders_across_the_rift | – | 23,3 | 70 | building coastal_bunker 1 @rift_east; building bunker 1 @rift_east | 10; ×3 global_flag zin_eastern_invasion | `fort_wall` |
+| `fishers_of_the_north_sea` | Fishers of the Northern Sea | courts_of_the_east | – | 29,1 | 70 | allow_branch: check zin_shared_east_lands_north_coast. building dockyard 1 @zol_coast; navy_experience 5 | 25 | `fishing_boats` |
+| `tales_of_black_ships` | Tales of Black Ships | fishers_of_the_north_sea | – | 29,2 | 35 | event .3 | 20 | `storm_sea` |
+| `watch_fires_on_the_coast` | Watch-Fires on the Coast | tales_of_black_ships | – | 29,3 | 70 | building coastal_bunker 1 @zol_coast; flag zin_shared_east_lands_watch_fires | 10; ×4 global_flag zin_zol_rising | `beacon` |
+| `ships_against_the_dead` | Ships Against the Dead | watch_fires_on_the_coast | – | 29,4 | 70 | Avail: global_flag zin_zol_rising. add_spirit north_sea_watch; research [zin_cat_galleys] 50% ×1 | 100 when available | `galley_oars` |
+| `rift_harbours` | Harbours on the Rift | courts_of_the_east | – | 6,1 | 70 | allow_branch: check zin_east_faces_rift. building naval_base 1 @rift_east; political_power 25 | 25 | `harbour_lake` |
+| `traders_across_the_rift` | Traders Across the Rift | rift_harbours | – | 6,2 | 70 | add_spirit rift_trade; call zin_shared_east_lands_rift_goodwill | 20; ×0 flag zin_east_coalition_member | `envoy` |
+| `guard_the_rift_shore` | Guard the Rift Shore | traders_across_the_rift | – | 6,3 | 70 | building coastal_bunker 1 @rift_east; building bunker 1 @rift_east | 10; ×3 global_flag zin_eastern_invasion | `fort_wall` |
 
 `zin_shared_east_lands_watch_fires` is a tree-local country flag (proposed reader: the Zol spec's AI may treat the court as forewarned).
 
@@ -186,13 +186,13 @@ Text before `zin_afrit_revealed` speaks only of temples, Houses of the First Lig
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_old_customs` | The Old Customs of [ROOT.GetName] | courts_of_the_east | – | 27,1 | 35 | political_power 25; stability 0.02 | 30 | `charter_old` |
-| `a_crown_over_the_road_lords` | A Crown Over the Road Lords | the_old_customs | the_free_council, the_freeholds_endure | 25,2 | 70 | allow_branch: ideology dominion or wild. Drift dominion +5; political_power 50 | 10; ×2 ideology dominion | `sceptre` |
-| `the_free_council` | The Free Council | the_old_customs | a_crown_over_the_road_lords, the_freeholds_endure | 27,2 | 70 | allow_branch: ideology light or wild. Drift light +5; stability 0.03 | 10; ×3 ideology light | `council_table` |
-| `the_freeholds_endure` | The Freeholds Endure | the_old_customs | a_crown_over_the_road_lords, the_free_council | 29,2 | 70 | allow_branch: ideology wild. Drift wild +3; stability 0.05 | 20; ×2 ideology wild | `charter_free` |
-| `the_kings_law` | The King's Law | a_crown_over_the_road_lords | – | 25,3 | 70 | add_spirit kings_law | 20 | `seal_royal` |
-| `council_of_the_towns` | Council of the Towns | the_free_council | – | 27,3 | 70 | add_spirit town_council | 20 | `concord_circle` |
-| `the_free_lords` | The Free Lords | the_freeholds_endure | – | 29,3 | 70 | add_spirit free_lords | 20 | `banner_plain` |
+| `the_old_customs` | The Old Customs of [ROOT.GetName] | courts_of_the_east | – | 19,3 | 35 | political_power 25; stability 0.02 | 30 | `charter_old` |
+| `a_crown_over_the_road_lords` | A Crown Over the Road Lords | the_old_customs | the_free_council, the_freeholds_endure | 17,4 | 70 | allow_branch: ideology dominion or wild. Drift dominion +5; political_power 50 | 10; ×2 ideology dominion | `sceptre` |
+| `the_free_council` | The Free Council | the_old_customs | a_crown_over_the_road_lords, the_freeholds_endure | 19,4 | 70 | allow_branch: ideology light or wild. Drift light +5; stability 0.03 | 10; ×3 ideology light | `council_table` |
+| `the_freeholds_endure` | The Freeholds Endure | the_old_customs | a_crown_over_the_road_lords, the_free_council | 21,4 | 70 | allow_branch: ideology wild. Drift wild +3; stability 0.05 | 20; ×2 ideology wild | `charter_free` |
+| `the_kings_law` | The King's Law | a_crown_over_the_road_lords | – | 17,5 | 70 | add_spirit kings_law | 20 | `seal_royal` |
+| `council_of_the_towns` | Council of the Towns | the_free_council | – | 19,5 | 70 | add_spirit town_council | 20 | `concord_circle` |
+| `the_free_lords` | The Free Lords | the_freeholds_endure | – | 21,5 | 70 | add_spirit free_lords | 20 | `banner_plain` |
 
 ### E8. Under a Protector
 
@@ -200,10 +200,10 @@ Text before `zin_afrit_revealed` speaks only of temples, Houses of the First Lig
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `oath_to_the_protector` | The Oath to the Protector | courts_of_the_east | – | 1,6 | 35 | Avail: is_subject. political_power 50 | 40 | `handshake_oath` |
-| `loyal_vassal` | A Loyal House | oath_to_the_protector | seek_more_freedom | 0,7 | 70 | Avail: is_subject. timed_spirit protectors_favour 1095; call zin_shared_east_lands_loyal_house | 30; ×2 check zin_shared_east_lands_overlord_fond | `tribute_chest` |
-| `seek_more_freedom` | Our Own Laws | oath_to_the_protector | loyal_vassal | 2,7 | 70 | Avail: is_subject. call zin_shared_east_lands_own_laws; stability 0.03 | 20; ×2 check zin_shared_east_lands_resents_overlord | `charter_free` |
-| `the_protectors_due` | The Protector's Due | loyal_vassal / seek_more_freedom | – | 1,8 | 35 | stability 0.03; if subject_of Noris: Lean +10; if subject_of Stabilo: Lean −10 and Debt −10 | 30 | `ledger_coins` |
+| `oath_to_the_protector` | The Oath to the Protector | courts_of_the_east | – | 21,3 | 35 | Avail: is_subject. political_power 50 | 40 | `handshake_oath` |
+| `loyal_vassal` | A Loyal House | oath_to_the_protector | seek_more_freedom | 20,6 | 70 | Avail: is_subject. timed_spirit protectors_favour 1095; call zin_shared_east_lands_loyal_house | 30; ×2 check zin_shared_east_lands_overlord_fond | `tribute_chest` |
+| `seek_more_freedom` | Our Own Laws | oath_to_the_protector | loyal_vassal | 22,6 | 70 | Avail: is_subject. call zin_shared_east_lands_own_laws; stability 0.03 | 20; ×2 check zin_shared_east_lands_resents_overlord | `charter_free` |
+| `the_protectors_due` | The Protector's Due | loyal_vassal / seek_more_freedom | – | 20,8 | 35 | stability 0.03; if subject_of Noris: Lean +10; if subject_of Stabilo: Lean −10 and Debt −10 | 30 | `ledger_coins` |
 
 ### E9. The Question of the East
 
@@ -216,14 +216,14 @@ Text is two-faced through scripted localisation. `faith_in_the_deliverers_friend
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | `question_of_the_east` | The Question of the East | temples_of_the_deliverer / envoys_from_both_roads / the_old_customs | – | 14,6 | 35 | Avail: check zin_east_question_open. political_power 50 | 200 when available | `two_crowns` |
-| `faith_in_the_deliverers_friends` | Faith in the Deliverer's Friends | question_of_the_east | our_court_kneels_to_no_god, wait_upon_events | 10,7 | 70 | flag zin_east_pledged; Footholds +1 | 10; ×2 footholds ≥ 3; ×2 bias ≥ 20; ×0.5 bias ≤ −1; ×0 hist and not check zin_shared_east_lands_hist_pledger; ×0 refuse rule | `censer` |
-| `our_court_kneels_to_no_god` | Our Court Kneels to No God | question_of_the_east | faith_in_the_deliverers_friends, wait_upon_events | 14,7 | 70 | flag zin_east_route_resist; Footholds −1; stability 0.03 | 20; ×2 bias ≤ −20; ×0.25 bias ≥ 50; ×2 ideology light; ×2 refuser; ×5 refuse rule | `banner_plain` |
+| `faith_in_the_deliverers_friends` | Faith in the Deliverer's Friends | question_of_the_east | our_court_kneels_to_no_god, wait_upon_events | 11,7 | 70 | flag zin_east_pledged; Footholds +1 | 10; ×2 footholds ≥ 3; ×2 bias ≥ 20; ×0.5 bias ≤ −1; ×0 hist and not check zin_shared_east_lands_hist_pledger; ×0 refuse rule | `censer` |
+| `our_court_kneels_to_no_god` | Our Court Kneels to No God | question_of_the_east | faith_in_the_deliverers_friends, wait_upon_events | 15,7 | 70 | flag zin_east_route_resist; Footholds −1; stability 0.03 | 20; ×2 bias ≤ −20; ×0.25 bias ≥ 50; ×2 ideology light; ×2 refuser; ×5 refuse rule | `banner_plain` |
 | `wait_upon_events` | Wait Upon Events | question_of_the_east | faith_in_the_deliverers_friends, our_court_kneels_to_no_god | 18,7 | 35 | political_power 50; stability 0.05 | 40; hist ×1.5 | `scroll_sealed` |
-| `gifts_for_the_king` | Gifts for the King in the East | faith_in_the_deliverers_friends | – | 9,8 | 35 | Avail: global_flag zin_afrit_king_of_east; client. add_spirit eastern_oath; political_power 25 | 100 when available | `tribute_chest` |
-| `levies_for_the_host` | Levies for the Host | faith_in_the_deliverers_friends | – | 11,8 | 70 | Avail: global_flag zin_afrit_returned; client. manpower −2000; army_experience 15 | 80 when available | `levy_muster` |
+| `gifts_for_the_king` | Gifts for the King in the East | faith_in_the_deliverers_friends | – | 10,8 | 35 | Avail: global_flag zin_afrit_king_of_east; client. add_spirit eastern_oath; political_power 25 | 100 when available | `tribute_chest` |
+| `levies_for_the_host` | Levies for the Host | faith_in_the_deliverers_friends | – | 12,8 | 70 | Avail: global_flag zin_afrit_returned; client. manpower −2000; army_experience 15 | 80 when available | `levy_muster` |
 | `when_the_king_falls` | When the King Falls | gifts_for_the_king / levies_for_the_host | – | 10,9 | 35 | Avail: global_flag zin_afrit_dead. remove_spirit eastern_oath; stability 0.05; political_power 50 | 500 when available | `crown_broken` |
-| `stand_with_the_free_crowns` | Stand With the Upturned Diadem | our_court_kneels_to_no_god | – | 13,8 | 70 | Avail: check zin_east_free_crown. call zin_east_grant_free_cb; add_spirit free_crown_court | 100 when available | `banner_league` |
-| `close_the_gates_to_the_host` | Close the Gates to the Host | our_court_kneels_to_no_god | – | 15,8 | 70 | Avail: global_flag zin_afrit_king_of_east. building bunker 2 @capital; war_support 0.05 | 60 when available | `fort_wall` |
+| `stand_with_the_free_crowns` | Stand With the Upturned Diadem | our_court_kneels_to_no_god | – | 14,8 | 70 | Avail: check zin_east_free_crown. call zin_east_grant_free_cb; add_spirit free_crown_court | 100 when available | `banner_league` |
+| `close_the_gates_to_the_host` | Close the Gates to the Host | our_court_kneels_to_no_god | – | 16,8 | 70 | Avail: global_flag zin_afrit_king_of_east. building bunker 2 @capital; war_support 0.05 | 60 when available | `fort_wall` |
 | `the_crowns_vindicated` | The Crowns Vindicated | stand_with_the_free_crowns / close_the_gates_to_the_host | – | 14,9 | 35 | Avail: global_flag zin_afrit_dead. remove_spirit free_crown_court; political_power 75; stability 0.05 | 500 when available | `olive_branch` |
 | `keep_our_own_counsel` | Keep Our Own Counsel | wait_upon_events | – | 18,8 | 70 | Avail: global_flag zin_afrit_king_of_east. add_spirit own_counsel | 60 when available | `eye_watchful` |
 
@@ -233,11 +233,11 @@ Text is two-faced through scripted localisation. `faith_in_the_deliverers_friend
 
 | Key | Name | Prerequisites | Exclusive with | x,y | Days | Effects | AI | Icon |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `answer_the_coalition` | Answer the Eastern Coalition | courts_of_the_east | – | 24,6 | 35 | Avail: flag zin_east_coalition_member. war_support 0.05; army_experience 10; remove_spirit rift_trade | 300 when available | `war_drums` |
-| `spoils_across_the_rift` | Spoils Across the Rift | answer_the_coalition | – | 23,7 | 70 | Avail: check zin_shared_east_lands_at_war_magical. call zin_east_claim_rift | 80 when available | `map_unrolled` |
-| `with_the_host_to_parim` | With the Host to Parim | answer_the_coalition | – | 25,7 | 70 | Avail: global_flag zin_east_turns_west. army_experience 10; war_support 0.05 | 80 when available | `war_council_map` |
-| `bring_the_companies_home` | Bring the Companies Home | spoils_across_the_rift / with_the_host_to_parim | serve_the_strangers_coalition | 23,8 | 35 | Avail: check zin_shared_east_lands_at_war_west. call zin_shared_east_lands_withdraw; manpower 3000; tooltip "Some companies will not come home." | 30; ×0 not (global_flag zin_zol_rising or global_flag zin_velkhar_marches); ×3 refuser | `banner_laid_down` |
-| `serve_the_strangers_coalition` | Serve Another Banner | spoils_across_the_rift / with_the_host_to_parim | bring_the_companies_home | 25,8 | 35 | Avail: global_flag zin_einar_returned; check zin_shared_east_lands_at_war_west. flag zin_east_companies_with_einar; army_experience 10; tooltip "Our cut-off companies will fight on under those who stand against the dead." | 30; ×3 refuser; ×0 client | `banner_league` |
+| `answer_the_coalition` | Answer the Eastern Coalition | courts_of_the_east | – | 27,3 | 35 | Avail: flag zin_east_coalition_member. war_support 0.05; army_experience 10; remove_spirit rift_trade | 300 when available | `war_drums` |
+| `spoils_across_the_rift` | Spoils Across the Rift | answer_the_coalition | – | 26,6 | 70 | Avail: check zin_shared_east_lands_at_war_magical. call zin_east_claim_rift | 80 when available | `map_unrolled` |
+| `with_the_host_to_parim` | With the Host to Parim | answer_the_coalition | – | 28,6 | 70 | Avail: global_flag zin_east_turns_west. army_experience 10; war_support 0.05 | 80 when available | `war_council_map` |
+| `bring_the_companies_home` | Bring the Companies Home | spoils_across_the_rift / with_the_host_to_parim | serve_the_strangers_coalition | 25,8 | 35 | Avail: check zin_shared_east_lands_at_war_west. call zin_shared_east_lands_withdraw; manpower 3000; tooltip "Some companies will not come home." | 30; ×0 not (global_flag zin_zol_rising or global_flag zin_velkhar_marches); ×3 refuser | `banner_laid_down` |
+| `serve_the_strangers_coalition` | Serve Another Banner | spoils_across_the_rift / with_the_host_to_parim | bring_the_companies_home | 27,8 | 35 | Avail: global_flag zin_einar_returned; check zin_shared_east_lands_at_war_west. flag zin_east_companies_with_einar; army_experience 10; tooltip "Our cut-off companies will fight on under those who stand against the dead." | 30; ×3 refuser; ×0 client | `banner_league` |
 
 ### Spirits
 
@@ -286,8 +286,8 @@ Placed as a root at row 5 because the rift-harbour branch (E6b) is gated on `zin
 
 | Key | Name | Icon | Prerequisites | Excl. | x,y | Days | Conditions | Effects | AI |
 | --- | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
-| `the_pillars_of_the_fair` | The Pillars of the Fair | `herds` | — | — | 28,5 | 70 | Branch: country `Delbiz` | call `zin_deep_open_two_shores`; flag `zin_deep_fair_consent`; pp 25 | base 15 |
-| `horses_from_the_bridge` | Horses from the Bridge | `river_ford` | the_pillars_of_the_fair | — | 28,6 | 70 | Branch: country `Delbiz` | flag `zin_deep_horse_oath`; if exists `Hunhun`: opinion `horse_oath` with Hunhun both ways; if exists `Konori`: opinion `horse_oath` with Konori both ways; army_xp 10 | base 10 |
+| `the_pillars_of_the_fair` | The Pillars of the Fair | `herds` | — | — | 23,5 | 70 | Branch: country `Delbiz` | call `zin_deep_open_two_shores`; flag `zin_deep_fair_consent`; pp 25 | base 15 |
+| `horses_from_the_bridge` | Horses from the Bridge | `river_ford` | the_pillars_of_the_fair | — | 23,7 | 70 | Branch: country `Delbiz` | flag `zin_deep_horse_oath`; if exists `Hunhun`: opinion `horse_oath` with Hunhun both ways; if exists `Konori`: opinion `horse_oath` with Konori both ways; army_xp 10 | base 10 |
 
 Opinion modifiers added: `horse_oath` (Horses from the Bridge, 15, decay 0.5).
 

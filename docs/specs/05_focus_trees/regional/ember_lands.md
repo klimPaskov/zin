@@ -17,7 +17,7 @@ The trees play [Velkhar and the Southern Dominion](../../04_mechanics/velkhar_so
 | `regional_nezer` | Nezer | 32 | x 0–18, y 0–8 | `zin_regional_nezer` | `zin_regional_nezer_<key>` |
 | `regional_demon` | Demon | 30 | x 0–18, y 0–8 | `zin_regional_demon` | `zin_regional_demon_<key>` |
 | `regional_dolon` | Dolon | 30 | x 0–14, y 0–8 | `zin_regional_dolon` | `zin_regional_dolon_<key>` |
-| `regional_olen` | Olen | 32 | x 0–20, y 0–8 | `zin_regional_olen` | `zin_regional_olen_<key>` |
+| `regional_olen` | Olen | 32 | x 0–19, y 0–8 | `zin_regional_olen` | `zin_regional_olen_<key>` |
 | `regional_nan` | Nan | 30 | x 0–20, y 0–8 | `zin_regional_nan` | `zin_regional_nan_<key>` |
 
 ## Lore basis
@@ -89,51 +89,51 @@ Nezer is the southern confederacy of the Dominion: two lands of one demon family
 
 ### Tree `regional_nezer` (32 focuses)
 
-**A. The Two Crowns of Nezer** (x 0–2, rows 0–4). Exclusive: *The Queen's Hand* / *The Houses Rule*.
-- `two_crowns_of_nezer` The Two Crowns of Nezer (1,0; 70) `demon_horn`: political_power 50; event `two_crowns`. AI 40.
-- `nazaras_court` Nazara's Court (0,1; ← two_crowns_of_nezer) `throne_gold`: political_power 25; stability 0.03. AI 20.
-- `the_nezerun_houses` The Nezerun Houses (2,1; ← two_crowns_of_nezer) `council_table`: stability 0.05. AI 20.
-- `one_family` One Family (1,2; ← nazaras_court + the_nezerun_houses) `handshake_oath`: add_spirit `one_family_spirit`. AI 15.
-- `the_queens_hand` The Queen's Hand (0,3; ← one_family; excl the_houses_rule) `sceptre`: swap_spirit `one_family_spirit` → `queens_hand`. AI 15; hist ×2.
-- `the_houses_rule` The Houses Rule (2,3; ← one_family; excl the_queens_hand) `council_table`: swap_spirit `one_family_spirit` → `houses_rule`. AI 10.
-- `the_ember_coast` The Ember Coast (1,4; ← the_queens_hand / the_houses_rule; 70) `ember_desert`: political_power 75; stability 0.03. AI 15.
+**A. The Two Crowns of Nezer** (x 15–18, rows 0–4). Exclusive: *The Queen's Hand* / *The Houses Rule*.
+- `two_crowns_of_nezer` The Two Crowns of Nezer (17,0; 70) `demon_horn`: political_power 50; event `two_crowns`. AI 40.
+- `nazaras_court` Nazara's Court (16,1; ← two_crowns_of_nezer) `throne_gold`: political_power 25; stability 0.03. AI 20.
+- `the_nezerun_houses` The Nezerun Houses (18,1; ← two_crowns_of_nezer) `council_table`: stability 0.05. AI 20.
+- `one_family` One Family (16,2; ← nazaras_court + the_nezerun_houses) `handshake_oath`: add_spirit `one_family_spirit`. AI 15.
+- `the_queens_hand` The Queen's Hand (15,3; ← one_family; excl the_houses_rule) `sceptre`: swap_spirit `one_family_spirit` → `queens_hand`. AI 15; hist ×2.
+- `the_houses_rule` The Houses Rule (17,3; ← one_family; excl the_queens_hand) `council_table`: swap_spirit `one_family_spirit` → `houses_rule`. AI 10.
+- `the_ember_coast` The Ember Coast (15,4; ← the_queens_hand / the_houses_rule; 70) `ember_desert`: political_power 75; stability 0.03. AI 15.
 
 **B. Bound to Nafeher** (x 4–6, rows 0–2). The oath.
 - `answer_the_summons` Answer the Summons (5,0) `banner_black`: oath +5; political_power 25. AI 30; hist ×2.
 - `war_bands_for_the_dominion` War-Bands for the Dominion (4,1; ← answer_the_summons) `demon_horn`: army_experience 10; strength +1. AI 20.
 - `tribute_of_nezer` The Tribute of Nezer (6,1; ← answer_the_summons) `tribute_chest`: oath +5; political_power −25. AI 15.
-- `the_dominions_vanguard` The Dominion's Vanguard (5,2; ← war_bands_for_the_dominion + tribute_of_nezer; 70) `war_drums`: Avail: oath ≥ 50. add_spirit `dominion_vanguard`; oath +10. AI 20.
+- `the_dominions_vanguard` The Dominion's Vanguard (4,2; ← war_bands_for_the_dominion + tribute_of_nezer; 70) `war_drums`: Avail: oath ≥ 50. add_spirit `dominion_vanguard`; oath +10. AI 20.
 
-**C. The Burning Gate** (x 8–10, rows 0–2). Exclusive: *Keep the Gate Sealed* / *Open the Gate for Nafeher*.
+**C. The Burning Gate** (x 7–10, rows 0–2). Exclusive: *Keep the Gate Sealed* / *Open the Gate for Nafeher*.
 - `the_burning_gate_remembered` The Burning Gate Remembered (9,0) `nether_gate`: event `burning_gate`. AI 25.
 - `wardens_of_the_gate` Wardens of the Gate (8,1; ← the_burning_gate_remembered) `fort_wall`: building bunker 1 @capital. AI 15.
 - `old_portal_lore` Old Portal Lore (10,1; ← the_burning_gate_remembered) `nether_gate`: research [zin_cat_dark_rites] 50% ×1. AI 15.
-- `keep_the_gate_sealed` Keep the Gate Sealed (8,2; ← wardens_of_the_gate / old_portal_lore; excl open_the_gate_for_nafeher) `fort_wall`: add_spirit `sealed_gate`; oath −5. AI 10; hist ×0.5.
-- `open_the_gate_for_nafeher` Open the Gate for Nafeher (10,2; ← wardens_of_the_gate / old_portal_lore; excl keep_the_gate_sealed) `nether_gate`: nether pact +5; oath +5. AI 15; hist ×2.
+- `keep_the_gate_sealed` Keep the Gate Sealed (7,2; ← wardens_of_the_gate / old_portal_lore; excl open_the_gate_for_nafeher) `fort_wall`: add_spirit `sealed_gate`; oath −5. AI 10; hist ×0.5.
+- `open_the_gate_for_nafeher` Open the Gate for Nafeher (9,2; ← wardens_of_the_gate / old_portal_lore; excl keep_the_gate_sealed) `nether_gate`: nether pact +5; oath +5. AI 15; hist ×2.
 
 **D. Our Own Road** (x 12–14, rows 0–2). Head `available`: variable `zin_dominion_oath` below 40, or flag own road.
 - `the_oath_weighs_heavy` The Oath Weighs Heavy (13,0) `chain_broken`: autonomy +0.10. AI 0; 20 when available.
 - `quiet_councils` Quiet Councils (12,1; ← the_oath_weighs_heavy) `council_table`: political_power 50. AI 15.
 - `ember_trade` Ember Trade (14,1; ← the_oath_weighs_heavy) `caravan`: add_spirit `ember_trade_spirit`. AI 15.
-- `a_crown_not_a_chain` A Crown, Not a Chain (13,2; ← quiet_councils + ember_trade; 70) `crown_broken`: autonomy +0.15; oath −10. AI 10; hist ×0.2 before `zin_velkhar_body_destroyed`.
+- `a_crown_not_a_chain` A Crown, Not a Chain (12,2; ← quiet_councils + ember_trade; 70) `crown_broken`: autonomy +0.15; oath −10. AI 10; hist ×0.2 before `zin_velkhar_body_destroyed`.
 
-**E. Ember Forges** (x 16–18, rows 0–2).
-- `ember_forges` Ember Forges (17,0; 70) `foundry_fire`: building arms_factory 1 @capital. AI 30.
-- `obsidian_quarries` Obsidian Quarries (16,1; ← ember_forges) `quarry_stone`: building industrial_complex 1 @random_owned. AI 15.
-- `the_hot_roads` The Hot Roads (18,1; ← ember_forges) `roads_paved`: building infrastructure 1 @capital. AI 15.
-- `nezers_furnaces` Nezer's Furnaces (17,2; ← obsidian_quarries + the_hot_roads) `forge_anvil`: add_spirit `nezers_furnaces_spirit`. AI 15.
+**E. Ember Forges** (x 0–2, rows 0–2).
+- `ember_forges` Ember Forges (1,0; 70) `foundry_fire`: building arms_factory 1 @capital. AI 30.
+- `obsidian_quarries` Obsidian Quarries (0,1; ← ember_forges) `quarry_stone`: building industrial_complex 1 @random_owned. AI 15.
+- `the_hot_roads` The Hot Roads (2,1; ← ember_forges) `roads_paved`: building infrastructure 1 @capital. AI 15.
+- `nezers_furnaces` Nezer's Furnaces (0,2; ← obsidian_quarries + the_hot_roads) `forge_anvil`: add_spirit `nezers_furnaces_spirit`. AI 15.
 
-**F. The War-Bands Ride** (x 4–6, rows 6–8). Head `available`: `at_war`.
-- `the_war_bands_ride` The War-Bands Ride (5,6; 21) `demon_horn`: war_support 0.10; manpower 2000. AI 0; 300 when available.
-- `nezer_marches_north` Nezer Marches North (4,7; ← the_war_bands_ride; 21) `banner_black`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
-- `burning_vanguard` The Burning Vanguard (6,7; ← the_war_bands_ride; 21) `nether_gate`: timed_spirit `burning_vanguard_spirit` 180. AI 100.
-- `the_ember_host` The Ember Host (5,8; ← nezer_marches_north / burning_vanguard) `war_drums`: army_experience 10; oath +5. AI 100.
+**F. The War-Bands Ride** (x 6–8, rows 6–8). Head `available`: `at_war`.
+- `the_war_bands_ride` The War-Bands Ride (7,6; 21) `demon_horn`: war_support 0.10; manpower 2000. AI 0; 300 when available.
+- `nezer_marches_north` Nezer Marches North (6,7; ← the_war_bands_ride; 21) `banner_black`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
+- `burning_vanguard` The Burning Vanguard (8,7; ← the_war_bands_ride; 21) `nether_gate`: timed_spirit `burning_vanguard_spirit` 180. AI 100.
+- `the_ember_host` The Ember Host (6,8; ← nezer_marches_north / burning_vanguard) `war_drums`: army_experience 10; oath +5. AI 100.
 
-**G. When the Throne Is Silent** (x 12–14, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *The Queen's Own Crown*.
-- `a_name_that_does_not_answer` A Name That Does Not Answer (13,6) `silent_throne`: stability 0.05; event `silent_south`. AI 0; 300 when available.
-- `stand_with_the_steward` Stand with the Steward (12,7; ← a_name_that_does_not_answer; excl the_queens_own_crown) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20; stability 0.05. AI 20; ×3 if oath ≥ 40.
-- `the_queens_own_crown` The Queen's Own Crown (14,7; ← a_name_that_does_not_answer; excl stand_with_the_steward) `crown_iron`: call `zin_regional_nezer_crown_free` (if still Velkhar's subject: autonomy +0.5; if free: add_spirit `own_crown`). AI 20; ×3 if oath < 40.
-- `the_ember_coast_endures` The Ember Coast Endures (13,8; ← stand_with_the_steward / the_queens_own_crown) `ember_desert`: political_power 50; stability 0.05. AI 100.
+**G. When the Throne Is Silent** (x 10–12, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *The Queen's Own Crown*.
+- `a_name_that_does_not_answer` A Name That Does Not Answer (11,6) `silent_throne`: stability 0.05; event `silent_south`. AI 0; 300 when available.
+- `stand_with_the_steward` Stand with the Steward (10,7; ← a_name_that_does_not_answer; excl the_queens_own_crown) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20; stability 0.05. AI 20; ×3 if oath ≥ 40.
+- `the_queens_own_crown` The Queen's Own Crown (12,7; ← a_name_that_does_not_answer; excl stand_with_the_steward) `crown_iron`: call `zin_regional_nezer_crown_free` (if still Velkhar's subject: autonomy +0.5; if free: add_spirit `own_crown`). AI 20; ×3 if oath < 40.
+- `the_ember_coast_endures` The Ember Coast Endures (10,8; ← stand_with_the_steward / the_queens_own_crown) `ember_desert`: political_power 50; stability 0.05. AI 100.
 
 ### Key focuses
 
@@ -201,45 +201,45 @@ Demon is the horned court of the Dominion: one land of cinder plains and vents o
 - `the_horned_court` The Horned Court (1,0; 70) `demon_horn`: political_power 50; event `horned_court`. AI 40.
 - `hazarels_word` Hazarel's Word (0,1; ← the_horned_court) `seal_royal`: political_power 25. AI 20.
 - `the_netherborn_houses` The Netherborn Houses (2,1; ← the_horned_court) `council_table`: stability 0.05. AI 20.
-- `the_horned_throne` The Horned Throne (0,2; ← hazarels_word / the_netherborn_houses; excl the_house_council) `crown_iron`: add_spirit `horned_throne`. AI 15; hist ×2.
-- `the_house_council` The House Council (2,2; ← hazarels_word / the_netherborn_houses; excl the_horned_throne) `council_table`: add_spirit `house_council`. AI 10.
-- `court_of_cinders` The Court of Cinders (1,3; ← the_horned_throne / the_house_council; 70) `ember_desert`: political_power 75. AI 15.
+- `the_horned_throne` The Horned Throne (2,2; ← hazarels_word / the_netherborn_houses; excl the_house_council) `crown_iron`: add_spirit `horned_throne`. AI 15; hist ×2.
+- `the_house_council` The House Council (0,2; ← hazarels_word / the_netherborn_houses; excl the_horned_throne) `council_table`: add_spirit `house_council`. AI 10.
+- `court_of_cinders` The Court of Cinders (2,3; ← the_horned_throne / the_house_council; 70) `ember_desert`: political_power 75. AI 15.
 
 **B. First of the Sworn** (x 4–6, rows 0–2).
 - `first_of_the_sworn` First of the Sworn (5,0) `banner_black`: oath +10. AI 30; hist ×2.
 - `netherborn_levies_for_nafeher` Netherborn Levies for Nafeher (4,1; ← first_of_the_sworn) `demon_horn`: manpower 2000; strength +1. AI 20.
 - `the_dominions_due` The Dominion's Due (6,1; ← first_of_the_sworn) `tribute_chest`: oath +5; political_power 25. AI 15.
-- `first_into_the_storm` First into the Storm (5,2; ← netherborn_levies_for_nafeher + the_dominions_due; 70) `war_drums`: Avail: oath ≥ 50. add_spirit `first_into_the_storm_spirit`. AI 20.
+- `first_into_the_storm` First into the Storm (4,2; ← netherborn_levies_for_nafeher + the_dominions_due; 70) `war_drums`: Avail: oath ≥ 50. add_spirit `first_into_the_storm_spirit`. AI 20.
 
 **C. The Nether's Edge** (x 8–10, rows 0–2).
 - `the_nethers_edge` The Nether's Edge (9,0) `nether_gate`: event `southern_heat`. AI 25.
 - `envoys_below` Envoys Below (8,1; ← the_nethers_edge) `envoy`: nether pact +3; political_power −25. AI 15; hist ×2.
 - `old_portal_sites` Old Portal Sites (10,1; ← the_nethers_edge) `nether_gate`: research [zin_cat_dark_rites] 50% ×1. AI 15.
-- `the_bargain_of_this_reign` The Bargain of This Reign (9,2; ← envoys_below + old_portal_sites; 70) `scroll_sealed`: Avail: check `zin_regional_demon_velkhar_bargained` (Velkhar has country flag `zin_velkhar_nether_bargain` or `zin_velkhar_nether_bent`). nether pact +5; oath +5. AI 20.
+- `the_bargain_of_this_reign` The Bargain of This Reign (8,2; ← envoys_below + old_portal_sites; 70) `scroll_sealed`: Avail: check `zin_regional_demon_velkhar_bargained` (Velkhar has country flag `zin_velkhar_nether_bargain` or `zin_velkhar_nether_bent`). nether pact +5; oath +5. AI 20.
 
 **D. Our Own Road** (x 12–14, rows 0–2). Head `available`: variable `zin_dominion_oath` below 40, or flag own road.
 - `the_horned_crown_alone` The Horned Crown Alone (13,0) `chain_broken`: autonomy +0.10. AI 0; 20 when available.
 - `counsel_of_cinders` Counsel of Cinders (12,1; ← the_horned_crown_alone) `council_table`: political_power 50. AI 15.
 - `trade_with_the_free` Trade with the Free (14,1; ← the_horned_crown_alone) `caravan`: add_spirit `cinder_trade`. AI 15.
-- `a_court_of_our_own` A Court of Our Own (13,2; ← counsel_of_cinders + trade_with_the_free; 70) `crown_broken`: autonomy +0.15; oath −10. AI 10; hist ×0.2 before the body breaks.
+- `a_court_of_our_own` A Court of Our Own (12,2; ← counsel_of_cinders + trade_with_the_free; 70) `crown_broken`: autonomy +0.15; oath −10. AI 10; hist ×0.2 before the body breaks.
 
 **E. Cinder Forges** (x 16–18, rows 0–2).
 - `cinder_forges` Cinder Forges (17,0; 70) `foundry_fire`: building arms_factory 1 @capital. AI 30.
 - `vent_mines` Vent Mines (16,1; ← cinder_forges) `mine_cart`: building industrial_complex 1 @capital. AI 15.
 - `the_burning_roads` The Burning Roads (18,1; ← cinder_forges) `roads_paved`: building infrastructure 1 @capital. AI 15.
-- `furnaces_of_demon` Furnaces of Demon (17,2; ← vent_mines + the_burning_roads) `forge_anvil`: add_spirit `furnaces_of_demon_spirit`. AI 15.
+- `furnaces_of_demon` Furnaces of Demon (16,2; ← vent_mines + the_burning_roads) `forge_anvil`: add_spirit `furnaces_of_demon_spirit`. AI 15.
 
-**F. The Horned Host** (x 4–6, rows 6–8). Head `available`: `at_war`.
-- `the_horned_host` The Horned Host (5,6; 21) `demon_horn`: war_support 0.10; manpower 2000. AI 0; 300 when available.
-- `netherborn_vanguard` The Netherborn Vanguard (4,7; ← the_horned_host; 21) `banner_black`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
-- `fire_at_the_gate` Fire at the Gate (6,7; ← the_horned_host; 21) `nether_gate`: Avail: check `zin_regional_demon_velkhar_gate_pact` (Velkhar has country flag `zin_velkhar_gate_pact`). nether pact +5. AI 100.
-- `the_host_returns` The Host Returns (5,8; ← netherborn_vanguard / fire_at_the_gate) `war_drums`: Avail: not at_war. stability 0.05; oath +5. AI 100.
+**F. The Horned Host** (x 6–8, rows 6–8). Head `available`: `at_war`.
+- `the_horned_host` The Horned Host (7,6; 21) `demon_horn`: war_support 0.10; manpower 2000. AI 0; 300 when available.
+- `netherborn_vanguard` The Netherborn Vanguard (6,7; ← the_horned_host; 21) `banner_black`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
+- `fire_at_the_gate` Fire at the Gate (8,7; ← the_horned_host; 21) `nether_gate`: Avail: check `zin_regional_demon_velkhar_gate_pact` (Velkhar has country flag `zin_velkhar_gate_pact`). nether pact +5. AI 100.
+- `the_host_returns` The Host Returns (6,8; ← netherborn_vanguard / fire_at_the_gate) `war_drums`: Avail: not at_war. stability 0.05; oath +5. AI 100.
 
-**G. A Silent Throne in the South** (x 12–14, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *The Horned Crown Free*.
-- `silence_from_nafeher` Silence from Nafeher (13,6) `silent_throne`: stability 0.05; event `silence_from_nafeher`. AI 0; 300 when available.
-- `stand_with_the_steward` Stand with the Steward (12,7; ← silence_from_nafeher; excl the_horned_crown_free) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20; stability 0.05. AI 20; ×3 if oath ≥ 40.
-- `the_horned_crown_free` The Horned Crown Free (14,7; ← silence_from_nafeher; excl stand_with_the_steward) `crown_iron`: call `zin_regional_demon_crown_free` (as Nezer's). AI 20; ×3 if oath < 40.
-- `cinders_cool` The Cinders Cool (13,8; ← stand_with_the_steward / the_horned_crown_free) `ember_desert`: political_power 50; stability 0.05. AI 100.
+**G. A Silent Throne in the South** (x 10–12, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *The Horned Crown Free*.
+- `silence_from_nafeher` Silence from Nafeher (11,6) `silent_throne`: stability 0.05; event `silence_from_nafeher`. AI 0; 300 when available.
+- `stand_with_the_steward` Stand with the Steward (10,7; ← silence_from_nafeher; excl the_horned_crown_free) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20; stability 0.05. AI 20; ×3 if oath ≥ 40.
+- `the_horned_crown_free` The Horned Crown Free (12,7; ← silence_from_nafeher; excl stand_with_the_steward) `crown_iron`: call `zin_regional_demon_crown_free` (as Nezer's). AI 20; ×3 if oath < 40.
+- `cinders_cool` The Cinders Cool (10,8; ← stand_with_the_steward / the_horned_crown_free) `ember_desert`: political_power 50; stability 0.05. AI 100.
 
 ### Key focuses
 
@@ -304,9 +304,9 @@ Dolon is the forge of the Dominion: one land of salt flats, ash kilns and black 
 - `court_of_the_dead_sea` The Court of the Dead Sea (1,0; 70) `storm_sea`: political_power 50; event `dead_sea_court`. AI 40.
 - `morvaths_ledger` Morvath's Ledger (0,1; ← court_of_the_dead_sea) `ledger_coins`: political_power 25. AI 20.
 - `the_salt_lords` The Salt-Lords (2,1; ← court_of_the_dead_sea) `granary`: stability 0.05. AI 20.
-- `the_iron_steward` The Iron Steward (0,2; ← morvaths_ledger / the_salt_lords; excl the_salt_council) `seal_royal`: add_spirit `iron_steward`. AI 15; hist ×2.
-- `the_salt_council` The Salt Council (2,2; ← morvaths_ledger / the_salt_lords; excl the_iron_steward) `council_table`: add_spirit `salt_council`. AI 10.
-- `dolon_endures` Dolon Endures (1,3; ← the_iron_steward / the_salt_council; 70) `ember_desert`: political_power 75. AI 15.
+- `the_iron_steward` The Iron Steward (2,2; ← morvaths_ledger / the_salt_lords; excl the_salt_council) `seal_royal`: add_spirit `iron_steward`. AI 15; hist ×2.
+- `the_salt_council` The Salt Council (0,2; ← morvaths_ledger / the_salt_lords; excl the_iron_steward) `council_table`: add_spirit `salt_council`. AI 10.
+- `dolon_endures` Dolon Endures (2,3; ← the_iron_steward / the_salt_council; 70) `ember_desert`: political_power 75. AI 15.
 
 **B. The Forges of Dolon** (x 4–6, rows 0–3).
 - `forges_of_dolon` The Forges of Dolon (5,0; 70) `forge_anvil`: building arms_factory 1 @capital; oath +5. AI 30.
@@ -314,33 +314,33 @@ Dolon is the forge of the Dominion: one land of salt flats, ash kilns and black 
 - `ash_kilns` Ash Kilns (6,1; ← forges_of_dolon) `foundry_fire`: building arms_factory 1 @capital. AI 15.
 - `deep_salt_pans` Deep Salt-Pans (4,2; ← salt_of_the_dead_sea) `quarry_stone`: building industrial_complex 1 @capital. AI 10.
 - `arms_for_nafeher` Arms for Nafeher (6,2; ← ash_kilns) `tribute_chest`: Avail: ROOT is Velkhar's subject. call `zin_regional_dolon_send_arms` (`send_equipment` 500 `zin_arms_equipment` to Velkhar); strength +1; oath +5. AI 20; hist ×2.
-- `arms_of_dolon` The Arms of Dolon (5,3; ← deep_salt_pans / arms_for_nafeher; 70) `forge_anvil`: add_spirit `arms_of_dolon_spirit`. AI 15.
+- `arms_of_dolon` The Arms of Dolon (4,3; ← deep_salt_pans / arms_for_nafeher; 70) `forge_anvil`: add_spirit `arms_of_dolon_spirit`. AI 15.
 
-**C. Black Galleys of the Storm Coast** (x 8–10, rows 0–3). `allow_branch` and `available` on the head: check `zin_regional_dolon_is_coastal`.
-- `black_galleys` Black Galleys (9,0) `galley_oars`: building dockyard 1 @random_coastal. AI 20.
-- `storm_pilots_of_dolon` Storm Pilots of Dolon (8,1; ← black_galleys) `storm_sea`: navy_experience 10; research [zin_cat_galleys] 50% ×1. AI 15.
-- `salt_harbour` The Salt Harbour (10,1; ← black_galleys) `harbour_lake`: building naval_base 1 @random_coastal. AI 15.
-- `galleys_for_the_dominion` Galleys for the Dominion (9,2; ← storm_pilots_of_dolon + salt_harbour) `corsair_raider`: navy_experience 10; oath +3. AI 15.
-- `storm_harbour_chain` The Storm-Harbour Chain (9,3; ← galleys_for_the_dominion) `strait_chain`: building coastal_bunker 1 @random_coastal. AI 10.
+**C. Black Galleys of the Storm Coast** (x 12–14, rows 0–3). `allow_branch` and `available` on the head: check `zin_regional_dolon_is_coastal`.
+- `black_galleys` Black Galleys (13,0) `galley_oars`: building dockyard 1 @random_coastal. AI 20.
+- `storm_pilots_of_dolon` Storm Pilots of Dolon (12,1; ← black_galleys) `storm_sea`: navy_experience 10; research [zin_cat_galleys] 50% ×1. AI 15.
+- `salt_harbour` The Salt Harbour (14,1; ← black_galleys) `harbour_lake`: building naval_base 1 @random_coastal. AI 15.
+- `galleys_for_the_dominion` Galleys for the Dominion (12,2; ← storm_pilots_of_dolon + salt_harbour) `corsair_raider`: navy_experience 10; oath +3. AI 15.
+- `storm_harbour_chain` The Storm-Harbour Chain (12,3; ← galleys_for_the_dominion) `strait_chain`: building coastal_bunker 1 @random_coastal. AI 10.
 
-**D. Our Own Road** (x 12–14, rows 0–3). Head `available`: variable `zin_dominion_oath` below 40, or flag own road.
-- `a_ledger_of_our_own` A Ledger of Our Own (13,0) `ledger_coins`: autonomy +0.10. AI 0; 20 when available.
-- `trade_beyond_the_storms` Trade Beyond the Storms (12,1; ← a_ledger_of_our_own) `ship_voyage`: add_spirit `beyond_the_storms`. AI 15.
-- `quiet_from_nafeher` Quiet from Nafeher (14,1; ← a_ledger_of_our_own) `seal_wax`: political_power 50. AI 15.
-- `a_steward_of_salt` A Steward of Salt (13,2; ← trade_beyond_the_storms + quiet_from_nafeher; 70) `crown_broken`: autonomy +0.15; oath −10. AI 10; hist ×0.2 before the body breaks.
-- `dolon_for_dolon` Dolon for Dolon (13,3; ← a_steward_of_salt) `banner_plain`: Avail: ROOT is not a subject. stability 0.10; add_spirit `own_crown`. AI 100 when available.
+**D. Our Own Road** (x 8–10, rows 0–3). Head `available`: variable `zin_dominion_oath` below 40, or flag own road.
+- `a_ledger_of_our_own` A Ledger of Our Own (9,0) `ledger_coins`: autonomy +0.10. AI 0; 20 when available.
+- `trade_beyond_the_storms` Trade Beyond the Storms (8,1; ← a_ledger_of_our_own) `ship_voyage`: add_spirit `beyond_the_storms`. AI 15.
+- `quiet_from_nafeher` Quiet from Nafeher (10,1; ← a_ledger_of_our_own) `seal_wax`: political_power 50. AI 15.
+- `a_steward_of_salt` A Steward of Salt (8,2; ← trade_beyond_the_storms + quiet_from_nafeher; 70) `crown_broken`: autonomy +0.15; oath −10. AI 10; hist ×0.2 before the body breaks.
+- `dolon_for_dolon` Dolon for Dolon (8,3; ← a_steward_of_salt) `banner_plain`: Avail: ROOT is not a subject. stability 0.10; add_spirit `own_crown`. AI 100 when available.
 
-**E. Dolon Marches** (x 4–6, rows 6–8). Head `available`: `at_war`.
-- `dolon_marches` Dolon Marches (5,6; 21) `banner_black`: war_support 0.10; manpower 1500. AI 0; 300 when available.
-- `forges_never_rest` The Forges Never Rest (4,7; ← dolon_marches; 21) `foundry_fire`: timed_spirit `forges_never_rest_spirit` 365. AI 100.
-- `shields_of_dolon` Shields of Dolon (6,7; ← dolon_marches; 21) `sword_shield`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
-- `dolon_at_peace` Dolon at Peace (5,8; ← forges_never_rest / shields_of_dolon) `olive_branch`: Avail: not at_war. stability 0.05. AI 100.
+**E. Dolon Marches** (x 2–4, rows 6–8). Head `available`: `at_war`.
+- `dolon_marches` Dolon Marches (3,6; 21) `banner_black`: war_support 0.10; manpower 1500. AI 0; 300 when available.
+- `forges_never_rest` The Forges Never Rest (2,7; ← dolon_marches; 21) `foundry_fire`: timed_spirit `forges_never_rest_spirit` 365. AI 100.
+- `shields_of_dolon` Shields of Dolon (4,7; ← dolon_marches; 21) `sword_shield`: Avail: global_flag `zin_velkhar_marches`. army_experience 15. AI 100.
+- `dolon_at_peace` Dolon at Peace (2,8; ← forges_never_rest / shields_of_dolon) `olive_branch`: Avail: not at_war. stability 0.05. AI 100.
 
-**F. The Throne That Does Not Answer** (x 12–14, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *Free Dolon*.
-- `a_throne_that_does_not_answer` A Throne That Does Not Answer (13,6) `silent_throne`: stability 0.05; event `silence_on_the_dead_sea`. AI 0; 300 when available.
-- `stand_with_the_steward` Stand with the Steward (12,7; ← a_throne_that_does_not_answer; excl free_dolon) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20. AI 20; ×3 if oath ≥ 40.
-- `free_dolon` Free Dolon (14,7; ← a_throne_that_does_not_answer; excl stand_with_the_steward) `chain_broken`: call `zin_regional_dolon_crown_free` (as Nezer's). AI 20; ×3 if oath < 40.
-- `salt_and_iron_endure` Salt and Iron Endure (13,8; ← stand_with_the_steward / free_dolon) `forge_anvil`: political_power 50; stability 0.05. AI 100.
+**F. The Throne That Does Not Answer** (x 10–12, rows 6–8). Head `available`: global_flag `zin_velkhar_body_destroyed`. Exclusive: *Stand with the Steward* / *Free Dolon*.
+- `a_throne_that_does_not_answer` A Throne That Does Not Answer (11,6) `silent_throne`: stability 0.05; event `silence_on_the_dead_sea`. AI 0; 300 when available.
+- `stand_with_the_steward` Stand with the Steward (10,7; ← a_throne_that_does_not_answer; excl free_dolon) `banner_black`: Avail: ROOT is Velkhar's subject. oath +20. AI 20; ×3 if oath ≥ 40.
+- `free_dolon` Free Dolon (12,7; ← a_throne_that_does_not_answer; excl stand_with_the_steward) `chain_broken`: call `zin_regional_dolon_crown_free` (as Nezer's). AI 20; ×3 if oath < 40.
+- `salt_and_iron_endure` Salt and Iron Endure (10,8; ← stand_with_the_steward / free_dolon) `forge_anvil`: political_power 50; stability 0.05. AI 100.
 
 ### Key focuses
 
@@ -399,49 +399,49 @@ Olen is a free realm of men on the cliffs of the Ember Lands' coast: three provi
 
 ### Tree `regional_olen` (32 focuses)
 
-**A. The Holy Breeze** (x 0–2, rows 0–4). Exclusive: *The Breeze and the Lamp* / *The Breeze Alone*.
-- `the_holy_breeze` The Holy Breeze (1,0; 70) `lighthouse`: political_power 50; event `breeze_rises`. AI 40.
-- `olenas_counsel` Olena's Counsel (0,1; ← the_holy_breeze) `book_lore`: political_power 25; stability 0.02. AI 20.
-- `breeze_shrines` The Breeze Shrines (2,1; ← the_holy_breeze) `rune_stone`: stability 0.05. AI 20.
-- `the_breeze_keepers` The Breeze-Keepers (1,2; ← olenas_counsel + breeze_shrines) `hymn_choir`: add_spirit `breeze_keepers`. AI 15.
-- `the_breeze_and_the_lamp` The Breeze and the Lamp (0,3; ← the_breeze_keepers; excl the_breeze_alone) `house_first_light`: footholds +1; stability 0.05; add_spirit `breeze_and_lamp`. Text: healers of the Houses of the First Light are welcomed beside the shrines. AI 20; hist ×1.5.
-- `the_breeze_alone` The Breeze Alone (2,3; ← the_breeze_keepers; excl the_breeze_and_the_lamp) `banner_plain`: footholds −1; add_spirit `breeze_alone`. Text: Olen keeps its own shrines and its own healers. AI 15.
-- `olen_at_peace` Olen at Peace (1,4; ← the_breeze_and_the_lamp / the_breeze_alone; 70) `olive_branch`: political_power 75; stability 0.03. AI 15.
+**A. The Holy Breeze** (x 12–15, rows 0–4). Exclusive: *The Breeze and the Lamp* / *The Breeze Alone*.
+- `the_holy_breeze` The Holy Breeze (14,0; 70) `lighthouse`: political_power 50; event `breeze_rises`. AI 40.
+- `olenas_counsel` Olena's Counsel (13,1; ← the_holy_breeze) `book_lore`: political_power 25; stability 0.02. AI 20.
+- `breeze_shrines` The Breeze Shrines (15,1; ← the_holy_breeze) `rune_stone`: stability 0.05. AI 20.
+- `the_breeze_keepers` The Breeze-Keepers (13,2; ← olenas_counsel + breeze_shrines) `hymn_choir`: add_spirit `breeze_keepers`. AI 15.
+- `the_breeze_and_the_lamp` The Breeze and the Lamp (12,3; ← the_breeze_keepers; excl the_breeze_alone) `house_first_light`: footholds +1; stability 0.05; add_spirit `breeze_and_lamp`. Text: healers of the Houses of the First Light are welcomed beside the shrines. AI 20; hist ×1.5.
+- `the_breeze_alone` The Breeze Alone (14,3; ← the_breeze_keepers; excl the_breeze_and_the_lamp) `banner_plain`: footholds −1; add_spirit `breeze_alone`. Text: Olen keeps its own shrines and its own healers. AI 15.
+- `olen_at_peace` Olen at Peace (12,4; ← the_breeze_and_the_lamp / the_breeze_alone; 70) `olive_branch`: political_power 75; stability 0.03. AI 15.
 
-**B. Cool Wind, Hot Land** (x 4–6, rows 0–3).
-- `cliff_terraces` Cliff Terraces (5,0; 70) `farm_sowing`: add_spirit `cliff_terraces_spirit`. AI 30.
-- `windmills_of_the_cliffs` Windmills of the Cliffs (4,1; ← cliff_terraces) `workshop_tools`: building industrial_complex 1 @random_owned. AI 15.
-- `cistern_roads` Cistern Roads (6,1; ← cliff_terraces) `roads_paved`: building infrastructure 1 @random_owned. AI 15.
-- `the_cool_harbour` The Cool Harbour (4,2; ← windmills_of_the_cliffs) `harbour_lake`: Avail: check `zin_regional_olen_is_coastal`. building dockyard 1 @random_coastal. AI 15.
-- `breeze_markets` Breeze Markets (6,2; ← cistern_roads) `market_stalls`: add_spirit `breeze_markets_spirit`. AI 15.
-- `olen_prospers` Olen Prospers (5,3; ← the_cool_harbour / breeze_markets; 70) `coin_chest`: building industrial_complex 1 @random_owned; political_power 50. AI 15.
+**B. Cool Wind, Hot Land** (x 17–19, rows 0–3).
+- `cliff_terraces` Cliff Terraces (18,0; 70) `farm_sowing`: add_spirit `cliff_terraces_spirit`. AI 30.
+- `windmills_of_the_cliffs` Windmills of the Cliffs (17,1; ← cliff_terraces) `workshop_tools`: building industrial_complex 1 @random_owned. AI 15.
+- `cistern_roads` Cistern Roads (19,1; ← cliff_terraces) `roads_paved`: building infrastructure 1 @random_owned. AI 15.
+- `the_cool_harbour` The Cool Harbour (17,2; ← windmills_of_the_cliffs) `harbour_lake`: Avail: check `zin_regional_olen_is_coastal`. building dockyard 1 @random_coastal. AI 15.
+- `breeze_markets` Breeze Markets (19,2; ← cistern_roads) `market_stalls`: add_spirit `breeze_markets_spirit`. AI 15.
+- `olen_prospers` Olen Prospers (17,3; ← the_cool_harbour / breeze_markets; 70) `coin_chest`: building industrial_complex 1 @random_owned; political_power 50. AI 15.
 
-**C. Nafeher's Shadow** (x 8–12, rows 0–2). Three-way exclusive at row 1.
-- `the_southern_storm` The Southern Storm (10,0) `storm_veil`: event `rumours_from_nafeher`. AI 30.
-- `keep_the_old_quiet` Keep the Old Quiet (8,1; ← the_southern_storm; excl stand_with_the_wardens, behind_our_cliffs) `tribute_chest`: Avail: exists Velkhar. event_for Velkhar `olen_offers_tribute`. AI 20; hist ×0.5.
-- `stand_with_the_wardens` Stand with the Wardens (10,1; ← the_southern_storm; excl keep_the_old_quiet, behind_our_cliffs) `warden_crown`: Avail: exists Mirolon. event_for Mirolon `olen_offers_friendship`; proof +2. AI 20; hist ×2.
-- `behind_our_cliffs` Behind Our Cliffs (12,1; ← the_southern_storm; excl keep_the_old_quiet, stand_with_the_wardens) `fort_wall`: building bunker 2 @capital; building coastal_bunker 1 @random_coastal. AI 15.
-- `the_quiet_kept` The Quiet Kept (8,2; ← keep_the_old_quiet) `olive_branch`: Avail: flag `zin_dominion_tributary_friend`. stability 0.05; political_power 50. AI 20.
-- `the_warden_league` The Heron Watch (10,2; ← stand_with_the_wardens) `banner_league`: Avail: flag `zin_mirolon_league_friend`; check `zin_regional_olen_mirolon_leads_faction`. `join_faction_of` Mirolon. AI 30; hist ×2.
-- `the_cliffs_hold` The Cliffs Hold (12,2; ← behind_our_cliffs) `pass_fort`: add_spirit `cliffs_hold`. AI 15.
+**C. Nafeher's Shadow** (x 7–11, rows 0–3). Three-way exclusive at row 1.
+- `the_southern_storm` The Southern Storm (9,0) `storm_veil`: event `rumours_from_nafeher`. AI 30.
+- `keep_the_old_quiet` Keep the Old Quiet (7,2; ← the_southern_storm; excl stand_with_the_wardens, behind_our_cliffs) `tribute_chest`: Avail: exists Velkhar. event_for Velkhar `olen_offers_tribute`. AI 20; hist ×0.5.
+- `stand_with_the_wardens` Stand with the Wardens (9,1; ← the_southern_storm; excl keep_the_old_quiet, behind_our_cliffs) `warden_crown`: Avail: exists Mirolon. event_for Mirolon `olen_offers_friendship`; proof +2. AI 20; hist ×2.
+- `behind_our_cliffs` Behind Our Cliffs (11,1; ← the_southern_storm; excl keep_the_old_quiet, stand_with_the_wardens) `fort_wall`: building bunker 2 @capital; building coastal_bunker 1 @random_coastal. AI 15.
+- `the_quiet_kept` The Quiet Kept (7,3; ← keep_the_old_quiet) `olive_branch`: Avail: flag `zin_dominion_tributary_friend`. stability 0.05; political_power 50. AI 20.
+- `the_warden_league` The Heron Watch (9,2; ← stand_with_the_wardens) `banner_league`: Avail: flag `zin_mirolon_league_friend`; check `zin_regional_olen_mirolon_leads_faction`. `join_faction_of` Mirolon. AI 30; hist ×2.
+- `the_cliffs_hold` The Cliffs Hold (11,2; ← behind_our_cliffs) `pass_fort`: add_spirit `cliffs_hold`. AI 15.
 
-**D. The Breeze Healers** (x 14–16, rows 0–2).
-- `breeze_healers` The Breeze Healers (15,0) `healer_herbs`: add_spirit `breeze_healers_spirit`. AI 20.
-- `healers_to_mirolon` Healers to Mirolon (14,1; ← breeze_healers) `lake_town`: Avail: exists Mirolon. opinion Mirolon +15 (`healers_sent`); proof +2. AI 15.
-- `healers_to_the_north` Healers to the North (16,1; ← breeze_healers) `envoy`: Avail: exists Aenor. opinion Aenor +10 (`healers_sent`). AI 10.
-- `the_breeze_carries_word` The Breeze Carries Word (15,2; ← healers_to_mirolon / healers_to_the_north) `scout_lantern`: Avail: global_flag `zin_einar_named`; stage above 7. regard +15; renown +2. Description uses `[zin_loc_einar]`. AI 0; 50 when available.
+**D. The Breeze Healers** (x 0–2, rows 0–2).
+- `breeze_healers` The Breeze Healers (1,0) `healer_herbs`: add_spirit `breeze_healers_spirit`. AI 20.
+- `healers_to_mirolon` Healers to Mirolon (0,1; ← breeze_healers) `lake_town`: Avail: exists Mirolon. opinion Mirolon +15 (`healers_sent`); proof +2. AI 15.
+- `healers_to_the_north` Healers to the North (2,1; ← breeze_healers) `envoy`: Avail: exists Aenor. opinion Aenor +10 (`healers_sent`). AI 10.
+- `the_breeze_carries_word` The Breeze Carries Word (0,2; ← healers_to_mirolon / healers_to_the_north) `scout_lantern`: Avail: global_flag `zin_einar_named`; stage above 7. regard +15; renown +2. Description uses `[zin_loc_einar]`. AI 0; 50 when available.
 
-**E. The Breeze Guard** (x 18–20, rows 0–2).
-- `breeze_guard` The Breeze Guard (19,0; 70) `spear_levy`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 25.
-- `cliff_archers` Cliff Archers (18,1; ← breeze_guard) `bow_archers`: research [zin_cat_bows] 50% ×1. AI 15.
-- `sea_watch` The Sea Watch (20,1; ← breeze_guard) `lighthouse`: add_spirit `sea_watch_spirit`. AI 15.
-- `guard_of_the_breeze` Guard of the Breeze (19,2; ← cliff_archers + sea_watch; 70) `sword_shield`: add_spirit `guard_of_the_breeze_spirit`. AI 15.
+**E. The Breeze Guard** (x 4–6, rows 0–2).
+- `breeze_guard` The Breeze Guard (5,0; 70) `spear_levy`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 25.
+- `cliff_archers` Cliff Archers (4,1; ← breeze_guard) `bow_archers`: research [zin_cat_bows] 50% ×1. AI 15.
+- `sea_watch` The Sea Watch (6,1; ← breeze_guard) `lighthouse`: add_spirit `sea_watch_spirit`. AI 15.
+- `guard_of_the_breeze` Guard of the Breeze (4,2; ← cliff_archers + sea_watch; 70) `sword_shield`: add_spirit `guard_of_the_breeze_spirit`. AI 15.
 
-**F. The Breeze Turns** (x 8–10, rows 6–8). Head `available`: `at_war`.
-- `the_breeze_turns` The Breeze Turns (9,6; 21) `storm_sea`: war_support 0.10; manpower 1500. AI 0; 300 when available.
-- `hold_the_cliffs` Hold the Cliffs (8,7; ← the_breeze_turns; 21) `fort_wall`: building bunker 1 @capital; timed_spirit `hold_the_cliffs_spirit` 180. AI 100.
-- `the_shrines_shelter` The Shrines Shelter (10,7; ← the_breeze_turns; 21) `healer_herbs`: Avail: global_flag `zin_velkhar_marches`. manpower 2000; stability 0.05. Text: refugees from the north climb to the shrines. AI 100.
-- `the_breeze_returns` The Breeze Returns (9,8; ← hold_the_cliffs / the_shrines_shelter) `olive_branch`: Avail: not at_war. stability 0.10. AI 100.
+**F. The Breeze Turns** (x 6–8, rows 6–8). Head `available`: `at_war`.
+- `the_breeze_turns` The Breeze Turns (7,6; 21) `storm_sea`: war_support 0.10; manpower 1500. AI 0; 300 when available.
+- `hold_the_cliffs` Hold the Cliffs (6,7; ← the_breeze_turns; 21) `fort_wall`: building bunker 1 @capital; timed_spirit `hold_the_cliffs_spirit` 180. AI 100.
+- `the_shrines_shelter` The Shrines Shelter (8,7; ← the_breeze_turns; 21) `healer_herbs`: Avail: global_flag `zin_velkhar_marches`. manpower 2000; stability 0.05. Text: refugees from the north climb to the shrines. AI 100.
+- `the_breeze_returns` The Breeze Returns (6,8; ← hold_the_cliffs / the_shrines_shelter) `olive_branch`: Avail: not at_war. stability 0.10. AI 100.
 
 ### Key focuses
 
@@ -513,22 +513,22 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Nimlol, held togethe
 - `warlord_of_nimlol` The Warlord of Nimlol (1,0; 70) `crown_iron`: political_power 50; event `warlord_speaks`. AI 40.
 - `dumars_captains` Dumar's Captains (0,1; ← warlord_of_nimlol) `war_council_map`: army_experience 5; political_power 25. AI 20.
 - `the_island_lords` The Island Lords (2,1; ← warlord_of_nimlol) `anchor_rope`: stability 0.05. AI 20.
-- `one_warlord` One Warlord (0,2; ← dumars_captains / the_island_lords; excl the_captains_moot) `sword_shield`: add_spirit `one_warlord_spirit`. AI 15; hist ×2.
-- `the_captains_moot` The Captains' Moot (2,2; ← dumars_captains / the_island_lords; excl one_warlord) `council_table`: add_spirit `captains_moot`. AI 10.
-- `nan_and_nimlol` Nan and Nimlol (1,3; ← one_warlord / the_captains_moot; 70) `alliance_rings`: add_spirit `nan_and_nimlol_spirit`; political_power 50. AI 15.
+- `one_warlord` One Warlord (2,2; ← dumars_captains / the_island_lords; excl the_captains_moot) `sword_shield`: add_spirit `one_warlord_spirit`. AI 15; hist ×2.
+- `the_captains_moot` The Captains' Moot (0,2; ← dumars_captains / the_island_lords; excl one_warlord) `council_table`: add_spirit `captains_moot`. AI 10.
+- `nan_and_nimlol` Nan and Nimlol (2,3; ← one_warlord / the_captains_moot; 70) `alliance_rings`: add_spirit `nan_and_nimlol_spirit`; political_power 50. AI 15.
 
 **B. The Storm Pilots** (x 4–6, rows 0–3).
 - `storm_pilots` The Storm Pilots (5,0; 70) `storm_sea`: add_spirit `storm_pilots_spirit`; navy_experience 10. AI 35.
 - `black_reefs_charted` The Black Reefs Charted (4,1; ← storm_pilots) `sea_charts`: research [zin_cat_galleys] 50% ×1; building dockyard 1 @random_coastal. AI 15.
 - `harbour_of_nan` The Harbour of Nan (6,1; ← storm_pilots) `harbour_lake`: building naval_base 1 @capital. AI 15.
-- `the_storm_is_our_wall` The Storm Is Our Wall (5,2; ← black_reefs_charted + harbour_of_nan; 70) `storm_sea`: building coastal_bunker 2 @capital; add_spirit `storm_wall`. AI 20.
-- `pilots_for_hire` Pilots for Hire (5,3; ← the_storm_is_our_wall) `coin_chest`: political_power 50. AI 15.
+- `the_storm_is_our_wall` The Storm Is Our Wall (4,2; ← black_reefs_charted + harbour_of_nan; 70) `storm_sea`: building coastal_bunker 2 @capital; add_spirit `storm_wall`. AI 20.
+- `pilots_for_hire` Pilots for Hire (4,3; ← the_storm_is_our_wall) `coin_chest`: political_power 50. AI 15.
 
 **C. The Stair Below** (x 8–10, rows 0–2).
 - `tales_of_the_stair` Tales of the Stair (9,0) `abyss_stair`: event `tales_of_the_stair`. AI 20.
 - `watchers_on_the_rim` Watchers on the Rim (8,1; ← tales_of_the_stair) `eye_watchful`: add_spirit `rim_watch`. AI 15.
 - `leave_the_deep_alone` Leave the Deep Alone (10,1; ← tales_of_the_stair) `olive_branch`: stability 0.05. AI 15.
-- `what_the_deep_keeps` What the Deep Keeps (9,2; ← watchers_on_the_rim / leave_the_deep_alone) `book_lore`: political_power 25; research [zin_cat_dark_rites] 25% ×1. Text: the elders say the Abyss-folk keep to their dark, and Nan keeps to its sea. AI 10.
+- `what_the_deep_keeps` What the Deep Keeps (8,2; ← watchers_on_the_rim / leave_the_deep_alone) `book_lore`: political_power 25; research [zin_cat_dark_rites] 25% ×1. Text: the elders say the Abyss-folk keep to their dark, and Nan keeps to its sea. AI 10.
 
 **D. Between Storm and Sea** (x 12–16, rows 0–2). Three-way exclusive at row 1.
 - `between_storm_and_sea` Between Storm and Sea (14,0) `scroll_treaty`: political_power 25. AI 30.
@@ -543,13 +543,13 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Nimlol, held togethe
 - `island_warbands` Island Warbands (19,0; 70) `sword_shield`: army_experience 10; research [zin_cat_arms] 50% ×1. AI 25.
 - `reef_raiders` Reef Raiders (18,1; ← island_warbands) `corsair_raider`: army_experience 5; navy_experience 5. AI 15.
 - `peninsula_forts` Peninsula Forts (20,1; ← island_warbands) `fort_wall`: building bunker 1 @capital. AI 15.
-- `the_warlords_host` The Warlord's Host (19,2; ← reef_raiders + peninsula_forts; 70) `war_drums`: add_spirit `warlords_host`. AI 15.
+- `the_warlords_host` The Warlord's Host (18,2; ← reef_raiders + peninsula_forts; 70) `war_drums`: add_spirit `warlords_host`. AI 15.
 
-**F. The Isles at War** (x 8–10, rows 6–8). Head `available`: `at_war`.
-- `the_isles_at_war` The Isles at War (9,6; 21) `storm_sea`: war_support 0.10; manpower 1000. AI 0; 300 when available.
-- `the_storm_shelters_us` The Storm Shelters Us (8,7; ← the_isles_at_war; 21) `storm_sea`: timed_spirit `storm_shelter` 365. AI 100.
-- `raiders_of_the_reefs` Raiders of the Reefs (10,7; ← the_isles_at_war; 21) `corsair_raider`: navy_experience 15. AI 100.
-- `the_isles_endure` The Isles Endure (9,8; ← the_storm_shelters_us / raiders_of_the_reefs) `anchor_rope`: Avail: not at_war. stability 0.10. AI 100.
+**F. The Isles at War** (x 10–12, rows 6–8). Head `available`: `at_war`.
+- `the_isles_at_war` The Isles at War (11,6; 21) `storm_sea`: war_support 0.10; manpower 1000. AI 0; 300 when available.
+- `the_storm_shelters_us` The Storm Shelters Us (10,7; ← the_isles_at_war; 21) `storm_sea`: timed_spirit `storm_shelter` 365. AI 100.
+- `raiders_of_the_reefs` Raiders of the Reefs (12,7; ← the_isles_at_war; 21) `corsair_raider`: navy_experience 15. AI 100.
+- `the_isles_endure` The Isles Endure (10,8; ← the_storm_shelters_us / raiders_of_the_reefs) `anchor_rope`: Avail: not at_war. stability 0.10. AI 100.
 
 ### Key focuses
 
@@ -603,7 +603,7 @@ Nan is a warlord's realm of islands and peninsulas: Nan and Nimlol, held togethe
 | --- | --- |
 | Tree id | `regional_nether` |
 | Country | Nether (tag NET; Ember Lands, the Nether island and the Halls beneath it; 1 to 2 states; demons 0.17 with men, orcs and goblins as thralls; culture `nether_houses`; faith the Pact-Rite; Shadow, `zin_shadow_dread`; independent, not sworn to Nafeher) |
-| Focuses | 46; columns 0–25, rows 0–9 |
+| Focuses | 46; columns 0–19, rows 0–9 |
 | Events | `zin_regional_nether` (7) |
 | Spirits | 13 |
 | Former labels | The Hell, Netherbus Island (drawn) |
@@ -647,13 +647,13 @@ All are records of `tools/content/data/world/characters/ember_lands.json`; the t
 
 | Br. | Branch | Columns | Opens | Focuses | Payoff |
 | --- | --- | --- | --- | ---: | --- |
-| A | The Houses of the Halls | 0–3, rows 0–5 | start | 9 | Exclusive: the King's Favour (humble Agon's house) or the Houses' Due (give Agon's house the Maw); `the_halls_answer` |
-| B | The Pacts | 6–8, rows 0–4 | start | 7 | Pact-heralds, a summoner's bargain, thralls, the rule that the king does not take the dead; `every_bargain_kept` (spirit upgrade, flag `zin_nether_pacts_deep`) |
-| C | The Gates | 10–12, rows 0–4 | start | 7 | The rings cleared and relit (with Nezer's broken ring); exclusive gates for Nafeher or for the houses; `fire_from_the_rings` in war |
-| D | The Bargain with Nafeher | 14–18, rows 0–3 | Puvulan exists | 7 | Exclusive three-way: renew, raise the price, or refuse; companies for hire or the Maw disputed; `a_bargain_never_an_oath` |
-| E | The Burning Shore | 21–25, rows 0–3 | start | 8 | Galleries, fire-galleys, fire-glass, outer forts, `the_shore_holds`; the devils of the shore and the lava rite |
-| G | The Houses at War | 1–3, rows 7–8 | at war | 3 | Levies, the shore held, companies through the relit rings |
-| F | Silence in Nafeher (the Velkhar beat) | 9–13, rows 7–9 | `zin_velkhar_body_destroyed` | 5 | Exclusive three-way choice; `the_long_counsel` |
+| A | The Houses of the Halls | 16–19, rows 0–5 | start | 9 | Exclusive: the King's Favour (humble Agon's house) or the Houses' Due (give Agon's house the Maw); `the_halls_answer` |
+| B | The Pacts | 12–15, rows 0–4 | start | 7 | Pact-heralds, a summoner's bargain, thralls, the rule that the king does not take the dead; `every_bargain_kept` (spirit upgrade, flag `zin_nether_pacts_deep`) |
+| C | The Gates | 8–11, rows 0–4 | start | 7 | The rings cleared and relit (with Nezer's broken ring); exclusive gates for Nafeher or for the houses; `fire_from_the_rings` in war |
+| D | The Bargain with Nafeher | 3–7, rows 0–3 | Puvulan exists | 7 | Exclusive three-way: renew, raise the price, or refuse; companies for hire or the Maw disputed; `a_bargain_never_an_oath` |
+| E | The Burning Shore | 0–3, rows 0–4 | start | 8 | Galleries, fire-galleys, fire-glass, outer forts, `the_shore_holds`; the devils of the shore and the lava rite |
+| G | The Houses at War | 2–4, rows 7–8 | at war | 3 | Levies, the shore held, companies through the relit rings |
+| F | Silence in Nafeher (the Velkhar beat) | 6–10, rows 7–9 | `zin_velkhar_body_destroyed` | 5 | Exclusive three-way choice; `the_long_counsel` |
 
 Mutual exclusions: A `the_kings_favour` / `the_houses_due`; C `gates_for_nafeher` / `gates_for_the_houses`; D `renew_the_bargain` / `raise_the_price` / `refuse_nafeher`; F `hold_the_steward_to_the_bargain` / `call_the_kin_home` / `seal_the_halls`.
 
