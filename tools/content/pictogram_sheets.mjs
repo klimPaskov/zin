@@ -128,10 +128,12 @@ const keyFile = key => `${PICTOGRAM_DIR}${key}.png`;
 export async function ingest(ids = sheetIds(), { log = console.log } = {}) {
   const inventory = loadInventory(), pictograms = loadPictograms();
   const byTexture = new Map();
-  for (const s of inventory.sprites) if (s.texture) { const t = s.texture.toLowerCase(); if (!byTexture.has(t)) byTexture.set(t, s); }
+  // A texture drawn by several sprites takes the sprite with the most frames, as the plan does (one sprite may read the whole strip as one frame).
+  for (const s of inventory.sprites) if (s.texture) { const t = s.texture.toLowerCase(), had = byTexture.get(t); if (!had || framesOfSprite(s) > framesOfSprite(had)) byTexture.set(t, s); }
   const append = [];
   const addLine = line => append.push(line);
   mkdirSync(path.join(ZIN, SHEET_ART_DIR), { recursive: true });
+  const specs = [];
   for (const id of ids) {
     const spec = loadSheet(id);
     if (!spec.approval) { log(`${id}: not approved, skipped`); continue; }
@@ -152,6 +154,11 @@ export async function ingest(ids = sheetIds(), { log = console.log } = {}) {
       addLine({ id: `pictogram-gen-${key}`, out: `../raw/ui/pictograms/${key}.png`, sha256: sha, model: spec.model, provider: spec.provider, providerRequestId: spec.providerRequest, references: spec.anchors, kind: 'pictogram', sheet: id, cell: [cell.row + 1, cell.col + 1], prompt: `Cell ${cell.index + 1} of K82 pictogram sheet ${id}: ${meta.subject}`, derivation: `cut from art/source/ui/pictograms/sheets/${id}.png (${spec.artifact}): cell by gutters, alpha below ${HAZE_ALPHA} and islands under ${SPECK_SHARE * 100}% of the cell cleared, cropped to the subject`, at });
       addLine({ id: `pictogram-${key}`, out: `../raw/ui/pictograms/${key}.png`, sha256: sha, accepted: true, reviewer: spec.reviewer, approval: spec.approval, kind: 'pictogram', sheet: id, cell: [cell.row + 1, cell.col + 1], note: `Cell ${cell.index + 1} of K82 pictogram sheet ${id} (${spec.artifact}), cropped to its subject: ${meta.subject}`, at });
     }
+    log(`${id}: ${out.size} pictograms`);
+    specs.push([id, spec]);
+  }
+  // Textures are wired after every sheet is cut, so a texture may name a key from any sheet of the run.
+  for (const [id, spec] of specs) {
     for (const [texture, t] of Object.entries(spec.textures ?? {})) {
       const s = byTexture.get(texture.toLowerCase());
       if (!s) throw new Error(`${id}: ${texture} is not in the vanilla inventory`);
@@ -172,7 +179,7 @@ export async function ingest(ids = sheetIds(), { log = console.log } = {}) {
       pictograms.textures[s.texture] = entry;
       pictograms.pending = (pictograms.pending ?? []).filter(p => p.texture.toLowerCase() !== texture.toLowerCase());
     }
-    log(`${id}: ${out.size} pictograms, ${Object.keys(spec.textures ?? {}).length} textures`);
+    log(`${id}: ${Object.keys(spec.textures ?? {}).length} textures`);
   }
   pictograms.textures = Object.fromEntries(Object.entries(pictograms.textures).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
   delete pictograms._lower;

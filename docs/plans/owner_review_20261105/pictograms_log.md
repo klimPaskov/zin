@@ -1,6 +1,6 @@
 # Pictograms log and manifest (5 November 2026)
 
-Status: batches 1 to 4 and their redraws are wired through `data/ui/pictograms.json` (single generations, lead-approved); the remaining sockets are drawn 25 to a sheet, reviewed with `hoi4.image_review` and wired the same way (section "Sheet route for the remaining sockets"; 298 textures wired after sheets k82-01 to k82-12, sheets k82-08 and k82-13 to k82-34 in generation). All generations use provider `chatgpt_login` and model `gpt-6-luna`. Processed PNGs are under `docs/assets/interface_pictograms/processed_png/` as `<asset>-<version>-p1.png`; preview sheets are under `contact_sheets/`.
+Status: batches 1 to 4 and their redraws are wired through `data/ui/pictograms.json` (single generations, lead-approved); the remaining sockets are drawn 25 to a sheet, reviewed with `hoi4.image_review` and wired the same way (section "Sheet route for the remaining sockets"; 856 textures wired after sheets k82-01 to k82-35). All generations use provider `chatgpt_login` and model `gpt-6-luna`. Processed PNGs are under `docs/assets/interface_pictograms/processed_png/` as `<asset>-<version>-p1.png`; preview sheets are under `contact_sheets/`.
 
 Route notes: an `uncertain_previous_attempt` on `batch2-02-construction-icon` (job `job-989a5a10cb85`) was retired with `abandon` and regenerated as `batch2-02b-construction-icon`. The provider could not confirm whether the abandoned attempt was charged; the ChatGPT plan reports no per-image cost. Every request used explicit ZIN anchors (see the anchor column). The automatic shelf was not used after the lead's note.
 
@@ -280,7 +280,7 @@ Owner complaint of 6 November 2026: "still the same circles are used everywhere.
 
 Route (owner decision, 6 November 2026, after reviewing the pilot): pictograms are generated 25 to a sheet through hoi4-imagegen (`hoi4.image_interface`, family `gui_texture`, canvas 1254x1254, provider `chatgpt_login`, model `gpt-6-luna`, explicit ZIN style anchors per sheet), processed, validated, previewed and reviewed with `hoi4.image_review` as one artifact, then sliced in code by `tools/content/pictogram_sheets.mjs` into one PNG per subject under `art/source/ui/pictograms/` and wired through `data/ui/pictograms.json`. The sheet specs (cells, subjects, textures served, artifact, approval) are `tools/content/data/ui/pictogram_sheets/<id>.json`; each processed sheet is kept as `art/source/ui/pictograms/sheets/<id>.png`.
 
-Owner review of the pilot sheet: the generator's alpha leaves a faint coloured haze round each subject (7.9% of pixels at alpha 1 to 63 against 0.7% for single generations) and breaks thin standalone lines into streaks. Fixes: every brief forbids thin standalone lines and wire frames; the slicer clears alpha below 48 and islands smaller than 0.25% of a cell (a matte; colour is never changed); every sheet is judged at each target's native size on the dark interface ground (#2A2622) and on map sand before approval, and faulty cells are rejected and redrawn.
+Owner review of the pilot sheet: the generator's alpha leaves a faint coloured haze round each subject (7.9% of pixels at alpha 1 to 63 against 0.7% for single generations) and breaks thin standalone lines into streaks. Fixes: every brief forbids thin standalone lines and wire frames; the slicer clears alpha below 48 and islands smaller than 0.25% of a cell (a matte; colour is never changed); every sheet is judged at each target's native size on the dark interface ground (#2A2622) and on map sand before approval, and faulty cells are rejected and redrawn. Review also rejects any cell drawn with concentric rings (archery targets, discs) or a real-world symbol (fleur-de-lis, crosses, crescent and star, shrine gates, figures that read as religious icons); the redraws are on sheet k82-35, which replaces the rejected keys in their textures.
 
 Frames: a vanilla frame that is the same mark in another state reuses the pictogram (`sameSubjectFrames`); a selected, hover or pressed frame lays the identical pictogram on a generated state plate (`plate_select`, `plate_hover`, `plate_press` of sheet k82-02; `lib/ui_pictograms.mjs`); a frame vanilla leaves empty (the normal priority) stays empty (`null`). Animated strips (battle puffs, phase chevrons) take one static pictogram for every frame: a simplification, the animation is not drawn.
 
@@ -299,3 +299,27 @@ Every slice gets a generation line (its cell subject as the prompt, with the she
 | k82-10 | `sheet_k82_10-v1-p1` | `resp_0f8c7a30a3f280f4016aeda7ca46d887d28a88814bc277ae9a` | `apr-359292a9c6553c78` | 25 / 0 | 9 |
 | k82-11 | `sheet_k82_11-v1-p1` | `resp_02e88d2f1a0c4785016aeda86cbf1c87d296804022678c6edf` | `apr-c05818059f1ce5e7` | 25 / 0 | 46 |
 | k82-12 | `sheet_k82_12-v1-p1` | `resp_039d7a5b14ce0872016aeda904cda087d2931c3ae4c812f1ee` | `apr-583bf4a311822679` | 25 / 0 | 28 |
+| k82-08 | `sheet_k82_08-v1-p2` | `resp_07c58126edab736c016aedac6f984887d2b62dbd99236c841f` | `apr-2b38ed926e6f6f3e` | 25 / 0 | 3 |
+| k82-13 | `sheet_k82_13-v1-p1` | `resp_019b96d5233ce948016aedb0653fcc87d2a5ee738164a265ce` | `apr-1e07a121f10798af` | 25 / 0 | 13 |
+| k82-14 | `sheet_k82_14-v1-p1` | `resp_0289b190e840106b016aedb163d42487d28d29316001eac727` | `apr-3f0a0c92508140f3` | 24 / 1 (role_target_board) | 4 |
+| k82-15 | `sheet_k82_15-v1-p1` | `resp_0261006d3980fd81016aedb227f69c87d29cda3940922da89f` | `apr-bc49529af4493ab6` | 23 / 2 (seized_arms, faction_end) | 17 |
+| k82-16 | `sheet_k82_16-v1-p1` | `resp_01af7ee0d91db429016aedb2c4c8f487d2aea4147436677b39` | `apr-c3bc59e83c9dea7b` | 24 / 1 (field_kit) | 35 |
+| k82-17 | `sheet_k82_17-v1-p1` | `resp_0c82d37db652af4d016aedb377a7e087d299c0275889828b09` | `apr-83ad063afa4ff90d` | 25 / 0 | 30 |
+| k82-18 | `sheet_k82_18-v1-p1` | `resp_0f5e139709e9b380016aedb42a341087d2a657751cb1ea3844` | `apr-5fc92bdea7b1862d` | 25 / 0 | 29 |
+| k82-19 | `sheet_k82_19-v1-p1` | `resp_0575fc78030ffb51016aedb4db5c3c87d2bd2f5174c47e715c` | `apr-8010f3b0264d88a3` | 24 / 1 (lacquer_gate) | 27 |
+| k82-20 | `sheet_k82_20-v1-p1` | `resp_0e895440b794c143016aedb5a2b06887d29e8ff0b719367c5a` | `apr-6814ebb975576439` | 23 / 2 (figure_stand, spears_target) | 27 |
+| k82-21 | `sheet_k82_21-v1-p1` | `resp_029dda6ee7e09170016aedb63729f487d2b2b7b989625f7569` | `apr-be6f303e7891b93b` | 25 / 0 | 24 |
+| k82-22 | `sheet_k82_22-v1-p1` | `resp_042f98dcdeca046d016aedb6a7b11887d2b4660dad12fd8671` | `apr-d98e473999cf95ce` | 25 / 0 | 6 |
+| k82-23 | `sheet_k82_23-v1-p1` | `resp_014fbf280b48bd98016aedb72f150087d2972cc33490b69b6f` | `apr-7772a7a113c0a31a` | 23 / 2 (occ_palace, occ_families) | 7 |
+| k82-24 | `sheet_k82_24-v1-p1` | `resp_0cba8358c0b534c6016aedb7d9a04887d2b4248ce608ae9211` | `apr-8eef6b4fcb1fa745` | 24 / 1 (sp_cult_of_the_signal_flag) | 24 |
+| k82-25 | `sheet_k82_25-v1-p1` | `resp_01c1418ff526233e016aedb8989a6087d2b44cc1794cd0c3f3` | `apr-f161f83153ae8dbb` | 25 / 0 | 25 |
+| k82-26 | `sheet_k82_26-v1-p1` | `resp_0f073b750e9b8f70016aedb93bffa087d28e63ba4604c1cd7e` | `apr-f086528c0d1fb24e` | 24 / 1 (sp_long_expert_marksman) | 24 |
+| k82-27 | `sheet_k82_27-v1-p1` | `resp_01e505aa0c2feea5016aedb9d597b087d28eec07b4a7aa8632` | `apr-d8acc9943e88b1bf` | 25 / 0 | 25 |
+| k82-28 | `sheet_k82_28-v1-p1` | `resp_0951f66b83a0021d016aedba96b7a487d298ad1a5dc1f9c5be` | `apr-0dfe43ccf07e3f60` | 24 / 1 (sp_traditionalism_spirit) | 27 |
+| k82-29 | `sheet_k82_29-v1-p1` | `resp_06d533715749bde6016aedbb6b8f0087d2a6ff6f1c23f7082b` | `apr-739d326706c31547` | 25 / 0 | 30 |
+| k82-30 | `sheet_k82_30-v1-p1` | `resp_09484e3dbcb206bd016aedbc4c0be887d28572d4f1d1585971` | `apr-8662f712132787e6` | 25 / 0 | 40 |
+| k82-31 | `sheet_k82_31-v1-p1` | `resp_04f876365dfa6b58016aedbcd0e92087d2b8cfc78c1174e89b` | `apr-65cd4d4e6c04f640` | 25 / 0 | 17 |
+| k82-32 | `sheet_k82_32-v1-p1` | `resp_063794f0ca61e6bc016aedbd6b410887d2ba84f6c1e8b8fe4d` | `apr-02d2108b247c09e2` | 24 / 1 (reach_medium2) | 34 |
+| k82-33 | `sheet_k82_33-v1-p1` | `resp_0a3ccf0aaa004a1f016aedbe11138c87d2b746eb5c0548c6c3` | `apr-bc645efca88865ea` | 23 / 2 (arch_banners, sp_discrete_valor) | 60 |
+| k82-34 | `sheet_k82_34-v1-p1` | `resp_01027c27b3ac8f7f016aedbede6bc887d2802a422b51933c00` | `apr-2a257aaf3be9e6df` | 24 / 1 (bm_regroup) | 13 |
+| k82-35 | `sheet_k82_35-v1-p1` | `resp_063399694e5cd346016aedc0fb992887d28d93284be92a5e62` | `apr-078b3b3e36666033` | 23 / 2 (faction_end2, sp_hidden_medal) | 17 |
