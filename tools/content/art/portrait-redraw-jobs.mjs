@@ -80,7 +80,7 @@ const PEOPLE_AXES = {
   the_dead: [['a crowned skull with a broken iron crown', 'a bare skull with a cracked crest', 'a helmed skull, the visor raised', 'a skull with a broken jaw bound with wire', 'a skull under a mail coif', 'a skull with a rotted plume crest'], ['rusted plate armour', 'black mail and a tattered mantle', 'robes of rank with gold grave-cloth', 'lamellar scale armour'], ['grave-light green', 'pale blue light', 'amber light', 'cold grey dawn light']],
   spirits: [['a hood with a void inside and two glowing eyes', 'a hood with one great eye', 'a shape of bark and leaf-like wisps with glowing eyes'], ['green-gold light', 'pale silver light', 'deep amber light'], ['wisps drifting from the shoulders', 'leaves turning in the air around the hood', 'motes of light rising']],
   mycids: [['a broad grey-brown fungal cap', 'a cluster of small pale caps', 'a tall ribbed cap'], ['mycelium threads hanging in place of hair', 'thick white mycelium strands', 'spore dust drifting from the gills'], ['pale eyes', 'milky blind-looking eyes', 'small dark eyes']],
-  elves: [['long straight silver hair', 'long dark hair', 'braided chestnut hair', 'long ash-blond hair'], ['a silver circlet', 'a green travelling cloak clasp', 'a plain leaf-shaped pin'], ['large grey eyes', 'large green eyes', 'large pale blue eyes']],
+  elves: [['long straight silver hair', 'long black hair', 'short-cropped dark hair', 'long ash-blond hair', 'red-brown hair tied in a knot', 'shaved sides and a long black tail', 'thin, greying straw-coloured hair', 'cropped iron-grey hair'], ['a bare brow', 'a green travelling cloak clasp', 'a plain leaf-shaped pin', 'a band of dark leather across the brow', 'a single silver ear cuff'], ['large grey eyes', 'large green eyes', 'large pale blue eyes']],
   sun_elves: [['long golden hair', 'close-bound pale gold hair', 'long white-gold hair'], ['a high gold collar', 'white and gold robes', 'a sun disc pendant'], ['amber eyes', 'pale gold eyes', 'clear grey eyes']],
   unknown: [['a hooded face in shadow'], ['heavy chains of office'], ['a guild cap']],
 };
@@ -103,7 +103,10 @@ const SCALE = {
 };
 
 // Culture looks that the owner's rules override (07_peoples_appearance.md section 4).
+// Elves came out handsome and drifted toward women on first attempts (tranche T04): elf briefs state the sex and a plain feature outright.
+const ELF_PLAIN = ['a long crooked nose', 'hollow, sunken cheeks', 'heavy-lidded, tired eyes', 'a thin, hard, lipless mouth', 'a jutting chin and deep nose-to-mouth lines', 'a weathered, sun-lined face'];
 const LOOK_OVERRIDE = {
+  gala_court: 'the court of King Lorien: golden or white-gold hair, ageless faces, white and gold robes, never armour or war coats',
   hearth_folk: 'farm life: aprons, straw hats, sheaves and baskets; no pipes, no tankards, no waistcoats, no curly hair set',
   southern_islanders: 'batik-like cloth, a songkok or headcloth, island jewellery of wood and shell; no tattoos on the face or body',
   chart_islanders: 'sea-weathered faces, cord and shell jewellery; no tattoos',
@@ -160,9 +163,9 @@ export function buildJobs() {
         lines.push(`A ${female ? 'woman' : 'man'} of Aoaz, ${row(['age', AGE_MEN])}, ${row(['build', BUILD])}, with ${row(['face', FACE])}, ${row(['nose', NOSE])}, ${skin}, ${female ? row(['hair', HAIR_WOMAN]) : row(['beard', BEARD])}, ${row(['mark', MARK])}.`);
         lines.push(`Expression: ${row(['expr', EXPRESSION])}; ${row(['angle', ANGLE])}. A real, imperfect, individual face, not a model face${plain(row)}; ${female ? 'clearly a woman' : 'clearly a man'}.`);
       }
-      if (LONG_LIVED.has(people)) lines.push(`Elves age slowly: ${row(['agel', AGE_LONG])}, ${row(['mark', MARK])}. Pale to tan skin, never dark.`);
+      if (LONG_LIVED.has(people)) lines.push(`Elves age slowly: ${row(['agel', pool.culture === 'gala_court' ? AGE_LONG.slice(0, 3) : AGE_LONG])}, ${row(['mark', MARK])}, ${row(['eplain', ELF_PLAIN])}. ${female ? 'Clearly a woman' : 'Clearly a man, a male elf with a heavy jaw and brow'}, not a model face. Pale to tan skin, never dark.`);
       const cname = (culture.name ?? pool.culture).replace(/^the /i, ''), where = realms.filter(r => !cname.includes(r)).slice(0, 3);
-      lines.push(`Culture: the ${cname}${where.length ? ` of ${where.join(', ')}` : ''}${look ? `: ${look.replace(/\.+$/, '')}` : ''}.${BARE.has(people) ? '' : ` Dressed ${row(['station', STATION])}.`}`);
+      lines.push(`Culture: the ${cname}${where.length ? ` of ${where.join(', ')}` : ''}${look ? `: ${look.replace(/\.+$/, '')}` : ''}.${BARE.has(people) || pool.culture === 'gala_court' ? '' : ` Dressed ${row(['station', STATION])}.`}`);
       if (SCALE[people]) lines.push(SCALE[people]);
       // Worker findings (tranche T03): trees ran their crowns into the top edge and were given collars and mantles.
       if (CROWNED.has(people)) lines.push('No clothing, collar or mantle: bark only. The whole crown and every branch tip stay inside the frame, below the top edge.');
