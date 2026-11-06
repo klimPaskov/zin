@@ -126,14 +126,15 @@ const BARE = new Set(['the_dead', 'spirits', 'tree_people', 'ents', 'mycids', 'y
 const LONG_LIVED = new Set(['elves', 'sun_elves']);
 // First attempts of the goblinoid peoples drifted to handsome or human faces (tranche T05): their plain features lead the brief.
 const PLAIN_PEOPLE = {
-  orcs: 'a flat, wide nose and a heavy lower brow; not a handsome face',
-  goblins: 'a domed, knobbly skull, a long pointed nose and a receding chin; not an old man with pointed ears',
+  orcs: 'a flat, wide nose and a heavy lower brow; bare hide with no beard or stubble; not a handsome face',
+  goblins: 'a domed, knobbly skull, a long pointed nose, a receding chin and a wide mouth of small sharp teeth; warty olive-green skin, never the wrinkled face of an old man; not an old man with pointed ears',
+  gnomes: 'a small narrow face with a pointed chin, a domed skull and tiny sly eyes; not a dwarf, not a human elder',
   hobgoblins: 'a long, heavy goblinoid skull, a jutting underbite with lower tusks, a flat snout-like nose and small deep-set eyes; not a man with tusks, not a soldier with a human face',
   yeti: 'the fur under the mouth is short and ends well above the shoulder mantle, never a beard-length mass',
   gnomes: 'the whole pointed cap, tip included, well below the top edge',
   small_folk: 'a broad, short, flat face wider than it is long, a wide upturned nose, wide-set small eyes and huge ears; not a small human, not a human face with pointed ears',
   giants: 'a head like a cracked weathered boulder, a craggy shelf of brow, no human nose, lips or beard; moss and lichen grow in patches on the rock, never as a beard; not a stone-skinned man',
-  ogres: 'a sloping forehead, a broad lumpy nose and a slack, heavy jaw; not a fat human',
+  ogres: 'a sloping forehead, a broad lumpy nose and a slack, heavy jaw; bare hide with no beard or stubble; not a fat human',
 };
 const CROWNED = new Set(['tree_people', 'ents']);
 // First attempts of men came out smooth and handsome (tranches T03 and T08): every man's brief names a plain feature outright.
@@ -175,8 +176,10 @@ export function buildJobs() {
         const axes = PEOPLE_AXES[people] ?? PEOPLE_AXES.unknown;
         lines.push(`${cap(NOUN[people] ?? NOUN.unknown)} of Aoaz, a non-human being: ${a.features}${PLAIN_PEOPLE[people] ? `; ${PLAIN_PEOPLE[people]}` : ''}.`);
         lines.push(`Not ${a.reject.join(', not ')}; ${anatomy.clause}.`);
-        const own = [...axes.map((ax, j) => pick(ax, pool.key, i, `ax${j}`)), ...(BARE.has(people) || LONG_LIVED.has(people) ? [] : [row(['age', AGE_PEOPLE]), row(['mark', MARK])])];
+        // Ice giants are frost-grey stone; the shared giant axis would give them brown or orange rock (tranche T12).
+        const own = [...axes.map((ax, j) => (pool.culture === 'ice_giants' && j === 0 ? 'pale frost-grey stone hide, never brown or orange' : pick(ax, pool.key, i, `ax${j}`))), ...(BARE.has(people) || LONG_LIVED.has(people) ? [] : [row(['age', AGE_PEOPLE]), row(['mark', MARK])])];
         const faceless = ['the_dead', 'spirits', 'tree_people', 'ents', 'mycids'].includes(people);
+        if (female) own.unshift('clearly female, shown by braided hair, earrings and a softer jaw');
         lines.push(`This individual: ${own.join(', ')}; ${faceless ? '' : `${row(['expr', EXPRESSION])}, `}${row(['angle', ANGLE])}.`);
       } else {
         const skin = row(['skin', SKIN[region] ?? SKIN.middle_lands]);
