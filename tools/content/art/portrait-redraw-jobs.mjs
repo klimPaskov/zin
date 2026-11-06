@@ -130,6 +130,9 @@ const PLAIN_PEOPLE = {
   goblins: 'a domed, knobbly skull, a long pointed nose, a receding chin and a wide mouth of small sharp teeth; warty olive-green skin, never the wrinkled face of an old man; not an old man with pointed ears',
   gnomes: 'a small narrow face with a pointed chin, a domed skull and tiny sly eyes; not a dwarf, not a human elder',
   hobgoblins: 'a long, heavy goblinoid skull, a jutting underbite with lower tusks, a flat snout-like nose and small deep-set eyes; not a man with tusks, not a soldier with a human face',
+  the_dead: 'no hood with embroidered bands, no stole, nothing that reads as clerical dress',
+  trolls: 'the shoulders are the largest mass in the picture and the small head sits sunk low between them',
+  mycids: 'no human nose, lips or skin anywhere on the face',
   yeti: 'the fur under the mouth is short and ends well above the shoulder mantle, never a beard-length mass',
   gnomes: 'the whole pointed cap, tip included, well below the top edge',
   small_folk: 'a broad, short, flat face wider than it is long, a wide upturned nose, wide-set small eyes and huge ears; not a small human, not a human face with pointed ears',
@@ -179,7 +182,8 @@ export function buildJobs() {
         // Ice giants are frost-grey stone; the shared giant axis would give them brown or orange rock (tranche T12).
         const own = [...axes.map((ax, j) => (pool.culture === 'ice_giants' && j === 0 ? 'pale frost-grey stone hide, never brown or orange' : pick(ax, pool.key, i, `ax${j}`))), ...(BARE.has(people) || LONG_LIVED.has(people) ? [] : [row(['age', AGE_PEOPLE]), row(['mark', MARK])])];
         const faceless = ['the_dead', 'spirits', 'tree_people', 'ents', 'mycids'].includes(people);
-        if (female) own.unshift('clearly female, shown by braided hair, earrings and a softer jaw');
+        // Female non-humans read male unless a hair cue carries the sex (tranches T12 and T17).
+        if (female) own.unshift(people === 'yeti' ? 'clearly female, shown by long braided fur at the temples' : 'clearly female, shown by long braided hair, earrings and a softer jaw');
         lines.push(`This individual: ${own.join(', ')}; ${faceless ? '' : `${row(['expr', EXPRESSION])}, `}${row(['angle', ANGLE])}.`);
       } else {
         const skin = row(['skin', SKIN[region] ?? SKIN.middle_lands]);
@@ -213,12 +217,15 @@ export function buildJobs() {
     for (const [sex, n] of [['male', 1], ['female', 1], ['male', 2], ['female', 2]]) {
       const id = `legacy_${people}_${sex}_${n}`, key = `legacy.${people}`, i = (n - 1) * 2 + (sex === 'female' ? 1 : 0);
       const row = k => pick(k[1], key, i, k[0]), female = sex === 'female', a = anatomy.peoples[people], lines = [];
-      if (people === 'men') {
+      if (id === 'legacy_men_male_1') {
+        // Many court and council characters of the mechanics wear this one portrait at once, so it is a plain, unremarkable official.
+        lines.push('A man of the Middle Lands of Aoaz, about 50, an unremarkable, plain court official: an ordinary tired face, thinning brown hair going grey, clean-shaven, a little heavy at the jaw, no scars or striking marks. Expression: neutral and attentive; head turned a quarter to the left. Dressed in a dark wool coat with a plain high collar and a small chain of office.');
+      } else if (people === 'men') {
         lines.push(`A ${female ? 'woman' : 'man'} of the Middle Lands of Aoaz, ${row(['age', AGE_MEN])}, ${row(['build', BUILD])}, with ${row(['face', FACE])}, ${row(['nose', NOSE])}, ${row(['skin', SKIN[LEGACY_REGION.men]])}, ${female ? row(['hair', HAIR_WOMAN]) : row(['beard', BEARD])}, ${row(['mark', MARK])}.`);
         lines.push(`Expression: ${row(['expr', EXPRESSION])}; ${row(['angle', ANGLE])}. A real, imperfect, individual face, not a model face; ${female ? 'clearly a woman' : 'clearly a man'}. Dressed ${row(['station', STATION])}.`);
       } else {
         const axes = PEOPLE_AXES[people], faceless = ['the_dead', 'ents'].includes(people);
-        lines.push(`${cap(NOUN[people])} of Aoaz${female ? ', of female form' : ''}, a non-human being: ${a.features}. Not ${a.reject.join(', not ')}; ${anatomy.clause}.`);
+        lines.push(`${cap(NOUN[people])} of Aoaz${female ? `, of female form, clearly female, shown by ${people === 'yeti' ? 'long braided fur at the temples' : 'long braided hair or mane'}` : ''}, a non-human being: ${a.features}. Not ${a.reject.join(', not ')}; ${anatomy.clause}.`);
         lines.push(`This individual: ${axes.map((ax, j) => pick(ax, key, i, `ax${j}`)).join(', ')}; ${faceless ? '' : `${row(['expr', EXPRESSION])}, `}${row(['angle', ANGLE])}.`);
         if (LONG_LIVED.has(people)) lines.push(`Elves age slowly: ${row(['agel', AGE_LONG])}. Pale to tan skin, never dark.`);
         if (SCALE[people]) lines.push(SCALE[people]);
