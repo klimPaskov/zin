@@ -11,7 +11,8 @@ pgrep -af "games/hoi4/hoi4" | grep -v -e pgrep -e linux_build_migrate && { echo 
 rm -rf "$D"; mkdir -p "$D"
 c() { DISPLAY=:96 xdotool mousemove "$1" "$2"; sleep .3; DISPLAY=:96 xdotool mousedown 1; sleep .4; DISPLAY=:96 xdotool mouseup 1; }
 cap() { bash "$Z" capture "drive-$1" >/dev/null && cp "$P/evidence/drive-$1.png" "$D/$1.png"; }
-bash "$Z" sync || exit 1
+# DRIVE_OVERLAY=<overlay dir, WSL path> boots "live ZIN + test overlay" (overlay-build.mjs); the live mod is restored at the end.
+if [[ -n ${DRIVE_OVERLAY:-} ]]; then bash "$HERE/overlay-sync.sh" "$DRIVE_OVERLAY" | tail -1 || exit 1; else bash "$Z" sync || exit 1; fi
 bash "$Z" start || exit 1
 sleep 110; c 800 343; sleep 10; c 800 431; sleep 150; c 884 786; sleep 200; c 1458 858; sleep 240
 cap d00; echo ready > "$D/ready"
@@ -25,6 +26,7 @@ while [[ ! -f "$D/quit" && $idle -lt 2700 ]]; do
 done
 cp "$P/profile/logs/error.log" "$P/profile/logs/game.log" "$D/" 2>/dev/null
 bash "$Z" stop; sleep 15; pgrep -f "games/hoi4/hoi4" >/dev/null && { sleep 20; bash "$Z" stop; }
+[[ -n ${DRIVE_OVERLAY:-} ]] && ! pgrep -f "games/hoi4/hoi4" >/dev/null && bash "$Z" sync | tail -1
 # close Steam after every run
 steam -shutdown >/dev/null 2>&1
 for _ in $(seq 1 45); do sleep 2; [ "$(pgrep -fc 'steamwebhelper|ubuntu12_32/steam')" = 0 ] && break; done
