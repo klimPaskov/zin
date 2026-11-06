@@ -284,11 +284,12 @@ zin_world_schedule_magic_tick = yes
 }`);
   effects.set('zin_world_schedule_magic_tick', `# Picks the runner of the next week (the first country of data/world_magic.json "runners" that exists, else the realm with the most states)
 # and schedules zin_world.30 there in ${D.tickDays} days. The runner carries the country flag zin_world_magic_runner, which on_annex reads.
+# The first tick has no runner yet: the target is cleared only when it is set (clearing an unset one logs an error).
 if = {
 limit = { has_event_target = zin_world_magic_runner }
 event_target:zin_world_magic_runner = { clr_country_flag = zin_world_magic_runner }
-}
 clear_global_event_target = zin_world_magic_runner
+}
 ${T.runners.map((tag, i) => `${i ? 'else_if' : 'if'} = {\nlimit = { country_exists = ${tag} }\n${tag} = { save_global_event_target_as = zin_world_magic_runner }\n}`).join('\n')}
 else = {
 set_temp_variable = { zin_w_best = 0 }

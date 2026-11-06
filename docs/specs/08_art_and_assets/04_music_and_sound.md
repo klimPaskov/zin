@@ -17,7 +17,7 @@ ZIN still plays the vanilla Second World War soundtrack, marching boots, rifles,
 
 ## Current state (19 October 2026, commit ca01fa3)
 
-No ZIN audio exists. The vanilla base-game music, DLC music stations, unit sounds and interface sounds play from the player's own installation; ZIN ships no audio file and overrides no audio definition. The five 3D pilot entities play the vanilla `infantry_move_animation` sound on `move`. The `music` folders are scheduled for `replace_path` in stage 4.
+No ZIN audio exists. The vanilla base-game music, DLC music stations, unit sounds and interface sounds play from the player's own installation; ZIN ships no audio file and overrides no audio definition. The five 3D pilot entities play the vanilla `infantry_move_animation` sound on `move`. The `music` folders are scheduled for `replace_path` in stage 4. Two DLC song lists, `commonwealth_songs.txt` and `got_songs.txt`, load as comment-only files since stage 1 of the removal spec (its section 3.8), because their song conditions scope to vanilla countries and name vanilla special projects; their songs are absent from the player until stage 4.
 
 ## Lore basis
 

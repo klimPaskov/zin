@@ -1,7 +1,8 @@
 // Vanilla removal, stage 1 (docs/specs/00_foundation/06_vanilla_removal_and_zero_errors.md, section 5).
 // Writes the replace_path lines of descriptor.mod from the dispositions data, the ZIN files that take the place of
 // every folder stage 1 replaces, the interim stubs (zin_interim_*), the overrides no other spec owns
-// (common/game_rules/00_game_rules.txt, tutorial/tutorial.txt, common/achievements.txt) and the engine hook files.
+// (common/game_rules/00_game_rules.txt, tutorial/tutorial.txt, common/achievements.txt), the trimmed copies of three kept engine
+// files (buildings, sub-unit modifiers, country metadata) and the engine hook files.
 // Every name below is ZIN's own, except the keys the engine or history read (law keys, opinion modifier keys, AI
 // focus keys, game rule keys and options), which keep their engine identifiers with ZIN text and ZIN conditions.
 // Bridges for kept vanilla files come from modules/vanilla_bridges.mjs. Nothing here copies vanilla text.
@@ -10,7 +11,7 @@ import path from 'node:path';
 import { assertModifiers, cw, yml } from '../lib/core.mjs';
 import { parse, scriptText } from '../lib/clausewitz.mjs';
 import { GAME } from '../lib/paths.mjs';
-import { loadJson, replacedFolders } from '../checks/vanilla_refs.mjs';
+import { gameScriptFiles, loadJson, replacedFolders } from '../checks/vanilla_refs.mjs';
 import { PEOPLES } from './peoples.mjs';
 import { stateOwners } from '../lib/roster.mjs';
 
@@ -413,6 +414,65 @@ function buildOverrides(staged, loc) {
   staged.text('common/achievements.txt', `${HEADER}\n# Overrides the vanilla achievements: ZIN has no Steam achievements. One entry that can never be earned.\nzin_unwritten_page = {\n\tid = 0\n\tpossible = { always = no }\n\thappened = { always = no }\n}\n`);
 }
 
+// ---------------------------------------------------------------------------------- kept engine files, trimmed
+// Three vanilla files stay for their engine data but name definitions that the replaced folders removed, and error.log reports
+// each one. Each is overridden by the installed file as read at build time (identifiers and engine numbers only, rule 5), without
+// the entries whose definition no loaded file holds; dispositions.json has their rows.
+//   common/buildings/00_buildings.txt               <project>_speed_factor of vanilla special projects (the spells replace them)
+//   common/units/unit_modifiers/unit_modifiers.txt  the sub-unit modifiers of vanilla sub-units (the ZIN sub-units replace them)
+//   country_metadata/00_country_metadata.txt        the career-profile blocks of vanilla tags
+const SP_DIRS = ['common/special_projects/projects', 'common/special_projects/project_tags', 'common/special_projects/specialization'];
+const listValues = (entries, key) => entries.filter(e => e.k === key && Array.isArray(e.v)).flatMap(e => e.v.filter(x => x.k === null).map(x => x.v));
+// The names that have an engine <name>_speed_factor modifier: special projects, project tags and specialisations.
+const spNames = (dir, entries) => dir.endsWith('/project_tags') ? listValues(entries, 'project_tags') : entries.filter(e => e.k && !e.k.startsWith('@') && Array.isArray(e.v)).map(e => e.k);
+const stagedIn = (staged, dir) => [...staged.files].filter(([rel]) => path.posix.dirname(rel) === dir && rel.endsWith('.txt')).map(([, b]) => parse(scriptText(b)));
+
+export function withoutRemovedProjects(text, vanillaNames, zinNames) {
+  const dropped = [];
+  const kept = text.split('\n').filter(l => {
+    const m = /^\s*([A-Za-z0-9_]+)_speed_factor\s*=\s*-?[0-9.]+\s*(#.*)?\r?$/.exec(l);
+    if (!m || !vanillaNames.has(m[1]) || zinNames.has(m[1])) return true;
+    dropped.push(m[1]);
+    return false;
+  });
+  return { text: kept.join('\n'), dropped };
+}
+
+const SUB_UNIT_MODIFIER = /^modifier_army_sub_unit_(.+)_(attack|defence|speed|max_org|org_recovery_cap|idle_org)_factor$/;
+export function keptSubUnitModifiers(entries, subUnits, categories) {
+  const kept = [], dropped = [];
+  for (const name of listValues(entries, 'sub_unit_modifiers')) {
+    const m = SUB_UNIT_MODIFIER.exec(name);
+    if (!m) throw new Error(`unit_modifiers.txt: ${name} is not a sub-unit modifier`);
+    ((m[1].startsWith('category_') ? categories : subUnits).has(m[1]) ? kept : dropped).push(name);
+  }
+  return { kept, dropped };
+}
+
+async function buildTrimmedEngineFiles(staged, countries, game = GAME) {
+  const ascii = (rel, text) => { if (/[^\x00-\x7f]/.test(text)) throw new Error(`${rel}: the installed file is not plain ASCII; read it with its encoding before overriding it`); return text; };
+  const installed = async rel => ascii(rel, await readFile(path.join(game, rel), 'utf8'));
+  // Special projects: names the installed game defines (base and DLC) against the names the staged ZIN files define.
+  const vanillaSp = new Set(), zinSp = new Set();
+  for (const f of (await gameScriptFiles(game)).filter(f => SP_DIRS.includes(path.posix.dirname(f.rel)))) for (const n of spNames(path.posix.dirname(f.rel), parse(scriptText(await readFile(f.full))))) vanillaSp.add(n);
+  for (const dir of SP_DIRS) for (const entries of stagedIn(staged, dir)) for (const n of spNames(dir, entries)) zinSp.add(n);
+  const buildings = withoutRemovedProjects(await installed('common/buildings/00_buildings.txt'), vanillaSp, zinSp);
+  staged.text('common/buildings/00_buildings.txt', `${HEADER}\n# Overrides the vanilla file of the same name: the engine building types as installed, without the speed modifiers of the vanilla\n# special projects that the spells replace (${[...new Set(buildings.dropped)].join(', ') || 'none'}).\n${buildings.text}`);
+  // Sub-unit modifiers: kept for the sub-units and categories the staged ZIN files define.
+  const subUnits = new Set(stagedIn(staged, 'common/units').flatMap(entries => entries.filter(e => e.k === 'sub_units' && Array.isArray(e.v)).flatMap(e => e.v.filter(x => x.k).map(x => x.k))));
+  const categories = new Set(stagedIn(staged, 'common/unit_tags').flatMap(entries => listValues(entries, 'sub_unit_categories')));
+  if (!subUnits.size || !categories.size) throw new Error('vanilla removal: the ZIN sub-units and unit categories must be staged before the sub-unit modifier list');
+  const mods = keptSubUnitModifiers(parse(await installed('common/units/unit_modifiers/unit_modifiers.txt')), subUnits, categories);
+  staged.text('common/units/unit_modifiers/unit_modifiers.txt', `${HEADER}\n# Overrides the vanilla file of the same name: the engine's sub-unit modifier list (identifiers read from the installed file),\n# without the ${mods.dropped.length} modifiers of vanilla sub-units that no ZIN file defines.\nsub_unit_modifiers = {\n${mods.kept.map(m => `\t${m}`).join('\n')}\n}\n`);
+  // Career-profile metadata: the default block and any block of a ZIN tag; stage 3 adds the great powers with ZIN backgrounds.
+  const tags = new Set(countries.map(c => c.tag));
+  const meta = parse(await installed('country_metadata/00_country_metadata.txt')).filter(e => e.k === 'default' || tags.has(e.k));
+  if (!meta.some(e => e.k === 'default')) throw new Error('vanilla removal: the installed country metadata has no default block');
+  const metaText = meta.map(e => `${e.k} = {\n${e.v.map(x => `\t${x.k} = ${x.quoted ? JSON.stringify(x.v) : x.v}`).join('\n')}\n}`).join('\n');
+  staged.text('country_metadata/00_country_metadata.txt', `${HEADER}\n# Overrides the vanilla file of the same name: its default block (read from the installed file), without the blocks of vanilla tags.\n${metaText}\n`);
+  return { buildingModifiers: buildings.dropped.length, subUnitModifiers: { kept: mods.kept.length, dropped: mods.dropped.length } };
+}
+
 // ------------------------------------------------------------------------------------------------- the build
 export async function buildVanillaRemoval(staged, { zin, countries, councilCountries }) {
   const disp = await loadJson('dispositions.json');
@@ -433,11 +493,12 @@ export async function buildVanillaRemoval(staged, { zin, countries, councilCount
   await buildGameRules(staged, loc);
   buildInterimRules(staged);
   buildOverrides(staged, loc);
+  const trimmed = await buildTrimmedEngineFiles(staged, countries);
   // Engine hook and permanent definitions; bridges are appended by vanilla_bridges.mjs.
   const engine = { triggers: { ...PERMANENT_TRIGGERS }, effects: await permanentEffects(), dynamicModifiers: await permanentDynamicModifiers(loc) };
   // Published data (the source of truth is tools/content/data/vanilla/).
   for (const [name, dest] of [['dispositions.json', 'docs/design/vanilla/dispositions.json'], ['baseline_errors.json', 'docs/design/validation/baseline_errors.json'], ['error_allowlist.json', 'docs/design/validation/error_allowlist.json']]) staged.add(dest, Buffer.from(JSON.stringify(await loadJson(name), null, 1) + '\n'));
-  return { disp, loc, engine, theaters };
+  return { disp, loc, engine, theaters, trimmed };
 }
 
 // Called after the bridges are known: writes the engine files and the localisation.

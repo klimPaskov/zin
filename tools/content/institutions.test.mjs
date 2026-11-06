@@ -256,6 +256,12 @@ test('Spells: four rites, nine spells, rewards resolve, none is potent magic', (
     assert(spec.includes(child(p.v, 'specialization')));
     for (const r of child(p.v, 'generic_prototype_rewards')) assert(rewards.has(r.v ?? r.k), `${p.k} names unknown reward ${r.k}`);
   }
+  // A one-option reward shows the reward's own name; the game logs an option narrative there as unused, so none is written.
+  for (const r of blocks(tree('common/special_projects/prototype_rewards/zin_spells.txt'))) {
+    const options = r.v.filter(e => e.k === 'option');
+    if (options.length === 1) assert(!options[0].v.some(e => e.k === 'narrative'), `${r.k}: the one option carries a narrative the game never shows`);
+    assert(locAll.includes(` ${r.k}:`) && locAll.includes(` ${r.k}_desc:`), `${r.k} has its own name and description`);
+  }
   const s = text('common/special_projects/projects/zin_spells.txt') + text('common/special_projects/prototype_rewards/zin_spells.txt');
   for (const bad of ['zin_has_potent_magic', 'zin_potent_magic', 'zin_war_grant_dragons', 'ap_attack', 'create_unit']) assert(!s.includes(bad), `spells name ${bad}`);
   const good = D.craft.rewards.filter(r => !r.bad).reduce((a, r) => a + r.weight, 0), bad = D.craft.rewards.filter(r => r.bad).reduce((a, r) => a + r.weight, 0);

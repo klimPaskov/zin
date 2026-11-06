@@ -15,7 +15,7 @@ import { compileBanned, findBanned, allowanceCovers } from './lib/banned.mjs';
 import { buildNames } from './modules/names.mjs';
 import {
   buildWarfare, loadRaw, prepareModel, solveUnit, unitPiercing, divisionPiercing, variantStats, hullBase, transformTactics, ordinalWord,
-  equipmentStatEnum, engineCategories, TERRAIN_KEYS, entityScale, checkEquipmentTriggers, EQUIPMENT_TRIGGERS,
+  equipmentStatEnum, engineCategories, TERRAIN_KEYS, entityScale, checkEquipmentTriggers, EQUIPMENT_TRIGGERS, TRAIN_DB, trainDatabase,
 } from './modules/warfare.mjs';
 import { UNITS as UNIT_MODEL_ASSETS, RIDERS } from './modules/units3d.mjs';
 
@@ -461,6 +461,20 @@ test('transformTactics refuses to keep a tactic that names a dropped one', () =>
   assert.doesNotMatch(r.text, /countered_by/, 'the pointer to a dropped tactic goes with it');
   const bad = 'phases = {\n}\n\ntactic_a = {\n\ttrigger = { OR = { has_tactic = tactic_c } }\n}\n\ntactic_c = {\n\tonly_show_for = ABC\n}\n';
   assert.throws(() => transformTactics(bad, { dropTactics: [], traitMap: {} }), /dropped/);
+});
+test('The train database gives every ZIN train archetype a wagon list and names no vanilla tag; the DLC train file is emptied', () => {
+  const db = parse(text(`${TRAIN_DB}/generic.txt`)), wagons = new Set(db.filter(e => e.k === 'wagon_data').map(e => e.v.find(x => x.k === 'entity').v));
+  assert.deepEqual(db.filter(e => e.k && e.k !== 'wagon_data').map(e => e.k), ['default'], 'no tag or continent block');
+  const def = db.find(e => e.k === 'default').v, trains = [...model.archById.values()].filter(a => a.kind === 'train').map(a => a.id);
+  assert(trains.includes('train_equipment'));
+  assert.deepEqual(def.map(e => e.k).sort(), [...trains].sort(), 'one entry per train archetype, so every variant (train_equipment_0 included) finds a wagon list');
+  for (const t of def) {
+    assert(t.v.find(x => x.k === 'wagon_0') && t.v.find(x => x.k === 'wagons'), t.k);
+    for (const x of t.v) for (const ent of Array.isArray(x.v) ? x.v.map(y => y.v) : [x.v]) assert(wagons.has(ent), `${t.k} names ${ent}, which has no wagon data`);
+  }
+  assert.equal(parse(text(`${TRAIN_DB}/NSB_generic.txt`)).length, 0, 'the No Step Back file defines nothing');
+  assert.throws(() => trainDatabase('wagon_data = { entity = a }\ndefault = { train_equipment_2 = { wagon_0 = a } }\n', ['train_equipment']), /no default train_equipment_1/);
+  assert.throws(() => trainDatabase('default = { train_equipment_1 = { wagon_0 = a } }\n', ['train_equipment']), /no wagon data/);
 });
 
 // ------------------------------------------------------------------------------------------------ names

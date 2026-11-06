@@ -454,11 +454,12 @@ ${reach(8)}
   // The tick and its runner.
   effects.set('zin_world_schedule_tick', `# Picks the runner of the next month (the first country of data/world_tension.json "runners" that exists, else the realm with the most
 # states, else any) and schedules zin_world.1 there in ${D.tickDays} days. The runner carries the country flag zin_world_runner, which on_annex reads.
+# The first tick has no runner yet: the target is cleared only when it is set (clearing an unset one logs an error).
 if = {
 limit = { has_event_target = zin_world_runner }
 event_target:zin_world_runner = { clr_country_flag = zin_world_runner }
-}
 clear_global_event_target = zin_world_runner
+}
 ${T.runners.map((tag, i) => `${i ? 'else_if' : 'if'} = {\nlimit = { country_exists = ${tag} }\n${tag} = { save_global_event_target_as = zin_world_runner }\n}`).join('\n')}
 else = {
 set_temp_variable = { zin_gd_best = 0 }

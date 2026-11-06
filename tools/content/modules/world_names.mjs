@@ -28,7 +28,8 @@
 // renumbers the states keeps each place's name while the land stays where it is.
 //
 //   nameWorld(options)      -> { names, kept, report }         pure, on a loaded map (readWorldMap) and the current names
-//   buildWorldNames(staged) stages localisation/replace/world_l_english.yml (the natural names written in) and docs/design/world_names.json
+//   buildWorldNames(staged) stages localisation/replace/world_l_english.yml (the natural names written in), docs/design/world_names.json
+//                           and header-only overrides of the vanilla state, strategic region and victory point name files
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { rng } from '../lib/core.mjs';
@@ -433,8 +434,17 @@ const keyCompare = (a, b) => {
   return KEY_ORDER[ka] - KEY_ORDER[kb] || Number(na) - Number(nb);
 };
 
-// Stage the tool's names file with the natural names, and the name document. Returns the report, or null without the frozen copy.
+// The vanilla state, strategic region and victory point name files hold the same keys as the names file (STATE_<n>,
+// STRATEGICREGION_<n>, VICTORY_POINTS_<n>; about 1,650 shared keys), and each shared key is a localisation collision (text.log,
+// B12). They are overridden by header-only files of the same names, so the names file alone names the map (the three
+// localisation rows of data/vanilla/dispositions.json).
+export const VANILLA_NAME_FILES = ['state_names', 'strategic_region_names', 'victory_points'].map(n => `localisation/english/${n}_l_english.yml`);
+const NAME_FILE_OVERRIDE = Buffer.from('\uFEFFl_english:\n # The names of the map are in localisation/replace/world_l_english.yml.\n', 'utf8');
+
+// Stage the tool's names file with the natural names, the name document and the header-only overrides of the vanilla name files.
+// Returns the report, or null without the frozen copy.
 export async function buildWorldNames(staged, { zin = ZIN } = {}) {
+  for (const rel of VANILLA_NAME_FILES) staged.add(rel, NAME_FILE_OVERRIDE);
   if (!existsSync(path.join(zin, BASIS_FILE))) return null;
   const result = nameWorld({ map: readWorldMap(zin), current: readCurrentNames(zin) });
   const keys = [...result.names.keys()].sort(keyCompare);

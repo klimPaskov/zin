@@ -238,6 +238,10 @@ test('Every modifier and trigger the files use exists in the installed documenta
   for (const t of model.techs) for (const m of Object.keys(t.modifiers)) assert(docs.modifiers.has(m), `${t.key}: ${m}`);
   for (const k of ['local_resources_steel_factor', 'local_resources_oil_factor', 'country_resource_oil', 'production_speed_dockyard_factor', 'bunker_max_level_terrain_limit', 'repair_speed_naval_base_factor']) assert(docs.modifiers.has(k), `family member ${k}`);
   for (const d of [...model.doctrines.grand.flatMap(g => [g.act, ...g.milestones]), ...model.doctrines.subs.flatMap(s => [s.act, ...s.rewards])]) for (const m of Object.keys(d.modifiers ?? {})) assert(docs.modifiers.has(m), m);
+  // The documentation lists the modifier families the engine builds from vanilla definitions. The ship support stats exist only for
+  // an equipment modifier_stat (the vanilla repair and support ships), which no ZIN hull carries: the game reads them as unknown tokens.
+  const used = [...model.techs.flatMap(t => Object.keys(t.modifiers)), ...[...model.doctrines.grand.flatMap(g => [g.act, ...g.milestones]), ...model.doctrines.subs.flatMap(s => [s.act, ...s.rewards])].flatMap(d => Object.keys(d.modifiers ?? {}))];
+  for (const m of used) assert(!/^naval_(general|repair)_support(_value)?_factor$/.test(m), `${m} needs a ship support modifier_stat that no ZIN equipment declares`);
 });
 
 test('Deathless invariant: no technology or doctrine writes piercing (ap_attack), and every unit stat is a known stat', () => {

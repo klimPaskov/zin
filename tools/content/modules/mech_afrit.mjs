@@ -189,7 +189,9 @@ export async function buildAfrit(staged, ctx) {
     'delete_unit = { division_template = "Valley Wardens" }',
     'if = {', 'limit = { NOT = { has_template = "Hermitage Guard" } }', 'division_template = {', 'name = "Hermitage Guard"', `division_names_group = ${T.hostGroup}`, 'regiments = {',
     'zin_men_temple_wardens = { x = 0 y = 0 }', 'zin_men_temple_wardens = { x = 0 y = 1 }', 'zin_men_temple_wardens = { x = 1 y = 0 }', 'zin_men_temple_wardens = { x = 1 y = 1 }', 'zin_men_archers = { x = 2 y = 0 }', 'zin_men_archers = { x = 2 y = 1 }', '}', 'support = {', 'zin_support_healers = { x = 0 y = 0 }', '}', '}', '}',
-    'create_unit = {', 'division = "name = \\"The Hermitage Guard\\" division_template = \\"Hermitage Guard\\" start_experience_factor = 0.3 start_equipment_factor = 1"', `owner = ${HUB}`, `prioritize_location = ${capitalProv}`, 'count = 2', '}', '}');
+    // create_unit places the division from a state scope (error.log: "create_unit -- invalid scope state" in the country scope); the
+    // capital state holds capitalProv, as in the installed decisions (capital_scope = { create_unit = { prioritize_location = ... } }).
+    'capital_scope = {', 'create_unit = {', 'division = "name = \\"The Hermitage Guard\\" division_template = \\"Hermitage Guard\\" start_experience_factor = 0.3 start_equipment_factor = 1"', `owner = ${HUB}`, `prioritize_location = ${capitalProv}`, 'count = 2', '}', '}', '}');
   events.push({ id: 1, kind: 'hidden', immediate: list(hubStart, ...footholdLines, 'zin_afrit_refresh_graces = yes') });
   events.push({ id: 2, kind: 'hidden', immediate: 'zin_afrit_monthly = yes' });
   events.push({ id: 3, kind: 'country', title: 'A House Opens in [zin_afrit_hub_target.GetName]', picture: 'beat_veil_houses', requires: [],

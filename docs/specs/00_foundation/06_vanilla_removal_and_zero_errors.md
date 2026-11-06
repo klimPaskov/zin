@@ -79,7 +79,7 @@ The run's other three lines are the allowlisted Linux store lines (section 6). C
 
 ### 3. Dispositions
 
-Section 3 follows `tools/content/data/vanilla/dispositions.json` (210 rows, `currentStage` 1; published as `docs/design/vanilla/dispositions.json`), which is the source of truth. Counts are from the installed game, version 1.19.3, measured on 18 October 2026. "Tag refs" counts references to the 364 vanilla tags, outside comments. **Stage** refers to section 5; 0 means in effect before stage 1. "Owner" is the spec that writes the ZIN replacement. This spec owns the stub and the check.
+Section 3 follows `tools/content/data/vanilla/dispositions.json` (217 rows, `currentStage` 1; published as `docs/design/vanilla/dispositions.json`), which is the source of truth. Counts are from the installed game, version 1.19.3, measured on 18 October 2026. "Tag refs" counts references to the 364 vanilla tags, outside comments. **Stage** refers to section 5; 0 means in effect before stage 1. "Owner" is the spec that writes the ZIN replacement. This spec owns the stub and the check.
 
 #### 3.1 Replaced before stage 1 (stage 0)
 
@@ -144,7 +144,8 @@ All replacements in this group belong to [01_warfare.md](../03_gameplay/01_warfa
 | --- | ---: | ---: | --- | --- |
 | `common/units` | 45 | 10 | replace | ZIN sub-units. Every equipment needs a sub-unit, or the AI crashes (wiki). |
 | `common/units/equipment`, `/modules`, `/upgrades` | 45, 3, 3 | 52 | replace | ZIN equipment archetypes and modules. Keep the keys `convoy`, `train_equipment` and `motorized_equipment` defined in ZIN files. |
-| `common/units/critical_parts`, `common/units/unit_modifiers` | 1, 1 | 0 | keep | Engine parts and modifiers, re-localised (warfare §15.3) |
+| `common/units/critical_parts` | 1 | 0 | keep | Engine parts, re-localised (warfare §15.3) |
+| `common/units/unit_modifiers` | 1 | 0 | override 1 | `unit_modifiers.txt`: the installed sub-unit modifier list without the entries of vanilla sub-units, generated at build time (rule 5) by `vanilla_removal.mjs`; it removed 52 "Invalid sub unit/category in modifier" lines. Stage 1 (done). |
 | `common/units/names`, `/names_divisions`, `/names_ships`, `/names_railway_guns` | 8, 100, 65, 11 | 5,197 | replace | Aoaz host and ship names per people. Railway gun names get one ZIN file with an empty generic list. Since stage 1, `zin_division_names.txt` gives every realm one generic host list. |
 | `common/units/codenames_operatives` | 14 | 60 | replace | `zin_operative_codenames.txt` (agents of courts) — diplomacy |
 | `common/technologies`, `common/technology_tags` | 13, 1 | 678 | replace | ZIN tree, folders and categories |
@@ -180,7 +181,7 @@ All replacements in this group belong to [01_warfare.md](../03_gameplay/01_warfa
 | `common/countries/<country>.txt` (440) | 440 | 0 | keep | Loaded only through the paths in `country_tags`. Since stage 1 nothing points at them. | — |
 | `common/defines` | 3 | 32 | keep, add | Never override `00_defines.lua`. Add `zin_defines.lua` ([05_defines_and_rules.md](05_defines_and_rules.md)). Stage 1 set `NGame.HANDS_OFF_START_TAG` to the tag of **Verde** (*proposed*), because `HAI` no longer exists. | 1 (done) |
 | `common/ideologies` | 1 | 0 | override (exists) | `00_ideologies.txt` | 0 |
-| `common/buildings/00_buildings.txt` | 1 | 0 | keep | Engine building types; the economy spec re-themes the names | — |
+| `common/buildings/00_buildings.txt` | 1 | 0 | override | The installed engine building types without the speed modifiers of vanilla special projects (`sp_nuclear_bomb_speed_factor` and `sp_thermo_nuclear_bomb_speed_factor` on the reactors), which left with `common/special_projects/projects`; generated at build time (rule 5) by `vanilla_removal.mjs`. The economy spec re-themes the names. | 1 (done) |
 | `common/buildings/01_landmark_buildings.txt` | 1 | 28 | override | Comment-only since stage 1 (section 3.8); in stage 2, ZIN landmarks of the key sites (for example the Golden Court, the Great Wall), or one landmark with `enable_for_controllers = { }` and no state | 2 |
 | `common/resources` | 2 | 0 | override | `00_resources.txt`: Iron, Timber, Horses, Stone, Gold, Essence and Grain (V2) | 2 |
 | `common/state_category`, `common/terrain`, `common/wargoals` | 13, 1, 1 | 0 | keep | Engine data with no vanilla references. The economy spec re-themes their names. | — |
@@ -201,7 +202,7 @@ All replacements in this group belong to [01_warfare.md](../03_gameplay/01_warfa
 | `history/countries`, `history/states`, `history/units` | 364, 1,081, 609 | replace | see 3.1 | 0 |
 | `events` | 128 | replace | `zin_*.txt` per namespace | 0 |
 | `localisation/<language>/` | 207 English files; the other languages | keep | Engine and interface text. Unused vanilla keys log nothing. | — |
-| `localisation/english/state_names_l_english.yml`, `victory_points_l_english.yml`, `strategic_region_names_l_english.yml` | 3 | override | ZIN state, victory point and strategic region names in same-name files that hold only ZIN keys, written by the politics step. This removed the B12 cause without the `replace` folder. | 1 (done) |
+| `localisation/english/state_names_l_english.yml`, `victory_points_l_english.yml`, `strategic_region_names_l_english.yml` | 3 | override | Header-only files of the same names (`world_names.mjs`). The map tool writes every state, victory point and strategic region name into `localisation/replace/world_l_english.yml`, which shares about 1,650 keys with these vanilla files; the overrides unload them, so those keys no longer collide. | 1 (done) |
 | Vanilla UI text that ZIN re-themes (month names, `WORLD_TENSION_NAME`, music player, menus) | — | override by file | A vanilla localisation file is overridden whole only when ZIN supplies its own text for **every** key in it, or the key belongs to a definition ZIN has removed (for example the titles of removed vanilla songs). The builder reads the key list from the installed file, and ZIN text comes from `tools/content/data/ui_text/<file>.json`. No vanilla text is copied. Until a file's text is complete, its few keys stay in `localisation/replace/`, and up to two B12 lines are allowed for that stage only (section 6). | 1–4 |
 
 #### 3.6 Engine hooks that must survive replacement
@@ -234,8 +235,9 @@ These are permanent ZIN definitions, not bridges: the files that use them are ne
 | `gfx/flags` | keep | Flags load per tag. Since stage 1 no vanilla tag remains, so no vanilla flag is read. | — |
 | `portraits/00_portraits.txt` | override | Same name. ZIN portrait sets by graphical culture, with no vanilla tag blocks (39 today) ([02_characters.md](../02_lore/02_characters.md)) | 2 |
 | `portraits/998_scientist_portraits.txt` | keep | Generic scientist portraits | — |
-| `country_metadata/00_country_metadata.txt` | override | `default` plus the great powers, with ZIN career-profile backgrounds | 3 |
+| `country_metadata/00_country_metadata.txt` | override | Since stage 1, the installed `default` block alone (the vanilla file named five vanilla tags, B14); in stage 3, the great powers with ZIN career-profile backgrounds | 1, 3 |
 | `tutorial/tutorial.txt` | override | `tutorial = { }`. The vanilla tutorial names vanilla state 550 (Eritrea), which is a different state in ZIN. An invalid tutorial file is a known crash at country selection (wiki). | 1 (done) |
+| `gfx/train_gfx_database/generic.txt`, `NSB_generic.txt` | override | The installed wagon data and one `default` entry per ZIN train archetype (`warfare.mjs`), so every wagon-train variant finds a wagon list ("couldnt find wagon list for Plain Wagon Train"); `NSB_generic.txt`, which draws trains for seven vanilla tags, is comment-only | 1 (done) |
 | `music/`, `sound/` | see [04_music_and_sound.md](../08_art_and_assets/04_music_and_sound.md) | | 4 |
 | `map/` | map specs | | — |
 | `dlc/*`, `integrated_dlc/*` | none | DLC files load at the same paths as base files, so the actions above cover them (wiki: edit `dlc/.../music/x.txt` as `music/x.txt`) | — |
@@ -264,7 +266,8 @@ When the vanilla tags left in stage 1, vanilla files written for one vanilla cou
 | `common/buildings` (`01_landmark_buildings.txt`) | 1 | 2 |
 | `common/country_tag_aliases` (`tag_aliases.txt`) | 1 | 3 |
 | `common/difficulty_settings` (`00_difficulty.txt`) | 1 | 3 |
-| **Total** | **349** | |
+| `music` (`commonwealth_songs.txt`, `got_songs.txt`: song conditions that scope to vanilla tags and name four vanilla special projects; pulled forward from stage 2) | 2 | 4 |
+| **Total** | **351** | |
 
 ### 4. Checks
 
@@ -308,7 +311,7 @@ Each stage is one build, one Linux run (L1 for the eight start cases, R1–R3, L
 **Stage 2: military and economy (phase 3, with warfare, economy and diplomacy).** Replace or override every row of 3.3, `common/bop`, the three power-balance modifier files, `common/autonomous_states`, `common/occupation_laws`, `resistance_modifiers.txt`, `common/timed_activities`, `common/synchronized_dynamic_tokens`, `common/scientist_traits`, `common/country_leader` with the five unit leader trait files, `common/resources`, `01_landmark_buildings.txt`, `common/script_enums.txt`, `portraits/00_portraits.txt` and `gfx/interface/equipmentdesigner/graphic_db`. This is warfare §15.6's order. The equipment, technology, unit, AI template and doctrine folders land in one build, because each names the others. The stage also:
 
 - supersedes the stage-2 rows of section 3.8 and removes the 297 stage-2 bridges and the B11 clones;
-- clears B14 to zero: every generic file that names a vanilla tag is replaced or overridden. Every DLC song list that names a vanilla tag (for example `music/commonwealth_songs.txt`) gets a row in `tools/content/data/vanilla/silenced.json` in this stage and is overridden with a comment-only file of the same name until the music stage gives it ZIN content;
+- clears B14 to zero: every generic file that names a vanilla tag is replaced or overridden. Every DLC song list that names a vanilla tag gets a row in `tools/content/data/vanilla/silenced.json` in this stage and is overridden with a comment-only file of the same name until the music stage gives it ZIN content (`commonwealth_songs.txt` and `got_songs.txt`, which log errors, are listed since stage 1);
 - moves the politics step's histories onto ZIN content: ZIN technologies and doctrines (warfare package export), factions made with `create_faction_from_template` (E3) and the ZIN autonomy states (`zin_autonomy_eastern_client`, the diplomacy spec's others); the politics step stops writing `history/units`, which the warfare module writes from then on (Zol and Yeldenne start with no divisions, R3);
 - sets `currentStage` in `dispositions.json` to 2, adds the `gfx/interface/equipmentdesigner/graphic_db` row, and updates every stage-2 row's list of ZIN files;
 - switches on C3's country-tag check.
@@ -447,7 +450,7 @@ A line counts against ZIN when it names a ZIN file or identifier, or comes from 
 
 | File | Content | Written by | State |
 | --- | --- | --- | --- |
-| `tools/content/data/vanilla/dispositions.json` | One row per vanilla folder or file: path, kind, action, stage, owner spec, ZIN files, reason, `stub`, `emptyAllowed`; `currentStage`. Section 3 follows it. | data | exists (210 rows); needs the graphic database row before stage 2 |
+| `tools/content/data/vanilla/dispositions.json` | One row per vanilla folder or file: path, kind, action, stage, owner spec, ZIN files, reason, `stub`, `emptyAllowed`; `currentStage`. Section 3 follows it. | data | exists (217 rows) |
 | `tools/content/data/vanilla/baseline_errors.json` | B1–B14 with patterns, counts, stages, the measurement of 19 October and the stage budgets | data | exists |
 | `tools/content/data/vanilla/error_allowlist.json` | The allowlist | data | exists (one entry) |
 | `tools/content/data/vanilla/silenced.json` | The silenced folders and their extra files (section 3.8) | data | exists |

@@ -110,7 +110,7 @@ test('Every building key keeps its engine definition and gets an Aoaz name, plur
   assert.equal(replaceLoc.get('arms_factory_plural'), 'Armouries');
 });
 
-test('The building file of the game stays vanilla: the module does not override it', () => {
+test('The economy module leaves the engine building file alone (only the vanilla removal trims it) and keeps state categories and terrain vanilla', () => {
   assert.equal(staged.files.has('common/buildings/00_buildings.txt'), false);
   for (const rel of staged.files.keys()) assert(!/^common\/(state_category|terrain)\//.test(rel), `${rel} is kept vanilla`);
 });

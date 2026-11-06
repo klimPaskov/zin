@@ -16,7 +16,8 @@ import * as V from './checks/vanilla_refs.mjs';
 import { classify, checkBudget, checkTextLog, declaredReplace } from './checks/error_budget.mjs';
 import { scanStaged, removalStage } from './modules/vanilla_bridges.mjs';
 import { syncLauncherText } from './sync/zin_mod_descriptor.mjs';
-import { LAW_KEYS } from './modules/vanilla_removal.mjs';
+import { LAW_KEYS, withoutRemovedProjects, keptSubUnitModifiers } from './modules/vanilla_removal.mjs';
+import { VANILLA_NAME_FILES } from './modules/world_names.mjs';
 import { silencedFiles, namesVanillaTag, vanillaTags } from './modules/vanilla_silence.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -163,7 +164,7 @@ test('C7: text.log duplicates are allowed only for declared localisation/replace
 test('Stage 1 ships the ZIN replacements, interim stubs and overrides the dispositions name', async () => {
   for (const r of V.rowsInEffect(disp).filter(r => r.stage === 1)) for (const z of r.zin) {
     if (z.includes('*') || z.includes('<')) continue;
-    if (z.startsWith('localisation/english/state_names') || z.startsWith('localisation/english/victory_points') || z.startsWith('localisation/english/strategic_region') || z.startsWith('common/country_tags/')) continue; // politics step
+    if (z.startsWith('common/country_tags/')) continue; // politics step
     assert(stagedFiles.has(z) || modFiles.has(z), `${r.path}: ${z}`);
   }
   assert.match(await read('tutorial/tutorial.txt'), /^tutorial = \{ \}$/m);
@@ -230,7 +231,7 @@ test('Bridges carry identifiers only and never become visible', async () => {
 // ------------------------------------------------------------------------------------------------- silenced
 test('Vanilla files written for one vanilla country are silenced by comment-only ZIN files; generic files stay', async () => {
   const files = await silencedFiles();
-  assert(files.length === 2, `${files.length} silenced`);
+  assert(files.length === 4, `${files.length} silenced`);
   for (const f of files) {
     const b = stagedFiles.get(f.rel); assert(b, f.rel);
     assert.equal(parse(b.toString('utf8')).filter(e => e.k).length, 0, `${f.rel} defines nothing`);
@@ -238,8 +239,45 @@ test('Vanilla files written for one vanilla country are silenced by comment-only
   const rels = new Set(files.map(f => f.rel));
   for (const kept of ['common/autonomous_states/puppet.txt', 'common/ai_navy/goals/goals_generic.txt', 'common/ai_templates/generic.txt', 'common/units/names_railway_guns/common_railway_gun_names.txt', 'common/military_industrial_organization/organizations/00_generic_organization.txt'])
     assert(!rels.has(kept), `${kept} stays loaded`);
-  for (const gone of ['common/country_tag_aliases/tag_aliases.txt', 'common/difficulty_settings/00_difficulty.txt'])
+  // The DLC song lists that scope to vanilla tags (ENG, GER) and name four vanilla special projects (got_songs.txt); the others stay.
+  for (const gone of ['common/country_tag_aliases/tag_aliases.txt', 'common/difficulty_settings/00_difficulty.txt', 'music/commonwealth_songs.txt', 'music/got_songs.txt'])
     assert(rels.has(gone), `${gone} is silenced`);
+  for (const kept of ['music/_songs.txt', 'music/nsb_songs.txt', 'music/mtg_songs.txt']) assert(!rels.has(kept), `${kept} stays loaded`);
+});
+
+// ------------------------------------------------------------------------------------------ trimmed engine files
+const installedText = rel => readFile(path.join(GAME, rel), 'utf8');
+test('The kept engine files that named removed definitions are overridden by their installed text without those entries', async () => {
+  // Buildings: the installed file minus the speed modifiers of vanilla special projects; nothing else changes.
+  const body = t => t.replace(/\n$/, '').split('\n');
+  const vanilla = body(await installedText('common/buildings/00_buildings.txt')), ours = body(await read('common/buildings/00_buildings.txt')).slice(3);
+  const removed = vanilla.filter(l => /^\s*sp_\w+_speed_factor\s*=/.test(l));
+  assert(removed.length >= 4, 'the reactors carry the bomb project modifiers');
+  assert.deepEqual(ours, vanilla.filter(l => !removed.includes(l)));
+  // Sub-unit modifiers: every kept entry names a staged sub-unit or category, and every vanilla sub-unit entry is gone.
+  const units = new Set([...stagedFiles].filter(([f]) => path.posix.dirname(f) === 'common/units').flatMap(([, b]) => parse(b.toString('utf8')).filter(e => e.k === 'sub_units').flatMap(e => e.v.filter(x => x.k).map(x => x.k))));
+  const cats = new Set(parse(await read('common/unit_tags/zin_unit_tags.txt')).filter(e => e.k === 'sub_unit_categories').flatMap(e => e.v.map(x => x.v)));
+  const kept = parse(await read('common/units/unit_modifiers/unit_modifiers.txt')).find(e => e.k === 'sub_unit_modifiers').v.map(x => x.v);
+  for (const m of kept) { const t = /^modifier_army_sub_unit_(.+)_(attack|defence|speed|max_org|org_recovery_cap)_factor$/.exec(m)[1]; assert((t.startsWith('category_') ? cats : units).has(t), m); }
+  for (const gone of ['cavalry', 'infantry', 'militia', 'long_range_patrol_support']) assert(!kept.some(m => m.includes(`_sub_unit_${gone}_`)), gone);
+  // Country metadata: the default block only, no vanilla tag.
+  assert.deepEqual(parse(await read('country_metadata/00_country_metadata.txt')).map(e => e.k), ['default']);
+});
+test('Negative: the trims drop only names no loaded file defines', () => {
+  const text = '\tmodifiers = {\n\t\tsp_nuclear_bomb_speed_factor = 0.05\n\t\tsp_kept_speed_factor = 0.1\n\t\tspecial_project_speed_factor = 0.1\n\t}';
+  const r = withoutRemovedProjects(text, new Set(['sp_nuclear_bomb', 'sp_kept']), new Set(['sp_kept']));
+  assert.deepEqual(r.dropped, ['sp_nuclear_bomb']);
+  assert.equal(r.text, '\tmodifiers = {\n\t\tsp_kept_speed_factor = 0.1\n\t\tspecial_project_speed_factor = 0.1\n\t}');
+  const list = parse('sub_unit_modifiers = { modifier_army_sub_unit_cavalry_attack_factor modifier_army_sub_unit_zin_x_speed_factor modifier_army_sub_unit_category_y_max_org_factor }');
+  assert.deepEqual(keptSubUnitModifiers(list, new Set(['zin_x']), new Set(['category_y'])), { kept: ['modifier_army_sub_unit_zin_x_speed_factor', 'modifier_army_sub_unit_category_y_max_org_factor'], dropped: ['modifier_army_sub_unit_cavalry_attack_factor'] });
+  assert.throws(() => keptSubUnitModifiers(parse('sub_unit_modifiers = { modifier_something_else }'), new Set(), new Set()), /not a sub-unit modifier/);
+});
+test('The vanilla state, region and victory point name files are header-only overrides; the map names file names every key', async () => {
+  for (const rel of VANILLA_NAME_FILES) {
+    assert(stagedFiles.has(rel), rel);
+    assert.equal(V.parseYml(await read(rel)).size, 0, `${rel} holds no key`);
+  }
+  assert(stagedFiles.has('localisation/replace/world_l_english.yml') || modFiles.has('localisation/replace/world_l_english.yml'));
 });
 test('Negative: the file-name rule only matches a vanilla tag standing alone', async () => {
   const tags = await vanillaTags();

@@ -21,6 +21,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Staged, yml } from '../lib/core.mjs';
 import { GAME, ZIN } from '../lib/paths.mjs';
+import { parse } from '../lib/clausewitz.mjs';
 import { placeNames, buildNames } from './names.mjs';
 import { compileBanned, findBanned, allowanceCovers } from '../lib/banned.mjs';
 import { cultureRows, gamePeopleOf } from '../lib/roster.mjs';
@@ -770,6 +771,38 @@ function writeTactics(staged, model) {
   for (const t of r.kept) if (!model.raw.text.tactics[t]) err(`warfare: kept tactic ${t} has no Aoaz name`);
 }
 
+// ------------------------------------------------------------------------------------------------ wagon trains on the map
+// The engine draws a moving train from gfx/train_gfx_database: it looks for the equipment type, then the archetype, under the
+// owner's tag, its continent and `default`. The installed default lists only the vanilla types train_equipment_1 to _3, so a ZIN
+// variant outside them had no wagon list ("couldnt find wagon list for Plain Wagon Train"), and the DLC file NSB_generic.txt names
+// seven vanilla tags. generic.txt is overridden by the installed wagon data (entity identifiers and placement numbers, rule 5 of
+// the removal spec) and one default entry per ZIN train archetype, drawn like the installed TRAIN_LOOK until ZIN has wagon models;
+// NSB_generic.txt is overridden empty.
+export const TRAIN_DB = 'gfx/train_gfx_database';
+const TRAIN_LOOK = 'train_equipment_1';
+const entriesText = (entries, d = 0) => entries.map(e => {
+  const key = e.k === null ? '' : `${e.k} = `;
+  if (!Array.isArray(e.v)) return `${T(d)}${key}${e.quoted ? q(e.v) : e.v}`;
+  if (e.v.every(x => x.k === null && !Array.isArray(x.v))) return `${T(d)}${key}{ ${e.v.map(x => x.v).join(' ')} }`;
+  return `${T(d)}${key}{\n${entriesText(e.v, d + 1)}\n${T(d)}}`;
+}).join('\n');
+export function trainDatabase(source, trainArchetypes) {
+  const entries = parse(source);
+  const wagons = entries.filter(e => e.k === 'wagon_data');
+  const look = entries.find(e => e.k === 'default' && Array.isArray(e.v))?.v.find(e => e.k === TRAIN_LOOK && Array.isArray(e.v)) ?? err(`warfare: the installed train database has no default ${TRAIN_LOOK}`);
+  const known = new Set(wagons.map(w => w.v.find(x => x.k === 'entity')?.v));
+  for (const x of look.v) for (const ent of Array.isArray(x.v) ? x.v.map(y => y.v) : [x.v]) if (!known.has(ent)) err(`warfare: the train look names ${ent}, which has no wagon data`);
+  if (!trainArchetypes.length) err('warfare: no train archetype');
+  const def = { k: 'default', v: trainArchetypes.map(id => ({ k: id, v: look.v })) };
+  return `${HEADER}\n# Overrides the vanilla file of the same name: the installed wagon data, and one default entry per ZIN train archetype\n# (${trainArchetypes.join(', ')}), drawn like the installed ${TRAIN_LOOK} until ZIN has wagon models.\n${entriesText([...wagons, def])}\n`;
+}
+function writeTrainDatabase(staged, model) {
+  const trains = [...model.archById.values()].filter(a => a.kind === 'train').map(a => a.id).sort();
+  staged.text(`${TRAIN_DB}/generic.txt`, trainDatabase(readFileSync(`${GAME}/${TRAIN_DB}/generic.txt`, 'utf8'), trains));
+  staged.text(`${TRAIN_DB}/NSB_generic.txt`, `${HEADER}\n# Overrides the No Step Back file of the same name, which draws trains for vanilla countries only. ZIN's wagon trains are in generic.txt.\n`);
+  model.trainArchetypes = trains;
+}
+
 // ------------------------------------------------------------------------------------------------ names
 function peopleOf(model, culture) { return model.raw.cultureDefs.cultures[culture]?.people; }
 function cultureTags(model) {
@@ -1064,6 +1097,7 @@ export async function buildWarfare(staged, ctx = {}) {
   writeModules(staged, model);
   writeGroupsAndTags(staged, model);
   writeTactics(staged, model);
+  writeTrainDatabase(staged, model);
   buildNameFiles(staged, model, ctx);
   // Equipment pictures (lane I2): an accepted sheet ships its own DDS per sprite; any other sprite keeps the family unknown icon.
   const eqCells = await loadEquipmentArtCells();

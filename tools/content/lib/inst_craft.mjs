@@ -120,7 +120,9 @@ export async function writeSpells(staged, env) {
   const addReward = (rid, body, name, desc, art, optName) => {
     if (rewardIds.has(rid)) throw new Error(`Duplicate reward ${rid}`);
     rewardIds.add(rid); loc.set(rid, name); loc.set(`${rid}_desc`, desc); loc.set(`${rid}_option`, optName ?? name); sprites.use(`GFX_${rid}`, art);
-    // Every reward here has one option, and a reward with one option shows the option's narrative; the reward's own would go unused.
+    // Every reward here has one option. The game shows a one-option reward under its own name and description (loc rid and rid_desc) and
+    // ignores an option narrative there (error.log: "narrative will be unused for a reward with only one option"), so the option carries
+    // only its token and output, as the installed generic rewards do.
     rewards.push(block(rid, lines(`icon = GFX_${rid}`, body), 0));
   };
   const rewardOutput = (rw, r) => {
@@ -142,7 +144,7 @@ export async function writeSpells(staged, env) {
       if (rw.id === 'insight') loc.set(`${rid}_bonus`, `${r.name}: a clearer sight of the craft`);
       let weight = `base = ${num(rw.weight)}`;
       if (rw.bad) weight = rw.scar ? lines(darkWeight(rw.weight), block('modifier', `factor = 0\nvar:facility_state = { ${SCAR_ANY} }`)) : darkWeight(rw.weight);
-      addReward(rid, lines(rw.once ? 'fire_only_once = yes' : '', 'threshold = { min = 0 max = 100 }', block('weight', weight), block('option', lines(`token = ${rid}_option`, block('narrative', `name = ${rid}_option`), out_ ? block('iteration_output', out_) : ''))), rw.name, rw.desc, r ? r.art : 'book_lore');
+      addReward(rid, lines(rw.once ? 'fire_only_once = yes' : '', 'threshold = { min = 0 max = 100 }', block('weight', weight), block('option', lines(`token = ${rid}_option`, out_ ? block('iteration_output', out_) : ''))), rw.name, rw.desc, r ? r.art : 'book_lore');
       for (const x of r ? [r] : R) rewardsOf.get(x.id).push(rid);
     }
   }
