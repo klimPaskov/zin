@@ -455,3 +455,31 @@ test('rulings: land along the ruled line takes the ruled class, the sea beside i
   assert.equal(cls[20 * w + 18], CLASS.sea);
   assert.equal(cls[20 * w + 30], CLASS.green);
 });
+
+test('the release gate: impassable areas, painted relief and one-province lakes only from HOI4 Agent Tools 4.10.0', async () => {
+  const { impassableMask, kindRaster, KINDS, paletteKinds, paletteCall, toolAtLeast, TOOL } = await import('./drawing_surface.mjs');
+  // a black waste in its zone: the coastal belt stays passable, the inner waste is impassable; black elsewhere is not
+  const w = 120, h = 40, cls = new Uint8Array(w * h).fill(CLASS.sea);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (y >= 4 && y < 36 && x >= 4 && x < 116) cls[y * w + x] = CLASS.black;
+  const zones = new Array((w / 4) * (h / 4)).fill('zols_mistake');
+  for (let j = 0; j < h / 4; j++) for (let i = 15; i < w / 4; i++) zones[j * (w / 4) + i] = 'east_lands';
+  const m = impassableMask(cls, zones, w, h, [{ id: 't', zone: 'zols_mistake', classes: ['black'], coastClearPx: 10 }]);
+  assert.equal(m[20 * w + 30], 1, 'the inner waste');
+  assert.equal(m[6 * w + 30], 0, 'the coastal belt');
+  assert.equal(m[20 * w + 90], 0, 'another zone');
+  const k = kindRaster(cls, w, h, m);
+  assert.equal(KINDS[k[20 * w + 30]].kind, 'impassable_mountain');
+  assert.equal(KINDS[k[6 * w + 30]].kind, 'hills');
+  // the installed release decides the call and the palette
+  const op = paletteCall().arguments.operations[0];
+  assert.equal(op.edge.mode, 'wall');
+  assert.equal(toolAtLeast(TOOL.release), true);
+  if (!toolAtLeast('4.10.0')) {
+    assert.equal(op.relief, undefined);
+    assert.equal(op.partitionTuning, undefined);
+    assert.ok(!paletteKinds().some(p => p.kind === 'impassable_mountain'));
+  } else {
+    assert.ok(op.relief.painted && op.partitionTuning.lakeArea > 26193);
+    assert.ok(paletteKinds().some(p => p.kind === 'impassable_mountain'));
+  }
+});

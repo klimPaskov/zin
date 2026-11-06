@@ -43,6 +43,8 @@
 //   node tools/content/geography/drawing_surface.mjs [--drawing <png>] [--working <jpg>] [--out <dir>]
 //        [--preview <dir>] [--sheets id,id]
 //   node tools/content/geography/drawing_surface.mjs --features-only   (feature_surface.json from the last surface)
+//   node tools/content/geography/drawing_surface.mjs --picture-only    (the picture, its palette and the base call from the
+//        last surface, for the release TOOL names)
 //   node tools/content/geography/drawing_surface.mjs --geography-only  (the map write's geography from the last surface,
 //        after convert_for_import.mjs; private, .tmp/drawing_surface/geography.json)
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
@@ -75,6 +77,19 @@ export const CALL_PATHS = Object.freeze({ picture: '.tmp/drawing_surface/create_
  * drawing to the edge and warns about the open seam (previews only; the write waits for the wall).
  */
 export const EDGE = Object.freeze({ wanted: { mode: 'wall', polarPx: 0, wallTerrain: 'auto' }, fallback: { mode: 'none' } });
+/**
+ * The installed HOI4 Agent Tools release the map write targets (runtime-v490 on 6 November 2026). From 4.10.0 (ZR-27,
+ * ZR-28) the call raises the painted ranges into the relief (RELIEF), keeps every drawn lake one province (LAKE_AREA)
+ * and paints the impassable areas as `impassable_mountain` (IMPASSABLE_AREAS); before it the schema refuses all three.
+ */
+export const TOOL = Object.freeze({ release: '4.9.0' });
+export const toolAtLeast = v => { const a = TOOL.release.split('.').map(Number), b = v.split('.').map(Number); for (let k = 0; k < 3; k++) if (a[k] !== b[k]) return a[k] > b[k]; return true; };
+/** Painted relief (M4): the drawn mountain, hills and volcano classes raised into the height map, slopes blurred over
+ * falloffPx so they read natural; the tool's peaks (mountain 0.82, hills 0.27, volcano 0.9, impassable 0.95). */
+export const RELIEF = Object.freeze({ painted: { falloffPx: 24 } });
+/** Lake province area (M5): above the Hot Lake (26,193 px), so every drawn lake, the Great Lake too, is one province;
+ * the tool's cap at 5,120 x 2,560 is (2,560 / 14)^2, about 33,400. */
+export const LAKE_AREA = 27000;
 export const W = 5120, H = 2560;
 
 /** Lettering and seam detection (scan pixels of the 17,520 x 12,720 scan; see the header, step 2). */
@@ -1387,7 +1402,34 @@ export const KINDS = Object.freeze([
   { kind: 'desert', color: { r: 235, g: 205, b: 40 } }, { kind: 'mountain', color: { r: 150, g: 150, b: 150 } }, { kind: 'snow', color: { r: 245, g: 245, b: 250 } },
   { kind: 'lake', color: { r: 40, g: 170, b: 240 } }, { kind: 'volcano', color: { r: 200, g: 30, b: 30 } }, { kind: 'hills', color: { r: 150, g: 90, b: 40 } },
   { kind: 'marsh', color: { r: 0, g: 95, b: 95 } }, { kind: 'jungle', color: { r: 40, g: 190, b: 160 } },
+  { kind: 'impassable_mountain', color: { r: 90, g: 72, b: 72 }, from: '4.10.0' },
 ]);
+/** The palette the installed tool accepts (a kind newer than the release is left out). */
+export const paletteKinds = () => KINDS.filter(k => !k.from || toolAtLeast(k.from));
+/**
+ * Impassable areas painted as `impassable_mountain` (M4b; K88 makes really rough ground impassable). Only massifs
+ * without a gate: a gated range (the Great Wall of Aenor, the Hiloron ring) stays a range line with `barrier` and its
+ * passes until the tool cuts pass corridors through impassable areas (ZR-28 part 2). Each area is the drawn classes
+ * listed, inside the region zone, at least coastClearPx from the water (the Ashen Waste's belt keeps Furviatlon, 53 px
+ * inland, on Umbravel's coast), on the zone's largest landmass only when mainlandOnly (the black islands stay).
+ */
+export const IMPASSABLE_AREAS = Object.freeze([
+  { id: 'ashen_waste', name: 'The Ashen Waste', decision: 'K89 (5 November 2026): the inner Ashen Waste of the Dead Lands is impassable; Umbravel keeps the Furviatlon coast and the black islands', zone: 'zols_mistake', classes: Object.freeze(['black']), coastClearPx: 72, mainlandOnly: true },
+]);
+/** The impassable areas as a mask (1 impassable). `zones` is the region zone grid of regionZones (4-pixel cells). */
+export function impassableMask(cls, zones, w = W, h = H, areas = IMPASSABLE_AREAS) {
+  const n = w * h, zw = Math.ceil(w / 4), out = new Uint8Array(n), land = new Uint8Array(n);
+  for (let i = 0; i < n; i++) land[i] = isLandClass[cls[i]] ? 1 : 0;
+  const depth = insideDistance(land, w, h);
+  for (const a of areas) {
+    const codes = new Set(a.classes.map(c => CLASS[c])), inZone = new Uint8Array(n);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x; if (land[i] && zones[(y >> 2) * zw + (x >> 2)] === a.zone) inZone[i] = 1; }
+    let keep = null;
+    if (a.mainlandOnly) { const { labels, sizes } = components4(inZone, w, h); const big = sizes.indexOf(Math.max(...sizes)); keep = l => l === big; for (let i = 0; i < n; i++) if (inZone[i] && !keep(labels[i])) inZone[i] = 0; }
+    for (let i = 0; i < n; i++) if (inZone[i] && codes.has(cls[i]) && depth[i] >= 3 * a.coastClearPx) out[i] = 1;
+  }
+  return out;
+}
 /** Drawn class to tool kind, with the reading or decision behind each; `later` names the kind a pending tool change
  * (ZR-28) will switch the class to. River pixels take the kind of the nearest land. */
 export const KIND_OF_CLASS = Object.freeze({
@@ -1410,8 +1452,9 @@ export const KIND_OF_CLASS = Object.freeze({
   layout_land: { kind: 'plains', why: 'only where no drawn class reaches and the layout gives no colour' },
   brown_range: { kind: 'mountain', why: 'M4: a long narrow brown band is a drawn range (BROWN_RANGES); broad brown areas stay hills' },
 });
-/** The kind index per pixel (KINDS order); river pixels take the nearest non-river land class. */
-export function kindRaster(cls, w = W, h = H) {
+/** The kind index per pixel (KINDS order); river pixels take the nearest non-river land class; `impassable` (a mask)
+ * paints impassable_mountain. */
+export function kindRaster(cls, w = W, h = H, impassable = null) {
   const n = w * h, idx = Object.fromEntries(KINDS.map((k, i) => [k.kind, i]));
   const river = new Uint8Array(n), land = new Uint8Array(n);
   for (let i = 0; i < n; i++) { if (cls[i] === CLASS.river) river[i] = 1; else if (isLandClass[cls[i]]) land[i] = 1; }
@@ -1419,7 +1462,7 @@ export function kindRaster(cls, w = W, h = H) {
   const out = new Uint8Array(n);
   for (let i = 0; i < n; i++) {
     const c = cls[i] === CLASS.river ? (src[i] >= 0 ? cls[src[i]] : CLASS.light_green) : cls[i];
-    out[i] = idx[KIND_OF_CLASS[CLASSES[c].id].kind];
+    out[i] = impassable && impassable[i] ? idx.impassable_mountain : idx[KIND_OF_CLASS[CLASSES[c].id].kind];
   }
   return out;
 }
@@ -1437,8 +1480,9 @@ export function paletteCall(edge = EDGE.wanted) {
         width: W,
         height: H,
         edge: { ...edge },
-        reference: { imagePath: CALL_PATHS.picture, palette: KINDS.map(k => ({ kind: k.kind, color: { ...k.color } })), paletteMatch: 'exact', fit: 'frame' },
+        reference: { imagePath: CALL_PATHS.picture, palette: paletteKinds().map(k => ({ kind: k.kind, color: { ...k.color } })), paletteMatch: 'exact', fit: 'frame' },
         geographyPath: CALL_PATHS.geography,
+        ...(toolAtLeast('4.10.0') ? { relief: { painted: { ...RELIEF.painted } }, partitionTuning: { lakeArea: LAKE_AREA } } : {}),
       }],
     },
   };
@@ -1677,6 +1721,23 @@ function straightOwners(r, owner, doc) {
   else for (let y = r.y0; y <= r.y1; y++) for (const x of [r.x - 0.5, r.x + 0.5]) ids.add(owner[y * W + x]);
   return [...ids].map(k => (k === 255 ? 'layout' : doc.sheets[k].id)).sort();
 }
+// ---------------------------------------------------------------------------------------------------- the picture
+/** The create_world picture (one paletteKinds colour per pixel), its palette record and the base call, from a class
+ * raster; the impassable areas are painted when the installed tool takes them. Returns the pixels per kind. */
+export async function writePicture(cls, zones, outDir = DEFAULTS.out) {
+  const { default: sharp } = await import('sharp');
+  const impassable = toolAtLeast('4.10.0') ? impassableMask(cls, zones) : null;
+  const kinds = kindRaster(cls, W, H, impassable);
+  const rgb = Buffer.alloc(W * H * 3), kindCount = {};
+  for (let i = 0; i < kinds.length; i++) { const c = KINDS[kinds[i]]; rgb[i * 3] = c.color.r; rgb[i * 3 + 1] = c.color.g; rgb[i * 3 + 2] = c.color.b; kindCount[c.kind] = (kindCount[c.kind] ?? 0) + 1; }
+  await sharp(rgb, { raw: { width: W, height: H, channels: 3 } }).png({ compressionLevel: 9 }).toFile(path.join(outDir, 'create_world_input.png'));
+  writeFileSync(path.join(outDir, 'create_world_palette.json'), `${JSON.stringify({ note: 'The palette of create_world_input.png (5,120 x 2,560, every pixel one entry); tools/content/geography/drawing_surface.mjs. Drawn classes map to kinds by KIND_OF_CLASS; IMPASSABLE_AREAS paint impassable_mountain from HOI4 Agent Tools 4.10.0.', width: W, height: H, release: TOOL.release, palette: paletteKinds(), classToKind: KIND_OF_CLASS, impassableAreas: IMPASSABLE_AREAS }, null, 1)}\n`);
+  // the map write's base call: the palette picture as an exact, frame-fitted reference (no OCR, no smoothing, no
+  // political reading), the geography model for relief, rivers and names; realm_seeds.mjs adds the countries
+  writeFileSync(DEFAULTS.call, `${JSON.stringify(paletteCall(), null, 1)}\n`);
+  return kindCount;
+}
+
 // ---------------------------------------------------------------------------------------------------- feature surface
 /**
  * The model's point features (sites, volcanoes, river sources and mouths) that stand on the wrong surface of the
@@ -2060,16 +2121,8 @@ async function main(argv) {
   writeFileSync(path.join(outDir, 'land_rows.json'), `${JSON.stringify({ note: 'Land (1) of the drawing surface as run-length rows [y, x0, x1] on the 5,120 x 2,560 frame; tools/content/geography/drawing_surface.mjs.', width: W, height: H, rows: rleRows(land, 1) })}\n`);
   writeFileSync(path.join(outDir, 'class_rows.json'), `${JSON.stringify({ note: 'Drawn colour classes as run-length rows [y, x0, x1] per class on the 5,120 x 2,560 frame; tools/content/geography/drawing_surface.mjs.', width: W, height: H, classes: CLASSES, rows: Object.fromEntries(CLASSES.map(c => [c.id, rleRows(cls, c.code)])) })}\n`);
   writeFileSync(path.join(outDir, 'class.u8'), cls);
-  // the create_world input: a palette picture of exactly the frame, one KINDS colour per pixel, and its palette
-  const kinds = kindRaster(cls);
-  const rgb = Buffer.alloc(W * H * 3);
-  const kindCount = {};
-  for (let i = 0; i < kinds.length; i++) { const c = KINDS[kinds[i]]; rgb[i * 3] = c.color.r; rgb[i * 3 + 1] = c.color.g; rgb[i * 3 + 2] = c.color.b; kindCount[c.kind] = (kindCount[c.kind] ?? 0) + 1; }
-  await sharp(rgb, { raw: { width: W, height: H, channels: 3 } }).png({ compressionLevel: 9 }).toFile(path.join(outDir, 'create_world_input.png'));
-  writeFileSync(path.join(outDir, 'create_world_palette.json'), `${JSON.stringify({ note: 'The palette of create_world_input.png (5,120 x 2,560, every pixel one entry); tools/content/geography/drawing_surface.mjs. Drawn classes map to kinds by KIND_OF_CLASS.', width: W, height: H, palette: KINDS, classToKind: KIND_OF_CLASS }, null, 1)}\n`);
-  // the map write's base call: the palette picture as an exact, frame-fitted reference (no OCR, no smoothing, no
-  // political reading), the geography model for relief, rivers and names; realm_seeds.mjs adds the countries
-  writeFileSync(DEFAULTS.call, `${JSON.stringify(paletteCall(), null, 1)}\n`);
+  // the create_world input: a palette picture of exactly the frame, one colour of the installed tool's palette per pixel
+  const kindCount = await writePicture(cls, zones, outDir);
   result.kindPx = kindCount;
   result.classToKind = KIND_OF_CLASS;
   writeFileSync(path.join(outDir, 'owner.u8'), owner);
@@ -2122,7 +2175,10 @@ function finalLakes(cls, owner, model, doc) {
   }).sort((a, b) => b.areaPx - a.areaPx || a.box[1] - b.box[1] || a.box[0] - b.box[0]);
 }
 export { main };
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url) && process.argv.includes('--geography-only')) {
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url) && process.argv.includes('--picture-only')) {
+  const cls = readFileSync(path.join(DEFAULTS.out, 'class.u8'));
+  writePicture(cls, regionZones(JSON.parse(readFileSync(path.join(DATA, 'aoaz.repaired.json'), 'utf8')))).then(k => console.log(`picture for HOI4 Agent Tools ${TOOL.release}: ${JSON.stringify(k)}`));
+} else if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url) && process.argv.includes('--geography-only')) {
   const cls = readFileSync(path.join(DEFAULTS.out, 'class.u8'));
   writeMapGeography(cls).then(r => console.log(JSON.stringify(r)));
 } else if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url) && process.argv.includes('--features-only')) {
