@@ -52,3 +52,18 @@ ZR-27 and ZR-28 part 1 (MCP worker, 6 November 2026, branch `claude/zr27-28-reli
 ## Acceptance
 
 A capture of each region next to the same region of the drawing: coastline, lakes, mountains and borders recognisably the owner's; no sea strip at any edge; no crossing over 60 px; no lettering in the terrain; names where the drawing has them.
+
+## Progress (6 November 2026)
+
+| Step | State | Where |
+| --- | --- | --- |
+| M1, M2 | Done (68afe1a0). Every registered sheet placed at the scan's resolution, lettering removed, joins resolved from both sides; Sunhot keeps its drawn shape (`SHEET_OVERRIDES.sun`: the Ihuj Islands and the Sunhot land, its pale Sea of Gods read from the pencil coastlines); the Hiloron ring closed along the coast (K89, `RULINGS`); crayon specks merged. | `tools/content/geography/drawing_surface.mjs`, numbers in `import/drawing_surface.json`, rasters and the palette picture in the git-ignored `.tmp/drawing_surface/` |
+| M5 | Built. Each model lake becomes a marker at the drawn lake it names (`convert_for_import.mjs` `matchDrawnLakes`), so the map write lays no lake of its own over the drawing; Soun Lake and the Lake of Mirolon are held back (the drawing draws no lake there). A whole Great Lake as one province needs a tool option (asked of the MCP worker). | `import/aoaz.geography.json` lakes |
+| M7 | Built. Realm territory grown over the drawn terrain (`tools/politics/realm_territory.mjs`): drawn ranges, rivers, lakes and colour-region edges cost more to cross, a ground noise keeps open plains from straight bisectors, canon exclusions are soft walls, wild lands keep only their rough drawn ground; capitals more than 150 px from every drawn label of their realm move onto the realm's own label; sent as each realm's claim. | `tools/politics/realm_seeds.mjs` (step 1b and 9) |
+| M8 | Seas: a confirmed drawn sea label names the sea it lies in (`nameSeasByLabels`, the owner's naming rules kept); point features on the drawn water move to the drawn land. Capitals at drawn labels: M7. | `convert_for_import.mjs`, `drawing_surface.mjs` `writeMapGeography` |
+| M3, M4, M4b | Waiting for HOI4 Agent Tools 4.9.0 (edge wall, ZR-24) and the ZR-27/ZR-28 release (painted relief, impassable land). The palette call asks for `edge.mode: "wall"`; previews on 4.8.0 use `edge.mode: "none"`. | `drawing_surface.mjs` `EDGE`, `paletteCall` |
+| M9, M10 | After M3 and M4. | |
+
+The map write reads a private geography (`.tmp/drawing_surface/geography.json`, `writeMapGeography`): the tracked import geography with its lands redrawn on the drawing surface, so the model's coast agrees with the picture's. Nothing derived from the drawing's pixels is committed: the tracked files hold numbers, markers and the model's own polygons.
+
+Open for the owner: the roster growth of K86, K87 and K90 (about 125 new small realms with their peoples, flags, portraits and trees) is roster work outside the map rebuild; the map leaves the wild lands and pockets of `strategic_geography.md` for them.

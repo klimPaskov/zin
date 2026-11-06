@@ -1,5 +1,5 @@
 {
- "note": "Point features of the model that stand on the wrong surface of the drawing as the import reads it (the illustrated heuristic with the annotations), each with the nearest point of the right surface; measured by tools/content/geography/import_measures.mjs (featureSurface) and applied by convert_for_import.mjs. Numbers only.",
+ "note": "Point features of the model that stand on the wrong surface of the drawing surface (tools/content/geography/drawing_surface.mjs, the land the map write reads), each with the nearest point of the right surface; measured by import_measures.mjs featureSurface and applied by convert_for_import.mjs. Numbers only.",
  "reachPx": 96,
  "features": [
   {
@@ -11,24 +11,10 @@
     0.6023
    ],
    "to": [
-    0.2665,
-    0.6002
+    0.26826,
+    0.59707
    ],
-   "distPx": 6
-  },
-  {
-   "id": "site_kradlon",
-   "kind": "site",
-   "end": "at",
-   "from": [
-    0.148,
-    0.5852
-   ],
-   "to": [
-    0.14854,
-    0.5877
-   ],
-   "distPx": 7
+   "distPx": 18
   },
   {
    "id": "site_adel",
@@ -39,10 +25,24 @@
     0.544
    ],
    "to": [
-    0.05908,
-    0.5498
+    0.05928,
+    0.54902
    ],
-   "distPx": 21
+   "distPx": 18
+  },
+  {
+   "id": "site_pollos",
+   "kind": "site",
+   "end": "at",
+   "from": [
+    0.11108,
+    0.581
+   ],
+   "to": [
+    0.10166,
+    0.59941
+   ],
+   "distPx": 67
   },
   {
    "id": "site_nondondor",
@@ -53,10 +53,10 @@
     0.643
    ],
    "to": [
-    0.11729,
-    0.64434
+    0.10205,
+    0.62363
    ],
-   "distPx": 5
+   "distPx": 96
   },
   {
    "id": "site_sonargur",
@@ -68,23 +68,9 @@
    ],
    "to": [
     0.58115,
-    0.3998
+    0.4002
    ],
-   "distPx": 4
-  },
-  {
-   "id": "site_ren",
-   "kind": "site",
-   "end": "at",
-   "from": [
-    0.612,
-    0.413
-   ],
-   "to": [
-    0.61201,
-    0.41113
-   ],
-   "distPx": 5
+   "distPx": 3
   },
   {
    "id": "site_bordon",
@@ -95,10 +81,24 @@
     0.4117
    ],
    "to": [
-    0.47197,
-    0.41426
+    0.47119,
+    0.4127
    ],
-   "distPx": 10
+   "distPx": 4
+  },
+  {
+   "id": "site_dulundur",
+   "kind": "site",
+   "end": "at",
+   "from": [
+    0.488,
+    0.424
+   ],
+   "to": [
+    0.48838,
+    0.42324
+   ],
+   "distPx": 3
   },
   {
    "id": "site_herez",
@@ -109,10 +109,10 @@
     0.708
    ],
    "to": [
-    0.64072,
-    0.70605
+    0.64033,
+    0.70723
    ],
-   "distPx": 6
+   "distPx": 3
   },
   {
    "id": "site_safeton",
@@ -124,9 +124,9 @@
    ],
    "to": [
     0.61064,
-    0.68457
+    0.68574
    ],
-   "distPx": 5
+   "distPx": 2
   },
   {
    "id": "site_asgard",
@@ -138,37 +138,9 @@
    ],
    "to": [
     0.51396,
-    0.56895
+    0.56855
    ],
-   "distPx": 14
-  },
-  {
-   "id": "site_zilin_hills",
-   "kind": "site",
-   "end": "at",
-   "from": [
-    0.691,
-    0.705
-   ],
-   "to": [
-    0.69092,
-    0.70371
-   ],
-   "distPx": 3
-  },
-  {
-   "id": "site_herrodon",
-   "kind": "site",
-   "end": "at",
-   "from": [
-    0.667,
-    0.377
-   ],
-   "to": [
-    0.6665,
-    0.37598
-   ],
-   "distPx": 4
+   "distPx": 13
   },
   {
    "id": "site_nafeher",
@@ -179,10 +151,24 @@
     0.857
    ],
    "to": [
-    0.59404,
-    0.85527
+    0.59482,
+    0.85645
    ],
-   "distPx": 6
+   "distPx": 1
+  },
+  {
+   "id": "site_nether",
+   "kind": "site",
+   "end": "at",
+   "from": [
+    0.6,
+    0.935
+   ],
+   "to": [
+    0.59014,
+    0.91621
+   ],
+   "distPx": 70
   },
   {
    "id": "site_mirolon",
@@ -193,10 +179,10 @@
     0.768
    ],
    "to": [
-    0.66357,
-    0.76621
+    0.66396,
+    0.76777
    ],
-   "distPx": 5
+   "distPx": 1
   },
   {
    "id": "site_nan",
@@ -207,10 +193,10 @@
     0.798
    ],
    "to": [
-    0.66787,
-    0.79785
+    0.6667,
+    0.79629
    ],
-   "distPx": 10
+   "distPx": 6
   },
   {
    "id": "site_demon_dolon",
@@ -221,24 +207,66 @@
     0.848
    ],
    "to": [
-    0.59131,
-    0.8502
+    0.59189,
+    0.84785
    ],
-   "distPx": 7
+   "distPx": 1
   },
   {
-   "id": "site_nara",
+   "id": "site_gala",
    "kind": "site",
    "end": "at",
    "from": [
-    0.351,
-    0.712
+    0.14727,
+    0.90616
    ],
    "to": [
-    0.35166,
-    0.7127
+    0.14463,
+    0.89668
    ],
-   "distPx": 4
+   "distPx": 28
+  },
+  {
+   "id": "site_mirror_first_rain",
+   "kind": "site",
+   "end": "at",
+   "from": [
+    0.14527,
+    0.91116
+   ],
+   "to": [
+    0.14463,
+    0.89668
+   ],
+   "distPx": 37
+  },
+  {
+   "id": "site_sun_gate",
+   "kind": "site",
+   "end": "at",
+   "from": [
+    0.10927,
+    0.94316
+   ],
+   "to": [
+    0.11611,
+    0.95645
+   ],
+   "distPx": 49
+  },
+  {
+   "id": "site_heaven",
+   "kind": "site",
+   "end": "at",
+   "from": [
+    0.08027,
+    0.94516
+   ],
+   "to": [
+    0.08936,
+    0.96387
+   ],
+   "distPx": 67
   },
   {
    "id": "site_elvana",
@@ -249,24 +277,10 @@
     0.87516
    ],
    "to": [
-    0.12666,
-    0.87637
+    0.11865,
+    0.86348
    ],
-   "distPx": 4
-  },
-  {
-   "id": "site_hengyang",
-   "kind": "site",
-   "end": "at",
-   "from": [
-    0.11067,
-    0.71476
-   ],
-   "to": [
-    0.11221,
-    0.71152
-   ],
-   "distPx": 11
+   "distPx": 53
   },
   {
    "id": "site_igara",
@@ -277,24 +291,38 @@
     0.92816
    ],
    "to": [
-    0.13936,
-    0.92949
+    0.13564,
+    0.93652
    ],
-   "distPx": 3
+   "distPx": 28
   },
   {
-   "id": "site_worshipdom_valleys",
+   "id": "site_flame",
    "kind": "site",
    "end": "at",
    "from": [
-    0.69,
-    0.706
+    0.10327,
+    0.94816
    ],
    "to": [
-    0.68955,
-    0.70605
+    0.10654,
+    0.95723
    ],
-   "distPx": 2
+   "distPx": 29
+  },
+  {
+   "id": "volcano_nether_island",
+   "kind": "volcano",
+   "end": "at",
+   "from": [
+    0.6,
+    0.94
+   ],
+   "to": [
+    0.58975,
+    0.92012
+   ],
+   "distPx": 74
   },
   {
    "id": "volcano_good_1",
@@ -305,10 +333,10 @@
     0.85536
    ],
    "to": [
-    0.12314,
-    0.85332
+    0.11865,
+    0.86309
    ],
-   "distPx": 9
+   "distPx": 37
   },
   {
    "id": "volcano_good_2",
@@ -319,24 +347,10 @@
     0.87886
    ],
    "to": [
-    0.13896,
-    0.88145
+    0.14346,
+    0.89238
    ],
-   "distPx": 8
-  },
-  {
-   "id": "river_fandan",
-   "kind": "river",
-   "end": "mouth",
-   "from": [
-    0.272,
-    0.288
-   ],
-   "to": [
-    0.27373,
-    0.28613
-   ],
-   "distPx": 10
+   "distPx": 40
   },
   {
    "id": "river_naepu",
@@ -347,24 +361,10 @@
     0.12406
    ],
    "to": [
-    0.35557,
-    0.11582
+    0.35225,
+    0.11738
    ],
-   "distPx": 21
-  },
-  {
-   "id": "river_orewell",
-   "kind": "river",
-   "end": "mouth",
-   "from": [
-    0.058,
-    0.03416
-   ],
-   "to": [
-    0.05811,
-    0.02988
-   ],
-   "distPx": 11
+   "distPx": 24
   },
   {
    "id": "river_kulolo",
@@ -375,10 +375,10 @@
     0.4466
    ],
    "to": [
-    0.2165,
-    0.44473
+    0.22471,
+    0.45762
    ],
-   "distPx": 6
+   "distPx": 48
   },
   {
    "id": "river_grey",
@@ -389,10 +389,10 @@
     0.43488
    ],
    "to": [
-    0.21475,
-    0.43613
+    0.22607,
+    0.45605
    ],
-   "distPx": 5
+   "distPx": 76
   },
   {
    "id": "river_hky",
@@ -403,10 +403,10 @@
     0.52417
    ],
    "to": [
-    0.15947,
-    0.5252
+    0.15967,
+    0.52559
    ],
-   "distPx": 5
+   "distPx": 6
   },
   {
    "id": "river_hky",
@@ -417,24 +417,10 @@
     0.5711
    ],
    "to": [
-    0.15088,
-    0.57129
+    0.15127,
+    0.56934
    ],
    "distPx": 6
-  },
-  {
-   "id": "river_leren",
-   "kind": "river",
-   "end": "source",
-   "from": [
-    0.59,
-    0.345
-   ],
-   "to": [
-    0.59033,
-    0.3459
-   ],
-   "distPx": 3
   },
   {
    "id": "river_leren",
@@ -451,48 +437,6 @@
    "distPx": 6
   },
   {
-   "id": "river_giant",
-   "kind": "river",
-   "end": "source",
-   "from": [
-    0.522,
-    0.462
-   ],
-   "to": [
-    0.52197,
-    0.46113
-   ],
-   "distPx": 2
-  },
-  {
-   "id": "river_giant",
-   "kind": "river",
-   "end": "mouth",
-   "from": [
-    0.49,
-    0.433
-   ],
-   "to": [
-    0.48916,
-    0.43301
-   ],
-   "distPx": 4
-  },
-  {
-   "id": "river_great",
-   "kind": "river",
-   "end": "mouth",
-   "from": [
-    0.62,
-    0.628
-   ],
-   "to": [
-    0.6167,
-    0.63223
-   ],
-   "distPx": 20
-  },
-  {
    "id": "river_selenar",
    "kind": "river",
    "end": "mouth",
@@ -501,38 +445,10 @@
     0.45754
    ],
    "to": [
-    0.5751,
-    0.45605
-   ],
-   "distPx": 5
-  },
-  {
-   "id": "river_safen",
-   "kind": "river",
-   "end": "source",
-   "from": [
-    0.6,
-    0.661
-   ],
-   "to": [
-    0.6001,
-    0.66191
+    0.57549,
+    0.45684
    ],
    "distPx": 2
-  },
-  {
-   "id": "river_hilorn",
-   "kind": "river",
-   "end": "mouth",
-   "from": [
-    0.5496,
-    0.6117
-   ],
-   "to": [
-    0.54893,
-    0.6123
-   ],
-   "distPx": 4
   },
   {
    "id": "river_konorar",
@@ -543,10 +459,10 @@
     0.425
    ],
    "to": [
-    0.63525,
-    0.42285
+    0.63564,
+    0.42207
    ],
-   "distPx": 8
+   "distPx": 11
   },
   {
    "id": "river_elwen",
@@ -557,10 +473,10 @@
     0.52394
    ],
    "to": [
-    0.78975,
-    0.52363
+    0.79033,
+    0.52207
    ],
-   "distPx": 2
+   "distPx": 7
   },
   {
    "id": "river_andos",
@@ -572,23 +488,9 @@
    ],
    "to": [
     0.75146,
-    0.42441
+    0.42402
    ],
-   "distPx": 6
-  },
-  {
-   "id": "river_lozo_out",
-   "kind": "river",
-   "end": "source",
-   "from": [
-    0.683,
-    0.668
-   ],
-   "to": [
-    0.6835,
-    0.67246
-   ],
-   "distPx": 11
+   "distPx": 7
   },
   {
    "id": "river_lozo_out",
@@ -599,10 +501,10 @@
     0.72238
    ],
    "to": [
-    0.70166,
-    0.7248
+    0.70088,
+    0.72324
    ],
-   "distPx": 9
+   "distPx": 4
   },
   {
    "id": "river_teste",
@@ -613,8 +515,8 @@
     0.38251
    ],
    "to": [
-    0.71123,
-    0.38418
+    0.71162,
+    0.38262
    ],
    "distPx": 6
   },
@@ -623,14 +525,14 @@
    "kind": "river",
    "end": "mouth",
    "from": [
-    0.7137,
-    0.3523
+    0.70251,
+    0.35589
    ],
    "to": [
-    0.71436,
-    0.35215
+    0.70127,
+    0.35996
    ],
-   "distPx": 3
+   "distPx": 12
   },
   {
    "id": "river_furvi_run",
@@ -642,9 +544,9 @@
    ],
    "to": [
     0.76592,
-    0.18887
+    0.19004
    ],
-   "distPx": 2
+   "distPx": 5
   },
   {
    "id": "river_gondolin",
@@ -655,24 +557,10 @@
     0.56144
    ],
    "to": [
-    0.87432,
-    0.56309
+    0.87334,
+    0.56738
    ],
-   "distPx": 5
-  },
-  {
-   "id": "river_fosoco",
-   "kind": "river",
-   "end": "source",
-   "from": [
-    0.822,
-    0.575
-   ],
-   "to": [
-    0.82197,
-    0.57324
-   ],
-   "distPx": 5
+   "distPx": 17
   },
   {
    "id": "river_fosoco",
@@ -683,10 +571,10 @@
     0.59504
    ],
    "to": [
-    0.86025,
-    0.59355
+    0.86279,
+    0.58809
    ],
-   "distPx": 5
+   "distPx": 24
   },
   {
    "id": "river_tich",
@@ -697,10 +585,10 @@
     0.7273
    ],
    "to": [
-    0.3208,
-    0.72871
+    0.32041,
+    0.72793
    ],
-   "distPx": 6
+   "distPx": 4
   },
   {
    "id": "river_tich",
@@ -711,38 +599,10 @@
     0.732
    ],
    "to": [
-    0.33213,
-    0.73418
+    0.33096,
+    0.73496
    ],
    "distPx": 8
-  },
-  {
-   "id": "river_adel_stream",
-   "kind": "river",
-   "end": "source",
-   "from": [
-    0.058,
-    0.555
-   ],
-   "to": [
-    0.0585,
-    0.55488
-   ],
-   "distPx": 3
-  },
-  {
-   "id": "river_adel_stream",
-   "kind": "river",
-   "end": "mouth",
-   "from": [
-    0.06627,
-    0.57863
-   ],
-   "to": [
-    0.06553,
-    0.57988
-   ],
-   "distPx": 5
   },
   {
    "id": "river_gil",
@@ -754,9 +614,9 @@
    ],
    "to": [
     0.55947,
-    0.35371
+    0.35332
    ],
-   "distPx": 5
+   "distPx": 4
   },
   {
    "id": "river_ren",
@@ -767,10 +627,24 @@
     0.414
    ],
    "to": [
-    0.61201,
-    0.41543
+    0.61318,
+    0.41621
    ],
-   "distPx": 4
+   "distPx": 8
+  },
+  {
+   "id": "river_dondor",
+   "kind": "river",
+   "end": "mouth",
+   "from": [
+    0.495,
+    0.404
+   ],
+   "to": [
+    0.49502,
+    0.40332
+   ],
+   "distPx": 2
   },
   {
    "id": "river_dead_ash",
@@ -781,10 +655,10 @@
     0.856
    ],
    "to": [
-    0.59502,
-    0.85371
+    0.5958,
+    0.85527
    ],
-   "distPx": 8
+   "distPx": 2
   },
   {
    "id": "river_dead_ash",
@@ -795,24 +669,24 @@
     0.88
    ],
    "to": [
-    0.604,
-    0.87676
+    0.60459,
+    0.87871
    ],
-   "distPx": 13
+   "distPx": 8
   },
   {
-   "id": "river_mirolon",
+   "id": "river_sunwater",
    "kind": "river",
    "end": "source",
    "from": [
-    0.668,
-    0.78
+    0.10527,
+    0.90116
    ],
    "to": [
-    0.66826,
-    0.78066
+    0.10068,
+    0.89355
    ],
-   "distPx": 2
+   "distPx": 30
   },
   {
    "id": "river_mirolon",
@@ -823,11 +697,48 @@
     0.78097
    ],
    "to": [
-    0.67217,
-    0.7791
+    0.67236,
+    0.77871
    ],
-   "distPx": 5
+   "distPx": 6
   }
  ],
- "unresolved": []
+ "unresolved": [
+  {
+   "id": "site_hengyang",
+   "kind": "site",
+   "end": "at",
+   "from": [
+    0.11067,
+    0.71476
+   ]
+  },
+  {
+   "id": "volcano_great",
+   "kind": "volcano",
+   "end": "at",
+   "from": [
+    0.12127,
+    0.71616
+   ]
+  },
+  {
+   "id": "river_orewell",
+   "kind": "river",
+   "end": "mouth",
+   "from": [
+    0.058,
+    0.03416
+   ]
+  },
+  {
+   "id": "river_great",
+   "kind": "river",
+   "end": "mouth",
+   "from": [
+    0.62,
+    0.628
+   ]
+  }
+ ]
 }

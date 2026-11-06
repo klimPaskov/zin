@@ -43,6 +43,8 @@
 //   node tools/content/geography/drawing_surface.mjs [--drawing <png>] [--working <jpg>] [--out <dir>]
 //        [--preview <dir>] [--sheets id,id]
 //   node tools/content/geography/drawing_surface.mjs --features-only   (feature_surface.json from the last surface)
+//   node tools/content/geography/drawing_surface.mjs --geography-only  (the map write's geography from the last surface,
+//        after convert_for_import.mjs; private, .tmp/drawing_surface/geography.json)
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -65,7 +67,7 @@ export const DEFAULTS = Object.freeze({
   features: path.join(DATA, 'import/feature_surface.json'),
 });
 /** Workspace-relative paths the map write names (the mod folder is the workspace); the picture is git-ignored. */
-export const CALL_PATHS = Object.freeze({ picture: '.tmp/drawing_surface/create_world_input.png', geography: 'tools/content/data/geography/import/aoaz.geography.json' });
+export const CALL_PATHS = Object.freeze({ picture: '.tmp/drawing_surface/create_world_input.png', geography: '.tmp/drawing_surface/geography.json' });
 /**
  * World edges for the map write (map rebuild M3, spec section 1): land that runs off the north or south edge reaches it
  * (polarPx 0); the east and west edges close the engine's wrap seam with an impassable wall of the land they meet
@@ -1689,6 +1691,126 @@ export function writeFeatureSurface(land, model = JSON.parse(readFileSync(path.j
   return surface;
 }
 
+// ---------------------------------------------------------------------------------------------------- map geography
+/**
+ * The geography the map write reads (private, written next to the palette picture): the tracked import geography
+ * (convert_for_import.mjs, aoaz.geography.json) with its lands redrawn on the drawing surface, so the model's land
+ * agrees with the coast the picture draws. Each drawn landmass of at least GEO.minLandPx is outlined (simplified to
+ * GEO.tolPx, more where a ring would pass the schema's GEO.maxRingVertices) and takes the id, name and region of the
+ * model land it overlaps most (a second piece of one model land takes the id with a numeral; a piece over no model land
+ * is an unnamed island). A lake whose marker stands on no drawn land is held back; a river whose mouth lies on land
+ * ends in the drawn lake whose box holds it, else at the nearest drawn water within GEO.reachPx, else is held back, and
+ * its source and via points on water are dropped or moved onto land; sites, volcanoes, passes, places and strait ends
+ * on water move to the nearest land within GEO.reachPx; a strait whose ends then stand on one drawn land, or cross more
+ * than GEO.maxCrossingPx of water (M6: no crossing over 60 px), is held back. Returns the counts and what was held back.
+ */
+export const GEO = Object.freeze({ minLandPx: 24, tolPx: 1, maxRingVertices: 2000, reachPx: 96, maxCrossingPx: 60, out: path.join(ROOT, '.tmp/drawing_surface/geography.json') });
+export async function writeMapGeography(cls, { geography = JSON.parse(readFileSync(path.join(DATA, 'import/aoaz.geography.json'), 'utf8')), measures = JSON.parse(readFileSync(DEFAULTS.measures, 'utf8')), file = GEO.out } = {}) {
+  const { outlines, simplifyRing } = await import('../../politics/geometry.mjs');
+  const n = W * H, land = landOf(cls), report = { lands: 0, landsHeld: [], lakesHeld: [], riversHeld: [], riversMoved: [], pointsMoved: [], pointsHeld: [], straitsHeld: [] };
+  const inRing = (x, y, r) => { let a = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const p = r[j], q = r[i]; if ((p[1] > y) !== (q[1] > y) && x < p[0] + ((y - p[1]) * (q[0] - p[0])) / (q[1] - p[1])) a = !a; } return a; };
+  // the model land under each pixel
+  const modelOf = new Int16Array(n).fill(-1);
+  geography.lands.forEach((l, k) => { const m = fillRings(l.polygons, new Uint8Array(n), 1, W, H); for (let i = 0; i < n; i++) if (m[i]) modelOf[i] = k; });
+  const { labels, sizes } = components4(land, W, H);
+  const votes = sizes.map(() => new Map());
+  for (let i = 0; i < n; i++) { const l = labels[i]; if (l >= 0 && modelOf[i] >= 0) votes[l].set(modelOf[i], (votes[l].get(modelOf[i]) ?? 0) + 1); }
+  const order = sizes.map((a, l) => l).filter(l => sizes[l] >= GEO.minLandPx).sort((a, b) => sizes[b] - sizes[a] || a - b);
+  const used = new Map(), lands = [];
+  let unnamed = 0;
+  for (const l of order) {
+    const mask = new Uint8Array(n);
+    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    for (let i = 0; i < n; i++) if (labels[i] === l) { mask[i] = 1; const x = i % W, y = (i - x) / W; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    // outline on a crop of the piece's box
+    const bw = x1 - x0 + 1, bh = y1 - y0 + 1, crop = new Uint8Array(bw * bh);
+    for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) crop[(y - y0) * bw + x - x0] = mask[y * W + x];
+    let rings = outlines(crop, bw, bh, 1, { tolPx: GEO.tolPx, minAreaPx: GEO.minLandPx });
+    rings = rings.map(r => { let t = GEO.tolPx, q = r; while (q.length > GEO.maxRingVertices) { t *= 1.5; q = simplifyRing(r, t); } return q; });
+    if (!rings.length) continue;
+    const poly = rings.map(r => r.map(([x, y]) => [+(Math.min(W, Math.max(0, x + x0)) / W).toFixed(5), +(Math.min(H, Math.max(0, y + y0)) / H).toFixed(5)]));
+    const best = [...votes[l]].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0];
+    const model = best ? geography.lands[best[0]] : null;
+    let id = model ? model.id : `land_drawn_${++unnamed}`;
+    if (model) { const k = (used.get(id) ?? 0) + 1; used.set(id, k); if (k > 1) id = `${id}_${k}`; }
+    lands.push({ id, ...(model?.name && used.get(model.id) === 1 ? { name: model.name } : {}), tags: model?.tags ?? ['proposed'], note: `The drawn land of the owner's drawing (${sizes[l]} px)${model ? `, over the model's ${model.id}` : ''}; drawing_surface.mjs writeMapGeography.`, polygons: poly, kind: sizes[l] > 200000 ? 'continent' : 'island', ...(model?.region ? { region: model.region } : {}) });
+  }
+  report.lands = lands.length;
+  report.landsHeld = geography.lands.filter(m => !used.has(m.id)).map(m => m.id);
+  const onLand = (x, y) => { const xi = Math.floor(x * W), yi = Math.floor(y * H); return xi >= 0 && yi >= 0 && xi < W && yi < H && land[yi * W + xi] === 1; };
+  const nearest = (p, want, reach = GEO.reachPx) => {
+    const cx = Math.floor(p[0] * W), cy = Math.floor(p[1] * H);
+    for (let r = 1; r <= reach; r++) {
+      let best = null, bd = Infinity;
+      for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) {
+        if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue;
+        const x = cx + dx, y = cy + dy;
+        if (x < 0 || y < 0 || x >= W || y >= H || land[y * W + x] !== want) continue;
+        const d = dx * dx + dy * dy;
+        if (d < bd) { bd = d; best = [+((x + 0.5) / W).toFixed(5), +((y + 0.5) / H).toFixed(5)]; }
+      }
+      if (best) return best;
+    }
+    return null;
+  };
+  // lakes: a marker on no drawn land is held back
+  const lakeBox = new Map((measures.lakes ?? []).flatMap(d => (d.modelLakeIds ?? []).map(id => [id, d])));
+  const lakes = geography.lakes.filter(l => {
+    const r = l.polygons?.[0];
+    const c = r ? [r.reduce((a, p) => a + p[0], 0) / r.length, r.reduce((a, p) => a + p[1], 0) / r.length] : l.center;
+    const inside = lands.some(g => g.polygons.some(q => inRing(c[0], c[1], q)));
+    if (!inside) report.lakesHeld.push(l.id);
+    return inside;
+  });
+  const lakeIds = new Set(lakes.map(l => l.id));
+  // rivers
+  const rivers = [];
+  for (const r of geography.rivers) {
+    let source = r.source, mouth = r.mouth;
+    if (!onLand(...source)) { const s2 = nearest(source, 1); if (!s2) { report.riversHeld.push({ id: r.id, why: 'source on water, no land near' }); continue; } source = s2; }
+    if (Array.isArray(mouth)) {
+      // a mouth in or beside a drawn lake ends in that lake (the lake is a marker in the model, so the point itself is
+      // land to the model); else a mouth on the drawn land moves to the nearest drawn water
+      const lk = lakes.find(l => { const d = lakeBox.get(l.id); return d && mouth[0] * W >= d.box[0] - 4 && mouth[0] * W <= d.box[2] + 4 && mouth[1] * H >= d.box[1] - 4 && mouth[1] * H <= d.box[3] + 4; });
+      if (lk) { mouth = { lake: lk.id }; report.riversMoved.push({ id: r.id, to: `lake ${lk.id}` }); }
+      else if (onLand(...mouth)) { const m2 = nearest(mouth, 0); if (!m2) { report.riversHeld.push({ id: r.id, why: 'mouth on land, no water near' }); continue; } mouth = m2; report.riversMoved.push({ id: r.id, to: 'nearest water' }); }
+    }
+    if (mouth?.lake && !lakeIds.has(mouth.lake)) { const m2 = Array.isArray(r.mouth) ? r.mouth : null; if (!m2) { report.riversHeld.push({ id: r.id, why: `its lake ${mouth.lake} is held back` }); continue; } }
+    const via = (r.via ?? []).filter(p => onLand(...p));
+    rivers.push({ ...r, source, mouth, ...(via.length ? { via } : {}) });
+    if (!via.length) delete rivers[rivers.length - 1].via;
+  }
+  // point features on water move to land
+  const movePoint = (f, key) => {
+    const p = f[key];
+    if (!p || onLand(...p) || f.onWater) return f;
+    const q = nearest(p, 1);
+    if (!q) { report.pointsHeld.push(f.id); return null; }
+    report.pointsMoved.push(f.id);
+    return { ...f, [key]: q };
+  };
+  const sites = geography.sites.map(f => movePoint(f, 'at')).filter(Boolean);
+  const volcanoes = geography.volcanoes.map(f => movePoint(f, 'at')).filter(Boolean);
+  const passes = geography.passes.map(f => movePoint(f, 'position')).filter(Boolean);
+  const places = geography.places.map(f => movePoint(f, 'at')).filter(Boolean);
+  // strait ends stand on the drawn land
+  const straits = geography.straits.flatMap(f => {
+    if (!f.between) return [f];
+    const ends = f.between.map(p => (onLand(...p) ? p : nearest(p, 1)));
+    if (ends.some(e => !e)) { report.pointsHeld.push(f.id); return []; }
+    // a strait joins two drawn lands across at most GEO.maxCrossingPx of water (M6)
+    const pieceAt = p => labels[Math.min(H - 1, Math.floor(p[1] * H)) * W + Math.min(W - 1, Math.floor(p[0] * W))];
+    const widthPx = Math.hypot((ends[0][0] - ends[1][0]) * W, (ends[0][1] - ends[1][1]) * H);
+    if (pieceAt(ends[0]) === pieceAt(ends[1])) { report.straitsHeld.push({ id: f.id, why: 'one drawn land on both sides' }); return []; }
+    if (widthPx > GEO.maxCrossingPx) { report.straitsHeld.push({ id: f.id, why: `${Math.round(widthPx)} px of water, over ${GEO.maxCrossingPx} (M6)` }); return []; }
+    if (ends.some((e, k) => e !== f.between[k])) report.pointsMoved.push(f.id);
+    return [{ ...f, between: ends }];
+  });
+  const out = { ...geography, description: `${geography.description} Lands redrawn on the owner's drawing for the map write (drawing_surface.mjs writeMapGeography; private).`, lands, lakes, rivers, sites, volcanoes, passes, places, straits };
+  writeFileSync(file, `${JSON.stringify(out)}\n`);
+  return report;
+}
+
 // ---------------------------------------------------------------------------------------------------- command line
 async function main(argv) {
   const args = argv.slice(2);
@@ -1928,7 +2050,10 @@ function finalLakes(cls, owner, model, doc) {
   }).sort((a, b) => b.areaPx - a.areaPx || a.box[1] - b.box[1] || a.box[0] - b.box[0]);
 }
 export { main };
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url) && process.argv.includes('--features-only')) {
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url) && process.argv.includes('--geography-only')) {
+  const cls = readFileSync(path.join(DEFAULTS.out, 'class.u8'));
+  writeMapGeography(cls).then(r => console.log(JSON.stringify(r)));
+} else if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url) && process.argv.includes('--features-only')) {
   const cls = readFileSync(path.join(DEFAULTS.out, 'class.u8'));
   const f = writeFeatureSurface(landOf(cls));
   console.log(`feature surface: ${f.features.length} moved, ${f.unresolved.length} unresolved`);

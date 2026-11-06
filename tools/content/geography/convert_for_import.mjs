@@ -36,7 +36,8 @@
 //   rivers    source (first vertex), mouth (last vertex, moved onto the nearest water within IMPORT.mouthReachPx when
 //             it lies on the shore), via, size from the width class; rivers that end in a desert
 //             basin are held back (the schema needs a mouth in water)
-//   lakes     polygons, holes, gameplay lake
+//   lakes     gameplay lake; with the drawing surface's measures (drawing_surface.json) a marker ring at the drawn
+//             lake each model lake names (matchDrawnLakes, map rebuild M5), else the model's polygons and holes
 //   straits   one per crossing of coast_features.json between two different lands: `between` the two shore points
 //             (no path: a straight path across a narrow gap clips the shores), rule open (K46); crossings between two coasts of one land are held back (the
 //             schema refuses a strait from a land to itself)
@@ -54,7 +55,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as G from './geo_core.mjs';
-import { ringsOf, pointInGeometry, distanceToGeometry } from './check_model.mjs';
+import { ringsOf, pointInGeometry, distanceToGeometry, BANNED_NAME_PATTERNS } from './check_model.mjs';
 import { edt2 } from './coast_features.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -67,6 +68,7 @@ export const PATHS = Object.freeze({
   names: path.join(DATA, 'name_table.json'),
   palette: path.join(DATA, 'import', 'aoaz.palette.json'),
   surface: path.join(DATA, 'import', 'feature_surface.json'),
+  drawn: path.join(DATA, 'import', 'drawing_surface.json'),
   fixes: path.join(DATA, 'import', 'surface_fixes.json'),
   overrides: path.join(here, 'surface_overrides.json'),
   roster: path.join(here, '../data/world/roster.json'),
@@ -371,11 +373,87 @@ export const MIGRATION_TERMS = Object.freeze([['Ocean of Zol', 'Kusmeel'], ['Oce
 const migrated = text => MIGRATION_TERMS.reduce((t, [from, to]) => t.replaceAll(from, to), text);
 
 /** The geography model version 1 and the side documents (see the header). */
-export function convertModel(model, { coast = null, roster = null, design = null, nameTable = null, surface = null } = {}) {
+/**
+ * Map rebuild M5: the drawn lakes decide where lakes are. Each drawn lake of the drawing surface (drawing_surface.json
+ * `lakes`, numbers only: area, box, pole, the model lakes near it) takes the one model lake nearest its pole among those
+ * it lists (pairs nearest first, each lake once); the model lake keeps its id and name and is sent as a small marker
+ * ring of LAKE_MARKER.radiusPx around the drawn pole, so the map write lays no lake of its own over the drawing (the
+ * drawn shape comes from the palette picture) and names the drawn water. Drawn lakes under LAKE_MARKER.minAreaPx are
+ * left to the drawing; a model lake the drawing does not draw is held back.
+ */
+export const LAKE_MARKER = Object.freeze({ radiusPx: 4, sides: 8, minAreaPx: 60 });
+export function matchDrawnLakes(modelLakes, drawnLakes) {
+  const centre = l => { const r = ringsOf(l.geometry)[0]; return [r.reduce((a, p) => a + p[0], 0) / r.length * IMPORT.frame.width, r.reduce((a, p) => a + p[1], 0) / r.length * IMPORT.frame.height]; };
+  const pairs = [];
+  for (const d of drawnLakes ?? []) {
+    if (d.areaPx < LAKE_MARKER.minAreaPx) continue;
+    for (const id of d.modelLakeIds ?? []) { const l = modelLakes.find(m => m.id === id); if (l) { const c = centre(l); pairs.push({ id, d, dist: Math.hypot(c[0] - d.pole[0], c[1] - d.pole[1]) }); } }
+  }
+  pairs.sort((a, b) => a.dist - b.dist || a.id.localeCompare(b.id));
+  const out = new Map(), used = new Set();
+  for (const q of pairs) { if (out.has(q.id) || used.has(q.d)) continue; out.set(q.id, q.d); used.add(q.d); }
+  return out;
+}
+const markerRing = ([x, y]) => Array.from({ length: LAKE_MARKER.sides }, (_, k) => { const a = (2 * Math.PI * k) / LAKE_MARKER.sides; return [+((x + 0.5 + LAKE_MARKER.radiusPx * Math.cos(a)) / IMPORT.frame.width).toFixed(5), +((y + 0.5 + LAKE_MARKER.radiusPx * Math.sin(a)) / IMPORT.frame.height).toFixed(5)]; });
+
+/**
+ * Map rebuild M8: a sea is named where the drawing writes its name. For each drawn water label read as confirmed (a sea,
+ * ocean, bay, gulf or strait of the name table, placed in the world as the drawing surface places its paper), the name
+ * it stands for is the name table's new name for that label (the owner's renaming rules) or the label as drawn, when the
+ * model checker's rules allow it (seaNameAllowed). A sea polygon holding labels of exactly one such name takes it (a
+ * bay or gulf of decision K46 never does: a sea's label in it names the sea); when that name is another sea's that holds
+ * no label of it, the two swap names. Returns the renames (id, from, to, label).
+ */
+export const SEA_LABEL_KINDS = /^(sea|ocean|bay|gulf|strait)/u;
+export function nameSeasByLabels(seas, labels, nameTable) {
+  const key = t => (t ?? '').normalize('NFD').replace(/[\u0300-\u036f]/gu, '').toLowerCase().replace(/^the\s+/u, '').replace(/[^a-z]/gu, '');
+  const renamed = new Map((nameTable?.entries ?? []).filter(e => e.oldName).map(e => [key(e.oldName), e.newName]));
+  const inPoly = (f, x, y) => (f.polygons ?? []).some(r => pointInRing(x, y, r)) && !(f.holes ?? []).some(r => pointInRing(x, y, r));
+  const want = new Map();
+  for (const l of labels) {
+    if (l.reading !== 'confirmed' || !SEA_LABEL_KINDS.test(l.kind)) continue;
+    const x = l.at[0] / IMPORT.frame.width, y = l.at[1] / IMPORT.frame.height;
+    const f = seas.find(q => inPoly(q, x, y));
+    if (!f) continue;
+    const name = renamed.get(key(l.name)) ?? l.name;
+    // the owner's naming rules still hold: no Ocean (K29), no superseded or banned word, one name per label
+    if (!seaNameAllowed(name)) continue;
+    if (!want.has(f.id)) want.set(f.id, new Map());
+    want.get(f.id).set(key(name), { name, label: l.name });
+  }
+  const out = [];
+  const byId = new Map(seas.map(f => [f.id, f]));
+  for (const [id, names] of [...want].sort((a, b) => a[0].localeCompare(b[0]))) {
+    if (names.size !== 1) continue;
+    const f = byId.get(id), [[k, w]] = [...names];
+    // a bay or gulf of decision K46 is carved out of its sea: the sea's label in it names the sea, not the bay
+    if (key(f.name) === k || (f.tags ?? []).includes('coast-feature')) continue;
+    const other = seas.find(q => q !== f && key(q.name) === k);
+    if (other && want.get(other.id)?.has(k)) continue; // the name is rightly placed on the other sea
+    const from = f.name;
+    // the sea that held the name takes this one's old name, so every name stays once
+    if (other) { out.push({ id: other.id, from: other.name, to: from, label: null }); other.name = from; }
+    f.name = w.name;
+    out.push({ id, from, to: w.name, label: w.label });
+  }
+  return out;
+}
+/** A drawn label may name a sea when the model checker's rules allow the name: no banned pattern and no Ocean (K29). */
+export const seaNameAllowed = name => !BANNED_NAME_PATTERNS.some(([, re]) => re.test(name)) && !/\bocean\b/iu.test(name) && !/\s-\s/u.test(name);
+function pointInRing(x, y, ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const a = ring[j], b = ring[i];
+    if ((a[1] > y) !== (b[1] > y) && x < a[0] + ((y - a[1]) * (b[0] - a[0])) / (b[1] - a[1])) inside = !inside;
+  }
+  return inside;
+}
+
+export function convertModel(model, { coast = null, roster = null, design = null, nameTable = null, surface = null, drawn = null, labels = null } = {}) {
   // feature_surface.json (import_measures.mjs): points moved onto the drawing's surface, by feature id and end
   const moved = new Map((surface?.features ?? []).map(m => [`${m.id}|${m.end}`, m.to]));
   const placed = (id, end, p) => moved.get(`${id}|${end}`) ?? p;
-  const issues = [], held = { terrainAreas: [], zones: [], rivers: [], straits: [], seaIce: [], regionTerrain: [], climate: null, edges: [] };
+  const issues = [], held = { terrainAreas: [], zones: [], rivers: [], straits: [], seaIce: [], regionTerrain: [], climate: null, edges: [], lakes: [] };
   const regionIds = new Set(model.regions.filter(r => r.kind === 'region').map(r => r.id));
   const regionOf = key => (regionIds.has(`region_${key}`) ? `region_${key}` : null);
   // seas, with the bays and gulfs of coast_features.json carved out
@@ -395,6 +473,9 @@ export function convertModel(model, { coast = null, roster = null, design = null
     if (!g) { issues.push({ id: b.id, issue: 'no water left for the bay' }); continue; }
     seas.push({ id: b.id, name: b.name, tags: [b.nameStatus === 'established' ? 'established' : 'proposed', b.kind === 'bay' ? 'bay' : 'gulf', 'coast-feature'], note: `A ${b.kind} (owner decision K46): ${b.areaPx} px of water behind a mouth of ${b.mouthPx} px, ${b.depthPx} px deep; name from ${b.nameSource}.`, ...areaFields(g, issues, b.id), kind: 'gulf' });
   }
+  // M8: the drawn sea labels name the seas they stand in
+  const seaRenames = labels ? nameSeasByLabels(seas, labels, nameTable) : [];
+  for (const r of seaRenames) issues.push({ id: r.id, issue: r.label ? `named ${r.to} (was ${r.from}): the drawn label ${r.label} lies in it` : `named ${r.to} (was ${r.from}): its old name went to the sea its drawn label lies in` });
   // lands
   const lands = model.lands.map(l => {
     const regs = (l.regions ?? []).map(regionOf).filter(Boolean);
@@ -431,7 +512,10 @@ export function convertModel(model, { coast = null, roster = null, design = null
   });
   const volcanoes = model.volcanoes.map(v => ({ id: v.id, name: v.name, tags: tagsOf(v), ...opt('note', note(v)), at: pt(placed(v.id, 'at', v.geometry.coordinates)), peak: IMPORT.volcanoPeakByElevation[v.elevation] ?? 0.85, active: v.status === 'active' }));
   // water
-  const lakes = model.lakes.map(l => ({ id: l.id, name: l.name, tags: tagsOf(l), ...opt('note', note(l)), ...areaFields(l.geometry, issues, l.id), gameplay: 'lake' }));
+  const drawnLake = drawn ? matchDrawnLakes(model.lakes, drawn.lakes) : null;
+  const keptLakes = drawnLake ? model.lakes.filter(l => drawnLake.has(l.id)) : model.lakes;
+  if (drawnLake) for (const l of model.lakes) if (!drawnLake.has(l.id)) held.lakes.push({ id: l.id, name: l.name, reason: 'the drawing draws no lake here (map rebuild M5: lakes come from the drawing)' });
+  const lakes = keptLakes.map(l => ({ id: l.id, name: l.name, tags: tagsOf(l), ...opt('note', note(l)), ...(drawnLake ? { polygons: [markerRing(drawnLake.get(l.id).pole)] } : areaFields(l.geometry, issues, l.id)), gameplay: 'lake' }));
   const rivers = [];
   const land = new Uint8Array(CG.w * CG.h), water = new Uint8Array(CG.w * CG.h);
   for (const l of model.lands) G.rasterizeInto(l.geometry, CG, land, 1);
@@ -458,7 +542,7 @@ export function convertModel(model, { coast = null, roster = null, design = null
     for (let tol = 0.5; via.length > IMPORT.maxVia; tol *= 1.5) via = G.simplifyLine(c, tol).slice(1, -1);
     // a river that ends in a lake names the lake as its mouth (a point inside a lake is not water to the resolver)
     const last = c[c.length - 1];
-    const lake = model.lakes.find(l => pointInGeometry(last[0], last[1], l.geometry));
+    const lake = keptLakes.find(l => pointInGeometry(last[0], last[1], l.geometry));
     const mouth = lake ? { lake: lake.id } : last;
     rivers.push({ id: r.id, name: r.name, tags: tagsOf(r), ...opt('note', note(r)), source: c[0], mouth, ...(via.length ? { via } : {}), size: IMPORT.riverSizeByWidth[r.width] ?? 3 });
   }
@@ -474,7 +558,7 @@ export function convertModel(model, { coast = null, roster = null, design = null
   // sites, with the roster's capitals
   const capitals = new Map();
   for (const x of roster?.realms ?? []) if (x.capital?.siteId) capitals.set(x.capital.siteId, x);
-  const lakeIds = new Set(model.lakes.map(l => l.id));
+  const lakeIds = new Set(keptLakes.map(l => l.id));
   const sites = model.sites.map(s => {
     const realm = capitals.get(s.id);
     const kind = realm ? 'capital' : IMPORT.siteKind[s.kind] ?? 'landmark';
@@ -588,7 +672,11 @@ async function main(argv) {
   mkdirSync(out, { recursive: true });
   const inputs = Object.fromEntries(Object.entries(PATHS).filter(([, p]) => existsSync(p)).map(([k, p]) => [k, { path: path.relative(path.join(here, '../../..'), p).replaceAll('\\', '/'), sha256: sha256(readFileSync(p)) }]));
   const model = readJson(PATHS.model);
-  const { geography, names, held, issues } = convertModel(model, { coast: readJson(PATHS.coast), roster: readJson(PATHS.roster), design: readJson(PATHS.design), nameTable: readJson(PATHS.names), surface: readJson(PATHS.surface) });
+  // the drawn labels in the world, placed as the drawing surface places its paper (loaded here: drawing_surface.mjs
+  // reads this module through import_measures.mjs)
+  const drawn = readJson(PATHS.drawn);
+  const labels = drawn ? (await import('./drawing_surface.mjs')).drawnLabelPoints({ measures: drawn }) : null;
+  const { geography, names, held, issues } = convertModel(model, { coast: readJson(PATHS.coast), roster: readJson(PATHS.roster), design: readJson(PATHS.design), nameTable: readJson(PATHS.names), surface: readJson(PATHS.surface), drawn, labels });
   const sheets = sheetsDocument(model);
   const fixes = readJson(PATHS.fixes);
   const { annotations, dropped } = annotationsFrom(readJson(PATHS.overrides), model, { landFilter: fixes ? surfaceFixesMask(fixes) : null });
@@ -610,7 +698,7 @@ async function main(argv) {
     inputs,
     outputs: hashes,
     counts,
-    heldBack: { terrainAreas: held.terrainAreas.length, zones: held.zones.map(z => z.id), rivers: held.rivers.map(r => r.id), straits: held.straits.map(s => `${s.id}: ${s.reason}`), seaIce: held.seaIce.length, regionTerrain: held.regionTerrain.length, edges: held.edges.map(e => e.id) },
+    heldBack: { lakes: held.lakes.map(l => l.id), terrainAreas: held.terrainAreas.length, zones: held.zones.map(z => z.id), rivers: held.rivers.map(r => r.id), straits: held.straits.map(s => `${s.id}: ${s.reason}`), seaIce: held.seaIce.length, regionTerrain: held.regionTerrain.length, edges: held.edges.map(e => e.id) },
     edgeBandLand: edgeBandLand(geography),
     edgeRemoval: edgeRemoval(readJson(PATHS.design), model),
     sheets: sheets.sheets.map(s => ({ id: s.id, order: s.order, clipVertices: s.clip?.length ?? 0 })),

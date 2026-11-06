@@ -1,9 +1,9 @@
 // The named features of the map (capital sites, castle sites, regions) resolved to the states of the map that is in the mod now.
 //
 // The state table is keyed by geography features, not by state ids: a state id renumbers whenever the map is written, so every
-// builder reference to a state names the feature it stands for (a site of tools/content/data/geography/import/aoaz.geography.json, a
-// realm's capital point of tools/politics/data/create_world_call.json) and resolves it here, on the current history/states and
-// map/provinces.bmp.
+// builder reference to a state names the feature it stands for (a site, or a realm's capital point, of the create_world call that
+// wrote the map in the mod: tools/content/data/geography/written_map.json, tools/politics/written_map.mjs) and resolves it here, on
+// the current history/states and map/provinces.bmp.
 //
 //   loadMap()                 -> { states, byId, provinceState, pixelAt, stateAtPoint, landStateNear, siteState, stateName }
 //   siteState(siteId)         -> the state id under a geography site (its point, or the nearest land state of the map)
@@ -20,6 +20,8 @@ export const FRAME = { width: 5120, height: 2560 };
 // coast or a lake shore, too small to reach another realm's land.
 export const LAND_SEARCH_PIXELS = 96;
 export const GEOGRAPHY_FILE = path.join(ZIN, 'tools/content/data/geography/import/aoaz.geography.json');
+// The record of the map in the mod (its capital points and sites); the planning files may already describe the next map.
+export const WRITTEN_MAP_FILE = path.join(ZIN, 'tools/content/data/geography/written_map.json');
 
 let cache = null;
 
@@ -97,7 +99,8 @@ export function loadMap(zin = ZIN) {
     return null;
   };
 
-  const geo = JSON.parse(readFileSync(GEOGRAPHY_FILE, 'utf8'));
+  // the sites of the geography that wrote the map in the mod (tools/politics/written_map.mjs)
+  const geo = JSON.parse(readFileSync(WRITTEN_MAP_FILE, 'utf8'));
   const siteById = new Map((geo.sites ?? []).map(s => [s.id, s]));
   const pixelOfSite = siteId => {
     const site = siteById.get(siteId);

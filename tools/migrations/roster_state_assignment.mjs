@@ -11,8 +11,9 @@
 //   node tools/migrations/roster_state_assignment.mjs            dry run: prints the summary, writes nothing
 //   node tools/migrations/roster_state_assignment.mjs --apply    writes the file (deterministic: a second run changes nothing)
 //
-// Inputs (read-only): data/world/roster.json, tools/politics/data/create_world_call.json, history/states, localisation/replace/world_l_english.yml,
-// map/provinces.bmp, map/definition.csv, data/geography/import/aoaz.geography.json, data/world/former_states.json (a frozen record).
+// Inputs (read-only): data/world/roster.json, data/geography/written_map.json (the capital points and sites of the call that wrote the
+// map in the mod), history/states, localisation/replace/world_l_english.yml, map/provinces.bmp, map/definition.csv,
+// data/world/former_states.json (a frozen record).
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -34,9 +35,10 @@ export const WILD_HOLDERS = {
 
 export function assignStates() {
   const roster = readJson(path.join(DATA, 'world/roster.json'));
-  const createWorld = readJson(path.join(ZIN, 'tools/politics/data/create_world_call.json'));
+  // the realms' points of the call that wrote the map in the mod (tools/politics/written_map.mjs)
+  const written = readJson(path.join(DATA, 'geography/written_map.json'));
   const realmByTag = new Map(roster.realms.map(r => [r.tag, r]));
-  const pointByTag = new Map(createWorld.arguments.operations[0].countries.realms.map(r => [r.tag, r.capital]));
+  const pointByTag = new Map(Object.entries(written.capitals));
   const map = loadMap(ZIN);
   const problems = [];
 

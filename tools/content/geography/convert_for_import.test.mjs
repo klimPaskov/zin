@@ -379,3 +379,35 @@ test('featureSurface moves points onto the right surface of drawing and model, a
   const both = featureSurface(model, drawn, modelMask, w, h).features.find(f => f.id === 'river_short' && f.end === 'mouth');
   assert.ok(both.to[0] * w >= 60 + SURFACE.marginPx);
 });
+
+test('M5: each drawn lake takes the nearest model lake it lists, once; M8: a drawn sea label names the sea it lies in', async () => {
+  const { matchDrawnLakes, nameSeasByLabels, seaNameAllowed } = await import('./convert_for_import.mjs');
+  const sq = (x0, y0, x1, y1) => ({ type: 'Polygon', coordinates: [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]] });
+  const lakes = [{ id: 'lake_a', geometry: sq(0.1, 0.1, 0.12, 0.12) }, { id: 'lake_b', geometry: sq(0.2, 0.2, 0.22, 0.22) }];
+  const drawn = [
+    { areaPx: 900, pole: [Math.round(0.11 * 5120), Math.round(0.11 * 2560)], modelLakeIds: ['lake_a', 'lake_b'] },
+    { areaPx: 30, pole: [Math.round(0.21 * 5120), Math.round(0.21 * 2560)], modelLakeIds: ['lake_b'] }, // a speck
+  ];
+  const m = matchDrawnLakes(lakes, drawn);
+  assert.equal(m.get('lake_a'), drawn[0]);
+  assert.equal(m.has('lake_b'), false, 'a lake the drawing does not draw is not matched');
+  // seas: a label in sea A names it; the sea that held the name takes A's old name; a bay keeps its own name
+  const ring = (x0, y0, x1, y1) => [[[x0, y0], [x1, y0], [x1, y1], [x0, y1]]];
+  const seas = [
+    { id: 'sea_a', name: 'Old A', polygons: ring(0, 0, 0.5, 0.5) },
+    { id: 'sea_b', name: 'Blue Water', polygons: ring(0.5, 0, 1, 0.5) },
+    { id: 'bay_c', name: 'Bay of C', tags: ['coast-feature'], polygons: ring(0, 0.5, 0.5, 1) },
+  ];
+  const labels = [
+    { name: 'Blue Water', kind: 'sea', reading: 'confirmed', at: [0.25 * 5120, 0.25 * 2560] },
+    { name: 'Old A', kind: 'sea', reading: 'confirmed', at: [0.25 * 5120, 0.75 * 2560] }, // in the bay: names no bay
+    { name: 'Great Ocean', kind: 'ocean', reading: 'confirmed', at: [0.75 * 5120, 0.25 * 2560] }, // no Ocean (K29)
+  ];
+  const r = nameSeasByLabels(seas, labels, { entries: [] });
+  assert.equal(seas[0].name, 'Blue Water');
+  assert.equal(seas[1].name, 'Old A', 'the names swap, so each stays once');
+  assert.equal(seas[2].name, 'Bay of C');
+  assert.equal(r.length, 2);
+  assert.equal(seaNameAllowed('Great Ocean'), false);
+  assert.equal(seaNameAllowed('The Blue Sea'), true);
+});
