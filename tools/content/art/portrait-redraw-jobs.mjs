@@ -89,7 +89,7 @@ const AGE_PEOPLE = ['young', 'in prime', 'middle-aged, worn', 'old, sagging and 
 
 // Scale cues inside the frame (07_peoples_appearance.md section 3).
 const SCALE = {
-  giants: 'Scale cue: a huge head seen from a low vantage, and a tiny man (1.8 m) standing at the lower edge by the shoulder shows the size.',
+  giants: 'Scale cue: a huge head seen from a low vantage; a man (1.8 m) standing on the shoulder, clearly visible and smaller than one of the giant eyes, shows the size.',
   trolls: 'Scale cue: seen from a low vantage, a tiny man (1.8 m) at the lower edge beside the shoulder shows the huge size.',
   ents: 'Scale cue: branches and crown fill the frame; a tiny man at the base reads as very small.',
   tree_people: 'Scale cue: branches and crown fill the frame; a tiny man at the base reads as very small.',
@@ -108,6 +108,10 @@ const SCALE = {
 // Elves came out handsome and drifted toward women on first attempts (tranche T04): elf briefs state the sex and a plain feature outright.
 const ELF_PLAIN = ['a long crooked nose', 'hollow, sunken cheeks', 'heavy-lidded, tired eyes', 'a thin, hard, lipless mouth', 'a jutting chin and deep nose-to-mouth lines', 'a weathered, sun-lined face'];
 const LOOK_OVERRIDE = {
+  // Giants (tranche T09): the culture line "moss-bearded" pulled a human beard; the owner forbids a tall human or a human with a bigger head.
+  cairn_giants: 'cairn giants of the high stones: moss and lichen in patches on their rock, never a beard',
+  hill_giants: 'hill giants: rough-hewn rock, never a beard',
+  ice_giants: 'ice giants: pale frost-grey stone, rime in the cracks, never a beard',
   gala_court: 'the court of King Lorien: golden or white-gold hair, ageless faces, white and gold robes, never armour or war coats',
   hearth_folk: 'farm life: aprons, straw hats, sheaves and baskets; no pipes, no tankards, no waistcoats, no curly hair set',
   southern_islanders: 'batik-like cloth, a songkok or headcloth, island jewellery of wood and shell; no tattoos on the face or body',
@@ -124,7 +128,8 @@ const LONG_LIVED = new Set(['elves', 'sun_elves']);
 const PLAIN_PEOPLE = {
   orcs: 'a flat, wide nose and a heavy lower brow; not a handsome face',
   goblins: 'a domed, knobbly skull, a long pointed nose and a receding chin; not an old man with pointed ears',
-  hobgoblins: 'a wide flat nose, a jutting underbite and small deep-set eyes; not a soldier with a human face',
+  hobgoblins: 'a long, heavy goblinoid skull, a jutting underbite with lower tusks, a flat snout-like nose and small deep-set eyes; not a man with tusks, not a soldier with a human face',
+  giants: 'a head like a cracked weathered boulder, a craggy shelf of brow, no human nose, lips or beard; moss and lichen grow in patches on the rock, never as a beard; not a stone-skinned man',
   ogres: 'a sloping forehead, a broad lumpy nose and a slack, heavy jaw; not a fat human',
 };
 const CROWNED = new Set(['tree_people', 'ents']);
