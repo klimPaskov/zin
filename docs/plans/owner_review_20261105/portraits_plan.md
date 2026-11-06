@@ -148,7 +148,10 @@ Vanilla bands for comparison (section 1): headroom 0.02 to 0.06, eye line 0.36 t
 | Tranche | Pools | State | Receipt |
 | --- | --- | --- | --- |
 | T01 | Lerendor (11), Coldor (4) | 15 of 15 accepted and wired; headroom 0.029 to 0.070, face 0.36 to 0.41, eye line 0.344 to 0.411 | `portrait_receipts/T01.json` |
-| T02 | Coldor (7), Noris (3 of 8) | 10 accepted and wired; Noris 2 to 6 left when the session stopped; headroom 0.036 to 0.074, eye line 0.351 to 0.423 | `portrait_receipts/T02.json` |
+| T02 | Coldor (7), Noris (8) | 15 of 15 accepted and wired (the session stopped twice; idempotency keys kept every paid result); headroom 0.036 to 0.074, eye line 0.351 to 0.423 | `portrait_receipts/T02.json` |
+| T03 | Noris (3), Buldor (7), the Aenor Forest woman, Coniferons 1 to 4 | 15 of 15 accepted and wired; headroom 0.037 to 0.089, face 0.36 to 0.40, eye line 0.359 to 0.431. Three Coniferon generations carried an extra sentence keeping the crown below the top edge; provenance records the brief actually sent (read from the MCP plan) | `portrait_receipts/T03.json` |
+
+Brief changes after T03: trees and walking trees get "no clothing, crown and branch tips inside the frame"; men under fifty get plain features named outright, since first attempts came out smooth and handsome.
 
 Brief changes after T01 (worker findings): the style anchors are fixed per region instead of the shelf's random pick (it gave Leren men East Asian features), the marks are ones that read at game size, dress and light have more values, and the brief asks for a clear band of background above the head.
 

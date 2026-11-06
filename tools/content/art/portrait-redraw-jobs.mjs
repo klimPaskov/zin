@@ -30,7 +30,7 @@ const hash = s => parseInt(createHash('sha256').update(s).digest('hex').slice(0,
 // differ on every axis until the pool outgrows the axis, and the pool's own offset keeps two realms' first members apart.
 const pick = (axis, pool, i, salt) => axis[(hash(pool + salt) + i * [1, 3, 5, 7, 11, 13][hash(salt) % 6]) % axis.length];
 
-const AGE_MEN = ['about 23, smooth young skin and a first beard shadow', 'about 30, lean-faced', 'about 37, first lines at the eyes', 'about 44, grey at the temples', 'about 51, deep forehead lines and greying hair', 'about 58, grey hair, sagging cheeks, liver spots', 'about 66, thinning white hair and deep wrinkles', 'about 74, very old, loose wrinkled skin, sparse white hair'];
+const AGE_MEN = ['about 23, a first beard shadow', 'about 30, lean-faced', 'about 37, first lines at the eyes', 'about 44, grey at the temples', 'about 51, deep forehead lines and greying hair', 'about 58, grey hair, sagging cheeks, liver spots', 'about 66, thinning white hair and deep wrinkles', 'about 74, very old, loose wrinkled skin, sparse white hair'];
 const AGE_LONG = ['young for his people, unlined', 'in his prime, a few fine lines', 'of middle years, lined at the eyes and mouth', 'old, deeply lined, hair gone grey or white', 'very old, the face creased and weathered like old leather'];
 const FACE = ['a long narrow face', 'a broad square face', 'a round fleshy face', 'a face with a pointed chin and wide cheekbones', 'a gaunt, hollow-cheeked face', 'a heavy-jowled face', 'an angular face with a jutting jaw', 'a short wide face with a low brow'];
 const NOSE = ['a hooked nose', 'a broad flat nose', 'a long straight nose', 'a short snub nose', 'a nose broken and set crooked', 'a bulbous red-veined nose', 'a thin pinched nose', 'a wide nose with flared nostrils'];
@@ -115,6 +115,10 @@ const NOUN = { orcs: 'an orc', goblins: 'a goblin', hobgoblins: 'a hobgoblin', d
 // Peoples without human skin, age or dress: no human blemish, age or clothing line is written for them.
 const BARE = new Set(['the_dead', 'spirits', 'tree_people', 'ents', 'mycids', 'yeti', 'giants', 'trolls']);
 const LONG_LIVED = new Set(['elves', 'sun_elves']);
+const CROWNED = new Set(['tree_people', 'ents']);
+// First attempts of young and middle-aged men came out smooth and handsome (tranche T03): their briefs name plain features outright.
+const PLAIN = ['pitted, sun-damaged skin and sunken cheeks', 'thick uneven eyebrows and a lumpy nose', 'coarse uneven skin and small tired eyes', 'a weak chin and uneven teeth'];
+const plain = row => (/about (2|3|4)\d/.test(row(['age', AGE_MEN])) ? `: ${row(['plain', PLAIN])}` : '');
 const cap = s => s[0].toUpperCase() + s.slice(1);
 // Style anchors sent with every job (style_mode replace): vanilla leader portraits from the kit shelf whose sitters match the region, so
 // the style references do not pull faces from another part of the world (the shelf's random pick gave Leren men East Asian features).
@@ -154,12 +158,14 @@ export function buildJobs() {
       } else {
         const skin = row(['skin', SKIN[region] ?? SKIN.middle_lands]);
         lines.push(`A ${female ? 'woman' : 'man'} of Aoaz, ${row(['age', AGE_MEN])}, ${row(['build', BUILD])}, with ${row(['face', FACE])}, ${row(['nose', NOSE])}, ${skin}, ${female ? row(['hair', HAIR_WOMAN]) : row(['beard', BEARD])}, ${row(['mark', MARK])}.`);
-        lines.push(`Expression: ${row(['expr', EXPRESSION])}; ${row(['angle', ANGLE])}. A real, imperfect, individual face, not a model face; ${female ? 'clearly a woman' : 'clearly a man'}.`);
+        lines.push(`Expression: ${row(['expr', EXPRESSION])}; ${row(['angle', ANGLE])}. A real, imperfect, individual face, not a model face${plain(row)}; ${female ? 'clearly a woman' : 'clearly a man'}.`);
       }
       if (LONG_LIVED.has(people)) lines.push(`Elves age slowly: ${row(['agel', AGE_LONG])}, ${row(['mark', MARK])}. Pale to tan skin, never dark.`);
       const cname = (culture.name ?? pool.culture).replace(/^the /i, ''), where = realms.filter(r => !cname.includes(r)).slice(0, 3);
       lines.push(`Culture: the ${cname}${where.length ? ` of ${where.join(', ')}` : ''}${look ? `: ${look.replace(/\.+$/, '')}` : ''}.${BARE.has(people) ? '' : ` Dressed ${row(['station', STATION])}.`}`);
       if (SCALE[people]) lines.push(SCALE[people]);
+      // Worker findings (tranche T03): trees ran their crowns into the top edge and were given collars and mantles.
+      if (CROWNED.has(people)) lines.push('No clothing, collar or mantle: bark only. The whole crown and every branch tip stay inside the frame, below the top edge.');
       if (ownDrawings.length) lines.push(`The attached subject references are the owner's drawings of this people (${ownDrawings.map(designOf).join('; ')}): keep their design features, proportions and look, and change only the finish to a painted portrait; draw a new individual, not a copy of the drawn figure.`);
       lines.push(`Close head-and-shoulders portrait: the whole head${nonHuman ? ' (with ears, horns, tusks, crown or helm)' : ''} inside the frame with a clear band of plain background above it, about a tenth of the height, eyes at about 38% of the height, shoulders running off the sides and bottom. ${cap(row(['light', LIGHT]))}. Painterly oil portrait with visible brushwork. No text, no frame, no second figure${SCALE[people] ? ' except the scale cue' : ''}. Not resembling anyone from books, films or games.`);
       jobs.push({

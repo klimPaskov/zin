@@ -38,7 +38,9 @@ for (const [i, f] of FILES.entries()) for (const l of readFileSync(f, 'utf8').sp
   if (r.route !== 'hoi4_imagegen') continue;
   held[i].add(keyOf(r)); if (!text.has(keyOf(r))) text.set(keyOf(r), l);
 }
-const sha = f => createHash('sha256').update(readFileSync(f)).digest('hex');
+// The brief the MCP actually sent, from its stored plan (a retry adds a sentence to the job's brief).
+const sentBrief = id => { const f = path.join(ROOT, '.hoi4-imagegen/plans', `${id}.json`); return id && existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).request?.brief ?? null : null; };
+const sha = f =>createHash('sha256').update(readFileSync(f)).digest('hex');
 
 let wired = 0, records = 0;
 const problems = [], lines = FILES.map(() => []);
@@ -63,7 +65,7 @@ for (const r of receipts) {
   const gen = { id: r.id, out: r.out, route: 'hoi4_imagegen', provider: 'chatgpt_login', model: 'gpt-6-luna', family: 'leader_portrait',
     candidate_id: r.candidate_id, plan_id: r.plan_id, prompt_sha256: r.prompt_sha256,
     references: [...(job?.references ?? nm.references ?? []).map(x => x.drawing ? `owner-drawing:${x.drawing}` : x.path)],
-    prompt: job?.brief ?? nm.brief, sha256: r.sha256, kind: 'portrait',
+    prompt: sentBrief(r.plan_id) ?? job?.brief ?? nm.brief, sha256: r.sha256, kind: 'portrait',
     note: `Owner review redraw (docs/plans/owner_review_20261105/portraits_plan.md). ${r.note ?? ''}`.trim(), at };
   const review = { id: r.id, out: r.out, route: 'hoi4_imagegen', sha256: r.sha256, accepted: true, reviewer: r.reviewer ?? 'agent', kind: 'portrait',
     note: 'Reviewed full size and framed at 156 x 210 beside vanilla (tools/content/art/portrait-redraw-sheet.mjs).', at };
