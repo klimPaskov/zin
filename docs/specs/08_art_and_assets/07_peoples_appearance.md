@@ -104,8 +104,9 @@ Each people below has an anatomy sheet, the owner drawing used, the scale rule a
 ### Yeti (`yeti`)
 
 - Owner references: card 23 (IMG_20261023_114259, dark ape-like creature) and cards 54 and 55 (IMG_20261023_115711 and 115738, shaggy giant beast, black fur, red eyes, jagged teeth).
-- Scale: large, shaggy, round-shouldered. Fur covers the face except for red eyes and a fanged mouth.
-- Must not look: a bearded man, a human with a fur hood.
+- Scale: large, shaggy, round-shouldered. Fur covers the face except for the eyes and a fanged mouth.
+- Colour (owner decision of 6 November 2026, superseding the cards' black fur and red eyes): light pale ash-white fur and calm dark eyes, never glowing, so the yeti read apart from Zol's beasts. The reference is the 3D input `docs/assets/meshy_inputs/source_png/zin_yeti_band_meshy_input-v3.png` (logged in `art/source/provenance.jsonl`); it binds the unit model, portraits and pictures alike.
+- Must not look: a bearded man, a human with a fur hood, a black beast with red eyes.
 
 ### Tree people (`tree_people`) and ents (`ents`)
 
