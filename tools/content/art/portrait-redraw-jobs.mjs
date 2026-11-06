@@ -128,9 +128,9 @@ const PLAIN_PEOPLE = {
   ogres: 'a sloping forehead, a broad lumpy nose and a slack, heavy jaw; not a fat human',
 };
 const CROWNED = new Set(['tree_people', 'ents']);
-// First attempts of young and middle-aged men came out smooth and handsome (tranche T03): their briefs name plain features outright.
+// First attempts of men came out smooth and handsome (tranches T03 and T08): every man's brief names a plain feature outright.
 const PLAIN = ['pitted, sun-damaged skin and sunken cheeks', 'thick uneven eyebrows and a lumpy nose', 'coarse uneven skin and small tired eyes', 'a weak chin and uneven teeth'];
-const plain = row => (/about (2|3|4)\d/.test(row(['age', AGE_MEN])) ? `: ${row(['plain', PLAIN])}` : '');
+const plain = row => `: ${row(['plain', PLAIN])}`;
 const cap = s => s[0].toUpperCase() + s.slice(1);
 // Style anchors sent with every job (style_mode replace): vanilla leader portraits from the kit shelf whose sitters match the region, so
 // the style references do not pull faces from another part of the world (the shelf's random pick gave Leren men East Asian features).
@@ -177,7 +177,7 @@ export function buildJobs() {
       }
       if (LONG_LIVED.has(people)) lines.push(`Elves age slowly: ${row(['agel', pool.culture === 'gala_court' ? AGE_LONG.slice(0, 3) : AGE_LONG])}, ${row(['mark', MARK])}, ${row(['eplain', ELF_PLAIN])}. ${female ? 'Clearly a woman' : 'Clearly a man, a male elf with a heavy jaw and brow'}, not a model face. Pale to tan skin, never dark.`);
       const cname = (culture.name ?? pool.culture).replace(/^the /i, ''), where = realms.filter(r => !cname.includes(r)).slice(0, 3);
-      lines.push(`Culture: the ${cname}${where.length ? ` of ${where.join(', ')}` : ''}${look ? `: ${look.replace(/\.+$/, '')}` : ''}.${BARE.has(people) || pool.culture === 'gala_court' ? '' : ` Dressed ${row(['station', STATION])}.`}`);
+      lines.push(`Culture: the ${cname}${where.length ? ` of ${where.join(', ')}` : ''}${look ? `: ${look.replace(/\.+$/, '')}` : ''}.${BARE.has(people) || pool.culture === 'gala_court' || LOOK_OVERRIDE[pool.culture] ? '' : ` Dressed ${row(['station', STATION])}.`}`);
       if (SCALE[people]) lines.push(SCALE[people]);
       // Worker findings (tranche T03): trees ran their crowns into the top edge and were given collars and mantles.
       if (CROWNED.has(people)) lines.push('No clothing, collar or mantle: bark only. The whole crown and every branch tip stay inside the frame, below the top edge.');
