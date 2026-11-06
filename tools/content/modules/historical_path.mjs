@@ -19,6 +19,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { Loc, hdr, format, blk, list, num, writeEvent, secrecyLeaks, wordProblems, notCp1252 } from '../lib/mech_court_lib.mjs';
 import { siteState } from '../lib/map_features.mjs';
+import { clearGlobalTarget } from '../lib/core.mjs';
 import { paceDate, addDays, dayBefore, shiftDays, compareDates, PACES, paceTest, afterDate } from '../lib/story_dates.mjs';
 
 const SPEC = 'docs/specs/03_gameplay/06_historical_path_and_ai.md';
@@ -245,7 +246,7 @@ ${r.valid}${mirror}
 }
 }
 }
-clear_global_event_target = zin_role_${k}_next
+${clearGlobalTarget(`zin_role_${k}_next`)}
 set_temp_variable = { zin_role_passed = 0 }
 ${steps}
 if = {
@@ -268,10 +269,10 @@ if = {
 limit = { has_event_target = zin_role_${k} }
 event_target:zin_role_${k} = { clr_country_flag = ${holder} }
 }
-clear_global_event_target = zin_role_${k}
+${clearGlobalTarget(`zin_role_${k}`)}
 set_global_flag = zin_role_${k}_vacant
 }
-clear_global_event_target = zin_role_${k}_next
+${clearGlobalTarget(`zin_role_${k}_next`)}
 }`;
 }
 

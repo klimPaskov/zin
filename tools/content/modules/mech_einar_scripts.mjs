@@ -475,7 +475,12 @@ export function einarScripts({ data, TAG, C, floors, roster, dep }) {
     'set_temp_variable = { eind_divs = global.zin_einar_renown }', `divide_temp_variable = { eind_divs = ${K('renown_per_division')} }`,
     L('if', `limit = { check_variable = { eind_divs < ${C.host_min_divisions} } }`, `set_temp_variable = { eind_divs = ${C.host_min_divisions} }`),
     'round_temp_variable = eind_divs',
-    L('for_loop_effect', 'end = eind_divs', 'create_unit = { division = "name = \\"Survivors of the Heir\\" division_template = \\"Host of the Heir\\" start_experience_factor = 0.3" owner = THIS }'),
+    // create_unit runs from a state's scope (it logs "invalid scope state" in a country scope): the Host's capital, or the capital of
+    // the Magical Forest for a court in exile there. PREV is the Host.
+    L('if', 'limit = { check_variable = { num_owned_states > 0 } }', L('capital_scope', 'save_event_target_as = zin_einar_muster_state')),
+    L('else', L(T_.magicalForest, L('if', 'limit = { exists = yes }', L('capital_scope', 'save_event_target_as = zin_einar_muster_state')))),
+    L('if', 'limit = { has_event_target = zin_einar_muster_state }',
+      L('for_loop_effect', 'end = eind_divs', L('event_target:zin_einar_muster_state', 'create_unit = { division = "name = \\"Survivors of the Heir\\" division_template = \\"Host of the Heir\\" start_experience_factor = 0.3" owner = PREV }'))),
     'set_country_flag = zin_einar_coalition_member', 'zin_einar_grant_dragon = yes', 'zin_einar_apply_opinions = yes');
   E('zin_einar_join_coalition',
     "# The scope joins the Host's league and rides with it; the Host's AI befriends it.",

@@ -45,6 +45,10 @@
 //   faction_default_group  a faction template defaults at most one rule of a rule group ("Default rule X replaces Y")
 //   fleet_port             a fleet's location and naval_base are provinces that hold a naval_base in a state history ("Trying to move navy to land province with no port")
 //   startup_scope          on_startup runs on no scope: a scripted effect or trigger there sits inside a country scope
+//   create_unit_scope      create_unit runs inside the state it fills ("create_unit -- invalid scope state" in a country scope; the
+//                          installed scripts call it from a state id, capital_scope, a state iterator or a decision's target state)
+//   unguarded_clear        clear_global_event_target names a global target and sits in an if that tests has_event_target for it ("Trying
+//                          to remove undefined event target"); lib/core.mjs clearGlobalTarget writes the guarded form
 // Reported, not enforced: strategy_state_trigger (state_trigger on an AI strategy type the
 // installed documentation does not give it; owned by the story AI slice).
 // The technology names (set_technology, has_tech) are held by the C3 reference scan (checks/vanilla_refs.mjs, category technology).
@@ -233,6 +237,7 @@ export function checkEngineForms(files) {
     const inFleet = a.some(x => x.k === 'fleet');
     if (inFleet && !navalBaseProvinces.has(Number(e.v))) err('fleet_port', rel, e.line, `a fleet ${e.k} is province ${e.v}, which holds no naval_base in any state history`);
   });
+  checkScopedEffects(parsed, err);
   // Technology roots (placed in a folder, no path parent) and the gridboxes of the tree window.
   const placed = new Map(), children = new Set();
   for (const [rel, ents] of parsed) {
@@ -265,6 +270,46 @@ export function checkEngineForms(files) {
     });
   }
   return { errors, reported };
+}
+
+// create_unit_scope and unguarded_clear. The scope of an entry is read from its nearest scope-changing ancestor in its own file:
+// a state id (not a random_list weight), capital_scope, an every_/random_ state iterator, or an event target or variable that every save
+// (save_event_target_as, save_global_event_target_as, set_variable or set_temp_variable to THIS) puts on a state. Any other scope key
+// (a tag, ROOT, FROM, PREV, owner, another iterator, a country target) is not a state; a definition with no scope key is not one either,
+// because a scripted effect cannot know its caller.
+const STATE_ITERATOR = /^(random|every)_([a-z]+_)*state$/;
+const SCOPE_TOKEN = /^(ROOT|FROM|PREV|THIS|OWNER|CONTROLLER|owner|controller|overlord|OVERLORD|faction_leader)(\.|$)/;
+const isScopeKey = k => /^\d+$/.test(k) || k === 'capital_scope' || (/^(random|every)_/.test(k) && k !== 'random_list') || (/^[A-Z][A-Z0-9]{2}$/.test(k) && !/^(AND|NOT|NOR|XOR)$/.test(k)) || SCOPE_TOKEN.test(k) || /^(event_target|var):/.test(k) || /^(for_each_scope_loop|random_scope_in_array|create_dynamic_country)$/.test(k);
+function scopeOf(ancestors, stateNames = { targets: new Set(), vars: new Set() }) {
+  for (let i = ancestors.length - 1; i >= 0; i--) {
+    const k = ancestors[i].k;
+    if (!k || !isScopeKey(k)) continue;
+    if (/^\d+$/.test(k) && ancestors[i - 1]?.k === 'random_list') continue; // a weight, not a state
+    if (/^\d+$/.test(k) || k === 'capital_scope' || STATE_ITERATOR.test(k)) return 'state';
+    if (k.startsWith('event_target:')) return stateNames.targets.has(k.slice(13)) ? 'state' : 'other';
+    if (k.startsWith('var:')) return stateNames.vars.has(k.slice(4)) ? 'state' : 'other';
+    return 'other';
+  }
+  return 'none';
+}
+const SAVES = new Set(['save_event_target_as', 'save_global_event_target_as']);
+function checkScopedEffects(parsed, err) {
+  // Event targets and variables that only ever point at a state.
+  const targetScopes = new Map(), varScopes = new Map(), globalTargets = new Set();
+  const note = (map, name, scope) => (map.get(name) ?? map.set(name, new Set()).get(name)).add(scope);
+  for (const ents of parsed.values()) walk(ents, (e, a) => {
+    if (SAVES.has(e.k) && typeof e.v === 'string') { note(targetScopes, e.v, scopeOf(a)); if (e.k === 'save_global_event_target_as') globalTargets.add(e.v); }
+    if ((e.k === 'set_variable' || e.k === 'set_temp_variable') && Array.isArray(e.v)) for (const x of e.v) if (x.k && x.v === 'THIS') note(varScopes, x.k, scopeOf(a));
+  });
+  const only = map => new Set([...map].filter(([, s]) => s.size === 1 && s.has('state')).map(([n]) => n));
+  const stateNames = { targets: only(targetScopes), vars: only(varScopes) };
+  for (const [rel, ents] of parsed) walk(ents, (e, a) => {
+    if (e.k === 'create_unit' && Array.isArray(e.v) && scopeOf(a, stateNames) !== 'state') err('create_unit_scope', rel, e.line, 'create_unit outside a state scope ("create_unit -- invalid scope state"); run it inside the state it fills (capital_scope, a state id, a state iterator or a state event target)');
+    if (e.k === 'clear_global_event_target' && typeof e.v === 'string') {
+      if (!globalTargets.has(e.v)) err('unguarded_clear', rel, e.line, `clear_global_event_target = ${e.v}, which no file saves as a global target (a regular event target cannot be cleared; it ends with its effect chain)`);
+      else if (!a.some(x => (x.k === 'if' || x.k === 'else_if') && Array.isArray(x.v) && x.v.some(l => l.k === 'limit' && Array.isArray(l.v) && l.v.some(t => t.k === 'has_event_target' && t.v === e.v)))) err('unguarded_clear', rel, e.line, `clear_global_event_target = ${e.v} outside an if that tests has_event_target = ${e.v} ("Trying to remove undefined event target"); write clearGlobalTarget (lib/core.mjs)`);
+    }
+  });
 }
 
 export function assertEngineForms(result) {

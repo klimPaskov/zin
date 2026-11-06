@@ -174,8 +174,8 @@ country_event = { id = zin_world.56 }
 if = {
 limit = { has_event_target = zin_world_wall_holder }
 event_target:zin_world_wall_holder = { clr_country_flag = zin_world_wall_holder }
-}
 clear_global_event_target = zin_world_wall_holder
+}
 set_temp_variable = { zin_w_best = 0 }
 every_country = {
 limit = { any_owned_state = { zin_is_site_great_wall = yes } }

@@ -34,6 +34,9 @@ export const COLD_DEPENDENCIES = [
   { owner: 'western crossing (modules/mech_crossing.mjs)', spec: 'docs/specs/04_mechanics/western_crossing.md', kind: 'global variable', names: ['zin_west_convener'] },
   { owner: 'Einar journey (modules/mech_einar.mjs)', spec: 'docs/specs/04_mechanics/einar_journey.md', kind: 'scripted effect',
     names: ['zin_einar_add_regard', 'zin_einar_add_renown', 'zin_einar_join_coalition'] },
+  { owner: 'Einar journey (modules/mech_einar.mjs)', spec: 'docs/specs/04_mechanics/einar_journey.md', kind: 'scripted trigger', names: ['zin_einar_has_host'] },
+  { owner: 'Einar journey (modules/mech_einar.mjs)', spec: 'docs/specs/04_mechanics/einar_journey.md', kind: 'global variable', names: ['zin_einar_host'] },
+  { owner: 'Aenor court (modules/mech_aenor.mjs)', spec: 'docs/specs/04_mechanics/aenor_court_and_succession.md', kind: 'scripted trigger', names: ['zin_aenor_is_realm'] },
   { owner: 'Yeldenne and Glo (modules/mech_yeldenne.mjs)', spec: 'docs/specs/04_mechanics/yeldenne_and_glo.md', kind: 'scripted effect', names: ['zin_yeldenne_add_wards'] },
   { owner: 'Yeldenne and Glo (modules/mech_yeldenne.mjs)', spec: 'docs/specs/04_mechanics/yeldenne_and_glo.md', kind: 'global flag', names: ['zin_horos_dead', 'zin_yeldenne_forewarned'] },
   { owner: 'Yeldenne and Glo (modules/mech_yeldenne.mjs)', spec: 'docs/specs/04_mechanics/yeldenne_and_glo.md', kind: 'country flag', names: ['zin_glo_petitioned'] },
@@ -477,6 +480,22 @@ ${ind(1, call('zin_cold_add_lean', { value: N.chart_lean }))}
     }
   }
 }`, "Scope any: A Share of the Plunder (section 8); the joining rule reads zin_cold_joins_crossing.");
+  // The landing of the White Companies: each coastal state of the scope country, nearest Coldor's capital first (ROOT is Coldor; the
+  // installed operations read distance_to@ROOT.capital the same way).
+  const landing = `every_controlled_state = {
+  limit = { is_coastal = yes }
+  set_temp_variable = { zin_cold_land_d = distance_to@ROOT.capital }
+  if = {
+    limit = {
+      OR = {
+        check_variable = { zin_cold_land_best < 0 }
+        check_variable = { zin_cold_land_d < zin_cold_land_best }
+      }
+    }
+    set_temp_variable = { zin_cold_land_best = zin_cold_land_d }
+    save_event_target_as = zin_cold_landing
+  }
+}`;
   E_('zin_cold_sail_white_companies', `if = {
   limit = {
     has_equipment = { zin_arms_equipment > ${N.white_equipment - 1} }
@@ -508,22 +527,36 @@ ${ind(1, call('zin_cold_add_lean', { value: N.chart_lean }))}
     }
   }
   zin_einar_join_coalition = yes
-  create_unit = {
-    division = "name = \\"White Company\\" division_template = \\"White Company\\" start_experience_factor = ${num(N.white_xp)} start_equipment_factor = 1"
-    owner = ${COL}
-    count = ${N.white_divisions}
-    allow_spawning_on_enemy_provs = no
-    country_score = {
-      base = 10
-      modifier = {
-        add = 500
+  # They land in the coastal state, held by the Host of Einar or else by an Aenor realm of Coldor's league, that lies nearest Coldor's
+  # capital (cold_lands.md section 8), or at home when no such state is held. create_unit runs from that state's scope (it logs
+  # "invalid scope state" in a country scope).
+  set_temp_variable = { zin_cold_land_best = -1 }
+  if = {
+    limit = { zin_einar_has_host = yes }
+    var:global.zin_einar_host = {
+${ind(3, landing)}
+    }
+  }
+  if = {
+    limit = { check_variable = { zin_cold_land_best < 0 } }
+    every_country = {
+      limit = {
+        zin_aenor_is_realm = yes
         is_in_faction_with = ${COL}
-        NOT = { original_tag = ${COL} }
       }
-      modifier = {
-        add = 300
-        original_tag = ${AEN}
-      }
+${ind(3, landing)}
+    }
+  }
+  if = {
+    limit = { check_variable = { zin_cold_land_best < 0 } }
+    capital_scope = { save_event_target_as = zin_cold_landing }
+  }
+  event_target:zin_cold_landing = {
+    create_unit = {
+      division = "name = \\"White Company\\" division_template = \\"White Company\\" start_experience_factor = ${num(N.white_xp)} start_equipment_factor = 1"
+      owner = ${COL}
+      count = ${N.white_divisions}
+      allow_spawning_on_enemy_provs = no
     }
   }
 ${ind(1, call('zin_einar_add_regard', { value: N.white_regard }))}

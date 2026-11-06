@@ -7,7 +7,7 @@
 // ctx.countries    the roster; countries are named in the data and resolved to tags
 // ctx.westData     optional replacement of tools/content/data/mech_journey_west.json (negative tests)
 // ctx.geography    optional replacement of tools/content/data/mech_journey_geography.json
-import { cw, raw } from '../lib/core.mjs';
+import { cw, raw, clearGlobalTarget } from '../lib/core.mjs';
 import { HEADER, L, render, fileText, comment, readJson, makeRoster, Loc, ScriptSet, eventLines, dateAfter, paceOr, shiftDate } from '../lib/mech_journey_lib.mjs';
 
 const EVT = k => `GFX_zin_evt_${k}`;
@@ -217,8 +217,9 @@ export async function buildWesternCrossing(staged, ctx = {}) {
     `set_temp_variable = { west_pay_eq = zin_arg_value }`, `multiply_temp_variable = { west_pay_eq = ${K('pledge_equipment')} }`, 'multiply_temp_variable = { west_pay_eq = -1 }',
     'add_manpower = west_pay_men',
     `add_equipment_to_stockpile = { type = ${tpl.equipment} amount = west_pay_eq }`,
+    // create_unit runs from the landing state's scope (it logs "invalid scope state" in a country scope); PREV is the member.
     ...landingProvinces.map(([id, prov]) => L('if', `limit = { check_variable = { global.zin_west_landing_state = ${id} } }`,
-      L('for_loop_effect', 'end = zin_arg_value', `create_unit = { division = "name = \\"Crossing Host\\" division_template = \\"${tpl.name}\\" start_experience_factor = 0.4 start_equipment_factor = 0.8" owner = THIS prioritize_location = ${prov} allow_spawning_on_enemy_provs = yes }`))),
+      L('for_loop_effect', 'end = zin_arg_value', L(`${id}`, `create_unit = { division = "name = \\"Crossing Host\\" division_template = \\"${tpl.name}\\" start_experience_factor = 0.4 start_equipment_factor = 0.8" owner = PREV prioritize_location = ${prov} allow_spawning_on_enemy_provs = yes }`)))),
     'set_temp_variable = { zin_arg_value = 0 }');
   dep('zin_war_of_last_crowns', 'global flag', 'world systems');
   dep('zin_deep_crossing_banks', 'effect', 'the deep past (modules/deep_past.mjs, K64)');
@@ -251,7 +252,7 @@ export async function buildWesternCrossing(staged, ctx = {}) {
     '# The scope is the leader: the cause, the war, the pledged members, the first landing question.',
     L('if', `limit = { ${notFlag('zin_western_crossing')} }`,
       'set_global_flag = zin_western_crossing',
-      'clear_global_event_target = zin_west_foe',
+      clearGlobalTarget('zin_west_foe'),
       L('random_state', 'limit = { zin_is_site_parim = yes controller = { zin_aenor_is_realm = yes } }', L('controller', 'save_global_event_target_as = zin_west_foe')),
       L('if', `limit = { NOT = { has_event_target = zin_west_foe } }`, L(T_.aenor, 'save_global_event_target_as = zin_west_foe')),
       'set_country_flag = { flag = zin_story_war days = 1 }',

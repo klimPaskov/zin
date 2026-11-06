@@ -476,7 +476,7 @@ Before writing an effect, identify the expected scope:
 - country scopes when saving targets or applying country effects
 - global scope only for intentionally shared values
 
-If an effect chain needs a scope later, save it as an event target. Use regular event targets for short chains and global event targets only when persistence is required. Clean global event targets when the system ends.
+If an effect chain needs a scope later, save it as an event target. Use regular event targets for short chains and global event targets only when persistence is required. Clean global event targets when the system ends. Clear a global target only inside `if = { limit = { has_event_target = X } ... }`: clearing an unset one logs "Trying to remove undefined event target", which a first run or an empty pick always hits. A regular target cannot be cleared at all; `clear_global_event_target` on one only logs that error.
 
 For country activation, deferred setup, player transfer, or coalesced refreshes, read [country-activation.md](references/country-activation.md) before implementing the receiver chain. For variables, arrays, loops and script math, read [variables-and-math.md](references/variables-and-math.md).
 

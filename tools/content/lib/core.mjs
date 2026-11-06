@@ -50,6 +50,10 @@ export class Staged {
   }
 }
 
+// Clears a global event target only while it is set: clearing an unset one logs "Trying to remove undefined event target" (the
+// engine-forms rule unguarded_clear refuses a bare clear). A regular event target (save_event_target_as) cannot be cleared at all.
+export const clearGlobalTarget = name => `if = { limit = { has_event_target = ${name} } clear_global_event_target = ${name} }`;
+
 // Every modifier key the builder writes must exist in the installed game's modifier documentation.
 let validModifiers;
 export async function assertModifiers(where, modifiers) {

@@ -19,7 +19,7 @@
 // the Last Crowns, (6) tier news (inside zin_world_add_gathering_dark), (7) the endings, (8) zin_path_tick, (9) zin_story_tick, (10) the
 // interface refresh for human players, written only for the effects another module has staged (zin_ui_refresh, zin_chr_count_unread).
 import { readFile } from 'node:fs/promises';
-import { assertModifiers } from '../lib/core.mjs';
+import { assertModifiers, clearGlobalTarget } from '../lib/core.mjs';
 import { parse, scriptText } from '../lib/clausewitz.mjs';
 import { Loc, hdr, format, blk, list, num, writeEvent, secrecyLeaks, wordProblems, notCp1252 } from '../lib/mech_court_lib.mjs';
 import { dateTrigger } from '../lib/story_dates.mjs';
@@ -241,7 +241,7 @@ ${D.oneTime.map(o => `if = {\nlimit = {\n${gflag(o.flag)}\n${notGflag(`zin_gd_do
   // Step 4: the engine sync. Runs in the runner's scope (threat is read anywhere; add_named_threat needs a country).
   const threatStep = E.steps.map(([gap, threat], i) => `${i ? 'else_if' : 'if'} = {\nlimit = { check_variable = { zin_gd_gap > ${gap} } }\nevent_target:zin_world_threat_country = { add_named_threat = { threat = ${threat} name = zin_world_threat_gathering_dark } }\n}`).join('\n');
   effects.set('zin_world_pick_threat_country', `# The country behind the largest active source: Velkhar for the south, Zol for the north, Aenor for the court, council and envoys; else the runner.
-clear_global_event_target = zin_world_threat_country
+${clearGlobalTarget('zin_world_threat_country')}
 set_temp_variable = { zin_gd_court = global.zin_gd_src_court }
 add_to_temp_variable = { zin_gd_court = global.zin_gd_src_council }
 add_to_temp_variable = { zin_gd_court = global.zin_gd_src_envoys }

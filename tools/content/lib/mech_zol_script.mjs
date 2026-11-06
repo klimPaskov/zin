@@ -3,6 +3,7 @@
 // 24 October 2026, K4, K11, K29): the one being that comes forth in the War of the Last Crowns is Kusven, his most loyal servant, a
 // Great Spirit (docs/design/alternate_history.md section 9). Nothing here names a keeper of Furviatlon or what feeding is.
 import { dedent, list, num, call, takeArgs, dateTrigger } from './mech_court_lib.mjs';
+import { clearGlobalTarget } from './core.mjs';
 
 const rule = (r, o) => `has_game_rule = { rule = ${r} option = ${o} }`;
 const ge = (v, n) => `check_variable = { var = ${v} value = ${n} compare = greater_than_or_equals }`;
@@ -188,7 +189,7 @@ export function zolScripts(D, T) {
     while_loop_effect = {
     	limit = { check_variable = { zin_wi < zin_count } }
     	add_to_temp_variable = { zin_wi = 1 }
-    	clear_global_event_target = zin_zol_island_pick
+    	${clearGlobalTarget('zin_zol_island_pick')}
     	random_state = {
     		limit = {
     			zin_is_site_ocean_of_zol_island = yes
@@ -218,7 +219,7 @@ export function zolScripts(D, T) {
   // Raises one host at a muster site. zin_site: 1 Furviatlon, 2 Sodoloro, 3 a stirring island. The state needs its first province (zin_zol_first_province).
   effects.zin_zol_muster_one = dedent(`
     zin_zol_make_templates = yes
-    clear_global_event_target = zin_zol_muster_state
+    ${clearGlobalTarget('zin_zol_muster_state')}
     if = {
     	limit = { check_variable = { zin_site = 3 } }
     	random_owned_state = {
@@ -252,17 +253,20 @@ export function zolScripts(D, T) {
     }
     if = {
     	limit = { has_event_target = zin_zol_muster_state }
-    	set_temp_variable = { zin_prov = event_target:zin_zol_muster_state.zin_zol_first_province }
-    	meta_effect = {
-    		text = {
-    			create_unit = {
-    				division = "name = \\"The Deathless Host\\" division_template = \\"The Deathless Host\\" start_experience_factor = 0.2 start_equipment_factor = 1"
-    				owner = THIS
-    				prioritize_location = [P]
-    				allow_spawning_on_enemy_provs = no
+    	# create_unit runs from the muster state's scope (it logs "invalid scope state" in a country scope); PREV is Zol.
+    	event_target:zin_zol_muster_state = {
+    		set_temp_variable = { zin_prov = zin_zol_first_province }
+    		meta_effect = {
+    			text = {
+    				create_unit = {
+    					division = "name = \\"The Deathless Host\\" division_template = \\"The Deathless Host\\" start_experience_factor = 0.2 start_equipment_factor = 1"
+    					owner = PREV
+    					prioritize_location = [P]
+    					allow_spawning_on_enemy_provs = no
+    				}
     			}
+    			P = "[?zin_prov|0]"
     		}
-    		P = "[?zin_prov|0]"
     	}
     	add_manpower = ${D.manpowerPerHost}
     	add_equipment_to_stockpile = {
@@ -472,7 +476,7 @@ export function zolScripts(D, T) {
     # War on the Magical Lands realm with the most states next to a Zol-owned state. Scope: Zol.
     save_global_event_target_as = zin_zol_self
     set_temp_variable = { zin_best = 0 }
-    clear_global_event_target = zin_zol_edge
+    ${clearGlobalTarget('zin_zol_edge')}
     every_country = {
     	limit = { has_country_flag = zin_region_magical_lands }
     	set_temp_variable = { zin_edge = 0 }
@@ -543,7 +547,7 @@ export function zolScripts(D, T) {
     			traits = { ${K.traits.join(' ')} }
     		}
     		zin_zol_make_templates = yes
-    		clear_global_event_target = zin_zol_muster_state
+    		${clearGlobalTarget('zin_zol_muster_state')}
     		random_state = {
     			limit = {
     				zin_is_region_middle_lands = yes
@@ -559,17 +563,23 @@ export function zolScripts(D, T) {
     				save_global_event_target_as = zin_zol_muster_state
     			}
     		}
-    		set_temp_variable = { zin_prov = event_target:zin_zol_muster_state.zin_zol_first_province }
-    		meta_effect = {
-    			text = {
-    				create_unit = {
-    					division = "name = \\"${K.template}\\" division_template = \\"${K.template}\\" start_experience_factor = 0.5 start_equipment_factor = 1"
-    					owner = THIS
-    					prioritize_location = [P]
-    					allow_spawning_on_enemy_provs = no
+    		# Kusven's host is raised from the muster state's scope; PREV is Zol.
+    		if = {
+    			limit = { has_event_target = zin_zol_muster_state }
+    			event_target:zin_zol_muster_state = {
+    				set_temp_variable = { zin_prov = zin_zol_first_province }
+    				meta_effect = {
+    					text = {
+    						create_unit = {
+    							division = "name = \\"${K.template}\\" division_template = \\"${K.template}\\" start_experience_factor = 0.5 start_equipment_factor = 1"
+    							owner = PREV
+    							prioritize_location = [P]
+    							allow_spawning_on_enemy_provs = no
+    						}
+    					}
+    					P = "[?zin_prov|0]"
     				}
     			}
-    			P = "[?zin_prov|0]"
     		}
     		activate_mission = zin_zol_the_form_endures
     		set_variable = { zin_zol_manifest_cost = ${D.formCost.weeklyPower} }

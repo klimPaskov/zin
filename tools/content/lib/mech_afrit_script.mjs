@@ -3,6 +3,7 @@
 // Every effect hides its work while the secret holds and shows one mask-safe tooltip (text secrecy rule 3).
 import { dedent, list, num, call, takeArgs, dateTrigger } from './mech_court_lib.mjs';
 import { setStance } from './mech_aenor_script.mjs';
+import { clearGlobalTarget } from './core.mjs';
 
 const rule = (r, o) => `has_game_rule = { rule = ${r} option = ${o} }`;
 const ge = (v, n) => `check_variable = { var = ${v} value = ${n} compare = greater_than_or_equals }`;
@@ -252,7 +253,7 @@ export function afritScripts(D, T) {
       'if = {', 'limit = { check_variable = { zin_below < 1 } }', 'set_temp_variable = { zin_below = 6 }', '}',
       'set_temp_variable = { zin_sp_i = 0 }',
       'while_loop_effect = {', 'limit = { check_variable = { zin_sp_i < zin_count } }', 'add_to_temp_variable = { zin_sp_i = 1 }',
-      'set_temp_variable = { zin_sp_best = -1 }', 'clear_global_event_target = zin_afrit_spread_pick',
+      'set_temp_variable = { zin_sp_best = -1 }', clearGlobalTarget('zin_afrit_spread_pick'),
       'every_country = {',
       'limit = {', 'zin_afrit_can_deepen_foothold = yes', 'NOT = { has_country_flag = zin_afrit_spread_mark }', 'check_variable = { var = zin_footholds value = zin_min compare = greater_than_or_equals }', 'check_variable = { zin_footholds < zin_below }',
       'OR = {', 'check_variable = { zin_region = 0 }',
@@ -575,7 +576,7 @@ export function afritScripts(D, T) {
       'random_country = {', 'limit = { zin_afrit_rules_here = yes NOT = { zin_afrit_is_hub = yes } }', 'save_global_event_target_as = zin_afrit_left_realm', '}',
       'if = {', 'limit = { has_event_target = zin_afrit_left_realm }', 'event_target:zin_afrit_left_realm = {', 'remove_country_leader_role = { character = zin_aurevan ideology = zin_shadow_worship }', 'remove_country_leader_role = { character = zin_aurevan ideology = zin_light_sanctuary }', 'remove_ideas = zin_afrit_aurevan_away', '}', '}',
       'if = {', `limit = { NOT = { country_exists = ${HUB} } }`, 'every_state = {', `limit = { state = ${T.hubCapital} }`, 'owner = {', `release = ${HUB}`, '}', '}', '}',
-      'clear_global_event_target = zin_afrit_seat',
+      clearGlobalTarget('zin_afrit_seat'),
       'if = {', `limit = { country_exists = ${HUB} }`, `${HUB} = { save_global_event_target_as = zin_afrit_seat }`, '}',
       'else = {', 'set_temp_variable = { zin_fl_best = -1 }',
       'every_country = {', 'limit = { zin_afrit_eastern_candidate = yes has_capitulated = no }', 'if = {', 'limit = { check_variable = { zin_footholds > zin_fl_best } }', 'set_temp_variable = { zin_fl_best = zin_footholds }', 'save_global_event_target_as = zin_afrit_seat', '}', '}', '}',
@@ -590,7 +591,7 @@ export function afritScripts(D, T) {
     # Under the historical rule the two AI candidates with the highest footholds kneel at once (ties: the state count, then the engine's order).
     ${hidden(
       'set_temp_variable = { zin_kn_i = 0 }',
-      'while_loop_effect = {', 'limit = { check_variable = { zin_kn_i < 2 } }', 'add_to_temp_variable = { zin_kn_i = 1 }', 'set_temp_variable = { zin_kn_best = -1 }', 'clear_global_event_target = zin_afrit_kneel_pick',
+      'while_loop_effect = {', 'limit = { check_variable = { zin_kn_i < 2 } }', 'add_to_temp_variable = { zin_kn_i = 1 }', 'set_temp_variable = { zin_kn_best = -1 }', clearGlobalTarget('zin_afrit_kneel_pick'),
       'every_country = {', 'limit = {\nzin_afrit_eastern_candidate = yes\nis_ai = yes\nNOT = { has_country_flag = zin_afrit_eastern_client }\n}',
       'set_temp_variable = { zin_kn_score = zin_footholds }', 'multiply_temp_variable = { zin_kn_score = 100 }', 'add_to_temp_variable = { zin_kn_score = num_owned_states }',
       'if = {', 'limit = { check_variable = { zin_kn_score > zin_kn_best } }', 'set_temp_variable = { zin_kn_best = zin_kn_score }', 'save_global_event_target_as = zin_afrit_kneel_pick', '}', '}',
@@ -606,19 +607,20 @@ export function afritScripts(D, T) {
     # Creates zin_arg_divisions hosts of the Host of the East for the hub in the capital of the client with most states.
     ${takeArgs('divisions')}
     ${hidden(
-      'set_temp_variable = { zin_mx = 0 }', 'clear_global_event_target = zin_afrit_host_seat',
+      'set_temp_variable = { zin_mx = 0 }', clearGlobalTarget('zin_afrit_host_seat'),
       'every_country = {', 'limit = { has_country_flag = zin_afrit_eastern_client }', 'if = {', 'limit = { check_variable = { num_owned_states > zin_mx } }', 'set_temp_variable = { zin_mx = num_owned_states }', 'save_global_event_target_as = zin_afrit_host_seat', '}', '}',
       'if = {', 'limit = { has_event_target = zin_afrit_host_seat }', 'event_target:zin_afrit_host_seat = {', 'capital_scope = { save_event_target_as = zin_afrit_host_state }', '}',
       'if = {', `limit = { NOT = { has_template = "Host of the East" } }`, 'division_template = {', 'name = "Host of the East"', `division_names_group = ${T.hostGroup}`, 'regiments = {', 'zin_men_infantry = { x = 0 y = 0 }', 'zin_men_infantry = { x = 0 y = 1 }', 'zin_men_infantry = { x = 0 y = 2 }', 'zin_men_archers = { x = 1 y = 0 }', 'zin_men_camel_riders = { x = 1 y = 1 }', '}', '}', '}',
-      'set_temp_variable = { zin_prov = event_target:zin_afrit_host_state.zin_aenor_first_province }',
-      'meta_effect = {', 'text = {', 'create_unit = {', 'division = "name = \\"Host of the East\\" division_template = \\"Host of the East\\" start_experience_factor = 0.4 start_equipment_factor = 1"', 'owner = THIS', 'prioritize_location = [P]', 'allow_spawning_on_enemy_provs = no', 'count = [N]', '}', '}', 'P = "[?zin_prov|0]"', 'N = "[?zin_divisions|0]"', '}', '}',
+      // create_unit runs from the scope of the host's state (it logs "invalid scope state" in a country scope); PREV is the hub.
+      'event_target:zin_afrit_host_state = {', 'set_temp_variable = { zin_prov = zin_aenor_first_province }',
+      'meta_effect = {', 'text = {', 'create_unit = {', 'division = "name = \\"Host of the East\\" division_template = \\"Host of the East\\" start_experience_factor = 0.4 start_equipment_factor = 1"', 'owner = PREV', 'prioritize_location = [P]', 'allow_spawning_on_enemy_provs = no', 'count = [N]', '}', '}', 'P = "[?zin_prov|0]"', 'N = "[?zin_divisions|0]"', '}', '}', '}',
       'set_temp_variable = { zin_arg_value = 1 }', 'zin_world_add_gathering_dark = yes')}
     ${tt('zin_afrit_tt_host', 'The pilgrims of the East gather under one banner.')}`);
 
   effects.zin_afrit_wargoal_refuser = dedent(`
     # A war goal on the eastern refuser with the most states.
     ${hidden(
-      'set_temp_variable = { zin_mx = 0 }', 'clear_global_event_target = zin_afrit_refuser',
+      'set_temp_variable = { zin_mx = 0 }', clearGlobalTarget('zin_afrit_refuser'),
       'every_country = {', 'limit = {\nhas_country_flag = zin_afrit_refused_east\nNOT = { has_war_with = THIS }\n}', 'if = {', 'limit = { check_variable = { num_owned_states > zin_mx } }', 'set_temp_variable = { zin_mx = num_owned_states }', 'save_global_event_target_as = zin_afrit_refuser', '}', '}',
       'if = {', 'limit = { has_event_target = zin_afrit_refuser }', 'create_wargoal = { type = take_state target = event_target:zin_afrit_refuser }', '}')}
     ${tt('zin_afrit_tt_refuser', 'A letter is sent to the doubtful court.')}`);
@@ -756,7 +758,7 @@ export function afritScripts(D, T) {
     	limit = { check_variable = { zin_dc_i < 3 } }
     	add_to_temp_variable = { zin_dc_i = 1 }
     	set_temp_variable = { zin_dc_best = 0 }
-    	clear_global_event_target = zin_afrit_decay_pick
+    	${clearGlobalTarget('zin_afrit_decay_pick')}
     	every_country = {
     		limit = {
     			check_variable = { zin_footholds > 0 }
@@ -964,7 +966,7 @@ export function afritScripts(D, T) {
   effects.zin_afrit_resolve_seat = dedent(`
     # Role R02, Afrit's seat (SL-11): the Worshipdom while it exists, else the country that employs zin_aurevan, else the eastern client
     # with the most states. Saves the global event target zin_afrit_seat; nothing is saved when no country qualifies.
-    clear_global_event_target = zin_afrit_seat
+    ${clearGlobalTarget('zin_afrit_seat')}
     if = {
     	limit = { country_exists = ${HUB} }
     	${HUB} = { save_global_event_target_as = zin_afrit_seat }
@@ -1069,7 +1071,7 @@ export function afritScripts(D, T) {
     		remove_country_leader_role = { character = zin_aurevan ideology = zin_shadow_worship }
     		remove_country_leader_role = { character = zin_aurevan ideology = zin_light_sanctuary }
     	}
-    	clear_global_event_target = zin_afrit_refuge
+    	${clearGlobalTarget('zin_afrit_refuge')}
     	set_temp_variable = { zin_rf_best = 0 }
     	every_country = {
     		limit = {
@@ -1132,7 +1134,7 @@ export function afritScripts(D, T) {
     # K59 (Q-66): one month of the hunt for the false god in hiding. The hunter is the realm that holds the land where he was last seen,
     # else the heir's host.
     add_to_variable = { global.zin_afrit_hunt = ${D.hunt.monthly} }
-    clear_global_event_target = zin_afrit_hunter
+    ${clearGlobalTarget('zin_afrit_hunter')}
     if = {
     	limit = {
     		has_variable = global.zin_afrit_hide_state

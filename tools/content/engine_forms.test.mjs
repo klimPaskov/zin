@@ -148,7 +148,7 @@ test('country_token: var: and OVERLORD in a country field fail; the scoped form 
 });
 
 test('null_token and prose_header: a null value and a header line without # fail', () => {
-  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\tcreate_unit = { owner = THIS prioritize_location = null }\n}\n' }), ['null_token']);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\tcapital_scope = { create_unit = { owner = PREV prioritize_location = null } }\n}\n' }), ['null_token']);
   assert.deepEqual(rules({ 'common/on_actions/x.txt': '# Generated.\n# on_startup: the draws\nmarked as known. on_capitulation: a court.\non_actions = {\n}\n' }), ['prose_header']);
   assert.deepEqual(rules({ 'common/on_actions/x.txt': '# Generated.\n# on_startup: the draws\n# marked as known.\non_actions = {\n}\n' }), []);
 });
@@ -196,4 +196,32 @@ test('fleet_port: a fleet in a province with no naval_base in a state history fa
   const oob = p => `units = {\n\tfleet = {\n\t\tname = "F"\n\t\tnaval_base = ${p}\n\t\ttask_force = {\n\t\t\tname = "T"\n\t\t\tlocation = ${p}\n\t\t}\n\t}\n\tdivision = { name = "D" location = 2932 division_template = "x" }\n}\n`;
   assert.deepEqual(rules({ 'history/states/1-x.txt': state, 'history/units/AAA_world.txt': oob(2932) }), ['fleet_port', 'fleet_port']);
   assert.deepEqual(rules({ 'history/states/1-x.txt': state, 'history/units/AAA_world.txt': oob(2931) }), []);
+});
+
+test('create_unit_scope: create_unit in a country scope or a bare definition fails; a state id, capital_scope, a state iterator, a state target or a state variable passes', () => {
+  const eff = body => ({ 'common/scripted_effects/x.txt': `zin_x = {\n${body}\n}\n` });
+  const unit = 'create_unit = { division = "division_template = \\"H\\"" owner = PREV }';
+  // The logged form (events/zin_afrit_mechanic.txt: "create_unit -- invalid scope state"): a tag scope, and the scripted effect body itself.
+  assert.deepEqual(rules({ 'events/x.txt': `country_event = {\n\tid = x.1\n\timmediate = {\n\t\tWOR = { ${unit} }\n\t}\n}\n` }), ['create_unit_scope']);
+  assert.deepEqual(rules(eff(`\tif = { limit = { always = yes } ${unit} }`)), ['create_unit_scope']);
+  assert.deepEqual(rules(eff(`\tvar:global.zin_einar_host = { ${unit} }`)), ['create_unit_scope'], 'a variable never set to a state');
+  assert.deepEqual(rules(eff(`\trandom_list = { 50 = { ${unit} } 50 = { } }`)), ['create_unit_scope'], 'a random_list weight is not a state id');
+  assert.deepEqual(rules(eff(`\tcapital_scope = { save_event_target_as = zin_t }\n\tROOT = { save_event_target_as = zin_t }\n\tevent_target:zin_t = { ${unit} }`)), ['create_unit_scope'], 'a target also saved on a country');
+  assert.deepEqual(rules(eff(`\trandom_country = { capital_scope = { ${unit} } }`)), []);
+  assert.deepEqual(rules(eff(`\t123 = { for_loop_effect = { end = 2 ${unit} } }`)), []);
+  assert.deepEqual(rules(eff(`\trandom_owned_state = { limit = { is_coastal = yes } meta_effect = { text = { ${unit} } P = "1" } }`)), []);
+  assert.deepEqual(rules(eff(`\tevery_controlled_state = { save_event_target_as = zin_t }\n\tevent_target:zin_t = { ${unit} }`)), []);
+  assert.deepEqual(rules(eff(`\trandom_state = { set_temp_variable = { zin_where = THIS } }\n\tvar:zin_where = { ${unit} }`)), []);
+});
+
+test('unguarded_clear: a bare clear and the clear of a regular target fail; the guarded clear of a global target passes', async () => {
+  const { clearGlobalTarget } = await import('./lib/core.mjs');
+  const eff = body => ({ 'common/scripted_effects/x.txt': `zin_x = {\n${body}\n\trandom_country = { save_global_event_target_as = zin_pick }\n}\n` });
+  // The logged form (zin_world_schedule_tick: "Trying to remove undefined event target: zin_world_runner").
+  assert.deepEqual(rules(eff('\tclear_global_event_target = zin_pick')), ['unguarded_clear']);
+  assert.deepEqual(rules(eff('\tif = { limit = { NOT = { has_event_target = zin_pick } } clear_global_event_target = zin_pick }')), ['unguarded_clear'], 'a negated test is no guard');
+  assert.deepEqual(rules(eff('\tif = { limit = { has_event_target = zin_other } clear_global_event_target = zin_pick }')), ['unguarded_clear']);
+  assert.deepEqual(rules(eff(`\t${clearGlobalTarget('zin_pick')}`)), []);
+  assert.deepEqual(rules(eff('\tif = { limit = { has_event_target = zin_pick } event_target:zin_pick = { clr_country_flag = f } clear_global_event_target = zin_pick }')), []);
+  assert.deepEqual(rules({ 'common/scripted_effects/x.txt': 'zin_x = {\n\trandom_owned_state = { save_event_target_as = zin_muster }\n\tif = { limit = { has_event_target = zin_muster } clear_global_event_target = zin_muster }\n}\n' }), ['unguarded_clear'], 'a regular target cannot be cleared');
 });

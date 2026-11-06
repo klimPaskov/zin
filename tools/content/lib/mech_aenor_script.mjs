@@ -3,6 +3,7 @@
 // common/scripted_triggers/zin_aenor_court.txt and common/scripted_effects/zin_aenor_court.txt.
 // D is data/mech_aenor.json, T the tag table { aenor, hub, selen, dominions: [{...row, tag}] }.
 import { dedent, list, num, call, takeArgs, dateTrigger } from './mech_court_lib.mjs';
+import { clearGlobalTarget } from './core.mjs';
 import { IDEOLOGIES } from '../modules/ideologies.mjs';
 
 // Position of a stance in the foundation's list (modules/ideologies.mjs order); the code zin_politics_set_stance reads from zin_arg_stance.
@@ -117,7 +118,7 @@ export function aenorScripts(D, T) {
   // ---------------------------------------------------------------------------------------------------- effects: finding the realm
   effects.zin_aenor_find_parim_realm = dedent(`
     # Saves the global event target zin_aenor_parim_realm: the Aenor realm that controls Parim's state, else the original Aenor country.
-    clear_global_event_target = zin_aenor_parim_realm
+    ${clearGlobalTarget('zin_aenor_parim_realm')}
     every_state = {
     	limit = { zin_is_site_parim = yes }
     	controller = {
@@ -562,19 +563,18 @@ export function aenorScripts(D, T) {
     }`);
 
   // ---------------------------------------------------------------------------------------------------- Lost Cause
-  // A unit created in a state needs a province: the builder stores the first province of every Aenor state as the state variable
-  // zin_aenor_first_province (zin_aenor.1). The template is created on first use, in whichever realm raises the unit.
+  // A unit is created from the scope of its state (create_unit logs "invalid scope state" in a country scope), at the state's first province:
+  // the builder stores the first province of every Aenor state as the state variable zin_aenor_first_province (zin_aenor.1). The template
+  // is created on first use, in whichever realm raises the unit.
   const musterTemplate = (name, regiments) => list(
     `if = {`, `limit = { NOT = { has_template = "${name}" } }`, 'division_template = {', `name = "${name}"`, `division_names_group = ${T.hostGroup}`, 'regiments = {',
     regiments.map(([u, x, y]) => `${u} = { x = ${x} y = ${y} }`), '}', '}', '}');
   const musterUnit = (name, state, count, xp) => list(
-    'random_owned_state = {', `limit = { ${state} }`, 'save_event_target_as = zin_aenor_muster_state', '}',
-    'if = {', 'limit = { has_event_target = zin_aenor_muster_state }',
-    'set_temp_variable = { zin_prov = event_target:zin_aenor_muster_state.zin_aenor_first_province }',
+    'random_owned_state = {', `limit = { ${state} }`,
+    'set_temp_variable = { zin_prov = zin_aenor_first_province }',
     'meta_effect = {', 'text = {', 'create_unit = {',
     `division = "name = \\"${name}\\" division_template = \\"${name}\\" start_experience_factor = ${xp} start_equipment_factor = 1"`,
-    'owner = THIS', 'prioritize_location = [P]', 'allow_spawning_on_enemy_provs = no', `count = ${count}`, '}', '}', 'P = "[?zin_prov|0]"', '}', '}',
-    'clear_global_event_target = zin_aenor_muster_state');
+    'owner = PREV', 'prioritize_location = [P]', 'allow_spawning_on_enemy_provs = no', `count = ${count}`, '}', '}', 'P = "[?zin_prov|0]"', '}', '}');
   effects.zin_aenor_raise_frontier_company = list(
     '# One ranger brigade in a frontier state: a Lost Cause company (the decision pays 50 PP and 1,000 manpower).',
     musterTemplate('Frontier Company', [['zin_men_rangers', 0, 0], ['zin_men_rangers', 0, 1], ['zin_men_archers', 1, 0]]),
@@ -1186,7 +1186,7 @@ export function aenorScripts(D, T) {
   effects.zin_aenor_wargoal_on_parim_holder = dedent(`
     # A war goal against whoever controls Parim, unless it is an ally or a realm of Aenor. Scope: the Aenor realm.
     save_global_event_target_as = zin_aenor_wg_self
-    clear_global_event_target = zin_aenor_wg_target
+    ${clearGlobalTarget('zin_aenor_wg_target')}
     every_state = {
     	limit = { zin_is_site_parim = yes }
     	controller = {

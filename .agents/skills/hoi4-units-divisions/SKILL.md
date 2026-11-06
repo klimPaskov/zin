@@ -378,6 +378,7 @@ These follow the project rules in `CLAUDE.md`, which remain the authority:
 - `same_support_type` clashes make a second recon, engineer or similar support impossible to add to a template that already has one.
 - `add_units_to_division_template` adds only "if possible" (wiki): a full or out-of-range column likely adds nothing and gives no tooltip, so re-read the template after changing it in test.
 - `create_unit` for an owner that lacks the named template: expect no division; guard with `has_template`.
+- `create_unit` in a country scope: no division, and error.log reads "create_unit -- invalid scope state" (the documentation says any scope). Run it inside the state it fills (`capital_scope`, a state id, a state iterator or a state event target) and name the country as `owner = PREV`. Almost all installed calls (1,885 of about 1,900) are in a state scope.
 - `division_names_group` pointing to a missing group, or an `ordered` number repeated in a group: wrong or fallback names.
 - Treating the wiki numbers as current: the installed game is newer (Army HQ templates, regimental support, deployable generals). Prefer the installed files.
 

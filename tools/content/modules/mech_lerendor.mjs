@@ -379,8 +379,8 @@ ${AEN} = { has_defensive_war_with = PREV }
 }
 set_country_flag = zin_leren_called_against
 }
+# zin_leren_first_attacker is a regular event target: it ends with this effect chain (and the event it fires), so it is never cleared.
 event_target:zin_leren_first_attacker = { ${LER} = { country_event = { id = zin_leren.20 } } }
-clear_global_event_target = zin_leren_first_attacker
 }
 }
 # the war has come: the court decides for an AI Lerendor, a human is asked
