@@ -232,6 +232,27 @@ objectTypes = {
 	}
 
 	pdxmesh = {
+		name = "zin_yeti_band_mesh"
+		file = "gfx/models/units/zin/zin_yeti_band/zin_yeti_band.mesh"
+		meshsettings = {
+			name = "output_unwrapped.002"
+			index = 0
+			texture_diffuse = "zin_yeti_band_diffuse.dds"
+			texture_normal = "zin_yeti_band_normal.dds"
+			texture_specular = "zin_yeti_band_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_yeti_band_idle_animation" }
+		animation = { id = "move" type = "zin_yeti_band_move_animation" }
+		animation = { id = "attack" type = "zin_yeti_band_attack_animation" }
+		animation = { id = "defend" type = "zin_yeti_band_defend_animation" }
+		animation = { id = "retreat" type = "zin_yeti_band_retreat_animation" }
+		animation = { id = "death" type = "zin_yeti_band_death_animation" }
+		animation = { id = "support_attack" type = "zin_yeti_band_attack_animation" }
+		animation = { id = "training" type = "zin_yeti_band_idle_animation" }
+	}
+
+	pdxmesh = {
 		name = "zin_men_knights_rider_mesh"
 		file = "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider.mesh"
 		meshsettings = {
