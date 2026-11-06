@@ -90,6 +90,9 @@ export const RELIEF = Object.freeze({ painted: { falloffPx: 24 } });
 /** Lake province area (M5): above the Hot Lake (26,193 px), so every drawn lake, the Great Lake too, is one province;
  * the tool's cap at 5,120 x 2,560 is (2,560 / 14)^2, about 33,400. */
 export const LAKE_AREA = 27000;
+/** The colour map's look (4.10.0): the calibrated profile, class colours varied by noise, hillshade and wetness as the base
+ * game's are, instead of the legacy flat tint per kind (MAP_COLORMAP_RANGE). */
+export const LOOK = 'vanilla-temperate';
 export const W = 5120, H = 2560;
 
 /** Lettering and seam detection (scan pixels of the 17,520 x 12,720 scan; see the header, step 2). */
@@ -1495,7 +1498,7 @@ export function paletteCall(edge = EDGE.wanted) {
         edge: { ...edge },
         reference: { imagePath: CALL_PATHS.picture, palette: paletteKinds().map(k => ({ kind: k.kind, color: { ...k.color } })), paletteMatch: 'exact', fit: 'frame' },
         geographyPath: CALL_PATHS.geography,
-        ...(toolAtLeast('4.10.0') ? { relief: { painted: { ...RELIEF.painted } }, partitionTuning: { lakeArea: LAKE_AREA } } : {}),
+        ...(toolAtLeast('4.10.0') ? { relief: { painted: { ...RELIEF.painted } }, partitionTuning: { lakeArea: LAKE_AREA }, look: LOOK } : {}),
       }],
     },
   };

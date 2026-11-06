@@ -494,7 +494,7 @@ test('the release gate: impassable areas, painted relief, pass notches and one-p
     assert.equal(op.partitionTuning, undefined);
     assert.ok(!paletteKinds().some(p => p.kind === 'impassable_mountain'));
   } else {
-    assert.ok(op.relief.painted && op.partitionTuning.lakeArea > 26193);
+    assert.ok(op.relief.painted && op.partitionTuning.lakeArea > 26193 && op.look === 'vanilla-temperate');
     assert.ok(paletteKinds().some(p => p.kind === 'impassable_mountain'));
   }
 });
