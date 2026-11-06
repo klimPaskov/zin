@@ -148,6 +148,27 @@ objectTypes = {
 	}
 
 	pdxmesh = {
+		name = "zin_elves_riders_mesh"
+		file = "gfx/models/units/zin/zin_elves_riders/zin_elves_riders.mesh"
+		meshsettings = {
+			name = "output_unwrapped.002"
+			index = 0
+			texture_diffuse = "zin_elves_riders_diffuse.dds"
+			texture_normal = "zin_elves_riders_normal.dds"
+			texture_specular = "zin_elves_riders_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_elves_riders_idle_animation" }
+		animation = { id = "move" type = "zin_elves_riders_move_animation" }
+		animation = { id = "attack" type = "zin_elves_riders_attack_animation" }
+		animation = { id = "defend" type = "zin_elves_riders_defend_animation" }
+		animation = { id = "retreat" type = "zin_elves_riders_retreat_animation" }
+		animation = { id = "death" type = "zin_elves_riders_death_animation" }
+		animation = { id = "support_attack" type = "zin_elves_riders_attack_animation" }
+		animation = { id = "training" type = "zin_elves_riders_idle_animation" }
+	}
+
+	pdxmesh = {
 		name = "zin_men_knights_rider_mesh"
 		file = "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider.mesh"
 		meshsettings = {
@@ -166,5 +187,26 @@ objectTypes = {
 		animation = { id = "death" type = "zin_men_knights_rider_death_animation" }
 		animation = { id = "support_attack" type = "zin_men_knights_rider_attack_animation" }
 		animation = { id = "training" type = "zin_men_knights_rider_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "zin_elves_riders_rider_mesh"
+		file = "gfx/models/units/zin/zin_elves_riders/zin_elves_riders_rider.mesh"
+		meshsettings = {
+			name = "output_unwrapped.002"
+			index = 0
+			texture_diffuse = "zin_elves_riders_rider_diffuse.dds"
+			texture_normal = "zin_elves_riders_rider_normal.dds"
+			texture_specular = "zin_elves_riders_rider_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_elves_riders_rider_idle_animation" }
+		animation = { id = "move" type = "zin_elves_riders_rider_move_animation" }
+		animation = { id = "attack" type = "zin_elves_riders_rider_attack_animation" }
+		animation = { id = "defend" type = "zin_elves_riders_rider_defend_animation" }
+		animation = { id = "retreat" type = "zin_elves_riders_rider_retreat_animation" }
+		animation = { id = "death" type = "zin_elves_riders_rider_death_animation" }
+		animation = { id = "support_attack" type = "zin_elves_riders_rider_attack_animation" }
+		animation = { id = "training" type = "zin_elves_riders_rider_idle_animation" }
 	}
 }

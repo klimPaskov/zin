@@ -10,7 +10,8 @@
     "zin_the_dead_revenant": 1,
     "zin_trolls_brute": 1.6,
     "zin_men_knights": 1.1,
-    "zin_elves_archers": 1
+    "zin_elves_archers": 1,
+    "zin_elves_riders": 1
   },
   "units": {
     "zin_men_levy": {
@@ -99,10 +100,15 @@
       "own": true
     },
     "zin_elves_riders": {
-      "asset": "zin_elves_warden",
+      "asset": "zin_elves_riders",
       "height": 1,
-      "own": false,
-      "note": "the rider's mount model is missing"
+      "own": true,
+      "rider": {
+        "asset": "zin_elves_riders_rider",
+        "node": "Saddle_Node",
+        "scale": 0.8
+      },
+      "note": "the steed carries the rider at its Saddle_Node, as the knights do; the steed mesh is sized to vanilla cavalry_horse on the map at entity scale 0.8"
     },
     "zin_elves_rangers": {
       "asset": "zin_elves_warden",
