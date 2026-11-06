@@ -72,8 +72,8 @@ export function workingSize(doc) {
   for (const s of doc.sheets) { const [a, b, , d, e] = affineOf(s); w = Math.max(w, Math.hypot(a * W, d * H)); h = Math.max(h, Math.hypot(b * W, e * H)); }
   return { width: Math.ceil(w), height: Math.ceil(h) };
 }
-/** World picture (RGB) and owner sheet index per pixel (255 none) of a sheets document over a working picture. */
-export function warp(doc, picture) {
+/** Owner sheet index per world pixel (255 none): the highest-order sheet whose box and clip hold the pixel centre. */
+export function sheetOwner(doc) {
   const owner = new Uint8Array(W * H).fill(255);
   const order = doc.sheets.map((s, k) => ({ s, k })).sort((p, q) => q.s.order - p.s.order || p.k - q.k);
   for (const { s, k } of order) {
@@ -83,6 +83,11 @@ export function warp(doc, picture) {
     if (s.clip) { const c = fillRings([s.clip.map(p => apply(f, p))], new Uint8Array(W * H)); for (let i = 0; i < m.length; i++) m[i] &= c[i]; }
     for (let i = 0; i < m.length; i++) if (m[i] && owner[i] === 255) owner[i] = k;
   }
+  return owner;
+}
+/** World picture (RGB) and owner sheet index per pixel (255 none) of a sheets document over a working picture. */
+export function warp(doc, picture) {
+  const owner = sheetOwner(doc);
   const rgb = Buffer.alloc(W * H * 3);
   const inv = doc.sheets.map(s => invert(affineOf(s)));
   const { data, width: pw, height: ph } = picture;
