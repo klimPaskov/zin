@@ -67,18 +67,6 @@ export function insertFirst(text, name, block) {
   return text.slice(0, m.index + m[1].length) + '\n' + block.replace(/\s+$/, '') + text.slice(m.index + m[1].length);
 }
 
-// Wraps the element `name` in a new clipping container `wrapper` that takes the element's place: the container gets `position` and
-// `size`, the element moves to the container's corner. A list or grid then shows only what fits the container (the engine fills such grids
-// with every entry it has). Throws when the element is missing.
-export function wrapElement(text, name, wrapper, position, size) {
-  const b = elementBlock(text, name);
-  if (!b) throw new Error(`military ui: no element ${name}`);
-  const inner = replaceElementKey(text.slice(b.start, b.end), name, 'position', '{ x = 0 y = 0 }', true).replace(/^/gm, '\t');
-  const box = [`${b.indent}containerWindowType = {`, `${b.indent}\tname = "${wrapper}"`, `${b.indent}\tposition = ${position}`, `${b.indent}\tsize = ${size}`,
-    `${b.indent}\tclipping = yes`, inner, `${b.indent}}`].join('\n');
-  return text.slice(0, b.start) + box + text.slice(b.end);
-}
-
 // The whole block of the first element named `name` (from the line that opens it to its closing brace), with its indent; null when missing.
 function elementBlock(text, name, from = 0) {
   const m = new RegExp(`\\n[\\t ]*name\\s*=\\s*"${name}"`, 'g');
@@ -115,7 +103,6 @@ export function militaryOverrides(spec = loadMilitaryUi(), chancery = loadChance
     for (const [name, values] of Object.entries(o.raw ?? {})) for (const [k, v] of Object.entries(values)) text = replaceElementKey(text, name, k, v, true);
     for (const ins of o.insert ?? []) text = insertFirst(text, ins.container, ins.lines.join('\n'));
     for (const c of o.copy ?? []) text = copyElement(text, c.container, c.after, c.from, c.name);
-    for (const w of o.wrap ?? []) text = wrapElement(text, w.element, w.name, w.position, w.size);
     // Placeholder texts the engine overwrites at run time are not localisation keys, and template sprites the engine replaces take the mod's
     // blank, never the engine fallback (asset check FALLBACK_HIT), as in modules/ui_research.mjs.
     for (const t of o.placeholderTexts ?? []) {

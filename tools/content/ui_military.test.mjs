@@ -25,7 +25,7 @@ test('the intelligence overrides are on the closed list, keep every vanilla elem
   const targets = new Set([...Object.values(chancery.swaps), ...Object.values(spec.swaps)]);
   for (const [rel, text] of files) {
     assert.ok(OVERRIDE_FILES.includes(rel), `${rel} is on the closed list`);
-    const o = spec.overrides[rel], added = new Set([...(o.copy ?? []).map(c => c.name), ...(o.insert ?? []).flatMap(i => i.names), ...(o.wrap ?? []).map(w => w.name)]);
+    const o = spec.overrides[rel], added = new Set([...(o.copy ?? []).map(c => c.name), ...(o.insert ?? []).flatMap(i => i.names)]);
     assert.deepEqual(names(text).filter(n => !added.has(n)), names(readFileSync(`${GAME}/${rel}`, 'latin1')), `${rel} keeps every element name in order`);
     for (const s of targets) if (text.includes(`"${s}"`)) assert.ok(defined.has(s), `${s} is defined`);
     if (spec.overrides[rel].windows?.length === 0) continue;
