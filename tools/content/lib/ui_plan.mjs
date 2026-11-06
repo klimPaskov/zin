@@ -175,6 +175,10 @@ export const OVERRIDE_FILES = [
   'interface/countryintelligenceagencyview.gui', 'interface/countryintelledger.gui',
   // modules/ui_military.mjs: the officer corps view stays vanilla except the glow its air force academy slot lacks (data/ui/military_ui.json).
   'interface/countryofficercorpview.gui',
+  // Window repairs (owner review, 6 November 2026; modules/ui_military.mjs): the trade view's land filters fit their box; the doctrine view's
+  // folder tabs fit their labels, lie on a Chronicle band and show the three folders a realm uses; the Great Fairs overview panel draws a
+  // painted fair (data/ui/military_ui.json `pictures`) instead of an empty cloth plate.
+  'interface/countrytradeview.gui', 'interface/doctrines/doctrines_view.gui', 'interface/international_market/countryinternationalmarketview.gui',
 ];
 export const WRITERS = ['reskin', 'presentation', 'cursors', 'minimap'];
 export const MINIMAP_TEXTURES = new Set(['gfx/minimap/minimap.dds', 'gfx/interface/minimap.dds']);
@@ -451,7 +455,15 @@ const SPECIFIC = [
   [/^gfx\/interface\/techtree\/techtree_stripes\.dds$/, 'research_production', 'ui-research', 'stripes', 'cover'],
   [/^gfx\/interface\/research_line_bg\.dds$/, 'research_production', 'ui-research', 'line_plate', 'cover'],
   [/^gfx\/interface\/tech_bonus\.dds$/, 'research_production', 'ui-research', 'queue_plate', 'cover'],
-  [/^gfx\/interface\/empty_research_slot_glow\.dds$/, 'research_production', 'ui-research', 'slot_glow', 'cover'],
+  // An empty study slot: the selected Chronicle row plate (slate with a bright bronze line), crisp at the slot's own size. The round glow
+  // cell stretched over the slot read as a blurred grey pill (owner review, 6 November 2026).
+  [/^gfx\/interface\/empty_research_slot_glow\.dds$/, 'research_production', 'ui-chrome-chronicle', 'entry_selected', 'frame_tile', 'cell'],
+  // The sub-doctrine slot of a doctrine track: a Chronicle card (slate with an inlaid bronze line) in every state. Vanilla's keyhole outline
+  // filled with the iron button face read as a black silhouette with no edge (owner review, 6 November 2026).
+  [/^gfx\/interface\/doctrines\/ui\/subdoctrine_button_and_text_frame\.dds$/, 'research_production', 'ui-chrome-chronicle', ['section', 'entry_selected', 'inset', 'body'], 'frame_tile', 'cell'],
+  // The label plate of each recruitment priority row: the woad inset, not the madder title cloth, which belongs to window titles only
+  // (design system §1.2; owner review, 6 November 2026: red label plates).
+  [/^gfx\/interface\/deploy_priority_title_bg\.dds$/, 'research_production', 'ui-chrome-banner-hall', 'inset', 'frame_tile', 'shape'],
   [/^gfx\/interface\/onmap_unit_counter(_empty)?\.dds$/, 'military', 'ui-military', 'counter_plate', 'cover'],
   [/^gfx\/interface\/onmap_unit_counter_selected\.dds$/, 'military', 'ui-military', 'counter_plate_selected', 'cover'],
   [/^gfx\/interface\/unitcontrol\/army_group_group_bg\.dds$/, 'military', 'ui-military', 'group_plate', 'cover'],

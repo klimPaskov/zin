@@ -14,10 +14,11 @@ import { cutSheet, doctrineArtKeys, assertDoctrineArtComplete, SIZE, loadDoctrin
 const here = path.dirname(fileURLToPath(import.meta.url));
 const doctrines = JSON.parse(readFileSync(path.join(here, 'data/technologies_doctrines.json'), 'utf8'));
 
-// The sprite set the doctrine writer uses (technologies.mjs): medium icons, track bg and icon, folder ledger, tab and decor.
+// The sprite set the doctrine art cuts (technologies.mjs): medium icons, track icons, folder ledger, tab and decor. The track
+// backgrounds are the one Chronicle track plate of modules/ui_research.mjs, not doctrine art.
 function expectedKeys(d) {
   const keys = [...d.grand.map(g => g.key), ...d.subs.map(s => s.key), d.hidden.key];
-  for (const t of d.tracks) keys.push(`${t.key}_bg`, `${t.key}_icon`);
+  for (const t of d.tracks) keys.push(`${t.key}_icon`);
   for (const f of d.folders) keys.push(`${f.key}_ledger`, `${f.key}_tab`, `decor_${f.key}`);
   return keys;
 }
@@ -27,7 +28,7 @@ test('the cell map names every doctrine sprite exactly once', async () => {
   const keys = doctrineArtKeys(cells);
   assert.equal(new Set(keys).size, keys.length, 'a key appears twice in the cell map');
   assert.deepEqual([...keys].sort(), [...expectedKeys(doctrines)].sort());
-  assert.equal(keys.length, 86);
+  assert.equal(keys.length, 75);
 });
 
 test('the cell map sheet counts match their key lists', async () => {

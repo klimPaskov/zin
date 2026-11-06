@@ -12,8 +12,11 @@
 // typewriter face, which the C2 colours make dark reading ink, on paper). The officer corps view is the vanilla file with one element added: the
 // glow of the air force academy slot, which the engine binds by name and vanilla's layout lacks (`copy` in data/ui/military_ui.json).
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { GAME } from '../lib/paths.mjs';
+import sharp from 'sharp';
+import { GAME, rawFile } from '../lib/paths.mjs';
+import { dds, fromRaw } from '../lib/raster.mjs';
 import { swapSpriteNames, loadChancery } from './ui_chancery.mjs';
 
 export const MILITARY_UI_FILE = fileURLToPath(new URL('../data/ui/military_ui.json', import.meta.url));
@@ -27,26 +30,53 @@ function ownEnd(text, from) {
   return text.length;
 }
 
-// Adds `key = value` to the own lines of the first element named `name` (right after its name line); throws when the element is missing
-// or already sets the key.
-export function setElementKey(text, name, key, value) {
-  const re = new RegExp(`(\\n([\\t ]*)name\\s*=\\s*"${name}"[^\\n]*)`);
-  const m = re.exec(text);
+// The name line of an element: `name` is its name, or `name#n` for the n-th element of that name in file order (1 for the first).
+function nameLine(text, name) {
+  const [base, nth = '1'] = name.split('#');
+  const re = new RegExp(`(\\n([\\t ]*)name\\s*=\\s*"${base}"[^\\n]*)`, 'g');
+  let m = null;
+  for (let i = 0; i < Number(nth); i++) if (!(m = re.exec(text))) break;
   if (!m) throw new Error(`military ui: no element ${name}`);
+  return m;
+}
+
+// Adds `key = value` to the own lines of the element `name` (right after its name line); throws when the element is missing or already
+// sets the key.
+export function setElementKey(text, name, key, value) {
+  const m = nameLine(text, name);
   const own = text.slice(m.index, ownEnd(text, m.index));
   if (new RegExp(`\\n\\s*${key}\\s*=`).test(own)) throw new Error(`military ui: ${name} already sets ${key}`);
   return text.slice(0, m.index) + `${m[1]}\n${m[2]}${key} = "${value}"` + text.slice(m.index + m[1].length);
 }
 
-// Replaces the value of `key` in the own lines of the first element named `name`; throws when the element or the key is missing.
-export function replaceElementKey(text, name, key, value) {
-  const m = new RegExp(`\\n[\\t ]*name\\s*=\\s*"${name}"`).exec(text);
-  if (!m) throw new Error(`military ui: no element ${name}`);
+// Replaces the value of `key` in the own lines of the element `name`, quoted (`raw` false) or as written (`raw` true: a number, a bare word
+// or a whole `{ ... }` block such as a position or a size); throws when the element or the key is missing.
+export function replaceElementKey(text, name, key, value, raw = false) {
+  const m = nameLine(text, name);
   const own = text.slice(m.index, ownEnd(text, m.index));
-  const k = new RegExp(`(\\n[\\t ]*${key}\\s*=\\s*)("[^"]*"|\\S+)`).exec(own);
+  const k = new RegExp(`(\\n[\\t ]*${key}\\s*=\\s*)("[^"]*"|\\{[^{}]*\\}|[^\\s{]+)`).exec(own);
   if (!k) throw new Error(`military ui: ${name} sets no ${key}`);
   const at = m.index + k.index;
-  return text.slice(0, at) + k[1] + `"${value}"` + text.slice(at + k[0].length);
+  return text.slice(0, at) + k[1] + (raw ? value : `"${value}"`) + text.slice(at + k[0].length);
+}
+
+// Inserts `block` (whole elements, already indented) right after the name line of the container `name`: drawn first, under its other
+// children. Throws when the container is missing.
+export function insertFirst(text, name, block) {
+  const m = nameLine(text, name);
+  return text.slice(0, m.index + m[1].length) + '\n' + block.replace(/\s+$/, '') + text.slice(m.index + m[1].length);
+}
+
+// Wraps the element `name` in a new clipping container `wrapper` that takes the element's place: the container gets `position` and
+// `size`, the element moves to the container's corner. A list or grid then shows only what fits the container (the engine fills such grids
+// with every entry it has). Throws when the element is missing.
+export function wrapElement(text, name, wrapper, position, size) {
+  const b = elementBlock(text, name);
+  if (!b) throw new Error(`military ui: no element ${name}`);
+  const inner = replaceElementKey(text.slice(b.start, b.end), name, 'position', '{ x = 0 y = 0 }', true).replace(/^/gm, '\t');
+  const box = [`${b.indent}containerWindowType = {`, `${b.indent}\tname = "${wrapper}"`, `${b.indent}\tposition = ${position}`, `${b.indent}\tsize = ${size}`,
+    `${b.indent}\tclipping = yes`, inner, `${b.indent}}`].join('\n');
+  return text.slice(0, b.start) + box + text.slice(b.end);
 }
 
 // The whole block of the first element named `name` (from the line that opens it to its closing brace), with its indent; null when missing.
@@ -82,7 +112,10 @@ export function militaryOverrides(spec = loadMilitaryUi(), chancery = loadChance
     let text = r.text;
     for (const [name, values] of Object.entries(o.set ?? {})) for (const [k, v] of Object.entries(values)) text = setElementKey(text, name, k, v);
     for (const [name, values] of Object.entries(o.replace ?? {})) for (const [k, v] of Object.entries(values)) text = replaceElementKey(text, name, k, v);
+    for (const [name, values] of Object.entries(o.raw ?? {})) for (const [k, v] of Object.entries(values)) text = replaceElementKey(text, name, k, v, true);
+    for (const ins of o.insert ?? []) text = insertFirst(text, ins.container, ins.lines.join('\n'));
     for (const c of o.copy ?? []) text = copyElement(text, c.container, c.after, c.from, c.name);
+    for (const w of o.wrap ?? []) text = wrapElement(text, w.element, w.name, w.position, w.size);
     // Placeholder texts the engine overwrites at run time are not localisation keys, and template sprites the engine replaces take the mod's
     // blank, never the engine fallback (asset check FALLBACK_HIT), as in modules/ui_research.mjs.
     for (const t of o.placeholderTexts ?? []) {
@@ -101,8 +134,45 @@ export function militaryOverrides(spec = loadMilitaryUi(), chancery = loadChance
   return { files, counts };
 }
 
-export function buildMilitaryUi(staged, { spec = loadMilitaryUi(), read } = {}) {
+// Window pictures (data/ui/military_ui.json `pictures`): a generated picture fitted to a vanilla slot by slicing and resizing only. The source
+// keeps its left part (`keep`, the picture) and its right edge (`tail`, the hem) and repeats the plain cloth between them (`fill`) until the
+// whole has the slot's aspect, then is resized to the slot; a picture with no `fill` is only resized. Nothing is painted. Each picture is a sprite of interface/zin_windows.gfx, drawn by
+// the override that swaps the vanilla sprite for it.
+export async function windowPicture(bytes, p) {
+  const [W, H] = p.size;
+  // A picture already at the slot's aspect is only resized.
+  if (!p.fill) return dds(fromRaw((await sharp(bytes).resize(W, H, { fit: 'fill', kernel: 'lanczos3' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true })).data, W, H));
+  const meta = await sharp(bytes).metadata(), h = meta.height, need = Math.round(h * W / H);
+  const part = ([a, b]) => sharp(bytes).extract({ left: a, top: 0, width: b - a, height: h }).png().toBuffer();
+  const keep = await part(p.keep), fill = await part(p.fill), tail = await part(p.tail);
+  const fillW = p.fill[1] - p.fill[0], room = need - (p.keep[1] - p.keep[0]) - (p.tail[1] - p.tail[0]);
+  if (room < 0) throw new Error(`military ui: ${p.sprite} keeps more than the slot's width`);
+  const parts = [{ input: keep, left: 0, top: 0 }];
+  for (let x = 0; x < room; x += fillW) parts.push({ input: x + fillW > room ? await sharp(fill).extract({ left: 0, top: 0, width: room - x, height: h }).png().toBuffer() : fill, left: p.keep[1] - p.keep[0] + x, top: 0 });
+  parts.push({ input: tail, left: need - (p.tail[1] - p.tail[0]), top: 0 });
+  const wide = await sharp({ create: { width: need, height: h, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 1 } } }).composite(parts).png().toBuffer();
+  const { data } = await sharp(wide).resize(W, H, { fit: 'fill', kernel: 'lanczos3' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  return dds(fromRaw(data, W, H));
+}
+
+const pictureGfx = pictures => `# interface/zin_windows.gfx: generated by the ZIN content builder (modules/ui_military.mjs). Window pictures fitted from generated art.\nspriteTypes = {\n${pictures.map(p => `\tspriteType = {\n\t\tname = "${p.sprite}"\n\t\ttexturefile = "${p.texture}"\n\t}`).join('\n')}\n}\n`;
+
+export async function buildMilitaryUi(staged, { spec = loadMilitaryUi(), read, rawPath = rawFile } = {}) {
   const { files, counts } = militaryOverrides(spec, loadChancery(), read);
   for (const [rel, text] of files) staged.add(rel, Buffer.from(text, 'latin1'));
-  return { overrides: [...files.keys()], swapCounts: counts, counts: { overrides: files.size } };
+  const pictures = spec.pictures ?? [], manifest = [];
+  for (const p of pictures) {
+    const bytes = readFileSync(rawPath(p.art));
+    const sha = createHash('sha256').update(bytes).digest('hex');
+    if (sha !== p.sha256) throw new Error(`military ui: ${p.art} is not the accepted picture (sha256 ${sha})`);
+    const data = await windowPicture(bytes, p);
+    staged.add(p.texture, data);
+    const ops = p.fill ? [`keep x ${p.keep[0]} to ${p.keep[1]}`, `repeat x ${p.fill[0]} to ${p.fill[1]} to the slot's aspect`, `keep x ${p.tail[0]} to ${p.tail[1]}`, `lanczos3 ${p.size[0]}x${p.size[1]}`] : [`lanczos3 ${p.size[0]}x${p.size[1]}`];
+    manifest.push({ out: p.texture, sprite: p.sprite, source: `art/source/${p.art}`, sourceSha256: sha, ops, size: p.size, sha256: createHash('sha256').update(data).digest('hex') });
+  }
+  if (pictures.length) {
+    staged.text('interface/zin_windows.gfx', pictureGfx(pictures));
+    staged.add('art/source/windows_manifest.json', Buffer.from(JSON.stringify({ generator: 'tools/content/modules/ui_military.mjs', files: manifest.sort((a, b) => a.out.localeCompare(b.out, 'en')) }, null, 1) + '\n'));
+  }
+  return { overrides: [...files.keys()], swapCounts: counts, counts: { overrides: files.size, pictures: pictures.length } };
 }

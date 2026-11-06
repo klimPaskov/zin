@@ -46,7 +46,8 @@ test('The overrides keep every vanilla element name, swap only the listed sprite
   for (const [file, o] of Object.entries(spec.overrides)) {
     assert(OVERRIDE_FILES.includes(file), `${file} is on the closed list`);
     const installed = readFileSync(`${GAME}/${file}`, 'latin1'), out = overrideText(installed, o, file);
-    assert.deepEqual([...names(out)].sort(), [...names(installed)].sort(), `${file} keeps its names`);
+    const added = new Set((o.insert ?? []).flatMap(i => i.names));
+    assert.deepEqual([...names(out)].filter(n => !added.has(n)).sort(), [...names(installed)].sort(), `${file} keeps its names`);
     for (const from of Object.keys(o.sprites)) {
       const [a, b] = [new RegExp(`"${from}"`, 'g'), new RegExp(`"${from}"`, 'g')];
       assert((installed.match(a) ?? []).length > (out.match(b) ?? []).length, `${file}: ${from} is swapped inside the window`);

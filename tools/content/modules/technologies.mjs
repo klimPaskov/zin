@@ -985,7 +985,9 @@ export async function buildTechnologies(staged, ctx) {
   const d = model.doctrines;
   for (const g of d.grand) dEntries.push([`GFX_${g.key}_medium`, doctrineTex(g.key)]);
   for (const s of [...d.subs, d.hidden]) dEntries.push([`GFX_${s.key}_medium`, doctrineTex(s.key)]);
-  for (const t of d.tracks) dEntries.push([`GFX_${t.key}_bg`, doctrineTex(`${t.key}_bg`)], [`GFX_${t.key}_icon`, doctrineTex(`${t.key}_icon`)]);
+  // Every track lies on the one Chronicle track plate cut by modules/ui_research.mjs (data/ui/research_ui.json GFX_zin_doctrine_track_plate):
+  // the doctrine view keeps one material, and a track's identity is its icon and name.
+  for (const t of d.tracks) dEntries.push([`GFX_${t.key}_bg`, 'gfx/interface/zin/research/doctrine_track_plate.dds'], [`GFX_${t.key}_icon`, doctrineTex(`${t.key}_icon`)]);
   for (const f of d.folders) dEntries.push([`GFX_zin_doctrine_${f.key}_ledger`, doctrineTex(`${f.key}_ledger`)], [`GFX_zin_doctrine_${f.key}_tab`, doctrineTex(`${f.key}_tab`)], [`GFX_zin_doctrine_decor_${f.key}`, doctrineTex(`decor_${f.key}`)]);
   assertDoctrineArtComplete(doctrineCells, doctrineShipped);
   staged.text('interface/zin_doctrines.gfx', spriteFile('Doctrine icons, track art and folder tabs.', dEntries.sort(([a], [b]) => a.localeCompare(b, 'en'))));

@@ -23,6 +23,7 @@ import { GAME, rawFile, provenanceFile } from '../lib/paths.mjs';
 import { runFit, loadImage, makeImg } from '../lib/fit.mjs';
 import { dds, fromRaw } from '../lib/raster.mjs';
 import { findRegionsAdaptive } from '../lib/sheets.mjs';
+import { insertFirst } from './ui_military.mjs';
 import { acceptance } from './presentation.mjs';
 import { readSheetCells, loadSheets, SHEET_RAW_DIR } from './ui_reskin.mjs';
 
@@ -183,6 +184,8 @@ export function overrideText(installed, o, file) {
     text = text.slice(0, a) + part + text.slice(b);
   }
   for (const [name, values] of Object.entries(o.fonts ?? {})) text = setOwn(text, name, values);
+  // Elements added first in a container (a picture under a list), as in modules/ui_military.mjs.
+  for (const ins of o.insert ?? []) text = insertFirst(text, ins.container, ins.lines.join('\n'));
   // Placeholder texts the engine overwrites at run time are not localisation keys: emptied (as the technology tree writer does).
   for (const t of o.placeholderTexts ?? []) {
     const re = new RegExp(`(\\btext\\s*=\\s*)"${t}"`, 'g');

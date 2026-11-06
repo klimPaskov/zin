@@ -663,7 +663,7 @@ test('the committed reskin table, sheets and inventory agree with each other', (
   const problems = validateReskin({ inventory: inv, reskin: table, sheets });
   assert.equal(problems.length, 0, JSON.stringify(problems.slice(0, 5)));
   assert.equal(table.rows.length, inv.sprites.length); assert.equal(inv.header.counts.sprites, inv.sprites.length);
-  assert.equal(inv.header.game.version, '1.19.4.1'); assert.ok(inv.sprites.length > 30000);
+  assert.equal(inv.header.game.version, '1.19.4.2'); assert.ok(inv.sprites.length > 30000);
   const d = summarize(table).dispositions; assert.ok(d.R > 3000 && d.U > 20000 && d.O === 13 && !d.D && !d.Z);
   for (const [id, s] of sheets) assert.deepEqual(validateSheet(s), [], id);
   const used = new Set(table.rows.filter(r => r.disposition === 'R').flatMap(r => [].concat(r.sheet ?? []))); assert.deepEqual([...used].filter(x => !sheets.has(x)), [], 'every used sheet exists');

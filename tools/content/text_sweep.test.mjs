@@ -601,7 +601,7 @@ test('data: the family table lists the 96 swept files in 23 families, each data 
     if (table.families[name].gate !== 'off') assert(d, `${name} has gate ${table.families[name].gate} and no data`);
     if (d) assert(Object.keys(d.lit).length + d.rows.length + d.neutral.length > 0, name);
   }
-  assert.equal(table.game, '1.19.4.1');
+  assert.equal(table.game, '1.19.4.2');
 });
 
 test('data: every glossary id the family files use exists, and the people terms compile', async () => {
