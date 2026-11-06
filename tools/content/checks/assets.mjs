@@ -344,8 +344,10 @@ export function runChecks(ctx, A, manifest = null) {
     if (rule) {
       const want = rule.size, bad = [];
       if (f.info.width !== want[0] || f.info.height !== want[1]) bad.push(`size ${f.info.width}x${f.info.height}, expected ${want[0]}x${want[1]}`);
-      if (rule.format && f.info.format !== rule.format) bad.push(`format ${f.info.format}, expected ${rule.format}`);
-      if (rule.mips !== undefined && f.info.mips !== rule.mips) bad.push(`${f.info.mips} mip levels, expected ${rule.mips}`);
+      // A rule may accept several encodings ({format, mips}); a file passes when it matches one of them.
+      const encodings = rule.encodings ?? [{ format: rule.format, mips: rule.mips }];
+      const fits = e => (!e.format || f.info.format === e.format) && (e.mips === undefined || f.info.mips === e.mips);
+      if (!encodings.some(fits)) bad.push(`format ${f.info.format} with ${f.info.mips} mip levels, expected ${encodings.map(e => `${e.format} with ${e.mips}`).join(' or ')}`);
       C.ref('header', bad.length === 0);
       if (bad.length) F.add('SIZE_MISMATCH', 'error', rel, `${rel} breaks the ${rule.id} rule: ${bad.join('; ')}.`, rule.id);
     } else {

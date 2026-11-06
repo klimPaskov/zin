@@ -35,7 +35,8 @@ wheel 4 12; shot map-close
 wheel 5 8; shot map-mid
 wheel 5 12; shot map-far
 wheel 4 8
-for f in 1 2 3 4 5 6 7 8 9 10; do key "F$f"; sleep 3; shot "mapmode-F$f"; done
+# Capture names must be lowercase (zin-live.sh capture accepts [a-z0-9_-] only).
+for f in 1 2 3 4 5 6 7 8 9 10; do key "F$f"; sleep 3; shot "mapmode-f$f"; done
 key F1; sleep 2
 # Every top-bar window (vanilla interface/topbar.gui shortcuts).
 window politics q

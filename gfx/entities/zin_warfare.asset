@@ -155,7 +155,7 @@ entity = {
 
 entity = {
 	name = "zin_men_knights_entity"
-	pdxmesh = "zin_men_infantry_mesh"
+	pdxmesh = "zin_men_knights_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 animation_speed = 1.0 }
 	state = { name = "move" animation = "move" animation_blend_time = 0.5 animation_speed = 1.0
@@ -167,7 +167,25 @@ entity = {
 	state = { name = "retreat" animation = "retreat" animation_blend_time = 0.3 animation_speed = 1.0 }
 	state = { name = "death" animation = "death" animation_blend_time = 0.3 animation_speed = 1.0 looping = no }
 	state = { name = "training" animation = "training" animation_blend_time = 0.3 animation_speed = 1.0 }
-	scale = 0.88
+	attach = { name = "zin_men_knights_rider" Saddle_Node = "zin_men_knights_rider_entity" }
+	scale = 0.8
+}
+
+entity = {
+	name = "zin_men_knights_rider_entity"
+	pdxmesh = "zin_men_knights_rider_mesh"
+	default_state = "idle"
+	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "move" animation = "move" animation_blend_time = 0.5 animation_speed = 1.0
+		event = { sound = { soundeffect = "infantry_move_animation" } }
+	}
+	state = { name = "attack" animation = "attack" animation_blend_time = 0.2 animation_speed = 1.0 looping = no next_state = "attack" }
+	state = { name = "defend" animation = "defend" animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "support_attack" animation = "support_attack" animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "retreat" animation = "retreat" animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "death" animation = "death" animation_blend_time = 0.3 animation_speed = 1.0 looping = no }
+	state = { name = "training" animation = "training" animation_blend_time = 0.3 animation_speed = 1.0 }
+	scale = 0.8
 }
 
 entity = {
@@ -240,7 +258,7 @@ entity = {
 
 entity = {
 	name = "zin_elves_archers_entity"
-	pdxmesh = "zin_elves_warden_mesh"
+	pdxmesh = "zin_elves_archers_mesh"
 	default_state = "idle"
 	state = { name = "idle" animation = "idle" animation_blend_time = 0.3 animation_speed = 1.0 }
 	state = { name = "move" animation = "move" animation_blend_time = 0.5 animation_speed = 1.0

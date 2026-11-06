@@ -906,7 +906,10 @@ function writeEntities(staged, model) {
   const { models } = model.raw, ents = [], report = { entities: {}, noModel: {}, borrowed: [] };
   for (const [id, m] of Object.entries(models.units)) {
     const scale = entityScale(models, m);
-    ents.push(`entity = {\n\tname = "${id}_entity"\n\tpdxmesh = "${m.asset}_mesh"\n\tdefault_state = "idle"\n${STATES}\n\tscale = ${scale}\n}`);
+    // A mounted unit seats its rider entity on the mount's node, as vanilla units_cavalry.asset does.
+    const attach = m.rider ? `\n\tattach = { name = "${m.rider.asset}" ${m.rider.node} = "${m.rider.asset}_entity" }` : '';
+    ents.push(`entity = {\n\tname = "${id}_entity"\n\tpdxmesh = "${m.asset}_mesh"\n\tdefault_state = "idle"\n${STATES}${attach}\n\tscale = ${scale}\n}`);
+    if (m.rider) ents.push(`entity = {\n\tname = "${m.rider.asset}_entity"\n\tpdxmesh = "${m.rider.asset}_mesh"\n\tdefault_state = "idle"\n${STATES}\n\tscale = ${m.rider.scale}\n}`);
     report.entities[id] = { asset: m.asset, height: m.height, scale, ownModel: m.own, note: m.note ?? null };
     if (!m.own) report.borrowed.push(id);
   }

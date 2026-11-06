@@ -44688,14 +44688,14 @@
    "family": "G2",
    "files": [
     {
-     "bytes": 27584,
+     "bytes": 15968,
      "format": "a8r8g8b8",
      "frames": 2,
      "height": 33,
      "mips": 1,
      "path": "gfx/interface/zin/frontend/filter.dds",
-     "sha256": "10aaf85845f5d69baa271ccd8eee35c3128e6f4eec15c802e3ae2fe7e021bcf6",
-     "width": 208
+     "sha256": "d14ca2f11fd4baae8e4223215930628d8e4d4b35594b014ab2585bfec8f7fc0d",
+     "width": 120
     }
    ],
    "gate": "",
@@ -44705,9 +44705,9 @@
    "owner_spec": "docs/specs/07_interface/01_interface.md",
    "people": [],
    "perceptual": {
-    "ahash": "0f090909090808ff",
-    "dhash": "406cacaaaaaa8c44",
-    "luma_mean": 39.54
+    "ahash": "0f090909090909bf",
+    "dhash": "2c2a6accc84c8ea2",
+    "luma_mean": 40.43
    },
    "reach": "visible",
    "region": "",
@@ -44725,7 +44725,7 @@
      "repeat y 28 at 6 (step 0.006)",
      "rim 4x4",
      "scale 0.27",
-     "strip 2 frames of 104x33"
+     "strip 2 frames of 60x33"
     ],
     "path": "art/source/ui/reskin/ui-chrome-banner-hall.png",
     "rawSha256": "acbda7032ce7fdb26a066d5fddcd9fe5d28d72bbf32446580aebe7453d75c007",
@@ -59088,6 +59088,138 @@
    "family": "K",
    "files": [
     {
+     "bytes": 1918214,
+     "format": "mesh",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers.mesh",
+     "sha256": "9f5b2b9f56db41707c3cfcd00aa987f9cc79664d1a42f5934f080ca6f7f5cd4c",
+     "width": 0
+    },
+    {
+     "bytes": 95827,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_attack.anim",
+     "sha256": "bce289692d129b6d966cebcd6f4627150e0e936486c5847e477ab98e51f687e2",
+     "width": 0
+    },
+    {
+     "bytes": 68179,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_death.anim",
+     "sha256": "a74580a166c07897c89fef7520126495a14184601217c11180e1e1a634f2c452",
+     "width": 0
+    },
+    {
+     "bytes": 95827,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_defend.anim",
+     "sha256": "9bced7764245f726818953c59306cd8f6d555a2f4f09226985e47eb797964f81",
+     "width": 0
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_diffuse.dds",
+     "sha256": "8ed46ca27107432d798269ea789c7403a6c71983054d2b0f6f255dd336ca0ff3",
+     "width": 1024
+    },
+    {
+     "bytes": 77395,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_idle.anim",
+     "sha256": "172dcd0d2c639d78f082f622df8192a1d96d38d2362a0043092e2f642d258232",
+     "width": 0
+    },
+    {
+     "bytes": 80467,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_move.anim",
+     "sha256": "a5eb49fba4beb74d556993288fb39927922122c84ac9b432ed99553b92a78e03",
+     "width": 0
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_normal.dds",
+     "sha256": "085698752977f51b8745093fb45efa732fe015f474322d255b68e2dc496ed7c8",
+     "width": 1024
+    },
+    {
+     "bytes": 31315,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_retreat.anim",
+     "sha256": "e4dff71ca49a92a9b5c6e40aadd8d8e7b6664d35080a931c114251943fda24af",
+     "width": 0
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_elves_archers/zin_elves_archers_specular.dds",
+     "sha256": "c92ffc21fcf3525b92c780239123c635b7df764fb950ba46247258e4a47004b5",
+     "width": 1024
+    }
+   ],
+   "gate": "",
+   "id": "K/zin_elves_archers",
+   "inventory_rows": [],
+   "kind": "model",
+   "owner_spec": "docs/specs/08_art_and_assets/03_full_asset_inventory.md",
+   "people": [
+    "elves"
+   ],
+   "perceptual": {},
+   "reach": "visible",
+   "region": "",
+   "replaces": "",
+   "source": {
+    "jobs": [
+     "zin_elves_archers"
+    ],
+    "ops": [],
+    "path": "docs/assets/hoi4_3d_model_jobs/models_3d/zin_elves_archers",
+    "route": "meshy"
+   },
+   "sprites": [],
+   "state": "shipped",
+   "subject": "zin_elves_archers",
+   "tier": "",
+   "uniqueness_group": "unit_look"
+  },
+  {
+   "bound_by": "entity",
+   "culture": "zin_elves_gfx",
+   "family": "K",
+   "files": [
+    {
      "bytes": 1971254,
      "format": "mesh",
      "frames": 0,
@@ -59352,6 +59484,238 @@
    "sprites": [],
    "state": "shipped",
    "subject": "zin_men_infantry",
+   "tier": "",
+   "uniqueness_group": "unit_look"
+  },
+  {
+   "bound_by": "entity",
+   "culture": "zin_men_gfx",
+   "family": "K",
+   "files": [
+    {
+     "bytes": 2280854,
+     "format": "mesh",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights.mesh",
+     "sha256": "1798014f682f7c1da1c7f7287ec316f9a941c355d9db1a5892cc3fccc32e5735",
+     "width": 0
+    },
+    {
+     "bytes": 28678,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_attack.anim",
+     "sha256": "7d893f308b8e912824a8222e31bedd7465166aa9f4ed2c4afb13f3e60804dd27",
+     "width": 0
+    },
+    {
+     "bytes": 43955,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_death.anim",
+     "sha256": "fabe59dcae434f3ffb189930af7329752c2497857500407b82e7313dc44734fe",
+     "width": 0
+    },
+    {
+     "bytes": 43955,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_defend.anim",
+     "sha256": "3578f8833350c700209cd2fd979f87020b3f0f59d5668282d86c6db5b9681ff5",
+     "width": 0
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_diffuse.dds",
+     "sha256": "94227bb23436ac57e4ddb4c06781df74e812891113f2e2b83c429bed681ac322",
+     "width": 1024
+    },
+    {
+     "bytes": 57076,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_idle.anim",
+     "sha256": "2c540100e29ed6f9bfd1353caefad91603738798768f032d0b16686524adf69c",
+     "width": 0
+    },
+    {
+     "bytes": 19024,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_move.anim",
+     "sha256": "d4aed8df4ae70af7c2decd291346cd77a9f29c22000a75d3c2b6f366b1bb3932",
+     "width": 0
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_normal.dds",
+     "sha256": "1c1001e7c3de29181ffbe7bea208f750d5d909100967500b72e290807e9bc24e",
+     "width": 1024
+    },
+    {
+     "bytes": 14296,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_retreat.anim",
+     "sha256": "ccfa065583810fa9a98526f62f9238b96bf9de78e609657b0a7e63b6ec6da1b8",
+     "width": 0
+    },
+    {
+     "bytes": 1756866,
+     "format": "mesh",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider.mesh",
+     "sha256": "f884af13027d40dc2313129343d789e725d494680b0d5a5134a59e44149d86a3",
+     "width": 0
+    },
+    {
+     "bytes": 31315,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_attack.anim",
+     "sha256": "920cab982eee97a221eb6708576abbc8c8b5866259f095b3c714cd5d1ad62c6f",
+     "width": 0
+    },
+    {
+     "bytes": 77395,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_death.anim",
+     "sha256": "05542267d6a1679327fdd4e97a8f7fc5a2c2a96c78237fc6eabf46340487c9b8",
+     "width": 0
+    },
+    {
+     "bytes": 37459,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_defend.anim",
+     "sha256": "226bd444ac96d31d9192d98d6806d0797f168c7d1a42fbc719f49b56de175ada",
+     "width": 0
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_diffuse.dds",
+     "sha256": "4801082827cd39cf4f29e60c5de811fbeea53bc286d9b52648f5c1b102b50fd7",
+     "width": 1024
+    },
+    {
+     "bytes": 77395,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_idle.anim",
+     "sha256": "9a065d12db2668e00bfc1136d7777bacecf0827cbc2aac819f108210ef437f53",
+     "width": 0
+    },
+    {
+     "bytes": 77395,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_move.anim",
+     "sha256": "9a065d12db2668e00bfc1136d7777bacecf0827cbc2aac819f108210ef437f53",
+     "width": 0
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_normal.dds",
+     "sha256": "026ef45879209838b1ba7da27018b01eec1527ee16d3d886a73ec77ba46d1e82",
+     "width": 1024
+    },
+    {
+     "bytes": 77395,
+     "format": "anim",
+     "frames": 0,
+     "height": 0,
+     "mips": 0,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_retreat.anim",
+     "sha256": "9a065d12db2668e00bfc1136d7777bacecf0827cbc2aac819f108210ef437f53",
+     "width": 0
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider_specular.dds",
+     "sha256": "6310da5c149283f32c3d72da1b80d6e1f2045179908b881ffd5f9130a89e15ec",
+     "width": 1024
+    },
+    {
+     "bytes": 1398256,
+     "format": "bc3",
+     "frames": 1,
+     "height": 1024,
+     "mips": 11,
+     "path": "gfx/models/units/zin/zin_men_knights/zin_men_knights_specular.dds",
+     "sha256": "41b2cbb67565de32a1fa9648f43938852c04fd80967c57745839a9a5663e7634",
+     "width": 1024
+    }
+   ],
+   "gate": "",
+   "id": "K/zin_men_knights",
+   "inventory_rows": [],
+   "kind": "model",
+   "owner_spec": "docs/specs/08_art_and_assets/03_full_asset_inventory.md",
+   "people": [
+    "men"
+   ],
+   "perceptual": {},
+   "reach": "visible",
+   "region": "",
+   "replaces": "",
+   "source": {
+    "jobs": [
+     "zin_men_knights"
+    ],
+    "ops": [],
+    "path": "docs/assets/hoi4_3d_model_jobs/models_3d/zin_men_knights",
+    "route": "meshy"
+   },
+   "sprites": [],
+   "state": "shipped",
+   "subject": "zin_men_knights",
    "tier": "",
    "uniqueness_group": "unit_look"
   },

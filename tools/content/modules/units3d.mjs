@@ -9,7 +9,9 @@
 import { readFile, stat } from 'node:fs/promises';
 
 export const JOBS = 'docs/assets/hoi4_3d_model_jobs/models_3d';
-export const UNITS = ['zin_men_infantry', 'zin_elves_warden', 'zin_orcs_warrior', 'zin_the_dead_revenant', 'zin_trolls_brute'];
+export const UNITS = ['zin_men_infantry', 'zin_elves_warden', 'zin_orcs_warrior', 'zin_the_dead_revenant', 'zin_trolls_brute', 'zin_men_knights', 'zin_elves_archers'];
+// Rider meshes: each is its own kit job, shipped in its mount's folder, and seated on the mount by warfare.mjs (rider -> mount).
+export const RIDERS = { zin_men_knights_rider: 'zin_men_knights' };
 // people -> unit model. Interim borrowings until those peoples get their own models: Sunhot elves use the elf
 // warden; giants and yeti use the troll's large frame; ents use the troll; demons use the revenant.
 export const MODEL_FOR_PEOPLE = {
@@ -67,8 +69,8 @@ const entityBlock = (people, id) => [
 
 export async function buildUnits3d(staged, zinRoot, peoples) {
   const report = {}, meshes = [], entities = [];
-  for (const id of UNITS) {
-    const job = `${zinRoot}/${JOBS}/${id}`, dir = `gfx/models/units/zin/${id}`;
+  for (const id of [...UNITS, ...Object.keys(RIDERS)]) {
+    const job = `${zinRoot}/${JOBS}/${id}`, dir = `gfx/models/units/zin/${RIDERS[id] ?? id}`;
     // The job's working files, or the shipped copies under their staged names when the job has none.
     // Heavy working files may live outside OneDrive (the job then keeps only its evidence and a MOVED.txt), so the shipped
     // copies stand in whenever the job's exported mesh is absent.

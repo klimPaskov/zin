@@ -37,7 +37,7 @@
     { "id": "flag_large", "match": "^gfx/flags/[A-Za-z0-9]{3}\\.tga$", "size": [82, 52], "format": "tga32" },
     { "id": "flag_medium", "match": "^gfx/flags/medium/[A-Za-z0-9]{3}\\.tga$", "size": [41, 26], "format": "tga32" },
     { "id": "flag_small", "match": "^gfx/flags/small/[A-Za-z0-9]{3}\\.tga$", "size": [10, 7], "format": "tga32" },
-    { "id": "unit_texture", "match": "^gfx/models/units/zin/[^/]+/[^/]+\\.dds$", "size": [1024, 1024], "format": "a8r8g8b8", "mips": 1 }
+    { "id": "unit_texture", "match": "^gfx/models/units/zin/[^/]+/[^/]+\\.dds$", "size": [1024, 1024], "encodings": [{ "format": "a8r8g8b8", "mips": 1 }, { "format": "bc3", "mips": 11 }], "note": "uncompressed, or DXT5 with the full mip chain as most vanilla unit textures are (gfx/models/units: 584 of 743 files)" }
   ],
   "extension_aliases_note": "Rule 6 of section 6: the engine resolves a sprite that names a .tga or .png file by the .dds twin. ZIN never relies on it. The check measures the installed game's list instead of storing it (checks/assets.mjs, vanillaAliases)."
 }

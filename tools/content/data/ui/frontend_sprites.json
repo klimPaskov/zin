@@ -5,6 +5,6 @@
  "sheets": ["ui-chrome-banner-hall"],
  "sprites": [
   { "name": "GFX_zin_frontend_title_plate", "theme": "banner_hall", "kind": "cornered", "texture": "title_plate.dds", "size": [192, 112], "border": 16, "sheet": "ui-chrome-banner-hall", "cells": ["title"], "fit": "frame_tile", "frame": 8, "about": "Woad plate under the menu title, subtitle and version (spec 03 section 2.2), so the light text reads over any of the four backgrounds." },
-  { "name": "GFX_zin_frontend_filter", "theme": "banner_hall", "kind": "button", "texture": "filter.dds", "size": [104, 33], "sheet": "ui-chrome-banner-hall", "cells": ["tab", "tab_selected"], "fit": "frame_tile", "frame": 4, "about": "Filter button of the lands (normal, selected): ten lands fit the 1181 px filter row, where the vanilla 149 px button fits seven." }
+  { "name": "GFX_zin_frontend_filter", "theme": "banner_hall", "kind": "button", "texture": "filter.dds", "size": [60, 33], "sheet": "ui-chrome-banner-hall", "cells": ["tab", "tab_selected"], "fit": "frame_tile", "frame": 4, "about": "Filter button of the lands (normal, selected): the engine gives the filter row about 640 px whatever its declared 1181, so ten tabs of 60 px with short land names fit without overlapping (owner review of 5 November 2026: 104 px tabs overlapped and cut every label)." }
  ]
 }

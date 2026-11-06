@@ -1,0 +1,29 @@
+# usage: drive.sh <exchange-dir>   (a folder both sides can reach, e.g. under /mnt/c)
+# Interactive driving of the ZIN Linux game inside ONE WSL call (the game does not outlive the call that started it).
+# Boots into the default realm, captures <dir>/d00.png, then serves command files: <dir>/cmd-N.txt holds xdotool actions
+# one per line ("sleep S" sleeps); after running it the driver captures <dir>/dN.png and writes <dir>/done-N. A file
+# <dir>/quit, or 45 minutes without a command, ends the session: logs copied to <dir>, game and Steam stopped.
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+Z="$HERE/zin-live.sh"; P=/home/klim/.local/share/zin-acceptance-20261015; D=${1:?usage: drive.sh <exchange-dir>}
+pgrep -af "games/hoi4/hoi4" | grep -v -e pgrep -e linux_build_migrate && { echo "HOI4 already running"; exit 3; }
+rm -rf "$D"; mkdir -p "$D"
+c() { DISPLAY=:96 xdotool mousemove "$1" "$2"; sleep .3; DISPLAY=:96 xdotool mousedown 1; sleep .4; DISPLAY=:96 xdotool mouseup 1; }
+cap() { bash "$Z" capture "drive-$1" >/dev/null && cp "$P/evidence/drive-$1.png" "$D/$1.png"; }
+bash "$Z" sync || exit 1
+bash "$Z" start || exit 1
+sleep 110; c 800 343; sleep 10; c 800 431; sleep 150; c 884 786; sleep 200; c 1458 858; sleep 240
+cap d00; echo ready > "$D/ready"
+n=1; idle=0
+while [[ ! -f "$D/quit" && $idle -lt 2700 ]]; do
+  if [[ -f "$D/cmd-$n.txt" ]]; then
+    while IFS= read -r a; do [[ -z "$a" ]] && continue; if [[ $a == sleep* ]]; then sleep ${a#sleep }; else DISPLAY=:96 xdotool $a; sleep .3; fi; done < <(tr -d '\r' < "$D/cmd-$n.txt")
+    cap "d$n"; touch "$D/done-$n"; n=$((n + 1)); idle=0
+  else sleep 1; idle=$((idle + 1)); fi
+  bash "$Z" status | head -1 | grep -q stopped && { echo GAME-DIED; break; }
+done
+cp "$P/profile/logs/error.log" "$P/profile/logs/game.log" "$D/" 2>/dev/null
+bash "$Z" stop; sleep 15; pgrep -f "games/hoi4/hoi4" >/dev/null && { sleep 20; bash "$Z" stop; }
+# close Steam after every run
+steam -shutdown >/dev/null 2>&1
+for _ in $(seq 1 45); do sleep 2; [ "$(pgrep -fc 'steamwebhelper|ubuntu12_32/steam')" = 0 ] && break; done
+echo DRIVE-END

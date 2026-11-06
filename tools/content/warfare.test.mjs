@@ -17,7 +17,7 @@ import {
   buildWarfare, loadRaw, prepareModel, solveUnit, unitPiercing, divisionPiercing, variantStats, hullBase, transformTactics, ordinalWord,
   equipmentStatEnum, engineCategories, TERRAIN_KEYS, entityScale, checkEquipmentTriggers, EQUIPMENT_TRIGGERS,
 } from './modules/warfare.mjs';
-import { UNITS as UNIT_MODEL_ASSETS } from './modules/units3d.mjs';
+import { UNITS as UNIT_MODEL_ASSETS, RIDERS } from './modules/units3d.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const countries = countryTable();
@@ -541,13 +541,16 @@ test('Every land sub-unit has an entity on one of the five models or a recorded 
   const ent = text('gfx/entities/zin_warfare.asset');
   const named = new Set([...ent.matchAll(/name = "([^"]+)_entity"/g)].map(m => m[1]));
   const meshes = new Set([...ent.matchAll(/pdxmesh = "([^"]+)_mesh"/g)].map(m => m[1]));
-  for (const m of meshes) assert(UNIT_MODEL_ASSETS.includes(m), `${m} is not one of the five models`);
+  for (const m of meshes) assert(UNIT_MODEL_ASSETS.includes(m) || RIDERS[m], `${m} is not one of the unit models`);
   for (const u of model.landUnits) assert(named.has(u.id) || model.units3d.noModel[u.id], `${u.id} has neither`);
   for (const id of Object.keys(model.units3d.noModel)) assert(!named.has(id), `${id} has both`);
   for (const id of ['zin_zol_deathless', 'zin_zol_deathless_crews', 'zin_ship_galley', 'zin_air_dragon_flight']) assert(model.units3d.noModel[id], id);
   for (const id of UNIT_MODEL_ASSETS) assert(named.has(id) && model.units3d.entities[id].ownModel, `${id} keeps its own model`);
   assert.equal(entityScale(raw0.models, raw0.models.units.zin_giants_host), 1.1);
   assert.equal(entityScale(raw0.models, raw0.models.units.zin_men_infantry), 0.8);
+  // the knight rides his horse: the horse entity attaches the rider entity at the saddle, and the rider is defined
+  assert.match(ent, /name = "zin_men_knights_entity"\n\tpdxmesh = "zin_men_knights_mesh"[^}]*?[\s\S]*?attach = \{ name = "zin_men_knights_rider" Saddle_Node = "zin_men_knights_rider_entity" \}\n\tscale = 0\.8\n/);
+  assert.match(ent, /name = "zin_men_knights_rider_entity"\n\tpdxmesh = "zin_men_knights_rider_mesh"/);
   assert.equal(model.units3d.entities.zin_ents_grove.scale, 1.25);
   assert.equal(JSON.parse(text('docs/design/warfare/units3d_report.json')).borrowed.length, model.units3d.borrowed.length);
   for (const id of model.units3d.borrowed) assert(!UNIT_MODEL_ASSETS.includes(id));

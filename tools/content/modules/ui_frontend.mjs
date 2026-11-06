@@ -271,11 +271,12 @@ const hideWindow = text => text
   .replace(/(positionType\s*=\s*\{\s*name\s*=\s*"[^"]+"\s*position\s*=\s*\{\s*x\s*=\s*)-?\d+(\s*y\s*=\s*)-?\d+/g, `$1${OFFSCREEN}$2${OFFSCREEN}`);
 
 // ---------------------------------------------------------------------------------------------------- country selection
-// The filter button: a narrow Banner Hall tab, so the ten lands of Aoaz fit the 1181 px row.
+// The filter button: a narrow Banner Hall tab, so the ten lands of Aoaz fit the row (the engine lays the filters out in about
+// 640 px, so a tab is 60 px and the land names are short; data/frontend.json labels).
 export const COUNTRY_FILTER = `
 	containerWindowType = {
 		name = "country_filter"
-		size = { width = 104 height = 33 }
+		size = { width = 60 height = 33 }
 
 		buttonType = {
 			name = "button"

@@ -117,7 +117,7 @@ test('Frontend overrides: every vanilla element name kept, hidden controls below
   assert.deepEqual(ys(MENU_SINGLE_PLAYER), [18, 58, 98, 138]);
   assert.deepEqual(ys(MENU_BOTTOM), [18, 58, 98, 138, 178, 218]);
   const setup = files.get('interface/frontendgamesetupview.gui');
-  assert.match(setup, /name = "country_filter"\s*\n\s*size = \{ width = 104/);
+  assert.match(setup, /name = "country_filter"\s*\n\s*size = \{ width = 60/);
   const sel = topWindows(setup).find(x => x.name === 'gamesetup_interesting_countries_window');
   assert.doesNotMatch(setup.slice(sel.start, sel.end), /hoi4_typewriter/, 'no black ink on the woad body');
   assert.match(setup, /name = "history"\s*\n\s*position = \{ x = 808 y = 496 \}[\s\S]*?maxWidth = 388\s*\n\s*maxHeight = 176/);

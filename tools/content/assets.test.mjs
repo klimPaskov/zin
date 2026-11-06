@@ -293,11 +293,25 @@ test('Negative: a DDS in the wrong format or with extra mip levels is SIZE_MISMA
   const bc3 = Buffer.from(ddsOf(210, 176, 5));
   bc3.writeUInt32LE(0x4, 80); bc3.write('DXT5', 84, 'ascii');
   const r = run(t => t.put('gfx/event_pictures/zin/zin_evt_one.dds', bc3));
-  assert.match(find(r, 'SIZE_MISMATCH', 'zin_evt_one')[0].message, /format bc3, expected a8r8g8b8/);
+  assert.match(find(r, 'SIZE_MISMATCH', 'zin_evt_one')[0].message, /format bc3 with 1 mip levels, expected a8r8g8b8 with 1/);
   const mips = Buffer.from(ddsOf(64, 64, 4));
   mips.writeUInt32LE(mips.readUInt32LE(8) | 0x20000, 8); mips.writeUInt32LE(7, 28);
   const m = run(t => t.put('gfx/interface/ideas/zin/test_a.dds', mips));
-  assert.match(find(m, 'SIZE_MISMATCH', 'ideas/zin/test_a.dds')[0].message, /7 mip levels, expected 1/);
+  assert.match(find(m, 'SIZE_MISMATCH', 'ideas/zin/test_a.dds')[0].message, /a8r8g8b8 with 7 mip levels, expected a8r8g8b8 with 1/);
+});
+
+test('A unit texture passes uncompressed or as DXT5 with the full mip chain, and fails as DXT5 without mips', () => {
+  const dxt5 = mipLevels => {
+    const b = Buffer.from(ddsOf(1024, 1024, 6));
+    b.writeUInt32LE(0x4, 80); b.write('DXT5', 84, 'ascii');
+    if (mipLevels > 1) { b.writeUInt32LE(b.readUInt32LE(8) | 0x20000, 8); b.writeUInt32LE(mipLevels, 28); }
+    return b;
+  };
+  const dir = 'gfx/models/units/zin/zin_test_unit';
+  const full = run(t => t.put(`${dir}/zin_test_unit_diffuse.dds`, dxt5(11)));
+  assert.equal(find(full, 'SIZE_MISMATCH', 'zin_test_unit_diffuse').length, 0);
+  const bare = run(t => t.put(`${dir}/zin_test_unit_diffuse.dds`, dxt5(1)));
+  assert.match(find(bare, 'SIZE_MISMATCH', 'zin_test_unit_diffuse')[0].message, /expected a8r8g8b8 with 1 or bc3 with 11/);
 });
 
 test('Negative: a texture the engine needs power-of-two is NPOT', () => {

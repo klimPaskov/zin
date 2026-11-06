@@ -8,7 +8,9 @@
     "zin_elves_warden": 1,
     "zin_orcs_warrior": 1,
     "zin_the_dead_revenant": 1,
-    "zin_trolls_brute": 1.6
+    "zin_trolls_brute": 1.6,
+    "zin_men_knights": 1.1,
+    "zin_elves_archers": 1
   },
   "units": {
     "zin_men_levy": {
@@ -59,10 +61,15 @@
       "note": "the rider's mount model is missing"
     },
     "zin_men_knights": {
-      "asset": "zin_men_infantry",
+      "asset": "zin_men_knights",
       "height": 1.1,
-      "own": false,
-      "note": "the rider's mount model is missing"
+      "own": true,
+      "rider": {
+        "asset": "zin_men_knights_rider",
+        "node": "Saddle_Node",
+        "scale": 0.8
+      },
+      "note": "the horse carries the knight at its Saddle_Node, as vanilla units_cavalry.asset does; native 1.1 keeps the 3D job calibrated entity scale of 0.8"
     },
     "zin_men_camel_riders": {
       "asset": "zin_men_infantry",
@@ -87,9 +94,9 @@
       "own": true
     },
     "zin_elves_archers": {
-      "asset": "zin_elves_warden",
+      "asset": "zin_elves_archers",
       "height": 1,
-      "own": false
+      "own": true
     },
     "zin_elves_riders": {
       "asset": "zin_elves_warden",

@@ -104,4 +104,67 @@ objectTypes = {
 		animation = { id = "support_attack" type = "zin_trolls_brute_attack_animation" }
 		animation = { id = "training" type = "zin_trolls_brute_idle_animation" }
 	}
+
+	pdxmesh = {
+		name = "zin_men_knights_mesh"
+		file = "gfx/models/units/zin/zin_men_knights/zin_men_knights.mesh"
+		meshsettings = {
+			name = "output_unwrapped.002"
+			index = 0
+			texture_diffuse = "zin_men_knights_diffuse.dds"
+			texture_normal = "zin_men_knights_normal.dds"
+			texture_specular = "zin_men_knights_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_men_knights_idle_animation" }
+		animation = { id = "move" type = "zin_men_knights_move_animation" }
+		animation = { id = "attack" type = "zin_men_knights_attack_animation" }
+		animation = { id = "defend" type = "zin_men_knights_defend_animation" }
+		animation = { id = "retreat" type = "zin_men_knights_retreat_animation" }
+		animation = { id = "death" type = "zin_men_knights_death_animation" }
+		animation = { id = "support_attack" type = "zin_men_knights_attack_animation" }
+		animation = { id = "training" type = "zin_men_knights_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "zin_elves_archers_mesh"
+		file = "gfx/models/units/zin/zin_elves_archers/zin_elves_archers.mesh"
+		meshsettings = {
+			name = "output_unwrapped.002"
+			index = 0
+			texture_diffuse = "zin_elves_archers_diffuse.dds"
+			texture_normal = "zin_elves_archers_normal.dds"
+			texture_specular = "zin_elves_archers_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_elves_archers_idle_animation" }
+		animation = { id = "move" type = "zin_elves_archers_move_animation" }
+		animation = { id = "attack" type = "zin_elves_archers_attack_animation" }
+		animation = { id = "defend" type = "zin_elves_archers_defend_animation" }
+		animation = { id = "retreat" type = "zin_elves_archers_retreat_animation" }
+		animation = { id = "death" type = "zin_elves_archers_death_animation" }
+		animation = { id = "support_attack" type = "zin_elves_archers_attack_animation" }
+		animation = { id = "training" type = "zin_elves_archers_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "zin_men_knights_rider_mesh"
+		file = "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider.mesh"
+		meshsettings = {
+			name = "output_unwrapped.002"
+			index = 0
+			texture_diffuse = "zin_men_knights_rider_diffuse.dds"
+			texture_normal = "zin_men_knights_rider_normal.dds"
+			texture_specular = "zin_men_knights_rider_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_men_knights_rider_idle_animation" }
+		animation = { id = "move" type = "zin_men_knights_rider_move_animation" }
+		animation = { id = "attack" type = "zin_men_knights_rider_attack_animation" }
+		animation = { id = "defend" type = "zin_men_knights_rider_defend_animation" }
+		animation = { id = "retreat" type = "zin_men_knights_rider_retreat_animation" }
+		animation = { id = "death" type = "zin_men_knights_rider_death_animation" }
+		animation = { id = "support_attack" type = "zin_men_knights_rider_attack_animation" }
+		animation = { id = "training" type = "zin_men_knights_rider_idle_animation" }
+	}
 }

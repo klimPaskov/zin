@@ -97,6 +97,11 @@ Each realm's map colour starts from its own banner's field tincture and is place
 - The great realms are Aenor, Noris, Lerendor, Coldor, Buldor, Gala, Puvulan (Velkhar's), Zol's Mistake, Worshipdom and the Magical Forest (K83). The country selection featured Mirolon and Goldoroth and left out the East, the West, the North and the Sun lands.
 - Too many realms of men and elves everywhere, above all in the Cold Lands, the Magical Lands and the East Lands, and no small realms: add smaller realms of other creatures and cultures (K84). This joins the map rebuild step M7.
 
+## Capture sweeps
+
+- **Sweep 1** (5 November 2026, commit 42874b4d): 25 of 35 captures (the ten map-mode shots were dropped: their names had an uppercase F, which the capture command refuses); 513 error lines. Found: the owned-DLC ticks as a column of gold disks and the social links as empty sockets on the main menu; the new-DLC mark as a gold dot on every portrait and flag; filter tabs cut; the Great Lake drawn as a flat slab; empty bronze frames at the bottom centre of the map view; round sockets throughout the windows.
+- **Sweep 2** (6 November 2026, commit 918e94a8): all 35 captures; 113 error lines (from 513). Fixed in game: the disks, the social sockets, the DLC dots, the buttons' knobs, the great realms featured. Still wrong: the filter tabs overlapped worse (the engine gives the row about 640 px; fixed in source with 60 px tabs, not yet built); the ZIN title plate still out of place; the four human great realms' leaders look alike and Afrit's portrait reads as a real-world religious figure (portrait redraws); terrain colours blocky in every map mode (map rebuild); the two empty bronze frames at the bottom centre of the map view.
+
 ## Process
 
 - "Please fix these inconsistencies and laziness. And make sure that in the future these things wouldn't happen, including to other modders in general agentic HOI4 modding": the lessons go into the kit (Agentic-HOI4-Modding) skills as well as ZIN's.
