@@ -600,7 +600,9 @@ test('Portrait plan: every portrait has a source sheet under art/source/ and a v
     assert.ok(p.characters.length >= p.size, `${p.key} has at least one character per portrait`);
     for (const m of p.members) {
       assert.ok(fs.existsSync(path.join(ZIN, m.source)), `${m.sprite} source ${m.source}`);
-      assert.ok(Number.isInteger(m.cell) && m.cell >= 0 && m.cell <= 3, `${m.sprite} cell ${m.cell}`);
+      // A sheet member names its cell; a redrawn single picture (art/source/portraits/v5/) has none.
+      if (m.cell === null) assert.match(m.source, /^art\/source\/portraits\/v5\//, `${m.sprite} single picture ${m.source}`);
+      else assert.ok(Number.isInteger(m.cell) && m.cell >= 0 && m.cell <= 3, `${m.sprite} cell ${m.cell}`);
     }
   }
   assert.equal(P.tablePortraits(plan).size, plan.named.length + (plan.emblems ?? []).length + plan.pools.reduce((n, p) => n + p.members.length, 0));
