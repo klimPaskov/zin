@@ -40,9 +40,16 @@ export async function loadArt(countries) {
     art.focusEmblems.set(k, fromRaw(await fitEmblem(cell, 100, 88, 3), 100, 88));
   }
   // Portraits: per people, 2 x 2 — top row male 1 / female 1, bottom row male 2 / female 2.
+  // The redraws of the owner review (5 November 2026) replace a people's sheet with four single pictures, portraits/v5/legacy/<people>_<sex>_<n>.png,
+  // once all four exist (tools/content/art/portrait-redraw-jobs.mjs).
+  const order = [['male', 1], ['female', 1], ['male', 2], ['female', 2]];
   for (const k of keys) {
+    const singles = order.map(([sex, n]) => `portraits/v5/legacy/${k}_${sex}_${n}.png`);
+    if (singles.every(rel => existsSync(rawFile(rel)))) {
+      for (const [i, [sex, n]] of order.entries()) art.portraits.set(`${k}_${sex}_${n}`, fromRaw((await framePortrait(source(singles[i]))).rgba, 156, 210));
+      continue;
+    }
     const sheet = source(`portraits/portraits-${k}.png`), pr = await regions(sheet, 4, { cols: 2, rows: 2, aspect: [0.45, 1.0], minAreaFraction: 0.3 });
-    const order = [['male', 1], ['female', 1], ['male', 2], ['female', 2]];
     for (const [i, [sex, n]] of order.entries()) art.portraits.set(`${k}_${sex}_${n}`, fromRaw((await framePortrait(sheet, await gridCell(sheet, pr[i]))).rgba, 156, 210));
   }
   // Culture pools and named portraits (data/world/portrait_pools.json, modules/portraits.mjs): sliced from their accepted sheets.

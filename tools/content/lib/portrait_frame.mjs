@@ -108,7 +108,8 @@ export async function framePortrait(file, cell = null, { frame = FRAME, out = LE
   if (!fig) throw new Error(`${file}: no figure found in ${cw}x${ch} at ${box.x0},${box.y0}`);
   const win = solveWindow(fig, cw, ch, frame, out);
   // Integer window inside the box; the crop is resampled to the frame and nothing else is added.
-  const x0 = Math.floor(win.x0), y0 = Math.floor(win.y0);
+  // A window as large as the picture can land a rounding error below zero.
+  const x0 = Math.max(0, Math.floor(win.x0)), y0 = Math.max(0, Math.floor(win.y0));
   const w = Math.min(cw - x0, Math.round(win.winW)), h = Math.min(ch - y0, Math.round(win.winH));
   const rgba = await onBlack(file).extract({ left: box.x0 + x0, top: box.y0 + y0, width: w, height: h })
     .resize(out.width, out.height, { fit: 'fill', kernel: 'lanczos3' }).ensureAlpha().raw().toBuffer();

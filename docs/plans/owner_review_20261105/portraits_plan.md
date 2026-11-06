@@ -1,6 +1,6 @@
 # Portraits: regeneration plan (owner review of 5 November 2026)
 
-Status: lead working record for the Portraits lane of `docs/plans/owner_review_20261105/README.md`. No image was generated for this plan: the image route is paused account-wide, so every regeneration below waits for it. Nothing here is accepted as final art.
+Status: lead working record for the Portraits lane of `docs/plans/owner_review_20261105/README.md`. The redraws run from 6 November 2026 through the `hoi4_imagegen` MCP (family `leader_portrait`, provider `chatgpt_login`, model `gpt-6-luna`); section 6 records each portrait's state and evidence. Nothing here is owner-accepted art.
 
 ## 1. What is fixed in code
 
@@ -119,3 +119,36 @@ Generation waits for the image route. Each sheet is regenerated per country (or 
 
 
 Totals: SHEETS 59 MEMBERS 194 PER {"demons":5,"dwarves":6,"elves":15,"ents":2,"goblins":6,"hobgoblins":2,"ogres":1,"orcs":11,"small_folk":3,"sun_elves":5,"yeti":3}
+
+## 6. Redraws (6 November 2026)
+
+Method. Every portrait is redrawn as one close head-and-shoulders picture, one request at a time, instead of 2 x 2 sheets (the sheets collapsed into one face, `hoi4-character-art-direction` section 5). Each picture is framed by the builder exactly as before (`lib/portrait_frame.mjs`, whole picture): the redraws are composed at the 156 x 210 aspect, so the frame keeps nearly the whole picture and no crop cuts the head.
+
+- Jobs: `tools/content/art/portrait-redraw-jobs.mjs` writes `portrait_jobs.json`, one brief per pool portrait (629) and per legacy people portrait (40). A brief puts the people's anatomy and the clause "not a human face with recoloured skin" first, then the member's own row of the pool's variety matrix (age, build, face, nose, skin by region, beard, mark, expression, head angle, light), the culture's look with the owner's overrides (small folk farm life, southern and chart islanders without tattoos, Zilin pilgrims never in the image of a real religious figure), the scale cue and the frame.
+- Owner drawings are sent as subject references only to a pool whose characters all belong to the drawing's owner (owner rule: one reference informs at most one country). Every other pool of that people gets the written anatomy only. The drawings are copied into the ignored `docs/reference/originals/owner-drawings/`.
+- Workers: `hoi4_portrait_creator` tranches of 15 (`portrait_tranches.json`, brief `portrait_worker.md`), one at a time; each writes a receipt in `portrait_receipts/`. `tools/content/art/portrait-redraw-apply.mjs` wires accepted receipts into `data/world/portrait_pools.json` (single picture, cell null) and appends the generation records to `art/source/provenance.jsonl`.
+- Review: `tools/content/art/portrait-redraw-sheet.mjs` frames each picture as the builder does and lays it at 156 x 210 beside vanilla leader portraits, printing the measured headroom, face share and eye line.
+- Legacy people portraits (`GFX_zin_portrait_<people>_<sex>_<n>`, the gpt-6-astra sheets) are redrawn as singles under `art/source/portraits/v5/legacy/`, which `modules/art.mjs` prefers to the old sheet. The realm portrait database (`portraits/zin_portraits.txt`) now lists each realm's own culture pool instead of the four shared people portraits (`modules/portraits.mjs`).
+- Fix: `framePortrait` clamps the window origin at zero; a window as large as the picture could land at -1 and stop the build.
+
+### Named portraits
+
+| Portrait | State | Evidence |
+| --- | --- | --- |
+| zin_velkhar | redrawn (K81: faceless ash-smoke cloak, molten-orange eyes, black-bone wand) | `art/source/portraits/v5/named/zin_velkhar.png`; headroom 0.069, face 0.360, eye line 0.384 |
+| zin_bastian | redrawn (no pointed hat, staff or long beard) | `v5/named/zin_bastian.png`; 0.047, 0.397, 0.394 |
+| zin_luisa | redrawn (no hood, no bow pose) | `v5/named/zin_luisa.png`; 0.027, 0.374, 0.354 |
+| zin_aurevan (Afrit) | redrawn (no white robe, long hair, beard or halo) | `v5/named/zin_aurevan.png`; 0.025, 0.385, 0.362 |
+| zin_lorien | redrawn head and shoulders from his design reference | `v5/named/zin_lorien.png`; 0.052, 0.393, 0.395 |
+
+Vanilla bands for comparison (section 1): headroom 0.02 to 0.06, eye line 0.36 to 0.42.
+
+### Pool tranches
+
+| Tranche | Pools | State | Receipt |
+| --- | --- | --- | --- |
+| T01 | Lerendor (11), Coldor (4) | 15 of 15 accepted and wired; headroom 0.029 to 0.070, face 0.36 to 0.41, eye line 0.344 to 0.411 | `portrait_receipts/T01.json` |
+| T02 | Coldor (7), Noris (3 of 8) | 10 accepted and wired; Noris 2 to 6 left when the session stopped; headroom 0.036 to 0.074, eye line 0.351 to 0.423 | `portrait_receipts/T02.json` |
+
+Brief changes after T01 (worker findings): the style anchors are fixed per region instead of the shelf's random pick (it gave Leren men East Asian features), the marks are ones that read at game size, dress and light have more values, and the brief asks for a clear band of background above the head.
+
