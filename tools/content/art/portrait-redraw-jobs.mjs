@@ -93,7 +93,8 @@ const SCALE = {
   trolls: 'Scale cue: seen from a low vantage, a tiny man (1.8 m) at the lower edge beside the shoulder shows the huge size.',
   ents: 'Scale cue: branches and crown fill the frame; a tiny man at the base reads as very small.',
   tree_people: 'Scale cue: branches and crown fill the frame; a tiny man at the base reads as very small.',
-  ogres: 'Scale cue: a low vantage looking up; a normal-size door frame or spear behind the shoulder looks small.',
+  ogres: 'Scale cue: a low vantage looking up; a whole normal-size doorway frames the head and shoulders and looks small beside the ogre.',
+  goblins: 'Scale cue: a human-size hand or tool beside the face looks large next to the small goblin.',
   yeti: 'Scale cue: seen from a low vantage, the head and shoulders fill the frame, snow falling.',
   demons: 'Scale cue: seen from a low vantage, towering; a small chained thrall at the lower edge shows the size.',
   dwarves: 'Scale cue: a human-size hand on the dwarf\'s shoulder or a human-size doorway beside the face shows how short he is.',
@@ -119,6 +120,13 @@ const NOUN = { orcs: 'an orc', goblins: 'a goblin', hobgoblins: 'a hobgoblin', d
 // Peoples without human skin, age or dress: no human blemish, age or clothing line is written for them.
 const BARE = new Set(['the_dead', 'spirits', 'tree_people', 'ents', 'mycids', 'yeti', 'giants', 'trolls']);
 const LONG_LIVED = new Set(['elves', 'sun_elves']);
+// First attempts of the goblinoid peoples drifted to handsome or human faces (tranche T05): their plain features lead the brief.
+const PLAIN_PEOPLE = {
+  orcs: 'a flat, wide nose and a heavy lower brow; not a handsome face',
+  goblins: 'a domed, knobbly skull, a long pointed nose and a receding chin; not an old man with pointed ears',
+  hobgoblins: 'a wide flat nose, a jutting underbite and small deep-set eyes; not a soldier with a human face',
+  ogres: 'a sloping forehead, a broad lumpy nose and a slack, heavy jaw; not a fat human',
+};
 const CROWNED = new Set(['tree_people', 'ents']);
 // First attempts of young and middle-aged men came out smooth and handsome (tranche T03): their briefs name plain features outright.
 const PLAIN = ['pitted, sun-damaged skin and sunken cheeks', 'thick uneven eyebrows and a lumpy nose', 'coarse uneven skin and small tired eyes', 'a weak chin and uneven teeth'];
@@ -157,7 +165,7 @@ export function buildJobs() {
       if (nonHuman) {
         const a = anatomy.peoples[people] ?? anatomy.peoples.unknown;
         const axes = PEOPLE_AXES[people] ?? PEOPLE_AXES.unknown;
-        lines.push(`${cap(NOUN[people] ?? NOUN.unknown)} of Aoaz, a non-human being: ${a.features}.`);
+        lines.push(`${cap(NOUN[people] ?? NOUN.unknown)} of Aoaz, a non-human being: ${a.features}${PLAIN_PEOPLE[people] ? `; ${PLAIN_PEOPLE[people]}` : ''}.`);
         lines.push(`Not ${a.reject.join(', not ')}; ${anatomy.clause}.`);
         const own = [...axes.map((ax, j) => pick(ax, pool.key, i, `ax${j}`)), ...(BARE.has(people) || LONG_LIVED.has(people) ? [] : [row(['age', AGE_PEOPLE]), row(['mark', MARK])])];
         const faceless = ['the_dead', 'spirits', 'tree_people', 'ents', 'mycids'].includes(people);
@@ -174,7 +182,7 @@ export function buildJobs() {
       // Worker findings (tranche T03): trees ran their crowns into the top edge and were given collars and mantles.
       if (CROWNED.has(people)) lines.push('No clothing, collar or mantle: bark only. The whole crown and every branch tip stay inside the frame, below the top edge.');
       if (ownDrawings.length) lines.push(`The attached subject references are the owner's drawings of this people (${ownDrawings.map(designOf).join('; ')}): keep their design features, proportions and look, and change only the finish to a painted portrait; draw a new individual, not a copy of the drawn figure.${people === 'yeti' ? ' The colour follows the last reference, not the drawings: pale ash-white fur and calm dark eyes.' : ''}`);
-      lines.push(`Close head-and-shoulders portrait: the whole head${nonHuman ? ' (with ears, horns, tusks, crown or helm)' : ''} inside the frame with a clear band of plain background above it, about a tenth of the height, eyes at about 38% of the height, shoulders running off the sides and bottom. ${cap(row(['light', LIGHT]))}. Painterly oil portrait with visible brushwork. No text, no frame, no second figure${SCALE[people] ? ' except the scale cue' : ''}. Not resembling anyone from books, films or games.`);
+      lines.push(`Close head-and-shoulders portrait: the whole head${nonHuman ? ' (with ears, horns, tusks, crown or helm)' : ''} inside the frame with a clear band of plain background above its highest point (hair, crown, helm, crest or plume), about a tenth of the height, eyes at about 38% of the height, shoulders running off the sides and bottom. ${cap(row(['light', LIGHT]))}. Painterly oil portrait with visible brushwork. No text, no frame, no second figure${SCALE[people] ? ' except the scale cue' : ''}. Not resembling anyone from books, films or games.`);
       jobs.push({
         id, sprite: m.sprite, pool: pool.key, people, culture: pool.culture, sex: pool.sex, tags,
         priority: tags.some(t => FIRST.includes(t)) ? 1 : nonHuman ? 2 : 3,
@@ -204,7 +212,7 @@ export function buildJobs() {
         if (LONG_LIVED.has(people)) lines.push(`Elves age slowly: ${row(['agel', AGE_LONG])}. Pale to tan skin, never dark.`);
         if (SCALE[people]) lines.push(SCALE[people]);
       }
-      lines.push(`Close head-and-shoulders portrait: the whole head inside the frame with a clear band of plain background above it, about a tenth of the height, eyes at about 38% of the height, shoulders running off the sides and bottom. ${cap(row(['light', LIGHT]))}. Painterly oil portrait with visible brushwork. No text, no frame, no second figure${SCALE[people] ? ' except the scale cue' : ''}. Not resembling anyone from books, films or games.`);
+      lines.push(`Close head-and-shoulders portrait: the whole head inside the frame with a clear band of plain background above its highest point (hair, crown, helm, crest or plume), about a tenth of the height, eyes at about 38% of the height, shoulders running off the sides and bottom. ${cap(row(['light', LIGHT]))}. Painterly oil portrait with visible brushwork. No text, no frame, no second figure${SCALE[people] ? ' except the scale cue' : ''}. Not resembling anyone from books, films or games.`);
       jobs.push({ id, sprite: `GFX_zin_portrait_${people}_${sex}_${n}`, pool: key, people, culture: null, sex, tags: [], priority: 2, legacy: true, out: `art/source/portraits/v5/legacy/${people}_${sex}_${n}.png`, references: people === 'yeti' ? [YETI_LOOK] : [], style_refs: styleFor('middle_lands'), idempotency_key: `or20261105-${id}-a`, brief: lines.join(' ').replace(/\s+/g, ' ').trim() });
     }
   }
