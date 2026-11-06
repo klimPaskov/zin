@@ -4,7 +4,7 @@
 import test from 'node:test';
 import { countryTable } from './lib/roster.mjs';
 import assert from 'node:assert/strict';
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile, readdir, rm } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
@@ -29,10 +29,16 @@ const countries = countryTable();
 const tags = countries.map(c => c.tag);
 async function hashTree(dir) { const h = createHash('sha256'); const walk = async d => { for (const e of (await readdir(d, { withFileTypes: true })).sort((a, b) => a.name.localeCompare(b.name))) { const f = path.join(d, e.name); if (e.isDirectory()) await walk(f); else { h.update(path.relative(dir, f)); h.update(await readFile(f)); } } }; await walk(dir); return h.digest('hex'); }
 
+// A second build goes into a directory of its own: rebuilding STAGED in place would empty it while the other test files,
+// which run in parallel, read it.
 test('The build is deterministic', async () => {
-  const before = await hashTree(STAGED);
-  execFileSync(process.execPath, [path.join(here, 'build.mjs'), STAGED], { stdio: 'ignore' });
-  assert.equal(await hashTree(STAGED), before);
+  const again = await mkdtemp(path.join(os.tmpdir(), 'zin-determinism-'));
+  try {
+    execFileSync(process.execPath, [path.join(here, 'build.mjs'), again], { stdio: 'ignore' });
+    assert.equal(await hashTree(again), await hashTree(STAGED));
+  } finally {
+    await rm(again, { recursive: true, force: true });
+  }
 });
 
 test('Every country has exactly one table row with a known people and stance', async () => {
