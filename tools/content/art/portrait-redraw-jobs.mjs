@@ -73,7 +73,8 @@ const PEOPLE_AXES = {
   trolls: [['grey-violet rock-textured skin', 'green-brown stony hide', 'mossy grey hide with lichen'], ['short yellow tusks', 'one tusk snapped off', 'stubby black tusks'], ['small yellow eyes', 'small dull red eyes', 'tiny pale eyes under a heavy brow']],
   ogres: [['large lower tusks', 'one great tusk and one stump', 'tusks bound with copper wire'], ['coarse grey-brown skin', 'pale lumpy skin', 'dark leathery skin'], ['a bald lumpy head', 'a few strands of greasy hair', 'a bone-spiked leather cap']],
   giants: [['cracked grey rock plates', 'brown sandstone-like hide', 'pale frost-grey stone hide'], ['moss and lichen on the brow', 'tufts of grass in the cracks', 'icicles in the cracks of the brow'], ['small deep-set amber eyes', 'small deep-set dark eyes', 'small deep-set pale eyes']],
-  yeti: [['white shaggy fur', 'grey-white matted fur', 'dark brown-black shaggy fur'], ['red eyes', 'deep red glowing eyes', 'dull red eyes, one scarred'], ['a fanged mouth', 'a broken fang', 'long yellow fangs']],
+  // Owner decision of 6 November 2026 (07_peoples_appearance.md): pale ash-white fur and calm dark eyes, never glowing, superseding the cards.
+  yeti: [['pale ash-white shaggy fur', 'long pale ash-white fur matted with snow', 'ash-white fur greying at the muzzle', 'thick pale fur streaked with old scars'], ['calm dark eyes', 'small calm dark eyes under a heavy brow', 'calm dark eyes, one scarred shut'], ['a fanged mouth', 'a broken fang', 'long yellowed fangs', 'a scarred lip over the fangs']],
   tree_people: [['a crown of dark green needles', 'a crown of pale new shoots', 'a crown of rusty autumn needles'], ['rough brown bark', 'grey cracked bark', 'red-brown resinous bark'], ['yellow eyes deep in knots', 'one yellow eye and one closed knot', 'two small yellow eyes and a yellow mouth']],
   ents: [['a crown of broad oak leaves', 'a crown of birch leaves', 'a bare winter crown'], ['moss-covered bark', 'pale grey bark', 'dark furrowed bark'], ['yellow eyes deep in the bark', 'one bright yellow eye', 'yellow eyes and a long crack of a mouth']],
   demons: [['two short black horns', 'long curved black horns', 'broken stumps of horns', 'ram-curled horns'], ['red skin stretched over bone, ribs and tendons showing', 'dark crimson cracked skin', 'brick-red withered skin with sores'], ['a wide mouth full of jagged broken fangs', 'a lolling black tongue and rotten fangs', 'a lipless grin of ugly teeth']],
@@ -130,6 +131,7 @@ const STYLE_EUROPE = ['portrait_SWI_rolf_henne.png', 'portrait_NOR_jonas_lie.png
 const STYLE_SOUTH = ['Portrait_Africa_Generic_2.png', 'Portrait_The_Raj_Political_Leader_Generic_2.png', 'portrait_SWI_rolf_henne.png', 'portrait_NOR_jonas_lie.png'];
 const STYLE_ISLANDS = ['portrait_PHI_back_soon.png', 'portrait_bhu_jigme_wangchuk.png', 'portrait_SWI_rolf_henne.png', 'portrait_NOR_jonas_lie.png'];
 const styleFor = region => (region === 'south_lands' ? STYLE_SOUTH : region === 'islands_of_the_south' ? STYLE_ISLANDS : region === 'east_lands' || region === 'lands_of_the_sun' || region === 'ember_lands' ? STYLE_SOUTH.slice(1).concat(STYLE_EUROPE[2]) : STYLE_EUROPE).map(f => ({ path: `${SHELF}/${f}`, role: 'style_anchor' }));
+const YETI_LOOK = { path: 'docs/assets/meshy_inputs/source_png/zin_yeti_band_meshy_input-v3.png', role: 'subject_anchor' };
 const drawingsOf = people => drawings.filter(d => d.people === people || (people === 'spirits' && d.people === 'spirits'));
 const designOf = d => d.why;
 
@@ -144,6 +146,8 @@ export function buildJobs() {
     const region = realm.get(tags[0])?.region ?? 'middle_lands';
     const female = pool.sex === 'female';
     const ownDrawings = drawingsOf(people).filter(d => tags.length && tags.every(t => t === d.owner));
+    // The yeti look of 6 November 2026 is fixed by one approved picture, sent to every yeti job as its subject reference.
+    const lookRefs = people === 'yeti' ? [YETI_LOOK] : [];
     const look = LOOK_OVERRIDE[pool.culture] ?? (culture.people === pool.people ? culture.heraldry_and_look?.portrait : null);
     const realms = tags.map(t => realm.get(t)?.name).filter(Boolean);
     for (const [i, m] of pool.members.entries()) {
@@ -169,13 +173,13 @@ export function buildJobs() {
       if (SCALE[people]) lines.push(SCALE[people]);
       // Worker findings (tranche T03): trees ran their crowns into the top edge and were given collars and mantles.
       if (CROWNED.has(people)) lines.push('No clothing, collar or mantle: bark only. The whole crown and every branch tip stay inside the frame, below the top edge.');
-      if (ownDrawings.length) lines.push(`The attached subject references are the owner's drawings of this people (${ownDrawings.map(designOf).join('; ')}): keep their design features, proportions and look, and change only the finish to a painted portrait; draw a new individual, not a copy of the drawn figure.`);
+      if (ownDrawings.length) lines.push(`The attached subject references are the owner's drawings of this people (${ownDrawings.map(designOf).join('; ')}): keep their design features, proportions and look, and change only the finish to a painted portrait; draw a new individual, not a copy of the drawn figure.${people === 'yeti' ? ' The colour follows the last reference, not the drawings: pale ash-white fur and calm dark eyes.' : ''}`);
       lines.push(`Close head-and-shoulders portrait: the whole head${nonHuman ? ' (with ears, horns, tusks, crown or helm)' : ''} inside the frame with a clear band of plain background above it, about a tenth of the height, eyes at about 38% of the height, shoulders running off the sides and bottom. ${cap(row(['light', LIGHT]))}. Painterly oil portrait with visible brushwork. No text, no frame, no second figure${SCALE[people] ? ' except the scale cue' : ''}. Not resembling anyone from books, films or games.`);
       jobs.push({
         id, sprite: m.sprite, pool: pool.key, people, culture: pool.culture, sex: pool.sex, tags,
         priority: tags.some(t => FIRST.includes(t)) ? 1 : nonHuman ? 2 : 3,
         out: `art/source/portraits/v5/${people}/${id}.png`,
-        references: ownDrawings.map(d => ({ path: `${DRAWINGS_DIR}/${d.img}.jpg`, role: 'subject_anchor', drawing: d.img })),
+        references: [...ownDrawings.map(d => ({ path: `${DRAWINGS_DIR}/${d.img}.jpg`, role: 'subject_anchor', drawing: d.img })), ...lookRefs],
         style_refs: styleFor(region),
         idempotency_key: `or20261105-${id}-a`,
         brief: lines.join(' ').replace(/\s+/g, ' ').trim(),
@@ -201,7 +205,7 @@ export function buildJobs() {
         if (SCALE[people]) lines.push(SCALE[people]);
       }
       lines.push(`Close head-and-shoulders portrait: the whole head inside the frame with a clear band of plain background above it, about a tenth of the height, eyes at about 38% of the height, shoulders running off the sides and bottom. ${cap(row(['light', LIGHT]))}. Painterly oil portrait with visible brushwork. No text, no frame, no second figure${SCALE[people] ? ' except the scale cue' : ''}. Not resembling anyone from books, films or games.`);
-      jobs.push({ id, sprite: `GFX_zin_portrait_${people}_${sex}_${n}`, pool: key, people, culture: null, sex, tags: [], priority: 2, legacy: true, out: `art/source/portraits/v5/legacy/${people}_${sex}_${n}.png`, references: [], style_refs: styleFor('middle_lands'), idempotency_key: `or20261105-${id}-a`, brief: lines.join(' ').replace(/\s+/g, ' ').trim() });
+      jobs.push({ id, sprite: `GFX_zin_portrait_${people}_${sex}_${n}`, pool: key, people, culture: null, sex, tags: [], priority: 2, legacy: true, out: `art/source/portraits/v5/legacy/${people}_${sex}_${n}.png`, references: people === 'yeti' ? [YETI_LOOK] : [], style_refs: styleFor('middle_lands'), idempotency_key: `or20261105-${id}-a`, brief: lines.join(' ').replace(/\s+/g, ' ').trim() });
     }
   }
   jobs.sort((a, b) => a.priority - b.priority || a.pool.localeCompare(b.pool, 'en') || a.id.localeCompare(b.id, 'en'));
