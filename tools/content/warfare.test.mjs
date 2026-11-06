@@ -546,12 +546,14 @@ test('Every land sub-unit has an entity on one of the five models or a recorded 
   for (const id of Object.keys(model.units3d.noModel)) assert(!named.has(id), `${id} has both`);
   for (const id of ['zin_zol_deathless', 'zin_zol_deathless_crews', 'zin_ship_galley', 'zin_air_dragon_flight']) assert(model.units3d.noModel[id], id);
   for (const id of UNIT_MODEL_ASSETS) assert(named.has(id) && model.units3d.entities[id].ownModel, `${id} keeps its own model`);
-  assert.equal(entityScale(raw0.models, raw0.models.units.zin_giants_host), 1.1);
+  // the giant mesh is authored at its own 2.2 height, so it keeps the calibrated 0.8, and the hurlers borrow it unchanged
+  assert.equal(entityScale(raw0.models, raw0.models.units.zin_giants_host), 0.8);
+  assert.equal(model.units3d.entities.zin_giants_hurlers.scale, 0.8);
   assert.equal(entityScale(raw0.models, raw0.models.units.zin_men_infantry), 0.8);
   // the knight rides his horse: the horse entity attaches the rider entity at the saddle, and the rider is defined
   assert.match(ent, /name = "zin_men_knights_entity"\n\tpdxmesh = "zin_men_knights_mesh"[^}]*?[\s\S]*?attach = \{ name = "zin_men_knights_rider" Saddle_Node = "zin_men_knights_rider_entity" \}\n\tscale = 0\.8\n/);
   assert.match(ent, /name = "zin_men_knights_rider_entity"\n\tpdxmesh = "zin_men_knights_rider_mesh"/);
-  assert.equal(model.units3d.entities.zin_ents_grove.scale, 1.25);
+  assert.equal(model.units3d.entities.zin_ents_grove.scale, 0.8);
   assert.equal(JSON.parse(text('docs/design/warfare/units3d_report.json')).borrowed.length, model.units3d.borrowed.length);
   for (const id of model.units3d.borrowed) assert(!UNIT_MODEL_ASSETS.includes(id));
 });

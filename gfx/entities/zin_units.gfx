@@ -190,6 +190,48 @@ objectTypes = {
 	}
 
 	pdxmesh = {
+		name = "zin_ents_grove_mesh"
+		file = "gfx/models/units/zin/zin_ents_grove/zin_ents_grove.mesh"
+		meshsettings = {
+			name = "output_unwrapped.002"
+			index = 0
+			texture_diffuse = "zin_ents_grove_diffuse.dds"
+			texture_normal = "zin_ents_grove_normal.dds"
+			texture_specular = "zin_ents_grove_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_ents_grove_idle_animation" }
+		animation = { id = "move" type = "zin_ents_grove_move_animation" }
+		animation = { id = "attack" type = "zin_ents_grove_attack_animation" }
+		animation = { id = "defend" type = "zin_ents_grove_defend_animation" }
+		animation = { id = "retreat" type = "zin_ents_grove_retreat_animation" }
+		animation = { id = "death" type = "zin_ents_grove_death_animation" }
+		animation = { id = "support_attack" type = "zin_ents_grove_attack_animation" }
+		animation = { id = "training" type = "zin_ents_grove_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "zin_giants_host_mesh"
+		file = "gfx/models/units/zin/zin_giants_host/zin_giants_host.mesh"
+		meshsettings = {
+			name = "output_unwrapped.002"
+			index = 0
+			texture_diffuse = "zin_giants_host_diffuse.dds"
+			texture_normal = "zin_giants_host_normal.dds"
+			texture_specular = "zin_giants_host_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_giants_host_idle_animation" }
+		animation = { id = "move" type = "zin_giants_host_move_animation" }
+		animation = { id = "attack" type = "zin_giants_host_attack_animation" }
+		animation = { id = "defend" type = "zin_giants_host_defend_animation" }
+		animation = { id = "retreat" type = "zin_giants_host_retreat_animation" }
+		animation = { id = "death" type = "zin_giants_host_death_animation" }
+		animation = { id = "support_attack" type = "zin_giants_host_attack_animation" }
+		animation = { id = "training" type = "zin_giants_host_idle_animation" }
+	}
+
+	pdxmesh = {
 		name = "zin_men_knights_rider_mesh"
 		file = "gfx/models/units/zin/zin_men_knights/zin_men_knights_rider.mesh"
 		meshsettings = {

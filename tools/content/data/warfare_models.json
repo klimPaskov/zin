@@ -12,7 +12,9 @@
     "zin_men_knights": 1.1,
     "zin_elves_archers": 1,
     "zin_elves_riders": 1,
-    "zin_dead_grave_riders": 1
+    "zin_dead_grave_riders": 1,
+    "zin_ents_grove": 2.5,
+    "zin_giants_host": 2.2
   },
   "units": {
     "zin_men_levy": {
@@ -158,19 +160,21 @@
       "own": true
     },
     "zin_giants_host": {
-      "asset": "zin_trolls_brute",
+      "asset": "zin_giants_host",
       "height": 2.2,
-      "own": false
+      "own": true,
+      "note": "the 3D job authors the giant at 2.2 times the vanilla infantry height, so native 2.2 keeps its calibrated entity scale of 0.8"
     },
     "zin_giants_hurlers": {
-      "asset": "zin_trolls_brute",
+      "asset": "zin_giants_host",
       "height": 2.2,
       "own": false
     },
     "zin_ents_grove": {
-      "asset": "zin_trolls_brute",
+      "asset": "zin_ents_grove",
       "height": 2.5,
-      "own": false
+      "own": true,
+      "note": "the 3D job authors the ent at 2.5 times the vanilla infantry height, so native 2.5 keeps its calibrated entity scale of 0.8"
     },
     "zin_yeti_band": {
       "asset": "zin_trolls_brute",

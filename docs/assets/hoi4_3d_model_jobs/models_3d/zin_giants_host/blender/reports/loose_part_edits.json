@@ -1,0 +1,72 @@
+{
+  "adapter": {
+    "id": "hoi4_blender_adapter",
+    "request_id": "e36c5d6f026b45fbad5f9f93cdc76a6b",
+    "version": "1.6.1",
+    "worker_log": "logs/adapter/e36c5d6f026b45fbad5f9f93cdc76a6b.result.json"
+  },
+  "checkpoint": "blender/checkpoints/base_loose_parts.blend",
+  "edited_parts": [
+    {
+      "action": "drop",
+      "bone": null,
+      "bounds": {
+        "x": [
+          -0.05614033139483785,
+          0.046465216526941265
+        ],
+        "y": [
+          -0.16291763770951198,
+          0.04176976660940614
+        ],
+        "z": [
+          0.0,
+          0.2688070241817027
+        ]
+      },
+      "object": "char1.001",
+      "vertices": 588
+    }
+  ],
+  "geometry": {
+    "boundary_component_count": 32,
+    "bounds_max": [
+      6.553342342376709,
+      2.629286050796509,
+      16.173036575317383
+    ],
+    "bounds_min": [
+      -6.546443939208984,
+      -2.2317023277282715,
+      0.02191980741918087
+    ],
+    "branched_boundary_component_count": 0,
+    "closed_boundary_component_count": 32,
+    "degenerate_faces": 0,
+    "dimensions": [
+      13.099786758422852,
+      4.860988616943359,
+      16.1511173248291
+    ],
+    "loose_boundary_edges": 127,
+    "loose_component_count": 1,
+    "max_boundary_component_edges": 7,
+    "negative_scale_objects": [],
+    "non_manifold_edges": 0,
+    "objects": 1,
+    "polygons": 19819,
+    "triangles": 19819,
+    "uv_layers": {
+      "char1.001": [
+        "UVMap"
+      ]
+    },
+    "vertices": 9813,
+    "zero_length_normals": 0
+  },
+  "operation": "edit_loose_parts",
+  "policy": "the largest part is kept; a part fully inside a rule's box is dropped or bound to one bone",
+  "reason": "2026-11-06, approved by the ZIN lead: the belt maul is a separate 588-vertex part standing between the feet (x -0.056 to 0.047, y -0.163 to 0.041, z 0 to 0.269 of the height). Meshy weighted it to both feet and it smeared into a slab in the walk. Bound to the hips it would cut the floor and lift the giant. Dropped. The empty-handed hammer swing carries the attack",
+  "status": "pass",
+  "unit_height": 16.17398268240504
+}
