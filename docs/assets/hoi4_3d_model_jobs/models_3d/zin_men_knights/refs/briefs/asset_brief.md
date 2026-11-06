@@ -8,8 +8,8 @@ Aenor warhorse for the knights: a heavy destrier in plate barding (chanfron, cri
 
 - Profile: nonhumanoid_creature
 - Meshy/provider character height: 2.3 m
-- Blender source-mesh calibration height: 9.410335 m
-- Blender effective runtime height after entity scale: 7.528268 m
+- Blender source-mesh calibration height: 5.7125 m
+- Blender effective runtime height after entity scale: 4.57 m
 - Unit consumer scale: 0.8
 - Runtime footprint budget: profile default or not applicable m
 - Runtime footprint policy: reject

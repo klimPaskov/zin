@@ -3,6 +3,8 @@
 # Boots into the default realm, captures <dir>/d00.png, then serves command files: <dir>/cmd-N.txt holds xdotool actions
 # one per line ("sleep S" sleeps); after running it the driver captures <dir>/dN.png and writes <dir>/done-N. A file
 # <dir>/quit, or 45 minutes without a command, ends the session: logs copied to <dir>, game and Steam stopped.
+# Each line is split into words, so "type a b" types "ab": type one word per line with "key space" between. The opening
+# events pause the game (close them first), and the game console stopped taking input after its first command in one run.
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 Z="$HERE/zin-live.sh"; P=/home/klim/.local/share/zin-acceptance-20261015; D=${1:?usage: drive.sh <exchange-dir>}
 pgrep -af "games/hoi4/hoi4" | grep -v -e pgrep -e linux_build_migrate && { echo "HOI4 already running"; exit 3; }
