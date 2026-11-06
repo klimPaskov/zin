@@ -37,18 +37,32 @@
 //   7 borders    NATURAL_BORDERS: one-sided exclusion bands along the rivers and ranges the canon names between two
 //                realms, where the line lies between their seats.
 //   8 subjects   the roster's subject relations go to the report only (the tool's realm object has no overlord).
+//   1b labels    with the drawing surface present (map rebuild M7): a realm the drawing labels (its name or its
+//                capital's name, written as a region, land, city, island or a named forest, desert or hills:
+//                drawnLabelPoints) stands where the
+//                drawing puts it: a capital farther than LABEL.moveCapitalPx from every label of the realm (its own or
+//                a former land's) moves onto its own nearest label (snapped as above); otherwise the own label, and the
+//                labels of its former lands (formerLabels), within LABEL.sourceMaxPx become sources of the realm's
+//                territory, so the realm covers its drawn regions.
+//   9 territory  with the drawing surface present (map rebuild M7): every realm's land is grown over the drawn terrain
+//                (realm_territory.mjs: ranges, rivers, lakes and the edges of drawn colour regions cost more to cross;
+//                claims fixed, exclusions and wild lands closed, weights balanced towards the target states) and sent
+//                as its claim, so borders follow the drawing and every realm is one piece on each of its lands; the
+//                exclusions then have done their work and are not sent.
 // Output is in the tool's schema (points as { x, y }, no connectedMainland), validated by countries_validator.mjs
 // before anything is written; --schema checks the written create_world call against the tool's published schema.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { FRAME, pointInPolygons, circleRing, components, outlines, bandMask, fillRings, erodeBox, dilateBox } from './geometry.mjs';
-import { loadWorld, toPx, ZONE_GRID, PATHS, ZIN } from './world_inputs.mjs';
+import { FRAME, pointInPolygons, circleRing, components, outlines, bandMask, fillRings, erodeBox, dilateBox, ringArea } from './geometry.mjs';
+import { loadWorld, toPx, ZONE_GRID, PATHS, ZIN, SURFACE_EDGE } from './world_inputs.mjs';
 import { validateCountries, validateSubjects, RULES } from './countries_validator.mjs';
+import { cellClasses, stepCost, growTerritories, tidy, onePiecePerLand, slitMask, cellOf, groundNoise, valueNoise, TERRAIN, BALANCE } from './realm_territory.mjs';
+import { isLandClass as SURFACE_LAND, drawnLabelPoints } from '../content/geography/drawing_surface.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const OUT = Object.freeze({ seeds: path.join(here, 'data/realm_seeds.json'), report: path.join(here, 'data/realm_seeds_report.json'), call: path.join(here, 'data/create_world_call.json') });
-export const PREVIEW_CALL = 'tools/content/data/geography/import/preview_call.json';
+export const PREVIEW_CALL = 'tools/content/data/geography/import/palette_call.json'; // the palette route of the map rebuild (drawing_surface.mjs)
 export const DEFAULT_TOOL = process.env.HOI4_AGENT_TOOLS_DIR ?? 'C:/Users/klimp/Documents/Projects/hoi4-agent-tools';
 
 // ---------------------------------------------------------------------------------------------------- tuning
@@ -62,10 +76,15 @@ export const PLACE = Object.freeze({
   seedMaxFromCapitalPx: 320, // an old state projected farther than this from the realm's capital adds no seed
   seedMinLandPx: 400, // an old state adds a seed only on a model land of at least this many pixels (about one province)
   validatorMinSeparationPx: 12, // below this the validator warns that two realms' points may share a province
-  // the import clears land in open-sea bands at the frame edges (205 px east and west, 64 px north and south, ragged up
-  // to 1.5 times deeper; convert_for_import.mjs IMPORT.edge): a generated point keeps this far from the frame edge
-  edgeClearPx: Object.freeze({ x: 253, y: 88 }),
+  // a generated point keeps this far from the frame edge: clear of the map write's impassable wall at the east and west
+  // seam (48 px, world_inputs.mjs SURFACE_EDGE; no city or capital in the wall) and a province's depth from the north
+  // and south edges, where the drawn land runs off the frame
+  edgeClearPx: Object.freeze({ x: 72, y: 16 }),
 });
+/** Drawn labels that place a realm (map rebuild M7): the label kinds read as a realm's place, and how far a capital may
+ * stand from its realm's label before it moves onto it. */
+export const LABEL = Object.freeze({ kinds: Object.freeze(['region', 'land_region', 'city', 'city_or_locality', 'island']), ownKinds: Object.freeze(['forest', 'desert', 'hills', 'uplands', 'grassland', 'swamp']), moveCapitalPx: 150, sourceMaxPx: 250 });
+const labelKey = t => t.normalize('NFD').replace(/[\u0300-\u036f]/gu, '').toLowerCase().replace(/[^a-z]/gu, '');
 export const FIELD = Object.freeze({
   sigmaPx: 160, // Gaussian reach of one capital-site anchor in the old-to-new displacement field
   priorWeight: 0.15, // weight of the region's mean displacement where no anchor is near
@@ -235,7 +254,7 @@ export const CLAIMS = Object.freeze({
   VND: [{ land: 'land_island_001', basis: 'The Vindael arm is an island joined to the mainland only by winter ice (cold_lands.md, the Vindael arm: land_island_001).' }],
   ORH: [{ land: 'land_aenor_isle', basis: 'Orohaf holds Aenor Isle with Rish and the Tinta Hills (roster extent; middle_lands.md 2.8).' }],
   KIN: [{ area: 'plain_kingson_vale', basis: 'Kingson is the ringed Kingson Vale (roster extent; middle_lands.md 2.7).' }],
-  HIR: [{ band: { range: 'range_hiloff_rim', from: 11, to: 13 }, basis: 'The ring\'s crests: the Hiloff Rim from Hirolon Head to the Hilorn mouth (hirolon.md 2.2, proposed).' }, { band: { range: 'range_grano' }, basis: 'The eastern Grano, the ring\'s eastern crest (hirolon.md 2.2, 11).' }],
+  HIR: [{ band: { range: 'range_grano' }, basis: 'The eastern Grano, the ring\'s eastern crest (hirolon.md 2.2, 11).' }],
 });
 
 // Exclusions between the canon lands of regions that share a landmass. Each side lists the regions whose realms are
@@ -320,7 +339,17 @@ export const BARRIERS = Object.freeze([
 
 // Wild lands the dossiers name (all proposed there). Shapes: a circle round a model point, a band along part of a
 // range, a model area shrunk by `erodePx`, or a whole model land.
+/** Land a realm keeps out of, in world pixels (soft walls of the territory growth, map rebuild M7). */
+export const REALM_KEEP_OUT = Object.freeze({
+  HIR: [
+    { name: 'The Novez shore below the ring', polygon: [[2790, 1588], [2866, 1590], [2905, 1594], [2935, 1650], [2790, 1650]], basis: 'K89: Hirolon lies inside its ring; the shore south of the ring\'s southern arc is outside it (the drawing: Holo and Novez).' },
+    { name: 'The coast west of the ring', polygon: [[2700, 1440], [2817, 1440], [2817, 1588], [2700, 1588]], basis: 'K89: the strip of coast west of the ring\'s sea face lies outside the ring.' },
+  ],
+});
 export const WILD_LANDS = Object.freeze([
+  // K89: Hirolon has no coast; the drawn ring closed along the coast (drawing_surface.mjs RULINGS hiloron_ring_west) is
+  // rough ground nobody holds, so the ring's crest, not Hirolon, meets the sea
+  { id: 'hiloron_ring_coast', name: 'The sea face of the Hiloron Mountains', path: { points: [[2833, 1488], [2826, 1500], [2822, 1515], [2821, 1535], [2822, 1552], [2826, 1566], [2836, 1578], [2850, 1585], [2864, 1589]], radiusPx: 10 }, basis: 'K89 (5 November 2026): Hirolon is landlocked, its ring open only by the southern pass; the ring\'s coastal crest is wild.' },
   { id: 'mount_ergo', name: 'Mount Ergo', circle: { feature: 'volcano_ergo', radiusPx: 34 }, basis: 'The devils\' mountain; a wild land, not a country (east_lands.md 11).' },
   { id: 'mount_argul', name: 'Mount Argul', circle: { feature: 'volcano_argon', radiusPx: 34 }, basis: 'The devils\' second mountain (former Mount Argon, K48); a wild land (east_lands.md 11).' },
   { id: 'reeto_caves', name: 'The Reeto caves', circle: { feature: 'volcano_reeto', radiusPx: 34 }, basis: 'The ogres\' caves under the Reeto Heights; a wild land (east_lands.md 11).' },
@@ -495,9 +524,9 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
   const areaPolygons = id => polygonFromMask(areaMaskOf(id));
   const landPolygons = id => polygonFromMask(gridMaskOfRings(feature(id).rings));
 
-  const claims = new Map(), claimNotes = new Map();
+  const claims = new Map(), claimNotes = new Map(), claimSpecs = new Map();
   for (const [tag, list] of Object.entries(CLAIMS)) {
-    const polys = [], notes = [];
+    const polys = [], notes = [], specs = [];
     for (const c of list) {
       let p;
       if (c.zone) p = polygonFromMask(zoneLandMask(c.zone));
@@ -505,9 +534,10 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
       else if (c.area) p = areaPolygons(c.area);
       else if (c.band) p = bandPolygons(c.band);
       polys.push(...p);
+      specs.push({ kind: c.zone ? 'zone' : c.land ? 'land' : c.area ? 'area' : 'band', polygons: p });
       notes.push({ source: c.zone ? `zone ${c.zone}` : c.land ? `land ${c.land}` : c.area ? `area ${c.area}` : `band along ${c.band.range}`, polygons: p.length, basis: c.basis });
     }
-    claims.set(tag, polys); claimNotes.set(tag, notes);
+    claims.set(tag, polys); claimNotes.set(tag, notes); claimSpecs.set(tag, specs);
   }
   // Wild lands are built as masks on the zone grid; land a realm claims is cut out of them (a claim is the roster's or
   // the canon's fixed land, so it wins over a dossier's proposed wild land), with WILD.claimClearancePx between them.
@@ -517,13 +547,14 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
   for (const wl of WILD_LANDS) {
     let m;
     if (wl.circle) m = gridMaskOfRings([circleRing(feature(wl.circle.feature).point, wl.circle.radiusPx)]);
+    else if (wl.path) m = bandMask(wl.path.points, wl.path.radiusPx, ZONE_GRID.w, ZONE_GRID.h, ZONE_GRID.cell);
     else if (wl.band) m = bandMaskOf(wl.band);
     else if (wl.area) m = areaMaskOf(wl.area.id, wl.area.erodePx ?? 0);
     else if (wl.land) m = dilateBox(gridMaskOfRings(feature(wl.land).rings), Math.ceil(WILD.landCoverPx / ZONE_GRID.cell), ZONE_GRID.w, ZONE_GRID.h);
     let cut = 0;
     for (let c = 0; c < m.length; c++) if (m[c] && claimGuard[c]) { m[c] = 0; cut++; }
     const p = polygonFromMask(m);
-    wildReport.push({ id: wl.id, name: wl.name, polygons: p, basis: wl.basis, ...(cut ? { cutByClaimsPx: cut * ZONE_GRID.cell ** 2 } : {}), ...(wl.land ? { land: wl.land } : {}) });
+    wildReport.push({ id: wl.id, name: wl.name, kind: wl.circle ? 'circle' : wl.band || wl.path ? 'band' : wl.area ? 'area' : 'land', polygons: p, basis: wl.basis, ...(cut ? { cutByClaimsPx: cut * ZONE_GRID.cell ** 2 } : {}), ...(wl.land ? { land: wl.land } : {}) });
   }
   const regionOf = tag => realms.find(r => r.tag === tag).region;
   // natural borders as one-sided bands (built after the capitals, below); the per-realm lists start empty
@@ -631,6 +662,45 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
     rec.proposed.push(`Capital ${r.capital.name ?? '(unnamed)'}: ${a.basis}`);
     if (sn.distPx > 60) rec.conflicts.push(`The anchor (${ip(res.start).join(', ')}) is ${sn.distPx} px from the nearest acceptable land; check the placement.`);
     placed.push({ tag: r.tag, p: sn.p });
+  }
+  // ---- the drawing's labels place the realms (map rebuild M7)
+  if (world.classes) {
+    const labels = drawnLabelPoints().filter(l => LABEL.kinds.includes(l.kind) || LABEL.ownKinds.includes(l.kind));
+    // a label is a place of the realm only when it is read as a land, city, island or the realm's own named ground
+    for (const r of realms) {
+      const rec = records.get(r.tag);
+      if (!rec.capital) continue;
+      // own labels: the realm's name or its capital's; former labels: the lands it took in (formerLabels)
+      const own = new Set([r.name, r.capital?.name].filter(Boolean).map(labelKey));
+      const former = new Set((r.formerLabels ?? []).map(x => x.replace(/\s*\(.*\)$/u, '')).map(labelKey).filter(k => !own.has(k)));
+      const c = rec.capital.point;
+      const dist = l => Math.hypot(l.at[0] - c[0], l.at[1] - c[1]);
+      const ownHits = labels.filter(l => own.has(labelKey(l.name))).map(l => ({ l, d: dist(l) })).sort((x, y) => x.d - y.d || x.l.at[0] - y.l.at[0]);
+      const formerHits = labels.filter(l => former.has(labelKey(l.name)) && LABEL.kinds.includes(l.kind)).map(l => ({ l, d: dist(l) })).sort((x, y) => x.d - y.d || x.l.at[0] - y.l.at[0]);
+      // a former land within reach seeds the realm's growth there; it never moves the capital
+      rec.formerSources = [];
+      for (const { l, d } of formerHits) {
+        if (d > LABEL.sourceMaxPx) continue;
+        const sn = snap(r.tag, l.at, PLACE.seedSnapReachPx, { comp: compAt(c) });
+        if (sn) rec.formerSources.push({ label: l.name, point: sn.p });
+      }
+      const hit = ownHits[0];
+      if (!hit) continue;
+      rec.drawnLabel = { name: hit.l.name, kind: hit.l.kind, reading: hit.l.reading, at: hit.l.at, distPx: round(hit.d) };
+      // the capital moves only when no label of the realm (its own or a former land's) stands near it
+      const nearAny = hit.d <= LABEL.moveCapitalPx || (formerHits[0] && formerHits[0].d <= LABEL.moveCapitalPx);
+      if (!nearAny) {
+        const k = placed.findIndex(q => q.tag === r.tag && q.p === c);
+        if (k >= 0) placed.splice(k, 1);
+        const sn = snap(r.tag, hit.l.at, PLACE.snapReachPx);
+        if (!sn) { placed.push({ tag: r.tag, p: c }); rec.conflicts.push(`The drawn label ${hit.l.name} (${hit.l.at.join(', ')}) has no acceptable land within ${PLACE.snapReachPx} px; the capital stays.`); continue; }
+        rec.capital = { ...rec.capital, point: sn.p, method: 'drawn label (M7)', movedFrom: c, movedPx: round(hit.d), snapPx: sn.distPx };
+        placed.push({ tag: r.tag, p: sn.p });
+      } else if (hit.d <= LABEL.sourceMaxPx) {
+        const sn = snap(r.tag, hit.l.at, PLACE.seedSnapReachPx, { comp: compAt(c) });
+        if (sn) rec.labelSource = sn.p;
+      }
+    }
   }
   for (const rec of records.values()) {
     if (!rec.capital) continue;
@@ -775,6 +845,10 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
     }
   }
 
+  // ---- territory over the drawn terrain (map rebuild M7)
+  const territory = world.classes ? growRealmTerritory({ world, realms, records, claims, claimSpecs, exclusionPolygons: tag => [...exclusionsFor(regionOf(tag)).map(e => e.polygon), ...(borderExclusions.get(tag) ?? []).flatMap(e => e.polygons), ...(REALM_KEEP_OUT[tag] ?? []).map(k => k.polygon)], wild: wildReport, features }) : null;
+  const wildLands = territory ? territory.wild : wildReport;
+
   // ---- assemble, in the tool's schema: points are { x, y } objects of integer world pixels
   const P = p => ({ x: p[0], y: p[1] });
   const poly = ring => ring.map(P);
@@ -784,15 +858,19 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
     realms: realms.filter(r => records.get(r.tag).capital).map(r => {
       const rec = records.get(r.tag);
       const out = { tag: r.tag, capital: P(rec.capital.point) };
-      if (rec.seeds?.length) out.seeds = rec.seeds.map(s => P(s.point));
-      if (claims.get(r.tag)?.length) out.claim = claims.get(r.tag).map(poly);
-      const ex = exclusionPolygons(r.tag);
+      // a seed whose land went to a neighbour (one piece per landmass) is not sent
+      const seeds = (rec.seeds ?? []).filter(s => !territory || territory.owns(r.tag, s.point));
+      if (seeds.length < (rec.seeds ?? []).length) { rec.conflicts.push(`${(rec.seeds ?? []).length - seeds.length} seed(s) on the capital's own landmass dropped: the realm is one piece there.`); rec.seeds = seeds; }
+      if (seeds.length) out.seeds = seeds.map(s => P(s.point));
+      const own = territory ? territory.claims.get(r.tag) : claims.get(r.tag);
+      if (own?.length) out.claim = own.map(poly);
+      const ex = territory ? [] : exclusionPolygons(r.tag);
       if (ex.length) out.exclude = ex.map(poly);
       out.weight = rec.weight.value;
       if ((out.seeds?.length ?? 0) > RULES.maxSeeds || (out.claim?.length ?? 0) > RULES.maxClaimPolygons || (out.exclude?.length ?? 0) > RULES.maxExcludePolygons) issues.push(`${r.tag}: more seeds, claim or exclusion polygons than the schema allows`);
       return out;
     }),
-    unowned: wildReport.flatMap(w => w.polygons).map(poly),
+    unowned: wildLands.flatMap(w => w.polygons).map(poly),
     islands: COUNTRIES_OPTIONS.islands,
   };
   if (countries.unowned.length > RULES.maxUnownedPolygons) issues.push(`${countries.unowned.length} unowned polygons, more than the schema's ${RULES.maxUnownedPolygons}`);
@@ -802,7 +880,148 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
     rec.exclude = [...exclusionsFor(r.region).map(e => ({ barrier: e.barrier, name: e.name })), ...(borderExclusions.get(r.tag) ?? []).map(e => ({ border: e.border, name: e.name, polygons: e.polygons.length }))];
   }
   const subjects = realms.filter(r => records.get(r.tag).overlord).map(r => ({ tag: r.tag, overlord: records.get(r.tag).overlord.tag, subjectType: records.get(r.tag).overlord.subjectType }));
-  return { countries, records: [...records.values()], wild: wildReport, borders: borderReport, subjects, issues, world };
+  if (territory) for (const r of realms) { const t = territory.report.get(r.tag); if (t) records.get(r.tag).territory = t; }
+  return { countries, records: [...records.values()], wild: wildLands, borders: borderReport, subjects, issues, world, territory: territory?.summary ?? null };
+}
+
+/**
+ * Territory tuning: the model lines that also mark borders, the smallest part of a realm sent as a claim ring, the
+ * guard round the wild lands (cells), the rough classes a wild
+ * range or mountain keeps (a wild land drawn along a range is its rough ground, not a band of the model's), and the
+ * east and west wall bands (world pixels) no claim covers (the map write's impassable wall, HOI4 Agent Tools ZR-24).
+ */
+export const TERRITORY = Object.freeze({ rangeLinePx: 6, riverLinePx: 4, minPartPx: 64, wildGuardCells: 1, guardReachCells: 6, edgeJitterCells: 6, edgeJitterCellsScale: 20, roughClasses: Object.freeze(['grey', 'black', 'brown', 'brown_range', 'red', 'white']), wallPx: SURFACE_EDGE.wallPx });
+/** Claim kinds that fix land to a realm; area and band claims (the model's shapes) only seed the realm's growth. */
+const FIXED_CLAIM_KINDS = new Set(['zone', 'land']);
+/**
+ * Every realm's land grown over the drawn terrain on the zone grid (realm_territory.mjs), as claim rings per realm in
+ * world pixels, and the wild lands redrawn on the drawn ground. Sources are each realm's capital, seeds and drawn label,
+ * and the pole of each area or band claim; zone and land claims are fixed to it; its exclusions cost it
+ * TERRAIN.excludeFactor (a soft wall); the wild lands are closed (a band or circle wild land keeps only its rough drawn
+ * ground, TERRITORY.roughClasses); the model's range crests and river courses cost TERRAIN.lineStep to cross; targets
+ * are the realms' target states over the land the realms can reach. Land in the east and west wall bands is left out.
+ */
+export function growRealmTerritory({ world, realms, records, claims, claimSpecs, exclusionPolygons, wild, features }) {
+  const W = FRAME.width, H = FRAME.height, cell = ZONE_GRID.cell;
+  // an outline of land at the frame edge runs half a cell beyond it: it is held to the frame
+  const inFrame = ring => ring.map(([x, y]) => [Math.min(W - 1, Math.max(0, x)), Math.min(H - 1, Math.max(0, y))]);
+  const grid = cellClasses(world.classes, W, H, cell, world.classIds.length, SURFACE_LAND);
+  // the drawn land (cell majority), less the wall bands at the seam
+  const wallCells = Math.ceil(TERRITORY.wallPx / cell);
+  for (let j = 0; j < grid.h; j++) for (let i = 0; i < grid.w; i++) if (i < wallCells || i >= grid.w - wallCells) grid.land[j * grid.w + i] = 0;
+  const n = grid.w * grid.h, list = realms.filter(r => records.get(r.tag).capital);
+  // model lines: range crests and river courses
+  const lines = new Uint8Array(n);
+  for (const f of features.values()) {
+    if (f.kind === 'range' && f.path?.length > 1) { const m = bandMask(f.path, TERRITORY.rangeLinePx, grid.w, grid.h, cell); for (let c = 0; c < n; c++) if (m[c]) lines[c] = 1; }
+    if (f.kind === 'river' && f.path?.length > 1) { const m = bandMask(f.path, TERRITORY.riverLinePx, grid.w, grid.h, cell); for (let c = 0; c < n; c++) if (m[c]) lines[c] = 1; }
+  }
+  const step = stepCost(grid, world.classIds, lines, TERRAIN, groundNoise(grid.w, grid.h, cell));
+  // wild lands on the drawn ground: a band or circle keeps its rough cells
+  const rough = new Set(TERRITORY.roughClasses.map(id => world.classIds.indexOf(id)));
+  const wildMask = new Uint8Array(n), wildOut = [];
+  for (const w of wild) {
+    const m = gridMaskOfRings(w.polygons);
+    const roughOnly = w.kind === 'band' || w.kind === 'circle';
+    let px = 0;
+    for (let c = 0; c < n; c++) { if (!m[c] || !grid.land[c] || (roughOnly && !rough.has(grid.cls[c]))) m[c] = 0; else { wildMask[c] = 1; px++; } }
+    const polygons = px ? outlines(m, grid.w, grid.h, cell, { tolPx: 1e-6, minAreaPx: TERRITORY.minPartPx }).map(inFrame) : [];
+    wildOut.push({ ...w, polygons, drawnGroundPx: px * cell * cell });
+  }
+  const guard = dilateBox(wildMask, TERRITORY.wildGuardCells, grid.w, grid.h);
+  // sources: points, drawn labels, the poles of area and band claims
+  const sourcePoints = list.map(r => { const rec = records.get(r.tag); return [rec.capital.point, ...(rec.seeds ?? []).map(s => s.point), ...(rec.labelSource ? [rec.labelSource] : []), ...(rec.formerSources ?? []).map(f => f.point)]; });
+  const fixed = new Int16Array(n).fill(-1);
+  list.forEach((r, k) => {
+    for (const spec of claimSpecs.get(r.tag) ?? []) {
+      const m = gridMaskOfRings(spec.polygons);
+      if (FIXED_CLAIM_KINDS.has(spec.kind)) { for (let c = 0; c < n; c++) if (m[c] && grid.land[c] && !wildMask[c]) fixed[c] = k; continue; }
+      // an area or band: its land cell farthest inside it seeds the realm
+      let best = -1, bd = -1;
+      const d = cellDistance(m, grid.w, grid.h);
+      for (let c = 0; c < n; c++) if (m[c] && grid.land[c] && !wildMask[c] && d[c] > bd) { bd = d[c]; best = c; }
+      if (best >= 0) sourcePoints[k].push([(best % grid.w) * cell + cell / 2, Math.floor(best / grid.w) * cell + cell / 2]);
+    }
+  });
+  // a point in a wild land's guard grows from the nearest open land cell instead (within TERRITORY.guardReachCells)
+  const sources = sourcePoints.map(ps => ps.map(p => {
+    const c0 = cellOf(p, cell, grid.w);
+    if (!guard[c0]) return c0;
+    const x0 = c0 % grid.w, y0 = Math.floor(c0 / grid.w);
+    let best = c0, bd = Infinity;
+    for (let dy = -TERRITORY.guardReachCells; dy <= TERRITORY.guardReachCells; dy++) for (let dx = -TERRITORY.guardReachCells; dx <= TERRITORY.guardReachCells; dx++) {
+      const x = x0 + dx, y = y0 + dy, c = y * grid.w + x, d = dx * dx + dy * dy;
+      if (x < 0 || y < 0 || x >= grid.w || y >= grid.h || guard[c] || !grid.land[c] || d >= bd) continue;
+      bd = d; best = c;
+    }
+    return best;
+  }));
+  // a realm's own points come before another realm's claim (the map tool's order: points first)
+  sources.forEach((cells, k) => { for (const c of cells) if (fixed[c] >= 0 && fixed[c] !== k) fixed[c] = -1; });
+  // the wild lands and a guard round them, so no claim outline touches an unowned one
+  const closed = (k, c) => guard[c] === 1;
+  // the canon's keep-out polygons are drawn with straight edges: their edge is read at a noise-displaced cell
+  // (TERRITORY.edgeJitterCells), so the border a soft wall makes wanders like a drawn one
+  const jitter = new Int32Array(n);
+  for (let j = 0; j < grid.h; j++) for (let i = 0; i < grid.w; i++) {
+    const a = TERRITORY.edgeJitterCells, c = TERRITORY.edgeJitterCellsScale;
+    const x = Math.min(grid.w - 1, Math.max(0, Math.round(i + a * valueNoise('zin-keep-out:x', i, j, c)))), y = Math.min(grid.h - 1, Math.max(0, Math.round(j + a * valueNoise('zin-keep-out:y', i, j, c))));
+    jitter[j * grid.w + i] = y * grid.w + x;
+  }
+  const excl = list.map(r => { const ps = exclusionPolygons(r.tag); if (!ps.length) return null; const m = gridMaskOfRings(ps), out = new Uint8Array(n); for (let c = 0; c < n; c++) out[c] = m[jitter[c]]; return out; });
+  const penalty = (k, c) => (excl[k] !== null && excl[k][c] === 1 ? TERRAIN.excludeFactor : 1);
+  // targets: target states over the land the realms may own
+  let free = 0;
+  for (let c = 0; c < n; c++) if (grid.land[c] && !guard[c]) free++;
+  const states = list.map(r => records.get(r.tag).weight.targetStates);
+  const perState = free / states.reduce((x, y) => x + y, 0);
+  const targets = states.map(t => t * perState);
+  // a realm's land grows with the square of its weight: start each at the square root of its target share
+  const meanTarget = targets.reduce((x, y) => x + y, 0) / targets.length;
+  const grown = growTerritories(grid, step, sources, targets, targets.map(t => Math.sqrt(t / meanTarget)), closed, fixed, BALANCE, penalty);
+  const owner = grown.owner;
+  const tidied = tidy(grid, owner, sources, fixed);
+  // one piece per landmass: the capital's piece (or the largest) stays, the others join their neighbours
+  const landParts = components(grid.land, grid.w, grid.h);
+  const merged = onePiecePerLand(grid, owner, sources.map(c => c[0]), landParts.labels, fixed);
+  // a checkerboard corner of two realms would make their outlines cross: the corner cell joins its diagonal partner
+  let corners = 0;
+  for (let changed = true; changed;) {
+    changed = false;
+    for (let j = 0; j + 1 < grid.h; j++) for (let i = 0; i + 1 < grid.w; i++) {
+      const a = j * grid.w + i, b = a + 1, c = a + grid.w, d = c + 1;
+      if (owner[a] >= 0 && owner[a] === owner[d] && owner[b] >= 0 && owner[b] === owner[c] && owner[a] !== owner[b] && fixed[b] < 0) { owner[b] = owner[a]; corners++; changed = true; }
+    }
+  }
+  // mainland pieces: a realm with more than one piece on one landmass is reported
+  const land = components(grid.land, grid.w, grid.h);
+  const claimsOut = new Map(), report = new Map();
+  const area = new Map();
+  for (const o of owner) if (o >= 0) area.set(o, (area.get(o) ?? 0) + 1);
+  list.forEach((r, k) => {
+    const mine = new Uint8Array(n);
+    for (let c = 0; c < n; c++) if (owner[c] === k) mine[c] = 1;
+    const pieces = components(mine, grid.w, grid.h), perLand = new Map();
+    for (let c = 0; c < n; c++) { const p = pieces.labels[c]; if (p < 0) continue; const l = land.labels[c]; if (!perLand.has(l)) perLand.set(l, new Set()); perLand.get(l).add(p); }
+    const split = [...perLand.values()].filter(s2 => s2.size > 1).length;
+    const rings = outlines(slitMask(owner, k, grid), grid.w, grid.h, cell, { tolPx: 1e-6, minAreaPx: TERRITORY.minPartPx }).map(inFrame);
+    rings.sort((p, q) => Math.abs(ringArea(q)) - Math.abs(ringArea(p)));
+    claimsOut.set(r.tag, rings.slice(0, RULES.maxClaimPolygons));
+    report.set(r.tag, { areaPx: (area.get(k) ?? 0) * cell * cell, targetPx: Math.round(targets[k] * cell * cell), weight: round(grown.weights[k], 3), lands: perLand.size, ...(split ? { splitLands: split } : {}), rings: rings.length, ...(rings.length > RULES.maxClaimPolygons ? { ringsDropped: rings.length - RULES.maxClaimPolygons } : {}) });
+  });
+  const splitRealms = [...report].filter(([, v]) => v.splitLands).map(([t]) => t);
+  const summary = { grid: { w: grid.w, h: grid.h, cell }, terrain: TERRAIN, balance: BALANCE, tuning: TERRITORY, freeLandPx: free * cell * cell, perStatePx: Math.round(perState * cell * cell), tidiedPx: tidied * cell * cell, mergedPiecesPx: merged * cell * cell, cornerCells: corners, realmsSplitOnALand: splitRealms };
+  const index = new Map(list.map((r, k) => [r.tag, k]));
+  const owns = (tag, p) => owner[cellOf(p, cell, grid.w)] === index.get(tag);
+  return { claims: claimsOut, wild: wildOut, report, summary, owns };
+}
+/** Chamfer distance (in cells) of each cell of a mask to its outside. */
+function cellDistance(mask, w, h) {
+  const d = new Float32Array(w * h);
+  for (let i = 0; i < d.length; i++) d[i] = mask[i] ? 1e9 : 0;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x; if (!d[i]) continue; d[i] = Math.min(d[i], x > 0 ? d[i - 1] + 1 : 1, y > 0 ? d[i - w] + 1 : 1, x > 0 && y > 0 ? d[i - w - 1] + 1.4 : 1.4, x + 1 < w && y > 0 ? d[i - w + 1] + 1.4 : 1.4); }
+  for (let y = h - 1; y >= 0; y--) for (let x = w - 1; x >= 0; x--) { const i = y * w + x; if (!d[i]) continue; d[i] = Math.min(d[i], x + 1 < w ? d[i + 1] + 1 : 1, y + 1 < h ? d[i + w] + 1 : 1, x + 1 < w && y + 1 < h ? d[i + w + 1] + 1.4 : 1.4, x > 0 && y + 1 < h ? d[i + w - 1] + 1.4 : 1.4); }
+  return d;
 }
 
 /** Land predicate for the validator: the land the import reads (the surface the generator places points on). */

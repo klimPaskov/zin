@@ -11,19 +11,19 @@
  "inputs": {
   "roster": {
    "path": "tools/content/data/world/roster.json",
-   "sha256": "675fb9adf67e4a8d7e6edd16e79aeea83d25bd781042a9c5eb632018e1f9a936"
+   "sha256": "e7368f7a9e0a03497ee017da45079bc7072fc543322e0df2df69833ad7ed7518"
   },
   "geography": {
    "path": "tools/content/data/geography/import/aoaz.geography.json",
-   "sha256": "db1a0addc59ffa4eff71120040625a80b6a5039ebdb61090126c806917085ec1"
+   "sha256": "32f5a8c7a5309d8875a0f5f0f6477e1a221ca095eb4ce030998170754a825546"
   },
   "repaired": {
    "path": "tools/content/data/geography/aoaz.repaired.json",
-   "sha256": "62e7a308327f73005d396739be93641413f2ab8121e3cfcf14987558bd674702"
+   "sha256": "728f6c20f8eefbebef7c5188754077c1a76710d5fed9f7723f3730c47a09f609"
   },
   "assignment": {
    "path": "tools/politics/data/seed_basis/state_assignment.json",
-   "sha256": "8fa5871ed008eefd49994bfa0cd9d1fcc6d9390fdf0e6e5776d1acc260423bc8"
+   "sha256": "b7d0344192ba1d2207dfa318ebbe6ac19affaef34af854fe009b33d67344c4c0"
   },
   "stateCentres": {
    "path": "tools/politics/data/seed_basis/forces_geography.json",
@@ -31,7 +31,7 @@
   },
   "sheets": {
    "path": "tools/content/data/geography/import/aoaz.sheets.json",
-   "sha256": "a85601870b831641438a68b169a8f229aa9df2e6e0928bdbfab2cc3f66777752"
+   "sha256": "7b742191cd3fe35bfa17acce37dac5893c9e8d34b50555092efc440d45168337"
   },
   "annotations": {
    "path": "tools/content/data/geography/import/aoaz.annotations.json",
@@ -40,7 +40,7 @@
  },
  "drawing": {
   "path": "docs/reference/originals/Erdae.png",
-  "sha256": "37ef59399903bc8217dbc527e26158c06a133eace0340a5b95e233c1cadc2ecf",
+  "sha256": "e0598232ea2f616c4dda90ccd05beed29bcd55cfea839a34981aff51f52ee54d",
   "use": "read in memory only; points must stand on the land the import reads from it"
  },
  "surface": "the drawing as the import reads it (illustrated heuristic with the surface-override annotations of preview_call.json) less the model lakes the import carves; points keep PLACE.marginPx from its coast and generated points PLACE.edgeClearPx from the frame edge",
@@ -54,8 +54,8 @@
    "seedMinLandPx": 400,
    "validatorMinSeparationPx": 12,
    "edgeClearPx": {
-    "x": 253,
-    "y": 88
+    "x": 72,
+    "y": 16
    }
   },
   "FIELD": {
@@ -178,6 +178,13 @@
  ],
  "wildLands": [
   {
+   "id": "hiloron_ring_coast",
+   "name": "The sea face of the Hiloron Mountains",
+   "polygons": 1,
+   "basis": "K89 (5 November 2026): Hirolon is landlocked, its ring open only by the southern pass; the ring's coastal crest is wild.",
+   "status": "proposed"
+  },
+  {
    "id": "mount_ergo",
    "name": "Mount Ergo",
    "polygons": 1,
@@ -187,7 +194,7 @@
   {
    "id": "mount_argul",
    "name": "Mount Argul",
-   "polygons": 1,
+   "polygons": 2,
    "basis": "The devils' second mountain (former Mount Argon, K48); a wild land (east_lands.md 11).",
    "status": "proposed"
   },
@@ -222,7 +229,7 @@
   {
    "id": "lustras_hills",
    "name": "The Lustras Hills",
-   "polygons": 1,
+   "polygons": 2,
    "basis": "The krors' hills (the drawn Sacomananos); nobody settles them (magical_lands.md 9, 11).",
    "status": "proposed"
   },
@@ -463,11 +470,8 @@
    "lines": [
     "river_elwen"
    ],
-   "applied": true,
-   "excludedRealms": [
-    "MAG",
-    "MSH"
-   ],
+   "applied": false,
+   "reason": "on this map no named line lies between the two seats (the straight line from capital to capital crosses none of them)",
    "basis": "The Magical Forest and the Mushroom Forest: the Elwen River (magical_lands.md 2; repaired model, Magical Lands)."
   },
   {
@@ -520,11 +524,8 @@
    "lines": [
     "range_drak"
    ],
-   "applied": true,
-   "excludedRealms": [
-    "STA",
-    "DRA"
-   ],
+   "applied": false,
+   "reason": "on this map no named line lies between the two seats (the straight line from capital to capital crosses none of them)",
    "basis": "Stabilo and Drak: the Drak Mountains (repaired model, East Lands)."
   }
  ],
@@ -653,152 +654,150 @@
  "summary": {
   "realms": 155,
   "capitalsByMethod": {
-   "site": 59,
-   "drawn label": 48,
-   "model feature": 15,
-   "old capital": 6,
-   "dossier text": 5,
+   "site": 50,
+   "drawn label": 44,
+   "drawn label (M7)": 24,
+   "old capital": 4,
+   "dossier text": 4,
+   "model feature": 11,
    "model area": 11,
-   "model land": 11
+   "model land": 7
   },
   "sitesMovedOntoLand": [
    {
     "tag": "LER",
     "site": "site_sonargur",
-    "movedPx": 7.1
-   },
-   {
-    "tag": "DND",
-    "site": "site_notbuton",
-    "movedPx": 1
+    "movedPx": 7.8
    },
    {
     "tag": "PUV",
     "site": "site_nafeher",
-    "movedPx": 3
+    "movedPx": 6.7
    },
    {
     "tag": "MIR",
     "site": "site_mirolon",
-    "movedPx": 10
-   },
-   {
-    "tag": "WOR",
-    "site": "site_worshipdom_valleys",
-    "movedPx": 15.8
-   },
-   {
-    "tag": "MAG",
-    "site": "site_magical_forest",
-    "movedPx": 4
+    "movedPx": 8.1
    },
    {
     "tag": "GAA",
     "site": "site_gala",
-    "movedPx": 2
+    "movedPx": 134.5
    },
    {
     "tag": "HER",
     "site": "site_herez",
-    "movedPx": 7.1
+    "movedPx": 7.8
    },
    {
     "tag": "SFT",
     "site": "site_safeton",
-    "movedPx": 5.8
+    "movedPx": 6.7
    },
    {
     "tag": "ORH",
     "site": "site_asgard",
-    "movedPx": 9.1
+    "movedPx": 10.2
    },
    {
     "tag": "REN",
     "site": "site_ren",
-    "movedPx": 2
+    "movedPx": 6.7
    },
    {
     "tag": "KRA",
     "site": "site_kradlon",
-    "movedPx": 5
+    "movedPx": 5.7
    },
    {
     "tag": "VRN",
     "site": "site_varnondor_staging",
-    "movedPx": 7.2
+    "movedPx": 7.1
    },
    {
     "tag": "BOR",
     "site": "site_bordon",
-    "movedPx": 5.7
-   },
-   {
-    "tag": "DRE",
-    "site": "site_dreson",
-    "movedPx": 37.5
+    "movedPx": 5.8
    },
    {
     "tag": "DUL",
     "site": "site_dulundur",
-    "movedPx": 5
+    "movedPx": 6.4
    },
    {
     "tag": "DLN",
     "site": "site_demon_dolon",
-    "movedPx": 8.1
+    "movedPx": 9.2
    },
    {
-    "tag": "NAN",
-    "site": "site_nan",
-    "movedPx": 6.4
-   },
-   {
-    "tag": "NAR",
-    "site": "site_nara",
-    "movedPx": 109.8
+    "tag": "NET",
+    "site": "site_nether",
+    "movedPx": 65.1
    },
    {
     "tag": "ADE",
     "site": "site_adel",
-    "movedPx": 28.3
-   },
-   {
-    "tag": "PLL",
-    "site": "site_pollos",
-    "movedPx": 5.7
-   },
-   {
-    "tag": "NND",
-    "site": "site_nondondor",
-    "movedPx": 101.8
+    "movedPx": 6.7
    },
    {
     "tag": "ELV",
     "site": "site_elvana",
-    "movedPx": 6.4
+    "movedPx": 30.5
    },
    {
     "tag": "IGA",
     "site": "site_igara",
-    "movedPx": 6.4
+    "movedPx": 7.1
    },
    {
-    "tag": "HRR",
-    "site": "site_herrodon",
-    "movedPx": 9
+    "tag": "YEN",
+    "site": "site_heaven",
+    "movedPx": 40.3
    }
   ],
   "capitalsMovedOver60Px": [
    {
     "tag": "XIS",
-    "movedPx": 71.4
+    "movedPx": 70.7
    },
    {
-    "tag": "YON",
-    "movedPx": 72.9
+    "tag": "NAN",
+    "movedPx": 75.8
+   },
+   {
+    "tag": "NAR",
+    "movedPx": 92
+   },
+   {
+    "tag": "KEA",
+    "movedPx": 203.7
+   },
+   {
+    "tag": "HLN",
+    "movedPx": 103.2
+   },
+   {
+    "tag": "BEN",
+    "movedPx": 95.5
+   },
+   {
+    "tag": "LIG",
+    "movedPx": 88.4
+   },
+   {
+    "tag": "IHU",
+    "movedPx": 234.3
+   },
+   {
+    "tag": "SOY",
+    "movedPx": 105.1
+   },
+   {
+    "tag": "GOF",
+    "movedPx": 67.9
    }
   ],
-  "seeds": 12,
+  "seeds": 14,
   "realmsWithClaims": [
    "ZOL",
    "KIN",
@@ -815,9 +814,7 @@
    "AEN|KIN",
    "AEN|BLO",
    "AEN|HER",
-   "MAG|MSH",
-   "NRS|NAA",
-   "STA|DRA"
+   "NRS|NAA"
   ]
  },
  "ownerQuestions": [
@@ -1003,28 +1000,16 @@
     "name": "Sonargur",
     "point": [
      2970,
-     1018
+     1019
     ],
     "method": "site",
     "source": "site_sonargur",
-    "snapPx": 7.1,
+    "snapPx": 7.8,
     "status": "canon",
     "zone": "north_lands",
     "land": "land_isle_of_the_north_lands"
    },
-   "seeds": [
-    {
-     "point": [
-      2742,
-      786
-     ],
-     "method": "model area",
-     "source": "ice_lerenwaith",
-     "snapPx": 0,
-     "basis": "Lerendor's North (former Lerenwaith) is part of Lerendor (decision K49; roster extent).",
-     "status": "proposed"
-    }
-   ],
+   "seeds": [],
    "claim": [],
    "exclude": [],
    "weight": {
@@ -1034,7 +1019,8 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_sonargur (2975, 1023) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.1 px away."
+    "The capital site site_sonargur (2975, 1025) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.8 px away.",
+    "1 seed(s) on the capital's own landmass dropped: the realm is one piece there."
    ],
    "proposed": [
     "Seed: Lerendor's North (former Lerenwaith) is part of Lerendor (decision K49; roster extent)."
@@ -1147,11 +1133,6 @@
     {
      "barrier": "hardtmuth",
      "name": "the Sun Desert west of the Hardtmuth chain"
-    },
-    {
-     "border": "STA|DRA",
-     "name": "DRA's side of range_drak",
-     "polygons": 1
     }
    ],
    "weight": {
@@ -1185,12 +1166,12 @@
    "seeds": [
     {
      "point": [
-      2571,
+      2575,
       1197
      ],
      "method": "old states",
      "source": "old state 662 (4 old state(s) on this land)",
-     "snapPx": 4.1,
+     "snapPx": 0,
      "status": "proposed",
      "land": "land_island_016"
     }
@@ -1215,12 +1196,12 @@
    "capital": {
     "name": "Notbuton",
     "point": [
-     2545,
-     1056
+     2544,
+     1054
     ],
     "method": "site",
     "source": "site_notbuton",
-    "snapPx": 1,
+    "snapPx": 0,
     "status": "canon",
     "zone": "north_lands",
     "land": "land_dondor_arm",
@@ -1235,9 +1216,7 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [
-    "The capital site site_notbuton (2545, 1055) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 1 px away."
-   ],
+   "conflicts": [],
    "proposed": []
   },
   {
@@ -1249,12 +1228,12 @@
    "capital": {
     "name": "Nafeher",
     "point": [
-     3041,
-     2186
+     3042,
+     2187
     ],
     "method": "site",
     "source": "site_nafeher",
-    "snapPx": 3,
+    "snapPx": 6.7,
     "status": "canon",
     "zone": "ember_lands",
     "land": "land_ember_lands_island"
@@ -1262,23 +1241,23 @@
    "seeds": [
     {
      "point": [
-      3150,
-      2118
+      3160,
+      2129
      ],
      "method": "model land",
      "source": "land_island_033",
-     "snapPx": 0,
+     "snapPx": 18,
      "basis": "The isle of Exhoros (drawn Vez) off Velkhar's coast (roster extent).",
      "status": "proposed"
     },
     {
      "point": [
-      2954,
-      2301
+      2996,
+      2262
      ],
      "method": "model land",
      "source": "land_island_060",
-     "snapPx": 5.4,
+     "snapPx": 62.2,
      "basis": "Unlo, an isle of Velkhar's coast (ember_lands.md 2, 11).",
      "status": "proposed"
     }
@@ -1301,7 +1280,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_nafeher (3041, 2189) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 3 px away."
+    "The capital site site_nafeher (3045, 2193) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.7 px away."
    ],
    "proposed": [
     "Seed: The isle of Exhoros (drawn Vez) off Velkhar's coast (roster extent).",
@@ -1343,7 +1322,7 @@
    "claim": [
     {
      "source": "zone zols_mistake",
-     "polygons": 27,
+     "polygons": 26,
      "basis": "Zol's Mistake is the whole black north and every black island of the Kusmeel (zols_mistake.md; roster extent)."
     }
    ],
@@ -1355,31 +1334,33 @@
    },
    "overlord": null,
    "conflicts": [
-    "Old state 5 projects to (3444, 740), 569 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 20 projects to (3390, 771), 631 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 20 projects to (3387, 771), 634 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 30 projects to (3999, 761), 340 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
     "Old state 33 projects to (3775, 771), 371 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 43 projects to (3623, 785), 463 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 47 projects to (3490, 802), 569 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 48 projects to (4108, 812), 425 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 64 projects to (3571, 805), 513 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 65 projects to (3556, 808), 525 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 92 projects to (4386, 860), 633 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 104 projects to (4557, 876), 777 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 43 projects to (3625, 781), 459 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 47 projects to (3486, 802), 572 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 48 projects to (4108, 809), 423 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 64 projects to (3573, 804), 511 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 65 projects to (3558, 807), 523 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 92 projects to (4386, 859), 633 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 104 projects to (4560, 877), 780 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
     "Old state 105 projects to (3866, 866), 439 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 109 projects to (3586, 880), 561 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 131 projects to (3493, 896), 633 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 109 projects to (3586, 877), 559 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 131 projects to (3492, 896), 633 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
     "Old state 132 projects to (3598, 893), 565 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 145 projects to (4359, 887), 633 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 164 projects to (4359, 887), 633 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2546 projects to (3414, 575), 527 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2547 projects to (3416, 575), 525 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 145 projects to (4355, 890), 632 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 164 projects to (4354, 890), 632 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2546 projects to (3415, 577), 527 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2547 projects to (3416, 576), 526 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2560 projects to (3056, 596), 881 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
     "Old state 2562 projects to (4450, 600), 556 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2569 projects to (3262, 629), 688 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2570 projects to (3270, 625), 680 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2585 projects to (3674, 669), 344 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2569 projects to (3266, 629), 685 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2570 projects to (3268, 626), 682 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2572 projects to (4617, 642), 728 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2585 projects to (3675, 669), 343 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
     "Old state 2597 projects to (4408, 689), 552 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2598 projects to (3675, 682), 352 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2608 projects to (4198, 711), 395 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2598 projects to (3675, 681), 351 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2608 projects to (4198, 712), 395 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
     "Old state 2655 projects to (3534, 759), 508 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added."
    ],
    "proposed": []
@@ -1393,12 +1374,12 @@
    "capital": {
     "name": "Miherta",
     "point": [
-     3397,
-     1951
+     3400,
+     1957
     ],
     "method": "site",
     "source": "site_mirolon",
-    "snapPx": 10,
+    "snapPx": 8.1,
     "status": "canon",
     "zone": "ember_lands",
     "land": "land_central_mainland"
@@ -1406,7 +1387,7 @@
    "seeds": [
     {
      "point": [
-      3390,
+      3386,
       1870
      ],
      "method": "model area",
@@ -1434,7 +1415,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_mirolon (3397, 1961) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 10 px away."
+    "The capital site site_mirolon (3399, 1965) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 8.1 px away."
    ],
    "proposed": [
     "Seed: The Great Swamp of Mirolon (roster extent)."
@@ -1449,12 +1430,12 @@
    "capital": {
     "name": "Lenlakron",
     "point": [
-     3521,
-     1820
+     3532,
+     1807
     ],
     "method": "site",
     "source": "site_worshipdom_valleys",
-    "snapPx": 15.8,
+    "snapPx": 0,
     "status": "canon",
     "zone": "magical_lands",
     "land": "land_central_mainland"
@@ -1477,9 +1458,7 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [
-    "The capital site site_worshipdom_valleys (3530, 1807) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 15.8 px away."
-   ],
+   "conflicts": [],
    "proposed": []
   },
   {
@@ -1491,12 +1470,12 @@
    "capital": {
     "name": "Lyrion",
     "point": [
-     3661,
-     1489
+     3660,
+     1484
     ],
     "method": "site",
     "source": "site_magical_forest",
-    "snapPx": 4,
+    "snapPx": 0,
     "status": "canon",
     "zone": "magical_lands",
     "land": "land_central_mainland"
@@ -1511,11 +1490,6 @@
     {
      "barrier": "zilin_marches",
      "name": "Mirolon south of the Zilin marches"
-    },
-    {
-     "border": "MAG|MSH",
-     "name": "MSH's side of river_elwen",
-     "polygons": 1
     }
    ],
    "weight": {
@@ -1524,9 +1498,7 @@
     "basis": "roster extent"
    },
    "overlord": null,
-   "conflicts": [
-    "The capital site site_magical_forest (3661, 1485) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 4 px away."
-   ],
+   "conflicts": [],
    "proposed": []
   },
   {
@@ -1538,12 +1510,12 @@
    "capital": {
     "name": "Sodoli",
     "point": [
-     752,
-     2320
+     657,
+     2401
     ],
     "method": "site",
     "source": "site_gala",
-    "snapPx": 2,
+    "snapPx": 134.5,
     "status": "canon",
     "zone": "lands_sun",
     "land": "land_lands_of_the_sun"
@@ -1558,7 +1530,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_gala (754, 2320) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 2 px away."
+    "The capital site site_gala (741, 2296) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 134.5 px away."
    ],
    "proposed": []
   },
@@ -1722,11 +1694,6 @@
    },
    "seeds": [],
    "claim": [
-    {
-     "source": "band along range_hiloff_rim",
-     "polygons": 1,
-     "basis": "The ring's crests: the Hiloff Rim from Hirolon Head to the Hilorn mouth (hirolon.md 2.2, proposed)."
-    },
     {
      "source": "band along range_grano",
      "polygons": 1,
@@ -1977,10 +1944,10 @@
    "capital": {
     "name": "Hungohon",
     "point": [
-     3307,
-     1762
+     3189,
+     1416
     ],
-    "method": "model feature",
+    "method": "drawn label (M7)",
     "source": "pass_south_gate",
     "anchor": [
      3307,
@@ -1989,9 +1956,13 @@
     "snapPx": 0,
     "basis": "Hungohon, the garrison town at the western foot of the South Pass (middle_lands.md 10, 11).",
     "status": "proposed",
-    "zone": "magical_lands",
-    "land": "land_central_mainland",
-    "zoneNote": "stands in the repaired model's magical_lands zone, not a zone of middle_lands; the zones are coarse and the placement follows the drawing and the dossier"
+    "movedFrom": [
+     3307,
+     1762
+    ],
+    "movedPx": 366,
+    "zone": "middle_lands",
+    "land": "land_central_mainland"
    },
    "seeds": [],
    "claim": [],
@@ -2028,12 +1999,12 @@
    "capital": {
     "name": "Hugomon",
     "point": [
-     3285,
-     1802
+     3283,
+     1805
     ],
     "method": "site",
     "source": "site_herez",
-    "snapPx": 7.1,
+    "snapPx": 7.8,
     "status": "canon",
     "zone": "magical_lands",
     "land": "land_central_mainland",
@@ -2066,7 +2037,7 @@
     "subjectType": "chartered dominion"
    },
    "conflicts": [
-    "The capital site site_herez (3280, 1807) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.1 px away."
+    "The capital site site_herez (3278, 1811) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.8 px away."
    ],
    "proposed": []
   },
@@ -2079,14 +2050,14 @@
    "capital": {
     "name": "Saelori",
     "point": [
-     3237,
-     1771
+     3236,
+     1773
     ],
     "method": "old capital",
     "source": "old state 1608 at (3246, 1766) moved by the displacement field",
     "anchor": [
-     3237,
-     1771
+     3236,
+     1773
     ],
     "snapPx": 0,
     "basis": "Saelori, the crossing of the south-eastern roads; the old map's Noleksun seat (middle_lands.md 10).",
@@ -2174,11 +2145,11 @@
     "name": "Lotrenri",
     "point": [
      3129,
-     1747
+     1749
     ],
     "method": "site",
     "source": "site_safeton",
-    "snapPx": 5.8,
+    "snapPx": 6.7,
     "status": "canon",
     "zone": "middle_lands",
     "land": "land_central_mainland"
@@ -2205,7 +2176,7 @@
     "subjectType": "chartered dominion"
    },
    "conflicts": [
-    "The capital site site_safeton (3126, 1752) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 5.8 px away."
+    "The capital site site_safeton (3126, 1755) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.7 px away."
    ],
    "proposed": []
   },
@@ -2218,16 +2189,16 @@
    "capital": {
     "name": "Hordorton",
     "point": [
-     3148,
+     3147,
      1740
     ],
     "method": "old capital",
     "source": "old state 1635 at (3155, 1734) moved by the displacement field",
     "anchor": [
-     3146,
-     1740
+     3145,
+     1741
     ],
-    "snapPx": 2,
+    "snapPx": 2.2,
     "basis": "Hordorton, a spring where the lake road meets the south road; the old map's Freshon seat (middle_lands.md 10).",
     "status": "proposed",
     "zone": "middle_lands",
@@ -2318,12 +2289,12 @@
    "capital": {
     "name": "Borrak",
     "point": [
-     2640,
-     1456
+     2641,
+     1457
     ],
     "method": "site",
     "source": "site_asgard",
-    "snapPx": 9.1,
+    "snapPx": 10.2,
     "status": "canon",
     "zone": "aenor_isle",
     "land": "land_aenor_isle"
@@ -2356,7 +2327,7 @@
     "subjectType": "chartered dominion"
    },
    "conflicts": [
-    "The capital site site_asgard (2631, 1457) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 9.1 px away."
+    "The capital site site_asgard (2631, 1455) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 10.2 px away."
    ],
    "proposed": []
   },
@@ -2416,16 +2387,20 @@
    "capital": {
     "name": "Hrakkerm",
     "point": [
+     3244,
+     1409
+    ],
+    "method": "drawn label (M7)",
+    "source": "site_great_wall_lunhrim_fort",
+    "snapPx": 3.6,
+    "status": "canon",
+    "movedFrom": [
      3389,
      1323
     ],
-    "method": "site",
-    "source": "site_great_wall_lunhrim_fort",
-    "snapPx": 0,
-    "status": "canon",
-    "zone": "magical_lands",
-    "land": "land_central_mainland",
-    "zoneNote": "stands in the repaired model's magical_lands zone, not a zone of middle_lands; the zones are coarse and the placement follows the drawing and the dossier"
+    "movedPx": 167,
+    "zone": "middle_lands",
+    "land": "land_central_mainland"
    },
    "seeds": [],
    "claim": [],
@@ -2460,8 +2435,8 @@
    "capital": {
     "name": "Glimzig",
     "point": [
-     3401,
-     1640
+     3409,
+     1631
     ],
     "method": "drawn label",
     "source": "world (3409, 1631)",
@@ -2469,7 +2444,7 @@
      3409,
      1631
     ],
-    "snapPx": 12,
+    "snapPx": 0,
     "basis": "Glimzig, the throne-cave deep under the Cursed Mountains, set apart from Yavieth's roosts and outside the Kingson Vale (middle_lands.md 2.9, 10).",
     "status": "proposed",
     "zone": "magical_lands",
@@ -2603,14 +2578,14 @@
    "capital": {
     "name": "Baeldran",
     "point": [
-     3054,
-     1162
+     3130,
+     1170
     ],
     "method": "model area",
     "source": "forest_crown",
     "anchor": [
-     3054,
-     1162
+     3130,
+     1170
     ],
     "snapPx": 0,
     "basis": "Baeldran, the oldest stand of the Aenor Forest (middle_lands.md 2.5a, 11).",
@@ -2698,14 +2673,14 @@
    "capital": {
     "name": "Giritren",
     "point": [
-     3202,
-     1122
+     3218,
+     1106
     ],
     "method": "model area",
     "source": "forest_bloody",
     "anchor": [
-     3202,
-     1122
+     3218,
+     1106
     ],
     "snapPx": 0,
     "basis": "Giritren, the oldest stand of red oak in the Bloody Forest (middle_lands.md 10).",
@@ -2781,12 +2756,12 @@
    "capital": {
     "name": "Farnardur",
     "point": [
-     3133,
-     1050
+     3130,
+     1051
     ],
     "method": "site",
     "source": "site_ren",
-    "snapPx": 2,
+    "snapPx": 6.7,
     "status": "canon",
     "zone": "north_lands",
     "land": "land_isle_of_the_north_lands"
@@ -2801,7 +2776,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_ren (3133, 1052) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 2 px away."
+    "The capital site site_ren (3133, 1057) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.7 px away."
    ],
    "proposed": []
   },
@@ -2853,7 +2828,7 @@
     "name": "Nuadoso",
     "point": [
      3068,
-     819
+     818
     ],
     "method": "drawn label",
     "source": "world (3068, 818)",
@@ -2861,7 +2836,7 @@
      3068,
      818
     ],
-    "snapPx": 1,
+    "snapPx": 0,
     "basis": "The drawn label Keredor-Hellekton; Nuadoso, the shared inlet of the double crown.",
     "status": "proposed",
     "zone": "north_lands",
@@ -2928,7 +2903,7 @@
    "capital": {
     "name": "Migur",
     "point": [
-     2768,
+     2770,
      945
     ],
     "method": "drawn label",
@@ -2937,7 +2912,7 @@
      2770,
      945
     ],
-    "snapPx": 2,
+    "snapPx": 0,
     "basis": "Migur, the island principality's harbour: the drawn island west of the long vale (land_island_008).",
     "status": "proposed",
     "zone": "north_lands",
@@ -2952,7 +2927,9 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "1 old state(s) of this realm fall on a land that already holds DND, DUL, BLK, TRO, HOO, DAK, SKR, DUN; no seed added there."
+   ],
    "proposed": [
     "Capital Migur: Migur, the island principality's harbour: the drawn island west of the long vale (land_island_008)."
    ]
@@ -3004,7 +2981,7 @@
    "capital": {
     "name": "Ilmahrim",
     "point": [
-     2893,
+     2895,
      908
     ],
     "method": "drawn label",
@@ -3013,7 +2990,7 @@
      2895,
      908
     ],
-    "snapPx": 2,
+    "snapPx": 0,
     "basis": "The drawn High Mountains at the island's centre; Ilmahrim, the deep hall.",
     "status": "proposed",
     "zone": "north_lands",
@@ -3080,16 +3057,16 @@
    "capital": {
     "name": "Parur",
     "point": [
-     2968,
-     903
+     3023,
+     934
     ],
     "method": "model feature",
     "source": "lake_evian",
     "anchor": [
-     2982,
-     919
+     3013,
+     924
     ],
-    "snapPx": 21.3,
+    "snapPx": 14.1,
     "basis": "Parur, the lake league's market on Dolpar (the model's lake_evian), with the drawn Cinargo west of it.",
     "status": "proposed",
     "zone": "north_lands",
@@ -3119,7 +3096,7 @@
     "name": "Krakur",
     "point": [
      2893,
-     989
+     990
     ],
     "method": "drawn label",
     "source": "world (2893, 990)",
@@ -3127,7 +3104,7 @@
      2893,
      990
     ],
-    "snapPx": 1,
+    "snapPx": 0,
     "basis": "The drawn label Must... under the Solondor Mountains: Krakur, the dwarf goblins' largest warren.",
     "status": "proposed",
     "zone": "north_lands",
@@ -3199,8 +3176,8 @@
    "capital": {
     "name": "Vaestia",
     "point": [
-     1647,
-     676
+     1651,
+     673
     ],
     "method": "drawn label",
     "source": "world (1612, 712)",
@@ -3208,7 +3185,7 @@
      1612,
      712
     ],
-    "snapPx": 50.2,
+    "snapPx": 55.2,
     "basis": "The drawn town Vaestia where the east-coast forest meets the coast, beside the drawn Wonderland (Austklev).",
     "status": "proposed",
     "zone": "cold_lands",
@@ -3242,14 +3219,14 @@
    "capital": {
     "name": "Tarvak",
     "point": [
-     1086,
-     778
+     1146,
+     754
     ],
     "method": "model area",
     "source": "forest_worlond",
     "anchor": [
-     1086,
-     778
+     1146,
+     754
     ],
     "snapPx": 0,
     "basis": "Tarvak, a forest town in the Worlond Forest on the neck.",
@@ -3285,16 +3262,16 @@
    "capital": {
     "name": "Fandhavn",
     "point": [
-     1387,
-     745
+     1382,
+     713
     ],
     "method": "model feature",
     "source": "river_fandan",
     "anchor": [
-     1401,
-     732
+     1402,
+     738
     ],
-    "snapPx": 19.1,
+    "snapPx": 32,
     "basis": "Fandhavn at the Fandan mouth, beside the drawn label Poloto.",
     "status": "proposed",
     "zone": "cold_lands",
@@ -3371,8 +3348,8 @@
    "capital": {
     "name": "Drikzig",
     "point": [
-     571,
-     672
+     566,
+     677
     ],
     "method": "model feature",
     "source": "range_coldor_mountains",
@@ -3380,7 +3357,7 @@
      561,
      677
     ],
-    "snapPx": 11.2,
+    "snapPx": 5,
     "basis": "Drikzig in the warm-spring valleys of the Coldor Mountains; the drawn glens Agoron and Belor lie beside the range's western end.",
     "status": "proposed",
     "zone": "cold_lands",
@@ -3415,7 +3392,7 @@
     "name": "Akahew",
     "point": [
      350,
-     589
+     590
     ],
     "method": "drawn label",
     "source": "world (300, 640)",
@@ -3423,7 +3400,7 @@
      300,
      640
     ],
-    "snapPx": 71.4,
+    "snapPx": 70.7,
     "basis": "Akahew, where the upland road meets the coast road: the west coast below the drawn Rion and Yeneldmore (the drawn label itself lies on water as the import reads it).",
     "status": "proposed",
     "zone": "windwaith",
@@ -3444,7 +3421,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The anchor (300, 640) is 71.4 px from the nearest acceptable land; check the placement."
+    "The anchor (300, 640) is 70.7 px from the nearest acceptable land; check the placement."
    ],
    "proposed": [
     "Capital Akahew: Akahew, where the upland road meets the coast road: the west coast below the drawn Rion and Yeneldmore (the drawn label itself lies on water as the import reads it)."
@@ -3474,19 +3451,7 @@
     "zone": "cold_lands",
     "land": "land_western_mainland"
    },
-   "seeds": [
-    {
-     "point": [
-      962,
-      238
-     ],
-     "method": "drawn label",
-     "source": "world (962, 238)",
-     "snapPx": 0,
-     "basis": "The Castle of Yeldenne at Mp'E, in the high valley between the Yeldenne Heights and the Isengar Mountains (site_yeldenne; decision K56).",
-     "status": "proposed"
-    }
-   ],
+   "seeds": [],
    "claim": [],
    "exclude": [
     {
@@ -3500,7 +3465,9 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "1 seed(s) on the capital's own landmass dropped: the realm is one piece there."
+   ],
    "proposed": [
     "Capital Minsentia: The drawn labels Pertogor and Londor (Faaennar): the sheep vale east of Melkgard.",
     "Seed: The Castle of Yeldenne at Mp'E, in the high valley between the Yeldenne Heights and the Isengar Mountains (site_yeldenne; decision K56)."
@@ -3730,13 +3697,13 @@
    "capital": {
     "name": "Ghaumbhu",
     "point": [
-     834,
+     854,
      822
     ],
     "method": "model area",
     "source": "hills_yeti_lands",
     "anchor": [
-     834,
+     854,
      822
     ],
     "snapPx": 0,
@@ -3773,13 +3740,13 @@
    "capital": {
     "name": "Huummal",
     "point": [
-     1462,
+     1450,
      354
     ],
     "method": "model area",
     "source": "ice_north_yeti_lands",
     "anchor": [
-     1462,
+     1450,
      354
     ],
     "snapPx": 0,
@@ -3788,7 +3755,19 @@
     "zone": "cold_lands",
     "land": "land_western_mainland"
    },
-   "seeds": [],
+   "seeds": [
+    {
+     "point": [
+      1545,
+      188
+     ],
+     "method": "old states",
+     "source": "old state 825 (5 old state(s) on this land)",
+     "snapPx": 1,
+     "status": "proposed",
+     "land": "land_island_050"
+    }
+   ],
    "claim": [],
    "exclude": [
     {
@@ -3816,14 +3795,14 @@
    "capital": {
     "name": "Porideon",
     "point": [
-     390,
-     1062
+     398,
+     1066
     ],
     "method": "model land",
     "source": "land_island_001",
     "anchor": [
-     390,
-     1062
+     398,
+     1066
     ],
     "snapPx": 0,
     "basis": "Porideon, the council port of the Vindael ice arm, at the middle of what the open-sea band leaves of the arm (the model's land_island_001).",
@@ -3865,10 +3844,10 @@
    "capital": {
     "name": "Caer-Erg",
     "point": [
-     666,
-     1129
+     937,
+     1147
     ],
-    "method": "model feature",
+    "method": "drawn label (M7)",
     "source": "range_erg",
     "anchor": [
      666,
@@ -3877,6 +3856,11 @@
     "snapPx": 0,
     "basis": "Caer-Erg, the hill-fort at the Erg spur on the drawn Erg finger.",
     "status": "proposed",
+    "movedFrom": [
+     666,
+     1129
+    ],
+    "movedPx": 272,
     "zone": "west_lands",
     "land": "land_western_mainland"
    },
@@ -3951,7 +3935,7 @@
    "capital": {
     "name": "Tummin",
     "point": [
-     865,
+     864,
      1215
     ],
     "method": "drawn label",
@@ -3960,7 +3944,7 @@
      860,
      1220
     ],
-    "snapPx": 7.1,
+    "snapPx": 6.4,
     "basis": "The drawn label Thenon: Tummin in the olive lowland.",
     "status": "proposed",
     "zone": "west_lands",
@@ -3995,7 +3979,7 @@
     "name": "Luddum",
     "point": [
      815,
-     1363
+     1362
     ],
     "method": "drawn label",
     "source": "world (800, 1350)",
@@ -4003,7 +3987,7 @@
      800,
      1350
     ],
-    "snapPx": 19.8,
+    "snapPx": 19.2,
     "basis": "The drawn basin label (HKY, the Ronbo basin) under the Herlitz Mountains: Luddum.",
     "status": "proposed",
     "zone": "west_lands",
@@ -4081,7 +4065,7 @@
     "name": "Hrunost",
     "point": [
      1162,
-     1212
+     1216
     ],
     "method": "model feature",
     "source": "range_bolpor_boldor",
@@ -4089,7 +4073,7 @@
      1162,
      1216
     ],
-    "snapPx": 4,
+    "snapPx": 0,
     "basis": "Hrunost in the Bolpor and Boldor Mountains on the east flank of the Kulolo valley.",
     "status": "proposed",
     "zone": "west_lands",
@@ -4123,16 +4107,16 @@
    "capital": {
     "name": "Lochon",
     "point": [
-     1008,
-     1353
+     1115,
+     1309
     ],
     "method": "model feature",
     "source": "lake_ilurdor",
     "anchor": [
-     1008,
-     1353
+     1127,
+     1321
     ],
-    "snapPx": 0,
+    "snapPx": 17,
     "basis": "Lochon, the guild town on the Ilurdor lagoon at the Kulolo mouth.",
     "status": "proposed",
     "zone": "west_lands",
@@ -4214,12 +4198,12 @@
    "capital": {
     "name": "Bolbin",
     "point": [
-     764,
-     1509
+     762,
+     1502
     ],
     "method": "site",
     "source": "site_kradlon",
-    "snapPx": 5,
+    "snapPx": 5.7,
     "status": "canon",
     "zone": "west_lands",
     "land": "land_western_mainland"
@@ -4239,7 +4223,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_kradlon (761, 1505) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 5 px away."
+    "The capital site site_kradlon (758, 1498) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 5.7 px away."
    ],
    "proposed": []
   },
@@ -4253,7 +4237,7 @@
     "name": "Oslodon",
     "point": [
      1310,
-     1440
+     1439
     ],
     "method": "drawn label",
     "source": "world (1320, 1430)",
@@ -4261,7 +4245,7 @@
      1320,
      1430
     ],
-    "snapPx": 14.1,
+    "snapPx": 13.5,
     "basis": "The drawn label Corogon: Oslodon, the consuls' port on the bay facing the central sea.",
     "status": "proposed",
     "zone": "west_lands",
@@ -4295,12 +4279,12 @@
    "capital": {
     "name": "Varlibo",
     "point": [
-     1368,
-     1531
+     1378,
+     1523
     ],
     "method": "site",
     "source": "site_varnondor_staging",
-    "snapPx": 7.2,
+    "snapPx": 7.1,
     "status": "canon",
     "zone": "west_lands",
     "land": "land_island_002"
@@ -4320,7 +4304,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_varnondor_staging (1364, 1537) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.2 px away."
+    "The capital site site_varnondor_staging (1373, 1528) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.1 px away."
    ],
    "proposed": []
   },
@@ -4333,8 +4317,8 @@
    "capital": {
     "name": "Datidon",
     "point": [
-     1472,
-     1419
+     1480,
+     1420
     ],
     "method": "drawn label",
     "source": "world (1480, 1420)",
@@ -4342,7 +4326,7 @@
      1480,
      1420
     ],
-    "snapPx": 8.1,
+    "snapPx": 0,
     "basis": "The drawn label Argo (Wennarith) on the Varnondor peninsula's eastern bend.",
     "status": "proposed",
     "zone": "west_lands",
@@ -4377,7 +4361,7 @@
     "name": "Doldes",
     "point": [
      2534,
-     1274
+     1279
     ],
     "method": "model feature",
     "source": "pass_dark_gate",
@@ -4385,7 +4369,7 @@
      2534,
      1280
     ],
-    "snapPx": 6,
+    "snapPx": 1,
     "basis": "Doldes, the gate hold on the Dark Gate pass.",
     "status": "proposed",
     "zone": "dark_lands",
@@ -4417,8 +4401,8 @@
    "capital": {
     "name": "Burnikzig",
     "point": [
-     2469,
-     1153
+     2470,
+     1157
     ],
     "method": "drawn label",
     "source": "world (2473, 1150)",
@@ -4426,7 +4410,7 @@
      2473,
      1150
     ],
-    "snapPx": 5,
+    "snapPx": 7.6,
     "basis": "The drawn label South Goldor at the Goldoroth Volcano: the warm deep caves the volcano heats (Burnikzig).",
     "status": "proposed",
     "zone": "dark_lands",
@@ -4569,12 +4553,12 @@
    "capital": {
     "name": "Zubudor",
     "point": [
-     2420,
-     1065
+     2415,
+     1062
     ],
     "method": "site",
     "source": "site_bordon",
-    "snapPx": 5.7,
+    "snapPx": 5.8,
     "status": "canon",
     "zone": "north_lands",
     "land": "land_goldoroth_arm",
@@ -4590,7 +4574,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_bordon (2416, 1061) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 5.7 px away."
+    "The capital site site_bordon (2412, 1057) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 5.8 px away."
    ],
    "proposed": []
   },
@@ -4603,12 +4587,12 @@
    "capital": {
     "name": "Dolido",
     "point": [
-     2433,
-     1049
+     2406,
+     1075
     ],
     "method": "site",
     "source": "site_dreson",
-    "snapPx": 37.5,
+    "snapPx": 0,
     "status": "canon",
     "zone": "north_lands",
     "land": "land_goldoroth_arm",
@@ -4623,9 +4607,7 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [
-    "The capital site site_dreson (2406, 1075) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 37.5 px away."
-   ],
+   "conflicts": [],
    "proposed": []
   },
   {
@@ -4637,12 +4619,12 @@
    "capital": {
     "name": "Lesderle",
     "point": [
-     2502,
-     1081
+     2505,
+     1078
     ],
     "method": "site",
     "source": "site_dulundur",
-    "snapPx": 5,
+    "snapPx": 6.4,
     "status": "canon",
     "zone": "north_lands",
     "land": "land_dondor_arm",
@@ -4658,7 +4640,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_dulundur (2499, 1085) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 5 px away."
+    "The capital site site_dulundur (2501, 1083) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.4 px away."
    ],
    "proposed": []
   },
@@ -4671,21 +4653,20 @@
    "capital": {
     "name": "Holos",
     "point": [
-     2590,
-     1090
+     2594,
+     1102
     ],
     "method": "model area",
     "source": "forest_troll",
     "anchor": [
-     2590,
-     1090
+     2594,
+     1102
     ],
     "snapPx": 0,
     "basis": "Holos, Smash's great cave in the Troll Forest's heart.",
     "status": "proposed",
-    "zone": "north_lands",
-    "land": "land_dondor_arm",
-    "zoneNote": "stands in the repaired model's north_lands zone, not a zone of dark_lands; the zones are coarse and the placement follows the drawing and the dossier"
+    "zone": "dark_lands",
+    "land": "land_dondor_arm"
    },
    "seeds": [],
    "claim": [],
@@ -4710,8 +4691,8 @@
    "capital": {
     "name": "Maruunos",
     "point": [
-     2656,
-     1101
+     2651,
+     1114
     ],
     "method": "drawn label",
     "source": "world (2651, 1114)",
@@ -4719,7 +4700,7 @@
      2651,
      1114
     ],
-    "snapPx": 13.9,
+    "snapPx": 0,
     "basis": "The drawn Giant Forest by the Giant River: Maruunos, the cairn-hall.",
     "status": "proposed",
     "zone": "dark_lands",
@@ -4749,13 +4730,13 @@
     "name": "Notdertu",
     "point": [
      2694,
-     1058
+     1054
     ],
     "method": "model area",
     "source": "forest_dark",
     "anchor": [
      2694,
-     1058
+     1054
     ],
     "snapPx": 0,
     "basis": "Notdertu, the forest hold of the Dark Forests' band.",
@@ -4787,8 +4768,8 @@
    "capital": {
     "name": "Gollonlon",
     "point": [
-     2536,
-     1107
+     2540,
+     1112
     ],
     "method": "drawn label",
     "source": "world (2540, 1112)",
@@ -4796,7 +4777,7 @@
      2540,
      1112
     ],
-    "snapPx": 6.4,
+    "snapPx": 0,
     "basis": "The drawn Fonoor Forest: Gollonlon at the forest's edge.",
     "status": "proposed",
     "zone": "dark_lands",
@@ -4826,7 +4807,7 @@
     "name": "Dobudo",
     "point": [
      2783,
-     1179
+     1180
     ],
     "method": "drawn label",
     "source": "world (2784, 1181)",
@@ -4834,7 +4815,7 @@
      2784,
      1181
     ],
-    "snapPx": 2.2,
+    "snapPx": 1.4,
     "basis": "The drawn labels Dun and Dunbulinor: Dobudo on the Dun Sea.",
     "status": "proposed",
     "zone": "dark_lands",
@@ -4880,7 +4861,19 @@
     "zone": "dark_lands",
     "land": "land_goldoroth_arm"
    },
-   "seeds": [],
+   "seeds": [
+    {
+     "point": [
+      2582,
+      1350
+     ],
+     "method": "old states",
+     "source": "old state 1024 (3 old state(s) on this land)",
+     "snapPx": 6,
+     "status": "proposed",
+     "land": "land_island_047"
+    }
+   ],
    "claim": [],
    "exclude": [],
    "weight": {
@@ -4941,8 +4934,8 @@
    "capital": {
     "name": "Khorvazel",
     "point": [
-     3063,
-     2287
+     3034,
+     2280
     ],
     "method": "dossier text",
     "source": "world (3040, 2300)",
@@ -4950,7 +4943,7 @@
      3040,
      2300
     ],
-    "snapPx": 26.4,
+    "snapPx": 20.9,
     "basis": "Khorvazel in the Nether foothills: the island's south coast facing the Nether across the Nether Sound (ember_lands.md 11).",
     "status": "proposed",
     "zone": "ember_lands",
@@ -4991,12 +4984,12 @@
    "capital": {
     "name": "Unzeky",
     "point": [
-     3021,
-     2181
+     3024,
+     2177
     ],
     "method": "site",
     "source": "site_demon_dolon",
-    "snapPx": 8.1,
+    "snapPx": 9.2,
     "status": "canon",
     "zone": "ember_lands",
     "land": "land_ember_lands_island"
@@ -5023,7 +5016,7 @@
     "subjectType": "sworn realm"
    },
    "conflicts": [
-    "The capital site site_demon_dolon (3028, 2177) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 8.1 px away."
+    "The capital site site_demon_dolon (3030, 2170) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 9.2 px away."
    ],
    "proposed": []
   },
@@ -5079,17 +5072,29 @@
    "capital": {
     "name": "Zarath-Nazur",
     "point": [
-     3072,
-     2393
+     3068,
+     2299
     ],
     "method": "site",
     "source": "site_nether",
-    "snapPx": 0,
+    "snapPx": 65.1,
     "status": "canon",
-    "zone": "nether",
-    "land": "land_nether_island"
+    "zone": "ember_lands",
+    "land": "land_ember_lands_island"
    },
-   "seeds": [],
+   "seeds": [
+    {
+     "point": [
+      2988,
+      2444
+     ],
+     "method": "old states",
+     "source": "old state 2470 (4 old state(s) on this land)",
+     "snapPx": 31.8,
+     "status": "proposed",
+     "land": "land_nether_island"
+    }
+   ],
    "claim": [
     {
      "source": "land land_nether_island",
@@ -5113,7 +5118,10 @@
     "basis": "roster extent"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "The capital site site_nether (3022, 2345) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 65.1 px away.",
+    "2 old state(s) of this realm fall on a land that already holds NRS, STA, ALR, NAA, RHA, OST, OLE, PLO, MOA, DLB, KRS, MOS, WOQ, WAH, DRA, ERC, AZA, OBM, PON, MIE; no seed added there."
+   ],
    "proposed": []
   },
   {
@@ -5140,7 +5148,19 @@
     "zone": "ember_lands",
     "land": "land_central_mainland"
    },
-   "seeds": [],
+   "seeds": [
+    {
+     "point": [
+      3490,
+      1945
+     ],
+     "method": "old states",
+     "source": "old state 1872 (1 old state(s) on this land)",
+     "snapPx": 7,
+     "status": "proposed",
+     "land": "land_island_048"
+    }
+   ],
    "claim": [],
    "exclude": [
     {
@@ -5172,17 +5192,34 @@
    "capital": {
     "name": "Larorun",
     "point": [
-     3424,
-     2038
+     3144,
+     2117
     ],
-    "method": "site",
+    "method": "drawn label (M7)",
     "source": "site_nan",
-    "snapPx": 6.4,
+    "snapPx": 75.8,
     "status": "canon",
+    "movedFrom": [
+     3419,
+     2035
+    ],
+    "movedPx": 334,
     "zone": "ember_lands",
-    "land": "land_island_010"
+    "land": "land_island_033"
    },
-   "seeds": [],
+   "seeds": [
+    {
+     "point": [
+      3424,
+      2011
+     ],
+     "method": "old states",
+     "source": "old state 1941 (4 old state(s) on this land)",
+     "snapPx": 0,
+     "status": "proposed",
+     "land": "land_island_010"
+    }
+   ],
    "claim": [],
    "exclude": [
     {
@@ -5201,7 +5238,9 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_nan (3419, 2042) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.4 px away."
+    "The capital site site_nan (3414, 2039) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.4 px away.",
+    "Old state 1942 projects to (3473, 2012), 345 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1943 projects to (3449, 2010), 323 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added."
    ],
    "proposed": []
   },
@@ -5339,10 +5378,10 @@
    "capital": {
     "name": "Castronuro",
     "point": [
-     4780,
-     1922
+     4912,
+     1812
     ],
-    "method": "drawn label",
+    "method": "drawn label (M7)",
     "source": "world (4780, 1922)",
     "anchor": [
      4780,
@@ -5351,8 +5390,13 @@
     "snapPx": 0,
     "basis": "Castronuro, the forge-city at the Drak Furnace, set back from the east coast the map write generates.",
     "status": "proposed",
+    "movedFrom": [
+     4780,
+     1922
+    ],
+    "movedPx": 172,
     "zone": "east_lands",
-    "land": "land_eastern_mainland"
+    "land": null
    },
    "seeds": [],
    "claim": [],
@@ -5360,11 +5404,6 @@
     {
      "barrier": "hardtmuth",
      "name": "the Sun Desert west of the Hardtmuth chain"
-    },
-    {
-     "border": "STA|DRA",
-     "name": "STA's side of range_drak",
-     "polygons": 1
     }
    ],
    "weight": {
@@ -5423,10 +5462,10 @@
    "capital": {
     "name": "Atonto",
     "point": [
-     4744,
-     2411
+     4619,
+     2234
     ],
-    "method": "old capital",
+    "method": "drawn label (M7)",
     "source": "old state 2301 at (4742, 2413) moved by the displacement field",
     "anchor": [
      4744,
@@ -5435,6 +5474,11 @@
     "snapPx": 0,
     "basis": "Atonto on its river in the southern mountains; the old map's Erco seat (the drawing's Morodor lies beyond the frame).",
     "status": "proposed",
+    "movedFrom": [
+     4744,
+     2411
+    ],
+    "movedPx": 217,
     "zone": "east_lands",
     "land": "land_eastern_mainland"
    },
@@ -5588,8 +5632,8 @@
    "capital": {
     "name": "Furtonlin",
     "point": [
-     4126,
-     1478
+     4130,
+     1480
     ],
     "method": "drawn label",
     "source": "world (4130, 1480)",
@@ -5597,7 +5641,7 @@
      4130,
      1480
     ],
-    "snapPx": 4.5,
+    "snapPx": 0,
     "basis": "The drawn Delbiz Grasslands: Furtonlin, the horse-fair town toward the rift coast.",
     "status": "proposed",
     "zone": "east_lands",
@@ -5717,10 +5761,10 @@
    "capital": {
     "name": "Ceralon",
     "point": [
-     4380,
-     2000
+     4139,
+     2090
     ],
-    "method": "drawn label",
+    "method": "drawn label (M7)",
     "source": "world (4380, 2000)",
     "anchor": [
      4380,
@@ -5729,6 +5773,11 @@
     "snapPx": 0,
     "basis": "The drawn label read as Azano beside Mostok: Ceralon, the house's city.",
     "status": "proposed",
+    "movedFrom": [
+     4380,
+     2000
+    ],
+    "movedPx": 257,
     "zone": "east_lands",
     "land": "land_eastern_mainland"
    },
@@ -5760,10 +5809,10 @@
    "capital": {
     "name": "Kerdoco",
     "point": [
-     4271,
-     2050
+     4406,
+     2167
     ],
-    "method": "drawn label",
+    "method": "drawn label (M7)",
     "source": "world (4271, 2050)",
     "anchor": [
      4271,
@@ -5772,6 +5821,11 @@
     "snapPx": 0,
     "basis": "The drawn label Obmi at the jungle's edge: Kerdoco.",
     "status": "proposed",
+    "movedFrom": [
+     4271,
+     2050
+    ],
+    "movedPx": 179,
     "zone": "east_lands",
     "land": "land_eastern_mainland"
    },
@@ -5803,10 +5857,10 @@
    "capital": {
     "name": "Nerhuus",
     "point": [
-     4312,
-     2411
+     4253,
+     2249
     ],
-    "method": "old capital",
+    "method": "drawn label (M7)",
     "source": "old state 2368 at (4308, 2409) moved by the displacement field",
     "anchor": [
      4312,
@@ -5815,9 +5869,13 @@
     "snapPx": 0,
     "basis": "No canon anchor; the old map's capital state, moved into the new frame.",
     "status": "proposed",
-    "zone": "south_lands",
-    "land": "land_eastern_mainland",
-    "zoneNote": "stands in the repaired model's south_lands zone, not a zone of east_lands; the zones are coarse and the placement follows the drawing and the dossier"
+    "movedFrom": [
+     4312,
+     2411
+    ],
+    "movedPx": 172,
+    "zone": "east_lands",
+    "land": "land_eastern_mainland"
    },
    "seeds": [],
    "claim": [],
@@ -5847,8 +5905,8 @@
    "capital": {
     "name": "Pehami",
     "point": [
-     4288,
-     1105
+     4292,
+     1111
     ],
     "method": "drawn label",
     "source": "world (4280, 1100)",
@@ -5856,13 +5914,25 @@
      4280,
      1100
     ],
-    "snapPx": 9.4,
+    "snapPx": 16.3,
     "basis": "The drawn label Woqood on the snow coast: Pehami, the sealers' moot on the Kusmeel coast.",
     "status": "proposed",
     "zone": "east_lands",
     "land": "land_eastern_mainland"
    },
-   "seeds": [],
+   "seeds": [
+    {
+     "point": [
+      4381,
+      891
+     ],
+     "method": "old states",
+     "source": "old state 166 (1 old state(s) on this land)",
+     "snapPx": 12.8,
+     "status": "proposed",
+     "land": "land_island_017"
+    }
+   ],
    "claim": [],
    "exclude": [
     {
@@ -5890,13 +5960,13 @@
    "capital": {
     "name": "Nodoqood",
     "point": [
-     4218,
+     4186,
      1066
     ],
     "method": "model land",
     "source": "land_island_004",
     "anchor": [
-     4218,
+     4186,
      1066
     ],
     "snapPx": 0,
@@ -5933,13 +6003,18 @@
    "capital": {
     "name": "Erdozan",
     "point": [
-     3993,
-     2465
+     4024,
+     2302
     ],
-    "method": "site",
+    "method": "drawn label (M7)",
     "source": "site_miaed",
     "snapPx": 0,
     "status": "canon",
+    "movedFrom": [
+     3993,
+     2465
+    ],
+    "movedPx": 166,
     "zone": "south_lands",
     "land": "land_eastern_mainland"
    },
@@ -6012,7 +6087,7 @@
    "capital": {
     "name": "Suyowan",
     "point": [
-     1305,
+     1306,
      2053
     ],
     "method": "site",
@@ -6025,22 +6100,22 @@
    "seeds": [
     {
      "point": [
-      1476,
-      2305
+      1438,
+      2031
      ],
      "method": "old states",
-     "source": "old state 2380 (7 old state(s) on this land)",
-     "snapPx": 2,
+     "source": "old state 1995 (4 old state(s) on this land)",
+     "snapPx": 13.9,
      "status": "proposed",
-     "land": "land_island_030"
+     "land": "land_island_057"
     },
     {
      "point": [
-      1366,
-      2327
+      1368,
+      2319
      ],
      "method": "old states",
-     "source": "old state 2445 (11 old state(s) on this land)",
+     "source": "old state 2444 (11 old state(s) on this land)",
      "snapPx": 0,
      "status": "proposed",
      "land": "land_island_031"
@@ -6055,10 +6130,18 @@
    },
    "overlord": null,
    "conflicts": [
-    "Old state 2384 projects to (1478, 2326), 323 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2385 projects to (1478, 2331), 327 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2387 projects to (1478, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
-    "Old state 2388 projects to (1478, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added."
+    "The capital site site_enhis_is_rond (1306, 2053) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 0 px away.",
+    "Old state 2378 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2379 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2380 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2381 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2382 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2383 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2384 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2385 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2386 projects to (1479, 2332), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2387 projects to (1479, 2334), 330 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2388 projects to (1479, 2334), 330 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added."
    ],
    "proposed": []
   },
@@ -6071,15 +6154,20 @@
    "capital": {
     "name": "Lamowan",
     "point": [
-     1658,
-     1868
+     1330,
+     2085
     ],
-    "method": "site",
+    "method": "drawn label (M7)",
     "source": "site_howan",
     "snapPx": 0,
     "status": "canon",
+    "movedFrom": [
+     1658,
+     1868
+    ],
+    "movedPx": 393,
     "zone": "islands_south",
-    "land": "land_island_020"
+    "land": "land_island_007"
    },
    "seeds": [],
    "claim": [],
@@ -6090,7 +6178,23 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "Old state 1772 projects to (1694, 1852), 432 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1773 projects to (1698, 1857), 433 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1774 projects to (1697, 1856), 433 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1775 projects to (1698, 1858), 432 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1776 projects to (1678, 1867), 411 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1777 projects to (1698, 1859), 432 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1778 projects to (1698, 1860), 431 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1779 projects to (1698, 1860), 431 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1780 projects to (1673, 1871), 404 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1781 projects to (1697, 1864), 428 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1782 projects to (1698, 1860), 431 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1783 projects to (1692, 1869), 422 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1784 projects to (1693, 1868), 423 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1785 projects to (1659, 1876), 390 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1786 projects to (1666, 1875), 396 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added."
+   ],
    "proposed": []
   },
   {
@@ -6102,15 +6206,20 @@
    "capital": {
     "name": "Pelo Tamo",
     "point": [
+     1276,
+     2024
+    ],
+    "method": "drawn label (M7)",
+    "source": "site_verde",
+    "snapPx": 3.6,
+    "status": "canon",
+    "movedFrom": [
      757,
      2060
     ],
-    "method": "site",
-    "source": "site_verde",
-    "snapPx": 0,
-    "status": "canon",
+    "movedPx": 517,
     "zone": "islands_south",
-    "land": "land_island_012"
+    "land": "land_island_007"
    },
    "seeds": [],
    "claim": [],
@@ -6121,7 +6230,40 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "Old state 1999 projects to (728, 2044), 548 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2000 projects to (728, 2041), 548 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2001 projects to (752, 2042), 524 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2002 projects to (728, 2045), 548 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2003 projects to (736, 2042), 540 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2004 projects to (740, 2051), 537 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2005 projects to (756, 2045), 520 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2006 projects to (763, 2047), 514 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2007 projects to (783, 2064), 495 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2008 projects to (721, 2060), 556 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2009 projects to (771, 2055), 506 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2010 projects to (761, 2060), 516 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2011 projects to (716, 2063), 561 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2012 projects to (782, 2062), 495 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2013 projects to (784, 2065), 494 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2014 projects to (729, 2063), 548 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2015 projects to (746, 2066), 532 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2016 projects to (757, 2067), 521 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2017 projects to (768, 2067), 510 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2018 projects to (722, 2068), 556 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2019 projects to (789, 2072), 489 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2020 projects to (794, 2078), 485 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2021 projects to (741, 2067), 537 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2022 projects to (794, 2078), 485 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2023 projects to (784, 2078), 495 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2024 projects to (746, 2067), 532 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2025 projects to (810, 2085), 470 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2026 projects to (808, 2085), 472 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2027 projects to (774, 2079), 505 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2028 projects to (810, 2085), 470 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2029 projects to (808, 2085), 472 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2030 projects to (779, 2079), 500 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added."
+   ],
    "proposed": []
   },
   {
@@ -6133,15 +6275,20 @@
    "capital": {
     "name": "Riwang",
     "point": [
-     1695,
+     1480,
+     2312
+    ],
+    "method": "drawn label (M7)",
+    "source": "site_nara",
+    "snapPx": 92,
+    "status": "canon",
+    "movedFrom": [
+     1698,
      1857
     ],
-    "method": "site",
-    "source": "site_nara",
-    "snapPx": 109.8,
-    "status": "canon",
+    "movedPx": 473,
     "zone": "islands_south",
-    "land": "land_island_020"
+    "land": "land_island_030"
    },
    "seeds": [],
    "claim": [],
@@ -6153,7 +6300,21 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_nara (1800, 1825) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 109.8 px away."
+    "The capital site site_nara (1797, 1823) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 104.7 px away.",
+    "Old state 1787 projects to (1698, 1857), 505 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1788 projects to (1698, 1857), 505 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1790 projects to (1698, 1857), 505 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1794 projects to (1698, 1859), 503 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2139 projects to (1920, 2146), 470 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2141 projects to (1920, 2146), 470 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2142 projects to (1920, 2146), 470 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2143 projects to (1920, 2146), 470 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2145 projects to (1920, 2146), 470 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2176 projects to (1873, 2227), 402 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2178 projects to (1873, 2227), 402 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2179 projects to (1873, 2227), 402 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2181 projects to (1873, 2227), 402 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2182 projects to (1870, 2228), 399 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added."
    ],
    "proposed": []
   },
@@ -6166,20 +6327,25 @@
    "capital": {
     "name": "Yongwa",
     "point": [
-     1276,
-     2026
+     1462,
+     2321
     ],
-    "method": "model land",
+    "method": "drawn label (M7)",
     "source": "land_island_026",
     "anchor": [
-     1212,
-     2061
+     1194,
+     2058
     ],
-    "snapPx": 72.9,
+    "snapPx": 12.7,
     "basis": "Yongwa on the Yong lagoon ring: the model's ring-shaped island land_island_026.",
     "status": "proposed",
+    "movedFrom": [
+     1194,
+     2058
+    ],
+    "movedPx": 376,
     "zone": "islands_south",
-    "land": "land_island_007"
+    "land": "land_island_030"
    },
    "seeds": [],
    "claim": [],
@@ -6191,7 +6357,29 @@
    },
    "overlord": null,
    "conflicts": [
-    "The anchor (1212, 2061) is 72.9 px from the nearest acceptable land; check the placement."
+    "Old state 1967 projects to (1296, 2027), 338 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1968 projects to (1295, 2031), 335 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1969 projects to (1294, 2033), 333 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1970 projects to (1298, 2028), 336 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1971 projects to (1307, 2033), 327 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1972 projects to (1317, 2027), 328 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1973 projects to (1335, 2026), 321 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 1978 projects to (1297, 2034), 331 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2031 projects to (1194, 2058), 375 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2032 projects to (1194, 2058), 375 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2033 projects to (1194, 2058), 375 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2034 projects to (1194, 2058), 375 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2035 projects to (1194, 2058), 375 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2036 projects to (1194, 2062), 373 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2037 projects to (1194, 2059), 375 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2038 projects to (1194, 2062), 373 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2039 projects to (1194, 2062), 373 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2040 projects to (1202, 2092), 346 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2041 projects to (1202, 2092), 346 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2042 projects to (1202, 2092), 346 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2043 projects to (1202, 2092), 346 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 2044 projects to (1202, 2092), 346 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "20 old state(s) of this realm fall on a land that already holds ENH, HWN, VER; no seed added there."
    ],
    "proposed": [
     "Capital Yongwa: Yongwa on the Yong lagoon ring: the model's ring-shaped island land_island_026."
@@ -6206,16 +6394,16 @@
    "capital": {
     "name": "Bukonyo",
     "point": [
-     1092,
-     2061
+     1086,
+     2062
     ],
     "method": "model land",
     "source": "land_island_041",
     "anchor": [
-     1092,
-     2063
+     1086,
+     2062
     ],
-    "snapPx": 2,
+    "snapPx": 0,
     "basis": "Bukonyo above the tally-caves of the cave island (land_island_041).",
     "status": "proposed",
     "zone": "islands_south",
@@ -6244,18 +6432,23 @@
    "capital": {
     "name": "Tuwang",
     "point": [
-     958,
-     2234
+     983,
+     2236
     ],
-    "method": "model land",
+    "method": "drawn label (M7)",
     "source": "land_island_034",
     "anchor": [
      958,
      2234
     ],
-    "snapPx": 0,
+    "snapPx": 203.7,
     "basis": "Tuwang, the terrace town of the rice isles, next along the western arc (land_island_034).",
     "status": "proposed",
+    "movedFrom": [
+     958,
+     2234
+    ],
+    "movedPx": 227,
     "zone": "islands_south",
     "land": "land_island_034"
    },
@@ -6282,13 +6475,13 @@
    "capital": {
     "name": "Ponwan",
     "point": [
-     874,
+     878,
      2282
     ],
     "method": "model land",
     "source": "land_island_027",
     "anchor": [
-     874,
+     878,
      2282
     ],
     "snapPx": 0,
@@ -6320,12 +6513,12 @@
    "capital": {
     "name": "Sanderz",
     "point": [
-     321,
-     1428
+     301,
+     1411
     ],
     "method": "site",
     "source": "site_adel",
-    "snapPx": 28.3,
+    "snapPx": 6.7,
     "status": "canon",
     "zone": "tritons_islands",
     "land": "land_island_006"
@@ -6340,7 +6533,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_adel (302, 1407) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 28.3 px away."
+    "The capital site site_adel (304, 1405) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.7 px away."
    ],
    "proposed": []
   },
@@ -6384,15 +6577,20 @@
    "capital": {
     "name": "Havnai",
     "point": [
-     565,
-     1483
+     217,
+     1478
     ],
-    "method": "site",
+    "method": "drawn label (M7)",
     "source": "site_pollos",
-    "snapPx": 5.7,
+    "snapPx": 26.2,
     "status": "canon",
+    "movedFrom": [
+     515,
+     1539
+    ],
+    "movedPx": 283,
     "zone": "tritons_islands",
-    "land": "land_island_009"
+    "land": null
    },
    "seeds": [],
    "claim": [],
@@ -6404,7 +6602,8 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_pollos (569, 1487) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 5.7 px away."
+    "The capital site site_pollos (520, 1534) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.1 px away.",
+    "3 old state(s) of this realm fall on a land that already holds RAE, WND, IHU; no seed added there."
    ],
    "proposed": []
   },
@@ -6417,15 +6616,20 @@
    "capital": {
     "name": "Kudaini",
     "point": [
-     516,
-     1594
+     247,
+     1656
     ],
-    "method": "site",
+    "method": "drawn label (M7)",
     "source": "site_nondondor",
-    "snapPx": 101.8,
+    "snapPx": 23.7,
     "status": "canon",
+    "movedFrom": [
+     517,
+     1591
+    ],
+    "movedPx": 255,
     "zone": "tritons_islands",
-    "land": "land_island_005"
+    "land": null
    },
    "seeds": [],
    "claim": [],
@@ -6437,7 +6641,8 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_nondondor (601, 1650) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 101.8 px away."
+    "The capital site site_nondondor (522, 1596) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.1 px away.",
+    "2 old state(s) of this realm fall on a land that already holds RAE, WND, IHU; no seed added there."
    ],
    "proposed": []
   },
@@ -6450,22 +6655,39 @@
    "capital": {
     "name": "Kapai",
     "point": [
-     358,
-     1210
+     109,
+     1436
     ],
-    "method": "model land",
+    "method": "drawn label (M7)",
     "source": "land_island_022",
     "anchor": [
-     358,
-     1210
+     362,
+     1206
     ],
-    "snapPx": 0,
+    "snapPx": 50.2,
     "basis": "Kapai, the pilots' harbour of the northern isles: the northernmost Triton island (land_island_022).",
     "status": "proposed",
+    "movedFrom": [
+     362,
+     1206
+    ],
+    "movedPx": 352,
     "zone": "tritons_islands",
-    "land": "land_island_022"
+    "land": null
    },
-   "seeds": [],
+   "seeds": [
+    {
+     "point": [
+      330,
+      1210
+     ],
+     "method": "old states",
+     "source": "old state 690 (4 old state(s) on this land)",
+     "snapPx": 6.1,
+     "status": "proposed",
+     "land": "land_island_022"
+    }
+   ],
    "claim": [],
    "exclude": [],
    "weight": {
@@ -6474,7 +6696,10 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "Old state 688 projects to (354, 1205), 337 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "Old state 689 projects to (366, 1216), 338 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added."
+   ],
    "proposed": [
     "Capital Kapai: Kapai, the pilots' harbour of the northern isles: the northernmost Triton island (land_island_022)."
    ]
@@ -6488,8 +6713,8 @@
    "capital": {
     "name": "Sonrale",
     "point": [
-     331,
-     1694
+     283,
+     1670
     ],
     "method": "model land",
     "source": "land_island_059",
@@ -6497,11 +6722,11 @@
      367,
      1730
     ],
-    "snapPx": 50.9,
+    "snapPx": 103.2,
     "basis": "Sonrale, the wreck-right lords' harbour on the storm isles by the Kilos Sound (former Kim Sound): the isle south-east of the sound (land_island_059).",
     "status": "proposed",
     "zone": "tritons_islands",
-    "land": "land_island_014"
+    "land": null
    },
    "seeds": [],
    "claim": [],
@@ -6512,7 +6737,9 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "The anchor (367, 1730) is 103.2 px from the nearest acceptable land; check the placement."
+   ],
    "proposed": [
     "Capital Sonrale: Sonrale, the wreck-right lords' harbour on the storm isles by the Kilos Sound (former Kim Sound): the isle south-east of the sound (land_island_059)."
    ]
@@ -6526,8 +6753,8 @@
    "capital": {
     "name": "Audailon",
     "point": [
-     456,
-     1656
+     455,
+     1665
     ],
     "method": "drawn label",
     "source": "world (445, 1655)",
@@ -6535,25 +6762,13 @@
      445,
      1655
     ],
-    "snapPx": 11,
+    "snapPx": 14.1,
     "basis": "Audailon, the windward capes' harbour: the drawn Sondor, Cheko and Amarelo on the south of the eastern arc.",
     "status": "proposed",
     "zone": "tritons_islands",
     "land": "land_island_005"
    },
-   "seeds": [
-    {
-     "point": [
-      484,
-      1824
-     ],
-     "method": "old states",
-     "source": "old state 1709 (7 old state(s) on this land)",
-     "snapPx": 0,
-     "status": "proposed",
-     "land": "land_island_019"
-    }
-   ],
+   "seeds": [],
    "claim": [],
    "exclude": [],
    "weight": {
@@ -6576,8 +6791,8 @@
    "capital": {
     "name": "Vesko",
     "point": [
-     411,
-     1540
+     419,
+     1555
     ],
     "method": "model land",
     "source": "land_island_029",
@@ -6585,7 +6800,7 @@
      438,
      1555
     ],
-    "snapPx": 30.9,
+    "snapPx": 19,
     "basis": "Vesko, the moot isle of the four Seite isles: the long isle under the drawn Seite Islands label (land_island_029).",
     "status": "proposed",
     "zone": "tritons_islands",
@@ -6600,9 +6815,7 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [
-    "5 old state(s) of this realm fall on a land that already holds RAE, NND, WND; no seed added there."
-   ],
+   "conflicts": [],
    "proposed": [
     "Capital Vesko: Vesko, the moot isle of the four Seite isles: the long isle under the drawn Seite Islands label (land_island_029)."
    ]
@@ -6616,20 +6829,20 @@
    "capital": {
     "name": "Straton",
     "point": [
-     318,
-     1622
+     263,
+     1669
     ],
     "method": "model land",
     "source": "land_island_014",
     "anchor": [
-     318,
-     1622
+     322,
+     1659
     ],
-    "snapPx": 0,
+    "snapPx": 59.8,
     "basis": "Straton on the outer western arc facing the Santon Sea (land_island_014).",
     "status": "proposed",
     "zone": "tritons_islands",
-    "land": "land_island_014"
+    "land": null
    },
    "seeds": [],
    "claim": [],
@@ -6654,20 +6867,25 @@
    "capital": {
     "name": "Torni",
     "point": [
-     548,
-     1539
+     204,
+     1495
     ],
-    "method": "model feature",
+    "method": "drawn label (M7)",
     "source": "range_benan",
     "anchor": [
      550,
      1520
     ],
-    "snapPx": 19.1,
+    "snapPx": 95.5,
     "basis": "Torni, a cove under the Benan Mountains (the model's range_benan).",
     "status": "proposed",
+    "movedFrom": [
+     501,
+     1523
+    ],
+    "movedPx": 233,
     "zone": "tritons_islands",
-    "land": "land_island_009"
+    "land": null
    },
    "seeds": [],
    "claim": [],
@@ -6678,7 +6896,10 @@
     "basis": "old map state count"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "Old state 1470 projects to (517, 1591), 327 px from the capital, beyond 320 px; the old map's land there does not match the drawing, so no seed is added.",
+    "1 old state(s) of this realm fall on a land that already holds RAE, WND, IHU; no seed added there."
+   ],
    "proposed": [
     "Capital Torni: Torni, a cove under the Benan Mountains (the model's range_benan)."
    ]
@@ -6692,16 +6913,16 @@
    "capital": {
     "name": "Lighon",
     "point": [
-     367,
-     1451
+     356,
+     1443
     ],
     "method": "old capital",
     "source": "old state 1191 at (364, 1440) moved by the displacement field",
     "anchor": [
-     378,
-     1444
+     356,
+     1443
     ],
-    "snapPx": 13,
+    "snapPx": 0,
     "basis": "No canon anchor; the old map's capital state, moved into the new frame.",
     "status": "proposed",
     "zone": "tritons_islands",
@@ -6730,16 +6951,16 @@
    "capital": {
     "name": "Eldoga",
     "point": [
-     550,
-     2366
+     628,
+     2415
     ],
     "method": "model area",
     "source": "plain_sun_grasslands",
     "anchor": [
-     550,
-     2366
+     567,
+     2351
     ],
-    "snapPx": 0,
+    "snapPx": 88.4,
     "basis": "Eldoga, the largest valley of the eastern lowland and the Sun Grasslands.",
     "status": "proposed",
     "zone": "lands_sun",
@@ -6754,7 +6975,9 @@
     "basis": "roster extent"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "The anchor (567, 2351) is 88.4 px from the nearest acceptable land; check the placement."
+   ],
    "proposed": [
     "Capital Eldoga: Eldoga, the largest valley of the eastern lowland and the Sun Grasslands."
    ]
@@ -6768,12 +6991,12 @@
    "capital": {
     "name": "Googavis",
     "point": [
-     653,
-     2248
+     584,
+     2231
     ],
     "method": "site",
     "source": "site_elvana",
-    "snapPx": 6.4,
+    "snapPx": 30.5,
     "status": "canon",
     "zone": "lands_sun",
     "land": "land_lands_of_the_sun"
@@ -6788,7 +7011,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_elvana (648, 2244) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.4 px away."
+    "The capital site site_elvana (607, 2211) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 30.5 px away."
    ],
    "proposed": []
   },
@@ -6801,12 +7024,12 @@
    "capital": {
     "name": "Repgin",
     "point": [
-     718,
-     2384
+     689,
+     2402
     ],
     "method": "site",
     "source": "site_igara",
-    "snapPx": 6.4,
+    "snapPx": 7.1,
     "status": "canon",
     "zone": "lands_sun",
     "land": "land_lands_of_the_sun"
@@ -6821,7 +7044,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "The capital site site_igara (714, 2379) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 6.4 px away."
+    "The capital site site_igara (694, 2397) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 7.1 px away."
    ],
    "proposed": []
   },
@@ -6834,15 +7057,15 @@
    "capital": {
     "name": "Sudoni",
     "point": [
-     410,
-     2419
+     486,
+     2497
     ],
     "method": "site",
     "source": "site_heaven",
-    "snapPx": 0,
+    "snapPx": 40.3,
     "status": "canon",
     "zone": "lands_sun",
-    "land": "land_lands_of_the_sun"
+    "land": null
    },
    "seeds": [],
    "claim": [],
@@ -6853,7 +7076,9 @@
     "basis": "roster extent"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "The capital site site_heaven (458, 2468) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 40.3 px away."
+   ],
    "proposed": []
   },
   {
@@ -6896,8 +7121,8 @@
    "capital": {
     "name": "Holang",
     "point": [
-     621,
-     1833
+     471,
+     1653
     ],
     "method": "model feature",
     "source": "volcano_great",
@@ -6905,11 +7130,12 @@
      621,
      1833
     ],
-    "snapPx": 0,
+    "snapPx": 234.3,
     "basis": "Holang, the harbour of Hol under the Great Volcano.",
     "status": "proposed",
-    "zone": "lands_sun",
-    "land": "land_island_011"
+    "zone": "tritons_islands",
+    "land": "land_island_005",
+    "zoneNote": "stands in the repaired model's tritons_islands zone, not a zone of lands_of_the_sun; the zones are coarse and the placement follows the drawing and the dossier"
    },
    "seeds": [],
    "claim": [],
@@ -6921,7 +7147,7 @@
    },
    "overlord": null,
    "conflicts": [
-    "2 old state(s) fall on a land where SOY has 6; the island goes to SOY (one owner)."
+    "The anchor (621, 1833) is 234.3 px from the nearest acceptable land; check the placement."
    ],
    "proposed": [
     "Capital Holang: Holang, the harbour of Hol under the Great Volcano."
@@ -6936,45 +7162,27 @@
    "capital": {
     "name": "Ileslia",
     "point": [
-     794,
-     1762
+     387,
+     2297
     ],
-    "method": "model land",
+    "method": "drawn label (M7)",
     "source": "land_island_023",
     "anchor": [
-     794,
-     1762
+     797,
+     1760
     ],
-    "snapPx": 0,
+    "snapPx": 105.1,
     "basis": "Ileslia, the main harbour of the northern isles: the northernmost island of the Sun group (land_island_023).",
     "status": "proposed",
+    "movedFrom": [
+     736,
+     1640
+    ],
+    "movedPx": 690,
     "zone": "lands_sun",
-    "land": "land_island_023"
+    "land": null
    },
-   "seeds": [
-    {
-     "point": [
-      888,
-      1813
-     ],
-     "method": "old states",
-     "source": "old state 1728 (3 old state(s) on this land)",
-     "snapPx": 2.2,
-     "status": "proposed",
-     "land": "land_island_040"
-    },
-    {
-     "point": [
-      767,
-      1846
-     ],
-     "method": "old states",
-     "source": "old state 1755 (6 old state(s) on this land)",
-     "snapPx": 0,
-     "status": "proposed",
-     "land": "land_island_018"
-    }
-   ],
+   "seeds": [],
    "claim": [],
    "exclude": [],
    "weight": {
@@ -6983,7 +7191,9 @@
     "basis": "roster extent"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "The anchor (797, 1760) is 134.6 px from the nearest acceptable land; check the placement."
+   ],
    "proposed": [
     "Capital Ileslia: Ileslia, the main harbour of the northern isles: the northernmost island of the Sun group (land_island_023)."
    ]
@@ -6997,18 +7207,23 @@
    "capital": {
     "name": "Elgagen",
     "point": [
-     432,
-     2301
+     691,
+     2437
     ],
-    "method": "dossier text",
+    "method": "drawn label (M7)",
     "source": "world (430, 2300)",
     "anchor": [
      430,
      2300
     ],
-    "snapPx": 2.2,
+    "snapPx": 3.6,
     "basis": "Elgagen, the largest Sunfolk steading of the western grasslands, west of the Sun Mountains.",
     "status": "proposed",
+    "movedFrom": [
+     451,
+     2298
+    ],
+    "movedPx": 274,
     "zone": "lands_sun",
     "land": "land_lands_of_the_sun"
    },
@@ -7035,16 +7250,16 @@
    "capital": {
     "name": "the Keepers' Glade",
     "point": [
-     626,
-     2366
+     705,
+     2414
     ],
     "method": "model area",
     "source": "forest_god",
     "anchor": [
-     626,
+     657,
      2366
     ],
-    "snapPx": 0,
+    "snapPx": 67.9,
     "basis": "The Keepers' Glade in the God Forest south of Sun Lake.",
     "status": "proposed",
     "zone": "lands_sun",
@@ -7059,7 +7274,9 @@
     "basis": "roster extent"
    },
    "overlord": null,
-   "conflicts": [],
+   "conflicts": [
+    "The anchor (657, 2366) is 67.9 px from the nearest acceptable land; check the placement."
+   ],
    "proposed": [
     "Capital the Keepers' Glade: The Keepers' Glade in the God Forest south of Sun Lake."
    ]
@@ -7073,12 +7290,12 @@
    "capital": {
     "name": "Verozo",
     "point": [
-     3412,
-     954
+     3415,
+     965
     ],
     "method": "site",
     "source": "site_herrodon",
-    "snapPx": 9,
+    "snapPx": 0,
     "status": "canon",
     "zone": "magical_lands",
     "land": "land_central_mainland"
@@ -7101,9 +7318,7 @@
     "basis": "roster extent"
    },
    "overlord": null,
-   "conflicts": [
-    "The capital site site_herrodon (3412, 963) is not on the land the import reads (or within 8 px of its coast); the nearest acceptable land is 9 px away."
-   ],
+   "conflicts": [],
    "proposed": []
   },
   {
@@ -7242,8 +7457,8 @@
    "capital": {
     "name": "Lenkei",
     "point": [
-     3865,
-     1625
+     3870,
+     1632
     ],
     "method": "dossier text",
     "source": "world (3880, 1640)",
@@ -7251,7 +7466,7 @@
      3880,
      1640
     ],
-    "snapPx": 21.2,
+    "snapPx": 12.8,
     "basis": "Lenkei, the Archive at the southern end of the rift coast where the old roads stop (roster: the southern rift shore); the old map and the drawn Endelond label put it in the north-east instead (owner question Q-61).",
     "status": "proposed",
     "zone": "magical_lands",
@@ -7329,18 +7544,23 @@
    "capital": {
     "name": "Testebur",
     "point": [
-     3658,
-     1106
+     3554,
+     990
     ],
-    "method": "drawn label",
+    "method": "drawn label (M7)",
     "source": "world (3658, 1106)",
     "anchor": [
      3658,
      1106
     ],
-    "snapPx": 0,
+    "snapPx": 47.7,
     "basis": "Testebur, where the Teste Brook leaves the Teste Vale, below the Herrodon crest.",
     "status": "proposed",
+    "movedFrom": [
+     3658,
+     1106
+    ],
+    "movedPx": 156,
     "zone": "magical_lands",
     "land": "land_central_mainland"
    },
@@ -7379,18 +7599,23 @@
    "capital": {
     "name": "Hisemrak",
     "point": [
-     3982,
-     1487
+     3773,
+     1550
     ],
-    "method": "model feature",
+    "method": "drawn label (M7)",
     "source": "strait_rift_narrows",
     "anchor": [
      3990,
      1494
     ],
-    "snapPx": 10.6,
+    "snapPx": 0,
     "basis": "Hisemrak, the quay town at the Rift Narrows.",
     "status": "proposed",
+    "movedFrom": [
+     3984,
+     1486
+    ],
+    "movedPx": 220,
     "zone": "magical_lands",
     "land": "land_central_mainland"
    },
@@ -7426,13 +7651,18 @@
    "capital": {
     "name": null,
     "point": [
+     3738,
+     1767
+    ],
+    "method": "drawn label (M7)",
+    "source": "site_mushroom_forest",
+    "snapPx": 25.3,
+    "status": "canon",
+    "movedFrom": [
      3932,
      1331
     ],
-    "method": "site",
-    "source": "site_mushroom_forest",
-    "snapPx": 0,
-    "status": "canon",
+    "movedPx": 496,
     "zone": "magical_lands",
     "land": "land_central_mainland"
    },
@@ -7446,11 +7676,6 @@
     {
      "barrier": "zilin_marches",
      "name": "Mirolon south of the Zilin marches"
-    },
-    {
-     "border": "MAG|MSH",
-     "name": "MAG's side of river_elwen",
-     "polygons": 1
     }
    ],
    "weight": {
