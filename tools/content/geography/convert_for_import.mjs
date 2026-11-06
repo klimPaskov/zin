@@ -377,11 +377,11 @@ const migrated = text => MIGRATION_TERMS.reduce((t, [from, to]) => t.replaceAll(
  * Map rebuild M5: the drawn lakes decide where lakes are. Each drawn lake of the drawing surface (drawing_surface.json
  * `lakes`, numbers only: area, box, pole, the model lakes near it) takes the one model lake nearest its pole among those
  * it lists (pairs nearest first, each lake once); the model lake keeps its id and name and is sent as a small marker
- * ring of LAKE_MARKER.radiusPx around the drawn pole, so the map write lays no lake of its own over the drawing (the
+ * ring round the drawn pole (LAKE_MARKER.radiusPx to maxRadiusPx, inside the drawn lake), so the map write lays no lake of its own over the drawing (the
  * drawn shape comes from the palette picture) and names the drawn water. Drawn lakes under LAKE_MARKER.minAreaPx are
  * left to the drawing; a model lake the drawing does not draw is held back.
  */
-export const LAKE_MARKER = Object.freeze({ radiusPx: 4, sides: 8, minAreaPx: 60 });
+export const LAKE_MARKER = Object.freeze({ radiusPx: 5, maxRadiusPx: 8, sides: 12, minAreaPx: 60 });
 export function matchDrawnLakes(modelLakes, drawnLakes) {
   const centre = l => { const r = ringsOf(l.geometry)[0]; return [r.reduce((a, p) => a + p[0], 0) / r.length * IMPORT.frame.width, r.reduce((a, p) => a + p[1], 0) / r.length * IMPORT.frame.height]; };
   const pairs = [];
@@ -394,7 +394,9 @@ export function matchDrawnLakes(modelLakes, drawnLakes) {
   for (const q of pairs) { if (out.has(q.id) || used.has(q.d)) continue; out.set(q.id, q.d); used.add(q.d); }
   return out;
 }
-const markerRing = ([x, y]) => Array.from({ length: LAKE_MARKER.sides }, (_, k) => { const a = (2 * Math.PI * k) / LAKE_MARKER.sides; return [+((x + 0.5 + LAKE_MARKER.radiusPx * Math.cos(a)) / IMPORT.frame.width).toFixed(5), +((y + 0.5 + LAKE_MARKER.radiusPx * Math.sin(a)) / IMPORT.frame.height).toFixed(5)]; });
+// the marker's radius: inside the drawn lake (its pole depth less a pixel), and large enough that the map tool keeps the
+// model lake (it drops lakes under 60 pixels)
+const markerRing = ([x, y], depthPx = Infinity) => { const r = Math.max(LAKE_MARKER.radiusPx, Math.min(LAKE_MARKER.maxRadiusPx, depthPx - 1)); return Array.from({ length: LAKE_MARKER.sides }, (_, k) => { const a = (2 * Math.PI * k) / LAKE_MARKER.sides; return [+((x + 0.5 + r * Math.cos(a)) / IMPORT.frame.width).toFixed(5), +((y + 0.5 + r * Math.sin(a)) / IMPORT.frame.height).toFixed(5)]; }); };
 
 /**
  * Map rebuild M8: a sea is named where the drawing writes its name. For each drawn water label read as confirmed (a sea,
@@ -515,7 +517,7 @@ export function convertModel(model, { coast = null, roster = null, design = null
   const drawnLake = drawn ? matchDrawnLakes(model.lakes, drawn.lakes) : null;
   const keptLakes = drawnLake ? model.lakes.filter(l => drawnLake.has(l.id)) : model.lakes;
   if (drawnLake) for (const l of model.lakes) if (!drawnLake.has(l.id)) held.lakes.push({ id: l.id, name: l.name, reason: 'the drawing draws no lake here (map rebuild M5: lakes come from the drawing)' });
-  const lakes = keptLakes.map(l => ({ id: l.id, name: l.name, tags: tagsOf(l), ...opt('note', note(l)), ...(drawnLake ? { polygons: [markerRing(drawnLake.get(l.id).pole)] } : areaFields(l.geometry, issues, l.id)), gameplay: 'lake' }));
+  const lakes = keptLakes.map(l => ({ id: l.id, name: l.name, tags: tagsOf(l), ...opt('note', note(l)), ...(drawnLake ? { polygons: [markerRing(drawnLake.get(l.id).pole, drawnLake.get(l.id).poleDepthPx)] } : areaFields(l.geometry, issues, l.id)), gameplay: 'lake' }));
   const rivers = [];
   const land = new Uint8Array(CG.w * CG.h), water = new Uint8Array(CG.w * CG.h);
   for (const l of model.lands) G.rasterizeInto(l.geometry, CG, land, 1);

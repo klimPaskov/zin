@@ -1704,7 +1704,23 @@ export function writeFeatureSurface(land, model = JSON.parse(readFileSync(path.j
  * on water move to the nearest land within GEO.reachPx; a strait whose ends then stand on one drawn land, or cross more
  * than GEO.maxCrossingPx of water (M6: no crossing over 60 px), is held back. Returns the counts and what was held back.
  */
-export const GEO = Object.freeze({ minLandPx: 24, tolPx: 1, maxRingVertices: 2000, reachPx: 96, maxCrossingPx: 60, out: path.join(ROOT, '.tmp/drawing_surface/geography.json') });
+/**
+ * Strategic ranges of the map write (M4b, K88 and K89), traced on the drawing surface in world pixels: a closed ring is
+ * an impassable wall (no province straddles it, impassable rows across it) except at its passes, which keep a relief
+ * saddle and a fort. The Hiloron ring follows the drawn Hiloron Mountains and the ruled sea face (RULINGS); its only way
+ * in is the Hilorn Gap in the south, between the ring's southern arc and the inner range below Granit. `trim` cuts the
+ * model's own copy of the ring off a range of the import geography (the Hiloff Rim keeps its coastal ridge north of
+ * the ring).
+ */
+export const STRATEGIC_RANGES = Object.freeze([
+  {
+    range: { id: 'range_hiloron_ring', name: 'Hiloron Mountains', tags: ['established'], note: 'The ring of the Hiloron Mountains round Hirolon, traced on the drawing; closed but for the Hilorn Gap (K88, K89).', closed: true, profile: 'wall', barrier: 'impassable', peak: 0.85, halfWidthPx: 7, pathPx: [[2833, 1488], [2826, 1500], [2822, 1515], [2821, 1535], [2822, 1552], [2826, 1566], [2836, 1578], [2850, 1585], [2867, 1588], [2880, 1582], [2894, 1570], [2905, 1550], [2918, 1530], [2930, 1508], [2934, 1484], [2917, 1470], [2891, 1462], [2857, 1464], [2840, 1470]] },
+    passes: [{ id: 'pass_hilorn_gap', name: 'Hilorn Gap', tags: ['proposed'], note: 'The only way into Hirolon\'s ring, from Holo in the south (K89).', atPx: [2880, 1582], widthPx: 14, depth: 0.5, fort: 3 }],
+    trim: { id: 'range_hiloff_rim', keep: 12 },
+    decision: 'K88, K89 (5 November 2026)',
+  },
+]);
+export const GEO = Object.freeze({ minLandPx: 24, tolPx: 1, maxRingVertices: 2000, reachPx: 96, maxCrossingPx: 60, siteGapPx: 4, out: path.join(ROOT, '.tmp/drawing_surface/geography.json') });
 export async function writeMapGeography(cls, { geography = JSON.parse(readFileSync(path.join(DATA, 'import/aoaz.geography.json'), 'utf8')), measures = JSON.parse(readFileSync(DEFAULTS.measures, 'utf8')), file = GEO.out } = {}) {
   const { outlines, simplifyRing } = await import('../../politics/geometry.mjs');
   const n = W * H, land = landOf(cls), report = { lands: 0, landsHeld: [], lakesHeld: [], riversHeld: [], riversMoved: [], pointsMoved: [], pointsHeld: [], straitsHeld: [] };
@@ -1790,6 +1806,19 @@ export async function writeMapGeography(cls, { geography = JSON.parse(readFileSy
     return { ...f, [key]: q };
   };
   const sites = geography.sites.map(f => movePoint(f, 'at')).filter(Boolean);
+  // two sites on one pixel: the later one steps to the nearest free land pixel GEO.siteGapPx away
+  const taken = new Set();
+  for (let k = 0; k < sites.length; k++) {
+    const key = p => `${Math.floor(p[0] * W)},${Math.floor(p[1] * H)}`;
+    if (!taken.has(key(sites[k].at))) { taken.add(key(sites[k].at)); continue; }
+    const [cx, cy] = [Math.floor(sites[k].at[0] * W), Math.floor(sites[k].at[1] * H)];
+    let best = null;
+    for (let r = GEO.siteGapPx; r <= GEO.reachPx && !best; r++) for (let a = 0; a < 16 && !best; a++) {
+      const x = Math.round(cx + r * Math.cos((a * Math.PI) / 8)), y = Math.round(cy + r * Math.sin((a * Math.PI) / 8));
+      if (x >= 0 && y >= 0 && x < W && y < H && land[y * W + x] && !taken.has(`${x},${y}`)) best = [+((x + 0.5) / W).toFixed(5), +((y + 0.5) / H).toFixed(5)];
+    }
+    if (best) { sites[k] = { ...sites[k], at: best }; taken.add(key(best)); report.pointsMoved.push(sites[k].id); }
+  }
   const volcanoes = geography.volcanoes.map(f => movePoint(f, 'at')).filter(Boolean);
   const passes = geography.passes.map(f => movePoint(f, 'position')).filter(Boolean);
   const places = geography.places.map(f => movePoint(f, 'at')).filter(Boolean);
@@ -1806,7 +1835,23 @@ export async function writeMapGeography(cls, { geography = JSON.parse(readFileSy
     if (ends.some((e, k) => e !== f.between[k])) report.pointsMoved.push(f.id);
     return [{ ...f, between: ends }];
   });
-  const out = { ...geography, description: `${geography.description} Lands redrawn on the owner's drawing for the map write (drawing_surface.mjs writeMapGeography; private).`, lands, lakes, rivers, sites, volcanoes, passes, places, straits };
+  // a model range mostly on the drawn water (measured on the approved layout where the drawing now differs: Sunhot,
+  // the Nether) is held back with its passes; the painted relief (ZR-27) raises the drawn ranges there
+  const onLandShare = r => r.path.filter(p => onLand(...p)).length / r.path.length;
+  const heldRanges = new Set(geography.ranges.filter(r => onLandShare(r) < 0.5).map(r => r.id));
+  report.rangesHeld = [...heldRanges];
+  // strategic ranges (M4b): the traced rings and their passes; the model's own copy trimmed off
+  const nx = p => [+(p[0] / W).toFixed(5), +(p[1] / H).toFixed(5)];
+  let ranges = geography.ranges.filter(r => !heldRanges.has(r.id));
+  const strategicPasses = [];
+  for (const sr of STRATEGIC_RANGES) {
+    if (sr.trim) ranges = ranges.map(r => (r.id === sr.trim.id ? { ...r, path: r.path.slice(0, sr.trim.keep) } : r));
+    const { pathPx, halfWidthPx, ...rest } = sr.range;
+    ranges = [...ranges.filter(r => r.id !== rest.id), { ...rest, path: pathPx.map(nx), halfWidth: +(halfWidthPx / W).toFixed(5) }];
+    for (const ps of sr.passes) { const { atPx, widthPx, ...pr } = ps; strategicPasses.push({ ...pr, range: rest.id, position: nx(atPx), width: +(widthPx / W).toFixed(5) }); }
+  }
+  report.strategicRanges = STRATEGIC_RANGES.map(sr => sr.range.id);
+  const out = { ...geography, description: `${geography.description} Lands redrawn on the owner's drawing for the map write (drawing_surface.mjs writeMapGeography; private).`, lands, lakes, rivers, sites, volcanoes, passes: [...passes.filter(p => !strategicPasses.some(q => q.id === p.id) && !heldRanges.has(p.range)), ...strategicPasses], places, straits, ranges };
   writeFileSync(file, `${JSON.stringify(out)}\n`);
   return report;
 }
