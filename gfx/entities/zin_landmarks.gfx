@@ -1,0 +1,32 @@
+# Landmark models of Aoaz: the Castle of Yeldenne, the Golden Court of Parim and the Beacon-Cairn of Hirolon.
+# Built by tools/zin3d_surfaces (Blender, io_pdx_mesh); see docs/plans/zin-3d-surfaces/PLAN.md.
+objectTypes = {
+	pdxmesh = {
+		name = "zin_landmark_castle_yeldenne_mesh"
+		file = "gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne.mesh"
+
+		meshsettings = {
+			name = "zin_landmark_castle_yeldenneShape"
+			index = 0
+			texture_diffuse = "zin_landmark_castle_yeldenne_diffuse.dds"
+			texture_normal = "zin_landmark_castle_yeldenne_normal.dds"
+			texture_specular = "zin_landmark_castle_yeldenne_specular.dds"
+			shader = "PdxMeshAdvancedSnow"
+		}
+	}
+
+	pdxmesh = {
+		name = "zin_landmark_parim_palace_mesh"
+		file = "gfx/models/buildings/zin_landmarks/zin_landmark_parim_palace.mesh"
+
+		meshsettings = {
+			name = "zin_landmark_parim_palaceShape"
+			index = 0
+			texture_diffuse = "zin_landmark_parim_palace_diffuse.dds"
+			texture_normal = "zin_landmark_parim_palace_normal.dds"
+			texture_specular = "zin_landmark_parim_palace_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+
+}
