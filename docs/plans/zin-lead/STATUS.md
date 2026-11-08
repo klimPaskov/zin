@@ -6,24 +6,28 @@ Working notes of the implementation lead. `docs/specs/PROGRAM.md` is the progres
 
 All owner questions of 24 October 2026 are answered and recorded as decisions K9 to K50 in `docs/specs/INTEGRATION_DECISIONS.md` (table of answers: `docs/zin-handoff/OWNER-QUESTIONS.md`). The owner is away since the evening of 24 October and asked for autonomous work: new questions queue in `docs/zin-handoff/OWNER-QUESTIONS.md` (Q-31 to Q-62 open, each with the default in use).
 
-## State (8 November 2026, evening)
+## State (8 November 2026, late)
 
-- Branch `zin/integration-r3`; reviewed, tested work merges to `master` and is pushed without asking (D-23). The owner is away and asked for autonomous ZIN work and continued HOI4 Agent Tools improvement, with 3D paused except the static models of D-29.
-- In-game load errors are down to 9 lines (from 125): the map lines (provinces 11744 and 12492, ships at 13397) and the exempt FRA/POL `ai_decryption_scorer` lines. The stage-1 budget is 20 lines (`node tools/content/checks/error_budget.mjs <error.log> <text.log> 1`).
-- The owner's verdicts of 8 November: the map is not yet faithful (Hirolon has no coast, the lake is wrong, realms sit displaced, borders and terrain look artificial), and many windows ignore their backgrounds. Each window is now composed against its own imagegen mockup and judged by composition, not by checklist; the drawing is a simplified guide read together with the lore, not a 1:1 truth.
-- The doctrine screen has three folders: the reserve special-forces folder left on 8 November because the engine draws a tab for every folder, even one no realm may use; the replaced vanilla path stays empty (`emptyAllowed` in the dispositions). The next Linux run confirms three tabs and no error lines.
-- Disk: staged builds are about 2.5 GB; delete each right after use.
+- Branch `zin/integration-r3`; reviewed, tested work merges to `master` and is pushed without asking (D-23). `master` is at e7a363ec, 100+ commits behind; a merge worker tests the branch tip in a clean worktree and fast-forwards `master` only on a green suite.
+- The map of 7507bc8c (HOI4 Agent Tools 4.11.1) loads with a clean `error.log` (5 lines, all exempt). The owner's verdicts that still stand: realm borders ignore the drawn regions and terrain (K96), crossings only between close land (K95), terrain blotches. The map-wide red dashed rows are the 596 "World rim" adjacencies; 4.13.0 (PR #138) seals the seam with impassable land instead, and the next write (M11) waits for it. Findings: `docs/plans/owner_review_20261105/map_compare_20261108.md`.
+- The roster has 294 realms: 155 in `realms` and 139 in `additions` (cb2573ce: K94's 122 creature realms and 17 from drawn regions). An addition moves to `realms` once its whole package exists; the five content waves are in `docs/plans/owner_review_20261105/additions_content_plan.md`. The owner still owes six label readings and confirmation of seven uncertain ones.
+- Owner decisions of 8 November: K95 (crossings), K96 (borders from the drawn regions; the missing realms come in), K97 (seamless progress strips may scroll one generated tile).
+- Safety: the owner's private drawings are never staged, written or deleted by a build or apply (341b6e8b). Before every apply, read `apply.mts <staged> plan`'s deleted and written lists. Never copy unbuilt files into the shared tree; test them through a build or an overlay.
+- Disk: about 27 GB free; staged builds and worktrees are deleted right after use.
 
 ## Running
 
 | Work | Who | Writes |
 | --- | --- | --- |
-| Map rebuild faithful to the drawing, on HOI4 Agent Tools 4.11.1 (write done 8 November; then rebuild, apply, the capture sweep at three zooms in every map mode, and the lead's region-by-region comparison with the drawing) | session `local_1bdc19e2-d27d-41d5-96d4-a39062c86c62` | map files, `.hoi4-agent-world.json`, map-dependent data |
-| Interface: a mockup per window, then a re-layout that fits each background | session `local_80ca31de-7461-490b-bd7e-b914f75ea699` | interface modules and data, `docs/plans/ui_overhaul/` |
-| Static models of D-29 (Castle of Yeldenne, Golden Court of Parim, the Aenor galley), installed only through the lead | session `local_c299494c-2278-4565-9e57-617e306ba01f` (coordinator's) | staging outside the mod |
-| HOI4 Agent Tools: 4.12.0 released and installed on 8 November (`runtime-v4120`: fast handshake, `inheritedContinents: "drop"`, realms grow over passable land only, one preview lists every blocker); the next map iteration uses it with the seven empty vanilla continents dropped; `runtime-v4111` stays until the map window closes; this lead session's MCP registration waits for the owner to reconnect it | tools worker `local_8847f512-53bf-4947-b1d5-7ffcfde98d39` | tool repository |
+| Map M11: borders from the drawn regions, the additions seated, Hirolon landlocked, then the write on HOI4 Agent Tools 4.13.0 with a synthesisCheck preview first | session `local_1bdc19e2-d27d-41d5-96d4-a39062c86c62` | map inputs and files, `roster.json` seats |
+| Additions wave W1: peoples, cultures, languages and realm lore (`roots`, `sign`) for the 139 additions | session `local_f9df2101-7393-4034-8764-281b2215169e` | roster `additions`, cultures and people data |
+| Interface layout round: a mockup per window, re-layout to fit each background; holds the Linux window now (doctrine and technology screens on its list) | session `local_80ca31de-7461-490b-bd7e-b914f75ea699` | interface modules and data |
+| Static models of D-29 (Castle of Yeldenne, Golden Court of Parim, the Aenor galley): a builder module that stages them like `units3d.mjs`; the lead then builds, applies and checks them in a window | session `local_c299494c-2278-4565-9e57-617e306ba01f` (coordinator's) | builder module, model files, job roots |
+| Test the branch tip and fast-forward `master` | session `local_1d121a02-4947-4b4f-b06e-45f86017d37d` (Sonnet) | `master` only |
+| Pictograms: the doctrine mastery strips wait for the vertical 24-frame `anim_scroll` (K97) | session `local_d2bd65a2-5c0c-499b-8b7b-aca0bdcda851`; tool change by the coordinator's `imagegen-work` | pictogram sheets |
+| HOI4 Agent Tools 4.13.0 (PR #136, PR #138 seam fix) | tools worker `local_8847f512-53bf-4947-b1d5-7ffcfde98d39` | tool repository |
 
-At most two ZIN sub-sessions run at once. The Linux window order is in `linux_window.md`: the map, then the static models (D-29 ends on 9 November; the lead installs them once the installer resolves both landmark sites from the rewritten map), the interface round, the portraits (T06 to T21 wiring in one batched build), then the pictograms (the 24-frame doctrine mastery strips still need a route decision).
+Workers take tedious work in parallel (owner, 8 November), each with its own files; finished chats are archived. The Linux window order is in `linux_window.md`.
 
 ## Earlier log and queue (25 October to 2 November; check an item against the tree before acting on it)
 
