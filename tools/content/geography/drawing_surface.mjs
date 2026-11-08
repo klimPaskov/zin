@@ -1456,7 +1456,7 @@ export const KIND_OF_CLASS = Object.freeze({
   sea: { kind: 'sea', why: 'drawn blue water open to the sea' },
   lake: { kind: 'lake', why: "enclosed drawn water, and the layout's lakes no drawing repeats" },
   river: { kind: null, why: 'the tool has no river kind: the nearest land class decides' },
-  white: { kind: 'snow', why: "unpainted paper on land is the sheets' snow (Cold Lands, Lerenwaith, the Gunwaith neck)" },
+  white: { kind: 'snow', why: "unpainted paper on land is the sheets' snow (Cold Lands, Lerenwaith, the Gunwaith neck); elsewhere a small piece inside another colour is a crayon gap and takes that colour (PICTURE_MARKS)" },
   grey: { kind: 'mountain', why: 'grey and silver crayon draws ranges and bare rock (Gigantic Mountains, Magic Mountains, Stone Forest)' },
   black: { kind: 'hills', why: "lead, 5 November 2026: the black waste of the Dead Lands (K85: formerly Zol's Mistake; The Darkness, Ergo) is hills; the inner Ashen Waste (owner K89) is painted impassable_mountain by IMPASSABLE_AREAS" },
   brown: { kind: 'hills', why: 'assumption: brown crayon draws hills and some ranges (Zilin Hills, the Rush Mountains ring); M4 lifts named ranges to mountains' },
@@ -1470,7 +1470,7 @@ export const KIND_OF_CLASS = Object.freeze({
   purple: { kind: 'forest', why: 'assumption: purple draws the Magical Forest and the Mushroom Forest' },
   pink: { kind: 'plains', why: 'assumption: pink and mauve ground (Demon and other small realms) is open land' },
   layout_land: { kind: 'plains', why: 'only where no drawn class reaches and the layout gives no colour' },
-  brown_range: { kind: 'mountain', why: 'M4: a long narrow brown band is a drawn range (BROWN_RANGES); broad brown areas stay hills' },
+  brown_range: { kind: 'mountain', why: 'M4: a long narrow brown band is a drawn range (BROWN_RANGES); broad brown areas stay hills, and a stroke in a desert is hatching drawn as hills (PICTURE_MARKS)' },
 });
 /** The kind index per pixel (KINDS order); river pixels take the nearest non-river land class; `impassable` (a mask)
  * paints impassable_mountain. */
@@ -1774,11 +1774,55 @@ export function notchPasses(kinds, cls, passes, w = W, h = H) {
   }
   return px;
 }
+/**
+ * The picture's reading of two drawn marks that are not terrain (M11; the lead's close capture near Delbiz of 8 November
+ * 2026, where both read as blotches): a small piece of unpainted paper inside another colour, outside the snow zones,
+ * is a gap in the crayon and takes the colour around it (it would be snow); a brown stroke lying in a desert is hatching
+ * on the sand, not a range, and is drawn as hills (it would be mountain). Unpainted paper beside mountains, water or
+ * other paper stays snow (snowcaps, ice shores). The class raster itself is unchanged.
+ */
+export const PICTURE_MARKS = Object.freeze({ whiteGapMaxPx: 2000, snowZones: Object.freeze(['cold_lands', 'windwaith', 'north_lands']), snowRing: Object.freeze(['grey', 'brown_range', 'sea', 'lake']), snowRingShare: 0.5, desertRing: Object.freeze(['orange', 'yellow']), desertRingShare: 0.5 });
+export function pictureClasses(cls, zones, w = W, h = H, opts = PICTURE_MARKS) {
+  const n = w * h, zw = Math.ceil(w / 4), out = Uint8Array.from(cls);
+  // the classes round each 4-connected piece of one class
+  const pieces = code => {
+    const m = new Uint8Array(n);
+    for (let i = 0; i < n; i++) if (cls[i] === code) m[i] = 1;
+    const { labels, sizes } = components4(m, w, h), ring = sizes.map(() => new Map()), zone = sizes.map(() => new Map());
+    for (let i = 0; i < n; i++) {
+      const l = labels[i];
+      if (l < 0) continue;
+      const x = i % w, y = (i - x) / w, z = zones[(y >> 2) * zw + (x >> 2)];
+      zone[l].set(z, (zone[l].get(z) ?? 0) + 1);
+      for (const q of [x > 0 ? i - 1 : -1, x + 1 < w ? i + 1 : -1, i - w, i + w]) if (q >= 0 && q < n && labels[q] !== l) ring[l].set(cls[q], (ring[l].get(cls[q]) ?? 0) + 1);
+    }
+    const share = (l, ids) => { const t = [...ring[l].values()].reduce((a, b) => a + b, 0); return t ? ids.reduce((a, id) => a + (ring[l].get(CLASS[id]) ?? 0), 0) / t : 0; };
+    const zoneOf = l => [...zone[l]].sort((a, b) => b[1] - a[1])[0]?.[0];
+    return { labels, sizes, share, zoneOf };
+  };
+  // paper gaps: filled from the nearest land of another colour
+  const white = pieces(CLASS.white), gap = white.sizes.map((size, l) => size <= opts.whiteGapMaxPx && !opts.snowZones.includes(white.zoneOf(l)) && white.share(l, opts.snowRing) < opts.snowRingShare);
+  const todo = new Uint8Array(n), source = new Uint8Array(n);
+  let whiteGapPx = 0;
+  for (let i = 0; i < n; i++) {
+    if (white.labels[i] >= 0 && gap[white.labels[i]]) { todo[i] = 1; whiteGapPx++; }
+    else if (isLandClass[cls[i]] && cls[i] !== CLASS.white && cls[i] !== CLASS.river) source[i] = 1;
+  }
+  const { src } = nearestSource(source, todo, w, h);
+  for (let i = 0; i < n; i++) if (todo[i] && src[i] >= 0) out[i] = cls[src[i]];
+  // desert hatching: hills
+  const brown = pieces(CLASS.brown_range), hatch = brown.sizes.map((_, l) => brown.share(l, opts.desertRing) >= opts.desertRingShare);
+  let hatchPx = 0;
+  for (let i = 0; i < n; i++) if (brown.labels[i] >= 0 && hatch[brown.labels[i]]) { out[i] = CLASS.brown; hatchPx++; }
+  return { cls: out, whiteGapPx, whiteGaps: gap.filter(Boolean).length, hatchPx, hatches: hatch.filter(Boolean).length };
+}
 /** The create_world picture (one paletteKinds colour per pixel), its palette record and the base call, from a class
- * raster; the impassable areas are painted when the installed tool takes them, and while the painted relief fills pass
- * saddles the passes through painted mountains are notched. Returns the pixels per kind. */
-export async function writePicture(cls, zones, outDir = DEFAULTS.out, passes = mapPasses()) {
+ * raster read through pictureClasses; the impassable areas are painted when the installed tool takes them, and while
+ * the painted relief fills pass saddles the passes through painted mountains are notched. Returns the pixels per kind
+ * and the marks pictureClasses read. */
+export async function writePicture(raw, zones, outDir = DEFAULTS.out, passes = mapPasses()) {
   const { default: sharp } = await import('sharp');
+  const marks = pictureClasses(raw, zones), cls = marks.cls;
   const impassable = toolAtLeast('4.10.0') ? impassableMask(cls, zones, W, H, IMPASSABLE_AREAS, impassablePoints()) : null;
   const kinds = kindRaster(cls, W, H, impassable);
   if (toolAtLeast('4.10.0') && !toolAtLeast(TOOL.saddleHeld)) notchPasses(kinds, cls, passes);
@@ -1789,7 +1833,7 @@ export async function writePicture(cls, zones, outDir = DEFAULTS.out, passes = m
   // the map write's base call: the palette picture as an exact, frame-fitted reference (no OCR, no smoothing, no
   // political reading), the geography model for relief, rivers and names; realm_seeds.mjs adds the countries
   writeFileSync(DEFAULTS.call, `${JSON.stringify(paletteCall(), null, 1)}\n`);
-  return kindCount;
+  return { ...kindCount, marks: { whiteGaps: marks.whiteGaps, whiteGapPx: marks.whiteGapPx, hatches: marks.hatches, hatchPx: marks.hatchPx } };
 }
 
 // ---------------------------------------------------------------------------------------------------- feature surface

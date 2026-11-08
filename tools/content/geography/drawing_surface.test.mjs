@@ -11,7 +11,7 @@ import assert from 'node:assert/strict';
 import {
   lineFilter, closing, opening, letteringMask, growMask, inpaintNearest, colourClass, CLASS, CLASSES, placeSheet, composeSheets, layoutSurface, straightCoasts, markerText,
   LAYOUT_SEA, LAYOUT_LAND, LAYOUT_LAKE, drawnPiece, placePiece, gapToRegion, closeCutEdges,
-  smoothClasses, riversAndLakes, despeckle, regionIoU, edgeTouch, rleRows, sheetCrop, LETTERING,
+  smoothClasses, riversAndLakes, despeckle, regionIoU, edgeTouch, rleRows, sheetCrop, LETTERING, pictureClasses,
 } from './drawing_surface.mjs';
 
 /** A w x h picture of one colour as three planes, with `paint(x, y)` returning a colour or null to keep the base. */
@@ -547,4 +547,21 @@ test('map geography: a lake takes its drawn outline, a river ends on its own lan
     assert.equal(depth('pass_field'), undefined);
     assert.equal(depth('pass_set'), 0.4);
   } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('the picture fills paper gaps outside the snow zones and draws desert hatching as hills', () => {
+  // 80 x 40: grassland with a paper gap, and a paper patch in grey rock (a snowcap); a desert with a brown stroke; zones on 4-pixel cells
+  const w = 80, h = 40, cls = new Uint8Array(w * h).fill(CLASS.light_green);
+  for (let y = 0; y < h; y++) for (let x = 40; x < w; x++) cls[y * w + x] = CLASS.yellow;
+  for (let y = 10; y < 14; y++) for (let x = 10; x < 14; x++) cls[y * w + x] = CLASS.white;
+  for (let y = 25; y < 35; y++) for (let x = 5; x < 20; x++) cls[y * w + x] = CLASS.grey;
+  for (let y = 27; y < 31; y++) for (let x = 12; x < 16; x++) cls[y * w + x] = CLASS.white;
+  for (let x = 50; x < 70; x++) cls[20 * w + x] = CLASS.brown_range;
+  const zones = new Array((w / 4) * (h / 4)).fill('east_lands'), snowy = new Array((w / 4) * (h / 4)).fill('cold_lands');
+  const r = pictureClasses(cls, zones, w, h);
+  assert.equal(r.cls[11 * w + 11], CLASS.light_green, 'a gap in the grass takes the grass');
+  assert.equal(r.cls[28 * w + 13], CLASS.white, 'paper in rock stays snow');
+  assert.equal(r.cls[20 * w + 60], CLASS.brown, 'a stroke in the desert is hills');
+  assert.equal(cls[11 * w + 11], CLASS.white, 'the class raster is unchanged');
+  assert.equal(pictureClasses(cls, snowy, w, h).cls[11 * w + 11], CLASS.white, 'in a snow zone the paper stays snow');
 });
