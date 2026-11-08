@@ -532,7 +532,7 @@ zin_einar_enter_2 = {
 		}
 	}
 	clear_variable = global.zin_einar_trial_host
-	274 = {
+	371 = {
 		owner = {
 			set_variable = { global.zin_einar_trial_host = THIS }
 		}
@@ -684,7 +684,7 @@ zin_einar_pick_gala_host = {
 	}
 	if = {
 		limit = { NOT = { has_variable = global.zin_einar_gala_host } }
-		2253 = {
+		2268 = {
 			owner = {
 				set_variable = { global.zin_einar_gala_host = THIS }
 			}
@@ -1292,9 +1292,30 @@ zin_einar_stock_dynamic_host = {
 		set_temp_variable = { eind_divs = 3 }
 	}
 	round_temp_variable = eind_divs
-	for_loop_effect = {
-		end = eind_divs
-		create_unit = { division = "name = \"Survivors of the Heir\" division_template = \"Host of the Heir\" start_experience_factor = 0.3" owner = THIS }
+	if = {
+		limit = { check_variable = { num_owned_states > 0 } }
+		capital_scope = {
+			save_event_target_as = zin_einar_muster_state
+		}
+	}
+	else = {
+		MAG = {
+			if = {
+				limit = { exists = yes }
+				capital_scope = {
+					save_event_target_as = zin_einar_muster_state
+				}
+			}
+		}
+	}
+	if = {
+		limit = { has_event_target = zin_einar_muster_state }
+		for_loop_effect = {
+			end = eind_divs
+			event_target:zin_einar_muster_state = {
+				create_unit = { division = "name = \"Survivors of the Heir\" division_template = \"Host of the Heir\" start_experience_factor = 0.3" owner = PREV }
+			}
+		}
 	}
 	set_country_flag = zin_einar_coalition_member
 	zin_einar_grant_dragon = yes

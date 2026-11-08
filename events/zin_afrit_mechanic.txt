@@ -32,11 +32,13 @@ country_event = {
 					}
 				}
 			}
-			create_unit = {
-				division = "name = \"The Hermitage Guard\" division_template = \"Hermitage Guard\" start_experience_factor = 0.3 start_equipment_factor = 1"
-				owner = WOR
-				prioritize_location = 12261
-				count = 2
+			capital_scope = {
+				create_unit = {
+					division = "name = \"The Hermitage Guard\" division_template = \"Hermitage Guard\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = WOR
+					prioritize_location = 11354
+					count = 2
+				}
 			}
 		}
 		AEN = { set_variable = { zin_footholds = 5 } zin_afrit_refresh_houses = yes }

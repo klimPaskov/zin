@@ -42,7 +42,7 @@ zin_glo_follow_bearer = {
 	}
 }
 zin_yeldenne_set_hall_modifier = {
-	1663 = {
+	315 = {
 		if = { limit = { has_dynamic_modifier = { modifier = zin_yeldenne_hall_wards } } remove_dynamic_modifier = { modifier = zin_yeldenne_hall_wards } }
 		if = { limit = { has_dynamic_modifier = { modifier = zin_yeldenne_sealed_hall } } remove_dynamic_modifier = { modifier = zin_yeldenne_sealed_hall } }
 		if = { limit = { has_dynamic_modifier = { modifier = zin_yeldenne_empty_hall } } remove_dynamic_modifier = { modifier = zin_yeldenne_empty_hall } }
@@ -170,7 +170,7 @@ zin_glo_transfer = {
 }
 zin_glo_hall_wards_tick = {
 	# Every pulse the wards harm an enemy army that holds or stands in Mp'E; the band follows the wards.
-	1663 = {
+	315 = {
 		if = {
 			limit = { check_variable = { global.zin_yeldenne_wards < constant:zin_glo.wards_mid } }
 			damage_units = {
@@ -207,7 +207,7 @@ zin_glo_hall_wards_tick = {
 }
 zin_glo_hall_occupation_tick = {
 	# After 28 days of enemy control the hall expels the intruders and its owner holds Mp'E again.
-	1663 = {
+	315 = {
 		if = {
 			limit = { NOT = { is_controlled_by = ROOT } }
 			if = {
@@ -377,7 +377,7 @@ zin_glo_horos_falls = {
 	# Horos is dust (story only, never a character). The hall keeps its owner; the guard stands down; the world hears of it.
 	set_global_flag = zin_horos_dead
 	zin_super_event_hall_of_horos = yes # super event 27 (modules/super_events.mjs)
-	1663 = {
+	315 = {
 		owner = {
 			if = { limit = { has_idea = zin_yeldenne_guardian_of_glo } remove_ideas = zin_yeldenne_guardian_of_glo }
 			add_timed_idea = { idea = zin_yeldenne_the_empty_throne days = 365 }
@@ -431,13 +431,13 @@ zin_glo_score = {
 }
 zin_glo_show_hall = {
 	# The scene in the hall, to its owner and to the party that came (the Worshipdom in cases 1, 2 and 4). The outcome follows a day later.
-	1663 = {
+	315 = {
 		owner = {
 			country_event = { id = zin_glo.20 }
 		}
 	}
 	every_country = {
-		limit = { zin_afrit_is_hub = yes NOT = { owns_state = 1663 } NOT = { check_variable = { global.zin_glo_hall_case = 3 } } NOT = { check_variable = { global.zin_glo_hall_case = 5 } } }
+		limit = { zin_afrit_is_hub = yes NOT = { owns_state = 315 } NOT = { check_variable = { global.zin_glo_hall_case = 3 } } NOT = { check_variable = { global.zin_glo_hall_case = 5 } } }
 		country_event = { id = zin_glo.20 }
 	}
 }
@@ -449,7 +449,7 @@ zin_glo_resolve_hall = {
 		zin_glo_horos_falls = yes
 		zin_afrit_wound = yes
 		zin_glo_give_to_heir = yes
-		1663 = {
+		315 = {
 			owner = {
 				country_event = { id = zin_glo.21 days = 1 }
 			}
@@ -461,13 +461,13 @@ zin_glo_resolve_hall = {
 		zin_glo_horos_falls = yes
 		zin_afrit_wound = yes
 		zin_glo_give_to_heir = yes
-		1663 = {
+		315 = {
 			owner = {
 				country_event = { id = zin_glo.23 days = 1 }
 			}
 		}
 		every_country = {
-			limit = { zin_afrit_is_hub = yes NOT = { owns_state = 1663 }  }
+			limit = { zin_afrit_is_hub = yes NOT = { owns_state = 315 }  }
 			country_event = { id = zin_glo.23 days = 1 }
 		}
 		zin_glo_show_hall = yes
@@ -477,14 +477,14 @@ zin_glo_resolve_hall = {
 		set_global_flag = zin_glo_heir_in_hall
 		if = {
 			limit = { has_global_flag = zin_glo_awaits_heir }
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.3 days = 30 }
 				}
 			}
 		}
 		else = {
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.3 days = 60 }
 				}
@@ -499,13 +499,13 @@ zin_glo_resolve_hall = {
 			limit = { check_variable = { global.zin_glo_hall_score > 49 } }
 			zin_glo_hall_holds = yes
 			zin_afrit_wound = yes
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.24 days = 1 }
 				}
 			}
 			every_country = {
-				limit = { zin_afrit_is_hub = yes NOT = { owns_state = 1663 }  }
+				limit = { zin_afrit_is_hub = yes NOT = { owns_state = 315 }  }
 				country_event = { id = zin_glo.24 days = 1 }
 			}
 		}
@@ -513,13 +513,13 @@ zin_glo_resolve_hall = {
 			zin_glo_horos_falls = yes
 			set_temp_variable = { zin_arg_to = 3 }
 			zin_glo_transfer = yes
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.25 days = 1 }
 				}
 			}
 			every_country = {
-				limit = { zin_afrit_is_hub = yes NOT = { owns_state = 1663 }  }
+				limit = { zin_afrit_is_hub = yes NOT = { owns_state = 315 }  }
 				country_event = { id = zin_glo.25 days = 1 }
 			}
 		}
@@ -534,7 +534,7 @@ zin_glo_resolve_hall = {
 				add_timed_idea = { idea = zin_glo_wound_of_yeldenne days = 365 }
 				country_event = { id = zin_glo.24 days = 1 }
 			}
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.24 days = 1 }
 				}
@@ -547,7 +547,7 @@ zin_glo_resolve_hall = {
 			PUV = {
 				country_event = { id = zin_glo.25 days = 1 }
 			}
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.25 days = 1 }
 				}
@@ -584,14 +584,14 @@ zin_glo_heir_arrives = {
 			limit = { has_global_flag = zin_glo_calls_heir }
 			set_temp_variable = { zin_arg_value = 10 }
 			zin_einar_add_renown = yes
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.80 }
 				}
 			}
 		}
 		else = {
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.80 days = 30 }
 				}

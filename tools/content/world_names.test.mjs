@@ -74,11 +74,15 @@ test('the roster capital names the seat of every realm, and Šodolôro is writte
     assert.equal(finalName(`VICTORY_POINTS_${seat.province}`), fontSafe(typeof cap === 'string' ? cap : cap.name), `${s.owner} capital`);
   }
   assert.equal(seats, roster.filter(r => r.capital).length);
-  // The model's name of a seat stays on its state when it fits (Straton's Cursed Square, Hungohon's South Gate Fortress, Biir-Raab's Sun Desert).
+  // The model's name of a seat stays on its state when it fits (Biir-Raab's Sun Desert); a seat the map names generically takes
+  // its seat's name (Straton), and a model name on a victory point stays there (the South Gate Fortress).
   const seatState = tag => map.states.find(s => s.owner === tag && s.vps.some(v => v.value === 25));
-  assert.equal(finalName(`STATE_${seatState('SNT').id}`), 'The Cursed Square');
-  assert.equal(finalName(`STATE_${seatState('KLU').id}`), 'South Gate Fortress');
   assert.equal(finalName(`STATE_${seatState('WAH').id}`), 'Sun Desert');
+  assert.ok(isGenericName(current.get(`STATE_${seatState('SNT').id}`)));
+  assert.equal(finalName(`STATE_${seatState('SNT').id}`), 'Straton');
+  const fortress = [...current].find(([k, v]) => k.startsWith('VICTORY_POINTS_') && v === 'South Gate Fortress');
+  assert.ok(fortress, 'the map names a victory point South Gate Fortress');
+  assert.equal(finalName(fortress[0]), 'South Gate Fortress');
   assert.ok(!nameKeys.some(k => finalName(k).includes('ō')));
 });
 

@@ -2846,7 +2846,7 @@ zin_east_startup = {
 		limit = { NOT = { has_global_flag = zin_east_started } }
 		set_global_flag = zin_east_started
 		set_variable = { global.zin_east_rivalry = 40 }
-		# the frozen East Lands state count of the dominance (the roster holds 608)
+		# the frozen East Lands state count of the dominance (the roster holds 545)
 		set_variable = { global.zin_east_states_total = 0 }
 		every_state = {
 			limit = { zin_is_region_east_lands = yes }
@@ -2854,7 +2854,7 @@ zin_east_startup = {
 		}
 		if = {
 			limit = { check_variable = { global.zin_east_states_total < 1 } }
-			set_variable = { global.zin_east_states_total = 608 }
+			set_variable = { global.zin_east_states_total = 545 }
 		}
 		set_variable = { global.zin_east_rule_roll = 0 }
 		set_variable = { global.zin_east_wells_turn = 1 }

@@ -553,7 +553,7 @@ zin_path_role_aenor = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_aenor_next
+		if = { limit = { has_event_target = zin_role_aenor_next } clear_global_event_target = zin_role_aenor_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -608,10 +608,10 @@ zin_path_role_aenor = {
 				limit = { has_event_target = zin_role_aenor }
 				event_target:zin_role_aenor = { clr_country_flag = zin_role_holder_aenor }
 			}
-			clear_global_event_target = zin_role_aenor
+			if = { limit = { has_event_target = zin_role_aenor } clear_global_event_target = zin_role_aenor }
 			set_global_flag = zin_role_aenor_vacant
 		}
-		clear_global_event_target = zin_role_aenor_next
+		if = { limit = { has_event_target = zin_role_aenor_next } clear_global_event_target = zin_role_aenor_next }
 	}
 }
 zin_path_role_afrit_seat = {
@@ -633,7 +633,7 @@ zin_path_role_afrit_seat = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_afrit_seat_next
+		if = { limit = { has_event_target = zin_role_afrit_seat_next } clear_global_event_target = zin_role_afrit_seat_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -692,10 +692,10 @@ zin_path_role_afrit_seat = {
 				limit = { has_event_target = zin_role_afrit_seat }
 				event_target:zin_role_afrit_seat = { clr_country_flag = zin_role_holder_afrit_seat }
 			}
-			clear_global_event_target = zin_role_afrit_seat
+			if = { limit = { has_event_target = zin_role_afrit_seat } clear_global_event_target = zin_role_afrit_seat }
 			set_global_flag = zin_role_afrit_seat_vacant
 		}
-		clear_global_event_target = zin_role_afrit_seat_next
+		if = { limit = { has_event_target = zin_role_afrit_seat_next } clear_global_event_target = zin_role_afrit_seat_next }
 	}
 }
 zin_path_role_host = {
@@ -717,7 +717,7 @@ zin_path_role_host = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_host_next
+		if = { limit = { has_event_target = zin_role_host_next } clear_global_event_target = zin_role_host_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = { has_variable = global.zin_einar_host }
@@ -772,10 +772,10 @@ zin_path_role_host = {
 				limit = { has_event_target = zin_role_host }
 				event_target:zin_role_host = { clr_country_flag = zin_role_holder_host }
 			}
-			clear_global_event_target = zin_role_host
+			if = { limit = { has_event_target = zin_role_host } clear_global_event_target = zin_role_host }
 			set_global_flag = zin_role_host_vacant
 		}
-		clear_global_event_target = zin_role_host_next
+		if = { limit = { has_event_target = zin_role_host_next } clear_global_event_target = zin_role_host_next }
 	}
 }
 zin_path_role_gala_host = {
@@ -797,7 +797,7 @@ zin_path_role_gala_host = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_gala_host_next
+		if = { limit = { has_event_target = zin_role_gala_host_next } clear_global_event_target = zin_role_gala_host_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = { has_variable = global.zin_einar_gala_host }
@@ -856,10 +856,10 @@ zin_path_role_gala_host = {
 				limit = { has_event_target = zin_role_gala_host }
 				event_target:zin_role_gala_host = { clr_country_flag = zin_role_holder_gala_host }
 			}
-			clear_global_event_target = zin_role_gala_host
+			if = { limit = { has_event_target = zin_role_gala_host } clear_global_event_target = zin_role_gala_host }
 			set_global_flag = zin_role_gala_host_vacant
 		}
-		clear_global_event_target = zin_role_gala_host_next
+		if = { limit = { has_event_target = zin_role_gala_host_next } clear_global_event_target = zin_role_gala_host_next }
 	}
 }
 zin_path_role_grey_ford_a = {
@@ -877,7 +877,7 @@ zin_path_role_grey_ford_a = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_grey_ford_a_next
+		if = { limit = { has_event_target = zin_role_grey_ford_a_next } clear_global_event_target = zin_role_grey_ford_a_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -923,10 +923,10 @@ zin_path_role_grey_ford_a = {
 				limit = { has_event_target = zin_role_grey_ford_a }
 				event_target:zin_role_grey_ford_a = { clr_country_flag = zin_role_holder_grey_ford_a }
 			}
-			clear_global_event_target = zin_role_grey_ford_a
+			if = { limit = { has_event_target = zin_role_grey_ford_a } clear_global_event_target = zin_role_grey_ford_a }
 			set_global_flag = zin_role_grey_ford_a_vacant
 		}
-		clear_global_event_target = zin_role_grey_ford_a_next
+		if = { limit = { has_event_target = zin_role_grey_ford_a_next } clear_global_event_target = zin_role_grey_ford_a_next }
 	}
 }
 zin_path_role_grey_ford_b = {
@@ -945,7 +945,7 @@ zin_path_role_grey_ford_b = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_grey_ford_b_next
+		if = { limit = { has_event_target = zin_role_grey_ford_b_next } clear_global_event_target = zin_role_grey_ford_b_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -1030,10 +1030,10 @@ zin_path_role_grey_ford_b = {
 				limit = { has_event_target = zin_role_grey_ford_b }
 				event_target:zin_role_grey_ford_b = { clr_country_flag = zin_role_holder_grey_ford_b }
 			}
-			clear_global_event_target = zin_role_grey_ford_b
+			if = { limit = { has_event_target = zin_role_grey_ford_b } clear_global_event_target = zin_role_grey_ford_b }
 			set_global_flag = zin_role_grey_ford_b_vacant
 		}
-		clear_global_event_target = zin_role_grey_ford_b_next
+		if = { limit = { has_event_target = zin_role_grey_ford_b_next } clear_global_event_target = zin_role_grey_ford_b_next }
 	}
 }
 zin_path_role_crossing_lead = {
@@ -1051,7 +1051,7 @@ zin_path_role_crossing_lead = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_crossing_lead_next
+		if = { limit = { has_event_target = zin_role_crossing_lead_next } clear_global_event_target = zin_role_crossing_lead_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -1106,10 +1106,10 @@ zin_path_role_crossing_lead = {
 				limit = { has_event_target = zin_role_crossing_lead }
 				event_target:zin_role_crossing_lead = { clr_country_flag = zin_role_holder_crossing_lead }
 			}
-			clear_global_event_target = zin_role_crossing_lead
+			if = { limit = { has_event_target = zin_role_crossing_lead } clear_global_event_target = zin_role_crossing_lead }
 			set_global_flag = zin_role_crossing_lead_vacant
 		}
-		clear_global_event_target = zin_role_crossing_lead_next
+		if = { limit = { has_event_target = zin_role_crossing_lead_next } clear_global_event_target = zin_role_crossing_lead_next }
 	}
 }
 zin_path_role_leren_crown = {
@@ -1127,7 +1127,7 @@ zin_path_role_leren_crown = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_leren_crown_next
+		if = { limit = { has_event_target = zin_role_leren_crown_next } clear_global_event_target = zin_role_leren_crown_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -1144,7 +1144,7 @@ zin_path_role_leren_crown = {
 				limit = {
 					OR = {
 						zin_is_site_sonargur = yes
-						state = 112
+						state = 334
 					}
 					controller = {
 						has_country_flag = zin_region_north_lands
@@ -1199,10 +1199,10 @@ zin_path_role_leren_crown = {
 				limit = { has_event_target = zin_role_leren_crown }
 				event_target:zin_role_leren_crown = { clr_country_flag = zin_role_holder_leren_crown }
 			}
-			clear_global_event_target = zin_role_leren_crown
+			if = { limit = { has_event_target = zin_role_leren_crown } clear_global_event_target = zin_role_leren_crown }
 			set_global_flag = zin_role_leren_crown_vacant
 		}
-		clear_global_event_target = zin_role_leren_crown_next
+		if = { limit = { has_event_target = zin_role_leren_crown_next } clear_global_event_target = zin_role_leren_crown_next }
 	}
 }
 zin_path_role_velkhar_target = {
@@ -1220,7 +1220,7 @@ zin_path_role_velkhar_target = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_velkhar_target_next
+		if = { limit = { has_event_target = zin_role_velkhar_target_next } clear_global_event_target = zin_role_velkhar_target_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -1237,7 +1237,7 @@ zin_path_role_velkhar_target = {
 				limit = {
 					OR = {
 						zin_is_site_mirolon_passes = yes
-						state = 1840
+						state = 1800
 					}
 					controller = {
 						NOT = { zin_diplo_is_dark_power = yes }
@@ -1266,10 +1266,10 @@ zin_path_role_velkhar_target = {
 				limit = { has_event_target = zin_role_velkhar_target }
 				event_target:zin_role_velkhar_target = { clr_country_flag = zin_role_holder_velkhar_target }
 			}
-			clear_global_event_target = zin_role_velkhar_target
+			if = { limit = { has_event_target = zin_role_velkhar_target } clear_global_event_target = zin_role_velkhar_target }
 			set_global_flag = zin_role_velkhar_target_vacant
 		}
-		clear_global_event_target = zin_role_velkhar_target_next
+		if = { limit = { has_event_target = zin_role_velkhar_target_next } clear_global_event_target = zin_role_velkhar_target_next }
 	}
 }
 zin_path_role_hall_holder = {
@@ -1287,7 +1287,7 @@ zin_path_role_hall_holder = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_hall_holder_next
+		if = { limit = { has_event_target = zin_role_hall_holder_next } clear_global_event_target = zin_role_hall_holder_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = {
@@ -1304,7 +1304,7 @@ zin_path_role_hall_holder = {
 				limit = {
 					OR = {
 						zin_is_site_yeldenne = yes
-						state = 1663
+						state = 315
 					}
 					owner = {
 						exists = yes
@@ -1333,10 +1333,10 @@ zin_path_role_hall_holder = {
 				limit = { has_event_target = zin_role_hall_holder }
 				event_target:zin_role_hall_holder = { clr_country_flag = zin_role_holder_hall_holder }
 			}
-			clear_global_event_target = zin_role_hall_holder
+			if = { limit = { has_event_target = zin_role_hall_holder } clear_global_event_target = zin_role_hall_holder }
 			set_global_flag = zin_role_hall_holder_vacant
 		}
-		clear_global_event_target = zin_role_hall_holder_next
+		if = { limit = { has_event_target = zin_role_hall_holder_next } clear_global_event_target = zin_role_hall_holder_next }
 	}
 }
 zin_path_role_stage8_host = {
@@ -1358,7 +1358,7 @@ zin_path_role_stage8_host = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_stage8_host_next
+		if = { limit = { has_event_target = zin_role_stage8_host_next } clear_global_event_target = zin_role_stage8_host_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = { has_variable = global.zin_einar_stage8_host }
@@ -1418,10 +1418,10 @@ zin_path_role_stage8_host = {
 				limit = { has_event_target = zin_role_stage8_host }
 				event_target:zin_role_stage8_host = { clr_country_flag = zin_role_holder_stage8_host }
 			}
-			clear_global_event_target = zin_role_stage8_host
+			if = { limit = { has_event_target = zin_role_stage8_host } clear_global_event_target = zin_role_stage8_host }
 			set_global_flag = zin_role_stage8_host_vacant
 		}
-		clear_global_event_target = zin_role_stage8_host_next
+		if = { limit = { has_event_target = zin_role_stage8_host_next } clear_global_event_target = zin_role_stage8_host_next }
 	}
 }
 zin_path_role_luisa = {
@@ -1439,7 +1439,7 @@ zin_path_role_luisa = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_luisa_next
+		if = { limit = { has_event_target = zin_role_luisa_next } clear_global_event_target = zin_role_luisa_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		set_temp_variable = { zin_role_best = -1 }
 		every_country = {
@@ -1482,10 +1482,10 @@ zin_path_role_luisa = {
 				limit = { has_event_target = zin_role_luisa }
 				event_target:zin_role_luisa = { clr_country_flag = zin_role_holder_luisa }
 			}
-			clear_global_event_target = zin_role_luisa
+			if = { limit = { has_event_target = zin_role_luisa } clear_global_event_target = zin_role_luisa }
 			set_global_flag = zin_role_luisa_vacant
 		}
-		clear_global_event_target = zin_role_luisa_next
+		if = { limit = { has_event_target = zin_role_luisa_next } clear_global_event_target = zin_role_luisa_next }
 	}
 }
 zin_path_role_dragon_keeper = {
@@ -1503,7 +1503,7 @@ zin_path_role_dragon_keeper = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_dragon_keeper_next
+		if = { limit = { has_event_target = zin_role_dragon_keeper_next } clear_global_event_target = zin_role_dragon_keeper_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		set_temp_variable = { zin_role_best = -1 }
 		every_country = {
@@ -1536,10 +1536,10 @@ zin_path_role_dragon_keeper = {
 				limit = { has_event_target = zin_role_dragon_keeper }
 				event_target:zin_role_dragon_keeper = { clr_country_flag = zin_role_holder_dragon_keeper }
 			}
-			clear_global_event_target = zin_role_dragon_keeper
+			if = { limit = { has_event_target = zin_role_dragon_keeper } clear_global_event_target = zin_role_dragon_keeper }
 			set_global_flag = zin_role_dragon_keeper_vacant
 		}
-		clear_global_event_target = zin_role_dragon_keeper_next
+		if = { limit = { has_event_target = zin_role_dragon_keeper_next } clear_global_event_target = zin_role_dragon_keeper_next }
 	}
 }
 zin_path_role_velkhar_steward = {
@@ -1563,7 +1563,7 @@ zin_path_role_velkhar_steward = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_velkhar_steward_next
+		if = { limit = { has_event_target = zin_role_velkhar_steward_next } clear_global_event_target = zin_role_velkhar_steward_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		set_temp_variable = { zin_role_best = -1 }
 		every_country = {
@@ -1611,10 +1611,10 @@ zin_path_role_velkhar_steward = {
 				limit = { has_event_target = zin_role_velkhar_steward }
 				event_target:zin_role_velkhar_steward = { clr_country_flag = zin_role_holder_velkhar_steward }
 			}
-			clear_global_event_target = zin_role_velkhar_steward
+			if = { limit = { has_event_target = zin_role_velkhar_steward } clear_global_event_target = zin_role_velkhar_steward }
 			set_global_flag = zin_role_velkhar_steward_vacant
 		}
-		clear_global_event_target = zin_role_velkhar_steward_next
+		if = { limit = { has_event_target = zin_role_velkhar_steward_next } clear_global_event_target = zin_role_velkhar_steward_next }
 	}
 }
 zin_path_role_parim_holder = {
@@ -1630,14 +1630,14 @@ zin_path_role_parim_holder = {
 						any_controlled_state = {
 							OR = {
 								zin_is_site_parim = yes
-								state = 1019
+								state = 1034
 							}
 						}
 					}
 				}
 			}
 		}
-		clear_global_event_target = zin_role_parim_holder_next
+		if = { limit = { has_event_target = zin_role_parim_holder_next } clear_global_event_target = zin_role_parim_holder_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		zin_aenor_find_parim_realm = yes
 		if = {
@@ -1648,7 +1648,7 @@ zin_path_role_parim_holder = {
 						any_controlled_state = {
 							OR = {
 								zin_is_site_parim = yes
-								state = 1019
+								state = 1034
 							}
 						}
 					}
@@ -1662,7 +1662,7 @@ zin_path_role_parim_holder = {
 				limit = {
 					OR = {
 						zin_is_site_parim = yes
-						state = 1019
+						state = 1034
 					}
 					controller = {
 						exists = yes
@@ -1691,10 +1691,10 @@ zin_path_role_parim_holder = {
 				limit = { has_event_target = zin_role_parim_holder }
 				event_target:zin_role_parim_holder = { clr_country_flag = zin_role_holder_parim_holder }
 			}
-			clear_global_event_target = zin_role_parim_holder
+			if = { limit = { has_event_target = zin_role_parim_holder } clear_global_event_target = zin_role_parim_holder }
 			set_global_flag = zin_role_parim_holder_vacant
 		}
-		clear_global_event_target = zin_role_parim_holder_next
+		if = { limit = { has_event_target = zin_role_parim_holder_next } clear_global_event_target = zin_role_parim_holder_next }
 	}
 }
 zin_path_role_ice_host = {
@@ -1716,7 +1716,7 @@ zin_path_role_ice_host = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_ice_host_next
+		if = { limit = { has_event_target = zin_role_ice_host_next } clear_global_event_target = zin_role_ice_host_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = { has_variable = global.zin_einar_ice_host }
@@ -1776,10 +1776,10 @@ zin_path_role_ice_host = {
 				limit = { has_event_target = zin_role_ice_host }
 				event_target:zin_role_ice_host = { clr_country_flag = zin_role_holder_ice_host }
 			}
-			clear_global_event_target = zin_role_ice_host
+			if = { limit = { has_event_target = zin_role_ice_host } clear_global_event_target = zin_role_ice_host }
 			set_global_flag = zin_role_ice_host_vacant
 		}
-		clear_global_event_target = zin_role_ice_host_next
+		if = { limit = { has_event_target = zin_role_ice_host_next } clear_global_event_target = zin_role_ice_host_next }
 	}
 }
 zin_path_role_wreck_host = {
@@ -1801,7 +1801,7 @@ zin_path_role_wreck_host = {
 				}
 			}
 		}
-		clear_global_event_target = zin_role_wreck_host_next
+		if = { limit = { has_event_target = zin_role_wreck_host_next } clear_global_event_target = zin_role_wreck_host_next }
 		set_temp_variable = { zin_role_passed = 0 }
 		if = {
 			limit = { has_variable = global.zin_einar_wreck_host }
@@ -1885,10 +1885,10 @@ zin_path_role_wreck_host = {
 				limit = { has_event_target = zin_role_wreck_host }
 				event_target:zin_role_wreck_host = { clr_country_flag = zin_role_holder_wreck_host }
 			}
-			clear_global_event_target = zin_role_wreck_host
+			if = { limit = { has_event_target = zin_role_wreck_host } clear_global_event_target = zin_role_wreck_host }
 			set_global_flag = zin_role_wreck_host_vacant
 		}
-		clear_global_event_target = zin_role_wreck_host_next
+		if = { limit = { has_event_target = zin_role_wreck_host_next } clear_global_event_target = zin_role_wreck_host_next }
 	}
 }
 zin_path_resolve_roles = {

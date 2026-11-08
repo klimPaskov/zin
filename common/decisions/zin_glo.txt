@@ -46,7 +46,7 @@ zin_glo_seekers = {
 		days_re_enable = 180
 		complete_effect = {
 			set_variable = { global.zin_glo_watch_sender = THIS }
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.60 }
 				}
@@ -76,7 +76,7 @@ zin_glo_seekers = {
 		complete_effect = {
 			set_country_flag = zin_glo_hunt_sent
 			country_event = { id = zin_glo.40 }
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.41 days = 180 }
 				}
@@ -131,7 +131,7 @@ zin_glo_seekers = {
 		available = {
 			zin_glo_dark_power = yes
 			check_variable = { global.zin_glo_state = 2 }
-			controls_state = 1663
+			controls_state = 315
 			NOT = { has_global_flag = zin_glo_defiling }
 		}
 		cost = 200
@@ -151,7 +151,7 @@ zin_glo_seekers = {
 		}
 		cancel_trigger = {
 			OR = {
-				NOT = { controls_state = 1663 }
+				NOT = { controls_state = 315 }
 				NOT = { has_global_flag = zin_glo_defiling }
 			}
 		}

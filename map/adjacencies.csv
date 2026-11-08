@@ -1,40 +1,716 @@
 From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
-8713;8939;sea;8696;2756;1119;2736;1112;STRAIT_AENOR_ISLE;The Inner Sea
-10443;10832;sea;10674;408;985;327;954;STRAIT_COLD_NECK_ICE;Pollos Passage
-9912;10107;sea;9849;1339;1040;1353;1027;STRAIT_COROGON;Corogon Narrows
-4658;4985;sea;4728;2866;1534;2811;1502;STRAIT_DARK_NORTH;Northern Dark Strait
-7769;6906;sea;6972;2772;1226;2718;1297;STRAIT_DARK_SOUTH;Southern Dark Strait
-4994;4889;sea;4841;2468;1498;2455;1505;STRAIT_DONDOR_GOLDOROTH;Dark Channel
-16054;15903;sea;15972;3235;137;3231;141;STRAIT_EMBER_NARROWS;Ember Narrows
-9295;8936;sea;8721;397;1090;408;1101;STRAIT_GAP_AUSTOKLEVO_SOUND;The Austoklevo Sound
-10018;9982;sea;9942;523;1035;540;1035;STRAIT_GAP_BENAN_SOUND;The Benan Sound
-3764;3903;sea;3573;2832;1662;2814;1654;STRAIT_GAP_DEELOR_SOUND;The Deelor Sound
-4542;4432;sea;4372;2712;1557;2724;1569;STRAIT_GAP_DEELOR_SOUND_NORTH;The Deelor Sound North
-13172;13285;sea;13164;3397;592;3414;575;STRAIT_GAP_DOLGARUNON_SOUND;The Dolgarunon Sound
-5892;6138;sea;5923;2605;1388;2594;1374;STRAIT_GAP_DOLGDOAL_SOUND;The Dolgdoal Sound
-6336;6243;sea;6345;2503;1357;2516;1361;STRAIT_GAP_DOLGDOAL_SOUND_NORTH;The Dolgdoal Sound North
-7351;7701;sea;7297;2567;1248;2567;1231;STRAIT_GAP_DUMGIL_SOUND;The Dumgil Sound
-15597;15695;sea;15517;3004;196;3002;187;STRAIT_GAP_FORNIA_SOUND;The Fornia Sound
-7298;7051;sea;7178;2626;1260;2614;1272;STRAIT_GAP_GOLDOROTH_ARM_SOUND;The Goldoroth Arm Sound
-11474;11553;sea;11319;339;870;352;870;STRAIT_GAP_KIM_SOUND;The Kim Sound
-11744;11622;sea;11703;353;843;353;856;STRAIT_GAP_KIM_SOUND_NORTH;The Kim Sound North
-9772;9465;sea;9363;481;1063;481;1080;STRAIT_GAP_MARGOLOHU_SOUND;The Margolohu Sound
-13062;13068;sea;12991;3451;622;3469;630;STRAIT_GAP_MIALIA_SOUND;The Mialia Sound
-11717;11744;sea;11579;334;842;352;842;STRAIT_GAP_SANG_TILU_SOUND;The Sang Tilu Sound
-9992;9890;sea;9140;419;1042;428;1049;STRAIT_GAP_STERROTUMAI_SOUND;The Sterrotumai Sound
-10045;10124;sea;9995;456;1025;443;1018;STRAIT_GAP_STERROTUMAI_SOUND_NORTH;The Sterrotumai Sound North
-6550;6700;sea;6526;329;1336;329;1326;STRAIT_GAP_SUDOWAITOS_SOUND;The Sudowaitos Sound
-12528;12598;sea;12492;670;712;672;706;STRAIT_GAP_UELO_YAVI_SOUND;The Uelo Yavi Sound
-12683;12728;sea;12492;716;692;712;689;STRAIT_GAP_UELO_YAVI_SOUND_NORTH;The Uelo Yavi Sound North
-6068;4846;sea;4847;2951;1389;2931;1507;STRAIT_LEREN_MOUTH;Leren Mouth
-11901;13687;sea;13537;3121;804;2975;506;STRAIT_MIROLON;Mirolon Sound
-5534;4922;sea;5142;3065;1443;3065;1486;STRAIT_NARROW;The Narrow Strait
-15346;15446;sea;15282;3071;225;3076;222;STRAIT_NETHER_SOUND;Nether Sound
-10042;9718;sea;9662;4049;1039;3990;1064;STRAIT_RIFT_NARROWS;The Rift Narrows
-6706;5389;sea;5331;4051;1326;4124;1453;STRAIT_RIFT_NORTH;North Mouth of the Rift
-6405;6682;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
-8329;8368;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
-8423;8657;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
-8689;8856;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
-9613;9633;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+8106;8327;sea;7828;2755;1124;2729;1115;STRAIT_AENOR_ISLE;The Inner Sea
+9270;9382;sea;9236;1339;1039;1367;1033;STRAIT_COROGON;Corogon Narrows
+4502;4403;sea;4456;2470;1500;2458;1511;STRAIT_DONDOR_GOLDOROTH;Dark Channel
+3531;3625;sea;3466;2833;1662;2815;1652;STRAIT_GAP_DEELOR_SOUND;The Deelor Sound
+4133;4063;sea;3847;2718;1560;2726;1567;STRAIT_GAP_DEELOR_SOUND_NORTH;The Deelor Sound North
+12204;12284;sea;12151;3404;587;3409;579;STRAIT_GAP_DOLGARUNON_SOUND;The Dolgarunon Sound
+5289;5636;sea;5406;2590;1397;2582;1381;STRAIT_GAP_DOLGDOAL_SOUND;The Dolgdoal Sound
+5830;5506;sea;5453;2507;1352;2516;1360;STRAIT_GAP_DOLGDOAL_SOUND_NORTH;The Dolgdoal Sound North
+6443;7012;sea;6682;2570;1246;2571;1233;STRAIT_GAP_DUMGIL_SOUND;The Dumgil Sound
+6585;6411;sea;6444;2622;1267;2616;1273;STRAIT_GAP_GOLDOROTH_ARM_SOUND;The Goldoroth Arm Sound
+9081;8822;sea;8646;483;1060;480;1074;STRAIT_GAP_MARGOLOHU_SOUND;The Margolohu Sound
+12104;12069;sea;11957;3449;625;3464;629;STRAIT_GAP_MIALIA_SOUND;The Mialia Sound
+5036;4499;sea;4616;3062;1441;3062;1483;STRAIT_NARROW;The Narrow Strait
+4776;5024;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+4776;5280;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+4776;5488;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+5488;5565;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+5565;5689;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+5689;5784;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+5749;5784;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+5749;5946;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+5946;6016;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6016;6142;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6016;6200;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6200;6232;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6232;6446;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6446;6515;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6515;6660;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6660;6717;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6717;6987;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6832;6987;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6832;7053;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+6832;7300;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+7251;7300;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+7251;7479;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+7479;7503;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+7503;7770;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+7568;7770;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+7568;7956;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+7568;8150;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+7568;8202;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+8202;8282;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+8282;8447;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+8282;8725;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+8282;8869;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+8323;8661;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8395;8684;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8434;8661;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8434;8670;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8434;8671;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8434;8684;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8435;8661;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8435;8685;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8436;8685;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8508;8684;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8520;8685;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8547;8685;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8547;8825;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8569;8684;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8623;8825;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8684;8722;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8722;8867;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8765;8825;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8774;8867;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8825;8850;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8825;8994;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8853;8869;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+8867;8992;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8869;9048;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+8992;9003;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8992;9222;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8992;9305;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+8994;9170;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9048;9252;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9170;9274;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9170;9310;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9170;9583;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9252;9402;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9305;9504;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9402;9531;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9504;9556;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9504;9606;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9531;9729;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9556;9694;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9556;9782;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9582;9583;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9583;9666;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9695;9905;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9695;9928;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9695;9972;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9729;9940;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9783;9972;impassable;-1;-1;-1;-1;-1;;Hiloron Mountains
+9892;10234;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9892;10280;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9940;10031;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9940;10123;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+9940;10234;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10171;10280;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10171;10369;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10171;10475;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10448;10475;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10448;10668;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10448;10700;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10699;10700;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10700;10739;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10700;10917;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10852;10917;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+10917;11015;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11015;11045;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11015;11144;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11144;11251;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11246;11251;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11251;11269;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11269;11327;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11269;11345;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11345;11429;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11429;11504;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+11504;11537;impassable;-1;-1;-1;-1;-1;;Great Wall of Aenor
+1;228;impassable;-1;-1;-1;-1;-1;;World rim
+228;296;impassable;-1;-1;-1;-1;-1;;World rim
+296;299;impassable;-1;-1;-1;-1;-1;;World rim
+299;302;impassable;-1;-1;-1;-1;-1;;World rim
+299;326;impassable;-1;-1;-1;-1;-1;;World rim
+299;346;impassable;-1;-1;-1;-1;-1;;World rim
+345;346;impassable;-1;-1;-1;-1;-1;;World rim
+345;362;impassable;-1;-1;-1;-1;-1;;World rim
+345;368;impassable;-1;-1;-1;-1;-1;;World rim
+368;385;impassable;-1;-1;-1;-1;-1;;World rim
+385;386;impassable;-1;-1;-1;-1;-1;;World rim
+385;400;impassable;-1;-1;-1;-1;-1;;World rim
+385;418;impassable;-1;-1;-1;-1;-1;;World rim
+385;438;impassable;-1;-1;-1;-1;-1;;World rim
+385;456;impassable;-1;-1;-1;-1;-1;;World rim
+385;480;impassable;-1;-1;-1;-1;-1;;World rim
+385;496;impassable;-1;-1;-1;-1;-1;;World rim
+496;499;impassable;-1;-1;-1;-1;-1;;World rim
+499;509;impassable;-1;-1;-1;-1;-1;;World rim
+509;532;impassable;-1;-1;-1;-1;-1;;World rim
+527;532;impassable;-1;-1;-1;-1;-1;;World rim
+532;540;impassable;-1;-1;-1;-1;-1;;World rim
+532;560;impassable;-1;-1;-1;-1;-1;;World rim
+532;599;impassable;-1;-1;-1;-1;-1;;World rim
+599;627;impassable;-1;-1;-1;-1;-1;;World rim
+627;628;impassable;-1;-1;-1;-1;-1;;World rim
+627;634;impassable;-1;-1;-1;-1;-1;;World rim
+634;651;impassable;-1;-1;-1;-1;-1;;World rim
+651;660;impassable;-1;-1;-1;-1;-1;;World rim
+660;705;impassable;-1;-1;-1;-1;-1;;World rim
+705;706;impassable;-1;-1;-1;-1;-1;;World rim
+706;727;impassable;-1;-1;-1;-1;-1;;World rim
+727;731;impassable;-1;-1;-1;-1;-1;;World rim
+731;757;impassable;-1;-1;-1;-1;-1;;World rim
+757;772;impassable;-1;-1;-1;-1;-1;;World rim
+772;784;impassable;-1;-1;-1;-1;-1;;World rim
+772;795;impassable;-1;-1;-1;-1;-1;;World rim
+795;803;impassable;-1;-1;-1;-1;-1;;World rim
+803;825;impassable;-1;-1;-1;-1;-1;;World rim
+823;825;impassable;-1;-1;-1;-1;-1;;World rim
+825;861;impassable;-1;-1;-1;-1;-1;;World rim
+825;870;impassable;-1;-1;-1;-1;-1;;World rim
+825;896;impassable;-1;-1;-1;-1;-1;;World rim
+825;928;impassable;-1;-1;-1;-1;-1;;World rim
+825;958;impassable;-1;-1;-1;-1;-1;;World rim
+825;964;impassable;-1;-1;-1;-1;-1;;World rim
+825;980;impassable;-1;-1;-1;-1;-1;;World rim
+970;980;impassable;-1;-1;-1;-1;-1;;World rim
+980;990;impassable;-1;-1;-1;-1;-1;;World rim
+990;1004;impassable;-1;-1;-1;-1;-1;;World rim
+990;1017;impassable;-1;-1;-1;-1;-1;;World rim
+1017;1029;impassable;-1;-1;-1;-1;-1;;World rim
+1029;1033;impassable;-1;-1;-1;-1;-1;;World rim
+1033;1038;impassable;-1;-1;-1;-1;-1;;World rim
+1038;1058;impassable;-1;-1;-1;-1;-1;;World rim
+1038;1071;impassable;-1;-1;-1;-1;-1;;World rim
+1071;1089;impassable;-1;-1;-1;-1;-1;;World rim
+1089;1092;impassable;-1;-1;-1;-1;-1;;World rim
+1092;1107;impassable;-1;-1;-1;-1;-1;;World rim
+1107;1108;impassable;-1;-1;-1;-1;-1;;World rim
+1107;1129;impassable;-1;-1;-1;-1;-1;;World rim
+1129;1137;impassable;-1;-1;-1;-1;-1;;World rim
+1137;1147;impassable;-1;-1;-1;-1;-1;;World rim
+1137;1172;impassable;-1;-1;-1;-1;-1;;World rim
+1172;1181;impassable;-1;-1;-1;-1;-1;;World rim
+1181;1182;impassable;-1;-1;-1;-1;-1;;World rim
+1182;1203;impassable;-1;-1;-1;-1;-1;;World rim
+1203;1204;impassable;-1;-1;-1;-1;-1;;World rim
+1203;1208;impassable;-1;-1;-1;-1;-1;;World rim
+1204;1236;impassable;-1;-1;-1;-1;-1;;World rim
+1236;1247;impassable;-1;-1;-1;-1;-1;;World rim
+1247;1253;impassable;-1;-1;-1;-1;-1;;World rim
+1253;1270;impassable;-1;-1;-1;-1;-1;;World rim
+1270;1287;impassable;-1;-1;-1;-1;-1;;World rim
+1287;1291;impassable;-1;-1;-1;-1;-1;;World rim
+1291;1313;impassable;-1;-1;-1;-1;-1;;World rim
+1313;1319;impassable;-1;-1;-1;-1;-1;;World rim
+1319;1336;impassable;-1;-1;-1;-1;-1;;World rim
+1336;1347;impassable;-1;-1;-1;-1;-1;;World rim
+1347;1358;impassable;-1;-1;-1;-1;-1;;World rim
+1354;1358;impassable;-1;-1;-1;-1;-1;;World rim
+1354;1372;impassable;-1;-1;-1;-1;-1;;World rim
+1372;1384;impassable;-1;-1;-1;-1;-1;;World rim
+1384;1401;impassable;-1;-1;-1;-1;-1;;World rim
+1401;1409;impassable;-1;-1;-1;-1;-1;;World rim
+1401;1417;impassable;-1;-1;-1;-1;-1;;World rim
+1417;1426;impassable;-1;-1;-1;-1;-1;;World rim
+1426;1440;impassable;-1;-1;-1;-1;-1;;World rim
+1426;1466;impassable;-1;-1;-1;-1;-1;;World rim
+1426;1494;impassable;-1;-1;-1;-1;-1;;World rim
+1494;1499;impassable;-1;-1;-1;-1;-1;;World rim
+1499;1508;impassable;-1;-1;-1;-1;-1;;World rim
+1499;1536;impassable;-1;-1;-1;-1;-1;;World rim
+1499;1560;impassable;-1;-1;-1;-1;-1;;World rim
+1560;1575;impassable;-1;-1;-1;-1;-1;;World rim
+1575;1585;impassable;-1;-1;-1;-1;-1;;World rim
+1585;1594;impassable;-1;-1;-1;-1;-1;;World rim
+1594;1604;impassable;-1;-1;-1;-1;-1;;World rim
+1604;1615;impassable;-1;-1;-1;-1;-1;;World rim
+1615;1616;impassable;-1;-1;-1;-1;-1;;World rim
+1615;1628;impassable;-1;-1;-1;-1;-1;;World rim
+1615;1652;impassable;-1;-1;-1;-1;-1;;World rim
+1652;1656;impassable;-1;-1;-1;-1;-1;;World rim
+1656;1675;impassable;-1;-1;-1;-1;-1;;World rim
+1675;1683;impassable;-1;-1;-1;-1;-1;;World rim
+1683;1694;impassable;-1;-1;-1;-1;-1;;World rim
+1683;1706;impassable;-1;-1;-1;-1;-1;;World rim
+1683;1735;impassable;-1;-1;-1;-1;-1;;World rim
+1735;1744;impassable;-1;-1;-1;-1;-1;;World rim
+1744;1764;impassable;-1;-1;-1;-1;-1;;World rim
+1764;1787;impassable;-1;-1;-1;-1;-1;;World rim
+1787;1788;impassable;-1;-1;-1;-1;-1;;World rim
+1787;1802;impassable;-1;-1;-1;-1;-1;;World rim
+1787;1819;impassable;-1;-1;-1;-1;-1;;World rim
+1819;1826;impassable;-1;-1;-1;-1;-1;;World rim
+1826;1835;impassable;-1;-1;-1;-1;-1;;World rim
+1826;1862;impassable;-1;-1;-1;-1;-1;;World rim
+1862;1878;impassable;-1;-1;-1;-1;-1;;World rim
+1878;1879;impassable;-1;-1;-1;-1;-1;;World rim
+1878;1905;impassable;-1;-1;-1;-1;-1;;World rim
+1905;1931;impassable;-1;-1;-1;-1;-1;;World rim
+1931;1932;impassable;-1;-1;-1;-1;-1;;World rim
+1931;1951;impassable;-1;-1;-1;-1;-1;;World rim
+1931;1959;impassable;-1;-1;-1;-1;-1;;World rim
+1959;1976;impassable;-1;-1;-1;-1;-1;;World rim
+1976;1977;impassable;-1;-1;-1;-1;-1;;World rim
+1977;1994;impassable;-1;-1;-1;-1;-1;;World rim
+1994;1995;impassable;-1;-1;-1;-1;-1;;World rim
+1995;2012;impassable;-1;-1;-1;-1;-1;;World rim
+2005;2040;impassable;-1;-1;-1;-1;-1;;World rim
+2012;2022;impassable;-1;-1;-1;-1;-1;;World rim
+2012;2040;impassable;-1;-1;-1;-1;-1;;World rim
+2040;2083;impassable;-1;-1;-1;-1;-1;;World rim
+2083;2094;impassable;-1;-1;-1;-1;-1;;World rim
+2094;2104;impassable;-1;-1;-1;-1;-1;;World rim
+2104;2111;impassable;-1;-1;-1;-1;-1;;World rim
+2104;2129;impassable;-1;-1;-1;-1;-1;;World rim
+2110;2129;impassable;-1;-1;-1;-1;-1;;World rim
+2110;2168;impassable;-1;-1;-1;-1;-1;;World rim
+2110;2197;impassable;-1;-1;-1;-1;-1;;World rim
+2110;2229;impassable;-1;-1;-1;-1;-1;;World rim
+2110;2243;impassable;-1;-1;-1;-1;-1;;World rim
+2129;2133;impassable;-1;-1;-1;-1;-1;;World rim
+2243;2250;impassable;-1;-1;-1;-1;-1;;World rim
+2250;2265;impassable;-1;-1;-1;-1;-1;;World rim
+2250;2295;impassable;-1;-1;-1;-1;-1;;World rim
+2250;2307;impassable;-1;-1;-1;-1;-1;;World rim
+2307;2316;impassable;-1;-1;-1;-1;-1;;World rim
+2316;2327;impassable;-1;-1;-1;-1;-1;;World rim
+2327;2339;impassable;-1;-1;-1;-1;-1;;World rim
+2327;2353;impassable;-1;-1;-1;-1;-1;;World rim
+2353;2354;impassable;-1;-1;-1;-1;-1;;World rim
+2353;2376;impassable;-1;-1;-1;-1;-1;;World rim
+2353;2399;impassable;-1;-1;-1;-1;-1;;World rim
+2353;2417;impassable;-1;-1;-1;-1;-1;;World rim
+2413;2417;impassable;-1;-1;-1;-1;-1;;World rim
+2417;2426;impassable;-1;-1;-1;-1;-1;;World rim
+2426;2436;impassable;-1;-1;-1;-1;-1;;World rim
+2436;2464;impassable;-1;-1;-1;-1;-1;;World rim
+2464;2476;impassable;-1;-1;-1;-1;-1;;World rim
+2464;2507;impassable;-1;-1;-1;-1;-1;;World rim
+2464;2524;impassable;-1;-1;-1;-1;-1;;World rim
+2524;2543;impassable;-1;-1;-1;-1;-1;;World rim
+2543;2568;impassable;-1;-1;-1;-1;-1;;World rim
+2568;2610;impassable;-1;-1;-1;-1;-1;;World rim
+2610;2624;impassable;-1;-1;-1;-1;-1;;World rim
+2624;2655;impassable;-1;-1;-1;-1;-1;;World rim
+2655;2667;impassable;-1;-1;-1;-1;-1;;World rim
+2667;2690;impassable;-1;-1;-1;-1;-1;;World rim
+2690;2722;impassable;-1;-1;-1;-1;-1;;World rim
+2690;2740;impassable;-1;-1;-1;-1;-1;;World rim
+2740;2760;impassable;-1;-1;-1;-1;-1;;World rim
+2740;2785;impassable;-1;-1;-1;-1;-1;;World rim
+2785;2786;impassable;-1;-1;-1;-1;-1;;World rim
+2785;2813;impassable;-1;-1;-1;-1;-1;;World rim
+2785;2854;impassable;-1;-1;-1;-1;-1;;World rim
+2785;2891;impassable;-1;-1;-1;-1;-1;;World rim
+2785;2908;impassable;-1;-1;-1;-1;-1;;World rim
+2908;2940;impassable;-1;-1;-1;-1;-1;;World rim
+2940;2971;impassable;-1;-1;-1;-1;-1;;World rim
+2940;3011;impassable;-1;-1;-1;-1;-1;;World rim
+2940;3032;impassable;-1;-1;-1;-1;-1;;World rim
+3032;3072;impassable;-1;-1;-1;-1;-1;;World rim
+3032;3104;impassable;-1;-1;-1;-1;-1;;World rim
+3095;3104;impassable;-1;-1;-1;-1;-1;;World rim
+3095;3136;impassable;-1;-1;-1;-1;-1;;World rim
+3095;3139;impassable;-1;-1;-1;-1;-1;;World rim
+3139;3152;impassable;-1;-1;-1;-1;-1;;World rim
+3152;3179;impassable;-1;-1;-1;-1;-1;;World rim
+3179;3189;impassable;-1;-1;-1;-1;-1;;World rim
+3189;3206;impassable;-1;-1;-1;-1;-1;;World rim
+3189;3218;impassable;-1;-1;-1;-1;-1;;World rim
+3218;3219;impassable;-1;-1;-1;-1;-1;;World rim
+3219;3237;impassable;-1;-1;-1;-1;-1;;World rim
+3237;3256;impassable;-1;-1;-1;-1;-1;;World rim
+3237;3284;impassable;-1;-1;-1;-1;-1;;World rim
+3237;3320;impassable;-1;-1;-1;-1;-1;;World rim
+3320;3349;impassable;-1;-1;-1;-1;-1;;World rim
+3349;3359;impassable;-1;-1;-1;-1;-1;;World rim
+3349;3369;impassable;-1;-1;-1;-1;-1;;World rim
+3369;3384;impassable;-1;-1;-1;-1;-1;;World rim
+3384;3404;impassable;-1;-1;-1;-1;-1;;World rim
+3384;3432;impassable;-1;-1;-1;-1;-1;;World rim
+3421;3467;impassable;-1;-1;-1;-1;-1;;World rim
+3421;3478;impassable;-1;-1;-1;-1;-1;;World rim
+3421;3503;impassable;-1;-1;-1;-1;-1;;World rim
+3432;3467;impassable;-1;-1;-1;-1;-1;;World rim
+3503;3513;impassable;-1;-1;-1;-1;-1;;World rim
+3512;3550;impassable;-1;-1;-1;-1;-1;;World rim
+3512;3600;impassable;-1;-1;-1;-1;-1;;World rim
+3513;3533;impassable;-1;-1;-1;-1;-1;;World rim
+3533;3550;impassable;-1;-1;-1;-1;-1;;World rim
+3600;3614;impassable;-1;-1;-1;-1;-1;;World rim
+3614;3648;impassable;-1;-1;-1;-1;-1;;World rim
+3614;3672;impassable;-1;-1;-1;-1;-1;;World rim
+3614;3693;impassable;-1;-1;-1;-1;-1;;World rim
+3693;3721;impassable;-1;-1;-1;-1;-1;;World rim
+3721;3731;impassable;-1;-1;-1;-1;-1;;World rim
+3721;3750;impassable;-1;-1;-1;-1;-1;;World rim
+3721;3796;impassable;-1;-1;-1;-1;-1;;World rim
+3796;3840;impassable;-1;-1;-1;-1;-1;;World rim
+3840;3844;impassable;-1;-1;-1;-1;-1;;World rim
+3840;3888;impassable;-1;-1;-1;-1;-1;;World rim
+3888;3922;impassable;-1;-1;-1;-1;-1;;World rim
+3922;3923;impassable;-1;-1;-1;-1;-1;;World rim
+3922;3957;impassable;-1;-1;-1;-1;-1;;World rim
+3957;3963;impassable;-1;-1;-1;-1;-1;;World rim
+3963;3999;impassable;-1;-1;-1;-1;-1;;World rim
+3963;4036;impassable;-1;-1;-1;-1;-1;;World rim
+4036;4047;impassable;-1;-1;-1;-1;-1;;World rim
+4047;4067;impassable;-1;-1;-1;-1;-1;;World rim
+4047;4129;impassable;-1;-1;-1;-1;-1;;World rim
+4074;4171;impassable;-1;-1;-1;-1;-1;;World rim
+4129;4171;impassable;-1;-1;-1;-1;-1;;World rim
+4171;4211;impassable;-1;-1;-1;-1;-1;;World rim
+4211;4264;impassable;-1;-1;-1;-1;-1;;World rim
+4264;4265;impassable;-1;-1;-1;-1;-1;;World rim
+4265;4309;impassable;-1;-1;-1;-1;-1;;World rim
+4309;4311;impassable;-1;-1;-1;-1;-1;;World rim
+4311;4359;impassable;-1;-1;-1;-1;-1;;World rim
+4359;4360;impassable;-1;-1;-1;-1;-1;;World rim
+4360;4380;impassable;-1;-1;-1;-1;-1;;World rim
+4380;4400;impassable;-1;-1;-1;-1;-1;;World rim
+4380;4441;impassable;-1;-1;-1;-1;-1;;World rim
+4380;4480;impassable;-1;-1;-1;-1;-1;;World rim
+4480;4532;impassable;-1;-1;-1;-1;-1;;World rim
+4532;4533;impassable;-1;-1;-1;-1;-1;;World rim
+4533;4575;impassable;-1;-1;-1;-1;-1;;World rim
+4575;4580;impassable;-1;-1;-1;-1;-1;;World rim
+4580;4622;impassable;-1;-1;-1;-1;-1;;World rim
+4622;4641;impassable;-1;-1;-1;-1;-1;;World rim
+4641;4674;impassable;-1;-1;-1;-1;-1;;World rim
+4674;4690;impassable;-1;-1;-1;-1;-1;;World rim
+4690;4719;impassable;-1;-1;-1;-1;-1;;World rim
+4719;4733;impassable;-1;-1;-1;-1;-1;;World rim
+4733;4759;impassable;-1;-1;-1;-1;-1;;World rim
+4759;4774;impassable;-1;-1;-1;-1;-1;;World rim
+4774;4785;impassable;-1;-1;-1;-1;-1;;World rim
+4785;4841;impassable;-1;-1;-1;-1;-1;;World rim
+4785;4896;impassable;-1;-1;-1;-1;-1;;World rim
+4896;4936;impassable;-1;-1;-1;-1;-1;;World rim
+4896;4971;impassable;-1;-1;-1;-1;-1;;World rim
+4952;4971;impassable;-1;-1;-1;-1;-1;;World rim
+4971;4972;impassable;-1;-1;-1;-1;-1;;World rim
+4971;5064;impassable;-1;-1;-1;-1;-1;;World rim
+4971;5143;impassable;-1;-1;-1;-1;-1;;World rim
+5143;5172;impassable;-1;-1;-1;-1;-1;;World rim
+5172;5235;impassable;-1;-1;-1;-1;-1;;World rim
+5235;5285;impassable;-1;-1;-1;-1;-1;;World rim
+5285;5322;impassable;-1;-1;-1;-1;-1;;World rim
+5322;5336;impassable;-1;-1;-1;-1;-1;;World rim
+5336;5389;impassable;-1;-1;-1;-1;-1;;World rim
+5389;5463;impassable;-1;-1;-1;-1;-1;;World rim
+5463;5471;impassable;-1;-1;-1;-1;-1;;World rim
+5471;5541;impassable;-1;-1;-1;-1;-1;;World rim
+5541;5542;impassable;-1;-1;-1;-1;-1;;World rim
+5542;5597;impassable;-1;-1;-1;-1;-1;;World rim
+5597;5607;impassable;-1;-1;-1;-1;-1;;World rim
+5597;5642;impassable;-1;-1;-1;-1;-1;;World rim
+5642;5678;impassable;-1;-1;-1;-1;-1;;World rim
+5678;5706;impassable;-1;-1;-1;-1;-1;;World rim
+5706;5754;impassable;-1;-1;-1;-1;-1;;World rim
+5754;5768;impassable;-1;-1;-1;-1;-1;;World rim
+5754;5787;impassable;-1;-1;-1;-1;-1;;World rim
+5754;5849;impassable;-1;-1;-1;-1;-1;;World rim
+5754;5889;impassable;-1;-1;-1;-1;-1;;World rim
+5754;5927;impassable;-1;-1;-1;-1;-1;;World rim
+5927;5995;impassable;-1;-1;-1;-1;-1;;World rim
+5990;5995;impassable;-1;-1;-1;-1;-1;;World rim
+5995;6028;impassable;-1;-1;-1;-1;-1;;World rim
+6028;6049;impassable;-1;-1;-1;-1;-1;;World rim
+6049;6088;impassable;-1;-1;-1;-1;-1;;World rim
+6049;6159;impassable;-1;-1;-1;-1;-1;;World rim
+6159;6179;impassable;-1;-1;-1;-1;-1;;World rim
+6179;6217;impassable;-1;-1;-1;-1;-1;;World rim
+6217;6227;impassable;-1;-1;-1;-1;-1;;World rim
+6227;6240;impassable;-1;-1;-1;-1;-1;;World rim
+6227;6333;impassable;-1;-1;-1;-1;-1;;World rim
+6333;6370;impassable;-1;-1;-1;-1;-1;;World rim
+6370;6380;impassable;-1;-1;-1;-1;-1;;World rim
+6370;6426;impassable;-1;-1;-1;-1;-1;;World rim
+6426;6488;impassable;-1;-1;-1;-1;-1;;World rim
+6488;6489;impassable;-1;-1;-1;-1;-1;;World rim
+6488;6541;impassable;-1;-1;-1;-1;-1;;World rim
+6541;6556;impassable;-1;-1;-1;-1;-1;;World rim
+6556;6600;impassable;-1;-1;-1;-1;-1;;World rim
+6556;6655;impassable;-1;-1;-1;-1;-1;;World rim
+6655;6712;impassable;-1;-1;-1;-1;-1;;World rim
+6712;6773;impassable;-1;-1;-1;-1;-1;;World rim
+6773;6821;impassable;-1;-1;-1;-1;-1;;World rim
+6821;6852;impassable;-1;-1;-1;-1;-1;;World rim
+6852;6899;impassable;-1;-1;-1;-1;-1;;World rim
+6899;6911;impassable;-1;-1;-1;-1;-1;;World rim
+6899;6971;impassable;-1;-1;-1;-1;-1;;World rim
+6899;7021;impassable;-1;-1;-1;-1;-1;;World rim
+7021;7056;impassable;-1;-1;-1;-1;-1;;World rim
+7056;7099;impassable;-1;-1;-1;-1;-1;;World rim
+7099;7163;impassable;-1;-1;-1;-1;-1;;World rim
+7163;7164;impassable;-1;-1;-1;-1;-1;;World rim
+7163;7213;impassable;-1;-1;-1;-1;-1;;World rim
+7163;7282;impassable;-1;-1;-1;-1;-1;;World rim
+7282;7389;impassable;-1;-1;-1;-1;-1;;World rim
+7389;7390;impassable;-1;-1;-1;-1;-1;;World rim
+7390;7471;impassable;-1;-1;-1;-1;-1;;World rim
+7471;7480;impassable;-1;-1;-1;-1;-1;;World rim
+7480;7548;impassable;-1;-1;-1;-1;-1;;World rim
+7548;7585;impassable;-1;-1;-1;-1;-1;;World rim
+7585;7655;impassable;-1;-1;-1;-1;-1;;World rim
+7655;7685;impassable;-1;-1;-1;-1;-1;;World rim
+7655;7722;impassable;-1;-1;-1;-1;-1;;World rim
+7722;7738;impassable;-1;-1;-1;-1;-1;;World rim
+7722;7797;impassable;-1;-1;-1;-1;-1;;World rim
+7797;7855;impassable;-1;-1;-1;-1;-1;;World rim
+7855;7905;impassable;-1;-1;-1;-1;-1;;World rim
+7905;7951;impassable;-1;-1;-1;-1;-1;;World rim
+7951;8003;impassable;-1;-1;-1;-1;-1;;World rim
+8003;8037;impassable;-1;-1;-1;-1;-1;;World rim
+8003;8056;impassable;-1;-1;-1;-1;-1;;World rim
+8056;8083;impassable;-1;-1;-1;-1;-1;;World rim
+8083;8127;impassable;-1;-1;-1;-1;-1;;World rim
+8127;8213;impassable;-1;-1;-1;-1;-1;;World rim
+8213;8221;impassable;-1;-1;-1;-1;-1;;World rim
+8213;8257;impassable;-1;-1;-1;-1;-1;;World rim
+8257;8286;impassable;-1;-1;-1;-1;-1;;World rim
+8257;8337;impassable;-1;-1;-1;-1;-1;;World rim
+8337;8374;impassable;-1;-1;-1;-1;-1;;World rim
+8374;8404;impassable;-1;-1;-1;-1;-1;;World rim
+8374;8483;impassable;-1;-1;-1;-1;-1;;World rim
+8483;8493;impassable;-1;-1;-1;-1;-1;;World rim
+8493;8553;impassable;-1;-1;-1;-1;-1;;World rim
+8553;8597;impassable;-1;-1;-1;-1;-1;;World rim
+8597;8643;impassable;-1;-1;-1;-1;-1;;World rim
+8643;8694;impassable;-1;-1;-1;-1;-1;;World rim
+8643;8757;impassable;-1;-1;-1;-1;-1;;World rim
+8757;8809;impassable;-1;-1;-1;-1;-1;;World rim
+8809;8819;impassable;-1;-1;-1;-1;-1;;World rim
+8809;8896;impassable;-1;-1;-1;-1;-1;;World rim
+8896;8979;impassable;-1;-1;-1;-1;-1;;World rim
+8979;8980;impassable;-1;-1;-1;-1;-1;;World rim
+8980;9027;impassable;-1;-1;-1;-1;-1;;World rim
+9027;9028;impassable;-1;-1;-1;-1;-1;;World rim
+9027;9079;impassable;-1;-1;-1;-1;-1;;World rim
+9079;9142;impassable;-1;-1;-1;-1;-1;;World rim
+9142;9143;impassable;-1;-1;-1;-1;-1;;World rim
+9142;9192;impassable;-1;-1;-1;-1;-1;;World rim
+9192;9242;impassable;-1;-1;-1;-1;-1;;World rim
+9242;9258;impassable;-1;-1;-1;-1;-1;;World rim
+9242;9279;impassable;-1;-1;-1;-1;-1;;World rim
+9279;9347;impassable;-1;-1;-1;-1;-1;;World rim
+9337;9347;impassable;-1;-1;-1;-1;-1;;World rim
+9347;9414;impassable;-1;-1;-1;-1;-1;;World rim
+9414;9419;impassable;-1;-1;-1;-1;-1;;World rim
+9414;9478;impassable;-1;-1;-1;-1;-1;;World rim
+9478;9484;impassable;-1;-1;-1;-1;-1;;World rim
+9484;9540;impassable;-1;-1;-1;-1;-1;;World rim
+9540;9579;impassable;-1;-1;-1;-1;-1;;World rim
+9540;9613;impassable;-1;-1;-1;-1;-1;;World rim
+9613;9702;impassable;-1;-1;-1;-1;-1;;World rim
+9702;9703;impassable;-1;-1;-1;-1;-1;;World rim
+9703;9756;impassable;-1;-1;-1;-1;-1;;World rim
+9756;9768;impassable;-1;-1;-1;-1;-1;;World rim
+9768;9814;impassable;-1;-1;-1;-1;-1;;World rim
+9814;9824;impassable;-1;-1;-1;-1;-1;;World rim
+9824;9878;impassable;-1;-1;-1;-1;-1;;World rim
+9878;9897;impassable;-1;-1;-1;-1;-1;;World rim
+9897;9936;impassable;-1;-1;-1;-1;-1;;World rim
+9936;9959;impassable;-1;-1;-1;-1;-1;;World rim
+9959;10004;impassable;-1;-1;-1;-1;-1;;World rim
+10004;10014;impassable;-1;-1;-1;-1;-1;;World rim
+10004;10042;impassable;-1;-1;-1;-1;-1;;World rim
+10004;10108;impassable;-1;-1;-1;-1;-1;;World rim
+10108;10137;impassable;-1;-1;-1;-1;-1;;World rim
+10137;10175;impassable;-1;-1;-1;-1;-1;;World rim
+10175;10190;impassable;-1;-1;-1;-1;-1;;World rim
+10175;10214;impassable;-1;-1;-1;-1;-1;;World rim
+10214;10228;impassable;-1;-1;-1;-1;-1;;World rim
+10214;10286;impassable;-1;-1;-1;-1;-1;;World rim
+10214;10313;impassable;-1;-1;-1;-1;-1;;World rim
+10214;10373;impassable;-1;-1;-1;-1;-1;;World rim
+10373;10392;impassable;-1;-1;-1;-1;-1;;World rim
+10392;10426;impassable;-1;-1;-1;-1;-1;;World rim
+10426;10458;impassable;-1;-1;-1;-1;-1;;World rim
+10458;10463;impassable;-1;-1;-1;-1;-1;;World rim
+10463;10508;impassable;-1;-1;-1;-1;-1;;World rim
+10481;10508;impassable;-1;-1;-1;-1;-1;;World rim
+10508;10555;impassable;-1;-1;-1;-1;-1;;World rim
+10508;10596;impassable;-1;-1;-1;-1;-1;;World rim
+10508;10652;impassable;-1;-1;-1;-1;-1;;World rim
+10508;10695;impassable;-1;-1;-1;-1;-1;;World rim
+10508;10730;impassable;-1;-1;-1;-1;-1;;World rim
+10508;10780;impassable;-1;-1;-1;-1;-1;;World rim
+10780;10824;impassable;-1;-1;-1;-1;-1;;World rim
+10824;10825;impassable;-1;-1;-1;-1;-1;;World rim
+10825;10854;impassable;-1;-1;-1;-1;-1;;World rim
+10854;10881;impassable;-1;-1;-1;-1;-1;;World rim
+10881;10897;impassable;-1;-1;-1;-1;-1;;World rim
+10897;10921;impassable;-1;-1;-1;-1;-1;;World rim
+10897;10936;impassable;-1;-1;-1;-1;-1;;World rim
+10897;10983;impassable;-1;-1;-1;-1;-1;;World rim
+10983;10996;impassable;-1;-1;-1;-1;-1;;World rim
+10996;11019;impassable;-1;-1;-1;-1;-1;;World rim
+11019;11042;impassable;-1;-1;-1;-1;-1;;World rim
+11042;11061;impassable;-1;-1;-1;-1;-1;;World rim
+11042;11086;impassable;-1;-1;-1;-1;-1;;World rim
+11042;11126;impassable;-1;-1;-1;-1;-1;;World rim
+11126;11135;impassable;-1;-1;-1;-1;-1;;World rim
+11135;11162;impassable;-1;-1;-1;-1;-1;;World rim
+11135;11181;impassable;-1;-1;-1;-1;-1;;World rim
+11181;11204;impassable;-1;-1;-1;-1;-1;;World rim
+11204;11221;impassable;-1;-1;-1;-1;-1;;World rim
+11221;11243;impassable;-1;-1;-1;-1;-1;;World rim
+11243;11244;impassable;-1;-1;-1;-1;-1;;World rim
+11243;11249;impassable;-1;-1;-1;-1;-1;;World rim
+11243;11267;impassable;-1;-1;-1;-1;-1;;World rim
+11243;11324;impassable;-1;-1;-1;-1;-1;;World rim
+11243;11362;impassable;-1;-1;-1;-1;-1;;World rim
+11362;11368;impassable;-1;-1;-1;-1;-1;;World rim
+11368;11392;impassable;-1;-1;-1;-1;-1;;World rim
+11368;11417;impassable;-1;-1;-1;-1;-1;;World rim
+11368;11454;impassable;-1;-1;-1;-1;-1;;World rim
+11441;11474;impassable;-1;-1;-1;-1;-1;;World rim
+11441;11528;impassable;-1;-1;-1;-1;-1;;World rim
+11454;11474;impassable;-1;-1;-1;-1;-1;;World rim
+11528;11551;impassable;-1;-1;-1;-1;-1;;World rim
+11528;11603;impassable;-1;-1;-1;-1;-1;;World rim
+11603;11608;impassable;-1;-1;-1;-1;-1;;World rim
+11608;11624;impassable;-1;-1;-1;-1;-1;;World rim
+11608;11665;impassable;-1;-1;-1;-1;-1;;World rim
+11665;11685;impassable;-1;-1;-1;-1;-1;;World rim
+11685;11706;impassable;-1;-1;-1;-1;-1;;World rim
+11685;11733;impassable;-1;-1;-1;-1;-1;;World rim
+11685;11766;impassable;-1;-1;-1;-1;-1;;World rim
+11685;11813;impassable;-1;-1;-1;-1;-1;;World rim
+11812;11813;impassable;-1;-1;-1;-1;-1;;World rim
+11812;11849;impassable;-1;-1;-1;-1;-1;;World rim
+11849;11882;impassable;-1;-1;-1;-1;-1;;World rim
+11882;11892;impassable;-1;-1;-1;-1;-1;;World rim
+11882;11908;impassable;-1;-1;-1;-1;-1;;World rim
+11908;11930;impassable;-1;-1;-1;-1;-1;;World rim
+11930;11953;impassable;-1;-1;-1;-1;-1;;World rim
+11953;11975;impassable;-1;-1;-1;-1;-1;;World rim
+11975;11982;impassable;-1;-1;-1;-1;-1;;World rim
+11975;12006;impassable;-1;-1;-1;-1;-1;;World rim
+12006;12033;impassable;-1;-1;-1;-1;-1;;World rim
+12027;12033;impassable;-1;-1;-1;-1;-1;;World rim
+12033;12050;impassable;-1;-1;-1;-1;-1;;World rim
+12050;12066;impassable;-1;-1;-1;-1;-1;;World rim
+12058;12066;impassable;-1;-1;-1;-1;-1;;World rim
+12058;12089;impassable;-1;-1;-1;-1;-1;;World rim
+12089;12097;impassable;-1;-1;-1;-1;-1;;World rim
+12089;12119;impassable;-1;-1;-1;-1;-1;;World rim
+12119;12133;impassable;-1;-1;-1;-1;-1;;World rim
+12133;12141;impassable;-1;-1;-1;-1;-1;;World rim
+12133;12165;impassable;-1;-1;-1;-1;-1;;World rim
+12142;12186;impassable;-1;-1;-1;-1;-1;;World rim
+12165;12186;impassable;-1;-1;-1;-1;-1;;World rim
+12186;12218;impassable;-1;-1;-1;-1;-1;;World rim
+12186;12241;impassable;-1;-1;-1;-1;-1;;World rim
+12241;12244;impassable;-1;-1;-1;-1;-1;;World rim
+12244;12276;impassable;-1;-1;-1;-1;-1;;World rim
+12276;12292;impassable;-1;-1;-1;-1;-1;;World rim
+12292;12308;impassable;-1;-1;-1;-1;-1;;World rim
+12292;12326;impassable;-1;-1;-1;-1;-1;;World rim
+12326;12341;impassable;-1;-1;-1;-1;-1;;World rim
+12341;12357;impassable;-1;-1;-1;-1;-1;;World rim
+12341;12381;impassable;-1;-1;-1;-1;-1;;World rim
+12341;12418;impassable;-1;-1;-1;-1;-1;;World rim
+12412;12418;impassable;-1;-1;-1;-1;-1;;World rim
+12412;12449;impassable;-1;-1;-1;-1;-1;;World rim
+12412;12503;impassable;-1;-1;-1;-1;-1;;World rim
+12412;12554;impassable;-1;-1;-1;-1;-1;;World rim
+12471;12590;impassable;-1;-1;-1;-1;-1;;World rim
+12554;12590;impassable;-1;-1;-1;-1;-1;;World rim
+12590;12662;impassable;-1;-1;-1;-1;-1;;World rim
+12662;12672;impassable;-1;-1;-1;-1;-1;;World rim
+12672;12711;impassable;-1;-1;-1;-1;-1;;World rim
+12711;12768;impassable;-1;-1;-1;-1;-1;;World rim
+12768;12773;impassable;-1;-1;-1;-1;-1;;World rim
+12773;12802;impassable;-1;-1;-1;-1;-1;;World rim
+12801;13347;impassable;-1;-1;-1;-1;-1;;World rim
+12802;12834;impassable;-1;-1;-1;-1;-1;;World rim
+12834;12884;impassable;-1;-1;-1;-1;-1;;World rim
+12884;12900;impassable;-1;-1;-1;-1;-1;;World rim
+12884;12948;impassable;-1;-1;-1;-1;-1;;World rim
+12948;12977;impassable;-1;-1;-1;-1;-1;;World rim
+12977;12998;impassable;-1;-1;-1;-1;-1;;World rim
+12998;13041;impassable;-1;-1;-1;-1;-1;;World rim
+13041;13050;impassable;-1;-1;-1;-1;-1;;World rim
+13041;13088;impassable;-1;-1;-1;-1;-1;;World rim
+13041;13120;impassable;-1;-1;-1;-1;-1;;World rim
+13041;13146;impassable;-1;-1;-1;-1;-1;;World rim
+13041;13185;impassable;-1;-1;-1;-1;-1;;World rim
+13041;13206;impassable;-1;-1;-1;-1;-1;;World rim
+13205;13206;impassable;-1;-1;-1;-1;-1;;World rim
+13205;13241;impassable;-1;-1;-1;-1;-1;;World rim
+13205;13278;impassable;-1;-1;-1;-1;-1;;World rim
+13278;13281;impassable;-1;-1;-1;-1;-1;;World rim
+13281;13297;impassable;-1;-1;-1;-1;-1;;World rim
+13297;13322;impassable;-1;-1;-1;-1;-1;;World rim
+13322;13347;impassable;-1;-1;-1;-1;-1;;World rim
+13347;13383;impassable;-1;-1;-1;-1;-1;;World rim
+13383;13400;impassable;-1;-1;-1;-1;-1;;World rim
+13400;13455;impassable;-1;-1;-1;-1;-1;;World rim
+13455;13512;impassable;-1;-1;-1;-1;-1;;World rim
+13512;13520;impassable;-1;-1;-1;-1;-1;;World rim
+13512;13547;impassable;-1;-1;-1;-1;-1;;World rim
+13512;13581;impassable;-1;-1;-1;-1;-1;;World rim
+13581;13590;impassable;-1;-1;-1;-1;-1;;World rim
+13581;13635;impassable;-1;-1;-1;-1;-1;;World rim
+13635;13653;impassable;-1;-1;-1;-1;-1;;World rim
+13653;13699;impassable;-1;-1;-1;-1;-1;;World rim
+13653;13765;impassable;-1;-1;-1;-1;-1;;World rim
+13765;13786;impassable;-1;-1;-1;-1;-1;;World rim
+13786;13804;impassable;-1;-1;-1;-1;-1;;World rim
+13786;13830;impassable;-1;-1;-1;-1;-1;;World rim
+13786;13876;impassable;-1;-1;-1;-1;-1;;World rim
+13786;13926;impassable;-1;-1;-1;-1;-1;;World rim
+13786;13973;impassable;-1;-1;-1;-1;-1;;World rim
+13973;13993;impassable;-1;-1;-1;-1;-1;;World rim
+13993;14030;impassable;-1;-1;-1;-1;-1;;World rim
+14030;14068;impassable;-1;-1;-1;-1;-1;;World rim
+14068;14069;impassable;-1;-1;-1;-1;-1;;World rim
+14068;14092;impassable;-1;-1;-1;-1;-1;;World rim
+14068;14138;impassable;-1;-1;-1;-1;-1;;World rim
+14068;14185;impassable;-1;-1;-1;-1;-1;;World rim
+14068;14202;impassable;-1;-1;-1;-1;-1;;World rim
+14068;14228;impassable;-1;-1;-1;-1;-1;;World rim
+14228;14241;impassable;-1;-1;-1;-1;-1;;World rim
+14241;14273;impassable;-1;-1;-1;-1;-1;;World rim
+14241;14305;impassable;-1;-1;-1;-1;-1;;World rim
+14295;14312;impassable;-1;-1;-1;-1;-1;;World rim
+14305;14312;impassable;-1;-1;-1;-1;-1;;World rim
+14312;14378;impassable;-1;-1;-1;-1;-1;;World rim
+14312;14415;impassable;-1;-1;-1;-1;-1;;World rim
+14415;14425;impassable;-1;-1;-1;-1;-1;;World rim
+14425;14458;impassable;-1;-1;-1;-1;-1;;World rim
+14458;14482;impassable;-1;-1;-1;-1;-1;;World rim
+14482;14483;impassable;-1;-1;-1;-1;-1;;World rim
+14482;14503;impassable;-1;-1;-1;-1;-1;;World rim
+14503;14509;impassable;-1;-1;-1;-1;-1;;World rim
+14509;14522;impassable;-1;-1;-1;-1;-1;;World rim
+14522;14556;impassable;-1;-1;-1;-1;-1;;World rim
+14556;14565;impassable;-1;-1;-1;-1;-1;;World rim
+14556;14574;impassable;-1;-1;-1;-1;-1;;World rim
+14574;14581;impassable;-1;-1;-1;-1;-1;;World rim
+14581;14615;impassable;-1;-1;-1;-1;-1;;World rim
+14615;14630;impassable;-1;-1;-1;-1;-1;;World rim
+14615;14654;impassable;-1;-1;-1;-1;-1;;World rim
+14654;14655;impassable;-1;-1;-1;-1;-1;;World rim
+14654;14682;impassable;-1;-1;-1;-1;-1;;World rim
+14654;14713;impassable;-1;-1;-1;-1;-1;;World rim
+14654;14732;impassable;-1;-1;-1;-1;-1;;World rim
+14732;14743;impassable;-1;-1;-1;-1;-1;;World rim
+14743;14751;impassable;-1;-1;-1;-1;-1;;World rim
+14743;14785;impassable;-1;-1;-1;-1;-1;;World rim
+14743;14812;impassable;-1;-1;-1;-1;-1;;World rim
+14743;14871;impassable;-1;-1;-1;-1;-1;;World rim
+14743;14905;impassable;-1;-1;-1;-1;-1;;World rim
+14743;14926;impassable;-1;-1;-1;-1;-1;;World rim
+14743;14955;impassable;-1;-1;-1;-1;-1;;World rim
+14743;14994;impassable;-1;-1;-1;-1;-1;;World rim
+14743;15030;impassable;-1;-1;-1;-1;-1;;World rim
+15030;15034;impassable;-1;-1;-1;-1;-1;;World rim
+15034;15084;impassable;-1;-1;-1;-1;-1;;World rim
+15084;15103;impassable;-1;-1;-1;-1;-1;;World rim
+15103;15122;impassable;-1;-1;-1;-1;-1;;World rim
+15103;15154;impassable;-1;-1;-1;-1;-1;;World rim
+15154;15191;impassable;-1;-1;-1;-1;-1;;World rim
+15191;15210;impassable;-1;-1;-1;-1;-1;;World rim
+15191;15224;impassable;-1;-1;-1;-1;-1;;World rim
+15191;15270;impassable;-1;-1;-1;-1;-1;;World rim
+15270;15280;impassable;-1;-1;-1;-1;-1;;World rim
+15270;15303;impassable;-1;-1;-1;-1;-1;;World rim
+15296;15303;impassable;-1;-1;-1;-1;-1;;World rim
+15303;15335;impassable;-1;-1;-1;-1;-1;;World rim
+15303;15354;impassable;-1;-1;-1;-1;-1;;World rim
 -1;-1;;-1;-1;-1;-1;-1;-1

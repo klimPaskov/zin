@@ -384,7 +384,7 @@ test('Gunwyn gets its start spirit from zin_west.1 and the host template is made
 });
 test('The geography file is the one the module reads: ports, shore, isle and strategic regions', async () => {
   const g = await readData('mech_journey_geography.json');
-  assert.equal(g.shore.length, 5); assert.equal(g.isle.length, 11, 'the Aenor Isle realm holds 11 states on the new map (the old map gave it 1)'); assert(g.ports.length > 20 && g.mainland.length > 50 && g.strategicRegions.length > 5);
+  assert.equal(g.shore.length, 5); assert.equal(g.isle.length, 13, 'the Aenor Isle realm holds the whole isle, 13 states'); assert(g.ports.length > 20 && g.mainland.length > 50 && g.strategicRegions.length > 5);
   assert.match(text('common/ai_areas/zin_west.txt'), /zin_area_middle_lands/);
   assert(text('common/scripted_triggers/zin_west.txt').includes(`states = { ${g.mainland[0]} `));
 });

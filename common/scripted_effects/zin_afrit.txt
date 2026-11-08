@@ -326,7 +326,7 @@ zin_afrit_decay_footholds = {
 		limit = { check_variable = { zin_dc_i < 3 } }
 		add_to_temp_variable = { zin_dc_i = 1 }
 		set_temp_variable = { zin_dc_best = 0 }
-		clear_global_event_target = zin_afrit_decay_pick
+		if = { limit = { has_event_target = zin_afrit_decay_pick } clear_global_event_target = zin_afrit_decay_pick }
 		every_country = {
 			limit = {
 				check_variable = { zin_footholds > 0 }
@@ -421,13 +421,13 @@ zin_afrit_flee_east = {
 			if = {
 				limit = { NOT = { country_exists = WOR } }
 				every_state = {
-					limit = { state = 1600 }
+					limit = { state = 1656 }
 					owner = {
 						release = WOR
 					}
 				}
 			}
-			clear_global_event_target = zin_afrit_seat
+			if = { limit = { has_event_target = zin_afrit_seat } clear_global_event_target = zin_afrit_seat }
 			if = {
 				limit = { country_exists = WOR }
 				WOR = { save_global_event_target_as = zin_afrit_seat }
@@ -661,7 +661,7 @@ zin_afrit_historical_kneel = {
 			limit = { check_variable = { zin_kn_i < 2 } }
 			add_to_temp_variable = { zin_kn_i = 1 }
 			set_temp_variable = { zin_kn_best = -1 }
-			clear_global_event_target = zin_afrit_kneel_pick
+			if = { limit = { has_event_target = zin_afrit_kneel_pick } clear_global_event_target = zin_afrit_kneel_pick }
 			every_country = {
 				limit = {
 					zin_afrit_eastern_candidate = yes
@@ -708,7 +708,7 @@ zin_afrit_hunt_month = {
 	# K59 (Q-66): one month of the hunt for the false god in hiding. The hunter is the realm that holds the land where he was last seen,
 	# else the heir's host.
 	add_to_variable = { global.zin_afrit_hunt = 3 }
-	clear_global_event_target = zin_afrit_hunter
+	if = { limit = { has_event_target = zin_afrit_hunter } clear_global_event_target = zin_afrit_hunter }
 	if = {
 		limit = {
 			has_variable = global.zin_afrit_hide_state
@@ -884,7 +884,7 @@ zin_afrit_lose_realm = {
 			remove_country_leader_role = { character = zin_aurevan ideology = zin_shadow_worship }
 			remove_country_leader_role = { character = zin_aurevan ideology = zin_light_sanctuary }
 		}
-		clear_global_event_target = zin_afrit_refuge
+		if = { limit = { has_event_target = zin_afrit_refuge } clear_global_event_target = zin_afrit_refuge }
 		set_temp_variable = { zin_rf_best = 0 }
 		every_country = {
 			limit = {
@@ -1378,7 +1378,7 @@ zin_afrit_raise_eastern_host = {
 	clear_variable = zin_arg_divisions
 	hidden_effect = {
 		set_temp_variable = { zin_mx = 0 }
-		clear_global_event_target = zin_afrit_host_seat
+		if = { limit = { has_event_target = zin_afrit_host_seat } clear_global_event_target = zin_afrit_host_seat }
 		every_country = {
 			limit = { has_country_flag = zin_afrit_eastern_client }
 			if = {
@@ -1406,19 +1406,21 @@ zin_afrit_raise_eastern_host = {
 					}
 				}
 			}
-			set_temp_variable = { zin_prov = event_target:zin_afrit_host_state.zin_aenor_first_province }
-			meta_effect = {
-				text = {
-					create_unit = {
-						division = "name = \"Host of the East\" division_template = \"Host of the East\" start_experience_factor = 0.4 start_equipment_factor = 1"
-						owner = THIS
-						prioritize_location = [P]
-						allow_spawning_on_enemy_provs = no
-						count = [N]
+			event_target:zin_afrit_host_state = {
+				set_temp_variable = { zin_prov = zin_aenor_first_province }
+				meta_effect = {
+					text = {
+						create_unit = {
+							division = "name = \"Host of the East\" division_template = \"Host of the East\" start_experience_factor = 0.4 start_equipment_factor = 1"
+							owner = PREV
+							prioritize_location = [P]
+							allow_spawning_on_enemy_provs = no
+							count = [N]
+						}
 					}
+					P = "[?zin_prov|0]"
+					N = "[?zin_divisions|0]"
 				}
-				P = "[?zin_prov|0]"
-				N = "[?zin_divisions|0]"
 			}
 		}
 		set_temp_variable = { zin_arg_value = 1 }
@@ -1625,7 +1627,7 @@ zin_afrit_refresh_houses = {
 zin_afrit_resolve_seat = {
 	# Role R02, Afrit's seat (SL-11): the Worshipdom while it exists, else the country that employs zin_aurevan, else the eastern client
 	# with the most states. Saves the global event target zin_afrit_seat; nothing is saved when no country qualifies.
-	clear_global_event_target = zin_afrit_seat
+	if = { limit = { has_event_target = zin_afrit_seat } clear_global_event_target = zin_afrit_seat }
 	if = {
 		limit = { country_exists = WOR }
 		WOR = { save_global_event_target_as = zin_afrit_seat }
@@ -1827,7 +1829,7 @@ zin_afrit_spread_footholds = {
 			limit = { check_variable = { zin_sp_i < zin_count } }
 			add_to_temp_variable = { zin_sp_i = 1 }
 			set_temp_variable = { zin_sp_best = -1 }
-			clear_global_event_target = zin_afrit_spread_pick
+			if = { limit = { has_event_target = zin_afrit_spread_pick } clear_global_event_target = zin_afrit_spread_pick }
 			every_country = {
 				limit = {
 					zin_afrit_can_deepen_foothold = yes
@@ -1956,7 +1958,7 @@ zin_afrit_wargoal_refuser = {
 	# A war goal on the eastern refuser with the most states.
 	hidden_effect = {
 		set_temp_variable = { zin_mx = 0 }
-		clear_global_event_target = zin_afrit_refuser
+		if = { limit = { has_event_target = zin_afrit_refuser } clear_global_event_target = zin_afrit_refuser }
 		every_country = {
 			limit = {
 				has_country_flag = zin_afrit_refused_east

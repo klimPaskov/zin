@@ -6,11 +6,11 @@ country_event = {
 	is_triggered_only = yes
 	immediate = {
 		# Yeldenne is a guarded hall: the wards on Mp'E, the guardian's spirit and trait, and the weekly pulse.
-		1663 = {
+		315 = {
 			add_dynamic_modifier = { modifier = zin_yeldenne_hall_wards }
 		}
 		add_ideas = zin_yeldenne_guardian_of_glo
-		1663 = {
+		315 = {
 			owner = {
 				country_event = { id = zin_glo.2 days = 7 }
 			}
@@ -22,7 +22,7 @@ country_event = {
 	hidden = yes
 	is_triggered_only = yes
 	immediate = {
-		1663 = {
+		315 = {
 			owner = {
 				country_event = { id = zin_glo.2 days = 7 }
 			}
@@ -48,7 +48,7 @@ country_event = {
 			clr_global_flag = zin_glo_heir_in_hall
 			zin_glo_horos_falls = yes
 			zin_glo_give_to_heir = yes
-			1663 = {
+			315 = {
 				owner = {
 					country_event = { id = zin_glo.22 }
 				}
@@ -438,14 +438,14 @@ country_event = {
 		name = zin_glo.61.a
 		if = {
 			limit = { OR = { has_government = democratic has_government = neutrality has_country_flag = zin_cold_hall_respected } }
-			1663 = {
+			315 = {
 				owner = {
 					add_opinion_modifier = { target = ROOT modifier = zin_glo_friend_of_the_hall }
 				}
 			}
 		}
 		else = {
-			1663 = {
+			315 = {
 				owner = {
 					add_opinion_modifier = { target = ROOT modifier = zin_glo_rebuked }
 				}
@@ -498,7 +498,7 @@ country_event = {
 	}
 	option = {
 		name = zin_glo.64.a
-		1663 = {
+		315 = {
 			owner = {
 				country_event = { id = zin_glo.60 days = 1 }
 			}
@@ -517,7 +517,7 @@ country_event = {
 	}
 	option = {
 		name = zin_glo.64.b
-		1663 = {
+		315 = {
 			owner = {
 				add_opinion_modifier = { target = ROOT modifier = zin_glo_rebuked }
 			}
