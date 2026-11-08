@@ -1,6 +1,7 @@
 # Installing the surface models (Castle of Yeldenne, Golden Court of Parim, Galley of Aenor)
 
 The files are built and staged outside the mod; nothing is installed.
+The staged tree must be regenerated after the map's last write (step 3), because the site ids come from the map.
 The ZIN lead installs them in one apply, then runs the content build, which classifies `gfx/models/buildings/zin_landmarks/<id>/*` by the `landmark_model` rule in `tools/content/data/assets/families.json` and finds the job roots `docs/assets/hoi4_3d_model_jobs/models_3d/<id>/` (tracked).
 
 ## Where the ready tree is
@@ -13,9 +14,11 @@ The SHA-256 of every file is in `docs/assets/hoi4_3d_model_jobs/models_3d/<id>/e
 
 1. Copy `files\` over the mod (every file is new; none replaces an existing one).
 2. Add manifest lines the content build requires for the new files (the job roots are the provenance for the models; the mod's manifests need entries only where the build asks for them).
-3. `common/buildings/02_zin_landmarks.txt` adds a spawn point `zin_landmark_spawn`; `buildings_rows.txt` holds the optional `map/buildings.txt` rows for the map generator (the on_startup effect raises the buildings once with automatic nudging until then).
+3. `common/buildings/02_zin_landmarks.txt` adds a spawn point `zin_landmark_spawn`; `buildings_rows.txt` holds the `map/buildings.txt` rows for the map generator (the on_startup effect raises the buildings once at the resolved province).
+   The sites are resolved from the written map when `install_landmarks.py` runs (`ZIN_MAP_ROOT`, default the mod): the state is the one `history/states/<id>-<name>.txt` that `.hoi4-agent-world.json` lists for "Castle of Yeldenne" and for "Parim" (the key-sites trigger `zin_is_site_parim` is still a pending stub, `always = no`, so the state name is the site); the province is that state's first victory point; the position is the land pixel of that province farthest from its border in `map/provinces.bmp`, z = map height minus pixel row, y = `map/heightmap.bmp` value / 10.
+   Rerun the installer after any map rewrite; the resolved state, province and position are written to `docs/plans/zin-3d-surfaces/sites_resolved.json` and into each job handoff.
 4. The galley entities `zin_ship_galley_entity` and `zin_hull_galley_entity` belong to the inactive sub-unit `zin_ship_galley`; installing them wires nothing to a live unit.
-5. Missing, not made here: the sub-unit counter `GFX_unit_zin_ship_galley_icon_medium` (the registration audit lists it).
+5. The galley's sub-unit counter `GFX_unit_zin_ship_galley_icon_medium` is already defined in `interface/zin_units.gfx`; the registration audit listed it only because its minimal copy lacked that file.
 
 ## Checks already run on the staged files
 
