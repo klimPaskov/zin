@@ -156,6 +156,7 @@ test('Path rules classify shipped files into families', () => {
   assert.equal(cls('gfx/leaders/zin/the_dead_female_2.dds'), 'D7/the_dead_female_2');
   assert.equal(cls('gfx/loadingscreens/load_7.dds'), 'F1/load_7');
   assert.equal(cls('gfx/models/units/zin/zin_men_infantry/zin_men_infantry.mesh'), 'K/zin_men_infantry');
+  assert.equal(cls('gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne/zin_landmark_castle_yeldenne_idle.anim'), 'K/zin_landmark_castle_yeldenne');
   assert.equal(cls('gfx/cursors/brush.cur'), 'I3/brush');
   assert.equal(classify(rules, 'common/ideas/x.txt'), null);
 });
