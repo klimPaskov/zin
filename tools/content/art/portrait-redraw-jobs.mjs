@@ -151,7 +151,8 @@ const STYLE_EUROPE = ['portrait_SWI_rolf_henne.png', 'portrait_NOR_jonas_lie.png
 const STYLE_SOUTH = ['Portrait_Africa_Generic_2.png', 'Portrait_The_Raj_Political_Leader_Generic_2.png', 'portrait_SWI_rolf_henne.png', 'portrait_NOR_jonas_lie.png'];
 const STYLE_ISLANDS = ['portrait_PHI_back_soon.png', 'portrait_bhu_jigme_wangchuk.png', 'portrait_SWI_rolf_henne.png', 'portrait_NOR_jonas_lie.png'];
 const styleFor = region => (region === 'south_lands' ? STYLE_SOUTH : region === 'islands_of_the_south' ? STYLE_ISLANDS : region === 'east_lands' || region === 'lands_of_the_sun' || region === 'ember_lands' ? STYLE_SOUTH.slice(1).concat(STYLE_EUROPE[2]) : STYLE_EUROPE).map(f => ({ path: `${SHELF}/${f}`, role: 'style_anchor' }));
-const YETI_LOOK = { path: 'docs/assets/meshy_inputs/source_png/zin_yeti_band_meshy_input-v3.png', role: 'subject_anchor' };
+// The tracked copy of the approved yeti picture (docs/assets/meshy_inputs/source_png/zin_yeti_band_meshy_input-v3.png, same bytes).
+const YETI_LOOK = { path: 'art/source/portraits/v5/references/yeti_look.png', role: 'subject_anchor' };
 const drawingsOf = people => drawings.filter(d => d.people === people || (people === 'spirits' && d.people === 'spirits'));
 const designOf = d => d.why;
 

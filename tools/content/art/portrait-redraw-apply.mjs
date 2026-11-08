@@ -1,5 +1,5 @@
 // Wires the accepted portrait redraws of the owner review of 5 November 2026 (docs/plans/owner_review_20261105/portraits_plan.md).
-//   node tools/content/art/portrait-redraw-apply.mjs [--check]
+//   node tools/content/art/portrait-redraw-apply.mjs [--check] [--only=<id prefix>]
 // Reads the receipts in docs/plans/owner_review_20261105/portrait_receipts/*.json, written by the portrait workers: one entry per
 // accepted portrait { id, out, candidate_id, plan_id, sha256, prompt_sha256, references, reviewer, note }. For each entry whose file
 // exists with the recorded hash it
@@ -21,6 +21,8 @@ const PLAN_DIR = path.join(ROOT, 'docs/plans/owner_review_20261105');
 const POOLS = path.join(here, '../data/world/portrait_pools.json');
 const FILES = [...new Set([provenanceFile(), path.join(ROOT, 'art/source/provenance.jsonl')])];
 const check = process.argv.includes('--check');
+// --only=<id prefix> limits the run to matching receipts (for example --only=legacy_ while the pool wiring waits for a batched apply).
+const only = process.argv.find(x => x.startsWith('--only='))?.slice(7) ?? '';
 
 const jobs = new Map(JSON.parse(readFileSync(path.join(PLAN_DIR, 'portrait_jobs.json'), 'utf8')).jobs.map(j => [j.id, j]));
 const named = JSON.parse(readFileSync(path.join(PLAN_DIR, 'portrait_named.json'), 'utf8')).portraits;
@@ -44,7 +46,7 @@ const sha = f =>createHash('sha256').update(readFileSync(f)).digest('hex');
 
 let wired = 0, records = 0;
 const problems = [], lines = FILES.map(() => []);
-for (const r of receipts) {
+for (const r of receipts.filter(x => x.id.startsWith(only))) {
   const file = path.join(ROOT, r.out);
   if (!existsSync(file)) { problems.push(`${r.receipt}: ${r.id}: ${r.out} is missing`); continue; }
   if (sha(file) !== r.sha256) { problems.push(`${r.receipt}: ${r.id}: ${r.out} does not match its recorded hash`); continue; }
