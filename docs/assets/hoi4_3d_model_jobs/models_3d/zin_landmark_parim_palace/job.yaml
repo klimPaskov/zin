@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "hoi4_3d_model_jobs_zin_landmark_parim_palace",
+  "asset_id": "zin.model.building.zin_landmark_parim_palace",
+  "asset_slug": "zin_landmark_parim_palace",
+  "asset_kind": "landmark_building",
+  "profile": "static_landmark",
+  "owner_id": "hoi4_3d_model_jobs",
+  "title": "Golden Court of Parim",
+  "status": "pdx_exported",
+  "source": {
+    "mode": "image_to_3d_single_input",
+    "concept": "refs/original/parim_palace_concept.png",
+    "concept_sha256": "0C188C3C23237E2A917D6CB6BE6CADC745FA4F8F1936D8BE50B0845054552DDD",
+    "concept_provenance": "docs/assets/zin_surfaces/provenance.jsonl (concept-parim_palace)",
+    "provider_model": "meshy",
+    "provider_glb": "docs/assets/zin_surfaces/parim_palace_c/provider/downloads/parim_palace_c.glb (git-ignored paid download)",
+    "provider_glb_bytes": 13381316,
+    "provider_glb_sha256": "08C0F20992F51DD3CEBBF7FED035869DB63E1ED04D24EE0664AC28904422B843",
+    "provider_receipts": "provider/"
+  },
+  "blender_plan": {
+    "fit": "max_xy 16.0 m",
+    "entity_scale": 0.27,
+    "shader": "PdxMeshAdvanced",
+    "spec": "blender/build_spec.json",
+    "no_regeneration": true,
+    "scripted_fixes": "see runtime/handoff.md"
+  },
+  "exports": {
+    "mesh": "gfx/models/buildings/zin_landmarks/zin_landmark_parim_palace/zin_landmark_parim_palace.mesh",
+    "mesh_bytes": 2564132,
+    "mesh_sha256": "78D7A2D20A1BDF7557D6AD38AA06D54F4EC53E0CD4A5DEE1A7D07A42739014FE",
+    "animations": {
+      "idle": "gfx/models/buildings/zin_landmarks/zin_landmark_parim_palace/zin_landmark_parim_palace_idle.anim"
+    },
+    "textures": [
+      "gfx/models/buildings/zin_landmarks/zin_landmark_parim_palace/zin_landmark_parim_palace_diffuse.dds",
+      "gfx/models/buildings/zin_landmarks/zin_landmark_parim_palace/zin_landmark_parim_palace_normal.dds",
+      "gfx/models/buildings/zin_landmarks/zin_landmark_parim_palace/zin_landmark_parim_palace_specular.dds"
+    ]
+  },
+  "runtime": {
+    "actual_registration": null,
+    "in_game_evidence": null,
+    "live_consumer": null,
+    "proposed_identifiers": {
+      "pdxmesh": "zin_landmark_parim_palace_mesh",
+      "meshsettings": "zin_landmark_parim_palaceShape",
+      "model_dir": "gfx/models/buildings/zin_landmarks/zin_landmark_parim_palace/",
+      "entity_scale": 0.27,
+      "animation": "zin_landmark_parim_palace_idle_animation"
+    }
+  },
+  "updated_at": "2026-11-08T17:45:45Z"
+}

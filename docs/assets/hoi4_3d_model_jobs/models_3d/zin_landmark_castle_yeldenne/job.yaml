@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "hoi4_3d_model_jobs_zin_landmark_castle_yeldenne",
+  "asset_id": "zin.model.building.zin_landmark_castle_yeldenne",
+  "asset_slug": "zin_landmark_castle_yeldenne",
+  "asset_kind": "landmark_building",
+  "profile": "static_landmark",
+  "owner_id": "hoi4_3d_model_jobs",
+  "title": "Castle of Yeldenne",
+  "status": "pdx_exported",
+  "source": {
+    "mode": "image_to_3d_single_input",
+    "concept": "refs/original/castle_yeldenne_concept.png",
+    "concept_sha256": "0E186000F85CBD306BFB7B05E91BC0685724F865A93F276359F5795527C8F27E",
+    "concept_provenance": "docs/assets/zin_surfaces/provenance.jsonl (concept-castle_yeldenne)",
+    "provider_model": "meshy",
+    "provider_glb": "docs/assets/zin_surfaces/castle_yeldenne_c/provider/downloads/castle_yeldenne_c.glb (git-ignored paid download)",
+    "provider_glb_bytes": 14399404,
+    "provider_glb_sha256": "1B922178E8B14285B930CC9AF56087A24F3F2D9C2DD2C94A6508970E1F517CA9",
+    "provider_receipts": "provider/"
+  },
+  "blender_plan": {
+    "fit": "max_xy 15.0 m",
+    "entity_scale": 0.29,
+    "shader": "PdxMeshAdvancedSnow",
+    "spec": "blender/build_spec.json",
+    "no_regeneration": true,
+    "scripted_fixes": "see runtime/handoff.md"
+  },
+  "exports": {
+    "mesh": "gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne/zin_landmark_castle_yeldenne.mesh",
+    "mesh_bytes": 3301028,
+    "mesh_sha256": "83750968D1C036BBE96E54A78042256E2CE5F86F81D9BBD2D69E8FFD3A412051",
+    "animations": {
+      "idle": "gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne/zin_landmark_castle_yeldenne_idle.anim"
+    },
+    "textures": [
+      "gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne/zin_landmark_castle_yeldenne_diffuse.dds",
+      "gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne/zin_landmark_castle_yeldenne_normal.dds",
+      "gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne/zin_landmark_castle_yeldenne_specular.dds"
+    ]
+  },
+  "runtime": {
+    "actual_registration": null,
+    "in_game_evidence": null,
+    "live_consumer": null,
+    "proposed_identifiers": {
+      "pdxmesh": "zin_landmark_castle_yeldenne_mesh",
+      "meshsettings": "zin_landmark_castle_yeldenneShape",
+      "model_dir": "gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne/",
+      "entity_scale": 0.29,
+      "animation": "zin_landmark_castle_yeldenne_idle_animation"
+    }
+  },
+  "updated_at": "2026-11-08T17:45:45Z"
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "stage": "holes",
+ "ok": true,
+ "verdict": "pass",
+ "unit": "zin_ship_galley",
+ "outputs": {
+  "worst": {
+   "clip": "rest",
+   "frame": 1,
+   "view": [
+    0,
+    10
+   ],
+   "largest": 0,
+   "pixels": 0
+  },
+  "limit_px": {
+   "death": 58.0,
+   "other": 50.0
+  },
+  "over": 0,
+  "renders": 85,
+  "clips": 1,
+  "results": "holes/galley_v10_holes/holes.json"
+ },
+ "sheets": [],
+ "checklist": null,
+ "findings": [],
+ "findings_total": 0,
+ "escalate": null,
+ "next": [
+  "py -3.13 -B .tools/3d_pipeline/review_unit.py galley_v10 --out holes/review"
+ ]
+}

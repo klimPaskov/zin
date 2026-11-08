@@ -650,7 +650,7 @@ def add_ground(radius, color, name="ground"):
     return ob
 
 
-def render_views(views, out_dir, stem, size=(1920, 1080), samples=48, engine="CYCLES", target=(0, 0, 3), lens=50):
+def render_views(views, out_dir, stem, size=(1920, 1080), samples=48, engine="CYCLES", target=(0, 0, 3), lens=50, standard=False):
     """views: list of (label, azimuth_deg, elevation_deg, distance[, lens, target])."""
     scene = bpy.context.scene
     cam = bpy.data.cameras.new("cam")
@@ -659,8 +659,12 @@ def render_views(views, out_dir, stem, size=(1920, 1080), samples=48, engine="CY
     scene.camera = co
     scene.render.resolution_x, scene.render.resolution_y = size
     scene.render.image_settings.file_format = "PNG"
-    scene.view_settings.view_transform = "AgX"
-    scene.view_settings.look = "AgX - Medium High Contrast"
+    if standard:      # flat colour, for pixel counts
+        scene.view_settings.view_transform = "Standard"
+        scene.view_settings.look = "None"
+    else:
+        scene.view_settings.view_transform = "AgX"
+        scene.view_settings.look = "AgX - Medium High Contrast"
     if engine == "CYCLES":
         scene.render.engine = "CYCLES"
         scene.cycles.device = "CPU"

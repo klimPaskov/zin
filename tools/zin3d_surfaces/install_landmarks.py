@@ -20,10 +20,10 @@ import dds
 
 # id, build folder, state, province, entity scale (about 4.4 m footprint), shader, player-facing name and description
 LANDMARKS = [
-    dict(id="zin_landmark_castle_yeldenne", src="castle_v7", state=375, province=1023, scale=0.29, shader="PdxMeshAdvancedSnow",
+    dict(id="zin_landmark_castle_yeldenne", src="castle_v14", state=375, province=1023, scale=0.29, shader="PdxMeshAdvancedSnow",
          name="Castle of Yeldenne",
          desc="The silent castle above Mp'E. Horos, the armoured Great Spirit, keeps his throne hall here with the green crystal Glo in his breast, and a green light burns in the lantern at the crown of the keep."),
-    dict(id="zin_landmark_parim_palace", src="palace_v11", state=1060, province=8584, scale=0.27, shader="PdxMeshAdvanced",
+    dict(id="zin_landmark_parim_palace", src="palace_v18", state=1060, province=8584, scale=0.27, shader="PdxMeshAdvanced",
          name="Golden Court of Parim",
          desc="The royal palace on the bluff above the Great Lake: the long gilded hall of the Golden Court, finished in 4A 1733, and behind it the round House of the First Light with its golden dome and lamp."),
 ]
@@ -45,8 +45,15 @@ def install_models(build):
         os.makedirs(dst, exist_ok=True)
         src = os.path.join(build, L["src"])
         shutil.copyfile(os.path.join(src, L["id"] + ".mesh"), os.path.join(dst, L["id"] + ".mesh"))
+        shutil.copyfile(os.path.join(src, L["id"] + "_idle.anim"), os.path.join(dst, L["id"] + "_idle.anim"))
+        write(f"{MODEL_DIR}/{L['id']}/{L['id']}.asset", clip_text(L["id"]))
         for kind in ("diffuse", "normal", "specular"):
             dds.png_to_dds(os.path.join(src, f"{L['id']}_{kind}.png"), os.path.join(dst, f"{L['id']}_{kind}.dds"))
+
+
+def clip_text(i):
+    return NL.join([f"# The one-sample idle clip of the {i} model (tools/zin3d_surfaces): a static pose on its Root bone.",
+                    "animation = {", f'\tname = "{i}_idle_animation"', f'\tfile = "{i}_idle.anim"', "}"]) + NL
 
 
 def gfx_text():
@@ -57,20 +64,20 @@ def gfx_text():
         t += ["\tpdxmesh = {", f'\t\tname = "{i}_mesh"', f'\t\tfile = "{MODEL_DIR}/{i}/{i}.mesh"', "",
               "\t\tmeshsettings = {", f'\t\t\tname = "{i}Shape"', "\t\t\tindex = 0",
               f'\t\t\ttexture_diffuse = "{i}_diffuse.dds"', f'\t\t\ttexture_normal = "{i}_normal.dds"',
-              f'\t\t\ttexture_specular = "{i}_specular.dds"', f'\t\t\tshader = "{L["shader"]}"', "\t\t}", "\t}", ""]
+              f'\t\t\ttexture_specular = "{i}_specular.dds"', f'\t\t\tshader = "{L["shader"]}"', "\t\t}",
+              f'\t\tanimation = {{ id = "idle" type = "{i}_idle_animation" }}', "\t}", ""]
     t.append("}")
     return NL.join(t) + NL
 
 
 def asset_text():
-    # Vanilla's intact landmark (landmark_big_ben.mesh) has no animation; its entity state names the idle id anyway.  A static
-    # mesh needs none, so the state names no animation.
+    # Vanilla's landmark entities name the idle animation in their one state; so do these (a one-sample static clip on Root).
     t = ["# One map entity per landmark building (vanilla landmarks.asset pattern; scale from the measured footprint)."]
     for L in LANDMARKS:
         i = L["id"]
         t += ["", "entity = {", f'\tname = "building_{i}"', f'\tpdxmesh = "{i}_mesh"', "",
               '\tdefault_state = "idle"',
-              '\tstate = { name = "idle" looping = no }', "",
+              '\tstate = { name = "idle" animation = "idle" animation_blend_time = 0.3 animation_speed = 1.0 looping = no }', "",
               f"\tscale = {L['scale']}", "}"]
     return NL.join(t) + NL
 

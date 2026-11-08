@@ -620,6 +620,26 @@ def build_ship_rig(ob, dims):
     return rig, col, [bpy.data.objects[n] for n in names]
 
 
+def build_landmark_rig(ob):
+    """A landmark's skeleton, like vanilla's intact landmarks: one bone `Root` at the origin, every vertex weighted 1.0 to it.
+    The engine needs a skeleton so the entity state can play the one-sample `idle` clip (a static pose)."""
+    arm = bpy.data.armatures.new("io_pdx_rig")
+    rig = bpy.data.objects.new("io_pdx_rig", arm)
+    bpy.context.scene.collection.objects.link(rig)
+    bpy.context.view_layer.objects.active = rig
+    rig.select_set(True)
+    bpy.ops.object.mode_set(mode="EDIT")
+    eb = arm.edit_bones.new("Root")
+    eb.head, eb.tail = (0.0, 0.0, 0.0), (0.0, 0.0, 0.5)
+    bpy.ops.object.mode_set(mode="OBJECT")
+    ob.parent = rig
+    ob.matrix_parent_inverse = rig.matrix_world.inverted()
+    vg = ob.vertex_groups.new(name="Root")
+    vg.add(list(range(len(ob.data.vertices))), 1.0, "REPLACE")
+    mod = ob.modifiers.new("Armature", "ARMATURE"); mod.object = rig
+    return rig
+
+
 if spec.get("export", True):
     pdxm = lib.pdx_material("PDXmat_" + NAME + "Shape", spec.get("shader", "PdxMeshAdvanced"), tex["diffuse"], tex["specular"], tex["normal"])
     ob.data.materials.clear(); ob.data.materials.append(pdxm)
@@ -631,6 +651,14 @@ if spec.get("export", True):
         objs = [ob] + others
         extra = {"exp_skel": True}
         col.data.name = "pCubeShape1"
+    elif spec.get("landmark"):
+        rig = build_landmark_rig(ob)
+        objs = [ob, rig]
+        extra = {"exp_skel": True}
+        col = lib.collision_object((dims.x, dims.y), dims.z, name="pCube1")
+        col.data.name = "pCubeShape1"
+        col.data.materials[0].name = "PDXmat_pCubeShape1"
+        objs.append(col)
     else:
         objs = [ob]
         if spec.get("collision", True):
@@ -669,12 +697,35 @@ if spec.get("export", True):
             print("IDLE anim exported", os.path.getsize(os.path.join(OUT, NAME + "_idle.anim")))
             rig.animation_data.action = None
             pb.rotation_quaternion = (1, 0, 0, 0)
+    elif spec.get("landmark"):
+        # the one-sample static `idle` clip the entity state names (a single key on `Root`: the identity pose)
+        scene = bpy.context.scene
+        scene.render.fps = 30; scene.render.fps_base = 1.0
+        scene.frame_start = scene.frame_end = 1
+        for o in bpy.data.objects:
+            o.select_set(False)
+        rig.select_set(True); bpy.context.view_layer.objects.active = rig
+        rig.animation_data_create()
+        act = bpy.data.actions.new(NAME + "_idle")
+        rig.animation_data.action = act
+        pb = rig.pose.bones["Root"]; pb.rotation_mode = "QUATERNION"
+        pb.rotation_quaternion = (1, 0, 0, 0)
+        pb.keyframe_insert("rotation_quaternion", frame=1)
+        scene.frame_set(1)
+        lib.load_pdx().export_animfile(os.path.join(OUT, NAME + "_idle.anim"), 1, 1)
+        print("IDLE anim exported", os.path.getsize(os.path.join(OUT, NAME + "_idle.anim")))
+        rig.animation_data.action = None
+        col.hide_render = True
+        rig.hide_render = True
     else:
         for o in objs[1:]:
             bpy.data.objects.remove(o)
 
 # --- review scene ----------------------------------------------------------------------------------------
 lib.preview_material(ob, tex["diffuse"], tex["normal_rgb"], tex["specular"])
+# the preview draws back faces transparent (the game culls them); a culled layer that still cast a shadow left black shards on the
+# surface behind it, which the game does not show, so the model casts no shadow in the review renders
+ob.visible_shadow = spec.get("preview_shadow", False)
 lib.setup_world(tuple(spec.get("sky", (0.55, 0.65, 0.82))), 3.2)
 lib.add_sun(rot=tuple(math.radians(a) for a in spec.get("sun_rot", (50, 0, -35))), energy=spec.get("sun_energy", 3.4))
 D = math.sqrt(dims.x ** 2 + dims.y ** 2 + dims.z ** 2)
@@ -695,3 +746,53 @@ if spec.get("views"):
     views = [tuple(v) for v in spec["views"]]
 lib.render_views(views, os.path.join(OUT, "renders"), NAME, size=(1920, 1080), samples=spec.get("samples", 48))
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, NAME + ".blend"))
+
+# --- back-face check ---------------------------------------------------------------------------------------
+# The game culls back faces: a triangle whose back is to the camera draws nothing, and the pixel shows whatever front face lies
+# behind it.  Cast a ray per pixel of each review view, skip back faces the way the game does, and count the pixels where the
+# first thing hit was a back face and the first front face behind it is not right behind it (a twin a hair back is fine):
+# those pixels show the inside of the building or the sky through the surface.  (The culled-pixel check of the kit sees only
+# the sky.)  The masks are written next to the renders.
+if spec.get("backface_check", True):
+    from mathutils.bvhtree import BVHTree as _BVH
+    me.calc_loop_triangles()
+    _vs = [v.co.copy() for v in me.vertices]
+    _tris = [tuple(t.vertices) for t in me.loop_triangles]
+    _bvh = _BVH.FromPolygons(_vs, _tris)
+    GW, GH = 384, 216
+    ddir = os.path.join(OUT, "backface"); os.makedirs(ddir, exist_ok=True)
+    tol = max(dims) * 6e-3
+    worst = 0
+    for v in views:
+        label, az, el, dist = v[:4]
+        lens_ = v[4] if len(v) > 4 else 50
+        tgt = Vector(v[5]) if len(v) > 5 else Vector((0, 0, 3))
+        a_, e_ = math.radians(az), math.radians(el)
+        cam_loc = tgt + Vector((math.sin(a_) * math.cos(e_), -math.cos(a_) * math.cos(e_), math.sin(e_))) * dist
+        R = (tgt - cam_loc).to_track_quat("-Z", "Y").to_matrix()
+        mask = np.zeros((GH, GW), np.float32)
+        for gy in range(GH):
+            for gx in range(GW):
+                u = (gx + 0.5) / GW - 0.5; w_ = 0.5 - (gy + 0.5) / GH
+                d = (R @ Vector((u * 36 / lens_, w_ * 36 / lens_ * (GH / GW), -1.0))).normalized()
+                hit = _bvh.ray_cast(cam_loc, d)
+                if hit[2] is None:
+                    continue
+                if hit[1].dot(d) <= 0:
+                    continue                       # first hit is a front face: drawn
+                # first hit is a back face (culled): walk on to the first front face
+                o2, found = hit[0] + d * 1e-4, None
+                for _ in range(40):
+                    h2 = _bvh.ray_cast(o2, d)
+                    if h2[2] is None:
+                        break
+                    if h2[1].dot(d) < 0:
+                        found = h2; break
+                    o2 = h2[0] + d * 1e-4
+                if found is None or (found[0] - hit[0]).length > tol:
+                    mask[gy, gx] = 1.0
+        n_px = int(mask.sum())
+        worst = max(worst, n_px)
+        print("BACKFACE_PX", label, n_px, "of", GW * GH)
+        write_png(os.path.join(ddir, f"{NAME}_{label}.png"), np.dstack([mask, np.zeros_like(mask), np.zeros_like(mask), np.ones_like(mask)]))
+    print("BACKFACE worst", worst)

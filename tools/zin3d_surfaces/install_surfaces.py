@@ -17,7 +17,7 @@ import dds
 
 # build folder, model name, entity names, entity scale
 SURFACES = [
-    dict(slug="galley_v4", name="zin_ship_galley", entities=["zin_hull_galley_entity", "zin_ship_galley_entity"], scale=1.3),
+    dict(slug="galley_v10", name="zin_ship_galley", entities=["zin_hull_galley_entity", "zin_ship_galley_entity"], scale=1.3),
 ]
 MODEL_DIR = "gfx/models/units/zin"          # <MODEL_DIR>/<name>/<name>.mesh: the folder name is the job name the content build looks up
 NL = "\n"
