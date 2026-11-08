@@ -420,6 +420,7 @@ Uncertain spellings remain flagged. Ellipses and uncertain readings must not sil
 | Freshon | Middle Lands | region | 0.76755, 0.63014 | confirmed | Bright green southwest side of southern wedge |
 | Belurithon | Middle Lands | region | 0.77759, 0.64651 | uncertain | Diagonal green south coast |
 | Pazoma | Middle Lands | region | 0.81200, 0.63399 | confirmed | Gray small region |
+| Perlona | Middle Lands | region | 0.81609, 0.63497 | uncertain | Grey-green patch between the Dragon Mountain and Noleksun, drawn with a macron over its o (the lead's reading of 8 November 2026; the Magical Lands sheet reads the same land Perloia) |
 | Dragon Mountain | Middle Lands | mountains | 0.82506, 0.62437 | confirmed | Gray diagonal ridge |
 | Magic Mountains | Middle Lands | mountains | 0.84113, 0.55985 | confirmed | Vertical yellow eastern fringe |
 | Noleksun | Middle Lands | region | 0.80823, 0.64844 | confirmed | Southern green territory |
