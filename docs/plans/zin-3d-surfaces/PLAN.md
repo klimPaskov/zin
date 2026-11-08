@@ -53,15 +53,15 @@ Key finding: smart topology (t2.5) leaves open sheets, holes and torn cloth in a
 
 | Asset | Source generation | Independent review (fresh Sonnet, images only, fixed checklist and cameras) | State |
 | --- | --- | --- | --- |
-| Castle of Yeldenne (landmark, state 375) | lite standard, 30,000 triangles requested | no holes or black voids in the four standard frames; 7 residual notes (roof wedge, a slanted lean-to panel, chunky merlons, clustered finials, soft close-up texture) | closest to passing, installed in the mod |
-| Golden Court of Parim (landmark, state 1060) | lite standard | no holes; residual notes: smeared arcade interior and pavilion doors at close range, jagged pennants, crumpled water edge | closest to passing, installed in the mod |
-| Galley of Aenor (ship) | lite standard | no geometry findings; residual notes: soft sail texture, lumpy rail and mast base at close range, cluttered prow | closest to passing, model and entity files installed, not wired to a unit |
+| Castle of Yeldenne (landmark, state 375) | lite standard, 30,000 triangles requested | no holes or black voids in the four standard frames; 7 residual notes (roof wedge, a slanted lean-to panel, chunky merlons, clustered finials, soft close-up texture) | closest to passing; taken out of the mod on 8 November 2026 (not accepted, 3D work paused by the owner), files recoverable from commit f7e12560 |
+| Golden Court of Parim (landmark, state 1060) | lite standard | no holes; residual notes: smeared arcade interior and pavilion doors at close range, jagged pennants, crumpled water edge | closest to passing; taken out of the mod on 8 November 2026 with the castle |
+| Galley of Aenor (ship) | lite standard | no geometry findings; residual notes: soft sail texture, lumpy rail and mast base at close range, cluttered prow | closest to passing; model and entity files taken out of the mod on 8 November 2026 with the landmarks |
 | Dragon (air slot) | t2.5 | visible: torn membrane at the wing root, black wedge at the root, black slivers on the spine | not accepted |
 | Ox wagon (supply) | t2.5 | visible: white fur-card shards at the oxen's shoulders, torn canvas edge, black rear opening | not accepted |
 | Aenor city quarter, forge works, harbour | t2.5 | black floor and wall voids, torn roofs | not accepted (not re-generated: credits spent) |
 
 No asset reached literally zero findings: the reviewer always listed close-up texture softness. The standard applied here: no hole, black void, floating or inside-out part in the map, front and side frames. The maintainer decides whether the residual close-up notes are acceptable; nothing is in the accepted folder of the trailer hand-over.
 
-Placement without touching generated files: new spawn point `zin_landmark_spawn` (automatic nudging), `common/on_actions/zin_landmarks.txt` raises the buildings once at game start, exact `map/buildings.txt` rows for the map generator to adopt are in `buildings_rows.txt`. Not yet run in the game.
+Placement without touching generated files: new spawn point `zin_landmark_spawn` (automatic nudging), `common/on_actions/zin_landmarks.txt` raises the buildings once at game start, exact `map/buildings.txt` rows for the map generator to adopt are in `buildings_rows.txt`. Never run in the game: on 8 November 2026 the lead took the landmark buildings, the startup effect, the entities, the meshes and the localisation out of the shipped mod, because no asset was accepted, the asset gate failed on their missing manifest and job records, and the owner paused 3D work until the rigging and animation tool bake-off. They return from commit f7e12560 together with their acceptance records.
 
 Next (beyond tonight): lite regenerations of the dragon, the wagon, the city, the forge and the harbour; Hirolon cairn; hole-free ships by hull (longship, great warship, raider); more city meshes per culture; wing-beat and oar clips in Blender where Meshy cannot.
