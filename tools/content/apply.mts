@@ -32,6 +32,9 @@ const SHARED_WORLD_FILES = new Set(['descriptor.mod', 'common/bookmarks/world.tx
 // The orders of battle are the forces module's; the map generator's manifest still owns the files of the same names until apply rewrites its hash.
 const SHARED_WORLD_PATTERNS = [/^history\/units\/[A-Z0-9]{3}_world(_naval)?\.txt$/];
 const CONTENT_MANIFEST = '.zin-content.json', WORLD_MANIFEST = '.hoi4-agent-world.json';
+// The owner's private drawings (CLAUDE.md): never staged, never written, never deleted by an apply.
+const PRIVATE_PATHS = ['docs/reference/originals/', 'docs/lore/vault/Maps/'];
+const isPrivate = (rel: string) => PRIVATE_PATHS.some(p => rel.startsWith(p));
 const MODES = new Set(['plan', 'apply']);
 const args = process.argv.slice(2), [dirArg, mode = 'plan'] = MODES.has(args[0] ?? '') ? [undefined, args[0]] : args;
 assert(MODES.has(mode) && args.length <= 2, 'usage: apply.mts [stagedDir] [plan|apply]');
@@ -69,7 +72,7 @@ const stagedFiles = new Map<string, Buffer>();
 for (const rel of await walk(staged)) {
   assert(!rel.startsWith('../') && !rel.includes('/../') && !path.isAbsolute(rel), `Unsafe path ${rel}`);
   assert(rel !== CONTENT_MANIFEST && rel !== WORLD_MANIFEST, `Manifests are written by this tool: ${rel}`);
-  assert(!rel.startsWith('.git/') && !rel.startsWith('.tmp/') && !rel.startsWith('docs/reference/originals/'), `Protected path ${rel}`);
+  assert(!rel.startsWith('.git/') && !rel.startsWith('.tmp/') && !isPrivate(rel), `Protected path ${rel}`);
   if (worldPaths.has(rel)) assert(SHARED_WORLD_FILES.has(rel) || SHARED_WORLD_PATTERNS.some(re => re.test(rel)), `Staged file belongs to the map generator: ${rel}`);
   stagedFiles.set(rel, await readFile(path.join(staged, rel)));
 }
@@ -77,7 +80,8 @@ for (const rel of await walk(staged)) {
 const changes = new Map<string, Buffer | null>();
 for (const [rel, bytes] of stagedFiles) { const current = await readOptional(rel); if (!current || !current.equals(bytes)) changes.set(rel, bytes); }
 const contentPaths = [...stagedFiles.keys()].filter(p => !worldPaths.has(p));
-for (const rel of oldContent) if (!stagedFiles.has(rel) && !worldPaths.has(rel) && await readOptional(rel)) changes.set(rel, null);
+// A private file an older manifest still lists is never deleted: it only leaves the manifest (git-ignored, so git cannot restore it).
+for (const rel of oldContent) if (!stagedFiles.has(rel) && !worldPaths.has(rel) && !isPrivate(rel) && await readOptional(rel)) changes.set(rel, null);
 
 // Manifests from the exact final bytes.
 const contentManifest = { version: 1, files: contentPaths.map(relativePath => ({ relativePath, sha256: sha256Bytes(stagedFiles.get(relativePath)!) })) };

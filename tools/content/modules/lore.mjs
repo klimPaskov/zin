@@ -20,7 +20,8 @@ export async function stageLore(staged, zinRoot) {
   const candidates = [...SOURCES, `${zinRoot}/docs/lore/vault`];
   for (const src of candidates) {
     try { if (!(await stat(src)).isDirectory()) continue; } catch { continue; }
-    const files = await walk(src);
+    // Maps/ holds the owner's private drawings (git-ignored): they never travel with the mod (CLAUDE.md).
+    const files = (await walk(src)).filter(rel => !rel.startsWith('Maps/'));
     for (const rel of files) staged.add(`docs/lore/vault/${rel}`, await readFile(path.join(src, rel)));
     return { source: src, files: files.length };
   }
