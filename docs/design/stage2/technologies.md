@@ -23,7 +23,7 @@ const technologies = await buildTechnologies(staged, { countries, assignment });
 | `common/technology_tags` | `zin_technology_tags.txt` |
 | `common/technology_sharing` | `zin_tech_sharing.txt` (the diplomacy slice must not write it: the brief gave it to this slice) |
 | `common/doctrines/folders`, `/grand_doctrines`, `/tracks` | `zin_doctrines.txt` in each |
-| `common/doctrines/subdoctrines/land`, `/sea`, `/air`, `/special_forces` | `zin_doctrines.txt` in each (the special-forces file holds the hidden `zin_sub_hidden_special_forces`) |
+| `common/doctrines/subdoctrines/land`, `/sea`, `/air`, `/special_forces` | `zin_doctrines.txt` in the first three; `/special_forces` stays replaced and empty |
 | `common/ai_focuses` (stage 1, rewritten) | `zin_ai_focuses.txt` |
 
 Other staged files: `common/scripted_triggers/zin_technologies.txt` (`zin_rules_skies_present`, `zin_rules_skies_beasts`, `zin_tech_not_zol`, ten `zin_tech_people_<key>`), `common/scripted_effects/zin_technologies.txt` (`zin_tech_sharing_sync`), `common/scripted_effects/zin_naval_air.txt` (`zin_inst_air_start`), `common/on_actions/zin_technologies.txt` (startup, monthly, join-faction), `interface/zin_technologies.gfx`, `interface/zin_doctrines.gfx`, `localisation/english/zin_technologies_l_english.yml` (all text; one file for technologies and doctrines), `localisation/replace/zin_technologies_l_english.yml` (the keys the installed game also defines: `industry`, `construction_tech`, `excavation_tech`, `land_doctrine`, `naval_doctrine`, `air_doctrine`, `special_forces_doctrine`, the six kept folder keys and their `_research` / `_desc` forms), `docs/design/technology/layout.json` and `docs/design/technology/start_packages.json`.

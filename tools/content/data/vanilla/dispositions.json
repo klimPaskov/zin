@@ -511,10 +511,9 @@
    "action": "replace",
    "stage": 1,
    "owner": "docs/specs/03_gameplay/01_warfare.md",
-   "zin": [
-    "common/doctrines/subdoctrines/special_forces/zin_doctrines.txt"
-   ],
-   "reason": "ZIN doctrines"
+   "zin": [],
+   "reason": "ZIN has no special-forces doctrine folder; the replaced path stays empty",
+   "emptyAllowed": "The engine draws a tab for every doctrine folder, even one no realm may use, so ZIN defines no special-forces folder and ships no subdoctrine for it; an empty doctrine subfolder is not among the crash causes of rule 3 (checked in the Linux run)."
   },
   {
    "path": "common/doctrines/tracks",

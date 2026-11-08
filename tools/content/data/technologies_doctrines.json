@@ -1,12 +1,11 @@
 {
   "schema": 1,
-  "owner": "docs/specs/03_gameplay/01_warfare.md section 12 (land), 09_naval_air_doctrines.md sections 5 to 9 (naval, air, hidden)",
+  "owner": "docs/specs/03_gameplay/01_warfare.md section 12 (land), 09_naval_air_doctrines.md sections 5 to 9 (naval, air)",
   "note": "Folders, tracks, grand doctrines, subdoctrines, rewards and milestones of the doctrine system. A 'blocks' entry is a unit stat block: target is a sub-unit id or a category_* key, stats are unit stats, terrain nests a terrain block. 'modifiers' are country modifiers. A reward key becomes <subdoctrine>_<reward> in localisation. The third reward of every subdoctrine needs 150 mastery (the spec's rule for the sea and sky, applied to the land for consistency). 'home' lists who the AI favours (strings as in the technology 'who' field). Nothing here touches ap_attack: the deathless invariant of warfare section 5.",
   "folders": [
     {"key":"land","name":"Doctrine of the Host","desc":"How the hosts of a realm are taught to stand, march and break.","ledger":"army","colorFrame":1,"sound":"ui_doctrine_tab_land","allowed":"always"},
     {"key":"naval","name":"Sea Doctrine","desc":"How the fleets of a realm are taught to row, sail and board.","ledger":"navy","colorFrame":2,"sound":"ui_doctrine_tab_naval","allowed":"always"},
-    {"key":"air","name":"Doctrine of the Winged","desc":"How the winged are taught to hunt, scout and strike.","ledger":"air","colorFrame":3,"sound":"ui_doctrine_tab_air","allowed":"zin_rules_skies_present"},
-    {"key":"special_forces","name":"Hidden Doctrine","desc":"Held in reserve. Nothing of this folder is shown.","ledger":"hidden","colorFrame":4,"sound":"ui_doctrine_tab_special_forces","allowed":"never"}
+    {"key":"air","name":"Doctrine of the Winged","desc":"How the winged are taught to hunt, scout and strike.","ledger":"air","colorFrame":3,"sound":"ui_doctrine_tab_air","allowed":"zin_rules_skies_present"}
   ],
   "tracks": [
     {"key":"zin_track_foot","folder":"land","name":"Foot","mastery":{"multiplier":1,"categories":["category_all_infantry"]}},
@@ -18,8 +17,7 @@
     {"key":"zin_track_raiders","folder":"naval","name":"Raiders","mastery":{"multiplier":3,"equipment":["submarine"]}},
     {"key":"zin_track_sea_lanes","folder":"naval","name":"Sea Lanes","mastery":{"multiplier":1.5,"subUnits":["zin_ship_galley","zin_ship_raider"]}},
     {"key":"zin_track_dragons","folder":"air","name":"Dragons","active":"zin_rules_skies_present","mastery":{"multiplier":25,"subUnits":["zin_air_dragon_flight"]}},
-    {"key":"zin_track_griffins","folder":"air","name":"Griffins","active":"zin_rules_skies_beasts","mastery":{"multiplier":10,"subUnits":["zin_air_griffin_riders"]}},
-    {"key":"zin_track_hidden_special","folder":"special_forces","name":"Held in Reserve","active":"never","mastery":{"multiplier":1,"categories":["category_special_forces"]}}
+    {"key":"zin_track_griffins","folder":"air","name":"Griffins","active":"zin_rules_skies_beasts","mastery":{"multiplier":10,"subUnits":["zin_air_griffin_riders"]}}
   ],
   "grand": [
     {"key":"zin_gd_shield_wall","folder":"land","name":"The Shield Wall","desc":"Hold the line, dig in and let the foe break upon it. The doctrine of Aenor and the old crowns.","who":["men"],"tracks":["zin_track_foot","zin_track_siege","zin_track_mounted","zin_track_command"],"home":["country:Aenor","country:Lerendor","country:Dondor","country:Mirolon","country:Melkgard","region:middle_lands"],"act":{"modifiers":{"army_defence_factor":0.1,"max_dig_in":2}},"milestones":[{"blocks":[{"target":"category_all_infantry","stats":{"defense":0.05}}]},{"modifiers":{"army_artillery_attack_factor":0.05}},{"blocks":[{"target":"category_cavalry","stats":{"max_organisation":5}}]},{"modifiers":{"planning_speed":0.1}}]},
@@ -76,6 +74,5 @@
     {"key":"zin_sub_lance_wings","track":"zin_track_griffins","name":"Lance Wings","desc":"Griffin knights ride in tight wings with levelled lances and sweep the sky clear.","act":{"blocks":[{"target":"category_fighter","stats":{"air_attack":0.1}}]},"home":["men"],"rewards":[{"key":"closed_wings","name":"Closed Wings","desc":"A wing that flies close breaks a lone foe in a single pass.","modifiers":{"air_superiority_efficiency":0.1}},{"key":"close_formation","name":"Close Formation","desc":"Riders learn to turn together, and the wing becomes one beast.","blocks":[{"target":"category_fighter","stats":{"air_agility":0.1}}]},{"key":"veteran_lances","name":"Veteran Lances","desc":"A wing that has lost no one learns to lose no one.","modifiers":{"air_wing_xp_loss_when_killed_factor":-0.1,"air_mission_xp_gain_factor":0.1}}]},
     {"key":"zin_sub_eyrie_scouts","track":"zin_track_griffins","name":"Eyrie Scouts","desc":"Scouts ride high over the home country and see every raider long before it reaches the roosts.","act":{"modifiers":{"air_interception_detect_factor":0.1}},"home":["men"],"rewards":[{"key":"watch_posts","name":"Watch Posts","desc":"Posts on every hilltop signal the wing before the foe is in sight.","modifiers":{"air_intercept_efficiency":0.1}},{"key":"home_skies","name":"Home Skies","desc":"Riders who know their own valleys fight best above them.","modifiers":{"air_home_defence_factor":0.15}},{"key":"wide_eyes","name":"Wide Eyes","desc":"A scout sees a whole province in one sweep and returns to say what is in it.","modifiers":{"air_superiority_detect_factor":0.1,"spotting_chance":0.1}}]}
   ],
-  "hidden": {"key":"zin_sub_hidden_special_forces","track":"zin_track_hidden_special","name":"Held in Reserve","desc":"Nothing of this doctrine is shown. It exists so that the folder is not empty.","rewards":[{"key":"reserve_one","name":"Reserve One","desc":"Held in reserve."},{"key":"reserve_two","name":"Reserve Two","desc":"Held in reserve."},{"key":"reserve_three","name":"Reserve Three","desc":"Held in reserve."}]},
-  "decor": ["land","naval","air","special_forces"]
+  "decor": ["land","naval","air"]
 }

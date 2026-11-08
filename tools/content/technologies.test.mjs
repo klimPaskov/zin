@@ -45,8 +45,8 @@ test('The build stages every file the spec names and counts what it generates', 
   assert.equal(summary.folders, 13);
   assert.equal(summary.categories, 27);
   assert.equal(summary.grandDoctrines, 15);
-  assert.equal(summary.subdoctrines, 37, '36 plus the hidden special-forces subdoctrine');
-  assert.equal(summary.tracks, 11, '4 land, 4 naval, 2 air and the hidden track');
+  assert.equal(summary.subdoctrines, 36);
+  assert.equal(summary.tracks, 10, '4 land, 4 naval and 2 air');
   for (const rel of [...techFiles, 'common/technologies/zin_gates.txt', 'common/technology_tags/zin_technology_tags.txt', 'common/ai_focuses/zin_ai_focuses.txt', 'common/technology_sharing/zin_tech_sharing.txt', 'common/scripted_triggers/zin_technologies.txt', 'common/scripted_effects/zin_naval_air.txt', ...Object.values(DOCTRINE_FILES), 'localisation/english/zin_technologies_l_english.yml', 'docs/design/technology/layout.json', 'docs/design/technology/start_packages.json']) assert(staged.files.has(rel), rel);
 });
 
@@ -300,28 +300,28 @@ test('Doctrine counts: 10 land, 3 naval and 2 air grand doctrines, 4 land and 4 
   const byFolder = f => d.grand.filter(g => g.folder === f).length;
   assert.deepEqual([byFolder('land'), byFolder('naval'), byFolder('air')], [10, 3, 2]);
   const tracks = f => d.tracks.filter(t => t.folder === f).length;
-  assert.deepEqual([tracks('land'), tracks('naval'), tracks('air'), tracks('special_forces')], [4, 4, 2, 1]);
+  assert.deepEqual([tracks('land'), tracks('naval'), tracks('air'), tracks('special_forces')], [4, 4, 2, 0]);
   const subs = f => d.subs.filter(s => s.folder === f).length;
   assert.deepEqual([subs('land'), subs('naval'), subs('air')], [20, 12, 4]);
-  for (const s of [...d.subs, d.hidden]) assert.equal(s.rewards.length, 3, s.key);
+  for (const s of d.subs) assert.equal(s.rewards.length, 3, s.key);
   for (const g of d.grand) assert.equal(g.milestones.length, g.tracks.length, `${g.key} milestones`);
   const text = file(DOCTRINE_FILES.grand);
   assert.equal([...text.matchAll(/^zin_gd_[a-z_]+ = \{$/gm)].length, 15);
-  for (const f of ['land', 'naval', 'air', 'special_forces']) assert(parse(scriptText(staged.files.get(DOCTRINE_FILES[f]))).length > 0, `${f} subdoctrine file has a definition`);
+  for (const f of ['land', 'naval', 'air']) assert(parse(scriptText(staged.files.get(DOCTRINE_FILES[f]))).length > 0, `${f} subdoctrine file has a definition`);
+  // the engine draws a tab for every folder, so there is no reserve special-forces folder and its replaced path stays empty
+  assert.deepEqual(d.folders.map(f => f.key), ['land', 'naval', 'air']);
+  assert(!staged.files.has('common/doctrines/subdoctrines/special_forces/zin_doctrines.txt'));
 });
 
 test('Doctrine objects resolve: tracks, folders, subdoctrine tracks, XOR pairs, and the third reward needs 150 mastery', () => {
   const d = model.doctrines, tracks = new Set(d.tracks.map(t => t.key));
   for (const g of d.grand) for (const t of g.tracks) assert(tracks.has(t), `${g.key}: ${t}`);
   for (const s of d.subs) assert(d.grand.some(g => g.tracks.includes(s.track)), `${s.key}: ${s.track} is in a grand doctrine`);
-  assert(tracks.has(d.hidden.track));
   const corsair = d.subs.find(s => s.key === 'zin_sub_corsair_packs'), cog = d.subs.find(s => s.key === 'zin_sub_cog_escorts');
   assert.deepEqual([corsair.xor, cog.xor], [['zin_sub_cog_escorts'], ['zin_sub_corsair_packs']]);
   const text = doctrineText();
-  assert.equal([...text.matchAll(/\n\t\t\tmastery = 150/g)].length, 37, 'one third reward per subdoctrine');
-  assert(/zin_track_hidden_special = \{[^]*?active = \{\s+always = no/.test(file(DOCTRINE_FILES.tracks)));
-  assert(/zin_sub_hidden_special_forces = \{[^]*?visible = \{\s+always = no/.test(file(DOCTRINE_FILES.special_forces)));
-  assert(/special_forces = \{\s+allowed = \{\s+always = no/.test(file(DOCTRINE_FILES.folders)));
+  assert.equal([...text.matchAll(/\n\t\t\tmastery = 150/g)].length, 36, 'one third reward per subdoctrine');
+  assert(!/^special_forces = \{/m.test(file(DOCTRINE_FILES.folders)));
   assert(/air = \{\s+allowed = \{\s+zin_rules_skies_present = yes/.test(file(DOCTRINE_FILES.folders)));
   assert(/zin_track_sea_lanes = \{[^]*?sub_units = \{ zin_ship_galley zin_ship_raider \}/.test(file(DOCTRINE_FILES.tracks)), 'sea lanes draw on galleys and raiders, not convoys');
 });
@@ -384,7 +384,7 @@ test('Every key has text: technologies, gates, folders, categories, doctrines, r
   for (const c of model.categories.keys()) assert(loc.get(c) && loc.get(`${c}_research`), c);
   const d = model.doctrines;
   for (const g of d.grand) assert(loc.get(g.key) && loc.get(`${g.key}_desc`), g.key);
-  for (const s of [...d.subs, d.hidden]) { assert(loc.get(s.key) && loc.get(`${s.key}_desc`), s.key); for (const r of s.rewards) assert(loc.get(`${s.key}_${r.key}`) && loc.get(`${s.key}_${r.key}_desc`), `${s.key}_${r.key}`); }
+  for (const s of d.subs) { assert(loc.get(s.key) && loc.get(`${s.key}_desc`), s.key); for (const r of s.rewards) assert(loc.get(`${s.key}_${r.key}`) && loc.get(`${s.key}_${r.key}_desc`), `${s.key}_${r.key}`); }
   for (const t of d.tracks) assert(loc.get(t.key), t.key);
   for (const y of Object.keys(model.bandCaptions)) assert(loc.get(`zin_techtree_year_${y}`), `year caption ${y}`);
   for (const rel of ['localisation/english/zin_technologies_l_english.yml', 'localisation/replace/zin_technologies_l_english.yml']) { const b = staged.files.get(rel); assert.deepEqual([...b.subarray(0, 3)], [0xef, 0xbb, 0xbf], `${rel} BOM`); assert(b.toString('utf8').startsWith('﻿l_english:')); }

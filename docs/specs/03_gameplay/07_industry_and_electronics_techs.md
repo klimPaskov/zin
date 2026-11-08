@@ -417,7 +417,6 @@ This spec is written against [01_warfare.md](01_warfare.md) §11 and §15, the e
 | 9 | Interface spec ([02_full_ui_reskin.md](../07_interface/02_full_ui_reskin.md) §4.7, "the file owned by the warfare spec") | `countrytechtreeview.gui` is owned by `technologies.mjs` (§5.8) |
 | 10 | Warfare §11 intro | Cost rule, band table and the `who` syntax are this spec's §3; warfare's `Who` column maps to `allow_branch` as §3.2 says |
 | 11 | Asset inventory WE-024 | Icon count is 82 for the civilian folders (54 before K51, 67 before K58; the full list of 279 technologies and the development sprites is `docs/plans/zin-art/tech_icon_list.json`) (not about 40), plus none for the seven gates (they have no folder) |
-| 12 | Warfare §12.3 (special forces folder) | The hidden `zin_sub_hidden_special_forces` needs a `track` that exists; see [09_naval_air_doctrines.md](09_naval_air_doctrines.md) §9 |
 
 ## Implementation
 

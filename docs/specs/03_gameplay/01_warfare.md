@@ -733,7 +733,7 @@ The equipment rows are in section 3 and the sub-unit rows in sections 4.1 and 4.
 
 ### 12. Doctrines
 
-ZIN uses the doctrine system of grand doctrines, tracks and subdoctrines. All vanilla land, sea and air doctrines are replaced. The special forces subfolder holds one hidden ZIN subdoctrine, `zin_sub_hidden_special_forces` (`visible = { always = no }`), so the replaced folder is not empty (vanilla removal rule 3). Each grand doctrine has `available` and `visible` on the people (and country, for Velkhar and Zol).
+ZIN uses the doctrine system of grand doctrines, tracks and subdoctrines. All vanilla land, sea and air doctrines are replaced. ZIN defines no special-forces folder: the engine draws a tab for every folder, even one no realm may use, and the replaced special-forces subdoctrine path stays empty. Each grand doctrine has `available` and `visible` on the people (and country, for Velkhar and Zol).
 
 #### 12.1 Land tracks
 

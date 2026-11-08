@@ -32,7 +32,8 @@ const sizeOf = key => {
 export const doctrineTexture = key => `${DOCTRINE_DIR}/${key}.dds`;
 
 // Every sprite the doctrine window needs, in the order the cell map lists them.
-export function doctrineArtKeys(cells) { return cells.sheets.flatMap(s => s.keys); }
+// The keys that ship: every cell of every sheet except the retired ones, whose art stays on its sheet because the grid is fixed.
+export function doctrineArtKeys(cells) { const retired = new Set(cells.retired?.keys ?? []); return cells.sheets.flatMap(s => s.keys).filter(k => !retired.has(k)); }
 
 // Round medallion: the cut square keeps a circle of opaque pixels with a one-pixel antialiased edge; everything outside is clear.
 function roundMask(buf, w, h) {
@@ -83,7 +84,7 @@ export function twoFrames(buf, w, h) {
 export async function buildDoctrineArt(staged, { warn = () => {}, provenance } = {}) {
   const cells = JSON.parse(await readFile(CELLS_FILE, 'utf8'));
   const provLines = provenance ?? (await readFile(provenanceFile(), 'utf8')).split('\n').filter(Boolean).map(l => JSON.parse(l));
-  const shipped = new Set(), manifest = [], sources = new Map();
+  const shipped = new Set(), manifest = [], sources = new Map(), retired = new Set(cells.retired?.keys ?? []);
   for (const sheet of cells.sheets) {
     const rel = `doctrines/${sheet.sheet}.png`;
     let bytes;
@@ -94,6 +95,7 @@ export async function buildDoctrineArt(staged, { warn = () => {}, provenance } =
     const pieces = await cutSheet(tmp, sheet);
     sources.set(`doctrines/${sheet.sheet}.png`, { bytes, sha: acc.sha, id: acc.id });
     for (const p0 of pieces) {
+      if (retired.has(p0.key)) continue;
       // A folder tab is a two-frame sprite as in vanilla (frame 1 the selected tab, frame 2 the others): the engine draws frame 2 of every
       // unselected tab, which on a one-frame texture is its plain right half. Both frames are the tab's own art.
       const p = p0.key.endsWith('_tab') ? { ...p0, buf: twoFrames(p0.buf, p0.w, p0.h), w: p0.w * 2 } : p0;

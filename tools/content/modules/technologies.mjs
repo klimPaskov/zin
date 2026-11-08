@@ -1,7 +1,7 @@
 // Technologies, doctrines and research sharing (vanilla removal stage 2).
 // Specs: docs/specs/03_gameplay/07_industry_and_electronics_techs.md (the civilian tree, folders, categories, layout rules,
 // gates, AI focuses), 01_warfare.md sections 11 to 13 (the warfare tree, land doctrines, start packages), 09_naval_air_doctrines.md
-// (naval and air doctrines, the hidden special-forces doctrine), 03_diplomacy_and_factions.md (research sharing).
+// (naval and air doctrines), 03_diplomacy_and_factions.md (research sharing).
 // Data: tools/content/data/technologies*.json. Integration note: docs/design/stage2/technologies.md.
 //
 //   await buildTechnologies(staged, { countries, assignment?, externalSharing? })
@@ -40,7 +40,7 @@ export const FOLDER_FILES = {
 };
 export const DOCTRINE_FILES = {
   folders: 'common/doctrines/folders/zin_doctrines.txt', grand: 'common/doctrines/grand_doctrines/zin_doctrines.txt', tracks: 'common/doctrines/tracks/zin_doctrines.txt',
-  land: 'common/doctrines/subdoctrines/land/zin_doctrines.txt', naval: 'common/doctrines/subdoctrines/sea/zin_doctrines.txt', air: 'common/doctrines/subdoctrines/air/zin_doctrines.txt', special_forces: 'common/doctrines/subdoctrines/special_forces/zin_doctrines.txt',
+  land: 'common/doctrines/subdoctrines/land/zin_doctrines.txt', naval: 'common/doctrines/subdoctrines/sea/zin_doctrines.txt', air: 'common/doctrines/subdoctrines/air/zin_doctrines.txt',
 };
 // Unit stats the game reads inside a sub-unit or category block of a technology or doctrine. ap_attack (piercing) is absent on
 // purpose: no mortal technology or doctrine may lift a division's piercing toward the deathless armour (warfare section 5).
@@ -467,7 +467,7 @@ function prepareDoctrines(model, raw, P) {
     if (!(t.mastery.categories?.length || t.mastery.equipment?.length || t.mastery.subUnits?.length)) P(`${where}: no mastery source (the track would never gain mastery)`);
   }
   for (const f of d.folders) if (model.vanilla.doctrines.has(f.key) && !KEPT_DOCTRINE_FOLDERS.has(f.key)) P(`doctrine folder ${f.key} is a vanilla key`);
-  for (const o of [...d.tracks, ...d.grand, ...d.subs, d.hidden]) if (model.vanilla.doctrines.has(o.key)) P(`doctrine object ${o.key} is a vanilla key`);
+  for (const o of [...d.tracks, ...d.grand, ...d.subs]) if (model.vanilla.doctrines.has(o.key)) P(`doctrine object ${o.key} is a vanilla key`);
   const keys = new Set();
   const dupe = (k, where) => { if (keys.has(k)) P(`${where}: duplicate doctrine key ${k}`); keys.add(k); };
   const tracksUsed = new Map();
@@ -492,14 +492,13 @@ function prepareDoctrines(model, raw, P) {
     for (const f of ['availableRaw', 'visibleRaw']) if (g[f]) { try { parse(g[f]); } catch { P(`${where}: ${f} does not parse`); } }
   }
   const subKeys = new Set(d.subs.map(s => s.key));
-  for (const s of [...d.subs, d.hidden]) {
-    const hidden = s === d.hidden;
+  for (const s of d.subs) {
     const where = `subdoctrine ${s.key}`;
     dupe(s.key, where);
     if (!trackKeys.has(s.track)) P(`${where}: unknown track ${s.track} (the doctrine screen breaks)`);
     const tr = d.tracks.find(x => x.key === s.track);
     s.folder = tr?.folder;
-    if (!hidden && !d.grand.some(g => g.tracks.includes(s.track))) P(`${where}: track ${s.track} is in no grand doctrine`);
+    if (!d.grand.some(g => g.tracks.includes(s.track))) P(`${where}: track ${s.track} is in no grand doctrine`);
     if (!s.name || !s.desc) P(`${where}: name and desc required`);
     if (s.rewards.length !== 3) P(`${where}: ${s.rewards.length} rewards, three are required`);
     checkEffects(s.act, where);
@@ -514,7 +513,7 @@ function prepareDoctrines(model, raw, P) {
     pr.forEach(P);
     s.xpType = xpOf[s.folder] ?? 'army';
   }
-  for (const t of d.tracks) if (!tracksUsed.get(t.key) && t.key !== 'zin_track_hidden_special') P(`track ${t.key} is in no grand doctrine`);
+  for (const t of d.tracks) if (!tracksUsed.get(t.key) ) P(`track ${t.key} is in no grand doctrine`);
   model.doctrines = d;
 }
 
@@ -872,16 +871,12 @@ function grandDoctrines(model) {
 }
 
 function subdoctrines(model, folder) {
-  const d = model.doctrines, subs = folder === 'special_forces' ? [d.hidden] : d.subs.filter(s => s.folder === folder);
+  const subs = model.doctrines.subs.filter(s => s.folder === folder);
   const L = [HEADER, `# ${folder} subdoctrines with three rewards each; the third reward needs 150 mastery.`];
   for (const s of subs) {
-    const hidden = s === d.hidden;
     L.push(`${s.key} = {`, `\ttrack = ${s.track}`, `\tname = ${s.key}`, `\tdescription = ${s.key}_desc`, `\ticon = GFX_${s.key}_medium`, '\txp_cost = 100', `\txp_type = ${s.xpType}`);
-    if (hidden) L.push('\tavailable = {', '\t\talways = no', '\t}', '\tvisible = {', '\t\talways = no', '\t}', '\tai_will_do = {', '\t\tbase = 0', '\t}');
-    else {
-      L.push('\tavailable = {', ...whoCondition(s.availClauses, model, 2), '\t}', '\tvisible = {', ...whoCondition(s.availClauses, model, 2), '\t}');
-      L.push(...homeAi({ homeAll: s.homeAll, homeClauses: s.homeClauses }, model, 1, 1, 10));
-    }
+    L.push('\tavailable = {', ...whoCondition(s.availClauses, model, 2), '\t}', '\tvisible = {', ...whoCondition(s.availClauses, model, 2), '\t}');
+    L.push(...homeAi({ homeAll: s.homeAll, homeClauses: s.homeClauses }, model, 1, 1, 10));
     if (s.xor?.length) L.push(`\txor = { ${s.xor.join(' ')} }`);
     L.push(...activationLines(s.act, 1));
     L.push('\trewards = {');
@@ -905,7 +900,7 @@ export function technologyIconKeys(model) { return model.techs.filter(t => !t.gr
 export function doctrineIconKeys(model) {
   const d = model.doctrines, keys = [];
   for (const g of d.grand) keys.push(`GFX_${g.key}_medium`);
-  for (const s of [...d.subs, d.hidden]) keys.push(`GFX_${s.key}_medium`);
+  for (const s of d.subs) keys.push(`GFX_${s.key}_medium`);
   for (const t of d.tracks) keys.push(`GFX_${t.key}_bg`, `GFX_${t.key}_icon`);
   for (const f of d.folders) keys.push(`GFX_zin_doctrine_${f.key}_ledger`, `GFX_zin_doctrine_${f.key}_tab`, `GFX_zin_doctrine_decor_${f.key}`);
   return keys.sort();
@@ -924,7 +919,7 @@ async function localisation(staged, model) {
   for (const f of d.folders) { set(`zin_doctrine_folder_${f.key}`, f.name); set(`zin_doctrine_folder_${f.key}_desc`, f.desc); }
   for (const t of d.tracks) { set(t.key, t.name); }
   for (const g of d.grand) { set(g.key, g.name); set(`${g.key}_desc`, g.desc); }
-  for (const s of [...d.subs, d.hidden]) { set(s.key, s.name); set(`${s.key}_desc`, s.desc); for (const r of s.rewards) { set(`${s.key}_${r.key}`, r.name); set(`${s.key}_${r.key}_desc`, r.desc); } }
+  for (const s of d.subs) { set(s.key, s.name); set(`${s.key}_desc`, s.desc); for (const r of s.rewards) { set(`${s.key}_${r.key}`, r.name); set(`${s.key}_${r.key}_desc`, r.desc); } }
   if (!model.externalSharing) {
     for (const g of model.sharing.groups) { set(`${g.id}_name`, g.name); set(`${g.id}_desc`, g.desc); }
     set(`${model.sharing.league.id}_name`, model.sharing.league.name); set(`${model.sharing.league.id}_desc`, model.sharing.league.desc);
@@ -965,7 +960,8 @@ export async function buildTechnologies(staged, ctx) {
   staged.text(DOCTRINE_FILES.folders, doctrineFolders(model));
   staged.text(DOCTRINE_FILES.tracks, doctrineTracks(model));
   staged.text(DOCTRINE_FILES.grand, grandDoctrines(model));
-  for (const f of ['land', 'naval', 'air', 'special_forces']) staged.text(DOCTRINE_FILES[f], subdoctrines(model, f));
+  // One subdoctrine file per folder ZIN defines; the engine draws a tab for every folder, so there is no reserve folder.
+  for (const f of model.doctrines.folders) staged.text(DOCTRINE_FILES[f.key], subdoctrines(model, f.key));
   // sprites
   // Technology art (modules/technology_art.mjs): an accepted sheet ships its own DDS per sprite; any other sprite keeps the unknown icon.
   const techCells = await loadTechnologyArtCells();
@@ -987,7 +983,7 @@ export async function buildTechnologies(staged, ctx) {
   const dEntries = [];
   const d = model.doctrines;
   for (const g of d.grand) dEntries.push([`GFX_${g.key}_medium`, doctrineTex(g.key)]);
-  for (const s of [...d.subs, d.hidden]) dEntries.push([`GFX_${s.key}_medium`, doctrineTex(s.key)]);
+  for (const s of d.subs) dEntries.push([`GFX_${s.key}_medium`, doctrineTex(s.key)]);
   // Each track lies on its own pale ink leaf in one Chronicle frame (data/ui/military_ui.json pictures, built by modules/ui_military.mjs);
   // a track with no leaf takes the plain Chronicle track plate of modules/ui_research.mjs.
   const trackLeaf = key => { const leaf = `gfx/interface/zin/windows/doctrine_track_${key.replace(/^zin_track_/, '')}.dds`; return WINDOW_PICTURES.has(leaf) ? leaf : 'gfx/interface/zin/research/doctrine_track_plate.dds'; };
@@ -1007,6 +1003,6 @@ export async function buildTechnologies(staged, ctx) {
   await writeDevelopment(staged, model, starts);
   return {
     technologies: model.techs.length, gates: model.gates.length, folders: model.folders.size, categories: model.categories.size,
-    grandDoctrines: d.grand.length, subdoctrines: d.subs.length + 1, tracks: d.tracks.length, sharingGroups: model.externalSharing ? model.externalSharing.length : model.sharing.groups.length + 1, packages: Object.keys(packages).length, localisationKeys: loc.keys,
+    grandDoctrines: d.grand.length, subdoctrines: d.subs.length, tracks: d.tracks.length, sharingGroups: model.externalSharing ? model.externalSharing.length : model.sharing.groups.length + 1, packages: Object.keys(packages).length, localisationKeys: loc.keys,
   };
 }

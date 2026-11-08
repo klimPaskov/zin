@@ -197,7 +197,7 @@ The folders, grand doctrines, tracks and subdoctrines are the engine's. Each gra
 
 **One vanilla assumption is corrected.** Warfare §12.4 names the fourth naval track `zin_track_sea_lanes` (convoy). A track's mastery comes from sub-units' manpower, and convoys are equipment with no crew, so a convoy track would never gain mastery. Here the sea lanes track draws on the galleys and raiders that escort and raid (`sub_units = { zin_ship_galley zin_ship_raider }`, multiplier 1.5), which also earns mission mastery from escort (0.2) and raiding (0.3).
 
-**Folders.** `common/doctrines/folders/zin_doctrines.txt` keeps the engine's four folder keys (`land`, `naval`, `air`, `special_forces`): `naval` named "Sea Doctrine" with the tab and ledger art of the interface spec; `air` named "Doctrine of the Winged", `allowed = { zin_rules_skies_present }`; `special_forces` has `allowed = { always = no }`. No folder has a DLC condition.
+**Folders.** `common/doctrines/folders/zin_doctrines.txt` defines three folders (`land`, `naval`, `air`): `naval` named "Sea Doctrine" with the tab and ledger art of the interface spec; `air` named "Doctrine of the Winged", `allowed = { zin_rules_skies_present }`. No folder has a DLC condition. There is no `special_forces` folder: the engine draws a tab for every folder even when its `allowed` is false, so the reserve folder showed an empty "Hidden Doctrine" tab in the Linux run of 8 November 2026.
 
 ### 6. Naval doctrines
 
@@ -311,7 +311,7 @@ Each row is a disposition row of `tools/content/data/vanilla/dispositions.json`;
 | --- | --- | --- | --- |
 | `common/doctrines/folders`, `/grand_doctrines`, `/tracks` | replace | `zin_doctrines.txt` (naval and air parts) | `warfare/doctrines.json` `naval`, `air` |
 | `common/doctrines/subdoctrines/sea`, `/air` | replace | `zin_sea_subdoctrines.txt` (12), `zin_air_subdoctrines.txt` (4) | same |
-| `common/doctrines/subdoctrines/special_forces` | replace | `zin_special_forces.txt`: one hidden subdoctrine (see below) | same |
+| `common/doctrines/subdoctrines/special_forces` | replace | no file: the replaced path stays empty, so no vanilla special-forces subdoctrine loads | same |
 | `common/units/equipment/modules` | replace | `zin_ship_modules.txt` (16) | `warfare/naval.json` `modules` |
 | `common/units/equipment/upgrades` | replace | `zin_upgrades.txt` (the five of §2.4 plus warfare's) | `warfare/naval.json` `upgrades` |
 | `common/units/equipment` (hulls, convoy) | replace | `zin_equipment_naval.txt`, `zin_equipment_air.txt`, `zin_equipment_granted.txt` | `warfare/equipment.json` |
@@ -322,7 +322,6 @@ Each row is a disposition row of `tools/content/data/vanilla/dispositions.json`;
 | `interface/zin_doctrines.gfx` | add | The 16 subdoctrine icons, the 5 grand doctrine icons, the 6 track backgrounds, the reward strips (`reward_gfx`) | doctrines data |
 | `localisation/english/zin_naval_air_l_english.yml` | add | All text of this spec | — |
 
-**The hidden special-forces subdoctrine.** The special-forces folder must not be empty (vanilla removal rule 3), so `zin_sub_hidden_special_forces` exists. It needs a `track` that exists and a folder that accepts it: it names `zin_track_hidden_special` (defined in `tracks/zin_doctrines.txt`, `active = { always = no }`, no mastery sources) and has `visible = { always = no }`, `available = { always = no }`, `xp_type = army`, three empty-named rewards that carry no modifier. The `special_forces` folder has `allowed = { always = no }`. The Linux run checks the doctrine screen opens with no error line. (Warfare §12 and the inventory row WE-036 name the subdoctrine but not its track; this closes it.)
 
 **Cross-checks for warfare** (changes the integrator applies):
 
@@ -334,7 +333,6 @@ Each row is a disposition row of `tools/content/data/vanilla/dispositions.json`;
 | 4 | §11.6 Galleys and Warships | Technology rows match §2.3's gate column; `zin_tech_harbour_works` lists `zin_mod_lookouts`, `zin_tech_boarding_parties` lists `zin_mod_boarding_party` |
 | 5 | §3 equipment | The four hull archetypes carry `interface_category`, `alias`, `year`, `is_archetype`, `priority` and the §2.4 `upgrades`; hull archetypes are listed in `script_enum_equipment_bonus_type` (warfare acceptance 16) so that `equipment_bonus` blocks and the workshops of [08_institutions.md](08_institutions.md) §9 can name them |
 | 6 | §13.3 packages | Add the subdoctrine column of §8 to `start_packages.json` |
-| 7 | §12.3 and WE-036 | Adopt the hidden track `zin_track_hidden_special` (§9) |
 | 8 | §6.3 dragons | `zin_war_grant_dragons` also calls `zin_inst_air_start` (below) when the receiver has no air grand doctrine |
 | 9 | §8 skies | The two triggers `zin_rules_skies_present` and `zin_rules_skies_beasts` replace ad hoc `has_game_rule` tests everywhere |
 
@@ -384,7 +382,6 @@ All files are written by `tools/content/modules/warfare.mjs` from `tools/content
 | --- | --- | --- |
 | `doctrines.json` | `naval` | Three grand doctrines, four tracks, twelve subdoctrines, milestones, mastery |
 | `doctrines.json` | `air` | Two grand doctrines, two tracks, four subdoctrines, milestones, mastery |
-| `doctrines.json` | `special_forces` | The hidden track, subdoctrine and folder |
 | `naval.json` | `modules`, `upgrades`, `slots`, `defaults` | §2 |
 | `naval.json` | `ai`, `designs`, `graphics` | §10, §9 |
 | `air.json` | `units`, `missions`, `eyries` | §4 |
@@ -412,7 +409,7 @@ Both files: `common/scripted_effects/zin_naval_air.txt`, `common/scripted_trigge
 ### Crash risks
 
 - A track named by a grand doctrine but undefined, or a milestone count that differs from the track count, breaks the doctrine screen. The module checks both.
-- A subdoctrine whose `track` does not exist crashes the screen (the hidden special-forces track, §9).
+- A subdoctrine whose `track` does not exist crashes the screen.
 - A mastery source that is not a defined equipment type, sub-unit or category silently yields no mastery; the module checks that every source exists and has manpower.
 - A module category not named in any hull slot hides the module; a hull slot naming a missing category hides the slot. The module checks both ways.
 - A taskforce composition naming a vanilla ship type (`destroyer`, `battleship`) leaves the AI with nothing to build; the module checks every name is a ZIN sub-unit of type ship.
@@ -459,8 +456,7 @@ All proceed on the labelled proposal; the owner's answers go to [OPEN_QUESTIONS.
 | `zin_propulsion`, `zin_armament`, `zin_protection`, `zin_crew` | module category | equipment | The four module categories | this spec | 01_warfare |
 | `zin_track_galleys`, `zin_track_warships`, `zin_track_raiders`, `zin_track_sea_lanes` | doctrine track | country | The four naval tracks (the first three and the fourth as warfare names them) | this spec | 01_warfare |
 | `zin_track_dragons`, `zin_track_griffins` | doctrine track | country | The air tracks (named in warfare §12.4) | this spec | 01_warfare |
-| `zin_track_hidden_special` | doctrine track | country | The hidden track of the special-forces folder | this spec | 01_warfare |
-| `zin_sub_<key>` (the twelve naval and four air of §6.3, §7.3, and `zin_sub_hidden_special_forces`) | subdoctrine | country | Subdoctrines (the land ones are warfare's) | this spec | 01_warfare |
+| `zin_sub_<key>` (the twelve naval and four air of §6.3, §7.3) | subdoctrine | country | Subdoctrines (the land ones are warfare's) | this spec | 01_warfare |
 | `zin_strike_force`, `zin_patrol_squadron`, `zin_coast_guard`, `zin_convoy_escort`, `zin_raider_pack`, `zin_landing_cover` | AI task force | country | Naval AI task forces | this spec | 01_warfare |
 | `zin_dominance_fleet`, `zin_raiding_fleet`, `zin_escort_fleet`, `zin_landing_fleet` | AI fleet | country | Naval AI fleets | this spec | 01_warfare |
 | `zin_inst_air_start` | scripted effect | country | Sets the first air doctrine for a first dragon grant | this spec | 01_warfare, 04_magic_and_world_systems |

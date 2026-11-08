@@ -17,7 +17,7 @@ const doctrines = JSON.parse(readFileSync(path.join(here, 'data/technologies_doc
 // The sprite set the doctrine art cuts (technologies.mjs): medium icons, track icons, folder ledger, tab and decor. The track
 // backgrounds are the one Chronicle track plate of modules/ui_research.mjs, not doctrine art.
 function expectedKeys(d) {
-  const keys = [...d.grand.map(g => g.key), ...d.subs.map(s => s.key), d.hidden.key];
+  const keys = [...d.grand.map(g => g.key), ...d.subs.map(s => s.key)];
   for (const t of d.tracks) keys.push(`${t.key}_icon`);
   for (const f of d.folders) keys.push(`${f.key}_ledger`, `${f.key}_tab`, `decor_${f.key}`);
   return keys;
@@ -28,7 +28,7 @@ test('the cell map names every doctrine sprite exactly once', async () => {
   const keys = doctrineArtKeys(cells);
   assert.equal(new Set(keys).size, keys.length, 'a key appears twice in the cell map');
   assert.deepEqual([...keys].sort(), [...expectedKeys(doctrines)].sort());
-  assert.equal(keys.length, 75);
+  assert.equal(keys.length, 70, 'the five cells of the retired special-forces folder stay on their sheets but do not ship');
 });
 
 test('the cell map sheet counts match their key lists', async () => {
