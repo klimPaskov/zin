@@ -78,11 +78,11 @@ export const CALL_PATHS = Object.freeze({ picture: '.tmp/drawing_surface/create_
  */
 export const EDGE = Object.freeze({ wanted: { mode: 'wall', polarPx: 0, wallTerrain: 'auto' }, fallback: { mode: 'none' } });
 /**
- * The installed HOI4 Agent Tools release the map write targets (runtime-v4100 on 6 November 2026). From 4.10.0 (ZR-27,
+ * The installed HOI4 Agent Tools release the map write targets (runtime-v4111 on 8 November 2026). From 4.10.0 (ZR-27,
  * ZR-28) the call raises the painted ranges into the relief (RELIEF), keeps every drawn lake one province (LAKE_AREA)
  * and paints the impassable areas as `impassable_mountain` (IMPASSABLE_AREAS); before it the schema refuses all three.
  */
-export const TOOL = Object.freeze({ release: '4.10.0' });
+export const TOOL = Object.freeze({ release: '4.11.1', saddleHeld: '4.11.1' });
 export const toolAtLeast = v => { const a = TOOL.release.split('.').map(Number), b = v.split('.').map(Number); for (let k = 0; k < 3; k++) if (a[k] !== b[k]) return a[k] > b[k]; return true; };
 /** Painted relief (M4): the drawn mountain, hills and volcano classes raised into the height map, slopes blurred over
  * falloffPx so they read natural; the tool's peaks (mountain 0.82, hills 0.27, volcano 0.9, impassable 0.95). */
@@ -1742,8 +1742,9 @@ function straightOwners(r, owner, doc) {
  * Passes through painted mountains (M4): those whose disc (their width, else the tool's GEO.toolPassWidth) is at least
  * GEO.paintedPassShare drawn mountain or volcano. The painted relief only ever raises the ground, so it would fill the
  * saddle back to the painted crest and the write stops on a pass no lower than the crest either side
- * (MAP_PASS_NOT_LOWER); such a pass cuts a deeper saddle (writeMapGeography) and the picture paints a notch of hills
- * GEO.passNotchWidths pass widths round it, the gap a road takes through the drawn range.
+ * (MAP_PASS_NOT_LOWER); such a pass cuts a deeper saddle (writeMapGeography), and before TOOL.saddleHeld (the release
+ * that holds the painted relief to each pass saddle) the picture paints a notch of hills GEO.passNotchWidths pass widths
+ * round it.
  */
 export function paintedPasses(cls, passes, w = W, h = H) {
   const high = new Set(CLASSES.filter(c => ['mountain', 'volcano'].includes(KIND_OF_CLASS[c.id]?.kind)).map(c => c.code));
@@ -1769,13 +1770,13 @@ export function notchPasses(kinds, cls, passes, w = W, h = H) {
   return px;
 }
 /** The create_world picture (one paletteKinds colour per pixel), its palette record and the base call, from a class
- * raster; the impassable areas are painted when the installed tool takes them, and with the painted relief the passes
- * through painted mountains are notched. Returns the pixels per kind. */
+ * raster; the impassable areas are painted when the installed tool takes them, and while the painted relief fills pass
+ * saddles the passes through painted mountains are notched. Returns the pixels per kind. */
 export async function writePicture(cls, zones, outDir = DEFAULTS.out, passes = mapPasses()) {
   const { default: sharp } = await import('sharp');
   const impassable = toolAtLeast('4.10.0') ? impassableMask(cls, zones, W, H, IMPASSABLE_AREAS, impassablePoints()) : null;
   const kinds = kindRaster(cls, W, H, impassable);
-  if (toolAtLeast('4.10.0')) notchPasses(kinds, cls, passes);
+  if (toolAtLeast('4.10.0') && !toolAtLeast(TOOL.saddleHeld)) notchPasses(kinds, cls, passes);
   const rgb = Buffer.alloc(W * H * 3), kindCount = {};
   for (let i = 0; i < kinds.length; i++) { const c = KINDS[kinds[i]]; rgb[i * 3] = c.color.r; rgb[i * 3 + 1] = c.color.g; rgb[i * 3 + 2] = c.color.b; kindCount[c.kind] = (kindCount[c.kind] ?? 0) + 1; }
   await sharp(rgb, { raw: { width: W, height: H, channels: 3 } }).png({ compressionLevel: 9 }).toFile(path.join(outDir, 'create_world_input.png'));
