@@ -70,8 +70,9 @@ export async function makeMod(dest) {
   ship(`${model}/zin_test_unit_normal.dds`, ddsOf(1024, 1024, 25));
   put(dest, 'localisation/english/zin_test_l_english.yml', yml([['ZIN_TEST_BUTTON', 'Open'], ['ZIN_TEST_TEXT', 'A line of text'], ['zin_test.1.t', 'First'], ['zin_test.1.a', 'Go on'], ['zin_test.2.t', 'Second'], ['zin_test.2.a', 'End']]));
 
-  // Sources, provenance and the module manifest.
-  const sources = [['icons/icons-test-01.png', [10, 20, 30]], ['events/one.png', [40, 50, 60]], ['events/two.png', [70, 80, 90]], ['portraits/portraits-men.png', [100, 110, 120]], ['flags/flags-sheet-01.png', [130, 140, 150]]];
+  // Sources, provenance and the module manifest. The generic portraits have no manifest line: the `portrait_generic` rule
+  // (data/assets/families.json) maps gfx/leaders/zin/<people>_<sex>_<n>.dds to art/source/portraits/v5/legacy/<people>_<sex>_<n>.png.
+  const sources = [['icons/icons-test-01.png', [10, 20, 30]], ['events/one.png', [40, 50, 60]], ['events/two.png', [70, 80, 90]], ['portraits/v5/legacy/men_male_1.png', [100, 110, 120]], ['portraits/v5/legacy/men_male_2.png', [105, 115, 125]], ['flags/flags-sheet-01.png', [130, 140, 150]]];
   const lines = [], shaOf = new Map();
   for (const [rel, [r, g, b]] of sources) {
     const bytes = await png(r, g, b), sha = sha256(bytes), id = path.basename(rel, '.png');
