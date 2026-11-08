@@ -86,11 +86,35 @@ export const DECISIONS = {
   Tsh: { reading: true, basis: 'Three letters, likely a partial reading; the owner reads it first.' },
 };
 const READING = /\.\.\.|…/u;
+/** Drawn labels that are common words: "east end of the Mirolon Mountains" is not the drawn The End of the Magical Lands, nor "Loron Mountains" the Dead Lands sheet's bare Mountains. */
+const NOT_SEATS = new Set(['The End', 'Mountains']);
 /** Drawn names the owner renamed (19 October 2026): a K94 place written with the new name seats on the drawn label. */
 export const ALIASES = Object.freeze({ 'Sunhot Grasslands': 'Sun Grasslands', 'Sunhot Desert': 'Sun Desert' });
 
 const norm = s => (s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/gu, '').toLowerCase().replace(/^the\s+/u, '').replace(/[^a-z' ]/gu, '').trim();
 const keyOf = name => norm(name).replace(/'/gu, '').replace(/\s+/gu, '_');
+const realmText = r => norm([r.name, r.subRegion, r.extent, r.storyRole, r.governmentNote, r.capital?.name, r.capital?.why, ...(r.formerLabels ?? [])].join(' | '));
+
+/**
+ * The realm a named drawn region belongs to (K96, map rebuild M11): the roster realm of its name, the addition seated on
+ * it or made from it, else DECISIONS or the roster realm whose text names it. `g` is a row of drawn_regions.json.
+ * Returns { tags, outcome }: tags empty when the region has no realm (a reading, a wild land, the Dead Lands, undecided).
+ */
+export function regionRealms(g, realms, additions = []) {
+  const tags = new Set();
+  if (g.realmByName) tags.add(g.realmByName);
+  for (const a of additions) if (a.capital?.drawnRegion === g.name || a.source?.drawnRegion === g.name) tags.add(a.tag);
+  if (tags.size) return { tags: [...tags], outcome: g.realmByName ? 'named realm' : 'addition' };
+  const d = DECISIONS[g.name];
+  if (READING.test(g.name) || d?.reading) return { tags: [], outcome: 'reading' };
+  if (d?.keep) return { tags: [d.keep], outcome: 'realm keeps it' };
+  if (d?.holder) return { tags: g.holder ? [g.holder] : [], outcome: 'holder keeps it' };
+  if (d?.wild) return { tags: [], outcome: 'wild land' };
+  if (d?.dead) return { tags: [], outcome: 'no realm' };
+  const textOwner = realms.find(r => realmText(r).includes(norm(g.name)));
+  if (textOwner) return { tags: [textOwner.tag], outcome: 'realm keeps it' };
+  return { tags: [], outcome: 'undecided' };
+}
 
 /** K94's entries: [{ name, dagger, kind, people, place, states, behaviour, overlordTag, region }]. */
 export function parseCreatureRealms(text = readFileSync(CREATURES, 'utf8')) {
@@ -137,14 +161,16 @@ export function rosterAdditions({ roster = JSON.parse(readFileSync(ROSTER, 'utf8
   const realms = roster.realms, byTag = new Map(realms.map(r => [r.tag, r]));
   const ctx = buildContext(loadNamingData());
   const named = regions.filter(r => r.name && LAND_KINDS.has(r.kind));
-  const labelIndex = named.filter(r => r.areaPx > 0).sort((a, b) => b.name.length - a.name.length);
+  // a partly read label ("... Forest") or a common word ("The End") names no place a K94 realm's text means
+  const seats = r => !READING.test(r.name) && !NOT_SEATS.has(r.name);
+  const labelIndex = named.filter(r => r.areaPx > 0 && seats(r)).sort((a, b) => b.name.length - a.name.length);
   // a K94 realm: the drawn region of its own name, else the longest drawn region name (or its rename) its place contains
   const names = r => [r.name, ALIASES[r.name]].filter(Boolean).map(norm);
   // a name inside a place as whole words (Dum is not in Dumgil; normalised names hold only letters, spaces and apostrophes)
   const within = (place, n) => n.length > 2 && ` ${norm(place).replace(/[^a-z' ]/gu, ' ')} `.includes(` ${n} `);
   const seatOf = (name, place) => labelIndex.find(r => norm(r.name) === norm(name)) ?? labelIndex.find(r => place && names(r).some(n => within(place, n))) ?? null;
   // failing a region: any drawn label (a range, an isle, a hill) the place names, as a point for M11 to seat from
-  const anyLabels = [...labels].filter(l => l.at).sort((a, b) => b.name.length - a.name.length);
+  const anyLabels = [...labels].filter(l => l.at && seats(l)).sort((a, b) => b.name.length - a.name.length);
   const pointOf = place => anyLabels.find(l => place && norm(l.name).length > 3 && within(place, norm(l.name))) ?? null;
   const taken = new Set(realms.map(r => r.tag));
   const tagFor = name => {
@@ -173,7 +199,6 @@ export function rosterAdditions({ roster = JSON.parse(readFileSync(ROSTER, 'utf8
     });
   }
   // 2. the drawn regions
-  const realmText = r => norm([r.name, r.subRegion, r.extent, r.storyRole, r.governmentNote, r.capital?.name, r.capital?.why, ...(r.formerLabels ?? [])].join(' | '));
   const k94Seats = new Set(rows.map(r => r.capital.drawnRegion).filter(Boolean));
   const decisions = [];
   for (const g of named.filter(r => !r.realmByName && r.areaPx >= MIN_REGION_PX)) {

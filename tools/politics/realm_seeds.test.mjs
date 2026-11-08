@@ -9,7 +9,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { validateCountries, validateSubjects, RULES } from './countries_validator.mjs';
 import { ringsOverlap, pointInRing, outlines, FRAME } from './geometry.mjs';
-import { buildRealmSeeds, landPredicate, createWorldCall, schemaCheck, formatSeeds, OUT, PLACE, WEIGHT, DEFAULT_TOOL, RETIRED_REALMS } from './realm_seeds.mjs';
+import { buildRealmSeeds, landPredicate, createWorldCall, schemaCheck, formatSeeds, OUT, PLACE, WEIGHT, DEFAULT_TOOL, RETIRED_REALMS, additionRealms, mapTags, DRAWN } from './realm_seeds.mjs';
 import { loadWorld, PATHS, ZIN } from './world_inputs.mjs';
 
 const pt = (x, y) => ({ x, y });
@@ -122,9 +122,9 @@ const report = JSON.parse(readFileSync(OUT.report, 'utf8'));
 const roster = JSON.parse(readFileSync(path.join(ZIN, PATHS.roster), 'utf8'));
 const drawingPresent = existsSync(path.join(ZIN, PATHS.drawing));
 
-test('the committed realm seeds cover the roster once, in the schema\'s shape, with weights in range', () => {
+test('the committed realm seeds cover the roster and its additions once, in the schema\'s shape, with weights in range', () => {
   const c = committed.countries;
-  const live = roster.realms.filter(r => !RETIRED_REALMS.has(r.tag));
+  const live = [...roster.realms.filter(r => !RETIRED_REALMS.has(r.tag)), ...additionRealms(roster)];
   assert.deepEqual(Object.keys(c).sort(), ['islands', 'realms', 'source', 'unowned']);
   assert.equal(c.realms.length, live.length);
   assert.deepEqual(c.realms.map(r => r.tag), live.map(r => r.tag));
@@ -132,7 +132,7 @@ test('the committed realm seeds cover the roster once, in the schema\'s shape, w
     assert.ok(r.weight >= WEIGHT.min && r.weight <= WEIGHT.max, `${r.tag} weight`);
     assert.equal(r.overlord, undefined);
   }
-  const v = validateCountries(c, { knownTags: new Set(roster.realms.map(r => r.tag)), minSeparationPx: PLACE.validatorMinSeparationPx });
+  const v = validateCountries(c, { knownTags: mapTags(roster), minSeparationPx: PLACE.validatorMinSeparationPx });
   assert.deepEqual(v.errors, []);
 });
 
@@ -162,10 +162,19 @@ test('the committed realm seeds keep Hirolon inside its ring and every point cle
 });
 
 test('the roster\'s subject relations are in the report and valid', () => {
-  const tagOf = new Map(roster.realms.map(r => [r.key, r.tag]));
-  const expected = roster.realms.filter(r => r.overlord).map(r => ({ tag: r.tag, overlord: tagOf.get(r.overlord) }));
+  const all = [...roster.realms, ...(roster.additions ?? [])], tagOf = new Map(all.map(r => [r.key, r.tag]));
+  const expected = all.filter(r => r.overlord && !RETIRED_REALMS.has(r.tag)).map(r => ({ tag: r.tag, overlord: tagOf.get(r.overlord) }));
   assert.deepEqual(report.subjects.relations.map(s => ({ tag: s.tag, overlord: s.overlord })), expected);
   assert.equal(report.subjects.validation.ok, true);
+});
+
+test('the realms hold their named drawn regions (map rebuild M11, K95 and K96)', () => {
+  const d = report.drawnRegions;
+  assert.ok(d, 'the report records the drawn-region shares');
+  assert.ok(d.heldShare >= DRAWN.heldShareFloor, `the realms hold ${d.heldShare} of the named drawn regions, under ${DRAWN.heldShareFloor}`);
+  // every addition stands on the map
+  const tags = new Set(committed.countries.realms.map(r => r.tag));
+  for (const a of roster.additions ?? []) assert.ok(tags.has(a.tag), `${a.tag} ${a.name} is not placed`);
 });
 
 test('the create_world call is the preview call with the committed countries', () => {
@@ -186,7 +195,7 @@ test('the create_world call validates against the tool\'s published map-operatio
 
 test('the committed realm seeds stand on the land the import reads', { skip: drawingPresent ? false : 'the private drawing is absent; the land check needs it' }, async () => {
   const world = await loadWorld({ drawing: true, marginPx: 0 });
-  const v = validateCountries(committed.countries, { isLand: landPredicate(world), knownTags: new Set(roster.realms.map(r => r.tag)), minSeparationPx: PLACE.validatorMinSeparationPx });
+  const v = validateCountries(committed.countries, { isLand: landPredicate(world), knownTags: mapTags(roster), minSeparationPx: PLACE.validatorMinSeparationPx });
   assert.deepEqual(v.errors, []);
 });
 

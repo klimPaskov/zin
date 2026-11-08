@@ -24,6 +24,8 @@ const ZIN = path.resolve(here, '../..');
 export const OUT = path.join(here, 'data/drawn_regions.json');
 export const OUT_MD = path.join(ZIN, 'docs/plans/owner_review_20261105/drawn_regions.md');
 const PRIVATE = path.join(ZIN, '.tmp/drawing_surface');
+/** The private mask: per world pixel the 1-based row of its named region (0 outside every named region). */
+export const MASK = path.join(PRIVATE, 'drawn_regions.u16');
 /** Drawn label kinds that name land a realm can hold (seas, rivers, ranges, settlements and sheet titles do not). */
 export const REGION_KINDS = Object.freeze(['region', 'land_region', 'island', 'islands', 'island_group', 'forest', 'desert', 'grassland', 'hills', 'uplands', 'swamp']);
 export const TUNING = Object.freeze({ labelReachPx: 8, minRegionPx: 64, minUnnamedPx: 1500 });
@@ -111,7 +113,7 @@ export function drawnRegions({ cls = readFileSync(path.join(PRIVATE, 'class.u8')
     const holder = top[0] && map.tags[top[0][0]] !== 'none' ? map.tags[top[0][0]] : null;
     const match = byName.get(norm(l.name));
     return {
-      name: l.name, kind: l.kind, reading: l.reading ?? null, sheet: l.sheet, label: l.at.map(Math.round),
+      name: l.name, kind: l.kind, reading: l.reading ?? null, sheet: l.sheet, label: l.at.map(Math.round), patch: regionOfLabel[k],
       areaPx: s.px, centroid: s.px ? [Math.round(s.sx / s.px), Math.round(s.sy / s.px)] : null, box: s.px ? s.box : null,
       outline: regionOfLabel[k] === null ? 'none: no land class at the label' : `${CLASSES[patches[regionOfLabel[k]].cls].id} patch of ${patches[regionOfLabel[k]].size} px${patches[regionOfLabel[k]].labels.length > 1 ? `, shared by ${patches[regionOfLabel[k]].labels.length} labels` : ''}, drawn on ${sheetIdx === 255 || sheetIdx === undefined ? 'the layout' : sheets[sheetIdx]?.id ?? `sheet ${sheetIdx}`}`,
       holder, holderName: holder ? nameOfTag.get(holder) ?? holder : null, holderShare: s.px && top[0] ? +(top[0][1] / s.px).toFixed(3) : 0,
@@ -139,7 +141,7 @@ export function drawnRegions({ cls = readFileSync(path.join(PRIVATE, 'class.u8')
     const top = [...ho].sort((a, b) => b[1] - a[1]), sheetIdx = [...sh].sort((a, b) => b[1] - a[1])[0][0];
     const holder = map.tags[top[0][0]] !== 'none' ? map.tags[top[0][0]] : null;
     unnamed.push({
-      name: null, kind: 'unnamed patch', reading: null, sheet: sheetIdx === 255 ? 'layout' : sheets[sheetIdx]?.id ?? `sheet ${sheetIdx}`, label: null,
+      name: null, kind: 'unnamed patch', reading: null, sheet: sheetIdx === 255 ? 'layout' : sheets[sheetIdx]?.id ?? `sheet ${sheetIdx}`, label: null, patch: id,
       areaPx: px, centroid: [Math.round(sx / px), Math.round(sy / px)], box,
       outline: `${CLASSES[c0].id} patch of ${px} px with no drawn label`,
       holder, holderName: holder ? nameOfTag.get(holder) ?? holder : null, holderShare: +(top[0][1] / px).toFixed(3),
@@ -152,7 +154,7 @@ export function drawnRegions({ cls = readFileSync(path.join(PRIVATE, 'class.u8')
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const { rows, region } = drawnRegions();
-  writeFileSync(path.join(PRIVATE, 'drawn_regions.u16'), Buffer.from(region.buffer));
+  writeFileSync(MASK, Buffer.from(region.buffer));
   const summary = { regions: rows.filter(r => r.name).length, unnamedPatches: rows.filter(r => !r.name).length, unnamedPx: rows.filter(r => !r.name).reduce((s, r) => s + r.areaPx, 0), withHolderByName: rows.filter(r => r.realmByName).length, heldByNamedRealm: rows.filter(r => r.realmByName && r.realmByName === r.holder).length, noRealmByName: rows.filter(r => r.name && !r.realmByName).length, tooSmall: rows.filter(r => r.tooSmall).length };
   writeFileSync(OUT, `${JSON.stringify({ note: 'The named drawn regions of the owner\'s drawing (map rebuild M11, K96), in world pixels on the 5,120 x 2,560 frame: each drawn label of a region kind, the land of its colour patch (bounded by colour edges, drawn rivers and brown ranges, the water; a patch with several labels shared by the nearest label), the realm holding most of it on the map in the mod, and the roster realm whose name or former label matches. tools/politics/drawn_regions.mjs; numbers and names only.', tuning: TUNING, kinds: REGION_KINDS, summary, regions: rows }, null, 1)}\n`);
   writeFileSync(OUT_MD, markdown(rows, summary));

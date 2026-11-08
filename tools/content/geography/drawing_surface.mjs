@@ -78,11 +78,13 @@ export const CALL_PATHS = Object.freeze({ picture: '.tmp/drawing_surface/create_
  */
 export const EDGE = Object.freeze({ wanted: { mode: 'wall', polarPx: 0, wallTerrain: 'auto' }, fallback: { mode: 'none' } });
 /**
- * The installed HOI4 Agent Tools release the map write targets (runtime-v4111 on 8 November 2026). From 4.10.0 (ZR-27,
+ * The installed HOI4 Agent Tools release the map write targets (runtime-v4120 on 8 November 2026). From 4.10.0 (ZR-27,
  * ZR-28) the call raises the painted ranges into the relief (RELIEF), keeps every drawn lake one province (LAKE_AREA)
  * and paints the impassable areas as `impassable_mountain` (IMPASSABLE_AREAS); before it the schema refuses all three.
+ * From 4.12.0 the world drops the base game's continents (CONTINENTS) and impassable land joins no continent or region
+ * across a wall or the seam.
  */
-export const TOOL = Object.freeze({ release: '4.11.1', saddleHeld: '4.11.1' });
+export const TOOL = Object.freeze({ release: '4.12.0', saddleHeld: '4.11.1', continentsDropped: '4.12.0' });
 export const toolAtLeast = v => { const a = TOOL.release.split('.').map(Number), b = v.split('.').map(Number); for (let k = 0; k < 3; k++) if (a[k] !== b[k]) return a[k] > b[k]; return true; };
 /** Painted relief (M4): the drawn mountain, hills and volcano classes raised into the height map, slopes blurred over
  * falloffPx so they read natural; the tool's peaks (mountain 0.82, hills 0.27, volcano 0.9, impassable 0.95). */
@@ -93,6 +95,8 @@ export const LAKE_AREA = 27000;
 /** The colour map's look (4.10.0): the calibrated profile, class colours varied by noise, hillshade and wetness as the base
  * game's are, instead of the legacy flat tint per kind (MAP_COLORMAP_RANGE). */
 export const LOOK = 'vanilla-temperate';
+/** The base game's continents (4.12.0): dropped, so the map lists only the continents the world generates. */
+export const CONTINENTS = 'drop';
 export const W = 5120, H = 2560;
 
 /** Lettering and seam detection (scan pixels of the 17,520 x 12,720 scan; see the header, step 2). */
@@ -1499,6 +1503,7 @@ export function paletteCall(edge = EDGE.wanted) {
         reference: { imagePath: CALL_PATHS.picture, palette: paletteKinds().map(k => ({ kind: k.kind, color: { ...k.color } })), paletteMatch: 'exact', fit: 'frame' },
         geographyPath: CALL_PATHS.geography,
         ...(toolAtLeast('4.10.0') ? { relief: { painted: { ...RELIEF.painted } }, partitionTuning: { lakeArea: LAKE_AREA }, look: LOOK } : {}),
+        ...(toolAtLeast(TOOL.continentsDropped) ? { inheritedContinents: CONTINENTS } : {}),
       }],
     },
   };

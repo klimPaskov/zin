@@ -38,7 +38,7 @@ Counts: 122 realms of K94 and 17 of the drawn regions (K96), 139 in all; the ros
 | HII | Hiimarhu | yeti | cold_lands | the Cold Mountains' north arc | to seat in M11 | 1 | H |  |
 | ORN | Oraunos | Tiruun | cold_lands | above Austklev | to seat in M11 | 1 | T |  |
 | DNT | Dountumm | Rundhrem | cold_lands | Hendair Hills | Hendair (723, 601) | 1 | V CLD | coldor |
-| SAE | Saenntarv | Selaar | cold_lands | Austklev's coast forest | ... Forest (415, 1564) | 1 | H |  |
+| SAE | Saenntarv | Selaar | cold_lands | Austklev's coast forest | to seat in M11 | 1 | H |  |
 | ULV | Ulvark | Ulvkarn | cold_lands | east Worlond Forest | Worlond Forest (1092, 846) | 1 | R |  |
 | GLM | Glimzit | goblins | cold_lands | western Coldor glens | Coldor (840, 558) | 1 | T |  |
 | HLG | Halgloch | Chalgwyn | cold_lands | the Cold Tarn | to seat in M11 | 1 | H |  |
@@ -68,7 +68,7 @@ Counts: 122 realms of K94 and 17 of the drawn regions (K96), 139 in all; the ros
 | NOQ | Noquis | Taxum | ember_lands | Unlo isle (Elzon's book of names) | Unlo (2953, 2306) | 1 | V PUV then X | puvulan |
 | ZHA | Zhavokh | Zhavesh | ember_lands | Vokh-Gul and Vokh-Ashkar | to seat in M11 | 2 | V PUV | puvulan |
 | KHR | Khrazael | Hoolshiin | ember_lands | Fornia isle | to seat in M11 | 1 | H |  |
-| KRT | Krittik | goblins | ember_lands | east end of the Mirolon Mountains | The End (3876, 1197) | 1 | R |  |
+| KRT | Krittik | goblins | ember_lands | east end of the Mirolon Mountains | Mirolon (3452, 2025) | 1 | R |  |
 | VNG | Vengaron | Venkir | ember_lands | Dolgarunon isle | to seat in M11 | 1 | R |  |
 | MOH | Mohelin | Gwyrrith | ember_lands | east edge of the Great Swamp (Hiravorn's keepers) | to seat in M11 | 1 | T |  |
 | ZHN | Zhen | arcanists | magical_lands | north foot of the Lozo Heights | to seat in M11 | 1 | T |  |
@@ -110,7 +110,7 @@ Counts: 122 realms of K94 and 17 of the drawn regions (K96), 139 in all; the ros
 | HLS | Hailasang | Nurioth | lands_of_the_sun | the Good Volcanoes | to seat in M11 | 1 | T |  |
 | ALN | Alangsol | Baazir | lands_of_the_sun | Sun Mountains | to seat in M11 | 1 | V GAA | gala |
 | YAI | Yailanga | Esiroth | lands_of_the_sun | western Sun Grasslands | Sunhot Grasslands (551, 2514) | 2 | R |  |
-| LAI | Laisura | Chorwyn | lands_of_the_sun | Hot Forest | ... Forest (415, 1564) | 1 | R |  |
+| LAI | Laisura | Chorwyn | lands_of_the_sun | Hot Forest | Hot Forest (469, 2523) | 1 | R |  |
 | ILM | Ilamola | Meqqar | lands_of_the_sun | Sun Lake Shallows | to seat in M11 | 1 | T |  |
 | STI | Sang Tilu | Streimai | lands_of_the_sun | Sang Tilu isle | to seat in M11 | 1 | T |  |
 | SUK | Sukro | Dunorar | lands_of_the_sun | Sukro Mountains | to seat in M11 | 1 | T |  |

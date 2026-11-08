@@ -51,14 +51,16 @@
 //                exclusions then have done their work and are not sent.
 // Output is in the tool's schema (points as { x, y }, no connectedMainland), validated by countries_validator.mjs
 // before anything is written; --schema checks the written create_world call against the tool's published schema.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { FRAME, pointInPolygons, circleRing, components, outlines, bandMask, fillRings, erodeBox, dilateBox, ringArea } from './geometry.mjs';
 import { loadWorld, toPx, ZONE_GRID, PATHS, ZIN, SURFACE_EDGE } from './world_inputs.mjs';
 import { validateCountries, validateSubjects, RULES } from './countries_validator.mjs';
-import { cellClasses, stepCost, growTerritories, tidy, onePiecePerLand, slitMask, cellOf, groundNoise, valueNoise, TERRAIN, BALANCE } from './realm_territory.mjs';
+import { cellClasses, stepCost, growTerritories, race, tidy, onePiecePerLand, slitMask, cellOf, valueNoise, TERRAIN, BALANCE } from './realm_territory.mjs';
 import { isLandClass as SURFACE_LAND, drawnLabelPoints, STRATEGIC_RANGES } from '../content/geography/drawing_surface.mjs';
+import { OUT as DRAWN_REGIONS, MASK as DRAWN_REGION_MASK } from './drawn_regions.mjs';
+import { regionRealms } from '../migrations/roster_additions.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const OUT = Object.freeze({ seeds: path.join(here, 'data/realm_seeds.json'), report: path.join(here, 'data/realm_seeds_report.json'), call: path.join(here, 'data/create_world_call.json') });
@@ -76,6 +78,7 @@ export const PLACE = Object.freeze({
   seedMaxFromCapitalPx: 320, // an old state projected farther than this from the realm's capital adds no seed
   seedMinLandPx: 400, // an old state adds a seed only on a model land of at least this many pixels (about one province)
   validatorMinSeparationPx: 12, // below this the validator warns that two realms' points may share a province
+  edgeInPx: 24, // an anchor on an area's or land's edge (ADDITION_ANCHORS side) stands this far inside it
   // a generated point keeps this far from the frame edge: clear of the map write's impassable wall at the east and west
   // seam (48 px, world_inputs.mjs SURFACE_EDGE; no city or capital in the wall) and a province's depth from the north
   // and south edges, where the drawn land runs off the frame
@@ -236,6 +239,64 @@ export const CAPITAL_ANCHORS = Object.freeze({
   LIG: { area: 'plain_sun_grasslands', basis: 'Eldoga, the largest valley of the eastern lowland and the Sun Grasslands.' },
   IHU: { feature: 'volcano_great', basis: 'Holang, the harbour of Hol under the Great Volcano.' },
   GOF: { area: 'forest_god', basis: 'The Keepers\' Glade in the God Forest south of Sun Lake.' },
+});
+
+// Seats of the roster additions (K94, map rebuild M11) whose place names no drawn region: the model feature, area, land
+// or drawn label their K94 place text names (docs/plans/owner_review_20261105/creature_realms.md). `extreme` takes the
+// range's vertex farthest that way, `side` an area's or land's edge that way (moved inward); every seat is a proposal.
+// An addition whose place names a drawn region is seated on it by tools/migrations/roster_additions.mjs.
+export const ADDITION_ANCHORS = Object.freeze({
+  VAE: { land: 'land_island_047', side: 'centre', basis: 'Dumgil isle (land_island_047).' },
+  LMK: { feature: 'range_wely_fair', t: 0.5, basis: 'The Wely and Fair ring (range_wely_fair).' },
+  NUH: { area: 'ice_lerenwaith', side: 'north', basis: 'The snows of Lerendor\'s North (ice_lerenwaith), north of Lerendor\'s own seed there.' },
+  NIM: { label: 'Mina', basis: 'Mina\'s ore hills: the drawn Mina.' },
+  KNO: { land: 'land_island_008', side: 'centre', basis: 'Deelor isle (land_island_008).' },
+  VST: { feature: 'range_icy_mountains', t: 0.6, offset: [24, 0], basis: 'Glacier valleys below the Icy crest, on its landward side (range_icy_mountains).' },
+  VRH: { area: 'ice_northern_cliffs', side: 'south', basis: 'The north snowfields toward the Roof Cliffs (ice_northern_cliffs), on their landward edge.' },
+  HII: { feature: 'range_cold_mountains', extreme: 'north', basis: 'The Cold Mountains\' north arc (range_cold_mountains).' },
+  ORN: { feature: 'cape_wonderland', offset: [0, -24], basis: 'Above Austklev (cape_wonderland, Austklev Point).' },
+  HLG: { feature: 'lake_ice_tarn', side: 'centre', basis: 'The Cold Tarn (lake_ice_tarn), on its shore.' },
+  VID: { land: 'land_island_053', side: 'centre', basis: 'Braenndor isle (land_island_053).' },
+  VAT: { land: 'land_island_028', side: 'centre', basis: 'Lochvait isle (land_island_028).' },
+  DSK: { feature: 'range_fog_eye', extreme: 'west', basis: 'The western peaks of the Fog and Eye Mountains (range_fog_eye).' },
+  PEK: { area: 'marsh_kulolo_fen', basis: 'Kulolo Fen (marsh_kulolo_fen).' },
+  ULW: { area: 'forest_west_wood', basis: 'The West Wood (forest_west_wood).' },
+  NGH: { feature: 'peninsula_nothingness', basis: 'The Nothingness Peninsula (peninsula_nothingness).' },
+  ZHA: { area: 'forest_death', basis: 'Vokh-Gul, the first of its two forests (forest_death; Vokh-Ashkar is forest_hell).' },
+  KHR: { land: 'land_island_054', side: 'centre', basis: 'Fornia isle (land_island_054).' },
+  VNG: { land: 'land_island_010', side: 'centre', basis: 'Dolgarunon isle (land_island_010).' },
+  MOH: { area: 'marsh_mirolon', side: 'east', basis: 'The east edge of the Great Swamp of Mirolon (marsh_mirolon), Hiravorn\'s keepers.' },
+  THY: { feature: 'cape_mushroom', basis: 'Mushroom Head (cape_mushroom).' },
+  ZIL: { area: 'marsh_zilin_fens', basis: 'The Zilin Fens (marsh_zilin_fens).' },
+  MIH: { area: 'forest_fallen', side: 'south', basis: 'The Fallen Forest\'s south edge (forest_fallen).' },
+  NSH: { land: 'land_island_013', side: 'centre', basis: 'Neshil isle (land_island_013).' },
+  GHU: { feature: 'range_reeto', extreme: 'west', basis: 'The western Reeto Heights (range_reeto).' },
+  ERG: { feature: 'volcano_ergo', offset: [48, 48], basis: 'South-east of the cone, clear of the wild Mount Ergo round it. ' +'The Ergos caldera: Mount Ergo (volcano_ergo; east_lands.md reads the card\'s "Ergos" as Mount Ergo).' },
+  BUU: { feature: 'range_melty', t: 0.5, basis: 'The Melty pocket in the Melty Mountains (range_melty).' },
+  NUA: { feature: 'volcano_avalon', basis: 'The Rhachia Fires (volcano_avalon).' },
+  BRZ: { label: 'Morodor', basis: 'The Barzoth ruin in Erco\'s Kalioth: the drawn Morodor, Kalioth\'s former label (east_lands.md 2A 12).' },
+  NUU: { feature: 'volcano_reeto', offset: [36, -40], basis: 'The Reeto Fire spur, north-east of the cone and clear of the wild Reeto caves round it (volcano_reeto).' },
+  ATS: { area: 'desert_sun', side: 'north', basis: 'The north margin of the dune sea (desert_sun).' },
+  LBS: { feature: 'range_hardtmuth', t: 0.75, offset: [-32, 0], basis: 'White dunes at the Hardtmuth foot, west of the range\'s southern half (range_hardtmuth).' },
+  DWA: { feature: 'range_noris_rise', t: 0.5, method: 'dossier text', basis: 'The sealed tomb plateau: the Noris Rise is the one plateau of the South Lands in the model (range_noris_rise); the vault places no tomb.' },
+  ASH: { feature: 'volcano_fire_mountain', basis: 'The vent valley under the Fire Mountain (volcano_fire_mountain).' },
+  SEB: { feature: 'range_hardtmuth', t: 0.25, offset: [-32, 0], basis: 'The Hardtmuth western foothills, west of the range\'s northern half (range_hardtmuth).' },
+  STI: { land: 'land_island_059', side: 'centre', basis: 'Sang Tilu isle (land_island_059).' },
+  TRY: { land: 'land_island_027', side: 'centre', basis: 'Tariyyan isle (land_island_027).' },
+  TAM: { land: 'land_island_026', side: 'west', basis: 'The isle the model names Tamoyyan (land_island_026), which Yong\'s lagoon seat shares.' },
+  NIP: { land: 'land_island_038', side: 'centre', basis: 'Kamu Kolan isle (land_island_038).' },
+  KOA: { land: 'land_island_067', side: 'centre', basis: 'The Bukonyan lagoon (land_island_067).' },
+  YAS: { land: 'land_island_042', side: 'centre', basis: 'Yongka Sinya isle (land_island_042).' },
+  RON: { land: 'land_island_057', side: 'centre', method: 'dossier text', basis: 'Lua, the waking islet: the Islands of the South sheet is not registered, so the drawn Lua has no world point; the model\'s Tuwa Ronga (land_island_057), a small central isle, stands for it.' },
+  PLH: { label: 'Poolho Cold Lands', basis: 'A northern isle for the drawn Poolho: the drawn Poolho Cold Lands.' },
+  KTD: { land: 'land_island_014', side: 'centre', basis: 'The isle the model names Kitodolwai (land_island_014).' },
+  RFW: { land: 'land_island_070', side: 'centre', basis: 'Margolohu isle (land_island_070).' },
+  STO: { land: 'land_island_029', side: 'centre', basis: 'Sterrotumai isle (land_island_029).' },
+  AUO: { land: 'land_island_032', side: 'centre', basis: 'Austoklevo isle (land_island_032).' },
+  SAE: { feature: 'cape_wonderland', offset: [-40, 0], basis: 'Austklev\'s coast forest, inland of Austklev Point (cape_wonderland).' },
+  HOT: { feature: 'range_loron', t: 0.5, basis: 'The Loron Mountains, the north-western highland of Lerendor (range_loron).' },
+  MUD: { feature: 'range_erg', t: 0.5, basis: 'The Erg Mountains, the dark spur at the tip of Gunwaith\'s western finger (range_erg).' },
+  KRT: { feature: 'range_mirolon_mountains', extreme: 'east', basis: 'The east end of the Mirolon Mountains (range_mirolon_mountains), beside the drawn Mirolon.' },
 });
 
 // Extra seeds the canon names (separate lands); old-state seeds are added automatically.
@@ -463,15 +524,23 @@ function insideDistance(mask, w, h) {
   return d;
 }
 
+/** The roster additions as map realms: the roster row with an empty capital site (they have no site in the model). */
+export const additionRealms = roster => (roster.additions ?? []).map(a => ({ ...a, capital: { name: null, siteId: null }, addition: a }));
+/** An addition's seat: ADDITION_ANCHORS, else the drawn region roster_additions.mjs seated it on. */
+const additionAnchor = r => ADDITION_ANCHORS[r.tag] ?? (r.addition.capital?.point ? { at: r.addition.capital.point, method: r.addition.capital.drawnRegion ? 'drawn region' : 'drawn label', basis: r.addition.capital.basis } : null);
+/** Every tag the map may place: the realms and the additions. */
+export const mapTags = roster => new Set([...roster.realms, ...(roster.additions ?? [])].map(r => r.tag));
+
 // Realms the owner retired that the roster still lists until their content is removed: they get no land on the map.
 // Yeldenne is a town in Pertolor's land, not a country (decision K56).
 export const RETIRED_REALMS = new Set(['YEL']);
 
 // ---------------------------------------------------------------------------------------------------- the build
-export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
+export async function buildRealmSeeds({ world: given, drawing = true, additions = true } = {}) {
   const world = given ?? await loadWorld({ drawing, marginPx: PLACE.marginPx });
   const W = FRAME.width, H = FRAME.height;
-  const realms = world.roster.realms.filter(r => !RETIRED_REALMS.has(r.tag));
+  // the roster additions (K94, K96) stand on the map beside the realms; their content comes later (map rebuild M11)
+  const realms = [...world.roster.realms.filter(r => !RETIRED_REALMS.has(r.tag)), ...(additions ? additionRealms(world.roster) : [])];
   const byKey = new Map(realms.map(r => [r.key, r]));
   const features = featureIndex(world);
   const feature = id => { const f = features.get(id); if (!f) throw new Error(`unknown model feature ${id}`); return f; };
@@ -559,7 +628,9 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
     const p = polygonFromMask(m);
     wildReport.push({ id: wl.id, name: wl.name, kind: wl.circle ? 'circle' : wl.band || wl.path ? 'band' : wl.area ? 'area' : 'land', polygons: p, basis: wl.basis, ...(cut ? { cutByClaimsPx: cut * ZONE_GRID.cell ** 2 } : {}), ...(wl.land ? { land: wl.land } : {}) });
   }
-  const regionOf = tag => realms.find(r => r.tag === tag).region;
+  // the barriers keep a region's realms out of its neighbours' lands; an addition stands where its drawn place is, and
+  // its roster region is only the plan's grouping (the Noris belt's region is an open question), so no barrier holds it
+  const regionOf = tag => { const r = realms.find(x => x.tag === tag); return r.addition ? null : r.region; };
   // natural borders as one-sided bands (built after the capitals, below); the per-realm lists start empty
   const borderExclusions = new Map(), borderReport = [];
   const exclusionsFor = region => BARRIERS.flatMap(b => b.sides.filter(s => s.keepOut.includes(region)).map(s => ({ barrier: b.id, name: s.name, polygon: s.polygon })));
@@ -618,8 +689,22 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
     if (side === 'north') { const p = pts.reduce((a, b) => (b[1] < a[1] ? b : a)); return [p[0], p[1] - 10]; }
     return ringCentroid(rings[0]);
   };
+  // an edge of an area or land: its farthest point that way, moved PLACE.edgeInPx inward
+  const edgePoint = (rings, side) => {
+    const pts = rings.flat(), [axis, sign] = { north: [1, -1], south: [1, 1], west: [0, -1], east: [0, 1] }[side];
+    const p = pts.reduce((a, b) => (b[axis] * sign > a[axis] * sign ? b : a));
+    return axis ? [p[0], p[1] - sign * PLACE.edgeInPx] : [p[0] - sign * PLACE.edgeInPx, p[1]];
+  };
+  const shift = (p, a) => (a.offset ? [p[0] + a.offset[0], p[1] + a.offset[1]] : p);
   const resolveAnchor = (a, r) => {
     if (a.at) return { start: a.at, method: a.method ?? 'drawn label', source: `world (${a.at[0]}, ${a.at[1]})` };
+    if (a.label) {
+      const l = drawnLabelPoints().find(x => x.name === a.label && x.at);
+      if (!l) throw new Error(`${r.tag}: no drawn label ${a.label}`);
+      return { start: shift(l.at, a), method: 'drawn label', source: `label ${a.label}` };
+    }
+    if (a.area && a.side && a.side !== 'centre') return { start: shift(edgePoint(feature(a.area).rings, a.side), a), method: 'model area edge', source: `${a.area} (${a.side})` };
+    if (a.land && (a.side === 'south' || a.side === 'east')) return { start: shift(edgePoint(feature(a.land).rings, a.side), a), method: 'model land edge', source: `${a.land} (${a.side})`, comp: null };
     if (a.old) {
       const o = oldCentre.get(oldCapitalState.get(r.tag));
       return { start: project(o, r.region), method: 'old capital', source: `old state ${oldCapitalState.get(r.tag)} at (${round(o[0])}, ${round(o[1])}) moved by the displacement field` };
@@ -628,7 +713,8 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
     if (a.land) { const f = feature(a.land); return { start: a.side === 'west' || a.side === 'north' ? sidePoint(f.rings, a.side) : poleOf(f.rings), method: 'model land', source: a.land, comp: null }; }
     const f = feature(a.feature);
     let p;
-    if (f.kind === 'range') p = pathPoint(f.path, a.t ?? 0.5);
+    if (f.kind === 'range' && a.extreme) { const [axis, sign] = { north: [1, -1], south: [1, 1], west: [0, -1], east: [0, 1] }[a.extreme]; p = f.path.reduce((q, v) => (v[axis] * sign > q[axis] * sign ? v : q)); }
+    else if (f.kind === 'range') p = pathPoint(f.path, a.t ?? 0.5);
     else if (f.kind === 'river') p = a.end === 'mouth' ? f.mouth : f.source;
     else if (f.kind === 'strait') p = f.ends[a.end ?? 0];
     else if (f.kind === 'lake') p = sidePoint(f.rings, a.side ?? 'centre');
@@ -656,7 +742,8 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
   }
   for (const r of realms) {
     if (records.get(r.tag).capital || (sites.get(r.capital.siteId) && !CAPITAL_ANCHORS[r.tag]?.overridesSite)) continue;
-    const a = CAPITAL_ANCHORS[r.tag] ?? { old: true, basis: 'No canon anchor; the old map\'s capital state, moved into the new frame.' };
+    const a = r.addition ? additionAnchor(r) : CAPITAL_ANCHORS[r.tag] ?? { old: true, basis: 'No canon anchor; the old map\'s capital state, moved into the new frame.' };
+    if (!a) { issues.push(`${r.tag}: a roster addition with no seat (ADDITION_ANCHORS or a drawn region)`); continue; }
     const res = resolveAnchor(a, r);
     const sn = snap(r.tag, res.start, PLACE.snapReachPx);
     const rec = records.get(r.tag);
@@ -836,7 +923,8 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
   for (const r of realms) {
     const rec = records.get(r.tag), oc = oldCounts.get(r.tag);
     let target, basis;
-    if (oc?.extentStates) { target = oc.extentStates; basis = 'roster extent'; }
+    if (r.addition) { target = r.addition.weight.targetStates; basis = 'roster addition'; }
+    else if (oc?.extentStates) { target = oc.extentStates; basis = 'roster extent'; }
     else if (oc?.states) { target = oc.states; basis = 'old map state count'; }
     else { target = r.population / WEIGHT.populationPerState; basis = 'population'; }
     const value = round(Math.min(WEIGHT.max, Math.max(WEIGHT.min, target / WEIGHT.statesPerUnit)), WEIGHT.decimals);
@@ -880,7 +968,7 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
   for (const r of realms) {
     const rec = records.get(r.tag);
     rec.claim = claimNotes.get(r.tag) ?? [];
-    rec.exclude = [...exclusionsFor(r.region).map(e => ({ barrier: e.barrier, name: e.name })), ...(borderExclusions.get(r.tag) ?? []).map(e => ({ border: e.border, name: e.name, polygons: e.polygons.length }))];
+    rec.exclude = [...exclusionsFor(regionOf(r.tag)).map(e => ({ barrier: e.barrier, name: e.name })), ...(borderExclusions.get(r.tag) ?? []).map(e => ({ border: e.border, name: e.name, polygons: e.polygons.length }))];
   }
   const subjects = realms.filter(r => records.get(r.tag).overlord).map(r => ({ tag: r.tag, overlord: records.get(r.tag).overlord.tag, subjectType: records.get(r.tag).overlord.subjectType }));
   if (territory) for (const r of realms) { const t = territory.report.get(r.tag); if (t) records.get(r.tag).territory = t; }
@@ -898,6 +986,79 @@ export async function buildRealmSeeds({ world: given, drawing = true } = {}) {
  * realms is left to the map tool): the map tool gives the province under a point to its realm and refuses another
  * realm's claim over it (MAP_WORLD_REALM_CLAIM_OVERLAP).
  */
+/**
+ * The realms of each named drawn region on the zone grid (map rebuild M11, owner K95 and K96): every realm with a point
+ * (capital or seed) in it, and the realms regionRealms gives it (its name, an addition seated on it, the K96 decisions).
+ * A region with no realm is open to all; land outside the named regions (ranges, rivers, unnamed patches) is open too.
+ * Reads the private mask of drawn_regions.mjs; null when it is absent (the build without the drawing).
+ * Returns { allowedAt(cell) -> Set or null, report(owner) }.
+ */
+export function drawnRegionRealms({ grid, list, records, mask = existsSync(DRAWN_REGION_MASK) ? new Uint16Array(readFileSync(DRAWN_REGION_MASK).buffer.slice(0)) : null, rows = existsSync(DRAWN_REGIONS) ? JSON.parse(readFileSync(DRAWN_REGIONS, 'utf8')).regions : null }) {
+  if (!mask || !rows) return null;
+  const W = FRAME.width, cell = ZONE_GRID.cell, n = grid.w * grid.h;
+  // the region of a cell: the id most of its pixels carry, when they are at least half the cell
+  const regionOf = new Uint16Array(n), count = new Map();
+  for (let j = 0; j < grid.h; j++) for (let i = 0; i < grid.w; i++) {
+    count.clear();
+    for (let y = j * cell; y < (j + 1) * cell; y++) for (let x = i * cell; x < (i + 1) * cell; x++) { const id = mask[y * W + x]; if (id) count.set(id, (count.get(id) ?? 0) + 1); }
+    let best = 0, bc = 0;
+    for (const [id, k] of count) if (k > bc || (k === bc && id < best)) { best = id; bc = k; }
+    if (bc * 2 >= cell * cell) regionOf[j * grid.w + i] = best;
+  }
+  const regionAtPoint = p => {
+    for (let r = 0; r <= DRAWN.pointReachPx; r++) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) !== r) continue;
+      const x = Math.round(p[0]) + dx, y = Math.round(p[1]) + dy;
+      if (x >= 0 && y >= 0 && x < W && y < FRAME.height && mask[y * W + x]) return mask[y * W + x];
+    }
+    return 0;
+  };
+  const index = new Map(list.map((r, k) => [r.tag, k]));
+  const rosterRealms = list.filter(r => !r.addition), additions = list.filter(r => r.addition).map(r => r.addition);
+  const allowed = new Array(rows.length + 1).fill(null), outcome = new Array(rows.length + 1).fill(null);
+  list.forEach((r, k) => {
+    const rec = records.get(r.tag);
+    for (const p of [rec.capital.point, ...(rec.seeds ?? []).map(s => s.point)]) { const id = regionAtPoint(p); if (id && rows[id - 1]?.name) (allowed[id] ??= new Set()).add(k); }
+  });
+  rows.forEach((g, i) => {
+    if (!g.name || !g.areaPx) return;
+    const rr = regionRealms(g, rosterRealms, additions);
+    outcome[i + 1] = rr.outcome;
+    for (const t of rr.tags) if (index.has(t)) (allowed[i + 1] ??= new Set()).add(index.get(t));
+  });
+  // a drawn patch that carries several labels has no drawn edge between them: its regions share the union of their
+  // realms, and growth over the drawn terrain divides it (the nearest-label split would draw straight lines)
+  const byPatch = new Map();
+  rows.forEach((g, i) => { if (g.name && g.patch !== null && g.patch !== undefined) { if (!byPatch.has(g.patch)) byPatch.set(g.patch, []); byPatch.get(g.patch).push(i + 1); } });
+  for (const ids of byPatch.values()) {
+    if (ids.length < 2) continue;
+    const union = new Set(ids.flatMap(id => [...(allowed[id] ?? [])]));
+    // a region of the patch with no realm (a reading, a wild land) stays open to all
+    for (const id of ids) if (allowed[id]) allowed[id] = union;
+  }
+  return {
+    allowedAt: c => (regionOf[c] ? allowed[regionOf[c]] : null),
+    report(owner) {
+      const held = new Map(), tot = new Map(), realmIn = new Float64Array(list.length), realmAll = new Float64Array(list.length);
+      for (let c = 0; c < n; c++) {
+        const id = regionOf[c], o = owner[c];
+        if (o >= 0) { realmAll[o]++; if (id && allowed[id]?.has(o)) realmIn[o]++; }
+        if (!id || !rows[id - 1]?.name || !grid.land[c]) continue;
+        tot.set(id, (tot.get(id) ?? 0) + 1);
+        if (o >= 0 && allowed[id]?.has(o)) held.set(id, (held.get(id) ?? 0) + 1);
+      }
+      const regions = [...tot].sort((a, b) => a[0] - b[0]).map(([id, t]) => ({ name: rows[id - 1].name, sheet: rows[id - 1].sheet, realms: allowed[id] ? [...allowed[id]].map(k => list[k].tag) : [], outcome: outcome[id] ?? 'points only', areaPx: t * cell * cell, heldShare: allowed[id] ? round((held.get(id) ?? 0) / t, 3) : null }));
+      const realms = list.map((r, k) => ({ tag: r.tag, inOwnRegionsShare: realmAll[k] ? round(realmIn[k] / realmAll[k], 3) : 0 }));
+      const counted = regions.filter(g => g.heldShare !== null && g.areaPx >= DRAWN.floorMinPx), countedPx = counted.reduce((a, g) => a + g.areaPx, 0);
+      const heldShare = countedPx ? round(counted.reduce((a, g) => a + g.areaPx * g.heldShare, 0) / countedPx, 3) : null;
+      return { heldFloor: DRAWN.heldFloor, floorMinPx: DRAWN.floorMinPx, heldShare, regionsBelowFloor: counted.filter(g => g.heldShare < DRAWN.heldFloor).map(g => `${g.name} ${g.heldShare}`), regions, realms };
+    },
+  };
+}
+/** Drawn-region tuning: how far a point looks for its region (world pixels), the share of a region its realms must
+ * hold before the report lists it (regions of at least floorMinPx, K96's threshold), the share of all those regions'
+ * land their realms must hold (the test enforces it), and the smallest piece of a region (cells) fixed to its realm. */
+export const DRAWN = Object.freeze({ pointReachPx: 8, heldFloor: 0.8, floorMinPx: 1500, heldShareFloor: 0.95, minPieceCells: 24 });
 export const TERRITORY = Object.freeze({ rangeLinePx: 6, riverLinePx: 4, minPartPx: 64, wildGuardCells: 1, guardReachCells: 6, edgeJitterCells: 6, edgeJitterCellsScale: 20, strategicWallPx: 6, pointClearPx: 32, roughClasses: Object.freeze(['grey', 'black', 'brown', 'brown_range', 'red', 'white']), wallPx: SURFACE_EDGE.wallPx });
 /** Claim kinds that fix land to a realm; area and band claims (the model's shapes) only seed the realm's growth. */
 const FIXED_CLAIM_KINDS = new Set(['zone', 'land']);
@@ -924,7 +1085,8 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
     if (f.kind === 'range' && f.path?.length > 1) { const m = bandMask(f.path, TERRITORY.rangeLinePx, grid.w, grid.h, cell); for (let c = 0; c < n; c++) if (m[c]) lines[c] = 1; }
     if (f.kind === 'river' && f.path?.length > 1) { const m = bandMask(f.path, TERRITORY.riverLinePx, grid.w, grid.h, cell); for (let c = 0; c < n; c++) if (m[c]) lines[c] = 1; }
   }
-  const step = stepCost(grid, world.classIds, lines, TERRAIN, groundNoise(grid.w, grid.h, cell));
+  // borders follow the drawn regions (owner K95 and K96 of 8 November 2026): no ground noise
+  const step = stepCost(grid, world.classIds, lines, TERRAIN, null);
   // wild lands on the drawn ground: a band or circle keeps its rough cells
   const rough = new Set(TERRITORY.roughClasses.map(id => world.classIds.indexOf(id)));
   const wildMask = new Uint8Array(n), wildOut = [];
@@ -982,7 +1144,46 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
     for (const k2 of keep.filter(k3 => k3.outside)) { const inside = gridMaskOfRings([STRATEGIC_RANGES.find(sr => sr.range.id === k2.outside).range.pathPx]); for (let c = 0; c < n; c++) if (!inside[c]) m[c] = 1; }
     return m;
   });
-  const closed = (k, c) => guard[c] === 1 || wall[c] === 1 || (hard[k] !== null && hard[k][c] === 1);
+  const closedBase = (k, c) => guard[c] === 1 || wall[c] === 1 || (hard[k] !== null && hard[k][c] === 1);
+  // the named drawn regions (map rebuild M11, K96): a region is open only to its realms (drawnRegionRealms)
+  const drawn = drawnRegionRealms({ grid, list, records });
+  const closed = drawn ? (k, c) => closedBase(k, c) || (drawn.allowedAt(c) !== null && !drawn.allowedAt(c).has(k)) : closedBase;
+  // a region of one realm is that realm's land, fixed like a claim (the canon's claims and walls win), so it stays the
+  // realm's even where another region lies between it and the capital; regions of several realms are shared by growth
+  let regionFixedCells = 0;
+  // land within TERRITORY.pointClearPx of another realm's point is left to growth: the map tool refuses a claim over a
+  // point's province
+  const nearPoint = new Int16Array(n).fill(-1);
+  if (drawn) {
+    const rc = Math.ceil(TERRITORY.pointClearPx / cell);
+    list.forEach((r, k) => {
+      const rec = records.get(r.tag);
+      for (const p of [rec.capital.point, ...(rec.seeds ?? []).map(s2 => s2.point)]) {
+        const c0 = cellOf(p, cell, grid.w), x0 = c0 % grid.w, y0 = Math.floor(c0 / grid.w);
+        for (let dy = -rc; dy <= rc; dy++) for (let dx = -rc; dx <= rc; dx++) {
+          const x = x0 + dx, y = y0 + dy;
+          if (dx * dx + dy * dy > rc * rc || x < 0 || y < 0 || x >= grid.w || y >= grid.h) continue;
+          const c = y * grid.w + x;
+          nearPoint[c] = nearPoint[c] === -1 || nearPoint[c] === k ? k : -2;
+        }
+      }
+    });
+  }
+  if (drawn) for (let c = 0; c < n; c++) {
+    const a = drawn.allowedAt(c);
+    if (!a || a.size !== 1 || !grid.land[c] || fixed[c] >= 0 || guard[c] || wall[c]) continue;
+    const k = a.values().next().value;
+    if ((hard[k] !== null && hard[k][c] === 1) || (nearPoint[c] !== -1 && nearPoint[c] !== k)) continue;
+    fixed[c] = k; regionFixedCells++;
+  }
+  // a speck of a region (a few cells the grid splits off its patch) is not fixed: growth gives it to its surroundings
+  if (drawn) {
+    const fromRegion = new Uint8Array(n);
+    for (let c = 0; c < n; c++) if (fixed[c] >= 0 && drawn.allowedAt(c)?.size === 1) fromRegion[c] = 1;
+    const parts = components(fromRegion, grid.w, grid.h), size = new Map();
+    for (let c = 0; c < n; c++) if (parts.labels[c] >= 0) size.set(parts.labels[c], (size.get(parts.labels[c]) ?? 0) + 1);
+    for (let c = 0; c < n; c++) if (parts.labels[c] >= 0 && size.get(parts.labels[c]) < DRAWN.minPieceCells) { fixed[c] = -1; regionFixedCells--; }
+  }
   // the canon's keep-out polygons are drawn with straight edges: their edge is read at a noise-displaced cell
   // (TERRITORY.edgeJitterCells), so the border a soft wall makes wanders like a drawn one
   const jitter = new Int32Array(n);
@@ -994,7 +1195,8 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
   const excl = list.map(r => { const ps = exclusionPolygons(r.tag); if (!ps.length) return null; const m = gridMaskOfRings(ps), out = new Uint8Array(n); for (let c = 0; c < n; c++) out[c] = m[jitter[c]]; return out; });
   const penalty = (k, c) => (excl[k] !== null && excl[k][c] === 1 ? TERRAIN.excludeFactor : 1);
   // its capital and seeds hold a disc of its own land (TERRITORY.pointClearPx) over the land it may reach from them (no
-  // wall, keep-out or wild land crossed); two realms' discs are split by the nearer point
+  // wall, keep-out or wild land crossed, but across a drawn region's edge: the map tool refuses another realm's claim
+  // over a point's province); two realms' discs are split by the nearer point
   const clear = Math.ceil(TERRITORY.pointClearPx / cell), nearest = new Float64Array(n).fill(Infinity), seen = new Int32Array(n).fill(-1);
   let flood = 0;
   list.forEach((r, k) => {
@@ -1004,7 +1206,7 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
       flood++; seen[c0] = flood;
       while (queue.length) {
         const c = queue.pop(), x = c % grid.w, y = (c - x) / grid.w, d = (x - x0) ** 2 + (y - y0) ** 2;
-        if (!grid.land[c] || closed(k, c) || penalty(k, c) > 1) continue;
+        if (!grid.land[c] || closedBase(k, c) || penalty(k, c) > 1) continue;
         if (d < nearest[c]) { nearest[c] = d; fixed[c] = k; }
         for (const [nx2, ny2] of [[x - 1, y], [x + 1, y], [x, y - 1], [x, y + 1]]) {
           const q = ny2 * grid.w + nx2;
@@ -1023,7 +1225,11 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
   // a realm's land grows with the square of its weight: start each at the square root of its target share
   const meanTarget = targets.reduce((x, y) => x + y, 0) / targets.length;
   const grown = growTerritories(grid, step, sources, targets, targets.map(t => Math.sqrt(t / meanTarget)), closed, fixed, BALANCE, penalty);
-  const owner = grown.owner;
+  // land no realm of its region reached (a region cut off from its realms) goes to the realms around it
+  const filled = drawn ? race(grid, step, sources, grown.weights, closedBase, Int16Array.from(grown.owner), penalty) : null;
+  const owner = filled ? filled.owner : grown.owner;
+  let fillCells = 0;
+  if (filled) for (let c = 0; c < n; c++) if (owner[c] >= 0 && grown.owner[c] < 0) fillCells++;
   const tidied = tidy(grid, owner, sources, fixed);
   // one piece per landmass: the capital's piece (or the largest) stays, the others join their neighbours
   const landParts = components(grid.land, grid.w, grid.h);
@@ -1057,6 +1263,7 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
   const land = components(grid.land, grid.w, grid.h);
   const claimsOut = new Map(), report = new Map();
   const area = new Map();
+  let detachedAll = 0;
   for (const o of owner) if (o >= 0) area.set(o, (area.get(o) ?? 0) + 1);
   list.forEach((r, k) => {
     const mine = new Uint8Array(n);
@@ -1064,13 +1271,19 @@ export function growRealmTerritory({ world, realms, records, claims, claimSpecs,
     const pieces = components(mine, grid.w, grid.h), perLand = new Map();
     for (let c = 0; c < n; c++) { const p = pieces.labels[c]; if (p < 0) continue; const l = land.labels[c]; if (!perLand.has(l)) perLand.set(l, new Set()); perLand.get(l).add(p); }
     const split = [...perLand.values()].filter(s2 => s2.size > 1).length;
+    // land in pieces other than the largest on each landmass
+    const pieceSize = new Map();
+    for (let c = 0; c < n; c++) if (pieces.labels[c] >= 0) pieceSize.set(pieces.labels[c], (pieceSize.get(pieces.labels[c]) ?? 0) + 1);
+    let detached = 0;
+    for (const ps of perLand.values()) if (ps.size > 1) { const sz = [...ps].map(p => pieceSize.get(p)).sort((a, b) => b - a); detached += sz.slice(1).reduce((a, b) => a + b, 0); }
+    detachedAll += detached;
     const rings = outlines(slitMask(owner, k, grid), grid.w, grid.h, cell, { tolPx: 1e-6, minAreaPx: TERRITORY.minPartPx }).map(inFrame);
     rings.sort((p, q) => Math.abs(ringArea(q)) - Math.abs(ringArea(p)));
     claimsOut.set(r.tag, rings.slice(0, RULES.maxClaimPolygons));
-    report.set(r.tag, { areaPx: (area.get(k) ?? 0) * cell * cell, targetPx: Math.round(targets[k] * cell * cell), weight: round(grown.weights[k], 3), lands: perLand.size, ...(split ? { splitLands: split } : {}), rings: rings.length, ...(rings.length > RULES.maxClaimPolygons ? { ringsDropped: rings.length - RULES.maxClaimPolygons } : {}) });
+    report.set(r.tag, { areaPx: (area.get(k) ?? 0) * cell * cell, targetPx: Math.round(targets[k] * cell * cell), weight: round(grown.weights[k], 3), lands: perLand.size, ...(split ? { splitLands: split, detachedPx: detached * cell * cell } : {}), rings: rings.length, ...(rings.length > RULES.maxClaimPolygons ? { ringsDropped: rings.length - RULES.maxClaimPolygons } : {}) });
   });
   const splitRealms = [...report].filter(([, v]) => v.splitLands).map(([t]) => t);
-  const summary = { grid: { w: grid.w, h: grid.h, cell }, terrain: TERRAIN, balance: BALANCE, tuning: TERRITORY, freeLandPx: free * cell * cell, perStatePx: Math.round(perState * cell * cell), tidiedPx: tidied * cell * cell, mergedPiecesPx: merged * cell * cell, cornerCells: corners, sharedPointLandPx: shared * cell * cell, realmsSplitOnALand: splitRealms };
+  const summary = { grid: { w: grid.w, h: grid.h, cell }, terrain: TERRAIN, balance: BALANCE, tuning: TERRITORY, freeLandPx: free * cell * cell, perStatePx: Math.round(perState * cell * cell), tidiedPx: tidied * cell * cell, mergedPiecesPx: merged * cell * cell, cornerCells: corners, sharedPointLandPx: shared * cell * cell, realmsSplitOnALand: splitRealms, detachedPx: detachedAll * cell * cell, ...(drawn ? { drawnRegions: drawn.report(owner), regionFixedPx: regionFixedCells * cell * cell, filledPx: fillCells * cell * cell } : {}) };
   const index = new Map(list.map((r, k) => [r.tag, k]));
   // a point stands on its realm's land, or on land near points of two realms that the map tool divides
   const owns = (tag, p) => { const c = cellOf(p, cell, grid.w); return owner[c] === index.get(tag) || (contested[c] === 1 && pointRealm[c] >= 0 && owner[c] < 0); };
@@ -1105,12 +1318,14 @@ export function reportOf(build, validation) {
     wildNotPlaced: WILD_NOT_PLACED,
     naturalBorders: borders,
     naturalBordersNotApplied: NATURAL_NOT_APPLIED,
+    // map rebuild M11 (K95, K96): the share of each named drawn region its realms hold, and of each realm's land inside them
+    drawnRegions: build.territory?.drawnRegions ?? null,
     subjects: { relations: subjects, validation: validateSubjects(subjects, records.map(r => r.tag)), note: COUNTRIES_OPTIONS.subjectsNotSent },
     summary: {
       realms: records.length,
-      capitalsByMethod: records.reduce((m, r) => ({ ...m, [r.capital.method]: (m[r.capital.method] ?? 0) + 1 }), {}),
-      sitesMovedOntoLand: records.filter(r => r.capital.method === 'site' && r.capital.snapPx > 0).map(r => ({ tag: r.tag, site: r.capital.source, movedPx: r.capital.snapPx })),
-      capitalsMovedOver60Px: records.filter(r => r.capital.method !== 'site' && r.capital.snapPx > 60).map(r => ({ tag: r.tag, movedPx: r.capital.snapPx })),
+      capitalsByMethod: records.reduce((m, r) => ({ ...m, [r.capital?.method ?? 'unplaced']: (m[r.capital?.method ?? 'unplaced'] ?? 0) + 1 }), {}),
+      sitesMovedOntoLand: records.filter(r => r.capital?.method === 'site' && r.capital.snapPx > 0).map(r => ({ tag: r.tag, site: r.capital.source, movedPx: r.capital.snapPx })),
+      capitalsMovedOver60Px: records.filter(r => r.capital && r.capital.method !== 'site' && r.capital.snapPx > 60).map(r => ({ tag: r.tag, movedPx: r.capital.snapPx })),
       seeds: records.reduce((s, r) => s + (r.seeds?.length ?? 0), 0),
       realmsWithClaims: records.filter(r => r.claim.length).map(r => r.tag),
       subjects: records.filter(r => r.overlord).length,
@@ -1167,14 +1382,14 @@ async function main(argv) {
   if (args.includes('--check')) {
     const world = await loadWorld({ drawing: !args.includes('--no-drawing'), marginPx: 0 });
     const seeds = JSON.parse(readFileSync(OUT.seeds, 'utf8'));
-    const v = validateCountries(seeds.countries, { isLand: landPredicate(world), knownTags: new Set(world.roster.realms.map(r => r.tag)), minSeparationPx: PLACE.validatorMinSeparationPx });
+    const v = validateCountries(seeds.countries, { isLand: landPredicate(world), knownTags: mapTags(world.roster), minSeparationPx: PLACE.validatorMinSeparationPx });
     console.log(`realm_seeds.json: ${v.ok ? 'valid' : 'INVALID'}; ${v.errors.length} errors, ${v.warnings.length} warnings`);
     for (const e of [...v.errors, ...v.warnings]) console.log(`  ${e.code}: ${e.message}`);
     if (!v.ok) process.exitCode = 1;
     return;
   }
-  const build = await buildRealmSeeds({ drawing: !args.includes('--no-drawing') });
-  const v = validateCountries(build.countries, { isLand: landPredicate(build.world), knownTags: new Set(build.world.roster.realms.map(r => r.tag)), minSeparationPx: PLACE.validatorMinSeparationPx });
+  const build = await buildRealmSeeds({ drawing: !args.includes('--no-drawing'), additions: !args.includes('--no-additions') });
+  const v = validateCountries(build.countries, { isLand: landPredicate(build.world), knownTags: mapTags(build.world.roster), minSeparationPx: PLACE.validatorMinSeparationPx });
   const report = reportOf(build, v);
   console.log(`${build.countries.realms.length} realms, ${build.countries.realms.reduce((s, r) => s + (r.seeds?.length ?? 0), 0)} seeds, ${build.countries.realms.filter(r => r.claim).length} realms with claims, ${build.countries.unowned.length} unowned polygons; validation ${v.ok ? 'passes' : 'FAILS'} (${v.errors.length} errors, ${v.warnings.length} warnings); ${build.issues.length} issues`);
   for (const e of [...v.errors, ...v.warnings]) console.log(`  ${e.code}: ${e.message}`);
