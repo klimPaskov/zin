@@ -6,7 +6,7 @@ It is a complete, self-contained instruction file and the canonical one: `AGENTS
 
 ## ZIN project rules (override the generic kit where they conflict)
 
-This is a permanent Hearts of Iron IV overhaul set in Aoaz, published at https://github.com/klimPaskov/zin (no license: all rights reserved). Merge and push reviewed, tested work to `master` without asking once checks pass (D-23); never force-push or discard work. The owner's original drawings stay private and ignored: `docs/reference/originals/` and `docs/lore/vault/Maps/`. Never commit them or anything that embeds them.
+This is a permanent Hearts of Iron IV overhaul set in Aoaz, published at https://github.com/klimPaskov/zin (no license: all rights reserved). Merge and push reviewed, tested work to `master` without asking once checks pass (D-23); never force-push or discard work. The owner's original drawings stay private and ignored (`docs/reference/originals/`, `docs/lore/vault/Maps/`): never commit or copy them into any output; only `docs/reference/originals/` may be hoi4-imagegen reference input.
 
 ### Scope
 
@@ -19,7 +19,7 @@ This is a permanent Hearts of Iron IV overhaul set in Aoaz, published at https:/
 
 - Generate content deterministically from scripts in this repository and write it through the shared atomic rewrite engine.
 - The MCP product performs offline generation and validation only. The author explicitly authorizes isolated Linux live acceptance under the shared WSL game lock. Never control the Windows game or modify its launcher playset or settings. Keep the production mod disabled in Windows until the author enables it.
-- Keep generated assets trackable. Keep original private reference art under `docs/reference/originals/`, which is ignored. Record source provenance, seeds, exact generator invocations, unsupported constructs and validation limitations honestly.
+- Keep generated assets trackable. Record source provenance, seeds, exact generator invocations, unsupported constructs and validation limitations honestly.
 - Install development tooling only inside this project when supported and authorized. Do not change desktop or global coding-client settings.
 
 ### Kit adaptations for ZIN
