@@ -468,8 +468,10 @@ const SPECIFIC = [
   [/^gfx\/interface\/research_line_bg\.dds$/, 'research_production', 'ui-research', 'line_plate', 'cover'],
   [/^gfx\/interface\/tech_bonus\.dds$/, 'research_production', 'ui-research', 'queue_plate', 'cover'],
   // An empty study slot shows only its line plate: the glow over it is fully clear. The round glow cell, and then a chrome cell with its
-  // own soft matte, read as a blurred grey pill inside the slot in the game (owner review and Linux capture, 6 November 2026).
-  [/^gfx\/interface\/empty_research_slot_glow\.dds$/, 'research_production', 'ui-chrome-chronicle', 'entry_selected', 'frame_tile', 'uniform:0'],
+  // own soft matte, read as a blurred grey pill inside the slot in the game (owner review and Linux capture, 6 November 2026). A fully
+  // clear texture has no luminance for engine text to depend on, so it is luma free: held to the dark class it never shipped, and the
+  // vanilla glow showed through.
+  [/^gfx\/interface\/empty_research_slot_glow\.dds$/, 'research_production', 'ui-chrome-chronicle', 'entry_selected', 'frame_tile', 'uniform:0', { luma: 'free' }],
   // The sub-doctrine slot of a doctrine track: a Chronicle card (slate with an inlaid bronze line) in every state. Vanilla's keyhole outline
   // filled with the iron button face read as a black silhouette with no edge (owner review, 6 November 2026).
   [/^gfx\/interface\/doctrines\/ui\/subdoctrine_button_and_text_frame\.dds$/, 'research_production', 'ui-chrome-chronicle', ['section', 'entry_selected', 'inset', 'body'], 'frame_tile', 'cell'],

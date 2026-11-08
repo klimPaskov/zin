@@ -1,6 +1,6 @@
 {
  "format": 1,
- "about": "The intelligence agency and intelligence ledger windows (UI overhaul lane W4; K70 lead mapping: intelligence is Chancery). modules/ui_military.mjs writes each override as the installed vanilla file with sprite names swapped: the swap table of data/ui/chancery.json (lane W2) plus the paper and insignia bodies below, which the agency view alone draws. The vellum column is the Chancery reading page. `set` adds keys to named elements: the two section titles sit on the dark Chancery title band, so they take the gold heading colour; `replace` sets them in the label face (hoi_16mbs) instead of the typewriter reading face, which is dark ink for vellum. The officer corps view keeps vanilla's sprites (`windows` empty: nothing is swapped); `copy` mends vanilla's air force academy slot, whose code binds a glow child (air_force_academy_spirit_glow) that the 1.19.4.1 layout lacks, so the engine logs it each time the slot draws: the copy is the air force slot's own glow, placed after the slot's button like the glow of every other slot. `placeholderTexts` empties button texts the engine overwrites (they are not localisation keys) and `templateSprites` gives the division counter template the mod's blank instead of the engine fallback, as data/ui/research_ui.json does. Window repairs (owner review, 6 November 2026): the trade view's land filters are laid out four to a row in a box tall enough for every row, so they no longer run over the sort row; the doctrine view's folder labels take the label face at a width that fits the tab, a Chronicle body lies under the folder tabs so the bar beneath does not show between them; the intelligence branch plates are pale, so their labels are set in the bold label face in reading ink instead of the small typewriter face. `raw` sets a value as written (numbers and position or size blocks), `insert` adds elements first in a container; an element name with `#n` is the n-th of that name. `pictures` are generated pictures fitted to a vanilla slot by slicing and resizing (modules/ui_military.mjs windowPicture): the Great Fairs overview panel shows a painted fair beside the plain cloth that carries its two buttons, where the reskin had left an empty cloth plate. The scholars' leaf (GFX_zin_study_leaf) lies under the study slots of the research window (modules/ui_research.mjs inserts it, data/ui/research_ui.json). Painted panels lie under lists that are empty at the start (Craft lines, Carriage stores, Commerce contracts, Court schemes) and under each doctrine track (a pale ink leaf per track, so the track name is set in reading ink); each sits at the foot of its list, first in the list's container, so rows grow down over it on their own opaque plates and it never sits over a row (lead review, 6 November 2026). Pictures are drawn opaque and painted in the muted palette of the event pictures.",
+ "about": "The intelligence agency and intelligence ledger windows (UI overhaul lane W4; K70 lead mapping: intelligence is Chancery). modules/ui_military.mjs writes each override as the installed vanilla file with sprite names swapped: the swap table of data/ui/chancery.json (lane W2) plus the paper and insignia bodies below, which the agency view alone draws. The vellum column is the Chancery reading page. `set` adds keys to named elements: the two section titles sit on the dark Chancery title band, so they take the gold heading colour; `replace` sets them in the label face (hoi_16mbs) instead of the typewriter reading face, which is dark ink for vellum. The officer corps view keeps vanilla's sprites (`windows` empty: nothing is swapped); `copy` mends vanilla's air force academy slot, whose code binds a glow child (air_force_academy_spirit_glow) that the 1.19.4.1 layout lacks, so the engine logs it each time the slot draws: the copy is the air force slot's own glow, placed after the slot's button like the glow of every other slot. `placeholderTexts` empties button texts the engine overwrites (they are not localisation keys) and `templateSprites` gives the division counter template the mod's blank instead of the engine fallback, as data/ui/research_ui.json does. Window repairs (owner review, 6 November 2026): the trade view's land filters are laid out four to a row in a box tall enough for every row, so they no longer run over the sort row; the doctrine view's folder labels take the label face at a width that fits the tab, a Chronicle body lies under the folder tabs so the bar beneath does not show between them; the intelligence branch plates are pale, so their labels are set in the bold label face in reading ink instead of the small typewriter face. `raw` sets a value as written (numbers and position or size blocks), `insert` adds elements first in a container; an element name with `#n` is the n-th of that name. `pictures` are generated pictures fitted to a vanilla slot by slicing and resizing (modules/ui_military.mjs windowPicture): the Great Fairs overview panel shows a painted fair beside the plain cloth that carries its two buttons, where the reskin had left an empty cloth plate. The scholars' leaf (GFX_zin_study_leaf) lies under the study slots of the research window (modules/ui_research.mjs inserts it, data/ui/research_ui.json). Painted panels lie under lists that are empty at the start (Craft lines, Carriage stores, Commerce contracts, Court schemes; the Court's notice that no scheme can begin stands at the top of the scheme list, above its smaller leaf) and under each doctrine track (a pale ink leaf per track, so the track name is set in reading ink); each sits at the foot of its list, first in the list's container, so rows grow down over it on their own opaque plates and it never sits over a row (lead review, 6 November 2026). Pictures are drawn opaque and painted in the muted palette of the event pictures.",
  "swaps": {
   "GFX_tiled_paper_bg": "GFX_zin_cha_reading",
   "GFX_tiled_paper_flat_bg": "GFX_zin_cha_reading",
@@ -48,13 +48,18 @@
       "\t\t\t\ticonType = {",
       "\t\t\t\t\tname = \"zin_court_leaf\"",
       "\t\t\t\t\tspriteType = \"GFX_zin_court_leaf\"",
-      "\t\t\t\t\tposition = { x = 20 y = -285 }",
+      "\t\t\t\t\tposition = { x = 75 y = -225 }",
       "\t\t\t\t\torientation = LOWER_LEFT",
       "\t\t\t\t\talwaystransparent = yes",
       "\t\t\t\t}"
      ]
     }
-   ]
+   ],
+   "raw": {
+    "operations_not_active": {
+     "position": "{ x = 135 y = 14 }"
+    }
+   }
   },
   "interface/countryintelledger.gui": {
    "min": 4
@@ -285,8 +290,8 @@
    "sha256": "3313085a6081d693bf397b582c73a54f1594e3ae8c1637347a4396294cdd2064",
    "texture": "gfx/interface/zin/windows/court_leaf.dds",
    "size": [
-    480,
-    260
+    370,
+    200
    ]
   },
   {
