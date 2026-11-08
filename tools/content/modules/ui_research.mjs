@@ -23,7 +23,7 @@ import { GAME, rawFile, provenanceFile } from '../lib/paths.mjs';
 import { runFit, loadImage, makeImg } from '../lib/fit.mjs';
 import { dds, fromRaw } from '../lib/raster.mjs';
 import { findRegionsAdaptive } from '../lib/sheets.mjs';
-import { insertFirst } from './ui_military.mjs';
+import { insertFirst, replaceElementKey } from './ui_military.mjs';
 import { acceptance } from './presentation.mjs';
 import { readSheetCells, loadSheets, SHEET_RAW_DIR } from './ui_reskin.mjs';
 
@@ -184,6 +184,8 @@ export function overrideText(installed, o, file) {
     text = text.slice(0, a) + part + text.slice(b);
   }
   for (const [name, values] of Object.entries(o.fonts ?? {})) text = setOwn(text, name, values);
+  // A block value set as written (a window's size or a container's position), as `raw` in data/ui/military_ui.json.
+  for (const [name, values] of Object.entries(o.raw ?? {})) for (const [k, v] of Object.entries(values)) text = replaceElementKey(text, name, k, v, true);
   // Elements added first in a container (a picture under a list), as in modules/ui_military.mjs.
   for (const ins of o.insert ?? []) text = insertFirst(text, ins.container, ins.lines.join('\n'));
   // Placeholder texts the engine overwrites at run time are not localisation keys: emptied (as the technology tree writer does).

@@ -1,6 +1,6 @@
 {
  "format": 1,
- "about": "The intelligence agency and intelligence ledger windows (UI overhaul lane W4; K70 lead mapping: intelligence is Chancery). modules/ui_military.mjs writes each override as the installed vanilla file with sprite names swapped: the swap table of data/ui/chancery.json (lane W2) plus the paper and insignia bodies below, which the agency view alone draws. The vellum column is the Chancery reading page. `set` adds keys to named elements: the two section titles sit on the dark Chancery title band, so they take the gold heading colour; `replace` sets them in the label face (hoi_16mbs) instead of the typewriter reading face, which is dark ink for vellum. The officer corps view keeps vanilla's sprites (`windows` empty: nothing is swapped); `copy` mends vanilla's air force academy slot, whose code binds a glow child (air_force_academy_spirit_glow) that the 1.19.4.1 layout lacks, so the engine logs it each time the slot draws: the copy is the air force slot's own glow, placed after the slot's button like the glow of every other slot. `placeholderTexts` empties button texts the engine overwrites (they are not localisation keys) and `templateSprites` gives the division counter template the mod's blank instead of the engine fallback, as data/ui/research_ui.json does. Window repairs (owner review, 6 November 2026): the trade view's land filters are laid out four to a row in a box tall enough for every row, so they no longer run over the sort row; the doctrine view's folder labels take the label face at a width that fits the tab, a Chronicle body lies under the folder tabs so the bar beneath does not show between them; the intelligence branch plates are pale, so their labels are set in the bold label face in reading ink instead of the small typewriter face. `raw` sets a value as written (numbers and position or size blocks), `insert` adds elements first in a container; an element name with `#n` is the n-th of that name. `pictures` are generated pictures fitted to a vanilla slot by slicing and resizing (modules/ui_military.mjs windowPicture): the Great Fairs overview panel shows a painted fair beside the plain cloth that carries its two buttons, where the reskin had left an empty cloth plate. The scholars' leaf (GFX_zin_study_leaf) lies under the study slots of the research window (modules/ui_research.mjs inserts it, data/ui/research_ui.json). Painted panels lie under lists that are empty at the start (Craft lines, Carriage stores, Commerce contracts, Court schemes; the Court's notice that no scheme can begin stands at the top of the scheme list, above its smaller leaf) and under each doctrine track (a pale ink leaf per track, so the track name is set in reading ink); each sits at the foot of its list, first in the list's container, so rows grow down over it on their own opaque plates and it never sits over a row (lead review, 6 November 2026). Pictures are drawn opaque and painted in the muted palette of the event pictures.",
+ "about": "The intelligence agency and intelligence ledger windows (UI overhaul lane W4; K70 lead mapping: intelligence is Chancery). modules/ui_military.mjs writes each override as the installed vanilla file with sprite names swapped: the swap table of data/ui/chancery.json (lane W2) plus the paper and insignia bodies below, which the agency view alone draws. The vellum column is the Chancery reading page. `set` adds keys to named elements: the two section titles sit on the dark Chancery title band, so they take the gold heading colour; `replace` sets them in the label face (hoi_16mbs) instead of the typewriter reading face, which is dark ink for vellum. The officer corps view keeps vanilla's sprites (`windows` empty: nothing is swapped); `copy` mends vanilla's air force academy slot, whose code binds a glow child (air_force_academy_spirit_glow) that the 1.19.4.1 layout lacks, so the engine logs it each time the slot draws: the copy is the air force slot's own glow, placed after the slot's button like the glow of every other slot. `placeholderTexts` empties button texts the engine overwrites (they are not localisation keys) and `templateSprites` gives the division counter template the mod's blank instead of the engine fallback, as data/ui/research_ui.json does. Window repairs (owner review, 6 November 2026): the trade view's land filters are laid out four to a row in a box tall enough for every row, so they no longer run over the sort row; the doctrine view's folder labels take the label face at a width that fits the tab, a Chronicle body lies under the folder tabs so the bar beneath does not show between them; the intelligence branch plates are pale, so their labels are set in the bold label face in reading ink instead of the small typewriter face. `raw` sets a value as written (numbers and position or size blocks), `insert` adds elements first in a container; an element name with `#n` is the n-th of that name. `pictures` are generated pictures fitted to a vanilla slot by slicing and resizing (modules/ui_military.mjs windowPicture): the Great Fairs overview panel shows a painted fair beside the plain cloth that carries its two buttons, where the reskin had left an empty cloth plate. Each doctrine track lies on its own pale ink leaf (a picture per track, so the track name is set in reading ink). No picture lies where the game draws rows (layout pass of 8 November 2026, after the owner's review; targets in docs/plans/ui_overhaul/renders/assembled/windows/): each group of a window sits on its own fitted plate cut from the theme's chrome sheet (GFX_zin_bh_* and GFX_zin_cn_*, data/ui/dialogs.json), inserted first in the window so the vanilla elements draw over it. The trade view retires vanilla's flat backing (trade_back and trade_header moved out of view), draws its counts, Trade Steward row, resource table, land filters, sort row and contract list on five plates and a header band on one 12 px grid, and moves the counts and the steward row to the left margin; the Great Fairs contract list is a framed well with its notice in a plate at its head; each command of the Council of Captains has a stat well under its modifier grid. Pictures are drawn opaque and painted in the muted palette of the event pictures.",
  "swaps": {
   "GFX_tiled_paper_bg": "GFX_zin_cha_reading",
   "GFX_tiled_paper_flat_bg": "GFX_zin_cha_reading",
@@ -32,29 +32,12 @@
      "font": "hoi_16mbs"
     },
     "agency_branches_title#2": {
-     "font": "hoi_18mbs"
+     "font": "hoi_16mbs"
     },
     "opportunities": {
      "font": "hoi_16mbs"
     }
    },
-   "insert": [
-    {
-     "container": "operations_grid_container",
-     "names": [
-      "zin_court_leaf"
-     ],
-     "lines": [
-      "\t\t\t\ticonType = {",
-      "\t\t\t\t\tname = \"zin_court_leaf\"",
-      "\t\t\t\t\tspriteType = \"GFX_zin_court_leaf\"",
-      "\t\t\t\t\tposition = { x = 75 y = -225 }",
-      "\t\t\t\t\torientation = LOWER_LEFT",
-      "\t\t\t\t\talwaystransparent = yes",
-      "\t\t\t\t}"
-     ]
-    }
-   ],
    "raw": {
     "operations_not_active": {
      "position": "{ x = 135 y = 14 }"
@@ -81,23 +64,160 @@
    ],
    "templateSprites": {
     "GFX_technology_medium": "GFX_zin_technology_blank"
-   }
+   },
+   "insert": [
+    {
+     "container": "army_header",
+     "names": [
+      "zin_army_header_stats",
+      "zin_army_header_stats_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_army_header_stats\"",
+      "\t\t\t\tposition = { x = 2 y = -72 }",
+      "\t\t\t\torientation = lower_left",
+      "\t\t\t\tsize = { width = 508 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_army_header_stats_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_bh_inset\"",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "navy_header",
+     "names": [
+      "zin_navy_header_stats",
+      "zin_navy_header_stats_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_navy_header_stats\"",
+      "\t\t\t\tposition = { x = 2 y = -72 }",
+      "\t\t\t\torientation = lower_left",
+      "\t\t\t\tsize = { width = 508 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_navy_header_stats_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_bh_inset\"",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "air_header",
+     "names": [
+      "zin_air_header_stats",
+      "zin_air_header_stats_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_air_header_stats\"",
+      "\t\t\t\tposition = { x = 2 y = -72 }",
+      "\t\t\t\torientation = lower_left",
+      "\t\t\t\tsize = { width = 508 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_air_header_stats_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_bh_inset\"",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "special_forces_header",
+     "names": [
+      "zin_special_forces_header_stats",
+      "zin_special_forces_header_stats_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_special_forces_header_stats\"",
+      "\t\t\t\tposition = { x = 2 y = -72 }",
+      "\t\t\t\torientation = lower_left",
+      "\t\t\t\tsize = { width = 508 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_special_forces_header_stats_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_bh_inset\"",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    }
+   ]
   },
   "interface/countrytradeview.gui": {
    "min": 0,
    "windows": [],
    "raw": {
     "country_filters": {
+     "position": "{ x = 27 y = 374 }",
      "size": "{ width = 620 height = 112 }"
     },
     "country_filters_grid": {
      "slotsize": "{ width = 140 height = 35 }",
      "max_slots_horizontal": "4"
+    },
+    "trade_back": {
+     "position": "{ x = -4000 y = 43 }"
+    },
+    "trade_header": {
+     "position": "{ x = -4000 y = 50 }"
+    },
+    "civ_factories": {
+     "position": "{ x = 22 y = 57 }"
+    },
+    "civilian_factory_icon": {
+     "position": "{ x = 151 y = 53 }"
+    },
+    "factories_total": {
+     "position": "{ x = 182 y = 57 }"
+    },
+    "consumer_goods_icon": {
+     "position": "{ x = 219 y = 54 }"
+    },
+    "factories_consumer": {
+     "position": "{ x = 246 y = 57 }"
+    },
+    "traded_factories_icon": {
+     "position": "{ x = 284 y = 53 }"
+    },
+    "factories_trade": {
+     "position": "{ x = 311 y = 57 }"
+    },
+    "factories_available": {
+     "position": "{ x = 346 y = 57 }"
+    },
+    "auto_import_checkbox": {
+     "position": "{ x = 22 y = 84 }"
+    },
+    "auto_import_label": {
+     "position": "{ x = 56 y = 89 }"
+    },
+    "auto_import_budget_bg": {
+     "position": "{ x = 219 y = 87 }"
+    },
+    "auto_import_budget_txt": {
+     "position": "{ x = 219 y = 90 }"
+    },
+    "auto_import_slider": {
+     "position": "{ x = 304 y = 89 }"
+    },
+    "auto_import_priority_open_button": {
+     "position": "{ x = 574 y = 84 }"
+    },
+    "resources": {
+     "position": "{ x = 10 y = 120 }",
+     "size": "{ width = 668 height = 248 }"
+    },
+    "resources_grid": {
+     "position": "{ x = 101 y = 35 }"
     }
    },
    "replace": {
     "cancel_button": {
      "pdx_tooltip": "DIPLOMACY_CANCEL"
+    },
+    "resources_bg": {
+     "spriteType": "GFX_zin_bh_inset"
     }
    },
    "placeholderTexts": [
@@ -106,18 +226,65 @@
    ],
    "insert": [
     {
-     "container": "trade",
+     "container": "countrytradeview",
      "names": [
-      "zin_commerce_panel"
+      "zin_trade_counts",
+      "zin_trade_counts_bg",
+      "zin_trade_steward",
+      "zin_trade_steward_bg",
+      "zin_trade_filters",
+      "zin_trade_filters_bg",
+      "zin_trade_sort",
+      "zin_trade_sort_bg",
+      "zin_trade_list",
+      "zin_trade_list_bg"
      ],
      "lines": [
-      "\t\t\t\ticonType = {",
-      "\t\t\t\t\tname = \"zin_commerce_panel\"",
-      "\t\t\t\t\tspriteType = \"GFX_zin_commerce_panel\"",
-      "\t\t\t\t\tposition = { x = 17 y = -275 }",
-      "\t\t\t\t\torientation = LOWER_LEFT",
-      "\t\t\t\t\talwaystransparent = yes",
-      "\t\t\t\t}"
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_trade_counts\"",
+      "\t\t\tposition = { x = 10 y = 44 }",
+      "\t\t\tsize = { width = 668 height = 36 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_trade_counts_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_bh_section\"",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_trade_steward\"",
+      "\t\t\tposition = { x = 10 y = 82 }",
+      "\t\t\tsize = { width = 668 height = 34 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_trade_steward_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_bh_section\"",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_trade_filters\"",
+      "\t\t\tposition = { x = 10 y = 372 }",
+      "\t\t\tsize = { width = 668 height = 104 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_trade_filters_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_bh_section\"",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_trade_sort\"",
+      "\t\t\tposition = { x = 10 y = 476 }",
+      "\t\t\tsize = { width = 668 height = 30 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_trade_sort_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_bh_title\"",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_trade_list\"",
+      "\t\t\tposition = { x = 10 y = 508 }",
+      "\t\t\tsize = { width = 668 height = 100%% }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_trade_list_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_bh_inset\"",
+      "\t\t\t}",
+      "\t\t}"
      ]
     }
    ]
@@ -161,28 +328,44 @@
    "windows": [],
    "templateSprites": {
     "GFX_market_ui": "GFX_zin_great_fair_panel"
-   }
+   },
+   "replace": {
+    "background": {
+     "spriteType": "GFX_zin_bh_inset"
+    },
+    "background_overlay": {
+     "quadTextureSprite": "GFX_zin_bh_inset"
+    }
+   },
+   "raw": {
+    "no_ongoing_contracts_text": {
+     "position": "{ x = 130 y = 22 }"
+    }
+   },
+   "insert": [
+    {
+     "container": "contracts_grid_container",
+     "names": [
+      "zin_fair_notice",
+      "zin_fair_notice_bg"
+     ],
+     "lines": [
+      "\t\t\t\tcontainerWindowType = {",
+      "\t\t\t\t\tname = \"zin_fair_notice\"",
+      "\t\t\t\t\tposition = { x = 15 y = 8 }",
+      "\t\t\t\t\tsize = { width = 505 height = 52 }",
+      "\t\t\t\t\tbackground = {",
+      "\t\t\t\t\t\tname = \"zin_fair_notice_bg\"",
+      "\t\t\t\t\t\tquadTextureSprite = \"GFX_zin_bh_section\"",
+      "\t\t\t\t\t}",
+      "\t\t\t\t}"
+     ]
+    }
+   ]
   },
   "interface/countryproductionlineview.gui": {
    "min": 0,
    "windows": [],
-   "insert": [
-    {
-     "container": "production_lines",
-     "names": [
-      "zin_craft_panel"
-     ],
-     "lines": [
-      "\t\t\t\ticonType = {",
-      "\t\t\t\t\tname = \"zin_craft_panel\"",
-      "\t\t\t\t\tspriteType = \"GFX_zin_craft_panel\"",
-      "\t\t\t\t\tposition = { x = 25 y = -330 }",
-      "\t\t\t\t\torientation = LOWER_LEFT",
-      "\t\t\t\t\talwaystransparent = yes",
-      "\t\t\t\t}"
-     ]
-    }
-   ],
    "placeholderTexts": [
     "Hovercraft",
     "Maus",
@@ -198,26 +381,69 @@
   "interface/countrylogisticsview.gui": {
    "min": 0,
    "windows": [],
-   "insert": [
-    {
-     "container": "materiel",
-     "names": [
-      "zin_carriage_panel"
-     ],
-     "lines": [
-      "\t\t\t\ticonType = {",
-      "\t\t\t\t\tname = \"zin_carriage_panel\"",
-      "\t\t\t\t\tspriteType = \"GFX_zin_carriage_panel\"",
-      "\t\t\t\t\tposition = { x = 25 y = -200 }",
-      "\t\t\t\t\torientation = LOWER_LEFT",
-      "\t\t\t\t\talwaystransparent = yes",
-      "\t\t\t\t}"
-     ]
-    }
-   ],
    "placeholderTexts": [
     "amount",
     "name"
+   ]
+  },
+  "interface/countrydeploymentview.gui": {
+   "min": 0,
+   "windows": [],
+   "placeholderTexts": [
+    "Maus",
+    "THINGS"
+   ],
+   "templateSprites": {
+    "GFX_technology_medium": "GFX_zin_technology_blank"
+   },
+   "insert": [
+    {
+     "container": "divisions",
+     "names": [
+      "zin_muster_well",
+      "zin_muster_well_bg",
+      "zin_muster_priorities",
+      "zin_muster_priorities_bg"
+     ],
+     "lines": [
+      "\t\t\t\tcontainerWindowType = {",
+      "\t\t\t\t\tname = \"zin_muster_well\"",
+      "\t\t\t\t\tposition = { x = 8 y = 0 }",
+      "\t\t\t\t\tsize = { width = 528 height = 100%% }",
+      "\t\t\t\t\tbackground = {",
+      "\t\t\t\t\t\tname = \"zin_muster_well_bg\"",
+      "\t\t\t\t\t\tquadTextureSprite = \"GFX_zin_bh_inset\"",
+      "\t\t\t\t\t}",
+      "\t\t\t\t}",
+      "\t\t\t\tcontainerWindowType = {",
+      "\t\t\t\t\tname = \"zin_muster_priorities\"",
+      "\t\t\t\t\tposition = { x = 16 y = 0 }",
+      "\t\t\t\t\tsize = { width = 512 height = 288 }",
+      "\t\t\t\t\tbackground = {",
+      "\t\t\t\t\t\tname = \"zin_muster_priorities_bg\"",
+      "\t\t\t\t\t\tquadTextureSprite = \"GFX_zin_bh_section\"",
+      "\t\t\t\t\t}",
+      "\t\t\t\t}"
+     ]
+    },
+    {
+     "container": "templatedeploymentwindow",
+     "names": [
+      "zin_rolls_well",
+      "zin_rolls_well_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_rolls_well\"",
+      "\t\t\tposition = { x = 4 y = 136 }",
+      "\t\t\tsize = { width = 368 height = 100%% }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_rolls_well_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_bh_inset\"",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
    ]
   }
  },
@@ -242,56 +468,6 @@
    "tail": [
     2140,
     2170
-   ]
-  },
-  {
-   "sprite": "GFX_zin_study_leaf",
-   "art": "ui/windows/study_leaf.png",
-   "sha256": "8f18ca741de9e97b5c94f3efb17522d38082915614b6a470755ab5456cdecfbe",
-   "texture": "gfx/interface/zin/windows/study_leaf.dds",
-   "size": [
-    425,
-    180
-   ]
-  },
-  {
-   "sprite": "GFX_zin_craft_panel",
-   "art": "ui/windows/craft_panel.png",
-   "sha256": "4ddc7663cad4a2e70a7288237449b875208114aa1542ed6686d1048ffd32a492",
-   "texture": "gfx/interface/zin/windows/craft_panel.dds",
-   "size": [
-    500,
-    300
-   ]
-  },
-  {
-   "sprite": "GFX_zin_carriage_panel",
-   "art": "ui/windows/carriage_panel.png",
-   "sha256": "da2ed0c95b38eb612604b2e7ebb3dd01e36fb8e24004c7588ce97fe98ad8be5b",
-   "texture": "gfx/interface/zin/windows/carriage_panel.dds",
-   "size": [
-    500,
-    190
-   ]
-  },
-  {
-   "sprite": "GFX_zin_commerce_panel",
-   "art": "ui/windows/commerce_panel.png",
-   "sha256": "e3b725f7e2c4d2a5a135f7952740e258a17f2b31aebb7ddb9857d64082f639af",
-   "texture": "gfx/interface/zin/windows/commerce_panel.dds",
-   "size": [
-    640,
-    260
-   ]
-  },
-  {
-   "sprite": "GFX_zin_court_leaf",
-   "art": "ui/windows/court_leaf.png",
-   "sha256": "3313085a6081d693bf397b582c73a54f1594e3ae8c1637347a4396294cdd2064",
-   "texture": "gfx/interface/zin/windows/court_leaf.dds",
-   "size": [
-    370,
-    200
    ]
   },
   {

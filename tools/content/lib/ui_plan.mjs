@@ -179,8 +179,9 @@ export const OVERRIDE_FILES = [
   // folder tabs fit their labels, lie on a Chronicle band and show the three folders a realm uses; the Great Fairs overview panel draws a
   // painted fair (data/ui/military_ui.json `pictures`) instead of an empty cloth plate.
   'interface/countrytradeview.gui', 'interface/doctrines/doctrines_view.gui', 'interface/international_market/countryinternationalmarketview.gui',
-  // Craft and Carriage carry a painted panel under their lists (data/ui/military_ui.json `pictures`).
-  'interface/countryproductionlineview.gui', 'interface/countrylogisticsview.gui',
+  // Layout pass (owner review, 8 November 2026): every list lies in a Banner Hall well (`GFX_zin_bh_*` plates of data/ui/dialogs.json), the
+  // deployment view's priorities on their own plate above the hosts in training; Craft and Carriage draw no picture where the game draws rows.
+  'interface/countryproductionlineview.gui', 'interface/countrylogisticsview.gui', 'interface/countrydeploymentview.gui',
 ];
 export const WRITERS = ['reskin', 'presentation', 'cursors', 'minimap'];
 export const MINIMAP_TEXTURES = new Set(['gfx/minimap/minimap.dds', 'gfx/interface/minimap.dds']);

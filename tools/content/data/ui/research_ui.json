@@ -53,8 +53,8 @@
    "windows": ["countrytechnologyview"],
    "sprites": { "GFX_research_top_win": "GFX_zin_research_strip", "GFX_tab_large": "GFX_zin_research_tab", "GFX_tiled_window2_1b_border": "GFX_zin_research_window", "GFX_header_bg": "GFX_zin_research_title", "GFX_tiled_plain_bg": "GFX_zin_research_body", "GFX_tiled_generic_overlay_bg1": "GFX_zin_research_body", "GFX_tiled_window_transparent": "GFX_zin_research_section" },
    "fonts": { "research_title": { "font": "hoi_24header", "maxHeight": 28 } },
-   "insert": [ { "container": "slots_window", "names": ["zin_study_leaf"], "lines": ["\t\t\t\ticonType = {", "\t\t\t\t\tname = \"zin_study_leaf\"", "\t\t\t\t\tspriteType = \"GFX_zin_study_leaf\"", "\t\t\t\t\tposition = { x = 62 y = -192 }", "\t\t\t\t\torientation = LOWER_LEFT", "\t\t\t\t\talwaystransparent = yes", "\t\t\t\t}"] } ],
-   "about": "The research panel draws its own Chronicle frame, title cloth and plates where vanilla shares Banner Hall and Chancery textures; the title takes the window title face. Every element name and position is vanilla. Under the study slots, at the foot of their list, lies the scholars' leaf (GFX_zin_study_leaf, data/ui/military_ui.json pictures), so the column below the slots is not an empty plate (owner review, 6 November 2026)."
+   "raw": { "countrytechnologyview": { "size": "{ width=550 height=640 }" } },
+   "about": "The research panel draws its own Chronicle frame, title cloth and plates where vanilla shares Banner Hall and Chancery textures; the title takes the window title face. Every element name and position is vanilla. The panel ends under its study slots (640 px, `raw`): the study list fills the window, with no plate or picture below it (layout pass of 8 November 2026, docs/plans/ui_overhaul/renders/assembled/windows/study_mockup-v1.png)."
   }
  }
 }
