@@ -179,6 +179,8 @@ export const OVERRIDE_FILES = [
   // folder tabs fit their labels, lie on a Chronicle band and show the three folders a realm uses; the Great Fairs overview panel draws a
   // painted fair (data/ui/military_ui.json `pictures`) instead of an empty cloth plate.
   'interface/countrytradeview.gui', 'interface/doctrines/doctrines_view.gui', 'interface/international_market/countryinternationalmarketview.gui',
+  // Craft and Carriage carry a painted panel under their lists (data/ui/military_ui.json `pictures`).
+  'interface/countryproductionlineview.gui', 'interface/countrylogisticsview.gui',
 ];
 export const WRITERS = ['reskin', 'presentation', 'cursors', 'minimap'];
 export const MINIMAP_TEXTURES = new Set(['gfx/minimap/minimap.dds', 'gfx/interface/minimap.dds']);
@@ -465,15 +467,18 @@ const SPECIFIC = [
   [/^gfx\/interface\/techtree\/techtree_stripes\.dds$/, 'research_production', 'ui-research', 'stripes', 'cover'],
   [/^gfx\/interface\/research_line_bg\.dds$/, 'research_production', 'ui-research', 'line_plate', 'cover'],
   [/^gfx\/interface\/tech_bonus\.dds$/, 'research_production', 'ui-research', 'queue_plate', 'cover'],
-  // An empty study slot: the selected Chronicle row plate (slate with a bright bronze line), crisp at the slot's own size. The round glow
-  // cell stretched over the slot read as a blurred grey pill (owner review, 6 November 2026).
-  [/^gfx\/interface\/empty_research_slot_glow\.dds$/, 'research_production', 'ui-chrome-chronicle', 'entry_selected', 'frame_tile', 'cell'],
+  // An empty study slot shows only its line plate: the glow over it is fully clear. The round glow cell, and then a chrome cell with its
+  // own soft matte, read as a blurred grey pill inside the slot in the game (owner review and Linux capture, 6 November 2026).
+  [/^gfx\/interface\/empty_research_slot_glow\.dds$/, 'research_production', 'ui-chrome-chronicle', 'entry_selected', 'frame_tile', 'uniform:0'],
   // The sub-doctrine slot of a doctrine track: a Chronicle card (slate with an inlaid bronze line) in every state. Vanilla's keyhole outline
   // filled with the iron button face read as a black silhouette with no edge (owner review, 6 November 2026).
   [/^gfx\/interface\/doctrines\/ui\/subdoctrine_button_and_text_frame\.dds$/, 'research_production', 'ui-chrome-chronicle', ['section', 'entry_selected', 'inset', 'body'], 'frame_tile', 'cell'],
   // The label plate of each recruitment priority row: the woad inset, not the madder title cloth, which belongs to window titles only
   // (design system §1.2; owner review, 6 November 2026: red label plates).
   [/^gfx\/interface\/deploy_priority_title_bg\.dds$/, 'research_production', 'ui-chrome-banner-hall', 'inset', 'frame_tile', 'shape'],
+  // The three priority lamps beside each recruitment row: small neutral plates, iron when unlit (frame 1, hover frame 2), lit bronze for the
+  // chosen priority (frame 3), dull when disabled. The ringed lamps with an orange dot read as more empty circles (lead review, 6 November 2026).
+  [/^gfx\/\/?interface\/\/?priority_strip\.dds$/, 'military', 'ui-buttons-neutral', ['iron_normal', 'iron_hover', 'bronze_selected', 'iron_disabled'], 'frame_tile', 'cell'],
   [/^gfx\/interface\/onmap_unit_counter(_empty)?\.dds$/, 'military', 'ui-military', 'counter_plate', 'cover'],
   [/^gfx\/interface\/onmap_unit_counter_selected\.dds$/, 'military', 'ui-military', 'counter_plate_selected', 'cover'],
   [/^gfx\/interface\/unitcontrol\/army_group_group_bg\.dds$/, 'military', 'ui-military', 'group_plate', 'cover'],

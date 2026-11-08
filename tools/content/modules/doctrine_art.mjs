@@ -73,6 +73,13 @@ export async function cutSheet(file, sheet) {
 
 // Builds every accepted doctrine sprite into the staged tree. Returns the set of keys shipped (the rest keep the frame).
 // `warn` receives a line for each sheet whose art is not accepted yet.
+// Two copies of an RGBA picture side by side (the frames of a two-frame sprite).
+export function twoFrames(buf, w, h) {
+  const out = Buffer.alloc(w * 2 * h * 4);
+  for (let y = 0; y < h; y++) for (const f of [0, 1]) buf.copy(out, (y * w * 2 + f * w) * 4, y * w * 4, (y + 1) * w * 4);
+  return out;
+}
+
 export async function buildDoctrineArt(staged, { warn = () => {}, provenance } = {}) {
   const cells = JSON.parse(await readFile(CELLS_FILE, 'utf8'));
   const provLines = provenance ?? (await readFile(provenanceFile(), 'utf8')).split('\n').filter(Boolean).map(l => JSON.parse(l));
@@ -86,11 +93,14 @@ export async function buildDoctrineArt(staged, { warn = () => {}, provenance } =
     const tmp = rawFile(rel);
     const pieces = await cutSheet(tmp, sheet);
     sources.set(`doctrines/${sheet.sheet}.png`, { bytes, sha: acc.sha, id: acc.id });
-    for (const p of pieces) {
+    for (const p0 of pieces) {
+      // A folder tab is a two-frame sprite as in vanilla (frame 1 the selected tab, frame 2 the others): the engine draws frame 2 of every
+      // unselected tab, which on a one-frame texture is its plain right half. Both frames are the tab's own art.
+      const p = p0.key.endsWith('_tab') ? { ...p0, buf: twoFrames(p0.buf, p0.w, p0.h), w: p0.w * 2 } : p0;
       const out = doctrineTexture(p.key);
       staged.add(out, dds(fromRaw(p.buf, p.w, p.h)));
       shipped.add(p.key);
-      manifest.push({ out, source: `art/source/doctrines/${sheet.sheet}.png`, sourceSha256: acc.sha, cell: p.cell, ops: sheet.method === 'medallion' ? ['detect medallion', `cut ${MEDAL_INSET}px inset`, `lanczos3 ${p.w}x${p.h}`, 'circle alpha'] : ['equal grid cell, 3% inset', `cover ${p.w}x${p.h}`, 'dds a8r8g8b8'], sha256: sha256(dds(fromRaw(p.buf, p.w, p.h))) });
+      manifest.push({ out, source: `art/source/doctrines/${sheet.sheet}.png`, sourceSha256: acc.sha, cell: p.cell, ops: p.key.endsWith('_tab') ? ['equal grid cell, 3% inset', `cover ${p0.w}x${p0.h}`, 'copied side by side as frames 1 and 2', 'dds a8r8g8b8'] : sheet.method === 'medallion' ? ['detect medallion', `cut ${MEDAL_INSET}px inset`, `lanczos3 ${p.w}x${p.h}`, 'circle alpha'] : ['equal grid cell, 3% inset', `cover ${p.w}x${p.h}`, 'dds a8r8g8b8'], sha256: sha256(dds(fromRaw(p.buf, p.w, p.h))) });
     }
   }
   for (const [rel, s] of [...sources].sort(([a], [b]) => a.localeCompare(b, 'en'))) staged.add(`art/source/${rel}`, s.bytes);

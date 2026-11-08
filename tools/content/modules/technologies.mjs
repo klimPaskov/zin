@@ -25,6 +25,8 @@ import { techTreeGui } from '../lib/tech_tree_gui.mjs';
 import { buildResearchUi, tabSprite } from './ui_research.mjs';
 import { ADVANCED_CATEGORY, DEVELOPMENT_EFFECTS, prepareWays, gameCultures, prepareDevelopment, developmentAi, wayAndTierTriggers, writeDevelopment } from '../lib/tech_development.mjs';
 import { buildDoctrineArt, doctrineTexture, loadDoctrineArtCells, assertDoctrineArtComplete } from './doctrine_art.mjs';
+import { loadMilitaryUi } from './ui_military.mjs';
+const WINDOW_PICTURES = new Set((loadMilitaryUi().pictures ?? []).map(p => p.texture));
 import { buildTechnologyArt, loadTechnologyArtCells, assertTechnologyArtComplete, techTexture, BLANK_TEXTURE } from './technology_art.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -893,7 +895,8 @@ function subdoctrines(model, folder) {
 const FALLBACK_TEXTURE = 'gfx/interface/zin/unknown/technology.dds';   // the family unknown icon (UI lane C3): check 11 reports every sprite on it
 function spriteFile(title, entries) {
   const L = [HEADER, `# ${title}`, '# A sprite points at its own DDS when the art step has shipped it, and at the ZIN frame texture until then (interim: no vanilla texture, no missing-sprite line).', 'spriteTypes = {'];
-  for (const [name, tex] of entries) L.push('\tspriteType = {', `\t\tname = "${name}"`, `\t\ttexturefile = "${tex}"`, '\t}');
+  // A doctrine folder tab has two frames (selected, others), as vanilla's tab sprites do (modules/doctrine_art.mjs twoFrames).
+  for (const [name, tex] of entries) L.push('\tspriteType = {', `\t\tname = "${name}"`, `\t\ttexturefile = "${tex}"`, ...(/^GFX_zin_doctrine_\w+_tab$/.test(name) && tex !== FALLBACK_TEXTURE ? ['\t\tnoOfFrames = 2'] : []), '\t}');
   L.push('}');
   return L.join('\n');
 }
@@ -985,9 +988,10 @@ export async function buildTechnologies(staged, ctx) {
   const d = model.doctrines;
   for (const g of d.grand) dEntries.push([`GFX_${g.key}_medium`, doctrineTex(g.key)]);
   for (const s of [...d.subs, d.hidden]) dEntries.push([`GFX_${s.key}_medium`, doctrineTex(s.key)]);
-  // Every track lies on the one Chronicle track plate cut by modules/ui_research.mjs (data/ui/research_ui.json GFX_zin_doctrine_track_plate):
-  // the doctrine view keeps one material, and a track's identity is its icon and name.
-  for (const t of d.tracks) dEntries.push([`GFX_${t.key}_bg`, 'gfx/interface/zin/research/doctrine_track_plate.dds'], [`GFX_${t.key}_icon`, doctrineTex(`${t.key}_icon`)]);
+  // Each track lies on its own pale ink leaf in one Chronicle frame (data/ui/military_ui.json pictures, built by modules/ui_military.mjs);
+  // a track with no leaf takes the plain Chronicle track plate of modules/ui_research.mjs.
+  const trackLeaf = key => { const leaf = `gfx/interface/zin/windows/doctrine_track_${key.replace(/^zin_track_/, '')}.dds`; return WINDOW_PICTURES.has(leaf) ? leaf : 'gfx/interface/zin/research/doctrine_track_plate.dds'; };
+  for (const t of d.tracks) dEntries.push([`GFX_${t.key}_bg`, trackLeaf(t.key)], [`GFX_${t.key}_icon`, doctrineTex(`${t.key}_icon`)]);
   for (const f of d.folders) dEntries.push([`GFX_zin_doctrine_${f.key}_ledger`, doctrineTex(`${f.key}_ledger`)], [`GFX_zin_doctrine_${f.key}_tab`, doctrineTex(`${f.key}_tab`)], [`GFX_zin_doctrine_decor_${f.key}`, doctrineTex(`decor_${f.key}`)]);
   assertDoctrineArtComplete(doctrineCells, doctrineShipped);
   staged.text('interface/zin_doctrines.gfx', spriteFile('Doctrine icons, track art and folder tabs.', dEntries.sort(([a], [b]) => a.localeCompare(b, 'en'))));

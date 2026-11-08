@@ -2,6 +2,7 @@
 // unique, in the language of the owner, deterministic, and fit the game's font. They read the map that is in the mod now.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { Staged } from './lib/core.mjs';
 import { countryTable } from './lib/roster.mjs';
 import { isWindows1252 } from './lib/language_generator.mjs';
@@ -119,7 +120,8 @@ test('the same map gives the same names, and the staged file is the map tool\'s 
   const rows = lines.slice(1).filter(Boolean).map(l => /^ ([A-Za-z_]+_?\d+): "(.*)"$/.exec(l));
   const keys = rows.map(r => r?.[1]);
   assert.ok(keys.every(Boolean) && new Set(keys).size === keys.length && keys.length === current.size && keys.every(k => current.has(k)), 'every key of the map tool\'s file, once');
-  for (const [, k, v] of rows) assert.equal(v, first.names.get(k)?.name ?? current.get(k), k);
+  const continents = JSON.parse(readFileSync(new URL('./data/world/continent_names.json', import.meta.url), 'utf8')).names;
+  for (const [, k, v] of rows) assert.equal(v, first.names.get(k)?.name ?? continents[k] ?? current.get(k), k);
   assert.ok(!lines.some(l => /:0 /.test(l)), 'no :0 version marker');
   const doc = JSON.parse(staged.files.get(NAMES_DOC).toString('utf8'));
   assert.equal(doc.entries.length, first.names.size, 'the name document lists every renamed key');

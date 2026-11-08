@@ -123,12 +123,13 @@ export function militaryOverrides(spec = loadMilitaryUi(), chancery = loadChance
 
 // Window pictures (data/ui/military_ui.json `pictures`): a generated picture fitted to a vanilla slot by slicing and resizing only. The source
 // keeps its left part (`keep`, the picture) and its right edge (`tail`, the hem) and repeats the plain cloth between them (`fill`) until the
-// whole has the slot's aspect, then is resized to the slot; a picture with no `fill` is only resized. Nothing is painted. Each picture is a sprite of interface/zin_windows.gfx, drawn by
+// whole has the slot's aspect, then is resized to the slot; a picture with no `fill` is only resized. Every picture is drawn opaque (the
+// generator's alpha is dropped: some candidates come back with a translucent vellum). Nothing is painted. Each picture is a sprite of interface/zin_windows.gfx, drawn by
 // the override that swaps the vanilla sprite for it.
 export async function windowPicture(bytes, p) {
   const [W, H] = p.size;
   // A picture already at the slot's aspect is only resized.
-  if (!p.fill) return dds(fromRaw((await sharp(bytes).resize(W, H, { fit: 'fill', kernel: 'lanczos3' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true })).data, W, H));
+  if (!p.fill) return dds(fromRaw((await sharp(bytes).removeAlpha().resize(W, H, { fit: 'fill', kernel: 'lanczos3' }).ensureAlpha().raw().toBuffer({ resolveWithObject: true })).data, W, H));
   const meta = await sharp(bytes).metadata(), h = meta.height, need = Math.round(h * W / H);
   const part = ([a, b]) => sharp(bytes).extract({ left: a, top: 0, width: b - a, height: h }).png().toBuffer();
   const keep = await part(p.keep), fill = await part(p.fill), tail = await part(p.tail);

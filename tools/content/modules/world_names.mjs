@@ -50,6 +50,8 @@ export const NAMES_DOC = 'docs/design/world_names.json';
 const HAND_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '../data/world/hand_names.json');
 export const readHandNames = () => JSON.parse(readFileSync(HAND_FILE, 'utf8')).languages;
 const WORLD_FILE = 'localisation/replace/world_l_english.yml';
+// The names of the engine continents that hold provinces (the trade view's filters); the map tool writes them as Continent A to C.
+const CONTINENT_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '../data/world/continent_names.json');
 
 // ----------------------------------------------------------------------------------------------------- the machine names
 const COMPASS = /^(Central|Northern|Southern|Eastern|Western|Northeastern|Northwestern|Southeastern|Southwestern) /;
@@ -447,10 +449,11 @@ export async function buildWorldNames(staged, { zin = ZIN } = {}) {
   for (const rel of VANILLA_NAME_FILES) staged.add(rel, NAME_FILE_OVERRIDE);
   if (!existsSync(path.join(zin, BASIS_FILE))) return null;
   const result = nameWorld({ map: readWorldMap(zin), current: readCurrentNames(zin) });
+  const continents = new Map(Object.entries(JSON.parse(readFileSync(CONTINENT_FILE, 'utf8')).names).map(([k, name]) => [k, { name }]));
   const keys = [...result.names.keys()].sort(keyCompare);
   // The tool's file line by line, each renamed key's value replaced; the header and the names the tool gave stay as they are.
   const merged = readFileSync(path.join(zin, BASIS_FILE), 'utf8').split('\n').map(l => {
-    const m = /^(\s*)([A-Za-z0-9_]+)(:\d?\s*)"(.*)"(\s*)$/.exec(l), n = m && result.names.get(m[2]);
+    const m = /^(\s*)([A-Za-z0-9_]+)(:\d?\s*)"(.*)"(\s*)$/.exec(l), n = m && (result.names.get(m[2]) ?? continents.get(m[2]));
     return n ? `${m[1]}${m[2]}${m[3]}"${n.name.replace(/"/g, '\\"')}"${m[5]}` : l;
   }).join('\n');
   staged.add(NAMES_FILE, Buffer.from(merged, 'utf8'));
