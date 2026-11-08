@@ -575,6 +575,8 @@ test('Sprites are registered for every sub-unit and equipment, and fall back to 
   const units = text('interface/zin_units.gfx'), eq = text('interface/zin_equipment.gfx');
   for (const id of unitBlocks.keys()) for (const suffix of ['icon_medium', 'icon_medium_white', 'icon_small']) assert(units.includes(`"GFX_unit_${id}_icon_${suffix.replace('icon_', '')}"`) || units.includes(`GFX_unit_${id}_${suffix}`), `${id} ${suffix}`);
   for (const id of eqBlocks.keys()) assert(eq.includes(`"GFX_${id}_medium"`) || eq.includes(`"GFX_archetype_${id}_medium"`) || /^(convoy|train_equipment|motorized_equipment)/.test(id) /* the vanilla Technologies.gfx defines these (kept; a second definition logs a duplicate) */, id);
+  // the workshop view logged "GFX key GFX_military_industrial_organization_<archetype> is missing" for every ZIN archetype it lists
+  for (const [, id] of eq.matchAll(/"GFX_archetype_(zin_[a-z0-9_]+)_medium"/g)) assert(eq.includes(`"GFX_military_industrial_organization_${id}"`), id);
   for (const m of (units + eq).matchAll(/texturefile = "([^"]+)"/g)) assert(m[1].startsWith('gfx/interface/') && (m[1].includes('/zin') ), m[1]);
 });
 

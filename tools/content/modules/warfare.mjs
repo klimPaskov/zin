@@ -918,6 +918,9 @@ function writeSprites(staged, model) {
   const eq = [];
   for (const a of model.archById.values()) {
     eq.push(sprite(`GFX_archetype_${a.id}_medium`, eqTex('archetype', a.id)));
+    // The workshop (MIO) view names each equipment type a workshop covers by GFX_military_industrial_organization_<archetype>; the vanilla
+    // archetypes keep theirs from industrial_organization_department_icons.gfx, ZIN's own show their archetype picture.
+    if (a.id.startsWith('zin_')) eq.push(sprite(`GFX_military_industrial_organization_${a.id}`, eqTex('archetype', a.id)));
     for (const v of a.variants) { const key = a.logistics || a.slots ? `${a.id}_${v.n}` : variantId(a, v); eq.push(sprite(`GFX_${key}_medium`, eqTex('type', key))); }
   }
   staged.text('interface/zin_equipment.gfx', `${HEADER}\n# Equipment pictures (146x54). A picture that has not shipped points at the ZIN unknown icon.\nspriteTypes = {\n${eq.join('\n')}\n}\n`);
