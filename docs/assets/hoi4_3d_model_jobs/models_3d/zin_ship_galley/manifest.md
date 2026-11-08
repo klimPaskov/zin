@@ -12,7 +12,7 @@ Status: model package built; a fresh image-only review found no blocker or major
 | Shader | PdxMeshAdvanced |
 | Animation | looping idle on bone ship (roll 1.4 deg, pitch 0.9 deg, 60 samples at 30 fps) |
 | Blocked | none for the files; the in-game check is pending (isolated Linux run under the lead's window) |
-| Sound / counters | outside this brief; the sub-unit counter GFX_unit_zin_ship_galley_icon_medium is not made here |
+| Sound / counters | outside this brief (the galley's sub-unit counter is already defined in interface/zin_units.gfx) |
 
 Scripted clean-up applied, no hand edits, no new provider credits:
 

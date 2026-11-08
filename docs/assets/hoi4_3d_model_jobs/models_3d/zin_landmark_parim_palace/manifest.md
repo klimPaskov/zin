@@ -12,7 +12,7 @@ Status: model package built; a fresh image-only review found no blocker or major
 | Shader | PdxMeshAdvanced |
 | Animation | one-sample static idle on bone Root (the ZIN lead asked for it so the entity state can name an animation) |
 | Blocked | none for the files; the in-game check is pending (isolated Linux run under the lead's window) |
-| Sound / counters | outside this brief |
+| Sound / counters | outside this brief (the galley's sub-unit counter is already defined in interface/zin_units.gfx) |
 
 Scripted clean-up applied, no hand edits, no new provider credits:
 

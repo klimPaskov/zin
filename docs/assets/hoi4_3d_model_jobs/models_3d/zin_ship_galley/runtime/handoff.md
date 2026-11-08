@@ -14,4 +14,4 @@ Nothing from this job is installed in the mod yet. The ZIN lead installs it, wit
 
 - Kit checks: `validation/` (unit file checks, registration checks against a copy of the mod, culled-pixel hole verdict).
 - Reviews: fresh image-only reviews of the build renders; no in-game evidence yet. `job.yaml` keeps `runtime.in_game_evidence = null` until the isolated Linux capture.
-- Not in this job: sounds, bespoke counter icons, any wiring of the galley entities to a live unit beyond the existing inactive sub-unit.
+- Not in this job: sounds, counter icons, any wiring of the galley entities to a live unit beyond the existing inactive sub-unit.
