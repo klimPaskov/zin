@@ -1,29 +1,33 @@
-"""Install the ZIN landmark models (Meshy models repacked by glb_to_pdx.py) into the mod (idempotent).
+"""Stage the ZIN landmark models (Meshy models repacked by glb_to_pdx.py) as a folder of mod files outside the mod.
 
-Usage: python install_landmarks.py <build_dir>      (build_dir holds <script>/<name>.mesh and the baked PNGs)
-Writes: gfx/models/buildings/zin_landmarks/*, gfx/entities/zin_landmarks.{gfx,asset},
+Usage: ZIN_STAGE_ROOT=<folder outside the mod> python install_landmarks.py <build_dir> [build folder ...]
+       (build_dir holds <build folder>/<name>.mesh and the baked PNGs)
+Writes under ZIN_STAGE_ROOT, never into the mod: gfx/models/buildings/zin_landmarks/<id>/*, gfx/entities/zin_landmarks.{gfx,asset},
 common/buildings/02_zin_landmarks.txt (with its own spawn point, placed by automatic nudging),
 common/on_actions/zin_landmarks.txt (raises the buildings once when a new game starts),
 localisation/english/zin_landmarks_l_english.yml (UTF-8 with BOM) and the optional map/buildings.txt rows
-in docs/plans/zin-3d-surfaces/buildings_rows.txt.  It never edits the generated map or state files.
+in docs/plans/zin-3d-surfaces/buildings_rows.txt.  The mod's generated map and state files are only read.
+The files go into the mod only when the ZIN lead allows it (its content build owns gfx/ and the manifests).
 Overview of the designs: docs/plans/zin-3d-surfaces/PLAN.md.
 """
 import os, shutil, sys
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+MOD_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+ROOT = os.path.abspath(os.environ["ZIN_STAGE_ROOT"])
+assert os.path.normcase(ROOT) != os.path.normcase(MOD_ROOT), "ZIN_STAGE_ROOT must be outside the mod"
 sys.path.insert(0, os.path.dirname(__file__))
 import dds
 
 # id, build folder, state, province, entity scale (about 4.4 m footprint), shader, player-facing name and description
 LANDMARKS = [
-    dict(id="zin_landmark_castle_yeldenne", src="castle_c", state=375, province=1023, scale=0.29, shader="PdxMeshAdvancedSnow",
+    dict(id="zin_landmark_castle_yeldenne", src="castle_v7", state=375, province=1023, scale=0.29, shader="PdxMeshAdvancedSnow",
          name="Castle of Yeldenne",
          desc="The silent castle above Mp'E. Horos, the armoured Great Spirit, keeps his throne hall here with the green crystal Glo in his breast, and a green light burns in the lantern at the crown of the keep."),
-    dict(id="zin_landmark_parim_palace", src="parim_palace_c", state=1060, province=8584, scale=0.27, shader="PdxMeshAdvanced",
+    dict(id="zin_landmark_parim_palace", src="palace_v11", state=1060, province=8584, scale=0.27, shader="PdxMeshAdvanced",
          name="Golden Court of Parim",
          desc="The royal palace on the bluff above the Great Lake: the long gilded hall of the Golden Court, finished in 4A 1733, and behind it the round House of the First Light with its golden dome and lamp."),
 ]
-MODEL_DIR = "gfx/models/buildings/zin_landmarks"
+MODEL_DIR = "gfx/models/buildings/zin_landmarks"      # one folder per landmark: <MODEL_DIR>/<id>/<id>.mesh
 SPAWN = "zin_landmark_spawn"
 NL = "\n"
 
@@ -36,9 +40,9 @@ def write(path, text, bom=False):
 
 
 def install_models(build):
-    dst = os.path.join(ROOT, MODEL_DIR)
-    os.makedirs(dst, exist_ok=True)
     for L in LANDMARKS:
+        dst = os.path.join(ROOT, MODEL_DIR, L["id"])
+        os.makedirs(dst, exist_ok=True)
         src = os.path.join(build, L["src"])
         shutil.copyfile(os.path.join(src, L["id"] + ".mesh"), os.path.join(dst, L["id"] + ".mesh"))
         for kind in ("diffuse", "normal", "specular"):
@@ -46,11 +50,11 @@ def install_models(build):
 
 
 def gfx_text():
-    t = ["# Landmark models of Aoaz: the Castle of Yeldenne, the Golden Court of Parim and the Beacon-Cairn of Hirolon.",
+    t = ["# Landmark models of Aoaz: the Castle of Yeldenne and the Golden Court of Parim.",
          "# Built by tools/zin3d_surfaces (Blender, io_pdx_mesh); see docs/plans/zin-3d-surfaces/PLAN.md.", "objectTypes = {"]
     for L in LANDMARKS:
         i = L["id"]
-        t += ["\tpdxmesh = {", f'\t\tname = "{i}_mesh"', f'\t\tfile = "{MODEL_DIR}/{i}.mesh"', "",
+        t += ["\tpdxmesh = {", f'\t\tname = "{i}_mesh"', f'\t\tfile = "{MODEL_DIR}/{i}/{i}.mesh"', "",
               "\t\tmeshsettings = {", f'\t\t\tname = "{i}Shape"', "\t\t\tindex = 0",
               f'\t\t\ttexture_diffuse = "{i}_diffuse.dds"', f'\t\t\ttexture_normal = "{i}_normal.dds"',
               f'\t\t\ttexture_specular = "{i}_specular.dds"', f'\t\t\tshader = "{L["shader"]}"', "\t\t}", "\t}", ""]
@@ -59,12 +63,14 @@ def gfx_text():
 
 
 def asset_text():
+    # Vanilla's intact landmark (landmark_big_ben.mesh) has no animation; its entity state names the idle id anyway.  A static
+    # mesh needs none, so the state names no animation.
     t = ["# One map entity per landmark building (vanilla landmarks.asset pattern; scale from the measured footprint)."]
     for L in LANDMARKS:
         i = L["id"]
         t += ["", "entity = {", f'\tname = "building_{i}"', f'\tpdxmesh = "{i}_mesh"', "",
               '\tdefault_state = "idle"',
-              '\tstate = { name = "idle" animation = "idle" animation_blend_time = 0.3 animation_speed = 1.0 looping = no }', "",
+              '\tstate = { name = "idle" looping = no }', "",
               f"\tscale = {L['scale']}", "}"]
     return NL.join(t) + NL
 
@@ -95,7 +101,7 @@ def on_actions_text():
 def row_text():
     """One map/buildings.txt row per landmark state, for the map generator to adopt (nudging places them until then)."""
     rows = []
-    with open(os.path.join(ROOT, "map/buildings.txt"), encoding="utf-8") as f:
+    with open(os.path.join(MOD_ROOT, "map/buildings.txt"), encoding="utf-8") as f:
         first = {}
         for line in f:
             sid = line.split(";", 1)[0]
@@ -125,4 +131,4 @@ if __name__ == "__main__":
     write("common/on_actions/zin_landmarks.txt", on_actions_text())
     write("localisation/english/zin_landmarks_l_english.yml", loc_text(), bom=True)
     write("docs/plans/zin-3d-surfaces/buildings_rows.txt", row_text())
-    print("installed", [L["id"] for L in LANDMARKS])
+    print("staged", [L["id"] for L in LANDMARKS], "in", ROOT)
