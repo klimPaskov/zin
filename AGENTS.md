@@ -6,7 +6,7 @@ It is a complete, self-contained instruction file and the canonical one: `AGENTS
 
 ## ZIN project rules (override the generic kit where they conflict)
 
-This is a permanent Hearts of Iron IV overhaul set in Aoaz, published at https://github.com/klimPaskov/zin (no license: all rights reserved). Push only reviewed, tested commits on `master`. The owner's original drawings stay private and ignored: `docs/reference/originals/` and `docs/lore/vault/Maps/`. Never commit them or anything that embeds them.
+This is a permanent Hearts of Iron IV overhaul set in Aoaz, published at https://github.com/klimPaskov/zin (no license: all rights reserved). Merge and push reviewed, tested work to `master` without asking once checks pass (D-23); never force-push or discard work. The owner's original drawings stay private and ignored: `docs/reference/originals/` and `docs/lore/vault/Maps/`. Never commit them or anything that embeds them.
 
 ### Scope
 
