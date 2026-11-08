@@ -6,30 +6,26 @@ Working notes of the implementation lead. `docs/specs/PROGRAM.md` is the progres
 
 All owner questions of 24 October 2026 are answered and recorded as decisions K9 to K50 in `docs/specs/INTEGRATION_DECISIONS.md` (table of answers: `docs/zin-handoff/OWNER-QUESTIONS.md`). The owner is away since the evening of 24 October and asked for autonomous work: new questions queue in `docs/zin-handoff/OWNER-QUESTIONS.md` (Q-31 to Q-62 open, each with the default in use).
 
-## State (25 October 2026, about 08:00)
+## State (8 November 2026, evening)
 
-- Branch `zin/integration-r3`, not pushed; working tree clean. Build green; full suite 1,635 pass, 1 skipped (needs the private drawing). The 156-realm build is applied to the mod (`0841f343`): realm tags, files, histories, orders of battle, flags, portraits, focus trees, story framework and events, realm life, start variety, error-log fixes. The game is not run on this state: the map generator's 305 old Y-tag files are still present until the new map's `create_world` retires them (536 tags would crash).
-- Roster: 156 realms, 231 tags of 439 (Pornivior retagged PON: PRN is a Windows device name), 1,033 characters, 99 focus trees.
-- Flags: all 156 realms fly their own heraldry flag. Portraits: 179 pools (595 members), named portraits for Velkhar, Lorien, Bastian, Luisa, the Golden King, the King of Demons and Kusven; the five awaiting owner approval (Q-32) keep pool portraits; the Zol emblem for Zol's dead.
-- Story: the 37 soft-locks addressed (framework, Afrit/Aenor/Einar, Kusven and the war side, wiring completion with the story check enforced for every owner), realm life G1 to G9 and start variety V1 to V13.
-- Map import: preview on the released 4.4.0 is READY with land IoU 0.9574 and no warnings; realm seeds and `tools/politics/data/create_world_call.json` ready for 4.5.0 (ZR-8 merged as PR 44, release being cut). Run calls with `scratchpad/mcp_call.mjs` on the installed runtime (this session's own MCP connection is the old project registration until the owner reconnects); point it at `runtime-v450` once installed.
-- MCP worker: 4.4.0 installed; 4.5.0 (ZR-8 workspace countries) next; C11 territory growth, ZR-6 strait crossings and ADR 0067 steps 3 to 5 after it; ZR-7 resolved on the mod side.
-- Tooling notes: `scratchpad/verify.sh <label>` builds into the default staged tree with a private TEMP and runs the suite (refreshes the art snapshot's provenance first; `KEEP_STAGED=1` keeps the tree for an apply); `tools/content/apply.mts` and `validate_import.mjs` fall back to the installed tool release when the tool checkout has no packages.
+- Branch `zin/integration-r3`; reviewed, tested work merges to `master` and is pushed without asking (D-23). The owner is away and asked for autonomous ZIN work and continued HOI4 Agent Tools improvement, with 3D paused except the static models of D-29.
+- In-game load errors are down to 9 lines (from 125): the map lines (provinces 11744 and 12492, ships at 13397) and the exempt FRA/POL `ai_decryption_scorer` lines. The stage-1 budget is 20 lines (`node tools/content/checks/error_budget.mjs <error.log> <text.log> 1`).
+- The owner's verdicts of 8 November: the map is not yet faithful (Hirolon has no coast, the lake is wrong, realms sit displaced, borders and terrain look artificial), and many windows ignore their backgrounds. Each window is now composed against its own imagegen mockup and judged by composition, not by checklist; the drawing is a simplified guide read together with the lore, not a 1:1 truth.
+- The doctrine screen has three folders: the reserve special-forces folder left on 8 November because the engine draws a tab for every folder, even one no realm may use; the replaced vanilla path stays empty (`emptyAllowed` in the dispositions). The next Linux run confirms three tabs and no error lines.
+- Disk: staged builds are about 2.5 GB; delete each right after use.
 
 ## Running
 
 | Work | Who | Writes |
 | --- | --- | --- |
-| MCP worker: release 4.5.0 | session "ZIN MCP worker (HOI4 Agent Tools)" | tool repository |
-| Character sex rebalance (K54/Q-104: 8 women of 1,033) | done, UNCOMMITTED in the working tree (`data/world/characters/*.json`, 187 id repoints); commit together with the portrait pools once the build is green | `docs/plans/zin-characters/sex_rebalance_handoff.md` |
-| Portrait redesign (K54, K57): head-and-shoulders named crops from the approved designs, all peoples from the owner's drawings, every held character its own culture's portrait; owns the three pool files now | subagent (portrait creator) | portrait pools and art, `docs/specs/08_art_and_assets/07_peoples_appearance.md`; `docs/plans/zin-art/portraits_v2_handoff.md` |
-| Regional technologies (K58) and the development research penalty | subagent (the K51 tech agent) | technology and warfare files |
-| Story changes from the owner's answers (K55, K59, K61): Kusven named, decade reigns, Afrit hunt, piecemeal war, heirs and succession crises, raiders, tempers, player variety, PLAUSIBLE plans, the news-knowledge audit | subagent | story modules and data; `docs/plans/story/owner_answers_k59_handoff.md`; new heirs then need portraits |
-| Technology tree redesign (K51) | subagent | `data/technologies*.json`, `warfare_equipment.json`, `lib/tech_layout.mjs`, `lib/tech_tree_gui.mjs`, `modules/technologies.mjs`, gameplay specs 01 and 07 |
-| Super-event framework (K52) | subagent | super-event modules, interface and docs |
-| Flag redesign (K53): culture-rooted medieval banners, all 156 regenerated with luna | subagent | heraldry generator, `heraldry.json`, `06_heraldry.md`, `art/flag-jobs.mjs`, `realm-flags-cells.json`, new `realm-flags-v2-*` sheets; `docs/plans/zin-art/flags_v2_handoff.md` |
+| Map rebuild faithful to the drawing, on HOI4 Agent Tools 4.11.1 (write done 8 November; then rebuild, apply, the capture sweep at three zooms in every map mode, and the lead's region-by-region comparison with the drawing) | session `local_1bdc19e2-d27d-41d5-96d4-a39062c86c62` | map files, `.hoi4-agent-world.json`, map-dependent data |
+| Interface: a mockup per window, then a re-layout that fits each background | session `local_80ca31de-7461-490b-bd7e-b914f75ea699` | interface modules and data, `docs/plans/ui_overhaul/` |
+| Static models of D-29 (Castle of Yeldenne, Golden Court of Parim, the Aenor galley), installed only through the lead | session `local_c299494c-2278-4565-9e57-617e306ba01f` (coordinator's) | staging outside the mod |
+| HOI4 Agent Tools 4.12.0 (continents #126, fast handshake #129, release verify #133, batched map preview blockers #134); old runtimes removed after | tools worker `local_8847f512-53bf-4947-b1d5-7ffcfde98d39` | tool repository |
 
-## Next, in order
+At most two ZIN sub-sessions run at once. The Linux window order is in `linux_window.md`: the map, then the interface round, the portraits (T06 to T21 wiring in one batched build), the static models, then the pictograms (the 24-frame doctrine mastery strips still need a route decision).
+
+## Earlier log and queue (25 October to 2 November; check an item against the tree before acting on it)
 
 0000000000000000. 2 November 2026, day. Committed 021505b9 (five 3D units: runtime textures rebuilt from the remesh model, kit 597fb82 pipeline; in-game colour, armour shine and normal Y sign unchecked) and 162595ba (kit 4ae79cb: hoi4_wiki/, MCP 4.7.0 runtime-v470). Held at ZIN versions until the owner decides: the kit moved art to the hoi4-imagegen MCP (hoi4-feature-assets, four art agents, feature-planning handoffs); ZIN stays on gptimage. Kit gfx check on ZIN content: 312 decision sprites point at idea art (opaque canvas; decisions need their own icons), 9 achievements without icons (base, grey, not eligible), GFX_category_end_bg unresolved in countrydecisionview.gui, 8 air and ship units without entities (no models yet). The Windows runner loaded ZIN on the night of 1 to 2 November at the Meshy session's request (owner: no big deal; rule stands). Waiting: the owner's steamcmd update of the WSL game (WSL being compacted).
 
