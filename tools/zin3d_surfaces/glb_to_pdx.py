@@ -535,6 +535,14 @@ if spec.get("sharpen"):
     rgb_ = diff[:, :, :3]
     diff = diff.copy()
     diff[:, :, :3] = np.clip(rgb_ + (rgb_ - _blur(rgb_)) * amt, 0.0, 1.0)
+def box_down(a, size):
+    """Average whole blocks down to size x size (the provider maps are 2048; the asset gate's texture rules want 1024)."""
+    f = a.shape[0] // size
+    if f <= 1 or a.shape[0] != a.shape[1] or a.shape[0] % size:
+        return a
+    return a.reshape(size, f, size, f, a.shape[2]).mean(axis=(1, 3))
+if spec.get("diffuse_size"):
+    diff = box_down(diff, spec["diffuse_size"])
 write_png(os.path.join(OUT, NAME + "_diffuse.png"), np.dstack([diff[:, :, :3], np.ones(diff.shape[:2], np.float32)]))
 def fit_size(a, size):
     img = bpy.data.images.new("tmp", a.shape[1], a.shape[0], alpha=True)
@@ -547,7 +555,14 @@ def fit_size(a, size):
     return r
 SZ = spec.get("aux_size", 1024)
 if nrm is not None and not spec.get("flat_normal", True):
-    na = fit_size(arr(nrm), SZ)
+    # the provider's tangent normal map was baked from its own high-detail geometry onto the UVs the mesh keeps: block-average it
+    # to the pack size and renormalise, so the downsample does not shorten the vectors
+    na = arr(nrm)
+    if na.shape[0] != SZ:
+        na = box_down(na, SZ) if na.shape[0] % SZ == 0 else fit_size(na, SZ)
+    v = na[:, :, :3] * 2.0 - 1.0
+    v /= np.maximum(np.linalg.norm(v, axis=2, keepdims=True), 1e-6)
+    na = na.copy(); na[:, :, :3] = v * 0.5 + 0.5; na[:, :, 3] = 1.0
 else:
     na = np.dstack([np.full((SZ, SZ), 0.5), np.full((SZ, SZ), 0.5), np.ones((SZ, SZ)), np.ones((SZ, SZ))]).astype(np.float32)
 rgb = np.ones_like(na); rgb[:, :, :3] = na[:, :, :3]

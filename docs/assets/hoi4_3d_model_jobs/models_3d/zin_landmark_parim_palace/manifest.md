@@ -23,6 +23,7 @@ Scripted clean-up applied, no hand edits, no new provider credits:
 - colour unsharp mask (diffuse only)
 - thin sheets given a reversed twin a hair behind
 - textures repacked to the PDX layout and written as DDS
+- normal map: the provider's own baked tangent normal map (from its high-detail geometry, on the UVs the mesh keeps), block-averaged to 1024 and renormalised, packed G=nx, A=ny
 - lake flattened to one water colour with a closed underside slab
 - the two pennants rebuilt as flat outlines
 - persistent fold limit raised to 0.2 so the flagpole sliver goes
@@ -38,7 +39,7 @@ Exported files:
 | zin_landmark_parim_palace.mesh | 2564132 | 78D7A2D20A1BDF7557D6AD38AA06D54F4EC53E0CD4A5DEE1A7D07A42739014FE |
 | zin_landmark_parim_palace_diffuse.dds | 5592560 | E0784B4B985CFD9AD5C56E2486376ABD0AFED5D93F3DAF7FBA181DA0466031C2 |
 | zin_landmark_parim_palace_idle.anim | 158 | 329A695E4869FAFFFD8D18B9D67200CF82DD4359F0A1BE2D5A68170FBCA9E165 |
-| zin_landmark_parim_palace_normal.dds | 1398256 | 55911D516249DD0BC73F381D33245D0ADC4C547F242B15686D8723F958FCFD92 |
+| zin_landmark_parim_palace_normal.dds | 1398256 | 911398D1F4A5E158202CD44566F810A605606D8E9452C3CA07B14E11F2F742F7 |
 | zin_landmark_parim_palace_specular.dds | 1398256 | F6EDAB90DDE47EA97F14A6C0840D1C7F77FE4D6C24C2A79B3B3FE493615527D1 |
 
 See runtime/handoff.md.

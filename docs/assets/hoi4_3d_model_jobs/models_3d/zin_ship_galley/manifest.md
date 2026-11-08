@@ -23,6 +23,8 @@ Scripted clean-up applied, no hand edits, no new provider credits:
 - colour unsharp mask (diffuse only)
 - thin sheets given a reversed twin a hair behind
 - textures repacked to the PDX layout and written as DDS
+- normal map: the provider's own baked tangent normal map (from its high-detail geometry, on the UVs the mesh keeps), block-averaged to 1024 and renormalised, packed G=nx, A=ny
+- diffuse block-averaged from 2048 to 1024 for the ship texture rule
 - rebuilt to the vanilla ship contract (bones root and ship, locators, collision box pCubeShape1, hull cut at the waterline)
 - looping idle clip on the ship bone (60 samples, 30 fps, last key equals first)
 
@@ -35,9 +37,9 @@ Exported files:
 | --- | --- | --- |
 | zin_ship_galley.asset | 156 | 871046D1E3447AE3D5E27C4DB6F2E2D4757B59C659EBC30A3EA5F157AA2E9BB9 |
 | zin_ship_galley.mesh | 2323557 | 64AAAF369C777D298549BAAC661E18E737D41300E8678E48167F440CD5E81B33 |
-| zin_ship_galley_diffuse.dds | 5592560 | 1CA46E0BCD4125FEA5315B8C15DF0461450C262146554C8C8324EFA63E9DEAAB |
+| zin_ship_galley_diffuse.dds | 1398256 | 45FDB7C8A73761521A5865B63A63E8DCAB54F7D932AE1FBC323AAE40AD11E732 |
 | zin_ship_galley_idle.anim | 1453 | 87E2EF1AAA570639EA696FF8399225DD6D06C7947A9C54B59A5C414A7E4A71F4 |
-| zin_ship_galley_normal.dds | 1398256 | 55911D516249DD0BC73F381D33245D0ADC4C547F242B15686D8723F958FCFD92 |
+| zin_ship_galley_normal.dds | 1398256 | D33E0CEE2A5E0B7AC7045B3E646670E8383537F71F2E44AD34A2F7D6B4342F3C |
 | zin_ship_galley_specular.dds | 1398256 | FE3F1CA31881E2C89AFCFFBE718D9D9EB1E891470D7E1145D57AE5816459C2A1 |
 
 See runtime/handoff.md.
