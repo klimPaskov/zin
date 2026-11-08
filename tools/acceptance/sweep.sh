@@ -20,15 +20,18 @@ window() { key "$2"; sleep 3; shot "$1"; key "$2"; sleep 1; }
 
 bash "$Z" sync || exit 1
 bash "$Z" start || exit 1
-sleep 110; alive || { echo DIED-AT-MENU; bash "$Z" stop; exit 2; }
+# Boot waits in seconds (menu, single player, country selection, setup map, start), as in drive.sh: long for the map of
+# 8 November 2026; ZIN_BOOT_WAITS="a b c d e" overrides them.
+read -r w_menu w_sp w_select w_setup w_start <<< "${ZIN_BOOT_WAITS:-300 30 360 420 420}"
+sleep "$w_menu"; alive || { echo DIED-AT-MENU; bash "$Z" stop; exit 2; }
 shot menu
-click 800 343; sleep 10; shot singleplayer
-click 800 431; sleep 150; alive || { echo DIED-AT-SETUP; bash "$Z" stop; exit 2; }
+click 800 343; sleep "$w_sp"; shot singleplayer
+click 800 431; sleep "$w_select"; alive || { echo DIED-AT-SETUP; bash "$Z" stop; exit 2; }
 shot select
 if [[ "$px" != 0 ]]; then click "$px" "$py"; sleep 15; shot select-realm; fi
-click 884 786; sleep 200; alive || { echo DIED-AT-MAP; bash "$Z" stop; exit 2; }
+click 884 786; sleep "$w_setup"; alive || { echo DIED-AT-MAP; bash "$Z" stop; exit 2; }
 shot setup-map
-click 1458 858; sleep 240; alive || { echo DIED-AFTER-START; bash "$Z" stop; exit 2; }
+click 1458 858; sleep "$w_start"; alive || { echo DIED-AFTER-START; bash "$Z" stop; exit 2; }
 shot start
 # The map, paused: close, mid and far zoom (wheel up zooms in, down out).
 wheel 4 12; shot map-close

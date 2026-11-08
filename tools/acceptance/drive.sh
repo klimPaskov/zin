@@ -15,7 +15,10 @@ cap() { bash "$Z" capture "drive-$1" >/dev/null && cp "$P/evidence/drive-$1.png"
 # DRIVE_OVERLAY=<overlay dir, WSL path> boots "live ZIN + test overlay" (overlay-build.mjs); the live mod is restored at the end.
 if [[ -n ${DRIVE_OVERLAY:-} ]]; then bash "$HERE/overlay-sync.sh" "$DRIVE_OVERLAY" | tail -1 || exit 1; else bash "$Z" sync || exit 1; fi
 bash "$Z" start || exit 1
-sleep 110; c 800 343; sleep 10; c 800 431; sleep 150; c 884 786; sleep 200; c 1458 858; sleep 240
+# Boot waits in seconds (menu, single player, country selection, setup map, start): the 15,498-province map of 8 November
+# 2026 loads in about four minutes, so the defaults are long; ZIN_BOOT_WAITS="a b c d e" overrides them.
+read -r w_menu w_sp w_select w_setup w_start <<< "${ZIN_BOOT_WAITS:-300 30 360 420 420}"
+sleep "$w_menu"; c 800 343; sleep "$w_sp"; c 800 431; sleep "$w_select"; c 884 786; sleep "$w_setup"; c 1458 858; sleep "$w_start"
 cap d00; echo ready > "$D/ready"
 n=1; idle=0
 while [[ ! -f "$D/quit" && $idle -lt 2700 ]]; do
