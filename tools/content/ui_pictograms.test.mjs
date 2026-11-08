@@ -15,6 +15,7 @@ import { Staged } from './lib/core.mjs';
 import { loadInventory } from './modules/ui_inventory.mjs';
 import { loadReskin, validateReskin, buildReskin } from './modules/ui_reskin.mjs';
 import { ZIN } from './lib/paths.mjs';
+import { cutEqual, cutCells } from './pictogram_sheets.mjs';
 
 const sha256 = b => createHash('sha256').update(b).digest('hex');
 const pictograms = loadPictograms(), inventory = loadInventory(), reskin = loadReskin();
@@ -184,4 +185,21 @@ test('buildReskin writes a pictogram at the vanilla size from reviewed art and s
     assert.equal(pending.counts.built, 0);
     assert.match(pending.pending[0].why, /no review line/);
   } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+test('an equal cut splits a strip into whole frames of even width, with no gutter search', () => {
+  const strip = cutEqual(648, 72, [9, 1]);
+  assert.equal(strip.cells.length, 9);
+  assert.ok(strip.cells.every((c, i) => c.box[0] === i * 72 && c.box[1] === 0 && c.box[2] === 72 && c.box[3] === 72));
+  // A size that does not divide evenly: the cells tile the strip without gaps or overlaps and differ by at most one pixel.
+  const odd = cutEqual(100, 30, [3, 1]), widths = odd.cells.map(c => c.box[2]);
+  assert.equal(widths.reduce((a, b) => a + b, 0), 100);
+  assert.ok(Math.max(...widths) - Math.min(...widths) <= 1);
+  assert.ok(odd.cells.every((c, i) => i === 0 || c.box[0] === odd.cells[i - 1].box[0] + odd.cells[i - 1].box[2]));
+  // A vertical strip: one column of frames.
+  const tall = cutEqual(32, 72 * 4, [1, 4]);
+  assert.deepEqual(tall.cells.map(c => c.box), [0, 1, 2, 3].map(i => [0, i * 72, 32, 72]));
+  // A gutter cut of a frame strip whose subject touches every frame edge would move cuts; the equal cut does not look at pixels.
+  const full = Buffer.alloc(648 * 72 * 4, 255), searched = cutCells(full, 648, 72, [9, 1]);
+  assert.equal(searched.cells.length, 9);
 });

@@ -28,7 +28,9 @@ export const SHEETS_DIR = path.join(ZIN, 'tools/content/data/ui/pictogram_sheets
 export const SHEET_ART_DIR = `${PICTOGRAM_DIR}sheets/`;
 // The build reads the art working log ($ZIN_ART/jobs/provenance.jsonl, lib/paths.mjs provenanceFile) and stages it as the repository's copy;
 // both logs get every line, once each.
-const PROVENANCE_FILES = [...new Set([`${ART_SOURCE}/provenance.jsonl`, provenanceFile()])];
+// PICTOGRAM_PROVENANCE_HOLD names one file that takes the new lines instead, while another lane's Linux window freezes both logs; the lines
+// are appended to both logs from it once the window closes.
+const PROVENANCE_FILES = process.env.PICTOGRAM_PROVENANCE_HOLD ? [process.env.PICTOGRAM_PROVENANCE_HOLD] : [...new Set([`${ART_SOURCE}/provenance.jsonl`, provenanceFile()])];
 export const MIN_ALPHA = 16;        // the alpha a pixel needs to count as subject (the imagegen margin checks use 16)
 const SEARCH = 0.3;                 // a gutter is looked for within this share of a cell around its even position
 const sha256 = b => createHash('sha256').update(b).digest('hex');
@@ -77,6 +79,14 @@ export function cutCells(data, w, h, [cols, rows]) {
   return { cells, ys, crossing };
 }
 
+// Equal cells: a strip of animation frames or a sheet the generator made as one picture (spec cut "equal") is cut at even positions, cols
+// by rows, with no gutter search. Cut points are rounded, so the cells of a size that does not divide evenly differ by at most one pixel.
+export function cutEqual(w, h, [cols, rows]) {
+  const xs = Array.from({ length: cols + 1 }, (_, i) => Math.round((i * w) / cols)), ys = Array.from({ length: rows + 1 }, (_, i) => Math.round((i * h) / rows)), cells = [];
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) cells.push({ index: r * cols + c, row: r, col: c, box: [xs[c], ys[r], xs[c + 1] - xs[c], ys[r + 1] - ys[r]] });
+  return { cells, ys, crossing: { x: [], y: [] } };
+}
+
 // The matte of one cell (owner review of the pilot sheet, 6 November 2026: the generator's alpha leaves a faint coloured haze round each
 // subject and loose specks between them). Alpha below HAZE_ALPHA becomes 0, and every 8-connected island of remaining pixels smaller
 // than SPECK_SHARE of the cell's area is cleared. Colour is never changed: this only removes alpha (a matte, art pipeline rule 1).
@@ -105,7 +115,7 @@ export function matteCell(cell) {
 
 async function sliceSheet(spec, file) {
   const { data, info } = await sharp(file).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
-  const cut = cutCells(data, info.width, info.height, spec.grid), out = new Map();
+  const equal = spec.cut === 'equal', cut = equal ? cutEqual(info.width, info.height, spec.grid) : cutCells(data, info.width, info.height, spec.grid), out = new Map();
   for (const cell of cut.cells) {
     const meta = spec.cells[cell.index];
     if (!meta || (spec.reject ?? []).includes(meta.key)) continue;
@@ -113,8 +123,9 @@ async function sliceSheet(spec, file) {
     const [x0, y0, cw, ch] = cell.box, buf = Buffer.alloc(cw * ch * 4);
     for (let y = 0; y < ch; y++) data.copy(buf, y * cw * 4, ((y0 + y) * info.width + x0) * 4, ((y0 + y) * info.width + x0 + cw) * 4);
     const img = { w: cw, h: ch, data: buf };
-    matteCell(img);
-    const box = alphaBox(img.data, cw, ch);
+    // An equal cut is a whole frame: its pixels are kept as generated, with no matte and no crop, so the frames of a strip stay aligned.
+    if (!equal) matteCell(img);
+    const box = equal ? { left: 0, top: 0, width: cw, height: ch } : alphaBox(img.data, cw, ch);
     if (box.width < 1) throw new Error(`${spec.id}: cell ${cell.index + 1} (${meta.key}) is empty`);
     const png = await sharp(img.data, { raw: { width: cw, height: ch, channels: 4 } }).extract({ left: box.left, top: box.top, width: box.width, height: box.height }).png({ compressionLevel: 9, adaptiveFiltering: false }).toBuffer();
     out.set(meta.key, { png, cell, meta });
@@ -188,7 +199,7 @@ export async function ingest(ids = sheetIds(), { log = console.log } = {}) {
     const seen = new Set((existsSync(file) ? readFileSync(file, 'utf8').split('\n') : []).filter(Boolean).map(l => { try { const j = JSON.parse(l); return `${j.id}|${j.sha256}`; } catch { return ''; } }));
     const lines = append.filter(l => { const k = `${l.id}|${l.sha256}`; if (seen.has(k)) return false; seen.add(k); return true; });
     if (lines.length) appendFileSync(file, lines.map(l => JSON.stringify(l)).join('\n') + '\n');
-    log(`provenance ${file.includes('/jobs/') ? 'jobs' : 'repository'}: ${lines.length} lines appended`);
+    log(`provenance ${process.env.PICTOGRAM_PROVENANCE_HOLD ? 'held' : file.includes('/jobs/') ? 'jobs' : 'repository'}: ${lines.length} lines appended`);
   }
 }
 

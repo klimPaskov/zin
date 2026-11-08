@@ -36,7 +36,8 @@ export const DEFAULT_STAGING = slash(path.join(os.tmpdir(), 'zin-content-staged'
 
 // A raw generated sheet: the art working copy when present, otherwise the copy tracked under art/source/.
 export const rawFile = rel => existsSync(`${ART}/raw/${rel}`) ? `${ART}/raw/${rel}` : `${ART_SOURCE}/${rel}`;
-export const provenanceFile = () => existsSync(`${ART}/jobs/provenance.jsonl`) ? `${ART}/jobs/provenance.jsonl` : `${ART_SOURCE}/provenance.jsonl`;
+// ZIN_PROVENANCE names another provenance log to read (a private build that includes lines held back while a Linux window is open).
+export const provenanceFile = () => process.env.ZIN_PROVENANCE || (existsSync(`${ART}/jobs/provenance.jsonl`) ? `${ART}/jobs/provenance.jsonl` : `${ART_SOURCE}/provenance.jsonl`);
 
 // Refuse a staging directory inside the repository: Staged.write() empties it first.
 export function stagingDir(arg) {
