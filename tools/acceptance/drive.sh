@@ -5,6 +5,7 @@
 # <dir>/quit, or 45 minutes without a command, ends the session: logs copied to <dir>, game and Steam stopped.
 # Each line is split into words, so "type a b" types "ab": type one word per line with "key space" between. The opening
 # events pause the game (close them first), and the game console stopped taking input after its first command in one run.
+# "rec NAME SECONDS X Y W H" records a clip of that screen region to <dir>/NAME.mp4 (H.264, 30 fps, scaled to 1920 wide) while the next lines run.
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 Z="$HERE/zin-live.sh"; P=/home/klim/.local/share/zin-acceptance-20261015; D=${1:?usage: drive.sh <exchange-dir>}
 pgrep -af "games/hoi4/hoi4" | grep -v -e pgrep -e linux_build_migrate && { echo "HOI4 already running"; exit 3; }
@@ -19,7 +20,12 @@ cap d00; echo ready > "$D/ready"
 n=1; idle=0
 while [[ ! -f "$D/quit" && $idle -lt 2700 ]]; do
   if [[ -f "$D/cmd-$n.txt" ]]; then
-    while IFS= read -r a; do [[ -z "$a" ]] && continue; if [[ $a == sleep* ]]; then sleep ${a#sleep }; else DISPLAY=:96 xdotool $a; sleep .3; fi; done < <(tr -d '\r' < "$D/cmd-$n.txt")
+    while IFS= read -r a; do [[ -z "$a" ]] && continue
+      if [[ $a == sleep* ]]; then sleep ${a#sleep }
+      elif [[ $a == rec\ * ]]; then read -r _ name secs x y w h <<< "$a"
+        ffmpeg -loglevel error -y -f x11grab -framerate 30 -video_size "${w}x${h}" -i ":96+$x,$y" -t "$secs" -vf "scale=1920:-2:flags=lanczos" -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p "$D/$name.mp4" </dev/null &
+      else DISPLAY=:96 xdotool $a; sleep .3; fi; done < <(tr -d '\r' < "$D/cmd-$n.txt")
+    wait
     cap "d$n"; touch "$D/done-$n"; n=$((n + 1)); idle=0
   else sleep 1; idle=$((idle + 1)); fi
   bash "$Z" status | head -1 | grep -q stopped && { echo GAME-DIED; break; }

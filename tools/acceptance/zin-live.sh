@@ -3,7 +3,8 @@
 set -euo pipefail
 zin_runtime=/home/klim/.local/share/zin-acceptance-20261015
 zin_game=/home/klim/games/hoi4
-zin_source='/mnt/c/Users/klimp/OneDrive/Documents/Paradox Interactive/Hearts of Iron IV/mod/zin'
+# ZIN_SOURCE overrides the checkout the profile copy is synced from (a clean worktree for a filming run, for example).
+zin_source=${ZIN_SOURCE:-'/mnt/c/Users/klimp/OneDrive/Documents/Paradox Interactive/Hearts of Iron IV/mod/zin'}
 zin_lease=zin_acceptance_20261015
 export DISPLAY=:96
 unset WAYLAND_DISPLAY
