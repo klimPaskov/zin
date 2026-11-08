@@ -23,7 +23,7 @@ All owner questions of 24 October 2026 are answered and recorded as decisions K9
 | Static models of D-29 (Castle of Yeldenne, Golden Court of Parim, the Aenor galley), installed only through the lead | session `local_c299494c-2278-4565-9e57-617e306ba01f` (coordinator's) | staging outside the mod |
 | HOI4 Agent Tools 4.12.0 (continents #126, fast handshake #129, release verify #133, batched map preview blockers #134); old runtimes removed after | tools worker `local_8847f512-53bf-4947-b1d5-7ffcfde98d39` | tool repository |
 
-At most two ZIN sub-sessions run at once. The Linux window order is in `linux_window.md`: the map, then the interface round, the portraits (T06 to T21 wiring in one batched build), the static models, then the pictograms (the 24-frame doctrine mastery strips still need a route decision).
+At most two ZIN sub-sessions run at once. The Linux window order is in `linux_window.md`: the map, then the static models (D-29 ends on 9 November; the lead installs them once the installer resolves both landmark sites from the rewritten map), the interface round, the portraits (T06 to T21 wiring in one batched build), then the pictograms (the 24-frame doctrine mastery strips still need a route decision).
 
 ## Earlier log and queue (25 October to 2 November; check an item against the tree before acting on it)
 
